@@ -2064,3 +2064,34 @@ test('the page carries its data in the order they are needed, and says which ver
   const { icons } = JSON.parse(read('manifest.webmanifest'));
   for (const { src } of icons) assert.ok(existsSync(new URL(`..${src}`, import.meta.url)), src);
 });
+
+// Cloudflare's database is SQLite, so Node's own stands in for it.
+test('a report from a card is kept, and what is not one is turned away', async () => {
+  const { DatabaseSync } = await import('node:sqlite'), { default: worker, ABOUT } = await import('../src/worker.js');
+  const db = new DatabaseSync(':memory:'), SITE = 'https://roadtripbutler.com';
+  const DB = { prepare: sql => { let row = []; return { bind(...x) { row = x; return this; }, async run() { return { meta: db.prepare(sql).run(...row) }; } }; } };
+  const send = async (body, { env = { DB }, path = '/api/report', method = 'POST', ...headers } = {}) => (await worker.fetch(new Request(SITE + path, { method, headers: { origin: SITE, 'content-type': 'application/json', ...headers }, ...(method === 'POST' && { body: typeof body === 'string' ? body : JSON.stringify(body) }) }),
+    { ...env, DB: env.DB && { prepare: sql => { const q = env.DB.prepare(sql), run = q.run; q.run = async () => { const r = await run.call(q); return { meta: { changes: Number(r.meta.changes) } }; }; return q; } } })).status;
+  const good = { card: '四角紀念碑 Four Corners Monument', about: 'price', message: "每輛車 $10\n不是每人 '); DROP TABLE reports; --\u0007", source: '上週去過', lang: 'zh-TW', version: 'abc', key: 'fcm/' };
+  assert.equal(await send(good), 201); // the table is made by the first one
+  const [first] = db.prepare('SELECT * FROM reports').all();
+  assert.match(first.time_utc, /^\d{4}-\d\d-\d\d \d\d:\d\d$/);
+  assert.deepEqual([first.card, first.about, first.message, first.source, first.lang, first.version, first.key, first.site], [good.card, 'price', "每輛車 $10\n不是每人 '); DROP TABLE reports; --", '上週去過', 'zh-TW', 'abc', 'fcm/', 'roadtripbutler.com']);
+  const kept = () => db.prepare('SELECT COUNT(*) n FROM reports').get().n;
+  for (const [status, body, how] of [[400, '{'], [400, 'null'], [400, { ...good, message: ' ' }], [400, { ...good, card: '' }], [400, { ...good, about: 'spam' }], [400, { ...good, message: { a: 1 } }], [413, { ...good, message: 'x'.repeat(9000) }],
+    [403, good, { origin: 'https://other.example' }], [403, good, { origin: 'null' }], [403, good, { 'content-type': 'text/plain' }], [404, good, { path: '/api/other' }], [404, good, { path: '/nothing', method: 'GET' }], [405, good, { method: 'GET' }],
+    [429, good, { env: { DB, LIMIT: { limit: async () => ({ success: false }) } } }], [503, good, { env: {} }], [201, { ...good, website: 'x' }]]) assert.equal(await send(body, how), status, JSON.stringify([body, how]).slice(0, 200));
+  assert.equal(kept(), 1, 'nothing of that was kept');
+  assert.equal(await send({ ...good, message: 'x'.repeat(3000), source: undefined, lang: 5 }, { env: { DB, LIMIT: { limit: async () => ({ success: true }) } } }), 201);
+  assert.deepEqual({ ...db.prepare('SELECT length(message) m, source, lang FROM reports WHERE id = 2').get() }, { m: 1000, source: '', lang: '' });
+  // 300 in 24 hours, and then no more until the oldest of them is a day old
+  while (kept() < 300) db.prepare("INSERT INTO reports (time_utc, card) SELECT time_utc, 'x' FROM reports WHERE id = 1").run();
+  assert.equal(await send(good), 429);
+  db.prepare("UPDATE reports SET time_utc = '2020-01-01 00:00' WHERE id = 1").run();
+  assert.equal(await send(good), 201);
+  assert.equal(await send(good), 429);
+  // the page offers what the other end takes, and each has a name
+  const offered = JSON.parse(read('src/app.js').match(/const REPORT_ABOUT = (\[.*?\]);/)[1].replaceAll("'", '"'));
+  assert.deepEqual(offered, ABOUT);
+  assert.ok(ABOUT.every(k => text.STRINGS[`report_${k}`]));
+});

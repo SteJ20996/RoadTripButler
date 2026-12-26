@@ -102,6 +102,7 @@ npm run test:e2e
 | `tools/english.mjs` | 列出哪些中文需要英文，`node tools/english.mjs` 會印出還缺的 |
 | `src/app.js` | 介面與兩個地圖引擎 |
 | `src/load.js` | 把分成四段的資料接起來，先到的先用 |
+| `src/worker.js` | 網站唯一的伺服器程式：收卡片上的錯誤回報，存進資料庫 |
 | `sw.js` | 把網頁存在裝置上，沒有網路也能打開 |
 | `version.txt` | 目前是哪一版，由 `build.mjs` 產生；`sw.js` 靠它知道有沒有新版 |
 | `manifest.webmanifest` | 加入手機主畫面時的名稱和圖示 |
@@ -274,7 +275,7 @@ npm run test:e2e
 2. 在「Sitemap」提交 `https://roadtripbutler.com/sitemap.xml`。
 3. 用「網址審查」替首頁、`/en`、`/zh-hans`、`/zh-hant` 按「要求建立索引」。單一網址[有配額，重複按不會更快，要幾天到幾週](https://developers.google.com/search/docs/crawling-indexing/ask-google-to-recrawl)。
 4. 讓別的網站連過來。新網域沒有任何外部連結時，Google 沒有理由常來；上面的官方文件都沒有給出要多少連結的數字。
-5. 在 Cloudflare 打開「Always Use HTTPS」，並讓 `www.roadtripbutler.com` 轉到不含 www 的網址：2026-12-26 查，`www` 沒有 DNS 記錄，打進去是錯誤頁。
+5. Cloudflare 的「Always Use HTTPS」已打開，`www.roadtripbutler.com` 會轉到不含 www 的網址（2026-12-26 測過）。DNS 裡的 `www` 指向 `192.0.2.1`，只用來轉址，不要刪。
 
 ## 分層顯示
 
@@ -681,6 +682,28 @@ node tools/port_roads.mjs save /tmp/pairs.json /tmp/port_lines.json
 - **中國大陸用高德，每段一條；南韓用 [KakaoMap](https://apis.map.kakao.com/web/guide/)。** Google 在南韓還不能開車導航，[據報導，政府在 2026 年 11 月確認 Google 已符合條件](https://www.asiae.co.kr/en/article/2026111314400897864)，但開放日期還沒正式公布，開放後可以改回。
 - **路線連結**：文字裡有一條 `#trip?…` 連結，打開就是同一條路線。內容在 `#` 後面，瀏覽器不會送到伺服器；收到的站名和數字都會先檢查，不認得的就忽略。對方原本的路線會先存進「最近路線」。
 - **公園過夜會提醒先訂房。** 資料裡沒有旅館，只標出最近的城市站，不代表那裡有空房。
+
+## 回報錯誤
+
+每張卡片最下面有「回報錯誤」。訪客選哪裡不對、寫下正確的內容，不用帳號。回報存進 Cloudflare 的 D1 資料庫 `roadtripbutler-reports`，只有登入這個 Cloudflare 帳號的人看得到。
+
+**怎麼看。** Cloudflare 左邊選單的 D1 SQL database，選 `roadtripbutler-reports`，再選 Tables 裡的 `reports`（第一則回報進來以後才有這張表）。想從最新的看起，在 Console 執行 `SELECT * FROM reports ORDER BY id DESC`。不會寄通知，要自己去看。
+
+| 欄位 | 內容 |
+|---|---|
+| `time_utc` | 收到的時間（UTC） |
+| `card` | 哪張卡片，一律中文加英文 |
+| `about` | 哪裡不對：`price` 票價、`hours` 時間、`place` 位置、`closed` 已關閉、`drive` 開車停車、`text` 文字翻譯、`other` 其他 |
+| `message`、`source` | 訪客寫的內容，以及怎麼知道的 |
+| `lang`、`version`、`key` | 介面語言、網站版本、卡片在資料裡的代號 |
+| `site` | 從哪個網址送來；不是 `roadtripbutler.com` 的是測試 |
+
+- **回報不等於事實。** 任何人都能寫，也沒有驗證身分。改資料以前照舊要找官方來源，更正寫進 `data/card_checks.json`。
+- **不存 IP。** 寄件位址只用來數一分鐘內送了幾次（最多 5 次），不寫進資料庫。
+- **防灌水。** 24 小時最多收 300 則，超過就請訪客晚點再試。缺點是有人惡意灌滿時，其他人當天也送不進來。
+- 只有在網站上才有這個按鈕；下載回去直接打開的 `index.html` 沒有。沒有網路時送不出去，寫的內容會留在畫面上，關掉卡片才會消失。
+- 免費額度是每天 10 萬次請求，用完時只有回報會失敗，網站照常（[靜態檔案不計次](https://developers.cloudflare.com/workers/static-assets/billing-and-limitations/)）。
+- 資料庫是在後台手動建立的，沒有交給部署程式。Cloudflare 自動部署用的權杖[預設權限](https://developers.cloudflare.com/workers/ci-cd/builds/configuration/)沒有列出 D1，讓它自己建可能會使部署失敗。
 
 ## 原始卡片的更正
 

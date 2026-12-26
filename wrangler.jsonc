@@ -3,9 +3,18 @@
   "name": "roadtripbutler",
   "compatibility_date": "2026-12-01",
   "assets": { "directory": "./" },
+  // Takes in what visitors report from a card. Requests for files never reach it.
+  "main": "src/worker.js",
+  // Made by hand in the dashboard. The id is no secret: it opens nothing without the account.
+  "d1_databases": [{ "binding": "DB", "database_name": "roadtripbutler-reports", "database_id": "ad6cb851-728d-4ec3-b563-9e8390d768d9" }],
+  "ratelimits": [{ "name": "LIMIT", "namespace_id": "1001", "simple": { "limit": 5, "period": 60 } }],
   // Connects the domain on deploy. The workers.dev address stays on for checking.
   "routes": [{ "pattern": "roadtripbutler.com", "custom_domain": true }],
   "workers_dev": true,
-  // Lets Cloudflare build a preview of each pull request. Empty is fine, but the preview command stops when it is missing.
-  "previews": {}
+  // Lets Cloudflare build a preview of each pull request. A preview takes over none of the settings above, so they are repeated.
+  // What is reported from a preview lands in the same table, with the address of the preview under `site`.
+  "previews": {
+    "d1_databases": [{ "binding": "DB", "database_name": "roadtripbutler-reports", "database_id": "ad6cb851-728d-4ec3-b563-9e8390d768d9" }],
+    "ratelimits": [{ "name": "LIMIT", "namespace_id": "1002", "simple": { "limit": 5, "period": 60 } }]
+  }
 }

@@ -2748,15 +2748,55 @@ function markOpenStop() {
   for (const d of document.querySelectorAll('.dot.here')) d.classList.remove('here');
   if (state.card) for (const d of document.querySelectorAll(`.dot[data-stop="${CSS.escape(state.card.id)}"]`)) d.classList.add('here');
 }
+// A way to say that something on this card is wrong. It goes to src/worker.js, so it is only there on the site itself.
+const REPORT_ABOUT = ['price', 'hours', 'place', 'closed', 'drive', 'text', 'other']; // as in src/worker.js
+function reportBox(key) {
+  const box = document.createElement('details');
+  box.className = 'report';
+  box.dataset.key = key;
+  box.innerHTML = `<summary>${esc(t('report'))}</summary><form novalidate>
+    <p>${esc(t('reportIntro'))}</p>
+    <label><span>${esc(t('reportAbout'))}</span><select name="about"><option value="">${esc(t('reportPick'))}</option>${REPORT_ABOUT.map(k => `<option value="${k}">${esc(t(`report_${k}`))}</option>`).join('')}</select></label>
+    <label><span>${esc(t('reportMessage'))}</span><textarea name="message" rows="3" maxlength="1000"></textarea></label>
+    <label><span>${esc(t('reportSource'))}</span><input name="source" type="text" maxlength="300" placeholder="${esc(t('reportSourceHint'))}"></label>
+    <input name="website" type="text" class="sr" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <small>${esc(t('reportPrivacy'))}</small>
+    <p role="status"></p>
+    <button type="submit" class="wide primary">${esc(t('reportSend'))}</button></form>`;
+  return box;
+}
+// In Chinese whatever the visitor's language, since that is what the data are kept in.
+function reportCard() {
+  const { id, sight, line, ride, hop } = state.card, sub = sight ? CITY_ATTRACTIONS[id].find(x => x.id === sight).name : line ? CRUISE.lines[line].name : ride != null || hop ? $('cardTitle').textContent : '';
+  return [`${POIS[id].zh} ${POIS[id].latinName}`, sub].filter(Boolean).join(' › ');
+}
+async function sendReport(form) {
+  const news = form.querySelector('[role=status]'), say = key => { news.textContent = t(key); }, x = Object.fromEntries(new FormData(form)), button = form.querySelector('button');
+  const missing = !x.about ? 'about' : !x.message.trim() ? 'message' : '';
+  if (missing) { say('reportMissing'); return form.elements[missing].focus(); }
+  button.disabled = true;
+  say('reportSending');
+  const body = JSON.stringify({ ...x, card: reportCard(), key: $('card').dataset.key, lang: state.lang, version: document.querySelector('meta[name=version]').content });
+  const status = await fetch('/api/report', { method: 'POST', headers: { 'content-type': 'application/json' }, body, signal: AbortSignal.timeout(15e3) }).then(r => r.status, () => 0);
+  button.disabled = false;
+  say(status === 201 ? 'reportThanks' : status === 429 ? 'reportBusy' : 'reportFailed');
+  if (status === 201) for (const el of [...form.children]) if (el !== news) el.remove();
+}
 function renderCard() {
   const c = state.card, el = $('card');
   markOpenStop();
   el.hidden = !c;
   if (!c) return;
-  const top = el.querySelector('.body')?.scrollTop || 0;
+  const top = el.querySelector('.body')?.scrollTop || 0, asked = el.querySelector('.report'), typing = asked?.contains(document.activeElement) ? document.activeElement : null;
   el.innerHTML = !here('cards') ? `${cardHead(nameOf(POIS[c.id]), esc(placeLine(POIS[c.id])))}<div class="body">${waiting('cards')}</div>` : c.sight ? sightCard(c.id, c.sight) : c.line ? lineCard(c.id, c.line) : c.ride != null ? rideCard(c.id, c.ride) : c.hop ? hopCard(c.id, c.hop) : isCampus(POIS[c.id]) ? campusCard(c.id) : isPort(POIS[c.id]) ? portCard(c.id) : poiCard(c.id);
   el.dataset.key = `${c.id}/${c.sight || c.line || c.ride || c.hop || ''}`;
   cardPrices(el.querySelector('.body'), c.id);
+  if (here('cards') && /^https?:$/.test(location.protocol)) {
+    // the weather or the exchange rates may arrive while someone is writing: the same box goes back in
+    const key = `${state.lang} ${el.dataset.key}`;
+    el.querySelector('.body').append(asked?.dataset.key === key ? asked : reportBox(key));
+    typing?.focus({ preventScroll: true });
+  }
   el.querySelector('.body').scrollTop = top;
 }
 let cardOpener = null;
@@ -3650,7 +3690,8 @@ on('card', 'click', e => {
   ({ close: closeCard, back: () => openCard(id), toggle: () => toggleStop(id), voyage: () => addVoyage(id, +b.dataset.trip), unvoyage: removeVoyage, origin: () => chooseOrigin(id), end: () => chooseEnd(id), loop: () => setEnd(''), fly: () => flyToCity(id), lots: () => flyToLots(id), park: () => flyToPark(id), drive: () => flyToDrive(id), date: showDate, sights: () => showSights(id),
     show: () => { const at = state.card.sight ? CITY_ATTRACTIONS[id].find(x => x.id === state.card.sight) : POIS[id]; goToPoint(at.lat, at.lon); } })[b.dataset.card]();
 });
-document.addEventListener('keydown', e => { if (e.key === 'Escape' && state.card && !document.querySelector('dialog[open]')) closeCard(); });
+on('card', 'submit', e => { e.preventDefault(); sendReport(e.target); });
+document.addEventListener('keydown', e => { if (e.key === 'Escape' && state.card && !document.querySelector('dialog[open]') && !e.target.closest?.('.report form')) closeCard(); });
 
 $('card').addEventListener('toggle', e => { // does not bubble, so listen on the way down
   const { section: key } = e.target.dataset;

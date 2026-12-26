@@ -36,7 +36,7 @@ async function open(t, { state = {}, phone, locale = 'en-US', google, roads = CL
   ctx.setDefaultTimeout(8000);
   const page = await ctx.newPage(), errors = [], urls = [];
   page.on('pageerror', e => errors.push(e.message));
-  page.on('console', m => { if (m.type() === 'error' && !(tilesUpTo < 99 && /404/.test(m.text())) && !(!rates && /ERR_FAILED/.test(m.text()))) errors.push(m.text()); });
+  page.on('console', m => { if (m.type() === 'error' && !(more.report && /429|ERR_FAILED/.test(m.text())) && !(tilesUpTo < 99 && /404/.test(m.text())) && !(!rates && /ERR_FAILED/.test(m.text()))) errors.push(m.text()); });
   await ctx.route(/^https?:/, r => {
     const u = r.request().url();
     if (u.split('#')[0] === PAGE) return r.fulfill({ contentType: 'text/html; charset=utf-8', body: HTML });
@@ -47,6 +47,7 @@ async function open(t, { state = {}, phone, locale = 'en-US', google, roads = CL
     if (u.includes('services1.arcgis.com')) return r.fulfill({ json: u.includes('/query') ? roads || {} : { editingInfo: { lastEditDate: Date.now() } }, headers: { 'access-control-allow-origin': '*' } });
     if (weather && u.includes('api.met.no')) return r.fulfill({ json: FORECAST, headers: { 'access-control-allow-origin': '*' } });
     if (rates && u.includes('open.er-api.com')) return r.fulfill({ json: RATES, headers: { 'access-control-allow-origin': '*' } });
+    if (more.report && u === PAGE + 'api/report') return more.report(r);
     if (weather && u.includes('api.weather.gov')) return r.fulfill({ json: WARNING, headers: { 'access-control-allow-origin': '*' } });
     return r.abort();
   });
@@ -2189,6 +2190,42 @@ test('browser', opts, async s => {
       await p.goto(`${s.url}en`);
       assert.equal(p.url(), s.url);
       assert.equal(await days(), before);
+    }),
+    s.test('an error on a card can be reported, and nothing written is lost when it does not go through', async t => {
+      const sent = [];
+      let answer = r => r.abort();
+      const p = await open(t, { report: r => { sent.push(r.request().postDataJSON()); return answer(r); }, phone: true, state: { lang: 'en' } });
+      await p.evaluate(() => document.querySelector('#placeList [data-open=zion]').click());
+      const box = p.locator('#card .report'), news = box.locator('[role=status]'), send = box.getByRole('button', { name: 'Send' });
+      assert.equal(await box.locator('form').isVisible(), false);
+      await box.locator('summary').click();
+      await send.click();
+      assert.match(await news.innerText(), /Choose what is wrong/);
+      assert.equal(sent.length, 0);
+      await box.locator('select').selectOption('price');
+      await box.locator('textarea').fill('It is $35 per car');
+      // Escape ends the choice of a Chinese character, so here it does not close the card; and the card may be drawn again meanwhile
+      await box.locator('textarea').press('Escape');
+      await p.evaluate(() => { const c = document.getElementById('cruise'); c.checked = !c.checked; c.dispatchEvent(new Event('change', { bubbles: true })); });
+      assert.deepEqual(await p.evaluate(() => [document.activeElement.name, document.activeElement.value]), ['message', 'It is $35 per car']);
+      const edges = await p.evaluate(() => { const r = q => document.querySelector(q).getBoundingClientRect(), b = r('#card .body'); return ['select', 'textarea', 'input', 'button'].map(q => r(`#card .report ${q}`)).map(x => Math.round(x.left - b.left) - Math.round(b.right - x.right)); });
+      assert.deepEqual(edges, [0, 0, 0, 0], 'as wide on the left as on the right');
+      await send.click();
+      await p.waitForFunction(() => /not sent/.test(document.querySelector('#card .report [role=status]').textContent));
+      assert.equal(await box.locator('textarea').inputValue(), 'It is $35 per car');
+      answer = r => r.fulfill({ status: 429 });
+      await send.click();
+      await p.waitForFunction(() => /Too many/.test(document.querySelector('#card .report [role=status]').textContent));
+      answer = r => r.fulfill({ status: 201 });
+      await send.click();
+      await p.waitForFunction(() => /Thank you/.test(document.querySelector('#card .report [role=status]').textContent));
+      assert.equal(await box.locator('textarea').count(), 0);
+      const { version, ...rest } = sent.at(-1);
+      assert.equal(version, VERSION.trim());
+      assert.deepEqual(rest, { about: 'price', message: 'It is $35 per car', source: '', website: '', card: '錫安國家公園 Zion', key: 'zion/', lang: 'en' });
+      // another card starts with an empty box
+      await p.evaluate(() => document.querySelector('#placeList [data-open=bryce]').click());
+      assert.equal(await box.locator('textarea').inputValue(), '');
     }),
     s.test('the address without https leads on, with the trips saved there and without a key', async t => {
       const p = await visitor(t, null, { serviceWorkers: 'block' }), old = 'http://roadtripbutler.com/', now = 'https://roadtripbutler.com/';
