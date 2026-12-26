@@ -25,10 +25,10 @@ export default {
     try { r = JSON.parse(body); } catch { return answer(400); }
     const card = line(r?.card, 200), message = line(r?.message, 1000);
     if (!card || !message || !ABOUT.includes(r.about)) return answer(400);
-    if (r.website) return answer(201); // a field no person sees: a program filled it in, and need not know
     try {
       // The address of the sender only counts how many came within a minute. It is not kept.
       if (env.LIMIT && !(await env.LIMIT.limit({ key: request.headers.get('cf-connecting-ip') || '' })).success) return answer(429);
+      if (r.website) return answer(201); // a field no person sees: a program filled it in, and need not know
       const now = Date.now(), row = [minute(now), card, r.about, message, line(r.source, 300), line(r.lang, 10), line(r.version, 40), line(r.key, 120), url.hostname, minute(now - 864e5)];
       const add = () => env.DB.prepare(ADD).bind(...row).run();
       const { meta } = await add().catch(async e => {
