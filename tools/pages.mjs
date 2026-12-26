@@ -210,7 +210,7 @@ ${headOf(page, trips.length)}
 <header>
 <div class="sign"><div><b>RoadTrip Butler</b>
 <h1>${breaks(own.head)}</h1>
-<p>${esc(t('helloLead'))}${/^(zh|ja)/.test(lang) ? '' : ' '}${esc(t('helloFree', { xp: t('xpButton') }))}</p>
+<p>${esc(t('helloLead'))}${/^(zh|ja)/.test(lang) ? '' : ' '}${esc(t('helloFree', { share: t('shareTrip') }))}</p>
 <a class="go" href="/#go?lang=${lang}">${esc(t('helloStart'))}</a></div></div>
 </header>
 <main>

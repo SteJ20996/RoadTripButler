@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="version" content="9a68ca0d472d">
+<meta name="version" content="9d67a2a9d441">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>RoadTrip Butler: Free Road Trip Planner and Map</title>
 <meta name="description" content="Free road trip planner: choose a start, an end, and the number of days to get each day’s route, driving time, and overnight stop. 168 suggested trips worldwide, RV campgrounds, park entrances, and city safety zones.">
@@ -850,7 +850,6 @@ a { color: var(--act); text-underline-offset: 3px; }
 .nav b { display: block; font-size: 13px; font-weight: 650; }
 .nav a { display: block; padding: 3px 0; }
 .wide small { display: block; color: var(--muted); font-weight: 400; }
-#tripTools .wide + .wide { margin-top: 8px; }
 #rvSetup { margin-block: 8px 0; margin-inline: 30px 0; }
 
 /* ---- places ---- */
@@ -897,6 +896,8 @@ legend { font-weight: 700; font-size: 16px; padding: 0; margin-bottom: 8px; }
 .slider output { font-weight: 650; font-variant-numeric: tabular-nums; text-align: end; }
 .slider input { grid-column: 1 / -1; width: 100%; height: 30px; margin: 0; accent-color: var(--act); cursor: pointer; }
 .slider-note { margin: 0; font-size: 12.5px; }
+.slider-note + .field-row { margin-top: 12px; }
+#planDateNote { margin-top: 4px; }
 .axis { display: flex; justify-content: space-between; color: var(--muted); font-size: 13px; }
 
 /* ---- controls floating on the map ---- */
@@ -1147,6 +1148,7 @@ dialog ol { padding-inline-start: 20px; margin: 8px 0; }
 .field { padding: 0; border-bottom: 1px solid var(--line); text-align: end; }
 .field b { flex: 1; color: var(--act); }
 .field::after { content: ""; width: 7px; height: 7px; margin-inline-end: 1.5px; border: solid var(--muted); border-width: 2px 2px 0 0; rotate: 45deg; }
+.field-row input[type=date] { min-width: 9.5em; min-height: 40px; } /* Safari shows an empty one as nothing at all */
 .field-row input { padding: 8px 10px; border: 1px solid var(--line); border-radius: 8px; background: var(--bg); color: var(--ink); font: inherit; }
 #planSummary { margin-top: 14px; padding-top: 14px; border-top: 1px solid var(--line); }
 #planPreview p { margin-top: 6px; }
@@ -1170,11 +1172,17 @@ ul.ways li small { display: flex; flex-wrap: wrap; gap: 0 12px; color: var(--mut
 .ways .home { fill: var(--act); stroke: var(--bg); stroke-width: 1.4; }
 #planWays, #tripWays { transition: opacity .15s; }
 #planWays[aria-busy=true], #tripWays[aria-busy=true] { opacity: .5; }
-#tripTools { display: grid; gap: 8px; padding-bottom: 14px; margin-bottom: 14px; border-bottom: 1px solid var(--line); }
-#tripTools h2 { margin: 6px 0 0; }
+/* the first button full width when their number is odd, the others two by two; what each is for is in its title */
+#tripTools { display: grid; grid-template-columns: 1fr 1fr; grid-auto-flow: row dense; gap: 8px; padding-bottom: 14px; margin-bottom: 14px; border-bottom: 1px solid var(--line); }
+#tripTools > :not(.wide), #tripTools > .wide:first-of-type:nth-last-of-type(odd) { grid-column: 1 / -1; }
+#tripTools > .wide { padding: 10px; line-height: 1.3; }
 #tripTools p { font-size: 14px; }
-#tripTools p.hint { font-size: 13px; }
+#tripNotes { display: grid; gap: 8px; margin-bottom: 8px; }
+#tripNotes .link { padding: 0; font-size: 14px; }
 #tripTools .link { padding: 0; }
+/* driving rules and costs side by side, so that the days start on the first screen; an open one takes the whole width */
+.facts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 20px; align-items: center; margin: -14px 0 14px; border-bottom: 1px solid var(--line); }
+.facts:has(> [open]) > *, .facts > :only-child { grid-column: 1 / -1; }
 .dir button { flex: 1 1 0; min-width: 0; display: grid; text-align: center; }
 .dir b { font-weight: inherit; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .dir small { font-size: 12.5px; font-weight: 400; color: var(--muted); }
@@ -1279,13 +1287,7 @@ summary { cursor: pointer; padding: 6px 0; font-weight: 600; }
   .base { grid-area: auto; padding: 0; box-shadow: none; background: none; }
   .base .segmented { flex: 1; }
   .base .segmented button, #engineBtn { padding: 9px 8px; font-size: 13px; }
-  /* the trip: the first button full width when their number is odd, the others two by two */
-  #tripTools { grid-template-columns: 1fr 1fr; grid-auto-flow: row dense; }
-  #tripTools > :not(.wide), #tripTools > .wide:first-of-type:nth-last-of-type(odd) { grid-column: 1 / -1; }
-  #tripTools > .wide { padding: 8px 10px; font-size: 14px; line-height: 1.3; }
-  #tripTools > .wide + .wide { margin: 0; }
-  #tripTools > .wide b { font-weight: inherit; }
-  #tripTools > .wide small { display: none; }
+  #tripTools > .wide { padding: 8px 10px; font-size: 14px; }
   .segmented.dir button { padding-block: 5px; font-size: 13.5px; }
   :is(#card, #pickPlace) { position: fixed; inset: auto 0 0; width: auto; max-width: none; max-height: 82%; border-radius: 18px 18px 0 0; z-index: 6; }
   #card footer { padding-bottom: max(12px, env(safe-area-inset-bottom)); }
@@ -1320,9 +1322,13 @@ summary { cursor: pointer; padding: 6px 0; font-weight: 600; }
 .guide details + details { border-top: 1px solid var(--line); }
 .guide summary { padding: 11px 12px; font-weight: 650; }
 /* a heading or a box as wide as the panel has its arrow at the far end */
-.guide summary, #lands > summary, #costs > summary { display: flex; align-items: center; gap: 8px; }
-.guide summary::after, #lands > summary::after, #costs > summary::after { flex: none; margin-block: 0; margin-inline: auto 1.5px; translate: 0 -2px; }
-.guide details[open] > summary::after, #lands[open] > summary::after, #costs[open] > summary::after { translate: 0 2px; }
+.guide summary { display: flex; align-items: center; gap: 8px; }
+.guide summary::after { flex: none; margin-block: 0; margin-inline: auto 1.5px; translate: 0 -2px; }
+.guide details[open] > summary::after { translate: 0 2px; }
+/* name and number run on as one text, which may take two lines in half the width */
+#lands > summary, #costs > summary { position: relative; padding-block: 11px; padding-inline-end: 20px; line-height: 1.4; }
+#lands > summary::after, #costs > summary::after { position: absolute; top: calc(50% - 6px); inset-inline-end: 1.5px; margin: 0; }
+#lands[open] > summary::after, #costs[open] > summary::after { top: calc(50% - 2px); }
 .guide summary small { color: var(--muted); font-weight: 500; }
 .guide details > p, .guide details > .src { padding: 0 12px 12px; display: block; }
 .guide ul { list-style: none; padding: 0 12px 4px; }
@@ -1340,9 +1346,9 @@ summary { cursor: pointer; padding: 6px 0; font-weight: 600; }
 .lines li { border: 0; padding-block: 2px; padding-inline: 14px 0; position: relative; }
 .lines li::before { content: ""; position: absolute; inset-inline-start: 0; top: 11px; width: 6px; height: 2px; background: var(--muted); }
 .guide .lines + p { padding-top: 4px; }
-#lands, #costs { margin: 4px 0 16px; }
+.facts > [open] { margin-bottom: 14px; }
 #lands > summary, #costs > summary { font-size: 15px; font-weight: 700; }
-#lands > summary small, #costs > summary small { color: var(--muted); font-weight: 500; }
+#lands > summary small, #costs > summary small { margin-inline-start: 8px; color: var(--muted); font-weight: 500; white-space: nowrap; }
 #lands .guide { font-size: 14px; }
 #lands .hint { margin-top: 6px; }
 #costs { font-size: 14px; }
@@ -1576,6 +1582,7 @@ dl.ride .link { padding: 0; min-height: 0; text-align: start; }
       <section id="pane-trip" role="tabpanel" aria-labelledby="tab-trip">
         <div id="tripTools"></div>
         <div id="dayList"></div>
+        <div id="tripNotes"></div>
         <p class="note" data-t="estimateNote"></p>
         <p class="note" id="kept" hidden></p>
         <details class="note"><summary data-t="disclaimerTitle"></summary><p data-t="disclaimer"></p></details>
@@ -1780,6 +1787,8 @@ dl.ride .link { padding: 0; min-height: 0; text-align: start; }
     <div id="planPlaces"></div>
     <label class="slider"><span data-t="planDays"></span><output id="planDaysOut"></output><input type="range" id="planDaysSlider" min="1" max="30" step="1"></label>
     <p id="planDaysCap" class="hint slider-note"></p>
+    <label class="field-row"><span data-t="startDate"></span><input type="date" id="planDate" data-pref="startDate"></label>
+    <p id="planDateNote" class="hint slider-note" data-t="startDateHint"></p>
     <button type="button" class="wide" id="planMoreBtn" aria-controls="planMore"><b data-t="planMore"></b><small id="planMoreNow"></small></button>
     <button type="button" id="planMoreTip" aria-controls="planMore" hidden></button>
     <div id="planMore" hidden>
@@ -1794,7 +1803,6 @@ dl.ride .link { padding: 0; min-height: 0; text-align: start; }
         <button type="button" data-travel="car" data-t="travelCar"></button>
         <button type="button" data-travel="rv" data-t="travelRv"></button>
       </div>
-      <label class="field-row"><span data-t="startDate"></span><input type="date" data-pref="startDate"></label>
       <label class="slider"><span data-t="departHour"></span><output id="planDepartOut"></output><input type="range" data-pref="departHour" min="5" max="12" step="0.5"></label>
       <label class="choice"><input type="checkbox" data-pref="originPlay"><span data-t="startTourist"></span></label>
       <label class="choice"><input type="checkbox" data-pref="keepCar"><span><span data-t="keepCar"></span><small data-t="keepCarNote"></small></span></label>
@@ -3885,7 +3893,7 @@ const STRINGS = {
   helloMap: ['點地圖上的小點看介紹、加進行程。放大到城市或公園，會出現景點、治安分區和觀景點；公園卡片還有入口、露營地和野生動物提醒。', 'Select a dot on the map to read about it and add it to the trip. Zoom in on a city or park for sights, safety zones and viewpoints; park cards add entrances, campgrounds and wildlife warnings.', '지도의 점을 누르면 소개를 보고 일정에 넣을 수 있습니다. 도시나 공원을 확대하면 명소, 안전 구역, 전망 포인트가 나오고, 공원 카드에는 입구, 캠핑장, 야생동물 주의도 있습니다.', '地図上の点を選ぶと紹介が見られ、旅程に加えられます。都市や公園を拡大すると見どころ・安全ゾーン・展望スポットが表示され、公園のカードには入口・キャンプ場・野生動物の注意もあります。', 'Sélectionnez un point sur la carte pour le découvrir et l’ajouter au trajet. Zoomez sur une ville ou un parc pour ses sites, zones de sécurité et points de vue ; les fiches des parcs ajoutent entrées, campings et animaux sauvages.', 'Selecciona un punto del mapa para conocerlo y agregarlo al viaje. Acércate a una ciudad o parque para ver lugares, zonas de seguridad y miradores; las fichas de los parques suman entradas, campamentos y avisos de fauna.', 'Toque em um ponto do mapa para ler sobre ele e adicioná-lo à viagem. Aproxime uma cidade ou parque para ver atrações, zonas de segurança e mirantes; os cartões dos parques trazem entradas, campings e avisos sobre animais.', 'اضغط على نقطة في الخريطة لتقرأ عنها وتضيفها إلى الرحلة. قرّب مدينة أو متنزهًا لترى المعالم ومناطق الأمان ونقاط المشاهدة؛ وبطاقات المتنزهات تضيف المداخل والمخيمات وتحذيرات الحيوانات البرية.'],
   helloGoT: ['帶著走', 'Take it along', '가지고 떠나기', '持って出かける', 'À emporter', 'Llévalo contigo', 'Leve com você', 'خذها معك'],
   helloGo: ['匯出文字行程，沒訊號也能看，也能傳給同伴或貼給 AI；還有旅費估算和貨幣換算。', 'Export the trip as text to read without a signal, send it, or paste it into an AI. There is also a cost estimate and currency conversion.', '일정을 텍스트로 내보내면 신호가 없어도 볼 수 있고, 일행에게 보내거나 AI에 붙여넣을 수 있습니다. 여행 경비 계산과 환율 환산도 있습니다.', '旅程をテキストで書き出せば、電波がなくても読め、同行者に送ったり AI に貼り付けたりできます。旅費の見積もりと通貨換算もあります。', 'Exportez le trajet en texte pour le lire sans réseau, l’envoyer ou le coller dans une IA. Budget estimé et conversion des devises inclus.', 'Exporta el viaje como texto para leerlo sin señal, enviarlo o pegarlo en una IA. También calcula los gastos y convierte monedas.', 'Exporte a viagem em texto para ler sem sinal, enviar ou colar em uma IA. Há também estimativa de custos e conversão de moeda.', 'صدّر الرحلة نصًا لتقرأها من دون إشارة أو ترسلها أو تلصقها في ذكاء اصطناعي. وهناك أيضًا تقدير للتكلفة وتحويل للعملات.'],
-  helloFree: ['免費、不用註冊。行程只存在這個瀏覽器裡；換裝置時，打開「{xp}」裡的連結就能接著用。', 'Free, with no sign-up. Your trip is kept only in this browser; to pick it up on another device, open the link inside “{xp}”.', '무료이며 가입이 필요 없습니다. 일정은 이 브라우저에만 저장됩니다. 다른 기기에서 이어 보려면 ‘{xp}’ 안의 링크를 여세요.', '無料で、登録も不要です。旅程はこのブラウザにだけ保存されます。別の端末で続けるときは、「{xp}」の中のリンクを開いてください。', 'Gratuit, sans inscription. Votre trajet reste uniquement dans ce navigateur ; sur un autre appareil, ouvrez le lien contenu dans « {xp} ».', 'Gratis y sin registro. Tu viaje se guarda solo en este navegador; en otro dispositivo, abre el enlace que viene en “{xp}”.', 'Grátis e sem cadastro. Sua viagem fica só neste navegador; para continuar em outro aparelho, abra o link dentro de “{xp}”.', 'مجاني ومن دون تسجيل. تُحفظ رحلتك في هذا المتصفح فقط؛ وللمتابعة على جهاز آخر افتح الرابط الموجود داخل «{xp}».'],
+  helloFree: ['免費、不用註冊。行程只存在這個瀏覽器裡；換裝置時，按「{share}」把連結傳給自己，就能接著用。', 'Free, with no sign-up. Your trip is kept only in this browser; to pick it up on another device, send yourself the link from “{share}”.', '무료이며 가입이 필요 없습니다. 일정은 이 브라우저에만 저장됩니다. 다른 기기에서 이어 보려면 ‘{share}’로 링크를 자신에게 보내세요.', '無料で、登録も不要です。旅程はこのブラウザにだけ保存されます。別の端末で続けるときは、「{share}」のリンクを自分に送ってください。', 'Gratuit, sans inscription. Votre trajet reste uniquement dans ce navigateur ; pour le retrouver sur un autre appareil, envoyez-vous le lien avec « {share} ».', 'Gratis y sin registro. Tu viaje se guarda solo en este navegador; para seguir en otro dispositivo, envíate el enlace con “{share}”.', 'Grátis e sem cadastro. Sua viagem fica só neste navegador; para continuar em outro aparelho, envie o link para você mesmo em “{share}”.', 'مجاني ومن دون تسجيل. تُحفظ رحلتك في هذا المتصفح فقط؛ وللمتابعة على جهاز آخر أرسل الرابط إلى نفسك من «{share}».'],
   helloStart: ['開始規劃', 'Start planning', '계획 시작하기', '計画を始める', 'Commencer', 'Empezar a planear', 'Começar a planejar', 'ابدأ التخطيط'],
   helloBack: ['回到地圖', 'Back to the map', '지도로 돌아가기', '地図に戻る', 'Retour à la carte', 'Volver al mapa', 'Voltar ao mapa', 'العودة إلى الخريطة'],
   planMoreTip: ['路線排好了。每天開幾小時、住旅館還是露營車、多看城市還是公園，都在「{more}」裡調。', 'Your route is ready. Hours at the wheel, hotels or an RV, cities or parks: change them in “{more}”.', '경로가 나왔습니다. 하루 운전 시간, 숙소 또는 캠핑카, 도시와 공원 비중은 ‘{more}’에서 바꿀 수 있습니다.', 'ルートができました。1 日の運転時間、ホテルかキャンピングカーか、都市と自然の割合は「{more}」で変えられます。', 'Votre itinéraire est prêt. Heures de route, hôtels ou camping-car, villes ou parcs : réglez-les dans « {more} ».', 'Tu ruta está lista. Horas al volante, hoteles o RV, ciudades o parques: cámbialos en “{more}”.', 'Seu trajeto está pronto. Horas ao volante, hotéis ou motorhome, cidades ou parques: mude em “{more}”.', 'مسارك جاهز. ساعات القيادة، والفنادق أو عربة التخييم، والمدن أو المتنزهات: غيّرها في «{more}».'],
@@ -3984,7 +3992,7 @@ const STRINGS = {
   clockSet: ['設定出發日期和時間', 'Set date and departure time', '출발 날짜와 시간 설정', '出発日と時刻を設定', 'Régler la date et l’heure', 'Definir fecha y hora', 'Definir data e hora de saída', 'حدّد التاريخ ووقت الانطلاق'],
   startDate: ['出發日期', 'Start date', '출발 날짜', '出発日', 'Date de départ', 'Fecha de salida', 'Data de início', 'تاريخ البداية'],
   departHour: ['每天幾點出發', 'Leave each day at', '매일 출발 시각', '毎日の出発時刻', 'Départ chaque jour à', 'Salida cada día a las', 'Sair todo dia às', 'الانطلاق كل يوم الساعة'],
-  startDateHint: ['填了日期，才能算出當天的日落、平日尖峰和週日車潮。', 'With a date, sunset, weekday rush hours, and Sunday traffic can be worked out.', '날짜를 넣으면 일몰, 평일 혼잡 시간, 일요일 정체를 계산합니다.', '日付を入れると、日没・平日の混雑・日曜の渋滞を計算できます。', 'Avec une date, on tient compte du coucher du soleil, des heures de pointe et des dimanches.', 'Con una fecha se calculan el atardecer, las horas pico y el tráfico del domingo.', 'Com a data dá para calcular o pôr do sol, o horário de pico e o trânsito de domingo.', 'بالتاريخ يمكن حساب وقت الغروب وساعات الذروة في أيام العمل وازدحام يوم الأحد.'],
+  startDateHint: ['可以不填。填了才能避開當季封閉的路，並算出日落、平日尖峰和週日車潮。', 'Optional. With a date, roads closed for the season are avoided, and sunset, weekday rush hours, and Sunday traffic are worked out.', '비워 두어도 됩니다. 날짜를 넣으면 계절 폐쇄 도로를 피하고 일몰, 평일 혼잡 시간, 일요일 정체를 계산합니다.', '空欄でもかまいません。日付を入れると、季節閉鎖の道を避け、日没・平日の混雑・日曜の渋滞も計算します。', 'Facultatif. Avec une date, les routes fermées en cette saison sont évitées ; coucher du soleil, heures de pointe et dimanches sont pris en compte.', 'Opcional. Con una fecha se evitan los caminos cerrados en esa época y se calculan el atardecer, las horas pico y el tráfico del domingo.', 'Opcional. Com a data, evitamos as estradas fechadas na época e calculamos o pôr do sol, o horário de pico e o trânsito de domingo.', 'اختياري. بالتاريخ نتجنّب الطرق المغلقة في ذلك الموسم ونحسب وقت الغروب وساعات الذروة في أيام العمل وازدحام يوم الأحد.'],
   leaveAt: ['{t} 出發', 'Leave {t}', '{t} 출발', '{t} 発', 'Départ {t}', 'Sales {t}', 'Saída às {t}', 'الانطلاق {t}'],
   issueLateE: ['約 {t} 才到，{c} 就停止入場', 'You arrive about {t}; last entry is {c}', '{t}쯤 도착, 입장 마감은 {c}', '到着は {t} ごろ、最終入場は {c}', 'Arrivée vers {t}, dernière entrée à {c}', 'Llegas hacia las {t}; última entrada a las {c}', 'Você chega por volta das {t}; a última entrada é às {c}', 'تصل نحو الساعة {t}؛ وآخر دخول {c}'],
   issueLateC: ['約 {t} 才到，{c} 關門，時間不夠', 'You arrive about {t}; it closes at {c}', '{t}쯤 도착, {c}에 문을 닫습니다', '到着は {t} ごろ、{c} に閉まります', 'Arrivée vers {t}, fermeture à {c}', 'Llegas hacia las {t}; cierra a las {c}', 'Você chega por volta das {t}; fecha às {c}', 'تصل نحو الساعة {t}؛ والإغلاق {c}'],
@@ -4204,6 +4212,9 @@ const STRINGS = {
   overview: ['路線全覽', 'Whole route', '전체 경로', '全ルート', 'Tout le trajet', 'Ruta completa', 'Rota completa', 'المسار كاملًا'],
   recentRoutes: ['最近路線', 'Recent routes', '최근 경로', '最近のルート', 'Trajets récents', 'Rutas recientes', 'Rotas recentes', 'المسارات الأخيرة'],
   recentNone: ['換成新路線後，舊的會留在這裡', 'When you switch to a new route, the old one is kept here', '새 경로로 바꾸면 이전 경로가 여기에 남습니다', '新しいルートに変えると、前のルートがここに残ります', 'Quand vous changez de trajet, l’ancien reste ici', 'Al cambiar de ruta, la anterior queda aquí', 'Ao trocar de trajeto, o anterior fica guardado aqui', 'عند الانتقال إلى مسار جديد يُحفظ القديم هنا'],
+  shareTrip: ['分享行程', 'Share this trip', '일정 공유', '旅程を共有', 'Partager le trajet', 'Compartir el viaje', 'Compartilhar a viagem', 'مشاركة الرحلة'],
+  shareNote: ['傳連結給同伴，打開就是同一條路線', 'Send a link that opens this same route', '같은 경로가 바로 열리는 링크를 보냅니다', '開くと同じルートが表示されるリンクを送る', 'Envoyer un lien qui ouvre ce même trajet', 'Enviar un enlace que abre esta misma ruta', 'Enviar um link que abre este mesmo trajeto', 'إرسال رابط يفتح المسار نفسه'],
+  toastLink: ['連結已複製，貼給同伴就能打開這個行程', 'Link copied. Anyone you send it to can open this trip', '링크를 복사했습니다. 받은 사람도 이 일정을 열 수 있습니다', 'リンクをコピーしました。送った相手もこの旅程を開けます', 'Lien copié. Toute personne qui le reçoit peut ouvrir ce trajet', 'Enlace copiado. Quien lo reciba puede abrir este viaje', 'Link copiado. Quem receber pode abrir esta viagem', 'تم نسخ الرابط. يمكن لمن يصله أن يفتح هذه الرحلة'],
   xpButton: ['匯出文字行程', 'Export the trip as text', '일정을 텍스트로 내보내기', '旅程をテキストで書き出す', 'Exporter le trajet en texte', 'Exportar el viaje como texto', 'Exportar a viagem em texto', 'تصدير الرحلة نصًا'],
   xpButtonNote: ['離線看、傳給同伴，或貼給任何 AI', 'Read it offline, send it, or paste it into any AI', '오프라인 보기, 동행에게 전송, 아무 AI에 붙여넣기', 'オフラインで読む、同行者に送る、AI に貼り付ける', 'À lire hors ligne, à envoyer ou à coller dans une IA', 'Para leer sin conexión, enviar o pegar en cualquier IA', 'Leia offline, envie ou cole em qualquer IA', 'اقرأها من دون اتصال أو أرسلها أو ألصقها في أي ذكاء اصطناعي'],
   xpHint: ['先複製或下載到手機，沒訊號時也能看。貼給 AI 時整份一起貼，最後一段是給 AI 的說明。', 'Copy or download it to your phone to read it without a signal. For an AI, paste all of it: the last part tells the AI what to do.', '휴대폰에 복사하거나 내려받으면 신호가 없어도 볼 수 있습니다. AI에는 전체를 붙여넣으세요. 마지막 부분이 AI용 안내입니다.', 'スマホにコピーまたは保存すれば、圏外でも読めます。AI には全文を貼り付けてください。最後の部分が AI への説明です。', 'Copiez-le ou téléchargez-le sur votre téléphone pour le lire sans réseau. Pour une IA, collez tout : la dernière partie lui est destinée.', 'Cópialo o descárgalo en tu teléfono para leerlo sin señal. Para una IA, pega todo: la última parte es para ella.', 'Copie ou baixe no celular para ler sem sinal. Para uma IA, cole tudo: a última parte diz a ela o que fazer.', 'انسخها أو نزّلها على هاتفك لتقرأها من دون إشارة. وللذكاء الاصطناعي ألصق النص كاملًا: الجزء الأخير يخبره بما يفعل.'],
@@ -4579,7 +4590,7 @@ const STRINGS = {
   toastEndLocked: ['終點不能移除。先換一個終點。', 'The end can’t be removed. Choose another end first.', '도착지는 제거할 수 없습니다. 먼저 도착지를 바꾸세요.', '到着地は削除できません。先に到着地を変更してください。', 'L’arrivée ne peut pas être retirée. Choisissez-en une autre d’abord.', 'El destino no se puede quitar. Elige otro primero.', 'A chegada não pode ser removida. Escolha outra antes.', 'لا يمكن إزالة النهاية. اختر نهاية أخرى أولًا.'],
   toastHours: ['每天開 {h}：{days}、{n} 站、{d}', '{h} a day: {days}, {n} stops, {d}', '하루 {h}: {days}, {n}곳, {d}', '1 日 {h}：{days}、{n} か所、{d}', '{h} par jour : {days}, {n} étapes, {d}', '{h} al día: {days}, {n} paradas, {d}', '{h} por dia: {days}, {n} paradas, {d}', '{h} في اليوم: {days}، المحطات: {n}، {d}'],
   toastPlanSame: ['行程和剛才一樣，沒有變動', 'Same trip as before, nothing changed', '일정이 이전과 같습니다', '行程は前と同じです', 'Même trajet qu’avant, rien n’a changé', 'Es el mismo viaje, nada cambió', 'Mesma viagem de antes, nada mudou', 'الرحلة نفسها كما كانت، لم يتغير شيء'],
-  toastPlanned: ['已排好 {days} 的行程', 'Your {days} trip is ready', '{days} 일정이 준비됐습니다', '{days} の行程ができました', 'Votre trajet de {days} est prêt', 'Tu viaje de {days} está listo', 'Sua viagem de {days} está pronta', 'رحلتك جاهزة: {days}'],
+  toastPlanned: ['已排好 {days}的行程', 'Your trip is ready: {days}', '{days} 일정이 준비됐습니다', '{days} の行程ができました', 'Votre trajet de {days} est prêt', 'Tu viaje de {days} está listo', 'Sua viagem de {days} está pronta', 'رحلتك جاهزة: {days}'],
   toastOriginLocked: ['起點不能移除。先換一個起點。', 'The start can’t be removed. Choose another start first.', '출발지는 제거할 수 없습니다. 먼저 출발지를 바꾸세요.', '出発地は削除できません。先に出発地を変更してください。', 'Le départ ne peut pas être retiré. Choisissez-en un autre d’abord.', 'La salida no se puede quitar. Elige otra primero.', 'A partida não pode ser removida. Escolha outra antes.', 'لا يمكن إزالة البداية. اختر بداية أخرى أولًا.'],
   toastTiles: ['底圖載入失敗，請檢查網路。路線與站點仍可使用。', 'The base map didn’t load. Check your connection; routes and stops still work.', '배경 지도를 불러오지 못했습니다. 네트워크를 확인하세요. 경로와 장소는 사용할 수 있습니다.', '背景地図を読み込めません。接続を確認してください。ルートと地点は使えます。', 'Le fond de carte n’a pas chargé. Vérifiez la connexion ; trajets et étapes restent utilisables.', 'El mapa base no cargó. Revisa tu conexión; rutas y paradas siguen funcionando.', 'O mapa de fundo não carregou. Verifique a conexão; trajetos e paradas continuam funcionando.', 'لم تُحمَّل الخريطة الأساسية. تحقق من الاتصال؛ المسارات والمحطات تعمل كالمعتاد.'],
 
@@ -5103,17 +5114,17 @@ let waysOpen = false;
 const waysBox = Object.assign(document.createElement('div'), { id: 'tripWays' }); // kept while the tools around it are written anew
 function renderTools() {
   const loop = !state.end, n = plan.clock.issues.length;
-  let html = `<button type="button" class="wide" data-tool="plan">${esc(t('planOpen'))}</button>` +
-    (plan.route.length > 1 ? `<button type="button" class="wide" data-tool="export"><b>${esc(t('xpButton'))}</b><small>${esc(t('xpButtonNote'))}</small></button>` : '');
+  const tool = (key, name, note = '', more = '') => `<button type="button" class="wide" data-tool="${key}"${note && ` title="${esc(t(note))}"`}${more}>${esc(name)}</button>`;
+  let html = tool('plan', t('planOpen')) + (plan.route.length > 1 ? tool('share', t('shareTrip'), 'shareNote') + tool('export', t('xpButton'), 'xpButtonNote') : '');
   const ways = state.planned && state.tripDays && !state.tour && !state.voyage && plan.route.length > 1;
-  if (ways) html += `<button type="button" class="wide" data-tool="ways" aria-controls="tripWays" aria-expanded="${waysOpen}"><b>${esc(t('waysOpen', { days: daysText(state.tripDays) }))}</b><small>${esc(t('waysOpenNote'))}</small></button>`;
+  if (ways) html += tool('ways', t('waysOpen', { days: daysText(state.tripDays) }), 'waysOpenNote', ` aria-controls="tripWays" aria-expanded="${waysOpen}"`);
   if (loop && plan.route.length > 3 && !plan.voyage) {
     const other = state.timed ? solve(tripOpts({ reverse: !state.reverse }), true) : solve(tripOpts({ route: [...plan.route].reverse() }));
     const [ahead, back] = state.reverse ? [other, plan] : [plan, other];
-    html += `<h2>${esc(t('dirTitle'))}</h2><div class="segmented dir">${[ahead, back].map((p, i) =>
+    html += `<div class="segmented dir" role="group" aria-label="${esc(t('dirTitle'))}">${[ahead, back].map((p, i) =>
       `<button type="button" data-dir="${i}" aria-pressed="${p === plan}"><b>${esc(t('dirFirst', { name: nameOf(POIS[p.route[1]]) }))}</b><small>${esc(issueCount(p.clock.issues.length))}</small></button>`).join('')}</div>`;
   } else if (!loop && !plan.voyage) {
-    html += `<button type="button" class="wide" data-tool="swap">${esc(t('swapEnds'))}</button>`;
+    html += tool('swap', t('swapEnds'));
   }
   if (state.timed && canRetime()) {
     html += `<p>${esc(t('retimeOn'))} <button type="button" class="link" data-tool="timed">${esc(t('retimeOff'))}</button></p>`;
@@ -5123,9 +5134,12 @@ function renderTools() {
       html += `<p>${esc(t('retimeOffer', { n: better.clock.issues.length, h: hoursText(Math.max(0, better.extraHours)) }))} <button type="button" class="link" data-tool="timed">${esc(t('retimeDo'))}</button></p>`;
     }
   }
-  if (state.origin) html += `<p class="hint">${esc(t('clockNote', { t: timeText(state.departHour) }))} <button type="button" class="link" data-tool="clock">${esc(t('clockSet'))}</button></p>`;
-  if (onOsm()) html += `<p class="hint">${esc(t('roadData'))} ${OSM}</p>`;
+  const date = `<p><button type="button" class="link" data-tool="clock">${esc(t('clockSet'))}</button></p>`;
+  if (state.origin && !state.startDate) html += date; // without a date a road shut for the season may be on the way
   $('tripTools').innerHTML = html;
+  // What the times stand on comes after the days, or a phone shows none of them without scrolling.
+  $('tripNotes').innerHTML = !state.origin ? '' : `<p class="note">${esc(t('clockNote', { t: timeText(state.departHour) }))}</p>${state.startDate ? date : ''}` +
+    (onOsm() ? `<p class="note">${esc(t('roadData'))} ${OSM}</p>` : '');
   if (!ways || !waysOpen) { waysBox.job = 0; return; }
   $('tripTools').querySelector('[data-tool=ways]').after(waysBox);
   showWays(waysBox, wishesNow(), null, true);
@@ -5141,7 +5155,8 @@ const roadName = s => {
   const way = turned.get(s), english = way && DATA.ENGLISH[textKey(way)];
   return english ? apart(core.reverseHwy(way, english)) : content(s);
 };
-const roadText = s => roadName(s).replace(/\b(JP|KR|TW):([EF]?)([\d甲乙丙丁戊己-]+)/g, (_, land, fast, n) => t(`road${land}${fast}`, { n: branchOf(n) }));
+// The same arrow as everywhere else; a road's name is read from the left in Arabic too.
+const roadText = s => roadName(s).replaceAll('➔', '→').replace(/\b(JP|KR|TW):([EF]?)([\d甲乙丙丁戊己-]+)/g, (_, land, fast, n) => t(`road${land}${fast}`, { n: branchOf(n) }));
 const legRoad = l => l.sea ? t(l.sea === 'ferry' ? 'ferryLeg' : 'flightLeg') : l.hwy ? roadText(l.hwy) : t(l.estimated ? 'estimatedRoad' : 'mainRoads');
 const legPart = l => l.parts > 1 ? t('partOf', { part: l.part, parts: l.parts }) : '';
 const legBoat = l => l.boats ? t('legBoat', { name: l.boats }) : ''; // a road that goes on by a short car ferry; its hours count the wait and the crossing
@@ -5245,7 +5260,8 @@ function renderTrip() {
     $('dayList').innerHTML = `<p class="empty">${esc(t(state.origin ? 'emptyTrip' : 'emptyStart'))}</p>`;
     return;
   }
-  $('dayList').innerHTML = landsHtml() + costsHtml() + plan.days.map((d, i) => {
+  const facts = landsHtml() + costsHtml();
+  $('dayList').innerHTML = (facts && `<div class="facts">${facts}</div>`) + plan.days.map((d, i) => {
     if (d.cruise) return d.cruise.night === 1 ? voyageHtml(d, i) : d.cruise.ashore ? ashoreHtml(d, i) : '';
     let rows;
     if (d.stay) {
@@ -5771,9 +5787,16 @@ const DAY_TIERS = [[7000, 90], [5000, 60], [3000, 45], [0, 30]];
 const MOST_DAYS = DAY_TIERS[0][1], BASE_DAYS = DAY_TIERS[DAY_TIERS.length - 1][1];
 const mostDays = mi => DAY_TIERS.find(([least]) => mi >= least)[1];
 const rangeText = (loop, mi, id) => loop ? t('planDrive', { d: distText(mi, id), h: hoursText(mi / core.crowMph(id)) }) : t('planLine', { d: distText(mi, id) });
+// A year typed digit by digit is in the past until its last digit. Emptying the box then, or giving it its first day anew, would undo the typing.
+function showDay(el, day) {
+  if (el.min !== today()) el.min = today();
+  if (day || document.activeElement !== el) el.value = day;
+}
 // The numbers beside the sliders, which follow a finger at once even while the plan waits.
 function prefLabels(prefs) {
   const mix = t('mixValue', { p: 100 - prefs.mixPct, c: prefs.mixPct });
+  showDay($('planDate'), prefs.startDate);
+  $('planDateNote').hidden = !!prefs.startDate;
   for (const el of $('planMore').querySelectorAll('[data-pref]')) el[el.type === 'checkbox' ? 'checked' : 'value'] = prefs[el.dataset.pref];
   for (const [id, text] of [['planIdealOut', hoursText(prefs.idealHours)], ['planLimitOut', hoursText(prefs.limitHours)], ['planMixOut', mix], ['planSafetyOut', `${prefs.safetyWeight}%`], ['planDepartOut', timeText(prefs.departHour)]]) $(id).textContent = text;
   return mix;
@@ -5912,7 +5935,6 @@ function renderPlan() {
   $('planMoreBtn').setAttribute('aria-expanded', draft.more);
   $('planMore').hidden = !draft.more;
   $('planMoreNow').textContent = t('planMoreNow', { h: hoursText(prefs.idealHours), mix, r: tour ? t('tourOnly') : t(loop ? 'planWithin' : 'planOffLine', { d: d(value) }) });
-  $('planMore').querySelector('[type=date]').min = today();
   press('#planTravel button', 'travel', prefs.travel);
 
   const say = html => { $('planSummary').innerHTML = html; };
@@ -6054,8 +6076,7 @@ function renderPrefs() {
   set('flexSlider', state.flexPct, 'flexOut', `${state.flexPct}%`);
   $(state.originPlay ? 'startTourist' : 'startLocal').checked = true;
   $(isRv() ? 'travelRv' : 'travelCar').checked = true;
-  $('startDate').min = today();
-  $('startDate').value = state.startDate;
+  showDay($('startDate'), state.startDate);
   set('departSlider', state.departHour, 'departOut', timeText(state.departHour));
   $('rvSetup').hidden = !isRv();
   $('rvLenLabel').textContent = t(state.rvType === 'trailer' ? 'trailerLength' : 'rvLength');
@@ -6564,7 +6585,7 @@ function rulesHtml(code) {
     sourceHtml({ checked: DATA.DRIVING.checked, sources: RULES[code].sources });
 }
 // The countries of this trip in driving order, and what changes at every border. A country without a stop is only passed.
-const MANY_LANDS = 5;
+let landsOpen = false;
 let landsFor = null, landsKnown = null;
 function tripLands() {
   if (landsFor === plan) return landsKnown;
@@ -6594,8 +6615,8 @@ function landsHtml() {
   const { order, stops } = tripLands();
   if (!order.length || !here('cards')) return '';
   const abroad = order.some(code => !stops.has(code));
-  // A long tour would push its first day off the screen, so its list starts closed.
-  return `<details id="lands"${order.length > MANY_LANDS ? '' : ' open'}><summary>${esc(t('drv'))}<small>${esc(new Intl.NumberFormat(locale()).format(order.length))}</small></summary><div class="guide">${order.map(code => {
+  // Closed at first, or it would push the first day off the screen. A travel warning is told all the same.
+  return `<details id="lands"${landsOpen ? ' open' : ''}><summary>${esc(t('drv'))}<small>${dots(new Intl.NumberFormat(locale()).format(order.length), order.some(code => RULES[code].warn) && t('warn'))}</small></summary><div class="guide">${order.map(code => {
     const c = RULES[code];
     return `<details data-land="${code}"><summary>${esc(landName(code))}<small>${dots(!stops.has(code) && t('onlyPassed'), t(c.side === 'L' ? 'sideL' : 'sideR'), c.emergency.all || c.emergency.police, c.toll.kinds.includes('vignette') && t('tollShort'), c.warn && t('warn'))}</small></summary>${rulesHtml(code)}</details>`;
   }).join('')}</div><p class="hint">${esc([t('drvNote'), t('drvTap'), abroad && t('drvPassNote'), isRv() && t('drvRv')].filter(Boolean).join(' '))}</p></details>`;
@@ -7004,6 +7025,15 @@ async function copyExport() {
     if (!document.execCommand('copy')) return;
   }
   toast(t('toastCopied'));
+}
+// The link alone: on a phone to the app of choice, elsewhere copied. Where neither works it is shown, to be copied by hand.
+async function shareTrip() {
+  const url = shareLink(), route = routeTitle(thisRoute());
+  if (navigator.share && matchMedia('(pointer: coarse)').matches) {
+    try { return await navigator.share({ title: `RoadTrip Butler | ${route}`, text: route, url }); } catch (e) { if (e.name === 'AbortError') return; }
+  }
+  try { await navigator.clipboard.writeText(url); } catch { return void prompt(t('shareTrip'), url); }
+  toast(t('toastLink'));
 }
 function saveExport() {
   const a = document.createElement('a');
@@ -7896,7 +7926,7 @@ const STEP_PX = 80, SOON = 300; // pixels for one zoom step; milliseconds betwee
 function oneFingerZoom(map) {
   const box = map.getContainer(), apart = (a, f) => Math.hypot(f.clientX - a.x, f.clientY - a.y);
   const within = z => Math.max(map.getMinZoom(), Math.min(map.getMaxZoom(), z));
-  let down = null, last = null, pull = null, frame = 0, wait = 0, again = false;
+  let down = null, last = null, pull = null, frame = 0, wait = 0, again = false, owed = false;
   // Where the middle of the map must be for the place under the finger to stay there.
   const middle = z => map.unproject(map.project(pull.place, z).subtract(pull.at.subtract(map.getSize().divideBy(2))), z);
   const finger = e => [...e.touches, ...e.changedTouches].find(f => f.identifier === pull.id);
@@ -7930,9 +7960,10 @@ function oneFingerZoom(map) {
     const f = e.changedTouches[0];
     if (pull) return hush(e); // another finger changes nothing
     if (e.touches.length > 1 || map._animatingZoom || e.target.closest('a, button, .leaflet-popup')) { down = last = null; return; }
-    if (!last || e.timeStamp - last.time > SOON || apart(last, f) > 40) { last = null; down = { time: e.timeStamp, x: f.clientX, y: f.clientY }; return; }
+    if (!last || e.timeStamp - last.time > SOON || apart(last, f) > 40) { last = null; owed = false; down = { time: e.timeStamp, x: f.clientX, y: f.clientY }; return; }
     hush(e);
     clearTimeout(wait);
+    owed = !last.clicked;
     map._stop();
     const at = me.follow ? map.getSize().divideBy(2) : map.mouseEventToContainerPoint(f), from = map.getZoom(); // the own place stays in the middle
     pull = { id: f.identifier, el: e.target, y: f.clientY, at, place: map.containerPointToLatLng(at), from, zoom: from, moved: false };
@@ -7945,9 +7976,12 @@ function oneFingerZoom(map) {
     down = null;
   }, true);
   // A card would cover the map before the second touch, so a tap on a dot waits for as long as one may still come.
+  // On a busy phone the click of the first tap comes only after the second touch: it belongs to the zoom and opens nothing.
   box.addEventListener('click', e => {
-    if (again || tap || !last || !e.target.closest('.leaflet-marker-icon, .leaflet-interactive')) return;
+    if (last) last.clicked = true;
+    if (again || tap || !last && !owed || !e.target.closest('.leaflet-marker-icon, .leaflet-interactive')) return;
     e.stopPropagation();
+    if (owed) { owed = false; return; }
     const el = e.target, { clientX, clientY } = e;
     clearTimeout(wait);
     wait = setTimeout(() => {
@@ -8473,15 +8507,16 @@ on('planDialog', 'click', e => {
   else if (b.dataset.days) { draft.days = +b.dataset.days; renderPlan(); $('planDaysSlider').focus(); }
   else if (b.id === 'planApply') applyPlan();
 });
-on('planMore', 'input', e => {
+on('planDialog', 'input', e => {
   const key = e.target.dataset.pref, p = draft.prefs;
   if (!key) return;
   p[key] = e.target.type === 'checkbox' ? e.target.checked : e.target.type === 'range' ? +e.target.value : e.target.value < today() ? '' : e.target.value;
   if (key === 'idealHours') p.limitHours = Math.max(p.limitHours, p.idealHours);
   if (key === 'limitHours') p.idealHours = Math.min(p.idealHours, p.limitHours);
   prefLabels(p);
-  if (key === 'startDate') renderTour(); else planLater(); // the date only tells whether the route is in season
+  planLater();
 });
+on('planDate', 'blur', () => showDay($('planDate'), draft.prefs.startDate));
 on('planLang', 'change', e => { $('langSelect').value = e.target.value; $('langSelect').dispatchEvent(new Event('change')); renderPlan(); });
 on('planDialog', 'close', () => { clearTimeout(planTimer); planTimer = 0; state.started = true; state.moreTip ||= draft.tipped; save(); });
 // While a finger or the mouse holds a slider its number follows at once, and the plan waits until the hand rests:
@@ -8499,9 +8534,9 @@ on('planRadiusSlider', 'input', e => {
   planLater();
 });
 pickFrom('tripTools', 'dir', v => { state.reverse = v === '1'; tripChanged(); $('tripTools').querySelector(`[data-dir="${v}"]`)?.focus(); });
-pickFrom('tripTools', 'tool', v => ({
+for (const id of ['tripTools', 'tripNotes']) pickFrom(id, 'tool', v => ({
   plan: () => newPlan(), swap: swapEnds, timed: () => { state.timed = !state.timed; tripChanged(); },
-  clock: showDate, export: openExport, ways: () => { waysOpen = !waysOpen; renderTools(); $('tripTools').querySelector('[data-tool=ways]')?.focus(); }
+  clock: showDate, share: shareTrip, export: openExport, ways: () => { waysOpen = !waysOpen; renderTools(); $('tripTools').querySelector('[data-tool=ways]')?.focus(); }
 })[v]());
 waysBox.addEventListener('click', e => { const b = e.target.closest('[data-way]'); if (b) chooseWay(+b.dataset.way); });
 pickFrom('exportSize', 'size', v => { exporting.full = v === 'full'; renderExport(); });
@@ -8510,6 +8545,7 @@ on('exportSave', 'click', saveExport);
 on('exportShare', 'click', () => navigator.share({ title: `RoadTrip Butler | ${routeTitle(thisRoute())}`, text: $('exportText').value }).catch(() => {})); // closing the share sheet is no error
 on('exportDialog', 'click', e => { if (e.target === e.currentTarget || e.target.closest('[data-close]')) $('exportDialog').close(); });
 addEventListener('hashchange', () => { openShared() || openFromPage(); });
+on('startDate', 'blur', () => showDay($('startDate'), state.startDate));
 on('startDate', 'change', e => { state.startDate = e.target.value >= today() ? e.target.value : ''; tripChanged(); });
 document.querySelector('.tabs').addEventListener('click', e => {
   const b = e.target.closest('[data-tab]');
@@ -8600,7 +8636,7 @@ on('dayList', 'click', e => {
   const level = e.target.closest('[data-level]')?.dataset.level;
   if (level) { state.costs.level = +level; costsChanged(); }
 });
-$('dayList').addEventListener('toggle', e => { if (e.target.id === 'costs') costsOpen = e.target.open; }, true);
+$('dayList').addEventListener('toggle', e => { if (e.target.id === 'costs') costsOpen = e.target.open; else if (e.target.id === 'lands') landsOpen = e.target.open; }, true);
 
 for (const id of ['uniQs', 'uniUs']) on(id, 'change', e => {
   state[id] = e.target.checked;
@@ -8727,7 +8763,7 @@ addEventListener('resize', () => { if (state.engine === 'leaflet') leafletEngine
 // A shared trip opens without it, since whoever sent the link has said what it is; the card waits for the next visit.
 function renderHello() {
   $('helloPrefs').textContent = t('helloPrefs', { more: t('planMore') });
-  $('helloFree').textContent = t('helloFree', { xp: t('xpButton') });
+  $('helloFree').textContent = t('helloFree', { share: t('shareTrip') });
   $('helloLook').textContent = t(state.started ? 'helloBack' : 'planLook');
   $('helloLang').value = state.lang;
 }

@@ -43,6 +43,7 @@
       <section id="pane-trip" role="tabpanel" aria-labelledby="tab-trip">
         <div id="tripTools"></div>
         <div id="dayList"></div>
+        <div id="tripNotes"></div>
         <p class="note" data-t="estimateNote"></p>
         <p class="note" id="kept" hidden></p>
         <details class="note"><summary data-t="disclaimerTitle"></summary><p data-t="disclaimer"></p></details>
@@ -247,6 +248,8 @@
     <div id="planPlaces"></div>
     <label class="slider"><span data-t="planDays"></span><output id="planDaysOut"></output><input type="range" id="planDaysSlider" min="1" max="30" step="1"></label>
     <p id="planDaysCap" class="hint slider-note"></p>
+    <label class="field-row"><span data-t="startDate"></span><input type="date" id="planDate" data-pref="startDate"></label>
+    <p id="planDateNote" class="hint slider-note" data-t="startDateHint"></p>
     <button type="button" class="wide" id="planMoreBtn" aria-controls="planMore"><b data-t="planMore"></b><small id="planMoreNow"></small></button>
     <button type="button" id="planMoreTip" aria-controls="planMore" hidden></button>
     <div id="planMore" hidden>
@@ -261,7 +264,6 @@
         <button type="button" data-travel="car" data-t="travelCar"></button>
         <button type="button" data-travel="rv" data-t="travelRv"></button>
       </div>
-      <label class="field-row"><span data-t="startDate"></span><input type="date" data-pref="startDate"></label>
       <label class="slider"><span data-t="departHour"></span><output id="planDepartOut"></output><input type="range" data-pref="departHour" min="5" max="12" step="0.5"></label>
       <label class="choice"><input type="checkbox" data-pref="originPlay"><span data-t="startTourist"></span></label>
       <label class="choice"><input type="checkbox" data-pref="keepCar"><span><span data-t="keepCar"></span><small data-t="keepCarNote"></small></span></label>

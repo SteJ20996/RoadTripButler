@@ -563,12 +563,12 @@ test('browser', opts, async s => {
       assert.deepEqual(await p.$$eval('.tour-note a', l => l.map(a => a.href)), ring.sources.map(([, url]) => new URL(url).href));
       assert.equal(await p.locator('.tour-note .off').count(), 0, 'no dates yet');
       await p.click('#planMoreBtn');
-      const date = (y, m) => p.fill('#planMore [type=date]', `${y}-${String(m).padStart(2, '0')}-10`), year = new Date().getFullYear() + 1;
+      const date = (y, m) => p.fill('#planDate', `${y}-${String(m).padStart(2, '0')}-10`), year = new Date().getFullYear() + 1;
       await date(year, off);
       assert.match(await text(p, '.tour-note .off'), new RegExp(`有一段在 ${season(off)}`));
       await date(year, ring.months[Math.floor(ring.months.length / 2)]);
       assert.equal(await p.locator('.tour-note .off').count(), 0);
-      await p.fill('#planMore [type=date]', '');
+      await p.fill('#planDate', '');
       await p.click('#planMoreBtn');
       // and what a driver has to know before setting out
       await p.click('[data-field=planTour]');
@@ -681,7 +681,7 @@ test('browser', opts, async s => {
       assert.ok(await p.locator('#planDialog').isHidden(), 'the questions wait behind the card');
       assert.equal(await p.locator('#helloDialog .hello-list li').count(), 4);
       assert.match(await text(p, '#helloPrefs'), /“Advanced preferences”/, 'the button is named as the planner labels it');
-      assert.match(await text(p, '#helloFree'), /no sign-up.*“Export the trip as text”/);
+      assert.match(await text(p, '#helloFree'), /no sign-up.*send yourself the link from “Share this trip”/);
       assert.equal(await text(p, '#helloLook'), 'Look at the map first');
       // its own language switch changes the whole page
       await p.selectOption('#helloLang', 'ja');
@@ -913,7 +913,7 @@ test('browser', opts, async s => {
       const state = { origin: 'kusatsu', selected: ['kusatsu', 'nagano'], startDate: '2027-01-20', states: ['EA-JP-K'] }, days = p => p.locator('#dayList').textContent();
       const p = await open(t, { state });
       assert.match(await days(p), /國道 292 號志賀草津道路.*通常 11月11日 至 4月21日 封閉。已改走別的路，多 \d+ 公里/);
-      assert.match(await text(p, '#tripTools'), /部分路段的道路與行車時間取自.*OpenStreetMap/);
+      assert.match(await text(p, '#tripNotes'), /部分路段的道路與行車時間取自.*OpenStreetMap/);
       await p.click('#tripTools [data-tool=export]');
       const out = await p.inputValue('#exportText');
       assert.match(out, /部分路段的道路與行車時間取自 © OpenStreetMap contributors https/);
@@ -931,7 +931,7 @@ test('browser', opts, async s => {
       const leh = await open(t, { state: { origin: 'delhi', selected: ['delhi', 'leh'], startDate: '2027-01-15', states: ['SEA-IN'] } });
       assert.match(await days(leh), /封閉，我們查不到其他開車的路/);
       const us = await open(t);
-      assert.match(await text(us, '#tripTools'), /OpenStreetMap/, 'its driving times come from there too');
+      assert.match(await text(us, '#tripNotes'), /OpenStreetMap/, 'its driving times come from there too');
     }),
     s.test('a link to a news report or a ticket seller is not called the official site', async t => {
       const p = await open(t, { state: { lang: 'zh-TW' } });
@@ -1288,6 +1288,87 @@ test('browser', opts, async s => {
       await p.click('[data-tool=export]');
       assert.match(await p.locator('#exportText').inputValue(), /way=90/);
     }),
+    s.test('the start date stands in the plan window and changes the route there', async t => {
+      const p = await open(t, { state: { origin: 'denver', selected: ['denver'], states: [] } }), shown = () => text(p, '#planPreview ol'), day = '2099-12-27';
+      await replan(p);
+      assert.ok(await p.isVisible('#planDate') && await p.isHidden('#planMore'), 'without opening the advanced preferences');
+      assert.match(await text(p, '#planDateNote'), /可以不填。填了才能避開當季封閉的路/);
+      const any = await shown();
+      // typed on a keyboard, where the year is in the past until its last digit
+      await p.focus('#planDate');
+      await p.keyboard.type('12272099');
+      assert.equal(await p.inputValue('#planDate'), day);
+      assert.notEqual(await shown(), any, 'the pass between Aspen and Denver is shut at the end of December');
+      assert.ok(await p.isHidden('#planDateNote'));
+      const winter = await shown();
+      await p.fill('#planDate', '');
+      assert.equal(await shown(), any);
+      await p.fill('#planDate', '2020-01-01');
+      await p.focus('#planDaysSlider');
+      assert.equal(await p.inputValue('#planDate'), '', 'a day gone by does not stay in the box');
+      await p.fill('#planDate', day);
+      assert.equal(await shown(), winter);
+      await p.click('#planApply');
+      assert.equal(await p.evaluate(() => JSON.parse(localStorage.sjrt01_state).startDate), day);
+      assert.match(await text(p, '#dayList .day-head'), /第 1 天[\s\S]*12月27日/);
+      assert.doesNotMatch(await text(p, '#dayList'), /選好出發日期/);
+      // the same box among the preferences takes a typed date too
+      assert.equal(await p.locator('#tripTools [data-tool=clock]').count(), 0, 'nothing left to remind of');
+      await p.click('#tripNotes [data-tool=clock]');
+      assert.equal(await p.inputValue('#startDate'), day);
+      await p.keyboard.type('07042099');
+      assert.equal(await p.inputValue('#startDate'), '2099-07-04');
+    }),
+    s.test('the days of the trip start on the first screen; driving rules and costs open when asked for', async t => {
+      for (const [phone, lang] of [[true, 'zh-TW'], [true, 'fr-FR'], [true, 'ar'], [false, 'es-MX']]) {
+        const p = await open(t, { phone, state: { lang, tripDays: 9, planned: true } });
+        if (phone) await p.tap('#tab-trip');
+        await p.waitForTimeout(400);
+        const { top, end } = await p.evaluate(() => ({ top: document.querySelector('.day').getBoundingClientRect().top, end: innerHeight }));
+        assert.ok(top < end - 200, `${lang}: day one at ${Math.round(top)} of ${end}`);
+        assert.doesNotMatch(await p.locator('#dayList').textContent(), /➔/, 'one kind of arrow');
+      }
+      const p = await open(t, { phone: true, state: { origin: 'phx', selected: ['phx', 'tucson'], states: [] } }), wide = id => p.locator(id).evaluate(e => e.offsetWidth);
+      await p.tap('#tab-trip');
+      const half = await wide('#lands');
+      assert.ok(half < 200 && await wide('#costs') === half);
+      await p.tap('#lands > summary');
+      assert.ok(await wide('#lands') > half * 1.9 && await p.locator('#lands [data-land]').first().isVisible());
+      await p.tap('#tab-prefs');
+      await p.check('#startTourist');
+      await p.tap('#tab-trip');
+      assert.ok(await p.locator('#lands').evaluate(e => e.open), 'it stays open when the trip is worked out again');
+      const warned = await open(t, { state: { origin: 'delhi', selected: ['delhi', 'jaipur'], states: [] } });
+      assert.match(await text(warned, '#lands > summary'), /旅遊警示/, 'a travel warning shows while the list is closed');
+    }),
+    s.test('sharing the trip: the link goes to the app of choice on a phone and is copied elsewhere', async t => {
+      const state = { origin: 'slc', selected: ['slc', 'grandteton', 'yellowstone'], states: [], startDate: '2099-07-10' };
+      const p = await open(t, { state });
+      await p.context().grantPermissions(['clipboard-read', 'clipboard-write'], { origin: new URL(PAGE).origin });
+      await p.click('#tripTools [data-tool=share]');
+      await p.waitForFunction(() => document.getElementById('toast').textContent.startsWith('連結已複製'));
+      const url = await p.evaluate(() => navigator.clipboard.readText());
+      assert.ok(url.startsWith(`${PAGE}#trip?`), url);
+      const q = await open(t, { state: { lang: 'en' }, hash: new URL(url).hash }), got = await q.evaluate(() => JSON.parse(localStorage.sjrt01_state));
+      assert.deepEqual([got.origin, got.selected, got.startDate], [state.origin, state.selected, state.startDate]);
+      // a phone: what it hands over, and closing its sheet without choosing
+      const m = await open(t, { phone: true, state });
+      await m.evaluate(() => { window.sent = []; navigator.share = async x => { sent.push(x); if (sent.length > 1) throw new DOMException('closed', 'AbortError'); }; });
+      await m.tap('#tab-trip');
+      await m.tap('#tripTools [data-tool=share]');
+      await m.tap('#tripTools [data-tool=share]');
+      const sent = await m.evaluate(() => window.sent);
+      assert.equal(sent.length, 2);
+      assert.equal(sent[0].url, url);
+      assert.match(sent[0].text, /^鹽湖城 → .+ → 鹽湖城.*3 站/);
+      assert.doesNotMatch(await m.locator('#toast').textContent(), /已複製/);
+      // no clipboard: the link is shown
+      const asked = [];
+      m.on('dialog', d => { asked.push(d.defaultValue()); d.dismiss(); });
+      await m.evaluate(() => { navigator.share = undefined; Object.defineProperty(navigator, 'clipboard', { value: undefined }); });
+      await m.tap('#tripTools [data-tool=share]');
+      assert.deepEqual(asked, [url]);
+    }),
     s.test('the scale follows the zoom, the latitude and the unit, on both maps', async t => {
       const p = await open(t, { google: true });
       // the length the bar claims against the true length of its pixels at the middle of the map
@@ -1386,8 +1467,8 @@ test('browser', opts, async s => {
       // the buttons of the trip stand two by two, the first alone when their number is odd
       await p.tap('#tab-trip');
       await p.waitForTimeout(350);
-      const [plan, text] = await p.$$eval('#tripTools > .wide', all => all.map(e => { const r = e.getBoundingClientRect(); return { y: r.top, h: r.height, w: r.width }; }));
-      assert.ok(plan.y === text.y && plan.h === text.h && Math.abs(plan.w - text.w) < 1 && plan.h < 50, JSON.stringify([plan, text]));
+      const [plan, share, text] = await p.$$eval('#tripTools > .wide', all => all.map(e => { const r = e.getBoundingClientRect(); return { y: r.top, h: r.height, w: r.width }; }));
+      assert.ok(share.y === text.y && share.h === text.h && Math.abs(share.w - text.w) < 1 && share.h < 50 && plan.y < share.y && plan.w > share.w * 2, JSON.stringify([plan, share, text]));
       // a wide screen has everything in sight again
       await p.setViewportSize({ width: 1200, height: 800 });
       assert.ok(await dock.isVisible() && await p.locator('.map-bottom .base').isVisible());
@@ -1808,6 +1889,7 @@ test('browser', opts, async s => {
     s.test('driving rules: every country of the trip, also one that is only passed', async t => {
       const p = await open(t, { state: { origin: 'munich', selected: ['munich', 'venice'], states: [] } });
       const rows = p.locator('#lands [data-land]');
+      await p.click('#lands > summary');
       assert.deepEqual(await rows.evaluateAll(l => l.map(x => x.dataset.land)), ['DE', 'AT', 'IT']);
       assert.match(await rows.nth(1).locator('summary').innerText(), /奧地利[^]*只路過[^]*靠右行駛[^]*112[^]*要通行證/);
       const tip = p.locator('.strip [data-rules=AT]');
@@ -1828,7 +1910,7 @@ test('browser', opts, async s => {
       const belgium = async startDate => { const q = await open(t, { state: { origin: 'paris', selected: ['paris', 'brussels'], states: [], startDate } }); return (await q.locator('.strip [data-rules=BE]').allInnerTexts()).join(); };
       assert.match(await belgium('2099-06-01'), /預定 2027年5月1日 起：高速公路要先買通行證/);
       const far = await open(t, { state: { origin: 'vienna', selected: ['vienna', 'budapest', 'sofia', 'thessaloniki'], states: [] } });
-      assert.equal(await far.locator('#lands').evaluate(x => x.open), false, 'a long list starts closed');
+      assert.equal(await far.locator('#lands').evaluate(x => x.open), false, 'closed at first');
       await far.locator('.strip [data-rules=RS]').click();
       assert.equal(await far.locator('#lands').evaluate(x => x.open), true);
 
@@ -1918,6 +2000,7 @@ test('browser', opts, async s => {
       const p = await open(t, { state: { origin: 'valletta', end: 'athens', selected: ['valletta', 'athens'], states: [] } }), legs = p.locator('#dayList .leg.way');
       const all = (await legs.allInnerTexts()).join('\n');
       assert.match(all, /瓦勒他 → 波札洛[\s\S]*Virtu Ferries[\s\S]*2 人和一輛車單程約 €[\s\S]*開到布林迪西碼頭[\s\S]*布林迪西 → 伊古邁尼察[\s\S]*先問租車公司/);
+      await p.click('#lands > summary');
       assert.match(await text(p, '#lands'), /馬爾他[\s\S]*義大利[\s\S]*希臘/, 'the country between two ships has its rules too');
       // the sea is dashed, the land is not
       const dashes = await p.evaluate(() => [...document.querySelectorAll('#leafletMap .leaflet-overlay-pane path')].map(e => !!e.getAttribute('stroke-dasharray')));
@@ -2189,6 +2272,7 @@ test('browser', opts, async s => {
       assert.match(await text(p, '#news'), /目前沒有網路/);
       await p.locator('#dayList [data-open]').first().click();
       assert.ok((await text(p, '#card')).length > 500);
+      await p.click('#lands > summary');
       assert.match(await text(p, '#lands'), /911/);
       // A language page leads to the app as well.
       await p.goto(`${s.url}en`);
@@ -2409,11 +2493,14 @@ test('browser', opts, async s => {
     s.test('on a phone a tap and a second touch zoom the map with one finger, and a tap on a dot still opens its card', async t => {
       const p = await open(t, { phone: true, state: { origin: '', selected: [], started: true } }), cdp = await p.context().newCDPSession(p);
       const touch = (type, x, y) => cdp.send('Input.dispatchTouchEvent', { type, touchPoints: x === undefined ? [] : [{ x, y }] });
-      const zoom = () => text(p, '#zoomLevel').then(Number), rest = () => p.waitForTimeout(450);
+      const zoom = () => text(p, '#zoomLevel').then(Number);
+      // a touch while the map still moves from the last one is left alone, and on a busy computer that takes longer
+      const rest = async () => { await p.waitForTimeout(450); await p.waitForFunction(() => !document.querySelector('#leafletMap .leaflet-zoom-anim')); };
       const dot = id => p.locator(`#leafletMap .dot[data-stop=${id}]`).evaluate(e => { const b = e.getBoundingClientRect(); return [b.x + b.width / 2, b.y + b.height / 2]; });
+      // Sent in one go: waiting for each answer, the 17 MB of a page another test opens may come in between, and then the second touch is too late.
+      const quick = (x, y, ...types) => Promise.all(types.map(type => type === 'touchEnd' ? touch(type) : touch(type, x, y)));
       const pull = async (x, y, by) => {
-        await p.touchscreen.tap(x, y);
-        await touch('touchStart', x, y);
+        await quick(x, y, 'touchStart', 'touchEnd', 'touchStart');
         for (let i = 1; i <= 8; i++) { await touch('touchMove', x, y + by * i / 8); await p.waitForTimeout(16); }
         await touch('touchEnd');
         await rest();
@@ -2430,8 +2517,7 @@ test('browser', opts, async s => {
       await pull(x, y, -35); // a short pull is one step
       assert.equal(await zoom(), z);
       // Two short taps are one step nearer.
-      await p.touchscreen.tap(x, y);
-      await p.touchscreen.tap(x, y);
+      await quick(x, y, 'touchStart', 'touchEnd', 'touchStart', 'touchEnd');
       await rest();
       assert.equal(await zoom(), z + 1);
       // Slow taps are two taps, and a finger that only moves the map does not zoom it.
