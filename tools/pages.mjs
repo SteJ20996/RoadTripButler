@@ -75,6 +75,7 @@ export function headOf(page, n, slug = '') {
 <link rel="canonical" href="${url}">
 ${slug ? alternates(ROUTE_PAGES, tail, `en${tail}`) : alternates(PAGES, '', '')}
 <link rel="icon" type="image/png" sizes="192x192" href="${SITE}/favicon.png">
+<link rel="icon" type="image/x-icon" sizes="16x16 32x32 48x48" href="${SITE}/favicon.ico">
 <link rel="apple-touch-icon" href="${SITE}/icon-mask-512.png">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="RoadTrip Butler">
@@ -86,8 +87,9 @@ ${slug ? alternates(ROUTE_PAGES, tail, `en${tail}`) : alternates(PAGES, '', '')}
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">`;
 }
-// The name Google puts above a result is read from the home page alone.
-export const SITE_NAME = `<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@type': 'WebSite', name: 'RoadTrip Butler', url: `${SITE}/` })}</script>`;
+// The name Google puts above a result, and the logo of the site, are read from the home page alone.
+export const SITE_NAME = [{ '@type': 'WebSite' }, { '@type': 'Organization', logo: `${SITE}/icon-512.png` }]
+  .map(x => `<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', ...x, name: 'RoadTrip Butler', url: `${SITE}/` })}</script>`).join('\n');
 // While the app loads, and wherever it cannot run: what this is, in every language, each a link to its page.
 export const introOf = n => `<div id="intro"><h1>RoadTrip Butler</h1><i></i>${PAGES.map(p => `<p lang="${p.tag}" data-lang="${p.lang}"${p.lang === 'ar' ? ' dir="rtl"' : ''}><a href="${SITE}/${p.path}">${esc(line(TEXTS[p.lang].head))}</a> ${esc(TEXTS[p.lang].desc.replace('{n}', n))}</p>`).join('')}</div>`;
 
@@ -101,8 +103,8 @@ header, main, footer { max-width: 920px; margin: 0 auto; padding: 0 20px; }
 a { color: var(--act); text-underline-offset: 3px; }
 .sign { margin: 20px 0 28px; padding: 5px; border-radius: 16px; background: #173f8a; color: #fff; }
 .sign > div { padding: 22px 24px 26px; border: 2px solid #fff; border-radius: 11px; }
-.sign b { font-size: 17px; }
-.sign b::before { content: ""; display: inline-block; width: .98em; height: 1.15em; margin-inline-end: .38em; vertical-align: -.2em; background: ${LOGO_CSS} center / contain no-repeat; }
+.sign b { display: flex; align-items: center; gap: 10px; font-size: 19px; }
+.sign b::before { content: ""; flex: none; width: 30px; height: 39px; background: ${LOGO_CSS} center / contain no-repeat; }
 h1 { margin: 6px 0 10px; font-size: clamp(25px, 5vw, 36px); line-height: 1.25; text-wrap: balance; word-break: keep-all; overflow-wrap: anywhere; }
 .sign p { margin: 0 0 18px; max-width: 62ch; color: #dbe5fa; }
 .go { display: inline-block; padding: 11px 24px; border-radius: 10px; background: #fff; color: #173f8a; font-weight: 700; text-decoration: none; }
