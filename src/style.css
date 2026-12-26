@@ -151,7 +151,6 @@ a { color: var(--act); text-underline-offset: 3px; }
 .nav b { display: block; font-size: 13px; font-weight: 650; }
 .nav a { display: block; padding: 3px 0; }
 .wide small { display: block; color: var(--muted); font-weight: 400; }
-#tripTools .wide + .wide { margin-top: 8px; }
 #rvSetup { margin-block: 8px 0; margin-inline: 30px 0; }
 
 /* ---- places ---- */
@@ -198,6 +197,8 @@ legend { font-weight: 700; font-size: 16px; padding: 0; margin-bottom: 8px; }
 .slider output { font-weight: 650; font-variant-numeric: tabular-nums; text-align: end; }
 .slider input { grid-column: 1 / -1; width: 100%; height: 30px; margin: 0; accent-color: var(--act); cursor: pointer; }
 .slider-note { margin: 0; font-size: 12.5px; }
+.slider-note + .field-row { margin-top: 12px; }
+#planDateNote { margin-top: 4px; }
 .axis { display: flex; justify-content: space-between; color: var(--muted); font-size: 13px; }
 
 /* ---- controls floating on the map ---- */
@@ -448,6 +449,7 @@ dialog ol { padding-inline-start: 20px; margin: 8px 0; }
 .field { padding: 0; border-bottom: 1px solid var(--line); text-align: end; }
 .field b { flex: 1; color: var(--act); }
 .field::after { content: ""; width: 7px; height: 7px; margin-inline-end: 1.5px; border: solid var(--muted); border-width: 2px 2px 0 0; rotate: 45deg; }
+.field-row input[type=date] { min-width: 9.5em; min-height: 40px; } /* Safari shows an empty one as nothing at all */
 .field-row input { padding: 8px 10px; border: 1px solid var(--line); border-radius: 8px; background: var(--bg); color: var(--ink); font: inherit; }
 #planSummary { margin-top: 14px; padding-top: 14px; border-top: 1px solid var(--line); }
 #planPreview p { margin-top: 6px; }
@@ -471,11 +473,17 @@ ul.ways li small { display: flex; flex-wrap: wrap; gap: 0 12px; color: var(--mut
 .ways .home { fill: var(--act); stroke: var(--bg); stroke-width: 1.4; }
 #planWays, #tripWays { transition: opacity .15s; }
 #planWays[aria-busy=true], #tripWays[aria-busy=true] { opacity: .5; }
-#tripTools { display: grid; gap: 8px; padding-bottom: 14px; margin-bottom: 14px; border-bottom: 1px solid var(--line); }
-#tripTools h2 { margin: 6px 0 0; }
+/* the first button full width when their number is odd, the others two by two; what each is for is in its title */
+#tripTools { display: grid; grid-template-columns: 1fr 1fr; grid-auto-flow: row dense; gap: 8px; padding-bottom: 14px; margin-bottom: 14px; border-bottom: 1px solid var(--line); }
+#tripTools > :not(.wide), #tripTools > .wide:first-of-type:nth-last-of-type(odd) { grid-column: 1 / -1; }
+#tripTools > .wide { padding: 10px; line-height: 1.3; }
 #tripTools p { font-size: 14px; }
-#tripTools p.hint { font-size: 13px; }
+#tripNotes { display: grid; gap: 8px; margin-bottom: 8px; }
+#tripNotes .link { padding: 0; font-size: 14px; }
 #tripTools .link { padding: 0; }
+/* driving rules and costs side by side, so that the days start on the first screen; an open one takes the whole width */
+.facts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 20px; align-items: center; margin: -14px 0 14px; border-bottom: 1px solid var(--line); }
+.facts:has(> [open]) > *, .facts > :only-child { grid-column: 1 / -1; }
 .dir button { flex: 1 1 0; min-width: 0; display: grid; text-align: center; }
 .dir b { font-weight: inherit; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .dir small { font-size: 12.5px; font-weight: 400; color: var(--muted); }
@@ -580,13 +588,7 @@ summary { cursor: pointer; padding: 6px 0; font-weight: 600; }
   .base { grid-area: auto; padding: 0; box-shadow: none; background: none; }
   .base .segmented { flex: 1; }
   .base .segmented button, #engineBtn { padding: 9px 8px; font-size: 13px; }
-  /* the trip: the first button full width when their number is odd, the others two by two */
-  #tripTools { grid-template-columns: 1fr 1fr; grid-auto-flow: row dense; }
-  #tripTools > :not(.wide), #tripTools > .wide:first-of-type:nth-last-of-type(odd) { grid-column: 1 / -1; }
-  #tripTools > .wide { padding: 8px 10px; font-size: 14px; line-height: 1.3; }
-  #tripTools > .wide + .wide { margin: 0; }
-  #tripTools > .wide b { font-weight: inherit; }
-  #tripTools > .wide small { display: none; }
+  #tripTools > .wide { padding: 8px 10px; font-size: 14px; }
   .segmented.dir button { padding-block: 5px; font-size: 13.5px; }
   :is(#card, #pickPlace) { position: fixed; inset: auto 0 0; width: auto; max-width: none; max-height: 82%; border-radius: 18px 18px 0 0; z-index: 6; }
   #card footer { padding-bottom: max(12px, env(safe-area-inset-bottom)); }
@@ -621,9 +623,13 @@ summary { cursor: pointer; padding: 6px 0; font-weight: 600; }
 .guide details + details { border-top: 1px solid var(--line); }
 .guide summary { padding: 11px 12px; font-weight: 650; }
 /* a heading or a box as wide as the panel has its arrow at the far end */
-.guide summary, #lands > summary, #costs > summary { display: flex; align-items: center; gap: 8px; }
-.guide summary::after, #lands > summary::after, #costs > summary::after { flex: none; margin-block: 0; margin-inline: auto 1.5px; translate: 0 -2px; }
-.guide details[open] > summary::after, #lands[open] > summary::after, #costs[open] > summary::after { translate: 0 2px; }
+.guide summary { display: flex; align-items: center; gap: 8px; }
+.guide summary::after { flex: none; margin-block: 0; margin-inline: auto 1.5px; translate: 0 -2px; }
+.guide details[open] > summary::after { translate: 0 2px; }
+/* name and number run on as one text, which may take two lines in half the width */
+#lands > summary, #costs > summary { position: relative; padding-block: 11px; padding-inline-end: 20px; line-height: 1.4; }
+#lands > summary::after, #costs > summary::after { position: absolute; top: calc(50% - 6px); inset-inline-end: 1.5px; margin: 0; }
+#lands[open] > summary::after, #costs[open] > summary::after { top: calc(50% - 2px); }
 .guide summary small { color: var(--muted); font-weight: 500; }
 .guide details > p, .guide details > .src { padding: 0 12px 12px; display: block; }
 .guide ul { list-style: none; padding: 0 12px 4px; }
@@ -641,9 +647,9 @@ summary { cursor: pointer; padding: 6px 0; font-weight: 600; }
 .lines li { border: 0; padding-block: 2px; padding-inline: 14px 0; position: relative; }
 .lines li::before { content: ""; position: absolute; inset-inline-start: 0; top: 11px; width: 6px; height: 2px; background: var(--muted); }
 .guide .lines + p { padding-top: 4px; }
-#lands, #costs { margin: 4px 0 16px; }
+.facts > [open] { margin-bottom: 14px; }
 #lands > summary, #costs > summary { font-size: 15px; font-weight: 700; }
-#lands > summary small, #costs > summary small { color: var(--muted); font-weight: 500; }
+#lands > summary small, #costs > summary small { margin-inline-start: 8px; color: var(--muted); font-weight: 500; white-space: nowrap; }
 #lands .guide { font-size: 14px; }
 #lands .hint { margin-top: 6px; }
 #costs { font-size: 14px; }

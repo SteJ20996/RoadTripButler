@@ -402,17 +402,17 @@ let waysOpen = false;
 const waysBox = Object.assign(document.createElement('div'), { id: 'tripWays' }); // kept while the tools around it are written anew
 function renderTools() {
   const loop = !state.end, n = plan.clock.issues.length;
-  let html = `<button type="button" class="wide" data-tool="plan">${esc(t('planOpen'))}</button>` +
-    (plan.route.length > 1 ? `<button type="button" class="wide" data-tool="export"><b>${esc(t('xpButton'))}</b><small>${esc(t('xpButtonNote'))}</small></button>` : '');
+  const tool = (key, name, note = '', more = '') => `<button type="button" class="wide" data-tool="${key}"${note && ` title="${esc(t(note))}"`}${more}>${esc(name)}</button>`;
+  let html = tool('plan', t('planOpen')) + (plan.route.length > 1 ? tool('share', t('shareTrip'), 'shareNote') + tool('export', t('xpButton'), 'xpButtonNote') : '');
   const ways = state.planned && state.tripDays && !state.tour && !state.voyage && plan.route.length > 1;
-  if (ways) html += `<button type="button" class="wide" data-tool="ways" aria-controls="tripWays" aria-expanded="${waysOpen}"><b>${esc(t('waysOpen', { days: daysText(state.tripDays) }))}</b><small>${esc(t('waysOpenNote'))}</small></button>`;
+  if (ways) html += tool('ways', t('waysOpen', { days: daysText(state.tripDays) }), 'waysOpenNote', ` aria-controls="tripWays" aria-expanded="${waysOpen}"`);
   if (loop && plan.route.length > 3 && !plan.voyage) {
     const other = state.timed ? solve(tripOpts({ reverse: !state.reverse }), true) : solve(tripOpts({ route: [...plan.route].reverse() }));
     const [ahead, back] = state.reverse ? [other, plan] : [plan, other];
-    html += `<h2>${esc(t('dirTitle'))}</h2><div class="segmented dir">${[ahead, back].map((p, i) =>
+    html += `<div class="segmented dir" role="group" aria-label="${esc(t('dirTitle'))}">${[ahead, back].map((p, i) =>
       `<button type="button" data-dir="${i}" aria-pressed="${p === plan}"><b>${esc(t('dirFirst', { name: nameOf(POIS[p.route[1]]) }))}</b><small>${esc(issueCount(p.clock.issues.length))}</small></button>`).join('')}</div>`;
   } else if (!loop && !plan.voyage) {
-    html += `<button type="button" class="wide" data-tool="swap">${esc(t('swapEnds'))}</button>`;
+    html += tool('swap', t('swapEnds'));
   }
   if (state.timed && canRetime()) {
     html += `<p>${esc(t('retimeOn'))} <button type="button" class="link" data-tool="timed">${esc(t('retimeOff'))}</button></p>`;
@@ -422,9 +422,12 @@ function renderTools() {
       html += `<p>${esc(t('retimeOffer', { n: better.clock.issues.length, h: hoursText(Math.max(0, better.extraHours)) }))} <button type="button" class="link" data-tool="timed">${esc(t('retimeDo'))}</button></p>`;
     }
   }
-  if (state.origin) html += `<p class="hint">${esc(t('clockNote', { t: timeText(state.departHour) }))} <button type="button" class="link" data-tool="clock">${esc(t('clockSet'))}</button></p>`;
-  if (onOsm()) html += `<p class="hint">${esc(t('roadData'))} ${OSM}</p>`;
+  const date = `<p><button type="button" class="link" data-tool="clock">${esc(t('clockSet'))}</button></p>`;
+  if (state.origin && !state.startDate) html += date; // without a date a road shut for the season may be on the way
   $('tripTools').innerHTML = html;
+  // What the times stand on comes after the days, or a phone shows none of them without scrolling.
+  $('tripNotes').innerHTML = !state.origin ? '' : `<p class="note">${esc(t('clockNote', { t: timeText(state.departHour) }))}</p>${state.startDate ? date : ''}` +
+    (onOsm() ? `<p class="note">${esc(t('roadData'))} ${OSM}</p>` : '');
   if (!ways || !waysOpen) { waysBox.job = 0; return; }
   $('tripTools').querySelector('[data-tool=ways]').after(waysBox);
   showWays(waysBox, wishesNow(), null, true);
@@ -440,7 +443,8 @@ const roadName = s => {
   const way = turned.get(s), english = way && DATA.ENGLISH[textKey(way)];
   return english ? apart(core.reverseHwy(way, english)) : content(s);
 };
-const roadText = s => roadName(s).replace(/\b(JP|KR|TW):([EF]?)([\d甲乙丙丁戊己-]+)/g, (_, land, fast, n) => t(`road${land}${fast}`, { n: branchOf(n) }));
+// The same arrow as everywhere else; a road's name is read from the left in Arabic too.
+const roadText = s => roadName(s).replaceAll('➔', '→').replace(/\b(JP|KR|TW):([EF]?)([\d甲乙丙丁戊己-]+)/g, (_, land, fast, n) => t(`road${land}${fast}`, { n: branchOf(n) }));
 const legRoad = l => l.sea ? t(l.sea === 'ferry' ? 'ferryLeg' : 'flightLeg') : l.hwy ? roadText(l.hwy) : t(l.estimated ? 'estimatedRoad' : 'mainRoads');
 const legPart = l => l.parts > 1 ? t('partOf', { part: l.part, parts: l.parts }) : '';
 const legBoat = l => l.boats ? t('legBoat', { name: l.boats }) : ''; // a road that goes on by a short car ferry; its hours count the wait and the crossing
@@ -544,7 +548,8 @@ function renderTrip() {
     $('dayList').innerHTML = `<p class="empty">${esc(t(state.origin ? 'emptyTrip' : 'emptyStart'))}</p>`;
     return;
   }
-  $('dayList').innerHTML = landsHtml() + costsHtml() + plan.days.map((d, i) => {
+  const facts = landsHtml() + costsHtml();
+  $('dayList').innerHTML = (facts && `<div class="facts">${facts}</div>`) + plan.days.map((d, i) => {
     if (d.cruise) return d.cruise.night === 1 ? voyageHtml(d, i) : d.cruise.ashore ? ashoreHtml(d, i) : '';
     let rows;
     if (d.stay) {
@@ -1070,9 +1075,16 @@ const DAY_TIERS = [[7000, 90], [5000, 60], [3000, 45], [0, 30]];
 const MOST_DAYS = DAY_TIERS[0][1], BASE_DAYS = DAY_TIERS[DAY_TIERS.length - 1][1];
 const mostDays = mi => DAY_TIERS.find(([least]) => mi >= least)[1];
 const rangeText = (loop, mi, id) => loop ? t('planDrive', { d: distText(mi, id), h: hoursText(mi / core.crowMph(id)) }) : t('planLine', { d: distText(mi, id) });
+// A year typed digit by digit is in the past until its last digit. Emptying the box then, or giving it its first day anew, would undo the typing.
+function showDay(el, day) {
+  if (el.min !== today()) el.min = today();
+  if (day || document.activeElement !== el) el.value = day;
+}
 // The numbers beside the sliders, which follow a finger at once even while the plan waits.
 function prefLabels(prefs) {
   const mix = t('mixValue', { p: 100 - prefs.mixPct, c: prefs.mixPct });
+  showDay($('planDate'), prefs.startDate);
+  $('planDateNote').hidden = !!prefs.startDate;
   for (const el of $('planMore').querySelectorAll('[data-pref]')) el[el.type === 'checkbox' ? 'checked' : 'value'] = prefs[el.dataset.pref];
   for (const [id, text] of [['planIdealOut', hoursText(prefs.idealHours)], ['planLimitOut', hoursText(prefs.limitHours)], ['planMixOut', mix], ['planSafetyOut', `${prefs.safetyWeight}%`], ['planDepartOut', timeText(prefs.departHour)]]) $(id).textContent = text;
   return mix;
@@ -1211,7 +1223,6 @@ function renderPlan() {
   $('planMoreBtn').setAttribute('aria-expanded', draft.more);
   $('planMore').hidden = !draft.more;
   $('planMoreNow').textContent = t('planMoreNow', { h: hoursText(prefs.idealHours), mix, r: tour ? t('tourOnly') : t(loop ? 'planWithin' : 'planOffLine', { d: d(value) }) });
-  $('planMore').querySelector('[type=date]').min = today();
   press('#planTravel button', 'travel', prefs.travel);
 
   const say = html => { $('planSummary').innerHTML = html; };
@@ -1353,8 +1364,7 @@ function renderPrefs() {
   set('flexSlider', state.flexPct, 'flexOut', `${state.flexPct}%`);
   $(state.originPlay ? 'startTourist' : 'startLocal').checked = true;
   $(isRv() ? 'travelRv' : 'travelCar').checked = true;
-  $('startDate').min = today();
-  $('startDate').value = state.startDate;
+  showDay($('startDate'), state.startDate);
   set('departSlider', state.departHour, 'departOut', timeText(state.departHour));
   $('rvSetup').hidden = !isRv();
   $('rvLenLabel').textContent = t(state.rvType === 'trailer' ? 'trailerLength' : 'rvLength');
@@ -1863,7 +1873,7 @@ function rulesHtml(code) {
     sourceHtml({ checked: DATA.DRIVING.checked, sources: RULES[code].sources });
 }
 // The countries of this trip in driving order, and what changes at every border. A country without a stop is only passed.
-const MANY_LANDS = 5;
+let landsOpen = false;
 let landsFor = null, landsKnown = null;
 function tripLands() {
   if (landsFor === plan) return landsKnown;
@@ -1893,8 +1903,8 @@ function landsHtml() {
   const { order, stops } = tripLands();
   if (!order.length || !here('cards')) return '';
   const abroad = order.some(code => !stops.has(code));
-  // A long tour would push its first day off the screen, so its list starts closed.
-  return `<details id="lands"${order.length > MANY_LANDS ? '' : ' open'}><summary>${esc(t('drv'))}<small>${esc(new Intl.NumberFormat(locale()).format(order.length))}</small></summary><div class="guide">${order.map(code => {
+  // Closed at first, or it would push the first day off the screen. A travel warning is told all the same.
+  return `<details id="lands"${landsOpen ? ' open' : ''}><summary>${esc(t('drv'))}<small>${dots(new Intl.NumberFormat(locale()).format(order.length), order.some(code => RULES[code].warn) && t('warn'))}</small></summary><div class="guide">${order.map(code => {
     const c = RULES[code];
     return `<details data-land="${code}"><summary>${esc(landName(code))}<small>${dots(!stops.has(code) && t('onlyPassed'), t(c.side === 'L' ? 'sideL' : 'sideR'), c.emergency.all || c.emergency.police, c.toll.kinds.includes('vignette') && t('tollShort'), c.warn && t('warn'))}</small></summary>${rulesHtml(code)}</details>`;
   }).join('')}</div><p class="hint">${esc([t('drvNote'), t('drvTap'), abroad && t('drvPassNote'), isRv() && t('drvRv')].filter(Boolean).join(' '))}</p></details>`;
@@ -2303,6 +2313,15 @@ async function copyExport() {
     if (!document.execCommand('copy')) return;
   }
   toast(t('toastCopied'));
+}
+// The link alone: on a phone to the app of choice, elsewhere copied. Where neither works it is shown, to be copied by hand.
+async function shareTrip() {
+  const url = shareLink(), route = routeTitle(thisRoute());
+  if (navigator.share && matchMedia('(pointer: coarse)').matches) {
+    try { return await navigator.share({ title: `RoadTrip Butler | ${route}`, text: route, url }); } catch (e) { if (e.name === 'AbortError') return; }
+  }
+  try { await navigator.clipboard.writeText(url); } catch { return void prompt(t('shareTrip'), url); }
+  toast(t('toastLink'));
 }
 function saveExport() {
   const a = document.createElement('a');
@@ -3195,7 +3214,7 @@ const STEP_PX = 80, SOON = 300; // pixels for one zoom step; milliseconds betwee
 function oneFingerZoom(map) {
   const box = map.getContainer(), apart = (a, f) => Math.hypot(f.clientX - a.x, f.clientY - a.y);
   const within = z => Math.max(map.getMinZoom(), Math.min(map.getMaxZoom(), z));
-  let down = null, last = null, pull = null, frame = 0, wait = 0, again = false;
+  let down = null, last = null, pull = null, frame = 0, wait = 0, again = false, owed = false;
   // Where the middle of the map must be for the place under the finger to stay there.
   const middle = z => map.unproject(map.project(pull.place, z).subtract(pull.at.subtract(map.getSize().divideBy(2))), z);
   const finger = e => [...e.touches, ...e.changedTouches].find(f => f.identifier === pull.id);
@@ -3229,9 +3248,10 @@ function oneFingerZoom(map) {
     const f = e.changedTouches[0];
     if (pull) return hush(e); // another finger changes nothing
     if (e.touches.length > 1 || map._animatingZoom || e.target.closest('a, button, .leaflet-popup')) { down = last = null; return; }
-    if (!last || e.timeStamp - last.time > SOON || apart(last, f) > 40) { last = null; down = { time: e.timeStamp, x: f.clientX, y: f.clientY }; return; }
+    if (!last || e.timeStamp - last.time > SOON || apart(last, f) > 40) { last = null; owed = false; down = { time: e.timeStamp, x: f.clientX, y: f.clientY }; return; }
     hush(e);
     clearTimeout(wait);
+    owed = !last.clicked;
     map._stop();
     const at = me.follow ? map.getSize().divideBy(2) : map.mouseEventToContainerPoint(f), from = map.getZoom(); // the own place stays in the middle
     pull = { id: f.identifier, el: e.target, y: f.clientY, at, place: map.containerPointToLatLng(at), from, zoom: from, moved: false };
@@ -3244,9 +3264,12 @@ function oneFingerZoom(map) {
     down = null;
   }, true);
   // A card would cover the map before the second touch, so a tap on a dot waits for as long as one may still come.
+  // On a busy phone the click of the first tap comes only after the second touch: it belongs to the zoom and opens nothing.
   box.addEventListener('click', e => {
-    if (again || tap || !last || !e.target.closest('.leaflet-marker-icon, .leaflet-interactive')) return;
+    if (last) last.clicked = true;
+    if (again || tap || !last && !owed || !e.target.closest('.leaflet-marker-icon, .leaflet-interactive')) return;
     e.stopPropagation();
+    if (owed) { owed = false; return; }
     const el = e.target, { clientX, clientY } = e;
     clearTimeout(wait);
     wait = setTimeout(() => {
@@ -3772,15 +3795,16 @@ on('planDialog', 'click', e => {
   else if (b.dataset.days) { draft.days = +b.dataset.days; renderPlan(); $('planDaysSlider').focus(); }
   else if (b.id === 'planApply') applyPlan();
 });
-on('planMore', 'input', e => {
+on('planDialog', 'input', e => {
   const key = e.target.dataset.pref, p = draft.prefs;
   if (!key) return;
   p[key] = e.target.type === 'checkbox' ? e.target.checked : e.target.type === 'range' ? +e.target.value : e.target.value < today() ? '' : e.target.value;
   if (key === 'idealHours') p.limitHours = Math.max(p.limitHours, p.idealHours);
   if (key === 'limitHours') p.idealHours = Math.min(p.idealHours, p.limitHours);
   prefLabels(p);
-  if (key === 'startDate') renderTour(); else planLater(); // the date only tells whether the route is in season
+  planLater();
 });
+on('planDate', 'blur', () => showDay($('planDate'), draft.prefs.startDate));
 on('planLang', 'change', e => { $('langSelect').value = e.target.value; $('langSelect').dispatchEvent(new Event('change')); renderPlan(); });
 on('planDialog', 'close', () => { clearTimeout(planTimer); planTimer = 0; state.started = true; state.moreTip ||= draft.tipped; save(); });
 // While a finger or the mouse holds a slider its number follows at once, and the plan waits until the hand rests:
@@ -3798,9 +3822,9 @@ on('planRadiusSlider', 'input', e => {
   planLater();
 });
 pickFrom('tripTools', 'dir', v => { state.reverse = v === '1'; tripChanged(); $('tripTools').querySelector(`[data-dir="${v}"]`)?.focus(); });
-pickFrom('tripTools', 'tool', v => ({
+for (const id of ['tripTools', 'tripNotes']) pickFrom(id, 'tool', v => ({
   plan: () => newPlan(), swap: swapEnds, timed: () => { state.timed = !state.timed; tripChanged(); },
-  clock: showDate, export: openExport, ways: () => { waysOpen = !waysOpen; renderTools(); $('tripTools').querySelector('[data-tool=ways]')?.focus(); }
+  clock: showDate, share: shareTrip, export: openExport, ways: () => { waysOpen = !waysOpen; renderTools(); $('tripTools').querySelector('[data-tool=ways]')?.focus(); }
 })[v]());
 waysBox.addEventListener('click', e => { const b = e.target.closest('[data-way]'); if (b) chooseWay(+b.dataset.way); });
 pickFrom('exportSize', 'size', v => { exporting.full = v === 'full'; renderExport(); });
@@ -3809,6 +3833,7 @@ on('exportSave', 'click', saveExport);
 on('exportShare', 'click', () => navigator.share({ title: `RoadTrip Butler | ${routeTitle(thisRoute())}`, text: $('exportText').value }).catch(() => {})); // closing the share sheet is no error
 on('exportDialog', 'click', e => { if (e.target === e.currentTarget || e.target.closest('[data-close]')) $('exportDialog').close(); });
 addEventListener('hashchange', () => { openShared() || openFromPage(); });
+on('startDate', 'blur', () => showDay($('startDate'), state.startDate));
 on('startDate', 'change', e => { state.startDate = e.target.value >= today() ? e.target.value : ''; tripChanged(); });
 document.querySelector('.tabs').addEventListener('click', e => {
   const b = e.target.closest('[data-tab]');
@@ -3899,7 +3924,7 @@ on('dayList', 'click', e => {
   const level = e.target.closest('[data-level]')?.dataset.level;
   if (level) { state.costs.level = +level; costsChanged(); }
 });
-$('dayList').addEventListener('toggle', e => { if (e.target.id === 'costs') costsOpen = e.target.open; }, true);
+$('dayList').addEventListener('toggle', e => { if (e.target.id === 'costs') costsOpen = e.target.open; else if (e.target.id === 'lands') landsOpen = e.target.open; }, true);
 
 for (const id of ['uniQs', 'uniUs']) on(id, 'change', e => {
   state[id] = e.target.checked;
@@ -4026,7 +4051,7 @@ addEventListener('resize', () => { if (state.engine === 'leaflet') leafletEngine
 // A shared trip opens without it, since whoever sent the link has said what it is; the card waits for the next visit.
 function renderHello() {
   $('helloPrefs').textContent = t('helloPrefs', { more: t('planMore') });
-  $('helloFree').textContent = t('helloFree', { xp: t('xpButton') });
+  $('helloFree').textContent = t('helloFree', { share: t('shareTrip') });
   $('helloLook').textContent = t(state.started ? 'helloBack' : 'planLook');
   $('helloLang').value = state.lang;
 }
