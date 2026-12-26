@@ -998,6 +998,15 @@ test('a road driven the other way is named the other way', () => {
     ['W Gates Pass / Kinney Rd (土桑 ➔ 仙人掌國家公園)', 'W Gates Pass / Kinney Rd (仙人掌國家公園 ➔ 土桑)']
   ]) assert.equal(core.reverseHwy(there), back);
   for (const c of Object.values(D.HWY_CORRIDORS)) assert.doesNotMatch(core.reverseHwy(c.hwy), /undefined|➔\s*$|^\s*➔/, c.hwy);
+  // turned round, its English loses the same remarks and nothing else
+  const english = readEnglish(read('data/english.txt'));
+  for (const c of Object.values(D.HWY_CORRIDORS)) {
+    const en = english.get(c.hwy) || c.hwy, back = core.reverseHwy(c.hwy, en);
+    assert.doesNotMatch(back, /undefined|[\u3400-\u9fff]|➔\s*$|^\s*➔/, c.hwy);
+    assert.equal(/\(/.test(back), /[(（]/.test(core.reverseHwy(c.hwy)), c.hwy);
+  }
+  assert.equal(core.reverseHwy('I-5 S (南橘郡/海岸線)', 'I-5 S (South Orange County/coast)'), 'I-5 N (South Orange County/coast)');
+  assert.equal(core.reverseHwy('台 21 新中橫 / 國道 3 號南下', 'Highway 21 / National Freeway 3 south'), 'Highway 21 / National Freeway 3 north');
 });
 
 test('sunrise, sunset and time zones are right to a few minutes', () => {

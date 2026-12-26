@@ -2704,7 +2704,7 @@
     "weak": true
    },
    "accidents": [],
-   "safety_note": "波札那事故調查處有一份 2023 年 7 月 1 日 GA8 型 A2-AJZ 在馬翁南方失事的最終報告（摘要寫是 Mack Air 的飛機），但政府網站憑證有問題，沒能讀到傷亡與原因入事故欄。"
+   "safety_note": "波札那事故調查處有一份 2023 年 7 月 1 日 GA8 型 A2-AJZ 在馬翁南方失事的最終報告（摘要寫是 Mack Air 的飛機），但政府網站憑證有問題，沒能讀到傷亡與原因，所以沒有列入事故欄。"
   },
   "batokasky": {
    "name": "Batoka Sky（Livingstone's Adventure）",
@@ -3632,7 +3632,7 @@
      "date": "2018-03-30",
      "deaths": 0,
      "injured": 16,
-     "what": "獵人谷 Pokolbin 起飛後起霧，氣球下降時撞樹後重落地，24 名乘客中 16 人受傷、3 人重傷；ATSB 指出飛行員與地勤沒有照公司緊急程序處理傷者",
+     "what": "獵人谷 Pokolbin 起飛後起霧，氣球下降時撞樹後重落地，24 名乘客中 16 人受傷，其中 3 人重傷；ATSB 指出飛行員與地勤沒有照公司緊急程序處理傷者",
      "url": "https://www.newcastleherald.com.au/story/6875024/fog-blocked-view-of-trees-before-balloon-incident-in-hunter-report/",
      "title": "Fog blocked view of trees before hot air balloon incident in Hunter: report (Newcastle Herald)",
      "news": true
@@ -5456,7 +5456,7 @@
     "limits": "5 歲以上",
     "weather": "天氣不好不飛；頁面沒寫退費細節，72 小時內取消不退",
     "book": "要先訂",
-    "note": "起飛點每天看風決定，再搭四輪傳動車過去。集合點沒有公開地址，所以沒有地圖標在。頁面寫「全季同價」，沒寫是哪幾個月。",
+    "note": "起飛點每天看風決定，再搭四輪傳動車過去。集合點沒有公開地址，所以沒有標在地圖上。頁面寫「全季同價」，沒寫是哪幾個月。",
     "url": "https://canyonlandsballooning.com/prices/",
     "checked": "2026-12-25"
    },
@@ -13449,7 +13449,7 @@
     "limits": "R44 單座上限 136 公斤，其他機型 150 公斤",
     "weather": "起飛要看天氣",
     "book": "要先訂",
-    "note": "起飛點以遊客中心地圖標在代表；最短 8 分鐘 119 澳元，最長 45 分鐘 699 澳元；頁面沒寫停飛月份",
+    "note": "地圖上的起飛點標在遊客中心，只是代表位置；最短 8 分鐘 119 澳元，最長 45 分鐘 699 澳元；頁面沒寫停飛月份",
     "url": "https://helispirit.com.au/katherine-gorge/",
     "checked": "2026-12-25"
    },
@@ -14357,7 +14357,7 @@
      9,
      10
     ],
-    "when": "季節營運，2027 年早班 3/20–10/31、午班 4/26–10/15；小潮的日子不開",
+    "when": "季節營運，2027 年早班 3/20–10/31、下午班 4/26–10/15；小潮的日子不開",
     "limits": "4 歲以上，體重 15–120 公斤",
     "weather": "",
     "book": "要先訂，按季節開放",
@@ -15942,7 +15942,7 @@
      "lat": -22.2577,
      "lon": 166.4728
     },
-    "sees": "阿美德燈塔、金雀島、努美阿海灣",
+    "sees": "阿美德燈塔、戈埃蘭島與梅特爾島、努美阿海灣",
     "air_min": null,
     "total_h": null,
     "price": null,
