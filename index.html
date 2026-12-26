@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="version" content="9100c65de8fd">
+<meta name="version" content="2f66fe9f2146">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>RoadTrip Butler: Free Road Trip Planner and Map</title>
 <meta name="description" content="Free road trip planner: choose a start, an end, and the number of days to get each day’s route, driving time, and overnight stop. 168 suggested trips worldwide, RV campgrounds, park entrances, and city safety zones.">
@@ -753,8 +753,8 @@ a { color: var(--act); text-underline-offset: 3px; }
 /* Left and right are the same width everywhere. What scrolls keeps its scrollbar inside the right margin: --pad on the left,
    --pad less the scrollbar on the right. An arrow, a cross or a circle that ends a row touches the same line as the text
    that starts it, so its margin takes back the empty part of its own box. */
-.probe, .panes, #card .body, .hello, #originBody, #planDialog .scroll, #exportDialog .scroll { overflow: hidden auto; overscroll-behavior: contain; scrollbar-width: thin; scrollbar-gutter: stable; }
-#card .body, #originBody, #planDialog .scroll, #exportDialog .scroll { --pad: 18px; padding-block: 0 20px; padding-inline: var(--pad) max(0px, calc(var(--pad) - var(--sb))); }
+.probe, .panes, #card .body, #pickPlace .body, .hello, #originBody, #planDialog .scroll, #exportDialog .scroll { overflow: hidden auto; overscroll-behavior: contain; scrollbar-width: thin; scrollbar-gutter: stable; }
+#card .body, #pickPlace .body, #originBody, #planDialog .scroll, #exportDialog .scroll { --pad: 18px; padding-block: 0 20px; padding-inline: var(--pad) max(0px, calc(var(--pad) - var(--sb))); }
 /* Paragraphs in Chinese and Japanese fill the line to both edges. Not other scripts, which would show holes between the
    words, nor lists full of names in English, where the few characters between them would be pulled apart. */
 :is(:lang(zh), :lang(ja)) :is(.hello p, .hello-list span, .hint, .sleep, .cut p, #card .body > p, .guide details > p, #planSummary) { text-align: justify; }
@@ -920,6 +920,23 @@ legend { font-weight: 700; font-size: 16px; padding: 0; margin-bottom: 8px; }
 #labelDock [aria-pressed=true], #labelDock [aria-pressed=true]:hover { background: var(--act); color: var(--act-ink); font-weight: 650; }
 .map-right { position: absolute; inset-inline-end: 12px; bottom: 74px; }
 .zoom { display: grid; width: 44px; text-align: center; }
+#locateBtn { display: grid; place-items: center; width: 44px; height: 44px; margin-bottom: 8px; padding: 0; }
+#locateBtn:hover { background: var(--sunk); }
+:is(#locateBtn, .from-map) svg { width: 20px; height: 20px; flex: none; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+#locateBtn .heart { fill: currentColor; stroke: none; opacity: 0; }
+#locateBtn[aria-pressed=true] { color: var(--act); }
+#locateBtn[aria-pressed=true] .heart { opacity: 1; }
+#locateBtn.follow { background: var(--act); color: var(--act-ink); }
+#locateBtn[aria-busy] svg { animation: seek 1s infinite alternate ease-in-out; }
+@keyframes seek { to { opacity: .35; } }
+/* a place chosen on the map, and where the visitor is */
+.tapping :is(#leafletMap, #googleMap), .tapping :is(#leafletMap, #googleMap) * { cursor: crosshair; }
+.me, .tapped { position: absolute; translate: -50% -50%; box-sizing: border-box; border-radius: 50%; pointer-events: none; }
+.me { width: 20px; height: 20px; border: 3px solid #fff; background: #1a73e8; box-shadow: 0 0 0 1px rgb(0 0 0 / .25), 0 1px 5px rgb(0 0 0 / .45); }
+.me.old { background: #6b7480; }
+.tapped { width: 22px; height: 22px; border: 3px solid #15181d; outline: 2px solid #fff; background: rgb(255 255 255 / .35); }
+#pickPlace .body > ul { margin-top: 4px; }
+#pickPlace .hint { margin-top: 12px; }
 .zoom button { height: 42px; font-size: 22px; line-height: 1; }
 .zoom output { font-size: 13px; color: var(--muted); border-block: 1px solid var(--line); padding: 3px 0; font-variant-numeric: tabular-nums; }
 .map-bottom { position: absolute; inset-inline-start: 12px; inset-inline-end: 12px; bottom: 22px; display: grid; grid-template: "scale ." "legend base" / minmax(0, auto) auto; justify-content: space-between; align-items: end; gap: 8px; pointer-events: none; }
@@ -942,17 +959,18 @@ legend { font-weight: 700; font-size: 16px; padding: 0; margin-bottom: 8px; }
 #engineBtn:hover { text-decoration: underline; text-underline-offset: 3px; }
 
 /* ---- place card ---- */
-#card { position: absolute; top: calc(var(--head, 42px) + 24px); inset-inline-start: 12px; width: 404px; max-width: calc(100% - 24px); max-height: calc(100% - var(--head, 42px) - 58px - var(--foot, 56px)); z-index: 3; display: flex; flex-direction: column; border-radius: 14px; overflow: hidden; outline: 0; }
-#card > header { display: flex; align-items: flex-start; gap: 8px; padding: 16px 18px 12px; border-bottom: 1px solid var(--line); }
-#card > header div { flex: 1; }
-#card h2 { font-size: 21px; font-weight: 750; line-height: 1.2; }
+:is(#card, #pickPlace) { position: absolute; top: calc(var(--head, 42px) + 24px); inset-inline-start: 12px; width: 404px; max-width: calc(100% - 24px); max-height: calc(100% - var(--head, 42px) - 58px - var(--foot, 56px)); z-index: 3; display: flex; flex-direction: column; border-radius: 14px; overflow: hidden; outline: 0; }
+:is(#card, #pickPlace) > header { display: flex; align-items: flex-start; gap: 8px; padding: 16px 18px 12px; border-bottom: 1px solid var(--line); }
+:is(#card, #pickPlace) > header div { flex: 1; }
+#pickPlace > header { align-items: center; padding-block: 8px; }
+:is(#card, #pickPlace) h2 { font-size: 21px; font-weight: 750; line-height: 1.2; }
 #card .sub { color: var(--muted); font-size: 14px; margin-top: 3px; display: flex; flex-wrap: wrap; align-items: center; gap: 2px 12px; }
 #card .sub span { display: inline-flex; align-items: center; gap: 5px; }
 .x { flex: none; position: relative; width: 40px; height: 40px; margin-inline-end: -13px; font-size: 0; color: var(--muted); border-radius: 8px; }
 .x::before, .x::after { content: ""; position: absolute; inset-inline-start: 11.5px; top: 19px; width: 17px; border-top: 2px solid; rotate: 45deg; }
 .x::after { rotate: -45deg; }
 .x:hover { background: var(--sunk); color: var(--ink); }
-#card .body { padding-block: 14px; }
+:is(#card, #pickPlace) .body { padding-block: 14px; }
 #card h3 { font-size: 14px; font-weight: 700; margin: 18px 0 4px; }
 #card .body > :first-child { margin-top: 0; }
 #card .cut { background: var(--sunk); border-radius: 9px; padding: 10px 12px; margin-top: 14px; }
@@ -1112,6 +1130,9 @@ dialog ol { padding-inline-start: 20px; margin: 8px 0; }
 #originBody, #planDialog .scroll, #exportDialog .scroll { flex: 1; }
 #originBody > .tiles:first-child, #originBody > ul:first-child { margin-top: 12px; }
 #originBody > p, #originBody > .wide { margin-top: 12px; }
+#originBody > p:empty { display: none; }
+.from-map { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 8px; margin-top: 12px; }
+.from-map button { display: flex; align-items: center; justify-content: center; gap: 8px; line-height: 1.25; }
 .picker .none { text-align: start; }
 .picker .none[aria-current] { box-shadow: inset 0 0 0 1px var(--act); }
 #planDialog footer { padding: 12px 18px 14px; border-top: 1px solid var(--line); text-align: center; }
@@ -1163,13 +1184,13 @@ ul.ways li small { display: flex; flex-wrap: wrap; gap: 0 12px; color: var(--mut
 .tiles button:hover { border-color: var(--muted); }
 .tiles [data-area]::after { content: ""; position: absolute; inset-inline-end: 13.5px; top: 50%; width: 7px; height: 7px; margin-top: -4px; border: solid var(--muted); border-width: 2px 2px 0 0; rotate: 45deg; }
 .tiles [aria-current] { border-color: var(--act); box-shadow: inset 0 0 0 1px var(--act); }
-.picker ul { list-style: none; }
-.picker li button { width: 100%; display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 0 10px; align-items: center; min-height: 50px; padding: 7px 0; border-bottom: 1px solid var(--line); text-align: start; line-height: 1.3; }
-.picker li button:hover b { text-decoration: underline; text-underline-offset: 3px; }
-.picker li small { grid-column: 1; }
-.picker li small:empty { display: none; }
-.picker li :is(.score, .rank) { grid-row: 1 / 3; grid-column: 2; }
-.picker li [aria-current] b { color: var(--act); }
+.rows ul { list-style: none; }
+.rows li button { width: 100%; display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 0 10px; align-items: center; min-height: 50px; padding: 7px 0; border-bottom: 1px solid var(--line); text-align: start; line-height: 1.3; }
+.rows li button:hover b { text-decoration: underline; text-underline-offset: 3px; }
+.rows li small { grid-column: 1; }
+.rows li small:empty { display: none; }
+.rows li :is(.score, .rank) { grid-row: 1 / 3; grid-column: 2; }
+.rows li [aria-current] b { color: var(--act); }
 .picker .tours li button { padding: 10px 0; gap: 2px 10px; }
 .picker .tours li small { grid-column: 1 / -1; }
 .picker .tours li .rank { grid-row: 1; color: var(--muted); }
@@ -1226,18 +1247,22 @@ summary { cursor: pointer; padding: 6px 0; font-weight: 600; }
   .map-top button, .map-top select { --in: 9px; height: 36px; font-size: 13px; text-overflow: ellipsis; }
   .map-top select { background-size: 10px; padding-inline-end: calc(var(--in) + 16px); }
   .map-top button, #layersBtn { position: relative; display: grid; place-items: center; width: 36px; height: 36px; padding: 0; }
-  :is(.map-top button, #layersBtn)::after { content: ""; position: absolute; inset: -4px -3px; } /* a finger needs more room than the eye */
+  :is(.map-top button, #layersBtn, #locateBtn)::after { content: ""; position: absolute; inset: -4px -3px; } /* a finger needs more room than the eye */
   :is(.map-top button, #layersBtn) svg { display: block; width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
   .map-top button span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
   #layersBtn { position: absolute; top: calc(var(--edge) + 44px); inset-inline-end: 10px; }
   #layersBtn[aria-expanded=true] { background: var(--act); color: var(--act-ink); }
-  body:has(#panel.open) #layersBtn { visibility: hidden; } /* or the sheet cuts it in half */
+  body:has(#panel.open) :is(#layersBtn, #locateBtn) { visibility: hidden; } /* or the sheet cuts it in half */
   #labelDock { top: calc(var(--edge) + 44px); inset-inline-end: 52px; width: max-content; max-width: min(300px, calc(100% - 62px)); padding: 8px; display: none; z-index: 2; }
   #labelDock.open { display: grid; grid-template-columns: 1fr 1fr; gap: 2px; }
   #labelDock > :is(strong, .base) { grid-column: 1 / -1; }
   #labelDock strong { padding: 6px 8px 2px; }
   #labelDock > button { min-height: 38px; font-size: 13px; padding: 6px 8px; }
-  .map-right { display: none; }
+  #pickPlace { min-height: var(--peek); }
+  .tapping :is(#legend, #scale) { visibility: hidden; } /* the sheet with the stops would cut them in half */
+  .map-right { display: contents; } /* two fingers zoom, so only the button for the own place stays, under the one for the layers */
+  .zoom { display: none; }
+  #locateBtn { position: absolute; top: calc(var(--edge) + 88px); inset-inline-end: 10px; width: 36px; height: 36px; margin: 0; }
   .map-bottom { inset-inline-start: 10px; inset-inline-end: 10px; bottom: 34px; grid-template-areas: "legend scale"; }
   #scale { justify-self: end; padding: 3px 8px 5px; font-size: 11.5px; }
   #legend { position: relative; display: grid; gap: 4px; padding: 5px 9px; padding-inline-end: 28px; font-size: 12px; line-height: 1.4; }
@@ -1262,11 +1287,11 @@ summary { cursor: pointer; padding: 6px 0; font-weight: 600; }
   #tripTools > .wide b { font-weight: inherit; }
   #tripTools > .wide small { display: none; }
   .segmented.dir button { padding-block: 5px; font-size: 13.5px; }
-  #card { position: fixed; inset: auto 0 0; width: auto; max-width: none; max-height: 82%; border-radius: 18px 18px 0 0; z-index: 6; }
+  :is(#card, #pickPlace) { position: fixed; inset: auto 0 0; width: auto; max-width: none; max-height: 82%; border-radius: 18px 18px 0 0; z-index: 6; }
   #card footer { padding-bottom: max(12px, env(safe-area-inset-bottom)); }
   #card footer button { padding: 8px 6px; font-size: 14px; }
-  body:has(#card:not([hidden])) #panel { z-index: 1; }
-  body:has(#card:not([hidden])) #stage { z-index: 5; inset: 0 0 calc(var(--peek) - 16px); }
+  body:has(:is(#card, #pickPlace):not([hidden])) #panel { z-index: 1; }
+  body:has(:is(#card, #pickPlace):not([hidden])) #stage { z-index: 5; inset: 0 0 calc(var(--peek) - 16px); }
   #toast { left: 50%; bottom: calc(var(--peek) + 60px); width: max-content; }
   body:has(#panel.open) #toast { bottom: auto; top: 14px; } /* clear of the sliders */
   #hoursSee { display: block; min-height: 44px; font-weight: 650; }
@@ -1679,6 +1704,7 @@ dl.ride .link { padding: 0; min-height: 0; text-align: start; }
     </div>
 
     <div class="map-right">
+      <button type="button" class="float" id="locateBtn" data-aria="meLive" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="6.5"/><path d="M12 2v3.5M12 18.5V22M2 12h3.5M18.5 12H22"/><circle class="heart" cx="12" cy="12" r="2.5"/></svg></button>
       <div class="float zoom">
         <button type="button" id="zoomIn" data-aria="zoomIn">+</button>
         <output id="zoomLevel"></output>
@@ -1700,17 +1726,18 @@ dl.ride .link { padding: 0; min-height: 0; text-align: start; }
     </div>
 
     <article id="card" class="float" hidden tabindex="-1" aria-labelledby="cardTitle"></article>
+    <section id="pickPlace" class="float rows" hidden tabindex="-1" aria-labelledby="pickPlaceTitle"></section>
   </main>
 </div>
 
-<dialog id="originDialog" class="picker" aria-labelledby="originTitle">
+<dialog id="originDialog" class="picker rows" aria-labelledby="originTitle">
   <header><button type="button" class="back" id="originBack" data-aria="goBack" hidden></button><h2 id="originTitle" tabindex="-1"></h2><button type="button" class="x" data-close data-aria="close">×</button></header>
   <input id="originSearch" type="search" autocomplete="off" enterkeyhint="search" data-ph="originSearch" data-aria="originSearch">
   <div id="originRegions" class="regions"></div>
   <div id="originBody"></div>
 </dialog>
 
-<dialog id="exportDialog" class="picker" aria-labelledby="exportTitle">
+<dialog id="exportDialog" class="picker rows" aria-labelledby="exportTitle">
   <header><h2 id="exportTitle" tabindex="-1" data-t="xpButton"></h2><button type="button" class="x" data-close data-aria="close">×</button></header>
   <div class="scroll">
     <p class="hint" data-t="xpHint"></p>
@@ -1741,7 +1768,7 @@ dl.ride .link { padding: 0; min-height: 0; text-align: start; }
 <footer class="hello-foot"><button type="button" class="wide primary" id="helloStart" data-t="helloStart"></button><button type="button" class="link" id="helloLook" data-close></button></footer>
 </dialog>
 
-<dialog id="planDialog" class="picker" aria-labelledby="planTitle">
+<dialog id="planDialog" class="picker rows" aria-labelledby="planTitle">
   <header><h2 id="planTitle" tabindex="-1"></h2><select id="planLang" data-aria="langLabel" hidden></select><button type="button" class="x" data-close data-aria="close">×</button></header>
   <div class="scroll">
     <p id="planHello" class="hint" data-t="planWelcomeHint" hidden></p>
@@ -3677,6 +3704,18 @@ const STRINGS = {
   nearStart: ['離起點近的城市', 'Cities near the start', '출발지 근처 도시', '出発地に近い都市', 'Villes proches du départ', 'Ciudades cerca de la salida', 'Cidades perto da partida', 'مدن قريبة من البداية'],
   currentEnd: ['目前終點', 'Current end', '현재 도착지', '現在の到着地', 'Arrivée actuelle', 'Destino actual', 'Chegada atual', 'النهاية الحالية'],
   currentVia: ['已選', 'Selected', '선택됨', '選択中', 'Choisi', 'Elegido', 'Selecionado', 'تم اختياره'],
+  meStart: ['用我的位置', 'Use my location', '내 위치 사용', '現在地を使う', 'Utiliser ma position', 'Usar mi ubicación', 'Usar minha localização', 'استخدم موقعي'],
+  mapPick: ['在地圖上選', 'Choose on the map', '지도에서 선택', '地図で選ぶ', 'Choisir sur la carte', 'Elegir en el mapa', 'Escolher no mapa', 'اختر من الخريطة'],
+  meLive: ['我的即時位置', 'My live location', '내 실시간 위치', '現在地をリアルタイム表示', 'Ma position en direct', 'Mi ubicación en vivo', 'Minha localização ao vivo', 'موقعي المباشر'],
+  meAsk: ['正在找你的位置。瀏覽器問你時，請按「允許」。位置只留在這台裝置，不會送給我們；底圖服務會知道你在看哪一帶。', 'Looking for your location. Choose “Allow” if your browser asks. It stays on this device and is not sent to us; the base map service does see which area you are viewing.', '위치를 찾는 중입니다. 브라우저가 물으면 “허용”을 누르세요. 위치는 이 기기에만 남고 저희에게 전송되지 않습니다. 배경 지도 서비스는 어느 지역을 보는지 알 수 있습니다.', '現在地を確認しています。ブラウザーに聞かれたら「許可」を選んでください。位置はこの端末だけに残り、当サイトには送られません。地図の配信元には、どの辺りを見ているかが分かります。', 'Recherche de votre position. Si le navigateur le demande, choisissez « Autoriser ». Elle reste sur cet appareil et ne nous est pas envoyée ; le service de fond de carte voit quelle zone vous regardez.', 'Buscando tu ubicación. Si el navegador pregunta, elige “Permitir”. Se queda en este dispositivo y no se nos envía; el servicio del mapa base sí ve qué zona estás mirando.', 'Procurando sua localização. Se o navegador perguntar, escolha “Permitir”. Ela fica neste aparelho e não é enviada para nós; o serviço do mapa de base vê qual área você está olhando.', 'جارٍ تحديد موقعك. إذا سألك المتصفح فاختر «السماح». يبقى الموقع على هذا الجهاز ولا يُرسَل إلينا، لكن خدمة الخريطة الأساسية تعرف المنطقة التي تعرضها.'],
+  meDenied: ['瀏覽器沒有允許使用位置。到瀏覽器的網站設定裡打開，再試一次。', 'Your browser does not allow the location. Turn it on in the browser’s site settings and try again.', '브라우저에서 위치 사용이 허용되지 않았습니다. 브라우저의 사이트 설정에서 켠 뒤 다시 시도하세요.', 'ブラウザーで位置情報が許可されていません。ブラウザーのサイト設定で許可して、もう一度お試しください。', 'Le navigateur n’autorise pas la position. Activez-la dans les paramètres du site, puis réessayez.', 'El navegador no permite usar la ubicación. Actívala en la configuración del sitio e inténtalo de nuevo.', 'O navegador não permite usar a localização. Ative nas configurações do site e tente de novo.', 'المتصفح لا يسمح باستخدام الموقع. فعّله من إعدادات الموقع في المتصفح ثم حاول مجددًا.'],
+  meMissing: ['現在找不到你的位置。請確認裝置的定位已打開，再試一次。', 'Your location could not be found. Check that location is on for this device and try again.', '지금은 위치를 찾을 수 없습니다. 기기의 위치 기능이 켜져 있는지 확인하고 다시 시도하세요.', '現在地が見つかりません。端末の位置情報がオンか確かめて、もう一度お試しください。', 'Position introuvable. Vérifiez que la localisation de l’appareil est activée, puis réessayez.', 'No se encontró tu ubicación. Comprueba que la ubicación del dispositivo esté activada e inténtalo de nuevo.', 'Não foi possível achar sua localização. Confira se a localização do aparelho está ligada e tente de novo.', 'تعذّر العثور على موقعك. تأكد من تفعيل الموقع على جهازك ثم حاول مجددًا.'],
+  meRough: ['位置誤差約 {d}。', 'Your location is accurate to about {d}.', '위치 오차는 약 {d}입니다.', '位置の誤差は約{d}です。', 'Position précise à {d} près environ.', 'Tu ubicación tiene un margen de unos {d}.', 'Sua localização tem margem de cerca de {d}.', 'دقة الموقع نحو {d}.'],
+  pickTap: ['點一下地圖，會列出最近的站點。地圖可以拖動和放大。', 'Tap the map to list the nearest stops. You can move and zoom the map.', '지도를 누르면 가까운 경유지가 나옵니다. 지도는 움직이거나 확대할 수 있습니다.', '地図をタップすると、近い立ち寄り先が出ます。地図は動かしたり拡大したりできます。', 'Touchez la carte pour voir les étapes les plus proches. Vous pouvez la déplacer et zoomer.', 'Toca el mapa para ver las paradas más cercanas. Puedes moverlo y acercarlo.', 'Toque no mapa para ver as paradas mais próximas. Você pode mover e aproximar o mapa.', 'انقر على الخريطة لتظهر أقرب المحطات. يمكنك تحريك الخريطة وتكبيرها.'],
+  pickNear: ['離這裡最近的站點', 'The stops nearest to this point', '이곳에서 가장 가까운 경유지', 'ここから近い立ち寄り先', 'Les étapes les plus proches de ce point', 'Las paradas más cercanas a este punto', 'As paradas mais próximas deste ponto', 'أقرب المحطات إلى هذه النقطة'],
+  pickMine: ['離你最近的站點', 'The stops nearest to you', '현재 위치에서 가장 가까운 경유지', '現在地から近い立ち寄り先', 'Les étapes les plus proches de vous', 'Las paradas más cercanas a ti', 'As paradas mais próximas de você', 'أقرب المحطات إليك'],
+  pickAway: ['直線 {d}', '{d} in a straight line', '직선거리 {d}', '直線で{d}', '{d} à vol d’oiseau', '{d} en línea recta', '{d} em linha reta', '{d} في خط مستقيم'],
+  pickNote: ['行程從站點算起，你到站點的路不算在內。', 'The trip starts at the stop; your way there is not included.', '일정은 경유지에서 시작하며, 그곳까지 가는 길은 포함되지 않습니다.', '旅程は立ち寄り先から始まり、そこまでの道のりは含みません。', 'Le trajet commence à l’étape ; votre route jusque-là n’est pas comptée.', 'El viaje empieza en la parada; el camino hasta ahí no se cuenta.', 'A viagem começa na parada; o caminho até lá não entra na conta.', 'تبدأ الرحلة من المحطة، ولا يُحسب طريقك إليها.'],
   recentStarts: ['最近用過', 'Recent', '최근 사용', '最近使った場所', 'Récents', 'Recientes', 'Recentes', 'الأحدث'],
   placesN: ['{n} 站', '{n} places', '{n}곳', '{n} か所', '{n} lieux', '{n} lugares', '{n} lugares', 'الأماكن: {n}'],
   currentStart: ['目前起點', 'Current start', '현재 출발지', '現在の出発地', 'Départ actuel', 'Salida actual', 'Partida atual', 'البداية الحالية'],
@@ -4877,6 +4916,7 @@ function applyLanguage() {
   const n = STOPS.length;
   document.querySelectorAll('[data-aria]').forEach(el => el.setAttribute('aria-label', t(el.dataset.aria, { n })));
   document.querySelectorAll('[data-ph]').forEach(el => { el.placeholder = t(el.dataset.ph, { n }); });
+  renderLive();
 
   $('currency').innerHTML = currencyList = currencyOptions();
   $('currency').value = state.currency;
@@ -4928,6 +4968,7 @@ function replan() {
   save();
 }
 function tripChanged({ fit = false } = {}) {
+  if (tap) renderTap();
   replan();
   redraw();
   if (fit) fitRoute();
@@ -5367,7 +5408,7 @@ function useListed() {
 // ===================================================================== place picker: start, end and must-visit
 // Region, then state or country, then place; a search skips all three.
 const FAR_MILES = 600;
-const picker = { kind: 'start', group: 'NA', area: '', q: '', far: '', land: '' };
+const picker = { kind: 'start', group: 'NA', area: '', q: '', far: '', land: '', news: '' };
 const draft = { origin: '', end: '', via: '', tour: '', loop: true, days: 4, radius: 300, detour: 150, result: null, tipped: false };
 const PICKS = {
   start: { title: 'originTitle', now: 'currentStart', keep: 'farKeep', value: () => state.origin, choose: id => chooseOrigin(id) },
@@ -5384,7 +5425,8 @@ const byName = (a, b) => a.localeCompare(b, state.lang);
 const pickerStart = () => picker.kind.startsWith('plan') ? draft.origin : state.origin;
 
 function openPicker(kind, far = '') {
-  Object.assign(picker, { kind, area: '', q: '', far, land: '' });
+  endTap();
+  Object.assign(picker, { kind, area: '', q: '', far, land: '', news: '' });
   const near = POIS[PICKS[kind].value() || pickerStart()];
   picker.group = kind === 'planTour' ? 'TOP' : near ? core.continentOf(near) : state.group === 'ALL' ? homeGroup() : state.group;
   $('originSearch').value = '';
@@ -5567,11 +5609,155 @@ function renderOrigin() {
   };
   const isStart = pick.title === 'originTitle';
   const quick = isStart ? state.recent.filter(id => POIS[id]) : !pickerStart() ? [] : core.nearbyIds(pickerStart()).filter(id => POIS[id].type === 'city').slice(0, 8);
-  $('originBody').innerHTML = (kind === 'planOrigin' && !now ? `<button type="button" class="wide" data-ideas>${esc(t('tourIdea'))}</button>` : '') + (pick.none ? `<button type="button" class="wide none" data-origin=""${now ? '' : ' aria-current="true"'}>${esc(t(pick.none))}</button>` : '') +
+  $('originBody').innerHTML = `<div class="from-map">${isStart && canLocate ? `<button type="button" class="wide" data-from="me">${LOCATE_ICON}${esc(t('meStart'))}</button>` : ''}<button type="button" class="wide" data-from="map"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21.5c4-5 6.5-8.3 6.5-11.7a6.5 6.5 0 1 0-13 0c0 3.4 2.5 6.7 6.5 11.7z"/><circle cx="12" cy="9.7" r="2.3"/></svg>${esc(t('mapPick'))}</button></div>
+    <p id="meNews" class="hint" role="status">${esc(picker.news)}</p>` + (kind === 'planOrigin' && !now ? `<button type="button" class="wide" data-ideas>${esc(t('tourIdea'))}</button>` : '') + (pick.none ? `<button type="button" class="wide none" data-origin=""${now ? '' : ' aria-current="true"'}>${esc(t(pick.none))}</button>` : '') +
     (quick.length ? `<h3>${esc(t(isStart ? 'recentStarts' : 'nearStart'))}</h3><div class="chips small">${quick.map(id => `<button type="button" data-origin="${id}">${esc(nameOf(POIS[id]))}</button>`).join('')}</div>` : '') +
     Object.keys(sections).sort((a, b) => rank(a) - rank(b) || size(b) - size(a)).map(title =>
       `${title ? `<h3>${esc(title)}</h3>` : ''}<div class="tiles">${sections[title].sort((a, b) => inOrder(a) - inOrder(b) || byName(stateName(a), stateName(b))).map(tile).join('')}</div>`).join('');
 }
+
+// ===================================================================== a place chosen on the map
+// The planner knows roads between stops only, so a point on the map, or where the visitor is, leads to the stops nearest to it.
+let tap = null; // { kind: as in PICKS, plan: whether the planner waits for the answer, at: the point, mine: it is where the visitor is }
+function nearestPlaces(at) {
+  const start = PICKS[tap.kind].title === 'originTitle' ? '' : pickerStart();
+  return STOPS.filter(p => p.id !== start).map(p => [core.straightMiles(at, p), p]).sort((a, b) => a[0] - b[0]).slice(0, 3);
+}
+function openTap(at = null) {
+  const plan = $('planDialog').open;
+  $('originDialog').close();
+  if (plan) $('planDialog').close();
+  if (state.card) closeCard();
+  if (isPhone()) { openSheet(false); openLayers(false); }
+  me.follow = false; // or the map would run away from the finger
+  renderLive();
+  tap = { kind: picker.kind, plan, at, mine: !!at };
+  renderTap();
+  const beside = lon => at.lon + (lon - at.lon + 540) % 360 - 180; // the short way round, also across the date line
+  if (at) engine().setView(frame([at, ...nearestPlaces(at).map(([, p]) => p)].map(p => [p.lat, beside(p.lon)]), 11), true);
+  $('pickPlace').focus({ preventScroll: true });
+}
+function endTap() {
+  if (!tap) return;
+  tap = null;
+  if (me.watch === null) me.at = null;
+  renderTap();
+}
+function leaveTap(chosen) {
+  const { kind, plan } = tap;
+  endTap();
+  if (plan) $('planDialog').showModal();
+  if (chosen) { picker.kind = kind; PICKS[kind].choose(chosen); }
+}
+function renderTap() {
+  const el = $('pickPlace');
+  el.hidden = !tap;
+  $('stage').classList.toggle('tapping', !!tap);
+  engine().drawSpots();
+  if (!tap) return;
+  const { kind, at, mine } = tap, near = at ? nearestPlaces(at) : [], away = new Map(near.map(([d, p]) => [p.id, d]));
+  picker.kind = kind;
+  // A finger that lands on the dot of a stop means that stop: no distance then.
+  const finger = 12 * EARTH_ROUND / 1609.344 * Math.cos((at?.lat || 0) * Math.PI / 180) / (256 * 2 ** state.zoom);
+  const line = p => [placeLine(p), (mine || p !== near[0][1] || away.get(p.id) > finger) && t('pickAway', { d: distText(away.get(p.id), p.id) })].filter(Boolean).join(' / ');
+  el.innerHTML = `<header><div><h2 id="pickPlaceTitle">${esc(t(PICKS[kind].title))}</h2></div><button type="button" class="x" data-tap="close" aria-label="${esc(t('close'))}">×</button></header>
+    <div class="body"><p role="status">${esc(t(!at ? 'pickTap' : mine ? 'pickMine' : 'pickNear'))}</p>${at ? originRows(near.map(([, p]) => p), line) : ''}
+      ${at ? `<p class="hint">${[mine && at.metres > 1500 && t('meRough', { d: distText(at.metres / 1609.344) }), PICKS[kind].title === 'originTitle' && t('pickNote')].filter(Boolean).map(esc).join(' ')}</p>` : ''}</div>`;
+}
+// Before anything on the map hears of it: while a place is being chosen, no card and no small window opens.
+function tapped(e) {
+  if (!tap || e.target.closest('a, button')) return;
+  e.stopPropagation();
+  e.preventDefault();
+  if (dragged) return;
+  const box = e.currentTarget.getBoundingClientRect(), at = engine().at(e.clientX - box.left, e.clientY - box.top);
+  if (!at) return;
+  Object.assign(tap, { at, mine: false });
+  renderTap();
+  const sheet = $('pickPlace').getBoundingClientRect(); // which has grown, and must not hide the point
+  if (e.clientY > sheet.top - 12 && e.clientY < sheet.bottom + 12 && e.clientX > sheet.left && e.clientX < sheet.right) engine().setView(frame([[at.lat, at.lon]], state.zoom), true);
+}
+let pressed = null, dragged = false; // the click itself does not tell: a phone moves it onto the nearest dot
+
+// ===================================================================== where the visitor is
+// Asked for only when a button is pressed. It stays in this variable: it is not saved, not put into links and not sent to us.
+const me = { at: null, old: false, watch: null, follow: false, centre: null, moving: false };
+const canLocate = !!navigator.geolocation && isSecureContext;
+const LOCATE_ICON = $('locateBtn').innerHTML;
+const readFix = ({ coords: c }) => ({ lat: c.latitude, lon: c.longitude, metres: c.accuracy });
+const whyNot = e => t(e.code === 1 ? 'meDenied' : 'meMissing');
+function pickerNews(text) {
+  picker.news = text;
+  if ($('meNews')) $('meNews').textContent = text;
+}
+function startFromMe() {
+  const job = picker.job = {}, mine = () => picker.job === job && $('originDialog').open;
+  pickerNews(t('meAsk'));
+  navigator.geolocation.getCurrentPosition(p => {
+    if (!mine()) return;
+    me.at = readFix(p);
+    me.old = false;
+    openTap(me.at);
+  }, e => { if (mine()) pickerNews(whyNot(e)); }, { timeout: 2e4, maximumAge: 3e5 });
+}
+// The dot that moves along. The map goes with it until someone moves the map; one more press brings it back, and another ends it.
+function toggleLive() {
+  if (me.watch !== null && me.follow) return stopLive();
+  me.follow = true;
+  if (me.watch !== null) { if (me.at) centreOnMe(); return renderLive(); }
+  toast(t('meAsk'));
+  me.at = me.centre = null;
+  me.watch = navigator.geolocation.watchPosition(p => {
+    me.at = readFix(p);
+    me.old = false;
+    if (!me.centre) $('toast').classList.remove('show'); // it said that the place was being looked for
+    if (me.follow) centreOnMe();
+    engine().drawSpots();
+    renderLive();
+  }, e => {
+    if (e.code !== 1 && me.at) { me.old = true; return engine().drawSpots(); } // no signal for now: the last place stays, in grey
+    stopLive();
+    toast(whyNot(e));
+  }, { enableHighAccuracy: true, timeout: 2e4, maximumAge: 1e4 });
+  renderLive();
+}
+function stopLive() {
+  navigator.geolocation.clearWatch(me.watch);
+  Object.assign(me, { at: null, old: false, watch: null, follow: false, centre: null });
+  engine().drawSpots();
+  renderLive();
+}
+function centreOnMe() {
+  const { lat, lon, metres } = me.at, zoom = me.centre ? state.zoom : Math.max(state.zoom, metres > 5000 ? 9 : 13);
+  const hidden = isPhone() || !state.card && !tap ? 0 : cardOver(); // the middle of what is left beside an open card
+  me.moving = true;
+  engine().setView({ lat, lon: lon - hidden / 2 * 360 / (256 * 2 ** zoom), zoom }, false);
+  me.centre = engine().view();
+  me.moving = false;
+}
+function mapMoved() {
+  renderScale();
+  if (!me.follow || !me.centre || me.moving) return;
+  const now = engine().view(), px = 256 * 2 ** now.zoom / 360;
+  if (Math.max(Math.abs(now.lat - me.centre.lat), Math.abs(now.lon - me.centre.lon)) * px < 30) return;
+  me.follow = false;
+  renderLive();
+}
+function renderLive() {
+  const b = $('locateBtn');
+  b.hidden = !canLocate;
+  b.setAttribute('aria-pressed', me.watch !== null);
+  b.classList.toggle('follow', me.follow);
+  b.toggleAttribute('aria-busy', me.watch !== null && !me.at);
+  b.title = t('meLive');
+}
+function spotItems() {
+  const items = !tap?.at ? [] : nearestPlaces(tap.at).map(([, p]) => ({ lat: p.lat, lon: p.lon, z: 3900, html: `<div class="item dot here near"></div>${label('poi', mapName(p), 1)}` }));
+  if (tap?.at && !tap.mine) items.push({ ...tap.at, z: 4000, html: '<div class="tapped"></div>' });
+  if (me.at) items.push({ ...me.at, z: 4100, html: `<div class="me${me.old ? ' old' : ''}"></div>` });
+  return { items, ring: me.at?.metres > 20 ? me.at : null };
+}
+const RING = { color: '#1a73e8', line: 1, fill: 0.12 };
 
 // ===================================================================== plan by days and distance
 const daysText = n => new Intl.NumberFormat(locale(), { style: 'unit', unit: 'day', unitDisplay: 'long' }).format(n);
@@ -5653,6 +5839,7 @@ function showWays(box, opts, first, bare) {
 const PLAN_PREFS = ['idealHours', 'limitHours', 'mixPct', 'safetyWeight', 'travel', 'startDate', 'departHour', 'originPlay', 'keepCar'];
 // The first visit starts here with three questions; everything else waits behind the advanced button.
 function openPlan(change = {}) {
+  endTap();
   Object.assign(draft, { origin: state.origin, end: state.end, loop: !state.end, via: '', tour: state.planned && !('origin' in change || 'end' in change) ? state.tour : '', days: Math.min(MOST_DAYS, state.tripDays || (plan.route.length > 1 ? plan.days.length : 5)), radius: state.radius, detour: state.detour, rangeSet: state.rangeSet, way: state.planned && !('origin' in change || 'end' in change) ? state.way : 0, more: false,
     prefs: Object.fromEntries(PLAN_PREFS.map(k => [k, state[k]])), tipped: false }, change);
   renderPlan();
@@ -7462,6 +7649,7 @@ function renderCard() {
 }
 let cardOpener = null;
 function openCard(id, sight = null, line = null, ride = null, hop = null) {
+  endTap();
   if (!state.card) cardOpener = document.activeElement;
   state.card = { id, sight, line, ride, hop };
   loadLive(id);
@@ -7706,8 +7894,9 @@ const leafletEngine = {
     this.stations = L.layerGroup().addTo(map);
     this.copies = L.layerGroup().addTo(map);
     this.micro = L.layerGroup();
+    this.spots = L.layerGroup().addTo(map);
     map.on('zoomend', () => zoomChanged(map.getZoom()));
-    map.on('move', renderScale);
+    map.on('move', mapMoved);
     map.on('move', () => { if (Math.abs(map.getCenter().lng - this.placedAt) > 30) this.place(); });
     map.on('moveend', () => { this.place(); this.drawMicro(); this.tidy(); renderHint(); });
   },
@@ -7747,7 +7936,15 @@ const leafletEngine = {
     else this.tiles = [add('plainRelief', 0, MICRO_ZOOM - 1), add('plainStreets', MICRO_ZOOM)];
   },
   view() { const c = this.map.getCenter().wrap(); return { lat: c.lat, lon: c.lng, zoom: this.map.getZoom() }; },
-  setView(v, smooth) { const at = [v.lat, this.near(v.lon)]; smooth ? this.map.flyTo(at, v.zoom, { duration: 0.9 }) : this.map.setView(at, v.zoom); },
+  setView(v, smooth) { const at = [v.lat, this.near(v.lon)]; smooth ? this.map.flyTo(at, v.zoom, { duration: 0.9 }) : this.map.setView(at, v.zoom, smooth === false ? { animate: false } : undefined); },
+  at(x, y) { const p = this.map.containerPointToLatLng([x, y]).wrap(); return { lat: p.lat, lon: p.lng }; },
+  drawSpots() {
+    const { items, ring } = spotItems();
+    this.spots.clearLayers();
+    if (ring) L.circle([ring.lat, this.near(ring.lon)], { radius: ring.metres, pane: 'zones', color: RING.color, weight: RING.line, fillOpacity: RING.fill, interactive: false }).addTo(this.spots);
+    items.forEach(it => this.marker(it).addTo(this.spots));
+    this.tidy();
+  },
   zoomBy(d) { this.map.setZoom(this.map.getZoom() + d); },
   fit(pts) {
     if (pts.length === 1) return this.setView({ lat: pts[0][0], lon: pts[0][1], zoom: 8 });
@@ -7774,6 +7971,7 @@ const leafletEngine = {
     this.styleLines();
     this.marks = [...stationItems(), ...dayItems()].map(it => ({ it, lon: this.near(it.lon), layer: this.marker(it).addTo(this.stations) }));
     this.place();
+    this.drawSpots();
     this.cityKey = '';
     this.drawMicro();
     this.tidy();
@@ -7853,10 +8051,12 @@ const googleEngine = {
     }
     this.stations = new Items();
     this.micro = new Items();
+    this.spots = new Items();
     this.stations.setMap(map);
     this.micro.setMap(map);
+    this.spots.setMap(map);
     map.addListener('zoom_changed', () => zoomChanged(map.getZoom()));
-    map.addListener('bounds_changed', renderScale);
+    map.addListener('bounds_changed', mapMoved);
     map.addListener('idle', () => { this.drawMicro(); this.tidy(); renderHint(); });
   },
   sees() { const b = this.map.getBounds(); return p => !!b && b.contains(this.pos(p.lat, p.lon)); },
@@ -7874,6 +8074,18 @@ const googleEngine = {
   view() {
     const c = this.map.getCenter(), lat = c.lat(), lon = c.lng(), s = this.pos(lat, lon);
     return { lat: 2 * lat - s.lat, lon: 2 * lon - s.lng, zoom: Math.round(this.map.getZoom()) };
+  },
+  at(x, y) {
+    const p = this.spots.getProjection()?.fromContainerPixelToLatLng(new google.maps.Point(x, y));
+    if (!p) return null;
+    const s = this.pos(p.lat(), p.lng());
+    return { lat: 2 * p.lat() - s.lat, lon: 2 * p.lng() - s.lng };
+  },
+  drawSpots() {
+    const { items, ring } = spotItems();
+    this.ring?.setMap(null);
+    this.ring = ring && new google.maps.Circle({ center: this.pos(ring.lat, ring.lon), radius: ring.metres, strokeColor: RING.color, strokeWeight: RING.line, fillColor: RING.color, fillOpacity: RING.fill, clickable: false, map: this.map });
+    this.spots.set(items);
   },
   setView(v, smooth) { const c = this.pos(v.lat, v.lon); smooth ? this.map.panTo(c) : this.map.setCenter(c); this.map.setZoom(v.zoom); },
   zoomBy(d) { this.map.setZoom(this.map.getZoom() + d); },
@@ -7896,6 +8108,7 @@ const googleEngine = {
     this.lines = [...make('casing'), ...make('colour')];
     this.styleLines();
     this.stations.set([...stationItems(), ...dayItems()]);
+    this.drawSpots();
     this.cityKey = '';
     this.drawMicro();
   },
@@ -7983,19 +8196,20 @@ function flyToLots(id) {
 }
 // How much of the map the open card covers: from the left, or in Arabic from the right, where it counts as less than nothing.
 function cardOver() {
-  const map = $('stage').getBoundingClientRect(), card = $('card').getBoundingClientRect();
+  const map = $('stage').getBoundingClientRect(), card = $(tap ? 'pickPlace' : 'card').getBoundingClientRect();
   return rtl() ? card.left - map.right : card.right - map.left;
 }
 // The view that shows all these points beside the open card, or above the sheet on a phone.
 function frame(pts, maxZoom) {
   const box = $('stage').getBoundingClientRect(), phone = isPhone();
-  const side = phone || !state.card ? 0 : cardOver(), left = Math.abs(side), bottom = phone ? 230 : 0;
+  const side = phone || !state.card && !tap ? 0 : cardOver(), left = Math.abs(side);
+  const top = phone && tap ? 50 : 0, bottom = !phone ? 0 : tap ? box.bottom - $('pickPlace').getBoundingClientRect().top : 230; // the row of buttons, and the sheet
   const y = lat => { const s = Math.sin(lat * Math.PI / 180); return 128 - 128 * Math.atanh(s) / Math.PI; };
   const xs = pts.map(p => (p[1] + 180) / 360 * 256), ys = pts.map(p => y(p[0]));
   const [x0, x1, y0, y1] = [Math.min(...xs), Math.max(...xs), Math.min(...ys), Math.max(...ys)];
   const fits = (px, size) => size > 0 ? Math.log2(px / size) : maxZoom;
-  const zoom = Math.min(maxZoom, Math.floor(Math.min(fits(box.width - left - 110, x1 - x0), fits(box.height - bottom - 110, y1 - y0))));
-  const px = 2 ** zoom, cx = (x0 + x1) / 2 - side / 2 / px, cy = (y0 + y1) / 2 + bottom / 2 / px;
+  const zoom = Math.min(maxZoom, Math.floor(Math.min(fits(box.width - left - 110, x1 - x0), fits(box.height - top - bottom - 110, y1 - y0))));
+  const px = 2 ** zoom, cx = (x0 + x1) / 2 - side / 2 / px, cy = (y0 + y1) / 2 + (bottom - top) / 2 / px;
   return { lat: Math.atan(Math.sinh(Math.PI * (1 - cy / 128))) * 180 / Math.PI, lon: cx / 256 * 360 - 180, zoom };
 }
 function flyToDrive(id) {
@@ -8132,8 +8346,9 @@ on('originDialog', 'click', e => {
   if (e.target === e.currentTarget || e.target.closest('[data-close]')) return $('originDialog').close();
   const b = e.target.closest('button');
   if (!b) return;
-  const { origin, area, region, far, tour, fly, flight, ferry, kind: air } = b.dataset;
-  if (tour !== undefined) chooseTour(tour);
+  const { origin, area, region, far, tour, fly, flight, ferry, from, kind: air } = b.dataset;
+  if (from) from === 'me' ? startFromMe() : openTap();
+  else if (tour !== undefined) chooseTour(tour);
   else if (fly) chooseRide(fly);
   else if (flight) chooseFlight(flight);
   else if (ferry) chooseFerry(+ferry);
@@ -8382,6 +8597,17 @@ new ResizeObserver(() => { if (phone.matches) document.documentElement.style.set
 // and starts below the buttons, which take two rows on a narrow map
 new ResizeObserver(([e]) => $('stage').style.setProperty('--head', `${e.target.offsetHeight}px`)).observe(document.querySelector('.map-top'));
 on('zoomIn', 'click', () => engine().zoomBy(1));
+on('locateBtn', 'click', toggleLive);
+for (const id of ['leafletMap', 'googleMap']) {
+  $(id).addEventListener('pointerdown', e => { pressed = [e.clientX, e.clientY]; dragged = false; }, true);
+  $(id).addEventListener('pointerup', e => { dragged = !!pressed && Math.hypot(e.clientX - pressed[0], e.clientY - pressed[1]) > 8; }, true);
+  $(id).addEventListener('click', tapped, true);
+}
+on('pickPlace', 'click', e => {
+  const b = e.target.closest('button');
+  if (b) leaveTap(b.dataset.origin);
+});
+document.addEventListener('keydown', e => { if (e.key === 'Escape' && tap && !document.querySelector('dialog[open]')) leaveTap(); });
 on('zoomOut', 'click', () => engine().zoomBy(-1));
 // On a phone one button holds the kind of map and the labels, which on a wide screen stand on the map.
 const baseBox = document.querySelector('.base'), phone = matchMedia('(max-width: 860px)');

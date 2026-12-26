@@ -54,8 +54,8 @@ a { color: var(--act); text-underline-offset: 3px; }
 /* Left and right are the same width everywhere. What scrolls keeps its scrollbar inside the right margin: --pad on the left,
    --pad less the scrollbar on the right. An arrow, a cross or a circle that ends a row touches the same line as the text
    that starts it, so its margin takes back the empty part of its own box. */
-.probe, .panes, #card .body, .hello, #originBody, #planDialog .scroll, #exportDialog .scroll { overflow: hidden auto; overscroll-behavior: contain; scrollbar-width: thin; scrollbar-gutter: stable; }
-#card .body, #originBody, #planDialog .scroll, #exportDialog .scroll { --pad: 18px; padding-block: 0 20px; padding-inline: var(--pad) max(0px, calc(var(--pad) - var(--sb))); }
+.probe, .panes, #card .body, #pickPlace .body, .hello, #originBody, #planDialog .scroll, #exportDialog .scroll { overflow: hidden auto; overscroll-behavior: contain; scrollbar-width: thin; scrollbar-gutter: stable; }
+#card .body, #pickPlace .body, #originBody, #planDialog .scroll, #exportDialog .scroll { --pad: 18px; padding-block: 0 20px; padding-inline: var(--pad) max(0px, calc(var(--pad) - var(--sb))); }
 /* Paragraphs in Chinese and Japanese fill the line to both edges. Not other scripts, which would show holes between the
    words, nor lists full of names in English, where the few characters between them would be pulled apart. */
 :is(:lang(zh), :lang(ja)) :is(.hello p, .hello-list span, .hint, .sleep, .cut p, #card .body > p, .guide details > p, #planSummary) { text-align: justify; }
@@ -221,6 +221,23 @@ legend { font-weight: 700; font-size: 16px; padding: 0; margin-bottom: 8px; }
 #labelDock [aria-pressed=true], #labelDock [aria-pressed=true]:hover { background: var(--act); color: var(--act-ink); font-weight: 650; }
 .map-right { position: absolute; inset-inline-end: 12px; bottom: 74px; }
 .zoom { display: grid; width: 44px; text-align: center; }
+#locateBtn { display: grid; place-items: center; width: 44px; height: 44px; margin-bottom: 8px; padding: 0; }
+#locateBtn:hover { background: var(--sunk); }
+:is(#locateBtn, .from-map) svg { width: 20px; height: 20px; flex: none; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+#locateBtn .heart { fill: currentColor; stroke: none; opacity: 0; }
+#locateBtn[aria-pressed=true] { color: var(--act); }
+#locateBtn[aria-pressed=true] .heart { opacity: 1; }
+#locateBtn.follow { background: var(--act); color: var(--act-ink); }
+#locateBtn[aria-busy] svg { animation: seek 1s infinite alternate ease-in-out; }
+@keyframes seek { to { opacity: .35; } }
+/* a place chosen on the map, and where the visitor is */
+.tapping :is(#leafletMap, #googleMap), .tapping :is(#leafletMap, #googleMap) * { cursor: crosshair; }
+.me, .tapped { position: absolute; translate: -50% -50%; box-sizing: border-box; border-radius: 50%; pointer-events: none; }
+.me { width: 20px; height: 20px; border: 3px solid #fff; background: #1a73e8; box-shadow: 0 0 0 1px rgb(0 0 0 / .25), 0 1px 5px rgb(0 0 0 / .45); }
+.me.old { background: #6b7480; }
+.tapped { width: 22px; height: 22px; border: 3px solid #15181d; outline: 2px solid #fff; background: rgb(255 255 255 / .35); }
+#pickPlace .body > ul { margin-top: 4px; }
+#pickPlace .hint { margin-top: 12px; }
 .zoom button { height: 42px; font-size: 22px; line-height: 1; }
 .zoom output { font-size: 13px; color: var(--muted); border-block: 1px solid var(--line); padding: 3px 0; font-variant-numeric: tabular-nums; }
 .map-bottom { position: absolute; inset-inline-start: 12px; inset-inline-end: 12px; bottom: 22px; display: grid; grid-template: "scale ." "legend base" / minmax(0, auto) auto; justify-content: space-between; align-items: end; gap: 8px; pointer-events: none; }
@@ -243,17 +260,18 @@ legend { font-weight: 700; font-size: 16px; padding: 0; margin-bottom: 8px; }
 #engineBtn:hover { text-decoration: underline; text-underline-offset: 3px; }
 
 /* ---- place card ---- */
-#card { position: absolute; top: calc(var(--head, 42px) + 24px); inset-inline-start: 12px; width: 404px; max-width: calc(100% - 24px); max-height: calc(100% - var(--head, 42px) - 58px - var(--foot, 56px)); z-index: 3; display: flex; flex-direction: column; border-radius: 14px; overflow: hidden; outline: 0; }
-#card > header { display: flex; align-items: flex-start; gap: 8px; padding: 16px 18px 12px; border-bottom: 1px solid var(--line); }
-#card > header div { flex: 1; }
-#card h2 { font-size: 21px; font-weight: 750; line-height: 1.2; }
+:is(#card, #pickPlace) { position: absolute; top: calc(var(--head, 42px) + 24px); inset-inline-start: 12px; width: 404px; max-width: calc(100% - 24px); max-height: calc(100% - var(--head, 42px) - 58px - var(--foot, 56px)); z-index: 3; display: flex; flex-direction: column; border-radius: 14px; overflow: hidden; outline: 0; }
+:is(#card, #pickPlace) > header { display: flex; align-items: flex-start; gap: 8px; padding: 16px 18px 12px; border-bottom: 1px solid var(--line); }
+:is(#card, #pickPlace) > header div { flex: 1; }
+#pickPlace > header { align-items: center; padding-block: 8px; }
+:is(#card, #pickPlace) h2 { font-size: 21px; font-weight: 750; line-height: 1.2; }
 #card .sub { color: var(--muted); font-size: 14px; margin-top: 3px; display: flex; flex-wrap: wrap; align-items: center; gap: 2px 12px; }
 #card .sub span { display: inline-flex; align-items: center; gap: 5px; }
 .x { flex: none; position: relative; width: 40px; height: 40px; margin-inline-end: -13px; font-size: 0; color: var(--muted); border-radius: 8px; }
 .x::before, .x::after { content: ""; position: absolute; inset-inline-start: 11.5px; top: 19px; width: 17px; border-top: 2px solid; rotate: 45deg; }
 .x::after { rotate: -45deg; }
 .x:hover { background: var(--sunk); color: var(--ink); }
-#card .body { padding-block: 14px; }
+:is(#card, #pickPlace) .body { padding-block: 14px; }
 #card h3 { font-size: 14px; font-weight: 700; margin: 18px 0 4px; }
 #card .body > :first-child { margin-top: 0; }
 #card .cut { background: var(--sunk); border-radius: 9px; padding: 10px 12px; margin-top: 14px; }
@@ -413,6 +431,9 @@ dialog ol { padding-inline-start: 20px; margin: 8px 0; }
 #originBody, #planDialog .scroll, #exportDialog .scroll { flex: 1; }
 #originBody > .tiles:first-child, #originBody > ul:first-child { margin-top: 12px; }
 #originBody > p, #originBody > .wide { margin-top: 12px; }
+#originBody > p:empty { display: none; }
+.from-map { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 8px; margin-top: 12px; }
+.from-map button { display: flex; align-items: center; justify-content: center; gap: 8px; line-height: 1.25; }
 .picker .none { text-align: start; }
 .picker .none[aria-current] { box-shadow: inset 0 0 0 1px var(--act); }
 #planDialog footer { padding: 12px 18px 14px; border-top: 1px solid var(--line); text-align: center; }
@@ -464,13 +485,13 @@ ul.ways li small { display: flex; flex-wrap: wrap; gap: 0 12px; color: var(--mut
 .tiles button:hover { border-color: var(--muted); }
 .tiles [data-area]::after { content: ""; position: absolute; inset-inline-end: 13.5px; top: 50%; width: 7px; height: 7px; margin-top: -4px; border: solid var(--muted); border-width: 2px 2px 0 0; rotate: 45deg; }
 .tiles [aria-current] { border-color: var(--act); box-shadow: inset 0 0 0 1px var(--act); }
-.picker ul { list-style: none; }
-.picker li button { width: 100%; display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 0 10px; align-items: center; min-height: 50px; padding: 7px 0; border-bottom: 1px solid var(--line); text-align: start; line-height: 1.3; }
-.picker li button:hover b { text-decoration: underline; text-underline-offset: 3px; }
-.picker li small { grid-column: 1; }
-.picker li small:empty { display: none; }
-.picker li :is(.score, .rank) { grid-row: 1 / 3; grid-column: 2; }
-.picker li [aria-current] b { color: var(--act); }
+.rows ul { list-style: none; }
+.rows li button { width: 100%; display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 0 10px; align-items: center; min-height: 50px; padding: 7px 0; border-bottom: 1px solid var(--line); text-align: start; line-height: 1.3; }
+.rows li button:hover b { text-decoration: underline; text-underline-offset: 3px; }
+.rows li small { grid-column: 1; }
+.rows li small:empty { display: none; }
+.rows li :is(.score, .rank) { grid-row: 1 / 3; grid-column: 2; }
+.rows li [aria-current] b { color: var(--act); }
 .picker .tours li button { padding: 10px 0; gap: 2px 10px; }
 .picker .tours li small { grid-column: 1 / -1; }
 .picker .tours li .rank { grid-row: 1; color: var(--muted); }
@@ -527,18 +548,22 @@ summary { cursor: pointer; padding: 6px 0; font-weight: 600; }
   .map-top button, .map-top select { --in: 9px; height: 36px; font-size: 13px; text-overflow: ellipsis; }
   .map-top select { background-size: 10px; padding-inline-end: calc(var(--in) + 16px); }
   .map-top button, #layersBtn { position: relative; display: grid; place-items: center; width: 36px; height: 36px; padding: 0; }
-  :is(.map-top button, #layersBtn)::after { content: ""; position: absolute; inset: -4px -3px; } /* a finger needs more room than the eye */
+  :is(.map-top button, #layersBtn, #locateBtn)::after { content: ""; position: absolute; inset: -4px -3px; } /* a finger needs more room than the eye */
   :is(.map-top button, #layersBtn) svg { display: block; width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
   .map-top button span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
   #layersBtn { position: absolute; top: calc(var(--edge) + 44px); inset-inline-end: 10px; }
   #layersBtn[aria-expanded=true] { background: var(--act); color: var(--act-ink); }
-  body:has(#panel.open) #layersBtn { visibility: hidden; } /* or the sheet cuts it in half */
+  body:has(#panel.open) :is(#layersBtn, #locateBtn) { visibility: hidden; } /* or the sheet cuts it in half */
   #labelDock { top: calc(var(--edge) + 44px); inset-inline-end: 52px; width: max-content; max-width: min(300px, calc(100% - 62px)); padding: 8px; display: none; z-index: 2; }
   #labelDock.open { display: grid; grid-template-columns: 1fr 1fr; gap: 2px; }
   #labelDock > :is(strong, .base) { grid-column: 1 / -1; }
   #labelDock strong { padding: 6px 8px 2px; }
   #labelDock > button { min-height: 38px; font-size: 13px; padding: 6px 8px; }
-  .map-right { display: none; }
+  #pickPlace { min-height: var(--peek); }
+  .tapping :is(#legend, #scale) { visibility: hidden; } /* the sheet with the stops would cut them in half */
+  .map-right { display: contents; } /* two fingers zoom, so only the button for the own place stays, under the one for the layers */
+  .zoom { display: none; }
+  #locateBtn { position: absolute; top: calc(var(--edge) + 88px); inset-inline-end: 10px; width: 36px; height: 36px; margin: 0; }
   .map-bottom { inset-inline-start: 10px; inset-inline-end: 10px; bottom: 34px; grid-template-areas: "legend scale"; }
   #scale { justify-self: end; padding: 3px 8px 5px; font-size: 11.5px; }
   #legend { position: relative; display: grid; gap: 4px; padding: 5px 9px; padding-inline-end: 28px; font-size: 12px; line-height: 1.4; }
@@ -563,11 +588,11 @@ summary { cursor: pointer; padding: 6px 0; font-weight: 600; }
   #tripTools > .wide b { font-weight: inherit; }
   #tripTools > .wide small { display: none; }
   .segmented.dir button { padding-block: 5px; font-size: 13.5px; }
-  #card { position: fixed; inset: auto 0 0; width: auto; max-width: none; max-height: 82%; border-radius: 18px 18px 0 0; z-index: 6; }
+  :is(#card, #pickPlace) { position: fixed; inset: auto 0 0; width: auto; max-width: none; max-height: 82%; border-radius: 18px 18px 0 0; z-index: 6; }
   #card footer { padding-bottom: max(12px, env(safe-area-inset-bottom)); }
   #card footer button { padding: 8px 6px; font-size: 14px; }
-  body:has(#card:not([hidden])) #panel { z-index: 1; }
-  body:has(#card:not([hidden])) #stage { z-index: 5; inset: 0 0 calc(var(--peek) - 16px); }
+  body:has(:is(#card, #pickPlace):not([hidden])) #panel { z-index: 1; }
+  body:has(:is(#card, #pickPlace):not([hidden])) #stage { z-index: 5; inset: 0 0 calc(var(--peek) - 16px); }
   #toast { left: 50%; bottom: calc(var(--peek) + 60px); width: max-content; }
   body:has(#panel.open) #toast { bottom: auto; top: 14px; } /* clear of the sliders */
   #hoursSee { display: block; min-height: 44px; font-weight: 650; }
