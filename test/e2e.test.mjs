@@ -32,7 +32,7 @@ const ADDED = BATCHES.flat().length, ADVISED = BATCHES.flat().filter(p => p.advi
 // Most tests begin with a trip. `state: null` is a first visit, which has none.
 const TRIP = { hello: true, lang: 'zh-TW', rangeSet: false, origin: 'la', selected: ['la', 'lv', 'vof', 'zion', 'bryce', 'hb', 'ac', 'mv', 'gc', 'sedona', 'phx', 'hoover'], states: ['CA', 'NV', 'UT', 'AZ'] };
 async function open(t, { state = {}, phone, locale = 'en-US', google, roads = CLOSED, weather = true, rates = true, tilesUpTo = 99, hash = '', ...more } = {}) {
-  const ctx = await browser.newContext({ locale, serviceWorkers: 'block', ...(phone ? { viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true } : { viewport: { width: 1280, height: 800 } }) });
+  const ctx = await browser.newContext({ locale, serviceWorkers: 'block', ...(more.geo && { geolocation: more.geo, permissions: ['geolocation'] }), ...(phone ? { viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true } : { viewport: { width: 1280, height: 800 } }) });
   ctx.setDefaultTimeout(8000);
   const page = await ctx.newPage(), errors = [], urls = [];
   page.on('pageerror', e => errors.push(e.message));
@@ -52,6 +52,7 @@ async function open(t, { state = {}, phone, locale = 'en-US', google, roads = CL
     return r.abort();
   });
   if (state) await page.addInitScript(s => { if (!localStorage.sjrt01_state) localStorage.sjrt01_state = JSON.stringify(s); }, { ...TRIP, ...state });
+  if (more.quiet) await page.addInitScript(() => Object.defineProperty(Navigator.prototype, 'geolocation', { get: () => undefined }));
   if ('says' in more) await page.addInitScript(([says, saved]) => {
     for (const [k, v] of [['languages', says], ['language', says?.[0] || '']]) Object.defineProperty(navigator, k, { get: () => v });
     if (saved && !localStorage.sjrt01_state) localStorage.sjrt01_state = saved;
@@ -2226,6 +2227,153 @@ test('browser', opts, async s => {
       // another card starts with an empty box
       await p.evaluate(() => document.querySelector('#placeList [data-open=bryce]').click());
       assert.equal(await box.locator('textarea').inputValue(), '');
+    }),
+    s.test('a start can be chosen on the map, and the stops nearest to that point are offered', async t => {
+      const p = await open(t, { state: { origin: '', selected: [], started: true } });
+      const at = id => p.locator(`#leafletMap .dot[data-stop=${id}]`).evaluate(e => { const b = e.getBoundingClientRect(); return [b.x + b.width / 2, b.y + b.height / 2]; });
+      const rows = () => p.$$eval('#pickPlace [data-origin]', l => l.map(b => b.dataset.origin));
+      await p.click('#originBtn');
+      await p.click('[data-from=map]');
+      assert.equal(await p.isVisible('#originDialog'), false);
+      assert.deepEqual(await rows(), []);
+      // The dot of a stop is that stop, and its card stays shut.
+      await p.mouse.click(...await at('denver'));
+      assert.equal((await rows())[0], 'denver');
+      assert.equal((await rows()).length, 3);
+      assert.equal(await p.isHidden('#card'), true);
+      const lines = () => p.$$eval('#pickPlace [data-origin] small', l => l.map(x => /直線 [\d,.]+ 英里/.test(x.textContent)));
+      assert.deepEqual(await lines(), [false, true, true]);
+      assert.equal(await p.locator('.tapped').count(), 1);
+      assert.equal(await p.locator('#leafletMap .dot.near').count(), 3);
+      // Moving the map chooses nothing; a point between the stops says how far each of them is.
+      const [x, y] = await at('denver'), before = await p.innerHTML('#pickPlace');
+      await p.mouse.move(x, y);
+      await p.mouse.down();
+      await p.mouse.move(x - 90, y + 40, { steps: 5 });
+      await p.mouse.up();
+      assert.equal(await p.innerHTML('#pickPlace'), before);
+      const [x2, y2] = await at('denver');
+      assert.ok(Math.abs(x2 - x) > 40, 'the map has moved');
+      await p.mouse.click(x2 + 60, y2 + 25);
+      assert.deepEqual(await lines(), [true, true, true]);
+      // Escape leaves everything as it was.
+      await p.keyboard.press('Escape');
+      assert.equal(await p.isHidden('#pickPlace'), true);
+      assert.equal(await p.locator('.tapped, .dot.near').count(), 0);
+      assert.equal(await p.evaluate(() => JSON.parse(localStorage.sjrt01_state).origin), '');
+      await p.click('#originBtn');
+      await p.click('[data-from=map]');
+      await p.mouse.click(...await at('denver'));
+      await p.click('#pickPlace [data-origin=denver]');
+      assert.equal(await p.isHidden('#pickPlace'), true);
+      assert.equal(await p.evaluate(() => JSON.parse(localStorage.sjrt01_state).origin), 'denver');
+      // The end is chosen the same way, and cannot be the start.
+      await p.click('#endBtn');
+      assert.equal(await p.locator('[data-from=me]').count(), 0);
+      await p.click('[data-from=map]');
+      await p.mouse.click(...await p.locator('#leafletMap .pin.start').first().evaluate(e => { const b = e.getBoundingClientRect(); return [b.x + b.width / 2, b.y + b.height / 2]; }));
+      assert.equal((await rows()).includes('denver'), false);
+    }),
+    s.test('a place chosen on the map goes back into the planner it was asked for by', async t => {
+      const p = await open(t, { phone: true, state: { origin: '', selected: [], started: false } });
+      await p.click('#planDialog [data-field=planOrigin]');
+      await p.click('[data-from=map]');
+      assert.equal(await p.isVisible('#planDialog'), false);
+      await p.click('#pickPlace .x');
+      assert.equal(await p.isVisible('#planDialog'), true);
+      await p.click('#planDialog [data-field=planOrigin]');
+      await p.click('[data-from=map]');
+      await p.waitForTimeout(300);
+      await p.touchscreen.tap(190, 330);
+      const [id, name] = await p.locator('#pickPlace [data-origin]').first().evaluate(b => [b.dataset.origin, b.querySelector('b').textContent]);
+      // Left and right margins are the same, and the point is not under the sheet.
+      const box = await p.evaluate(() => { const r = e => document.querySelector(e).getBoundingClientRect(), s = r('#pickPlace'), l = r('#pickPlace ul'); return [l.left - s.left, s.right - l.right, r('.tapped').bottom < s.top]; });
+      assert.equal(Math.round(box[0]), Math.round(box[1]));
+      assert.equal(box[2], true);
+      await p.click(`#pickPlace [data-origin="${id}"]`);
+      assert.equal(await p.isVisible('#planDialog'), true);
+      assert.equal(await text(p, '[data-field=planOrigin] b'), name);
+    }),
+    s.test('the place of the visitor is asked for on a press only, shown live, and kept nowhere', async t => {
+      const p = await open(t, { state: { origin: '', selected: [], started: true }, geo: { latitude: 39.9312, longitude: -105.1034, accuracy: 900 } });
+      const mid = () => p.evaluate(() => { const r = e => { const b = document.querySelector(e).getBoundingClientRect(); return [b.x + b.width / 2, b.y + b.height / 2]; }, a = r('.me'), b = r('#stage'); return Math.hypot(a[0] - b[0], a[1] - b[1]); });
+      assert.equal(await p.locator('.me').count(), 0);
+      await p.click('#originBtn');
+      await p.click('[data-from=me]');
+      await p.waitForSelector('#pickPlace [data-origin]');
+      assert.equal(await p.locator('#pickPlace [data-origin]').first().getAttribute('data-origin'), 'denver');
+      assert.equal(await p.locator('.me').count(), 1);
+      await p.click('#pickPlace [data-origin=denver]');
+      assert.equal(await p.locator('.me').count(), 0, 'gone with the question');
+      const live = p.locator('#locateBtn');
+      await live.click();
+      await p.waitForSelector('.me');
+      assert.equal(await live.getAttribute('aria-pressed'), 'true');
+      assert.ok(await mid() < 3);
+      assert.ok(+await text(p, '#zoomLevel') >= 13);
+      await p.waitForTimeout(400);
+      await p.context().setGeolocation({ latitude: 39.99, longitude: -105.2, accuracy: 15 });
+      await p.waitForFunction(() => !document.querySelector('#leafletMap path.leaflet-interactive[stroke="#1a73e8"], #leafletMap path[stroke="#1a73e8"]')); // so sure that no ring is needed
+      assert.ok(await mid() < 3, 'the map goes along');
+      // Whoever moves the map is left alone until the next press.
+      await p.mouse.move(800, 400);
+      await p.mouse.down();
+      await p.mouse.move(650, 300, { steps: 6 });
+      await p.mouse.up();
+      await p.waitForFunction(() => !document.getElementById('locateBtn').classList.contains('follow'));
+      const away = await mid();
+      assert.ok(away > 100);
+      await p.context().setGeolocation({ latitude: 39.991, longitude: -105.2, accuracy: 15 });
+      await p.waitForTimeout(500);
+      assert.ok(Math.abs(await mid() - away) < 60);
+      await live.click();
+      assert.ok(await mid() < 3);
+      await live.click();
+      assert.equal(await live.getAttribute('aria-pressed'), 'false');
+      assert.equal(await p.locator('.me').count(), 0);
+      const kept = await p.evaluate(() => JSON.stringify({ ...localStorage }) + location.href);
+      assert.equal(/39\.9[39]|105\.[12]0/.test(kept + p.urls.join()), false);
+    }),
+    s.test('a refused or missing place is explained, and nothing asks for it by itself', async t => {
+      const p = await open(t, { state: { origin: '', selected: [], started: true, lang: 'en' } });
+      await p.click('#originBtn');
+      assert.equal(await p.isHidden('#meNews'), true);
+      await p.click('[data-from=me]');
+      await p.waitForFunction(() => /does not allow/.test(document.getElementById('meNews').textContent));
+      assert.equal(await p.isVisible('#originDialog'), true);
+      await p.keyboard.press('Escape');
+      await p.click('#locateBtn');
+      await p.waitForFunction(() => /does not allow/.test(document.getElementById('toast').textContent));
+      assert.equal(await p.getAttribute('#locateBtn', 'aria-pressed'), 'false');
+      const none = await open(t, { state: { origin: '', selected: [], started: true }, quiet: true });
+      await none.click('#originBtn');
+      assert.equal(await none.locator('[data-from]').count(), 1);
+      assert.equal(await none.isHidden('#locateBtn'), true);
+    }),
+    s.test('on Google in China the place of the visitor and a tap on the map take the offset into account', async t => {
+      const p = await open(t, { google: true, state: { origin: '', selected: [], started: true }, geo: { latitude: 39.9087, longitude: 116.3975, accuracy: 300 } });
+      await useGoogle(p);
+      await p.click('#locateBtn');
+      await p.waitForSelector('#googleMap .me');
+      const ring = () => p.evaluate(() => [...__g.rings].map(r => [r.o.center.lat, r.o.center.lng, r.o.radius]));
+      const [[lat, lng, radius], ...more] = await ring();
+      assert.equal(more.length, 0);
+      assert.equal(radius, 300);
+      assert.ok(Math.abs(lat - 39.9101) < 0.0005 && Math.abs(lng - 116.4037) < 0.0005, `${lat}, ${lng}`);
+      await p.click('#basemap [data-base=satellite]');
+      assert.deepEqual((await ring())[0].slice(0, 2), [39.9087, 116.3975]);
+      await p.click('#basemap [data-base=roadmap]');
+      // The point tapped lies on the dot, so both are the same place on earth.
+      const same = async () => {
+        await p.click('#originBtn');
+        await p.click('[data-from=map]');
+        const c = await p.locator('#googleMap .me').evaluate(e => { const b = e.getBoundingClientRect(); return [b.x + b.width / 2, b.y + b.height / 2]; });
+        await p.mouse.click(...c);
+        const d = await p.locator('#googleMap .tapped').evaluate(e => { const b = e.getBoundingClientRect(); return [b.x + b.width / 2, b.y + b.height / 2]; });
+        assert.ok(Math.hypot(c[0] - d[0], c[1] - d[1]) < 2, `${c} ${d}`);
+        assert.equal(await p.locator('#pickPlace [data-origin]').first().getAttribute('data-origin'), 'beijing');
+      };
+      await same();
     }),
     s.test('the address without https leads on, with the trips saved there and without a key', async t => {
       const p = await visitor(t, null, { serviceWorkers: 'block' }), old = 'http://roadtripbutler.com/', now = 'https://roadtripbutler.com/';

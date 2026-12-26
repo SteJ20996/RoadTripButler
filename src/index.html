@@ -171,6 +171,7 @@
     </div>
 
     <div class="map-right">
+      <button type="button" class="float" id="locateBtn" data-aria="meLive" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="6.5"/><path d="M12 2v3.5M12 18.5V22M2 12h3.5M18.5 12H22"/><circle class="heart" cx="12" cy="12" r="2.5"/></svg></button>
       <div class="float zoom">
         <button type="button" id="zoomIn" data-aria="zoomIn">+</button>
         <output id="zoomLevel"></output>
@@ -192,17 +193,18 @@
     </div>
 
     <article id="card" class="float" hidden tabindex="-1" aria-labelledby="cardTitle"></article>
+    <section id="pickPlace" class="float rows" hidden tabindex="-1" aria-labelledby="pickPlaceTitle"></section>
   </main>
 </div>
 
-<dialog id="originDialog" class="picker" aria-labelledby="originTitle">
+<dialog id="originDialog" class="picker rows" aria-labelledby="originTitle">
   <header><button type="button" class="back" id="originBack" data-aria="goBack" hidden></button><h2 id="originTitle" tabindex="-1"></h2><button type="button" class="x" data-close data-aria="close">×</button></header>
   <input id="originSearch" type="search" autocomplete="off" enterkeyhint="search" data-ph="originSearch" data-aria="originSearch">
   <div id="originRegions" class="regions"></div>
   <div id="originBody"></div>
 </dialog>
 
-<dialog id="exportDialog" class="picker" aria-labelledby="exportTitle">
+<dialog id="exportDialog" class="picker rows" aria-labelledby="exportTitle">
   <header><h2 id="exportTitle" tabindex="-1" data-t="xpButton"></h2><button type="button" class="x" data-close data-aria="close">×</button></header>
   <div class="scroll">
     <p class="hint" data-t="xpHint"></p>
@@ -233,7 +235,7 @@
 <footer class="hello-foot"><button type="button" class="wide primary" id="helloStart" data-t="helloStart"></button><button type="button" class="link" id="helloLook" data-close></button></footer>
 </dialog>
 
-<dialog id="planDialog" class="picker" aria-labelledby="planTitle">
+<dialog id="planDialog" class="picker rows" aria-labelledby="planTitle">
   <header><h2 id="planTitle" tabindex="-1"></h2><select id="planLang" data-aria="langLabel" hidden></select><button type="button" class="x" data-close data-aria="close">×</button></header>
   <div class="scroll">
     <p id="planHello" class="hint" data-t="planWelcomeHint" hidden></p>

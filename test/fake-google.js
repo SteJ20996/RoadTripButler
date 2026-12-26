@@ -1,7 +1,7 @@
 // Minimal stand-in for the Google Maps JavaScript API. Records what the app draws.
 // It proves the app's own logic, not that the real API accepts every call.
 (() => {
-  const all = window.__g = { lines: new Set(), polys: new Set(), maps: [] };
+  const all = window.__g = { lines: new Set(), polys: new Set(), rings: new Set(), maps: [] };
   class LatLng { constructor(o) { this.o = o; } lat() { return this.o.lat; } lng() { return this.o.lng; } }
   class Evented { constructor() { this.h = {}; } addListener(n, f) { (this.h[n] ||= []).push(f); } fire(n, e) { (this.h[n] || []).forEach(f => f(e)); } }
   class Map extends Evented {
@@ -25,11 +25,12 @@
     static preventMapHitsFrom() {}
     setMap(m) { this.m = m; if (m) { m.overlays.push(this); this.onAdd(); this.draw(); } else this.onRemove(); }
     getPanes() { return { overlayMouseTarget: this.m.el }; }
-    getProjection() { return { fromLatLngToDivPixel: l => { const s = 256 * 2 ** this.m.z / 360; return { x: 500 + (l.lng() - this.m.c.lng) * s, y: 400 - (l.lat() - this.m.c.lat) * s }; } }; }
+    getProjection() { return { fromContainerPixelToLatLng: p => { const s = 256 * 2 ** this.m.z / 360; return new LatLng({ lat: this.m.c.lat - (p.y - 400) / s, lng: this.m.c.lng + (p.x - 500) / s }); }, fromLatLngToDivPixel: l => { const s = 256 * 2 ** this.m.z / 360; return { x: 500 + (l.lng() - this.m.c.lng) * s, y: 400 - (l.lat() - this.m.c.lat) * s }; } }; }
   }
   window.google = { maps: {
     Map, LatLng, OverlayView,
     Polyline: class extends Shape { constructor(o) { super(o, all.lines); } },
+    Circle: class extends Shape { constructor(o) { super(o, all.rings); } }, Point: class { constructor(x, y) { Object.assign(this, { x, y }); } },
     Polygon: class extends Shape { constructor(o) { super(o, all.polys); } },
     LatLngBounds: class { constructor() { this.p = []; } extend(x) { this.p.push(x); } },
     InfoWindow: class { setContent(c) { all.info = c; } setPosition() {} open() {} },
