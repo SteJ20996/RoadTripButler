@@ -1,3 +1,5 @@
+<img src="icon-512.png" width="88" alt="RoadTrip Butler 的標誌：戴著領結的地圖指針">
+
 # RoadTrip Butler 全球自駕規劃
 
 一個 HTML 檔就能用的自駕規劃地圖：1,068 個站點、77 座有治安分區的城市、52 組快捷路線、186 條公路走廊，另有 83 座美加公園的指南（含封路、建議入口與推薦路線）、550 站的門票與年票資訊、1,068 站的建議停留時間、每站的天氣，以及 55 座城市的露營車資料和 64 座城市的停車換乘。893 個城市與公園站共有 8,185 個景點；另有 270 所大學，要在偏好裡打開才會顯示。
@@ -103,13 +105,13 @@ npm run test:e2e
 | `sw.js` | 把網頁存在裝置上，沒有網路也能打開 |
 | `version.txt` | 目前是哪一版，由 `build.mjs` 產生；`sw.js` 靠它知道有沒有新版 |
 | `manifest.webmanifest` | 加入手機主畫面時的名稱和圖示 |
-| `tools/logo.mjs` | 標誌：地圖圖釘戴著管家的領結。圖示、站名旁和搜尋頁都用這一份 |
+| `tools/logo.mjs` | 標誌：戴著管家領結的地圖指針，腳下有影子。圖示、地圖、歡迎卡、語言頁和路線頁都用這一份，要改只改這裡 |
 | `vendor/overpass/` | 內嵌的英數字型。上下比例用 `tools/font_metrics.py` 調過，字才會落在按鈕正中間；換新版字型後要重跑一次 |
 | `build.mjs` | 合併成單一 HTML |
 | `src/intro.js` | 程式載入前先執行：決定語言，顯示網站名稱和一句說明 |
 | `tools/pages.mjs` | 九種語言的搜尋頁、`sitemap.xml` 和 `robots.txt`，由 `build.mjs` 一起產生 |
 | `tools/route_pages.mjs` | 每條推薦路線一頁（英文、繁體、簡體），產生到 `en/`、`zh-hant/`、`zh-hans/` |
-| `tools/share.mjs` | 網站圖示（`favicon.png`、`icon-512.png`、`icon-mask-512.png`）和 `share/` 裡九張分享圖片；介面改樣子以後重跑（需要 Playwright） |
+| `tools/share.mjs` | 網站圖示（`favicon.png`、`favicon.ico`、`icon-512.png`、`icon-mask-512.png`）和 `share/` 裡九張分享圖片；介面改樣子以後重跑（需要 Playwright） |
 | `wrangler.jsonc`、`.assetsignore` | Cloudflare 的發布設定：網域，以及只公開 `index.html`、九個語言頁、`sitemap.xml`、`robots.txt`、`sw.js`、`version.txt`、`manifest.webmanifest`、圖示和分享圖片 |
 
 ## 不能改壞的規則
@@ -259,6 +261,10 @@ npm run test:e2e
 - **由 `tools/route_pages.mjs` 產生**，放在 `en/`、`zh-hant/`、`zh-hans/`，網址用路線代號，改名稱不會換網址。刪掉路線時，舊的檔案要自己刪，測試會提醒。
 
 **這樣算不算大量產生的內容？** 界線不清楚，這是我們的判斷。Google 的[垃圾內容政策](https://developers.google.com/search/docs/essentials/spam-policies)針對的是「主要為了操縱排名、對使用者沒有幫助」的大量頁面，不論怎麼產生；門頁的例子則是「把人導向網站真正有用的部分」。政策沒有提到從查證過的資料庫產生行程頁這種情況，也沒說幾頁算多。我們的理由是：每頁單獨讀就能照著走，不必打開地圖；內容有出處；從語言頁按洲和國家一層層找得到。不利的地方也有：版型相同，常見的站（例如拉斯維加斯）在幾條路線裡重複出現，英文是 AI 翻譯而且沒有校對（頁面上會寫明；Google 的[內容指引](https://developers.google.com/search/docs/fundamentals/creating-helpful-content)建議交代內容怎麼做出來的）。所以先只做路線，不做城市和景點。上線一兩個月後看 Search Console：如果多數路線頁停在「已檢索，目前未建立索引」，就該刪減而不是再加。
+
+**標誌怎麼給 Google。** 首頁寫明圖示的網址，並在結構化資料裡標出[網站的標誌](https://developers.google.com/search/docs/appearance/structured-data/organization)。[搜尋結果旁的小圖示](https://developers.google.com/search/docs/appearance/favicon-in-search)要等 Google 讀過首頁才會出現，說明寫幾天到幾週，而且不保證；在那之前，Search Console 裡是一個地球。
+
+**標誌有沒有和別人重複（2026-12-26）。** 用中英文搜尋「領結加地圖圖釘」，沒有找到一樣的。名字相近的旅行服務有 Travel Butler（金色線條）和 Travel Butlers（橘色長盾牌裡有領結），圖樣都不同。這不是商標檢索：搜尋工具只比對文字，不能以圖找圖；商標網站拒絕自動讀取，圖樣沒有核對；tripbutler.ai 連不上，沒看到它的標誌。另外，美國有一個已註冊的名稱商標 [ROAD BUTLER](https://trademark.justia.com/764/24/road-76424136.html)，搜尋摘要寫屬第 39 類（運輸與旅行），細節沒有讀到。要收費或申請商標以前，應該請專業人士查。
 
 **`sitemap.xml` 沒有寫更新日期。** Google [只在日期一直準確時才參考 `lastmod`](https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap)，而建置時分不出內容改了還是版型改了；寫錯比不寫糟。它也不看 `priority` 和 `changefreq`。
 

@@ -6,6 +6,7 @@ import { readTickets } from '../tools/costs.mjs';
 import { ferriesFor } from '../tools/ferries.mjs';
 import { lodgingFor, readLodging } from '../tools/lodging.mjs';
 import { cardTexts, pageData, readEnglish, HAN } from '../tools/english.mjs';
+import { ICON_CSS, LOGO_CSS } from '../tools/logo.mjs';
 import { PAGES, ROUTE_PAGES, SITE, TEXTS } from '../tools/pages.mjs';
 import { slugOf } from '../tools/route_pages.mjs';
 import { addWinter } from '../tools/winter.mjs';
@@ -1983,11 +1984,28 @@ test('each language has a page of its own for search engines, and they all point
   assert.equal(titles.size, PAGES.length + 1);
   assert.equal(descs.size, PAGES.length);
   assert.ok(Buffer.byteLength(app.slice(0, app.indexOf('<div id="app">'))) < 1e6, 'the app says what it is within the part Googlebot reads');
-  assert.equal(JSON.parse(one(app, /<script type="application\/ld\+json">(.+?)<\/script>/g)).name, 'RoadTrip Butler');
+  assert.equal(JSON.parse(one(app, /<script type="application\/ld\+json">(\{[^<]*"@type":"WebSite"[^<]*\})<\/script>/g)).name, 'RoadTrip Butler');
   assert.deepEqual([...read('sitemap.xml').matchAll(/<loc>([^<]+)</g)].map(m => m[1]), [`${SITE}/`, ...PAGES.map(p => `${SITE}/${p.path}`), ...ROUTE_PAGES.flatMap(p => core.TOURS.map(x => `${SITE}/${p.path}/${slugOf(x.id)}`))]);
   assert.ok(read('robots.txt').includes(`Sitemap: ${SITE}/sitemap.xml`) && !read('robots.txt').includes('Disallow'));
   assert.deepEqual(Object.keys(TEXTS).sort(), Object.keys(text.LANG_COL).sort());
-  assert.deepEqual(open.filter(f => !/^(share|en|zh-hans|zh-hant)\//.test(f)).sort(), ['index.html', 'version.txt', 'sw.js', 'manifest.webmanifest', 'icon-512.png', 'icon-mask-512.png', 'sitemap.xml', 'robots.txt', 'favicon.png', ...PAGES.map(p => `${p.path}.html`)].sort(), 'nothing else is published');
+  assert.deepEqual(open.filter(f => !/^(share|en|zh-hans|zh-hant)\//.test(f)).sort(), ['index.html', 'version.txt', 'sw.js', 'manifest.webmanifest', 'icon-512.png', 'icon-mask-512.png', 'sitemap.xml', 'robots.txt', 'favicon.png', 'favicon.ico', ...PAGES.map(p => `${p.path}.html`)].sort(), 'nothing else is published');
+});
+
+test('the same logo stands on every page, and is there for browsers and search engines', () => {
+  const home = read('index.html').slice(0, 400000), pin = LOGO_CSS.match(/M15[^']+/)[0];
+  assert.ok(ICON_CSS.includes(pin) && home.includes(LOGO_CSS), 'app');
+  for (const f of ['en.html', 'ar.html', 'zh-hans.html']) assert.ok(read(f).includes(LOGO_CSS), f);
+  for (const f of ['en/jp-hokkaido.html', 'zh-hant/tw-loop.html']) assert.ok(read(f).includes(ICON_CSS) && /<a class="home"/.test(read(f)), f);
+  // Google takes the logo from the home page alone; a square of 112 pixels at least
+  const facts = [...home.matchAll(/<script type="application\/ld\+json">(.*?)<\/script>/g)].map(m => JSON.parse(m[1]));
+  assert.deepEqual(facts.map(x => [x['@type'], x.name]), [['WebSite', 'RoadTrip Butler'], ['Organization', 'RoadTrip Butler']]);
+  const file = facts[1].logo.replace('https://roadtripbutler.com/', ''), png = readFileSync(new URL(`../${file}`, import.meta.url));
+  assert.deepEqual([png.readUInt32BE(16), png.readUInt32BE(20)], [512, 512]);
+  // the small one: three sizes, each a picture where the list says it is
+  const ico = readFileSync(new URL('../favicon.ico', import.meta.url));
+  assert.deepEqual([0, 1, 2].map(i => ico[6 + 16 * i]), [16, 32, 48]);
+  for (const i of [0, 1, 2]) assert.equal(ico.subarray(ico.readUInt32LE(18 + 16 * i)).subarray(1, 4).toString(), 'PNG');
+  assert.match(home, /<link rel="icon"[^>]*favicon\.png">\n<link rel="icon"[^>]*favicon\.ico">/);
 });
 
 test('each suggested route has a page of its own in English and Chinese that can stand alone', () => {

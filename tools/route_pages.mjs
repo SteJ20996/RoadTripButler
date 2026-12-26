@@ -1,5 +1,6 @@
 // One page per suggested route, for whoever searches for a road trip through a certain region: every day of it, what to
 // see at each stop, what is closed or has to be booked, and where that was read. Only in the languages the texts exist in.
+import { ICON_CSS } from './logo.mjs';
 export const ROUTE_LANGS = ['en', 'zh-TW', 'zh-CN'];
 export const slugOf = id => id.replaceAll('_', '-');
 
@@ -26,7 +27,10 @@ const TEXTS = {
 };
 
 export const ROUTE_STYLE = `
-.crumbs { margin: 18px 0 0; color: var(--muted); font-size: 14.5px; }
+.crumbs { margin: 18px 0 14px; color: var(--muted); font-size: 14.5px; }
+.crumbs .home { display: inline-flex; align-items: center; gap: 9px; color: var(--ink); font-size: 17px; font-weight: 700; text-decoration: none; vertical-align: middle; }
+.crumbs .home::before { content: ""; flex: none; width: 34px; height: 34px; background: ${ICON_CSS} center / contain no-repeat; }
+.crumbs .home:hover { text-decoration: underline; }
 .whole { white-space: nowrap; }
 .warn { margin: 16px 0; padding: 12px 16px; border-radius: 10px; background: var(--sunk); }
 .open { display: inline-block; margin: 6px 0; padding: 11px 24px; border-radius: 10px; background: var(--act); color: var(--act-ink); font-weight: 700; text-decoration: none; }
@@ -141,7 +145,7 @@ ${head({ title: title.length > 45 ? title : `${title} | RoadTrip Butler`, desc: 
 </head>
 <body>
 <header>
-<nav class="crumbs">${crumbs.slice(0, 2).map(([n, url]) => `<a href="${url}">${esc(n)}</a>`).join(' / ')} / ${esc(land)}</nav>
+<nav class="crumbs">${crumbs.slice(0, 2).map(([n, url], i) => `<a${i ? '' : ' class="home"'} href="${url}">${esc(n)}</a>`).join(' / ')} / ${esc(land)}</nav>
 <h1>${esc(title).replace(/\d+-day/, '<span class="whole">$&</span>')}</h1>
 </header>
 <main>
