@@ -14,7 +14,10 @@
   - 免費、不用註冊，行程只存在這個瀏覽器裡；
   - 語言切換，以及「開始規劃」和「先看地圖」兩個按鈕。
 - **開始規劃：** 直接打開起點選單。選好起點後回到「先設定你的路線」，再選終點和天數。還沒想好去哪，起點選單裡可以直接看推薦路線。
-- **只出現一次：** 看過就記在瀏覽器裡。
+- **「規劃新行程」每次都從選起點開始：** 上一次的起點、終點和推薦路線不會帶過來，天數和偏好會留著。
+  - 按「用這個行程」之前，地圖上原來的行程不動。
+  - 只想改現在這趟（例如多加一天），就在選起點的畫面按「調整目前的行程」，原本的設定都在。
+- **歡迎卡只出現一次：** 看過就記在瀏覽器裡。
   - 打開別人分享的行程連結時不出現，下次一般打開時才出現。
   - 這張卡上線之前就用過本站的人也會看到一次，第二個按鈕顯示「回到地圖」，原本的行程不變。
 - **再看一次：** 招牌右上角的「?」隨時可以叫出這張卡。
@@ -159,6 +162,10 @@ npm run test:e2e
 - **上方只留一排，36 像素高**：「飛入安全城」和「最近路線」是文字，「路線全覽」（四個角）和「重置地圖」（回轉箭頭）改成圖示。圖示的文字還在，讀螢幕軟體唸得到。
 - **底圖、地圖引擎和四種地名模式收在一個疊層圖示裡**，點開才出現，點地圖就收起來；選了不會自動關，方便比較。電腦上照舊直接擺在地圖上。
 - **「我的即時位置」是疊層圖示下面的準星**，同樣 36 像素；放大縮小用兩指，所以手機上沒有加減按鈕。
+- **單指縮放**：點一下，馬上再按住第二下拖動，往下放大、往上縮小，手指下的地點不動；第二下直接放開就放大一級。
+  - 兩下之間最多隔 0.3 秒。所以在手機上點站點小點，卡片會晚 0.3 秒才打開，免得第一下就被卡片蓋住地圖。
+  - 正在跟隨即時位置時，以你的位置為中心縮放，不會因此停止跟隨。
+  - 只做在預設的 Esri 地圖上。Google 地圖用它自己的手勢；在[官方文件](https://developers.google.com/maps/documentation/javascript/interaction)裡沒找到有沒有這一種，也沒有實際試過。
 - **圖例只顯示第一組**：城市是治安顏色，公園是入口和觀景點，其餘點一下展開。
 - **下方的藍色招牌**一行放完天數、站數、時數和安全分；露出來的高度由程式量，字長的語言換行也不會切到分頁。
 - **行程頁的按鈕兩顆一排**，小字說明只在電腦上顯示。
@@ -265,7 +272,7 @@ npm run test:e2e
 
 **為什麼不能只看瀏覽器語言換標題。** Google 的爬蟲[送出要求時不帶瀏覽器語言](https://developers.google.com/search/docs/specialty/international/locale-adaptive-pages)，同一個網址只會記下一種標題；官方建議的作法就是[分開網址，再用 `hreflang` 標明](https://developers.google.com/search/docs/specialty/international/localized-versions)。它也[不建議依猜測的語言自動轉址](https://developers.google.com/search/docs/specialty/international/managing-multi-regional-sites)，所以語言頁不會自動跳轉。
 
-**為什麼不能只靠首頁。** Googlebot 目前[每個網址最多讀 2 MB，之後的內容當作不存在](https://developers.google.com/search/blog/2026/03/crawler-blog-post)。地圖的程式超過 10 MB，讀到一半就斷了，所以 Google 看不到裡面任何一個站名。這是從文件推論的，沒有在 Search Console 看過實際的抓取結果；那篇文章也沒說 2 MB 算的是壓縮前還是壓縮後（壓縮後約 4.6 MB，兩種算法都超過）。
+**為什麼不能只靠首頁。** Googlebot 目前[每個網址最多讀 2 MB，之後的內容當作不存在](https://developers.google.com/search/blog/2026/03/crawler-blog-post)。地圖的程式超過 10 MB，讀到一半就斷了，所以 Google 看不到裡面任何一個站名。這是從文件推論的，沒有在 Search Console 看過實際的抓取結果；[說明文件](https://developers.google.com/search/docs/crawling-indexing/googlebot)寫明 2 MB 算的是壓縮前。2026-12-26 把正式網站的首頁切到 2 MB 再用瀏覽器打開：標題、說明、名稱和九個語言頁的連結都還在，但文字只有約 300 個字元，所以要靠語言頁和路線頁說明內容。
 
 **做不到和不知道的：**
 
@@ -273,7 +280,11 @@ npm run test:e2e
 - **標題和說明可能被改寫。** Google [會參考好幾個來源決定標題](https://developers.google.com/search/docs/appearance/title-link)，說明常常改用頁面裡的文字。
 - **用詞沒有搜尋量的資料佐證**，是照各語言常見說法寫的。上線幾週後，Search Console 會列出大家實際用什麼詞找到這裡，再照著改。
 - **沒有替每個城市各做一頁。** 大量內容相近、只為了接搜尋的頁面，Google [當成垃圾內容處理](https://developers.google.com/search/docs/essentials/spam-policies)。路線頁為什麼不一樣，見下一節。
-- **2026-12-26 用搜尋工具查網域名稱，找不到任何一頁。** 那個工具不是 Google，所以只能當線索；有沒有收錄，要看 Search Console。
+- **2026-12-26 用搜尋工具查網域名稱，只找到 GitHub 上的專案，找不到網站本身。** 那個工具不是 Google，所以只能當線索。同一天 Search Console 顯示首頁「網址在 Google 服務中」，但站主在 Google 打關鍵詞和網址都找不到。
+  - 兩件事不矛盾：Google 說那個狀態[只代表有資格出現，不保證會出現](https://support.google.com/webmasters/answer/9012289)。
+  - 專案 12 月 23 日才建立，sitemap 26 日才送出。Google 說新網站[通常要一兩天到幾週，至少等一週再當成有問題](https://support.google.com/webmasters/answer/7474347)；[重複要求索引不會變快](https://developers.google.com/search/docs/crawling-indexing/ask-google-to-recrawl)。
+  - 那天也用 Googlebot 的名稱抓過首頁、語言頁、`robots.txt` 和 sitemap，全部正常，沒有 `noindex`、阻擋或驗證頁。用同樣名稱不等於真的 Googlebot，Cloudflare 對兩者可能不同；真正的抓取結果仍要看 Search Console。
+- **Bing 還沒有登記。** Search Console 只管 Google；Edge 預設用的 Bing 要另外到 [Bing Webmaster Tools](https://www.bing.com/webmasters) 加入。
 
 ### 每條路線一頁
 

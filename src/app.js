@@ -908,9 +908,10 @@ function renderOrigin() {
     return `<button type="button" ${only ? `data-origin="${only.id}"` : `data-area="${s}"`}${here ? ' aria-current="true"' : ''}><b>${esc(stateName(s))}</b><small>${esc(only ? nameOf(only) : t('placesN', { n: list.length }))}</small></button>`;
   };
   const isStart = pick.title === 'originTitle';
-  const quick = isStart ? state.recent.filter(id => POIS[id]) : !pickerStart() ? [] : core.nearbyIds(pickerStart()).filter(id => POIS[id].type === 'city').slice(0, 8);
+  const again = kind === 'planOrigin' && !now && state.origin, trip = plan.route.length > 1; // what is on the map can be taken up from here
+  const quick = isStart ? state.recent.filter(id => POIS[id] && (trip || !again || id !== state.origin)) : !pickerStart() ? [] : core.nearbyIds(pickerStart()).filter(id => POIS[id].type === 'city').slice(0, 8);
   $('originBody').innerHTML = `<div class="from-map">${isStart && canLocate ? `<button type="button" class="wide" data-from="me">${LOCATE_ICON}${esc(t('meStart'))}</button>` : ''}<button type="button" class="wide" data-from="map"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21.5c4-5 6.5-8.3 6.5-11.7a6.5 6.5 0 1 0-13 0c0 3.4 2.5 6.7 6.5 11.7z"/><circle cx="12" cy="9.7" r="2.3"/></svg>${esc(t('mapPick'))}</button></div>
-    <p id="meNews" class="hint" role="status">${esc(picker.news)}</p>` + (kind === 'planOrigin' && !now ? `<button type="button" class="wide" data-ideas>${esc(t('tourIdea'))}</button>` : '') + (pick.none ? `<button type="button" class="wide none" data-origin=""${now ? '' : ' aria-current="true"'}>${esc(t(pick.none))}</button>` : '') +
+    <p id="meNews" class="hint" role="status">${esc(picker.news)}</p>` + (again ? `<button type="button" class="wide" data-again>${esc(t(trip ? 'planAgain' : 'currentStart'))}<small>${esc([nameOf(POIS[state.origin]), trip && daysText(plan.days.length)].filter(Boolean).join(' / '))}</small></button>` : '') + (kind === 'planOrigin' && !now ? `<button type="button" class="wide" data-ideas>${esc(t('tourIdea'))}</button>` : '') + (pick.none ? `<button type="button" class="wide none" data-origin=""${now ? '' : ' aria-current="true"'}>${esc(t(pick.none))}</button>` : '') +
     (quick.length ? `<h3>${esc(t(isStart ? 'recentStarts' : 'nearStart'))}</h3><div class="chips small">${quick.map(id => `<button type="button" data-origin="${id}">${esc(nameOf(POIS[id]))}</button>`).join('')}</div>` : '') +
     Object.keys(sections).sort((a, b) => rank(a) - rank(b) || size(b) - size(a)).map(title =>
       `${title ? `<h3>${esc(title)}</h3>` : ''}<div class="tiles">${sections[title].sort((a, b) => inOrder(a) - inOrder(b) || byName(stateName(a), stateName(b))).map(tile).join('')}</div>`).join('');
@@ -1011,7 +1012,7 @@ function toggleLive() {
     me.at = readFix(p);
     me.old = false;
     if (!me.centre) $('toast').classList.remove('show'); // it said that the place was being looked for
-    if (me.follow) centreOnMe();
+    if (me.follow && !engine().held?.()) centreOnMe(); // not while fingers zoom the map
     engine().drawSpots();
     renderLive();
   }, e => {
@@ -1141,10 +1142,15 @@ const PLAN_PREFS = ['idealHours', 'limitHours', 'mixPct', 'safetyWeight', 'trave
 function openPlan(change = {}) {
   endTap();
   Object.assign(draft, { origin: state.origin, end: state.end, loop: !state.end, via: '', tour: state.planned && !('origin' in change || 'end' in change) ? state.tour : '', days: Math.min(MOST_DAYS, state.tripDays || (plan.route.length > 1 ? plan.days.length : 5)), radius: state.radius, detour: state.detour, rangeSet: state.rangeSet, way: state.planned && !('origin' in change || 'end' in change) ? state.way : 0, more: false,
-    prefs: Object.fromEntries(PLAN_PREFS.map(k => [k, state[k]])), tipped: false }, change);
+    prefs: Object.fromEntries(PLAN_PREFS.map(k => [k, state[k]])), tipped: false, again: false }, change);
   renderPlan();
   $('planDialog').showModal();
   $('planTitle').focus();
+}
+// A new trip begins with the question where it starts, not with the answer of the last one. The trip on the map stays until the new one is taken.
+function newPlan(change = {}) {
+  openPlan({ origin: '', end: '', loop: true, ...change });
+  openPicker('planOrigin');
 }
 function setDraft(change) {
   $('originDialog').close();
@@ -1168,7 +1174,7 @@ function renderPlan() {
   renderTour();
   $('planPlaces').innerHTML = row('planOrigin', 'originLabel', origin, 'planPick') + row('planEnd', 'endLabel', loop ? '' : end, loop ? 'endLoop' : 'planPick');
   $('planMust').innerHTML = row('planVia', 'planVia', via, 'planAny');
-  $('planTitle').textContent = t(first ? 'planWelcome' : 'planOpen');
+  $('planTitle').textContent = t(first ? 'planWelcome' : draft.again ? 'planAgain' : 'planOpen');
   $('planHello').hidden = $('planLook').hidden = $('planLang').hidden = !first;
   $('planLang').value = state.lang;
 
@@ -3183,6 +3189,75 @@ const EsriTiles = L.TileLayer.extend({
     return box;
   }
 });
+// Zoom with one finger, as in the map apps of a phone: a tap, and a second touch soon after it. Moved down the map comes nearer,
+// moved up it goes away; lifted at once it comes one step nearer. Leaflet has no such thing, so this moves the map the way its own two-finger zoom does.
+const STEP_PX = 80, SOON = 300; // pixels for one zoom step; milliseconds between the two touches
+function oneFingerZoom(map) {
+  const box = map.getContainer(), apart = (a, f) => Math.hypot(f.clientX - a.x, f.clientY - a.y);
+  const within = z => Math.max(map.getMinZoom(), Math.min(map.getMaxZoom(), z));
+  let down = null, last = null, pull = null, frame = 0, wait = 0, again = false;
+  // Where the middle of the map must be for the place under the finger to stay there.
+  const middle = z => map.unproject(map.project(pull.place, z).subtract(pull.at.subtract(map.getSize().divideBy(2))), z);
+  const finger = e => [...e.touches, ...e.changedTouches].find(f => f.identifier === pull.id);
+  const hush = e => { e.stopPropagation(); if (e.cancelable) e.preventDefault(); };
+  function move(e) {
+    hush(e);
+    const by = finger(e).clientY - pull.y;
+    if (!pull.moved) {
+      if (Math.abs(by) < 8) return;
+      pull.moved = true;
+      map._moveStart(true, false);
+    }
+    pull.zoom = within(pull.from + by / STEP_PX);
+    cancelAnimationFrame(frame);
+    frame = requestAnimationFrame(() => map._move(middle(pull.zoom), pull.zoom, { pinch: true, round: false }));
+  }
+  function end(e) {
+    hush(e);
+    if (![...e.changedTouches].some(f => f.identifier === pull.id)) return;
+    for (const [type, fn] of LISTEN) pull.el.removeEventListener(type, fn);
+    cancelAnimationFrame(frame);
+    const { from, zoom, moved } = pull;
+    let to = moved ? Math.round(zoom) : e.type === 'touchend' ? within(from + 1) : from;
+    if (moved && to === from && Math.abs(zoom - from) > 0.25) to = within(from + Math.sign(zoom - from)); // a short pull is still a wish
+    if (moved) map.options.zoomAnimation ? map._animateZoom(middle(to), to, true, map.options.zoomSnap) : map._resetView(middle(to), to);
+    else if (to !== from) map.setZoomAround(pull.at, to);
+    pull = last = null;
+  }
+  const LISTEN = [['touchmove', move], ['touchend', end], ['touchcancel', end]];
+  box.addEventListener('touchstart', e => {
+    const f = e.changedTouches[0];
+    if (pull) return hush(e); // another finger changes nothing
+    if (e.touches.length > 1 || map._animatingZoom || e.target.closest('a, button, .leaflet-popup')) { down = last = null; return; }
+    if (!last || e.timeStamp - last.time > SOON || apart(last, f) > 40) { last = null; down = { time: e.timeStamp, x: f.clientX, y: f.clientY }; return; }
+    hush(e);
+    clearTimeout(wait);
+    map._stop();
+    const at = me.follow ? map.getSize().divideBy(2) : map.mouseEventToContainerPoint(f), from = map.getZoom(); // the own place stays in the middle
+    pull = { id: f.identifier, el: e.target, y: f.clientY, at, place: map.containerPointToLatLng(at), from, zoom: from, moved: false };
+    for (const [type, fn] of LISTEN) pull.el.addEventListener(type, fn, { passive: false }); // on what was touched: it may be taken off the map on the way
+  }, { capture: true, passive: false });
+  box.addEventListener('touchend', e => {
+    if (pull) return;
+    const f = e.changedTouches[0];
+    last = down && !e.touches.length && e.timeStamp - down.time < 250 && apart(down, f) < 10 ? { time: e.timeStamp, x: f.clientX, y: f.clientY } : null;
+    down = null;
+  }, true);
+  // A card would cover the map before the second touch, so a tap on a dot waits for as long as one may still come.
+  box.addEventListener('click', e => {
+    if (again || tap || !last || !e.target.closest('.leaflet-marker-icon, .leaflet-interactive')) return;
+    e.stopPropagation();
+    const el = e.target, { clientX, clientY } = e;
+    clearTimeout(wait);
+    wait = setTimeout(() => {
+      again = true;
+      el.dispatchEvent(new MouseEvent('click', { bubbles: true, cancelable: true, view: window, clientX, clientY }));
+      again = false;
+    }, Math.max(0, SOON - (e.timeStamp - last.time)));
+  }, true);
+  return () => !!pull;
+}
+
 const leafletEngine = {
   map: null, tiles: [], lines: [], marks: [], cityKey: '',
   init() {
@@ -3195,6 +3270,8 @@ const leafletEngine = {
     this.copies = L.layerGroup().addTo(map);
     this.micro = L.layerGroup();
     this.spots = L.layerGroup().addTo(map);
+    const pulling = oneFingerZoom(map);
+    this.held = () => pulling() || map.touchZoom._zooming;
     map.on('zoomend', () => zoomChanged(map.getZoom()));
     map.on('move', mapMoved);
     map.on('move', () => { if (Math.abs(map.getCenter().lng - this.placedAt) > 30) this.place(); });
@@ -3653,6 +3730,7 @@ on('originDialog', 'click', e => {
   else if (flight) chooseFlight(flight);
   else if (ferry) chooseFerry(+ferry);
   else if (air !== undefined) { showOrigin({ air }); $('originBody').querySelector(`[data-kind="${air}"]`).focus(); }
+  else if ('again' in b.dataset) { $('originDialog').close(); $('planDialog').close(); openPlan({ again: plan.route.length > 1 }); }
   else if ('ideas' in b.dataset) showOrigin({ kind: 'planTour', group: 'TOP' });
   else if (region) showOrigin({ group: region, area: '', land: '' });
   else if (area) showOrigin({ area });
@@ -3721,7 +3799,7 @@ on('planRadiusSlider', 'input', e => {
 });
 pickFrom('tripTools', 'dir', v => { state.reverse = v === '1'; tripChanged(); $('tripTools').querySelector(`[data-dir="${v}"]`)?.focus(); });
 pickFrom('tripTools', 'tool', v => ({
-  plan: () => openPlan(), swap: swapEnds, timed: () => { state.timed = !state.timed; tripChanged(); },
+  plan: () => newPlan(), swap: swapEnds, timed: () => { state.timed = !state.timed; tripChanged(); },
   clock: showDate, export: openExport, ways: () => { waysOpen = !waysOpen; renderTools(); $('tripTools').querySelector('[data-tool=ways]')?.focus(); }
 })[v]());
 waysBox.addEventListener('click', e => { const b = e.target.closest('[data-way]'); if (b) chooseWay(+b.dataset.way); });
@@ -3957,12 +4035,11 @@ function openHello() {
   $('helloDialog').showModal();
   $('helloTitle').focus();
 }
-// Starting plans a trip. The first time, and whenever there is no start yet, it goes straight on to choosing one.
+// Starting plans a trip, and goes straight on to choosing where it begins.
 function startFromHello() {
   const first = !state.started;
   $('helloDialog').close();
-  openPlan(first ? { first: true } : {});
-  if (!draft.origin) openPicker('planOrigin');
+  newPlan(first ? { first: true } : {});
 }
 on('helloBtn', 'click', openHello);
 on('helloDialog', 'click', e => {

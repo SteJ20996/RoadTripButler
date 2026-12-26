@@ -64,6 +64,8 @@ async function open(t, { state = {}, phone, locale = 'en-US', google, roads = CL
   return page;
 }
 const text = (page, sel) => page.locator(sel).first().innerText();
+// The plan button asks for a start first; from there the trip on the map can be taken up again.
+const replan = async page => { await page.click('[data-tool=plan]'); await page.click('[data-again]'); };
 const fly = async (page, id) => {
   await page.selectOption('#flySelect', id);
   await page.waitForFunction(() => +document.getElementById('zoomLevel').textContent >= 10);
@@ -489,7 +491,7 @@ test('browser', opts, async s => {
 
     s.test('a trip is planned from days, a must-visit and a radius', async t => {
       const p = await open(t);
-      await p.click('[data-tool=plan]');
+      await replan(p);
       assert.ok(await p.locator('#planMore').isHidden());
       await p.click('#planMoreBtn');
       await p.click('[data-field=planVia]');
@@ -511,7 +513,7 @@ test('browser', opts, async s => {
       assert.equal(await text(p, '#originName'), '洛杉磯');
       assert.ok(await p.locator('#dayList [data-open=lv]').count());
       // one way: an end is needed first
-      await p.click('[data-tool=plan]');
+      await replan(p);
       await p.click('[data-shape=oneway]');
       assert.ok(await p.isDisabled('#planApply'));
       await p.click('[data-field=planEnd]');
@@ -617,7 +619,7 @@ test('browser', opts, async s => {
       s = await saved();
       assert.ok(s.selected.length < 11 && s.selected.every(id => stops.includes(id)), s.selected.join());
       await p.click('#tab-trip');
-      await p.click('[data-tool=plan]');
+      await replan(p);
       assert.equal(await value('planTour'), '山西與陝北古蹟');
       await p.click('[data-field=planTour]');
       await p.click('#originBody [data-tour=""]');
@@ -634,7 +636,7 @@ test('browser', opts, async s => {
     }),
     s.test('more than a month opens up once the drive is long enough, and the days come down with it', async t => {
       const p = await open(t);
-      await p.click('[data-tool=plan]');
+      await replan(p);
       await p.click('#planMoreBtn');
       const slide = (id, v) => p.$eval(id, (el, v) => { el.value = v; el.dispatchEvent(new Event('input', { bubbles: true })); }, v);
       const days = () => p.$eval('#planDaysSlider', el => [+el.value, +el.max]);
@@ -709,7 +711,7 @@ test('browser', opts, async s => {
       await p.waitForSelector('#dayList > *', { state: 'attached' });
       assert.ok(await p.locator('#helloDialog').isHidden());
       assert.ok(await p.locator('#planDialog').isHidden());
-      await p.click('[data-tool=plan]');
+      await replan(p);
       assert.ok(await p.locator('#planMoreTip').isHidden(), 'the hint is shown once');
       await p.click('#planDialog [data-close]');
       // the question mark on the sign brings the card back, worded for someone who has been here
@@ -718,9 +720,11 @@ test('browser', opts, async s => {
       assert.ok(await p.locator('#helloDialog').isVisible());
       assert.equal(await text(p, '#helloLook'), 'Back to the map');
       await p.click('#helloStart');
-      assert.ok(await p.locator('#planDialog').isVisible(), 'with a start already, it opens the questions');
-      assert.ok(await p.locator('#originDialog').isHidden());
+      assert.ok(await p.locator('#planDialog').isVisible());
+      assert.ok(await p.locator('#originDialog').isVisible(), 'a new trip asks for its start, also when there is a trip already');
       assert.equal(await text(p, '#planTitle'), 'Plan a new trip');
+      await p.click('[data-again]');
+      assert.equal(await text(p, '#planTitle'), 'Change the current trip');
       await p.keyboard.press('Escape');
       await p.click('#helloBtn');
       await p.keyboard.press('Escape');
@@ -832,18 +836,18 @@ test('browser', opts, async s => {
     s.test('a planned trip lasts as long as was asked for, and says when nothing changed', async t => {
       const p = await open(t, { state: { origin: 'beijing', selected: ['beijing', 'xian', 'shanghai'], end: 'shanghai', started: true, group: 'EA', states: [], mixPct: 20, idealHours: 8.5 } });
       const days = v => p.$eval('#planDaysSlider', (el, v) => { el.value = v; el.dispatchEvent(new Event('input', { bubbles: true })); }, v);
-      await p.click('[data-tool=plan]');
+      await replan(p);
       await days(8);
       assert.match(await text(p, '#planReplaces'), /會取代/);
       await p.click('#planApply');
       assert.equal(await text(p, '#figDays'), '8');
       assert.equal(await p.locator('#dayList .day').count(), 8);
-      await p.click('[data-tool=plan]');
+      await replan(p);
       assert.match(await text(p, '#planReplaces'), /和目前的行程一樣/);
       await p.click('#planApply');
       assert.match(await p.locator('#toast').textContent(), /和剛才一樣/);
       // a range set by hand is kept, with a way back
-      await p.click('[data-tool=plan]');
+      await replan(p);
       await p.click('#planMoreBtn');
       await p.$eval('#planRadiusSlider', el => { el.value = el.min; el.dispatchEvent(new Event('input', { bubbles: true })); });
       const narrow = await text(p, '#planPreview');
@@ -857,7 +861,7 @@ test('browser', opts, async s => {
     s.test('where there is little to add, a planned trip gives whole days to its stops', async t => {
       // Uluru: Kings Canyon, Alice Springs and Coober Pedy are all that is in reach, so a five-day loop has days to spare.
       const p = await open(t, { state: { origin: 'uluru', selected: ['uluru'], started: true, group: 'OC', states: [] } });
-      await p.click('[data-tool=plan]');
+      await replan(p);
       await p.$eval('#planDaysSlider', el => { el.value = 5; el.dispatchEvent(new Event('input', { bubbles: true })); });
       await p.click('#planApply');
       assert.match(await text(p, '#dayList'), /玩一天，不開長途/);
@@ -1046,7 +1050,7 @@ test('browser', opts, async s => {
       await p.waitForFunction(() => document.getElementById('zoomLevel').textContent === '6');
       await p.click('#resetBtn');
       assert.equal(await p.locator('#recentSelect option').count(), 2, 'an empty map is not a route');
-      await p.click('#tripTools [data-tool=plan]');
+      await replan(p);
       assert.equal(await p.inputValue('#planDaysSlider'), '5');
       await p.click('#planDialog [data-close]');
       await p.selectOption('#recentSelect', '0');
@@ -1248,7 +1252,7 @@ test('browser', opts, async s => {
       const p = await open(t, { state: { lang: 'zh-CN', origin: 'beijing', selected: ['beijing'], states: [] } });
       const saved = () => p.evaluate(() => JSON.parse(localStorage.sjrt01_state)), rows = box => p.locator(`${box} [data-way]`);
       const pressed = box => p.locator(`${box} [aria-pressed=true]`).evaluateAll(els => els.map(e => e.dataset.way));
-      await p.click('[data-tool=plan]');
+      await replan(p);
       await rows('#planWays').first().waitFor();
       const n = await rows('#planWays').count();
       assert.ok(n >= 6, `${n} routes`);
@@ -1426,7 +1430,7 @@ test('browser', opts, async s => {
         assert.equal(await page.locator('.langs a').count(), 8);
       }
       const p = await open(t, { state: { lang: 'fr-FR' } });
-      await p.locator('#tripTools .wide').first().click();
+      await replan(p);
       await p.click('[data-field=planTour]');
       await p.click('#originRegions [data-region=EU]');
       const rows = await p.$$eval('#originBody [data-tour]', all => all.map(e => [e.dataset.tour, e.querySelector('b').textContent, ...[...e.querySelectorAll('small')].at(-1).innerText.match(/[\d\s\u202f]+km|\d+ lieux/g) || []]));
@@ -2016,7 +2020,6 @@ test('browser', opts, async s => {
       assert.equal(await text(p, '#news'), '其餘資料載入中…');
       // A plan waits for the roads instead of giving figures without them.
       await p.click('[data-tool="plan"]');
-      await p.click('[data-field="planOrigin"]');
       await p.fill('#originSearch', '西雅圖');
       await p.locator('#originBody [data-origin="seattle"]').first().click();
       assert.match(await text(p, '#planSummary'), /資料載入中/);
@@ -2374,6 +2377,79 @@ test('browser', opts, async s => {
         assert.equal(await p.locator('#pickPlace [data-origin]').first().getAttribute('data-origin'), 'beijing');
       };
       await same();
+    }),
+    s.test('a new trip asks for its start again, and the trip on the map stays until the new one is taken', async t => {
+      const p = await open(t, { state: { end: 'hoover', recent: ['la', 'seattle'] }, geo: { latitude: 48.8584, longitude: 2.2945, accuracy: 60 } });
+      const value = f => text(p, `[data-field=${f}] b`), saved = () => p.evaluate(() => { const { origin, end, selected } = JSON.parse(localStorage.sjrt01_state); return [origin, end, selected.length]; }), was = await saved();
+      await p.click('[data-tool=plan]');
+      assert.equal(await p.isVisible('#originDialog'), true);
+      assert.equal(await p.locator('[data-from]').count(), 2);
+      assert.match(await text(p, '[data-again]'), /^調整目前的行程\s*洛杉磯 \/ \d+ 天$/);
+      // Put aside, nothing of the last trip is in the plan, and it is still on the map.
+      await p.keyboard.press('Escape');
+      assert.deepEqual([await value('planOrigin'), await value('planEnd')], ['請選擇', '回到起點']);
+      assert.ok(await p.isDisabled('#planApply'));
+      await p.click('#planDialog [data-close]');
+      assert.deepEqual(await saved(), was);
+      // Where the visitor is becomes the start, with nothing else carried over.
+      await p.click('[data-tool=plan]');
+      await p.click('[data-from=me]');
+      await p.click('#pickPlace [data-origin=paris]');
+      assert.deepEqual([await value('planOrigin'), await value('planEnd'), await value('planTour')], ['巴黎', '回到起點', '挑一條']);
+      assert.deepEqual(await saved(), was);
+      await p.click('#planApply');
+      assert.deepEqual((await saved()).slice(0, 2), ['paris', '']);
+      // The trip on the map can be changed instead: all of it is there.
+      await p.selectOption('#recentSelect', '0');
+      await p.click('[data-tool=plan]');
+      await p.click('[data-again]');
+      assert.equal(await p.isVisible('#originDialog'), false);
+      assert.deepEqual([await value('planOrigin'), await value('planEnd')], ['洛杉磯', '胡佛水壩']);
+    }),
+    s.test('on a phone a tap and a second touch zoom the map with one finger, and a tap on a dot still opens its card', async t => {
+      const p = await open(t, { phone: true, state: { origin: '', selected: [], started: true } }), cdp = await p.context().newCDPSession(p);
+      const touch = (type, x, y) => cdp.send('Input.dispatchTouchEvent', { type, touchPoints: x === undefined ? [] : [{ x, y }] });
+      const zoom = () => text(p, '#zoomLevel').then(Number), rest = () => p.waitForTimeout(450);
+      const dot = id => p.locator(`#leafletMap .dot[data-stop=${id}]`).evaluate(e => { const b = e.getBoundingClientRect(); return [b.x + b.width / 2, b.y + b.height / 2]; });
+      const pull = async (x, y, by) => {
+        await p.touchscreen.tap(x, y);
+        await touch('touchStart', x, y);
+        for (let i = 1; i <= 8; i++) { await touch('touchMove', x, y + by * i / 8); await p.waitForTimeout(16); }
+        await touch('touchEnd');
+        await rest();
+      };
+      const z = await zoom(), [x, y] = await dot('denver');
+      // Down brings the map nearer, and the place under the finger stays under it.
+      await pull(x, y, 170);
+      assert.equal(await zoom(), z + 2);
+      assert.equal(await p.isHidden('#card'), true, 'the first tap opened no card');
+      const now = await dot('denver');
+      assert.ok(Math.hypot(now[0] - x, now[1] - y) < 4, `${now} ${x},${y}`);
+      await pull(x, y, -90);
+      assert.equal(await zoom(), z + 1);
+      await pull(x, y, -35); // a short pull is one step
+      assert.equal(await zoom(), z);
+      // Two short taps are one step nearer.
+      await p.touchscreen.tap(x, y);
+      await p.touchscreen.tap(x, y);
+      await rest();
+      assert.equal(await zoom(), z + 1);
+      // Slow taps are two taps, and a finger that only moves the map does not zoom it.
+      await p.touchscreen.tap(60, 420);
+      await p.waitForTimeout(500);
+      await p.touchscreen.tap(60, 420);
+      await rest();
+      if (await p.isVisible('#card')) await p.click('#card .x');
+      await touch('touchStart', 150, 300);
+      for (let i = 1; i <= 6; i++) await touch('touchMove', 150 + 15 * i, 300);
+      await touch('touchEnd');
+      await rest();
+      assert.equal(await zoom(), z + 1);
+      const [a, b] = await dot('denver');
+      assert.ok(a - x > 50, 'the map was moved');
+      await p.touchscreen.tap(a, b);
+      await p.waitForSelector('#card:not([hidden])');
+      assert.match(await text(p, '#cardTitle'), /丹佛/);
     }),
     s.test('the address without https leads on, with the trips saved there and without a key', async t => {
       const p = await visitor(t, null, { serviceWorkers: 'block' }), old = 'http://roadtripbutler.com/', now = 'https://roadtripbutler.com/';
