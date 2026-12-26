@@ -220,7 +220,7 @@ npm run test:e2e
 - [WebKit 2020 年的說明](https://webkit.org/blog/10218/full-third-party-cookie-blocking-and-more/)：Safari 使用滿七天、期間沒碰過的網站，存的東西會清掉，行程也在內；加入主畫面的不受影響。之後規則可能改過，所以介面只說「可能」。
 - 只在 Chromium 測過，Safari 和 Firefox 沒有。
 - 瀏覽器開了節省流量時不另外存。
-- 離線需要 https。從 `http://roadtripbutler.com` 進來的人會轉到 https，存在舊網址的行程和設定一起帶過去，Google 金鑰不帶。新網址已經有行程時不覆蓋；內容含有可能被當成網頁程式的字元時整份不收，因為這種連結誰都寫得出來。
+- 離線需要 https。Cloudflare 的「Always Use HTTPS」從 2026-12-26 起打開，`http://` 會直接轉到 https，所以**以前存在 `http://` 底下的行程不會跟過來**；資料還在那個瀏覽器裡，把開關關掉，再從 `http://roadtripbutler.com` 進來一次就會搬。開關關著時，網頁自己也會轉到 https，並把行程和設定一起帶過去，Google 金鑰不帶。新網址已經有行程時不覆蓋；內容含有可能被當成網頁程式的字元時整份不收，因為這種連結誰都寫得出來。
 
 ## 讓 Google 找得到
 
