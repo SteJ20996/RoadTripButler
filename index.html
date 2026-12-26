@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="version" content="68922398c32d">
+<meta name="version" content="9100c65de8fd">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>RoadTrip Butler: Free Road Trip Planner and Map</title>
 <meta name="description" content="Free road trip planner: choose a start, an end, and the number of days to get each day’s route, driving time, and overnight stop. 168 suggested trips worldwide, RV campgrounds, park entrances, and city safety zones.">
@@ -996,6 +996,20 @@ legend { font-weight: 700; font-size: 16px; padding: 0; margin-bottom: 8px; }
 .social small { display: block; color: var(--muted); font-weight: 400; font-size: 13px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .tags { display: flex; flex-wrap: wrap; gap: 2px 12px; margin-top: 8px; font-size: 13.5px; }
 #card .hint { margin-top: 14px; }
+.report { margin-top: 16px; }
+.report summary { display: inline-flex; align-items: center; padding: 8px 12px; border: 1px solid var(--line); border-radius: 9px; font-size: 14px; font-weight: 600; cursor: pointer; }
+.report summary::after { margin-inline: 10px 2px; translate: 0 -2px; }
+.report[open] summary::after { translate: 0 2px; }
+.report form { display: grid; gap: 12px; margin-top: 12px; }
+.report label { display: grid; gap: 4px; font-weight: 650; font-size: 14px; }
+/* 16 pixels: below that an iPhone zooms the whole page in when the box is tapped */
+.report :is(select, textarea, input) { width: 100%; padding-block: 10px; border: 1px solid var(--line); border-radius: 9px; background-color: var(--bg); color: var(--ink); font: 16px/1.4 inherit; font-family: inherit; font-weight: 400; }
+.report :is(textarea, input) { padding-inline: 10px; }
+.report textarea { resize: vertical; }
+.report input.sr { width: 1px; padding: 0; border: 0; }
+.report small { color: var(--muted); font-size: 13px; }
+.report [role=status] { font-weight: 600; }
+.report [role=status]:empty { display: none; }
 .body.hop > p + p { margin-top: 10px; }
 .body.hop > p.hint { margin: 0; }
 .nb { white-space: nowrap; }
@@ -4477,6 +4491,27 @@ const STRINGS = {
   makeLoop: ['改成環線', 'Make it a loop', '순환으로 변경', '周遊に変える', 'Faire une boucle', 'Hacer un circuito', 'Voltar à partida', 'اجعلها جولة دائرية'],
   isOrigin: ['目前的起點', 'Current start', '현재 출발지', '現在の出発地', 'Départ actuel', 'Salida actual', 'Partida atual', 'البداية الحالية'],
   close: ['關閉', 'Close', '닫기', '閉じる', 'Fermer', 'Cerrar', 'Fechar', 'إغلاق'],
+  report: ['回報錯誤', 'Report an error', '오류 신고', '間違いを報告', 'Signaler une erreur', 'Informar un error', 'Informar um erro', 'الإبلاغ عن خطأ'],
+  reportIntro: ['票價、時間或位置不對？告訴我們，查證後會更正。', 'A price, a time or a place is wrong? Tell us, and we will check it and correct it.', '요금, 시간, 위치가 틀렸나요? 알려 주시면 확인한 뒤 고치겠습니다.', '料金、時間、場所が違いますか？お知らせいただければ、確認して直します。', 'Un prix, un horaire ou un lieu est faux ? Dites-le-nous : nous vérifierons et corrigerons.', '¿Hay un precio, un horario o un lugar equivocado? Avísanos: lo revisaremos y corregiremos.', 'Um preço, um horário ou um lugar está errado? Avise: vamos conferir e corrigir.', 'هل السعر أو الوقت أو الموقع غير صحيح؟ أخبرنا وسنتحقق ونصحّحه.'],
+  reportAbout: ['哪裡不對', 'What is wrong', '무엇이 틀렸나요', 'どこが違いますか', 'Ce qui est faux', 'Qué está mal', 'O que está errado', 'ما الخطأ'],
+  reportPick: ['請選擇', 'Choose one', '선택하세요', '選んでください', 'Choisir', 'Elige', 'Escolha', 'اختر'],
+  report_price: ['票價或費用', 'Price or fee', '요금', '料金', 'Prix ou frais', 'Precio o tarifa', 'Preço ou taxa', 'السعر أو الرسوم'],
+  report_hours: ['開放時間或季節', 'Opening hours or season', '운영 시간이나 시기', '営業時間や時期', 'Horaires ou saison', 'Horario o temporada', 'Horário ou temporada', 'أوقات العمل أو الموسم'],
+  report_place: ['地圖上的位置', 'Position on the map', '지도 위치', '地図上の位置', 'Position sur la carte', 'Ubicación en el mapa', 'Posição no mapa', 'الموقع على الخريطة'],
+  report_closed: ['已經關閉或停業', 'Closed for good', '폐쇄 또는 폐업', '閉鎖・閉業している', 'Fermé définitivement', 'Cerró para siempre', 'Fechou de vez', 'مغلق نهائيًا'],
+  report_drive: ['開車、停車或道路', 'Driving, parking or roads', '운전, 주차, 도로', '運転・駐車・道路', 'Conduite, stationnement ou routes', 'Manejo, estacionamiento o caminos', 'Direção, estacionamento ou estradas', 'القيادة أو المواقف أو الطرق'],
+  report_text: ['說明文字或翻譯', 'Description or translation', '설명이나 번역', '説明文や翻訳', 'Texte ou traduction', 'Texto o traducción', 'Texto ou tradução', 'الوصف أو الترجمة'],
+  report_other: ['其他', 'Something else', '기타', 'その他', 'Autre chose', 'Otra cosa', 'Outra coisa', 'شيء آخر'],
+  reportMessage: ['正確的是什麼', 'What is right', '올바른 내용', '正しい内容', 'Ce qui est juste', 'Qué es lo correcto', 'O que é o certo', 'ما الصحيح'],
+  reportSource: ['怎麼知道的（選填）', 'How you know (optional)', '어떻게 아셨나요 (선택)', 'どこで知りましたか（任意）', 'Comment le savez-vous (facultatif)', 'Cómo lo sabes (opcional)', 'Como você sabe (opcional)', 'كيف عرفت ذلك (اختياري)'],
+  reportSourceHint: ['官網網址，或「上週去過」', 'An official page, or “I was there last week”', '공식 페이지 주소나 “지난주에 다녀옴”', '公式ページのURL、または「先週行った」', 'Une page officielle, ou « j’y étais la semaine dernière »', 'Una página oficial, o “fui la semana pasada”', 'Uma página oficial, ou “estive lá semana passada”', 'صفحة رسمية، أو «كنت هناك الأسبوع الماضي»'],
+  reportPrivacy: ['不用帳號。會送出卡片名稱、你寫的內容、介面語言和網站版本，請不要寫個人資料。', 'No account needed. This sends the name of the card, what you write, your interface language and the site version. Please leave out personal details.', '계정이 필요 없습니다. 카드 이름, 작성한 내용, 화면 언어, 사이트 버전이 전송됩니다. 개인정보는 적지 마세요.', 'アカウントは不要です。カード名、書いた内容、表示言語、サイトのバージョンを送ります。個人情報は書かないでください。', 'Sans compte. Sont envoyés : le nom de la fiche, votre texte, la langue de l’interface et la version du site. N’y mettez pas de données personnelles.', 'Sin cuenta. Se envían el nombre de la ficha, lo que escribas, el idioma de la interfaz y la versión del sitio. No incluyas datos personales.', 'Sem conta. São enviados o nome da ficha, o que você escrever, o idioma da interface e a versão do site. Não inclua dados pessoais.', 'لا حاجة إلى حساب. يُرسَل اسم البطاقة وما تكتبه ولغة الواجهة وإصدار الموقع. من فضلك لا تكتب بيانات شخصية.'],
+  reportSend: ['送出', 'Send', '보내기', '送信', 'Envoyer', 'Enviar', 'Enviar', 'إرسال'],
+  reportSending: ['送出中…', 'Sending…', '보내는 중…', '送信中…', 'Envoi…', 'Enviando…', 'Enviando…', 'جارٍ الإرسال…'],
+  reportMissing: ['請選一項，並寫下正確的內容。', 'Choose what is wrong and write what is right.', '항목을 고르고 올바른 내용을 적어 주세요.', '項目を選び、正しい内容を書いてください。', 'Choisissez ce qui est faux et écrivez ce qui est juste.', 'Elige qué está mal y escribe lo correcto.', 'Escolha o que está errado e escreva o certo.', 'اختر موضع الخطأ واكتب الصحيح.'],
+  reportThanks: ['收到了，謝謝！我們會查證。', 'Thank you, it has arrived. We will check it.', '잘 받았습니다. 감사합니다! 확인하겠습니다.', '受け取りました。ありがとうございます。確認します。', 'Merci, c’est bien arrivé. Nous allons vérifier.', '¡Gracias, ya llegó! Lo revisaremos.', 'Obrigado, chegou! Vamos conferir.', 'شكرًا، وصلنا بلاغك وسنتحقق منه.'],
+  reportFailed: ['沒有送出。寫的內容還在，請檢查網路後再試一次。', 'It was not sent. What you wrote is still here: check your connection and try again.', '보내지 못했습니다. 쓴 내용은 그대로 있으니 인터넷 연결을 확인하고 다시 시도하세요.', '送信できませんでした。書いた内容は残っています。接続を確認して、もう一度お試しください。', 'L’envoi a échoué. Votre texte est toujours là : vérifiez la connexion et réessayez.', 'No se envió. Lo que escribiste sigue aquí: revisa tu conexión e inténtalo de nuevo.', 'Não foi enviado. O que você escreveu continua aqui: confira a conexão e tente de novo.', 'لم يُرسَل البلاغ. ما كتبته ما زال هنا: تحقق من الاتصال وحاول مجددًا.'],
+  reportBusy: ['現在回報太多，暫時收不下。寫的內容還在，請晚點再試。', 'Too many reports right now. What you wrote is still here: please try again later.', '지금은 신고가 너무 많습니다. 쓴 내용은 그대로 있으니 나중에 다시 시도하세요.', '現在、報告が多すぎて受け付けられません。書いた内容は残っています。後でもう一度お試しください。', 'Trop de signalements en ce moment. Votre texte est toujours là : réessayez plus tard.', 'Hay demasiados reportes en este momento. Lo que escribiste sigue aquí: inténtalo más tarde.', 'Há relatos demais agora. O que você escreveu continua aqui: tente mais tarde.', 'البلاغات كثيرة الآن. ما كتبته ما زال هنا: حاول لاحقًا.'],
   back: ['返回 {name}', 'Back to {name}', '{name}(으)로 돌아가기', '{name} に戻る', 'Retour à {name}', 'Volver a {name}', 'Voltar para {name}', 'العودة إلى {name}'],
 
   engineEsri: ['Esri 預覽', 'Esri preview', 'Esri 미리보기', 'Esri プレビュー', 'Aperçu Esri', 'Vista Esri', 'Prévia com Esri', 'معاينة Esri'],
@@ -7374,15 +7409,55 @@ function markOpenStop() {
   for (const d of document.querySelectorAll('.dot.here')) d.classList.remove('here');
   if (state.card) for (const d of document.querySelectorAll(`.dot[data-stop="${CSS.escape(state.card.id)}"]`)) d.classList.add('here');
 }
+// A way to say that something on this card is wrong. It goes to src/worker.js, so it is only there on the site itself.
+const REPORT_ABOUT = ['price', 'hours', 'place', 'closed', 'drive', 'text', 'other']; // as in src/worker.js
+function reportBox(key) {
+  const box = document.createElement('details');
+  box.className = 'report';
+  box.dataset.key = key;
+  box.innerHTML = `<summary>${esc(t('report'))}</summary><form novalidate>
+    <p>${esc(t('reportIntro'))}</p>
+    <label><span>${esc(t('reportAbout'))}</span><select name="about"><option value="">${esc(t('reportPick'))}</option>${REPORT_ABOUT.map(k => `<option value="${k}">${esc(t(`report_${k}`))}</option>`).join('')}</select></label>
+    <label><span>${esc(t('reportMessage'))}</span><textarea name="message" rows="3" maxlength="1000"></textarea></label>
+    <label><span>${esc(t('reportSource'))}</span><input name="source" type="text" maxlength="300" placeholder="${esc(t('reportSourceHint'))}"></label>
+    <input name="website" type="text" class="sr" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <small>${esc(t('reportPrivacy'))}</small>
+    <p role="status"></p>
+    <button type="submit" class="wide primary">${esc(t('reportSend'))}</button></form>`;
+  return box;
+}
+// In Chinese whatever the visitor's language, since that is what the data are kept in.
+function reportCard() {
+  const { id, sight, line, ride, hop } = state.card, sub = sight ? CITY_ATTRACTIONS[id].find(x => x.id === sight).name : line ? CRUISE.lines[line].name : ride != null || hop ? $('cardTitle').textContent : '';
+  return [`${POIS[id].zh} ${POIS[id].latinName}`, sub].filter(Boolean).join(' › ');
+}
+async function sendReport(form) {
+  const news = form.querySelector('[role=status]'), say = key => { news.textContent = t(key); }, x = Object.fromEntries(new FormData(form)), button = form.querySelector('button');
+  const missing = !x.about ? 'about' : !x.message.trim() ? 'message' : '';
+  if (missing) { say('reportMissing'); return form.elements[missing].focus(); }
+  button.disabled = true;
+  say('reportSending');
+  const body = JSON.stringify({ ...x, card: reportCard(), key: $('card').dataset.key, lang: state.lang, version: document.querySelector('meta[name=version]').content });
+  const status = await fetch('/api/report', { method: 'POST', headers: { 'content-type': 'application/json' }, body, signal: AbortSignal.timeout(15e3) }).then(r => r.status, () => 0);
+  button.disabled = false;
+  say(status === 201 ? 'reportThanks' : status === 429 ? 'reportBusy' : 'reportFailed');
+  if (status === 201) for (const el of [...form.children]) if (el !== news) el.remove();
+}
 function renderCard() {
   const c = state.card, el = $('card');
   markOpenStop();
   el.hidden = !c;
   if (!c) return;
-  const top = el.querySelector('.body')?.scrollTop || 0;
+  const top = el.querySelector('.body')?.scrollTop || 0, asked = el.querySelector('.report'), typing = asked?.contains(document.activeElement) ? document.activeElement : null;
   el.innerHTML = !here('cards') ? `${cardHead(nameOf(POIS[c.id]), esc(placeLine(POIS[c.id])))}<div class="body">${waiting('cards')}</div>` : c.sight ? sightCard(c.id, c.sight) : c.line ? lineCard(c.id, c.line) : c.ride != null ? rideCard(c.id, c.ride) : c.hop ? hopCard(c.id, c.hop) : isCampus(POIS[c.id]) ? campusCard(c.id) : isPort(POIS[c.id]) ? portCard(c.id) : poiCard(c.id);
   el.dataset.key = `${c.id}/${c.sight || c.line || c.ride || c.hop || ''}`;
   cardPrices(el.querySelector('.body'), c.id);
+  if (here('cards') && /^https?:$/.test(location.protocol)) {
+    // the weather or the exchange rates may arrive while someone is writing: the same box goes back in
+    const key = `${state.lang} ${el.dataset.key}`;
+    el.querySelector('.body').append(asked?.dataset.key === key ? asked : reportBox(key));
+    typing?.focus({ preventScroll: true });
+  }
   el.querySelector('.body').scrollTop = top;
 }
 let cardOpener = null;
@@ -8276,7 +8351,8 @@ on('card', 'click', e => {
   ({ close: closeCard, back: () => openCard(id), toggle: () => toggleStop(id), voyage: () => addVoyage(id, +b.dataset.trip), unvoyage: removeVoyage, origin: () => chooseOrigin(id), end: () => chooseEnd(id), loop: () => setEnd(''), fly: () => flyToCity(id), lots: () => flyToLots(id), park: () => flyToPark(id), drive: () => flyToDrive(id), date: showDate, sights: () => showSights(id),
     show: () => { const at = state.card.sight ? CITY_ATTRACTIONS[id].find(x => x.id === state.card.sight) : POIS[id]; goToPoint(at.lat, at.lon); } })[b.dataset.card]();
 });
-document.addEventListener('keydown', e => { if (e.key === 'Escape' && state.card && !document.querySelector('dialog[open]')) closeCard(); });
+on('card', 'submit', e => { e.preventDefault(); sendReport(e.target); });
+document.addEventListener('keydown', e => { if (e.key === 'Escape' && state.card && !document.querySelector('dialog[open]') && !e.target.closest?.('.report form')) closeCard(); });
 
 $('card').addEventListener('toggle', e => { // does not bubble, so listen on the way down
   const { section: key } = e.target.dataset;

@@ -3,9 +3,14 @@
   "name": "roadtripbutler",
   "compatibility_date": "2026-12-01",
   "assets": { "directory": "./" },
+  // Takes in what visitors report from a card. Requests for files never reach it.
+  "main": "src/worker.js",
+  "ratelimits": [{ "name": "LIMIT", "namespace_id": "1001", "simple": { "limit": 5, "period": 60 } }],
   // Connects the domain on deploy. The workers.dev address stays on for checking.
   "routes": [{ "pattern": "roadtripbutler.com", "custom_domain": true }],
   "workers_dev": true,
-  // Lets Cloudflare build a preview of each pull request. Empty is fine, but the preview command stops when it is missing.
-  "previews": {}
+  // Lets Cloudflare build a preview of each pull request. A preview takes over none of the settings above, so they are repeated.
+  "previews": {
+    "ratelimits": [{ "name": "LIMIT", "namespace_id": "1002", "simple": { "limit": 5, "period": 60 } }]
+  }
 }

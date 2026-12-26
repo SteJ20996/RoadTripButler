@@ -297,6 +297,20 @@ legend { font-weight: 700; font-size: 16px; padding: 0; margin-bottom: 8px; }
 .social small { display: block; color: var(--muted); font-weight: 400; font-size: 13px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .tags { display: flex; flex-wrap: wrap; gap: 2px 12px; margin-top: 8px; font-size: 13.5px; }
 #card .hint { margin-top: 14px; }
+.report { margin-top: 16px; }
+.report summary { display: inline-flex; align-items: center; padding: 8px 12px; border: 1px solid var(--line); border-radius: 9px; font-size: 14px; font-weight: 600; cursor: pointer; }
+.report summary::after { margin-inline: 10px 2px; translate: 0 -2px; }
+.report[open] summary::after { translate: 0 2px; }
+.report form { display: grid; gap: 12px; margin-top: 12px; }
+.report label { display: grid; gap: 4px; font-weight: 650; font-size: 14px; }
+/* 16 pixels: below that an iPhone zooms the whole page in when the box is tapped */
+.report :is(select, textarea, input) { width: 100%; padding-block: 10px; border: 1px solid var(--line); border-radius: 9px; background-color: var(--bg); color: var(--ink); font: 16px/1.4 inherit; font-family: inherit; font-weight: 400; }
+.report :is(textarea, input) { padding-inline: 10px; }
+.report textarea { resize: vertical; }
+.report input.sr { width: 1px; padding: 0; border: 0; }
+.report small { color: var(--muted); font-size: 13px; }
+.report [role=status] { font-weight: 600; }
+.report [role=status]:empty { display: none; }
 .body.hop > p + p { margin-top: 10px; }
 .body.hop > p.hint { margin: 0; }
 .nb { white-space: nowrap; }
