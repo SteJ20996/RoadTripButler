@@ -108,6 +108,7 @@ npm run test:e2e
 | `build.mjs` | 合併成單一 HTML |
 | `src/intro.js` | 程式載入前先執行：決定語言，顯示網站名稱和一句說明 |
 | `tools/pages.mjs` | 九種語言的搜尋頁、`sitemap.xml` 和 `robots.txt`，由 `build.mjs` 一起產生 |
+| `tools/route_pages.mjs` | 每條推薦路線一頁（英文、繁體、簡體），產生到 `en/`、`zh-hant/`、`zh-hans/` |
 | `tools/share.mjs` | 網站圖示（`favicon.png`、`icon-512.png`、`icon-mask-512.png`）和 `share/` 裡九張分享圖片；介面改樣子以後重跑（需要 Playwright） |
 | `wrangler.jsonc`、`.assetsignore` | Cloudflare 的發布設定：網域，以及只公開 `index.html`、九個語言頁、`sitemap.xml`、`robots.txt`、`sw.js`、`version.txt`、`manifest.webmanifest`、圖示和分享圖片 |
 
@@ -220,7 +221,9 @@ npm run test:e2e
 
 ## 讓 Google 找得到
 
-地圖只有一個網址，搜尋引擎卻要每種語言一個。所以 `node build.mjs` 會另外產生九個小頁面：
+地圖只有一個網址，搜尋引擎卻要每種語言、每個主題各一個。所以 `node build.mjs` 會另外產生九個語言頁，以及 504 個路線頁（見下方「每條路線一頁」）。
+
+九個語言頁：
 
 | 語言 | 網址 | 語言 | 網址 | 語言 | 網址 |
 |---|---|---|---|---|---|
@@ -229,7 +232,7 @@ npm run test:e2e
 | 英文 | `/en` | 法文 | `/fr` | 阿拉伯文 | `/ar` |
 
 - **每頁有自己的標題、說明和分享圖片**，只有「RoadTrip Butler」不變。簡體中文另外寫，因為搜尋用詞不同（自駕行程、自驾游）。
-- **每頁列出全部 168 條推薦路線**：名稱、天數、站名、適合月份、里程和開車時數。點一條，就用那個語言在地圖上打開（`/#go?lang=ja&tour=jp_hokkaido`）。數字由同一個規劃器算，日期固定在當季中間，所以和當天在地圖上看到的可能差一天。
+- **每頁列出全部 168 條推薦路線**：名稱、天數、站名、適合月份、里程和開車時數。英文和中文連到那條路線的說明頁，旁邊另有「在地圖上顯示」；其他語言點一下就直接在地圖上打開（`/#go?lang=ja&tour=jp_hokkaido`）。數字由同一個規劃器算，日期固定在當季中間，所以和當天在地圖上看到的可能差一天。
 - **九頁和首頁互相指向**（`hreflang`），首頁給九種以外的語言看，標題用英文，和「瀏覽器是其他語言時顯示英文」一致。
 - **首頁在程式載入前先顯示名稱和一句說明。** 網路快的人看不到，慢的人不會對著空白等。
 
@@ -242,7 +245,30 @@ npm run test:e2e
 - **不能保證排名。** Google 自己也說[沒有自動排到第一的秘訣，也不保證收錄](https://developers.google.com/search/docs/fundamentals/seo-starter-guide)，改動要幾小時到幾個月才看得到。搜「RoadTrip Butler」應該找得到，搜「road trip planner」這種大家都在搶的詞，新網站短期內很難排在前面。
 - **標題和說明可能被改寫。** Google [會參考好幾個來源決定標題](https://developers.google.com/search/docs/appearance/title-link)，說明常常改用頁面裡的文字。
 - **用詞沒有搜尋量的資料佐證**，是照各語言常見說法寫的。上線幾週後，Search Console 會列出大家實際用什麼詞找到這裡，再照著改。
-- **沒有替每個城市各做一頁。** 大量內容相近、只為了接搜尋的頁面，Google [當成垃圾內容處理](https://developers.google.com/search/docs/essentials/spam-policies)。
+- **沒有替每個城市各做一頁。** 大量內容相近、只為了接搜尋的頁面，Google [當成垃圾內容處理](https://developers.google.com/search/docs/essentials/spam-policies)。路線頁為什麼不一樣，見下一節。
+- **2026-12-26 用搜尋工具查網域名稱，找不到任何一頁。** 那個工具不是 Google，所以只能當線索；有沒有收錄，要看 Search Console。
+
+### 每條路線一頁
+
+有人會搜「北海道自駕 8 天」，不會搜我們的名字。以前這種搜尋沒有一頁可以給他看：路線在語言頁上只有一行，完整內容又在 Google 讀不完的地圖裡。現在 168 條推薦路線各有一頁，例如 [`/en/jp-hokkaido`](https://roadtripbutler.com/en/jp-hokkaido)、[`/zh-hant/jp-hokkaido`](https://roadtripbutler.com/zh-hant/jp-hokkaido)。
+
+- **內容：** 每天從哪裡開到哪裡、里程和時間；每一站的簡介、建議停留、開放時間、封閉與限制、預約、實際情況；最多五個景點；外交部警示與臨時公告；出處和查證日期；同一國的其他路線。全部來自地圖用的同一份資料，不另外寫，所以不會兩邊說法不同。
+- **路線圖是線條加編號，沒有底圖。** 底圖的圖磚不能存進網頁裡再散布。站太近時編號會推開一點，所以位置是示意。
+- **停留時間和行程有落差時會寫出來。** 例如札幌與北海道建議至少 4 天，行程只排 4 小時，頁面會說明要加天數。
+- **只有英文、繁體和簡體中文。** 說明文字只有這兩種語言，其他語言做出來會是一頁英文套上翻譯過的標題。
+- **由 `tools/route_pages.mjs` 產生**，放在 `en/`、`zh-hant/`、`zh-hans/`，網址用路線代號，改名稱不會換網址。刪掉路線時，舊的檔案要自己刪，測試會提醒。
+
+**這樣算不算大量產生的內容？** 界線不清楚，這是我們的判斷。Google 的[垃圾內容政策](https://developers.google.com/search/docs/essentials/spam-policies)針對的是「主要為了操縱排名、對使用者沒有幫助」的大量頁面，不論怎麼產生；門頁的例子則是「把人導向網站真正有用的部分」。政策沒有提到從查證過的資料庫產生行程頁這種情況，也沒說幾頁算多。我們的理由是：每頁單獨讀就能照著走，不必打開地圖；內容有出處；從語言頁按洲和國家一層層找得到。不利的地方也有：版型相同，常見的站（例如拉斯維加斯）在幾條路線裡重複出現，英文是 AI 翻譯而且沒有校對（頁面上會寫明；Google 的[內容指引](https://developers.google.com/search/docs/fundamentals/creating-helpful-content)建議交代內容怎麼做出來的）。所以先只做路線，不做城市和景點。上線一兩個月後看 Search Console：如果多數路線頁停在「已檢索，目前未建立索引」，就該刪減而不是再加。
+
+**`sitemap.xml` 沒有寫更新日期。** Google [只在日期一直準確時才參考 `lastmod`](https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap)，而建置時分不出內容改了還是版型改了；寫錯比不寫糟。它也不看 `priority` 和 `changefreq`。
+
+**只有網站主人能做的：**
+
+1. 到 [Search Console](https://search.google.com/search-console) 新增「網域」資源 `roadtripbutler.com`，用 DNS 驗證（網域在 Cloudflare，加一筆 TXT 記錄）。網域資源[只能用 DNS 驗證](https://support.google.com/webmasters/answer/9008080)。
+2. 在「Sitemap」提交 `https://roadtripbutler.com/sitemap.xml`。
+3. 用「網址審查」替首頁、`/en`、`/zh-hans`、`/zh-hant` 按「要求建立索引」。單一網址[有配額，重複按不會更快，要幾天到幾週](https://developers.google.com/search/docs/crawling-indexing/ask-google-to-recrawl)。
+4. 讓別的網站連過來。新網域沒有任何外部連結時，Google 沒有理由常來；上面的官方文件都沒有給出要多少連結的數字。
+5. 在 Cloudflare 打開「Always Use HTTPS」，並讓 `www.roadtripbutler.com` 轉到不含 www 的網址：2026-12-26 查，`www` 沒有 DNS 記錄，打進去是錯誤頁。
 
 ## 分層顯示
 

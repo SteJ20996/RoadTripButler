@@ -1,4 +1,4 @@
-# Publish only the app, a page per language for search engines, and their pictures. Everything else stays in the repository.
+# Publish only the app, a page per language and per suggested route for search engines, and their pictures. Everything else stays in the repository.
 *
 !index.html
 !zh-hant.html
@@ -18,5 +18,11 @@
 !manifest.webmanifest
 !sw.js
 !version.txt
+!en/
+!en/*.html
+!zh-hant/
+!zh-hant/*.html
+!zh-hans/
+!zh-hans/*.html
 !share/
 !share/*.jpg

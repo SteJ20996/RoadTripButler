@@ -1,12 +1,13 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { existsSync, readFileSync } from 'node:fs';
+import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { addStops, addAreas, addCampuses, addPorts, addRoads, addSights, markMedia, movePins } from '../tools/add_stops.mjs';
 import { readTickets } from '../tools/costs.mjs';
 import { ferriesFor } from '../tools/ferries.mjs';
 import { lodgingFor, readLodging } from '../tools/lodging.mjs';
 import { cardTexts, pageData, readEnglish, HAN } from '../tools/english.mjs';
-import { PAGES, SITE, TEXTS } from '../tools/pages.mjs';
+import { PAGES, ROUTE_PAGES, SITE, TEXTS } from '../tools/pages.mjs';
+import { slugOf } from '../tools/route_pages.mjs';
 import { addWinter } from '../tools/winter.mjs';
 import { setZooms, setSightZooms, pixelsApart, gap, FIRST, SMALL_FROM, LAST, APART, CLOSE, WELL_KNOWN } from '../tools/zoom_from.mjs';
 const read = p => readFileSync(new URL('../' + p, import.meta.url), 'utf8');
@@ -1983,10 +1984,50 @@ test('each language has a page of its own for search engines, and they all point
   assert.equal(descs.size, PAGES.length);
   assert.ok(Buffer.byteLength(app.slice(0, app.indexOf('<div id="app">'))) < 1e6, 'the app says what it is within the part Googlebot reads');
   assert.equal(JSON.parse(one(app, /<script type="application\/ld\+json">(.+?)<\/script>/g)).name, 'RoadTrip Butler');
-  assert.deepEqual([...read('sitemap.xml').matchAll(/<loc>([^<]+)</g)].map(m => m[1]), [`${SITE}/`, ...PAGES.map(p => `${SITE}/${p.path}`)]);
+  assert.deepEqual([...read('sitemap.xml').matchAll(/<loc>([^<]+)</g)].map(m => m[1]), [`${SITE}/`, ...PAGES.map(p => `${SITE}/${p.path}`), ...ROUTE_PAGES.flatMap(p => core.TOURS.map(x => `${SITE}/${p.path}/${slugOf(x.id)}`))]);
   assert.ok(read('robots.txt').includes(`Sitemap: ${SITE}/sitemap.xml`) && !read('robots.txt').includes('Disallow'));
   assert.deepEqual(Object.keys(TEXTS).sort(), Object.keys(text.LANG_COL).sort());
-  assert.deepEqual(open.filter(f => !/^share\//.test(f)).sort(), ['index.html', 'version.txt', 'sw.js', 'manifest.webmanifest', 'icon-512.png', 'icon-mask-512.png', 'sitemap.xml', 'robots.txt', 'favicon.png', ...PAGES.map(p => `${p.path}.html`)].sort(), 'nothing else is published');
+  assert.deepEqual(open.filter(f => !/^(share|en|zh-hans|zh-hant)\//.test(f)).sort(), ['index.html', 'version.txt', 'sw.js', 'manifest.webmanifest', 'icon-512.png', 'icon-mask-512.png', 'sitemap.xml', 'robots.txt', 'favicon.png', ...PAGES.map(p => `${p.path}.html`)].sort(), 'nothing else is published');
+});
+
+test('each suggested route has a page of its own in English and Chinese that can stand alone', () => {
+  const titles = new Set(), descs = new Set(), stripped = s => s.replace(/<(style|script|svg)[\s\S]*?<\/\1>/g, '').replace(/<[^>]+>/g, ' ').replace(/&quot;/g, '"').replace(/&amp;/g, '&');
+  const traditional = [...JSON.parse(read('data/t2s_chars.json')).from].filter(c => !'乾著'.includes(c));
+  assert.deepEqual(ROUTE_PAGES.map(p => p.path).sort(), ['en', 'zh-hans', 'zh-hant']); // the languages the texts exist in
+  const ignore = read('.assetsignore').split('\n');
+  for (const page of ROUTE_PAGES) {
+    const { path, lang } = page, list = read(`${path}.html`);
+    assert.ok(ignore.includes(`!${path}/`) && ignore.includes(`!${path}/*.html`), `${path}/ is published`);
+    assert.deepEqual(readdirSync(new URL(`../${path}/`, import.meta.url)).sort(), core.TOURS.map(x => `${slugOf(x.id)}.html`).sort(), 'no page is left over from a route that is gone');
+    for (const x of core.TOURS) {
+      const slug = slugOf(x.id), url = `/${path}/${slug}`, html = read(`${path}/${slug}.html`), body = html.slice(html.indexOf('<body>')), words = stripped(body);
+      const title = html.match(/<title>([^<]+)</)[1], desc = html.match(/<meta name="description" content="([^"]+)">/)[1];
+      assert.ok(list.includes(`<a href="${url}">`), `${url} is linked from the list`);
+      assert.ok(html.includes(`<link rel="canonical" href="${SITE}${url}">`));
+      assert.deepEqual([...html.matchAll(/hreflang="([^"]+)" href="https:\/\/roadtripbutler\.com([^"]+)"/g)].map(m => m.slice(1)), [...ROUTE_PAGES.map(p => [p.tag, `/${p.path}/${slug}`]), ['x-default', `/en/${slug}`]], url);
+      titles.add(title); descs.add(desc);
+      assert.ok(!/undefined|NaN|\[object|\{\w+\}|SJRT/.test(words + title + desc), url);
+      assert.ok(Buffer.byteLength(html) < 3e5 && words.length > 900, `${url} has something to say`);
+      assert.ok(body.includes(`href="/#go?lang=${lang}&amp;tour=${x.id}"`), 'and opens its route on the map');
+      const ids = [...body.matchAll(/ id="([^"]+)"/g)].map(m => m[1]);
+      assert.deepEqual([...ids].sort(), [...new Set(x.stops)].sort(), `${url}: every stop once`);
+      for (const [, id] of body.matchAll(/href="#([^"]+)"/g)) assert.ok(ids.includes(id), `${url}#${id}`);
+      for (const [, to] of body.matchAll(/href="\/([\w-]+\/[\w-]+)"/g)) assert.ok(existsSync(new URL(`../${to}.html`, import.meta.url)), to);
+      assert.equal((body.match(/<h1/g) || []).length, 1);
+      // Chinese in English pages is only what stands on a sign or in an app, in quotation marks, or a stop's own name.
+      if (lang === 'en') assert.ok(!/[\u3400-\u9fff]/.test(stripped(body.replace(/<h3>.*?<\/h3>|<nav class="langs">.*?<\/nav>/g, '')).replace(/"[^"]*"/g, '')), `${url}: ${stripped(body.replace(/<h3>.*?<\/h3>|<nav class="langs">.*?<\/nav>/g, '')).replace(/"[^"]*"/g, '').match(/.{0,30}[\u3400-\u9fff]+.{0,20}/)?.[0]}`);
+      if (lang === 'zh-CN') assert.ok(!traditional.some(c => body.replace(/<nav class="langs">.*?<\/nav>/g, '').includes(c)), `${url}: only Simplified characters`);
+      const crumbs = JSON.parse(html.match(/<script type="application\/ld\+json">(.+?)<\/script>/)[1]).itemListElement;
+      assert.deepEqual(crumbs.map(c => c.position), [1, 2, 3]);
+      assert.equal(crumbs[2].item, SITE + url);
+    }
+  }
+  assert.equal(titles.size, ROUTE_PAGES.length * core.TOURS.length);
+  assert.equal(descs.size, titles.size);
+  // Flights are not counted as driving, and a route across the date line is drawn as one.
+  const pacific = read('en/oc-pacific.html');
+  assert.match(pacific, /about 3 hr, flights: 9, ferries: 1/);
+  assert.ok([...pacific.matchAll(/<circle cx="([\d.]+)"/g)].map(m => +m[1]).sort((a, b) => a - b).every((v, i, all) => !i || v - all[i - 1] < 200));
 });
 
 test('the page carries its data in the order they are needed, and says which version it is', () => {
