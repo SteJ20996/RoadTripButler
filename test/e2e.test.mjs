@@ -2073,6 +2073,45 @@ test('browser', opts, async s => {
       await p.selectOption('#langSelect', 'zh-CN');
       assert.doesNotMatch(await text(p, '#card'), /AI translated/);
     }),
+    s.test('rides, island flights, cruise ports and cruise lines are in English too, on their cards and in the text', async t => {
+      const han = /[\u3400-\u9fff]/, quoted = /[“"][^”"]*[”"]/g; // a sign to look for keeps its own script, in quotes
+      const left = s => s.split('\n').filter(l => han.test(l.replace(quoted, '')));
+      for (const [lang, own] of [['en', /AI translated these texts/], ['ar', /بالذكاء الاصطناعي/]]) {
+        const sentence = /[a-z]{3,} [a-z]+ [^\n]*\./;
+        const check = async (p, what) => {
+          await p.evaluate(() => document.querySelectorAll('#card details').forEach(d => { d.open = true; }));
+          const card = await text(p, '#card');
+          assert.deepEqual(left(card), [], `${lang}, ${what}`);
+          assert.match(card, own, `${lang}, ${what}`);
+          assert.match(card, sentence, `${lang}, ${what}`);
+        };
+        const written = async p => {
+          await p.click('#tripTools [data-tool=export]');
+          const out = await p.inputValue('#exportText');
+          assert.deepEqual(left(out).filter(l => !l.includes('#')), [], `${lang}, text`);
+          return out;
+        };
+        const p = await open(t, { state: { lang, started: true, origin: 'honolulu', selected: ['honolulu', 'maui'], states: [] } });
+        await p.locator('#dayList [data-hop]').first().click();
+        await check(p, 'island flight');
+        await p.click('#card [data-card=back]');
+        await p.locator('#card [data-ride="0"]').click();
+        await check(p, 'ride');
+        assert.match(await written(p), /HNL [→←] [\s\S]*Hawaiian Airlines/);
+        const q = await open(t, { state: { lang, started: true, origin: 'la', selected: ['la', 'sd'], states: [] } });
+        await q.click('#tab-places');
+        await q.fill('#placeSearch', 'Long Beach');
+        await q.locator('#placeList [data-open=port_longbeach]').first().click();
+        await check(q, 'port');
+        await q.locator('#card [data-line]').first().click();
+        await check(q, 'cruise line');
+        await q.click('#card [data-card=back]');
+        await q.locator('#card [data-card=voyage]').first().click();
+        await q.waitForSelector('#dayList [data-ship]');
+        assert.deepEqual(left(await text(q, '#dayList')), [], `${lang}, days`);
+        assert.match(await written(q), /Carnival/);
+      }
+    }),
     s.test('a reader of English waits for the English of the cards, not a reader of Chinese', async t => {
       const at = HTML.indexOf('<script type="application/json" id="data-english"'), go = [];
       const s = await serve(t, async r => { r.write(HTML.slice(0, at)); await new Promise(ok => go.push(ok)); r.end(HTML.slice(at)); });

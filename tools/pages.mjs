@@ -2,6 +2,7 @@
 // routes, each a link that opens it on the map. The app itself is one address in nine languages, and more bytes than
 // Googlebot reads of a page, so a search can find neither its words nor its other languages.
 import { LOGO_CSS } from './logo.mjs';
+import { ROUTE_LANGS, routePage, slugOf } from './route_pages.mjs';
 export const SITE = 'https://roadtripbutler.com';
 // address, language tag for browsers and Google, language of the app, its own name
 export const PAGES = [
@@ -14,17 +15,20 @@ export const TEXTS = {
   'zh-TW': {
     title: '自駕行程規劃：全球公路旅行路線與每日開車時間', head: '免費的|全球自駕|行程規劃',
     desc: '免費規劃自駕行程：選起點、終點和天數，就排出每天的路線、開車時間和過夜地點。附 {n} 條全球推薦路線、國家公園入口、露營車營地和城市治安分區，不用註冊。',
-    routes: '{n} 條推薦自駕路線', lead: '點一條就在地圖上打開，再改起點、天數和每天開車的時數。天數、里程和時數是估算，不含即時路況。', langs: '其他語言',
+    routes: '{n} 條推薦自駕路線', leadPages: '每條都有一頁說明：每天怎麼走、每站看什麼、哪裡封閉、哪些要先預約。按「在地圖上顯示」可以打開它，再改起點、天數和每天開車的時數。',
+    lead: '點一條就在地圖上打開，再改起點、天數和每天開車的時數。天數、里程和時數是估算，不含即時路況。', langs: '其他語言',
   },
   'zh-CN': {
     title: '自驾游路线规划：全球自驾路线与每日开车时间', head: '免费的|全球自驾游|路线规划',
     desc: '免费规划自驾游：选好起点、终点和天数，就排出每天的路线、开车时间和过夜地点。附 {n} 条全球推荐自驾路线、国家公园入口、房车营地和城市治安分区，不用注册。',
-    routes: '{n} 条推荐自驾路线', lead: '点一条就在地图上打开，再改起点、天数和每天开车的时数。天数、里程和时数是估算，不含实时路况。', langs: '其他语言',
+    routes: '{n} 条推荐自驾路线', leadPages: '每条都有一页说明：每天怎么走、每站看什么、哪里封闭、哪些要提前预约。点「在地图上显示」可以打开它，再改起点、天数和每天开车的时数。',
+    lead: '点一条就在地图上打开，再改起点、天数和每天开车的时数。天数、里程和时数是估算，不含实时路况。', langs: '其他语言',
   },
   en: {
     title: 'Free Road Trip Planner with Day-by-Day Routes', head: 'Free road trip planner for the whole world',
     desc: 'Free road trip planner: choose a start, an end, and the number of days to get each day’s route, driving time, and overnight stop. {n} suggested trips worldwide, RV campgrounds, park entrances, and city safety zones.',
-    routes: '{n} suggested road trips', lead: 'Select one to open it on the map, then change the start, the days, or the hours you drive. Days, distances, and driving times are estimates without live traffic.', langs: 'Other languages',
+    routes: '{n} suggested road trips', leadPages: 'Each has a page with every day of the drive, what to see at each stop, what is closed, and what to book first. Select “Show on map” to open it and change the start, the days, or the hours you drive.',
+    lead: 'Select one to open it on the map, then change the start, the days, or the hours you drive. Days, distances, and driving times are estimates without live traffic.', langs: 'Other languages',
   },
   ko: {
     title: '자동차 여행 코스 짜기, 날짜별 경로와 운전 시간', head: '전 세계 자동차 여행 코스를 무료로 계획하세요',
@@ -60,14 +64,16 @@ export const TEXTS = {
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
 const line = s => s.replaceAll('|', ''), breaks = s => esc(s).replaceAll('|', '<wbr>'); // where a heading may be broken
 export const titleOf = lang => `RoadTrip Butler${/^zh/.test(lang) ? ' ' : lang === 'ja' ? '：' : lang === 'fr-FR' ? ' : ' : ': '}${TEXTS[lang].title}`;
-const ALTERNATES = `${PAGES.map(p => `<link rel="alternate" hreflang="${p.tag}" href="${SITE}/${p.path}">`).join('\n')}\n<link rel="alternate" hreflang="x-default" href="${SITE}/">`;
+const alternates = (pages, tail, rest) => `${pages.map(p => `<link rel="alternate" hreflang="${p.tag}" href="${SITE}/${p.path}${tail}">`).join('\n')}\n<link rel="alternate" hreflang="x-default" href="${SITE}/${rest}">`;
+export const ROUTE_PAGES = PAGES.filter(p => ROUTE_LANGS.includes(p.lang)); // the languages with a page for each route
 // What every page says of itself in its head. An address of its own for the icon: Google shows none that is written into the page.
-export function headOf(page, n) {
-  const { path = '', lang, tag } = page, title = esc(page.title || titleOf(lang)), desc = esc(TEXTS[lang].desc.replace('{n}', n)), url = `${SITE}/${path}`;
+// slug: the page of one route.
+export function headOf(page, n, slug = '') {
+  const { path = '', lang, tag } = page, title = esc(page.title || titleOf(lang)), desc = esc(page.desc || TEXTS[lang].desc.replace('{n}', n)), tail = slug && `/${slug}`, url = `${SITE}/${path}${tail}`;
   return `<title>${title}</title>
 <meta name="description" content="${desc}">
 <link rel="canonical" href="${url}">
-${ALTERNATES}
+${slug ? alternates(ROUTE_PAGES, tail, `en${tail}`) : alternates(PAGES, '', '')}
 <link rel="icon" type="image/png" sizes="192x192" href="${SITE}/favicon.png">
 <link rel="apple-touch-icon" href="${SITE}/icon-mask-512.png">
 <meta property="og:type" content="website">
@@ -85,6 +91,7 @@ export const SITE_NAME = `<script type="application/ld+json">${JSON.stringify({ 
 // While the app loads, and wherever it cannot run: what this is, in every language, each a link to its page.
 export const introOf = n => `<div id="intro"><h1>RoadTrip Butler</h1><i></i>${PAGES.map(p => `<p lang="${p.tag}" data-lang="${p.lang}"${p.lang === 'ar' ? ' dir="rtl"' : ''}><a href="${SITE}/${p.path}">${esc(line(TEXTS[p.lang].head))}</a> ${esc(TEXTS[p.lang].desc.replace('{n}', n))}</p>`).join('')}</div>`;
 
+const NAME = /^(.*[\u2e80-\u9fff\uff00-\uffef])\s*([^\u2e80-\u9fff\uff00-\uffef]+)$/; // as src/app.js takes two names apart
 const STYLE = `
 :root { color-scheme: light dark; --bg: light-dark(#fff, #14171c); --sunk: light-dark(#f1f2f4, #1d2127); --ink: light-dark(#15181d, #eceef1); --muted: light-dark(#5a616b, #a3abb6); --line: light-dark(#dcdfe4, #333941); --act: light-dark(#173f8a, #9dbcff); --act-ink: light-dark(#fff, #0e1a33); }
 *, ::before, ::after { box-sizing: border-box; }
@@ -114,14 +121,16 @@ nav ul, .routes { margin: 0; padding: 0; list-style: none; }
 .routes small + small { color: var(--muted); }
 .routes small b { font-weight: 400; white-space: nowrap; }
 .routes small + small i { display: inline-block; width: 4px; height: 4px; margin-inline: 8px 4px; border-radius: 50%; background: currentColor; vertical-align: 3px; }
+.routes .map { font-weight: 400; margin-inline-start: 8px; white-space: nowrap; }
 .langs, .jump { display: flex; flex-wrap: wrap; gap: 6px 18px; }
 footer { margin-top: 44px; padding-block: 22px 40px; border-top: 1px solid var(--line); }
 footer p { margin: 0 0 14px; }
 `;
 
 // The pages by file name. text: STRINGS, PRESET_NAMES and LANG_COL of src/i18n.js; t2s: data/t2s_chars.json.
-export function makePages({ core, POIS, names, text, t2s }) {
-  const { STRINGS, PRESET_NAMES, LANG_COL } = text, chars = new Map([...t2s.from].map((c, i) => [c, [...t2s.to][i]]));
+// english: Chinese text → English, of data/english.txt.
+export function makePages({ core, data, names, text, t2s, english }) {
+  const { POIS } = data, { STRINGS, PRESET_NAMES, LANG_COL } = text, chars = new Map([...t2s.from].map((c, i) => [c, [...t2s.to][i]]));
   const plain = s => Array.from(s, c => chars.get(c) || c).join('').replace(/着(?=[名作称者])|(?<=[显原名巨编卓])着/g, '著').replace(/干(?=[坤隆陵州])/g, '乾').replace(/计画/g, '计划');
   const FIELD = { ko: 'ko', ja: 'ja', 'fr-FR': 'fr', 'es-MX': 'es', 'pt-BR': 'pt', ar: 'ar' };
   // Every route as it comes out on an ordinary day in the middle of its season, at the hours a day the app begins with.
@@ -129,11 +138,30 @@ export function makePages({ core, POIS, names, text, t2s }) {
     const m = x.months ? x.months[x.months.length >> 1] : 6, day = `2027-${String(m).padStart(2, '0')}-15`;
     const trip = core.wholeTrip({ origin: x.origin, end: x.end, idealHours: 6.5, limitHours: 9, originPlay: false, colorMode: 'day', reverse: false, startDate: '', today: day, departHour: 9, voyage: null }, x.stops, x.stops.length <= 8 ? 1 : 2);
     const sum = k => trip.days.reduce((s, d) => s + d[k], 0), legs = trip.days.flatMap(d => d.legs), by = kind => legs.filter(l => l.sea === kind).length;
-    return { ...x, days: trip.days.length, miles: sum('miles'), hours: Math.round(sum('driveHours')), flights: by('flight'), ferries: by('ferry'), lands: [...new Set(x.stops.map(id => core.countryOf(POIS[id])))],
+    return { ...x, trip, days: trip.days.length, miles: sum('miles'), hours: Math.round(sum('driveHours')), flights: by('flight'), ferries: by('ferry'), lands: [...new Set(x.stops.map(id => core.countryOf(POIS[id])))],
       // a short route names all its stops in order, a long one those worth it most
       shown: x.stops.length <= 12 ? [...new Set(trip.route)] : x.see };
   });
-  const files = {};
+  const files = {}, HAN = /[\u3400-\u9fff]/;
+  // The pages of the routes in one language, by file name.
+  function routePages(page, { t, cn, country, route, stop, unit, months, order }) {
+    const { lang, path } = page, en = lang === 'en', out = {};
+    const say = s => { if (!en) return cn(s); const e = HAN.test(s) ? english.get(s) : s; if (!e) throw new Error(`no English for: ${s}`); return e; };
+    say.title = (s, url) => !en ? cn(s) : HAN.test(s) || /[\u3040-\u30ff]/.test(s) ? new URL(url).host.replace(/^www\./, '') : s; // as pageName in src/app.js
+    const facts = {
+      sight: a => en ? a.name.match(NAME)?.[2] || say(a.name) : cn(a.name),
+      guide: s => en ? s.match(/[A-Za-zÀ-ž][^\u2e80-\u9fff\uff00-\uffef]*$/)?.[0] || say(s) : cn(s),
+      season: x => `${t('tourSeason', { m: months(x.months) }).replace(/^./, c => c.toUpperCase())}${en ? '. ' : '。'}${x.why.map(w => t(`why_${w}`)).join(en ? ' ' : '')}${x.driver ? `${en ? ' ' : ''}${t('tourDriver')}` : ''}`,
+      note: x => en ? x.note[1] : cn(x.note[0]),
+      langs: slug => ROUTE_PAGES.filter(p => p !== page).map(p => `<a href="/${p.path}/${slug}" hreflang="${p.tag}" lang="${p.tag}">${p.name}</a>`).join(' '),
+    };
+    for (const x of trips) {
+      const land = x.lands.length > 1 ? t('tourMixed') : country(x.lands[0]), slug = slugOf(x.id);
+      const near = trips.filter(y => y !== x && (x.lands.length > 1 ? y.lands.length > 1 : y.lands.length === 1 && y.lands[0] === x.lands[0])).map(y => [route(y), y.id]).sort((a, b) => order(a[0], b[0]));
+      out[`${path}/${slug}.html`] = routePage({ core, data, x, lang, path, site: SITE, say, t, esc, name: route(x), stop, unit, facts, near, land, head: own => headOf({ ...page, ...own }, 0, slug), style: STYLE });
+    }
+    return out;
+  }
   for (const page of PAGES) {
     const { lang, tag, path } = page, zh = lang.startsWith('zh'), rtl = lang === 'ar', loc = rtl ? 'ar-u-nu-latn' : lang, own = TEXTS[lang];
     const apart = v => rtl && /^[^\u2066-\u2068]*[A-Za-z\u2e80-\uffef]/.test(v) ? `\u2068${v}\u2069` : v;
@@ -155,10 +183,11 @@ export function makePages({ core, POIS, names, text, t2s }) {
       const name = zh ? cn(x.preset.label.replace(/^[\p{Extended_Pictographic}\p{Regional_Indicator}\uFE0F\u200D\s★]+/u, '')) : PRESET_NAMES[x.id][LANG_COL[lang] - 1].replace('{n}', x.preset.states.length);
       return name.replace(/\s*[（(]\d+ 站[)）]/, '').replace(/ (\d+) 站[)）]/, ')');
     };
-    const row = x => `<li><a href="/#go?lang=${lang}&amp;tour=${x.id}">${esc(route(x))}</a> <span>${esc(t('tourAbout', { days: unit(x.days, 'day', { unitDisplay: 'long' }) }))}</span>
+    const ownPages = ROUTE_PAGES.includes(page), onMap = x => `/#go?lang=${lang}&amp;tour=${x.id}`;
+    const row = x => `<li><a href="${ownPages ? `/${path}/${slugOf(x.id)}` : onMap(x)}">${esc(route(x))}</a> <span>${esc(t('tourAbout', { days: unit(x.days, 'day', { unitDisplay: 'long' }) }))}</span>
 <small>${esc(x.shown.map(stop).map(apart).join(comma))}</small>
 <small>${[x.months && t('tourSeason', { m: months(x.months) }), t('placesN', { n: x.stops.length }), core.countryOf(POIS[x.origin]) === 'US' || core.countryOf(POIS[x.origin]) === 'GB' ? unit(x.miles, 'mile') : unit(x.miles * 1.609344, 'kilometer'),
-      t('tourDrive', { h: unit(x.hours, 'hour') }), x.flights && t('tourFlights', { n: x.flights }), x.ferries && t('tourFerries', { n: x.ferries })].filter(Boolean).map((s, i, all) => `<b>${esc(s)}${i < all.length - 1 ? '<i></i>' : ''}</b>`).join(' ')}</small></li>`;
+      t('tourDrive', { h: unit(x.hours, 'hour') }), x.flights && t('tourFlights', { n: x.flights }), x.ferries && t('tourFerries', { n: x.ferries })].filter(Boolean).map((s, i, all) => `<b>${esc(s)}${i < all.length - 1 ? '<i></i>' : ''}</b>`).join(' ')}${ownPages ? ` <a class="map" href="${onMap(x)}">${esc(t('showPlace'))}</a>` : ''}</small></li>`;
     const order = new Intl.Collator(loc).compare;
     const parts = ['NA', 'EU', 'EA', 'OC', 'SEA', 'MEA', 'SA'].map(g => {
       const groups = {};
@@ -188,7 +217,7 @@ ${headOf(page, trips.length)}
 ${what.map(([a, b]) => `<section><h2>${esc(t(a))}</h2>\n<p>${esc(t(b, { more: t('planMore') }))}</p></section>`).join('\n')}
 </div>
 <h2>${esc(own.routes.replace('{n}', trips.length))}</h2>
-<p>${esc(own.lead)}</p>
+<p>${esc(ownPages ? own.leadPages : own.lead)}</p>
 <nav class="jump">${['NA', 'EU', 'EA', 'OC', 'SEA', 'MEA', 'SA'].filter((g, i) => parts[i]).map(g => `<a href="#${g.toLowerCase()}">${esc(t('reg' + g))}</a>`).join(' ')}</nav>
 ${parts.join('\n')}
 </main>
@@ -199,8 +228,9 @@ ${parts.join('\n')}
 </body>
 </html>
 `;
+    if (ownPages) Object.assign(files, routePages(page, { t, cn, country, route, stop, unit, months, order }));
   }
-  files['sitemap.xml'] = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${['', ...PAGES.map(p => p.path)].map(p => `<url><loc>${SITE}/${p}</loc></url>`).join('\n')}\n</urlset>\n`;
+  files['sitemap.xml'] = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${['', ...PAGES.map(p => p.path), ...ROUTE_PAGES.flatMap(p => trips.map(x => `${p.path}/${slugOf(x.id)}`))].map(p => `<url><loc>${SITE}/${p}</loc></url>`).join('\n')}\n</urlset>\n`;
   files['robots.txt'] = `User-agent: *\nAllow: /\n\nSitemap: ${SITE}/sitemap.xml\n`;
   return files;
 }

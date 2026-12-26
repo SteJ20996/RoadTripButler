@@ -380,12 +380,14 @@ function createCore(DATA) {
   // Each corridor is stored one way only. Driven the other way the roads come in the opposite order and
   // N/S and E/W swap; remarks that describe the original direction are dropped.
   const OPPOSITE = { N: 'S', S: 'N', E: 'W', W: 'E' };
-  function reverseHwy(text) {
-    const [, roads, , note = ''] = text.match(/^(.*?)(\s*[(（]([^()（）]*)[)）])?$/);
-    const flip = s => s.split(/ ?(➔|→) ?/).reverse().map(x => /^[➔→]$/.test(x) ? ` ${x} ` : x).join('')
+  // `as` is the same name in another language: it is turned the same way.
+  function reverseHwy(text, as = text) {
+    const parts = x => x.match(/^(.*?)(?:\s*[(（]([^()（）]*)[)）])?$/).slice(1);
+    const flip = x => x.split(/ ?(➔|→) ?/).reverse().map(y => /^[➔→]$/.test(y) ? ` ${y} ` : y).join('')
       .replace(/(\d\w*(?:\(\w\))? |Cuota )([NSEW])(?![\w'’])/g, (_, road, way) => road + OPPOSITE[way])
-      .replace('Ruta 5 Norte', 'Ruta 5 Sur').replace('南下', '北上');
-    return flip(roads) + (note && !/[達下赴進接遊]|西行|上雪山| to /.test(note) ? ` (${flip(note)})` : '');
+      .replace('Ruta 5 Norte', 'Ruta 5 Sur').replace('南下', '北上').replace(/ south$/, ' north');
+    const note = parts(text)[1], [roads, said] = parts(as);
+    return flip(roads) + (note && !/[達下赴進接遊]|西行|上雪山| to /.test(note) ? ` (${flip(said)})` : '');
   }
 
   // ---------------------------------------------------------------- real roads

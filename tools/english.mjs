@@ -1,6 +1,6 @@
 // The Chinese texts that data/english.txt gives in English: everything on the cards of stops and universities, the safety zones, the
-// driving rules, the emergency numbers, the park guides, park-and-ride, the ferries and the sights. Exactly as the page asks for them, so a text that changes loses its translation, and
-// `node build.mjs` stops until it has a new one. What the flights and cruises say is not translated yet.
+// driving rules, the emergency numbers, the park guides, park-and-ride, the ferries, the sights, the flights and the cruises. Exactly as the page asks for them, so a text that
+// changes loses its translation, and `node build.mjs` stops until it has a new one.
 //   node build.mjs && node tools/english.mjs      lists what has no translation, by stop or country
 import { readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
@@ -8,6 +8,7 @@ export const HAN = /[\u3400-\u9fff]/;
 const noEmoji = s => s.replace(/^[\p{Extended_Pictographic}\p{Regional_Indicator}\uFE0F\u200D\s★]+/u, ''); // as in src/app.js
 const LATIN_TAIL = /[A-Za-zÀ-ž][^\u2e80-\u9fff\uff00-\uffef]*$/; // a name that ends in Latin letters is shown by those, see guideName
 const only = s => LATIN_TAIL.test(s || '') ? '' : s;
+const own = x => /[\u3040-\u9fff]/.test(x.latin) ? x.name : ''; // shown when a name of their own is in Chinese or Japanese script, see ownName
 
 // [group, [kind, text]...]: a stop, a country, or a region of one
 export function cardTexts(d) {
@@ -33,7 +34,7 @@ export function cardTexts(d) {
       ...(roads?.roads || []).flatMap(r => [['road', only(r.name)], ['stretch', r.stretch], ['closure', r.how], ['closure note', r.note]]),
       ...(roads?.gate ? [['entrance', only(roads.gate.name)], ['entrance why', roads.gate.why], ['entrance avoid', roads.gate.avoid]] : []),
       ...(roads?.drive ? [['drive', only(roads.drive.name)], ['drive note', roads.drive.note], ...(roads.drive.stops || []).map(x => ['drive stop', only(typeof x === 'string' ? x : x.name)])] : []), ...guide(d.GUIDES[id]), ...ride(d.TRANSIT.cities[id]),
-      ...(d.AIR.places[id] && !d.AIR.rides[id] ? [['no sightseeing flights', d.AIR.places[id].note], ...d.AIR.places[id].rules.map(x => ['flight rule', x.what])] : [])]); // where nobody flies, the card itself says why
+      ...(d.AIR.places[id] ? [[d.AIR.rides[id] ? 'sightseeing flights' : 'no sightseeing flights', d.AIR.places[id].note], ...d.AIR.places[id].rules.map(x => ['flight rule', x.what])] : [])]);
   }
   for (const [code, c] of Object.entries(d.DRIVING.countries)) {
     const s = d.SOS.countries[code];
@@ -48,6 +49,19 @@ export function cardTexts(d) {
   for (const l of d.FERRIES.lines) add(`ferry ${l.a}-${l.b}`, [['no longer sails', l.stopped], ['vehicle rules', l.limits], ['rental car', l.rental], ['border', l.border], ['note', l.note], ...l.firms.flatMap(f => [['how often', f.often], ['season', f.season], ['fare', f.price]])]);
   for (const [id, list] of Object.entries(d.CITY_ATTRACTIONS)) add(`sights ${id}`, list.flatMap(x => [['sight', only(x.name)], ['sight why', x.why], ['sight note', x.note],
     ['sight review', x.review?.replace(/^客觀真實評價：/, '')], ['sight hours', x.hours], ['sight last entry', x.cutoff], ['sight booking', x.reserve], ['sight time to allow', d.STAYS.sights[x.id]?.note]]));
+  const firm = o => [['phone', o.phone?.show], ['phone note', o.phone?.note], ['licence', o.licence?.what], ['baggage', o.bags?.what], ['small planes', o.small], ['help', o.help?.what], ['banned', o.banned],
+    ...o.accidents.map(x => ['accident', x.what]), ['safety record', o.safety_note]];
+  for (const [id, list] of Object.entries(d.AIR.rides)) add(`flights ${id}`, list.flatMap(r => [['flight', own(r)], ['what you see', r.sees], ['when', r.when], ['takes off from', r.from.name], ['price note', r.price?.note],
+    ['limits', r.limits], ['weather', r.weather], ['booking', r.book], ['flight note', r.note]]));
+  for (const o of Object.values(d.AIR.operators)) add(`flight company ${o.latin}`, [['company', own(o)], ...firm(o)]);
+  for (const [code, a] of Object.entries(d.HOPS.airports)) add(`airport ${code}`, [['rental car', a.rental?.what], ['way into town', a.town?.what]]);
+  for (const o of Object.values(d.HOPS.airlines)) add(`airline ${o.latin}`, firm(o));
+  for (const [key, r] of Object.entries(d.HOPS.routes)) add(`flight ${key}`, [['stops', r.stops !== '直飛' && r.stops], ['route note', r.note], ['with a car', r.alt?.what], ['rental car', r.alt?.rental],
+    ...r.airlines.flatMap(x => [['operated by', only(x.operated_by)], ['how often', x.flights], ['price note', x.price?.note]])]);
+  for (const [id, p] of Object.entries(d.CRUISE.ports)) add(`cruise port ${id}`, [...p.terminals.map(x => ['terminal', only(x.name)]), ['parking', p.parking?.text], ['parking', p.parking_none], ...(p.tips || []).map(x => ['tip', x]), ['timetable', p.schedule_none],
+    ...p.trips.flatMap(x => [['cruise', x.name], ...[...x.calls, ...(x.scenic || []), x.ends_at].map(y => ['port of call', only(y)]), ['where it ends', x.to_note], ['cruise note', x.plan_note], ['sailing', x.price?.sailing], ...(x.others || []).map(y => ['other company', y])])]);
+  for (const l of Object.values(d.CRUISE.lines)) add(`cruise line ${l.latin}`, [...l.emergency.flatMap(e => [['phone hours', e.hours], ['phone note', e.note]]), ['no emergency number', l.emergency_note], ['on board', l.onboard?.text],
+    ...l.incidents.map(x => ['accident', x.what]), ...l.actions.map(x => ['penalty', x.what])]);
   add('road numbers', Object.values(d.HWY_CORRIDORS).map(c => ['road', c.hwy]));
   return groups;
 }

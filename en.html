@@ -56,6 +56,7 @@ nav ul, .routes { margin: 0; padding: 0; list-style: none; }
 .routes small + small { color: var(--muted); }
 .routes small b { font-weight: 400; white-space: nowrap; }
 .routes small + small i { display: inline-block; width: 4px; height: 4px; margin-inline: 8px 4px; border-radius: 50%; background: currentColor; vertical-align: 3px; }
+.routes .map { font-weight: 400; margin-inline-start: 8px; white-space: nowrap; }
 .langs, .jump { display: flex; flex-wrap: wrap; gap: 6px 18px; }
 footer { margin-top: 44px; padding-block: 22px 40px; border-top: 1px solid var(--line); }
 footer p { margin: 0 0 14px; }
@@ -81,677 +82,677 @@ footer p { margin: 0 0 14px; }
 <p>Export the trip as text to read without a signal, send it, or paste it into an AI. There is also a cost estimate and currency conversion.</p></section>
 </div>
 <h2>168 suggested road trips</h2>
-<p>Select one to open it on the map, then change the start, the days, or the hours you drive. Days, distances, and driving times are estimates without live traffic.</p>
+<p>Each has a page with every day of the drive, what to see at each stop, what is closed, and what to book first. Select “Show on map” to open it and change the start, the days, or the hours you drive.</p>
 <nav class="jump"><a href="#na">North America</a> <a href="#eu">Europe</a> <a href="#ea">East Asia</a> <a href="#oc">Oceania</a> <a href="#sea">South and Southeast Asia</a> <a href="#mea">Middle East and Africa</a> <a href="#sa">South America</a></nav>
 <h3 id="na">North America</h3>
 <h4>United States</h4>
 <ul class="routes">
-<li><a href="/#go?lang=en&amp;tour=socal">Southern California</a> <span>about 5 days</span>
+<li><a href="/en/socal">Southern California</a> <span>about 5 days</span>
 <small>Los Angeles, Santa Barbara, Death Valley, Joshua Tree, San Diego</small>
-<small><b>best Oct–Apr<i></i></b> <b>5 places<i></i></b> <b>1,003 mi<i></i></b> <b>about 19 hr driving</b></small></li>
-<li><a href="/#go?lang=en&amp;tour=westcoast3">West Coast (CA/OR/WA)</a> <span>about 20 days</span>
+<small><b>best Oct–Apr<i></i></b> <b>5 places<i></i></b> <b>1,003 mi<i></i></b> <b>about 19 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=socal">Show on map</a></small></li>
+<li><a href="/en/westcoast3">West Coast (CA/OR/WA)</a> <span>about 20 days</span>
 <small>San Francisco, Yosemite, Crater Lake, Olympic</small>
-<small><b>best Oct<i></i></b> <b>24 places<i></i></b> <b>4,111 mi<i></i></b> <b>about 85 hr driving</b></small></li>
-<li><a href="/#go?lang=en&amp;tour=sw4">Southwest classics (4 states)</a> <span>about 29 days</span>
+<small><b>best Oct<i></i></b> <b>24 places<i></i></b> <b>4,111 mi<i></i></b> <b>about 85 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=westcoast3">Show on map</a></small></li>
+<li><a href="/en/sw4">Southwest classics (4 states)</a> <span>about 29 days</span>
 <small>Grand Canyon, Zion, Arches, Yosemite</small>
-<small><b>best Oct<i></i></b> <b>42 places<i></i></b> <b>5,411 mi<i></i></b> <b>about 107 hr driving</b></small></li>
-<li><a href="/#go?lang=en&amp;tour=rockies">Rockies and Yellowstone</a> <span>about 18 days</span>
+<small><b>best Oct<i></i></b> <b>42 places<i></i></b> <b>5,411 mi<i></i></b> <b>about 107 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=sw4">Show on map</a></small></li>
+<li><a href="/en/rockies">Rockies and Yellowstone</a> <span>about 18 days</span>
 <small>Yellowstone, Grand Teton, Glacier, Rocky Mountain</small>
-<small><b>best Sep<i></i></b> <b>25 places<i></i></b> <b>4,192 mi<i></i></b> <b>about 80 hr driving</b></small></li>
-<li><a href="/#go?lang=en&amp;tour=northeast">Northeast cities and fall colour</a> <span>about 17 days</span>
+<small><b>best Sep<i></i></b> <b>25 places<i></i></b> <b>4,192 mi<i></i></b> <b>about 80 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=rockies">Show on map</a></small></li>
+<li><a href="/en/northeast">Northeast cities and fall colour</a> <span>about 17 days</span>
 <small>New York City, Boston, Acadia, Washington, DC</small>
-<small><b>best Sep–Oct<i></i></b> <b>23 places<i></i></b> <b>2,749 mi<i></i></b> <b>about 57 hr driving</b></small></li>
-<li><a href="/#go?lang=en&amp;tour=midwest">Great Lakes and Midwest</a> <span>about 24 days</span>
+<small><b>best Sep–Oct<i></i></b> <b>23 places<i></i></b> <b>2,749 mi<i></i></b> <b>about 57 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=northeast">Show on map</a></small></li>
+<li><a href="/en/midwest">Great Lakes and Midwest</a> <span>about 24 days</span>
 <small>Badlands, Mackinac Island, Pictured Rocks, Gateway Arch</small>
-<small><b>best Jun–Sep<i></i></b> <b>26 places<i></i></b> <b>5,941 mi<i></i></b> <b>about 103 hr driving</b></small></li>
-<li><a href="/#go?lang=en&amp;tour=hawaii">Hawaii</a> <span>about 5 days</span>
+<small><b>best Jun–Sep<i></i></b> <b>26 places<i></i></b> <b>5,941 mi<i></i></b> <b>about 103 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=midwest">Show on map</a></small></li>
+<li><a href="/en/hawaii">Hawaii</a> <span>about 5 days</span>
 <small>Honolulu, Hawaii Volcanoes, Haleakala, Maui, Kauai</small>
-<small><b>best May–Oct<i></i></b> <b>5 places<i></i></b> <b>713 mi<i></i></b> <b>about 1 hr driving<i></i></b> <b>flights: 4</b></small></li>
-<li><a href="/#go?lang=en&amp;tour=us_ca1">California’s Highway 1</a> <span>about 4 days</span>
+<small><b>best May–Oct<i></i></b> <b>5 places<i></i></b> <b>713 mi<i></i></b> <b>about 1 hr driving<i></i></b> <b>flights: 4</b> <a class="map" href="/#go?lang=en&amp;tour=hawaii">Show on map</a></small></li>
+<li><a href="/en/us-ca1">California’s Highway 1</a> <span>about 4 days</span>
 <small>San Francisco, Monterey &amp; Carmel, Big Sur, Santa Barbara, Los Angeles</small>
-<small><b>best Mar–May, Sep–Nov<i></i></b> <b>5 places<i></i></b> <b>458 mi<i></i></b> <b>about 9 hr driving</b></small></li>
-<li><a href="/#go?lang=en&amp;tour=us_caparks">Sequoia, Kings Canyon and Yosemite</a> <span>about 4 days</span>
+<small><b>best Mar–May, Sep–Nov<i></i></b> <b>5 places<i></i></b> <b>458 mi<i></i></b> <b>about 9 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=us_ca1">Show on map</a></small></li>
+<li><a href="/en/us-caparks">Sequoia, Kings Canyon and Yosemite</a> <span>about 4 days</span>
 <small>Los Angeles, Sequoia, Kings Canyon, Yosemite</small>
-<small><b>best May–Oct<i></i></b> <b>4 places<i></i></b> <b>717 mi<i></i></b> <b>about 15 hr driving</b></small></li>
-<li><a href="/#go?lang=en&amp;tour=us_az">Around Arizona</a> <span>about 6 days</span>
+<small><b>best May–Oct<i></i></b> <b>4 places<i></i></b> <b>717 mi<i></i></b> <b>about 15 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=us_caparks">Show on map</a></small></li>
+<li><a href="/en/us-az">Around Arizona</a> <span>about 6 days</span>
 <small>Phoenix, Saguaro, Tucson, Petrified Forest, Monument Valley, Antelope Canyon, Horseshoe Bend, Grand Canyon, Flagstaff, Sedona</small>
-<small><b>best Mar–Apr, Oct–Nov<i></i></b> <b>10 places<i></i></b> <b>1,076 mi<i></i></b> <b>about 22 hr driving</b></small></li>
-<li><a href="/#go?lang=en&amp;tour=us_ut5">Utah’s five national parks</a> <span>about 6 days</span>
+<small><b>best Mar–Apr, Oct–Nov<i></i></b> <b>10 places<i></i></b> <b>1,076 mi<i></i></b> <b>about 22 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=us_az">Show on map</a></small></li>
+<li><a href="/en/us-ut5">Utah’s five national parks</a> <span>about 6 days</span>
 <small>Salt Lake City, Zion, Bryce Canyon, Capitol Reef, Canyonlands, Arches</small>
-<small><b>best Apr–May, Sep–Oct<i></i></b> <b>6 places<i></i></b> <b>947 mi<i></i></b> <b>about 18 hr driving</b></small></li>
-<li><a href="/#go?lang=en&amp;tour=us_circle">Grand Circle from Las Vegas</a> <span>about 5 days</span>
+<small><b>best Apr–May, Sep–Oct<i></i></b> <b>6 places<i></i></b> <b>947 mi<i></i></b> <b>about 18 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=us_ut5">Show on map</a></small></li>
+<li><a href="/en/us-circle">Grand Circle from Las Vegas</a> <span>about 5 days</span>
 <small>Las Vegas, Hoover Dam, Grand Canyon, Monument Valley, Antelope Canyon, Horseshoe Bend, Bryce Canyon, Zion, Valley of Fire</small>
-<small><b>best Apr–May, Sep–Oct<i></i></b> <b>9 places<i></i></b> <b>1,027 mi<i></i></b> <b>about 20 hr driving</b></small></li>
-<li><a href="/#go?lang=en&amp;tour=us_co">Around Colorado</a> <span>about 7 days</span>
+<small><b>best Apr–May, Sep–Oct<i></i></b> <b>9 places<i></i></b> <b>1,027 mi<i></i></b> <b>about 20 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=us_circle">Show on map</a></small></li>
+<li><a href="/en/us-co">Around Colorado</a> <span>about 7 days</span>
 <small>Denver, Rocky Mountain, Aspen &amp; Maroon Bells, Black Canyon, Mesa Verde, Great Sand Dunes, Garden of the Gods</small>
-<small><b>best Jun–Sep<i></i></b> <b>7 places<i></i></b> <b>1,092 mi<i></i></b> <b>about 24 hr driving</b></small></li>
-<li><a href="/#go?lang=en&amp;tour=us_nm">Around New Mexico</a> <span>about 4 days</span>
+<small><b>best Jun–Sep<i></i></b> <b>7 places<i></i></b> <b>1,092 mi<i></i></b> <b>about 24 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=us_co">Show on map</a></small></li>
+<li><a href="/en/us-nm">Around New Mexico</a> <span>about 4 days</span>
 <small>Albuquerque, Santa Fe, Carlsbad Caverns, White Sands</small>
-<small><b>best Apr–May, Oct–Nov<i></i></b> <b>4 places<i></i></b> <b>766 mi<i></i></b> <b>about 15 hr driving</b></small></li>
-<li><a href="/#go?lang=en&amp;tour=us_tx">Around Texas</a> <span>about 5 days</span>
+<small><b>best Apr–May, Oct–Nov<i></i></b> <b>4 places<i></i></b> <b>766 mi<i></i></b> <b>about 15 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=us_nm">Show on map</a></small></li>
+<li><a href="/en/us-tx">Around Texas</a> <span>about 5 days</span>
 <small>Dallas, Houston, Austin, Big Bend</small>
-<small><b>best Nov–Apr<i></i></b> <b>4 places<i></i></b> <b>1,430 mi<i></i></b> <b>about 23 hr driving</b></small></li>
-<li><a href="/#go?lang=en&amp;tour=us_or">Oregon: falls, Crater Lake and coast</a> <span>about 4 days</span>
+<small><b>best Nov–Apr<i></i></b> <b>4 places<i></i></b> <b>1,430 mi<i></i></b> <b>about 23 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=us_tx">Show on map</a></small></li>
+<li><a href="/en/us-or">Oregon: falls, Crater Lake and coast</a> <span>about 4 days</span>
 <small>Portland, Cannon Beach, Crater Lake, Multnomah Falls</small>
-<small><b>best Jul–Oct<i></i></b> <b>4 places<i></i></b> <b>699 mi<i></i></b> <b>about 14 hr driving</b></small></li>
-<li><a href="/#go?lang=en&amp;tour=us_wa">Washington’s three national parks</a> <span>about 4 days</span>
+<small><b>best Jul–Oct<i></i></b> <b>4 places<i></i></b> <b>699 mi<i></i></b> <b>about 14 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=us_or">Show on map</a></small></li>
+<li><a href="/en/us-wa">Washington’s three national parks</a> <span>about 4 days</span>
 <small>Seattle, North Cascades, Olympic, Mount Rainier</small>
-<small><b>best Jul–Sep<i></i></b> <b>4 places<i></i></b> <b>574 mi<i></i></b> <b>about 15 hr driving</b></small></li>
-<li><a href="/#go?lang=en&amp;tour=us_yellowstone">Yellowstone to Glacier</a> <span>about 5 days</span>
+<small><b>best Jul–Sep<i></i></b> <b>4 places<i></i></b> <b>574 mi<i></i></b> <b>about 15 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=us_wa">Show on map</a></small></li>
+<li><a href="/en/us-yellowstone">Yellowstone to Glacier</a> <span>about 5 days</span>
 <small>Jackson Hole, Grand Teton, Yellowstone, Bozeman, Helena, Glacier</small>
-<small><b>best Jul–Sep<i></i></b> <b>6 places<i></i></b> <b>581 mi<i></i></b> <b>about 12 hr driving</b></small></li>
-<li><a href="/#go?lang=en&amp;tour=us_id">Southern Idaho</a> <span>about 3 days</span>
+<small><b>best Jul–Sep<i></i></b> <b>6 places<i></i></b> <b>581 mi<i></i></b> <b>about 12 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=us_yellowstone">Show on map</a></small></li>
+<li><a href="/en/us-id">Southern Idaho</a> <span>about 3 days</span>
 <small>Boise, Shoshone Falls, Craters of the Moon</small>
-<small><b>best May–Jun<i></i></b> <b>3 places<i></i></b> <b>386 mi<i></i></b> <b>about 7 hr driving</b></small></li>
-<li><a href="/#go?lang=en&amp;tour=us_dakota">Dakotas: Mount Rushmore and Badlands</a> <span>about 4 days</span>
+<small><b>best May–Jun<i></i></b> <b>3 places<i></i></b> <b>386 mi<i></i></b> <b>about 7 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=us_id">Show on map</a></small></li>
+<li><a href="/en/us-dakota">Dakotas: Mount Rushmore and Badlands</a> <span>about 4 days</span>
 <small>Black Hills, Badlands, Theodore Roosevelt, Devils Tower</small>
-<small><b>best May–Sep<i></i></b> <b>4 places<i></i></b> <b>850 mi<i></i></b> <b>about 15 hr driving</b></small></li>
-<li><a href="/#go?lang=en&amp;tour=us_mi">Around Michigan</a> <span>about 4 days</span>
+<small><b>best May–Sep<i></i></b> <b>4 places<i></i></b> <b>850 mi<i></i></b> <b>about 15 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=us_dakota">Show on map</a></small></li>
+<li><a href="/en/us-mi">Around Michigan</a> <span>about 4 days</span>
 <small>Detroit, Sleeping Bear Dunes, Pictured Rocks, Mackinac Island</small>
-<small><b>best Jun–Oct<i></i></b> <b>4 places<i></i></b> <b>933 mi<i></i></b> <b>about 17 hr driving</b></small></li>
-<li><a href="/#go?lang=en&amp;tour=us_wi">Wisconsin’s lakeshores</a> <span>about 3 days</span>
+<small><b>best Jun–Oct<i></i></b> <b>4 places<i></i></b> <b>933 mi<i></i></b> <b>about 17 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=us_mi">Show on map</a></small></li>
+<li><a href="/en/us-wi">Wisconsin’s lakeshores</a> <span>about 3 days</span>
 <small>Milwaukee, Door County, Apostle Islands</small>
-<small><b>best Jun–Oct<i></i></b> <b>3 places<i></i></b> <b>887 mi<i></i></b> <b>about 17 hr driving</b></small></li>
-<li><a href="/#go?lang=en&amp;tour=us_mn">Minnesota and Lake Superior</a> <span>about 3 days</span>
+<small><b>best Jun–Oct<i></i></b> <b>3 places<i></i></b> <b>887 mi<i></i></b> <b>about 17 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=us_wi">Show on map</a></small></li>
+<li><a href="/en/us-mn">Minnesota and Lake Superior</a> <span>about 3 days</span>
 <small>Minneapolis, Apostle Islands, Voyageurs</small>
-<small><b>best Jun–Sep<i></i></b> <b>3 places<i></i></b> <b>805 mi<i></i></b> <b>about 16 hr driving</b></small></li>
-<li><a href="/#go?lang=en&amp;tour=us_oh">Ohio: Cuyahoga Valley and Hocking Hills</a> <span>about 3 days</span>
+<small><b>best Jun–Sep<i></i></b> <b>3 places<i></i></b> <b>805 mi<i></i></b> <b>about 16 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=us_mn">Show on map</a></small></li>
+<li><a href="/en/us-oh">Ohio: Cuyahoga Valley and Hocking Hills</a> <span>about 3 days</span>
 <small>Cuyahoga Valley, Columbus, Hocking Hills</small>
-<small><b>best Apr–May, Sep–Oct<i></i></b> <b>3 places<i></i></b> <b>409 mi<i></i></b> <b>about 7 hr driving</b></small></li>
-<li><a href="/#go?lang=en&amp;tour=us_ky">Kentucky: Mammoth Cave and Red River Gorge</a> <span>about 4 days</span>
+<small><b>best Apr–May, Sep–Oct<i></i></b> <b>3 places<i></i></b> <b>409 mi<i></i></b> <b>about 7 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=us_oh">Show on map</a></small></li>
+<li><a href="/en/us-ky">Kentucky: Mammoth Cave and Red River Gorge</a> <span>about 4 days</span>
 <small>Louisville, Mammoth Cave, Cumberland Gap, Red River Gorge</small>
-<small><b>best Apr–May, Sep–Oct<i></i></b> <b>4 places<i></i></b> <b>531 mi<i></i></b> <b>about 10 hr driving</b></small></li>
-<li><a href="/#go?lang=en&amp;tour=us_blueridge">Blue Ridge Parkway</a> <span>about 3 days</span>
+<small><b>best Apr–May, Sep–Oct<i></i></b> <b>4 places<i></i></b> <b>531 mi<i></i></b> <b>about 10 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=us_ky">Show on map</a></small></li>
+<li><a href="/en/us-blueridge">Blue Ridge Parkway</a> <span>about 3 days</span>
 <small>Washington, DC, Shenandoah, Asheville, Great Smoky Mountains</small>
-<small><b>best May–Oct<i></i></b> <b>4 places<i></i></b> <b>567 mi<i></i></b> <b>about 11 hr driving</b></small></li>
-<li><a href="/#go?lang=en&amp;tour=us_lowcountry">Charleston and the Georgia coast</a> <span>about 5 days</span>
+<small><b>best May–Oct<i></i></b> <b>4 places<i></i></b> <b>567 mi<i></i></b> <b>about 11 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=us_blueridge">Show on map</a></small></li>
+<li><a href="/en/us-lowcountry">Charleston and the Georgia coast</a> <span>about 5 days</span>
 <small>Charleston, Savannah, Cumberland Island, Okefenokee Swamp, Congaree</small>
-<small><b>best Mar–May, Oct–Nov<i></i></b> <b>5 places<i></i></b> <b>667 mi<i></i></b> <b>about 12 hr driving</b></small></li>
-<li><a href="/#go?lang=en&amp;tour=us_fl">Around Florida</a> <span>about 6 days</span>
+<small><b>best Mar–May, Oct–Nov<i></i></b> <b>5 places<i></i></b> <b>667 mi<i></i></b> <b>about 12 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=us_lowcountry">Show on map</a></small></li>
+<li><a href="/en/us-fl">Around Florida</a> <span>about 6 days</span>
 <small>Miami, Biscayne, Everglades, Key West, Orlando, Canaveral Seashore</small>
-<small><b>best Nov–Apr<i></i></b> <b>6 places<i></i></b> <b>865 mi<i></i></b> <b>about 17 hr driving</b></small></li>
-<li><a href="/#go?lang=en&amp;tour=us_newengland">New England in fall</a> <span>about 5 days</span>
+<small><b>best Nov–Apr<i></i></b> <b>6 places<i></i></b> <b>865 mi<i></i></b> <b>about 17 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=us_fl">Show on map</a></small></li>
+<li><a href="/en/us-newengland">New England in fall</a> <span>about 5 days</span>
 <small>Boston, Vermont, Franconia Notch, White Mountains, Acadia</small>
-<small><b>best Sep–Oct<i></i></b> <b>5 places<i></i></b> <b>799 mi<i></i></b> <b>about 15 hr driving</b></small></li>
-<li><a href="/#go?lang=en&amp;tour=us_ny">Around New York State</a> <span>about 5 days</span>
+<small><b>best Sep–Oct<i></i></b> <b>5 places<i></i></b> <b>799 mi<i></i></b> <b>about 15 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=us_newengland">Show on map</a></small></li>
+<li><a href="/en/us-ny">Around New York State</a> <span>about 5 days</span>
 <small>New York City, Watkins Glen &amp; Finger Lakes, Letchworth, Niagara Falls, Adirondacks</small>
-<small><b>best Jun–Oct<i></i></b> <b>5 places<i></i></b> <b>1,090 mi<i></i></b> <b>about 21 hr driving</b></small></li>
-<li><a href="/#go?lang=en&amp;tour=us_pa">Around Pennsylvania</a> <span>about 4 days</span>
+<small><b>best Jun–Oct<i></i></b> <b>5 places<i></i></b> <b>1,090 mi<i></i></b> <b>about 21 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=us_ny">Show on map</a></small></li>
+<li><a href="/en/us-pa">Around Pennsylvania</a> <span>about 4 days</span>
 <small>Philadelphia, Delaware Water Gap, Pittsburgh, Gettysburg</small>
-<small><b>best Sep–Oct<i></i></b> <b>4 places<i></i></b> <b>724 mi<i></i></b> <b>about 13 hr driving</b></small></li>
-<li><a href="/#go?lang=en&amp;tour=us_wv">West Virginia’s mountains</a> <span>about 3 days</span>
+<small><b>best Sep–Oct<i></i></b> <b>4 places<i></i></b> <b>724 mi<i></i></b> <b>about 13 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=us_pa">Show on map</a></small></li>
+<li><a href="/en/us-wv">West Virginia’s mountains</a> <span>about 3 days</span>
 <small>Harpers Ferry, Blackwater Falls, New River Gorge</small>
-<small><b>best Sep–Oct<i></i></b> <b>3 places<i></i></b> <b>597 mi<i></i></b> <b>about 11 hr driving</b></small></li>
-<li><a href="/#go?lang=en&amp;tour=us_ak">Alaska by road: Denali and Kenai</a> <span>about 3 days</span>
+<small><b>best Sep–Oct<i></i></b> <b>3 places<i></i></b> <b>597 mi<i></i></b> <b>about 11 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=us_wv">Show on map</a></small></li>
+<li><a href="/en/us-ak">Alaska by road: Denali and Kenai</a> <span>about 3 days</span>
 <small>Anchorage, Kenai Fjords, Denali</small>
-<small><b>best Jun–Aug<i></i></b> <b>3 places<i></i></b> <b>726 mi<i></i></b> <b>about 14 hr driving</b></small></li>
-<li><a href="/#go?lang=en&amp;tour=us_nv">Nevada: Great Basin and Lake Tahoe</a> <span>about 4 days</span>
+<small><b>best Jun–Aug<i></i></b> <b>3 places<i></i></b> <b>726 mi<i></i></b> <b>about 14 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=us_ak">Show on map</a></small></li>
+<li><a href="/en/us-nv">Nevada: Great Basin and Lake Tahoe</a> <span>about 4 days</span>
 <small>Las Vegas, Great Basin, Reno, Lake Tahoe</small>
-<small><b>best Jun–Oct<i></i></b> <b>4 places<i></i></b> <b>1,212 mi<i></i></b> <b>about 22 hr driving</b></small></li>
-<li><a href="/#go?lang=en&amp;tour=us_tn">Tennessee: Nashville to the Smokies</a> <span>about 4 days</span>
+<small><b>best Jun–Oct<i></i></b> <b>4 places<i></i></b> <b>1,212 mi<i></i></b> <b>about 22 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=us_nv">Show on map</a></small></li>
+<li><a href="/en/us-tn">Tennessee: Nashville to the Smokies</a> <span>about 4 days</span>
 <small>Nashville, Big South Fork, Cumberland Gap, Great Smoky Mountains</small>
-<small><b>best Apr–May, Sep–Oct<i></i></b> <b>4 places<i></i></b> <b>568 mi<i></i></b> <b>about 11 hr driving</b></small></li>
-<li><a href="/#go?lang=en&amp;tour=us_nc">North Carolina: mountains to the Outer Banks</a> <span>about 5 days</span>
+<small><b>best Apr–May, Sep–Oct<i></i></b> <b>4 places<i></i></b> <b>568 mi<i></i></b> <b>about 11 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=us_tn">Show on map</a></small></li>
+<li><a href="/en/us-nc">North Carolina: mountains to the Outer Banks</a> <span>about 5 days</span>
 <small>Charlotte, Asheville, Great Smoky Mountains, Outer Banks</small>
-<small><b>best May–Jun<i></i></b> <b>4 places<i></i></b> <b>1,096 mi<i></i></b> <b>about 20 hr driving</b></small></li>
+<small><b>best May–Jun<i></i></b> <b>4 places<i></i></b> <b>1,096 mi<i></i></b> <b>about 20 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=us_nc">Show on map</a></small></li>
 </ul>
 <h4>Canada</h4>
 <ul class="routes">
-<li><a href="/#go?lang=en&amp;tour=ca_west">Western Canada and Rockies</a> <span>about 11 days</span>
+<li><a href="/en/ca-west">Western Canada and Rockies</a> <span>about 11 days</span>
 <small>Vancouver, Victoria, Tofino, Whistler, Jasper NP, Banff NP, Drumheller, Waterton Lakes, Calgary, Yoho &amp; Emerald Lake, Kelowna</small>
-<small><b>best Jun–Sep<i></i></b> <b>11 places<i></i></b> <b>3,840 km<i></i></b> <b>about 48 hr driving<i></i></b> <b>ferries: 2</b></small></li>
-<li><a href="/#go?lang=en&amp;tour=ca_east">Eastern Canada and Maritimes</a> <span>about 19 days</span>
+<small><b>best Jun–Sep<i></i></b> <b>11 places<i></i></b> <b>3,840 km<i></i></b> <b>about 48 hr driving<i></i></b> <b>ferries: 2</b> <a class="map" href="/#go?lang=en&amp;tour=ca_west">Show on map</a></small></li>
+<li><a href="/en/ca-east">Eastern Canada and Maritimes</a> <span>about 19 days</span>
 <small>Niagara Falls ON, Quebec City, Cape Breton NP, Gros Morne NP</small>
-<small><b>best Jun–Sep<i></i></b> <b>21 places<i></i></b> <b>8,919 km<i></i></b> <b>about 76 hr driving<i></i></b> <b>flights: 2</b></small></li>
-<li><a href="/#go?lang=en&amp;tour=ca_rockies">Canadian Rockies loop</a> <span>about 6 days</span>
+<small><b>best Jun–Sep<i></i></b> <b>21 places<i></i></b> <b>8,919 km<i></i></b> <b>about 76 hr driving<i></i></b> <b>flights: 2</b> <a class="map" href="/#go?lang=en&amp;tour=ca_east">Show on map</a></small></li>
+<li><a href="/en/ca-rockies">Canadian Rockies loop</a> <span>about 6 days</span>
 <small>Calgary, Banff NP, Jasper NP, Yoho &amp; Emerald Lake, Drumheller, Waterton Lakes</small>
-<small><b>best Jun–Sep<i></i></b> <b>6 places<i></i></b> <b>1,741 km<i></i></b> <b>about 22 hr driving</b></small></li>
-<li><a href="/#go?lang=en&amp;tour=ca_ontario">Around Ontario</a> <span>about 7 days</span>
+<small><b>best Jun–Sep<i></i></b> <b>6 places<i></i></b> <b>1,741 km<i></i></b> <b>about 22 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=ca_rockies">Show on map</a></small></li>
+<li><a href="/en/ca-ontario">Around Ontario</a> <span>about 7 days</span>
 <small>Toronto, Niagara Falls ON, Bruce Peninsula, Killarney, Algonquin Park, Ottawa, Thousand Islands</small>
-<small><b>best Jun–Oct<i></i></b> <b>7 places<i></i></b> <b>2,060 km<i></i></b> <b>about 26 hr driving</b></small></li>
-<li><a href="/#go?lang=en&amp;tour=ca_quebec">Quebec and the Gaspé</a> <span>about 7 days</span>
+<small><b>best Jun–Oct<i></i></b> <b>7 places<i></i></b> <b>2,060 km<i></i></b> <b>about 26 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=ca_ontario">Show on map</a></small></li>
+<li><a href="/en/ca-quebec">Quebec and the Gaspé</a> <span>about 7 days</span>
 <small>Montreal, Mont-Tremblant, La Mauricie, Quebec City, Forillon &amp; Percé</small>
-<small><b>best Jun–Sep<i></i></b> <b>5 places<i></i></b> <b>2,206 km<i></i></b> <b>about 28 hr driving</b></small></li>
-<li><a href="/#go?lang=en&amp;tour=ca_maritimes">Canada’s Maritimes</a> <span>about 7 days</span>
+<small><b>best Jun–Sep<i></i></b> <b>5 places<i></i></b> <b>2,206 km<i></i></b> <b>about 28 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=ca_quebec">Show on map</a></small></li>
+<li><a href="/en/ca-maritimes">Canada’s Maritimes</a> <span>about 7 days</span>
 <small>Halifax, Cape Breton NP, Charlottetown &amp; PEI, Kouchibouguac, Fredericton, Fundy NP, Kejimkujik</small>
-<small><b>best Jun–Oct<i></i></b> <b>7 places<i></i></b> <b>2,200 km<i></i></b> <b>about 27 hr driving</b></small></li>
+<small><b>best Jun–Oct<i></i></b> <b>7 places<i></i></b> <b>2,200 km<i></i></b> <b>about 27 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=ca_maritimes">Show on map</a></small></li>
 </ul>
 <h4>Mexico</h4>
 <ul class="routes">
-<li><a href="/#go?lang=en&amp;tour=mx_yucatan">Yucatán Peninsula</a> <span>about 5 days</span>
+<li><a href="/en/mx-yucatan">Yucatán Peninsula</a> <span>about 5 days</span>
 <small>Cancún, Tulum Ruins, Bacalar, Mérida, Chichén Itzá</small>
-<small><b>best Dec–Apr<i></i></b> <b>5 places<i></i></b> <b>1,014 km<i></i></b> <b>about 13 hr driving</b></small></li>
-<li><a href="/#go?lang=en&amp;tour=mx_bajio">Mexico’s colonial heartland</a> <span>about 4 days</span>
+<small><b>best Dec–Apr<i></i></b> <b>5 places<i></i></b> <b>1,014 km<i></i></b> <b>about 13 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=mx_yucatan">Show on map</a></small></li>
+<li><a href="/en/mx-bajio">Mexico’s colonial heartland</a> <span>about 4 days</span>
 <small>Mexico City, Teotihuacan, San Miguel de Allende, Guanajuato</small>
-<small><b>best Nov–Apr<i></i></b> <b>4 places<i></i></b> <b>769 km<i></i></b> <b>about 10 hr driving</b></small></li>
+<small><b>best Nov–Apr<i></i></b> <b>4 places<i></i></b> <b>769 km<i></i></b> <b>about 10 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=mx_bajio">Show on map</a></small></li>
 </ul>
 <h3 id="eu">Europe</h3>
 <h4>Several countries</h4>
 <ul class="routes">
-<li><a href="/#go?lang=en&amp;tour=eu_west">Western Europe (FR/CH/IT/DE)</a> <span>about 16 days</span>
+<li><a href="/en/eu-west">Western Europe (FR/CH/IT/DE)</a> <span>about 16 days</span>
 <small>Mont-Saint-Michel, Zermatt, Cinque Terre, Rome</small>
-<small><b>best Jun, Sep<i></i></b> <b>18 places<i></i></b> <b>6,614 km<i></i></b> <b>about 73 hr driving</b></small></li>
-<li><a href="/#go?lang=en&amp;tour=eu_alps">Alps by car</a> <span>about 8 days</span>
+<small><b>best Jun, Sep<i></i></b> <b>18 places<i></i></b> <b>6,614 km<i></i></b> <b>about 73 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=eu_west">Show on map</a></small></li>
+<li><a href="/en/eu-alps">Alps by car</a> <span>about 8 days</span>
 <small>Zurich, Interlaken, Zermatt, Dolomites, Hallstatt, Vienna, Munich, Neuschwanstein Castle</small>
-<small><b>best Jun–Sep<i></i></b> <b>8 places<i></i></b> <b>2,181 km<i></i></b> <b>about 27 hr driving</b></small></li>
-<li><a href="/#go?lang=en&amp;tour=eu_balkans">The Balkans by car</a> <span>about 14 days</span>
+<small><b>best Jun–Sep<i></i></b> <b>8 places<i></i></b> <b>2,181 km<i></i></b> <b>about 27 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=eu_alps">Show on map</a></small></li>
+<li><a href="/en/eu-balkans">The Balkans by car</a> <span>about 14 days</span>
 <small>Bled, Plitvice Lakes NP, Kotor, Ohrid</small>
-<small><b>best May–Jun, Sep–Oct<i></i></b> <b>19 places<i></i></b> <b>3,618 km<i></i></b> <b>about 51 hr driving<i></i></b> <b>ferries: 2</b></small></li>
-<li><a href="/#go?lang=en&amp;tour=ie_ring">Around Ireland</a> <span>about 6 days</span>
+<small><b>best May–Jun, Sep–Oct<i></i></b> <b>19 places<i></i></b> <b>3,618 km<i></i></b> <b>about 51 hr driving<i></i></b> <b>ferries: 2</b> <a class="map" href="/#go?lang=en&amp;tour=eu_balkans">Show on map</a></small></li>
+<li><a href="/en/ie-ring">Around Ireland</a> <span>about 6 days</span>
 <small>Dublin, Belfast, Giant's Causeway, Galway, Cliffs of Moher and Galway, Killarney and the Ring of Kerry</small>
-<small><b>best May–Sep<i></i></b> <b>6 places<i></i></b> <b>1,131 km<i></i></b> <b>about 16 hr driving</b></small></li>
-<li><a href="/#go?lang=en&amp;tour=eu_baltic">The three Baltic states</a> <span>about 4 days</span>
+<small><b>best May–Sep<i></i></b> <b>6 places<i></i></b> <b>1,131 km<i></i></b> <b>about 16 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=ie_ring">Show on map</a></small></li>
+<li><a href="/en/eu-baltic">The three Baltic states</a> <span>about 4 days</span>
 <small>Vilnius, Rīga, Gauja National Park &amp; Sigulda, Lahemaa National Park, Tallinn</small>
-<small><b>best May–Sep<i></i></b> <b>5 places<i></i></b> <b>756 km<i></i></b> <b>about 10 hr driving</b></small></li>
-<li><a href="/#go?lang=en&amp;tour=eu_danube">Prague, Vienna and Budapest</a> <span>about 4 days</span>
+<small><b>best May–Sep<i></i></b> <b>5 places<i></i></b> <b>756 km<i></i></b> <b>about 10 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=eu_baltic">Show on map</a></small></li>
+<li><a href="/en/eu-danube">Prague, Vienna and Budapest</a> <span>about 4 days</span>
 <small>Prague, Český Krumlov, Wachau, Vienna, Budapest</small>
-<small><b>best Apr–May, Sep–Oct<i></i></b> <b>5 places<i></i></b> <b>642 km<i></i></b> <b>about 7 hr driving</b></small></li>
-<li><a href="/#go?lang=en&amp;tour=eu_benelux">Benelux loop</a> <span>about 6 days</span>
+<small><b>best Apr–May, Sep–Oct<i></i></b> <b>5 places<i></i></b> <b>642 km<i></i></b> <b>about 7 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=eu_danube">Show on map</a></small></li>
+<li><a href="/en/eu-benelux">Benelux loop</a> <span>about 6 days</span>
 <small>Amsterdam, Rotterdam &amp; Kinderdijk, Bruges &amp; Ghent, Ghent, Brussels, Luxembourg City</small>
-<small><b>best Apr–Sep<i></i></b> <b>6 places<i></i></b> <b>982 km<i></i></b> <b>about 12 hr driving</b></small></li>
+<small><b>best Apr–Sep<i></i></b> <b>6 places<i></i></b> <b>982 km<i></i></b> <b>about 12 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=eu_benelux">Show on map</a></small></li>
 </ul>
 <h4>France</h4>
 <ul class="routes">
-<li><a href="/#go?lang=en&amp;tour=fr_normandy">Normandy and the Loire châteaux</a> <span>about 4 days</span>
+<li><a href="/en/fr-normandy">Normandy and the Loire châteaux</a> <span>about 4 days</span>
 <small>Paris, Loire Valley Châteaux, Mont-Saint-Michel, Étretat and the Normandy Coast</small>
-<small><b>best Apr–Jun, Sep–Oct<i></i></b> <b>4 places<i></i></b> <b>961 km<i></i></b> <b>about 11 hr driving</b></small></li>
-<li><a href="/#go?lang=en&amp;tour=fr_alsace">Champagne and Alsace wine country</a> <span>about 4 days</span>
+<small><b>best Apr–Jun, Sep–Oct<i></i></b> <b>4 places<i></i></b> <b>961 km<i></i></b> <b>about 11 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=fr_normandy">Show on map</a></small></li>
+<li><a href="/en/fr-alsace">Champagne and Alsace wine country</a> <span>about 4 days</span>
 <small>Paris, Reims &amp; Champagne, Strasbourg and Colmar, Colmar</small>
-<small><b>best Sep–Oct<i></i></b> <b>4 places<i></i></b> <b>1,120 km<i></i></b> <b>about 11 hr driving</b></small></li>
-<li><a href="/#go?lang=en&amp;tour=fr_provence">Provence and the Riviera</a> <span>about 4 days</span>
+<small><b>best Sep–Oct<i></i></b> <b>4 places<i></i></b> <b>1,120 km<i></i></b> <b>about 11 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=fr_alsace">Show on map</a></small></li>
+<li><a href="/en/fr-provence">Provence and the Riviera</a> <span>about 4 days</span>
 <small>Nice, Gorges du Verdon, Provence &amp; Avignon, Marseille and the Calanques</small>
-<small><b>best Apr–Jun, Sep–Oct<i></i></b> <b>4 places<i></i></b> <b>631 km<i></i></b> <b>about 8 hr driving</b></small></li>
-<li><a href="/#go?lang=en&amp;tour=fr_southwest">Bordeaux and the southwest</a> <span>about 4 days</span>
+<small><b>best Apr–Jun, Sep–Oct<i></i></b> <b>4 places<i></i></b> <b>631 km<i></i></b> <b>about 8 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=fr_provence">Show on map</a></small></li>
+<li><a href="/en/fr-southwest">Bordeaux and the southwest</a> <span>about 4 days</span>
 <small>Bordeaux and Dune du Pilat, Dordogne and Lascaux, Cité de Carcassonne, Biarritz</small>
-<small><b>best May–Jun, Sep–Oct<i></i></b> <b>4 places<i></i></b> <b>1,099 km<i></i></b> <b>about 11 hr driving</b></small></li>
+<small><b>best May–Jun, Sep–Oct<i></i></b> <b>4 places<i></i></b> <b>1,099 km<i></i></b> <b>about 11 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=fr_southwest">Show on map</a></small></li>
 </ul>
 <h4>Italy</h4>
 <ul class="routes">
-<li><a href="/#go?lang=en&amp;tour=it_lakes">Italian lakes and Dolomites</a> <span>about 6 days</span>
+<li><a href="/en/it-lakes">Italian lakes and Dolomites</a> <span>about 6 days</span>
 <small>Milan &amp; Lake Como, Lake Como, Dolomites, Venice, Verona, Lake Garda</small>
-<small><b>best Jun–Sep<i></i></b> <b>6 places<i></i></b> <b>941 km<i></i></b> <b>about 11 hr driving</b></small></li>
-<li><a href="/#go?lang=en&amp;tour=it_tuscany">Tuscany and Cinque Terre</a> <span>about 5 days</span>
+<small><b>best Jun–Sep<i></i></b> <b>6 places<i></i></b> <b>941 km<i></i></b> <b>about 11 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=it_lakes">Show on map</a></small></li>
+<li><a href="/en/it-tuscany">Tuscany and Cinque Terre</a> <span>about 5 days</span>
 <small>Florence, Bologna, Cinque Terre, Lucca &amp; Pisa, Val d'Orcia</small>
-<small><b>best Apr–Jun, Sep–Oct<i></i></b> <b>5 places<i></i></b> <b>760 km<i></i></b> <b>about 9 hr driving</b></small></li>
-<li><a href="/#go?lang=en&amp;tour=it_south">Southern Italy: Naples to Puglia</a> <span>about 4 days</span>
+<small><b>best Apr–Jun, Sep–Oct<i></i></b> <b>5 places<i></i></b> <b>760 km<i></i></b> <b>about 9 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=it_tuscany">Show on map</a></small></li>
+<li><a href="/en/it-south">Southern Italy: Naples to Puglia</a> <span>about 4 days</span>
 <small>Naples, Amalfi Coast &amp; Positano, Matera, Alberobello, Lecce</small>
-<small><b>best Apr–May, Sep–Oct<i></i></b> <b>5 places<i></i></b> <b>491 km<i></i></b> <b>about 7 hr driving</b></small></li>
+<small><b>best Apr–May, Sep–Oct<i></i></b> <b>5 places<i></i></b> <b>491 km<i></i></b> <b>about 7 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=it_south">Show on map</a></small></li>
 </ul>
 <h4>United Kingdom</h4>
 <ul class="routes">
-<li><a href="/#go?lang=en&amp;tour=gb_highlands">Scottish Highlands and Skye</a> <span>about 5 days</span>
+<li><a href="/en/gb-highlands">Scottish Highlands and Skye</a> <span>about 5 days</span>
 <small>Edinburgh, Glencoe and Fort William, Isle of Skye, Inverness and Loch Ness, Cairngorms National Park</small>
-<small><b>best May–Sep<i></i></b> <b>5 places<i></i></b> <b>512 mi<i></i></b> <b>about 11 hr driving</b></small></li>
-<li><a href="/#go?lang=en&amp;tour=gb_southwest">Cotswolds, Bath and Cornwall</a> <span>about 4 days</span>
+<small><b>best May–Sep<i></i></b> <b>5 places<i></i></b> <b>512 mi<i></i></b> <b>about 11 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=gb_highlands">Show on map</a></small></li>
+<li><a href="/en/gb-southwest">Cotswolds, Bath and Cornwall</a> <span>about 4 days</span>
 <small>London, Cotswolds, St Ives and West Cornwall, Bath and the Cotswolds</small>
-<small><b>best Apr–Jun, Sep<i></i></b> <b>4 places<i></i></b> <b>648 mi<i></i></b> <b>about 12 hr driving</b></small></li>
-<li><a href="/#go?lang=en&amp;tour=gb_parks">National parks of England and Wales</a> <span>about 4 days</span>
+<small><b>best Apr–Jun, Sep<i></i></b> <b>4 places<i></i></b> <b>648 mi<i></i></b> <b>about 12 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=gb_southwest">Show on map</a></small></li>
+<li><a href="/en/gb-parks">National parks of England and Wales</a> <span>about 4 days</span>
 <small>York, Peak District, Snowdonia (Eryri), Lake District</small>
-<small><b>best Apr–Sep<i></i></b> <b>4 places<i></i></b> <b>432 mi<i></i></b> <b>about 9 hr driving</b></small></li>
+<small><b>best Apr–Sep<i></i></b> <b>4 places<i></i></b> <b>432 mi<i></i></b> <b>about 9 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=gb_parks">Show on map</a></small></li>
 </ul>
 <h4>Germany</h4>
 <ul class="routes">
-<li><a href="/#go?lang=en&amp;tour=de_romantic">Romantic Road and Bavaria</a> <span>about 5 days</span>
+<li><a href="/en/de-romantic">Romantic Road and Bavaria</a> <span>about 5 days</span>
 <small>Munich, Königssee, Neuschwanstein Castle, Rothenburg, Nuremberg</small>
-<small><b>best May–Oct<i></i></b> <b>5 places<i></i></b> <b>917 km<i></i></b> <b>about 11 hr driving</b></small></li>
-<li><a href="/#go?lang=en&amp;tour=de_rhine">Rhine, Moselle and Black Forest</a> <span>about 4 days</span>
+<small><b>best May–Oct<i></i></b> <b>5 places<i></i></b> <b>917 km<i></i></b> <b>about 11 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=de_romantic">Show on map</a></small></li>
+<li><a href="/en/de-rhine">Rhine, Moselle and Black Forest</a> <span>about 4 days</span>
 <small>Cologne, Cochem &amp; Moselle Valley, Rhine Gorge, Heidelberg, Black Forest</small>
-<small><b>best Apr–Oct<i></i></b> <b>5 places<i></i></b> <b>555 km<i></i></b> <b>about 7 hr driving</b></small></li>
+<small><b>best Apr–Oct<i></i></b> <b>5 places<i></i></b> <b>555 km<i></i></b> <b>about 7 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=de_rhine">Show on map</a></small></li>
 </ul>
 <h4>Spain</h4>
 <ul class="routes">
-<li><a href="/#go?lang=en&amp;tour=es_andalusia">Andalusia and the white villages</a> <span>about 5 days</span>
+<li><a href="/en/es-andalusia">Andalusia and the white villages</a> <span>about 5 days</span>
 <small>Seville, Ronda, Málaga, Granada, Córdoba</small>
-<small><b>best Mar–May, Oct<i></i></b> <b>5 places<i></i></b> <b>655 km<i></i></b> <b>about 9 hr driving</b></small></li>
-<li><a href="/#go?lang=en&amp;tour=es_north">Spain’s green north coast</a> <span>about 3 days</span>
+<small><b>best Mar–May, Oct<i></i></b> <b>5 places<i></i></b> <b>655 km<i></i></b> <b>about 9 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=es_andalusia">Show on map</a></small></li>
+<li><a href="/en/es-north">Spain’s green north coast</a> <span>about 3 days</span>
 <small>San Sebastián, Bilbao, Picos de Europa, Santiago de Compostela</small>
-<small><b>best Jun–Sep<i></i></b> <b>4 places<i></i></b> <b>721 km<i></i></b> <b>about 8 hr driving</b></small></li>
+<small><b>best Jun–Sep<i></i></b> <b>4 places<i></i></b> <b>721 km<i></i></b> <b>about 8 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=es_north">Show on map</a></small></li>
 </ul>
 <h4>Albania</h4>
 <ul class="routes">
-<li><a href="/#go?lang=en&amp;tour=al_south">Southern Albania</a> <span>about 3 days</span>
+<li><a href="/en/al-south">Southern Albania</a> <span>about 3 days</span>
 <small>Berat, Gjirokastër, Butrint and Ksamil</small>
-<small><b>best Apr–Jun, Sep–Oct<i></i></b> <b>3 places<i></i></b> <b>364 km<i></i></b> <b>about 7 hr driving</b></small></li>
+<small><b>best Apr–Jun, Sep–Oct<i></i></b> <b>3 places<i></i></b> <b>364 km<i></i></b> <b>about 7 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=al_south">Show on map</a></small></li>
 </ul>
 <h4>Austria</h4>
 <ul class="routes">
-<li><a href="/#go?lang=en&amp;tour=at_alps">Austria: Vienna to the Alps</a> <span>about 5 days</span>
+<li><a href="/en/at-alps">Austria: Vienna to the Alps</a> <span>about 5 days</span>
 <small>Vienna, Wachau, Hallstatt, Salzburg, Grossglockner, Innsbruck</small>
-<small><b>best May–Oct<i></i></b> <b>6 places<i></i></b> <b>719 km<i></i></b> <b>about 10 hr driving</b></small></li>
+<small><b>best May–Oct<i></i></b> <b>6 places<i></i></b> <b>719 km<i></i></b> <b>about 10 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=at_alps">Show on map</a></small></li>
 </ul>
 <h4>Belgium</h4>
 <ul class="routes">
-<li><a href="/#go?lang=en&amp;tour=be_flanders">Historic cities of Flanders</a> <span>about 3 days</span>
+<li><a href="/en/be-flanders">Historic cities of Flanders</a> <span>about 3 days</span>
 <small>Brussels, Ghent, Bruges &amp; Ghent</small>
-<small><b>best Apr–Oct<i></i></b> <b>3 places<i></i></b> <b>209 km<i></i></b> <b>about 3 hr driving</b></small></li>
+<small><b>best Apr–Oct<i></i></b> <b>3 places<i></i></b> <b>209 km<i></i></b> <b>about 3 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=be_flanders">Show on map</a></small></li>
 </ul>
 <h4>Bulgaria</h4>
 <ul class="routes">
-<li><a href="/#go?lang=en&amp;tour=bg_loop">Around Bulgaria</a> <span>about 4 days</span>
+<li><a href="/en/bg-loop">Around Bulgaria</a> <span>about 4 days</span>
 <small>Sofia, Rila Monastery, Plovdiv, Veliko Tarnovo</small>
-<small><b>best May–Jun, Sep–Oct<i></i></b> <b>4 places<i></i></b> <b>793 km<i></i></b> <b>about 10 hr driving</b></small></li>
+<small><b>best May–Jun, Sep–Oct<i></i></b> <b>4 places<i></i></b> <b>793 km<i></i></b> <b>about 10 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=bg_loop">Show on map</a></small></li>
 </ul>
 <h4>Croatia</h4>
 <ul class="routes">
-<li><a href="/#go?lang=en&amp;tour=hr_coast">Croatia’s coast</a> <span>about 6 days</span>
+<li><a href="/en/hr-coast">Croatia’s coast</a> <span>about 6 days</span>
 <small>Zagreb, Rovinj, Plitvice Lakes NP, Zadar, Split, Hvar, Dubrovnik</small>
-<small><b>best May–Sep<i></i></b> <b>7 places<i></i></b> <b>1,123 km<i></i></b> <b>about 13 hr driving<i></i></b> <b>ferries: 2</b></small></li>
+<small><b>best May–Sep<i></i></b> <b>7 places<i></i></b> <b>1,123 km<i></i></b> <b>about 13 hr driving<i></i></b> <b>ferries: 2</b> <a class="map" href="/#go?lang=en&amp;tour=hr_coast">Show on map</a></small></li>
 </ul>
 <h4>Czechia</h4>
 <ul class="routes">
-<li><a href="/#go?lang=en&amp;tour=cz_loop">Prague and Bohemia</a> <span>about 3 days</span>
+<li><a href="/en/cz-loop">Prague and Bohemia</a> <span>about 3 days</span>
 <small>Prague, Kutná Hora, Český Krumlov</small>
-<small><b>best Apr–May, Sep–Oct<i></i></b> <b>3 places<i></i></b> <b>422 km<i></i></b> <b>about 5 hr driving</b></small></li>
+<small><b>best Apr–May, Sep–Oct<i></i></b> <b>3 places<i></i></b> <b>422 km<i></i></b> <b>about 5 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=cz_loop">Show on map</a></small></li>
 </ul>
 <h4>Greece</h4>
 <ul class="routes">
-<li><a href="/#go?lang=en&amp;tour=gr_mainland">Mainland Greece</a> <span>about 6 days</span>
+<li><a href="/en/gr-mainland">Mainland Greece</a> <span>about 6 days</span>
 <small>Athens, Nafplio, Zagori and Vikos Gorge, Thessaloniki, Meteora, Delphi</small>
-<small><b>best Apr–May, Sep–Oct<i></i></b> <b>6 places<i></i></b> <b>1,484 km<i></i></b> <b>about 18 hr driving</b></small></li>
+<small><b>best Apr–May, Sep–Oct<i></i></b> <b>6 places<i></i></b> <b>1,484 km<i></i></b> <b>about 18 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=gr_mainland">Show on map</a></small></li>
 </ul>
 <h4>Iceland</h4>
 <ul class="routes">
-<li><a href="/#go?lang=en&amp;tour=is_ring">Iceland’s Ring Road</a> <span>about 5 days</span>
+<li><a href="/en/is-ring">Iceland’s Ring Road</a> <span>about 5 days</span>
 <small>Reykjavik, Snæfellsnes, Mývatn &amp; Akureyri, Jökulsárlón, Vík í Mýrdal</small>
-<small><b>best Jun–Sep<i></i></b> <b>5 places<i></i></b> <b>1,477 km<i></i></b> <b>about 20 hr driving</b></small></li>
+<small><b>best Jun–Sep<i></i></b> <b>5 places<i></i></b> <b>1,477 km<i></i></b> <b>about 20 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=is_ring">Show on map</a></small></li>
 </ul>
 <h4>Norway</h4>
 <ul class="routes">
-<li><a href="/#go?lang=en&amp;tour=no_fjords">Norwegian fjords</a> <span>about 6 days</span>
+<li><a href="/en/no-fjords">Norwegian fjords</a> <span>about 6 days</span>
 <small>Oslo, Jotunheimen National Park, Geirangerfjord, Ålesund, Bergen, Preikestolen</small>
-<small><b>best Jun–Sep<i></i></b> <b>6 places<i></i></b> <b>1,687 km<i></i></b> <b>about 29 hr driving</b></small></li>
+<small><b>best Jun–Sep<i></i></b> <b>6 places<i></i></b> <b>1,687 km<i></i></b> <b>about 29 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=no_fjords">Show on map</a></small></li>
 </ul>
 <h4>Poland</h4>
 <ul class="routes">
-<li><a href="/#go?lang=en&amp;tour=pl_loop">Around Poland</a> <span>about 5 days</span>
+<li><a href="/en/pl-loop">Around Poland</a> <span>about 5 days</span>
 <small>Warszawa, Kraków, Zakopane, Wrocław, Gdańsk</small>
-<small><b>best May–Jun, Sep–Oct<i></i></b> <b>5 places<i></i></b> <b>1,592 km<i></i></b> <b>about 17 hr driving</b></small></li>
+<small><b>best May–Jun, Sep–Oct<i></i></b> <b>5 places<i></i></b> <b>1,592 km<i></i></b> <b>about 17 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=pl_loop">Show on map</a></small></li>
 </ul>
 <h4>Portugal</h4>
 <ul class="routes">
-<li><a href="/#go?lang=en&amp;tour=pt_all">Portugal from north to south</a> <span>about 4 days</span>
+<li><a href="/en/pt-all">Portugal from north to south</a> <span>about 4 days</span>
 <small>Porto &amp; Douro Valley, Douro Valley, Lisbon &amp; Sintra, Évora, Algarve</small>
-<small><b>best Apr–May, Sep–Oct<i></i></b> <b>5 places<i></i></b> <b>880 km<i></i></b> <b>about 10 hr driving</b></small></li>
+<small><b>best Apr–May, Sep–Oct<i></i></b> <b>5 places<i></i></b> <b>880 km<i></i></b> <b>about 10 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=pt_all">Show on map</a></small></li>
 </ul>
 <h4>Romania</h4>
 <ul class="routes">
-<li><a href="/#go?lang=en&amp;tour=ro_transylvania">Transylvania loop</a> <span>about 5 days</span>
+<li><a href="/en/ro-transylvania">Transylvania loop</a> <span>about 5 days</span>
 <small>București, Bran, Sighișoara, Sibiu, Transfăgărășan</small>
-<small><b>best Jul–Sep<i></i></b> <b>5 places<i></i></b> <b>740 km<i></i></b> <b>about 12 hr driving</b></small></li>
+<small><b>best Jul–Sep<i></i></b> <b>5 places<i></i></b> <b>740 km<i></i></b> <b>about 12 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=ro_transylvania">Show on map</a></small></li>
 </ul>
 <h4>Slovenia</h4>
 <ul class="routes">
-<li><a href="/#go?lang=en&amp;tour=si_loop">Slovenia: lakes to the coast</a> <span>about 3 days</span>
+<li><a href="/en/si-loop">Slovenia: lakes to the coast</a> <span>about 3 days</span>
 <small>Ljubljana, Bled, Piran</small>
-<small><b>best Apr–Jun, Sep–Oct<i></i></b> <b>3 places<i></i></b> <b>343 km<i></i></b> <b>about 4 hr driving</b></small></li>
+<small><b>best Apr–Jun, Sep–Oct<i></i></b> <b>3 places<i></i></b> <b>343 km<i></i></b> <b>about 4 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=si_loop">Show on map</a></small></li>
 </ul>
 <h4>Switzerland</h4>
 <ul class="routes">
-<li><a href="/#go?lang=en&amp;tour=ch_grand">Around Switzerland</a> <span>about 7 days</span>
+<li><a href="/en/ch-grand">Around Switzerland</a> <span>about 7 days</span>
 <small>Zurich, Lucerne, Interlaken, Geneva &amp; Montreux, Zermatt, Lugano, St. Moritz &amp; Bernina</small>
-<small><b>best Apr–Oct<i></i></b> <b>7 places<i></i></b> <b>1,104 km<i></i></b> <b>about 15 hr driving</b></small></li>
+<small><b>best Apr–Oct<i></i></b> <b>7 places<i></i></b> <b>1,104 km<i></i></b> <b>about 15 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=ch_grand">Show on map</a></small></li>
 </ul>
 <h3 id="ea">East Asia</h3>
 <h4>China</h4>
 <ul class="routes">
-<li><a href="/#go?lang=en&amp;tour=cn_jiangnan">Jiangnan water towns and Huizhou</a> <span>about 7 days</span>
+<li><a href="/en/cn-jiangnan">Jiangnan water towns and Huizhou</a> <span>about 7 days</span>
 <small>Shanghai, Xitang, Ningbo &amp; Putuoshan, Shaoxing, Hangzhou &amp; West Lake, Moganshan, Qiandao Lake, Wuyuan &amp; Jingdezhen, Mount Huangshan, Nanjing, Wuxi, Suzhou &amp; Zhouzhuang</small>
-<small><b>best Mar–May, Oct–Nov<i></i></b> <b>12 places<i></i></b> <b>1,588 km<i></i></b> <b>about 19 hr driving</b></small></li>
-<li><a href="/#go?lang=en&amp;tour=cn_fujian">Fujian tulou and coast</a> <span>about 8 days</span>
+<small><b>best Mar–May, Oct–Nov<i></i></b> <b>12 places<i></i></b> <b>1,588 km<i></i></b> <b>about 19 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=cn_jiangnan">Show on map</a></small></li>
+<li><a href="/en/cn-fujian">Fujian tulou and coast</a> <span>about 8 days</span>
 <small>Xiamen &amp; Fujian Tulou, Quanzhou, Pingtan Island, Fuzhou, Xiapu &amp; Taimu Mountain, Wuyi Mountains, Taining &amp; Dajin Lake, Fujian Tulou</small>
-<small><b>best Oct–Nov<i></i></b> <b>8 places<i></i></b> <b>1,522 km<i></i></b> <b>about 17 hr driving</b></small></li>
-<li><a href="/#go?lang=en&amp;tour=cn_shanxi">Shanxi and northern Shaanxi</a> <span>about 7 days</span>
+<small><b>best Oct–Nov<i></i></b> <b>8 places<i></i></b> <b>1,522 km<i></i></b> <b>about 17 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=cn_fujian">Show on map</a></small></li>
+<li><a href="/en/cn-shanxi">Shanxi and northern Shaanxi</a> <span>about 7 days</span>
 <small>Taiyuan &amp; Jinci, Pingyao Ancient City, Hancheng &amp; Dangjiacun, Hukou Falls, Yan'an, Qikou, Laoniuwan Yellow River Gorge, Yungang Grottoes, Yanmen Pass, Mount Wutai</small>
-<small><b>best May–Oct<i></i></b> <b>10 places<i></i></b> <b>2,087 km<i></i></b> <b>about 27 hr driving</b></small></li>
-<li><a href="/#go?lang=en&amp;tour=cn_chuandian">Western Sichuan and northwest Yunnan</a> <span>about 11 days</span>
+<small><b>best May–Oct<i></i></b> <b>10 places<i></i></b> <b>2,087 km<i></i></b> <b>about 27 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=cn_shanxi">Show on map</a></small></li>
+<li><a href="/en/cn-chuandian">Western Sichuan and northwest Yunnan</a> <span>about 11 days</span>
 <small>Mount Siguniang, Daocheng Yading, Meili Snow Mountains, Lugu Lake</small>
-<small><b>best May–Jun, Sep–Oct<i></i></b> <b>13 places<i></i></b> <b>3,045 km<i></i></b> <b>about 49 hr driving</b></small></li>
-<li><a href="/#go?lang=en&amp;tour=cn_guizhou">Guizhou: waterfalls and villages</a> <span>about 6 days</span>
+<small><b>best May–Jun, Sep–Oct<i></i></b> <b>13 places<i></i></b> <b>3,045 km<i></i></b> <b>about 49 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=cn_chuandian">Show on map</a></small></li>
+<li><a href="/en/cn-guizhou">Guizhou: waterfalls and villages</a> <span>about 6 days</span>
 <small>Guiyang, Libo Xiaoqikong, Zhaoxing, Xijiang &amp; Zhenyuan, Fanjingshan, Zunyi, Chishui Danxia, Zhijin Cave, Huangguoshu Falls</small>
-<small><b>best Apr–Oct<i></i></b> <b>9 places<i></i></b> <b>1,925 km<i></i></b> <b>about 22 hr driving</b></small></li>
-<li><a href="/#go?lang=en&amp;tour=cn_qinggan">Qinghai–Gansu loop</a> <span>about 7 days</span>
+<small><b>best Apr–Oct<i></i></b> <b>9 places<i></i></b> <b>1,925 km<i></i></b> <b>about 22 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=cn_guizhou">Show on map</a></small></li>
+<li><a href="/en/cn-qinggan">Qinghai–Gansu loop</a> <span>about 7 days</span>
 <small>Xining, Qinghai Lake, Chaka Salt Lake, Da Qaidam Emerald Lake, Dunhuang &amp; Silk Road, Jiayuguan, Zhangye Danxia</small>
-<small><b>best Jun–Sep<i></i></b> <b>7 places<i></i></b> <b>2,057 km<i></i></b> <b>about 23 hr driving</b></small></li>
-<li><a href="/#go?lang=en&amp;tour=cn_xinjiang">Around Xinjiang</a> <span>about 9 days</span>
+<small><b>best Jun–Sep<i></i></b> <b>7 places<i></i></b> <b>2,057 km<i></i></b> <b>about 23 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=cn_qinggan">Show on map</a></small></li>
+<li><a href="/en/cn-xinjiang">Around Xinjiang</a> <span>about 9 days</span>
 <small>Ürümqi &amp; Tianchi, Turpan, Kuqa, Bayanbulak &amp; Duku Highway, Nalati Grassland, Sayram Lake, Kanas, Koktokay</small>
-<small><b>best Jun–Sep<i></i></b> <b>8 places<i></i></b> <b>3,396 km<i></i></b> <b>about 42 hr driving</b></small></li>
-<li><a href="/#go?lang=en&amp;tour=cn_dianxinan">Dali, Tengchong and Xishuangbanna</a> <span>about 5 days</span>
+<small><b>best Jun–Sep<i></i></b> <b>8 places<i></i></b> <b>3,396 km<i></i></b> <b>about 42 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=cn_xinjiang">Show on map</a></small></li>
+<li><a href="/en/cn-dianxinan">Dali, Tengchong and Xishuangbanna</a> <span>about 5 days</span>
 <small>Kunming &amp; Stone Forest, Dali &amp; Erhai, Tengchong, Jingmai Mountain, Xishuangbanna</small>
-<small><b>best Nov–Mar<i></i></b> <b>5 places<i></i></b> <b>2,013 km<i></i></b> <b>about 23 hr driving</b></small></li>
-<li><a href="/#go?lang=en&amp;tour=cn_diandong">Southeast Yunnan: terraces and karst</a> <span>about 5 days</span>
+<small><b>best Nov–Mar<i></i></b> <b>5 places<i></i></b> <b>2,013 km<i></i></b> <b>about 23 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=cn_dianxinan">Show on map</a></small></li>
+<li><a href="/en/cn-diandong">Southeast Yunnan: terraces and karst</a> <span>about 5 days</span>
 <small>Kunming &amp; Stone Forest, Jianshui, Yuanyang Rice Terraces, Puzhehei, Luoping</small>
-<small><b>best Feb–Mar<i></i></b> <b>5 places<i></i></b> <b>1,036 km<i></i></b> <b>about 15 hr driving</b></small></li>
-<li><a href="/#go?lang=en&amp;tour=cn_jiuzhai">Jiuzhaigou and northern Sichuan</a> <span>about 6 days</span>
+<small><b>best Feb–Mar<i></i></b> <b>5 places<i></i></b> <b>1,036 km<i></i></b> <b>about 15 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=cn_diandong">Show on map</a></small></li>
+<li><a href="/en/cn-jiuzhai">Jiuzhaigou and northern Sichuan</a> <span>about 6 days</span>
 <small>Chengdu &amp; Jiuzhaigou, Mount Siguniang, Zoigê Grassland, Jiuzhaigou &amp; Huanglong, Jianmen Pass, Langzhong</small>
-<small><b>best Jun–Oct<i></i></b> <b>6 places<i></i></b> <b>1,682 km<i></i></b> <b>about 23 hr driving</b></small></li>
-<li><a href="/#go?lang=en&amp;tour=cn_xizang">Tibet: Lhasa, Nyingchi and Everest</a> <span>about 6 days</span>
+<small><b>best Jun–Oct<i></i></b> <b>6 places<i></i></b> <b>1,682 km<i></i></b> <b>about 23 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=cn_jiuzhai">Show on map</a></small></li>
+<li><a href="/en/cn-xizang">Tibet: Lhasa, Nyingchi and Everest</a> <span>about 6 days</span>
 <small>Lhasa &amp; Potala Palace, Shigatse, Everest Base Camp, Namtso, Nyingchi &amp; Basum Tso</small>
-<small><b>best May–Sep<i></i></b> <b>5 places<i></i></b> <b>2,354 km<i></i></b> <b>about 31 hr driving</b></small></li>
-<li><a href="/#go?lang=en&amp;tour=cn_gannan">Southern Gansu</a> <span>about 5 days</span>
+<small><b>best May–Sep<i></i></b> <b>5 places<i></i></b> <b>2,354 km<i></i></b> <b>about 31 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=cn_xizang">Show on map</a></small></li>
+<li><a href="/en/cn-gannan">Southern Gansu</a> <span>about 5 days</span>
 <small>Lanzhou, Labrang Monastery, Zhagana, Maijishan Grottoes, Kongtong Mountain</small>
-<small><b>best Jun–Sep<i></i></b> <b>5 places<i></i></b> <b>1,485 km<i></i></b> <b>about 18 hr driving</b></small></li>
-<li><a href="/#go?lang=en&amp;tour=cn_ningxia">Ningxia: desert and grottoes</a> <span>about 3 days</span>
+<small><b>best Jun–Sep<i></i></b> <b>5 places<i></i></b> <b>1,485 km<i></i></b> <b>about 18 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=cn_gannan">Show on map</a></small></li>
+<li><a href="/en/cn-ningxia">Ningxia: desert and grottoes</a> <span>about 3 days</span>
 <small>Yinchuan, Shapotou, Guyuan &amp; Xumishan Grottoes</small>
-<small><b>best May–Oct<i></i></b> <b>3 places<i></i></b> <b>772 km<i></i></b> <b>about 8 hr driving</b></small></li>
-<li><a href="/#go?lang=en&amp;tour=cn_neimeng">Inner Mongolia: Hohhot to the desert</a> <span>about 3 days</span>
+<small><b>best May–Oct<i></i></b> <b>3 places<i></i></b> <b>772 km<i></i></b> <b>about 8 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=cn_ningxia">Show on map</a></small></li>
+<li><a href="/en/cn-neimeng">Inner Mongolia: Hohhot to the desert</a> <span>about 3 days</span>
 <small>Hohhot, Baotou &amp; Wudangzhao, Ordos &amp; Xiangshawan</small>
-<small><b>best May–Oct<i></i></b> <b>3 places<i></i></b> <b>558 km<i></i></b> <b>about 6 hr driving</b></small></li>
-<li><a href="/#go?lang=en&amp;tour=cn_hebei">Great Wall, Chengde and the grasslands</a> <span>about 5 days</span>
+<small><b>best May–Oct<i></i></b> <b>3 places<i></i></b> <b>558 km<i></i></b> <b>about 6 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=cn_neimeng">Show on map</a></small></li>
+<li><a href="/en/cn-hebei">Great Wall, Chengde and the grasslands</a> <span>about 5 days</span>
 <small>Beijing, Zhangbei &amp; Chongli, Saihanba &amp; Ulan Butung, Chengde Mountain Resort, Shanhaiguan</small>
-<small><b>best Jul–Sep<i></i></b> <b>5 places<i></i></b> <b>1,344 km<i></i></b> <b>about 16 hr driving</b></small></li>
-<li><a href="/#go?lang=en&amp;tour=cn_dongbei">Harbin, Changbai Mountain and Jilin</a> <span>about 5 days</span>
+<small><b>best Jul–Sep<i></i></b> <b>5 places<i></i></b> <b>1,344 km<i></i></b> <b>about 16 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=cn_hebei">Show on map</a></small></li>
+<li><a href="/en/cn-dongbei">Harbin, Changbai Mountain and Jilin</a> <span>about 5 days</span>
 <small>Harbin, Changchun, Jilin City, Changbaishan &amp; Heaven Lake, Jingpo Lake</small>
-<small><b>best Jun–Sep<i></i></b> <b>5 places<i></i></b> <b>1,349 km<i></i></b> <b>about 15 hr driving</b></small></li>
-<li><a href="/#go?lang=en&amp;tour=cn_liaoning">Around Liaoning</a> <span>about 5 days</span>
+<small><b>best Jun–Sep<i></i></b> <b>5 places<i></i></b> <b>1,349 km<i></i></b> <b>about 15 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=cn_dongbei">Show on map</a></small></li>
+<li><a href="/en/cn-liaoning">Around Liaoning</a> <span>about 5 days</span>
 <small>Shenyang, Benxi Water Cave, Dandong, Dalian &amp; Lüshun, Panjin Red Beach</small>
-<small><b>best May–Oct<i></i></b> <b>5 places<i></i></b> <b>1,088 km<i></i></b> <b>about 13 hr driving</b></small></li>
-<li><a href="/#go?lang=en&amp;tour=cn_shandong">Shandong: Mount Tai to the coast</a> <span>about 6 days</span>
+<small><b>best May–Oct<i></i></b> <b>5 places<i></i></b> <b>1,088 km<i></i></b> <b>about 13 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=cn_liaoning">Show on map</a></small></li>
+<li><a href="/en/cn-shandong">Shandong: Mount Tai to the coast</a> <span>about 6 days</span>
 <small>Jinan, Mount Tai &amp; Qufu, Qingdao &amp; Laoshan, Yantai &amp; Penglai, Weifang &amp; Qingzhou, Yellow River Delta</small>
-<small><b>best May–Oct<i></i></b> <b>6 places<i></i></b> <b>1,350 km<i></i></b> <b>about 15 hr driving</b></small></li>
-<li><a href="/#go?lang=en&amp;tour=cn_henan">Ancient capitals of Henan</a> <span>about 7 days</span>
+<small><b>best May–Oct<i></i></b> <b>6 places<i></i></b> <b>1,350 km<i></i></b> <b>about 15 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=cn_shandong">Show on map</a></small></li>
+<li><a href="/en/cn-henan">Ancient capitals of Henan</a> <span>about 7 days</span>
 <small>Zhengzhou, Mount Song &amp; Shaolin Temple, Laojun Mountain, Luoyang &amp; Longmen Grottoes, Yuntaishan, Anyang, Kaifeng</small>
-<small><b>best Apr–May, Sep–Oct<i></i></b> <b>7 places<i></i></b> <b>1,040 km<i></i></b> <b>about 12 hr driving</b></small></li>
-<li><a href="/#go?lang=en&amp;tour=cn_shaanxi">Shaanxi: Xi’an to Hanzhong</a> <span>about 6 days</span>
+<small><b>best Apr–May, Sep–Oct<i></i></b> <b>7 places<i></i></b> <b>1,040 km<i></i></b> <b>about 12 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=cn_henan">Show on map</a></small></li>
+<li><a href="/en/cn-shaanxi">Shaanxi: Xi’an to Hanzhong</a> <span>about 6 days</span>
 <small>Xi'an, Mount Hua, Hancheng &amp; Dangjiacun, Yan'an, Baoji &amp; Famen Temple, Hanzhong</small>
-<small><b>best Apr–May, Sep–Oct<i></i></b> <b>6 places<i></i></b> <b>1,436 km<i></i></b> <b>about 16 hr driving</b></small></li>
-<li><a href="/#go?lang=en&amp;tour=cn_hubei">Hubei: Three Gorges to Wudang</a> <span>about 6 days</span>
+<small><b>best Apr–May, Sep–Oct<i></i></b> <b>6 places<i></i></b> <b>1,436 km<i></i></b> <b>about 16 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=cn_shaanxi">Show on map</a></small></li>
+<li><a href="/en/cn-hubei">Hubei: Three Gorges to Wudang</a> <span>about 6 days</span>
 <small>Wuhan, Jingzhou Ancient City, Yichang &amp; Three Gorges Dam, Shennongjia, Wudang Mountains, Xiangyang</small>
-<small><b>best Apr–May, Sep–Oct<i></i></b> <b>6 places<i></i></b> <b>1,162 km<i></i></b> <b>about 15 hr driving</b></small></li>
-<li><a href="/#go?lang=en&amp;tour=cn_hunan">Around Hunan</a> <span>about 7 days</span>
+<small><b>best Apr–May, Sep–Oct<i></i></b> <b>6 places<i></i></b> <b>1,162 km<i></i></b> <b>about 15 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=cn_hubei">Show on map</a></small></li>
+<li><a href="/en/cn-hunan">Around Hunan</a> <span>about 7 days</span>
 <small>Changsha, Mount Heng (Hunan), Dongjiang Lake, Langshan, Fenghuang Ancient Town, Zhangjiajie, Yueyang</small>
-<small><b>best Apr–May, Sep–Oct<i></i></b> <b>7 places<i></i></b> <b>1,767 km<i></i></b> <b>about 21 hr driving</b></small></li>
-<li><a href="/#go?lang=en&amp;tour=cn_jiangxi">Jiangxi: mountains and Wuyuan</a> <span>about 5 days</span>
+<small><b>best Apr–May, Sep–Oct<i></i></b> <b>7 places<i></i></b> <b>1,767 km<i></i></b> <b>about 21 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=cn_hunan">Show on map</a></small></li>
+<li><a href="/en/cn-jiangxi">Jiangxi: mountains and Wuyuan</a> <span>about 5 days</span>
 <small>Nanchang, Lushan, Wuyuan &amp; Jingdezhen, Sanqingshan, Mount Longhu</small>
-<small><b>best Mar–Apr, Oct–Nov<i></i></b> <b>5 places<i></i></b> <b>827 km<i></i></b> <b>about 11 hr driving</b></small></li>
-<li><a href="/#go?lang=en&amp;tour=cn_anhui">Anhui’s three famous mountains</a> <span>about 4 days</span>
+<small><b>best Mar–Apr, Oct–Nov<i></i></b> <b>5 places<i></i></b> <b>827 km<i></i></b> <b>about 11 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=cn_jiangxi">Show on map</a></small></li>
+<li><a href="/en/cn-anhui">Anhui’s three famous mountains</a> <span>about 4 days</span>
 <small>Hefei &amp; Lake Chao, Mount Tianzhu, Jiuhuashan, Mount Huangshan</small>
-<small><b>best Apr–May, Oct–Nov<i></i></b> <b>4 places<i></i></b> <b>787 km<i></i></b> <b>about 9 hr driving</b></small></li>
-<li><a href="/#go?lang=en&amp;tour=cn_zhejiang">Around Zhejiang</a> <span>about 8 days</span>
+<small><b>best Apr–May, Oct–Nov<i></i></b> <b>4 places<i></i></b> <b>787 km<i></i></b> <b>about 9 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=cn_anhui">Show on map</a></small></li>
+<li><a href="/en/cn-zhejiang">Around Zhejiang</a> <span>about 8 days</span>
 <small>Hangzhou &amp; West Lake, Shaoxing, Ningbo &amp; Putuoshan, Yandang &amp; Nanxi River, Shenxianju &amp; Linhai, Lishui &amp; Yunhe Terraces, Jianglang Mountain &amp; Nianbadu, Qiandao Lake</small>
-<small><b>best Apr–May, Oct–Nov<i></i></b> <b>8 places<i></i></b> <b>1,302 km<i></i></b> <b>about 16 hr driving</b></small></li>
-<li><a href="/#go?lang=en&amp;tour=cn_jiangsu">Jiangsu: canals, wetlands and gardens</a> <span>about 6 days</span>
+<small><b>best Apr–May, Oct–Nov<i></i></b> <b>8 places<i></i></b> <b>1,302 km<i></i></b> <b>about 16 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=cn_zhejiang">Show on map</a></small></li>
+<li><a href="/en/cn-jiangsu">Jiangsu: canals, wetlands and gardens</a> <span>about 6 days</span>
 <small>Nanjing, Yangzhou, Huai'an, Yancheng Yellow Sea Wetlands, Suzhou &amp; Zhouzhuang, Wuxi</small>
-<small><b>best Apr–May, Sep–Nov<i></i></b> <b>6 places<i></i></b> <b>940 km<i></i></b> <b>about 11 hr driving</b></small></li>
-<li><a href="/#go?lang=en&amp;tour=cn_guangdong">Around Guangdong</a> <span>about 8 days</span>
+<small><b>best Apr–May, Sep–Nov<i></i></b> <b>6 places<i></i></b> <b>940 km<i></i></b> <b>about 11 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=cn_jiangsu">Show on map</a></small></li>
+<li><a href="/en/cn-guangdong">Around Guangdong</a> <span>about 8 days</span>
 <small>Guangzhou, Zhaoqing, Kaiping Diaolou, Zhuhai, Shenzhen, Huizhou &amp; Luofu Mountain, Chaozhou &amp; Shantou, Mount Danxia</small>
-<small><b>best Oct–Dec<i></i></b> <b>8 places<i></i></b> <b>1,539 km<i></i></b> <b>about 17 hr driving</b></small></li>
-<li><a href="/#go?lang=en&amp;tour=cn_guangxi">Around Guangxi</a> <span>about 7 days</span>
+<small><b>best Oct–Dec<i></i></b> <b>8 places<i></i></b> <b>1,539 km<i></i></b> <b>about 17 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=cn_guangdong">Show on map</a></small></li>
+<li><a href="/en/cn-guangxi">Around Guangxi</a> <span>about 7 days</span>
 <small>Guilin &amp; Yangshuo, Chengyang, Liuzhou, Nanning, Detian Falls, Beihai &amp; Weizhou Island, Huangyao</small>
-<small><b>best Sep–Nov<i></i></b> <b>7 places<i></i></b> <b>1,889 km<i></i></b> <b>about 23 hr driving</b></small></li>
-<li><a href="/#go?lang=en&amp;tour=cn_hainan">Around Hainan</a> <span>about 4 days</span>
+<small><b>best Sep–Nov<i></i></b> <b>7 places<i></i></b> <b>1,889 km<i></i></b> <b>about 23 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=cn_guangxi">Show on map</a></small></li>
+<li><a href="/en/cn-hainan">Around Hainan</a> <span>about 4 days</span>
 <small>Haikou, Wanning, Sanya, Wuzhishan</small>
-<small><b>best Nov–Apr<i></i></b> <b>4 places<i></i></b> <b>594 km<i></i></b> <b>about 8 hr driving</b></small></li>
-<li><a href="/#go?lang=en&amp;tour=cn_sanxia">Chongqing to the Three Gorges</a> <span>about 4 days</span>
+<small><b>best Nov–Apr<i></i></b> <b>4 places<i></i></b> <b>594 km<i></i></b> <b>about 8 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=cn_hainan">Show on map</a></small></li>
+<li><a href="/en/cn-sanxia">Chongqing to the Three Gorges</a> <span>about 4 days</span>
 <small>Chongqing &amp; Wulong, Wulong Karst &amp; Fairy Mountain, Enshi Grand Canyon, Wushan Little Three Gorges &amp; Baidicheng, Yichang &amp; Three Gorges Dam</small>
-<small><b>best Apr–May, Sep–Oct<i></i></b> <b>5 places<i></i></b> <b>827 km<i></i></b> <b>about 12 hr driving</b></small></li>
-<li><a href="/#go?lang=en&amp;tour=cn_nanjiang">Southern Xinjiang: Duku Highway to the Pamirs</a> <span>about 4 days</span>
+<small><b>best Apr–May, Sep–Oct<i></i></b> <b>5 places<i></i></b> <b>827 km<i></i></b> <b>about 12 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=cn_sanxia">Show on map</a></small></li>
+<li><a href="/en/cn-nanjiang">Southern Xinjiang: Duku Highway to the Pamirs</a> <span>about 4 days</span>
 <small>Ürümqi &amp; Tianchi, Bayanbulak &amp; Duku Highway, Kuqa, Kashgar, Tashkurgan &amp; Karakoram Highway</small>
-<small><b>best Jun–Sep<i></i></b> <b>5 places<i></i></b> <b>1,659 km<i></i></b> <b>about 21 hr driving</b></small></li>
-<li><a href="/#go?lang=en&amp;tour=cn_hulun">Hulunbuir, Mohe and Arxan</a> <span>about 7 days</span>
+<small><b>best Jun–Sep<i></i></b> <b>5 places<i></i></b> <b>1,659 km<i></i></b> <b>about 21 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=cn_nanjiang">Show on map</a></small></li>
+<li><a href="/en/cn-hulun">Hulunbuir, Mohe and Arxan</a> <span>about 7 days</span>
 <small>Qiqihar &amp; Zhalong, Arxan, Hulunbuir, Mohe &amp; Beiji Village, Wudalianchi</small>
-<small><b>best Jun–Sep<i></i></b> <b>5 places<i></i></b> <b>2,430 km<i></i></b> <b>about 35 hr driving</b></small></li>
-<li><a href="/#go?lang=en&amp;tour=cn_ejina">Ejina poplars and the Badain Jaran Desert</a> <span>about 4 days</span>
+<small><b>best Jun–Sep<i></i></b> <b>5 places<i></i></b> <b>2,430 km<i></i></b> <b>about 35 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=cn_hulun">Show on map</a></small></li>
+<li><a href="/en/cn-ejina">Ejina poplars and the Badain Jaran Desert</a> <span>about 4 days</span>
 <small>Zhangye Danxia, Jiayuguan, Ejina Poplar Forest, Badain Jaran Desert</small>
-<small><b>best Oct<i></i></b> <b>4 places<i></i></b> <b>1,429 km<i></i></b> <b>about 20 hr driving</b></small></li>
+<small><b>best Oct<i></i></b> <b>4 places<i></i></b> <b>1,429 km<i></i></b> <b>about 20 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=cn_ejina">Show on map</a></small></li>
 </ul>
 <h4>Japan</h4>
 <ul class="routes">
-<li><a href="/#go?lang=en&amp;tour=jp_hokkaido">Around Hokkaido</a> <span>about 8 days</span>
+<li><a href="/en/jp-hokkaido">Around Hokkaido</a> <span>about 8 days</span>
 <small>Sapporo &amp; Hokkaido, Otaru, Niseko, Hakodate, Lake Toya, Obihiro &amp; Tokachi, Lake Akan, Shiretoko, Abashiri, Sounkyo &amp; Daisetsuzan, Asahikawa, Furano</small>
-<small><b>best Jun–Oct<i></i></b> <b>12 places<i></i></b> <b>1,447 km<i></i></b> <b>about 25 hr driving</b></small></li>
-<li><a href="/#go?lang=en&amp;tour=jp_tohoku">Around Tohoku</a> <span>about 9 days</span>
+<small><b>best Jun–Oct<i></i></b> <b>12 places<i></i></b> <b>1,447 km<i></i></b> <b>about 25 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=jp_hokkaido">Show on map</a></small></li>
+<li><a href="/en/jp-tohoku">Around Tohoku</a> <span>about 9 days</span>
 <small>Sendai, Lake Towada, Hirosaki, Ginzan Onsen</small>
-<small><b>best May–Jun, Oct<i></i></b> <b>13 places<i></i></b> <b>1,455 km<i></i></b> <b>about 24 hr driving</b></small></li>
-<li><a href="/#go?lang=en&amp;tour=jp_chubu">Nagano, Hida and Hokuriku</a> <span>about 8 days</span>
+<small><b>best May–Jun, Oct<i></i></b> <b>13 places<i></i></b> <b>1,455 km<i></i></b> <b>about 24 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=jp_tohoku">Show on map</a></small></li>
+<li><a href="/en/jp-chubu">Nagano, Hida and Hokuriku</a> <span>about 8 days</span>
 <small>Tateyama Kurobe, Takayama &amp; Kamikochi, Nagano, Kanazawa &amp; Shirakawa-go</small>
-<small><b>best May, Oct<i></i></b> <b>13 places<i></i></b> <b>1,352 km<i></i></b> <b>about 21 hr driving</b></small></li>
-<li><a href="/#go?lang=en&amp;tour=jp_chugoku">Kansai to Hiroshima and San’in</a> <span>about 9 days</span>
+<small><b>best May, Oct<i></i></b> <b>13 places<i></i></b> <b>1,352 km<i></i></b> <b>about 21 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=jp_chubu">Show on map</a></small></li>
+<li><a href="/en/jp-chugoku">Kansai to Hiroshima and San’in</a> <span>about 9 days</span>
 <small>Himeji &amp; Kobe, Hiroshima &amp; Miyajima, Izumo &amp; Matsue, Amanohashidate</small>
-<small><b>best Apr–May, Oct–Nov<i></i></b> <b>15 places<i></i></b> <b>1,259 km<i></i></b> <b>about 21 hr driving</b></small></li>
-<li><a href="/#go?lang=en&amp;tour=jp_shikoku">Around Shikoku</a> <span>about 7 days</span>
+<small><b>best Apr–May, Oct–Nov<i></i></b> <b>15 places<i></i></b> <b>1,259 km<i></i></b> <b>about 21 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=jp_chugoku">Show on map</a></small></li>
+<li><a href="/en/jp-shikoku">Around Shikoku</a> <span>about 7 days</span>
 <small>Takamatsu &amp; Naoshima, Iya Valley, Cape Muroto, Kochi, Shimanto &amp; Ashizuri, Uwajima, Matsuyama</small>
-<small><b>best Apr–May, Oct–Nov<i></i></b> <b>7 places<i></i></b> <b>740 km<i></i></b> <b>about 14 hr driving</b></small></li>
-<li><a href="/#go?lang=en&amp;tour=jp_kyushu">Around Kyushu</a> <span>about 8 days</span>
+<small><b>best Apr–May, Oct–Nov<i></i></b> <b>7 places<i></i></b> <b>740 km<i></i></b> <b>about 14 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=jp_shikoku">Show on map</a></small></li>
+<li><a href="/en/jp-kyushu">Around Kyushu</a> <span>about 8 days</span>
 <small>Nagasaki, Kagoshima, Mount Aso &amp; Takachiho, Beppu &amp; Yufuin</small>
-<small><b>best Apr–May, Oct–Nov<i></i></b> <b>13 places<i></i></b> <b>1,328 km<i></i></b> <b>about 21 hr driving</b></small></li>
-<li><a href="/#go?lang=en&amp;tour=jp_kanto">Kanto hot springs and Nikko</a> <span>about 6 days</span>
+<small><b>best Apr–May, Oct–Nov<i></i></b> <b>13 places<i></i></b> <b>1,328 km<i></i></b> <b>about 21 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=jp_kyushu">Show on map</a></small></li>
+<li><a href="/en/jp-kanto">Kanto hot springs and Nikko</a> <span>about 6 days</span>
 <small>Tokyo, Kawagoe, Chichibu, Ikaho Onsen &amp; Tomioka, Kusatsu Onsen, Nikko</small>
-<small><b>best May, Oct–Nov<i></i></b> <b>6 places<i></i></b> <b>605 km<i></i></b> <b>about 10 hr driving</b></small></li>
-<li><a href="/#go?lang=en&amp;tour=jp_izu">Mount Fuji and Izu</a> <span>about 6 days</span>
+<small><b>best May, Oct–Nov<i></i></b> <b>6 places<i></i></b> <b>605 km<i></i></b> <b>about 10 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=jp_kanto">Show on map</a></small></li>
+<li><a href="/en/jp-izu">Mount Fuji and Izu</a> <span>about 6 days</span>
 <small>Yokohama, Kamakura &amp; Enoshima, Izu Peninsula, Shizuoka &amp; Kunozan, Kofu &amp; Shosenkyo, Mt. Fuji &amp; Hakone</small>
-<small><b>best Apr–May, Oct–Nov<i></i></b> <b>6 places<i></i></b> <b>459 km<i></i></b> <b>about 7 hr driving</b></small></li>
-<li><a href="/#go?lang=en&amp;tour=jp_kii">Kii Peninsula: Koyasan, Kumano and Ise</a> <span>about 5 days</span>
+<small><b>best Apr–May, Oct–Nov<i></i></b> <b>6 places<i></i></b> <b>459 km<i></i></b> <b>about 7 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=jp_izu">Show on map</a></small></li>
+<li><a href="/en/jp-kii">Kii Peninsula: Koyasan, Kumano and Ise</a> <span>about 5 days</span>
 <small>Osaka, Nara, Ise-Shima, Koyasan &amp; Kumano, Shirahama</small>
-<small><b>best Apr–May, Oct–Nov<i></i></b> <b>5 places<i></i></b> <b>707 km<i></i></b> <b>about 10 hr driving</b></small></li>
-<li><a href="/#go?lang=en&amp;tour=jp_golden">Tokyo, Mount Fuji, Kanazawa and Kyoto</a> <span>about 7 days</span>
+<small><b>best Apr–May, Oct–Nov<i></i></b> <b>5 places<i></i></b> <b>707 km<i></i></b> <b>about 10 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=jp_kii">Show on map</a></small></li>
+<li><a href="/en/jp-golden">Tokyo, Mount Fuji, Kanazawa and Kyoto</a> <span>about 7 days</span>
 <small>Tokyo, Kamakura &amp; Enoshima, Mt. Fuji &amp; Hakone, Takayama &amp; Kamikochi, Kanazawa &amp; Shirakawa-go, Kyoto, Nara, Osaka</small>
-<small><b>best May, Oct<i></i></b> <b>8 places<i></i></b> <b>827 km<i></i></b> <b>about 12 hr driving</b></small></li>
-<li><a href="/#go?lang=en&amp;tour=jp_niigata">Niigata and Sado Island</a> <span>about 5 days</span>
+<small><b>best May, Oct<i></i></b> <b>8 places<i></i></b> <b>827 km<i></i></b> <b>about 12 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=jp_golden">Show on map</a></small></li>
+<li><a href="/en/jp-niigata">Niigata and Sado Island</a> <span>about 5 days</span>
 <small>Niigata, Echigo-Yuzawa, Nozawa Onsen, Joetsu &amp; Myoko Kogen, Sado Island</small>
-<small><b>best Apr–Oct<i></i></b> <b>5 places<i></i></b> <b>546 km<i></i></b> <b>about 7 hr driving<i></i></b> <b>ferries: 2</b></small></li>
+<small><b>best Apr–Oct<i></i></b> <b>5 places<i></i></b> <b>546 km<i></i></b> <b>about 7 hr driving<i></i></b> <b>ferries: 2</b> <a class="map" href="/#go?lang=en&amp;tour=jp_niigata">Show on map</a></small></li>
 </ul>
 <h4>Taiwan</h4>
 <ul class="routes">
-<li><a href="/#go?lang=en&amp;tour=ea_tw">Around Taiwan</a> <span>about 7 days</span>
+<li><a href="/en/ea-tw">Around Taiwan</a> <span>about 7 days</span>
 <small>Taipei, Jiufen &amp; Northeast Coast, Taroko &amp; Hualien, Kenting &amp; Kaohsiung, Tainan, Sun Moon Lake &amp; Alishan, Taichung &amp; Cingjing</small>
-<small><b>best Oct–Nov<i></i></b> <b>7 places<i></i></b> <b>1,056 km<i></i></b> <b>about 18 hr driving</b></small></li>
-<li><a href="/#go?lang=en&amp;tour=tw_loop">Taiwan’s mountains and coast</a> <span>about 10 days</span>
+<small><b>best Oct–Nov<i></i></b> <b>7 places<i></i></b> <b>1,056 km<i></i></b> <b>about 18 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=ea_tw">Show on map</a></small></li>
+<li><a href="/en/tw-loop">Taiwan’s mountains and coast</a> <span>about 10 days</span>
 <small>Taroko &amp; Hualien, Taitung, Alishan, Sun Moon Lake &amp; Alishan</small>
-<small><b>best Oct–Nov<i></i></b> <b>18 places<i></i></b> <b>1,337 km<i></i></b> <b>about 27 hr driving</b></small></li>
+<small><b>best Oct–Nov<i></i></b> <b>18 places<i></i></b> <b>1,337 km<i></i></b> <b>about 27 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=tw_loop">Show on map</a></small></li>
 </ul>
 <h4>South Korea</h4>
 <ul class="routes">
-<li><a href="/#go?lang=en&amp;tour=kr_loop">Around South Korea’s coasts</a> <span>about 12 days</span>
+<li><a href="/en/kr-loop">Around South Korea’s coasts</a> <span>about 12 days</span>
 <small>Sokcho &amp; Seoraksan NP, Gyeongju, Suncheon Bay, Jeonju Hanok Village</small>
-<small><b>best Apr–May, Oct–Nov<i></i></b> <b>19 places<i></i></b> <b>1,699 km<i></i></b> <b>about 25 hr driving</b></small></li>
+<small><b>best Apr–May, Oct–Nov<i></i></b> <b>19 places<i></i></b> <b>1,699 km<i></i></b> <b>about 25 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=kr_loop">Show on map</a></small></li>
 </ul>
 <h3 id="oc">Oceania</h3>
 <h4>Several countries</h4>
 <ul class="routes">
-<li><a href="/#go?lang=en&amp;tour=oc_pacific">South Pacific islands</a> <span>about 11 days</span>
+<li><a href="/en/oc-pacific">South Pacific islands</a> <span>about 11 days</span>
 <small>Nadi, Suva, Apia, Bora Bora, Moorea, Papeete, Tahiti, Rarotonga, Nouméa, Port Vila, Tanna and Mount Yasur, Nuku'alofa</small>
-<small><b>best May–Oct<i></i></b> <b>11 places<i></i></b> <b>11,642 km<i></i></b> <b>about 3 hr driving<i></i></b> <b>flights: 9<i></i></b> <b>ferries: 1</b></small></li>
+<small><b>best May–Oct<i></i></b> <b>11 places<i></i></b> <b>11,642 km<i></i></b> <b>about 3 hr driving<i></i></b> <b>flights: 9<i></i></b> <b>ferries: 1</b> <a class="map" href="/#go?lang=en&amp;tour=oc_pacific">Show on map</a></small></li>
 </ul>
 <h4>Australia</h4>
 <ul class="routes">
-<li><a href="/#go?lang=en&amp;tour=au_ocean">Great Ocean Road to Adelaide</a> <span>about 4 days</span>
+<li><a href="/en/au-ocean">Great Ocean Road to Adelaide</a> <span>about 4 days</span>
 <small>Melbourne, Great Ocean Road, Grampians (Gariwerd), Barossa Valley, Adelaide &amp; Kangaroo Island</small>
-<small><b>best Mar–May, Sep–Nov<i></i></b> <b>5 places<i></i></b> <b>1,053 km<i></i></b> <b>about 13 hr driving</b></small></li>
-<li><a href="/#go?lang=en&amp;tour=au_coast">Sydney to Melbourne</a> <span>about 7 days</span>
+<small><b>best Mar–May, Sep–Nov<i></i></b> <b>5 places<i></i></b> <b>1,053 km<i></i></b> <b>about 13 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=au_ocean">Show on map</a></small></li>
+<li><a href="/en/au-coast">Sydney to Melbourne</a> <span>about 7 days</span>
 <small>Sydney, Jervis Bay, Canberra, Kosciuszko National Park, Bright, Wilsons Promontory, Phillip Island, Melbourne</small>
-<small><b>best Mar–May, Oct–Nov<i></i></b> <b>8 places<i></i></b> <b>1,719 km<i></i></b> <b>about 23 hr driving</b></small></li>
-<li><a href="/#go?lang=en&amp;tour=au_qld">Queensland coast</a> <span>about 7 days</span>
+<small><b>best Mar–May, Oct–Nov<i></i></b> <b>8 places<i></i></b> <b>1,719 km<i></i></b> <b>about 23 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=au_coast">Show on map</a></small></li>
+<li><a href="/en/au-qld">Queensland coast</a> <span>about 7 days</span>
 <small>Brisbane, Noosa, K'gari, Agnes Water &amp; Town of 1770, Whitsundays, Townsville, Daintree &amp; Cape Tribulation, Cairns</small>
-<small><b>best May–Oct<i></i></b> <b>8 places<i></i></b> <b>2,176 km<i></i></b> <b>about 28 hr driving</b></small></li>
-<li><a href="/#go?lang=en&amp;tour=au_tas">Around Tasmania</a> <span>about 7 days</span>
+<small><b>best May–Oct<i></i></b> <b>8 places<i></i></b> <b>2,176 km<i></i></b> <b>about 28 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=au_qld">Show on map</a></small></li>
+<li><a href="/en/au-tas">Around Tasmania</a> <span>about 7 days</span>
 <small>Hobart &amp; Wineglass Bay, Port Arthur, Freycinet National Park, Bay of Fires, Launceston, Cradle Mountain NP, Strahan &amp; Gordon River</small>
-<small><b>best Oct–Apr<i></i></b> <b>7 places<i></i></b> <b>1,218 km<i></i></b> <b>about 16 hr driving</b></small></li>
-<li><a href="/#go?lang=en&amp;tour=au_swwa">Western Australia’s southwest</a> <span>about 5 days</span>
+<small><b>best Oct–Apr<i></i></b> <b>7 places<i></i></b> <b>1,218 km<i></i></b> <b>about 16 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=au_tas">Show on map</a></small></li>
+<li><a href="/en/au-swwa">Western Australia’s southwest</a> <span>about 5 days</span>
 <small>Perth &amp; Rottnest Island, Margaret River &amp; Esperance, Pemberton, Albany, Esperance &amp; Lucky Bay</small>
-<small><b>best Mar–May, Sep–Nov<i></i></b> <b>5 places<i></i></b> <b>1,864 km<i></i></b> <b>about 21 hr driving</b></small></li>
-<li><a href="/#go?lang=en&amp;tour=au_coral">Australia’s Coral Coast</a> <span>about 6 days</span>
+<small><b>best Mar–May, Sep–Nov<i></i></b> <b>5 places<i></i></b> <b>1,864 km<i></i></b> <b>about 21 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=au_swwa">Show on map</a></small></li>
+<li><a href="/en/au-coral">Australia’s Coral Coast</a> <span>about 6 days</span>
 <small>Perth &amp; Rottnest Island, Pinnacles Desert, Nambung National Park, Kalbarri, Ningaloo Reef &amp; Exmouth, Shark Bay &amp; Monkey Mia</small>
-<small><b>best Apr–Oct<i></i></b> <b>5 places<i></i></b> <b>2,911 km<i></i></b> <b>about 31 hr driving</b></small></li>
-<li><a href="/#go?lang=en&amp;tour=au_topend">Darwin and Kakadu</a> <span>about 4 days</span>
+<small><b>best Apr–Oct<i></i></b> <b>5 places<i></i></b> <b>2,911 km<i></i></b> <b>about 31 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=au_coral">Show on map</a></small></li>
+<li><a href="/en/au-topend">Darwin and Kakadu</a> <span>about 4 days</span>
 <small>Darwin &amp; Litchfield, Litchfield National Park, Nitmiluk (Katherine Gorge) National Park, Kakadu National Park</small>
-<small><b>best May–Oct<i></i></b> <b>4 places<i></i></b> <b>1,022 km<i></i></b> <b>about 12 hr driving</b></small></li>
-<li><a href="/#go?lang=en&amp;tour=au_red">Australia’s Red Centre</a> <span>about 3 days</span>
+<small><b>best May–Oct<i></i></b> <b>4 places<i></i></b> <b>1,022 km<i></i></b> <b>about 12 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=au_topend">Show on map</a></small></li>
+<li><a href="/en/au-red">Australia’s Red Centre</a> <span>about 3 days</span>
 <small>Alice Springs, Kings Canyon, Uluru-Kata Tjuta NP</small>
-<small><b>best Apr–Sep<i></i></b> <b>3 places<i></i></b> <b>1,271 km<i></i></b> <b>about 13 hr driving</b></small></li>
-<li><a href="/#go?lang=en&amp;tour=au_sa">South Australia: wine, Flinders and Eyre Peninsula</a> <span>about 4 days</span>
+<small><b>best Apr–Sep<i></i></b> <b>3 places<i></i></b> <b>1,271 km<i></i></b> <b>about 13 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=au_red">Show on map</a></small></li>
+<li><a href="/en/au-sa">South Australia: wine, Flinders and Eyre Peninsula</a> <span>about 4 days</span>
 <small>Adelaide &amp; Kangaroo Island, Barossa Valley, Flinders Ranges, Port Lincoln</small>
-<small><b>best Apr–Oct<i></i></b> <b>4 places<i></i></b> <b>1,664 km<i></i></b> <b>about 19 hr driving</b></small></li>
-<li><a href="/#go?lang=en&amp;tour=au_pacific">Sydney to Brisbane along the coast</a> <span>about 5 days</span>
+<small><b>best Apr–Oct<i></i></b> <b>4 places<i></i></b> <b>1,664 km<i></i></b> <b>about 19 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=au_sa">Show on map</a></small></li>
+<li><a href="/en/au-pacific">Sydney to Brisbane along the coast</a> <span>about 5 days</span>
 <small>Sydney, Hunter Valley, Port Stephens, Byron Bay, Gold Coast &amp; Byron Bay, Brisbane</small>
-<small><b>best Mar–May, Sep–Nov<i></i></b> <b>6 places<i></i></b> <b>1,027 km<i></i></b> <b>about 12 hr driving</b></small></li>
-<li><a href="/#go?lang=en&amp;tour=au_kimberley">The Kimberley: Broome to Darwin</a> <span>about 4 days</span>
+<small><b>best Mar–May, Sep–Nov<i></i></b> <b>6 places<i></i></b> <b>1,027 km<i></i></b> <b>about 12 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=au_pacific">Show on map</a></small></li>
+<li><a href="/en/au-kimberley">The Kimberley: Broome to Darwin</a> <span>about 4 days</span>
 <small>Broome, Purnululu National Park, Kununurra, Nitmiluk (Katherine Gorge) National Park, Darwin &amp; Litchfield</small>
-<small><b>best May–Sep<i></i></b> <b>5 places<i></i></b> <b>1,952 km<i></i></b> <b>about 20 hr driving</b></small></li>
+<small><b>best May–Sep<i></i></b> <b>5 places<i></i></b> <b>1,952 km<i></i></b> <b>about 20 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=au_kimberley">Show on map</a></small></li>
 </ul>
 <h4>New Zealand</h4>
 <ul class="routes">
-<li><a href="/#go?lang=en&amp;tour=oc_nz">New Zealand, both islands</a> <span>about 7 days</span>
+<li><a href="/en/oc-nz">New Zealand, both islands</a> <span>about 7 days</span>
 <small>Auckland, Rotorua &amp; Hobbiton, Tongariro NP &amp; Taupo, Wellington, Abel Tasman &amp; Kaikoura, Christchurch, Lake Tekapo, Mount Cook NP, Milford Sound, Queenstown &amp; Wanaka</small>
-<small><b>best Dec–Apr<i></i></b> <b>10 places<i></i></b> <b>2,602 km<i></i></b> <b>about 32 hr driving<i></i></b> <b>ferries: 1</b></small></li>
-<li><a href="/#go?lang=en&amp;tour=nz_north">New Zealand’s North Island</a> <span>about 8 days</span>
+<small><b>best Dec–Apr<i></i></b> <b>10 places<i></i></b> <b>2,602 km<i></i></b> <b>about 32 hr driving<i></i></b> <b>ferries: 1</b> <a class="map" href="/#go?lang=en&amp;tour=oc_nz">Show on map</a></small></li>
+<li><a href="/en/nz-north">New Zealand’s North Island</a> <span>about 8 days</span>
 <small>Auckland, Rotorua &amp; Hobbiton, Tongariro NP &amp; Taupo, Napier, Wellington, Taranaki Maunga, Waitomo Caves, Bay of Islands</small>
-<small><b>best Nov–Apr<i></i></b> <b>8 places<i></i></b> <b>2,171 km<i></i></b> <b>about 28 hr driving</b></small></li>
-<li><a href="/#go?lang=en&amp;tour=nz_south">New Zealand’s South Island</a> <span>about 9 days</span>
+<small><b>best Nov–Apr<i></i></b> <b>8 places<i></i></b> <b>2,171 km<i></i></b> <b>about 28 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=nz_north">Show on map</a></small></li>
+<li><a href="/en/nz-south">New Zealand’s South Island</a> <span>about 9 days</span>
 <small>Christchurch, Kaikōura, Abel Tasman &amp; Kaikoura, Punakaiki Pancake Rocks, Franz Josef Glacier, Queenstown &amp; Wanaka, Milford Sound, Te Anau &amp; Fiordland, The Catlins, Dunedin, Mount Cook NP, Lake Tekapo</small>
-<small><b>best Dec–Apr<i></i></b> <b>12 places<i></i></b> <b>2,808 km<i></i></b> <b>about 36 hr driving</b></small></li>
+<small><b>best Dec–Apr<i></i></b> <b>12 places<i></i></b> <b>2,808 km<i></i></b> <b>about 36 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=nz_south">Show on map</a></small></li>
 </ul>
 <h3 id="sea">South and Southeast Asia</h3>
 <h4>Thailand</h4>
 <ul class="routes">
-<li><a href="/#go?lang=en&amp;tour=th_north">Northern Thailand loop</a> <span>about 4 days</span>
+<li><a href="/en/th-north">Northern Thailand loop</a> <span>about 4 days</span>
 <small>Chiang Mai &amp; Chiang Rai, Pai, Chiang Rai, Sukhothai Historical Park</small>
-<small><b>best Nov–Feb<i></i></b> <b>4 places<i></i></b> <b>1,125 km<i></i></b> <b>about 17 hr driving</b></small></li>
-<li><a href="/#go?lang=en&amp;tour=th_central">Around Bangkok</a> <span>about 4 days</span>
+<small><b>best Nov–Feb<i></i></b> <b>4 places<i></i></b> <b>1,125 km<i></i></b> <b>about 17 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=th_north">Show on map</a></small></li>
+<li><a href="/en/th-central">Around Bangkok</a> <span>about 4 days</span>
 <small>Bangkok, Khao Yai National Park, Ayutthaya, Kanchanaburi</small>
-<small><b>best Nov–Feb<i></i></b> <b>4 places<i></i></b> <b>620 km<i></i></b> <b>about 8 hr driving</b></small></li>
+<small><b>best Nov–Feb<i></i></b> <b>4 places<i></i></b> <b>620 km<i></i></b> <b>about 8 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=th_central">Show on map</a></small></li>
 </ul>
 <h4>Vietnam</h4>
 <ul class="routes">
-<li><a href="/#go?lang=en&amp;tour=vn_central">Central Vietnam</a> <span>about 4 days</span>
+<li><a href="/en/vn-central">Central Vietnam</a> <span>about 4 days</span>
 <small>Da Nang &amp; Hoi An, Hội An, Phong Nha–Kẻ Bàng, Huế</small>
-<small><b>best Mar–Aug<i></i></b> <b>4 places<i></i></b> <b>660 km<i></i></b> <b>about 12 hr driving</b></small></li>
-<li><a href="/#go?lang=en&amp;tour=vn_north">Northern Vietnam: Ha Long, Ninh Binh and Sapa</a> <span>about 3 days</span>
+<small><b>best Mar–Aug<i></i></b> <b>4 places<i></i></b> <b>660 km<i></i></b> <b>about 12 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=vn_central">Show on map</a></small></li>
+<li><a href="/en/vn-north">Northern Vietnam: Ha Long, Ninh Binh and Sapa</a> <span>about 3 days</span>
 <small>Hanoi &amp; Ha Long Bay, Tràng An, Sa Pa</small>
-<small><b>best Apr–May, Oct–Nov<i></i></b> <b>3 places<i></i></b> <b>818 km<i></i></b> <b>about 14 hr driving</b></small></li>
+<small><b>best Apr–May, Oct–Nov<i></i></b> <b>3 places<i></i></b> <b>818 km<i></i></b> <b>about 14 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=vn_north">Show on map</a></small></li>
 </ul>
 <h4>Cambodia</h4>
 <ul class="routes">
-<li><a href="/#go?lang=en&amp;tour=kh_south">Cambodia: Angkor to Kampot</a> <span>about 2 days</span>
+<li><a href="/en/kh-south">Cambodia: Angkor to Kampot</a> <span>about 2 days</span>
 <small>Siem Reap &amp; Angkor Wat, Phnom Penh, Kampot</small>
-<small><b>best Nov–Feb<i></i></b> <b>3 places<i></i></b> <b>467 km<i></i></b> <b>about 9 hr driving</b></small></li>
+<small><b>best Nov–Feb<i></i></b> <b>3 places<i></i></b> <b>467 km<i></i></b> <b>about 9 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=kh_south">Show on map</a></small></li>
 </ul>
 <h4>India</h4>
 <ul class="routes">
-<li><a href="/#go?lang=en&amp;tour=in_rajasthan">Golden Triangle and Rajasthan</a> <span>about 6 days</span>
+<li><a href="/en/in-rajasthan">Golden Triangle and Rajasthan</a> <span>about 6 days</span>
 <small>Delhi, Agra and Taj Mahal, Ranthambore National Park, Udaipur, Jodhpur, Jaipur</small>
-<small><b>best Oct–Mar<i></i></b> <b>6 places<i></i></b> <b>1,733 km<i></i></b> <b>about 27 hr driving</b></small></li>
+<small><b>best Oct–Mar<i></i></b> <b>6 places<i></i></b> <b>1,733 km<i></i></b> <b>about 27 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=in_rajasthan">Show on map</a></small></li>
 </ul>
 <h4>Indonesia</h4>
 <ul class="routes">
-<li><a href="/#go?lang=en&amp;tour=id_java">Java, Bali and Lombok</a> <span>about 3 days</span>
+<li><a href="/en/id-java">Java, Bali and Lombok</a> <span>about 3 days</span>
 <small>Yogyakarta, Mount Bromo, Bali, Lombok</small>
-<small><b>best May–Oct<i></i></b> <b>4 places<i></i></b> <b>853 km<i></i></b> <b>about 14 hr driving<i></i></b> <b>ferries: 2</b></small></li>
+<small><b>best May–Oct<i></i></b> <b>4 places<i></i></b> <b>853 km<i></i></b> <b>about 14 hr driving<i></i></b> <b>ferries: 2</b> <a class="map" href="/#go?lang=en&amp;tour=id_java">Show on map</a></small></li>
 </ul>
 <h4>Laos</h4>
 <ul class="routes">
-<li><a href="/#go?lang=en&amp;tour=la_north">Laos: Vientiane to Luang Prabang</a> <span>about 2 days</span>
+<li><a href="/en/la-north">Laos: Vientiane to Luang Prabang</a> <span>about 2 days</span>
 <small>Vientiane, Vang Vieng, Luang Prabang</small>
-<small><b>best Nov–Mar<i></i></b> <b>3 places<i></i></b> <b>309 km<i></i></b> <b>about 5 hr driving</b></small></li>
+<small><b>best Nov–Mar<i></i></b> <b>3 places<i></i></b> <b>309 km<i></i></b> <b>about 5 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=la_north">Show on map</a></small></li>
 </ul>
 <h4>Malaysia</h4>
 <ul class="routes">
-<li><a href="/#go?lang=en&amp;tour=my_west">Malaysia’s west coast</a> <span>about 4 days</span>
+<li><a href="/en/my-west">Malaysia’s west coast</a> <span>about 4 days</span>
 <small>Kuala Lumpur &amp; Penang, Malacca, Cameron Highlands, George Town</small>
-<small><b>best Mar–Aug<i></i></b> <b>4 places<i></i></b> <b>1,101 km<i></i></b> <b>about 14 hr driving</b></small></li>
+<small><b>best Mar–Aug<i></i></b> <b>4 places<i></i></b> <b>1,101 km<i></i></b> <b>about 14 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=my_west">Show on map</a></small></li>
 </ul>
 <h4>Nepal</h4>
 <ul class="routes">
-<li><a href="/#go?lang=en&amp;tour=np_loop">Nepal triangle</a> <span>about 3 days</span>
+<li><a href="/en/np-loop">Nepal triangle</a> <span>about 3 days</span>
 <small>Kathmandu, Chitwan National Park, Pokhara</small>
-<small><b>best Oct–Mar<i></i></b> <b>3 places<i></i></b> <b>502 km<i></i></b> <b>about 13 hr driving</b></small></li>
+<small><b>best Oct–Mar<i></i></b> <b>3 places<i></i></b> <b>502 km<i></i></b> <b>about 13 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=np_loop">Show on map</a></small></li>
 </ul>
 <h4>Sri Lanka</h4>
 <ul class="routes">
-<li><a href="/#go?lang=en&amp;tour=lk_south">Sri Lanka: Sigiriya to Galle</a> <span>about 4 days</span>
+<li><a href="/en/lk-south">Sri Lanka: Sigiriya to Galle</a> <span>about 4 days</span>
 <small>Sigiriya, Kandy, Ella, Yala National Park, Galle</small>
-<small><b>best Jan–Apr<i></i></b> <b>5 places<i></i></b> <b>504 km<i></i></b> <b>about 10 hr driving</b></small></li>
+<small><b>best Jan–Apr<i></i></b> <b>5 places<i></i></b> <b>504 km<i></i></b> <b>about 10 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=lk_south">Show on map</a></small></li>
 </ul>
 <h3 id="mea">Middle East and Africa</h3>
 <h4>Several countries</h4>
 <ul class="routes">
-<li><a href="/#go?lang=en&amp;tour=af_south">Southern Africa by car</a> <span>about 18 days</span>
+<li><a href="/en/af-south">Southern Africa by car</a> <span>about 18 days</span>
 <small>Kruger National Park, Sossusvlei, Etosha National Park, Okavango Delta &amp; Maun</small>
-<small><b>best Oct<i></i></b> <b>16 places<i></i></b> <b>8,409 km<i></i></b> <b>about 101 hr driving</b></small></li>
+<small><b>best Oct<i></i></b> <b>16 places<i></i></b> <b>8,409 km<i></i></b> <b>about 101 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=af_south">Show on map</a></small></li>
 </ul>
 <h4>South Africa</h4>
 <ul class="routes">
-<li><a href="/#go?lang=en&amp;tour=za_garden">South Africa’s Garden Route</a> <span>about 3 days</span>
+<li><a href="/en/za-garden">South Africa’s Garden Route</a> <span>about 3 days</span>
 <small>Cape Town, Stellenbosch, Garden Route &amp; Knysna, Addo Elephant National Park</small>
-<small><b>best Oct–Mar<i></i></b> <b>4 places<i></i></b> <b>872 km<i></i></b> <b>about 10 hr driving</b></small></li>
-<li><a href="/#go?lang=en&amp;tour=za_kruger">Kruger and the Drakensberg</a> <span>about 4 days</span>
+<small><b>best Oct–Mar<i></i></b> <b>4 places<i></i></b> <b>872 km<i></i></b> <b>about 10 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=za_garden">Show on map</a></small></li>
+<li><a href="/en/za-kruger">Kruger and the Drakensberg</a> <span>about 4 days</span>
 <small>Johannesburg, Kruger National Park, Blyde River Canyon &amp; Panorama Route, Maloti-Drakensberg Park</small>
-<small><b>best May–Aug<i></i></b> <b>4 places<i></i></b> <b>1,719 km<i></i></b> <b>about 21 hr driving</b></small></li>
+<small><b>best May–Aug<i></i></b> <b>4 places<i></i></b> <b>1,719 km<i></i></b> <b>about 21 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=za_kruger">Show on map</a></small></li>
 </ul>
 <h4>Egypt</h4>
 <ul class="routes">
-<li><a href="/#go?lang=en&amp;tour=eg_nile">Egypt: Cairo to Aswan</a> <span>about 2 days</span>
+<li><a href="/en/eg-nile">Egypt: Cairo to Aswan</a> <span>about 2 days</span>
 <small>Cairo &amp; Giza Pyramids, Luxor, Aswan</small>
-<small><b>best Nov–Mar<i></i></b> <b>3 places<i></i></b> <b>851 km<i></i></b> <b>about 10 hr driving</b></small></li>
+<small><b>best Nov–Mar<i></i></b> <b>3 places<i></i></b> <b>851 km<i></i></b> <b>about 10 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=eg_nile">Show on map</a></small></li>
 </ul>
 <h4>Jordan</h4>
 <ul class="routes">
-<li><a href="/#go?lang=en&amp;tour=jo_south">Jordan: Dead Sea to Petra</a> <span>about 3 days</span>
+<li><a href="/en/jo-south">Jordan: Dead Sea to Petra</a> <span>about 3 days</span>
 <small>Amman, Mount Nebo and the Dead Sea (Jordan), Petra &amp; Wadi Rum</small>
-<small><b>best Mar–May, Sep–Nov<i></i></b> <b>3 places<i></i></b> <b>499 km<i></i></b> <b>about 7 hr driving</b></small></li>
+<small><b>best Mar–May, Sep–Nov<i></i></b> <b>3 places<i></i></b> <b>499 km<i></i></b> <b>about 7 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=jo_south">Show on map</a></small></li>
 </ul>
 <h4>Morocco</h4>
 <ul class="routes">
-<li><a href="/#go?lang=en&amp;tour=ma_loop">Around Morocco</a> <span>about 6 days</span>
+<li><a href="/en/ma-loop">Around Morocco</a> <span>about 6 days</span>
 <small>Marrakech &amp; Sahara, Essaouira, Chefchaouen, Fes, Merzouga, Aït Benhaddou &amp; Ouarzazate</small>
-<small><b>best Apr, Oct<i></i></b> <b>6 places<i></i></b> <b>2,126 km<i></i></b> <b>about 33 hr driving</b></small></li>
+<small><b>best Apr, Oct<i></i></b> <b>6 places<i></i></b> <b>2,126 km<i></i></b> <b>about 33 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=ma_loop">Show on map</a></small></li>
 </ul>
 <h4>Namibia</h4>
 <ul class="routes">
-<li><a href="/#go?lang=en&amp;tour=na_loop">Around Namibia</a> <span>about 4 days</span>
+<li><a href="/en/na-loop">Around Namibia</a> <span>about 4 days</span>
 <small>Windhoek, Sossusvlei, Swakopmund, Etosha National Park</small>
-<small><b>best May–Oct<i></i></b> <b>4 places<i></i></b> <b>1,625 km<i></i></b> <b>about 20 hr driving</b></small></li>
+<small><b>best May–Oct<i></i></b> <b>4 places<i></i></b> <b>1,625 km<i></i></b> <b>about 20 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=na_loop">Show on map</a></small></li>
 </ul>
 <h4>Tanzania</h4>
 <ul class="routes">
-<li><a href="/#go?lang=en&amp;tour=tz_north">Northern Tanzania safari</a> <span>about 3 days</span>
+<li><a href="/en/tz-north">Northern Tanzania safari</a> <span>about 3 days</span>
 <small>Arusha, Tarangire National Park, Serengeti &amp; Ngorongoro</small>
-<small><b>best Jan–Feb, Jun–Sep<i></i></b> <b>3 places<i></i></b> <b>705 km<i></i></b> <b>about 14 hr driving</b></small></li>
+<small><b>best Jan–Feb, Jun–Sep<i></i></b> <b>3 places<i></i></b> <b>705 km<i></i></b> <b>about 14 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=tz_north">Show on map</a></small></li>
 </ul>
 <h3 id="sa">South America</h3>
 <h4>Several countries</h4>
 <ul class="routes">
-<li><a href="/#go?lang=en&amp;tour=sa_south">Patagonia: the lakes to Torres del Paine</a> <span>about 6 days</span>
+<li><a href="/en/sa-south">Patagonia: the lakes to Torres del Paine</a> <span>about 6 days</span>
 <small>Puerto Varas, Bariloche, Coyhaique, El Calafate &amp; El Chaltén, Torres del Paine</small>
-<small><b>best Nov–Mar<i></i></b> <b>5 places<i></i></b> <b>2,250 km<i></i></b> <b>about 32 hr driving</b></small></li>
+<small><b>best Nov–Mar<i></i></b> <b>5 places<i></i></b> <b>2,250 km<i></i></b> <b>about 32 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=sa_south">Show on map</a></small></li>
 </ul>
 <h4>Chile</h4>
 <ul class="routes">
-<li><a href="/#go?lang=en&amp;tour=cl_austral">Chile’s lakes and Carretera Austral</a> <span>about 3 days</span>
+<li><a href="/en/cl-austral">Chile’s lakes and Carretera Austral</a> <span>about 3 days</span>
 <small>Pucón, Puerto Varas, Coyhaique</small>
-<small><b>best Dec–Mar<i></i></b> <b>3 places<i></i></b> <b>1,392 km<i></i></b> <b>about 19 hr driving</b></small></li>
-<li><a href="/#go?lang=en&amp;tour=cl_elqui">Valparaíso and the Elqui Valley</a> <span>about 3 days</span>
+<small><b>best Dec–Mar<i></i></b> <b>3 places<i></i></b> <b>1,392 km<i></i></b> <b>about 19 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=cl_austral">Show on map</a></small></li>
+<li><a href="/en/cl-elqui">Valparaíso and the Elqui Valley</a> <span>about 3 days</span>
 <small>Santiago, Valparaíso, Valle del Elqui</small>
-<small><b>best Mar–May, Sep–Nov<i></i></b> <b>3 places<i></i></b> <b>1,167 km<i></i></b> <b>about 13 hr driving</b></small></li>
+<small><b>best Mar–May, Sep–Nov<i></i></b> <b>3 places<i></i></b> <b>1,167 km<i></i></b> <b>about 13 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=cl_elqui">Show on map</a></small></li>
 </ul>
 <h4>Argentina</h4>
 <ul class="routes">
-<li><a href="/#go?lang=en&amp;tour=ar_ruta40">Argentina’s Ruta 40</a> <span>about 9 days</span>
+<li><a href="/en/ar-ruta40">Argentina’s Ruta 40</a> <span>about 9 days</span>
 <small>Quebrada de Humahuaca, Salta, Mendoza, Bariloche, El Calafate &amp; El Chaltén</small>
-<small><b>best Apr, Oct–Nov<i></i></b> <b>5 places<i></i></b> <b>4,197 km<i></i></b> <b>about 52 hr driving</b></small></li>
+<small><b>best Apr, Oct–Nov<i></i></b> <b>5 places<i></i></b> <b>4,197 km<i></i></b> <b>about 52 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=ar_ruta40">Show on map</a></small></li>
 </ul>
 <h4>Brazil</h4>
 <ul class="routes">
-<li><a href="/#go?lang=en&amp;tour=br_gold">Rio, Paraty and Ouro Preto</a> <span>about 4 days</span>
+<li><a href="/en/br-gold">Rio, Paraty and Ouro Preto</a> <span>about 4 days</span>
 <small>Rio de Janeiro, Paraty, Ouro Preto</small>
-<small><b>best May–Sep<i></i></b> <b>3 places<i></i></b> <b>1,176 km<i></i></b> <b>about 20 hr driving</b></small></li>
+<small><b>best May–Sep<i></i></b> <b>3 places<i></i></b> <b>1,176 km<i></i></b> <b>about 20 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=br_gold">Show on map</a></small></li>
 </ul>
 <h4>Colombia</h4>
 <ul class="routes">
-<li><a href="/#go?lang=en&amp;tour=co_coffee">Colombia’s coffee region</a> <span>about 2 days</span>
+<li><a href="/en/co-coffee">Colombia’s coffee region</a> <span>about 2 days</span>
 <small>Bogotá, Salento &amp; Cocora Valley, Medellín</small>
-<small><b>best Jul–Aug, Dec–Mar<i></i></b> <b>3 places<i></i></b> <b>570 km<i></i></b> <b>about 10 hr driving</b></small></li>
+<small><b>best Jul–Aug, Dec–Mar<i></i></b> <b>3 places<i></i></b> <b>570 km<i></i></b> <b>about 10 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=co_coffee">Show on map</a></small></li>
 </ul>
 <h4>Ecuador</h4>
 <ul class="routes">
-<li><a href="/#go?lang=en&amp;tour=ec_andes">Ecuador’s Avenue of the Volcanoes</a> <span>about 3 days</span>
+<li><a href="/en/ec-andes">Ecuador’s Avenue of the Volcanoes</a> <span>about 3 days</span>
 <small>Quito, Cotopaxi National Park, Baños de Agua Santa, Cuenca</small>
-<small><b>best Jun–Sep<i></i></b> <b>4 places<i></i></b> <b>541 km<i></i></b> <b>about 10 hr driving</b></small></li>
+<small><b>best Jun–Sep<i></i></b> <b>4 places<i></i></b> <b>541 km<i></i></b> <b>about 10 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=ec_andes">Show on map</a></small></li>
 </ul>
 <h4>Peru</h4>
 <ul class="routes">
-<li><a href="/#go?lang=en&amp;tour=pe_south">Southern Peru: Lima to Cusco</a> <span>about 7 days</span>
+<li><a href="/en/pe-south">Southern Peru: Lima to Cusco</a> <span>about 7 days</span>
 <small>Lima, Paracas &amp; Huacachina, Nazca Lines, Arequipa, Colca Canyon, Puno &amp; Lake Titicaca, Sacred Valley &amp; Ollantaytambo, Cusco &amp; Machu Picchu</small>
-<small><b>best May–Oct<i></i></b> <b>8 places<i></i></b> <b>1,986 km<i></i></b> <b>about 31 hr driving</b></small></li>
+<small><b>best May–Oct<i></i></b> <b>8 places<i></i></b> <b>1,986 km<i></i></b> <b>about 31 hr driving</b> <a class="map" href="/#go?lang=en&amp;tour=pe_south">Show on map</a></small></li>
 </ul>
 </main>
 <footer>

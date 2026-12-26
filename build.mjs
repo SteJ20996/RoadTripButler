@@ -1,6 +1,6 @@
 // Assembles src/, data/ and vendor/ into one self-contained HTML file: node build.mjs
 import { createHash } from 'node:crypto';
-import { readFileSync, writeFileSync } from 'node:fs';
+import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { addStops, addAreas, addCampuses, addNames, addPorts, addRoads, addSights, markMedia, movePins } from './tools/add_stops.mjs';
 import { readTickets } from './tools/costs.mjs';
 import { ferriesFor } from './tools/ferries.mjs';
@@ -241,7 +241,8 @@ for (const p of Object.values(data.POIS)) {
   p.zh = m ? m[1] : p.name;
   p.latinName = p.latin || (m ? m[2] : p.name);
 }
-for (const [file, body] of Object.entries(makePages({ core, POIS: data.POIS, names, text, t2s: JSON.parse(read('data/t2s_chars.json')) }))) {
+for (const [file, body] of Object.entries(makePages({ core, data, names, text, t2s: JSON.parse(read('data/t2s_chars.json')), english }))) {
+  if (file.includes('/')) mkdirSync(new URL(file.slice(0, file.indexOf('/') + 1), import.meta.url), { recursive: true });
   writeFileSync(new URL(file, import.meta.url), body);
-  console.log(`${file}  ${(Buffer.byteLength(body) / 1024).toFixed(0)} KB`);
+  if (!file.includes('/')) console.log(`${file}  ${(Buffer.byteLength(body) / 1024).toFixed(0)} KB`);
 }
