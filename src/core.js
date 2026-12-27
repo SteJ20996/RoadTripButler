@@ -979,13 +979,18 @@ function createCore(DATA) {
   const SIGHTS = DATA.CITY_ATTRACTIONS || {}, sightsAt = id => DATA.SIGHT_COUNTS?.[id] ?? (SIGHTS[id] || []).length, REST_MOST = 2;
   const restRoom = id => Math.min(REST_MOST, STAYS[id] ? Math.round(((STAYS[id].max || STAYS[id].min) - planStay(id)) / 8)
     : POIS[id].type === 'city' ? Math.floor(sightsAt(id) / 5) : 0);
-  // Puts up to `spare` days without driving after the days that end at a stop. Nobody needs a day off at home.
+  // The longest its sources say to stay, in hours.
+  const longest = id => STAYS[id] ? STAYS[id].max || STAYS[id].min : sightsAt(id) * 8 / 5;
+  // Puts up to `spare` days without driving after the days that end at a stop: one for each stop before a second for
+  // any, and first where there is most to see. Nobody needs a day off at home.
   function restDays(days, spare, home) {
-    const room = new Map(), extra = new Map(), share = ([id, left]) => left / (1 + (extra.get(id) || 0)); // spread over the stops
+    const room = new Map(), had = new Map(), extra = new Map(), count = id => (had.get(id) || 0) + (extra.get(id) || 0);
+    const share = ([id, left]) => left / (1 + count(id)); // spread over the stops
     const at = d => d.stay || (d.legs.length && d.legs[d.legs.length - 1].part === d.legs[d.legs.length - 1].parts ? d.legs[d.legs.length - 1].to : '');
-    for (const d of days) if (at(d) && at(d) !== home && !room.has(at(d))) room.set(at(d), restRoom(at(d)) - (d.stay ? 1 : 0));
+    for (const d of days) if (at(d) && at(d) !== home && !room.has(at(d))) room.set(at(d), restRoom(at(d)));
+    for (const d of days) if (d.stay) had.set(d.stay, (had.get(d.stay) || 0) + 1);
     for (; spare > 0; spare--) {
-      const [id] = [...room].filter(([x, left]) => left > (extra.get(x) || 0)).reduce((a, b) => share(b) > share(a) ? b : a, ['', 0]);
+      const [id] = [...room].filter(([x, left]) => left > count(x)).sort((a, b) => share(b) - share(a) || longest(b[0]) - longest(a[0]))[0] || [''];
       if (!id) break;
       extra.set(id, (extra.get(id) || 0) + 1);
     }
