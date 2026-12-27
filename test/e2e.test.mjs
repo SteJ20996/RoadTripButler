@@ -1597,8 +1597,13 @@ test('browser', opts, async s => {
       const p = await open(t, { google: true });
       // the length the bar claims against the true length of its pixels at the middle of the map
       const right = async (name, lat) => {
-        // once the map has come to rest: a flight between two cities zooms far out on its way
-        await p.waitForFunction(() => { const s = document.getElementById('scale').innerText, still = s === window.__s ? (window.__n || 0) + 1 : 0; window.__s = s; window.__n = still; return still >= 5; }, null, { polling: 120 });
+        // Once the map has come to rest: a flight between two cities zooms far out on its way, and near its end the bar still
+        // grows while its number stays. Counted in frames, which are what moves the map, not in time: a busy machine draws few.
+        await p.waitForFunction(() => {
+          const b = document.getElementById('scale'), s = [b.innerText, b.querySelector('i').style.width, document.getElementById('zoomLevel').textContent].join();
+          [window.__n, window.__s] = [s === window.__s ? window.__n + 1 : 0, s];
+          return window.__n >= 30;
+        }, null, { polling: 'raf' });
         const [said, px, zoom] = await p.evaluate(() => { const s = document.getElementById('scale'); return [s.innerText.trim(), s.querySelector('i').offsetWidth, +document.getElementById('zoomLevel').textContent]; });
         const [, n, unit] = said.replace(/,/g, '').match(/([\d.]+)\s*(公里|公尺|英里|英尺)/), metres = n * { 公里: 1000, 公尺: 1, 英里: 1609.344, 英尺: 0.3048 }[unit];
         const true_ = 40075016.686 * Math.cos(lat * Math.PI / 180) / (256 * 2 ** zoom) * px;
