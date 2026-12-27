@@ -124,6 +124,7 @@ a { color: var(--act); text-underline-offset: 3px; }
 .day-head:hover b { text-decoration: underline; text-underline-offset: 4px; }
 .day-head b { font-size: 17px; font-weight: 750; }
 .day-head > * { white-space: nowrap; }
+.day-head .now { align-self: center; padding: 2px 8px; border-radius: 99px; background: var(--sign); color: #fff; font-size: 12px; font-weight: 700; font-style: normal; line-height: 1.4; }
 .day-head span { color: var(--muted); font-size: 14px; font-variant-numeric: tabular-nums; }
 .day-head em { margin-inline-start: auto; font-style: normal; font-size: 13px; color: var(--ink); border: 1px solid var(--line); border-radius: 99px; padding: 1px 9px; }
 .strip { list-style: none; --c: #38bdf8; }

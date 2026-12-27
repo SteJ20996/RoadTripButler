@@ -1593,6 +1593,65 @@ test('browser', opts, async s => {
       await p.click('#originBody [data-origin=denver]');
       assert.equal(await saved(p), '', 'from another start it is another trip');
     }),
+    s.test('on the road the list opens at today and stays where it was put', async t => {
+      const day = n => new Date(Date.now() + n * 864e5).toISOString().slice(0, 10), trip = { origin: 'slc', selected: ['slc', 'grandteton', 'yellowstone', 'bozeman', 'glacier'], states: [], tripDays: 14 };
+      const ready = p => p.waitForFunction(() => document.getElementById('news').hidden);
+      // how far the block of today is under the top of the list, and which days it has
+      const now = p => p.evaluate(() => {
+        const el = document.querySelector('.now')?.closest('.day'), box = document.querySelector('.panes'), n = document.querySelectorAll('.now').length;
+        return { n, gap: el && Math.round(el.getBoundingClientRect().top - box.getBoundingClientRect().top), first: el && +el.dataset.first, run: el && +el.dataset.run, down: box.scrollTop };
+      });
+      for (const phone of [true, false]) {
+        const p = await open(t, { phone, state: { ...trip, startDate: day(-5) } });
+        await ready(p);
+        if (phone) await p.tap('#tab-trip');
+        await p.waitForTimeout(500);
+        const at = await now(p);
+        assert.ok(at.n === 1 && Math.abs(at.gap) <= 2 && at.first <= 5 && 5 < at.first + at.run && at.down > 200, JSON.stringify(at));
+        assert.match(await text(p, '.day-head:has(.now)'), /今天/);
+        // another tab and back
+        await p.click('#tab-prefs');
+        assert.equal((await now(p)).down, 0);
+        await p.click('#tab-trip');
+        await p.waitForTimeout(500);
+        assert.ok(Math.abs((await now(p)).gap) <= 2);
+      }
+      // nothing to pass over on the first day, before the trip and without a date
+      for (const [startDate, marks] of [[day(0), 1], [day(3), 0], ['', 0]]) {
+        const p = await open(t, { state: { ...trip, startDate } });
+        await ready(p);
+        await p.waitForTimeout(300);
+        const at = await now(p);
+        assert.deepEqual([at.n, at.down], [marks, 0], startDate);
+      }
+      // once someone has moved the list, drawing it anew leaves it there, and the weather does not draw it at all
+      const p = await open(t, { state: { ...trip, startDate: day(-5) } });
+      await ready(p);
+      await p.waitForFunction(() => /雪|°/.test(document.querySelector('.day:has(.now) .wx')?.textContent));
+      await p.hover('#dayList');
+      await p.mouse.wheel(0, 700);
+      await p.waitForTimeout(400);
+      const place = () => p.evaluate(() => { const top = document.querySelector('.panes').getBoundingClientRect().top, el = [...document.querySelectorAll('#dayList .day')].find(x => x.getBoundingClientRect().bottom > top); return [+el.dataset.first, Math.round(el.getBoundingClientRect().top - top)]; });
+      const was = await place();
+      assert.ok(was[0] > (await now(p)).first, `${was}`);
+      await p.selectOption('#langSelect', 'fr-FR');
+      await p.waitForTimeout(400);
+      const is = await place();
+      assert.ok(is[0] === was[0] && Math.abs(is[1] - was[1]) <= 2, `${was} -> ${is}`);
+      // left open overnight, the page is at the new day when it is looked at again
+      const q = await open(t, { state: { ...trip, startDate: day(-2) } });
+      await ready(q);
+      await q.waitForTimeout(400);
+      const before = await now(q);
+      await q.hover('#dayList');
+      await q.mouse.wheel(0, -5000);
+      await q.waitForFunction(() => document.querySelector('.panes').scrollTop === 0); // the turn of the wheel is over
+      await q.clock.setFixedTime(new Date(Date.now() + 3 * 864e5));
+      await q.evaluate(() => document.dispatchEvent(new Event('visibilitychange')));
+      await q.waitForTimeout(500);
+      const after = await now(q);
+      assert.ok(after.n === 1 && after.first > before.first && Math.abs(after.gap) <= 2, JSON.stringify([before, after]));
+    }),
     s.test('far into a long trip the forecast is asked for the stops ahead', async t => {
       const p = await open(t, { state: {}, hash: '#go?lang=zh-TW&tour=na_year' }), begun = new Date(Date.now() - 250 * 864e5).toISOString().slice(0, 10);
       await p.waitForFunction(() => document.querySelectorAll('#dayJump option').length > 11, null, { timeout: 20000 });

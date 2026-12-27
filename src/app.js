@@ -403,9 +403,13 @@ function pinHtml(id, tag = 'i') {
 }
 const WINGS = '<svg viewBox="0 0 16 16" width="12" height="12" aria-hidden="true"><path d="M8 1.2c.8 0 1.2 1 1.2 2.2v2.3l5.6 3.4v1.7l-5.6-1.7v3l1.6 1.2v1.3L8 13.8l-2.8.8v-1.3l1.6-1.2v-3l-5.6 1.7V9.1l5.6-3.4V3.4C6.8 2.2 7.2 1.2 8 1.2z" fill="currentColor"/></svg>';
 const FLAG = '<svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M4 15V2m0 0h9l-2.2 3.2L13 8.5H4" fill="currentColor" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/></svg>';
+function wxText(id) {
+  const w = state.startDate && weatherOn(id, parkDay(id));
+  return w ? `${w.forecast ? esc(t(skyKey(w.sky))) + ' ' : ''}${degrees(w.hi, id)} / ${degrees(w.lo, id)}` : '';
+}
 function stopRow(id, time = '', notes = []) {
-  const p = POIS[id], w = state.startDate && weatherOn(id, parkDay(id));
-  return `<li class="stop">${pinHtml(id)}<button type="button" data-open="${id}"><span class="nm">${esc(nameOf(p))}</span>${w ? `<i class="wx">${w.forecast ? esc(t(skyKey(w.sky))) + ' ' : ''}${degrees(w.hi, id)} / ${degrees(w.lo, id)}</i>` : ''}${time ? `<small>${esc(time)}</small>` : ''}${mark(p)}</button></li>` +
+  const p = POIS[id], w = wxText(id);
+  return `<li class="stop">${pinHtml(id)}<button type="button" data-open="${id}"><span class="nm">${esc(nameOf(p))}</span>${w && `<i class="wx">${w}</i>`}${time ? `<small>${esc(time)}</small>` : ''}${mark(p)}</button></li>` +
     notes.map(n => `<li class="tip${n.info ? '' : ' bad'}">${n.id ? `<button type="button" class="link" data-open="${n.id}">${esc(n.text)}</button>` : esc(n.text)}</li>`).join('');
 }
 function issueText(x) {
@@ -607,26 +611,47 @@ function showJump(i) {
   back.ariaDisabled = !pick.selectedIndex;
   on.ariaDisabled = pick.selectedIndex === pick.length - 1;
 }
-function followJump() {
+function followJump(anew) {
   const box = document.querySelector('.panes'), bar = $('dayJump');
-  if (!bar?.offsetHeight || box.scrollTop === jumpedTo) return;
+  if (!bar?.offsetHeight || !anew && box.scrollTop === jumpedTo) return;
   jumpedTo = -1;
   const line = box.getBoundingClientRect().top + bar.offsetHeight + 40;
   showJump([...bar.querySelectorAll('option')].map(o => +o.value).findLast(i => !i || jumpBlock(i).getBoundingClientRect().top <= line));
 }
-// The browser only guesses how tall the days are that it has not drawn yet, so the place is looked up again once they are.
-function jumpTo(i) {
-  const box = document.querySelector('.panes'), bar = $('dayJump'), el = jumpBlock(i);
+// Puts the block of day i a little under the top of the list, or `gap` pixels from it. The browser only guesses how tall the days are
+// that it has not drawn yet, so the place is looked up again once they are.
+let bringing = 0;
+const underBar = () => document.querySelector('.panes').getBoundingClientRect().top + ($('dayJump')?.offsetHeight || 0);
+function bringUp(i, gap = 0) {
+  const box = document.querySelector('.panes'), el = jumpBlock(i), run = ++bringing;
   let tries = 5;
   (function go() {
-    if (!el.isConnected) return;
-    box.scrollTop += Math.round(el.getBoundingClientRect().top - box.getBoundingClientRect().top - bar.offsetHeight);
+    if (run !== bringing || !el?.isConnected) return;
+    box.scrollTop += Math.round(el.getBoundingClientRect().top - underBar() - gap);
     jumpedTo = box.scrollTop;
     if (--tries) requestAnimationFrame(go);
   })();
-  showJump(i);
+}
+function jumpTo(i) { bringUp(i); showJump(i); }
+// The block at the top of the list and how far it is from there, to be put back when the list is drawn anew.
+function placeNow() {
+  if (state.tab !== 'trip' || !document.querySelector('.panes').scrollTop) return null;
+  const top = underBar(), el = [...$('dayList').querySelectorAll('.day')].find(el => el.getBoundingClientRect().bottom > top);
+  return el && el.getBoundingClientRect().top <= top && [+el.dataset.first, el.getBoundingClientRect().top - top];
+}
+// On the road the list opens at today, and stays there while the page is still filling, until someone takes hold of it.
+let toToday = true;
+function todayAt() {
+  const now = Date.parse(today());
+  return state.startDate && plan ? plan.clock.days.findIndex(d => d.day === now) : -1;
+}
+const nowMark = (i, run) => { const at = todayAt(); return at >= i && at < i + run ? `<i class="now">${esc(t('today'))}</i>` : ''; };
+function seeToday() {
+  const i = todayAt();
+  if (toToday && i > 0 && state.tab === 'trip') { bringUp(i); followJump(true); }
 }
 function renderTrip() {
+  const place = placeNow(), now = todayAt();
   renderTools();
   if (!state.origin || plan.route.length < 2 && !state.originPlay) {
     $('dayList').innerHTML = `<p class="empty">${esc(t(state.origin ? 'emptyTrip' : 'emptyStart'))}</p>`;
@@ -650,12 +675,14 @@ function renderTrip() {
     }
     const totals = d.stay ? '' : `<span>${dots(distText(d.miles), hoursText(d.driveHours + d.seaHours))}</span>`;
     return `<section class="day" data-first="${i}" data-run="${run}" style="--c:${d.color}">
-      <button type="button" class="day-head" data-day="${i}" title="${esc(t('showDay', { n: i + 1 }))}"><b>${esc(runName(i, run))}</b>${state.startDate ? `<span>${esc(runDates(i, run))}</span>` : ''}${totals}${d.overIdeal ? `<em>${esc(t('overIdeal'))}</em>` : ''}</button>
+      <button type="button" class="day-head" data-day="${i}" title="${esc(t('showDay', { n: i + 1 }))}"><b>${esc(runName(i, run))}</b>${nowMark(i, run)}${state.startDate ? `<span>${esc(runDates(i, run))}</span>` : ''}${totals}${d.overIdeal ? `<em>${esc(t('overIdeal'))}</em>` : ''}</button>
       <ol class="strip" style="--c:${d.color}">${rows}</ol>${i < plan.days.length - 1 ? nightHtml(d, i) : ''}${navHtml(d)}
     </section>`;
   }).join('') + campusesNear() + portsNear() + passDeal();
   jumpedTo = -1;
   followJump();
+  if (toToday && now > 0) seeToday();
+  else if (place) bringUp(...place);
   for (const el of $('dayList').querySelectorAll('[data-land]')) addPrices(el, landMoney(el.dataset.land));
   for (const s of $('dayList').querySelectorAll('[data-currency]')) s.value = state.currency;
   const deal = $('dayList').querySelector('.deal');
@@ -677,7 +704,7 @@ function voyageHtml(d, i) {
     : `<p><b>${esc(t('crParkWhile'))}</b> ${port.parking ? `${esc(content(port.parking.text))} ${outLink(port.parking.url, pageName(port.parking))}` : esc(content(port.parking_none))}</p>`;
   const dates = state.startDate ? dateText(plan.clock.days[i].day) + (last > i ? ` – ${dateText(plan.clock.days[last].day)}` : '') : '';
   return `<section class="day" data-first="${i}" data-run="${last - i + 1}" style="--c:${d.color}">
-      <button type="button" class="day-head" data-ship title="${esc(t('showDay', { n: i + 1 }))}"><b>${esc(last > i ? t('crSpan', { a: i + 1, b: last + 1 }) : t('dayN', { n: i + 1 }))}</b>${dates ? `<span>${esc(dates)}</span>` : ''}<span>${esc(t('crAboard', { n: v.nights }))}</span></button>
+      <button type="button" class="day-head" data-ship title="${esc(t('showDay', { n: i + 1 }))}"><b>${esc(last > i ? t('crSpan', { a: i + 1, b: last + 1 }) : t('dayN', { n: i + 1 }))}</b>${nowMark(i, last - i + 1)}${dates ? `<span>${esc(dates)}</span>` : ''}<span>${esc(t('crAboard', { n: v.nights }))}</span></button>
       <ol class="strip" style="--c:${d.color}">${rows}</ol>
       <div class="cruise-box">${nights}<p>${esc(t('crLines') + colon())}${lines.join(listSep())}</p>${readable() ? `${car}${x.to_note ? `<p>${esc(content(x.to_note))}</p>` : ''}${x.plan_note ? `<p>${esc(content(x.plan_note))}</p>` : ''}` : waiting('cards')}
         ${x.price ? fareHtml(x.price) : ''}<p>${outLink(x.url, pageName(x))}</p><p class="hint">${esc(t('crSketch'))} ${outLink('https://www.geonames.org/', 'GeoNames')} · ${outLink('https://www.wikidata.org/', 'Wikidata')}</p><button type="button" class="link" data-voyage="remove">${esc(t('crRemove'))}</button></div>${navHtml(d)}
@@ -686,7 +713,7 @@ function voyageHtml(d, i) {
 // The morning the ship comes in, when nothing is left to drive.
 function ashoreHtml(d, i) {
   return `<section class="day" data-first="${i}" data-run="1" style="--c:${d.color}">
-      <button type="button" class="day-head" data-day="${i}" title="${esc(t('showDay', { n: i + 1 }))}"><b>${esc(t('dayN', { n: i + 1 }))}</b>${state.startDate ? `<span>${esc(dateText(plan.clock.days[i].day))}</span>` : ''}</button>
+      <button type="button" class="day-head" data-day="${i}" title="${esc(t('showDay', { n: i + 1 }))}"><b>${esc(t('dayN', { n: i + 1 }))}</b>${nowMark(i, 1)}${state.startDate ? `<span>${esc(dateText(plan.clock.days[i].day))}</span>` : ''}</button>
       <ol class="strip" style="--c:${d.color}">${stopRow(d.cruise.to, '', [{ info: true, text: t('crAshoreEnd') }])}</ol>
     </section>`;
 }
@@ -1516,7 +1543,7 @@ function openRoute(r) {
   if (r.origin !== state.origin) rememberStart(r.origin);
   for (const k of ROUTE_KEYS) if (typeof r[k] === typeof DEFAULTS[k]) state[k] = r[k];
   state.voyage = cleanVoyage(r.voyage); // routes kept before there were cruises have none
-  opened = true;
+  opened = toToday = true;
   Object.assign(state, { preset: '', group: core.continentOf(POIS[r.origin]), states: [...new Set([r.origin, ...r.selected, r.end].filter(Boolean).map(id => areaOf(POIS[id])))] });
   if (state.card) closeCard();
   showTab('trip');
@@ -1575,7 +1602,9 @@ function showTab(name) {
     b.tabIndex = on ? 0 : -1;
     $('pane-' + b.dataset.tab).hidden = !on;
   });
+  bringing++;
   document.querySelector('.panes').scrollTop = 0;
+  seeToday();
 }
 
 // ===================================================================== place card
@@ -2562,7 +2591,8 @@ async function loadWeather(id) {
   w.alerts = (alerts.value?.features || []).map(f => f.properties).filter(a => a.status === 'Actual' && a.messageType !== 'Cancel');
   w.failed = !w.days;
   if (state.card?.id === id) renderCard();
-  if (order.has(id)) renderTrip();
+  // only the words change: the whole list drawn anew at each answer would move under the reader
+  for (const el of $('dayList').querySelectorAll(`.stop [data-open="${id}"] .wx`)) el.innerHTML = wxText(id);
 }
 // Highs, lows, rain and wind for each local day that the forecast covers from the morning on.
 function readForecast(id, { properties: { timeseries } }) {
@@ -3945,7 +3975,7 @@ function openEngineDialog() {
 }
 
 // ===================================================================== phone sheet
-function openSheet(open) { $('panel').classList.toggle('open', open); }
+function openSheet(open) { $('panel').classList.toggle('open', open); if (open) seeToday(); }
 
 // ===================================================================== events
 const on = (id, type, fn) => $(id).addEventListener(type, fn);
@@ -4148,6 +4178,16 @@ pickFrom('distUnit', 'dist', v => chooseUnit('distUnit', v));
 pickFrom('useUnit', 'use', v => chooseUnit('useUnit', v));
 on('dayList', 'change', e => { if (e.target.closest('#dayJump')) jumpTo(+e.target.value); });
 pickFrom('dayList', 'jump', by => { const pick = $('dayJump').querySelector('select'), to = pick.options[pick.selectedIndex + +by]; if (to) jumpTo(+to.value); });
+for (const type of ['pointerdown', 'wheel', 'keydown']) document.querySelector('.panes').addEventListener(type, () => { toToday = false; bringing++; }, { passive: true });
+$('panel').addEventListener('transitionend', e => { if (e.target === e.currentTarget) seeToday(); }); // the days are drawn once the sheet is up
+// A phone keeps the page open for days, so another day may have begun when it is looked at again.
+let lastSeen = today();
+document.addEventListener('visibilitychange', () => {
+  if (document.hidden || today() === lastSeen) return;
+  lastSeen = today();
+  opened = toToday = true;
+  tripChanged();
+});
 let followTimer = 0;
 document.querySelector('.panes').addEventListener('scroll', () => { followTimer ||= requestAnimationFrame(() => { followTimer = 0; followJump(); }); }, { passive: true });
 on('dayList', 'click', e => { if (!e.target.closest('[data-keepcar]')) return; state.keepCar = true; tripChanged(); toast(t('toastKeepCar')); });
