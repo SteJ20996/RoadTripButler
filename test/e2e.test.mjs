@@ -2137,6 +2137,51 @@ test('browser', opts, async s => {
       const s = await q.evaluate(() => JSON.parse(localStorage.sjrt01_state));
       assert.deepEqual([s.selected, s.tripDays, s.idealHours, s.startDate, s.lang], [['la', 'lv'], 0, 6.5, '', 'zh-TW']);
     }),
+    s.test('of a long trip one month can be taken as text, with all that month needs', async t => {
+      const p = await open(t, { state: {}, hash: '#go?lang=zh-TW&tour=na_year' });
+      await p.waitForFunction(() => document.querySelectorAll('#dayJump option').length === 12, null, { timeout: 20000 });
+      await p.click('#tripTools [data-tool=export]');
+      const read = () => p.inputValue('#exportText'), heads = x => x.match(/^== 第 \d+ 天.*$/gm), whole = await read();
+      const names = await p.$$eval('#exportPart option', l => l.map(o => o.textContent));
+      assert.deepEqual([names.length, names[0], names[2]], [13, '整趟，365 天', '1月 · 第 32–62 天']);
+      assert.equal(await p.inputValue('#exportPart'), '-1', 'all of the trip unless a part is asked for');
+      const parts = [];
+      for (let k = 1; k < names.length; k++) { await p.selectOption('#exportPart', { index: k }); parts.push(await read()); }
+      assert.deepEqual(parts.flatMap(heads), heads(whole), 'no day is lost between two parts or told twice');
+      for (const [k, x] of parts.entries()) {
+        assert.ok([...x].length < 40000, `${names[k + 1]}: ${[...x].length}`);
+        assert.ok(x.split('\n')[1].includes(`這份只是行程的一部分：${names[k + 1]}。整趟共 365 天`));
+        assert.match(x, /#trip\?[\s\S]*緊急電話[\s\S]*== 旅費估算 ==\n整趟 365 天合計 [\s\S]*== 給 AI 的說明 ==/);
+        assert.doesNotMatch(x, /undefined|null|NaN|\{\w+\}|<\w/);
+      }
+      // January begins in the middle of a stay: the place is told there, and only the countries that month goes to
+      await p.selectOption('#exportPart', { index: 2 });
+      const jan = await read(), rules = jan.slice(jan.indexOf('== 開車須知 =='), jan.indexOf('== 第 32 天'));
+      assert.match(jan.slice(jan.indexOf('== 第 32 天')), /^== 第 32 天 1月1日.*\n.*玩一天，不開長途\n {2}- /);
+      assert.match(rules, /\n美國\n/);
+      assert.doesNotMatch(rules, /\n(加拿大|墨西哥)/);
+      const [file] = await Promise.all([p.waitForEvent('download'), p.click('#exportSave')]);
+      assert.equal(file.suggestedFilename(), 'roadtrip-la-365d-day32-62.txt');
+      await p.click('#exportSize [data-size=short]');
+      assert.ok((await read()).length < jan.length * 0.85 && heads(await read()).length === 31, 'the size keeps the part');
+      await p.click('#exportDialog [data-close]');
+      await p.click('#tripTools [data-tool=export]');
+      assert.deepEqual([await p.inputValue('#exportPart'), heads(await read()).length], ['-1', 365], 'opened again it is the whole trip');
+      // a short trip has nothing to choose
+      const q = await open(t);
+      await q.click('#tripTools [data-tool=export]');
+      assert.ok(await q.isHidden('#exportDays'));
+    }),
+    s.test('a part of the text that begins at sea tells the cruise and where it ends', async t => {
+      const voyage = { port: 'port_miami', trip: '巴哈馬短程（3–5 晚）', nights: 3 };
+      const p = await open(t, { state: { origin: 'miami', selected: ['miami', 'orlando', 'savannah', 'charleston', 'asheville', 'atlanta', 'nashville', 'neworleans', 'dallas', 'austin', 'okc', 'kansascity', 'stlouis', 'chicago'], states: [], tripDays: 40, planned: true, startDate: '2027-02-28', voyage } });
+      await p.waitForSelector('#dayJump option', { state: 'attached' });
+      await p.click('#tripTools [data-tool=export]');
+      await p.selectOption('#exportPart', { label: '3月 · 第 2–32 天' });
+      const out = await p.inputValue('#exportText'), day = out.slice(out.indexOf('== 第 2 天'), out.indexOf('== 第 3 天'));
+      assert.match(day, /在船上（第 2 晚）\n郵輪：巴哈馬短程[\s\S]*第 4 天早上在邁阿密港郵輪碼頭[^\n]*下船\n邁阿密港郵輪碼頭[^\n]*\n[\s\S]*座標：25\.\d+, -80\.\d+/);
+      assert.equal(out.match(/^郵輪：/gm).length, 1);
+    }),
     s.test('trip cost: nights by room, class of hotel, own price and season', async t => {
       const p = await open(t, { state: { origin: 'slc', selected: ['slc', 'grandteton', 'yellowstone'], states: [], startDate: '2027-07-10' } });
       const num = s => Number(s.replace(/[^\d.]/g, '')), out = p.locator('#costOut'), sum = async () => num(await p.locator('#costSum').innerText());
