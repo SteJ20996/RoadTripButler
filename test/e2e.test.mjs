@@ -64,6 +64,8 @@ async function open(t, { state = {}, phone, locale = 'en-US', google, roads = CL
   return page;
 }
 const text = (page, sel) => page.locator(sel).first().innerText();
+// Days in a row at one stop are one block, so a block says how many days it has.
+const runs = (page, sel) => page.$$eval(sel, l => l.reduce((s, x) => s + +x.closest('[data-run]').dataset.run, 0));
 // A number of days is typed into its box. The plan follows a moment later.
 const calm = page => page.waitForSelector('#planSummary:not([aria-busy=true])', { state: 'attached' });
 const count = async (page, id, n) => { await page.fill(id, `${n}`); await page.press(id, 'Enter'); await calm(page); };
@@ -507,7 +509,7 @@ test('browser', opts, async s => {
       const west = ['la', 'seq', 'yose', 'sf', 'redwood', 'craterlake', 'portland', 'olympic', 'glacier', 'yellowstone', 'slc', 'arches', 'zion', 'gc'];
       const p = await open(t, { state: { origin: 'la', selected: west, group: 'NA', states: [] } });
       const slide = (id, v) => p.$eval(id, (el, v) => { el.value = v; for (const e of ['input', 'change']) el.dispatchEvent(new Event(e, { bubbles: true })); }, v);
-      const now = async () => [+await p.textContent('#figDays'), await p.locator('#dayList .leg.none').count(), +await p.textContent('#figStops')];
+      const now = async () => [+await p.textContent('#figDays'), await runs(p, '#dayList .leg.none'), +await p.textContent('#figStops')];
       // Stops picked by hand all stay, and the trip grows by the days off.
       await p.click('#tab-prefs');
       const [days, off, stops] = await now();
@@ -532,7 +534,7 @@ test('browser', opts, async s => {
       await p.click('#planMoreBtn');
       await count(p, '#planDaysBox', 14);
       await p.click('#planRestWho [data-rest="-1"]');
-      const rests = () => p.$$eval('#planPreview li', l => [l.length, l.filter(x => /不開長途/.test(x.textContent)).length]);
+      const rests = () => p.$$eval('#planPreview li', l => [l, l.filter(x => /不開長途/.test(x.textContent))].map(l => l.reduce((s, x) => s + +x.dataset.run, 0)));
       const size = async () => +(await text(p, '#planSummary')).match(/(\d+) 站/)[1];
       assert.deepEqual(await rests(), [14, 2]);
       assert.equal(await text(p, '#planRestOut'), '2 天');
@@ -565,7 +567,7 @@ test('browser', opts, async s => {
       await p.waitForSelector('#dayList .leg.none', { state: 'attached' });
       assert.deepEqual((await now()).slice(0, 2), [10, 3]);
       const link = await open(t, { state: {}, hash: '#trip?o=la&s=la.lv.zion&restDays=2' });
-      assert.equal(await link.locator('#dayList .leg.none').count(), 2);
+      assert.equal(await runs(link, '#dayList .leg.none'), 2);
       const wrong = await open(t, { state: {}, hash: '#trip?o=la&s=la.lv.zion&restDays=999' });
       assert.equal(await wrong.locator('#dayList .leg.none').count(), 0);
     }),
@@ -582,7 +584,7 @@ test('browser', opts, async s => {
       await slide('#planRadiusSlider', 275);
       const wide = await text(p, '#planPreview');
       assert.match(wide, /拉斯維加斯/);
-      assert.equal(await p.locator('#planPreview li').count(), 4);
+      assert.equal(await runs(p, '#planPreview li'), 4);
       await slide('#planRadiusSlider', 700);
       assert.notEqual(await text(p, '#planPreview'), wide, 'the radius changes the stops');
       await count(p, '#planDaysBox', 1);
@@ -758,9 +760,53 @@ test('browser', opts, async s => {
       assert.ok(await p.isHidden('#planDaysCut'));
       await count(p, '#planDaysBox', 30);
       await p.click('#planApply');
-      assert.ok(await p.locator('.day').count() <= 30);
+      assert.ok(await runs(p, '#dayList .day') <= 30);
     }),
 
+    s.test('a long trip has a bar to jump through it, and days in a row at one stop are one block', async t => {
+      for (const phone of [true, false]) {
+        const p = await open(t, { phone, state: {}, hash: '#go?lang=zh-TW&tour=na_year' });
+        await p.waitForFunction(() => document.querySelectorAll('#dayJump option').length === 12, null, { timeout: 20000 });
+        if (phone && !await p.locator('#panel.open').count()) await p.tap('#tab-trip');
+        await p.waitForTimeout(400);
+        assert.equal(await runs(p, '#dayList .day'), 365);
+        assert.ok(await p.locator('#dayList .day').count() < 300);
+        const names = await p.$$eval('#dayJump option', l => l.map(o => o.textContent));
+        assert.deepEqual([names[0], names[1], names.at(-1)], ['12月 · 第 1–31 天', '1月 · 第 32–62 天', '11月 · 第 337–365 天']);
+        // each jump leaves the day right under the bar, near or far, and the bar says where the list is
+        const now = () => p.evaluate(() => {
+          const bar = document.querySelector('#dayJump'), pick = bar.querySelector('select'), day = [...document.querySelectorAll('#dayList .day')].findLast(d => +d.dataset.from <= +pick.value);
+          return [pick.selectedIndex, Math.round(day.getBoundingClientRect().top - bar.getBoundingClientRect().bottom), +day.dataset.from <= +pick.value && +pick.value < +day.dataset.from + +day.dataset.run];
+        });
+        for (const k of [7, 2, 11, 1]) {
+          await p.selectOption('#dayJump select', { index: k });
+          await p.waitForTimeout(250);
+          const [at, gap, holds] = await now();
+          assert.ok(at === k && Math.abs(gap) <= 2 && holds, `${k}: ${at}, ${gap} px`);
+        }
+        await p.click('#dayJump [data-jump="1"]');
+        await p.waitForTimeout(250);
+        assert.deepEqual([(await now())[0], Math.abs((await now())[1]) <= 2], [2, true]);
+        await p.click('#dayJump [data-jump="-1"]');
+        await p.waitForTimeout(250);
+        assert.equal((await now())[0], 1);
+        // scrolled by hand, the bar follows
+        await p.evaluate(() => { document.querySelector('.panes').scrollTop = 0; });
+        await p.waitForTimeout(250);
+        assert.equal((await now())[0], 0);
+        assert.equal(await p.getAttribute('#dayJump [data-jump="-1"]', 'aria-disabled'), 'true');
+        const two = await p.evaluate(() => { const d = [...document.querySelectorAll('#dayList .day')].find(d => +d.dataset.run > 1); return [+d.dataset.from + 1, +d.dataset.run, d.querySelector('.day-head').textContent, d.querySelector('.leg.none').textContent]; });
+        assert.ok(two[2].startsWith(`第 ${two[0]}–${two[0] + two[1] - 1} 天`), two[2]);
+        assert.match(two[3], new RegExp(`玩 ${two[1]} 天，不開長途`));
+        // without a date it goes by every thirtieth day; a month or less has no bar
+        await p.evaluate(() => { const s = JSON.parse(localStorage.sjrt01_state); localStorage.sjrt01_state = JSON.stringify({ ...s, startDate: '' }); location.hash = ''; });
+        await p.reload();
+        await p.waitForSelector('#dayJump option', { state: 'attached', timeout: 20000 });
+        assert.deepEqual((await p.$$eval('#dayJump option', l => l.map(o => o.textContent))).slice(0, 2), ['第 1–30 天', '第 31–60 天']);
+      }
+      const p = await open(t, { state: { tripDays: 9, planned: true } });
+      assert.equal(await p.locator('#dayJump').count(), 0);
+    }),
     s.test('the days of a trip are typed, picked or moved by one', async t => {
       const p = await open(t, { phone: true });
       await p.evaluate(() => document.querySelector('[data-tool=plan]').click());
@@ -770,6 +816,10 @@ test('browser', opts, async s => {
       await p.tap('[data-pick="14"]');
       await calm(p);
       assert.deepEqual([await box(), await on(), await planned()], ['14', ['14'], '14']);
+      // what comes of it stands right above the button, in sight without scrolling
+      const [sum, go, end] = await p.evaluate(() => ['#planSummary', '#planApply', '#planDialog'].map(q => document.querySelector(q).getBoundingClientRect().bottom));
+      assert.ok(sum < go && go < end && end <= 844, `${sum} ${go} ${end}`);
+      assert.ok(await p.evaluate(() => { const r = document.querySelector('#planSummary').getBoundingClientRect(); return document.elementFromPoint(r.left + r.width / 2, r.top + r.height / 2).closest('#planSummary'); }));
       // several presses in a row plan once
       const step = by => p.tap(`#planDialog .count:has(#planDaysBox) [data-step="${by}"]`);
       await step(1);
@@ -834,7 +884,7 @@ test('browser', opts, async s => {
       await p.click('#planApply');
       const s = await saved();
       assert.deepEqual([s.origin, s.tour, s.tripDays, s.keepCar, s.startDate.slice(5)], ['la', 'na_year', 365, true, '12-01']);
-      assert.equal(await p.locator('#dayList .day-head').count(), 365);
+      assert.equal(await runs(p, '#dayList .day'), 365);
       assert.equal(await p.locator('#tripTools [data-dir]').count(), 0, 'the other way round would reach Alaska in the winter');
       assert.match((await p.locator('#dayList').textContent()).split('第 365 天')[1], /洛杉磯/);
     }),
@@ -1005,7 +1055,7 @@ test('browser', opts, async s => {
       assert.match(await text(p, '#planReplaces'), /會取代/);
       await p.click('#planApply');
       assert.equal(await text(p, '#figDays'), '8');
-      assert.equal(await p.locator('#dayList .day').count(), 8);
+      assert.equal(await runs(p, '#dayList .day'), 8);
       await replan(p);
       assert.match(await text(p, '#planReplaces'), /和目前的行程一樣/);
       await p.click('#planApply');
@@ -1028,7 +1078,7 @@ test('browser', opts, async s => {
       await replan(p);
       await count(p, '#planDaysBox', 5);
       await p.click('#planApply');
-      assert.match(await text(p, '#dayList'), /玩一天，不開長途/);
+      assert.match(await text(p, '#dayList'), /玩(一天| \d 天)，不開長途/);
     }),
 
     s.test('weather and time to allow: averages, forecast, warnings, and a fallback', async t => {
@@ -1961,7 +2011,7 @@ test('browser', opts, async s => {
       await p.click('#costs > summary');
       const beds = async () => num(await out.locator('h3 b').first().innerText()), usual = await beds(), all = await sum(), nights = +(await out.locator('.costs small').first().innerText()).match(/^(\d+) 晚$/)[1];
       assert.match(await out.locator('h3').first().innerText(), /住宿/);
-      assert.equal(nights, await p.locator('#dayList .day').count() - 1);
+      assert.equal(nights, await runs(p, '#dayList .day') - 1);
       const line = p.locator('[data-room]').first(), room = num(await line.innerText());
       assert.match(await line.innerText(), /^一間房約 US\$\d+$/);
       const until = f => p.waitForFunction(([was]) => +document.querySelector('#costOut h3 b').textContent.replace(/[^\d.]/g, '') !== was, [f]);

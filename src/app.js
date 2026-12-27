@@ -383,7 +383,7 @@ function renderSummary() {
 
 function pinHtml(id, tag = 'i') {
   const start = id === state.origin, end = id === state.end;
-  return `<${tag} class="pin ${POIS[id].type}${start ? ' start' : end ? ' end' : ''}">${start ? '★' : end ? FLAG : order.get(id) + 1}</${tag}>`;
+  return `<${tag} class="pin ${POIS[id].type}${start ? ' start' : end ? ' end' : order.get(id) > 98 ? ' long' : ''}">${start ? '★' : end ? FLAG : order.get(id) + 1}</${tag}>`;
 }
 const WINGS = '<svg viewBox="0 0 16 16" width="12" height="12" aria-hidden="true"><path d="M8 1.2c.8 0 1.2 1 1.2 2.2v2.3l5.6 3.4v1.7l-5.6-1.7v3l1.6 1.2v1.3L8 13.8l-2.8.8v-1.3l1.6-1.2v-3l-5.6 1.7V9.1l5.6-3.4V3.4C6.8 2.2 7.2 1.2 8 1.2z" fill="currentColor"/></svg>';
 const FLAG = '<svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M4 15V2m0 0h9l-2.2 3.2L13 8.5H4" fill="currentColor" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/></svg>';
@@ -559,6 +559,57 @@ function dayFacts(d, i) {
     }))
   };
 }
+// Days in a row spent at one stop are one block, here and in the plan window: how many days the block at day i has, 0 inside one.
+function runAt(days, i) {
+  const id = days[i].stay;
+  if (!id) return 1;
+  if (days[i - 1]?.stay === id) return 0;
+  let n = 1;
+  while (days[i + n]?.stay === id) n++;
+  return n;
+}
+const runName = (i, n) => n > 1 ? t('crSpan', { a: i + 1, b: i + n }) : t('dayN', { n: i + 1 });
+const runDates = (i, n) => dateText(plan.clock.days[i].day) + (n > 1 ? ` – ${dateText(plan.clock.days[i + n - 1].day)}` : '');
+const daysAt = (id, n) => n > 1 ? t('stayDays', { name: nameOf(POIS[id]), days: daysText(n) }) : t('originPlayDay', { name: nameOf(POIS[id]) });
+
+// A trip of more than a month has a bar that stays in sight and jumps to a month, or to every thirtieth day while it has no date.
+const JUMP_FROM = 30;
+function jumpHtml() {
+  const days = plan.clock.days, all = plan.days.length;
+  if (all <= JUMP_FROM) return '';
+  const from = days.map((_, i) => i).filter(i => !i || (state.startDate ? new Date(days[i].day).getUTCDate() === 1 : i % JUMP_FROM === 0));
+  const month = new Intl.DateTimeFormat(locale(), { month: 'long', timeZone: 'UTC' });
+  const name = (i, k) => (state.startDate ? `${month.format(days[i].day)} · ` : '') + runName(i, (from[k + 1] ?? all) - i);
+  return `<nav id="dayJump" aria-label="${esc(t('dayJump'))}"><div><button type="button" data-jump="-1" aria-label="${esc(t('dayJumpBack'))}"></button><select aria-label="${esc(t('dayJump'))}">${
+    from.map((i, k) => `<option value="${i}">${esc(name(i, k))}</option>`).join('')}</select><button type="button" data-jump="1" aria-label="${esc(t('dayJumpOn'))}"></button></div></nav>`;
+}
+const jumpBlock = i => [...$('dayList').querySelectorAll('.day')].findLast(el => +el.dataset.from <= i);
+let jumpedTo = -1; // where the last jump left the list: near its end a month may not reach the top, and is the one in view all the same
+function showJump(i) {
+  const [back, on] = $('dayJump').querySelectorAll('button'), pick = $('dayJump').querySelector('select');
+  pick.value = i;
+  back.ariaDisabled = !pick.selectedIndex;
+  on.ariaDisabled = pick.selectedIndex === pick.length - 1;
+}
+function followJump() {
+  const box = document.querySelector('.panes'), bar = $('dayJump');
+  if (!bar?.offsetHeight || box.scrollTop === jumpedTo) return;
+  jumpedTo = -1;
+  const line = box.getBoundingClientRect().top + bar.offsetHeight + 40;
+  showJump([...bar.querySelectorAll('option')].map(o => +o.value).findLast(i => !i || jumpBlock(i).getBoundingClientRect().top <= line));
+}
+// The browser only guesses how tall the days are that it has not drawn yet, so the place is looked up again once they are.
+function jumpTo(i) {
+  const box = document.querySelector('.panes'), bar = $('dayJump'), el = jumpBlock(i);
+  let tries = 5;
+  (function go() {
+    if (!el.isConnected) return;
+    box.scrollTop += Math.round(el.getBoundingClientRect().top - box.getBoundingClientRect().top - bar.offsetHeight);
+    jumpedTo = box.scrollTop;
+    if (--tries) requestAnimationFrame(go);
+  })();
+  showJump(i);
+}
 function renderTrip() {
   renderTools();
   if (!state.origin || plan.route.length < 2 && !state.originPlay) {
@@ -566,11 +617,13 @@ function renderTrip() {
     return;
   }
   const facts = landsHtml() + costsHtml();
-  $('dayList').innerHTML = (facts && `<div class="facts">${facts}</div>`) + plan.days.map((d, i) => {
+  $('dayList').innerHTML = (facts && `<div class="facts">${facts}</div>`) + jumpHtml() + plan.days.map((d, i) => {
+    const run = runAt(plan.days, i);
+    if (!run) return '';
     if (d.cruise) return d.cruise.night === 1 ? voyageHtml(d, i) : d.cruise.ashore ? ashoreHtml(d, i) : '';
     let rows;
     if (d.stay) {
-      rows = stopRow(d.stay) + `<li class="leg none">${esc(t('originPlayDay', { name: nameOf(POIS[d.stay]) }))}</li>`;
+      rows = stopRow(d.stay) + `<li class="leg none">${esc(daysAt(d.stay, run))}</li>`;
     } else if (!d.legs.length) {
       return '';
     } else {
@@ -580,11 +633,13 @@ function renderTrip() {
           (l.part < l.parts ? nightRow() : stopRow(l.to, timeText(at) + (stay && ` · ${stay}`), notes))).join('');
     }
     const totals = d.stay ? '' : `<span>${dots(distText(d.miles), hoursText(d.driveHours + d.seaHours))}</span>`;
-    return `<section class="day" style="--c:${d.color}">
-      <button type="button" class="day-head" data-day="${i}" title="${esc(t('showDay', { n: i + 1 }))}"><b>${esc(t('dayN', { n: i + 1 }))}</b>${state.startDate ? `<span>${esc(dateText(plan.clock.days[i].day))}</span>` : ''}${totals}${d.overIdeal ? `<em>${esc(t('overIdeal'))}</em>` : ''}</button>
+    return `<section class="day" data-from="${i}" data-run="${run}" style="--c:${d.color}">
+      <button type="button" class="day-head" data-day="${i}" title="${esc(t('showDay', { n: i + 1 }))}"><b>${esc(runName(i, run))}</b>${state.startDate ? `<span>${esc(runDates(i, run))}</span>` : ''}${totals}${d.overIdeal ? `<em>${esc(t('overIdeal'))}</em>` : ''}</button>
       <ol class="strip" style="--c:${d.color}">${rows}</ol>${i < plan.days.length - 1 ? nightHtml(d, i) : ''}${navHtml(d)}
     </section>`;
   }).join('') + campusesNear() + portsNear() + passDeal();
+  jumpedTo = -1;
+  followJump();
   for (const el of $('dayList').querySelectorAll('[data-land]')) addPrices(el, landMoney(el.dataset.land));
   for (const s of $('dayList').querySelectorAll('[data-currency]')) s.value = state.currency;
   const deal = $('dayList').querySelector('.deal');
@@ -605,7 +660,7 @@ function voyageHtml(d, i) {
   const car = v.to ? `<p>${esc(t('crNoCar', { name: nameOf(POIS[v.to]) }))}</p>`
     : `<p><b>${esc(t('crParkWhile'))}</b> ${port.parking ? `${esc(content(port.parking.text))} ${outLink(port.parking.url, pageName(port.parking))}` : esc(content(port.parking_none))}</p>`;
   const dates = state.startDate ? dateText(plan.clock.days[i].day) + (last > i ? ` – ${dateText(plan.clock.days[last].day)}` : '') : '';
-  return `<section class="day" style="--c:${d.color}">
+  return `<section class="day" data-from="${i}" data-run="${last - i + 1}" style="--c:${d.color}">
       <button type="button" class="day-head" data-ship title="${esc(t('showDay', { n: i + 1 }))}"><b>${esc(last > i ? t('crSpan', { a: i + 1, b: last + 1 }) : t('dayN', { n: i + 1 }))}</b>${dates ? `<span>${esc(dates)}</span>` : ''}<span>${esc(t('crAboard', { n: v.nights }))}</span></button>
       <ol class="strip" style="--c:${d.color}">${rows}</ol>
       <div class="cruise-box">${nights}<p>${esc(t('crLines') + colon())}${lines.join(listSep())}</p>${readable() ? `${car}${x.to_note ? `<p>${esc(content(x.to_note))}</p>` : ''}${x.plan_note ? `<p>${esc(content(x.plan_note))}</p>` : ''}` : waiting('cards')}
@@ -614,14 +669,14 @@ function voyageHtml(d, i) {
 }
 // The morning the ship comes in, when nothing is left to drive.
 function ashoreHtml(d, i) {
-  return `<section class="day" style="--c:${d.color}">
+  return `<section class="day" data-from="${i}" data-run="1" style="--c:${d.color}">
       <button type="button" class="day-head" data-day="${i}" title="${esc(t('showDay', { n: i + 1 }))}"><b>${esc(t('dayN', { n: i + 1 }))}</b>${state.startDate ? `<span>${esc(dateText(plan.clock.days[i].day))}</span>` : ''}</button>
       <ol class="strip" style="--c:${d.color}">${stopRow(d.cruise.to, '', [{ info: true, text: t('crAshoreEnd') }])}</ol>
     </section>`;
 }
 // A day in a few names: where it drives, the day at a stop, or the night on board.
-function dayParts(d) {
-  if (d.stay) return [t('originPlayDay', { name: nameOf(POIS[d.stay]) })];
+function dayParts(d, run) {
+  if (d.stay) return [daysAt(d.stay, run)];
   if (d.cruise?.ashore) return [nameOf(POIS[d.cruise.to]), t('crAshoreEnd')];
   const drive = d.legs.length ? [d.legs[0].part > 1 ? t('overnight') : nameOf(POIS[d.legs[0].from]), ...d.legs.map(l => l.part < l.parts ? t('overnight') : nameOf(POIS[l.to]))] : [];
   return d.cruise ? [...drive, t('crAboardNight', { n: d.cruise.night })] : drive;
@@ -1353,7 +1408,10 @@ function renderPlan() {
   $('planPreview').innerHTML = `${note ? `<p>${esc(note)}${short && draft.rangeSet ? ` <button type="button" class="link" data-auto>${esc(t('planAuto'))}</button>` : ''}${whole > days ? ` <button type="button" class="link" data-days="${whole}">${esc(t('planUseDays', { days: daysText(whole) }))}</button>` : ''}</p>` : ''}
     ${far ? `<p class="hint">${esc(t('planFar', { name: nameOf(POIS[far[1]]), d: d(far[0]) }))}</p>` : ''}
     ${r.voyage ? `<p>${esc(t('crInPlan', { name: cruiseName(voyageTrip(state.voyage)), n: r.voyage.nights }))}</p>` : ''}
-    <ol>${r.days.map((x, i) => `<li><b>${esc(t('dayN', { n: i + 1 }))}</b><span>${dayParts(x).map(esc).join(` <i>${arrow()}</i> `)}</span></li>`).join('')}</ol>${core.continentOf(POIS[origin]) === 'NA' ? `<p class="hint">${esc(t('planBorder'))}</p>` : ''}`;
+    <ol>${r.days.map((x, i) => {
+      const run = runAt(r.days, i);
+      return run ? `<li data-run="${run}"><b>${esc(runName(i, run))}</b><span>${dayParts(x, run).map(esc).join(` <i>${arrow()}</i> `)}</span></li>` : '';
+    }).join('')}</ol>${core.continentOf(POIS[origin]) === 'NA' ? `<p class="hint">${esc(t('planBorder'))}</p>` : ''}`;
 }
 function applyPlan() {
   if (planTimer) planNow(); // a slider let go of this instant
@@ -4063,6 +4121,10 @@ on('card', 'change', e => { if (e.target.matches('[data-currency]')) chooseCurre
 on('dayList', 'change', e => { if (e.target.matches('[data-voyage-nights]')) setNights(+e.target.value); else if (e.target.matches('[data-currency]')) chooseCurrency(e.target.value); else if (e.target.dataset.unit) chooseUnit(e.target.dataset.unit, e.target.value); else if (e.target.closest('#costs')) costInput(e.target); });
 pickFrom('distUnit', 'dist', v => chooseUnit('distUnit', v));
 pickFrom('useUnit', 'use', v => chooseUnit('useUnit', v));
+on('dayList', 'change', e => { if (e.target.closest('#dayJump')) jumpTo(+e.target.value); });
+pickFrom('dayList', 'jump', by => { const pick = $('dayJump').querySelector('select'), to = pick.options[pick.selectedIndex + +by]; if (to) jumpTo(+to.value); });
+let followTimer = 0;
+document.querySelector('.panes').addEventListener('scroll', () => { followTimer ||= requestAnimationFrame(() => { followTimer = 0; followJump(); }); }, { passive: true });
 on('dayList', 'click', e => { if (!e.target.closest('[data-keepcar]')) return; state.keepCar = true; tripChanged(); toast(t('toastKeepCar')); });
 on('dayList', 'click', e => { const b = e.target.closest('[data-hop]'); if (b) openCard(b.dataset.to, null, null, null, b.dataset.hop); });
 on('dayList', 'click', e => {
