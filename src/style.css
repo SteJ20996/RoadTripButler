@@ -197,11 +197,27 @@ legend { font-weight: 700; font-size: 16px; padding: 0; margin-bottom: 8px; }
 .slider output { font-weight: 650; font-variant-numeric: tabular-nums; text-align: end; }
 .slider input { grid-column: 1 / -1; width: 100%; height: 30px; margin: 0; accent-color: var(--act); cursor: pointer; }
 .slider-note { margin: 0; font-size: 12.5px; }
-.rest-slider { display: block; width: 100%; height: 30px; margin: 4px 0 0; accent-color: var(--act); cursor: pointer; }
-.rest-slider[hidden] { display: none; }
-.segmented + .rest-slider + .slider-note { margin-top: 6px; }
-#restPrefs .slider { margin: 0 0 8px; align-items: baseline; }
-#restPrefs .slider span { font-weight: 700; font-size: 16px; }
+/* A number of days: one less, the box to type in, one more. The row is as high without the buttons, so nothing below it jumps. */
+.count { display: flex; align-items: center; justify-content: space-between; gap: 10px; min-height: 42px; margin-top: 12px; }
+.count output { font-weight: 650; font-variant-numeric: tabular-nums; }
+.step { flex: none; display: flex; height: 42px; border: 1px solid var(--line); border-radius: 10px; background: var(--bg); }
+.step button { position: relative; width: 44px; color: var(--act); touch-action: manipulation; user-select: none; -webkit-user-select: none; } /* two quick taps do not zoom the page */
+.step button::before, .step button[data-step="1"]::after { content: ""; position: absolute; inset: 0; margin: auto; width: 14px; height: 2px; background: currentColor; }
+.step button[data-step="1"]::after { rotate: 90deg; }
+.step button[aria-disabled=true] { color: var(--line); cursor: default; }
+.step label { display: flex; align-items: baseline; justify-content: center; gap: 5px; min-width: 84px; padding-inline: 8px; border-inline: 1px solid var(--line); line-height: 40px; cursor: text; }
+.step input { width: 3ch; padding: 0; margin: 0; border: 0; background: none; font-size: 20px; font-weight: 700; font-variant-numeric: tabular-nums; text-align: end; }
+.step input:focus { outline: 0; }
+.step label:focus-within { outline: 3px solid #5b8def; outline-offset: -1px; border-radius: 4px; }
+.step label span { font-size: 14px; }
+.day-picks { display: grid; grid-template-columns: repeat(6, 1fr); gap: 6px; margin: 8px 0; }
+.day-picks button { height: 36px; border: 1px solid var(--line); border-radius: 8px; font-variant-numeric: tabular-nums; }
+@media (hover: hover) { .day-picks button:hover { border-color: var(--muted); } }
+.day-picks [aria-pressed=true] { background: var(--act); border-color: var(--act); color: var(--act-ink); font-weight: 650; }
+#planDaysCut { margin-bottom: 4px; font-size: 14px; font-weight: 650; }
+#planSummary[aria-busy=true] { opacity: .45; }
+#restPrefs .count { margin: 0 0 6px; }
+#restPrefs .count > span:first-child { font-weight: 700; font-size: 16px; }
 .slider-note + .field-row { margin-top: 12px; }
 #planDateNote { margin-top: 4px; }
 .axis { display: flex; justify-content: space-between; color: var(--muted); font-size: 13px; }
@@ -740,7 +756,7 @@ dl.ride .link { padding: 0; min-height: 0; text-align: start; }
 #planMoreBtn[aria-expanded=true]::after { rotate: 225deg; translate: 0 2px; }
 #planMore { padding: 2px 14px 10px; margin-top: 8px; background: var(--sunk); border-radius: 10px; }
 #planMore .segmented { margin-top: 14px; background: var(--bg); }
-#planMore .slider + .segmented { margin-top: 6px; }
+#planMore .count + .segmented { margin-top: 6px; }
 #planMore .segmented [aria-pressed=true] { background: var(--act); color: var(--act-ink); }
 .stop .wx { font-style: normal; font-size: 13px; color: var(--muted); font-variant-numeric: tabular-nums; white-space: nowrap; }
 .forecast { list-style: none; padding: 0; margin: 6px 0 10px; }
