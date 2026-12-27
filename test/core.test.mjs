@@ -1101,6 +1101,40 @@ test('the days asked for are filled: first with a wider range, then with days at
   plan.days.forEach((d, i) => { if (d.stay) assert.equal(c.days[i].morning, null); });
 });
 
+test('the traveller gets the days off asked for, or about one a week', () => {
+  const base = { idealHours: 6.5, limitHours: 9, safetyWeight: 75, mixPct: 30, departHour: 9, startDate: '', today: '2027-06-01', radius: 300, widest: 1000 };
+  const off = plan => plan.days.filter(d => d.stay).length, run = plan => Math.max(...plan.days.map(d => d.stay ? 'o' : 'x').join('').split('o').map(x => x.length));
+  for (const origin of ['la', 'denver', 'nyc', 'tokyo', 'paris', 'beijing']) for (const days of [6, 10, 14, 21]) {
+    const ask = { ...base, origin, end: '', days }, at = `${origin} ${days}`;
+    const none = core.planTrip({ ...ask, restDays: 0 }), auto = core.planTrip({ ...ask, restDays: -1 }), three = core.planTrip({ ...ask, restDays: 3 });
+    assert.deepEqual([none, auto, three].map(p => p.days.length), [days, days, days], at);
+    assert.deepEqual([none, auto, three].map(off), [0, Math.floor(days / 7), 3], at);
+    assert.ok(run(auto) <= 7 && run(three) <= Math.ceil((days - 3) / 4) + 2, `${at}: the days off cut the driving into even runs`);
+    // The map lays the same stops out again from the wish alone, and must come to the same days.
+    for (const [plan, restDays] of [[auto, -1], [three, 3]]) {
+      const again = core.buildItinerary({ ...ask, restDays, free: true, selectedIds: plan.stops, reverse: plan.reverse });
+      assert.deepEqual(again.days.map(d => d.stay || ''), plan.days.map(d => d.stay || ''), at);
+    }
+  }
+  // Stops picked by hand all stay, and the trip grows instead.
+  const picked = ['seq', 'yose', 'sf', 'redwood', 'craterlake', 'portland', 'olympic', 'glacier', 'yellowstone', 'grandteton', 'slc', 'arches', 'zion', 'gc'];
+  const hand = restDays => core.buildItinerary({ ...base, origin: 'la', end: '', selectedIds: picked, restDays }), bare = hand(0), drives = bare.days.length - off(bare);
+  assert.equal(off(hand(4)), 4);
+  assert.equal(hand(4).days.length, drives + 4);
+  assert.equal(off(hand(-1)), Math.max(off(bare), Math.ceil(drives / 6) - 1));
+  for (const n of [-1, 4]) assert.deepEqual(new Set(hand(n).route), new Set(['la', ...picked]));
+  // With the number of days given, our advice leaves such a trip as it was.
+  const set = { ...base, origin: 'la', end: '', selectedIds: picked, days: drives + 1 };
+  assert.deepEqual(core.buildItinerary({ ...set, restDays: -1 }), core.buildItinerary(set));
+  // More days off than there are stops for them: they share, and none is lost. A ready-made route grows by them.
+  assert.equal(off(core.buildItinerary({ ...base, origin: 'la', end: '', selectedIds: ['lv'], restDays: 3 })), 3);
+  const x = core.tour('cn_shanxi'), tour = { ...base, origin: 'beijing', end: '' }, n = restDays => core.wholeTrip({ ...tour, restDays }, x.stops).days.length;
+  assert.equal(n(-1), n(0));
+  assert.ok(n(5) > n(0) && x.stops.every(id => core.planTrip({ ...tour, restDays: 5, days: n(5), only: x.stops }).route.includes(id)));
+  // The day in town for those who fly in comes on top.
+  assert.equal(off(core.planTrip({ ...base, origin: 'la', end: '', days: 10, originPlay: true, restDays: 2 })), 3);
+});
+
 test('spare days go where there is most to see, not to whichever stop comes first', () => {
   const core = createCore({ ...D, STAYS: JSON.parse(read('data/stays.json')), VISIT_HOURS: hours, ZONES: zones });
   const plan = (ids, days, extra) => core.buildItinerary({ origin: ids[0], end: ids[0], selectedIds: ids, days, idealHours: 6.5, limitHours: 7, departHour: 9, today: '2027-09-07', startDate: '2027-09-07', ...extra });
@@ -2058,6 +2092,14 @@ test('a one-way trip offers the two sides of its line, and a chosen side is alwa
   // a ready-made route or a cruise is one trip, so there is nothing to choose
   assert.deepEqual(live.waysFor({ origin: 'la', only: ['lv'] }), []);
   assert.deepEqual(live.waysFor({ origin: 'la', voyage: { port: 'port_los_angeles' } }), []);
+});
+
+test('the days off of a trip with a cruise are spent ashore', () => {
+  const ask = { origin: 'atlanta', end: '', days: 25, radius: 300, widest: 1000, idealHours: 6.5, limitHours: 9, safetyWeight: 75, mixPct: 30, today: '2027-06-01', voyage: { port: 'port_miami', to: '', nights: 7, at: [] } };
+  for (const [restDays, want] of [[-1, 2], [0, 0], [4, 4]]) {
+    const p = sea.planTrip({ ...ask, restDays });
+    assert.deepEqual([p.days.length, p.days.filter(d => d.stay).length, p.days.filter(d => d.cruise && !d.cruise.ashore).length], [25, want, 7], restDays);
+  }
 });
 test('which way a route goes is read from its stops', () => {
   assert.equal(Math.round(live.heading({ stops: ['shanghai'] }, 'beijing') / 45) % 8, 3);
