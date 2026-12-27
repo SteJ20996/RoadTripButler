@@ -460,10 +460,25 @@ function wayRow(l, day) {
   return `<li class="leg${sails.length ? ' sea' : ''} way"><b>${esc(sails.length ? shipKind(FERRIES.lines[sails[0].line]) : t('ferryTo', { name: end.port ? portName(end.port) : nameOf(POIS[l.to]) }))}</b><span>${dots(distText(l.miles), hoursText(l.hours), legPart(l))}</span>${l.way.map(x => x.road ? drive(x) || '' : ship(x)).join('')}${
     sails.length ? `<small>${esc(t(sails.every(x => FERRIES.lines[x.line].car) ? 'hopAsk' : 'hopFoot'))}</small>` : ''}${l.part === 1 ? besideFerry(l) : ''}</li>`;
 }
+// Car ferries on a drive, for those with a card (on), and the hours without them (dry); or beside a drive one that is about as quick (or).
+function roadShips(l) {
+  if (l.sea || l.part !== 1) return { on: [] };
+  const way = core.byFerry(l.from, l.to);
+  return { on: core.shipsOn(l.boats, l.from), dry: l.boats && way?.road, or: !l.boats && !l.round && way };
+}
+function shipsRow(l, day) {
+  const ship = x => {
+    const f = FERRIES.lines[x.line], shut = seasonOf(f, day), van = vanAsk(f);
+    return `<small><button type="button" class="link" data-hop="ferry:${x.line}:${x.from}" data-to="${l.to}">${esc(ferryName(x.line, x.from))}</button> ${dots(sailText(f.min), ferryFare(f))}</small>${
+      shut ? `<small${shut.bad ? ' class="bad"' : ''}>${esc(shut.text)}</small>` : ''}${van ? `<small class="bad">${esc(van)}</small>` : ''}`;
+  };
+  const { on, dry, or } = roadShips(l);
+  return `${on.map(ship).join('')}${dry ? `<small>${esc(t('ferryDry', { h: hoursText(dry) }))}</small>` : ''}${or ? `<small>${esc(t('ferryBeside', { h: hoursText(or.hours) }))}</small>${ship(or)}` : ''}`;
+}
 function legRow(l, day = null) {
   if (l.way) return wayRow(l, day);
   const road = legRoad(l), part = legPart(l);
-  return `<li class="leg${l.sea ? ' sea' : ''}">${l.estimated || !l.sea && !l.hwy ? esc(road) : `<b>${esc(road)}</b>`}<span>${dots(distText(l.miles), hoursText(l.hours), part)}</span>${l.boats && l.part === 1 ? `<span class="boats">${esc(legBoat(l))}</span>` : ''}${l.sea && l.part === 1 ? hopRow(l) : ''}</li>`;
+  return `<li class="leg${l.sea ? ' sea' : ''}">${l.estimated || !l.sea && !l.hwy ? esc(road) : `<b>${esc(road)}</b>`}<span>${dots(distText(l.miles), hoursText(l.hours), part)}</span>${l.boats && l.part === 1 ? `<span class="boats">${esc(legBoat(l))}</span>` : ''}${l.sea ? l.part === 1 ? hopRow(l) : '' : shipsRow(l, day)}</li>`;
 }
 // Beside a ferry only a non-stop flight is worth a word.
 const hopLink = (l, at, text) => `<button type="button" class="link" data-hop="${at}" data-to="${l.to}">${esc(text)}</button>`;
@@ -2219,13 +2234,18 @@ function tripText(full = true) {
   // Who flies or sails, how often, at what price, and whom to call.
   const crossingLines = l => {
     const say = x => content(x).replace(/。$/, '');
-    if (l.way) return l.way.flatMap(x => {
-      if (x.road) return [wayDrive(x, l, l.way.some(y => !y.road))].filter(Boolean).map(y => `  - ${y}`);
-      const f = FERRIES.lines[x.line], quay = FERRIES.ports[x.from.port], off = seasonOf(f, null);
-      return [`  - ${and(`${shipKind(f)} ${ferryName(x.line, x.from.port)}`, sailText(f.min), ferryFare(f), off?.text, vanAsk(f).replace(/[。.]$/, ''))} (${quay.lat}, ${quay.lon})`,
+    const ship = (line, from) => {
+      const f = FERRIES.lines[line], quay = FERRIES.ports[from], off = seasonOf(f, null);
+      return [`  - ${and(`${shipKind(f)} ${ferryName(line, from)}`, sailText(f.min), ferryFare(f), off?.text, vanAsk(f).replace(/[。.]$/, ''))} (${quay.lat}, ${quay.lon})`,
         ...f.firms.map(y => `    - ${and(shipName(y.code), y.often && say(y.often), rawFare(y.fare), FERRIES.firms[y.code].phone)} ${shipLink(y)}`),
         ...(full ? [...f.firms.map(y => FERRIES.firms[y.code].limits && pair(shipName(y.code), say(FERRIES.firms[y.code].limits))), f.limits && pair(t('ferryLimits'), say(f.limits)), f.rental && pair(t('ferryRental'), say(f.rental)), f.border && pair(t('ferryBorder'), say(f.border)), f.note && say(f.note)].filter(Boolean).map(x => `    - ${x}`) : [])];
-    }).concat(l.way.some(x => !x.road) ? `  - ${t(l.way.every(x => x.road || FERRIES.lines[x.line].car) ? 'hopAsk' : 'hopFoot')}` : []);
+    };
+    if (!l.sea && !l.way) {
+      const { on, dry, or } = roadShips(l);
+      return [...on.flatMap(x => ship(x.line, x.from)), dry && `  - ${t('ferryDry', { h: hoursText(dry) })}`, ...(or ? [`  - ${t('ferryBeside', { h: hoursText(or.hours) }).replace(/\s*[:：]$/, '')}`, ...ship(or.line, or.from)] : [])].filter(Boolean);
+    }
+    if (l.way) return l.way.flatMap(x => x.road ? [wayDrive(x, l, l.way.some(y => !y.road))].filter(Boolean).map(y => `  - ${y}`) : ship(x.line, x.from.port))
+      .concat(l.way.some(x => !x.road) ? `  - ${t(l.way.every(x => x.road || FERRIES.lines[x.line].car) ? 'hopAsk' : 'hopFoot')}` : []);
     const legs = crossing(l.from, l.to).filter((f, i, all) => l.sea === 'flight' || all.length === 1), rows = [`  - ${t(l.sea === 'flight' ? 'hopCar' : 'hopAsk')}`];
     if (l.sea === 'flight' || full) for (const f of legs) {
       const { airlines, alt } = HOPS.routes[f.key];
@@ -2269,7 +2289,7 @@ function tripText(full = true) {
       put(and(distText(d.miles), hoursText(d.driveHours + d.seaHours)));
       if (!f.onWay) put(`${title(f.from)} ${t('leaveAt', { t: timeText(f.rec.start) })}`, d.ashore && `  - ${t('crAshoreGo')}`, ...f.notes.map(n => `  ! ${n.text}`), ...(i ? [] : facts(f.from)));
       f.legs.forEach(({ l, borders, shut, at, stay, notes }, k) => {
-        put(`  ↓ ${and(legRoad(l), distText(l.miles), hoursText(l.hours), legPart(l), legBoat(l))}`, ...borders.map(x => `  ! ${x.text}`), ...shut.map(x => `  ! ${x.text} ${x.url}`), ...(l.way || l.sea && l.part === 1 ? crossingLines(l) : []));
+        put(`  ↓ ${and(legRoad(l), distText(l.miles), hoursText(l.hours), legPart(l), legBoat(l))}`, ...borders.map(x => `  ! ${x.text}`), ...shut.map(x => `  ! ${x.text} ${x.url}`), ...(l.way || l.part === 1 ? crossingLines(l) : []));
         if (l.part < l.parts) return put(t('overnight'));
         const home = last && k === f.legs.length - 1 && !state.end;
         put(`${timeText(at)} ${title(l.to)}${stay ? ` | ${stay}` : ''}`, ...notes.filter(n => !n.lot).map(n => `  ! ${n.text}`), ...(home ? [] : facts(l.to)));
@@ -3004,7 +3024,7 @@ function routeLines() {
     } else if (l.sea) {
       if (l.part === 1) core.seaPaths(l.from, l.to).forEach((pts, i) => lines.push({ pts, color: d.color, sea: true, again: i > 0, ends: [l.from, l.to] }));
     } else {
-      lines.push({ pts: core.slicePath(core.roadPath(l.from, l.to), l.fracFrom, l.fracTo), color: d.color, sea: false });
+      for (const x of core.drivePaths(l)) lines.push({ ...x, color: d.color });
     }
   }));
   if (plan.voyage) core.cruisePaths(plan.voyage).forEach((pts, i) => lines.push({ pts, color: plan.days[plan.voyage.firstNight].color, sea: true, again: i > 0 }));

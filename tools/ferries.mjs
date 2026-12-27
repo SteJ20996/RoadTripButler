@@ -53,3 +53,23 @@ export function ferriesFor({ ports, firms, lines }, stops) {
   });
   return { ports: Object.fromEntries(Object.entries(ports).map(([k, { url, ...p }]) => [k, p])), firms, lines: out };
 }
+// Car ferries between two stops that a road joins as well (data/ferry_ways.json), by the pair in alphabetical order: { line, from: the quay
+// on the side of the first, min: all the way by that ferry, road: all the way by road }. And which line of ferries.json each car ferry
+// on a road (data/road_ferries.json) is, for those that have a card.
+export function shortFerries({ FERRIES: { lines }, POIS, ROAD_LINES }, { ways }, onRoads) {
+  const at = (a, b, what) => {
+    const i = lines.findIndex(l => l.a === a && l.b === b || l.a === b && l.b === a);
+    if (i < 0 || lines[i].stopped || !lines[i].car) throw new Error(`${what}: no car ferry ${a} - ${b} in ferries.json`);
+    return i;
+  };
+  const FERRY_WAYS = {};
+  for (const row of ways) {
+    const [a, b, qa, qb, min, road] = row.split(' '), key = [a, b].sort().join(' ');
+    if (!POIS[a] || !POIS[b] || FERRY_WAYS[key] || !(min > 0 && road > 0 && min <= +road + 21)) throw new Error(`ferry_ways.json: ${row}`);
+    const line = at(qa, qb, 'ferry_ways.json');
+    if (min <= lines[line].min) throw new Error(`ferry_ways.json: ${row} is no longer than the crossing`);
+    FERRY_WAYS[key] = { line, from: a < b ? qa : qb, min: +min, road: +road };
+  }
+  const ships = Object.fromEntries(onRoads.filter(x => x.line).map(x => [x.name, at(...x.line.split(' '), 'road_ferries.json')]));
+  return { FERRY_WAYS, ROAD_LINES: { ...ROAD_LINES, ships } };
+}
