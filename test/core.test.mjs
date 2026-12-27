@@ -1,5 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
+import { createHash } from 'node:crypto';
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { addStops, addAreas, addCampuses, addPorts, addRoads, addSights, markMedia, movePins } from '../tools/add_stops.mjs';
 import { readTickets } from '../tools/costs.mjs';
@@ -2195,6 +2196,13 @@ test('each language has a page of its own for search engines, and they all point
     assert.ok(desc.includes(n) && !/undefined|null|NaN|\{|\|/.test(title + desc), desc);
     titles.add(title); if (path) descs.add(desc);
     for (const [, src] of html.matchAll(new RegExp(`(?:content|href)="${SITE}/([\\w./-]+\\.(?:jpg|png))"`, 'g'))) assert.ok(existsSync(new URL('../' + src, import.meta.url)), src);
+    // the picture of a shared link: of the size the page says, and at an address that is new whenever the picture is
+    const [, name, mark] = html.match(new RegExp(`<meta property="og:image" content="${SITE}/share/([\\w-]+)\\.jpg\\?v=(\\w{8})">`)), jpg = readFileSync(new URL(`../share/${name}.jpg`, import.meta.url));
+    assert.equal(name, path || 'en');
+    assert.equal(mark, createHash('sha256').update(jpg).digest('hex').slice(0, 8), `share/${name}.jpg has changed: build again`);
+    const frame = jpg.indexOf(Buffer.from([0xff, 0xc0]));
+    assert.deepEqual([jpg.readUInt16BE(frame + 7), jpg.readUInt16BE(frame + 5)], [1200, 630]);
+    assert.ok(jpg.length < 3e5, name);
     if (!path) continue;
     assert.ok(open.includes(`${path}.html`), `${path}.html is not published`);
     assert.ok(Buffer.byteLength(html) < 2e5, 'opens at once, and far below the 2 MB that Googlebot reads');
