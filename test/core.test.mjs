@@ -2051,6 +2051,14 @@ test('no road is shorter than the straight line between its ends, so the planner
 // as on the page: with how long the stops take, their opening hours and their clocks
 const live = createCore({ ...D, STAYS: JSON.parse(read('data/stays.json')), VISIT_HOURS: hours, ZONES: zones });
 const WISH = { originPlay: false, idealHours: 6.5, limitHours: 9, departHour: 9, today: '2026-12-26', safetyWeight: 75, mixPct: 30, radius: 300, widest: 1000 };
+test('a park worth up to three days gets one of the days to spare', () => {
+  const stops = 'seq yose sf redwood craterlake portland olympic glacier yellowstone grandteton slc arches capitolreef bryce zion gc lv'.split(' ');
+  for (const days of [32, 36]) {
+    const plan = live.buildItinerary({ ...WISH, limitHours: 7, origin: 'la', end: '', selectedIds: stops, days, restDays: -1, startDate: '2027-09-07' });
+    assert.equal(plan.days.length, days);
+    assert.ok(plan.days.some(d => d.stay === 'glacier'), `Glacier in ${days} days`);
+  }
+});
 const waysOf = (more, chosen) => {
   const opts = { ...WISH, ...more }, first = live.planTrip(opts);
   const tried = [[0, first], ...live.waysFor(opts).map(way => [way, live.planTrip({ ...opts, way, avoid: first.stops })])];
