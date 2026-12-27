@@ -418,7 +418,7 @@ function wxText(id) {
 }
 function stopRow(id, time = '', notes = []) {
   const p = POIS[id], w = wxText(id);
-  return `<li class="stop">${pinHtml(id)}<button type="button" data-open="${id}"><span class="nm">${esc(nameOf(p))}</span>${w && `<i class="wx">${w}</i>`}${time ? `<small>${esc(time)}</small>` : ''}${mark(p)}</button></li>` +
+  return `<li class="stop">${pinHtml(id)}<button type="button" data-open="${id}"><span class="what"><span class="nm">${esc(nameOf(p))}</span>${w && `<i class="wx">${w}</i>`}${time ? `<small>${esc(time)}</small>` : ''}</span>${mark(p)}</button></li>` +
     notes.map(n => `<li class="tip${n.info ? '' : ' bad'}">${n.id ? `<button type="button" class="link" data-open="${n.id}">${esc(n.text)}</button>` : esc(n.text)}</li>`).join('');
 }
 function issueText(x) {
