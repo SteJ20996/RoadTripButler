@@ -17,7 +17,8 @@ const EAST = JSON.parse(read('data/east_parks.json'));
 const WORLD = JSON.parse(read('data/world_stops.json'));
 const MORE = JSON.parse(read('data/more_stops.json'));
 const ASIA = JSON.parse(read('data/asia_stops.json'));
-const D = [EAST, WORLD, MORE, ASIA].reduce(addStops, JSON.parse(read('data/sjrt01_full_geo_data.json')));
+const EXTRA = JSON.parse(read('data/extra_stops.json'));
+const D = [EAST, WORLD, MORE, ASIA, EXTRA].reduce(addStops, JSON.parse(read('data/sjrt01_full_geo_data.json')));
 movePins(D, JSON.parse(read('data/card_checks.json'))); // the other corrections are texts
 D.ROAD_LINES = JSON.parse(read('data/road_lines.json'));
 D.ROAD_COUNTRIES = JSON.parse(read('data/road_countries.json'));
@@ -84,7 +85,7 @@ test('stops added later say where they come from and that their safety score is 
 
 test('stops added in Europe, East Asia and Oceania are complete, sourced and apart from each other', () => {
   const added = P.filter(p => WORLD.stops[p.id]), stays = JSON.parse(read('data/stays.json')).stops;
-  assert.equal(P.filter(p => p.estimated).length, [EAST, WORLD, MORE, ASIA].reduce((n, f) => n + Object.keys(f.stops).length, 0));
+  assert.equal(P.filter(p => p.estimated).length, [EAST, WORLD, MORE, ASIA, EXTRA].reduce((n, f) => n + Object.keys(f.stops).length, 0));
   // Ukraine and Israel stay out of the overviews
   const by = Object.fromEntries(['EU', 'EA', 'OC'].map(g => [g, P.filter(p => core.continentOf(p) === g && p.state !== 'EU-UA').length]));
   assert.ok(by.EU >= 120 && by.EA >= 180 && by.OC >= 50, JSON.stringify(by));
@@ -109,6 +110,32 @@ test('stops added in Europe, East Asia and Oceania are complete, sourced and apa
   assert.deepEqual([of('eu_all'), of('ea_all'), of('oc_all'), of('all_global')], [by.EU, by.EA, by.OC, P.filter(p => p.state !== 'EU-UA').length]);
   assert.deepEqual(['eu_west', 'eu_north', 'ea_jp', 'ea_tw', 'oc_nz'].map(of), [18, 7, 13, 7, 10]);
   for (const r of D.REGION_PRESETS) for (const [, n] of r.label.matchAll(/(\d+) 站/g)) assert.equal(+n, of(r.id), r.label);
+});
+
+test('the stops on Long Island are complete, sourced and joined to the roads', () => {
+  assert.match(EXTRA.checked, /^\d{4}-\d\d-\d\d$/);
+  const all = pageData(read('index.html')), app = createCore(all), ids = Object.keys(EXTRA.stops);
+  assert.deepEqual(ids, ['huntington', 'stonybrook', 'riverhead', 'montauk']);
+  for (const id of ids) {
+    const p = all.POIS[id];
+    for (const k of ['name', 'summary', 'hours', 'cutoff', 'reserve']) assert.ok(p[k]?.length > 1, `${id} ${k}`);
+    assert.match(p.name, /^\p{Script=Han}+ [A-Za-z ]+$/u);
+    for (const l of ['ko', 'ja', 'fr', 'es', 'pt', 'ar']) assert.ok(p.i18n[l] || l === 'pt', `${id} ${l}`);
+    assert.ok(p.truth.badge && p.truth.fact && /^https:/.test(p.resUrl), id);
+    assert.ok(p.sources.length >= 5 && p.sources.every(s => s.title && /^https:/.test(s.url)), id);
+    assert.ok(SEE.cities[id].length >= 6, id);
+    for (const q of P) if (q.id !== id) assert.ok(core.straightMiles(p, q) > 4, `${id} sits on ${q.id}`);
+    assert.ok(all.CLIMATE[id] && all.STAYS.stops[id].min >= 4, id);
+    assert.ok(all.LODGING.stops[id] != null, id);
+    for (const r of ['all50', 'all_na']) assert.ok(app.presetStops(all.REGION_PRESETS.find(x => x.id === r)).includes(id), `${r} ${id}`);
+  }
+  assert.equal(app.presetStops(all.REGION_PRESETS.find(x => x.id === 'northeast')).length, 23); // the classic loop stays as it was
+  // Real roads, with the hours of the traced way: no straight lines, and nothing across the Sound to Connecticut.
+  for (const [a, b, miles, hours] of [['nyc', 'huntington', 33, 0.85], ['nyc', 'montauk', 113, 2.6], ['huntington', 'stonybrook', 21, 0.6], ['stonybrook', 'riverhead', 33, 0.8], ['riverhead', 'montauk', 43, 1.2], ['hartford', 'montauk', 210, 4.5], ['boston', 'montauk', 310, 6]]) {
+    const leg = app.legInfo(a, b);
+    assert.ok(!leg.sea && Math.abs(leg.miles - miles) < miles * 0.06 && Math.abs(leg.hours - hours) < hours * 0.12, `${a} ${b}: ${leg.miles} miles, ${leg.hours} h`);
+    assert.ok(app.roadBetween(a, b).pts().length > 10, `${a} ${b}`);
+  }
 });
 
 test('the third batch is complete and sourced, its safety no higher than its country and the UK Foreign Office allow', () => {

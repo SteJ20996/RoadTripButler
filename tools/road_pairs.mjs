@@ -6,7 +6,7 @@
 import { readFileSync, writeFileSync } from 'node:fs';
 import { addPorts, addStops, movePins } from './add_stops.mjs';
 const read = p => readFileSync(new URL('../' + p, import.meta.url), 'utf8'), folder = process.argv[2];
-const D = movePins(['east_parks', 'world_stops', 'more_stops', 'asia_stops'].reduce((d, f) => addStops(d, JSON.parse(read(`data/${f}.json`))), JSON.parse(read('data/sjrt01_full_geo_data.json'))), JSON.parse(read('data/card_checks.json')));
+const D = movePins(['east_parks', 'world_stops', 'more_stops', 'asia_stops', 'extra_stops'].reduce((d, f) => addStops(d, JSON.parse(read(`data/${f}.json`))), JSON.parse(read('data/sjrt01_full_geo_data.json'))), JSON.parse(read('data/card_checks.json')));
 addPorts(D, JSON.parse(read('data/cruise.json')));
 const core = new Function(read('src/core.js') + ';return createCore')()(D), P = D.POIS, ids = Object.keys(P).filter(i => P[i].type !== 'port');
 export const EAST = ['CN', 'HK', 'MO', 'JP', 'KR', 'TW'];

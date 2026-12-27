@@ -20,6 +20,7 @@ OUT = sys.argv[2] if len(sys.argv) > 2 else os.path.join(ROOT, 'climate.txt')
 URL = '/vsicurl/https://os.zhdk.cloud.switch.ch/chelsav2/GLOBAL/climatologies/1981-2010/{0}/CHELSA_{0}_{1:02d}_1981-2010_V.2.1.tif'
 stops = {**json.load(open(os.path.join(ROOT, 'sjrt01_full_geo_data.json')))['POIS'], **json.load(open(os.path.join(ROOT, 'east_parks.json')))['stops'],
          **json.load(open(os.path.join(ROOT, 'world_stops.json')))['stops'], **json.load(open(os.path.join(ROOT, 'more_stops.json')))['stops'], **json.load(open(os.path.join(ROOT, 'asia_stops.json')))['stops'],
+         **json.load(open(os.path.join(ROOT, 'extra_stops.json')))['stops'],
          **json.load(open(os.path.join(ROOT, 'universities.json')))['list']}
 for k, c in json.load(open(os.path.join(ROOT, 'card_checks.json')))['stops'].items():  # pins that were moved
     stops[k].update({x: c['fix'][x] for x in ('lat', 'lon') if x in c.get('fix', {})})

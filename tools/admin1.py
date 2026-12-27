@@ -10,7 +10,7 @@ sys.path.insert(0, sys.argv[1])
 import shapefile, shapely
 R = __file__.rsplit('/tools/', 1)[0] + '/'
 stops = {k: v for k, v in json.load(open(R + 'data/sjrt01_full_geo_data.json'))['POIS'].items()}
-for f in ('east_parks', 'world_stops', 'more_stops', 'asia_stops'):
+for f in ('east_parks', 'world_stops', 'more_stops', 'asia_stops', 'extra_stops'):
     stops.update(json.load(open(R + f'data/{f}.json'))['stops'])
 for k, c in json.load(open(R + 'data/card_checks.json'))['stops'].items():  # pins that were moved
     stops[k].update({x: c['fix'][x] for x in ('lat', 'lon') if x in c.get('fix', {})})

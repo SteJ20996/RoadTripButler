@@ -82832,6 +82832,624 @@
      }
     ]
    }
+  ],
+  "huntington": [
+   {
+    "name": "范德比爾特博物館與天文館 Vanderbilt Museum and Planetarium",
+    "lat": 40.905,
+    "lon": -73.36778,
+    "q": "Q7914445",
+    "kind": "museum",
+    "why": "威廉・范德比爾特二世的西班牙式濱海大宅，收藏海洋標本，院子裡有天文館",
+    "url": "https://www.vanderbiltmuseum.org/welcome-to-the-vanderbilt/",
+    "note": "週五 12:00–16:00、週末 11:00–16:00，15:30 後不能入場；成人 15 美元，大宅導覽另加 9 美元",
+    "sources": [
+     {
+      "title": "Suffolk County Vanderbilt Museum: Welcome",
+      "url": "https://www.vanderbiltmuseum.org/welcome-to-the-vanderbilt/"
+     }
+    ],
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "薩加莫爾山 Sagamore Hill",
+    "lat": 40.88556,
+    "lon": -73.4975,
+    "q": "Q7398976",
+    "kind": "landmark",
+    "why": "美國第 26 任總統老羅斯福的家，任內夏天在這裡辦公",
+    "url": "https://www.nps.gov/sahi/planyourvisit/touring-theodore-roosevelt-s-home.htm",
+    "book": "must",
+    "note": "週四–日有導覽，只賣預售票，成人 15 美元加 1 美元手續費；庭園免費，國家公園年票不適用",
+    "sources": [
+     {
+      "title": "Touring Theodore Roosevelt's Home (NPS)",
+      "url": "https://www.nps.gov/sahi/planyourvisit/touring-theodore-roosevelt-s-home.htm"
+     }
+    ],
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "卡姆塞特州立歷史公園 Caumsett State Historic Park Preserve",
+    "lat": 40.9275,
+    "lon": -73.47167,
+    "q": "Q5054543",
+    "kind": "nature",
+    "why": "臨長島海灣的舊莊園，林道和沙灘適合健行、騎車",
+    "url": "https://parks.ny.gov/visit/state-parks/caumsett-state-historic-park-preserve",
+    "book": "none",
+    "note": "日出–日落；2026 年 4 到 10 月分時段收停車費，每車 8 美元；不能帶寵物",
+    "sources": [
+     {
+      "title": "Caumsett State Historic Park Preserve (New York State Parks)",
+      "url": "https://parks.ny.gov/visit/state-parks/caumsett-state-historic-park-preserve"
+     }
+    ],
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "惠特曼出生地 Walt Whitman Birthplace",
+    "lat": 40.81705,
+    "lon": -73.41233,
+    "q": "Q7964077",
+    "kind": "landmark",
+    "why": "詩人惠特曼 1819 年出生的農舍，旁邊有展館",
+    "url": "https://www.waltwhitman.org/",
+    "book": "none",
+    "note": "11 月起週三–五 13:00–16:00、週末 11:00–16:00，最後導覽 15:30；成人 12 美元",
+    "sources": [
+     {
+      "title": "Walt Whitman Birthplace",
+      "url": "https://www.waltwhitman.org/"
+     }
+    ],
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "海克舍美術館 Heckscher Museum of Art",
+    "lat": 40.8749,
+    "lon": -73.4218,
+    "q": "Q5696477",
+    "kind": "museum",
+    "why": "市中心公園裡的美術館，收藏美國與歐洲藝術",
+    "url": "https://www.heckscher.org/",
+    "book": "none",
+    "note": "週四–日 12:00–17:00；票價在官網沒查到",
+    "sources": [
+     {
+      "title": "The Heckscher Museum of Art",
+      "url": "https://www.heckscher.org/"
+     }
+    ],
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "冷泉港捕鯨博物館 Whaling Museum, Cold Spring Harbor",
+    "lat": 40.8725,
+    "lon": -73.4542,
+    "q": "Q5142362",
+    "kind": "museum",
+    "why": "冷泉港以前是捕鯨港，館裡展出捕鯨小艇和鯨骨雕刻",
+    "url": "https://www.cshwhalingmuseum.org/visit.html",
+    "book": "none",
+    "note": "秋冬週四–日 11:00–16:00；成人 8 美元",
+    "sources": [
+     {
+      "title": "The Whaling Museum: Visit",
+      "url": "https://www.cshwhalingmuseum.org/visit.html"
+     }
+    ],
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "普蘭廷菲爾茲植物園 Planting Fields Arboretum",
+    "lat": 40.8608,
+    "lon": -73.5572,
+    "q": "Q12065968",
+    "kind": "nature",
+    "why": "舊莊園改成的植物園，有溫室和都鐸式大宅",
+    "url": "https://plantingfields.org/hoursandadmission/",
+    "book": "none",
+    "note": "每日 9:00–17:00，12/25 休；停車每車 8 美元，春天到 11 月中分時段收",
+    "sources": [
+     {
+      "title": "Planting Fields: Hours & Admission",
+      "url": "https://plantingfields.org/hoursandadmission/"
+     }
+    ],
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "奧海卡城堡 Oheka Castle",
+    "lat": 40.82778,
+    "lon": -73.44861,
+    "q": "Q696927",
+    "kind": "landmark",
+    "why": "銀行家奧托・卡恩蓋的法式城堡莊園，現在是旅館",
+    "url": "https://www.oheka.com/mansion-tours.htm",
+    "book": "must",
+    "note": "導覽約 1 小時，要先訂；成人 30 美元",
+    "sources": [
+     {
+      "title": "Oheka Castle: Mansion Tours",
+      "url": "https://www.oheka.com/mansion-tours.htm"
+     }
+    ],
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "標靶岩國家野生動物保護區 Target Rock",
+    "lat": 40.9228,
+    "lon": -73.4308,
+    "q": "Q7685877",
+    "kind": "nature",
+    "why": "海灣邊的小保護區，林間步道通到有大岩石的海灘",
+    "url": "https://www.fws.gov/refuge/target-rock",
+    "book": "none",
+    "note": "日出前半小時到日落後半小時；每車 4 美元",
+    "sources": [
+     {
+      "title": "Target Rock National Wildlife Refuge (FWS)",
+      "url": "https://www.fws.gov/refuge/target-rock"
+     }
+    ],
+    "checked": "2026-12-27"
+   }
+  ],
+  "stonybrook": [
+   {
+    "name": "長島博物館 The Long Island Museum",
+    "lat": 40.9119,
+    "lon": -73.1417,
+    "q": "Q263750",
+    "kind": "museum",
+    "why": "藝術、歷史和馬車三個展館，馬車館約 3,700 平方公尺",
+    "url": "https://longislandmuseum.org/plan-your-visit/hours-admission-fees/",
+    "book": "none",
+    "note": "週四 11:30–19:00、週五–日 12:00–17:00；2026-12-21 起冬休，2027-02-11 重開；成人 15 美元",
+    "sources": [
+     {
+      "title": "The Long Island Museum: Hours & Admission",
+      "url": "https://longislandmuseum.org/plan-your-visit/hours-admission-fees/"
+     }
+    ],
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "石溪磨坊 Stony Brook Grist Mill",
+    "lat": 40.91492,
+    "lon": -73.14764,
+    "q": "Q255278",
+    "kind": "landmark",
+    "why": "約 1751 年建的水車磨坊",
+    "url": "https://wmho.org/",
+    "book": "none",
+    "note": "4–10 月有導覽，成人 4 美元，只收現金；開放時段先打 631-751-2244 問",
+    "sources": [
+     {
+      "title": "Ward Melville Heritage Organization",
+      "url": "https://wmho.org/"
+     },
+     {
+      "title": "WMHO: Harbor Road & Mill Pond updates",
+      "url": "https://wmho.org/road-to-recovery-harbor-rd-mill-pond-updates/"
+     }
+    ],
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "石溪村中心 Stony Brook Village Center",
+    "lat": 40.91722,
+    "lon": -73.14583,
+    "q": "Q18158887",
+    "kind": "area",
+    "why": "1941 年落成的殖民風商店街，白色木屋圍著草坪，面向港灣",
+    "sources": [
+     {
+      "title": "Stony Brook Village Center (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Stony_Brook_Village_Center"
+     }
+    ],
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "阿瓦隆自然保護區 Avalon Nature Preserve",
+    "lat": 40.91384,
+    "lon": -73.14792,
+    "q": "Q34803887",
+    "kind": "nature",
+    "why": "磨坊池旁的林間步道和木棧道，走到高處可看港灣",
+    "url": "https://avalonnaturepreserve.org/general-info/",
+    "book": "none",
+    "note": "全年免費開放；狗要牽繩，園內沒有廁所和垃圾桶",
+    "sources": [
+     {
+      "title": "Avalon Nature Preserve: General Info",
+      "url": "https://avalonnaturepreserve.org/general-info/"
+     }
+    ],
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "西草甸海灘 West Meadow Beach",
+    "lat": 40.93694,
+    "lon": -73.14556,
+    "q": "Q49325262",
+    "kind": "beach",
+    "why": "石溪北邊的長沙灘，退潮時沙洲很寬，旁邊是濕地"
+   },
+   {
+    "name": "傑佛遜港 Port Jefferson",
+    "lat": 40.9461,
+    "lon": -73.0622,
+    "q": "Q2104746",
+    "kind": "area",
+    "why": "碼頭邊的港口村，有商店和餐廳，汽車渡輪直達康乃狄克州布里奇波特",
+    "url": "https://www.88844ferry.com/schedule",
+    "book": "advised",
+    "note": "渡輪約 1 小時 15 分，小客車連駕駛單程 78–80 美元；村裡停車計費，2025 年旺季週五–日每小時 3 美元",
+    "sources": [
+     {
+      "title": "Bridgeport & Port Jefferson Ferry: Schedule & Fares",
+      "url": "https://www.88844ferry.com/schedule"
+     },
+     {
+      "title": "Bridgeport & Port Jefferson Ferry: Tickets",
+      "url": "https://www.88844ferry.com/ferry-experience/tickets"
+     },
+     {
+      "title": "Village of Port Jefferson: Visitors",
+      "url": "https://www.portjeffny.gov/35/VISITORS"
+     }
+    ],
+    "checked": "2026-12-27"
+   }
+  ],
+  "riverhead": [
+   {
+    "name": "長島水族館 Long Island Aquarium",
+    "lat": 40.91787,
+    "lon": -72.65641,
+    "q": "Q28817",
+    "kind": "family",
+    "why": "鎮中心河邊的水族館，有大型珊瑚缸、鯊魚和海獅",
+    "url": "https://www.longislandaquarium.com/tickets-aquatic-adventures/",
+    "book": "none",
+    "note": "每日 10:00–16:00，聖誕節休；成人 55、3–12 歲 39 美元；附近市立停車場免費停 3 小時",
+    "sources": [
+     {
+      "title": "Long Island Aquarium: Tickets",
+      "url": "https://www.longislandaquarium.com/tickets-aquatic-adventures/"
+     },
+     {
+      "title": "Long Island Aquarium: Directions & Parking",
+      "url": "https://www.longislandaquarium.com/plan-your-visit/directions-parking/"
+     }
+    ],
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Splish Splash 水上樂園 Splish Splash",
+    "lat": 40.9207,
+    "lon": -72.7282,
+    "q": "Q7578592",
+    "kind": "family",
+    "why": "長島的水上樂園，有滑水道和造浪池",
+    "url": "https://www.splishsplash.com/press/",
+    "book": "advised",
+    "note": "2027-05-29 開季（官網公告）；停車約 30 美元",
+    "sources": [
+     {
+      "title": "Splish Splash: Press Room",
+      "url": "https://www.splishsplash.com/press/"
+     },
+     {
+      "title": "Splish Splash: Directions & Parking",
+      "url": "https://www.splishsplash.com/plan-your-visit/directions-parking/"
+     }
+    ],
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "哈洛克維爾農莊博物館 Hallockville Museum Farm",
+    "lat": 40.98389,
+    "lon": -72.58667,
+    "q": "Q5643050",
+    "kind": "landmark",
+    "why": "保存十八、十九世紀農舍和穀倉的農莊",
+    "url": "https://hallockville.org/hours-tours/",
+    "book": "none",
+    "note": "園區全年日出–日落；5–10 月週六 10:00–15:00 有導覽，成人 15 美元",
+    "sources": [
+     {
+      "title": "Hallockville Museum Farm: Hours & Tours",
+      "url": "https://hallockville.org/hours-tours/"
+     }
+    ],
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "懷爾德伍德州立公園 Wildwood State Park",
+    "lat": 40.9604,
+    "lon": -72.7956,
+    "q": "Q8001587",
+    "kind": "nature",
+    "why": "高崖下是長島海灣的沙灘，崖上是林間營地",
+    "url": "https://parks.ny.gov/visit/state-parks/wildwood-state-park",
+    "book": "none",
+    "note": "日出–日落；2026 年 4/4–10/12 收停車費，每車 8–10 美元；全年不能帶寵物",
+    "sources": [
+     {
+      "title": "Wildwood State Park (New York State Parks)",
+      "url": "https://parks.ny.gov/visit/state-parks/wildwood-state-park"
+     }
+    ],
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "哈洛克州立公園 Hallock State Park Preserve",
+    "lat": 40.9831,
+    "lon": -72.5889,
+    "q": "Q28209406",
+    "kind": "nature",
+    "why": "將近一英里沒有開發的海灘，可以健行、賞鳥",
+    "url": "https://parks.ny.gov/visit/state-parks/hallock-state-park-preserve",
+    "book": "none",
+    "note": "每車 8 美元，冬天不收；2025–26 年冬季開 8:00–16:00",
+    "sources": [
+     {
+      "title": "Hallock State Park Preserve (New York State Parks)",
+      "url": "https://parks.ny.gov/visit/state-parks/hallock-state-park-preserve"
+     }
+    ],
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "大鴨子 The Big Duck",
+    "lat": 40.90703,
+    "lon": -72.62255,
+    "q": "Q2385515",
+    "kind": "landmark",
+    "why": "1931 年蓋成鴨子形狀的水泥小屋，原本賣鴨子，是長島的路邊地標"
+   },
+   {
+    "name": "北叉酒鄉 North Fork Wine Country",
+    "lat": 41.01056,
+    "lon": -72.47361,
+    "q": "Q614676",
+    "kind": "area",
+    "why": "長島有 57 家酒莊，很多在北叉的 Route 25 和 Route 48 沿線",
+    "url": "https://liwines.com/about/",
+    "book": "advised",
+    "note": "巴士和禮車團要先訂位；喝了酒不要開車",
+    "sources": [
+     {
+      "title": "Long Island Wine Country: About",
+      "url": "https://liwines.com/about/"
+     },
+     {
+      "title": "Long Island Wine Country: FAQ",
+      "url": "https://liwines.com/faq/"
+     }
+    ],
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "格林波特 Greenport",
+    "lat": 41.10306,
+    "lon": -72.36389,
+    "q": "Q94652",
+    "kind": "area",
+    "why": "北叉尾端的港口村，North Ferry 渡輪從這裡到謝爾特島",
+    "url": "https://www.northferry.com/",
+    "note": "從格林波特開的末班船是午夜",
+    "sources": [
+     {
+      "title": "North Ferry",
+      "url": "https://www.northferry.com/"
+     }
+    ],
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "東方角渡輪 Cross Sound Ferry, Orient Point",
+    "lat": 41.15429,
+    "lon": -72.24036,
+    "q": "Q5188417",
+    "kind": "area",
+    "why": "汽車和露營車可搭船到康乃狄克州新倫敦，不必繞回紐約市",
+    "url": "https://www.longislandferry.com/commonhtml/fares.html",
+    "book": "advised",
+    "note": "約 1 小時 20 分；小客車連駕駛單程約 72–76 美元，超過 23 呎（7 公尺）按長度計價；5–9 月建議先訂",
+    "sources": [
+     {
+      "title": "Cross Sound Ferry: Fares",
+      "url": "https://www.longislandferry.com/commonhtml/fares.html"
+     },
+     {
+      "title": "Cross Sound Ferry: FAQ",
+      "url": "https://www.longislandferry.com/Common/faq.aspx"
+     }
+    ],
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "霍頓角燈塔 Horton Point Lighthouse",
+    "lat": 41.08528,
+    "lon": -72.44639,
+    "q": "Q5906921",
+    "kind": "view",
+    "why": "北叉海崖上的燈塔，可以看長島海灣",
+    "url": "https://southoldhistorical.org/horton-point-lighthouse/",
+    "book": "none",
+    "note": "陣亡將士紀念日週末到 9/20 的週末 11:30–16:00；每人 5 美元",
+    "sources": [
+     {
+      "title": "Southold Historical Museum: Horton Point Lighthouse",
+      "url": "https://southoldhistorical.org/horton-point-lighthouse/"
+     }
+    ],
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "東方海灘州立公園 Orient Beach State Park",
+    "lat": 41.12937,
+    "lon": -72.2664,
+    "q": "Q7102283",
+    "kind": "beach",
+    "why": "伸進加德納灣的長沙嘴，水岸約 13.7 公里，是賞鳥地",
+    "url": "https://parks.ny.gov/visit/state-parks/orient-beach-state-park",
+    "book": "none",
+    "note": "2026-11-01 到 2027-03-14 開 8:00–16:00；2026 年旺季每車 10 美元",
+    "sources": [
+     {
+      "title": "Orient Beach State Park (New York State Parks)",
+      "url": "https://parks.ny.gov/visit/state-parks/orient-beach-state-park"
+     }
+    ],
+    "checked": "2026-12-27"
+   }
+  ],
+  "montauk": [
+   {
+    "name": "蒙托克角燈塔 Montauk Point Lighthouse",
+    "lat": 41.07097,
+    "lon": -71.85709,
+    "q": "Q6904488",
+    "kind": "landmark",
+    "why": "1796 年完工，紐約州第一座燈塔，可以爬到塔上看大西洋",
+    "url": "https://montaukhistoricalsociety.org/montauk-point-lighthouse/hours-for-the-season/",
+    "book": "none",
+    "note": "2026 年 4–6 月和 9 月每日 10:30–16:30，7 月到 9/6 週末延到 18:30；成人 15 美元，身高未滿 41 吋（104 公分）不能登塔",
+    "sources": [
+     {
+      "title": "Montauk Historical Society: Hours for the Season",
+      "url": "https://montaukhistoricalsociety.org/montauk-point-lighthouse/hours-for-the-season/"
+     },
+     {
+      "title": "Montauk Historical Society: Plan Your Lighthouse Visit",
+      "url": "https://montaukhistoricalsociety.org/montauk-point-lighthouse/plan-your-lighthouse-visit/"
+     },
+     {
+      "title": "Montauk Point Light (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Montauk_Point_Light"
+     }
+    ],
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "蒙托克角州立公園 Montauk Point State Park",
+    "lat": 41.0727,
+    "lon": -71.85995,
+    "q": "Q6904489",
+    "kind": "nature",
+    "why": "長島最東端的海岸，沿岸步道可走去看礁石上的海豹",
+    "url": "https://parks.ny.gov/visit/state-parks/montauk-point-state-park",
+    "book": "none",
+    "note": "全年日出–日落；2026 年 4/4–11/11 收停車費，每車 8 美元，5/23–10/12 天天收",
+    "sources": [
+     {
+      "title": "Montauk Point State Park (New York State Parks)",
+      "url": "https://parks.ny.gov/visit/state-parks/montauk-point-state-park"
+     }
+    ],
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "卡姆希羅州立公園 Camp Hero State Park",
+    "lat": 41.06972,
+    "lon": -71.86147,
+    "q": "Q1029846",
+    "kind": "view",
+    "why": "舊軍事基地，海灘上方是陡峭的崖壁",
+    "url": "https://parks.ny.gov/visit/state-parks/camp-hero-state-park",
+    "book": "none",
+    "note": "全年日出–日落；停車費和蒙托克角相同；不能游泳",
+    "sources": [
+     {
+      "title": "Camp Hero State Park (New York State Parks)",
+      "url": "https://parks.ny.gov/visit/state-parks/camp-hero-state-park"
+     }
+    ],
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "希瑟丘陵州立公園 Hither Hills State Park",
+    "lat": 41.00928,
+    "lon": -72.01088,
+    "q": "Q14706379",
+    "kind": "beach",
+    "why": "大西洋邊的沙灘和 189 個營位，旁邊的納皮格港有會移動的沙丘",
+    "url": "https://parks.ny.gov/visit/state-parks/hither-hills-state-park",
+    "book": "advised",
+    "note": "2026 年 5/23–9/13 每車 10 美元；露營車和拖車週五到週日不能停一般停車場",
+    "sources": [
+     {
+      "title": "Hither Hills State Park (New York State Parks)",
+      "url": "https://parks.ny.gov/visit/state-parks/hither-hills-state-park"
+     },
+     {
+      "title": "Hither Hills campground (ReserveAmerica)",
+      "url": "https://newyorkstateparks.reserveamerica.com/camping/hither-hills-state-park/r/campgroundDetails.do?contractCode=NY&parkId=297"
+     }
+    ],
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "沙德穆爾州立公園 Shadmoor State Park",
+    "lat": 41.04062,
+    "lon": -71.93325,
+    "q": "Q7460406",
+    "kind": "view",
+    "why": "99 英畝的海崖公園，兩道階梯通到約 730 公尺長的海灘",
+    "url": "https://parks.ny.gov/visit/state-parks/shadmoor-state-park",
+    "book": "none",
+    "note": "全年開放，停車免費",
+    "sources": [
+     {
+      "title": "Shadmoor State Park (New York State Parks)",
+      "url": "https://parks.ny.gov/visit/state-parks/shadmoor-state-park"
+     }
+    ],
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "狄奇平原海灘 Ditch Plains Beach",
+    "lat": 41.04034,
+    "lon": -71.91743,
+    "kind": "beach",
+    "why": "長島有名的衝浪海灘，在鎮中心東邊約 3 公里",
+    "note": "鎮屬海灘要停車許可，非居民一季 600 美元（2025 年報導）；外地車改停 Kirk Park，一天 35 美元",
+    "sources": [
+     {
+      "title": "Dan's Papers, July 2025: Hamptons Beach Guide",
+      "url": "https://www.danspapers.com/2025/07/hamptons-beach-guide-2025"
+     },
+     {
+      "title": "The East Hampton Star, June 2024: Paid Parking Begins in Montauk",
+      "url": "https://www.easthamptonstar.com/government/2024613/paid-parking-begins-montauk"
+     }
+    ],
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "蒙托克港 Montauk Harbor",
+    "lat": 41.07139,
+    "lon": -71.93722,
+    "q": "Q49385452",
+    "kind": "area",
+    "why": "漁船和海鮮餐廳聚集的港口，夏天有客船到布洛克島和新倫敦",
+    "url": "https://vikingfleet.com/ferry-service/",
+    "book": "advised",
+    "note": "Viking Fleet 2026 年 5/22–10/12 開航，網頁只提載人；2027 年日期未公布",
+    "sources": [
+     {
+      "title": "Viking Fleet: Ferry Service",
+      "url": "https://vikingfleet.com/ferry-service/"
+     }
+    ],
+    "checked": "2026-12-27"
+   }
   ]
  }
 }
