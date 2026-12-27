@@ -1139,6 +1139,41 @@ test('the traveller gets the days off asked for, or about one a week', () => {
   assert.equal(off(core.planTrip({ ...base, origin: 'la', end: '', days: 10, originPlay: true, restDays: 2 })), 3);
 });
 
+test('the days set for one stop change that stop alone', () => {
+  const base = { idealHours: 6.5, limitHours: 7, safetyWeight: 75, mixPct: 30, departHour: 9, startDate: '2027-09-12', today: '2026-12-27', restDays: -1, origin: 'la', end: '' };
+  const west = ['seq', 'yose', 'sf', 'redwood', 'craterlake', 'portland', 'olympic', 'glacier', 'yellowstone', 'grandteton', 'slc', 'arches', 'capitolreef', 'bryce', 'zion', 'gc', 'lv'];
+  const plan = (stays, more) => live.buildItinerary({ ...base, selectedIds: west, days: 36, ...more, stays }), at = (p, id) => p.days.filter(d => d.stay === id).length;
+  const drives = p => p.days.filter(d => d.legs.length).map(d => d.legs.map(l => `${l.from}-${l.to}-${l.part}`).join());
+  const plain = plan(), moved = plan({ glacier: 2, slc: 1 });
+  assert.deepEqual([plain, moved].map(p => [p.days.length, at(p, 'glacier'), at(p, 'slc')]), [[36, 1, 2], [36, 2, 1]]);
+  assert.deepEqual(drives(moved), drives(plain));
+  for (const id of west) if (!['glacier', 'slc'].includes(id)) assert.equal(at(moved, id), at(plain, id), id);
+  assert.deepEqual(moved.days.map(d => d.color), plain.days.map(d => d.color));
+  // One more is a longer trip and none a shorter one; a stop that is not on the way, or the start of a loop, changes nothing.
+  assert.deepEqual([[plan({ gc: 1 }), 1], [plan({ yose: 0 }), -2], [plan({ glacier: 11 }), 10], [plan({ paris: 3, la: 4 }), 0]].map(([p, n]) => [p.days.length - 36 - n, (p.added || 0) - n]), Array(4).fill([0, 0]));
+  assert.equal(plan({ la: 0 }, { originPlay: true }).days[0].stay, 'la', 'the day at the start is a wish of its own');
+  assert.equal(at(plan({ la: 3 }, { originPlay: true }), 'la'), 3);
+  // A stop seen on the way takes the night too: its day becomes two, with the whole days between them.
+  const coast = stays => live.buildItinerary({ ...base, selectedIds: ['sb', 'bigsur', 'sf', 'yose'], stays }), day = coast().days.find(d => d.legs.length > 1), mid = day.legs[0].to;
+  const cut = coast({ [mid]: 1 }), i = cut.days.findIndex(d => d.stay === mid);
+  assert.equal(cut.days.length, coast().days.length + 2);
+  assert.deepEqual([cut.days[i - 1].legs.at(-1).to, cut.days[i + 1].legs[0].from], [mid, mid]);
+  for (const k of ['miles', 'driveHours']) assert.ok(Math.abs(cut.days.reduce((s, d) => s + d[k], 0) - coast().days.reduce((s, d) => s + d[k], 0)) < 1e-9, k);
+  // Where the free day was the only time to see a stop, it is seen in the morning before the drive once that day is taken away.
+  const tours = live.TOURS.flatMap(x => live.wholeTrip({ ...base, origin: x.origin, end: x.end || '', tour: x.id, startDate: '', restDays: 2 }, x.stops).days.map((d, k, all) => [x, d, all[k - 1], all[k + 1]]));
+  const only = tours.filter(([, d, before, next]) => d.owed && before && !before.stay && next?.legs.length).slice(0, 12);
+  assert.ok(only.length > 3);
+  for (const [x, d] of only) {
+    const p = live.buildItinerary({ ...base, origin: x.origin, end: x.end || '', tour: x.id, startDate: '', restDays: 2, selectedIds: x.stops, dayStops: 4, stays: { [d.stay]: 0 } });
+    assert.equal(at(p, d.stay), 0, `${x.id} ${d.stay}`);
+    const k = p.days.findIndex(y => y.legs.at(-1)?.to === d.stay && y.legs.at(-1).part === y.legs.at(-1).parts), c = live.clock(p, base);
+    assert.ok(c.days[k].stays.at(-1) > 0 || c.days[k + 1].morning === d.stay, `${x.id} ${d.stay} is seen all the same`);
+  }
+  // The planner picks stops for the days asked for and never counts these.
+  const ask = { ...base, startDate: '', radius: 300, widest: 1000, days: 10 };
+  assert.deepEqual(live.planTrip({ ...ask, stays: { sf: 9 } }), live.planTrip(ask));
+});
+
 test('spare days go where there is most to see, not to whichever stop comes first', () => {
   const core = createCore({ ...D, STAYS: JSON.parse(read('data/stays.json')), VISIT_HOURS: hours, ZONES: zones });
   const plan = (ids, days, extra) => core.buildItinerary({ origin: ids[0], end: ids[0], selectedIds: ids, days, idealHours: 6.5, limitHours: 7, departHour: 9, today: '2027-09-07', startDate: '2027-09-07', ...extra });

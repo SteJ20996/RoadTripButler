@@ -32,6 +32,7 @@ const DEFAULTS = {
   uniQs: false, uniUs: false, // whether the universities of each ranking are shown
   cruise: true, // whether cruise ports are shown
   voyage: null, // the cruise in this trip: { port, trip: its name, nights }
+  stays: {}, // the whole days the traveller set for a stop, { id: n }; never changed in place, as FRESH shares it
   currency: '', // the money prices are also shown in; empty for the original price only
   planned: false, via: '', // whether the planner picked the stops, and the place it had to include
   tour: '', // the ready-made trip it picked them from
@@ -44,7 +45,7 @@ const DEFAULTS = {
   started: false // true once the first questions have been answered or put aside
 };
 // Settings that belong to one particular set of stops; a new set starts without them.
-const FRESH = { tripDays: 0, reverse: false, timed: false, planned: false, via: '', tour: '', way: 0, voyage: null };
+const FRESH = { tripDays: 0, reverse: false, timed: false, planned: false, via: '', tour: '', way: 0, voyage: null, stays: {} };
 // The part of the world the clock is set to, only to decide what the map and the lists open on.
 function homeGroup() {
   const zone = Intl.DateTimeFormat().resolvedOptions().timeZone || '';
@@ -67,6 +68,12 @@ function cleanVoyage(v) {
   if (!x) return null;
   const [lo, hi] = nightsFor(x);
   return { port: v.port, trip: v.trip, nights: Math.min(hi, Math.max(lo, Math.round(+v.nights) || lo)) };
+}
+// Whole days at the stops as they were stored or came with a link, which anyone may have written: a month at one stop, a year in all.
+const STAY_MOST = 30;
+function cleanStays(v) {
+  let left = 365;
+  return Object.fromEntries(Object.entries(v && typeof v === 'object' ? v : {}).filter(([id, n]) => Object.hasOwn(POIS, id) && Number.isInteger(n) && n >= 0 && n <= STAY_MOST && (left -= n) >= 0));
 }
 // What the planner needs to know of it: where the ship leaves and comes in, for how many nights, and where it calls.
 function voyageOf(v = state.voyage) {
@@ -107,8 +114,9 @@ if (!POIS[state.end] || state.end === state.origin) state.end = '';
 if (!core.tour(state.tour)) state.tour = '';
 if (!isDay(state.startDate)) state.startDate = '';
 state.trips = state.trips.filter(r => POIS[r?.origin] && Array.isArray(r.selected))
-  .map(r => ({ ...r, selected: r.selected.filter(id => POIS[id]), end: POIS[r.end] ? r.end : '', voyage: cleanVoyage(r.voyage) }));
+  .map(r => ({ ...r, selected: r.selected.filter(id => POIS[id]), end: POIS[r.end] ? r.end : '', voyage: cleanVoyage(r.voyage), stays: cleanStays(r.stays) }));
 state.voyage = cleanVoyage(state.voyage);
+state.stays = cleanStays(state.stays);
 const save = () => store.set(STORE, JSON.stringify(Object.fromEntries(Object.keys(DEFAULTS).map(k => [k, state[k]]))));
 
 let kept = false; // whether this page is stored on the device, see keepPage
@@ -255,7 +263,7 @@ function toast(msg) {
 const seasonDay = id => core.tour(id)?.day || today();
 const tripOpts = change => ({
   origin: state.origin, end: state.end, selectedIds: state.selected, idealHours: state.idealHours, limitHours: state.limitHours,
-  originPlay: state.originPlay, restDays: state.restDays, free: state.planned && !state.tour, colorMode: state.colorMode, days: state.tripDays, reverse: state.reverse,
+  originPlay: state.originPlay, restDays: state.restDays, stays: state.stays, free: state.planned && !state.tour, colorMode: state.colorMode, days: state.tripDays, reverse: state.reverse,
   startDate: state.startDate, today: seasonDay(state.tour), departHour: state.departHour, keepCar: state.keepCar, voyage: voyageOf(), tour: state.tour, ...change
 });
 // Reordering tries many variants, so very long trips keep the shortest route.
@@ -444,6 +452,7 @@ function renderTools() {
       html += `<p>${esc(t('retimeOffer', { n: better.clock.issues.length, h: hoursText(Math.max(0, better.extraHours)) }))} <button type="button" class="link" data-tool="timed">${esc(t('retimeDo'))}</button></p>`;
     }
   }
+  if (ownStays().length) html += `<p>${esc(t('staysOn', { n: ownStays().length }))} <button type="button" class="link" data-tool="stays">${esc(t('staysOff'))}</button></p>`;
   const date = `<p><button type="button" class="link" data-tool="clock">${esc(t('clockSet'))}</button></p>`;
   if (state.origin && !state.startDate) html += date; // without a date a road shut for the season may be on the way
   $('tripTools').innerHTML = html;
@@ -592,6 +601,11 @@ const runName = (i, n) => n > 1 ? t('crSpan', { a: i + 1, b: i + n }) : t('dayN'
 const runDates = (i, n) => dateText(plan.clock.days[i].day) + (n > 1 ? ` – ${dateText(plan.clock.days[i + n - 1].day)}` : '');
 const daysAt = (id, n) => n > 1 ? t('stayDays', { name: nameOf(POIS[id]), days: daysText(n) }) : t('originPlayDay', { name: nameOf(POIS[id]) });
 
+// The whole days at a stop are set where they stand: a button on either side of none, and at a stop without any a line that adds the first.
+const wholeDays = (id, i, n) => `<li class="leg none whole"><span>${esc(daysAt(id, n))}</span><div class="step" role="group" aria-label="${esc(nameOf(POIS[id]))}">${[-1, 1].map(by =>
+  `<button type="button" data-step="${by}" data-stay="${id}" aria-label="${esc(t(by < 0 ? 'dayLess' : 'dayMore'))}" aria-disabled="${by < 0 ? !i && n < 2 : n >= STAY_MOST || stayRoom() < 1}"></button>`).join('')}</div></li>`;
+const oneMoreDay = id => id === plan.route[0] || isPort(POIS[id]) || plan.days.some(d => d.stay === id) ? '' : `<li class="tip"><button type="button" class="link" data-stay="${id}">${esc(t('stayMore'))}</button></li>`;
+
 // A trip of more than a month has a bar that stays in sight and jumps to a month, or to every thirtieth day while it has no date.
 const JUMP_FROM = 30;
 function tripParts() {
@@ -626,14 +640,14 @@ function followJump(anew) {
 // that it has not drawn yet, so the place is looked up again once they are.
 let bringing = 0;
 const underBar = () => document.querySelector('.panes').getBoundingClientRect().top + ($('dayJump')?.offsetHeight || 0);
-function bringUp(i, gap = 0) {
+function bringUp(i, gap = 0, then) {
   const box = document.querySelector('.panes'), el = jumpBlock(i), run = ++bringing;
   let tries = 5;
   (function go() {
     if (run !== bringing || !el?.isConnected) return;
     box.scrollTop += Math.round(el.getBoundingClientRect().top - underBar() - gap);
     jumpedTo = box.scrollTop;
-    if (--tries) requestAnimationFrame(go);
+    if (--tries) requestAnimationFrame(go); else then?.();
   })();
 }
 function jumpTo(i) { bringUp(i); showJump(i); }
@@ -668,14 +682,14 @@ function renderTrip() {
     if (d.cruise) return d.cruise.night === 1 ? voyageHtml(d, i) : d.cruise.ashore ? ashoreHtml(d, i) : '';
     let rows;
     if (d.stay) {
-      rows = stopRow(d.stay) + `<li class="leg none">${esc(daysAt(d.stay, run))}</li>`;
+      rows = stopRow(d.stay) + wholeDays(d.stay, i, run);
     } else if (!d.legs.length) {
       return '';
     } else {
       const f = dayFacts(d, i), first = d.ashore ? [{ info: true, text: t('crAshoreGo') }, ...f.notes] : f.notes;
       rows = (f.onWay ? nightRow() : stopRow(f.from, t('leaveAt', { t: timeText(f.rec.start) }), first)) +
         f.legs.map(({ l, borders, shut, at, stay, notes }) => legRow(l, state.startDate ? plan.clock.days[i].day : null) + bordersHtml(borders) + shutHtml(shut) +
-          (l.part < l.parts ? nightRow() : stopRow(l.to, timeText(at) + (stay && ` · ${stay}`), notes))).join('');
+          (l.part < l.parts ? nightRow() : stopRow(l.to, timeText(at) + (stay && ` · ${stay}`), notes) + oneMoreDay(l.to))).join('');
     }
     const totals = d.stay ? '' : `<span>${dots(distText(d.miles), hoursText(d.driveHours + d.seaHours))}</span>`;
     return `<section class="day" data-first="${i}" data-run="${run}" style="--c:${d.color}">
@@ -686,7 +700,7 @@ function renderTrip() {
   jumpedTo = -1;
   followJump();
   if (toToday && now > 0) seeToday();
-  else if (place) bringUp(...place);
+  else if (place) bringUp(...place, () => followJump(true));
   for (const el of $('dayList').querySelectorAll('[data-land]')) addPrices(el, landMoney(el.dataset.land));
   for (const s of $('dayList').querySelectorAll('[data-currency]')) s.value = state.currency;
   const deal = $('dayList').querySelector('.deal');
@@ -1216,6 +1230,10 @@ const roundUp = mi => Math.ceil(mi / 25) * 25;
 const DAY_TIERS = [[20000, 365], [12000, 180], [7000, 90], [5000, 60], [3000, 45], [0, 30]];
 const MOST_DAYS = DAY_TIERS[0][1], BASE_DAYS = DAY_TIERS[DAY_TIERS.length - 1][1];
 const mostDays = mi => DAY_TIERS.find(([least]) => mi >= least)[1];
+function capText(total, id = state.origin) {
+  const cap = mostDays(total), up = DAY_TIERS.findLast(([, most]) => most > cap), d = mi => distText(mi, id);
+  return up ? t('planCapNext', { d: d(total), days: daysText(cap), next: d(up[0]), more: daysText(up[1]) }) : t('planCapTop', { d: d(total), days: daysText(cap) });
+}
 const rangeText = (loop, mi, id) => loop ? t('planDrive', { d: distText(mi, id), h: hoursText(mi / core.crowMph(id)) }) : t('planLine', { d: distText(mi, id) });
 // A year typed digit by digit is in the past until its last digit. Emptying the box then, or giving it its first day anew, would undo the typing.
 function showDay(el, day, first) {
@@ -1253,18 +1271,22 @@ function showDays(n) {
 // One press is one day. Pressed quickly, each press counts for more: 1, 2, 5, 10 and then 30 days, the longer ones in round numbers. A pause
 // or the other button begins at one day again.
 const QUICK = 300, STRIDES = [[15, 30], [10, 10], [7, 5], [4, 2], [1, 1]]; // milliseconds between presses; from which press on -> days
-const strideOf = press => STRIDES.find(([from]) => press >= from)[1];
+function strider() {
+  let presses = 0, last = 0, way = '';
+  return (key, at) => {
+    presses = key === way && at - last < QUICK ? presses + 1 : 1;
+    [way, last] = [key, at];
+    return STRIDES.find(([from]) => presses >= from)[1];
+  };
+}
 const stride = (n, by, d) => by > 0 ? Math.ceil((n + d) / d) * d : Math.floor((n - d) / d) * d;
 // `set` shows the number at once and plans after the time given, so that several presses in a row plan once.
 function onCount(id, now, set, settle) {
   const box = $(id), ask = (n, wait) => { n = Math.min(+box.max, Math.max(+box.min, Math.round(n))); if (n !== now() || +box.value !== n) set(n, wait); };
-  let presses = 0, last = 0, way = 0;
+  const quick = strider();
   box.closest('.step').addEventListener('click', e => {
     const by = +e.target.closest('[data-step]')?.dataset.step;
-    if (!by) return;
-    presses = by === way && e.timeStamp - last < QUICK ? presses + 1 : 1;
-    [way, last] = [by, e.timeStamp];
-    ask(stride(now(), by, strideOf(presses)), QUICK + 50); // no plan in the middle of quick presses
+    if (by) ask(stride(now(), by, quick(by, e.timeStamp)), QUICK + 50); // no plan in the middle of quick presses
   });
   box.addEventListener('focus', () => box.select());
   box.addEventListener('input', () => { fitCount(box); if (box.value) ask(+box.value, 700); });
@@ -1291,8 +1313,37 @@ const restPick = (who, prefs, trip) => who === '-1' ? -1 : prefs.restDays >= 0 ?
 // Days off are added to a ready-made route, not taken from its stops. One that is already cut short keeps its days.
 const tourGrown = (x, trip, origin, end, prefs) => x && trip && x.stops.every(id => trip.route.includes(id)) ? tourDays(easyTour(x, origin, end, prefs)) : 0;
 function restChanged() {
+  if (ownStays().length) toast(t('toastStaysGone')); // a new number is shared out over all stops, or a press might change nothing
+  state.stays = {};
   if (state.planned) state.tripDays = tourGrown(core.tour(state.tour), plan, state.origin, state.end, {}) || state.tripDays;
   hoursChanged();
+}
+
+// ===================================================================== whole days at one stop
+// A press changes that stop alone: the others keep their days, and the trip gets longer or shorter. It may last as long as its miles are good for.
+const ownStays = () => Object.keys(state.stays).filter(id => plan.route.includes(id) && (id !== plan.route[0] || state.originPlay));
+const stayRoom = () => mostDays(tourMiles(plan)) - plan.days.length;
+const stayStride = strider();
+let stayAsked = null; // { id, n, timer }: the number shown while more quick presses may come
+function stepStay(b, at) {
+  const { stay: id, step } = b.dataset, by = +step || 1, had = plan.days.filter(d => d.stay === id).length, now = stayAsked?.id === id ? stayAsked.n : had;
+  if (stayAsked && stayAsked.id !== id) setStay();
+  const most = Math.max(had, Math.min(STAY_MOST, had + stayRoom())), n = Math.min(most, Math.max(id === plan.route[0] ? 1 : 0, stride(now, by, stayStride(id + by, at))));
+  if (n === now) { if (by > 0 && n < STAY_MOST) toast(capText(tourMiles(plan))); return; }
+  clearTimeout(stayAsked?.timer);
+  stayAsked = { id, n, timer: setTimeout(setStay, step ? QUICK + 50 : 0) };
+  if (step) b.closest('.whole').firstChild.textContent = n ? daysAt(id, n) : daysText(0);
+}
+function setStay() {
+  const { id, n, timer } = stayAsked, first = !plan.days.some(d => d.stay === id);
+  clearTimeout(timer);
+  stayAsked = null;
+  state.stays = { ...state.stays, [id]: n };
+  tripChanged();
+  const at = plan.days.findIndex(d => d.stay === id);
+  if (first && at > 0) bringUp(at, 90, () => followJump(true)); // a new block, in sight with the end of the day before
+  $('dayList').querySelector(at < 0 ? `[data-stay="${id}"]` : `[data-stay="${id}"][data-step="1"]`)?.focus({ preventScroll: true });
+  toast(t('toastStay', { name: nameOf(POIS[id]), days: daysText(n), all: daysText(plan.days.length) }));
 }
 
 // ===================================================================== other routes for the same start and days
@@ -1414,9 +1465,7 @@ function renderPlan() {
   $('planDaysCut').hidden = !cut;
   $('planDaysCut').textContent = cut ? [t('planCapCut', { asked: daysText(draft.asked), days: daysText(days) }), wider && t('planCapWider', { more: t('planMore') })].filter(Boolean).join(/^(zh|ja)/.test(state.lang) ? '' : ' ') : '';
   $('planSummary').ariaBusy = false;
-  const tiers = DAY_TIERS.slice(0, -1).reverse(), up = tiers.find(([, most]) => most > cap);
-  $('planDaysCap').textContent = !fitted ? t('planCapRule', { base: daysText(BASE_DAYS), list: tiers.map(([mi, most]) => t('planCapTier', { d: d(mi), days: daysText(most) })).join(listSep()) })
-    : up ? t('planCapNext', { d: d(total), days: daysText(cap), next: d(up[0]), more: daysText(up[1]) }) : t('planCapTop', { d: d(total), days: daysText(cap) });
+  $('planDaysCap').textContent = !fitted ? t('planCapRule', { base: daysText(BASE_DAYS), list: DAY_TIERS.slice(0, -1).reverse().map(([mi, most]) => t('planCapTier', { d: d(mi), days: daysText(most) })).join(listSep()) }) : capText(total, origin);
   // The slider moves in round numbers of the unit the traveller reads.
   const range = $('planRadiusSlider'), unit = miles ? 1 : 1.609344, step = miles ? 25 : 50, value = r ? r.radius : start;
   const least = loop ? via && origin ? roundUp(core.straightMiles(POIS[origin], POIS[via])) : 50 : 25, most = loop ? Math.max(MOST_LOOP, least + 500) : MOST_LINE;
@@ -1487,7 +1536,7 @@ function takePlan(r) {
   Object.assign(state, { selected: [state.origin, ...r.stops], reverse: !!r.reverse, group: core.continentOf(POIS[state.origin]), states: [...new Set(r.route.map(id => areaOf(POIS[id])))] });
 }
 // Stops the planner picked are picked again when a preference changes, for the same number of days.
-const wishesNow = () => ({ ...tripOpts(), safetyWeight: state.safetyWeight, mixPct: state.mixPct, via: state.via, radius: state.end ? state.detour : state.radius,
+const wishesNow = () => ({ ...tripOpts({ stays: null }), safetyWeight: state.safetyWeight, mixPct: state.mixPct, via: state.via, radius: state.end ? state.detour : state.radius,
   widest: state.rangeSet ? 0 : state.end ? WIDEST_LINE : WIDEST_LOOP, only: core.tour(state.tour)?.stops, way: state.way });
 function repick() {
   const r = core.planTrip(wishesNow());
@@ -1495,7 +1544,7 @@ function repick() {
 }
 // Another route in place of the planned one, straight onto the map. None of them is lost, so the earlier routes need not keep each.
 function chooseWay(way) {
-  state.way = way;
+  Object.assign(state, { way, stays: {} }); // the days shown beside it are the ones it gets
   repick();
   tripChanged({ fit: true });
   toast(t('waysChanged', { way: wayName({ stops: tripStops().filter(id => id !== state.origin && id !== state.end) }, state) }));
@@ -1546,7 +1595,7 @@ function openRoute(r) {
   keepRoute();
   if (r.origin !== state.origin) rememberStart(r.origin);
   for (const k of ROUTE_KEYS) if (typeof r[k] === typeof DEFAULTS[k]) state[k] = r[k];
-  state.voyage = cleanVoyage(r.voyage); // routes kept before there were cruises have none
+  Object.assign(state, { voyage: cleanVoyage(r.voyage), stays: cleanStays(r.stays) }); // routes kept before there were such things have none
   opened = toToday = true;
   Object.assign(state, { preset: '', group: core.continentOf(POIS[r.origin]), states: [...new Set([r.origin, ...r.selected, r.end].filter(Boolean).map(id => areaOf(POIS[id])))] });
   if (state.card) closeCard();
@@ -1574,7 +1623,7 @@ function renderPrefs() {
   const set = (id, value, out, text) => { $(id).value = value; $(out).textContent = text; };
   set('idealSlider', state.idealHours, 'idealOut', hoursText(state.idealHours));
   set('limitSlider', state.limitHours, 'limitOut', hoursText(state.limitHours));
-  $('hoursEffect').textContent = t(state.planned ? 'hoursPlanned' : 'hoursByHand', { days: daysText(state.tripDays || plan.days.length) });
+  $('hoursEffect').textContent = t(state.planned ? 'hoursPlanned' : 'hoursByHand', { days: daysText(state.tripDays ? state.tripDays + (plan.added || 0) : plan.days.length) });
   restLabels('rest', state, plan.route.length > 1 ? plan : null, state.planned && !state.tour ? state.tripDays : 0, state.planned ? !state.tour : !state.tripDays);
   set('safetySlider', state.safetyWeight, 'safetyOut', `${state.safetyWeight}%`);
   set('mixSlider', state.mixPct, 'mixOut', t('mixValue', { p: 100 - state.mixPct, c: state.mixPct }));
@@ -2309,7 +2358,8 @@ const navHtml = d => { const list = dayLinks(d); return list.length ? `<p class=
 function shareLink() {
   const q = new URLSearchParams({ o: state.origin, s: state.selected.join('.') });
   if (state.end) q.set('e', state.end);
-  for (const k of ROUTE_KEYS) if (!['origin', 'end', 'selected', 'voyage'].includes(k) && state[k] !== DEFAULTS[k]) q.set(k, state[k]);
+  for (const k of ROUTE_KEYS) if (!['origin', 'end', 'selected', 'voyage', 'stays'].includes(k) && state[k] !== DEFAULTS[k]) q.set(k, state[k]);
+  if (ownStays().length) q.set('stays', ownStays().map(id => `${id}-${state.stays[id]}`).join('.'));
   if (state.voyage) q.set('cruise', [state.voyage.port, state.voyage.nights, state.voyage.trip].join('~'));
   return `${/^https?:$/.test(location.protocol) ? location.origin + location.pathname : SITE}#trip?${q}`;
 }
@@ -2331,6 +2381,7 @@ function readShared(hash) {
   r.restDays = Math.round(r.restDays);
   const [port, nights, ...name] = (q.get('cruise') || '').split('~');
   r.voyage = cleanVoyage({ port, nights: +nights, trip: name.join('~') });
+  r.stays = cleanStays(Object.fromEntries((q.get('stays') || '').split('.').map(x => x.split('-')).map(([id, n]) => [id, n ? +n : NaN])));
   if (!r.selected.includes(r.origin)) r.selected.unshift(r.origin);
   return r;
 }
@@ -4099,6 +4150,7 @@ on('planRadiusSlider', 'input', e => {
 pickFrom('tripTools', 'dir', v => { state.reverse = v === '1'; tripChanged(); $('tripTools').querySelector(`[data-dir="${v}"]`)?.focus(); });
 for (const id of ['tripTools', 'tripNotes']) pickFrom(id, 'tool', v => ({
   plan: () => newPlan(), swap: swapEnds, timed: () => { state.timed = !state.timed; tripChanged(); },
+  stays: () => { state.stays = {}; tripChanged(); toast(t('toastStaysBack', { all: daysText(plan.days.length) })); },
   clock: showDate, share: shareTrip, export: openExport, ways: () => { waysOpen = !waysOpen; renderTools(); $('tripTools').querySelector('[data-tool=ways]')?.focus(); }
 })[v]());
 waysBox.addEventListener('click', e => { const b = e.target.closest('[data-way]'); if (b) chooseWay(+b.dataset.way); });
@@ -4211,6 +4263,7 @@ document.addEventListener('visibilitychange', () => {
 let followTimer = 0;
 document.querySelector('.panes').addEventListener('scroll', () => { followTimer ||= requestAnimationFrame(() => { followTimer = 0; followJump(); }); }, { passive: true });
 on('dayList', 'click', e => { if (!e.target.closest('[data-keepcar]')) return; state.keepCar = true; tripChanged(); toast(t('toastKeepCar')); });
+on('dayList', 'click', e => { const b = e.target.closest('[data-stay]'); if (b) stepStay(b, e.timeStamp); });
 on('dayList', 'click', e => { const b = e.target.closest('[data-hop]'); if (b) openCard(b.dataset.to, null, null, null, b.dataset.hop); });
 on('dayList', 'click', e => {
   const kind = e.target.closest('[data-kind]')?.dataset.kind;

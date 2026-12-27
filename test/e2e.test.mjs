@@ -573,6 +573,58 @@ test('browser', opts, async s => {
       const wrong = await open(t, { state: {}, hash: '#trip?o=la&s=la.lv.zion&restDays=999' });
       assert.equal(await wrong.locator('#dayList .leg.none').count(), 0);
     }),
+    s.test('the days at one stop are set in the list, and the other stops keep theirs', async t => {
+      const WEST = '#trip?o=la&s=la.seq.yose.sf.redwood.craterlake.portland.olympic.glacier.yellowstone.grandteton.slc.arches.capitolreef.bryce.zion.gc.lv&limitHours=7&tripDays=36&startDate=2099-09-13';
+      const p = await open(t, { state: {}, phone: true, hash: WEST }), press = (id, by) => p.$eval(`#dayList [data-stay="${id}"]${by ? `[data-step="${by}"]` : ''}`, b => b.click());
+      const days = page => page.$$eval('#dayList .day:has(.whole)', l => Object.fromEntries(l.map(d => [d.querySelector('[data-stay]').dataset.stay, +d.dataset.run])));
+      const all = page => page.$$eval('#dayList .day', l => l.reduce((s, d) => s + +d.dataset.run, 0)), until = n => p.waitForFunction(n => [...document.querySelectorAll('#dayList .day')].reduce((s, d) => s + +d.dataset.run, 0) === n, n);
+      const plain = await days(p);
+      assert.equal(await all(p), 36);
+      await p.tap('#tab-trip');
+      await press('glacier', 1);
+      await until(37);
+      assert.match(await text(p, '#toast'), /冰川國家公園 整天停留：2 天。全程 37 天/);
+      await press('slc', -1);
+      await until(36);
+      assert.deepEqual(await days(p), { ...plain, glacier: plain.glacier + 1, slc: plain.slc - 1 });
+      assert.equal(await p.evaluate(() => document.activeElement.dataset.stay), 'slc');
+      // The first day at a stop, in sight at once with its own buttons, and gone again with the last.
+      await press('gc');
+      await until(37);
+      assert.equal((await days(p)).gc, 1);
+      await p.waitForFunction(() => { const r = document.querySelector('#dayList [data-stay=gc][data-step]').getBoundingClientRect(); return r.top > 0 && r.bottom < innerHeight; });
+      await press('gc', -1);
+      await until(36);
+      assert.equal(await p.locator('#dayList .tip [data-stay=gc]').count(), 1);
+      // Pressed quickly each press counts for more, and the number is there before the trip is laid out again.
+      const quick = await p.evaluate(() => { const b = document.querySelector('#dayList [data-stay=glacier][data-step="1"]'); for (let i = 0; i < 5; i++) b.click(); return [b.closest('.whole').firstChild.textContent, document.querySelectorAll('#dayList .day').length]; });
+      assert.match(quick[0], /玩 10 天/);
+      await until(44);
+      // No longer than the miles are good for, and it says why.
+      await press('glacier', 1);
+      await until(45);
+      assert.equal(await p.getAttribute('#dayList [data-stay=glacier][data-step="1"]', 'aria-disabled'), 'true');
+      await press('gc');
+      await p.waitForFunction(() => /最多可排 45 天/.test(document.querySelector('#toast').textContent));
+      assert.equal(await all(p), 45);
+      // They last through a reload, go along with a link, and one press takes them back.
+      const kept = await days(p);
+      await p.reload();
+      await p.waitForSelector('#dayList .whole', { state: 'attached' });
+      assert.deepEqual(await days(p), kept);
+      const q = await open(t, { state: {}, hash: `${WEST}&stays=glacier-2.slc-0.nowhere-3.gc-x.zion-99` });
+      assert.deepEqual(await days(q), Object.fromEntries(Object.entries({ ...plain, glacier: 2 }).filter(([id]) => id !== 'slc')));
+      assert.match(await text(q, '#tripTools'), /你自己調過天數的站：2 站/);
+      await q.click('[data-tool=stays]');
+      assert.deepEqual(await days(q), plain);
+      assert.equal(await q.locator('[data-tool=stays]').count(), 0);
+      // Another number of days off shares all of them out again.
+      await press('glacier', -1);
+      await until(44);
+      await p.$eval('#restWho [data-rest=own]', b => b.click());
+      assert.match(await text(p, '#toast'), /重新分配/);
+      assert.equal(await p.locator('[data-tool=stays]').count(), 0);
+    }),
     s.test('a trip is planned from days, a must-visit and a radius', async t => {
       const p = await open(t);
       await replan(p);
