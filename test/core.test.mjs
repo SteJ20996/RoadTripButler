@@ -1101,6 +1101,24 @@ test('the days asked for are filled: first with a wider range, then with days at
   plan.days.forEach((d, i) => { if (d.stay) assert.equal(c.days[i].morning, null); });
 });
 
+test('spare days go where there is most to see, not to whichever stop comes first', () => {
+  const core = createCore({ ...D, STAYS: JSON.parse(read('data/stays.json')), VISIT_HOURS: hours, ZONES: zones });
+  const plan = (ids, days, extra) => core.buildItinerary({ origin: ids[0], end: ids[0], selectedIds: ids, days, idealHours: 6.5, limitHours: 7, departHour: 9, today: '2027-09-07', startDate: '2027-09-07', ...extra });
+  const free = r => r.days.filter(d => d.stay).map(d => d.stay);
+  const west = ['la', 'seq', 'yose', 'sf', 'redwood', 'craterlake', 'portland', 'olympic', 'glacier', 'yellowstone', 'grandteton', 'slc', 'arches', 'capitolreef', 'bryce', 'zion', 'gc', 'lv'];
+  for (const reverse of [false, true]) { // the way round changes nothing about how much there is to see
+    const r = plan(west, 21, { reverse });
+    assert.equal(r.days.length, 21);
+    assert.deepEqual(free(r), ['yellowstone']);
+  }
+  // a day the plan already gave a stop counts: nobody gets a second one while others with as much room have none
+  const china = ['beijing', 'datong', 'pingyao', 'xian', 'jiuzhaigou', 'chengdu', 'leshan', 'chongqing', 'zhangjiajie', 'guilin', 'huangshan', 'hangzhou', 'suzhou', 'nanjing', 'taishan'];
+  for (const idealHours of [4, 5]) {
+    const got = free(plan(china, 24, { idealHours, startDate: '2027-09-02' }));
+    assert.ok(got.length >= 6 && new Set(got).size === got.length, got.join(' '));
+  }
+});
+
 test('a road driven the other way is named the other way', () => {
   for (const [there, back] of [
     ['SR-60 E ➔ I-15 N (推薦走 60 號接 I-15)', 'I-15 S ➔ SR-60 W'], ['US-101 N (文圖拉海岸)', 'US-101 S (文圖拉海岸)'],

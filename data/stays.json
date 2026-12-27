@@ -211,10 +211,11 @@
   "chengdu": {
    "min": 8,
    "max": 16,
-   "basis": "official",
-   "note": "只含九寨溝景區，成都與黃龍另計",
-   "url": "https://en.jiuzhai.com/plan-your-trip/getting-around-the-park",
-   "title": "Getting around the park - Jiuzhai Valley National Park"
+   "basis": "guide",
+   "note": "只算市區：熊貓與老街一天，歷史文化一天；九寨溝與樂山另計",
+   "url": "https://www.chinahighlights.com/chengdu/",
+   "title": "Chengdu Travel Guide: Attractions, Itinerary, Best Times",
+   "checked": "2026-12-27"
   },
   "chichenitza": {
    "min": 2,
@@ -3763,11 +3764,12 @@
   },
   "kyoto": {
    "min": 16,
+   "max": 56,
    "basis": "guide",
    "note": "至少兩個整天才能略知京都，要玩一週也不難",
    "url": "https://www.japan-guide.com/e/e3950.html",
    "title": "Suggested Kyoto walks, itineraries and side trips - japan-guide.com",
-   "checked": "2026-12-24"
+   "checked": "2026-12-27"
   },
   "osaka": {
    "min": 24,
