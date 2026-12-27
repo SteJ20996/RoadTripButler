@@ -150,7 +150,7 @@ test('browser', opts, async s => {
       assert.equal(Object.keys(res).length, 52);
       assert.equal(res.all_global, 317 + 39 + ADDED - ADVISED);
       assert.equal(res.ea_jp, 13, 'a classic loop stays one that can be driven');
-      assert.equal(res.all_na, 181 + 39 + BATCHES[3].length); // and the stops on Long Island
+      assert.equal(res.all_na, 181 + 39 + BATCHES[3].length - 1); // and the stops added one by one, without Ciudad Juárez
       assert.equal(res.sa_patagonia, 5);
     }),
     s.test('all nine languages, and label modes leave the interface alone', async t => {
@@ -611,11 +611,11 @@ test('browser', opts, async s => {
       for (const g of ['NA', 'EU', 'EA', 'OC', 'SEA', 'MEA', 'SA']) { await p.click(`#originRegions [data-region=${g}]`); const list = await rows(); assert.ok(list.length, g); all = all.concat(list); }
       assert.deepEqual([...all].sort(), Object.keys(trips).sort());
       await p.click('#originRegions [data-region=NA]');
-      assert.deepEqual(await p.$$eval('#originBody h3', l => l.map(h => h.textContent)), ['美國', '加拿大', '墨西哥']);
+      assert.deepEqual(await p.$$eval('#originBody h3', l => l.map(h => h.textContent)), ['跨國路線', '美國', '加拿大', '墨西哥']);
       assert.equal(await p.locator('#tourArea').count(), 0);
       await p.selectOption('#tourLand', 'US');
       await p.selectOption('#tourArea', 'UT');
-      assert.deepEqual(await rows(), ['us_ut5', 'rockies', 'us_circle', 'sw4'], 'the one that keeps most to Utah first');
+      assert.deepEqual(await rows(), ['us_ut5', 'rockies', 'us_circle', 'sw4', 'na_year'], 'the one that keeps most to Utah first');
       assert.ok(await p.$eval('#tourArea', el => el === document.activeElement));
       await p.click('#originRegions [data-region=EU]');
       assert.match(await text(p, '#originBody h3'), /跨國路線/);
@@ -713,7 +713,7 @@ test('browser', opts, async s => {
       const slide = (id, v) => p.$eval(id, (el, v) => { el.value = v; el.dispatchEvent(new Event('input', { bubbles: true })); }, v);
       const days = () => p.$eval('#planDaysSlider', el => [+el.value, +el.max]);
       const cap = async () => { const [, mi, most] = (await text(p, '#planDaysCap')).match(/^總里程 ([\d,]+) 英里，最多可排 (\d+) 天/); return [+mi.replace(/,/g, ''), +most]; };
-      const tier = mi => mi >= 7000 ? 90 : mi >= 5000 ? 60 : mi >= 3000 ? 45 : 30;
+      const tier = mi => mi >= 20000 ? 365 : mi >= 12000 ? 180 : mi >= 7000 ? 90 : mi >= 5000 ? 60 : mi >= 3000 ? 45 : 30;
       await slide('#planDaysSlider', 5);
       assert.deepEqual(await days(), [5, 30], 'five days cannot drive 3,000 miles');
       assert.match(await text(p, '#planDaysCap'), /最多可排 30 天；總里程滿 3,000 英里可排到 45 天$/);
@@ -745,6 +745,31 @@ test('browser', opts, async s => {
       assert.deepEqual(await days(), [30, 30]);
       await p.click('#planApply');
       assert.ok(await p.locator('.day').count() <= 30);
+    }),
+
+    s.test('the year round North America brings its day to set off and its ferries, and takes them away again', async t => {
+      const p = await open(t, { state: { hello: true, started: false, lang: 'zh-TW', origin: '', selected: [], states: [] } });
+      const saved = () => p.evaluate(() => JSON.parse(localStorage.sjrt01_state)), pick = async (name, id) => { await p.click('[data-field=planTour]'); await p.fill('#originSearch', name); await p.click(`[data-tour=${id}]`); };
+      await p.click('[data-field=planOrigin]');
+      await p.click('[data-ideas]');
+      await p.fill('#originSearch', '北美大通車');
+      assert.match(await text(p, '[data-tour=na_year]'), /365 天[\s\S]*建議 ?12月/);
+      await p.click('[data-tour=na_year]');
+      assert.match(await p.inputValue('#planDate'), /^20\d\d-12-01$/);
+      assert.equal(await p.$eval('#planDaysSlider', el => `${el.value}/${el.max}`), '365/365');
+      assert.match(await text(p, '#planDaysCap'), /最多可排 365 天$/);
+      assert.match(await text(p, '.tour-note'), /免簽（ESTA）一次最多待 90 天/);
+      assert.equal(await p.locator('.tour-note .off').count(), 0, 'a year has every month in it: only the first one counts');
+      // another route does not keep them
+      await pick('冰島環島', 'is_ring');
+      assert.equal(await p.inputValue('#planDate'), '');
+      await pick('北美大通車', 'na_year');
+      await p.click('#planApply');
+      const s = await saved();
+      assert.deepEqual([s.origin, s.tour, s.tripDays, s.keepCar, s.startDate.slice(5)], ['la', 'na_year', 365, true, '12-01']);
+      assert.equal(await p.locator('#dayList .day-head').count(), 365);
+      assert.equal(await p.locator('#tripTools [data-dir]').count(), 0, 'the other way round would reach Alaska in the winter');
+      assert.match((await p.locator('#dayList').textContent()).split('第 365 天')[1], /洛杉磯/);
     }),
 
     s.test('a first visit opens on a card that says what the site does, once, and the question mark brings it back', async t => {

@@ -7822,6 +7822,126 @@
    "max": 8,
    "basis": "estimate",
    "note": "依列出的 7 個景點估算"
+  },
+  "dawsoncreek": {
+   "min": 4,
+   "max": 8,
+   "basis": "guide",
+   "note": "旅遊局的零哩文化路線寫「半天或一整天」，含零哩柱、車站博物館、美術館和拓荒村；彎橋要另外加時間。",
+   "url": "https://www.tourismdawsoncreek.com/explore-play/tours-and-regional-experiences/",
+   "title": "Tours and Regional Experiences (Tourism Dawson Creek)"
+  },
+  "princegeorge": {
+   "min": 6,
+   "max": 24,
+   "basis": "guide",
+   "note": "旅遊局的家庭行程排三天：博物館、休布爾農莊、棉木島和市中心各占一部分；只看市區約一天。",
+   "url": "https://tourismpg.com/itinerary-72-hours-of-family-fun/",
+   "title": "Itinerary: 72 Hours of Family Fun (Tourism Prince George)"
+  },
+  "liardhotsprings": {
+   "min": 3,
+   "max": 12,
+   "basis": "estimate",
+   "note": "依列出的 7 個景點估算；只泡溫泉、走棧道約 3 小時。"
+  },
+  "watsonlake": {
+   "min": 2,
+   "max": 8,
+   "basis": "guide",
+   "note": "育空旅遊局的六天行程把第 2 天排在沃森湖，含從白馬市開來約 5 小時；只看招牌和極光影片約 2 小時。",
+   "url": "https://www.travelyukon.com/sites/default/files/2024-10/Campbell%20Canol.pdf",
+   "title": "Alaska Highway and the Campbell/Canol Route (Travel Yukon PDF)"
+  },
+  "whitehorse": {
+   "min": 6,
+   "max": 20,
+   "basis": "guide",
+   "note": "育空旅遊局的阿拉斯加公路行程在白馬市排兩天：一天博物館，一天塔基尼溫泉路。",
+   "url": "https://www.travelyukon.com/en/see-and-do/itineraries/alaska-highway-road-trip-itinerary",
+   "title": "Alaska Highway Road Trip itinerary | Travel Yukon"
+  },
+  "dawsoncity": {
+   "min": 6,
+   "max": 24,
+   "basis": "guide",
+   "note": "育空旅遊局排 3–4 天：鎮上兩天、金礦區一天，第 4 天去 112 公里外的墓碑山公園。只看重點一天可以。",
+   "url": "https://www.travelyukon.com/en/see-and-do/itineraries/discover-golden-history-dawson-city",
+   "title": "Discover the golden history of Dawson City | Travel Yukon"
+  },
+  "kluane": {
+   "min": 4,
+   "max": 20,
+   "basis": "guide",
+   "note": "育空旅遊局的克朗代克—克魯恩環線在海恩斯章克申排兩天。只開車路過、走一條短步道約 4 小時。",
+   "url": "https://www.travelyukon.com/en/see-and-do/itineraries/klondike-kluane-loop-itinerary",
+   "title": "Klondike Kluane loop itinerary | Travel Yukon"
+  },
+  "tok": {
+   "min": 1,
+   "max": 6,
+   "basis": "estimate",
+   "note": "依列出的 6 個景點估算，只加油補貨的話 1 小時就夠。"
+  },
+  "fairbanks": {
+   "min": 8,
+   "max": 24,
+   "basis": "guide",
+   "note": "ALASKA.ORG 建議至少兩晚、一個整天；去珍娜溫泉要再加一天。",
+   "url": "https://alaska.org/advice/how-many-days-in-fairbanks",
+   "title": "How Many Days in Fairbanks? (ALASKA.ORG)"
+  },
+  "wrangellstelias": {
+   "min": 2,
+   "max": 10,
+   "basis": "estimate",
+   "note": "依列出的 7 個景點估算，不含 Kennecott。要去 Kennecott 另外加兩天。"
+  },
+  "haines": {
+   "min": 8,
+   "max": 24,
+   "basis": "guide",
+   "note": "ALASKA.ORG 建議自己安排行程的人住 1 到 2 晚。",
+   "url": "https://www.alaska.org/advice/how-many-days-in-haines",
+   "title": "How Many Days in Haines? (ALASKA.ORG)"
+  },
+  "skagway": {
+   "min": 4,
+   "max": 24,
+   "basis": "guide",
+   "note": "國家公園列了半天、一整天和多天三種走法：半天看老街，一整天再加步道或代亞。",
+   "url": "https://www.nps.gov/klgo/planyourvisit/things2do.htm",
+   "title": "Things To Do - Klondike Gold Rush National Historical Park (U.S. National Park Service)"
+  },
+  "juneau": {
+   "min": 8,
+   "max": 48,
+   "basis": "guide",
+   "note": "朱諾旅遊局列了一天行程（州博物館、賞鯨、冰河）和多天行程；船班要等，實際多半會住兩晚。",
+   "url": "https://www.traveljuneau.com/groups/suggested-itineraries/",
+   "title": "Juneau Trip Planning Guide: One Day & Multi-Day Itineraries - Travel Juneau"
+  },
+  "elpaso": {
+   "min": 8,
+   "max": 36,
+   "basis": "guide",
+   "note": "國家公園協會排了一天 12 小時的市區行程；再加胡艾科坦克或教堂線，要第二天。",
+   "url": "https://wnpa.org/plan-your-trip/trip-ideas/12-hours-of-history-and-culture-in-el-paso",
+   "title": "12 hours of history and culture in El Paso - Western National Parks"
+  },
+  "ciudadjuarez": {
+   "min": 3,
+   "max": 6,
+   "basis": "estimate",
+   "note": "依列出的 7 個景點估算：老城走路半天，其他要坐車；不含回美國排隊。"
+  },
+  "thunderbay": {
+   "min": 8,
+   "max": 24,
+   "basis": "guide",
+   "note": "旅遊局 2026 年手冊的夏季和秋季行程都排兩天；沉睡巨人若走長步道，單獨留一天。",
+   "url": "https://www.visitthunderbay.com/wp-content/uploads/2026/06/VisitorsGuide-Accessible-2026.pdf",
+   "title": "Thunder Bay Experience Guide 2026 (Visit Thunder Bay)"
   }
  },
  "sights": {

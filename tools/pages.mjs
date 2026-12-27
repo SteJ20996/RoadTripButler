@@ -137,8 +137,8 @@ export function makePages({ core, data, names, text, toSimplified, english }) {
   // Every route as the app lays it out before a date is chosen, with the preferences it begins with:
   // first how many days it takes, then the stops spread over them, see easyTour and renderPlan in src/app.js.
   const trips = core.TOURS.map(x => {
-    const opts = { origin: x.origin, end: x.end, idealHours: 6.5, limitHours: 9, originPlay: false, colorMode: 'day', reverse: false, startDate: '', today: x.day, departHour: 9, voyage: null };
-    const trip = core.planTrip({ ...opts, days: core.wholeTrip(opts, x.stops, x.stops.length <= 8 ? 1 : 2).days.length, only: x.stops, safetyWeight: 75, mixPct: 30 });
+    const opts = { origin: x.origin, end: x.end, idealHours: 6.5, limitHours: 9, originPlay: false, colorMode: 'day', reverse: false, startDate: x.start || '', today: x.day, departHour: 9, voyage: null, tour: x.id, keepCar: !!x.keepCar };
+    const trip = core.planTrip({ ...opts, days: core.wholeTrip(opts, x.stops, x.stops.length <= 8 ? 1 : 2, x.days).days.length, only: x.stops, safetyWeight: 75, mixPct: 30 });
     const sum = k => trip.days.reduce((s, d) => s + d[k], 0), legs = trip.days.flatMap(d => d.legs), by = kind => legs.filter(l => l.sea === kind).length;
     return { ...x, trip, days: trip.days.length, miles: sum('miles'), hours: Math.round(sum('driveHours')), flights: by('flight'), ferries: by('ferry'), lands: [...new Set(x.stops.map(id => core.countryOf(POIS[id])))],
       // a short route names all its stops in order, a long one those worth it most
@@ -153,7 +153,7 @@ export function makePages({ core, data, names, text, toSimplified, english }) {
     const facts = {
       sight: a => en ? a.name.match(NAME)?.[2] || say(a.name) : cn(a.name),
       guide: s => en ? s.match(/[A-Za-zÀ-ž][^\u2e80-\u9fff\uff00-\uffef]*$/)?.[0] || say(s) : cn(s),
-      season: x => `${t('tourSeason', { m: months(x.months) }).replace(/^./, c => c.toUpperCase())}${en ? '. ' : '。'}${x.why.map(w => t(`why_${w}`)).join(en ? ' ' : '')}${x.driver ? `${en ? ' ' : ''}${t('tourDriver')}` : ''}`,
+      season: x => `${t(x.start ? 'tourSetOff' : 'tourSeason', { m: months(x.months) }).replace(/^./, c => c.toUpperCase())}${en ? '. ' : '。'}${x.why.map(w => t(`why_${w}`)).join(en ? ' ' : '')}${x.driver ? `${en ? ' ' : ''}${t('tourDriver')}` : ''}`,
       note: x => en ? x.note[1] : cn(x.note[0]),
       langs: slug => ROUTE_PAGES.filter(p => p !== page).map(p => `<a href="/${p.path}/${slug}" hreflang="${p.tag}" lang="${p.tag}">${p.name}</a>`).join(' '),
     };
@@ -188,7 +188,7 @@ export function makePages({ core, data, names, text, toSimplified, english }) {
     const ownPages = ROUTE_PAGES.includes(page), onMap = x => `/#go?lang=${lang}&amp;tour=${x.id}`;
     const row = x => `<li><a href="${ownPages ? `/${path}/${slugOf(x.id)}` : onMap(x)}">${esc(route(x))}</a> <span>${esc(t('tourAbout', { days: unit(x.days, 'day', { unitDisplay: 'long' }) }))}</span>
 <small>${esc(x.shown.map(stop).map(apart).join(comma))}</small>
-<small>${[x.months && t('tourSeason', { m: months(x.months) }), t('placesN', { n: x.stops.length }), core.countryOf(POIS[x.origin]) === 'US' || core.countryOf(POIS[x.origin]) === 'GB' ? unit(x.miles, 'mile') : unit(x.miles * 1.609344, 'kilometer'),
+<small>${[x.months && t(x.start ? 'tourSetOff' : 'tourSeason', { m: months(x.months) }), t('placesN', { n: x.stops.length }), core.countryOf(POIS[x.origin]) === 'US' || core.countryOf(POIS[x.origin]) === 'GB' ? unit(x.miles, 'mile') : unit(x.miles * 1.609344, 'kilometer'),
       t('tourDrive', { h: unit(x.hours, 'hour') }), x.flights && t('tourFlights', { n: x.flights }), x.ferries && t('tourFerries', { n: x.ferries })].filter(Boolean).map((s, i, all) => `<b>${esc(s)}${i < all.length - 1 ? '<i></i>' : ''}</b>`).join(' ')}${ownPages ? ` <a class="map" href="${onMap(x)}">${esc(t('showPlace'))}</a>` : ''}</small></li>`;
     const order = new Intl.Collator(loc).compare;
     const parts = ['NA', 'EU', 'EA', 'OC', 'SEA', 'MEA', 'SA'].map(g => {
