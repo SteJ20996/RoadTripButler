@@ -74,6 +74,11 @@ function voyageOf(v = state.voyage) {
   return x ? { port: v.port, to: x.to || '', nights: v.nights, at: x.at } : null;
 }
 const today = () => new Date(Date.now() - new Date().getTimezoneOffset() * 6e4).toISOString().slice(0, 10);
+const isDay = s => /^\d{4}-\d\d-\d\d$/.test(s) && !isNaN(Date.parse(s));
+// A trip may have begun already as long as it is still under way, so its first day lies back by fewer days than it has.
+const firstDay = days => new Date(Date.parse(today()) - Math.max(0, days - 1) * 864e5).toISOString().slice(0, 10);
+// Another trip does not begin on the day the last one did.
+const dropPast = o => { if (o.startDate < today()) o.startDate = ''; };
 // The language settled by intro.js: the one asked for, used last time, or the browser's.
 const startLang = document.documentElement.dataset.lang;
 // What prices can be converted to. The first ones are the likeliest here; the rest follow by code.
@@ -100,7 +105,7 @@ state.lang = startLang;
 state.selected = state.selected.filter(id => POIS[id]);
 if (!POIS[state.end] || state.end === state.origin) state.end = '';
 if (!core.tour(state.tour)) state.tour = '';
-if (!/^\d{4}-\d\d-\d\d$/.test(state.startDate) || state.startDate < today()) state.startDate = '';
+if (!isDay(state.startDate)) state.startDate = '';
 state.trips = state.trips.filter(r => POIS[r?.origin] && Array.isArray(r.selected))
   .map(r => ({ ...r, selected: r.selected.filter(id => POIS[id]), end: POIS[r.end] ? r.end : '', voyage: cleanVoyage(r.voyage) }));
 state.voyage = cleanVoyage(state.voyage);
@@ -260,9 +265,19 @@ function solve(opts, timed) {
   const p = timed && canRetime() ? core.retime(opts) : core.buildItinerary(opts);
   return Object.assign(p, { clock: core.clock(p, opts) });
 }
+// A trip keeps its date to its last day, or it would lose every date and closed road on its second morning. One that is over
+// gives it up when it is opened, once the roads are here and tell how long it is.
+let opened = true;
 function replan() {
   if (state.voyage && state.origin && !voyageFits(state.origin)) state.voyage = null; // the start moved to another part of the world
   plan = solve(tripOpts(), state.timed);
+  if (opened && here('routes')) {
+    opened = false;
+    if (state.startDate && state.startDate < today() && !(plan.clock.days.at(-1)?.day >= Date.parse(today()))) {
+      state.startDate = '';
+      plan = solve(tripOpts(), state.timed);
+    }
+  }
   core.keepCar(state.keepCar);
   core.season(plan.shut); // from here on every drive is shown by the roads this trip takes
   order = new Map();
@@ -334,6 +349,7 @@ function swapEnds() {
 }
 function setOrigin(id) {
   rememberStart(id);
+  dropPast(state);
   Object.assign(state, { origin: id, planned: false });
   if (state.end === id) state.end = '';
   if (!state.selected.includes(id)) state.selected = [id, ...state.selected];
@@ -765,6 +781,7 @@ function sightHits(q) {
 function applyPreset(id) {
   const r = core.REGION_PRESETS.find(x => x.id === id);
   keepRoute();
+  dropPast(state);
   state.preset = id;
   state.states = areasOf(r.states);
   state.group = presetGroup(r);
@@ -775,6 +792,7 @@ function applyPreset(id) {
 function useListed() {
   const list = listedPlaces().filter(p => !isPort(p));
   keepRoute();
+  dropPast(state);
   if (!state.origin || !list.some(p => p.state === POIS[state.origin].state)) state.origin = (list.find(p => p.type === 'city') || list[0]).id;
   state.selected = [...new Set([state.origin, ...list.map(p => p.id)])];
   Object.assign(state, FRESH, { preset: '' });
@@ -844,6 +862,7 @@ function tripNear(id) {
 }
 function startNear(id) {
   keepRoute();
+  dropPast(state);
   Object.assign(state, tripNear(id), FRESH, { group: core.continentOf(POIS[id]), preset: '', end: '' });
   setOrigin(id);
   fitRoute();
@@ -930,6 +949,7 @@ function renderTours(q) {
 // were changed since.
 function lend(x) {
   const p = draft.prefs, { startDate, keepCar } = draft.lent || {};
+  dropPast(p);
   if (startDate && p.startDate === startDate) p.startDate = '';
   if (keepCar) p.keepCar = false;
   draft.lent = {};
@@ -1167,14 +1187,15 @@ const MOST_DAYS = DAY_TIERS[0][1], BASE_DAYS = DAY_TIERS[DAY_TIERS.length - 1][1
 const mostDays = mi => DAY_TIERS.find(([least]) => mi >= least)[1];
 const rangeText = (loop, mi, id) => loop ? t('planDrive', { d: distText(mi, id), h: hoursText(mi / core.crowMph(id)) }) : t('planLine', { d: distText(mi, id) });
 // A year typed digit by digit is in the past until its last digit. Emptying the box then, or giving it its first day anew, would undo the typing.
-function showDay(el, day) {
-  if (el.min !== today()) el.min = today();
+function showDay(el, day, first) {
+  if (el.min !== first) el.min = first;
   if (day || document.activeElement !== el) el.value = day;
 }
+const planFirst = () => draft.again ? firstDay(draft.days) : today(), tripFirst = () => firstDay(plan.days.length);
 // The numbers beside the sliders, which follow a finger at once even while the plan waits.
 function prefLabels(prefs) {
   const mix = t('mixValue', { p: 100 - prefs.mixPct, c: prefs.mixPct });
-  showDay($('planDate'), prefs.startDate);
+  showDay($('planDate'), prefs.startDate, planFirst());
   $('planDateNote').hidden = !!prefs.startDate;
   for (const el of $('planMore').querySelectorAll('[data-pref]')) el[el.type === 'checkbox' ? 'checked' : 'value'] = prefs[el.dataset.pref];
   for (const [id, text] of [['planIdealOut', hoursText(prefs.idealHours)], ['planLimitOut', hoursText(prefs.limitHours)], ['planMixOut', mix], ['planSafetyOut', `${prefs.safetyWeight}%`], ['planDepartOut', timeText(prefs.departHour)]]) $(id).textContent = text;
@@ -1309,6 +1330,7 @@ function openPlan(change = {}) {
   endTap();
   Object.assign(draft, { origin: state.origin, end: state.end, loop: !state.end, via: '', tour: state.planned && !('origin' in change || 'end' in change) ? state.tour : '', days: Math.min(MOST_DAYS, state.tripDays || (plan.route.length > 1 ? plan.days.length : 5)), radius: state.radius, detour: state.detour, rangeSet: state.rangeSet, way: state.planned && !('origin' in change || 'end' in change) ? state.way : 0, more: false,
     prefs: Object.fromEntries(PLAN_PREFS.map(k => [k, state[k]])), tipped: false, again: false, asked: 0 }, change);
+  if (!draft.again) dropPast(draft.prefs);
   renderPlan();
   $('planDialog').showModal();
   $('planTitle').focus();
@@ -1320,6 +1342,7 @@ function newPlan(change = {}) {
 }
 function setDraft(change) {
   $('originDialog').close();
+  if ('origin' in change && change.origin !== draft.origin) dropPast(draft.prefs);
   Object.assign(draft, { way: 0 }, change);
   if (draft.end === draft.origin) draft.end = '';
   if (draft.via === draft.origin || draft.via === draft.end) draft.via = '';
@@ -1493,7 +1516,7 @@ function openRoute(r) {
   if (r.origin !== state.origin) rememberStart(r.origin);
   for (const k of ROUTE_KEYS) if (typeof r[k] === typeof DEFAULTS[k]) state[k] = r[k];
   state.voyage = cleanVoyage(r.voyage); // routes kept before there were cruises have none
-  if (state.startDate < today()) state.startDate = '';
+  opened = true;
   Object.assign(state, { preset: '', group: core.continentOf(POIS[r.origin]), states: [...new Set([r.origin, ...r.selected, r.end].filter(Boolean).map(id => areaOf(POIS[id])))] });
   if (state.card) closeCard();
   showTab('trip');
@@ -1503,6 +1526,7 @@ function openRoute(r) {
 function resetMap() {
   const had = plan.route.length > 1, at = POIS[state.origin];
   keepRoute();
+  dropPast(state);
   Object.assign(state, FRESH, { selected: at ? [state.origin] : [], end: '', preset: '', group: at ? core.continentOf(at) : state.group, states: [], type: 'all', query: '',
     labelMode: DEFAULTS.labelMode, base: DEFAULTS.base, camps: isRv() });
   $('placeSearch').value = $('flySelect').value = '';
@@ -1526,7 +1550,7 @@ function renderPrefs() {
   set('flexSlider', state.flexPct, 'flexOut', `${state.flexPct}%`);
   $(state.originPlay ? 'startTourist' : 'startLocal').checked = true;
   $(isRv() ? 'travelRv' : 'travelCar').checked = true;
-  showDay($('startDate'), state.startDate);
+  showDay($('startDate'), state.startDate, tripFirst());
   set('departSlider', state.departHour, 'departOut', timeText(state.departHour));
   $('rvSetup').hidden = !isRv();
   $('rvLenLabel').textContent = t(state.rvType === 'trailer' ? 'trailerLength' : 'rvLength');
@@ -2270,7 +2294,7 @@ function readShared(hash) {
     else if (typeof d === 'number') { const [lo, hi] = SHARED_LIMITS[k] || [d, d]; r[k] = v !== '' && +v >= lo && +v <= hi ? +v : d; }
   }
   Object.assign(r, { origin: q.get('o'), end: known(q.get('e')) && q.get('e') !== q.get('o') ? q.get('e') : '', selected: [...new Set((q.get('s') || '').split('.').filter(known))],
-    via: known(q.get('via')) ? q.get('via') : '', tour: core.tour(q.get('tour')) ? q.get('tour') : '', travel: q.get('travel') === 'rv' ? 'rv' : 'car', startDate: /^\d{4}-\d\d-\d\d$/.test(q.get('startDate')) && !isNaN(Date.parse(q.get('startDate'))) ? q.get('startDate') : '' });
+    via: known(q.get('via')) ? q.get('via') : '', tour: core.tour(q.get('tour')) ? q.get('tour') : '', travel: q.get('travel') === 'rv' ? 'rv' : 'car', startDate: isDay(q.get('startDate')) ? q.get('startDate') : '' });
   r.restDays = Math.round(r.restDays);
   const [port, nights, ...name] = (q.get('cruise') || '').split('~');
   r.voyage = cleanVoyage({ port, nights: +nights, trip: name.join('~') });
@@ -2597,10 +2621,10 @@ let weatherQueue = 0;
 async function loadTripWeather() {
   const run = ++weatherQueue;
   if (!state.startDate) return;
-  for (const id of [...new Set(plan.route)].slice(0, 25)) {
+  const soon = [...new Set(plan.route)].filter(id => { const ahead = parkDay(id) - utcToday(); return ahead >= 0 && ahead < FORECAST_DAYS * 864e5; });
+  for (const id of soon.slice(0, 25)) {
     if (run !== weatherQueue) return;
-    const ahead = parkDay(id) - utcToday();
-    if (ahead >= 0 && ahead < FORECAST_DAYS * 864e5) await loadWeather(id);
+    await loadWeather(id);
   }
 }
 
@@ -2989,6 +3013,7 @@ function addVoyage(port, i) {
   if (!fitsFrom(v, state.origin)) {
     // no trip yet, or one elsewhere: a new one from the city by the port to the one where the ship comes in
     keepRoute();
+    dropPast(state);
     const start = POIS[port].near, end = x.to ? (isPort(POIS[x.to]) ? POIS[x.to].near : x.to) : '';
     rememberStart(start);
     Object.assign(state, FRESH, { origin: start, end: end === start ? '' : end, selected: [start], preset: '', group: core.continentOf(POIS[start]), states: [] });
@@ -3990,7 +4015,7 @@ on('planDialog', 'click', e => {
 on('planDialog', 'input', e => {
   const key = e.target.dataset.pref, p = draft.prefs;
   if (!key) return;
-  p[key] = e.target.type === 'checkbox' ? e.target.checked : e.target.type === 'range' ? +e.target.value : e.target.value < today() ? '' : e.target.value;
+  p[key] = e.target.type === 'checkbox' ? e.target.checked : e.target.type === 'range' ? +e.target.value : key === 'startDate' && e.target.value < planFirst() ? '' : e.target.value;
   if (key === 'idealHours') p.limitHours = Math.max(p.limitHours, p.idealHours);
   if (key === 'limitHours') p.idealHours = Math.min(p.idealHours, p.limitHours);
   prefLabels(p);
@@ -4003,7 +4028,7 @@ const draftRest = n => {
 };
 pickFrom('planRestWho', 'rest', who => { draftRest(restPick(who, draft.prefs, draft.result)); renderPlan(); });
 onCount('planRestBox', () => draft.restDays, (n, wait) => { showCount('planRestBox', n, +$('planRestBox').max); draftRest(n); planSoon(wait); }, () => planTimer && planSoon(0));
-on('planDate', 'blur', () => showDay($('planDate'), draft.prefs.startDate));
+on('planDate', 'blur', () => showDay($('planDate'), draft.prefs.startDate, planFirst()));
 on('planLang', 'change', e => { $('langSelect').value = e.target.value; $('langSelect').dispatchEvent(new Event('change')); renderPlan(); });
 on('planDialog', 'close', () => { clearTimeout(planTimer); planTimer = 0; state.started = true; state.moreTip ||= draft.tipped; save(); });
 // While a finger or the mouse holds a slider its number follows at once, and the plan waits until the hand rests:
@@ -4034,8 +4059,8 @@ on('exportSave', 'click', saveExport);
 on('exportShare', 'click', () => navigator.share({ title: `RoadTrip Butler | ${routeTitle(thisRoute())}`, text: $('exportText').value }).catch(() => {})); // closing the share sheet is no error
 on('exportDialog', 'click', e => { if (e.target === e.currentTarget || e.target.closest('[data-close]')) $('exportDialog').close(); });
 addEventListener('hashchange', () => { openShared() || openFromPage(); });
-on('startDate', 'blur', () => showDay($('startDate'), state.startDate));
-on('startDate', 'change', e => { state.startDate = e.target.value >= today() ? e.target.value : ''; tripChanged(); });
+on('startDate', 'blur', () => showDay($('startDate'), state.startDate, tripFirst()));
+on('startDate', 'change', e => { state.startDate = e.target.value >= tripFirst() ? e.target.value : ''; tripChanged(); });
 document.querySelector('.tabs').addEventListener('click', e => {
   const b = e.target.closest('[data-tab]');
   if (b) { showTab(b.dataset.tab); openSheet(true); }

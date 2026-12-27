@@ -1543,6 +1543,67 @@ test('browser', opts, async s => {
       await p.keyboard.type('07042099');
       assert.equal(await p.inputValue('#startDate'), '2099-07-04');
     }),
+    s.test('a trip under way keeps its date to its last day, and another trip does not take it over', async t => {
+      const day = n => new Date(Date.now() + n * 864e5).toISOString().slice(0, 10), trip = { origin: 'slc', selected: ['slc', 'grandteton', 'yellowstone', 'bozeman'], states: [], tripDays: 7 };
+      const saved = p => p.evaluate(() => JSON.parse(localStorage.sjrt01_state).startDate), dates = async p => (await p.locator('#dayList .day-head').allTextContents()).filter(x => /\d+月\d+日/.test(x)).length;
+      const long = await runs(await open(t, { state: { ...trip, startDate: day(1) } }), '#dayList .day');
+      assert.ok(long >= 4, `${long} days`);
+      // its second morning, its last day, and the day after
+      const p = await open(t, { state: { ...trip, startDate: day(-1) } });
+      await p.waitForFunction(() => document.getElementById('news').hidden);
+      const first = d => new Intl.DateTimeFormat('zh-TW', { month: 'short', day: 'numeric', timeZone: 'UTC' }).format(Date.parse(d));
+      assert.ok((await text(p, '#dayList .day-head')).includes(first(day(-1))));
+      assert.equal(await saved(p), day(-1));
+      for (const [begun, kept] of [[1 - long, true], [-long, false], [-300, false]]) {
+        const q = await open(t, { state: { ...trip, startDate: day(begun) } });
+        await q.waitForFunction(() => document.getElementById('news').hidden);
+        assert.deepEqual([await saved(q), await dates(q) > 0], kept ? [day(begun), true] : ['', false], `begun ${begun} days ago`);
+      }
+      // a date lost or never given can still be filled in, as far back as the trip has days
+      await p.click('#tripNotes [data-tool=clock]');
+      assert.deepEqual([await p.inputValue('#startDate'), await p.getAttribute('#startDate', 'min')], [day(-1), day(1 - long)]);
+      await p.fill('#startDate', '');
+      assert.equal(await dates(p), 0);
+      await p.fill('#startDate', day(-2));
+      assert.equal(await saved(p), day(-2));
+      await p.fill('#startDate', day(-60));
+      assert.equal(await saved(p), '');
+      await p.fill('#startDate', day(-1));
+      // the trip itself can be planned anew from the day it began
+      await p.click('#tab-trip');
+      await replan(p);
+      assert.equal(await p.inputValue('#planDate'), day(-1));
+      await p.click('#planApply');
+      assert.equal(await saved(p), day(-1));
+      // a link to it, opened by someone who comes along
+      const q = await open(t, { state: {}, hash: `#trip?o=slc&s=slc.grandteton.yellowstone.bozeman&tripDays=7&startDate=${day(-1)}` });
+      assert.equal(await saved(q), day(-1));
+      // a new trip begins without it, and the one under way is found again with it
+      await p.click('[data-tool=plan]');
+      await p.keyboard.press('Escape');
+      assert.equal(await p.inputValue('#planDate'), '');
+      await p.click('#planDialog [data-close]');
+      assert.equal(await saved(p), day(-1));
+      await p.click('#resetBtn');
+      assert.equal(await saved(p), '');
+      await p.selectOption('#recentSelect', '0');
+      assert.equal(await saved(p), day(-1));
+      await p.evaluate(() => document.querySelector('#originBtn').click());
+      await p.fill('#originSearch', '丹佛');
+      await p.click('#originBody [data-origin=denver]');
+      assert.equal(await saved(p), '', 'from another start it is another trip');
+    }),
+    s.test('far into a long trip the forecast is asked for the stops ahead', async t => {
+      const p = await open(t, { state: {}, hash: '#go?lang=zh-TW&tour=na_year' }), begun = new Date(Date.now() - 250 * 864e5).toISOString().slice(0, 10);
+      await p.waitForFunction(() => document.querySelectorAll('#dayJump option').length > 11, null, { timeout: 20000 });
+      await p.evaluate(startDate => { localStorage.sjrt01_state = JSON.stringify({ ...JSON.parse(localStorage.sjrt01_state), startDate }); }, begun);
+      p.urls.length = 0;
+      await p.reload();
+      await p.waitForFunction(() => document.querySelectorAll('#dayList .wx').length, null, { timeout: 20000 });
+      assert.equal(await p.evaluate(() => JSON.parse(localStorage.sjrt01_state).startDate), begun);
+      for (let i = 0; i < 40 && !p.urls.some(u => u.includes('api.met.no')); i++) await p.waitForTimeout(100);
+      assert.ok(p.urls.some(u => u.includes('api.met.no')), 'the first 25 stops are long gone');
+    }),
     s.test('the days of the trip start on the first screen; driving rules and costs open when asked for', async t => {
       for (const [phone, lang] of [[true, 'zh-TW'], [true, 'fr-FR'], [true, 'ar'], [false, 'es-MX']]) {
         const p = await open(t, { phone, state: { lang, tripDays: 9, planned: true } });
