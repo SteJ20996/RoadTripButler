@@ -78,7 +78,7 @@ function cleanStays(v) {
 // What the planner needs to know of it: where the ship leaves and comes in, for how many nights, and where it calls.
 function voyageOf(v = state.voyage) {
   const x = voyageTrip(v);
-  return x ? { port: v.port, to: x.to || '', nights: v.nights, at: x.at } : null;
+  return x ? { port: v.port, to: x.to || '', nights: v.nights, at: x.at, way: Object.values(DATA.ICE.ways).find(w => w.trip?.[0] === v.port && w.trip[1] === v.trip)?.lines[0] } : null;
 }
 const today = () => new Date(Date.now() - new Date().getTimezoneOffset() * 6e4).toISOString().slice(0, 10);
 const isDay = s => /^\d{4}-\d\d-\d\d$/.test(s) && !isNaN(Date.parse(s));
@@ -370,6 +370,7 @@ function statesOfGroup(g) {
 const scopeStates = () => state.states.length ? state.states : statesOfGroup(state.group);
 function autoSelect() {
   if (!state.origin) return;
+  if (state.group === 'AN') state.group = core.continentOf(POIS[state.origin]);
   const scope = scopeStates();
   if (scope.length && !scope.includes(areaOf(POIS[state.origin]))) {
     const pool = core.poisInStates(scope);
@@ -792,7 +793,14 @@ const presetGroup = r => r.id === 'all_global' ? 'ALL' : core.continentOf(POIS[r
 const chipName = code => { const p = Object.values(POIS).find(x => x.area === code); return p ? placeLine(p) : stateName(code); };
 function renderPlaces() {
   $('browse').hidden = !!state.query.trim();
-  $('regionTabs').innerHTML = GROUPS.map(g => `<button type="button" data-group="${g}" aria-pressed="${g === state.group}">${esc(t('reg' + g))}</button>`).join('');
+  const ice = onIce(), tabs = [...GROUPS.slice(0, -1), 'AN', 'ALL'];
+  $('regionTabs').innerHTML = tabs.map(g => `<button type="button" data-group="${g}" aria-pressed="${g === state.group}">${esc(t('reg' + g))}</button>`).join('');
+  for (const el of document.querySelectorAll('#browse > :not(#regionTabs), #typeFilter')) el.classList.toggle('no-ice', ice);
+  if (ice) {
+    $('useThese').hidden = true;
+    $('placeList').innerHTML = iceList();
+    return;
+  }
   $('presetList').innerHTML = core.REGION_PRESETS.filter(r => presetGroup(r) === state.group).map(r =>
     `<button type="button" data-preset="${r.id}" aria-pressed="${r.id === state.preset}">${esc(shortName(r))}<small>${core.presetStops(r).length}</small></button>`).join('');
   const counts = {};
@@ -811,7 +819,7 @@ function renderPlaces() {
     const on = order.has(p.id), name = nameOf(p);
     return `<li><button type="button" class="open" data-open="${p.id}"><b>${esc(name)}</b><small>${esc(placeLine(p))}</small>${mark(p)}</button>
       ${isPort(p) ? '' : `<button type="button" class="pick" data-pick="${p.id}" aria-pressed="${on}" aria-label="${esc(t(on ? 'removeStopNamed' : 'addStopNamed', { name }))}"></button>`}</li>`;
-  }).join('') + sightHits(fold(state.query.trim())) || `<li class="empty">${esc(t('noResults', { q: state.query.trim() }))}</li>`;
+  }).join('') + iceHits(fold(state.query.trim())) + sightHits(fold(state.query.trim())) || `<li class="empty">${esc(t('noResults', { q: state.query.trim() }))}</li>`;
 }
 
 // Sights inside cities, found by name. They are seen from their city, so they cannot be added on their own.
@@ -964,7 +972,11 @@ function renderTours(q) {
     $('originBody').innerHTML = found.length ? rows(found) : `<p class="empty">${esc(t('noResults', { q: picker.q.trim() }))}</p>`;
     return;
   }
-  $('originRegions').innerHTML = ['TOP', ...GROUPS.filter(g => g !== 'ALL')].map(g => `<button type="button" data-region="${g}" aria-pressed="${g === group}">${esc(t(g === 'TOP' ? 'tourTab' : 'reg' + g))}</button>`).join('');
+  $('originRegions').innerHTML = ['TOP', ...GROUPS.filter(g => g !== 'ALL'), 'AN'].map(g => `<button type="button" data-region="${g}" aria-pressed="${g === group}">${esc(t(g === 'TOP' ? 'tourTab' : 'reg' + g))}</button>`).join('');
+  if (group === 'AN') {
+    $('originBody').innerHTML = `<p class="hint">${esc(t('iceIntro'))}</p><ul class="tours">${Object.keys(ICE.ways).map(iceWayRow).join('')}</ul>`;
+    return;
+  }
   if (group === 'TOP') {
     const from = draft.origin, near = !from ? [] : core.TOURS.map(x => [tourNear(x, from), x]).filter(([mi]) => mi <= FAR_MILES)
       .sort((a, b) => a[0] - b[0] || a[1].stops.length - b[1].stops.length).slice(0, 4).map(([, x]) => x);
@@ -3150,6 +3162,7 @@ function portCard(id) {
   const terminal = x => `<li>${goTo(x, guideName(x.name))}${x.url ? ` ${outLink(x.url, t('officialSite'))}` : ''}<small>${directions(x)}</small></li>`;
   const body = `<p>${esc(t('crIntro'))}</p>${siteLink(port.url)}
     <h3>${esc(t('crSeason'))}</h3><p>${esc(monthsText(port.season))}</p>
+    ${port.trips.some(x => x.region === 'antarctica') ? `<p><button type="button" class="link" data-ice="guide">${esc(t('iceGuide'))}</button></p>` : ''}
     <h3>${esc(t('crTrips'))} ${port.trips.length}</h3><ul class="cruises">${port.trips.map((x, i) => cruiseHtml(x, i, id)).join('')}</ul>
     <h3>${esc(t('crLinesHere'))}</h3><p class="chips">${linesFrom(port).map(chip).join('')}</p><p class="hint">${esc(t('crLineHint'))}</p>
     <details class="more-lines"><summary>${esc(t('crOtherLines'))}</summary><p class="chips">${Object.keys(CRUISE.lines).filter(k => !linesFrom(port).includes(k)).map(chip).join('')}</p></details>
@@ -3165,6 +3178,100 @@ function portCard(id) {
     `<div class="body">${body}</div><footer>${foot}<button type="button" data-card="show">${esc(t('showPlace'))}</button></footer>`;
 }
 const dayOf = s => new Intl.DateTimeFormat(locale(), { dateStyle: 'medium', timeZone: 'UTC' }).format(new Date(s));
+// ===================================================================== Antarctica: where ships land, the ways to get there, and the rules
+// Nobody drives there, so its places are no stops: they have dots and names of their own, and dashed lines for the ways that lead to them.
+const ICE = DATA.ICE, ICE_COLORS = ['#2563eb', '#7c3aed', '#4f46e5', '#3b82f6', '#9333ea', '#1d4ed8', '#6d28d9', '#4338ca', '#8b5cf6'], ICE_LAT = -53;
+const onIce = () => state.group === 'AN' && !state.query.trim();
+const iceName = s => state.lang === 'zh-TW' ? s.zh : state.lang === 'zh-CN' ? toSimplified(s.zh) : s.i18n?.[I18N_FIELD[state.lang]] || s.en;
+const iceMapName = s => state.labelMode === 'local' || state.labelMode === 'latin' ? s.en : iceName(s);
+const iceMark = key => `site:${key}`, iceArea = s => t(`ice_${s.area}`);
+const iceStay = w => w.nights ? nightsText(w.nights) : w.days ? (([a, b]) => a === b ? daysText(a) : `${a}–${daysText(b)}`)(w.days) : (([a, b]) => a === b ? hoursText(a) : `${a}–${hoursText(b)}`)(w.hours);
+const iceWayName = w => readable() ? content(w.name) : `${t({ ship: 'iceShip', both: 'iceFlyShip', fly: 'iceFly', over: 'iceOver' }[w.kind])} · ${iceStay(w)}`;
+const iceWayRow = id => { const w = ICE.ways[id]; return `<li><button type="button" data-ice="way:${id}"><b>${esc(iceWayName(w))}</b><small>${dots(w.from.map(iceName).join(listSep()), iceStay(w), w.months && monthsText(w.months))}</small></button></li>`; };
+const iceSiteRow = id => { const s = ICE.sites[id]; return `<li><button type="button" class="open" data-ice="${iceMark(id)}"><b>${esc(iceName(s))}</b><small>${esc(iceArea(s))}</small></button></li>`; };
+const iceIds = () => Object.keys(ICE.sites);
+function iceList() {
+  return `<li><button type="button" class="open" data-ice="guide"><b>${esc(t('iceGuide'))}</b></button></li>` +
+    Object.keys(ICE.ways).map(id => { const w = ICE.ways[id]; return `<li><button type="button" class="open" data-ice="way:${id}"><b>${esc(iceWayName(w))}</b><small>${dots(w.from.map(iceName).join(listSep()), iceStay(w))}</small></button></li>`; }).join('') + iceIds().map(iceSiteRow).join('');
+}
+function iceHits(q) {
+  if (q.length < 2) return '';
+  const all = fold(['南極洲 南极洲 antarctica', t('regAN')].join(' ')).includes(q);
+  const found = iceIds().filter(id => { const s = ICE.sites[id]; return fold([s.zh, s.alias || '', bothSimplified(`${s.zh} ${s.alias || ''}`), s.en, ...Object.values(s.i18n || {})].join(' ')).includes(q); });
+  return (all || found.length ? `<li><button type="button" class="open" data-ice="guide"><b>${esc(t('iceGuide'))}</b><small>${esc(t('regAN'))}</small></button></li>` : '') + found.slice(0, 12).map(iceSiteRow).join('');
+}
+const openIce = key => openCard(Object.keys(CRUISE.ports).find(id => CRUISE.ports[id].trips.some(x => x.region === 'antarctica')) || PORTS[0].id, null, null, null, null, key);
+// The place or the whole way in view, and its card.
+function showIce(key, map) {
+  const [kind, id] = key.split(':'), s = kind === 'site' && ICE.sites[id];
+  openIce(key);
+  // on a phone the card would cover what is asked for
+  if (map && isPhone()) { openSheet(false); closeCard(); if (kind === 'way') onlyWays(id); }
+  if (kind === 'way') return engine().fit(ICE.ways[id].lines.flat());
+  if (!s || s.lat < -85) return engine().fit(iceIds().filter(k => ['peninsula', 'shetland', 'weddell'].includes(ICE.sites[k].area)).map(k => [ICE.sites[k].lat, ICE.sites[k].lon]));
+  const half = 36000 / (256 * 2 ** Math.max(8, s.zoom)), up = half * Math.cos(s.lat * Math.PI / 180) / 2; // 100 pixels to either side, 50 up and down
+  engine().fit([[s.lat - up, s.lon - half], [s.lat + up, s.lon + half]]);
+}
+function iceSiteCard(id) {
+  const s = ICE.sites[id], ways = Object.keys(ICE.ways).filter(k => ICE.ways[k].sites.includes(id));
+  const body = `<h3>${esc(t('iceSee'))}</h3><p>${esc(content(s.what))}</p><h3>${esc(t('iceRule'))}</h3><p>${esc(content(s.rule))}</p>
+    ${s.lat < -85 ? `<p class="hint">${esc(t('iceNoPin'))}</p>` : ''}
+    ${ways.length ? `<h3>${esc(t('iceWays'))}</h3><ul class="tours">${ways.map(iceWayRow).join('')}</ul><p class="hint">${esc(t('iceMayNote'))}</p>` : ''}
+    <p class="hint">${esc(t('iceNotStop'))}</p>${sourceHtml({ checked: ICE.checked, sources: s.sources })}${aiNote()}`;
+  return cardHead(state.lang.startsWith('zh') ? `${iceName(s)} ${s.en}` : iceName(s), `<span>${esc(t('regAN'))}</span><span>${esc(iceArea(s))}</span>`) +
+    `<div class="body">${body}</div><footer><button type="button" data-ice="guide">${esc(t('iceGuide'))}</button>${s.lat < -85 ? '' : `<button type="button" data-ice-map="${iceMark(id)}">${esc(t('showPlace'))}</button>`}</footer>`;
+}
+function iceWayCard(id) {
+  const w = ICE.ways[id], port = w.trip && CRUISE.ports[w.trip[0]], i = port ? port.trips.findIndex(x => x.name === w.trip[1]) : -1, mine = i >= 0 && state.voyage?.port === w.trip[0] && state.voyage.trip === w.trip[1];
+  const price = p => `<p class="fare">${esc(t('icePrice', { what: content(p.what), p: new Intl.NumberFormat(locale(), { style: 'currency', currency: p.cur, maximumFractionDigits: 0 }).format(p.from), d: dayOf(p.seen) }))} ${outLink(p.url, t('officialSite'))}</p>`;
+  const body = `<p>${esc(content(w.what))}</p>
+    <h3>${esc(t('iceFrom'))}</h3><p>${esc(w.from.map(iceName).join(listSep()))}</p>
+    <h3>${esc(t('iceTime'))}</h3><p>${dots(iceStay(w), w.months && monthsText(w.months))}</p>
+    ${w.sites.length ? `<h3>${esc(t('iceMay'))}</h3><p class="chips">${w.sites.map(k => `<button type="button" data-ice="${iceMark(k)}">${esc(iceName(ICE.sites[k]))}</button>`).join('')}</p><p class="hint">${esc(t('iceMayNote'))}</p>` : ''}
+    <h3>${esc(t('iceFirms'))}</h3><ul class="lines">${w.firms.map(f => `<li>${f.line ? `<button type="button" class="link" data-line="${f.line}">${esc(lineName(f.line))}</button> ${outLink(f.url, t('officialSite'))}` : outLink(f.url, f.name)}${f.note ? `<small>${esc(content(f.note))}</small>` : ''}</li>`).join('')}</ul>
+    ${(w.prices || []).map(price).join('')}${w.prices ? `<p class="hint">${esc(t('icePriceNote'))}</p>` : ''}
+    ${i < 0 ? '' : mine ? `<p class="planned"><b>${esc(t('crPlanned'))}</b> <button type="button" class="link" data-card="unvoyage">${esc(t('crRemove'))}</button></p>` : `<p><button type="button" class="wide" data-card="voyage" data-port="${w.trip[0]}" data-trip="${i}">${esc(t('crPlan'))}</button></p>`}
+    <p class="hint">${esc(t('iceLines'))}</p>${sourceHtml({ checked: ICE.checked, sources: w.sources })}${aiNote()}`;
+  return cardHead(iceWayName(w), `<span>${esc(t('regAN'))}</span><span>${esc(t({ ship: 'iceShip', both: 'iceFlyShip', fly: 'iceFly', over: 'iceOver' }[w.kind]))}</span>`) +
+    `<div class="body">${body}</div><footer><button type="button" data-ice="guide">${esc(t('iceGuide'))}</button><button type="button" data-ice-map="way:${id}">${esc(t('iceWayMap'))}</button></footer>`;
+}
+function iceGuideCard() {
+  const rule = r => `<li>${esc(content(r.zh))}${r.tel ? ` ${r.tel.map(x => telLink(x.replace(/\D/g, '').replace(/^/, '+'), x)).join(listSep())}` : ''} ${r.url ? `<small>${outLink(r.url, pageName(r))}</small>` : ''}</li>`;
+  const part = (key, title, n, html) => `<div class="guide"><details data-section="${key}"${openSections.has(key) ? ' open' : ''}><summary>${esc(title)}<small>${n}</small></summary>${html}</details></div>`;
+  const areas = [...new Set(iceIds().map(id => ICE.sites[id].area))];
+  const body = `<p>${esc(t('iceIntro'))}</p>
+    <h3>${esc(t('iceWays'))}</h3><ul class="tours">${Object.keys(ICE.ways).map(iceWayRow).join('')}</ul><p class="hint">${esc(t('iceMayNote'))}</p>
+    <h3>${esc(t('iceSites'))} ${iceIds().length}</h3>${areas.map(a => { const ids = iceIds().filter(id => ICE.sites[id].area === a); return part(`ice_${a}`, t(`ice_${a}`), ids.length, `<p class="chips">${ids.map(k => `<button type="button" data-ice="${iceMark(k)}">${esc(iceName(ICE.sites[k]))}</button>`).join('')}</p>`); }).join('')}
+    <h3>${esc(t('beforeYouGo'))}</h3>${ICE.rules.map(g => part(`iceR_${g.key}`, t(`iceR_${g.key}`), g.list.length, `<ul class="lines">${g.list.map(rule).join('')}</ul>`)).join('')}
+    <p class="hint">${esc(t('checkedOn', { d: dayOf(ICE.checked) }))}</p>${aiNote()}`;
+  return cardHead(t('iceGuide'), `<span>${esc(t('regAN'))}</span>`) + `<div class="body">${body}</div><footer><button type="button" data-ice-map="guide">${esc(t('showPlace'))}</button></footer>`;
+}
+const iceCard = key => { const [kind, id] = key.split(':'); return kind === 'site' ? iceSiteCard(id) : kind === 'way' ? iceWayCard(id) : iceGuideCard(); };
+// Its lines would mean nothing to a trip in Chile or New Zealand, so they are there only while the map looks at the far south
+// or the card of one is open.
+const iceNear = () => !!engine().map && (!!iceShown || engine().view().lat < ICE_LAT), iceLegend = () => { const { lat, lon } = engine().view(); renderLegend(nearby([lat, lon])); };
+const iceRoutes = () => Object.entries(ICE.ways).flatMap(([way, w], i) => w.lines.map(pts => ({ way, pts, color: ICE_COLORS[i % ICE_COLORS.length], sea: true })));
+// While the card of a way is open only its line is drawn, and with the card of a place the ways that lead there.
+let iceShown = '';
+function onlyWays(...ids) {
+  if (ids.join() === iceShown) return;
+  iceShown = ids.join();
+  if (!engine().map) return;
+  engine().seeIce();
+  engine().styleLines();
+  engine().place?.();
+  engine().tidy();
+}
+const waysOfCard = () => { const [kind, id] = (state.card?.ice || '').split(':'); return kind === 'way' ? [id] : kind === 'site' ? Object.keys(ICE.ways).filter(k => ICE.ways[k].sites.includes(id)) : []; };
+// A trip with such a voyage has its own line on the map already.
+const hiddenWay = way => !!way && (iceShown ? !iceShown.split(',').includes(way) : !!plan.voyage?.way);
+const hideWays = root => { for (const l of root.querySelectorAll('.lbl[data-way]')) l.hidden = hiddenWay(l.dataset.way); };
+const iceWayItems = () => Object.entries(ICE.ways).map(([id, w], i) => { const [lat, lon] = w.at || halfWay(w.lines[0]); return { lat, lon: (lon + 540) % 360 - 180, z: 800, open: () => showIce(`way:${id}`), html: `<div class="item lbl day" data-way="${id}" data-p="35" style="--day:${ICE_COLORS[i % ICE_COLORS.length]}">${esc(iceWayName(w))}</div>` }; });
+const iceDots = () => iceIds().filter(id => ICE.sites[id].lat >= -85).map(id => {
+  const s = ICE.sites[id], from = s.zoom ? ` from${s.zoom}` : '', name = iceMapName(s);
+  return { lat: s.lat, lon: s.lon, z: 100, title: state.labelMode === 'none' ? '' : name, open: () => openIce(iceMark(id)),
+    html: `<div class="item dot ice${from}${state.card?.ice === iceMark(id) ? ' here' : ''}" data-ice="${iceMark(id)}"></div>${label(`near${from}`, name, 40)}` };
+});
 // By whom each number is for; where a line lists one number per ship, the first few show and the rest fold away.
 function helpLines(list, row) {
   return ['family', 'guest', 'medical'].map(k => list.filter(e => e.for === k)).filter(g => g.length).map(g => `<p class="help-for"><b>${esc(t(`crFor_${g[0].for}`))}</b></p>` + (g.length <= 4
@@ -3198,7 +3305,7 @@ function lineCard(portId, id) {
     <div class="guide"><details data-section="actions"${openSections.has('actions') ? ' open' : ''}><summary>${esc(t('crActions'))}<small>${l.actions.length}</small></summary>
       <p class="hint">${esc(t('crActionsNote'))}</p>
       ${l.actions.length ? `<ul class="lines">${l.actions.map(event).join('')}</ul>` : `<p>${esc(t('crActionsNone'))}</p>`}</details></div>
-    ${sourceHtml({ checked: CRUISE.checked, sources: l.sources })}${aiNote()}`;
+    ${sourceHtml({ checked: l.checked || CRUISE.checked, sources: l.sources })}${aiNote()}`;
   return cardHead(lineName(id) === l.latin ? l.latin : `${lineName(id)} ${l.latin}`, `<span>${esc(t(`tier_${l.tier}`))}</span><span>${esc(l.group)}</span>`) +
     `<div class="body">${body}</div><footer><button type="button" data-card="back">${esc(t('back', { name: nameOf(POIS[portId]) }))}</button></footer>`;
 }
@@ -3212,7 +3319,7 @@ function sightCard(cityId, sightId) {
 // A stop too small for this zoom is on the map while its card is open.
 function markOpenStop() {
   for (const d of document.querySelectorAll('.dot.here')) d.classList.remove('here');
-  if (state.card) for (const d of document.querySelectorAll(`.dot[data-stop="${CSS.escape(state.card.id)}"]`)) d.classList.add('here');
+  if (state.card) for (const d of document.querySelectorAll(state.card.ice ? `.dot[data-ice="${CSS.escape(state.card.ice)}"]` : `.dot[data-stop="${CSS.escape(state.card.id)}"]`)) d.classList.add('here');
 }
 // A way to say that something on this card is wrong. It goes to src/worker.js, so it is only there on the site itself.
 const REPORT_ABOUT = ['price', 'hours', 'place', 'closed', 'drive', 'text', 'other']; // as in src/worker.js
@@ -3233,7 +3340,8 @@ function reportBox(key) {
 }
 // In Chinese whatever the visitor's language, since that is what the data are kept in.
 function reportCard() {
-  const { id, sight, line, ride, hop } = state.card, sub = sight ? CITY_ATTRACTIONS[id].find(x => x.id === sight).name : line ? CRUISE.lines[line].name : ride != null || hop ? $('cardTitle').textContent : '';
+  const { id, sight, line, ride, hop, ice } = state.card, sub = sight ? CITY_ATTRACTIONS[id].find(x => x.id === sight).name : line ? CRUISE.lines[line].name : ride != null || hop ? $('cardTitle').textContent : '';
+  if (ice) return `南極洲 › ${$('cardTitle').textContent}`;
   return [`${POIS[id].zh} ${POIS[id].latinName}`, sub].filter(Boolean).join(' › ');
 }
 async function sendReport(form) {
@@ -3254,8 +3362,8 @@ function renderCard() {
   el.hidden = !c;
   if (!c) return;
   const top = el.querySelector('.body')?.scrollTop || 0, asked = el.querySelector('.report'), typing = asked?.contains(document.activeElement) ? document.activeElement : null;
-  el.innerHTML = !here('cards') ? `${cardHead(nameOf(POIS[c.id]), esc(placeLine(POIS[c.id])))}<div class="body">${waiting('cards')}</div>` : c.sight ? sightCard(c.id, c.sight) : c.line ? lineCard(c.id, c.line) : c.ride != null ? rideCard(c.id, c.ride) : c.hop ? hopCard(c.id, c.hop) : isCampus(POIS[c.id]) ? campusCard(c.id) : isPort(POIS[c.id]) ? portCard(c.id) : poiCard(c.id);
-  el.dataset.key = `${c.id}/${c.sight || c.line || c.ride || c.hop || ''}`;
+  el.innerHTML = !here('cards') ? `${c.ice ? cardHead(t('regAN'), '') : cardHead(nameOf(POIS[c.id]), esc(placeLine(POIS[c.id])))}<div class="body">${waiting('cards')}</div>` : c.ice ? iceCard(c.ice) : c.sight ? sightCard(c.id, c.sight) : c.line ? lineCard(c.id, c.line) : c.ride != null ? rideCard(c.id, c.ride) : c.hop ? hopCard(c.id, c.hop) : isCampus(POIS[c.id]) ? campusCard(c.id) : isPort(POIS[c.id]) ? portCard(c.id) : poiCard(c.id);
+  el.dataset.key = c.ice ? `antarctica/${c.ice}` : `${c.id}/${c.sight || c.line || c.ride || c.hop || ''}`;
   cardPrices(el.querySelector('.body'), c.id);
   if (here('cards') && /^https?:$/.test(location.protocol)) {
     // the weather or the exchange rates may arrive while someone is writing: the same box goes back in
@@ -3266,20 +3374,22 @@ function renderCard() {
   el.querySelector('.body').scrollTop = top;
 }
 let cardOpener = null;
-function openCard(id, sight = null, line = null, ride = null, hop = null) {
+function openCard(id, sight = null, line = null, ride = null, hop = null, ice = null) {
   endTap();
   if (!state.card) cardOpener = document.activeElement;
-  state.card = { id, sight, line, ride, hop };
-  loadLive(id);
-  loadWeather(id);
+  state.card = { id, sight, line, ride, hop, ice };
+  if (!ice) loadLive(id);
+  if (!ice) loadWeather(id);
   loadRates();
   renderCard();
+  onlyWays(...waysOfCard());
   $('card').querySelector('.body').scrollTop = 0;
   $('card').focus({ preventScroll: true });
 }
 function closeCard() {
   state.card = null;
   renderCard();
+  onlyWays();
   if (cardOpener?.isConnected) cardOpener.focus({ preventScroll: true });
 }
 
@@ -3304,20 +3414,20 @@ function routeLines() {
 }
 // Spec: routes stay at full strength when planning, and fade to 0.34 inside a city.
 function lineStyle() {
-  return isMicro() ? { casing: { weight: 4.5, opacity: 0.22 }, colour: { weight: 2.5, opacity: 0.34 } }
-    : { casing: { weight: 7.2, opacity: 0.92 }, colour: { weight: 4.2, opacity: 0.94 } };
+  return isMicro() ? { casing: { weight: 4.5, opacity: 0.22 }, colour: { weight: 2.5, opacity: 0.34 }, iceCasing: { weight: 4.5, opacity: 0.22 }, ice: { weight: 2.5, opacity: 0.34 } }
+    : { casing: { weight: 7.2, opacity: 0.92 }, colour: { weight: 4.2, opacity: 0.94 }, iceCasing: { weight: 5, opacity: 0.85 }, ice: { weight: 2.6, opacity: 0.9 } };
 }
 const label = (cls, text, prio, tier = '') => state.labelMode === 'none' ? '' : `<span class="lbl ${cls}${tier && ' t-' + tier}" data-p="${prio}">${esc(text)}</span>`;
 
 function stationItems() {
-  return Object.values(POIS).filter(isShown).map(p => {
+  return [...iceDots(), ...Object.values(POIS).filter(isShown).map(p => {
     const on = order.has(p.id), start = p.id === state.origin || p.id === state.end;
     return {
       lat: p.lat, lon: p.lon, z: start ? 3000 : on ? 2000 : 0, title: state.labelMode === 'none' ? '' : mapName(p), open: () => openCard(p.id),
       html: on ? `<div class="item">${pinHtml(p.id, 'div')}</div>${label('poi', mapName(p), start ? 5 : CITY_MICRO[p.id] ? 20 : 30)}`
-        : `<div class="item dot ${p.type}${p.zoom ? ` from${p.zoom}` : ''}${p.id === state.card?.id ? ' here' : ''}" data-stop="${p.id}"></div>`
+        : `<div class="item dot ${p.type}${p.zoom ? ` from${p.zoom}` : ''}${p.id === state.card?.id && !state.card.ice ? ' here' : ''}" data-stop="${p.id}"></div>`
     };
-  });
+  })];
 }
 // How long each day's drive is, half-way along its longest stretch, and where a long drive stops for the night.
 function dayItems() {
@@ -3450,10 +3560,12 @@ function microItems({ cities, unis, ports, sights }) {
 }
 // Hide labels that would cover a more important one. Red zones come first, always.
 function declutter(root) {
+  hideWays(root);
   const labels = [...root.querySelectorAll('.lbl')].sort((a, b) => a.dataset.p - b.dataset.p);
   const boxes = labels.map(l => l.getBoundingClientRect());
   const frame = $('stage').getBoundingClientRect(), kept = [];
   const hide = boxes.map(b => {
+    if (!b.width) return false; // one that waits for a nearer map
     if (b.right < frame.left || b.left > frame.right || b.bottom < frame.top || b.top > frame.bottom) return false;
     if (kept.some(k => b.left < k.right + 3 && b.right > k.left - 3 && b.top < k.bottom + 2 && b.bottom > k.top - 2)) return true;
     kept.push(b);
@@ -3574,15 +3686,12 @@ function oneFingerZoom(map) {
   return () => !!pull;
 }
 
-// The map has a top and a bottom; sideways it goes on for ever. The pictures end at 85 degrees. South of the last stop there is
-// first only sea and then the white of Antarctica, so near by the map ends at 60 degrees; far off it reaches just so much
-// further that the last stop can still stand in the middle.
-const TOP = 85.0511, BOTTOM = -60;
+// The map has a top and a bottom; sideways it goes on for ever. The pictures end at 85 degrees, north and south.
+const TOP = 85.0511;
 function keepInside(map) {
   const limit = map._limitCenter;
-  const last = [Math.min(...Object.values(POIS).map(p => p.lat)), 0];
-  const bounds = zoom => L.latLngBounds([Math.max(-TOP, Math.min(BOTTOM, map.unproject(map.project(last, zoom).add([0, map.getSize().y / 2]), zoom).lat)), -Infinity], [TOP, Infinity]);
-  map._limitCenter = (center, zoom) => limit.call(map, center, zoom, bounds(zoom));
+  const bounds = map.options.maxBounds = L.latLngBounds([-TOP, -Infinity], [TOP, Infinity]);
+  map._limitCenter = (center, zoom) => limit.call(map, center, zoom, bounds);
   // Leaflet itself only brings the map back once a zoom is over, so the blank beyond the edge would show meanwhile.
   for (const name of ['_move', '_animateZoom']) {
     const own = map[name];
@@ -3591,8 +3700,8 @@ function keepInside(map) {
   // A finger stops a map that still glides. Leaflet stops it only at the first move, and then counts from the wrong place.
   map.dragging._draggable.on('down', () => map._panAnim?.stop());
   // For a finger that draws the map. On a tall screen the smallest map would be lower than the screen, so it stays larger there.
-  const fresh = () => { map.options.maxBounds = bounds(map.getZoom()); map.setMinZoom(Math.max(2, Math.ceil(Math.log2(map.getSize().y / 256)))); };
-  map.on('zoomend resize', fresh);
+  const fresh = () => { map.setMinZoom(Math.max(2, Math.ceil(Math.log2(map.getSize().y / 256)))); };
+  map.on('resize', fresh);
   fresh();
 }
 
@@ -3604,6 +3713,7 @@ const leafletEngine = {
     keepInside(map);
     map.attributionControl.setPrefix('<a href="https://leafletjs.com" target="_blank" rel="noopener">Leaflet</a>');
     map.createPane('zones').style.zIndex = 390; // below the faded route line
+    this.ice = L.layerGroup();
     this.routes = L.layerGroup().addTo(map);
     this.stations = L.layerGroup().addTo(map);
     this.copies = L.layerGroup().addTo(map);
@@ -3614,7 +3724,7 @@ const leafletEngine = {
     map.on('zoomend', () => zoomChanged(map.getZoom()));
     map.on('move', mapMoved);
     map.on('move', () => { if (Math.abs(map.getCenter().lng - this.placedAt) > 30) this.place(); });
-    map.on('moveend', () => { this.place(); this.drawMicro(); this.tidy(); renderHint(); });
+    map.on('moveend', () => { this.place(); this.seeIce(); this.drawMicro(); this.tidy(); renderHint(); });
   },
   sees() { const b = this.map.getBounds(); return p => b.contains([p.lat, this.near(p.lon)]); },
   // The map repeats sideways without end: going west from America reaches a second Asia. So everything
@@ -3636,8 +3746,8 @@ const leafletEngine = {
     const b = this.map.getBounds(), west = b.getWest(), east = b.getEast(), style = lineStyle();
     if (east - west > 360) for (const side of [-360, 360]) {
       const seen = lon => lon + side > west && lon + side < east;
-      for (const l of this.lines) if (seen(l.mid + l.by)) L.polyline(moved(l, l.by + side), { ...l.layer.options, ...style[l.kind] }).addTo(this.copies);
-      for (const m of this.marks) if (seen(m.lon)) this.marker(m.it, m.lon + side).addTo(this.copies);
+      for (const l of this.lines) if (this.map.hasLayer(l.layer) && seen(l.mid + l.by)) L.polyline(moved(l, l.by + side), { ...l.layer.options, ...style[l.kind], ...(hiddenWay(l.way) && { opacity: 0 }) }).addTo(this.copies);
+      for (const m of this.marks) if (this.map.hasLayer(m.layer) && seen(m.lon)) this.marker(m.it, m.lon + side).addTo(this.copies);
     }
   },
   show(on) { $('leafletMap').hidden = !on; if (on) { this.init(); this.map.invalidateSize(); } },
@@ -3681,19 +3791,28 @@ const leafletEngine = {
     this.routes.clearLayers();
     this.stations.clearLayers();
     // a flight over the date line comes twice, once for each side; one is enough here, as place() moves it
-    const make = kind => routeLines().filter(l => !l.again).map(l => ({
-      kind, pts: l.pts, mid: (l.pts[0][1] + l.pts.at(-1)[1]) / 2, by: 0, layer: L.polyline(l.pts, { color: kind === 'casing' ? '#ffffff' : l.color, dashArray: l.sea ? '10 9' : null, lineCap: l.sea ? 'butt' : 'round', lineJoin: 'round', interactive: false }).addTo(this.routes)
+    this.ice.clearLayers();
+    const make = (kind, list, group) => list.filter(l => !l.again).map(l => ({
+      kind, way: l.way, pts: l.pts, mid: (l.pts[0][1] + l.pts.at(-1)[1]) / 2, by: 0, layer: L.polyline(l.pts, { color: /casing/i.test(kind) ? '#ffffff' : l.color, dashArray: l.sea ? '10 9' : null, lineCap: l.sea ? 'butt' : 'round', lineJoin: 'round', interactive: false }).addTo(group)
     }));
-    this.lines = [...make('casing'), ...make('colour')];
+    const route = routeLines(), ice = iceRoutes(), mark = group => it => ({ it, lon: this.near(it.lon), layer: this.marker(it).addTo(group) });
+    this.lines = [...make('iceCasing', ice, this.ice), ...make('ice', ice, this.ice), ...make('casing', route, this.routes), ...make('colour', route, this.routes)];
     this.styleLines();
-    this.marks = [...stationItems(), ...dayItems()].map(it => ({ it, lon: this.near(it.lon), layer: this.marker(it).addTo(this.stations) }));
+    this.marks = [...[...stationItems(), ...dayItems()].map(mark(this.stations)), ...iceWayItems().map(mark(this.ice))];
+    this.seeIce();
     this.place();
     this.drawSpots();
     this.cityKey = '';
     this.drawMicro();
     this.tidy();
   },
-  styleLines() { const s = lineStyle(); this.lines.forEach(l => l.layer.setStyle(s[l.kind])); },
+  seeIce() {
+    const see = iceNear();
+    if (this.map.hasLayer(this.ice) === see) return;
+    see ? this.ice.addTo(this.map) : this.ice.remove();
+    iceLegend();
+  },
+  styleLines() { const s = lineStyle(); this.lines.forEach(l => l.layer.setStyle(hiddenWay(l.way) ? { ...s[l.kind], opacity: 0 } : s[l.kind])); },
   drawMicro() {
     const at = this.map.getCenter(), c = at.wrap(), by = Math.round(at.lng - c.lng), around = nearby([c.lat, c.lng]), { cities, parks } = around, key = `${around.key}|${by}`;
     if (!isMicro() && !around.sights.length) { if (this.map.hasLayer(this.micro)) { this.micro.remove(); renderLegend(around); } return; }
@@ -3769,12 +3888,14 @@ const googleEngine = {
     this.stations = new Items();
     this.micro = new Items();
     this.spots = new Items();
+    this.ice = new Items();
+    this.ice.setMap(map);
     this.stations.setMap(map);
     this.micro.setMap(map);
     this.spots.setMap(map);
     map.addListener('zoom_changed', () => zoomChanged(map.getZoom()));
     map.addListener('bounds_changed', mapMoved);
-    map.addListener('idle', () => { this.drawMicro(); this.tidy(); renderHint(); });
+    map.addListener('idle', () => { this.seeIce(); this.drawMicro(); this.tidy(); renderHint(); });
   },
   sees() { const b = this.map.getBounds(); return p => !!b && b.contains(this.pos(p.lat, p.lon)); },
   popup(html, at) { // a plain place or one of Google's own
@@ -3814,25 +3935,37 @@ const googleEngine = {
   },
   draw() {
     this.lines.forEach(l => l.layer.setMap(null));
-    const make = kind => routeLines().map((l, i) => {
-      const color = kind === 'casing' ? '#ffffff' : l.color;
+    const make = (kind, list = routeLines(), map = this.map) => list.map(l => {
+      const color = /casing/i.test(kind) ? '#ffffff' : l.color;
       if (l.sea) {
         const pts = l.pts.map(c => this.pos(c[0], c[1]));
-        return { kind, sea: true, color, layer: new google.maps.Polyline({ path: pts, strokeOpacity: 0, clickable: false, zIndex: kind === 'casing' ? 1 : 2, map: this.map }) };
+        return { kind, way: l.way, sea: true, color, layer: new google.maps.Polyline({ path: pts, strokeOpacity: 0, clickable: false, zIndex: kind === 'casing' ? 1 : kind === 'colour' ? 2 : 0, map }) };
       }
       return { kind, color, layer: new google.maps.Polyline({ path: l.pts.map(c => this.pos(c[0], c[1])), strokeColor: color, clickable: false, zIndex: kind === 'casing' ? 1 : 2, map: this.map }) };
     });
-    this.lines = [...make('casing'), ...make('colour')];
+    this.lines = [...make('iceCasing', iceRoutes(), null), ...make('ice', iceRoutes(), null), ...make('casing'), ...make('colour')];
+    this.iceSeen = false;
+    this.ice.set([]);
+    this.seeIce();
     this.styleLines();
     this.stations.set([...stationItems(), ...dayItems()]);
     this.drawSpots();
     this.cityKey = '';
     this.drawMicro();
   },
+  seeIce() {
+    const see = iceNear();
+    if (see === this.iceSeen) return;
+    this.iceSeen = see;
+    for (const l of this.lines) if (/ice/.test(l.kind)) l.layer.setMap(see ? this.map : null);
+    this.ice.set(see ? iceWayItems() : []);
+    iceLegend();
+  },
   styleLines() {
     const s = lineStyle();
     for (const l of this.lines) {
       const { weight, opacity } = s[l.kind];
+      if (l.way) l.layer.setOptions({ visible: !hiddenWay(l.way) });
       l.layer.setOptions(l.sea
         ? { icons: [{ icon: { path: 'M 0,-5 0,5', strokeColor: l.color, strokeOpacity: opacity, strokeWeight: weight, scale: 1 }, offset: '5px', repeat: '19px' }] }
         : { strokeWeight: weight, strokeOpacity: opacity });
@@ -3882,7 +4015,8 @@ const underTop = () => document.querySelector('.map-top').getBoundingClientRect(
 const ruler = document.createElement('canvas').getContext('2d');
 const flatX = lon => (lon + 180) / 360 * 256, flatY = lat => 128 - 128 * Math.atanh(Math.sin(lat * Math.PI / 180)) / Math.PI;
 function margins(pts, maxZoom) {
-  const { width, height } = $('stage').getBoundingClientRect(), top = underTop(), xs = pts.map(p => flatX(p[1])), ys = pts.map(p => flatY(p[0]));
+  const { width: whole, height, left: edge } = $('stage').getBoundingClientRect(), card = $('card').getBoundingClientRect(), aside = state.card?.ice && !isPhone() ? rtl() ? edge + whole - card.left : card.right - edge : 0;
+  const width = whole - aside, top = underTop(), xs = pts.map(p => flatX(p[1])), ys = pts.map(p => flatY(p[0]));
   const [x0, x1, y0, y1] = [Math.min(...xs), Math.max(...xs), Math.min(...ys), Math.max(...ys)];
   const scale = 2 ** Math.min(maxZoom, Math.floor(Math.log2(Math.min((width - 88) / (x1 - x0), (height - top - 44) / (y1 - y0)))));
   ruler.font = `650 13px ${getComputedStyle(document.body).fontFamily}`;
@@ -3893,7 +4027,7 @@ function margins(pts, maxZoom) {
     left = Math.max(left, half - x), right = Math.max(right, x + half - width), up = Math.max(up, top - 12 - (y - 38));
   });
   const side = left > 0 ? Math.max(0, Math.min(left, -right)) : right > 0 ? -Math.min(right, -left) : 0, down = Math.min(28, up);
-  return { top: top + down, right: 44 - side, bottom: 44 - down, left: 44 + side };
+  return { top: top + down, right: 44 - side + (rtl() ? aside : 0), bottom: 44 - down, left: 44 + side + (rtl() ? 0 : aside) };
 }
 const OPEN_ON = { NA: [40, -98, 4], EU: [50, 10, 4], EA: [35, 118, 4], OC: [-29, 148, 4], SEA: [10, 108, 4], MEA: [18, 30, 3], SA: [-22, -62, 3] };
 const named = id => [POIS[id].lat, POIS[id].lon, state.labelMode !== 'none' && mapName(POIS[id])];
@@ -3975,7 +4109,7 @@ function hintText() {
 function renderHint() { const el = $('legHint'); if (el) el.innerHTML = hintText(); }
 function renderLegend({ zones, parks, cities, unis, ports, sights }) {
   const spots = [sights.length && ['spot sight clear', 'legSights'], cities.some(id => CITY_ATTRACTIONS[id]) && ['spot sight', 'attractions'], isMicro() && cities.some(id => TRANSIT.cities[id]) && ['spot lot', 'ride', 'P'], isMicro() && cities.some(id => AIR.rides[id]) && ['spot air', 'air', WINGS], (isMicro() ? unis.length : showsCampuses()) && ['dot campus', 'typeCampus'],
-    (isMicro() ? ports.length : PORTS.some(isShown)) && ['dot port', 'typePort']].filter(Boolean)
+    (isMicro() ? ports.length : PORTS.some(isShown)) && ['dot port', 'typePort'], iceNear() && ['dot ice', 'iceLegend']].filter(Boolean)
     .map(([k, s, mark = '']) => `<li><i class="${k}">${mark}</i>${esc(t(s))}</li>`).join('');
   const sightList = spots && `<ul>${spots}</ul>`, parkList = parks.length ? `<ul>${[['gate', 'entrances'], ['scenic', 'viewpoints']].map(([k, s]) => `<li><i class="spot ${k}"></i>${esc(t(s))}</li>`).join('')}
       ${parks.some(id => ROADS.parks[id]) ? `<li><i class="ln drive"></i>${esc(t('bestDrive'))}</li><li><i class="ln shut"></i>${esc(t('legShut'))}</li>` : ''}
@@ -3983,7 +4117,7 @@ function renderLegend({ zones, parks, cities, unis, ports, sights }) {
   const zoneList = zones || !parks.length && !spots ? `<ul>${[['safe', 'legSafe'], ['warn', 'legWarn'], ['danger', 'legDanger']].map(([k, s]) => `<li class="t-${k}"><i class="box"></i>${esc(t(s))}</li>`).join('')}</ul><p>${esc(t('legApprox'))}</p>` : '';
   // On a phone only the first list shows until the button is pressed: the safety colours in a city, the entrances in a park.
   $('legend').innerHTML = `<button type="button" class="leg-more" aria-expanded="${$('legend').classList.contains('open')}"><span class="sr">${esc(t('legAll'))}</span></button>` + (!isMicro()
-    ? `<ul><li><i class="ln"></i>${esc(t('legRoute'))}</li><li><i class="ln sea"></i>${esc(t('legSea'))}</li>${plan.voyage ? `<li><i class="ln sea"></i>${esc(t('crLegend'))}</li>` : ''}${plan.days.some(d => d.legs.some(l => l.parts > 1)) ? `<li><i class="bed"></i>${esc(t('overnight'))}</li>` : ''}${spots}</ul><p id="legHint">${hintText()}</p>`
+    ? `<ul><li><i class="ln"></i>${esc(t('legRoute'))}</li><li><i class="ln sea"></i>${esc(t('legSea'))}</li>${plan.voyage || iceNear() ? `<li><i class="ln sea"></i>${esc(t('crLegend'))}</li>` : ''}${plan.days.some(d => d.legs.some(l => l.parts > 1)) ? `<li><i class="bed"></i>${esc(t('overnight'))}</li>` : ''}${spots}</ul><p id="legHint">${hintText()}</p>`
     : zoneList ? zoneList + sightList + parkList : parkList + sightList);
 }
 // How long a distance is on the screen. Both maps use Web Mercator on tiles of 256 pixels, on which a pixel is worth less
@@ -4081,7 +4215,8 @@ on('originDialog', 'click', e => {
   if (e.target === e.currentTarget || e.target.closest('[data-close]')) return $('originDialog').close();
   const b = e.target.closest('button');
   if (!b) return;
-  const { origin, area, region, far, tour, fly, flight, ferry, from, kind: air } = b.dataset;
+  const { origin, area, region, far, tour, fly, flight, ferry, from, kind: air, ice } = b.dataset;
+  if (ice) { $('originDialog').close(); $('planDialog').close(); if (isPhone()) openSheet(false); return showIce(ice); }
   if (from) from === 'me' ? startFromMe() : openTap();
   else if (tour !== undefined) chooseTour(tour);
   else if (fly) chooseRide(fly);
@@ -4214,6 +4349,7 @@ pickFrom('pane-trip', 'rules', openLand);
 pickFrom('pane-trip', 'go', v => { const [lat, lon] = v.split(',').map(Number); openSheet(false); goToPoint(lat, lon); });
 pickFrom('placeList', 'open', id => openCard(id));
 pickFrom('placeList', 'pick', toggleStop);
+pickFrom('placeList', 'ice', key => { if (isPhone()) openSheet(false); showIce(key); });
 pickFrom('regionTabs', 'group', g => { state.group = g; state.states = []; save(); renderPlaces(); });
 pickFrom('presetList', 'preset', applyPreset);
 pickFrom('stateList', 'state', s => {
@@ -4320,9 +4456,11 @@ on('placeList', 'click', e => {
   openCard(city, sight);
 });
 on('card', 'click', e => {
-  const b = e.target.closest('[data-card], [data-sight], [data-go], [data-open], [data-line], [data-ride], [data-hop]');
+  const b = e.target.closest('[data-card], [data-sight], [data-go], [data-open], [data-line], [data-ride], [data-hop], [data-ice], [data-ice-map]');
   if (!b) return;
   const { id } = state.card;
+  if (b.dataset.ice) return openIce(b.dataset.ice);
+  if (b.dataset.iceMap) return showIce(b.dataset.iceMap, true);
   if (b.dataset.open) return openCard(b.dataset.open);
   if (b.dataset.line) return openCard(id, null, b.dataset.line);
   if (b.dataset.ride) return openCard(id, null, null, +b.dataset.ride);
@@ -4332,7 +4470,7 @@ on('card', 'click', e => {
   if (b.dataset.card === 'ferries') return openFerries(id);
   if (b.dataset.sight) return openCard(id, b.dataset.sight);
   if (b.dataset.go) return goToPoint(...b.dataset.go.split(',').map(Number));
-  ({ close: closeCard, back: () => openCard(id), toggle: () => toggleStop(id), voyage: () => addVoyage(id, +b.dataset.trip), unvoyage: removeVoyage, origin: () => chooseOrigin(id), end: () => chooseEnd(id), loop: () => setEnd(''), fly: () => flyToCity(id), lots: () => flyToLots(id), park: () => flyToPark(id), drive: () => flyToDrive(id), date: showDate, sights: () => showSights(id),
+  ({ close: closeCard, back: () => openCard(id), toggle: () => toggleStop(id), voyage: () => addVoyage(b.dataset.port || id, +b.dataset.trip), unvoyage: removeVoyage, origin: () => chooseOrigin(id), end: () => chooseEnd(id), loop: () => setEnd(''), fly: () => flyToCity(id), lots: () => flyToLots(id), park: () => flyToPark(id), drive: () => flyToDrive(id), date: showDate, sights: () => showSights(id),
     show: () => { const at = state.card.sight ? CITY_ATTRACTIONS[id].find(x => x.id === state.card.sight) : POIS[id]; goToPoint(at.lat, at.lon); } })[b.dataset.card]();
 });
 on('card', 'submit', e => { e.preventDefault(); sendReport(e.target); });
@@ -4480,7 +4618,7 @@ function arrived(part) {
     tripChanged();
     if ($('planDialog').open) renderPlan();
   } else {
-    if (state.card) { loadLive(state.card.id); loadWeather(state.card.id); }
+    if (state.card && !state.card.ice) { loadLive(state.card.id); loadWeather(state.card.id); }
     loadTripWeather();
     redraw();
   }

@@ -117,7 +117,7 @@ export function addCampuses(data, uni) {
 
 // Cruise ports: a stop at each home port's first passenger terminal, in the time zone of the nearest stop of its state or country.
 // What the port's card shows, and the cruise lines, go to CRUISE.
-const PORT_STATES = { AU: 'OC-AU', NZ: 'OC-NZ', SG: 'SEA-SG', GB: 'EU-UK', CN: 'EA-CN', HK: 'EA-HK', JP: 'EA-JP', KR: 'EA-KR', TW: 'EA-TW' };
+const PORT_STATES = { AR: 'SA-AR', AU: 'OC-AU', NZ: 'OC-NZ', SG: 'SEA-SG', GB: 'EU-UK', CN: 'EA-CN', HK: 'EA-HK', JP: 'EA-JP', KR: 'EA-KR', TW: 'EA-TW' };
 const portState = c => c.startsWith('US-') ? c.slice(3) : c.startsWith('CA-') ? c : PORT_STATES[c.split('-')[0]] || `EU-${c}`;
 const countryOf = state => !state.includes('-') ? 'US' : state;
 // calls: data/cruise_calls.json, where each call of each cruise lies; every trip then carries `at`, a [lat, lon] for each call.
@@ -139,8 +139,8 @@ export function addPorts(data, cruise, roads = null, calls = null, times = null)
     const across = nearIn.d * 69 > 90 && (list => list.map(p => ({ p, d: apart(p, at) })).sort((a, b) => a.d - b.d)[0])(stops.filter(p => countryOf(p.state) === countryOf(state)));
     const near = across && across.d < nearIn.d ? across : nearIn;
     if (!near) throw new Error(`${id}: no stop in ${state}`);
-    const { name, latin, country, sources, ...card } = port;
-    data.POIS[id] = { id, type: 'port', name: `${name} ${latin}`, latin, state, lat: at.lat, lon: at.lon, near: near.p.id, isle: near.p.id, checked: cruise.checked, sources }; // a terminal stands on the island of its nearest stop
+    const { name, latin, country, sources, checked = cruise.checked, ...card } = port;
+    data.POIS[id] = { id, type: 'port', name: `${name} ${latin}`, latin, state, lat: at.lat, lon: at.lon, near: near.p.id, isle: near.p.id, checked, sources }; // a terminal stands on the island of its nearest stop
     if (data.ZONES) data.ZONES[id] = data.ZONES[near.p.id];
     if (calls) {
       card.trips = card.trips.map(t => {

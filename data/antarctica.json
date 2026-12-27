@@ -1,0 +1,3223 @@
+{
+ "checked": "2026-12-27",
+ "sites": {
+  "cuvervilleisland": {
+   "en": "Cuverville Island",
+   "zh": "庫佛維爾島",
+   "i18n": {
+    "fr": "Île de Cuverville",
+    "es": "Isla Cuverville"
+   },
+   "lat": -64.6833,
+   "lon": -62.6333,
+   "area": "peninsula",
+   "what": "埃雷拉水道北口的圓頂小島，三分之二為冰帽；北岸卵石灘有大群巴布亞企鵝與舊捕鯨遺物。",
+   "rule": "同時上岸最多 100 人，船上乘客不得超過 500 人；22:00 至 04:00 不得上岸，企鵝往返海邊的路線與群棲地封閉。",
+   "sources": [
+    {
+     "title": "Antarctic Treaty Secretariat, Visitor Site Guidelines: 3. Cuverville Island (last revision 2013)",
+     "url": "https://www.ats.aq/devAS/e/Ats/Guideline/0f0b44b5-6b96-42af-b88e-dfdf5944fe7b"
+    },
+    {
+     "title": "Site guideline PDF: 3. Cuverville Island",
+     "url": "https://guidelines.ats.aq/GuideLinePDF/0f0b44b5-6b96-42af-b88e-dfdf5944fe7b/3_Cuverville_2018_e.pdf"
+    },
+    {
+     "title": "IAATO, ATCM48 IP199: Antarctic Peninsula landing sites, 2025-26",
+     "url": "https://iaato.org/system/files?file=2026-05%2FATCM48_ip199_e.pdf"
+    }
+   ]
+  },
+  "dancoisland": {
+   "en": "Danco Island",
+   "zh": "丹科島",
+   "i18n": {
+    "fr": "Île de Danco",
+    "es": "Isla Danco"
+   },
+   "lat": -64.7333,
+   "lon": -62.6,
+   "area": "peninsula",
+   "what": "埃雷拉水道南段的小島，寬平卵石灘後方是長坡，巴布亞企鵝沿坡築巢，留有舊基地的水泥基座。",
+   "rule": "同時上岸最多 100 人，每日最多 3 船、其中載客逾 200 人者限 2 船；不要走進企鵝踩出的雪溝，冰坡有裂隙。",
+   "sources": [
+    {
+     "title": "Antarctic Treaty Secretariat, Visitor Site Guidelines: 27. Danco Island, Errera Channel (last revision 2013)",
+     "url": "https://www.ats.aq/devAS/e/Ats/Guideline/8e21f6da-0c45-45d4-b122-5dd99603f0d6"
+    },
+    {
+     "title": "Site guideline PDF: 27. Danco Island, Errera Channel",
+     "url": "https://guidelines.ats.aq/GuideLinePDF/8e21f6da-0c45-45d4-b122-5dd99603f0d6/27_Danco_2018_e.pdf"
+    }
+   ]
+  },
+  "nekoharbour": {
+   "en": "Neko Harbour",
+   "zh": "尼可港",
+   "alias": "內科港 尼克港",
+   "i18n": {
+    "fr": "Port Neko",
+    "es": "Puerto Neko",
+    "ar": "ميناء نيكو"
+   },
+   "lat": -64.8333,
+   "lon": -62.55,
+   "area": "peninsula",
+   "what": "安德沃德灣內的大陸本土登陸點，小灘背靠高峰，四周冰川經常崩解，巴布亞企鵝在岸邊築巢。",
+   "rule": "上岸後須立刻往高處走，避開冰川崩解造成的浪；同時上岸最多 100 人，22:00 至 04:00 不得上岸。",
+   "sources": [
+    {
+     "title": "Antarctic Treaty Secretariat, Visitor Site Guidelines: 7. Neko Harbour (last revision 2025)",
+     "url": "https://www.ats.aq/devAS/e/Ats/Guideline/6ccbefc1-85af-495a-bf56-5f9a25253623"
+    },
+    {
+     "title": "Site guideline PDF: 7. Neko Harbour",
+     "url": "https://guidelines.ats.aq/GuideLinePDF/6ccbefc1-85af-495a-bf56-5f9a25253623/7_Neko_2025_e.pdf"
+    },
+    {
+     "title": "IAATO, ATCM48 IP199: Antarctic Peninsula landing sites, 2025-26",
+     "url": "https://iaato.org/system/files?file=2026-05%2FATCM48_ip199_e.pdf"
+    }
+   ]
+  },
+  "orneharbour": {
+   "en": "Orne Harbour",
+   "zh": "奧恩港",
+   "i18n": {
+    "fr": "Orne Harbour",
+    "es": "Puerto Orne"
+   },
+   "lat": -64.6333,
+   "lon": -62.55,
+   "area": "peninsula",
+   "what": "大陸本土登陸點，爬雪坡到鞍部可望埃雷拉水道與傑拉許海峽，山脊岩石間有帽帶企鵝築巢。",
+   "rule": "同時上岸最多 100 人，每日最多 3 船；上鞍部須走標示路線或由導覽員帶領，不可踩鬆動碎石坡。",
+   "sources": [
+    {
+     "title": "Antarctic Treaty Secretariat, Visitor Site Guidelines: 36. Orne Harbour (last revision 2013)",
+     "url": "https://www.ats.aq/devAS/e/Ats/Guideline/70e0928b-4e64-4c02-9f85-3ce207ce2304"
+    },
+    {
+     "title": "Site guideline PDF: 36. Orne Harbour",
+     "url": "https://guidelines.ats.aq/GuideLinePDF/70e0928b-4e64-4c02-9f85-3ce207ce2304/36_OrneHarbour_2018_e.pdf"
+    }
+   ]
+  },
+  "portalpoint": {
+   "en": "Portal Point",
+   "zh": "波特爾角",
+   "i18n": {
+    "fr": "Portal Point",
+    "es": "Punta Portal"
+   },
+   "lat": -64.5,
+   "lon": -61.7667,
+   "area": "peninsula",
+   "what": "雷克呂半島東北端的大陸本土登陸點，可走上冰川坡望夏洛特灣口，留有 1956 年小屋的水泥地基。",
+   "rule": "同時上岸最多 100 人，每日最多 3 船；上坡須由導覽員帶領，坡頂是陡崖且有冰隙。",
+   "sources": [
+    {
+     "title": "Antarctic Treaty Secretariat, Visitor Site Guidelines: 42. Portal Point (last revision 2018)",
+     "url": "https://www.ats.aq/devAS/e/Ats/Guideline/6d7ca336-859f-473e-bd55-3ad8fd4b3edb"
+    },
+    {
+     "title": "Site guideline PDF: 42. Portal Point",
+     "url": "https://guidelines.ats.aq/GuideLinePDF/6d7ca336-859f-473e-bd55-3ad8fd4b3edb/42_Portal_2018_e.pdf"
+    }
+   ]
+  },
+  "mikkelsenharbour": {
+   "en": "Mikkelsen Harbour (D'Hainaut Island)",
+   "zh": "米克爾森港（戴諾島）",
+   "i18n": {
+    "fr": "Port Mikkelsen",
+    "es": "Puerto Mikkelsen"
+   },
+   "lat": -63.9,
+   "lon": -60.7833,
+   "area": "peninsula",
+   "what": "冰崖環繞海灣中的低平小岩島，有巴布亞企鵝，東北岸堆著大量鯨骨與一艘捕鯨者的運水艇。",
+   "rule": "同時上岸最多 100 人，每日最多 3 船、其中載客逾 200 人者限 2 船；除緊急情況外不得進入避難小屋。",
+   "sources": [
+    {
+     "title": "Antarctic Treaty Secretariat, Visitor Site Guidelines: 33. D'Hainaut Island, Mikkelsen Harbour, Trinity Island (last revision 2012)",
+     "url": "https://www.ats.aq/devAS/e/Ats/Guideline/6f3ff17e-bb52-45ea-b540-c7e35a826eef"
+    },
+    {
+     "title": "Site guideline PDF: 33. D'Hainaut Island, Mikkelsen Harbour, Trinity Island",
+     "url": "https://guidelines.ats.aq/GuideLinePDF/6f3ff17e-bb52-45ea-b540-c7e35a826eef/33_D'Hainaut_2018_e%20rev.pdf"
+    }
+   ]
+  },
+  "paradiseharbour": {
+   "en": "Paradise Harbour (Brown Station)",
+   "zh": "天堂灣（布朗站）",
+   "alias": "帕拉代斯港 Paradise Bay",
+   "i18n": {
+    "es": "Bahía Paraíso",
+    "pt": "Baía Paraíso",
+    "ar": "خليج الجنة"
+   },
+   "lat": -64.8954,
+   "lon": -62.8705,
+   "area": "peninsula",
+   "what": "冰川環抱的海灣，阿根廷營運的夏季站布朗站位於普羅亞角，是郵輪常登陸處，鄰近冰川不時崩解。",
+   "rule": "進入考察站須事先取得許可；同時上岸最多 100 人，小艇應與入海冰川保持至少 200 公尺。",
+   "sources": [
+    {
+     "title": "COMNAP Antarctic facilities list, November 2024 (Brown)",
+     "url": "https://static1.squarespace.com/static/61073506e9b0073c7eaaf464/t/673356c10f9d077dbd45e569/1731417793555/Facilities_Nov2024.csv"
+    },
+    {
+     "title": "Cancillería Argentina, Dirección Nacional del Antártico: Base Brown",
+     "url": "https://cancilleria.gob.ar/es/iniciativas/dna/antartida-argentina/bases/brown"
+    },
+    {
+     "title": "IAATO visitor site guide: Punta Vidt, Paradise Harbour (ATCM47)",
+     "url": "https://documents.ats.aq/ATCM47/att/ATCM47_att069_e.pdf"
+    },
+    {
+     "title": "IAATO, ATCM48 IP199: Antarctic Peninsula landing sites, 2025-26",
+     "url": "https://iaato.org/system/files?file=2026-05%2FATCM48_ip199_e.pdf"
+    },
+    {
+     "title": "ATCM General Guidelines for Visitors, Resolution 4 (2025)",
+     "url": "https://media.gadventures.com/media-server/dynamic/admin/flatpages/ATCM_Visitor_Guidelines_Resolution_4_2025.en.pdf"
+    }
+   ]
+  },
+  "portlockroy": {
+   "en": "Port Lockroy (Goudier Island)",
+   "zh": "洛克羅伊港（高迪爾島）",
+   "i18n": {
+    "fr": "Port Lockroy",
+    "es": "Puerto Lockroy",
+    "pt": "Porto Lockroy"
+   },
+   "lat": -64.8167,
+   "lon": -63.4833,
+   "area": "peninsula",
+   "what": "英國舊 A 基地改成的博物館，附設商店與企鵝郵局可寄明信片，巴布亞企鵝就在屋旁築巢。",
+   "rule": "同時上岸最多 60 人、每日 350 人、屋內限 35 人，須經基地負責人同意；18:00 至 07:00 不得上岸。2026-27 季有修繕工程，仍開放參觀。",
+   "sources": [
+    {
+     "title": "Antarctic Treaty Secretariat, Visitor Site Guidelines: 5. Goudier Island (last revision 2006)",
+     "url": "https://www.ats.aq/devAS/e/Ats/Guideline/3f501547-1981-40f2-b8ce-1d84ff31a76d"
+    },
+    {
+     "title": "Site guideline PDF: 5. Goudier Island",
+     "url": "https://guidelines.ats.aq/GuideLinePDF/3f501547-1981-40f2-b8ce-1d84ff31a76d/5_Goudier_2018_e.pdf"
+    },
+    {
+     "title": "UK Antarctic Heritage Trust: Meet our 2026 Antarctic team",
+     "url": "https://ukaht.org/latest-news/meet-our-2026-antarctic-team/"
+    },
+    {
+     "title": "UK Antarctic Heritage Trust: Port Lockroy 2026 vital statistics",
+     "url": "https://ukaht.org/latest-news/port-lockroy-2026-vital-statistics/"
+    }
+   ]
+  },
+  "damoypoint": {
+   "en": "Damoy Point (Dorian Bay)",
+   "zh": "達莫角（多里安灣）",
+   "i18n": {
+    "fr": "Pointe Damoy",
+    "es": "Punta Damoy"
+   },
+   "lat": -64.8167,
+   "lon": -63.5167,
+   "area": "peninsula",
+   "what": "1975 年的達莫小屋曾是轉機往南的中繼站，屋旁有 1953 年的阿根廷小屋與巴布亞企鵝群。",
+   "rule": "同時上岸最多 100 人，小屋內限 10 人且須事先許可。2026 年新版：增列外海側登陸點與約 1.6 公里插旗路線。",
+   "sources": [
+    {
+     "title": "Antarctic Treaty Secretariat, Visitor Site Guidelines: 29. Damoy Point (last revision 2026)",
+     "url": "https://www.ats.aq/devAS/e/Ats/Guideline/e0e86762-d9a9-4309-8fe2-0ef6c7dfc6d2"
+    },
+    {
+     "title": "Site guideline PDF: 29. Damoy Point",
+     "url": "https://guidelines.ats.aq/GuideLinePDF/e0e86762-d9a9-4309-8fe2-0ef6c7dfc6d2/29_Damoy_2026_e.pdf"
+    },
+    {
+     "title": "ATCM48 Final Report, Resolution 3 (2026) Site Guidelines for Visitors",
+     "url": "https://documents.ats.aq/ATCM48/fr/ATCM48_fr001_e.pdf"
+    }
+   ]
+  },
+  "petermannisland": {
+   "en": "Petermann Island",
+   "zh": "彼得曼島",
+   "i18n": {
+    "ko": "페터만섬",
+    "ja": "ピーターマン島",
+    "fr": "Île Petermann",
+    "es": "Isla Petermann",
+    "pt": "Ilha Petermann"
+   },
+   "lat": -65.1667,
+   "lon": -64.1667,
+   "area": "peninsula",
+   "what": "長約 1 公里的小島，有巴布亞與阿德利企鵝、藍眼鸕鶿，並留有沙爾科第二次探險的石堆與紀念十字架。",
+   "rule": "同時上岸最多 100 人，每日最多 3 船；22:00 至 04:00 不得上岸，A、B、C 三處繁殖區封閉，不得進入避難小屋。",
+   "sources": [
+    {
+     "title": "Antarctic Treaty Secretariat, Visitor Site Guidelines: 9. Petermann Island (last revision 2013)",
+     "url": "https://www.ats.aq/devAS/e/Ats/Guideline/ec310aa8-bccd-493d-9773-22f9cee801d9"
+    },
+    {
+     "title": "Site guideline PDF: 9. Petermann Island",
+     "url": "https://guidelines.ats.aq/GuideLinePDF/ec310aa8-bccd-493d-9773-22f9cee801d9/9_Petermann_2019_e%20rev.pdf"
+    }
+   ]
+  },
+  "lemairechannel": {
+   "en": "Lemaire Channel",
+   "zh": "勒梅爾海峽",
+   "alias": "勒美爾海峽 利馬水道",
+   "i18n": {
+    "fr": "Chenal Lemaire",
+    "es": "Canal Lemaire",
+    "ar": "ليماير تشانيل"
+   },
+   "lat": -65.0833,
+   "lon": -64.0,
+   "area": "peninsula",
+   "what": "布斯島東側的水道，搭船穿行時觀看兩岸冰川與冰山，南端就是普萊諾島。",
+   "rule": "從船上觀賞，水道本身沒有列入登陸點；小艇在入海冰川旁應保持至少 200 公尺。",
+   "sources": [
+    {
+     "title": "NOAA Photo Library corp1374: Cruising in Lemaire Channel",
+     "url": "https://www.noaa.gov/noaa-collections/photo-library/corp1374jpg"
+    },
+    {
+     "title": "Antarctic Treaty Secretariat, Visitor Site Guidelines: 34. Port Charcot, Booth Island",
+     "url": "https://www.ats.aq/devAS/e/Ats/Guideline/4b0e4a3c-f1ec-418a-9b32-5a23e99d7bdd"
+    },
+    {
+     "title": "Antarctic Treaty Secretariat, Visitor Site Guidelines: 10. Pléneau Island",
+     "url": "https://www.ats.aq/devAS/e/Ats/Guideline/07966a2e-f6d2-4794-b9df-13a89c6985fa"
+    },
+    {
+     "title": "IAATO visitor site guide: Punta Vidt (glacier distances)",
+     "url": "https://documents.ats.aq/ATCM47/att/ATCM47_att069_e.pdf"
+    }
+   ]
+  },
+  "pleneauisland": {
+   "en": "Pléneau Island",
+   "zh": "普萊諾島",
+   "i18n": {
+    "fr": "Île Pléneau",
+    "es": "Isla Pléneau"
+   },
+   "lat": -65.1,
+   "lon": -64.0667,
+   "area": "peninsula",
+   "what": "勒梅爾海峽南端的小島，周圍可見冰山，岸邊是冰川磨平的岩階，有巴布亞企鵝。",
+   "rule": "同時上岸最多 100 人，每日最多 3 船；22:00 至 04:00 不得上岸，燕鷗與藍眼鸕鶿築巢區封閉。",
+   "sources": [
+    {
+     "title": "Antarctic Treaty Secretariat, Visitor Site Guidelines: 10. Pléneau Island (last revision 2013)",
+     "url": "https://www.ats.aq/devAS/e/Ats/Guideline/07966a2e-f6d2-4794-b9df-13a89c6985fa"
+    },
+    {
+     "title": "Site guideline PDF: 10. Pléneau Island",
+     "url": "https://guidelines.ats.aq/GuideLinePDF/07966a2e-f6d2-4794-b9df-13a89c6985fa/10_Pleneau_2018_e.pdf"
+    }
+   ]
+  },
+  "portcharcot": {
+   "en": "Port Charcot (Booth Island)",
+   "zh": "沙爾科港（布斯島）",
+   "i18n": {
+    "fr": "Port Charcot",
+    "es": "Puerto Charcot"
+   },
+   "lat": -65.0667,
+   "lon": -64.0333,
+   "area": "peninsula",
+   "what": "1903 至 1905 年法國南極探險隊的越冬地，留有石堆與石砌磁測小屋，島上有三種企鵝築巢。",
+   "rule": "同時上岸最多 100 人，每日最多 2 船、其中載客逾 200 人者限 1 船；珍妮山北側陡岩封閉，不得碰觸歷史遺物。",
+   "sources": [
+    {
+     "title": "Antarctic Treaty Secretariat, Visitor Site Guidelines: 34. Port Charcot, Booth Island (last revision 2012)",
+     "url": "https://www.ats.aq/devAS/e/Ats/Guideline/4b0e4a3c-f1ec-418a-9b32-5a23e99d7bdd"
+    },
+    {
+     "title": "Site guideline PDF: 34. Port Charcot, Booth Island",
+     "url": "https://guidelines.ats.aq/GuideLinePDF/4b0e4a3c-f1ec-418a-9b32-5a23e99d7bdd/34_Charcot_2018_e%20rev.pdf"
+    }
+   ]
+  },
+  "wordiehouse": {
+   "en": "Wordie House (Winter Island, beside Vernadsky Station)",
+   "zh": "沃迪小屋（韋爾納茨基站旁）",
+   "i18n": {
+    "fr": "Wordie House",
+    "es": "Casa Wordie"
+   },
+   "lat": -65.25,
+   "lon": -64.2667,
+   "area": "peninsula",
+   "what": "1947 年建的英國 F 基地小屋，與烏克蘭韋爾納茨基站隔一道窄水道，可走上冰帽看群島冰川。",
+   "rule": "同時上岸最多 36 人、屋內限 12 人，每日最多 2 船；須事先許可，鑰匙由韋爾納茨基站站長保管。",
+   "sources": [
+    {
+     "title": "Antarctic Treaty Secretariat, Visitor Site Guidelines: 22. Wordie House, Winter Island (last revision 2022)",
+     "url": "https://www.ats.aq/devAS/e/Ats/Guideline/51f71ba9-5fe1-414d-ba20-29960053b2ab"
+    },
+    {
+     "title": "Site guideline PDF: 22. Wordie House, Winter Island",
+     "url": "https://guidelines.ats.aq/GuideLinePDF/51f71ba9-5fe1-414d-ba20-29960053b2ab/22_Wordie_2022_e.pdf"
+    },
+    {
+     "title": "UK Antarctic Heritage Trust: Meet our 2026 Antarctic team",
+     "url": "https://ukaht.org/latest-news/meet-our-2026-antarctic-team/"
+    }
+   ]
+  },
+  "whalersbay": {
+   "en": "Whalers Bay (Deception Island)",
+   "zh": "欺騙島捕鯨灣",
+   "alias": "迪塞普申島 惠勒斯灣",
+   "i18n": {
+    "fr": "Baie des Baleiniers",
+    "es": "Caleta Balleneros"
+   },
+   "lat": -62.9833,
+   "lon": -60.5667,
+   "area": "shetland",
+   "what": "火山島內灣約 2 公里的火山灰灘，留有 1906 至 1931 年的捕鯨站遺跡、墓地與廢棄的英國 B 基地。",
+   "rule": "同時上岸最多 100 人，船上乘客不得超過 500 人；禁止進入建物與油槽，木造建物須保持 5 公尺，不可在沙灘挖池泡湯。",
+   "sources": [
+    {
+     "title": "Antarctic Treaty Secretariat, Visitor Site Guidelines: 17. Whalers Bay (last revision 2018)",
+     "url": "https://www.ats.aq/devAS/e/Ats/Guideline/30c44ada-60be-404c-9665-331b79c81ecf"
+    },
+    {
+     "title": "Site guideline PDF: 17. Whalers Bay",
+     "url": "https://guidelines.ats.aq/GuideLinePDF/30c44ada-60be-404c-9665-331b79c81ecf/17_Whalers_2018_e%20rev.pdf"
+    }
+   ]
+  },
+  "telefonbay": {
+   "en": "Telefon Bay (Deception Island)",
+   "zh": "欺騙島泰萊豐灣",
+   "alias": "迪塞普申島",
+   "i18n": {
+    "fr": "Baie Telefon",
+    "es": "Bahía Telefon"
+   },
+   "lat": -62.9242,
+   "lon": -60.6631,
+   "area": "shetland",
+   "what": "寬淺谷地通往數個火山口，最深約 45 公尺，兩側火山灰崖是 1967 年噴發改造過的舊火山口殘跡。",
+   "rule": "同時上岸最多 100 人，船上乘客不得超過 500 人；前往火山口須由導覽員小組帶領，每組最多 15 人。",
+   "sources": [
+    {
+     "title": "Antarctic Treaty Secretariat, Visitor Site Guidelines: 20. Telefon Bay (East), Deception Island (last revision 2018)",
+     "url": "https://www.ats.aq/devAS/e/Ats/Guideline/37dd76bd-0441-4276-aed0-39223d6caf87"
+    },
+    {
+     "title": "Site guideline PDF: 20. Telefon Bay (East), Deception Island",
+     "url": "https://guidelines.ats.aq/GuideLinePDF/37dd76bd-0441-4276-aed0-39223d6caf87/20_Telefon_2019_e%20rev.pdf"
+    }
+   ]
+  },
+  "halfmoonisland": {
+   "en": "Half Moon Island",
+   "zh": "半月島",
+   "i18n": {
+    "ko": "하프문섬",
+    "ja": "ハーフムーン島",
+    "fr": "Île Half Moon",
+    "es": "Isla Media Luna",
+    "ar": "جزيرة هاف مون"
+   },
+   "lat": -62.59,
+   "lon": -59.9203,
+   "area": "shetland",
+   "what": "長約 2 公里的新月形小島，有帽帶企鵝群、威德爾海豹與毛皮海獅，登陸灘上擱著一艘舊捕鯨小艇。",
+   "rule": "同時上岸最多 100 人，22:00 至 04:00 不得上岸；燕鷗與海鷗築巢區、導航塔所在山丘封閉。",
+   "sources": [
+    {
+     "title": "Antarctic Treaty Secretariat, Visitor Site Guidelines: 18. Half Moon Island (last revision 2019)",
+     "url": "https://www.ats.aq/devAS/e/Ats/Guideline/d31a8aaf-cc8b-4d3b-9215-9b0e661bf70c"
+    },
+    {
+     "title": "Site guideline PDF: 18. Half Moon Island",
+     "url": "https://guidelines.ats.aq/GuideLinePDF/d31a8aaf-cc8b-4d3b-9215-9b0e661bf70c/18_Half_2019_e_rev1.pdf"
+    }
+   ]
+  },
+  "hannahpoint": {
+   "en": "Hannah Point (Livingston Island)",
+   "zh": "漢娜角（利文斯頓島）",
+   "i18n": {
+    "fr": "Pointe Hannah",
+    "es": "Hannah Point"
+   },
+   "lat": -62.65,
+   "lon": -60.6167,
+   "area": "shetland",
+   "what": "利文斯頓島南岸的狹長岬角，巴布亞、帽帶與少數馬可羅尼企鵝同處繁殖，另有南方巨鸌與象鼻海豹。",
+   "rule": "船上乘客不得超過 200 人，同時上岸 100 人且岬角上最多 50 人；繁殖季開始（10 月）至 1 月中強烈不建議前往。",
+   "sources": [
+    {
+     "title": "Antarctic Treaty Secretariat, Visitor Site Guidelines: 6. Hannah Point (last revision 2013)",
+     "url": "https://www.ats.aq/devAS/e/Ats/Guideline/d84cdccc-6a2a-4fc2-81f4-841af179724c"
+    },
+    {
+     "title": "Site guideline PDF: 6. Hannah Point",
+     "url": "https://guidelines.ats.aq/GuideLinePDF/d84cdccc-6a2a-4fc2-81f4-841af179724c/6_Hannah_2018_e.pdf"
+    },
+    {
+     "title": "IAATO, ATCM48 IP199: Antarctic Peninsula landing sites, 2025-26",
+     "url": "https://iaato.org/system/files?file=2026-05%2FATCM48_ip199_e.pdf"
+    }
+   ]
+  },
+  "barrientosisland": {
+   "en": "Barrientos Island (Aitcho Islands)",
+   "zh": "巴里恩托斯島（艾喬群島）",
+   "i18n": {
+    "fr": "Îles Barrientos",
+    "es": "Isla Barrientos"
+   },
+   "lat": -62.4,
+   "lon": -59.7833,
+   "area": "shetland",
+   "what": "長 1.5 公里的小島，有巴布亞與帽帶企鵝，西端露出柱狀玄武岩，島中央覆滿大片苔蘚。",
+   "rule": "船上乘客不得超過 200 人，每日最多 2 船，同時上岸最多 100 人；22:00 至 04:00 不得上岸，中央苔蘚區封閉。",
+   "sources": [
+    {
+     "title": "Antarctic Treaty Secretariat, Visitor Site Guidelines: 2. Barrientos Island (Aitcho Islands) (last revision 2013)",
+     "url": "https://www.ats.aq/devAS/e/Ats/Guideline/194171b7-fa4d-440a-b73f-ceb443a9bd16"
+    },
+    {
+     "title": "Site guideline PDF: 2. Barrientos Island (Aitcho Islands)",
+     "url": "https://guidelines.ats.aq/GuideLinePDF/194171b7-fa4d-440a-b73f-ceb443a9bd16/2018-12-04%20Aitcho-e.pdf"
+    }
+   ]
+  },
+  "yankeeharbour": {
+   "en": "Yankee Harbour (Greenwich Island)",
+   "zh": "揚基港（格林威治島）",
+   "i18n": {
+    "fr": "Port Yankee",
+    "es": "Puerto Yankee"
+   },
+   "lat": -62.5333,
+   "lon": -59.7833,
+   "area": "shetland",
+   "what": "彎曲礫石沙嘴圍出的小港，有數千對巴布亞企鵝，內岸可見獵海豹者的煉油鍋與散落鯨骨。",
+   "rule": "同時上岸最多 100 人，船上乘客不得超過 500 人；22:00 至 04:00 不得上岸，融水池上方的階地封閉。",
+   "sources": [
+    {
+     "title": "Antarctic Treaty Secretariat, Visitor Site Guidelines: 12. Yankee Harbour (last revision 2019)",
+     "url": "https://www.ats.aq/devAS/e/Ats/Guideline/0c5e1c26-65e5-4c4e-8404-4ee640145d52"
+    },
+    {
+     "title": "Site guideline PDF: 12. Yankee Harbour",
+     "url": "https://guidelines.ats.aq/GuideLinePDF/0c5e1c26-65e5-4c4e-8404-4ee640145d52/12_Yankee_2019_e.pdf"
+    }
+   ]
+  },
+  "fildespeninsula": {
+   "en": "Fildes Peninsula and Teniente Marsh airfield (King George Island)",
+   "zh": "喬治王島法爾茲半島（弗雷站機場）",
+   "i18n": {
+    "fr": "Péninsule Fildes",
+    "es": "Península Fildes"
+   },
+   "lat": -62.1938,
+   "lon": -58.9806,
+   "area": "shetland",
+   "what": "飛航郵輪的轉運點：從蓬塔阿雷納斯飛約兩小時落地碎石跑道，經弗雷站與別林斯高晉站到岸邊登船。",
+   "rule": "參觀考察站須事先取得許可；旁邊的阿德利島除東北海灘（同時最多 20 人）外，均為須持許可證的特別保護區。",
+   "sources": [
+    {
+     "title": "COMNAP Antarctic facilities list, November 2024 (Teniente Marsh aerodrome)",
+     "url": "https://static1.squarespace.com/static/61073506e9b0073c7eaaf464/t/673356c10f9d077dbd45e569/1731417793555/Facilities_Nov2024.csv"
+    },
+    {
+     "title": "Dirección General de Aeronáutica Civil: aeródromo Teniente Marsh fact sheet",
+     "url": "https://www.dgac.gob.cl/wp-content/uploads/2024/11/ANTARTICA-FICHA-TECNICA.pdf"
+    },
+    {
+     "title": "Antarctica21, Classic Antarctica Air-Cruise",
+     "url": "https://www.antarctica21.com/our-expeditions/classic-antarctica-air-cruise"
+    },
+    {
+     "title": "Antarctic Treaty Secretariat, Visitor Site Guidelines: 31. Northeast beach of Ardley Island",
+     "url": "https://www.ats.aq/devAS/e/Ats/Guideline/7b118862-1b68-4ee9-9ad2-56f2f2e454b7"
+    },
+    {
+     "title": "ATCM General Guidelines for Visitors, Resolution 4 (2025)",
+     "url": "https://media.gadventures.com/media-server/dynamic/admin/flatpages/ATCM_Visitor_Guidelines_Resolution_4_2025.en.pdf"
+    }
+   ]
+  },
+  "pointwild": {
+   "en": "Point Wild (Elephant Island)",
+   "zh": "懷爾德角（象島）",
+   "i18n": {
+    "fr": "Pointe Wild",
+    "es": "Punta Wild"
+   },
+   "lat": -61.1,
+   "lon": -54.8667,
+   "area": "shetland",
+   "what": "沙克爾頓「堅忍號」隊員紮營四個月等待救援的狹小岬角，有救援船長紀念胸像與帽帶企鵝群。",
+   "rule": "以小艇巡遊為主，低潮時才偶爾登陸；同時上岸最多 30 人，每日最多 2 船，22:00 至 04:00 不得上岸。",
+   "sources": [
+    {
+     "title": "Antarctic Treaty Secretariat, Visitor Site Guidelines: 38. Point Wild (last revision 2016)",
+     "url": "https://www.ats.aq/devAS/e/Ats/Guideline/3bc3c80e-15ca-494d-a178-66b972951d93"
+    },
+    {
+     "title": "Site guideline PDF: 38. Point Wild",
+     "url": "https://guidelines.ats.aq/GuideLinePDF/3bc3c80e-15ca-494d-a178-66b972951d93/38_PointWild_2018_e.pdf"
+    }
+   ]
+  },
+  "brownbluff": {
+   "en": "Brown Bluff",
+   "zh": "布朗海崖",
+   "i18n": {
+    "fr": "Promontoire Brown",
+    "es": "Monte Bardas Coloradas"
+   },
+   "lat": -63.5333,
+   "lon": -56.9167,
+   "area": "weddell",
+   "what": "紅褐色凝灰岩高崖下的 1.5 公里卵石灘，屬大陸本土登陸點，有阿德利與巴布亞企鵝。",
+   "rule": "同時上岸最多 100 人，每日最多 3 船、其中載客逾 200 人者限 1 船；22:00 至 04:00 不得上岸，企鵝群棲地封閉。",
+   "sources": [
+    {
+     "title": "Antarctic Treaty Secretariat, Visitor Site Guidelines: 13. Brown Bluff (last revision 2018)",
+     "url": "https://www.ats.aq/devAS/e/Ats/Guideline/4e8ad01e-34de-45cc-b1e3-e17fe8c89f06"
+    },
+    {
+     "title": "Site guideline PDF: 13. Brown Bluff",
+     "url": "https://guidelines.ats.aq/GuideLinePDF/4e8ad01e-34de-45cc-b1e3-e17fe8c89f06/13_Brown_2019_e%20rev.pdf"
+    },
+    {
+     "title": "IAATO, ATCM48 IP199: Antarctic Peninsula landing sites, 2025-26",
+     "url": "https://iaato.org/system/files?file=2026-05%2FATCM48_ip199_e.pdf"
+    }
+   ]
+  },
+  "pauletisland": {
+   "en": "Paulet Island",
+   "zh": "保萊特島",
+   "i18n": {
+    "ko": "폴렛섬",
+    "ja": "ポーレット島",
+    "fr": "Île Paulet",
+    "es": "Isla Paulet",
+    "pt": "Ilha Paulet",
+    "ar": "جزيرة بوليت"
+   },
+   "lat": -63.5833,
+   "lon": -55.7833,
+   "area": "weddell",
+   "what": "350 公尺高的火山錐小島，有大群阿德利企鵝，以及 1903 年沉船「南極號」倖存者搭建的石屋遺跡。",
+   "rule": "船上乘客不得超過 200 人，每日最多 2 船；同時上岸最多 100 人，高潮時北岸登陸點限 50 人，只能走導覽路線。",
+   "sources": [
+    {
+     "title": "Antarctic Treaty Secretariat, Visitor Site Guidelines: 8. Paulet Island (last revision 2025)",
+     "url": "https://www.ats.aq/devAS/e/Ats/Guideline/881fc30e-353b-425c-b1e2-b708c9a0a958"
+    },
+    {
+     "title": "Site guideline PDF: 8. Paulet Island",
+     "url": "https://guidelines.ats.aq/GuideLinePDF/881fc30e-353b-425c-b1e2-b708c9a0a958/8_Paulet_2025_e.pdf"
+    }
+   ]
+  },
+  "devilisland": {
+   "en": "Devil Island (Vega Island)",
+   "zh": "魔鬼島（德弗爾島）",
+   "i18n": {
+    "fr": "Île du Diable",
+    "es": "Isla del Diablo"
+   },
+   "lat": -63.8,
+   "lon": -57.2833,
+   "area": "weddell",
+   "what": "兩端各有一座山峰的狹長小島，北岸是阿德利企鵝群，可循路線走上西南峰俯瞰海灣。",
+   "rule": "船上乘客不得超過 200 人，每日最多 2 船，同時上岸最多 100 人；導覽步道一次限 20 人，22:00 至 04:00 不得上岸。",
+   "sources": [
+    {
+     "title": "Antarctic Treaty Secretariat, Visitor Site Guidelines: 16. Devil Island, Vega Island (last revision 2025)",
+     "url": "https://www.ats.aq/devAS/e/Ats/Guideline/2a7e763c-0aae-40ed-aeee-a430d4d29f20"
+    },
+    {
+     "title": "Site guideline PDF: 16. Devil Island, Vega Island",
+     "url": "https://guidelines.ats.aq/GuideLinePDF/2a7e763c-0aae-40ed-aeee-a430d4d29f20/16_Devil_2025_e.pdf"
+    }
+   ]
+  },
+  "snowhillhut": {
+   "en": "Snow Hill Island (Nordenskjöld hut)",
+   "zh": "斯諾希爾島（諾登舍爾德小屋）",
+   "i18n": {
+    "ja": "スノー・ヒル島",
+    "fr": "Cabane Snow Hill",
+    "es": "Cabaña en Cerro Nevado",
+    "pt": "Ilha Snow Hill",
+    "ar": "جزيرة سنو هيل"
+   },
+   "lat": -64.3639,
+   "lon": -56.9919,
+   "area": "weddell",
+   "what": "1902 年瑞典南極探險隊的木屋，內存原物並作為博物館；周圍有玄武岩脈與海洋生物化石地層。",
+   "rule": "船上乘客不得超過 200 人，同時上岸最多 100 人，小屋內一次限 5 人；禁止撿拾化石，有考察人員工作時 19:00 至 08:00 不得上岸。",
+   "sources": [
+    {
+     "title": "Antarctic Treaty Secretariat, Visitor Site Guidelines: 14. Snow Hill Hut (last revision 2019)",
+     "url": "https://www.ats.aq/devAS/e/Ats/Guideline/974720a7-faaf-417c-a40a-40584bf98c51"
+    },
+    {
+     "title": "Site guideline PDF: 14. Snow Hill Hut",
+     "url": "https://guidelines.ats.aq/GuideLinePDF/974720a7-faaf-417c-a40a-40584bf98c51/14_Snow_2019_e.pdf"
+    }
+   ]
+  },
+  "detailleisland": {
+   "en": "Detaille Island",
+   "zh": "德塔耶島",
+   "i18n": {
+    "fr": "Île Detaille",
+    "es": "Isla Detaille"
+   },
+   "lat": -66.8667,
+   "lon": -66.8,
+   "area": "circle",
+   "what": "南極圈以南的小岩島，保存 1956 至 1959 年的英國 W 基地，除主屋外還有狗舍與無線電桅杆。",
+   "rule": "同時上岸最多 50 人、屋內限 12 人，每日最多 2 船，須事先許可。2026 年新版：增列北岸登陸點，南半部企鵝區只能從海上觀看。",
+   "sources": [
+    {
+     "title": "Antarctic Treaty Secretariat, Visitor Site Guidelines: 25. Detaille Island (last revision 2026)",
+     "url": "https://www.ats.aq/devAS/e/Ats/Guideline/8982c259-cd7f-45c2-bee5-b2b8623a9b48"
+    },
+    {
+     "title": "Site guideline PDF: 25. Detaille Island",
+     "url": "https://guidelines.ats.aq/GuideLinePDF/8982c259-cd7f-45c2-bee5-b2b8623a9b48/25_Detaille_2026_e.pdf"
+    },
+    {
+     "title": "ATCM48 Final Report, Resolution 3 (2026) Site Guidelines for Visitors",
+     "url": "https://documents.ats.aq/ATCM48/fr/ATCM48_fr001_e.pdf"
+    }
+   ]
+  },
+  "horseshoeisland": {
+   "en": "Horseshoe Island",
+   "zh": "馬蹄島",
+   "i18n": {
+    "fr": "Horseshoe Island",
+    "es": "Isla Herradura",
+    "pt": "Ilha Ferradura"
+   },
+   "lat": -67.8167,
+   "lon": -67.3,
+   "area": "circle",
+   "what": "瑪格麗特灣內的小岩島，1955 年啟用的英國 Y 基地幾乎維持原貌，像 1950 年代考察生活的時間膠囊。",
+   "rule": "同時上岸最多 100 人、屋內限 12 人，每日最多 2 船，須事先許可；窗板固定，須自備手電筒，閣樓含石綿不得進入。",
+   "sources": [
+    {
+     "title": "Antarctic Treaty Secretariat, Visitor Site Guidelines: 24. Horseshoe Island (last revision 2014)",
+     "url": "https://www.ats.aq/devAS/e/Ats/Guideline/7119d548-3a5c-4f09-b5f3-9db689252464"
+    },
+    {
+     "title": "Site guideline PDF: 24. Horseshoe Island",
+     "url": "https://guidelines.ats.aq/GuideLinePDF/7119d548-3a5c-4f09-b5f3-9db689252464/24_Horseshoe_2018_e.pdf"
+    }
+   ]
+  },
+  "stoningtonisland": {
+   "en": "Stonington Island",
+   "zh": "斯托寧頓島",
+   "i18n": {
+    "ko": "스토닝턴섬",
+    "fr": "Île Stonington",
+    "es": "Isla Stonington"
+   },
+   "lat": -68.1833,
+   "lon": -67.0,
+   "area": "circle",
+   "what": "瑪格麗特灣南端小島，美國東基地（1939 至 1941 年）與英國 E 基地相距約 100 公尺，旁有冰川。",
+   "rule": "同時上岸最多 100 人、每棟建物內限 12 人，每日最多 2 船；進入 E 基地須事先許可，其餘附屬建物不開放。",
+   "sources": [
+    {
+     "title": "Antarctic Treaty Secretariat, Visitor Site Guidelines: 23. Stonington Island (last revision 2025)",
+     "url": "https://www.ats.aq/devAS/e/Ats/Guideline/40b177ad-5820-4c37-b208-09edb2fdea32"
+    },
+    {
+     "title": "Site guideline PDF: 23. Stonington Island",
+     "url": "https://guidelines.ats.aq/GuideLinePDF/40b177ad-5820-4c37-b208-09edb2fdea32/23_Stonington_2025_e.pdf"
+    }
+   ]
+  },
+  "shinglecove": {
+   "en": "Shingle Cove (Coronation Island)",
+   "zh": "辛格爾灣（科羅內申島）",
+   "i18n": {
+    "fr": "Anse Shingle",
+    "es": "Caleta Shingle"
+   },
+   "lat": -60.65,
+   "lon": -45.5667,
+   "area": "orkney",
+   "what": "南奧克尼群島的避風小灣，有阿德利企鵝群、在岩屑坡築巢的雪鸌，以及大片苔蘚與地衣。",
+   "rule": "船上乘客不得超過 200 人，每日最多 2 船，同時上岸最多 100 人；22:00 至 04:00 不得上岸，海鳥築巢坡與植被區封閉。",
+   "sources": [
+    {
+     "title": "Antarctic Treaty Secretariat, Visitor Site Guidelines: 15. Shingle Cove (last revision 2008)",
+     "url": "https://www.ats.aq/devAS/e/Ats/Guideline/e08cc546-7213-4c85-8084-9e3734299374"
+    },
+    {
+     "title": "Site guideline PDF: 15. Shingle Cove",
+     "url": "https://guidelines.ats.aq/GuideLinePDF/e08cc546-7213-4c85-8084-9e3734299374/15_Shingle_2018_e.pdf"
+    },
+    {
+     "title": "IAATO, ATCM48 IP199: Antarctic Peninsula landing sites, 2025-26",
+     "url": "https://iaato.org/system/files?file=2026-05%2FATCM48_ip199_e.pdf"
+    }
+   ]
+  },
+  "grytviken": {
+   "en": "Grytviken (South Georgia)",
+   "zh": "古利德維肯（南喬治亞島）",
+   "i18n": {
+    "ko": "그리트비켄",
+    "ja": "グリトビケン",
+    "fr": "Grytviken",
+    "es": "Grytviken",
+    "pt": "Grytviken",
+    "ar": "غريتفيكن"
+   },
+   "lat": -54.2833,
+   "lon": -36.5,
+   "area": "onway",
+   "what": "南喬治亞島上的舊捕鯨站，有博物館、教堂與商店，極地探險家沙克爾頓的墓也在這裡。",
+   "rule": "所有訪客須事先申請入境許可，可由郵輪公司代辦；登陸人數上限與禽流感關閉情形請以船公司當季通知為準。",
+   "sources": [
+    {
+     "title": "GOV.UK: South Georgia and the South Sandwich Islands, entry requirements",
+     "url": "https://www.gov.uk/foreign-travel-advice/south-georgia-and-south-sandwich-islands/entry-requirements"
+    },
+    {
+     "title": "British Antarctic Survey: British research stations and refuges (PDF), Station M King Edward Point",
+     "url": "https://www.bas.ac.uk/wp-content/uploads/2015/03/British-Antarctic-Stations-Refuges-v6.2-2016.pdf"
+    },
+    {
+     "title": "Quark Expeditions: Penguins of the Far South",
+     "url": "https://www.quarkexpeditions.com/expeditions/penguins-of-the-far-south-falklands-south-georgia-and-antarctica"
+    },
+    {
+     "title": "Oceanwide Expeditions: Falkland Islands - South Georgia - Antarctica",
+     "url": "https://oceanwide-expeditions.com/antarctica/cruises/hds27-28-falkland-islands-south-georgia-antarctica"
+    }
+   ]
+  },
+  "salisburyplain": {
+   "en": "Salisbury Plain (South Georgia)",
+   "zh": "索爾茲伯里平原（南喬治亞島）",
+   "i18n": {
+    "fr": "Salisbury Plain",
+    "es": "Llanura de Salisbury",
+    "pt": "Planície Salisbury"
+   },
+   "lat": -54.0623,
+   "lon": -37.3259,
+   "area": "onway",
+   "what": "南喬治亞島北岸的濱海平原，有國王企鵝繁殖群，英國南極調查局曾以無人機空拍普查。",
+   "rule": "所有訪客須事先申請入境許可，可由郵輪公司代辦；登陸人數上限與禽流感關閉情形請以船公司當季通知為準。",
+   "sources": [
+    {
+     "title": "British Antarctic Survey dataset: aerial survey of the Salisbury Plain king penguin colony, 2021/22",
+     "url": "https://data.bas.ac.uk/full-record.php?id=GB%2FNERC%2FBAS%2FPDC%2F01907"
+    },
+    {
+     "title": "British Antarctic Survey: An eye in the sky, monitoring animal colonies using drones",
+     "url": "https://www.bas.ac.uk/media-post/an-eye-in-the-sky-monitoring-animal-colonies-using-drones-in-the-subantarctic/"
+    },
+    {
+     "title": "GOV.UK: South Georgia and the South Sandwich Islands, entry requirements",
+     "url": "https://www.gov.uk/foreign-travel-advice/south-georgia-and-south-sandwich-islands/entry-requirements"
+    }
+   ]
+  },
+  "standrewsbay": {
+   "en": "St Andrews Bay (South Georgia)",
+   "zh": "聖安德魯斯灣（南喬治亞島）",
+   "i18n": {
+    "fr": "Baie de St Andrews",
+    "es": "Bahía San Andrés"
+   },
+   "lat": -54.4436,
+   "lon": -36.1874,
+   "area": "onway",
+   "what": "南喬治亞島東北岸海灣，有島上最大的國王企鵝繁殖群之一，春季灘上也聚集南方象鼻海豹生產。",
+   "rule": "所有訪客須事先申請入境許可，可由郵輪公司代辦；登陸人數上限與禽流感關閉情形請以船公司當季通知為準。",
+   "sources": [
+    {
+     "title": "British Antarctic Survey dataset: aerial survey of the St Andrews Bay king penguin colony, 2021/22",
+     "url": "https://data.bas.ac.uk/full-record.php?id=GB%2FNERC%2FBAS%2FPDC%2F01902"
+    },
+    {
+     "title": "British Antarctic Survey: An eye in the sky, monitoring animal colonies using drones",
+     "url": "https://www.bas.ac.uk/media-post/an-eye-in-the-sky-monitoring-animal-colonies-using-drones-in-the-subantarctic/"
+    },
+    {
+     "title": "GOV.UK: South Georgia and the South Sandwich Islands, entry requirements",
+     "url": "https://www.gov.uk/foreign-travel-advice/south-georgia-and-south-sandwich-islands/entry-requirements"
+    },
+    {
+     "title": "Oceanwide Expeditions: Falkland Islands - South Georgia - Antarctica",
+     "url": "https://oceanwide-expeditions.com/antarctica/cruises/hds27-28-falkland-islands-south-georgia-antarctica"
+    }
+   ]
+  },
+  "stanley": {
+   "en": "Stanley (Falkland Islands / Islas Malvinas)",
+   "zh": "史坦利（福克蘭群島／馬爾維納斯群島）",
+   "i18n": {
+    "ko": "스탠리",
+    "ja": "スタンリー",
+    "fr": "Stanley",
+    "es": "Puerto Argentino/Stanley",
+    "pt": "Porto Stanley",
+    "ar": "ستانلي"
+   },
+   "lat": -51.7,
+   "lon": -57.8667,
+   "area": "onway",
+   "what": "前往南極途中常停靠的港鎮，有基督堂座堂、鯨骨拱門、歷史船塢博物館，近郊可看麥哲倫企鵝。",
+   "rule": "大型郵輪以接駁艇送到遊客中心門口；與野生動物保持至少 6 公尺，不可擋住牠們往返海邊的路。",
+   "sources": [
+    {
+     "title": "Falkland Islands Tourist Board: Tourist Information Centre",
+     "url": "https://www.falklandislands.com/plan-your-trip/visitor-information/tourist-information-centre"
+    },
+    {
+     "title": "Falkland Islands Tourist Board: Top 5 things to do in Stanley",
+     "url": "https://www.falklandislands.com/plan-your-trip/itineraries/top-5-things-to-do-in-stanley"
+    },
+    {
+     "title": "Falkland Islands Tourist Board: FAQs",
+     "url": "https://www.falklandislands.com/plan-your-trip/visitor-information/faqs"
+    },
+    {
+     "title": "Falkland Islands Tourist Board: Getting here",
+     "url": "https://www.falklandislands.com/plan-your-trip/getting-here"
+    },
+    {
+     "title": "Met Office Library: Register of weather observations for Port Stanley",
+     "url": "https://library.metoffice.gov.uk/Portal/Default/en-GB/recordview/index/635372"
+    }
+   ]
+  },
+  "capeevans": {
+   "en": "Cape Evans (Scott's Terra Nova hut)",
+   "zh": "埃文斯角（史考特小屋）",
+   "i18n": {
+    "ja": "エバンス岬",
+    "fr": "Cap Evans",
+    "es": "Cabo Evans",
+    "pt": "Cabo Evans"
+   },
+   "lat": -77.6367,
+   "lon": 166.4208,
+   "area": "ross",
+   "what": "史考特「新地號」探險隊 1910 至 1913 年的木屋，屋內外留存大量原物，可望見活火山埃里伯斯山。",
+   "rule": "屬特別保護區，須持許可證並由受訓導覽員陪同；區內同時最多 40 人、屋內 8 人。2026-27 季屋內設臨時圍欄隔開舊化學品。",
+   "sources": [
+    {
+     "title": "Antarctic Treaty Secretariat, Visitor Site Guidelines: 43. Cape Evans (last revision 2021)",
+     "url": "https://www.ats.aq/devAS/e/Ats/Guideline/3b1b86b6-3e0b-4698-a367-79b2422e3026"
+    },
+    {
+     "title": "Site guideline PDF: 43. Cape Evans",
+     "url": "https://guidelines.ats.aq/GuideLinePDF/3b1b86b6-3e0b-4698-a367-79b2422e3026/Cape_Evans_2021_e.pdf"
+    },
+    {
+     "title": "Antarctic Heritage Trust (NZ): On-ice season update, 9 December 2026",
+     "url": "https://nzaht.org/on-ice-season-update/"
+    }
+   ]
+  },
+  "caperoyds": {
+   "en": "Cape Royds (Shackleton's Nimrod hut)",
+   "zh": "羅伊茲角（沙克爾頓小屋）",
+   "alias": "羅德斯角",
+   "i18n": {
+    "fr": "Cap Royds",
+    "es": "Cabo Royds",
+    "pt": "Cabo Royds"
+   },
+   "lat": -77.5531,
+   "lon": 166.1686,
+   "area": "ross",
+   "what": "沙克爾頓「獵人號」探險隊 1907 至 1909 年的木屋，附近是分布最南的阿德利企鵝群，可在界外遠觀。",
+   "rule": "須持許可證並由受訓導覽員陪同，區內同時最多 40 人、屋內 8 人；企鵝區（ASPA 121）不發給旅遊許可。2026-27 季設臨時圍欄。",
+   "sources": [
+    {
+     "title": "Antarctic Treaty Secretariat, Visitor Site Guidelines: 21. Cape Royds (last revision 2021)",
+     "url": "https://www.ats.aq/devAS/e/Ats/Guideline/f2c01058-4419-40b3-bea0-d18b8a26fb90"
+    },
+    {
+     "title": "Site guideline PDF: 21. Cape Royds",
+     "url": "https://guidelines.ats.aq/GuideLinePDF/f2c01058-4419-40b3-bea0-d18b8a26fb90/Cape%20Royds_2021_e.pdf"
+    },
+    {
+     "title": "Antarctic Heritage Trust (NZ): On-ice season update, 9 December 2026",
+     "url": "https://nzaht.org/on-ice-season-update/"
+    }
+   ]
+  },
+  "hutpoint": {
+   "en": "Hut Point (Discovery hut, beside McMurdo Station)",
+   "zh": "哈特角（麥克默多站旁）",
+   "i18n": {
+    "fr": "Hut Point",
+    "es": "Punta Hut"
+   },
+   "lat": -77.8458,
+   "lon": 166.6417,
+   "area": "ross",
+   "what": "史考特「發現號」探險隊 1901 至 1904 年的小屋與文斯十字架，東側約 500 公尺就是美國麥克默多站。",
+   "rule": "小屋須持許可證並由受訓導覽員陪同，屋內最多 8 人；麥克默多站與史考特基地未經事先許可不得進入。",
+   "sources": [
+    {
+     "title": "Antarctic Treaty Secretariat, Visitor Site Guidelines: 44. Hut Point (last revision 2021)",
+     "url": "https://www.ats.aq/devAS/e/Ats/Guideline/b6b58c2c-ea44-4c1e-9911-cddc4e156959"
+    },
+    {
+     "title": "Site guideline PDF: 44. Hut Point",
+     "url": "https://guidelines.ats.aq/GuideLinePDF/b6b58c2c-ea44-4c1e-9911-cddc4e156959/Hut_Point_2021_e.pdf"
+    }
+   ]
+  },
+  "capeadare": {
+   "en": "Cape Adare (Ridley Beach)",
+   "zh": "阿代爾角（里德利海灘）",
+   "i18n": {
+    "fr": "Cap Adare",
+    "es": "Cabo Adare",
+    "pt": "Cabo Adare",
+    "ar": "كيب أدار"
+   },
+   "lat": -71.3078,
+   "lon": 170.1914,
+   "area": "ross",
+   "what": "博克格雷溫克 1898 至 1900 年探險隊的小屋，是南極大陸最早的建築，四周為約五十萬對的最大阿德利企鵝群。",
+   "rule": "須持許可證並由受訓導覽員陪同，區內同時最多 40 人、每間小屋內 4 人；禁止直升機降落，企鵝太密時無法靠近。",
+   "sources": [
+    {
+     "title": "Antarctic Treaty Secretariat, Visitor Site Guidelines: 45. Cape Adare (last revision 2021)",
+     "url": "https://www.ats.aq/devAS/e/Ats/Guideline/fe5fd16a-eee3-4577-9fbf-3fcbf4b3b082"
+    },
+    {
+     "title": "Site guideline PDF: 45. Cape Adare",
+     "url": "https://guidelines.ats.aq/GuideLinePDF/fe5fd16a-eee3-4577-9fbf-3fcbf4b3b082/Cape%20Adare_2021_e.pdf"
+    }
+   ]
+  },
+  "taylorvalley": {
+   "en": "Taylor Valley (McMurdo Dry Valleys)",
+   "zh": "泰勒谷（麥克默多乾谷）",
+   "i18n": {
+    "fr": "Vallée Taylor",
+    "es": "Valle de Taylor"
+   },
+   "lat": -77.6264,
+   "lon": 163.0569,
+   "area": "ross",
+   "what": "南極最大無冰區中的訪客區，可看加拿大冰川末端、乾化的海豹遺骸、風稜石與構造土。",
+   "rule": "須搭直升機在指定點降落，同時最多 100 人；只能在訪客區內跟導覽員走既有步道，離海豹遺骸至少 1 公尺。",
+   "sources": [
+    {
+     "title": "Antarctic Treaty Secretariat, Visitor Site Guidelines: 30. Taylor Valley (last revision 2011)",
+     "url": "https://www.ats.aq/devAS/e/Ats/Guideline/d17178ba-8e2b-4fa5-9528-6b8807dc0eb4"
+    },
+    {
+     "title": "Site guideline PDF: 30. Taylor Valley",
+     "url": "https://guidelines.ats.aq/GuideLinePDF/d17178ba-8e2b-4fa5-9528-6b8807dc0eb4/30_Taylor_2019_e.pdf"
+    }
+   ]
+  },
+  "capedenison": {
+   "en": "Mawson's Huts, Cape Denison",
+   "zh": "丹尼森角莫森小屋",
+   "i18n": {
+    "fr": "Cabanes de Mawson et cap Denison",
+    "es": "Cabañas de Mawson y Cabo Denison"
+   },
+   "lat": -67.0086,
+   "lon": 142.6786,
+   "area": "east",
+   "what": "1911 至 1914 年澳大拉西亞南極探險隊的四間小屋，主屋與磁測屋仍完整，散落當年器物與天線桅杆。",
+   "rule": "屬特別保護區，須持許可證；主屋一次最多 4 人、磁測屋 3 人（含導覽員）。極少船隻登陸：2024-25 季 3 次，2025-26 季 0 次。",
+   "sources": [
+    {
+     "title": "Antarctic Treaty Secretariat, Visitor Site Guidelines: 32. Mawson's Huts and Cape Denison (last revision 2014)",
+     "url": "https://www.ats.aq/devAS/e/Ats/Guideline/b7c5d2a7-3532-4dfa-8002-4605f5d4584b"
+    },
+    {
+     "title": "Site guideline PDF: 32. Mawson's Huts and Cape Denison",
+     "url": "https://guidelines.ats.aq/GuideLinePDF/b7c5d2a7-3532-4dfa-8002-4605f5d4584b/32_Mawson_2018_e.pdf"
+    },
+    {
+     "title": "IAATO, ATCM48 IP199: landing sites, 2025-26",
+     "url": "https://iaato.org/system/files?file=2026-05%2FATCM48_ip199_e.pdf"
+    }
+   ]
+  },
+  "unionglacier": {
+   "en": "Union Glacier Camp",
+   "zh": "聯合冰川營地",
+   "alias": "尤尼昂冰川",
+   "i18n": {
+    "es": "Campamento Glaciar Unión"
+   },
+   "lat": -79.7667,
+   "lon": -82.8667,
+   "area": "interior",
+   "what": "埃爾斯沃思山脈南段的夏季帳篷營地，飛機降落天然藍冰跑道，是前往文森山與南極點的轉運站。",
+   "rule": "只能搭飛機抵達，約 11 月至 1 月營運、最多 70 位旅客，季末拆營；冰川有裂隙，不可離開標示範圍，排遺全數運走。",
+   "sources": [
+    {
+     "title": "Antarctic Logistics & Expeditions: Union Glacier Camp guide (PDF)",
+     "url": "https://antarctic-logistics.com/wp-content/uploads/2019/08/Compress_Union_Glacier_Camp-1-compressed.pdf"
+    },
+    {
+     "title": "Antarctic Logistics & Expeditions: Union Glacier Camp",
+     "url": "https://antarctic-logistics.com/camp/union-glacier-camp/"
+    }
+   ]
+  },
+  "vinson": {
+   "en": "Vinson Massif",
+   "zh": "文森山",
+   "alias": "文森峰",
+   "i18n": {
+    "ko": "빈슨 산괴",
+    "ja": "ヴィンソン・マシフ",
+    "fr": "Massif Vinson",
+    "es": "Macizo Vinson",
+    "pt": "Maciço Vinson",
+    "ar": "فينسون ماسيف"
+   },
+   "lat": -78.5833,
+   "lon": -85.4167,
+   "area": "interior",
+   "what": "南極洲最高峰，海拔 4,892 公尺，位於森蒂納爾嶺；登山者多走布蘭斯科姆山肩路線。",
+   "rule": "搭機經聯合冰川轉往基地營，只能在指定營地紮營；所有垃圾與排遺須帶回基地營，不得留在路線上。",
+   "sources": [
+    {
+     "title": "USGS: Craddock Massif and Vinson Massif remeasured",
+     "url": "https://www.usgs.gov/publications/craddock-massif-and-vinson-massif-remeasured"
+    },
+    {
+     "title": "Antarctic Logistics & Expeditions: Climb Mount Vinson",
+     "url": "https://antarctic-logistics.com/trip/climb-mount-vinson/"
+    },
+    {
+     "title": "Antarctic Logistics & Expeditions: Vinson waste guidelines (PDF)",
+     "url": "https://antarctic-logistics.com/wp-content/uploads/2020/05/Vinson_Waste_Guidelines.pdf"
+    }
+   ]
+  },
+  "southpole": {
+   "en": "South Pole (Amundsen-Scott Station)",
+   "zh": "南極點",
+   "i18n": {
+    "ko": "남극점",
+    "ja": "南極点",
+    "fr": "Pôle Sud",
+    "es": "Polo Sur",
+    "pt": "Polo Sul",
+    "ar": "القطب الجنوبي"
+   },
+   "lat": -90.0,
+   "lon": 0.0,
+   "area": "interior",
+   "what": "地理極點標記每年元旦重設，旁邊的儀式極點圍著十二個條約原始簽署國國旗，海拔約 2,835 公尺。",
+   "rule": "只能待在兩個極點標記周邊與指定營地；考察站建物與科研區除非由美方指定人員帶領，一律不得進入。",
+   "sources": [
+    {
+     "title": "U.S. National Science Foundation: Amundsen-Scott South Pole Station",
+     "url": "https://www.nsf.gov/od/opp/ail/amundson-scott-south-pole-station"
+    },
+    {
+     "title": "Antarctic Logistics & Expeditions: Travel to the South Pole",
+     "url": "https://antarctic-logistics.com/travel-to-the-south-pole/"
+    },
+    {
+     "title": "ASMA 5 Management Plan, Measure 8 (2017)",
+     "url": "https://www.env.go.jp/earth/nankyoku/kankyohogo/database/jyouyaku/asma/asma_pdf_en/ASMA05_en.pdf"
+    }
+   ]
+  }
+ },
+ "ways": {
+  "peninsula": {
+   "kind": "ship",
+   "name": "南極半島經典航線",
+   "what": "最多人選的走法。從烏斯懷亞開船，約 1.5 到 2 天穿越德雷克海峽，再沿南設得蘭群島和南極半島停靠，搭橡皮艇上岸，或在船上看冰川、企鵝和鯨魚。",
+   "from": [
+    {
+     "zh": "烏斯懷亞",
+     "en": "Ushuaia",
+     "i18n": {
+      "ko": "우수아이아",
+      "ja": "ウシュアイア",
+      "fr": "Ushuaïa",
+      "ar": "أوشوايا"
+     }
+    }
+   ],
+   "nights": [
+    9,
+    12
+   ],
+   "months": [
+    1,
+    2,
+    3,
+    10,
+    11,
+    12
+   ],
+   "sites": [
+    "dancoisland",
+    "cuvervilleisland",
+    "nekoharbour",
+    "orneharbour",
+    "portalpoint",
+    "paradiseharbour",
+    "portlockroy",
+    "damoypoint",
+    "lemairechannel",
+    "pleneauisland",
+    "portcharcot",
+    "petermannisland",
+    "wordiehouse",
+    "mikkelsenharbour",
+    "halfmoonisland",
+    "whalersbay",
+    "telefonbay",
+    "hannahpoint",
+    "barrientosisland",
+    "yankeeharbour",
+    "brownbluff"
+   ],
+   "firms": [
+    {
+     "line": "oceanwide",
+     "url": "https://oceanwide-expeditions.com/antarctica/cruises/hds30-27-antarctica-whale-watching-discovery-and-learning-voyage-diving-course"
+    },
+    {
+     "line": "hx",
+     "url": "https://www.travelhx.com/en-us/cruises/highlights-of-antarctica/"
+    },
+    {
+     "line": "quark",
+     "url": "https://www.quarkexpeditions.com/expeditions/antarctic-explorer-discovering-the-7th-continent"
+    },
+    {
+     "line": "lindblad",
+     "url": "https://www.expeditions.com/expeditions/journey-to-antarctica-the-white-continent"
+    },
+    {
+     "line": "seabourn",
+     "url": "https://www.seabourn.com/plan-a-cruise/seabourn-expedition-deployment-2027/antarctica"
+    },
+    {
+     "line": "ponant",
+     "url": "https://findelmundo.tur.ar/en/cruceros/cronograma",
+     "note": "只在烏斯懷亞官方船期表上查到，航程和價格要問這家公司。"
+    },
+    {
+     "line": "viking",
+     "url": "https://findelmundo.tur.ar/en/cruceros/cronograma",
+     "note": "只在烏斯懷亞官方船期表上查到，航程和價格要問這家公司。"
+    }
+   ],
+   "prices": [
+    {
+     "what": "Oceanwide 四人舷窗艙，10 晚，每人（2027 年 3 月 7 日出發）",
+     "from": 9200,
+     "cur": "USD",
+     "seen": "2026-12-27",
+     "url": "https://oceanwide-expeditions.com/antarctica/cruises/hds30-27-antarctica-whale-watching-discovery-and-learning-voyage-diving-course"
+    }
+   ],
+   "trip": [
+    "port_ushuaia",
+    "南極半島與南設得蘭群島（來回）"
+   ],
+   "sources": [
+    {
+     "title": "Antarctica - Discovery and learning voyage | HDS30-27 | Oceanwide Expeditions",
+     "url": "https://oceanwide-expeditions.com/antarctica/cruises/hds30-27-antarctica-whale-watching-discovery-and-learning-voyage-diving-course"
+    },
+    {
+     "title": "Travel to Antarctica | Expedition Cruises to Antarctica",
+     "url": "https://oceanwide-expeditions.com/antarctica/cruises"
+    },
+    {
+     "title": "Highlights of Antarctica Cruise 2026 2027 2028 2029 | HX Expeditions US",
+     "url": "https://www.travelhx.com/en-us/cruises/highlights-of-antarctica/"
+    },
+    {
+     "title": "Antarctic Explorer: Discovering the 7th Continent - Quark Expeditions",
+     "url": "https://www.quarkexpeditions.com/expeditions/antarctic-explorer-discovering-the-7th-continent"
+    },
+    {
+     "title": "Voyage to Antarctica | Expedition Cruises | Lindblad Expeditions",
+     "url": "https://www.expeditions.com/expeditions/journey-to-antarctica-the-white-continent"
+    },
+    {
+     "title": "New 2027-2028 Antarctica Expeditions | Seabourn",
+     "url": "https://www.seabourn.com/plan-a-cruise/seabourn-expedition-deployment-2027/antarctica"
+    },
+    {
+     "title": "Cruise Schedule | Fin del Mundo - Tierra del Fuego, Ushuaia, Antartida, Patagonia, Argentina",
+     "url": "https://findelmundo.tur.ar/en/cruceros/cronograma"
+    },
+    {
+     "title": "Tourism: frequently asked questions - Australian Antarctic Program",
+     "url": "https://www.antarctica.gov.au/about-antarctica/tourism/frequently-asked-questions/"
+    }
+   ],
+   "lines": [
+    [
+     [
+      -54.815,
+      -68.27
+     ],
+     [
+      -54.875,
+      -68.0
+     ],
+     [
+      -54.91,
+      -67.4
+     ],
+     [
+      -54.96,
+      -67.0
+     ],
+     [
+      -55.1,
+      -66.6
+     ],
+     [
+      -55.25,
+      -66.2
+     ],
+     [
+      -58.5,
+      -64.6
+     ],
+     [
+      -61.9,
+      -62.4
+     ],
+     [
+      -62.72,
+      -61.75
+     ],
+     [
+      -62.95,
+      -61.2
+     ],
+     [
+      -63.1,
+      -60.75
+     ],
+     [
+      -63.25,
+      -60.9
+     ],
+     [
+      -63.75,
+      -61.35
+     ],
+     [
+      -64.15,
+      -61.86
+     ],
+     [
+      -64.4,
+      -62.05
+     ],
+     [
+      -64.55,
+      -62.45
+     ],
+     [
+      -64.68,
+      -62.85
+     ],
+     [
+      -64.8,
+      -63.1
+     ],
+     [
+      -64.94,
+      -63.55
+     ],
+     [
+      -64.93,
+      -63.55
+     ],
+     [
+      -65.03,
+      -63.88
+     ],
+     [
+      -65.1,
+      -64.02
+     ],
+     [
+      -65.14,
+      -64.2
+     ],
+     [
+      -65.12,
+      -64.55
+     ],
+     [
+      -64.95,
+      -65.2
+     ],
+     [
+      -64.2,
+      -65.4
+     ],
+     [
+      -61.5,
+      -66.2
+     ],
+     [
+      -58.5,
+      -66.5
+     ],
+     [
+      -55.25,
+      -66.2
+     ],
+     [
+      -55.1,
+      -66.6
+     ],
+     [
+      -54.96,
+      -67.0
+     ],
+     [
+      -54.91,
+      -67.4
+     ],
+     [
+      -54.875,
+      -68.0
+     ],
+     [
+      -54.815,
+      -68.27
+     ]
+    ]
+   ],
+   "at": [
+    -60.3,
+    -63.4
+   ]
+  },
+  "circle": {
+   "kind": "ship",
+   "name": "越過南極圈",
+   "what": "比經典航線多走幾天，沿半島往南越過南緯 66 度 33 分，去看舊考察站小屋和更多海冰。能不能越過要看冰況，各公司都不保證。",
+   "from": [
+    {
+     "zh": "烏斯懷亞",
+     "en": "Ushuaia",
+     "i18n": {
+      "ko": "우수아이아",
+      "ja": "ウシュアイア",
+      "fr": "Ushuaïa",
+      "ar": "أوشوايا"
+     }
+    }
+   ],
+   "nights": [
+    12,
+    15
+   ],
+   "months": [
+    1,
+    2,
+    3,
+    11,
+    12
+   ],
+   "sites": [
+    "detailleisland",
+    "horseshoeisland",
+    "stoningtonisland",
+    "petermannisland",
+    "pleneauisland",
+    "lemairechannel",
+    "wordiehouse",
+    "nekoharbour",
+    "cuvervilleisland",
+    "paradiseharbour",
+    "whalersbay",
+    "hannahpoint"
+   ],
+   "firms": [
+    {
+     "line": "oceanwide",
+     "url": "https://oceanwide-expeditions.com/antarctica/cruises/otl29-27-antarctica-polar-circle-deep-south-discovery-voyage"
+    },
+    {
+     "line": "aurora",
+     "url": "https://www.aurora-expeditions.com/expedition/across-the-antarctic-circle"
+    },
+    {
+     "line": "quark",
+     "url": "https://www.quarkexpeditions.com/expeditions/antarctic-peninsula-crossing-the-circle"
+    },
+    {
+     "line": "hx",
+     "url": "https://www.travelhx.com/en-us/cruises/antarctic-circle-expedition/"
+    },
+    {
+     "line": "lindblad",
+     "url": "https://www.expeditions.com/expeditions/journey-to-antarctic-circle"
+    }
+   ],
+   "prices": [
+    {
+     "what": "Oceanwide 雙人舷窗艙，12 晚，每人（2027 年 3 月 6 日出發）",
+     "from": 13550,
+     "cur": "USD",
+     "seen": "2026-12-27",
+     "url": "https://oceanwide-expeditions.com/antarctica/cruises/otl29-27-antarctica-polar-circle-deep-south-discovery-voyage"
+    }
+   ],
+   "trip": [
+    "port_ushuaia",
+    "穿越南極圈（來回）"
+   ],
+   "sources": [
+    {
+     "title": "Antarctica - Polar Circle - Deep South Discovery voyage - Aurora Australis / Southern Lights | OTL29-27 | Oceanwide Expeditions",
+     "url": "https://oceanwide-expeditions.com/antarctica/cruises/otl29-27-antarctica-polar-circle-deep-south-discovery-voyage"
+    },
+    {
+     "title": "Travel to Antarctica | Expedition Cruises to Antarctica",
+     "url": "https://oceanwide-expeditions.com/antarctica/cruises"
+    },
+    {
+     "title": "Across The Antarctic Circle | Antarctic Circle Cruise - Aurora Expeditions",
+     "url": "https://www.aurora-expeditions.com/expedition/across-the-antarctic-circle"
+    },
+    {
+     "title": "Antarctic Peninsula: Crossing the Circle - Quark Expeditions",
+     "url": "https://www.quarkexpeditions.com/expeditions/antarctic-peninsula-crossing-the-circle"
+    },
+    {
+     "title": "Antarctic Circle Cruise 2026 2027 2028 2029 | HX Expeditions US",
+     "url": "https://www.travelhx.com/en-us/cruises/antarctic-circle-expedition/"
+    },
+    {
+     "title": "Quest for the Antarctic Circle | Lindblad Expeditions",
+     "url": "https://www.expeditions.com/expeditions/journey-to-antarctic-circle"
+    }
+   ],
+   "lines": [
+    [
+     [
+      -54.815,
+      -68.27
+     ],
+     [
+      -54.875,
+      -68.0
+     ],
+     [
+      -54.91,
+      -67.4
+     ],
+     [
+      -54.96,
+      -67.0
+     ],
+     [
+      -55.1,
+      -66.6
+     ],
+     [
+      -55.25,
+      -66.2
+     ],
+     [
+      -58.5,
+      -63.4
+     ],
+     [
+      -61.9,
+      -60.4
+     ],
+     [
+      -62.328,
+      -59.548
+     ],
+     [
+      -62.35,
+      -59.55
+     ],
+     [
+      -62.328,
+      -59.55
+     ],
+     [
+      -62.333,
+      -59.43
+     ],
+     [
+      -62.351,
+      -59.38
+     ],
+     [
+      -62.361,
+      -59.36
+     ],
+     [
+      -62.407,
+      -59.32
+     ],
+     [
+      -62.62,
+      -59.55
+     ],
+     [
+      -63.0,
+      -60.2
+     ],
+     [
+      -63.25,
+      -60.9
+     ],
+     [
+      -63.75,
+      -61.35
+     ],
+     [
+      -64.15,
+      -61.86
+     ],
+     [
+      -64.4,
+      -62.05
+     ],
+     [
+      -64.55,
+      -62.45
+     ],
+     [
+      -64.68,
+      -62.85
+     ],
+     [
+      -64.8,
+      -63.1
+     ],
+     [
+      -64.94,
+      -63.55
+     ],
+     [
+      -64.93,
+      -63.55
+     ],
+     [
+      -65.03,
+      -63.88
+     ],
+     [
+      -65.1,
+      -64.02
+     ],
+     [
+      -65.14,
+      -64.2
+     ],
+     [
+      -65.3,
+      -64.9
+     ],
+     [
+      -65.75,
+      -65.75
+     ],
+     [
+      -65.863,
+      -65.812
+     ],
+     [
+      -65.93,
+      -65.887
+     ],
+     [
+      -66.15,
+      -66.55
+     ],
+     [
+      -66.302,
+      -66.68
+     ],
+     [
+      -66.45,
+      -67.0
+     ],
+     [
+      -66.72,
+      -67.15
+     ],
+     [
+      -66.85,
+      -66.95
+     ],
+     [
+      -66.7,
+      -67.35
+     ],
+     [
+      -66.45,
+      -67.9
+     ],
+     [
+      -65.6,
+      -68.3
+     ],
+     [
+      -62,
+      -68.2
+     ],
+     [
+      -58.5,
+      -67.6
+     ],
+     [
+      -55.25,
+      -66.2
+     ],
+     [
+      -55.1,
+      -66.6
+     ],
+     [
+      -54.96,
+      -67.0
+     ],
+     [
+      -54.91,
+      -67.4
+     ],
+     [
+      -54.875,
+      -68.0
+     ],
+     [
+      -54.815,
+      -68.27
+     ]
+    ]
+   ],
+   "at": [
+    -64.0,
+    -68.3
+   ]
+  },
+  "southgeorgia": {
+   "kind": "ship",
+   "name": "福克蘭（馬爾維納斯）、南喬治亞與南極",
+   "what": "時間最長、野生動物最多樣的走法：先到福克蘭群島（馬爾維納斯群島），再到南喬治亞島看國王企鵝和沙克爾頓的墓，最後到南極半島。有些航次順序相反。",
+   "from": [
+    {
+     "zh": "烏斯懷亞",
+     "en": "Ushuaia",
+     "i18n": {
+      "ko": "우수아이아",
+      "ja": "ウシュアイア",
+      "fr": "Ushuaïa",
+      "ar": "أوشوايا"
+     }
+    }
+   ],
+   "nights": [
+    18,
+    22
+   ],
+   "months": [
+    1,
+    2,
+    10,
+    11,
+    12
+   ],
+   "sites": [
+    "stanley",
+    "salisburyplain",
+    "grytviken",
+    "standrewsbay",
+    "shinglecove",
+    "pointwild",
+    "pauletisland",
+    "brownbluff",
+    "devilisland",
+    "snowhillhut",
+    "halfmoonisland",
+    "whalersbay"
+   ],
+   "firms": [
+    {
+     "line": "oceanwide",
+     "url": "https://oceanwide-expeditions.com/antarctica/cruises/hds27-28-falkland-islands-south-georgia-antarctica"
+    },
+    {
+     "line": "lindblad",
+     "url": "https://www.expeditions.com/expeditions/antarctica-south-georgia-and-the-falklands"
+    },
+    {
+     "line": "quark",
+     "url": "https://www.quarkexpeditions.com/expeditions/penguins-of-the-far-south-falklands-south-georgia-and-antarctica"
+    },
+    {
+     "line": "aurora",
+     "url": "https://www.aurora-expeditions.com/expedition/antarctica-complete"
+    },
+    {
+     "line": "seabourn",
+     "url": "https://www.seabourn.com/plan-a-cruise/seabourn-expedition-deployment-2027/antarctica"
+    }
+   ],
+   "prices": [
+    {
+     "what": "Oceanwide 四人舷窗艙，18 晚，每人（2028 年 1 月 18 日出發）",
+     "from": 18200,
+     "cur": "USD",
+     "seen": "2026-12-27",
+     "url": "https://oceanwide-expeditions.com/antarctica/cruises/hds27-28-falkland-islands-south-georgia-antarctica"
+    }
+   ],
+   "trip": [
+    "port_ushuaia",
+    "福克蘭群島（馬爾維納斯群島）、南喬治亞島與南極半島（來回）"
+   ],
+   "sources": [
+    {
+     "title": "Falkland Islands - South Georgia - Antarctica | HDS27-28 | Oceanwide Expeditions",
+     "url": "https://oceanwide-expeditions.com/antarctica/cruises/hds27-28-falkland-islands-south-georgia-antarctica"
+    },
+    {
+     "title": "Travel to Antarctica | Expedition Cruises to Antarctica",
+     "url": "https://oceanwide-expeditions.com/antarctica/cruises"
+    },
+    {
+     "title": "Antarctica, South Georgia, and the Falklands | Lindblad Expeditions",
+     "url": "https://www.expeditions.com/expeditions/antarctica-south-georgia-and-the-falklands"
+    },
+    {
+     "title": "Penguins of the Far South: Falklands, South Georgia and Antarctica - Quark Expeditions",
+     "url": "https://www.quarkexpeditions.com/expeditions/penguins-of-the-far-south-falklands-south-georgia-and-antarctica"
+    },
+    {
+     "title": "Antarctica Complete | Award Winning Cruise to Antarctica - Aurora Expeditions",
+     "url": "https://www.aurora-expeditions.com/expedition/antarctica-complete"
+    },
+    {
+     "title": "New 2027-2028 Antarctica Expeditions | Seabourn",
+     "url": "https://www.seabourn.com/plan-a-cruise/seabourn-expedition-deployment-2027/antarctica"
+    }
+   ],
+   "lines": [
+    [
+     [
+      -54.815,
+      -68.27
+     ],
+     [
+      -54.875,
+      -68.0
+     ],
+     [
+      -54.91,
+      -67.4
+     ],
+     [
+      -54.96,
+      -67.0
+     ],
+     [
+      -55.1,
+      -66.6
+     ],
+     [
+      -55.25,
+      -66.2
+     ],
+     [
+      -55.1,
+      -64.5
+     ],
+     [
+      -54.744,
+      -63.78
+     ],
+     [
+      -53.6,
+      -62.6
+     ],
+     [
+      -51.6,
+      -61.6
+     ],
+     [
+      -51.15,
+      -60.7
+     ],
+     [
+      -51.05,
+      -59.2
+     ],
+     [
+      -51.3,
+      -57.7
+     ],
+     [
+      -51.69,
+      -57.55
+     ],
+     [
+      -52.6,
+      -52.5
+     ],
+     [
+      -53.75,
+      -40.5
+     ],
+     [
+      -53.95,
+      -37.6
+     ],
+     [
+      -54.02,
+      -37.0
+     ],
+     [
+      -54.12,
+      -36.4
+     ],
+     [
+      -54.42,
+      -35.95
+     ],
+     [
+      -54.75,
+      -35.6
+     ],
+     [
+      -55.1,
+      -35.5
+     ],
+     [
+      -57.5,
+      -39.5
+     ],
+     [
+      -60.45,
+      -45.6
+     ],
+     [
+      -60.95,
+      -54.5
+     ],
+     [
+      -62.3,
+      -55.4
+     ],
+     [
+      -63.15,
+      -56.1
+     ],
+     [
+      -63.334,
+      -56.753
+     ],
+     [
+      -63.42,
+      -56.75
+     ],
+     [
+      -63.21,
+      -57.155
+     ],
+     [
+      -63.22,
+      -57.6
+     ],
+     [
+      -62.95,
+      -59.2
+     ],
+     [
+      -62.68,
+      -59.7
+     ],
+     [
+      -62.402,
+      -59.32
+     ],
+     [
+      -62.356,
+      -59.37
+     ],
+     [
+      -62.3,
+      -59.6
+     ],
+     [
+      -61.6,
+      -60.6
+     ],
+     [
+      -58.5,
+      -62.3
+     ],
+     [
+      -55.25,
+      -66.2
+     ],
+     [
+      -55.1,
+      -66.6
+     ],
+     [
+      -54.96,
+      -67.0
+     ],
+     [
+      -54.91,
+      -67.4
+     ],
+     [
+      -54.875,
+      -68.0
+     ],
+     [
+      -54.815,
+      -68.27
+     ]
+    ]
+   ],
+   "at": [
+    -53.1,
+    -46.5
+   ]
+  },
+  "sailpast": {
+   "kind": "ship",
+   "name": "大船看南極，不登陸",
+   "what": "從布宜諾斯艾利斯出發的大型郵輪，繞進南極半島幾天再回南美洲。載客超過 500 人的船不讓旅客登陸，只能從甲板上看冰山和冰川。",
+   "from": [
+    {
+     "zh": "布宜諾斯艾利斯",
+     "en": "Buenos Aires",
+     "i18n": {
+      "ko": "부에노스아이레스",
+      "ja": "ブエノスアイレス",
+      "ar": "بوينس آيرس"
+     }
+    }
+   ],
+   "nights": [
+    17,
+    22
+   ],
+   "months": [
+    1,
+    11,
+    12
+   ],
+   "sites": [
+    "lemairechannel"
+   ],
+   "firms": [
+    {
+     "line": "princess",
+     "url": "https://www.princess.com/content/dam/princess/destination/pdfs/2027-28-South-America-Reference-Flyer.pdf",
+     "note": "Majestic Princess 號 2027 年 12 月到 2028 年 1 月有三班，17 晚。"
+    },
+    {
+     "line": "hal",
+     "url": "https://www.hollandamerica.com/en/us/news/2026/November/news-11-24-2026-south-america-antarctica",
+     "note": "Zuiderdam 號 2028 年 11 月起，17 或 22 晚；公司沒寫登不登陸，我們依船的大小判斷不登陸。"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Princess Cruises: 2027-28 South America Reference Flyer (PDF)",
+     "url": "https://www.princess.com/content/dam/princess/destination/pdfs/2027-28-South-America-Reference-Flyer.pdf"
+    },
+    {
+     "title": "Holland America Line's 2027–2028 South America & Antarctica Season Showcases Longer, Immersive Voyages",
+     "url": "https://www.hollandamerica.com/en/eu/news/2026/February/news-02242026-2728-south-america"
+    },
+    {
+     "title": "New Roundtrip Buenos Aires Voyage Highlights Holland America's 2028-2029 South America and Antarctica Season",
+     "url": "https://www.hollandamerica.com/en/us/news/2026/November/news-11-24-2026-south-america-antarctica"
+    },
+    {
+     "title": "FAQs | IAATO",
+     "url": "https://iaato.org/faqs"
+    }
+   ],
+   "lines": [
+    [
+     [
+      -34.7,
+      -57.6
+     ],
+     [
+      -35.6,
+      -54.6
+     ],
+     [
+      -43,
+      -55.8
+     ],
+     [
+      -51.69,
+      -57.4
+     ],
+     [
+      -57,
+      -55.4
+     ],
+     [
+      -60.95,
+      -54.7
+     ],
+     [
+      -61.18,
+      -54.629
+     ],
+     [
+      -62.3,
+      -55.3
+     ],
+     [
+      -63.15,
+      -56.1
+     ],
+     [
+      -63.334,
+      -56.753
+     ],
+     [
+      -63.42,
+      -56.75
+     ],
+     [
+      -63.21,
+      -57.155
+     ],
+     [
+      -63.22,
+      -57.6
+     ],
+     [
+      -62.95,
+      -59.2
+     ],
+     [
+      -63.25,
+      -60.9
+     ],
+     [
+      -63.75,
+      -61.35
+     ],
+     [
+      -64.15,
+      -61.86
+     ],
+     [
+      -64.4,
+      -62.05
+     ],
+     [
+      -64.55,
+      -62.45
+     ],
+     [
+      -64.68,
+      -62.85
+     ],
+     [
+      -64.8,
+      -63.1
+     ],
+     [
+      -64.941,
+      -63.57
+     ],
+     [
+      -64.919,
+      -63.62
+     ],
+     [
+      -64.83,
+      -63.6
+     ],
+     [
+      -64.875,
+      -63.743
+     ],
+     [
+      -64.75,
+      -64.6
+     ],
+     [
+      -63.2,
+      -65.2
+     ],
+     [
+      -60,
+      -66.8
+     ],
+     [
+      -56.2,
+      -67.1
+     ],
+     [
+      -55.5,
+      -65.4
+     ],
+     [
+      -54.9,
+      -63.4
+     ],
+     [
+      -50,
+      -61.5
+     ],
+     [
+      -42,
+      -57.6
+     ],
+     [
+      -35.9,
+      -55.2
+     ],
+     [
+      -34.8,
+      -57.4
+     ]
+    ]
+   ],
+   "at": [
+    -46.5,
+    -56.6
+   ]
+  },
+  "flycruise": {
+   "kind": "both",
+   "name": "搭飛機越過德雷克海峽，再換船",
+   "what": "從智利蓬塔阿雷納斯搭約兩小時的包機到喬治王島，再換小型探險船遊南極半島，不必坐船過德雷克海峽。另有單程飛、單程坐船的短行程。班機要看天氣，可能延後。",
+   "from": [
+    {
+     "zh": "蓬塔阿雷納斯",
+     "en": "Punta Arenas",
+     "i18n": {
+      "ko": "푼타아레나스",
+      "ja": "プンタ・アレーナス",
+      "ar": "بونتا أريناس"
+     }
+    }
+   ],
+   "nights": [
+    5,
+    7
+   ],
+   "months": [
+    1,
+    2,
+    3,
+    11,
+    12
+   ],
+   "sites": [
+    "fildespeninsula",
+    "halfmoonisland",
+    "whalersbay",
+    "brownbluff",
+    "cuvervilleisland",
+    "nekoharbour",
+    "paradiseharbour",
+    "portlockroy",
+    "lemairechannel",
+    "petermannisland"
+   ],
+   "firms": [
+    {
+     "name": "Antarctica21",
+     "url": "https://www.antarctica21.com/our-expeditions/classic-antarctica-air-cruise"
+    }
+   ],
+   "prices": [
+    {
+     "what": "Antarctica21 單程飛、單程坐船，5 晚，每人（2027–28 整季最低）",
+     "from": 5995,
+     "cur": "USD",
+     "seen": "2026-12-27",
+     "url": "https://www.antarctica21.com/journal/introducing-our-2027-28-antarctic-air-cruises"
+    },
+    {
+     "what": "Antarctica21 來回都飛，7 晚，每人（2027–28 整季最低）",
+     "from": 15995,
+     "cur": "USD",
+     "seen": "2026-12-27",
+     "url": "https://www.antarctica21.com/journal/introducing-our-2027-28-antarctic-air-cruises"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Antarctica Air-Cruise | Flights to Antarctica - Antarctica Cruise",
+     "url": "https://www.antarctica21.com/our-expeditions/classic-antarctica-air-cruise"
+    },
+    {
+     "title": "Introducing Our 2027-28 Antarctic Air-Cruises | A21",
+     "url": "https://www.antarctica21.com/journal/introducing-our-2027-28-antarctic-air-cruises"
+    },
+    {
+     "title": "Affordable Antarctica Cruise - Antarctica Express Air-Cruise - Antarctica21",
+     "url": "https://www.antarctica21.com/our-expeditions/antarctica-express-air-cruise"
+    }
+   ],
+   "lines": [
+    [
+     [
+      -53.004,
+      -70.847
+     ],
+     [
+      -55.6,
+      -67.3
+     ],
+     [
+      -58.8,
+      -63.0
+     ],
+     [
+      -62.19,
+      -58.98
+     ]
+    ],
+    [
+     [
+      -62.22,
+      -58.85
+     ],
+     [
+      -62.33,
+      -58.83
+     ],
+     [
+      -62.45,
+      -59.1
+     ],
+     [
+      -62.9,
+      -59.8
+     ],
+     [
+      -63.25,
+      -60.9
+     ],
+     [
+      -63.75,
+      -61.35
+     ],
+     [
+      -64.15,
+      -61.86
+     ],
+     [
+      -64.4,
+      -62.05
+     ],
+     [
+      -64.55,
+      -62.45
+     ],
+     [
+      -64.68,
+      -62.85
+     ],
+     [
+      -64.8,
+      -63.1
+     ],
+     [
+      -64.94,
+      -63.55
+     ],
+     [
+      -64.93,
+      -63.55
+     ],
+     [
+      -65.03,
+      -63.88
+     ],
+     [
+      -65.1,
+      -64.02
+     ],
+     [
+      -65.14,
+      -64.2
+     ]
+    ]
+   ],
+   "at": [
+    -57.3,
+    -65.1
+   ]
+  },
+  "kinggeorge": {
+   "kind": "fly",
+   "name": "喬治王島一日飛行",
+   "what": "從蓬塔阿雷納斯飛到喬治王島，步行參觀最多約 5 小時，當天飛回。套裝行程含蓬塔阿雷納斯 4 晚住宿，好等到適合飛的天氣。官網沒寫開航月份，價格也讀不到，要直接問。",
+   "from": [
+    {
+     "zh": "蓬塔阿雷納斯",
+     "en": "Punta Arenas",
+     "i18n": {
+      "ko": "푼타아레나스",
+      "ja": "プンタ・アレーナス",
+      "ar": "بونتا أريناس"
+     }
+    }
+   ],
+   "nights": [
+    4,
+    4
+   ],
+   "sites": [
+    "fildespeninsula"
+   ],
+   "firms": [
+    {
+     "name": "DAP",
+     "url": "https://dapairline.com/en/antarctic-adventure/"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Antarctic Adventure - DAP Airlines",
+     "url": "https://dapairline.com/en/antarctic-adventure/"
+    },
+    {
+     "title": "Antarctica Full Day Program Details (DAP, PDF)",
+     "url": "https://dapairline.com/wp-content/uploads/2026/02/FULL-DAY-DESCRIPTION-BILINGUE.pdf"
+    }
+   ],
+   "lines": [
+    [
+     [
+      -53.004,
+      -70.847
+     ],
+     [
+      -56.3,
+      -68.6
+     ],
+     [
+      -59.6,
+      -64.6
+     ],
+     [
+      -62.19,
+      -58.98
+     ]
+    ]
+   ],
+   "at": [
+    -55.2,
+    -69.4
+   ]
+  },
+  "southpole": {
+   "kind": "fly",
+   "name": "飛進內陸，到南極點",
+   "what": "從蓬塔阿雷納斯飛到聯合冰川的藍冰跑道，住帳篷營地，等天氣允許再換滑橇飛機到南極點；登文森山的人也從這裡出發。",
+   "from": [
+    {
+     "zh": "蓬塔阿雷納斯",
+     "en": "Punta Arenas",
+     "i18n": {
+      "ko": "푼타아레나스",
+      "ja": "プンタ・アレーナス",
+      "ar": "بونتا أريناس"
+     }
+    }
+   ],
+   "days": [
+    6,
+    7
+   ],
+   "months": [
+    1,
+    12
+   ],
+   "sites": [
+    "unionglacier",
+    "southpole",
+    "vinson"
+   ],
+   "firms": [
+    {
+     "name": "Antarctic Logistics & Expeditions (ALE)",
+     "url": "https://antarctic-logistics.com/trip/south-pole-flights/"
+    }
+   ],
+   "prices": [
+    {
+     "what": "ALE 南極點飛行，每人（2027 年 12 月起；2026–27 季已滿）",
+     "from": 68000,
+     "cur": "USD",
+     "seen": "2026-12-27",
+     "url": "https://antarctic-logistics.com/trip/south-pole-flights/"
+    }
+   ],
+   "sources": [
+    {
+     "title": "South Pole Flights - Antarctic Logistics & Expeditions",
+     "url": "https://antarctic-logistics.com/trip/south-pole-flights/"
+    },
+    {
+     "title": "Union Glacier Experiences | Itineraries & Pricing",
+     "url": "https://antarctic-logistics.com/destination/union-glacier/"
+    },
+    {
+     "title": "Camp Services - Antarctic Logistics & Expeditions",
+     "url": "https://antarctic-logistics.com/services/camp-services/"
+    }
+   ],
+   "lines": [
+    [
+     [
+      -53.004,
+      -70.847
+     ],
+     [
+      -60,
+      -72.5
+     ],
+     [
+      -67,
+      -75.5
+     ],
+     [
+      -74,
+      -79
+     ],
+     [
+      -79.767,
+      -82.867
+     ],
+     [
+      -85.0,
+      -84
+     ]
+    ]
+   ],
+   "at": [
+    -72,
+    -78
+   ]
+  },
+  "rosssea": {
+   "kind": "ship",
+   "name": "從紐西蘭去羅斯海",
+   "what": "從紐西蘭南端坐船往返，共 28 天，沿途看亞南極群島、羅斯冰架，以及史考特和沙克爾頓留下的木屋。離南極半島很遠，去的船很少，能不能登陸全看冰況。",
+   "from": [
+    {
+     "zh": "布拉夫港（紐西蘭）",
+     "en": "Bluff (New Zealand)",
+     "i18n": {
+      "ko": "블러프(뉴질랜드)",
+      "ja": "ブラフ（ニュージーランド）",
+      "fr": "Bluff (Nouvelle-Zélande)",
+      "es": "Bluff (Nueva Zelanda)",
+      "pt": "Bluff (Nova Zelândia)",
+      "ar": "بلاف (نيوزيلندا)"
+     }
+    }
+   ],
+   "nights": [
+    27,
+    27
+   ],
+   "months": [
+    1,
+    2
+   ],
+   "sites": [
+    "capeadare",
+    "capeevans",
+    "caperoyds",
+    "hutpoint",
+    "taylorvalley"
+   ],
+   "firms": [
+    {
+     "name": "Heritage Expeditions",
+     "url": "https://www.heritage-expeditions.com/destinations/antarctica-travel/ross-sea-antarctica-cruise/"
+    },
+    {
+     "line": "aurora",
+     "url": "https://www.aurora-expeditions.com/expedition/epic-antarctica-crossing-the-7th-continent",
+     "note": "從紐西蘭但尼丁經羅斯海到烏斯懷亞，33 晚；官網只列 2027 年 1 月 7 日一班，之後的日期還沒公布。"
+    }
+   ],
+   "prices": [
+    {
+     "what": "Heritage 主甲板三人艙，28 天，每人（2028 年 1 月 5 日出發）",
+     "from": 34750,
+     "cur": "USD",
+     "seen": "2026-12-27",
+     "url": "https://www.heritage-expeditions.com/destinations/antarctica-travel/ross-sea-antarctica-cruise/"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Ross Sea Antarctica Cruise from New Zealand",
+     "url": "https://www.heritage-expeditions.com/destinations/antarctica-travel/ross-sea-antarctica-cruise/"
+    },
+    {
+     "title": "Epic Antarctica Voyage | Antarctica Expedition - Aurora Expeditions",
+     "url": "https://www.aurora-expeditions.com/expedition/epic-antarctica-crossing-the-7th-continent"
+    }
+   ],
+   "lines": [
+    [
+     [
+      -46.59,
+      168.33
+     ],
+     [
+      -47.114,
+      168.266
+     ],
+     [
+      -48.0,
+      166.7
+     ],
+     [
+      -50.4,
+      166.45
+     ],
+     [
+      -50.59,
+      165.94
+     ],
+     [
+      -54.5,
+      159.1
+     ],
+     [
+      -60,
+      163.5
+     ],
+     [
+      -66,
+      170.5
+     ],
+     [
+      -70.9,
+      171.6
+     ],
+     [
+      -72.4,
+      171.6
+     ],
+     [
+      -76.0,
+      170.0
+     ],
+     [
+      -77.24,
+      165.8
+     ],
+     [
+      -77.35,
+      165.6
+     ],
+     [
+      -77.135,
+      166.76
+     ],
+     [
+      -77.35,
+      169.5
+     ],
+     [
+      -77.6,
+      175
+     ],
+     [
+      -75,
+      179
+     ],
+     [
+      -68,
+      176
+     ],
+     [
+      -60,
+      171.8
+     ],
+     [
+      -52.7,
+      169.5
+     ],
+     [
+      -48.5,
+      168.9
+     ],
+     [
+      -46.65,
+      168.4
+     ]
+    ]
+   ],
+   "at": [
+    -63,
+    167
+   ]
+  },
+  "overflight": {
+   "kind": "over",
+   "name": "從澳洲飛越南極，不降落",
+   "what": "從澳洲搭包機到南極上空盤旋約 3 到 4 小時再飛回，全程 12.5 到 14 小時，不降落。最便宜的座位不靠窗。",
+   "from": [
+    {
+     "zh": "雪梨",
+     "en": "Sydney",
+     "i18n": {
+      "ko": "시드니",
+      "ja": "シドニー",
+      "es": "Sídney",
+      "ar": "سيدني"
+     }
+    },
+    {
+     "zh": "墨爾本",
+     "en": "Melbourne",
+     "i18n": {
+      "ko": "멜버른",
+      "ja": "メルボルン",
+      "ar": "ملبورن"
+     }
+    },
+    {
+     "zh": "布里斯本",
+     "en": "Brisbane",
+     "i18n": {
+      "ko": "브리즈번",
+      "ja": "ブリスベン",
+      "ar": "بريسبان"
+     }
+    },
+    {
+     "zh": "伯斯",
+     "en": "Perth",
+     "i18n": {
+      "ko": "퍼스",
+      "ja": "パース",
+      "ar": "بيرث"
+     }
+    }
+   ],
+   "hours": [
+    12.5,
+    14
+   ],
+   "months": [
+    1,
+    2,
+    11,
+    12
+   ],
+   "sites": [],
+   "firms": [
+    {
+     "name": "Antarctica Flights",
+     "url": "https://www.antarcticaflights.com/en-au/flights-to-antarctica/sydney"
+    }
+   ],
+   "prices": [
+    {
+     "what": "經濟艙，不靠窗，每人（官網只寫 $，這裡當成澳幣）",
+     "from": 1399,
+     "cur": "AUD",
+     "seen": "2026-12-27",
+     "url": "https://www.antarcticaflights.com/en-au/flights-to-antarctica/sydney"
+    }
+   ],
+   "sources": [
+    {
+     "title": "What to Expect - Antarctica Flights",
+     "url": "https://www.antarcticaflights.com/en-au/what-to-expect"
+    },
+    {
+     "title": "FAQ - Antarctica Flights",
+     "url": "https://www.antarcticaflights.com/en-au/faq"
+    },
+    {
+     "title": "Antarctica Flights from Sydney - Antarctica Flights",
+     "url": "https://www.antarcticaflights.com/en-au/flights-to-antarctica/sydney"
+    },
+    {
+     "title": "Antarctica Flights from Melbourne - Antarctica Flights",
+     "url": "https://www.antarcticaflights.com/en-au/flights-to-antarctica/melbourne"
+    },
+    {
+     "title": "Antarctica Flights from Brisbane - Antarctica Flights",
+     "url": "https://www.antarcticaflights.com/en-au/flights-to-antarctica/brisbane"
+    },
+    {
+     "title": "Antarctica Flights from Perth - Antarctica Flights",
+     "url": "https://www.antarcticaflights.com/en-au/flights-to-antarctica/perth"
+    },
+    {
+     "title": "Antarctica Flight from Melbourne on New Year's Eve - Antarctica Flights",
+     "url": "https://www.antarcticaflights.com/en-au/flights-to-antarctica/melbourne-new-years-eve"
+    },
+    {
+     "title": "Antarctica Flight from Perth on New Year's Eve - Antarctica Flights",
+     "url": "https://www.antarcticaflights.com/en-au/flights-to-antarctica/perth-new-years-eve"
+    }
+   ],
+   "lines": [
+    [
+     [
+      -33.95,
+      151.18
+     ],
+     [
+      -50,
+      148.5
+     ],
+     [
+      -67.0,
+      142.7
+     ]
+    ],
+    [
+     [
+      -37.67,
+      144.83
+     ],
+     [
+      -52,
+      144.2
+     ],
+     [
+      -67.0,
+      142.0
+     ]
+    ],
+    [
+     [
+      -27.39,
+      153.12
+     ],
+     [
+      -48,
+      152
+     ],
+     [
+      -67.0,
+      143.4
+     ]
+    ],
+    [
+     [
+      -31.94,
+      115.97
+     ],
+     [
+      -50,
+      113.5
+     ],
+     [
+      -66.3,
+      110.5
+     ]
+    ]
+   ],
+   "at": [
+    -58.5,
+    143.6
+   ]
+  }
+ },
+ "rules": [
+  {
+   "key": "permit",
+   "list": [
+    {
+     "zh": "去南極的所有活動都要先做環境影響評估，並取得主管機關同意。跟團時通常由業者辦理，出發前請向業者確認。",
+     "url": "https://documents.ats.aq/recatt/att805_e.pdf",
+     "title": "General Guidelines for Visitors to the Antarctic, Annex to Resolution 4 (2025) - Antarctic Treaty Secretariat"
+    },
+    {
+     "zh": "中國大陸：《南極活動與環境保護法》2027 年 1 月 1 日起施行，中國公民，以及在中國境內組織或出發的行程，都要取得許可；未經許可去旅遊，罰人民幣 10 萬至 50 萬元，情節嚴重最高 100 萬元。",
+     "url": "https://www.news.cn/politics/20261106/7972b2cb24704fe393e104fe42135a8b/c.html",
+     "title": "受权发布丨中华人民共和国南极活动与环境保护法-新华网"
+    },
+    {
+     "zh": "台灣：沒有查到官方的申請規定，訂位前先問旅行社或船公司。"
+    },
+    {
+     "zh": "日本：參加外國業者的南極行程，旅客本人要事先向環境大臣提出「届出」，不登陸也要。",
+     "url": "https://www.env.go.jp/nature/nankyoku/tetsudzuki.html",
+     "title": "南極地域への渡航に関する手続き | 環境省"
+    },
+    {
+     "zh": "日本：參加日本業者的行程時，由業者申請確認，主辦人會發給旅客「行為者証」。",
+     "url": "https://www.env.go.jp/nature/nankyoku/tetsudzuki.html",
+     "title": "南極地域への渡航に関する手続き | 環境省"
+    },
+    {
+     "zh": "韓國：國民到南極（包括觀光）要在出發 50 天前申請，事先取得外交部長官許可。",
+     "url": "https://eng.kopri.re.kr/kopri/html/infra/030502.html",
+     "title": "남극활동 허가 신청 - 극지연구소"
+    },
+    {
+     "zh": "美國：由在美國營運的業者在出發至少 3 個月前向國務院通報，並向環保署送交環境評估。",
+     "url": "https://www.epa.gov/international-cooperation/receipt-environmental-impact-assessments-eias-regarding-nongovernmental",
+     "title": "Receipt of Environmental Impact Assessments (EIAs) Regarding Nongovernmental Activities in Antarctica | US EPA"
+    },
+    {
+     "zh": "英國：在英國組織或從英國出發的行程，以及英國籍船舶、航空器，須向外交部申請許可。",
+     "url": "https://www.gov.uk/guidance/visits-to-antarctica-how-to-apply-for-a-permit",
+     "title": "Visiting Antarctica - GOV.UK"
+    },
+    {
+     "zh": "英國：參團旅客通常不必自己申請，但出發前要向業者確認。",
+     "url": "https://www.gov.uk/guidance/visits-to-antarctica-how-to-apply-for-a-permit",
+     "title": "Visiting Antarctica - GOV.UK"
+    },
+    {
+     "zh": "加拿大：加拿大旅客到南極都需要許可，通常由旅遊業者代辦，出發前請確認。",
+     "url": "https://travel.gc.ca/destinations/antarctica",
+     "title": "Antarctica travel advice - Travel.gc.ca"
+    },
+    {
+     "zh": "澳洲：澳洲公民或機構籌辦的旅遊與非政府行程，出發前必須取得環境授權。",
+     "url": "https://www.antarctica.gov.au/about-antarctica/environment/environmental-impact-assessment-approvals-and-permits/tourism-and-non-government-expeditions/",
+     "title": "Tourism and non-government expeditions - Australian Antarctic Program"
+    },
+    {
+     "zh": "德國：搭郵輪的旅客不必自己申請；自行安排行程的人要自己申請。",
+     "url": "https://www.umweltbundesamt.de/en/topics/sustainability-strategies-international/antarctic/travellers-to-the-antarctic",
+     "title": "Travellers to the Antarctic | Umweltbundesamt"
+    },
+    {
+     "zh": "法國：參團前要確認業者持有主管機關核發的許可；自助旅客須在出發前自行取得許可。",
+     "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/antarctique/conseils-aux-voyageurs-entree-sejour",
+     "title": "Antarctique - Entrée / séjour | France Diplomatie"
+    },
+    {
+     "zh": "到南極本身不需要簽證，但出發和轉機的國家可能需要。",
+     "url": "https://iaato.org/faqs",
+     "title": "FAQs | IAATO"
+    }
+   ]
+  },
+  {
+   "key": "season",
+   "list": [
+    {
+     "zh": "船的季節大約是 10 月到隔年 4 月，約 98% 的旅遊航程去南極半島。",
+     "url": "https://www.ats.aq/e/tourism.html",
+     "title": "Tourism and non Governmental Activities | Antarctic Treaty"
+    },
+    {
+     "zh": "登陸不保證成行。冰況、海況或天氣不佳時，會取消、改期或改到其他地點。",
+     "url": "https://documents.ats.aq/EIES/EIA/02323enLindblad%20IEE_1_2021_2022.pdf",
+     "title": "Lindblad Expeditions Initial Environmental Evaluation, November 2021-March 2026 (filed in the Antarctic Treaty Secretariat's EIA database)"
+    },
+    {
+     "zh": "是否登陸由探險隊長和船長當場決定，包括決定不登陸。",
+     "url": "https://documents.ats.aq/EIES/EIA/02323enLindblad%20IEE_1_2021_2022.pdf",
+     "title": "Lindblad Expeditions Initial Environmental Evaluation, November 2021-March 2026 (filed in the Antarctic Treaty Secretariat's EIA database)"
+    },
+    {
+     "zh": "從南美洲搭船橫渡德雷克海峽，約需 1.5 到 2 天。",
+     "url": "https://www.antarctica.gov.au/about-antarctica/tourism/frequently-asked-questions/",
+     "title": "Tourism: frequently asked questions - Australian Antarctic Program"
+    },
+    {
+     "zh": "德雷克海峽風浪很大。美國國家海洋暨大氣總署的研究隊說，只有少數人完全不受影響。",
+     "url": "https://www.fisheries.noaa.gov/west-coast/science-data/situation-report-3-cape-shirreff-rebuild",
+     "title": "Situation Report #3 - Cape Shirreff Rebuild | NOAA Fisheries"
+    },
+    {
+     "zh": "容易暈船的人，出發前先問醫生；非處方暈船藥通常有效，也要多補充水分。",
+     "url": "https://www.usap.gov/USAPgov/travelAndDeployment/documents/ParticipantGuide-Chapter5.pdf",
+     "title": "USAP Participant Guide, Chapter 5: Travel Guidelines"
+    }
+   ]
+  },
+  {
+   "key": "ashore",
+   "list": [
+    {
+     "zh": "在陸地上與野生動物至少保持 5 公尺，很多情況要更遠。動物有反應時，停下或慢慢退開。",
+     "url": "https://documents.ats.aq/recatt/att805_e.pdf",
+     "title": "General Guidelines for Visitors to the Antarctic, Annex to Resolution 4 (2025) - Antarctic Treaty Secretariat"
+    },
+    {
+     "zh": "毛皮海獅（海狗）等具危險性或地域性的動物，盡可能保持 15 至 25 公尺。",
+     "url": "https://documents.ats.aq/recatt/att805_e.pdf",
+     "title": "General Guidelines for Visitors to the Antarctic, Annex to Resolution 4 (2025) - Antarctic Treaty Secretariat"
+    },
+    {
+     "zh": "動物優先通行，不要擋住牠們往返海邊或巢區的路，也不要餵食。",
+     "url": "https://documents.ats.aq/recatt/att805_e.pdf",
+     "title": "General Guidelines for Visitors to the Antarctic, Annex to Resolution 4 (2025) - Antarctic Treaty Secretariat"
+    },
+    {
+     "zh": "同一艘船同時上岸的旅客最多 100 人，部分地點更少。",
+     "url": "https://documents.ats.aq/recatt/att805_e.pdf",
+     "title": "General Guidelines for Visitors to the Antarctic, Annex to Resolution 4 (2025) - Antarctic Treaty Secretariat"
+    },
+    {
+     "zh": "載客超過 500 人的船不得在南極登陸，只能海上巡遊。",
+     "url": "https://documents.ats.aq/recatt/att805_e.pdf",
+     "title": "General Guidelines for Visitors to the Antarctic, Annex to Resolution 4 (2025) - Antarctic Treaty Secretariat"
+    },
+    {
+     "zh": "出發前把靴子、衣物、背包、腳架和登山杖徹底清潔，注意鞋底、魔鬼氈和口袋裡的泥土與種子。",
+     "url": "https://documents.ats.aq/recatt/att805_e.pdf",
+     "title": "General Guidelines for Visitors to the Antarctic, Annex to Resolution 4 (2025) - Antarctic Treaty Secretariat"
+    },
+    {
+     "zh": "2026-27 年度禽流感規定：在野生動物區不可坐下或躺下，也不可把任何裝備放在地上或雪上。",
+     "url": "https://iaato.org/sites/default/files/2026-08/IAATO%202026-27%20Avian%20Influenza%20Protocols_Letterhead.pdf",
+     "title": "IAATO 2026-27 Avian Influenza & Wildlife Disease Protocols"
+    },
+    {
+     "zh": "不得在野生動物附近使用無人機。",
+     "url": "https://documents.ats.aq/recatt/att805_e.pdf",
+     "title": "General Guidelines for Visitors to the Antarctic, Annex to Resolution 4 (2025) - Antarctic Treaty Secretariat"
+    },
+    {
+     "zh": "IAATO 會員船禁止旅客在沿海地區放飛娛樂用無人機；其他用途也要許可。",
+     "url": "https://iaato.org/faqs",
+     "title": "FAQs | IAATO"
+    },
+    {
+     "zh": "不可帶走任何東西，包括石頭、羽毛、骨頭、蛋、植物、土壤、化石和文物。",
+     "url": "https://documents.ats.aq/recatt/att805_e.pdf",
+     "title": "General Guidelines for Visitors to the Antarctic, Annex to Resolution 4 (2025) - Antarctic Treaty Secretariat"
+    },
+    {
+     "zh": "不可留下任何垃圾，只能在考察站或營地的指定區域吸菸。",
+     "url": "https://documents.ats.aq/recatt/att805_e.pdf",
+     "title": "General Guidelines for Visitors to the Antarctic, Annex to Resolution 4 (2025) - Antarctic Treaty Secretariat"
+    },
+    {
+     "zh": "進入南極特別保護區（ASPA）必須持有許可，並隨身攜帶。",
+     "url": "https://documents.ats.aq/recatt/att805_e.pdf",
+     "title": "General Guidelines for Visitors to the Antarctic, Annex to Resolution 4 (2025) - Antarctic Treaty Secretariat"
+    },
+    {
+     "zh": "參觀考察站必須事先取得同意，不能臨時進入。",
+     "url": "https://documents.ats.aq/recatt/att805_e.pdf",
+     "title": "General Guidelines for Visitors to the Antarctic, Annex to Resolution 4 (2025) - Antarctic Treaty Secretariat"
+    }
+   ]
+  },
+  {
+   "key": "health",
+   "list": [
+    {
+     "zh": "旅客能得到的基本醫療，只來自隨船醫生。",
+     "url": "https://www.nederlandwereldwijd.nl/reisadvies/antarctica",
+     "title": "Reisadvies Antarctica | Ministerie van Buitenlandse Zaken"
+    },
+    {
+     "zh": "搜救隊可能在很遠的地方，要好幾天才能到，而且只能提供基本運送和醫療。",
+     "url": "https://www.gov.uk/foreign-travel-advice/antarctica-british-antarctic-territory/health",
+     "title": "Antarctica travel advice: Health - GOV.UK"
+    },
+    {
+     "zh": "旅行保險必須寫明涵蓋南極，還要準備可動用的資金支付緊急醫療撤離。",
+     "url": "https://www.gov.uk/foreign-travel-advice/antarctica-british-antarctic-territory/health",
+     "title": "Antarctica travel advice: Health - GOV.UK"
+    },
+    {
+     "zh": "寫著「全球」的保單不一定涵蓋南極，請確認保單明確寫出南極。",
+     "url": "https://assets.publishing.service.gov.uk/media/66b4b4e3ab418ab0555934c5/Expedition_and_Vessel_Guidance_Notes_2024.pdf",
+     "title": "Guidance Notes: Application for a permit for a British expedition, vessel or aircraft to enter Antarctica - GOV.UK"
+    },
+    {
+     "zh": "搜索、救援和撤離費用由旅客自己負擔，保險要涵蓋醫療撤離和住院。",
+     "url": "https://travel.gc.ca/destinations/antarctica",
+     "title": "Antarctica travel advice - Travel.gc.ca"
+    },
+    {
+     "zh": "南極沒有一般的電話或網路訊號，發生緊急狀況時可能很難對外求助。請先問清楚船上的通訊方式。",
+     "url": "https://travel.gc.ca/destinations/antarctica",
+     "title": "Antarctica travel advice - Travel.gc.ca"
+    },
+    {
+     "zh": "高病原性禽流感 H5N1 已在南設得蘭群島和南極半島東、西兩側確認。",
+     "url": "https://scar.org/~documents/route:/download/6638",
+     "title": "Updated Biological Risk Assessment for High Pathogenicity Avian Influenza (HPAI) in the Sub-Antarctic and Antarctic Treaty Area (ATA) Islands (October 2026) - SCAR"
+    }
+   ]
+  },
+  {
+   "key": "rescue",
+   "list": [
+    {
+     "zh": "需要緊急協助時，先聯絡旅遊業者或探險隊長。",
+     "url": "https://www.gov.uk/foreign-travel-advice/antarctica-british-antarctic-territory/getting-help",
+     "title": "Antarctica travel advice: Getting help - GOV.UK"
+    },
+    {
+     "zh": "不要指望有救援服務。跟緊隊伍，聽從嚮導指示。",
+     "url": "https://documents.ats.aq/recatt/att805_e.pdf",
+     "title": "General Guidelines for Visitors to the Antarctic, Annex to Resolution 4 (2025) - Antarctic Treaty Secretariat"
+    },
+    {
+     "zh": "南極的搜救由阿根廷、澳洲、智利、紐西蘭和南非的救援協調中心分區負責。這是救援分工，與領土無關。",
+     "url": "https://www.comnap.aq/s/SAR-Workshop-I-2008-Final-Report.pdf",
+     "title": "Towards Improved Search and Rescue Coordination and Response in the Antarctic - COMNAP workshop report (2008)"
+    },
+    {
+     "zh": "智利海上救援協調中心（蓬塔阿雷納斯）",
+     "url": "https://www.directemar.cl/directemar/informacion-de-contacto-mrcc-mrsc-organizacion-sar-nacional",
+     "title": "Información de contacto MRCC / MRSC Organización SAR nacional - DIRECTEMAR",
+     "tel": [
+      "+56 61 2201161",
+      "+56 61 2201170"
+     ]
+    },
+    {
+     "zh": "阿根廷海上救援協調中心（烏斯懷亞，2021 年名單）",
+     "url": "https://www.ats.aq/linkedDocs/COMNAP_ATOM_SAR%20Authorities%20and%20RCCs_17March2021.pdf",
+     "title": "COMNAP: SAR Authorities & RCCs (17 March 2021) - Antarctic Treaty Secretariat",
+     "tel": [
+      "+54 2901 431098"
+     ]
+    },
+    {
+     "zh": "紐西蘭救援協調中心，負責羅斯海，24 小時（2021 年名單）",
+     "url": "https://www.ats.aq/linkedDocs/COMNAP_ATOM_SAR%20Authorities%20and%20RCCs_17March2021.pdf",
+     "title": "COMNAP: SAR Authorities & RCCs (17 March 2021) - Antarctic Treaty Secretariat",
+     "tel": [
+      "+64 4 577 8030"
+     ]
+    },
+    {
+     "zh": "澳洲聯合救援協調中心，24 小時（2021 年名單）",
+     "url": "https://www.ats.aq/linkedDocs/COMNAP_ATOM_SAR%20Authorities%20and%20RCCs_17March2021.pdf",
+     "title": "COMNAP: SAR Authorities & RCCs (17 March 2021) - Antarctic Treaty Secretariat",
+     "tel": [
+      "+61 2 6230 6811"
+     ]
+    },
+    {
+     "zh": "南非海上救援協調中心（開普敦，2021 年名單）",
+     "url": "https://www.ats.aq/linkedDocs/COMNAP_ATOM_SAR%20Authorities%20and%20RCCs_17March2021.pdf",
+     "title": "COMNAP: SAR Authorities & RCCs (17 March 2021) - Antarctic Treaty Secretariat",
+     "tel": [
+      "+27 21 938 3300"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "record",
+   "list": [
+    {
+     "zh": "2007 年 11 月 23 日，客船 Explorer 號在南設得蘭群島附近的布蘭斯菲爾德海峽沉沒。船旗國賴比瑞亞於 2009 年公布調查報告。",
+     "url": "https://iaato.org/system/files?file=2025-01%2FATCM33_ip061_e.pdf",
+     "title": "IP 61, submitted by IAATO to ATCM XXXIII (2010)"
+    },
+    {
+     "zh": "2022 年 11 月 15 日，World Explorer 號的一艘橡皮艇在象島外海翻覆，6 名乘客中有 2 人死亡。",
+     "url": "https://www.ntsb.gov/investigations/Pages/DCA23RM006.aspx",
+     "title": "Capsizing of Small Boat from Passenger Vessel World Explorer - NTSB"
+    },
+    {
+     "zh": "2022 年 11 月 29 日，Viking Polaris 號橫渡德雷克海峽時遭碎浪擊破 7 扇客艙窗，1 名乘客死亡、8 人受傷。",
+     "url": "https://nsia.no/Marine/Published-reports/2023-06",
+     "title": "Report on marine casualty involving the cruise ship 'Viking Polaris' south-east of Cape Horn, 29 November 2022 - NSIA"
+    },
+    {
+     "zh": "2026 年 5 月，Hondius 號爆發安地斯型漢他病毒：13 例、3 人死亡（到 7 月 2 日）。世界衛生組織認為首批病例多半是上船前在陸地感染，之後在船上人傳人，疫情已結束。",
+     "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON611",
+     "title": "WHO: Hantavirus outbreak linked to cruise ship travel (DON611)"
+    }
+   ]
+  },
+  {
+   "key": "numbers",
+   "list": [
+    {
+     "zh": "2025-26 年度，共有 113,518 人搭乘 IAATO 會員的行程前往南極。",
+     "url": "https://iaato.org/system/files?file=2026-06/IAATO_Background_Information_2026.pdf",
+     "title": "IAATO Background and Role (2026)"
+    },
+    {
+     "zh": "其中 85,195 人搭乘可登陸的船，約占 75%。",
+     "url": "https://iaato.org/news-room/data-statistics",
+     "title": "Data & Statistics | IAATO"
+    },
+    {
+     "zh": "27,217 人只搭船觀光、沒有登陸，約占 24%。",
+     "url": "https://iaato.org/news-room/data-statistics",
+     "title": "Data & Statistics | IAATO"
+    },
+    {
+     "zh": "1,106 人搭機進入內陸，約占 1%。",
+     "url": "https://iaato.org/news-room/data-statistics",
+     "title": "Data & Statistics | IAATO"
+    },
+    {
+     "zh": "2025-26 年度的人數比前一年度少 4.2%。",
+     "url": "https://iaato.org/system/files?file=2026-06/IAATO_Background_Information_2026.pdf",
+     "title": "IAATO Background and Role (2026)"
+    }
+   ]
+  }
+ ]
+}

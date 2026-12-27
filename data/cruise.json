@@ -2839,6 +2839,7 @@
     "asia",
     "australia-nz",
     "south-america",
+    "antarctica",
     "world"
    ],
    "emergency": [
@@ -3323,6 +3324,266 @@
    ],
    "emergency_note": "官網只列客服熱線 400-650-8888（中國境內號碼，未註明 24 小時或緊急用途），查無家屬緊急聯絡船上旅客的電話。",
    "vsp": []
+  },
+  "hx": {
+   "name": "HX 探險郵輪 HX Expeditions",
+   "latin": "HX Expeditions",
+   "group": "HX Expeditions Holdings Ltd (consortium led by Arini, Cyrus Capital Partners and Tresidor)",
+   "tier": "expedition",
+   "url": "https://www.travelhx.com/",
+   "regions": [
+    "alaska",
+    "norway",
+    "british-isles",
+    "south-america",
+    "antarctica"
+   ],
+   "ships": 5,
+   "emergency": [],
+   "emergency_note": "官網只有一般或訂位電話，沒有緊急專線：美國客服 +1 888 970 4073（不是緊急專線）。",
+   "incidents": [],
+   "actions": [],
+   "vsp": [
+    {
+     "ship": "Roald Amundsen",
+     "score": 94,
+     "date": "2026-07-29"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Highlights of Antarctica Cruise 2026 2027 2028 2029 | HX Expeditions US",
+     "url": "https://www.travelhx.com/en-us/cruises/highlights-of-antarctica/"
+    },
+    {
+     "title": "Antarctic Circle Cruise 2026 2027 2028 2029 | HX Expeditions US",
+     "url": "https://www.travelhx.com/en-us/cruises/antarctic-circle-expedition/"
+    },
+    {
+     "title": "Our Ships | HX Expeditions UK",
+     "url": "https://www.travelhx.com/en-gb/ships/"
+    },
+    {
+     "title": "Acquisition of HX Expeditions Completes, with Significant Investment to Accelerate Growth and Innovation | HX Expeditions",
+     "url": "https://www.mynewsdesk.com/hx-group-ltd/pressreleases/acquisition-of-hx-expeditions-completes-with-significant-investment-to-accelerate-growth-and-innovation-3369579"
+    },
+    {
+     "title": "FAQs | HX Expeditions US",
+     "url": "https://www.travelhx.com/en-us/support/faq/"
+    }
+   ],
+   "checked": "2026-12-27"
+  },
+  "quark": {
+   "name": "夸克探險 Quark Expeditions",
+   "latin": "Quark Expeditions",
+   "group": "Travelopia",
+   "tier": "expedition",
+   "url": "https://www.quarkexpeditions.com/",
+   "regions": [
+    "antarctica"
+   ],
+   "ships": 3,
+   "emergency": [],
+   "emergency_note": "官網只有一般或訂位電話，沒有緊急專線：訂位顧問 +1 866 250 3672、+1 416 504 5900（不是緊急專線）。",
+   "incidents": [],
+   "actions": [],
+   "vsp": [],
+   "sources": [
+    {
+     "title": "Antarctic Explorer: Discovering the 7th Continent - Quark Expeditions",
+     "url": "https://www.quarkexpeditions.com/expeditions/antarctic-explorer-discovering-the-7th-continent"
+    },
+    {
+     "title": "Antarctic Peninsula: Crossing the Circle - Quark Expeditions",
+     "url": "https://www.quarkexpeditions.com/expeditions/antarctic-peninsula-crossing-the-circle"
+    },
+    {
+     "title": "Penguins of the Far South: Falklands, South Georgia and Antarctica - Quark Expeditions",
+     "url": "https://www.quarkexpeditions.com/expeditions/penguins-of-the-far-south-falklands-south-georgia-and-antarctica"
+    },
+    {
+     "title": "About Us - Quark Expeditions",
+     "url": "https://www.quarkexpeditions.com/about-us"
+    },
+    {
+     "title": "Contact Us - Quark Expeditions",
+     "url": "https://www.quarkexpeditions.com/contact-us"
+    }
+   ],
+   "checked": "2026-12-27"
+  },
+  "oceanwide": {
+   "name": "Oceanwide 極地探險 Oceanwide Expeditions",
+   "latin": "Oceanwide Expeditions",
+   "group": "Oceanwide Expeditions b.v.",
+   "tier": "expedition",
+   "url": "https://oceanwide-expeditions.com/",
+   "regions": [
+    "antarctica"
+   ],
+   "ships": 4,
+   "emergency": [],
+   "emergency_note": "官網只有一般或訂位電話，沒有緊急專線：荷蘭總公司 +31 118 410 410（不是緊急專線）。",
+   "incidents": [
+    {
+     "year": 2026,
+     "date": "2026-05-02",
+     "ship": "Hondius",
+     "deaths": 3,
+     "what": "安地斯型漢他病毒群聚：13 例（12 例確診、1 例可能）、3 人死亡（到 7 月 2 日）。世界衛生組織認為首批病例多半是上船前在陸地感染，之後在船上人傳人",
+     "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON611",
+     "title": "WHO: Hantavirus outbreak linked to cruise ship travel, Multi-locations (DON611)"
+    }
+   ],
+   "actions": [],
+   "vsp": [],
+   "sources": [
+    {
+     "title": "Antarctica - Discovery and learning voyage | HDS30-27 | Oceanwide Expeditions",
+     "url": "https://oceanwide-expeditions.com/antarctica/cruises/hds30-27-antarctica-whale-watching-discovery-and-learning-voyage-diving-course"
+    },
+    {
+     "title": "Antarctica - Polar Circle - Deep South Discovery voyage - Aurora Australis / Southern Lights | OTL29-27 | Oceanwide Expeditions",
+     "url": "https://oceanwide-expeditions.com/antarctica/cruises/otl29-27-antarctica-polar-circle-deep-south-discovery-voyage"
+    },
+    {
+     "title": "Falkland Islands - South Georgia - Antarctica | HDS27-28 | Oceanwide Expeditions",
+     "url": "https://oceanwide-expeditions.com/antarctica/cruises/hds27-28-falkland-islands-south-georgia-antarctica"
+    },
+    {
+     "title": "Travel to Antarctica | Expedition Cruises to Antarctica",
+     "url": "https://oceanwide-expeditions.com/antarctica/cruises"
+    },
+    {
+     "title": "Our fleet | Antarctic & Arctic expedition vessels",
+     "url": "https://oceanwide-expeditions.com/our-fleet/"
+    },
+    {
+     "title": "About Oceanwide Expeditions",
+     "url": "https://oceanwide-expeditions.com/press/about-oceanwide-expeditions"
+    },
+    {
+     "title": "Contact Us (Oceanwide Expeditions)",
+     "url": "https://oceanwide-expeditions.com/page/contact"
+    },
+    {
+     "title": "WHO: Hantavirus outbreak linked to cruise ship travel, Multi-locations (DON611)",
+     "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON611"
+    },
+    {
+     "title": "Press update: timeline of the medical situation on board the m/v Hondius | News | Oceanwide Expeditions",
+     "url": "https://oceanwide-expeditions.com/blog/press-update-timeline-of-the-medical-situation-on-board-the-m-v-hondius"
+    }
+   ],
+   "checked": "2026-12-27"
+  },
+  "lindblad": {
+   "name": "林德布拉德探險（國家地理） National Geographic-Lindblad Expeditions",
+   "latin": "National Geographic-Lindblad Expeditions",
+   "group": "Lindblad Expeditions, LLC",
+   "tier": "expedition",
+   "url": "https://www.expeditions.com/",
+   "regions": [
+    "alaska",
+    "antarctica"
+   ],
+   "ships": 19,
+   "emergency": [],
+   "emergency_note": "官網只有一般或訂位電話，沒有緊急專線：訂位 1-800-397-3348（不是緊急專線）。",
+   "incidents": [],
+   "actions": [],
+   "vsp": [
+    {
+     "ship": "National Geographic Quest",
+     "score": 95,
+     "date": "2025-05-25"
+    },
+    {
+     "ship": "National Geographic Sea Bird",
+     "score": 93,
+     "date": "2025-08-26"
+    },
+    {
+     "ship": "National Geographic Sea Lion",
+     "score": 86,
+     "date": "2026-06-21"
+    },
+    {
+     "ship": "National Geographic Venture",
+     "score": 100,
+     "date": "2025-05-24"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Voyage to Antarctica | Expedition Cruises | Lindblad Expeditions",
+     "url": "https://www.expeditions.com/expeditions/journey-to-antarctica-the-white-continent"
+    },
+    {
+     "title": "Quest for the Antarctic Circle | Lindblad Expeditions",
+     "url": "https://www.expeditions.com/expeditions/journey-to-antarctic-circle"
+    },
+    {
+     "title": "Antarctica, South Georgia, and the Falklands | Lindblad Expeditions",
+     "url": "https://www.expeditions.com/expeditions/antarctica-south-georgia-and-the-falklands"
+    },
+    {
+     "title": "The Lindblad Expeditions-National Geographic Fleet | Lindblad Expeditions",
+     "url": "https://www.expeditions.com/ships"
+    },
+    {
+     "title": "Contact Lindblad Expeditions Cruises - Lindblad Expeditions",
+     "url": "https://www.expeditions.com/contact-us"
+    }
+   ],
+   "checked": "2026-12-27"
+  },
+  "aurora": {
+   "name": "極光探險 Aurora Expeditions",
+   "latin": "Aurora Expeditions",
+   "group": "Aurora Expeditions",
+   "tier": "expedition",
+   "url": "https://www.aurora-expeditions.com/",
+   "regions": [
+    "norway",
+    "british-isles",
+    "mediterranean",
+    "antarctica"
+   ],
+   "ships": 3,
+   "emergency": [],
+   "emergency_note": "官網只有一般或訂位電話，沒有緊急專線：訂位 +1 833 826 5828（不是緊急專線）。",
+   "incidents": [],
+   "actions": [],
+   "vsp": [],
+   "sources": [
+    {
+     "title": "Across The Antarctic Circle | Antarctic Circle Cruise - Aurora Expeditions",
+     "url": "https://www.aurora-expeditions.com/expedition/across-the-antarctic-circle"
+    },
+    {
+     "title": "Antarctica Complete | Award Winning Cruise to Antarctica - Aurora Expeditions",
+     "url": "https://www.aurora-expeditions.com/expedition/antarctica-complete"
+    },
+    {
+     "title": "Epic Antarctica Voyage | Antarctica Expedition - Aurora Expeditions",
+     "url": "https://www.aurora-expeditions.com/expedition/epic-antarctica-crossing-the-7th-continent"
+    },
+    {
+     "title": "About Us | Aurora Expeditions",
+     "url": "https://www.aurora-expeditions.com/about-us"
+    },
+    {
+     "title": "Aurora Expedition Ships: Our Small Expedition Vessels - Aurora Expeditions",
+     "url": "https://www.aurora-expeditions.com/ship"
+    },
+    {
+     "title": "Contact Us - Aurora Expeditions",
+     "url": "https://www.aurora-expeditions.com/contact-us"
+    }
+   ],
+   "checked": "2026-12-27"
   }
  },
  "vsp": {
@@ -11311,6 +11572,273 @@
       "title": "神戸クルーズ｜飛鳥Ⅱ・飛鳥Ⅲで楽しむ神戸発の船旅 - 飛鳥Ⅱ・飛鳥Ⅲ公式クルーズ予約サイト | ASUKA CRUISE"
      },
      "lines": []
+    }
+   ]
+  },
+  "ushuaia": {
+   "name": "烏斯懷亞港",
+   "latin": "Puerto de Ushuaia",
+   "url": "https://www.argentina.gob.ar/node/492400",
+   "terminals": [
+    {
+     "name": "Puerto de Ushuaia",
+     "lat": -54.8103,
+     "lon": -68.2985,
+     "url": "https://www.argentina.gob.ar/node/492400"
+    }
+   ],
+   "season": [
+    1,
+    2,
+    3,
+    4,
+    9,
+    10,
+    11,
+    12
+   ],
+   "schedule": {
+    "url": "https://findelmundo.tur.ar/en/cruceros/cronograma",
+    "title": "Cruise Schedule | Fin del Mundo - Tierra del Fuego, Ushuaia, Antartida, Patagonia, Argentina"
+   },
+   "parking": null,
+   "parking_none": "沒有找到郵輪旅客停車的官方資訊；港務網頁沒有寫停車位置和費用。",
+   "tips": [
+    "南極登陸看天氣與冰況，行程上的地點只是可能停靠，由探險隊長當天決定。",
+    "載客超過 500 人的船在南極不讓旅客登陸，只能在船上看；想踏上南極，請選 500 人以下的船。",
+    "有些行程的報價從布宜諾斯艾利斯起算，含往返烏斯懷亞的包機。HX 要求前一晚住在布宜諾斯艾利斯，包機多在早上 8:00 至 11:30 起飛。",
+    "回程別訂太早的班機：Aurora 建議下船當天中午 12:00 以後再從烏斯懷亞起飛。",
+    "官方船期表由火地島旅遊局整理，會隨時調整，出發前再查一次。"
+   ],
+   "sources": [
+    {
+     "title": "Sobre el Puerto de Ushuaia | Argentina.gob.ar",
+     "url": "https://www.argentina.gob.ar/node/492400"
+    },
+    {
+     "title": "Cruise Schedule | Fin del Mundo - Tierra del Fuego, Ushuaia, Antartida, Patagonia, Argentina",
+     "url": "https://findelmundo.tur.ar/en/cruceros/cronograma"
+    },
+    {
+     "title": "FAQs | IAATO",
+     "url": "https://iaato.org/faqs"
+    },
+    {
+     "title": "Travel to Antarctica | Expedition Cruises to Antarctica",
+     "url": "https://oceanwide-expeditions.com/antarctica/cruises"
+    },
+    {
+     "title": "Antarctica - Discovery and learning voyage | HDS30-27 | Oceanwide Expeditions",
+     "url": "https://oceanwide-expeditions.com/antarctica/cruises/hds30-27-antarctica-whale-watching-discovery-and-learning-voyage-diving-course"
+    },
+    {
+     "title": "Antarctica - Polar Circle - Deep South Discovery voyage - Aurora Australis / Southern Lights | OTL29-27 | Oceanwide Expeditions",
+     "url": "https://oceanwide-expeditions.com/antarctica/cruises/otl29-27-antarctica-polar-circle-deep-south-discovery-voyage"
+    },
+    {
+     "title": "Falkland Islands - South Georgia - Antarctica | HDS27-28 | Oceanwide Expeditions",
+     "url": "https://oceanwide-expeditions.com/antarctica/cruises/hds27-28-falkland-islands-south-georgia-antarctica"
+    },
+    {
+     "title": "Highlights of Antarctica Cruise 2026 2027 2028 2029 | HX Expeditions US",
+     "url": "https://www.travelhx.com/en-us/cruises/highlights-of-antarctica/"
+    },
+    {
+     "title": "Antarctic Circle Cruise 2026 2027 2028 2029 | HX Expeditions US",
+     "url": "https://www.travelhx.com/en-us/cruises/antarctic-circle-expedition/"
+    },
+    {
+     "title": "Antarctic Explorer: Discovering the 7th Continent - Quark Expeditions",
+     "url": "https://www.quarkexpeditions.com/expeditions/antarctic-explorer-discovering-the-7th-continent"
+    },
+    {
+     "title": "Antarctic Peninsula: Crossing the Circle - Quark Expeditions",
+     "url": "https://www.quarkexpeditions.com/expeditions/antarctic-peninsula-crossing-the-circle"
+    },
+    {
+     "title": "Penguins of the Far South: Falklands, South Georgia and Antarctica - Quark Expeditions",
+     "url": "https://www.quarkexpeditions.com/expeditions/penguins-of-the-far-south-falklands-south-georgia-and-antarctica"
+    },
+    {
+     "title": "Voyage to Antarctica | Expedition Cruises | Lindblad Expeditions",
+     "url": "https://www.expeditions.com/expeditions/journey-to-antarctica-the-white-continent"
+    },
+    {
+     "title": "Quest for the Antarctic Circle | Lindblad Expeditions",
+     "url": "https://www.expeditions.com/expeditions/journey-to-antarctic-circle"
+    },
+    {
+     "title": "Antarctica, South Georgia, and the Falklands | Lindblad Expeditions",
+     "url": "https://www.expeditions.com/expeditions/antarctica-south-georgia-and-the-falklands"
+    },
+    {
+     "title": "Across The Antarctic Circle | Antarctic Circle Cruise - Aurora Expeditions",
+     "url": "https://www.aurora-expeditions.com/expedition/across-the-antarctic-circle"
+    },
+    {
+     "title": "Antarctica Complete | Award Winning Cruise to Antarctica - Aurora Expeditions",
+     "url": "https://www.aurora-expeditions.com/expedition/antarctica-complete"
+    },
+    {
+     "title": "New 2027-2028 Antarctica Expeditions | Seabourn",
+     "url": "https://www.seabourn.com/plan-a-cruise/seabourn-expedition-deployment-2027/antarctica"
+    }
+   ],
+   "country": "AR",
+   "checked": "2026-12-27",
+   "trips": [
+    {
+     "region": "antarctica",
+     "name": "南極半島與南設得蘭群島（來回）",
+     "nights": [
+      9,
+      12
+     ],
+     "months": [
+      1,
+      2,
+      3,
+      10,
+      11,
+      12
+     ],
+     "calls": [
+      "丹科島 Danco Island",
+      "尼可港 Neko Harbour",
+      "天堂灣 Paradise Bay",
+      "彼得曼島 Petermann Island",
+      "洛克羅伊港 Port Lockroy",
+      "威廉敏娜灣 Wilhelmina Bay",
+      "梅爾基奧爾群島 Melchior Islands",
+      "半月島 Half Moon Island"
+     ],
+     "scenic": [
+      "德雷克海峽 Drake Passage",
+      "勒梅爾海峽 Lemaire Channel"
+     ],
+     "lines": [
+      "oceanwide",
+      "hx",
+      "quark",
+      "lindblad",
+      "seabourn",
+      "ponant",
+      "viking"
+     ],
+     "url": "https://oceanwide-expeditions.com/antarctica/cruises/hds30-27-antarctica-whale-watching-discovery-and-learning-voyage-diving-course",
+     "title": "Antarctica - Discovery and learning voyage | HDS30-27 | Oceanwide Expeditions",
+     "plan_note": "停哪裡、能不能上岸，由探險隊長當天看天氣和冰況決定；列出的只是可能停的地方。",
+     "price": {
+      "from": 9200,
+      "cur": "USD",
+      "cabin": "lowest",
+      "sailing": "2027-03-07 Hondius 10 nights",
+      "seen": "2026-12-27",
+      "url": "https://oceanwide-expeditions.com/antarctica/cruises/hds30-27-antarctica-whale-watching-discovery-and-learning-voyage-diving-course",
+      "title": "Antarctica - Discovery and learning voyage | HDS30-27 | Oceanwide Expeditions"
+     }
+    },
+    {
+     "region": "antarctica",
+     "name": "穿越南極圈（來回）",
+     "nights": [
+      12,
+      15
+     ],
+     "months": [
+      1,
+      2,
+      3,
+      11,
+      12
+     ],
+     "calls": [
+      "利文斯頓島 Livingston Island",
+      "欺騙島 Deception Island",
+      "庫佛維爾島 Cuverville Island",
+      "尼可港 Neko Harbour",
+      "天堂灣 Paradise Bay",
+      "彼得曼島 Petermann Island",
+      "德塔耶島 Detaille Island",
+      "菲什群島 Fish Islands",
+      "梅爾基奧爾群島 Melchior Islands"
+     ],
+     "scenic": [
+      "德雷克海峽 Drake Passage",
+      "勒梅爾海峽 Lemaire Channel",
+      "水晶灣 Crystal Sound",
+      "南極圈（南緯66°33′） Antarctic Circle"
+     ],
+     "lines": [
+      "oceanwide",
+      "aurora",
+      "quark",
+      "hx",
+      "lindblad"
+     ],
+     "url": "https://oceanwide-expeditions.com/antarctica/cruises/otl29-27-antarctica-polar-circle-deep-south-discovery-voyage",
+     "title": "Antarctica - Polar Circle - Deep South Discovery voyage - Aurora Australis / Southern Lights | OTL29-27 | Oceanwide Expeditions",
+     "plan_note": "停哪裡、能不能上岸，由探險隊長當天看天氣和冰況決定；列出的只是可能停的地方。",
+     "price": {
+      "from": 13550,
+      "cur": "USD",
+      "cabin": "lowest",
+      "sailing": "2027-03-06 Ortelius 12 nights",
+      "seen": "2026-12-27",
+      "url": "https://oceanwide-expeditions.com/antarctica/cruises/otl29-27-antarctica-polar-circle-deep-south-discovery-voyage",
+      "title": "Antarctica - Polar Circle - Deep South Discovery voyage - Aurora Australis / Southern Lights | OTL29-27 | Oceanwide Expeditions"
+     }
+    },
+    {
+     "region": "antarctica",
+     "name": "福克蘭群島（馬爾維納斯群島）、南喬治亞島與南極半島（來回）",
+     "nights": [
+      18,
+      22
+     ],
+     "months": [
+      1,
+      2,
+      10,
+      11,
+      12
+     ],
+     "calls": [
+      "卡卡斯島 Carcass Island",
+      "桑德斯島 Saunders Island",
+      "史坦利 Stanley",
+      "福圖納灣 Fortuna Bay",
+      "索爾茲伯里平原 Salisbury Plain",
+      "聖安德魯斯灣 St Andrews Bay",
+      "黃金港 Gold Harbour",
+      "古利德維肯 Grytviken",
+      "南奧克尼群島 South Orkney Islands",
+      "保萊特島 Paulet Island",
+      "布朗海崖 Brown Bluff",
+      "象島 Elephant Island"
+     ],
+     "scenic": [
+      "德雷克海峽 Drake Passage"
+     ],
+     "lines": [
+      "oceanwide",
+      "lindblad",
+      "quark",
+      "aurora",
+      "seabourn"
+     ],
+     "url": "https://oceanwide-expeditions.com/antarctica/cruises/hds27-28-falkland-islands-south-georgia-antarctica",
+     "title": "Falkland Islands - South Georgia - Antarctica | HDS27-28 | Oceanwide Expeditions",
+     "plan_note": "停哪裡、能不能上岸，由探險隊長當天看天氣和冰況決定；列出的只是可能停的地方。",
+     "price": {
+      "from": 18200,
+      "cur": "USD",
+      "cabin": "lowest",
+      "sailing": "2028-01-18 Hondius 18 nights",
+      "seen": "2026-12-27",
+      "url": "https://oceanwide-expeditions.com/antarctica/cruises/hds27-28-falkland-islands-south-georgia-antarctica",
+      "title": "Falkland Islands - South Georgia - Antarctica | HDS27-28 | Oceanwide Expeditions"
+     }
     }
    ]
   }

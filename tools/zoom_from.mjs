@@ -56,6 +56,24 @@ export function setZooms(data, fame) {
   return data;
 }
 
+// The places in Antarctica, in the order of `first`; those it leaves out follow. A name takes more room than a dot, and those that find none are left out by the map itself.
+export function setIceZooms(sites, first) {
+  const left = [...new Set([...first, ...Object.keys(sites)])].map(id => sites[id]), shown = [];
+  for (let z = FIRST; z <= LAST && left.length; z++) {
+    const dots = dotsAt(z);
+    shown.forEach(dots.put);
+    for (let i = 0; i < left.length; i++) {
+      const s = left[i], waits = z < LAST && s.lat > -85 && dots.crowds(s, APART);
+      if (s.lat > -85) dots.put(s);
+      if (waits) continue;
+      s.zoom = z;
+      shown.push(s);
+      left.splice(i--, 1);
+    }
+  }
+  return sites;
+}
+
 // Every stop keeps its place, also one that is not shown yet; of the sights, the first on each stop's list come first.
 export function setSightZooms(data) {
   const stops = Object.values(data.POIS).filter(p => ['city', 'park', 'port'].includes(p.type)), shown = [];

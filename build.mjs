@@ -10,7 +10,7 @@ import { readWords } from './tools/cn_words.mjs';
 import { LOGO_CSS } from './tools/logo.mjs';
 import { headOf, introOf, makePages, SITE_NAME } from './tools/pages.mjs';
 import { addWinter } from './tools/winter.mjs';
-import { setSightZooms, setZooms } from './tools/zoom_from.mjs';
+import { setIceZooms, setSightZooms, setZooms } from './tools/zoom_from.mjs';
 const read = p => readFileSync(new URL(p, import.meta.url), 'utf8');
 const b64 = p => readFileSync(new URL(p, import.meta.url)).toString('base64');
 
@@ -90,6 +90,9 @@ data.TOURS = { top, trips };
   const { airports, airlines, routes, eu } = JSON.parse(read('data/island_flights.json'));
   data.HOPS = { airports, airlines, routes, eu };
 }
+// Antarctica: where ships land, the ways to get there, and the rules. No stop of a road trip.
+data.ICE = JSON.parse(read('data/antarctica.json'));
+setIceZooms(data.ICE.sites, ['portlockroy', 'whalersbay', 'lemairechannel', 'nekoharbour', 'paradiseharbour', 'grytviken', 'stanley', 'capeevans', 'capeadare', 'fildespeninsula', 'brownbluff', 'detailleisland', 'pointwild', 'halfmoonisland', 'petermannisland', 'cuvervilleisland']);
 // The ferries: ports, companies and lines.
 data.FERRIES = ferriesFor(JSON.parse(read('data/ferries.json')), data.POIS);
 Object.assign(data, shortFerries(data, JSON.parse(read('data/ferry_ways.json')), JSON.parse(read('data/road_ferries.json')).ferries));
@@ -199,6 +202,12 @@ for (const [key, value] of Object.entries(data)) {
     const pick = keep => Object.fromEntries(Object.entries(value).map(([id, p]) => [id, Object.fromEntries(Object.entries(p).filter(([k]) => CARD_ONLY.includes(k) !== keep))]));
     parts.places.POIS = pick(true);
     parts.cards.POIS = pick(false);
+  } else if (key === 'ICE') {
+    // what the map and the lists need comes first, what only the cards say comes later
+    const LATER = ['what', 'rule', 'sources', 'firms', 'prices'], pick = later => Object.fromEntries(['sites', 'ways'].map(kind => [kind,
+      Object.fromEntries(Object.entries(value[kind]).map(([id, x]) => [id, Object.fromEntries(Object.entries(x).filter(([k]) => LATER.includes(k) === later))]))]));
+    parts.places.ICE = { checked: value.checked, ...pick(false), rules: [] };
+    parts.cards.ICE = { ...pick(true), rules: value.rules };
   } else if (key === 'STAYS') {
     const { sights, ...rest } = value;
     parts.places.STAYS = ROUTING.STAYS;

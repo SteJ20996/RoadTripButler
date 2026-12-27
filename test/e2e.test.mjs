@@ -2043,6 +2043,91 @@ test('browser', opts, async s => {
       await p.click('#tripTools [data-tool=export]');
       assert.match(await p.inputValue('#exportText'), /Departure months: .*\n.*Typical cruises: /);
     }),
+    s.test('Antarctica: its places and the ways there, on the list, the map and in search, and a voyage put into a trip', async t => {
+      const p = await open(t, { state: { lang: 'zh-TW', started: true, origin: 'ushuaia', selected: ['ushuaia'], states: [] } }), title = () => text(p, '#card h2');
+      const lines = () => p.$$eval('#leafletMap path', l => l.filter(x => x.getAttribute('stroke-dasharray') && +x.getAttribute('stroke-opacity') > 0 && x.getAttribute('stroke') !== '#ffffff').length);
+      const names = () => p.$$eval('#leafletMap .lbl[data-way]', l => l.filter(x => x.offsetParent).map(x => x.dataset.way));
+      const dots = () => p.$$eval('#leafletMap .dot.ice', l => l.filter(x => x.offsetParent).length);
+      // Around Ushuaia all the ways are there; far from the ice none is.
+      await p.waitForFunction(() => document.querySelectorAll('#leafletMap .lbl[data-way]').length === 9);
+      assert.equal((await names()).length, 9);
+      assert.match(await text(p, '#legend'), /南極洲的地點/);
+      await p.click('#tab-places');
+      await p.click('#regionTabs [data-group=AN]');
+      assert.equal(await p.locator('#placeList [data-ice^=way]').count(), 9);
+      assert.ok(await p.locator('#placeList [data-ice^=site]').count() >= 40);
+      // The card of a way: its line alone is left, and all of it stands clear of the card.
+      await p.click('#placeList [data-ice="way:peninsula"]');
+      assert.match(await title(), /南極半島經典航線/);
+      assert.match(await text(p, '#card .body'), /可能停的地方[\s\S]*不保證每個點都到[\s\S]*US\$9,200/);
+      await p.waitForFunction(() => [...document.querySelectorAll('#leafletMap .lbl[data-way]')].filter(x => x.offsetParent).length === 1);
+      assert.deepEqual(await names(), ['peninsula']);
+      await p.waitForTimeout(700);
+      const [edge, west] = await p.evaluate(() => [document.getElementById('card').getBoundingClientRect().right, Math.min(...[...document.querySelectorAll('#leafletMap path')].filter(x => x.getAttribute('stroke-dasharray') && +x.getAttribute('stroke-opacity') > 0).map(x => x.getBoundingClientRect().left))]);
+      assert.ok(west > edge, `${west} is under the card, which ends at ${edge}`);
+      const one = await lines();
+      assert.ok(one >= 1 && await dots() >= 5);
+      // From the way to a place, and to the page of rules.
+      await p.locator('#card [data-ice^=site]', { hasText: '欺騙島捕鯨灣' }).click();
+      assert.match(await title(), /欺騙島捕鯨灣 Whalers Bay/);
+      assert.match(await text(p, '#card .body'), /看得到什麼[\s\S]*這裡的規定[\s\S]*不能開車到/);
+      await p.click('#card footer [data-ice=guide]');
+      for (const x of await p.$$('#card details:not([open]) > summary')) await x.click();
+      const rules = await text(p, '#card .body');
+      assert.match(rules, /誰要申請許可[\s\S]*5 公尺[\s\S]*緊急求助/);
+      assert.ok(await p.locator('#card [data-section=iceR_rescue] a[href^="tel:+"]').count() >= 4);
+      await p.click('#card [data-card=close]');
+      await p.waitForFunction(() => [...document.querySelectorAll('#leafletMap .lbl[data-way]')].every(x => !x.hidden));
+      assert.ok(await lines() > one);
+      // The South Pole is off the map, and its card says so instead of offering to show it.
+      await p.click('#placeList [data-ice="site:southpole"]');
+      assert.match(await text(p, '#card .body'), /南緯 85 度/);
+      assert.equal(await p.locator('#card footer [data-ice-map]').count(), 0);
+      await p.click('#card [data-card=close]');
+      // Search, also under another usual name and in English.
+      for (const [q, want] of [['迪塞普申', 'site:whalersbay'], ['whalers bay', 'site:whalersbay'], ['南極洲', 'guide']]) {
+        await p.fill('#placeSearch', q);
+        await p.waitForSelector(`#placeList [data-ice="${want}"]`);
+      }
+      // Into the trip: the ship leaves from Ushuaia, by the line of that way.
+      await p.fill('#placeSearch', '');
+      await p.click('#regionTabs [data-group=AN]');
+      await p.click('#placeList [data-ice="way:southgeorgia"]');
+      await p.click('#card [data-card=voyage]');
+      await p.waitForSelector('#dayList [data-ship]');
+      assert.equal(await p.evaluate(() => JSON.parse(localStorage.sjrt01_state).voyage.port), 'port_ushuaia');
+      assert.ok(+await p.textContent('#figDays') >= 18);
+      await p.click('#card [data-card=close]');
+      await p.waitForFunction(() => [...document.querySelectorAll('#leafletMap .lbl[data-way]')].every(x => x.hidden)); // the trip has a line of its own
+      // Away from the south there is no trace of it.
+      await fly(p, 'tokyo');
+      await p.waitForTimeout(500);
+      assert.equal(await p.locator('#leafletMap .lbl[data-way]').count(), 0);
+      assert.doesNotMatch(await text(p, '#legend'), /南極洲的地點/);
+      // The window for a new trip has it too, on a phone as well.
+      const q = await open(t, { phone: true, state: { lang: 'en' } });
+      await q.evaluate(() => document.querySelector('[data-tool=plan]').click());
+      await q.click('[data-again]');
+      await q.click('#planTour');
+      await q.click('#originRegions [data-region=AN]');
+      assert.equal(await q.locator('#originBody [data-ice^=way]').count(), 9);
+      await q.click('#originBody [data-ice="way:rosssea"]');
+      assert.match(await text(q, '#card h2'), /Ross Sea/);
+      await q.click('#card [data-ice-map="way:rosssea"]');
+      assert.equal(await q.isVisible('#card'), false, 'the map, not the card, is what was asked for');
+      // Google's map draws the same, and hides the same.
+      const g = await open(t, { google: true, state: { lang: 'en', started: true, origin: 'ushuaia', selected: ['ushuaia'], states: [] } });
+      await useGoogle(g);
+      const seen = () => g.evaluate(() => [...window.__g.lines].filter(l => l.o.icons && l.o.visible !== false).length), all = await seen();
+      await g.click('#tab-places');
+      await g.click('#regionTabs [data-group=AN]');
+      await g.click('#placeList [data-ice="way:overflight"]');
+      await g.waitForTimeout(300);
+      const few = await seen();
+      assert.ok(few >= 1 && few < all, `${few} of ${all}`);
+      await g.click('#card [data-card=close]');
+      assert.equal(await seen(), 0, 'the map now looks at Australia');
+    }),
     s.test('a cruise in the trip: added from its port, its nights in one block, a dashed line, and kept by links and recent routes', async t => {
       const p = await open(t, { state: { lang: 'en', started: true, origin: 'la', selected: ['la', 'sd'] } });
       const days = async () => +await p.textContent('#figDays'), saved = () => p.evaluate(() => JSON.parse(localStorage.sjrt01_state));
