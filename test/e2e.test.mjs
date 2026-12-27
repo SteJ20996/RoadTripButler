@@ -1138,6 +1138,9 @@ test('browser', opts, async s => {
       await to(5);
       assert.equal(await sights.count(), 0);
       await useGoogle(p);
+      const { latLngBounds: edge, strictBounds } = await p.evaluate(() => window.__g.maps.at(-1).opts.restriction);
+      assert.deepEqual([edge.west, edge.east, strictBounds], [-180, 180, true], 'a top and a bottom, and free sideways');
+      assert.ok(edge.north > 85 && edge.south < -85);
       assert.deepEqual(await out('#googleMap'), [true, true, false, false, false]);
       assert.ok(await waiting() > 20);
       await to(7);
@@ -2519,6 +2522,58 @@ test('browser', opts, async s => {
       await p.click('[data-again]');
       assert.equal(await p.isVisible('#originDialog'), false);
       assert.deepEqual([await value('planOrigin'), await value('planEnd')], ['洛杉磯', '胡佛水壩']);
+    }),
+    s.test('the map stops at its top and its bottom, however it is moved, and still goes round sideways', async t => {
+      // How far the world reaches over the top and the bottom of the box; less than nothing is a blank.
+      // One picture says it: its row, and how high it is.
+      const over = p => p.evaluate(() => {
+        const box = document.getElementById('leafletMap').getBoundingClientRect(), tile = document.querySelector('#leafletMap .leaflet-tile-container:last-child .leaflet-tile');
+        const at = tile.getBoundingClientRect(), [, z, y] = tile.firstChild.src.match(/tile\/(\d+)\/(\d+)/).map(Number), top = at.top - y * at.height;
+        return [box.top - top, top + 2 ** z * at.height - box.bottom].map(Math.round);
+      });
+      const inside = async (p, what) => { const o = await over(p); assert.ok(Math.min(...o) >= -1, `${what}: ${o}`); };
+      const p = await open(t, { phone: true }), cdp = await p.context().newCDPSession(p);
+      const touch = (type, ...at) => cdp.send('Input.dispatchTouchEvent', { type, touchPoints: at.map(([x, y], id) => ({ x, y, id })) });
+      for (const by of [430, -430]) {
+        for (let i = 0; i < 9; i++) {
+          const y = 330 - by / 2;
+          await touch('touchStart', [60, y]);
+          for (let k = 1; k <= 6; k++) await touch('touchMove', [60, y + by * k / 6]);
+          await inside(p, `finger down, ${by}`);
+          await touch('touchEnd');
+          await p.waitForTimeout(120);
+        }
+        await p.waitForTimeout(700);
+        await inside(p, `dragged ${by}`);
+        // Two fingers draw the map together right at the edge.
+        await touch('touchStart', [195, 180], [195, 480]);
+        for (let k = 1; k <= 8; k++) { await touch('touchMove', [195, 180 + 16 * k], [195, 480 - 16 * k]); await p.waitForTimeout(16); await inside(p, `pinched after ${by}, ${k}`); }
+        await touch('touchEnd');
+        await p.waitForTimeout(700);
+        await inside(p, `after the pinch, ${by}`);
+      }
+      // The southernmost stop can still stand in the middle.
+      await p.evaluate(() => { location.hash = '#trip?o=ushuaia&e=ushuaia&s=ushuaia'; });
+      await p.reload();
+      await p.waitForTimeout(900);
+      const [y, half] = await p.evaluate(() => { const r = e => e.getBoundingClientRect(), box = r(document.getElementById('leafletMap')), dot = r(document.querySelector('#leafletMap .pin.start')); return [dot.y + dot.height / 2 - box.y, box.height / 2]; });
+      assert.ok(Math.abs(y - half) < 40, `${y} ${half}`);
+      // On a tall screen the whole world would be lower than the screen: it cannot be made that small.
+      const wide = await open(t);
+      await wide.setViewportSize({ width: 1700, height: 1300 });
+      for (let i = 0; i < 6; i++) { await wide.click('#zoomOut'); await wide.waitForTimeout(300); }
+      await inside(wide, 'zoomed out');
+      assert.equal(await text(wide, '#zoomLevel'), '3');
+      // Sideways it is free: at this size half a world is 1,024 pixels.
+      const dots = () => wide.$$eval('#leafletMap .dot', all => all.map(e => Math.round(e.getBoundingClientRect().x)).join());
+      const before = await dots();
+      await wide.mouse.move(1500, 700);
+      await wide.mouse.down();
+      await wide.mouse.move(900, 700, { steps: 6 });
+      await wide.mouse.up();
+      await wide.waitForTimeout(900);
+      assert.notEqual(await dots(), before);
+      await inside(wide, 'moved sideways');
     }),
     s.test('on a phone a tap and a second touch zoom the map with one finger, and a tap on a dot still opens its card', async t => {
       const p = await open(t, { phone: true, state: { origin: '', selected: [], started: true } }), cdp = await p.context().newCDPSession(p);
