@@ -6,6 +6,7 @@ import { readTickets } from './tools/costs.mjs';
 import { ferriesFor } from './tools/ferries.mjs';
 import { lodgingFor } from './tools/lodging.mjs';
 import { cardTexts, readEnglish } from './tools/english.mjs';
+import { readWords } from './tools/cn_words.mjs';
 import { LOGO_CSS } from './tools/logo.mjs';
 import { headOf, introOf, makePages, SITE_NAME } from './tools/pages.mjs';
 import { addWinter } from './tools/winter.mjs';
@@ -219,7 +220,8 @@ parts.places.ENGLISH = {};
 parts.english = { ENGLISH };
 const store = part => `<script type="application/json" id="data-${part}">${json(parts[part])}</script>`;
 const later = part => `${store(part)}\n<script>dispatchEvent(new CustomEvent('data', { detail: '${part}' }))</script>`;
-const app = `(() => {\n'use strict';\nfunction startApp() {\nconst EXTRA_NAMES = ${json(names)};\nconst STATES = ${json(states)};\nconst T2S = ${read('data/t2s_chars.json').trim()};\n${read('src/core.js')}\n${read('src/i18n.js')}\n${read('src/app.js')}\n}\n${read('src/load.js')}\n})();`;
+const cnWords = readWords(read('data/cn_words.txt'));
+const app = `(() => {\n'use strict';\nfunction startApp() {\nconst EXTRA_NAMES = ${json(names)};\nconst STATES = ${json(states)};\nconst T2S = ${read('data/t2s_chars.json').trim()};\nconst CN_WORDS = ${json(cnWords)};\n${read('src/simplified.js')}\n${read('src/core.js')}\n${read('src/i18n.js')}\n${read('src/app.js')}\n}\n${read('src/load.js')}\n})();`;
 
 const routes = Object.keys(trips).length;
 const page = read('src/index.html')
@@ -234,6 +236,7 @@ writeFileSync(new URL('index.html', import.meta.url), html); // the site root is
 console.log(`index.html  ${(html.length / 1024).toFixed(0)} KB`);
 
 // The pages for search engines, one per language, from the same data.
+const { toSimplified } = new Function(`${read('src/simplified.js')};return makeSimplified`)()(JSON.parse(read('data/t2s_chars.json')), cnWords);
 const createCore = new Function(read('src/core.js') + ';return createCore')(), core = createCore(data);
 const NAME = /^(.*[\u2e80-\u9fff\uff00-\uffef])\s*([^\u2e80-\u9fff\uff00-\uffef]+)$/; // as src/app.js takes a stop's two names apart
 for (const p of Object.values(data.POIS)) {
@@ -241,7 +244,7 @@ for (const p of Object.values(data.POIS)) {
   p.zh = m ? m[1] : p.name;
   p.latinName = p.latin || (m ? m[2] : p.name);
 }
-for (const [file, body] of Object.entries(makePages({ core, data, names, text, t2s: JSON.parse(read('data/t2s_chars.json')), english }))) {
+for (const [file, body] of Object.entries(makePages({ core, data, names, text, toSimplified, english }))) {
   if (file.includes('/')) mkdirSync(new URL(file.slice(0, file.indexOf('/') + 1), import.meta.url), { recursive: true });
   writeFileSync(new URL(file, import.meta.url), body);
   if (!file.includes('/')) console.log(`${file}  ${(Buffer.byteLength(body) / 1024).toFixed(0)} KB`);

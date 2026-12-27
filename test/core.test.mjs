@@ -9,6 +9,7 @@ import { cardTexts, pageData, readEnglish, HAN } from '../tools/english.mjs';
 import { ICON_CSS, LOGO_CSS } from '../tools/logo.mjs';
 import { PAGES, ROUTE_PAGES, SITE, TEXTS } from '../tools/pages.mjs';
 import { slugOf } from '../tools/route_pages.mjs';
+import { readWords } from '../tools/cn_words.mjs';
 import { addWinter } from '../tools/winter.mjs';
 import { setZooms, setSightZooms, pixelsApart, gap, FIRST, SMALL_FROM, LAST, APART, CLOSE, WELL_KNOWN } from '../tools/zoom_from.mjs';
 const read = p => readFileSync(new URL('../' + p, import.meta.url), 'utf8');
@@ -43,6 +44,8 @@ const createCore = new Function(read('src/core.js') + ';return createCore')(), c
 const FAME = Object.fromEntries(read('data/fame.txt').split('\n').filter(l => l && l[0] !== '#').map(l => l.split('|')).map(([id, , n]) => [id, +n]));
 setZooms(D, FAME);
 const text = new Function(read('src/i18n.js') + ';return { STRINGS, PRESET_NAMES, LICENCE_NOTES, LANG_COL, textKey }')();
+const CHARS = JSON.parse(read('data/t2s_chars.json')), WORDS = readWords(read('data/cn_words.txt'));
+const { toChars, toSimplified } = new Function(read('src/simplified.js') + ';return makeSimplified')()(CHARS, WORDS);
 const P = Object.values(D.POIS);
 Object.assign(D.LODGING, lodgingFor(LODGING, REGIONS, Object.fromEntries(P.map(p => [p.id, core.countryAt(p)])))); // which country a stop is in, the core says
 
@@ -925,6 +928,43 @@ test('driving times agree with published ones, in the mountains too', () => {
   assert.ok(core.crowMph('la') > 40 && core.crowMph('leh') < 20 && core.crowMph('') === 40);
 });
 
+test('the page of a suggested route has the days that the map shows', () => {
+  const core = createCore(pageData(read('index.html'))); // all the data, as the app has them
+  let still = 0, onTheWay = 0;
+  for (const x of core.TOURS) {
+    // what src/app.js asks for when the page's link opens the route, before anything is changed
+    const opts = { origin: x.origin, end: x.end, idealHours: 6.5, limitHours: 9, originPlay: false, colorMode: 'day', reverse: false, startDate: '', today: x.day, departHour: 9, voyage: null };
+    const days = core.wholeTrip(opts, x.stops, x.stops.length <= 8 ? 1 : 2).days.length;
+    const app = core.planTrip({ ...opts, via: '', days, radius: 300, widest: 3000, only: x.stops, safetyWeight: 75, mixPct: 30, flexPct: 150, way: 0 });
+    const night = d => d.stay || (d.legs.at(-1).part < d.legs.at(-1).parts ? `${d.legs.at(-1).to}, on the way` : d.legs.at(-1).to);
+    for (const { path } of ROUTE_PAGES) {
+      const html = read(`${path}/${slugOf(x.id)}.html`), rows = [...html.slice(html.indexOf('<ol class="days">')).split('</ol>')[0].matchAll(/<li><b>[^<]*<\/b><p>(.*?)<span>/g)].map(m => m[1]);
+      const shown = rows.map(r => { const part = r.match(/\((\d+)\/(\d+)\)$/); return [...r.matchAll(/href="#(\w+)"/g)].at(-1)[1] + (part && part[1] < part[2] ? ', on the way' : ''); });
+      assert.deepEqual(shown, app.days.map(night), `${path}/${x.id}`);
+    }
+    still += app.days.filter(d => d.stay).length;
+    onTheWay += app.days.filter(d => !d.stay && night(d).endsWith('way')).length;
+  }
+  assert.ok(still && onTheWay, 'some days have no drive, and some nights are between two stops');
+});
+
+test('Simplified Chinese says what the mainland says', () => {
+  const says = { 紐西蘭: '新西兰', 克羅埃西亞海岸: '克罗地亚海岸', '寮國：永珍到龍坡邦': '老挝：万象到琅勃拉邦', '高 68 公尺，寬 12 呎 6 吋': '高 68 米，宽 12 英尺 6 英寸', 義大利麵: '意大利面', 新南威爾斯州: '新南威尔士州',
+    露營車和機車: '房车和摩托车', 沒有網路也能打開: '没有网络也能打开', 請先在網路上買票: '请先在网上买票', 可以搭機場巴士: '可以搭机场巴士', 計畫: '计划', 著名: '著名', 看著: '看着', 乾隆: '乾隆' };
+  for (const [from, to] of Object.entries(says)) assert.equal(toSimplified(from), to);
+  // Longer words that only look like one of the list.
+  for (const [from, to] of Object.entries({ 蒸汽機車: '蒸汽机车', 羅伯斯角: '罗伯斯角', 可照官網路線走: '可照官网路线走', 辦公分區: '办公分区', 一級方程式賽車: '一级方程式赛车', 厄瓜多爾: '厄瓜多尔', 科瓦東加湖: '科瓦东加湖', 東加里羅國家公園: '东加里罗国家公园', 志賀高原: '志贺高原', 圓山大飯店: '圆山大饭店', 莫內達宮: '莫内达宫', 哥德堡: '哥德堡' })) assert.equal(toSimplified(from), to);
+  // Each entry is in simplified characters and comes out as the list says, and what comes out is not changed again.
+  for (const [from, to] of Object.entries(WORDS)) {
+    assert.equal(toChars(from), from, from);
+    assert.equal(toChars(to), to, to);
+    assert.equal(toSimplified(from), to);
+  }
+  const all = [...P.flatMap(p => [p.name, p.summary, p.reserve, p.cutoff, p.truth?.fact]), ...Object.values(D.CITY_ATTRACTIONS).flat().map(a => a.name), ...Object.values(text.STRINGS).map(s => s[0]), ...core.TOURS.map(x => x.names?.[0])].filter(Boolean);
+  assert.ok(all.length > 6000, String(all.length));
+  for (const s of all) assert.equal(toSimplified(toSimplified(s)), toSimplified(s));
+});
+
 test('the order goes by driving time, not by the straight line, and never flies more for it', () => {
   const hours = route => route.slice(1).reduce((s, b, i) => s + core.legInfo(route[i], b).hours, 0), flights = route => route.slice(1).filter((b, i) => core.legInfo(route[i], b).sea === 'flight').length;
   // The canyon country above Arequipa lies before Lake Titicaca, and Sequoia next to Kings Canyon.
@@ -1615,11 +1655,10 @@ test('prices in the texts are read with the right currency', () => {
   assert.deepEqual(read1('一天 200 克朗', 'copenhagen')[0][0], 'DKK');
   assert.deepEqual(read1('07:00 HST 開搶，2027 年元旦休息，直徑 30 公尺圓頂，407 ETR', 'honolulu'), []);
   // Every currency in the card texts can be told, and simplified text gives the same answer as traditional.
-  const T = JSON.parse(read('data/t2s_chars.json')), map = new Map([...T.from].map((c, i) => [c, [...T.to][i]])), simple = s => [...s].map(c => map.get(c) || c).join('');
   let n = 0;
   for (const p of P) for (const s of [p.summary, p.reserve, p.cutoff, p.truth.fact]) {
     const local = core.currencyOf(p), found = core.findPrices(s, local);
-    assert.deepEqual(core.findPrices(simple(s), local), found, p.id);
+    for (const simple of [toChars, toSimplified]) assert.deepEqual(core.findPrices(simple(s), local).map(x => [x.code, x.low, x.high]), found.map(x => [x.code, x.low, x.high]), p.id);
     for (const x of found) assert.ok(/^[A-Z]{3}$/.test(x.code) && x.low >= 0 && x.high >= x.low, p.id);
     n += found.length;
   }
@@ -1979,7 +2018,7 @@ test('each language has a page of its own for search engines, and they all point
     assert.ok(!/undefined|NaN|\{\w+\}|SJRT/.test(body), path);
     assert.deepEqual([...body.matchAll(/#go\?lang=([\w-]+)&amp;tour=(\w+)/g)].map(m => (assert.equal(m[1], lang), m[2])).sort(), Object.keys(D.TOURS.trips).sort(), 'every route once');
     assert.equal((body.match(/<h1/g) || []).length, 1);
-    if (lang === 'zh-CN') assert.ok(![...JSON.parse(read('data/t2s_chars.json')).from].some(c => !'乾著'.includes(c) && body.replace(/繁體中文|日本語/g, '').includes(c)), 'only Simplified characters');
+    if (lang === 'zh-CN') assert.ok(![...CHARS.from].some(c => !'乾著'.includes(c) && body.replace(/繁體中文|日本語/g, '').includes(c)), 'only Simplified characters');
   }
   assert.equal(titles.size, PAGES.length + 1);
   assert.equal(descs.size, PAGES.length);
@@ -2010,7 +2049,7 @@ test('the same logo stands on every page, and is there for browsers and search e
 
 test('each suggested route has a page of its own in English and Chinese that can stand alone', () => {
   const titles = new Set(), descs = new Set(), stripped = s => s.replace(/<(style|script|svg)[\s\S]*?<\/\1>/g, '').replace(/<[^>]+>/g, ' ').replace(/&quot;/g, '"').replace(/&amp;/g, '&');
-  const traditional = [...JSON.parse(read('data/t2s_chars.json')).from].filter(c => !'乾著'.includes(c));
+  const traditional = [...CHARS.from].filter(c => !'乾著'.includes(c));
   assert.deepEqual(ROUTE_PAGES.map(p => p.path).sort(), ['en', 'zh-hans', 'zh-hant']); // the languages the texts exist in
   const ignore = read('.assetsignore').split('\n');
   for (const page of ROUTE_PAGES) {
@@ -2035,6 +2074,7 @@ test('each suggested route has a page of its own in English and Chinese that can
       // Chinese in English pages is only what stands on a sign or in an app, in quotation marks, or a stop's own name.
       if (lang === 'en') assert.ok(!/[\u3400-\u9fff]/.test(stripped(body.replace(/<h3>.*?<\/h3>|<nav class="langs">.*?<\/nav>/g, '')).replace(/"[^"]*"/g, '')), `${url}: ${stripped(body.replace(/<h3>.*?<\/h3>|<nav class="langs">.*?<\/nav>/g, '')).replace(/"[^"]*"/g, '').match(/.{0,30}[\u3400-\u9fff]+.{0,20}/)?.[0]}`);
       if (lang === 'zh-CN') assert.ok(!traditional.some(c => body.replace(/<nav class="langs">.*?<\/nav>/g, '').includes(c)), `${url}: only Simplified characters`);
+      if (lang === 'zh-CN') { const said = title + desc + stripped(body.replace(/<nav class="langs">.*?<\/nav>/g, '')); assert.equal(toSimplified(said), said, `${url}: the words of the mainland`); }
       const crumbs = JSON.parse(html.match(/<script type="application\/ld\+json">(.+?)<\/script>/)[1]).itemListElement;
       assert.deepEqual(crumbs.map(c => c.position), [1, 2, 3]);
       assert.equal(crumbs[2].item, SITE + url);

@@ -129,16 +129,16 @@ footer { margin-top: 44px; padding-block: 22px 40px; border-top: 1px solid var(-
 footer p { margin: 0 0 14px; }
 `;
 
-// The pages by file name. text: STRINGS, PRESET_NAMES and LANG_COL of src/i18n.js; t2s: data/t2s_chars.json.
+// The pages by file name. text: STRINGS, PRESET_NAMES and LANG_COL of src/i18n.js; toSimplified: src/simplified.js.
 // english: Chinese text → English, of data/english.txt.
-export function makePages({ core, data, names, text, t2s, english }) {
-  const { POIS } = data, { STRINGS, PRESET_NAMES, LANG_COL } = text, chars = new Map([...t2s.from].map((c, i) => [c, [...t2s.to][i]]));
-  const plain = s => Array.from(s, c => chars.get(c) || c).join('').replace(/着(?=[名作称者])|(?<=[显原名巨编卓])着/g, '著').replace(/干(?=[坤隆陵州])/g, '乾').replace(/计画/g, '计划');
+export function makePages({ core, data, names, text, toSimplified, english }) {
+  const { POIS } = data, { STRINGS, PRESET_NAMES, LANG_COL } = text;
   const FIELD = { ko: 'ko', ja: 'ja', 'fr-FR': 'fr', 'es-MX': 'es', 'pt-BR': 'pt', ar: 'ar' };
-  // Every route as it comes out on an ordinary day in the middle of its season, at the hours a day the app begins with.
+  // Every route as the app lays it out before a date is chosen, with the preferences it begins with:
+  // first how many days it takes, then the stops spread over them, see easyTour and renderPlan in src/app.js.
   const trips = core.TOURS.map(x => {
-    const m = x.months ? x.months[x.months.length >> 1] : 6, day = `2027-${String(m).padStart(2, '0')}-15`;
-    const trip = core.wholeTrip({ origin: x.origin, end: x.end, idealHours: 6.5, limitHours: 9, originPlay: false, colorMode: 'day', reverse: false, startDate: '', today: day, departHour: 9, voyage: null }, x.stops, x.stops.length <= 8 ? 1 : 2);
+    const opts = { origin: x.origin, end: x.end, idealHours: 6.5, limitHours: 9, originPlay: false, colorMode: 'day', reverse: false, startDate: '', today: x.day, departHour: 9, voyage: null };
+    const trip = core.planTrip({ ...opts, days: core.wholeTrip(opts, x.stops, x.stops.length <= 8 ? 1 : 2).days.length, only: x.stops, safetyWeight: 75, mixPct: 30 });
     const sum = k => trip.days.reduce((s, d) => s + d[k], 0), legs = trip.days.flatMap(d => d.legs), by = kind => legs.filter(l => l.sea === kind).length;
     return { ...x, trip, days: trip.days.length, miles: sum('miles'), hours: Math.round(sum('driveHours')), flights: by('flight'), ferries: by('ferry'), lands: [...new Set(x.stops.map(id => core.countryOf(POIS[id])))],
       // a short route names all its stops in order, a long one those worth it most
@@ -167,7 +167,7 @@ export function makePages({ core, data, names, text, t2s, english }) {
   for (const page of PAGES) {
     const { lang, tag, path } = page, zh = lang.startsWith('zh'), rtl = lang === 'ar', loc = rtl ? 'ar-u-nu-latn' : lang, own = TEXTS[lang];
     const apart = v => rtl && /^[^\u2066-\u2068]*[A-Za-z\u2e80-\uffef]/.test(v) ? `\u2068${v}\u2069` : v;
-    const cn = s => lang === 'zh-CN' ? plain(s) : s;
+    const cn = s => lang === 'zh-CN' ? toSimplified(s) : s;
     const t = (key, vars = {}) => cn(STRINGS[key][LANG_COL[lang]]).replace(/\{(\w+)\}/g, (_, k) => apart(vars[k]));
     const comma = /^(zh|ja)/.test(lang) ? '、' : rtl ? '، ' : ', ';
     const unit = (n, u, more) => new Intl.NumberFormat(loc, { style: 'unit', unit: u, unitDisplay: 'short', maximumFractionDigits: 0, ...more }).format(n);

@@ -110,10 +110,9 @@ let plan = null;
 let order = new Map(); // station id -> position in the route
 
 // ===================================================================== language
-const t2s = new Map([...T2S.from].map((c, i) => [c, [...T2S.to][i]]));
-// 著 becomes 着 as a particle, but stays in words such as 著名. 乾 stays in names such as 乾隆, and 計畫 is written 计划.
-const toSimplified = s => Array.from(s, c => t2s.get(c) || c).join('')
-  .replace(/着(?=[名作称者])|(?<=[显原名巨编卓])着/g, '著').replace(/干(?=[坤隆陵州])/g, '乾').replace(/计画/g, '计划');
+const { toChars, toSimplified } = makeSimplified(T2S, CN_WORDS);
+// For the searches: 纽西兰 finds what is shown as 新西兰.
+const bothSimplified = s => `${toSimplified(s)} ${toChars(s)}`;
 // The texts of the data are in Traditional Chinese. Other languages get the English one where there is one, see data/english.txt.
 const inChinese = () => state.lang.startsWith('zh');
 let chineseLeft = false; // set when a reader of another language gets Chinese, so that a text can say so
@@ -246,10 +245,12 @@ function toast(msg) {
 }
 
 // ===================================================================== trip changes
+// Without a date a suggested route is laid out for its best season, as on its own page, and any other trip for today.
+const seasonDay = id => core.tour(id)?.day || today();
 const tripOpts = change => ({
   origin: state.origin, end: state.end, selectedIds: state.selected, idealHours: state.idealHours, limitHours: state.limitHours,
   originPlay: state.originPlay, colorMode: state.colorMode, days: state.tripDays, reverse: state.reverse,
-  startDate: state.startDate, today: today(), departHour: state.departHour, keepCar: state.keepCar, voyage: voyageOf(), ...change
+  startDate: state.startDate, today: seasonDay(state.tour), departHour: state.departHour, keepCar: state.keepCar, voyage: voyageOf(), ...change
 });
 // Reordering tries many variants, so very long trips keep the shortest route.
 const canRetime = () => state.selected.length <= 30;
@@ -635,7 +636,7 @@ function portsNear() {
 // ===================================================================== panel: places
 const fold = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
 const haystack = new Map(Object.values(POIS).map(p => [p.id,
-  fold([p.name, p.cn || '', p.town || '', toSimplified(`${p.zh} ${p.town || ''}`), p.latinName, p.localName, ...Object.values(p.i18n || {})].join(' '))]));
+  fold([p.name, p.cn || '', p.town || '', bothSimplified(`${p.zh} ${p.town || ''}`), p.latinName, p.localName, ...Object.values(p.i18n || {})].join(' '))]));
 
 // Places whose own name matches come before those that only share a state or country.
 const areaWords = new Map([...new Set(Object.values(POIS).map(areaOf))].map(code => {
@@ -685,7 +686,7 @@ function renderPlaces() {
 let sightIndex = null;
 function sightHits(q) {
   if (q.length < 2) return '';
-  sightIndex ||= Object.entries(CITY_ATTRACTIONS).flatMap(([city, list]) => list.map(a => ({ city, a, words: fold([a.name, toSimplified(a.name), ...Object.values(a.i18n || {})].join(' ')) })));
+  sightIndex ||= Object.entries(CITY_ATTRACTIONS).flatMap(([city, list]) => list.map(a => ({ city, a, words: fold([a.name, bothSimplified(a.name), ...Object.values(a.i18n || {})].join(' ')) })));
   return sightIndex.filter(x => x.words.includes(q)).slice(0, 12).map(({ city, a }) =>
     `<li><button type="button" class="open" data-see="${city}/${a.id}"><b>${esc(sightName(a))}</b><small>${esc(t('attractionIn', { city: nameOf(POIS[city]) }))}</small></button></li>`).join('');
 }
@@ -788,7 +789,7 @@ function tourTrip(x) {
   if (!tourTrips.has(key)) tourTrips.set(key, easyTour(x, x.origin, x.end));
   return tourTrips.get(key);
 }
-const wholeTour = (x, origin, end, perDay) => core.wholeTrip({ ...tripOpts(), ...draft.prefs, origin, end, reverse: false, voyage: null }, x.stops, perDay);
+const wholeTour = (x, origin, end, perDay) => core.wholeTrip({ ...tripOpts(), ...draft.prefs, today: x.day, origin, end, reverse: false, voyage: null }, x.stops, perDay);
 // The days suggested leave time to look around: a new place a day on a short route, two on a long one.
 const easyTour = (x, origin, end) => wholeTour(x, origin, end, x.stops.length <= 8 ? 1 : 2);
 const tourName = x => !x.names ? shortName(x.preset) : state.lang.startsWith('zh') ? content(x.names[0]) : x.names[LANG_COL[state.lang]];
@@ -820,7 +821,7 @@ function tourNote(x) {
 function renderTours(q) {
   const { group, land, area } = picker, rows = list => `<ul class="tours">${list.map(tourRow).join('')}</ul>`, part = (title, list) => list.length ? `<h3>${esc(title)}</h3>${rows(list)}` : '';
   if (q) {
-    const words = x => fold([tourName(x), toSimplified(tourName(x)), x.names?.join(' ') || x.preset.label].join(' '));
+    const words = x => fold([tourName(x), bothSimplified(tourName(x)), x.names?.join(' ') || x.preset.label].join(' '));
     const found = core.TOURS.filter(x => words(x).includes(q) || x.stops.some(id => haystack.get(id).includes(q) || areaWords.get(areaOf(POIS[id])).includes(q)));
     $('originBody').innerHTML = found.length ? rows(found) : `<p class="empty">${esc(t('noResults', { q: picker.q.trim() }))}</p>`;
     return;
@@ -1191,7 +1192,7 @@ function renderPlan() {
   $('planLang').value = state.lang;
 
   const start = loop ? draft.radius : draft.detour, ready = origin && (loop || end);
-  const wishes = { ...tripOpts(), ...prefs, origin, end: loop ? '' : end, via, days, radius: start, widest: draft.rangeSet ? 0 : loop ? WIDEST_LOOP : WIDEST_LINE,
+  const wishes = { ...tripOpts(), ...prefs, today: seasonDay(draft.tour), origin, end: loop ? '' : end, via, days, radius: start, widest: draft.rangeSet ? 0 : loop ? WIDEST_LOOP : WIDEST_LINE,
     only: tour?.stops, voyage: !tour && voyageFits(origin) ? voyageOf() : null, way: draft.way };
   const r = draft.result = !ready || !HERE.has('routes') ? null : core.planTrip(wishes);
   if (draft.way && r && (r.route.length < 2 || tour || wishes.voyage)) { draft.way = 0; return renderPlan(); } // nothing on that side any more
@@ -2600,7 +2601,7 @@ function renderAir(q) {
       .map(([name, rs]) => `<h3>${esc(name)}</h3><ul class="tours">${rs.sort((a, b) => byName(nameOf(POIS[a.stop]), nameOf(POIS[b.stop]))).map(row).join('')}</ul>`).join('');
   };
   if (q) {
-    const found = all.filter(r => fold([rideName(r), toSimplified(r.name), r.name, r.latin, flyer(r).name, flyer(r).latin].join(' ')).includes(q) || haystack.get(r.stop).includes(q) || areaWords.get(areaOf(POIS[r.stop])).includes(q));
+    const found = all.filter(r => fold([rideName(r), bothSimplified(r.name), r.name, r.latin, flyer(r).name, flyer(r).latin].join(' ')).includes(q) || haystack.get(r.stop).includes(q) || areaWords.get(areaOf(POIS[r.stop])).includes(q));
     $('originBody').innerHTML = kinds + (found.length ? list(found) : `<p class="empty">${esc(t('noResults', { q: picker.q.trim() }))}</p>`);
     return;
   }
@@ -2751,7 +2752,7 @@ function renderHops(q) {
     return Object.entries(by).map(([c, ks]) => [countryName(c), ks]).sort((a, b) => b[1].length - a[1].length || byName(a[0], b[0])).map(([name, ks]) => `<h3>${esc(name)}</h3><ul class="tours">${ks.map(row).join('')}</ul>`).join('');
   };
   if (q) {
-    const words = key => fold([...key.split('-').flatMap(c => { const a = HOPS.airports[c]; return [c, a.city[0], toSimplified(a.city[0]), a.city[1], a.name || '', a.latin || '', nameOf(POIS[a.near])]; }), ...HOPS.routes[key].airlines.flatMap(x => [firm(x.code).name, toSimplified(firm(x.code).name), firm(x.code).latin]), countryName(hopLand(key))].join(' '));
+    const words = key => fold([...key.split('-').flatMap(c => { const a = HOPS.airports[c]; return [c, a.city[0], bothSimplified(a.city[0]), a.city[1], a.name || '', a.latin || '', nameOf(POIS[a.near])]; }), ...HOPS.routes[key].airlines.flatMap(x => [firm(x.code).name, bothSimplified(firm(x.code).name), firm(x.code).latin]), countryName(hopLand(key))].join(' '));
     const found = HOP_KEYS.filter(k => words(k).includes(q));
     $('originBody').innerHTML = found.length ? list(found) : `<p class="empty">${esc(t('noResults', { q: picker.q.trim() }))}</p>`;
     return;
@@ -2778,7 +2779,7 @@ function renderFerries(q) {
     return Object.entries(by).sort((a, b) => b[1].length - a[1].length || byName(a[0], b[0])).map(([name, some]) => `<h3>${esc(name)}</h3><ul class="tours">${some.map(row).join('')}</ul>`).join('');
   };
   if (q) {
-    const words = l => fold([l.a, l.b].flatMap(k => { const p = FERRIES.ports[k]; return [p.name, p.zh || '', toSimplified(p.zh || ''), p.ja || '', nameOf(POIS[p.near])]; }).concat(l.firms.flatMap(f => { const c = FERRIES.firms[f.code]; return [c.name, c.zh || '', toSimplified(c.zh || '')]; })).join(' '));
+    const words = l => fold([l.a, l.b].flatMap(k => { const p = FERRIES.ports[k]; return [p.name, p.zh || '', bothSimplified(p.zh || ''), p.ja || '', nameOf(POIS[p.near])]; }).concat(l.firms.flatMap(f => { const c = FERRIES.firms[f.code]; return [c.name, c.zh || '', bothSimplified(c.zh || '')]; })).join(' '));
     const found = all.filter(x => words(x.l).includes(q));
     $('originBody').innerHTML = found.length ? list(found) : `<p class="empty">${esc(t('noResults', { q: picker.q.trim() }))}</p>`;
     return;

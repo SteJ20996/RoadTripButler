@@ -185,6 +185,17 @@ test('browser', opts, async s => {
         assert.doesNotMatch(await p.locator('#app').innerText(), /[園區國門車點際應時間開館預約話實灣億導覽訊]/);
       }
     }),
+    s.test('Simplified Chinese names places as the mainland does, and finds them by either name', async t => {
+      const p = await open(t, { state: { lang: 'zh-CN' } });
+      await p.click('#tab-places');
+      for (const typed of ['佛罗伦萨', '佛罗伦斯', '佛羅倫斯', 'Florence']) {
+        await p.fill('#placeSearch', typed);
+        assert.match(await text(p, '#placeList'), /佛罗伦萨与托斯卡纳/, typed);
+      }
+      await p.click('#placeList [data-open=florence]');
+      const said = await p.locator('#app').innerText();
+      assert.doesNotMatch(said, /佛罗伦斯|公尺|公车|义大利/);
+    }),
     s.test('zooming into a city shows zones and fades the route to 0.34', async t => {
       const p = await open(t);
       const strokes = () => p.evaluate(() => [...document.querySelectorAll('#leafletMap .leaflet-overlay-pane path')].map(e => [e.getAttribute('stroke'), +e.getAttribute('stroke-opacity'), e.getAttribute('stroke-dasharray')]));
@@ -1481,14 +1492,20 @@ test('browser', opts, async s => {
       assert.match(await p.title(), /^RoadTrip Butler 世界/);
       assert.equal(new URL(p.url()).hash, '');
       const row = readFileSync(new URL('../ja.html', import.meta.url), 'utf8').split('tour=jp_hokkaido">')[1].split('</li>')[0];
-      const days = +row.match(/約 (\d+) 日/)[1];
-      assert.ok(Math.abs(await text(p, '#figDays') - days) <= 1, `${await text(p, '#figDays')} and ${days} on the page`); // it counts on a day in season
+      assert.equal(await text(p, '#figDays'), row.match(/約 (\d+) 日/)[1]);
       assert.equal(await text(p, '#figStops'), row.match(/(\d+) か所/)[1]);
       await p.waitForTimeout(500);
       const off = await p.$$eval('#leafletMap .pin', all => all.map(e => e.getBoundingClientRect()).filter(r => r.left < 0 || r.right > innerWidth || r.top < 0 || r.bottom > document.getElementById('panel').getBoundingClientRect().top).length);
       assert.equal(off, 0, 'the whole route is in view');
       assert.equal(await p.locator('#panel').evaluate(e => e.classList.contains('open')), false);
       await p.waitForFunction(() => JSON.parse(localStorage.sjrt01_state).trips.some(x => x.origin === 'la')); // the route from before is among the recent ones
+      // The nights on the page and on the map: a route that was in another order, one with a day of rest, one with a night on the way.
+      for (const id of ['jp_hokkaido', 'eu_alps', 'ca_west']) {
+        const own = readFileSync(new URL(`../en/${id.replaceAll('_', '-')}.html`, import.meta.url), 'utf8'), m = await open(t, { state: {}, hash: `#go?lang=en&tour=${id}` });
+        const rows = [...own.slice(own.indexOf('<ol class="days">')).split('</ol>')[0].matchAll(/<li><b>[^<]*<\/b><p>(.*?)<span>/g)].map(x => x[1]);
+        const nights = rows.map(r => { const part = r.match(/\((\d+)\/(\d+)\)$/); return part && part[1] < part[2] ? '' : [...r.matchAll(/href="#(\w+)"/g)].at(-1)[1]; });
+        assert.deepEqual(await m.$$eval('#dayList .day', all => all.map(d => [...d.querySelectorAll('.strip > li')].filter(e => !e.matches('.leg, .tip')).at(-1).querySelector('[data-open]')?.dataset.open || '')), nights, id);
+      }
       const q = await open(t, { state: null, hash: '#go?lang=ar' }); // no route: a first visit as always, in the language of the page
       assert.equal(await q.evaluate(() => document.documentElement.dir), 'rtl');
       assert.ok(await q.locator('#helloDialog').isVisible());
