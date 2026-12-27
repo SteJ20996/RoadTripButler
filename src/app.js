@@ -3667,7 +3667,8 @@ const leafletEngine = {
     // Los Angeles and Tokyo belong on one screen across the Pacific, not the long way round.
     const span = list => Math.max(...list) - Math.min(...list), lons = pts.map(p => p[1]), east = lons.map(x => x < 0 ? x + 360 : x);
     const use = span(east) < span(lons) ? east : lons, mid = (Math.max(...use) + Math.min(...use)) / 2, by = this.near(mid) - mid;
-    this.map.fitBounds(L.latLngBounds(pts.map((p, i) => [p[0], use[i] + by])), { paddingTopLeft: [44, underTop()], paddingBottomRight: [44, 44], maxZoom: 9 });
+    const at = pts.map((p, i) => [p[0], use[i] + by, p[2]]), m = margins(at, 9);
+    this.map.fitBounds(L.latLngBounds(at.map(p => [p[0], p[1]])), { paddingTopLeft: [m.left, m.top], paddingBottomRight: [m.right, m.bottom], maxZoom: 9 });
   },
   marker(it, lon = this.near(it.lon)) {
     const m = L.marker([it.lat, lon], { icon: L.divIcon({ className: '', html: it.html, iconSize: [0, 0] }), keyboard: false, interactive: !!(it.open || it.popup), zIndexOffset: it.z });
@@ -3809,7 +3810,7 @@ const googleEngine = {
     if (pts.length === 1) return this.setView({ lat: pts[0][0], lon: pts[0][1], zoom: 8 });
     const b = new google.maps.LatLngBounds();
     pts.forEach(([lat, lon]) => b.extend(this.pos(lat, lon)));
-    this.map.fitBounds(b, { top: underTop(), right: 44, bottom: 44, left: 44 });
+    this.map.fitBounds(b, margins(pts, 21));
   },
   draw() {
     this.lines.forEach(l => l.layer.setMap(null));
@@ -3876,18 +3877,37 @@ function zoomChanged(z) {
 }
 // Stops must not end up behind the buttons along the top of the map.
 const underTop = () => document.querySelector('.map-top').getBoundingClientRect().bottom - $('stage').getBoundingClientRect().top + 16;
+// Names stand above their pins and are wider than them. Where one would be cut off at the edge or by the buttons, what is
+// needed there comes off the margin across from it: the map moves, and the zoom stays as it was.
+const ruler = document.createElement('canvas').getContext('2d');
+const flatX = lon => (lon + 180) / 360 * 256, flatY = lat => 128 - 128 * Math.atanh(Math.sin(lat * Math.PI / 180)) / Math.PI;
+function margins(pts, maxZoom) {
+  const { width, height } = $('stage').getBoundingClientRect(), top = underTop(), xs = pts.map(p => flatX(p[1])), ys = pts.map(p => flatY(p[0]));
+  const [x0, x1, y0, y1] = [Math.min(...xs), Math.max(...xs), Math.min(...ys), Math.max(...ys)];
+  const scale = 2 ** Math.min(maxZoom, Math.floor(Math.log2(Math.min((width - 88) / (x1 - x0), (height - top - 44) / (y1 - y0)))));
+  ruler.font = `650 13px ${getComputedStyle(document.body).fontFamily}`;
+  let left = -40, right = -40, up = 0; // what is missing at each edge, or below zero what there is to spare
+  pts.forEach(([, , name], i) => {
+    if (!name) return;
+    const x = width / 2 + (xs[i] - (x0 + x1) / 2) * scale, y = (top + height - 44) / 2 + (ys[i] - (y0 + y1) / 2) * scale, half = ruler.measureText(name).width / 2 + 12;
+    left = Math.max(left, half - x), right = Math.max(right, x + half - width), up = Math.max(up, top - 12 - (y - 38));
+  });
+  const side = left > 0 ? Math.max(0, Math.min(left, -right)) : right > 0 ? -Math.min(right, -left) : 0, down = Math.min(28, up);
+  return { top: top + down, right: 44 - side, bottom: 44 - down, left: 44 + side };
+}
 const OPEN_ON = { NA: [40, -98, 4], EU: [50, 10, 4], EA: [35, 118, 4], OC: [-29, 148, 4], SEA: [10, 108, 4], MEA: [18, 30, 3], SA: [-22, -62, 3] };
+const named = id => [POIS[id].lat, POIS[id].lon, state.labelMode !== 'none' && mapName(POIS[id])];
 function fitRoute() {
   if (!order.size) {
     const [lat, lon, zoom] = OPEN_ON[state.group] || OPEN_ON[homeGroup()];
     return engine().setView({ lat, lon, zoom: isPhone() ? zoom - 1 : zoom });
   }
-  engine().fit([...[...order.keys()].map(id => [POIS[id].lat, POIS[id].lon]), ...(plan.voyage ? core.cruisePaths(plan.voyage)[0] : [])]);
+  engine().fit([...[...order.keys()].map(named), ...(plan.voyage ? core.cruisePaths(plan.voyage)[0] : [])]);
 }
 function fitDay(i) {
   const d = plan.days[i];
   if (d.cruise && !d.legs.length && !d.cruise.ashore) return fitCruise();
-  engine().fit(d.stay || d.cruise?.ashore ? [[POIS[d.stay || d.cruise.to].lat, POIS[d.stay || d.cruise.to].lon]]
+  engine().fit(d.stay || d.cruise?.ashore ? [named(d.stay || d.cruise.to)]
     : d.legs.flatMap(l => l.way ? core.crossingPaths(l.way).flatMap(x => x.pts) : l.sea ? [l.from, l.to].map(id => [POIS[id].lat, POIS[id].lon]) : core.slicePath(core.roadPath(l.from, l.to), l.fracFrom, l.fracTo)));
   if (isPhone()) openSheet(false);
 }
@@ -3920,8 +3940,7 @@ function frame(pts, maxZoom) {
   const box = $('stage').getBoundingClientRect(), phone = isPhone();
   const side = phone || !state.card && !tap ? 0 : cardOver(), left = Math.abs(side);
   const top = phone && tap ? 50 : 0, bottom = !phone ? 0 : tap ? box.bottom - $('pickPlace').getBoundingClientRect().top : 230; // the row of buttons, and the sheet
-  const y = lat => { const s = Math.sin(lat * Math.PI / 180); return 128 - 128 * Math.atanh(s) / Math.PI; };
-  const xs = pts.map(p => (p[1] + 180) / 360 * 256), ys = pts.map(p => y(p[0]));
+  const xs = pts.map(p => flatX(p[1])), ys = pts.map(p => flatY(p[0]));
   const [x0, x1, y0, y1] = [Math.min(...xs), Math.max(...xs), Math.min(...ys), Math.max(...ys)];
   const fits = (px, size) => size > 0 ? Math.log2(px / size) : maxZoom;
   const zoom = Math.min(maxZoom, Math.floor(Math.min(fits(box.width - left - 110, x1 - x0), fits(box.height - top - bottom - 110, y1 - y0))));
