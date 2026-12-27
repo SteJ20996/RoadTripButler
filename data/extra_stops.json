@@ -1,12 +1,13 @@
 {
- "note": "Stops asked for one at a time after the four batches: Long Island, New York; and the Alaska Highway, the Yukon, the Lynn Canal, El Paso, Ciudad Juárez and Thunder Bay, for the year-long loop of North America. Positions come from Wikidata (CC0); the safety score is worked out in tools/add_stops.mjs. See README.",
+ "note": "Stops asked for one at a time after the four batches: Long Island, New York; and the Alaska Highway, the Yukon, the Lynn Canal, El Paso, Ciudad Juárez and Thunder Bay, for the year-long loop of North America; and five stops on the G318, for the road from Chengdu to Lhasa. Positions come from Wikidata (CC0); the safety score is worked out in tools/add_stops.mjs. See README.",
  "checked": "2026-12-27",
  "overviews": {
   "all50": [],
   "all_na": [
    "CA-YT"
   ],
-  "alaska": []
+  "alaska": [],
+  "ea_all": []
  },
  "stops": {
   "huntington": {
@@ -1098,6 +1099,283 @@
     {
      "title": "Winter closures and crashes on Highways 11 and 17, 2025-26 (NetNewsLedger)",
      "url": "https://www.netnewsledger.com/?p=211006"
+    }
+   ]
+  },
+  "litang": {
+   "name": "理塘 Litang",
+   "local": "理塘县",
+   "state": "EA-CN",
+   "type": "city",
+   "lat": 29.99493,
+   "lon": 100.27395,
+   "summary": "川藏南線上海拔最高的縣城之一，草原上的藏寨老城。看長青春科爾寺和勒通古鎮，也是往稻城亞丁、格聶的岔路口。",
+   "hours": "城鎮全天。勒通古鎮冬季約 9:00–17:30（攜程）。賽馬活動在 7 月底，2026 年 7 月 30 日開幕。",
+   "cutoff": "從康定過來先翻折多山，下大雪會雙向封山，也常只放掛了雪鏈的車。縣城海拔約 4,014 公尺，不舒服就往低處走。往格聶的路上沒有加油站，先在縣城加滿。",
+   "reserve": "不必預約；7 月底賽馬期間先訂房",
+   "resUrl": "https://www.news.cn/ci/20260709/2565fe2eb66445df8657b3c4e16007b3/c.html",
+   "truth": {
+    "badge": "第一晚別睡在這裡",
+    "fact": "縣城海拔約 4,014 公尺，比康定高約 1,450 公尺。新華網的高原旅行建議是 2,500 公尺以上每晚最多升 300–500 公尺，每升 1,000 公尺停一天。從成都直接開到這裡過夜，升得太快；先在康定、新都橋住兩晚也還是偏快。"
+   },
+   "i18n": {
+    "ko": "리탕",
+    "ja": "理塘",
+    "fr": "Litang",
+    "es": "Litang"
+   },
+   "sources": [
+    {
+     "title": "新華社：理塘（2026 年 7 月）",
+     "url": "https://www.news.cn/ci/20260709/2565fe2eb66445df8657b3c4e16007b3/c.html"
+    },
+    {
+     "title": "Wikidata：高城鎮，海拔 4,014 公尺",
+     "url": "https://www.wikidata.org/wiki/Q1094547"
+    },
+    {
+     "title": "鳳凰網城市速遞：折多山大雪雙向管制",
+     "url": "https://i.ifeng.com/c/8wzCEinb2gz"
+    },
+    {
+     "title": "四川在線：折多山禁止未掛防滑鏈車輛上山",
+     "url": "https://sichuan.scol.com.cn/ggxw/202001/57449390.html"
+    },
+    {
+     "title": "新華網西藏：預防重症高原反應",
+     "url": "http://tibet.news.cn/20251225/61d207b6f17d45abbd700964bd1d8396/c.html"
+    },
+    {
+     "title": "CDC Yellow Book: High-Altitude Travel and Altitude Illness",
+     "url": "https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/high-altitude-travel-and-altitude-illness.html"
+    },
+    {
+     "title": "川觀新聞：2026 理塘賽馬季開幕",
+     "url": "https://cbgc.scol.com.cn/news/7807869"
+    }
+   ]
+  },
+  "markam": {
+   "name": "芒康 Markam",
+   "local": "芒康县",
+   "state": "EA-CN",
+   "type": "city",
+   "lat": 29.68246,
+   "lon": 98.5936,
+   "summary": "318 國道過金沙江進西藏後的第一座縣城，滇藏線在這裡併進來。往南可到鹽井古鹽田和曲孜卡溫泉，往西翻覺巴山、東達山。",
+   "hours": "城鎮全天。鹽井古鹽田約 8:00–17:00（攜程）。到 2027 年 3 月 15 日，西藏的 A 級景區免門票，寺廟除外。",
+   "cutoff": "往西的東達山埡口約 5,130 公尺，冬春常積雪結冰。芒康到八宿有四小段半幅施工，公告到 2026 年 12 月 31 日，可能順延；出發前查西藏交通運輸廳路況。",
+   "reserve": "外國人和台灣居民要先請旅行社辦入藏函並跟團，不能自己開車進西藏；大陸居民帶身分證，不必預約。",
+   "resUrl": "https://www.bjstb.gov.cn/bjtb/zmhd/wwtbbss/1320178/1328039/1319295/index.html",
+   "truth": {
+    "badge": "鹽井不在 318 國道上",
+    "fact": "千年古鹽田在縣城南邊、214 國道旁，要專程往南開再折回來，最好多留一天，順便住海拔較低的曲孜卡泡溫泉。只走 318 國道的人不會經過。"
+   },
+   "i18n": {
+    "ko": "망캉",
+    "ja": "マルカム",
+    "fr": "Markam",
+    "es": "Markam"
+   },
+   "sources": [
+    {
+     "title": "芒康縣人民政府：芒康縣簡介（縣城海拔 3,870 公尺）",
+     "url": "https://mangkang.changdu.gov.cn/mkx/c105852/202102/73b5d440b4ca4df7bc7d8cc73a13a2f5.shtml"
+    },
+    {
+     "title": "新華社（川觀新聞轉載）：冬遊西藏，曲孜卡、鹽井、莽措湖線路",
+     "url": "https://cbgc.scol.com.cn/news/8209118"
+    },
+    {
+     "title": "西藏自治區交通運輸廳：全區國省公路網運行動態",
+     "url": "https://jtt.xizang.gov.cn/bsfw/cxfw/202610/t20261009_561865.html"
+    },
+    {
+     "title": "人民網西藏頻道：昌都市氣象台道路結冰黃色預警",
+     "url": "http://xz.people.com.cn/n2/2025/0307/c138901-41156476.html"
+    },
+    {
+     "title": "北京市台辦：台胞去西藏旅遊需要辦哪些證件",
+     "url": "https://www.bjstb.gov.cn/bjtb/zmhd/wwtbbss/1320178/1328039/1319295/index.html"
+    },
+    {
+     "title": "攜程：鹽井千年古鹽田",
+     "url": "https://gs.ctrip.com/html5/you/sight/2452/145206.html"
+    },
+    {
+     "title": "攜程：芒康景點列表",
+     "url": "https://gs.ctrip.com/html5/you/sight/2452.html"
+    }
+   ]
+  },
+  "baxoi": {
+   "name": "八宿 Baxoi",
+   "local": "八宿县",
+   "state": "EA-CN",
+   "type": "city",
+   "lat": 30.0604,
+   "lon": 96.92592,
+   "summary": "怒江七十二拐西邊的過夜縣城，海拔比前後都低。東邊翻業拉山下怒江峽谷，西邊過安久拉山到然烏湖。",
+   "hours": "城鎮與公路全天。怒江大峽谷觀景區全年全天開放（攜程）。",
+   "cutoff": "業拉山、安久拉山冬春常積雪結冰，車上放雪鏈。七十二拐彎多坡陡、大車多，天黑前走完。常有半幅施工，2026 年 7、8 月業拉山一座橋單次攔車最長 2 小時。",
+   "reserve": "外國人和台灣居民要先請旅行社辦入藏函並跟團，不能自己開車進西藏；大陸居民帶身分證，不必預約。",
+   "resUrl": "https://www.bjstb.gov.cn/bjtb/zmhd/wwtbbss/1320178/1328039/1319295/index.html",
+   "truth": {
+    "badge": "在縣城看不到然烏湖",
+    "fact": "然烏湖屬八宿縣，但離縣城約 90 公里，中間還要翻安久拉山。縣城海拔約 3,260 公尺，湖面約 3,850 公尺，怕高原反應的人先住縣城，隔天早上再去湖邊。"
+   },
+   "i18n": {
+    "ko": "바쑤",
+    "ja": "パシュー",
+    "fr": "Baxoi",
+    "es": "Baxoi (Pasho)"
+   },
+   "sources": [
+    {
+     "title": "八宿縣人民政府：認識八宿（縣城海拔 3,260 公尺）",
+     "url": "https://basu.changdu.gov.cn/bsxrmzf/c105851/zjcd.shtml"
+    },
+    {
+     "title": "八宿縣人民政府：然烏湖距縣城約 90 公里、海拔 3,850 公尺",
+     "url": "https://basu.changdu.gov.cn/bsxrmzf/c100807/201611/4f5fa875118d4cc29543abc09c5333ea.shtml"
+    },
+    {
+     "title": "網信墨脫（騰訊新聞）：業拉山1號半邊橋交通管制公告",
+     "url": "https://news.qq.com/rain/a/20260730A09DW300"
+    },
+    {
+     "title": "西藏自治區交通運輸廳：全區國省公路網運行動態",
+     "url": "https://jtt.xizang.gov.cn/bsfw/cxfw/202610/t20261009_561865.html"
+    },
+    {
+     "title": "人民網西藏頻道：昌都市氣象台道路結冰黃色預警",
+     "url": "http://xz.people.com.cn/n2/2025/0307/c138901-41156476.html"
+    },
+    {
+     "title": "北京市台辦：台胞去西藏旅遊需要辦哪些證件",
+     "url": "https://www.bjstb.gov.cn/bjtb/zmhd/wwtbbss/1320178/1328039/1319295/index.html"
+    },
+    {
+     "title": "攜程：八宿景點列表",
+     "url": "https://gs.ctrip.com/html5/you/sight/120403.html"
+    }
+   ]
+  },
+  "ranwu": {
+   "name": "然烏湖 Ranwu Lake",
+   "local": "然乌湖",
+   "state": "EA-CN",
+   "type": "park",
+   "lat": 29.50402,
+   "lon": 96.75562,
+   "summary": "318 國道旁的高原堰塞湖，雪山圍著湖面。住然烏鎮一晚看清晨倒影，往南是來古村的冰川，往波密的路上有米堆冰川。",
+   "hours": "湖邊免費、全天。雅隆冰川 8:30–18:30；來古、米堆兩處冰川景區在攜程標為暫停營業（2026 年 12 月查）。",
+   "cutoff": "八宿到然烏、然烏往波密的路冬春常積雪結冰。湖邊海拔約 3,850 公尺，夜裡冷。雨季湖水容易變濁，往波密也怕泥石流，留半天備用。",
+   "reserve": "外國人和台灣居民要先請旅行社辦入藏函並跟團，不能自己開車進西藏；大陸居民帶身分證，不必預約。",
+   "resUrl": "https://www.bjstb.gov.cn/bjtb/zmhd/wwtbbss/1320178/1328039/1319295/index.html",
+   "truth": {
+    "badge": "冰川景區先問有沒有開",
+    "fact": "很多人專程來看來古和米堆冰川，但攜程 2026 年 12 月把兩處都標成暫停營業，恢復時間未定；人民日報 11 月底卻說米堆冬季免票。兩邊說法不同，我們找不到景區公告，出發前先打電話問。"
+   },
+   "i18n": {
+    "ko": "란우호",
+    "ja": "然烏湖",
+    "fr": "Lac Ranwu (Rakwa Tso)",
+    "es": "Lago Ranwu"
+   },
+   "sources": [
+    {
+     "title": "攜程：然烏湖",
+     "url": "https://gs.ctrip.com/html5/you/sight/basu120403/43786.html"
+    },
+    {
+     "title": "攜程：來古冰川",
+     "url": "https://gs.ctrip.com/html5/you/sight/Basu120403/52577.html"
+    },
+    {
+     "title": "攜程：米堆冰川",
+     "url": "https://gs.ctrip.com/html5/you/sight/2436/55246.html"
+    },
+    {
+     "title": "攜程：日弄巴（仁龍巴）冰川",
+     "url": "https://gs.ctrip.com/html5/you/sight/Basu120403/1731831.html"
+    },
+    {
+     "title": "人民日報：來看看冬天的林芝吧（米堆冰川列入冬季免票）",
+     "url": "https://www.peopleapp.com/column/30053637069-500007803392"
+    },
+    {
+     "title": "西藏發布（澎湃）：昌都、林芝道路結冰預警",
+     "url": "https://m.thepaper.cn/newsDetail_forward_26455810"
+    },
+    {
+     "title": "人民網西藏頻道：昌都市氣象台道路結冰黃色預警",
+     "url": "http://xz.people.com.cn/n2/2025/0307/c138901-41156476.html"
+    },
+    {
+     "title": "北京市台辦：台胞去西藏旅遊需要辦哪些證件",
+     "url": "https://www.bjstb.gov.cn/bjtb/zmhd/wwtbbss/1320178/1328039/1319295/index.html"
+    },
+    {
+     "title": "西藏自治區交通運輸廳：全區國省公路網運行動態",
+     "url": "https://jtt.xizang.gov.cn/bsfw/cxfw/202610/t20261009_561865.html"
+    }
+   ]
+  },
+  "bomi": {
+   "name": "波密 Bomi",
+   "local": "波密县",
+   "state": "EA-CN",
+   "type": "city",
+   "lat": 29.85313,
+   "lon": 95.77462,
+   "summary": "帕隆藏布江邊的縣城，森林和雪山就在窗外，海拔約 2,720 公尺，睡得比較好。看雲杉林、嘎朗湖和春天的桃花，也是往墨脫的岔路口。",
+   "hours": "城鎮全天。崗雲杉林 8:00–18:00，到 2027 年 3 月 15 日免票。嘎瓦龍 9:00–17:30。桃花大約 3 月下旬開。",
+   "cutoff": "6–9 月雨季，古鄉、松宗、通麥一帶會有泥石流和路基垮塌，短則 1 小時，長則一週。往林芝要翻色季拉山，大雪時小車也要掛雪鏈，看情況才放行。",
+   "reserve": "外國人和台灣居民要先請旅行社辦入藏函並跟團，不能自己開車進西藏。去墨脫要另辦邊境通行證，雙號日只進、單號日只出。",
+   "resUrl": "https://www.bjstb.gov.cn/bjtb/zmhd/wwtbbss/1320178/1328039/1319295/index.html",
+   "truth": {
+    "badge": "通麥路好了，雨季照樣會斷",
+    "fact": "2016 年隧道和大橋通車後，通麥不再是窄土路，但雨季仍會斷：2026 年 7 月古鄉的泥石流堵住全線，1 小時清通；2021 年 8 月松宗路基垮塌，當時預計要搶修 7 天。"
+   },
+   "i18n": {
+    "ko": "보미",
+    "ja": "ポメ",
+    "fr": "Bomi",
+    "es": "Bomi"
+   },
+   "sources": [
+    {
+     "title": "波密縣人民政府：自然地理（縣城海拔 2,720 公尺）",
+     "url": "https://www.bomi.gov.cn/bmx/zjbm/201901/bdf119867ed94fd9ab8b58edb6d58aee.shtml"
+    },
+    {
+     "title": "新華每日電訊：「通麥天險」不再險",
+     "url": "http://www.news.cn/20241223/dec9c4c32e334f0fb2592ee14e4e288a/c.html"
+    },
+    {
+     "title": "新華網西藏：波密古鄉段泥石流，1小時搶通",
+     "url": "http://tibet.news.cn/20260705/c97062658ab840f1a91508bcfd7cdf8a/c.html"
+    },
+    {
+     "title": "央視新聞（環球網轉載）：波密松宗鎮路基垮塌",
+     "url": "https://china.huanqiu.com/article/44U4g7gjeYg"
+    },
+    {
+     "title": "攜程：崗雲杉林",
+     "url": "https://gs.ctrip.com/html5/you/sight/Bome2436/130886763.html"
+    },
+    {
+     "title": "中國西藏網（林芝發布）：進入墨脫前要核對的事",
+     "url": "http://m.tibet.cn/cn/travel/202608/t20260824_8036742.html"
+    },
+    {
+     "title": "西藏自治區交通運輸廳：路況（色季拉山小車掛鏈視情況放行）",
+     "url": "https://jtt.xizang.gov.cn/bsfw/cxfw/202401/t20240127_401006.html"
+    },
+    {
+     "title": "北京市台辦：台胞去西藏旅遊需要辦哪些證件",
+     "url": "https://www.bjstb.gov.cn/bjtb/zmhd/wwtbbss/1320178/1328039/1319295/index.html"
     }
    ]
   }
