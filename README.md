@@ -154,7 +154,7 @@ npm run test:e2e
 | `tools/cn_words.mjs` | 讀 `data/cn_words.txt`，格式錯或同一個詞寫了兩次就停止 |
 | `tools/pages.mjs` | 九種語言的搜尋頁、`sitemap.xml` 和 `robots.txt`，由 `build.mjs` 一起產生 |
 | `tools/route_pages.mjs` | 每條推薦路線一頁（英文、繁體、簡體），產生到 `en/`、`zh-hant/`、`zh-hans/` |
-| `tools/share.mjs` | 網站圖示（`favicon.png`、`favicon.ico`、`icon-512.png`、`icon-mask-512.png`）和 `share/` 裡九張分享圖片；介面改樣子以後重跑（需要 Playwright） |
+| `tools/share.mjs` | 網站圖示（`favicon.png`、`favicon.ico`、`icon-512.png`、`icon-mask-512.png`）和 `share/` 裡九張分享圖片。圖裡的路線由規劃器算出來，**路線或那三站的資料改了就重跑**，再執行一次 `build.mjs`（需要 Playwright，並連得上 Esri 圖磚和 Google Fonts） |
 | `wrangler.jsonc`、`.assetsignore` | Cloudflare 的發布設定：網域，以及只公開 `index.html`、九個語言頁、`sitemap.xml`、`robots.txt`、`sw.js`、`version.txt`、`manifest.webmanifest`、圖示和分享圖片 |
 
 ## 不能改壞的規則
@@ -303,6 +303,9 @@ npm run test:e2e
 | 英文 | `/en` | 法文 | `/fr` | 阿拉伯文 | `/ar` |
 
 - **每頁有自己的標題、說明和分享圖片**，只有「RoadTrip Butler」不變。簡體中文另外寫，因為搜尋用詞不同（自駕行程、自驾游）。
+- **分享圖片是貼出連結時自動顯示的那一張**：左邊是美國西部 36 天環線的地圖，右邊是三站各一個提醒，都取自站點卡片。聊天視窗裡只有約 350 像素寬，所以字少而大。路線說明頁沿用同語言的這一張。
+  - 圖片網址帶著依內容算出的版本碼（`?v=…`）。[Facebook 按網址記住圖片](https://developers.facebook.com/docs/sharing/webmasters/images)，網址不變就一直顯示舊圖；其他平台沒有逐一查證。
+  - Facebook 上已經貼出去的連結不會自己換圖，[改動只影響之後的分享](https://developers.facebook.com/docs/sharing/webmasters/getting-started/change-link)。
 - **每頁列出全部 170 條推薦路線**：名稱、天數、站名、適合月份、里程和開車時數。英文和中文連到那條路線的說明頁，旁邊另有「在地圖上顯示」；其他語言點一下就直接在地圖上打開（`/#go?lang=ja&tour=jp_hokkaido`）。數字由同一個規劃器算，日期固定在當季中間，所以和當天在地圖上看到的可能差一天。
 - **九頁和首頁互相指向**（`hreflang`），首頁給九種以外的語言看，標題用英文，和「瀏覽器是其他語言時顯示英文」一致。
 - **首頁在程式載入前先顯示名稱和一句說明。** 網路快的人看不到，慢的人不會對著空白等。

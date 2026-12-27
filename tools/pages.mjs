@@ -1,6 +1,8 @@
 // One small page per language, for search engines and for whoever comes from them: what the site is, and the suggested
 // routes, each a link that opens it on the map. The app itself is one address in nine languages, and more bytes than
 // Googlebot reads of a page, so a search can find neither its words nor its other languages.
+import { createHash } from 'node:crypto';
+import { readFileSync } from 'node:fs';
 import { LOGO_CSS } from './logo.mjs';
 import { ROUTE_LANGS, routePage, slugOf } from './route_pages.mjs';
 export const SITE = 'https://roadtripbutler.com';
@@ -66,6 +68,8 @@ const line = s => s.replaceAll('|', ''), breaks = s => esc(s).replaceAll('|', '<
 export const titleOf = lang => `RoadTrip Butler${/^zh/.test(lang) ? ' ' : lang === 'ja' ? '：' : lang === 'fr-FR' ? ' : ' : ': '}${TEXTS[lang].title}`;
 const alternates = (pages, tail, rest) => `${pages.map(p => `<link rel="alternate" hreflang="${p.tag}" href="${SITE}/${p.path}${tail}">`).join('\n')}\n<link rel="alternate" hreflang="x-default" href="${SITE}/${rest}">`;
 export const ROUTE_PAGES = PAGES.filter(p => ROUTE_LANGS.includes(p.lang)); // the languages with a page for each route
+// The picture shown with a link. Its address changes with it, as the services that show links keep a picture by its address.
+const pictureOf = path => `/share/${path}.jpg?v=${createHash('sha256').update(readFileSync(new URL(`../share/${path}.jpg`, import.meta.url))).digest('hex').slice(0, 8)}`;
 // What every page says of itself in its head. An address of its own for the icon: Google shows none that is written into the page.
 // slug: the page of one route.
 export function headOf(page, n, slug = '') {
@@ -82,7 +86,7 @@ ${slug ? alternates(ROUTE_PAGES, tail, `en${tail}`) : alternates(PAGES, '', '')}
 <meta property="og:url" content="${url}">
 <meta property="og:title" content="${title}">
 <meta property="og:description" content="${desc}">
-<meta property="og:image" content="${SITE}/share/${path || PAGES.find(p => p.tag === tag).path}.jpg">
+<meta property="og:image" content="${SITE}${pictureOf(path || PAGES.find(p => p.tag === tag).path)}">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">`;
@@ -214,7 +218,7 @@ ${headOf(page, trips.length)}
 <a class="go" href="/#go?lang=${lang}">${esc(t('helloStart'))}</a></div></div>
 </header>
 <main>
-<img src="/share/${path}.jpg" width="1200" height="630" alt="${esc(titleOf(lang))}">
+<img src="${pictureOf(path)}" width="1200" height="630" alt="${esc(titleOf(lang))}">
 <div class="what">
 ${what.map(([a, b]) => `<section><h2>${esc(t(a))}</h2>\n<p>${esc(t(b, { more: t('planMore') }))}</p></section>`).join('\n')}
 </div>
