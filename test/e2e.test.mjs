@@ -1051,8 +1051,8 @@ test('browser', opts, async s => {
       const second = [...new Set(await names())];
       assert.equal(second[1], first.at(-1));
       assert.ok(await p.locator('#dayList .tip.bad').count());
-      // set out at ten, and another order of the stops fits the clock better
-      const late = await open(t, { state: { startDate: '2099-12-07', departHour: 10 } });
+      // set out at ten without a day off, and another order of the stops fits the clock better
+      const late = await open(t, { state: { startDate: '2099-12-07', departHour: 10, restDays: 0 } });
       const problems = async () => +(await text(late, '#tripTools .dir [aria-pressed=true]')).match(/(\d+) 處/)?.[1] || 0;
       const before = await problems();
       await late.click('#tripTools [data-tool=timed]');
