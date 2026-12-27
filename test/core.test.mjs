@@ -118,21 +118,23 @@ test('the stops added one by one are complete, sourced and joined to the roads',
   assert.match(EXTRA.checked, /^\d{4}-\d\d-\d\d$/);
   const all = pageData(read('index.html')), app = createCore(all), ids = Object.keys(EXTRA.stops);
   const island = ['huntington', 'stonybrook', 'riverhead', 'montauk'], north = ['dawsoncreek', 'princegeorge', 'liardhotsprings', 'watsonlake', 'whitehorse', 'dawsoncity', 'kluane', 'tok', 'fairbanks', 'wrangellstelias', 'haines', 'skagway', 'juneau'];
-  assert.deepEqual(ids, [...island, ...north, 'elpaso', 'ciudadjuarez', 'thunderbay']);
+  const g318 = ['litang', 'markam', 'baxoi', 'ranwu', 'bomi'];
+  assert.deepEqual(ids, [...island, ...north, 'elpaso', 'ciudadjuarez', 'thunderbay', ...g318]);
   for (const id of ids) {
     const p = all.POIS[id];
     for (const k of ['name', 'summary', 'hours', 'cutoff', 'reserve']) assert.ok(p[k]?.length > 1, `${id} ${k}`);
     assert.match(p.name, /^[\p{Script=Han}—]+ [\p{Script=Latin} .&–]+$/u);
     for (const l of ['ko', 'ja', 'fr', 'es', 'pt', 'ar']) assert.ok(p.i18n[l] || l === 'pt', `${id} ${l}`);
     assert.ok(p.truth.badge && p.truth.fact && /^https:/.test(p.resUrl), id);
-    assert.ok(p.sources.length >= 5 && p.sources.every(s => s.title && /^https:/.test(s.url)), id);
+    assert.ok(p.sources.length >= 5 && p.sources.every(s => s.title && /^https?:/.test(s.url)), id); // two of Tibet's news sites only answer on http
     assert.ok(SEE.cities[id].length >= 5, id);
     for (const q of P) if (q.id !== id) if (![id, q.id].includes('ciudadjuarez')) assert.ok(core.straightMiles(p, q) > 4, `${id} sits on ${q.id}`); // Juárez faces El Paso across the river
     assert.ok(all.CLIMATE[id] && all.STAYS.stops[id].min >= 1, id);
     assert.ok(all.LODGING.stops[id] != null, id);
     const of = r => app.presetStops(all.REGION_PRESETS.find(x => x.id === r)).includes(id), red = id === 'ciudadjuarez';
     assert.equal(p.safety < 45, red, `${id} ${p.safety}`);
-    assert.deepEqual([of('all50'), of('all_na')], [app.countryOf(p) === 'US', !red], id);
+    const china = g318.includes(id);
+    assert.deepEqual([of('all50'), of('all_na'), of('ea_all')], [app.countryOf(p) === 'US', !red && !china, china], id);
   }
   assert.equal(app.presetStops(all.REGION_PRESETS.find(x => x.id === 'northeast')).length, 23); // the classic loop stays as it was
   // Real roads, with the hours of the traced way: no straight lines. Rhode Island and Boston are reached by the ferry from Orient Point.
