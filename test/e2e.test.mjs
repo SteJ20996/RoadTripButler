@@ -2086,6 +2086,19 @@ test('browser', opts, async s => {
       await p.click('#tripTools [data-tool=export]');
       assert.match(await p.inputValue('#exportText'), /Killimer/);
     }),
+    s.test('the ferry from Long Island: taken to Boston, offered beside the drive from Hartford, each with its card', async t => {
+      const p = await open(t, { state: { lang: 'en', origin: 'montauk', end: 'boston', selected: ['montauk', 'boston'], states: [] } }), leg = p.locator('#dayList .leg:has(.boats)');
+      assert.match(await leg.innerText(), /Orient Point → New London[\s\S]*2 people and a car: about \$[\s\S]*by road without the ferry/);
+      const dashes = await p.evaluate(() => [...document.querySelectorAll('#leafletMap .leaflet-overlay-pane path')].map(e => !!e.getAttribute('stroke-dasharray')));
+      assert.ok(dashes.includes(true) && dashes.includes(false), 'dashed on the water, solid on the road');
+      await p.click('#tripTools [data-tool=export]');
+      assert.match(await p.inputValue('#exportText'), /Ferry Orient Point → New London[\s\S]*Cross Sound Ferry/);
+      const q = await open(t, { state: { lang: 'zh-TW', origin: 'hartford', end: 'stonybrook', selected: ['hartford', 'stonybrook'], states: [] } });
+      assert.match(await q.locator('#dayList .leg').innerText(), /也可以搭汽車渡輪[\s\S]*布里奇波特[\s\S]*傑佛遜港/);
+      assert.ok(await q.evaluate(() => [...document.querySelectorAll('#leafletMap .leaflet-overlay-pane path')].every(e => !e.getAttribute('stroke-dasharray'))), 'the trip itself is driven');
+      await q.click('#dayList .leg [data-hop]');
+      assert.match(await q.locator('#card').innerText(), /Bridgeport & Port Jefferson Ferry[\s\S]*US\$80/);
+    }),
     s.test('a day opens in the map service that can drive there', async t => {
       const links = async (origin, selected) => { const p = await open(t, { state: { origin, selected, states: [] } }); return p.locator('#dayList .nav a').evaluateAll(l => l.map(a => a.href)); };
       const [us, kr, cn] = [await links('la', ['la', 'lv', 'zion']), await links('seoul', ['seoul', 'jeonju', 'busan']), await links('beijing', ['beijing', 'pingyao', 'xian'])];

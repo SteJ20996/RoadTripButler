@@ -691,6 +691,30 @@ function createCore(DATA) {
   // Curved flight/ferry line. Returns two copies when it crosses the antimeridian, so a flat
   // map shows it leaving one edge and arriving at the other instead of crossing the world.
   const seaPaths = (aId, bId) => seaArcs(POIS[aId], POIS[bId]);
+  // ---- car ferries as a short cut between two stops of the same land (data/ferry_ways.json)
+  // The ferries on a road, as rows of FERRIES.lines, for those that have one: { line, from } with the quay the drive comes to first.
+  function shipsOn(boats, aId) {
+    const near = POIS[aId], far = key => straightMiles(near, FERRIES.ports[key]);
+    return (boats ? boats.split(', ') : []).map(name => LINES.ships?.[name]).filter(i => i !== undefined).map(line => { const { a, b } = FERRIES.lines[line]; return { line, from: far(a) <= far(b) ? a : b }; });
+  }
+  // Beside a drive: { line, from, hours by that ferry with the wait, road: hours without it }, or null where none is about as quick.
+  function byFerry(aId, bId) {
+    const x = DATA.FERRY_WAYS?.[aId < bId ? `${aId} ${bId}` : `${bId} ${aId}`];
+    if (!x) return null;
+    const { a, b } = FERRIES.lines[x.line];
+    return { line: x.line, from: x.from === a === aId < bId ? a : b, hours: x.min / 60, road: x.road / 60 };
+  }
+  // A day's drive on the map: [{ pts, sea }], in one piece unless a ferry of our list is on it.
+  function drivePaths(l) {
+    const pts = roadPath(l.from, l.to), cuts = [];
+    for (const { line, from } of shipsOn(l.boats, l.from)) {
+      const len = [0], { a, b } = FERRIES.lines[line], quays = from === a ? [a, b] : [b, a];
+      for (let i = 1; i < pts.length; i++) len.push(len[i - 1] + Math.hypot(pts[i][0] - pts[i - 1][0], (pts[i][1] - pts[i - 1][1]) * Math.cos((pts[i][0] + pts[i - 1][0]) / 2 * Math.PI / 180)));
+      cuts.push(...quays.map(k => pts.reduce((best, q, i) => { const d = straightMiles(FERRIES.ports[k], { lat: q[0], lon: q[1] }); return d < best.d ? { d, at: len[i] / len.at(-1) } : best; }, { d: Infinity }).at));
+    }
+    const ends = [0, ...cuts, 1];
+    return ends.slice(1).map((end, i) => [Math.max(ends[i], l.fracFrom), Math.min(end, l.fracTo), i % 2 === 1]).filter(([from, to]) => to > from).map(([from, to, sea]) => ({ pts: slicePath(pts, from, to), sea }));
+  }
   // What a day of a crossing looks like on the map: [{ pts, sea, again }], the drives along their roads and the sailing
   // from quay to quay.
   function crossingPaths(way) {
@@ -1686,7 +1710,9 @@ function createCore(DATA) {
       return near.length ? near.reduce((a, b) => a + b, 0) / near.length : f?.[kind] || null;
     };
     plan.days.forEach((d, i) => d.legs.forEach(l => {
-      if ((l.sea && !l.way || l.boats) && l.part === 1) left.sea++; // fares are not known, nor are those of a short car ferry on the way
+      const ships = l.part === 1 ? shipsOn(l.boats, l.from) : [];
+      for (const { line } of ships) boats.set(line, (boats.get(line) || 0) + 1);
+      if (l.part === 1 && (l.sea && !l.way || l.boats && l.boats.split(', ').length > ships.length)) left.sea++; // fares are not known, nor are those of most short car ferries on the way
       if (l.sea && !l.way) return;
       for (const x of l.way || []) if (!x.road) boats.set(x.line, (boats.get(x.line) || 0) + 1);
       const roadsOf = l.way ? l.way.filter(x => x.road).map(x => ({ from: x.stops[0], to: x.stops[1], miles: x.miles, fracFrom: x.f0, fracTo: x.f1, part: x.f0 ? 2 : 1, quay: x })) : [l];
@@ -1795,7 +1821,7 @@ function createCore(DATA) {
 
   return {
     REGION_PRESETS, continentOf, countryOf, countryAt, landsBetween, isInMainlandChina, wgs84ToGcj02, straightMiles, seaLegType,
-    legInfo, crossingPaths, deckHours, partyFare, keepCar: on => { onDeck = !!on; }, crowMph, corridor, roadBetween, roadPath, slicePath, seaPaths, cruisePaths, optimizeRoute, buildItinerary: inSeason(buildItinerary), planTrip: inSeason(planTrip), waysFor, otherWays, heading, bearing, wholeTrip: inSeason(wholeTrip), TOURS, tour, clock, retime: inSeason(retime), season, WINTER, reverseHwy, visitHours, sunTime, zoneOffset, planStay, roadSpan, decodeLine, sharesRoad, followsRoad, poisInStates,
+    legInfo, crossingPaths, drivePaths, shipsOn, byFerry, deckHours, partyFare, keepCar: on => { onDeck = !!on; }, crowMph, corridor, roadBetween, roadPath, slicePath, seaPaths, cruisePaths, optimizeRoute, buildItinerary: inSeason(buildItinerary), planTrip: inSeason(planTrip), waysFor, otherWays, heading, bearing, wholeTrip: inSeason(wholeTrip), TOURS, tour, clock, retime: inSeason(retime), season, WINTER, reverseHwy, visitHours, sunTime, zoneOffset, planStay, roadSpan, decodeLine, sharesRoad, followsRoad, poisInStates,
     presetStops, nearbyIds, autoSelect, scoreTier, currencyOf, findPrices, tripCosts, nightsOf, nightPrice, priceOn, cheapestPasses, milesByLand, airportsOf, hopBetween
   };
 }

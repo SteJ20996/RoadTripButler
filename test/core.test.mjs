@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { addStops, addAreas, addCampuses, addPorts, addRoads, addSights, markMedia, movePins } from '../tools/add_stops.mjs';
 import { readTickets } from '../tools/costs.mjs';
-import { ferriesFor } from '../tools/ferries.mjs';
+import { ferriesFor, shortFerries } from '../tools/ferries.mjs';
 import { lodgingFor, readLodging } from '../tools/lodging.mjs';
 import { cardTexts, pageData, readEnglish, HAN } from '../tools/english.mjs';
 import { ICON_CSS, LOGO_CSS } from '../tools/logo.mjs';
@@ -41,6 +41,7 @@ D.TOURS = JSON.parse(read('data/tours.json'));
 D.AIR = JSON.parse(read('data/air_tours.json'));
 D.HOPS = JSON.parse(read('data/island_flights.json'));
 D.FERRIES = ferriesFor(JSON.parse(read('data/ferries.json')), D.POIS);
+Object.assign(D, shortFerries(D, JSON.parse(read('data/ferry_ways.json')), JSON.parse(read('data/road_ferries.json')).ferries));
 const createCore = new Function(read('src/core.js') + ';return createCore')(), core = createCore(D);
 const FAME = Object.fromEntries(read('data/fame.txt').split('\n').filter(l => l && l[0] !== '#').map(l => l.split('|')).map(([id, , n]) => [id, +n]));
 setZooms(D, FAME);
@@ -130,8 +131,8 @@ test('the stops on Long Island are complete, sourced and joined to the roads', (
     for (const r of ['all50', 'all_na']) assert.ok(app.presetStops(all.REGION_PRESETS.find(x => x.id === r)).includes(id), `${r} ${id}`);
   }
   assert.equal(app.presetStops(all.REGION_PRESETS.find(x => x.id === 'northeast')).length, 23); // the classic loop stays as it was
-  // Real roads, with the hours of the traced way: no straight lines, and nothing across the Sound to Connecticut.
-  for (const [a, b, miles, hours] of [['nyc', 'huntington', 33, 0.85], ['nyc', 'montauk', 113, 2.6], ['huntington', 'stonybrook', 21, 0.6], ['stonybrook', 'riverhead', 33, 0.8], ['riverhead', 'montauk', 43, 1.2], ['hartford', 'montauk', 210, 4.5], ['boston', 'montauk', 310, 6]]) {
+  // Real roads, with the hours of the traced way: no straight lines. Rhode Island and Boston are reached by the ferry from Orient Point.
+  for (const [a, b, miles, hours] of [['nyc', 'huntington', 33, 0.85], ['nyc', 'montauk', 113, 2.6], ['huntington', 'stonybrook', 21, 0.6], ['stonybrook', 'riverhead', 33, 0.8], ['riverhead', 'montauk', 43, 1.2], ['hartford', 'montauk', 210, 4.5], ['montauk', 'providence', 142, 4.8], ['boston', 'montauk', 191, 5.75]]) {
     const leg = app.legInfo(a, b);
     assert.ok(!leg.sea && Math.abs(leg.miles - miles) < miles * 0.06 && Math.abs(leg.hours - hours) < hours * 0.12, `${a} ${b}: ${leg.miles} miles, ${leg.hours} h`);
     assert.ok(app.roadBetween(a, b).pts().length > 10, `${a} ${b}`);
@@ -915,7 +916,7 @@ test('neighbouring stops outside East Asia are joined by the quickest road, not 
 test('a car ferry that carries the road on is named, counted in the hours and left out of the cost', () => {
   const near = JSON.parse(read('data/near_roads.json')), { ferries } = JSON.parse(read('data/road_ferries.json')), names = new Set(ferries.map(x => x.name)), used = new Set();
   for (const x of ferries) {
-    assert.ok(x.min >= 15 && x.min <= 100 && x.km > 0 && x.km < 40 && /^https:/.test(x.url), x.name);
+    assert.ok(x.min >= 15 && x.min <= 110 && x.km > 0 && x.km < 40 && /^https:/.test(x.url), x.name);
     assert.ok(Math.abs(core.straightMiles({ lat: x.a[1], lon: x.a[0] }, { lat: x.b[1], lon: x.b[0] }) * 1.609 - x.km) < 4, `${x.name} is as long as it says`);
   }
   for (const [i, text] of Object.entries(near.boats)) {
@@ -926,6 +927,46 @@ test('a car ferry that carries the road on is named, counted in the hours and le
   assert.ok(used.size > 10);
   const [i] = Object.keys(near.boats), [a, b] = near.roads[i].split(' '), plan = core.buildItinerary({ origin: a, end: b, selectedIds: [a, b], idealHours: 6.5, limitHours: 9, departHour: 9 }), leg = plan.days.flatMap(d => d.legs).find(l => l.boats);
   assert.ok(leg && !leg.sea, 'driven, with a boat on the way');
+});
+
+test('a car ferry between two stops of the same land: taken where it saves much, offered where it is about as quick', () => {
+  const { ports, lines } = D.FERRIES, ends = x => { const l = lines[x.line]; return [x.from, x.from === l.a ? l.b : l.a].join('>'); };
+  const legsOf = (a, b) => { const plan = core.buildItinerary({ origin: a, end: b, selectedIds: [a, b], idealHours: 7, limitHours: 9 }); return { plan, legs: plan.days.flatMap(d => d.legs) }; };
+  // Orient Point to New London, from either side, as part of the road; without it the drive goes round by New York City
+  for (const [a, b, way] of [['montauk', 'boston', 'orientpoint>newlondon'], ['boston', 'montauk', 'newlondon>orientpoint'], ['capecod', 'riverhead', 'newlondon>orientpoint']]) {
+    const { plan, legs: [leg] } = legsOf(a, b), on = core.shipsOn(leg.boats, leg.from), without = core.byFerry(a, b);
+    assert.deepEqual(on.map(ends), [way], `${a} ${b}`);
+    assert.ok(!leg.sea && without.road > core.legInfo(a, b).hours + 0.5 && ends(without) === way, `${a} ${b}`);
+    // on the map only the water is dashed, from quay to quay
+    const parts = plan.days[0].legs.flatMap(core.drivePaths), [land, sea, more] = parts, at = ([lat, lon], key) => core.straightMiles({ lat, lon }, ports[key]) < 1.5, [from, to] = way.split('>');
+    assert.deepEqual(parts.map(x => x.sea), [false, true, false], `${a} ${b}`);
+    assert.ok(at(sea.pts[0], from) && at(sea.pts.at(-1), to) && at(land.pts.at(-1), from) && at(more.pts[0], to), `${a} ${b}`);
+    // and its fare is in the costs
+    const c = core.tripCosts(plan, { people: 2, litres: 7, tollRoads: true, beds: null, dated: false, clock: core.clock(plan, { origin: a }) });
+    assert.ok(c.ferries.length === 1 && c.ferries[0].line === on[0].line && c.ferries[0].cost > 90 && c.ferries[0].cost < 110 && !c.left.sea, `${a} ${b}`);
+  }
+  // a night on the way cuts the drive in two: the water is dashed on the day that crosses it
+  const long = core.buildItinerary({ origin: 'montauk', end: 'baxter', selectedIds: ['montauk', 'baxter'], idealHours: 6, limitHours: 7 }).days.flatMap(d => d.legs);
+  assert.ok(long.length > 1);
+  assert.deepEqual(long.map(l => core.drivePaths(l).filter(x => x.sea).length), long.map((l, i) => +!i));
+  // the others stay beside the road
+  for (const [a, b, way] of [['hartford', 'stonybrook', 'bridgeport>portjefferson'], ['stonybrook', 'hartford', 'portjefferson>bridgeport'], ['kumamoto', 'nagasaki', 'nagasu>taira'], ['iseshima', 'hamamatsu', 'toba>irago'], ['milwaukee', 'sleepingbear', 'milwaukee_f>muskegon']]) {
+    const { legs } = legsOf(a, b);
+    assert.ok(!legs[0].sea && !legs[0].boats && legs.every(l => core.drivePaths(l).every(x => !x.sea)), `${a} ${b} is driven`);
+    assert.equal(ends(core.byFerry(a, b)), way);
+  }
+  assert.equal(core.byFerry('nyc', 'boston'), null);
+  // what the table says of each pair: never much slower, the quay on the right side, and by road as long as the page says
+  for (const [pair, x] of Object.entries(D.FERRY_WAYS)) {
+    const [a, b] = pair.split(' '), l = lines[x.line], far = l.a === x.from ? l.b : l.a, info = core.legInfo(a, b), mi = (id, key) => core.straightMiles(D.POIS[id], ports[key]);
+    assert.ok(a < b && !info.sea && l.car && !l.stopped && x.min <= x.road + 20 && x.min > l.min, pair);
+    assert.ok((mi(a, x.from) + mi(b, far)) / 65 * 60 + l.min < x.min, `${pair}: time enough to reach ${x.from} and go on from ${far}`);
+    const taken = core.roadBetween(a, b)?.boats;
+    assert.ok(Math.abs(info.hours * 60 - (taken ? x.min : x.road)) <= 4, `${pair}: ${info.hours} h`);
+    if (taken) assert.ok(x.road - x.min >= 20 && x.min < x.road * 0.92 && !l.months, `${pair} is worth the ferry all year`);
+  }
+  // both across Long Island Sound, on the cards of the stops beside them
+  for (const id of ['stonybrook', 'riverhead', 'montauk']) assert.ok(lines.some(l => [l.a, l.b].some(k => ['portjefferson', 'orientpoint'].includes(k) && core.straightMiles(D.POIS[id], ports[k]) < 45)), id);
 });
 
 test('a mountain range or a lake is driven round, and no leg of a route is a guess where the road is known', () => {

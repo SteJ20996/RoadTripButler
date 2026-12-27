@@ -3,7 +3,7 @@ import { createHash } from 'node:crypto';
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { addStops, addAreas, addCampuses, addNames, addPorts, addRoads, addSights, markMedia, movePins } from './tools/add_stops.mjs';
 import { readTickets } from './tools/costs.mjs';
-import { ferriesFor } from './tools/ferries.mjs';
+import { ferriesFor, shortFerries } from './tools/ferries.mjs';
 import { lodgingFor } from './tools/lodging.mjs';
 import { cardTexts, readEnglish } from './tools/english.mjs';
 import { readWords } from './tools/cn_words.mjs';
@@ -92,6 +92,7 @@ data.TOURS = { top, trips };
 }
 // The ferries: ports, companies and lines.
 data.FERRIES = ferriesFor(JSON.parse(read('data/ferries.json')), data.POIS);
+Object.assign(data, shortFerries(data, JSON.parse(read('data/ferry_ways.json')), JSON.parse(read('data/road_ferries.json')).ferries));
 // Every sight needs a time: from a page that says so (it has an address), or our estimate.
 for (const line of read('data/sight_times.txt').split('\n')) {
   if (!line || line[0] === '#') continue;
@@ -190,7 +191,7 @@ const script = code => `<script>\n${code.replace(/<\/script/gi, '<\\/script')}\n
 const CARD_ONLY = ['sources', 'truth', 'cutoff', 'summary', 'why', 'reserve', 'resUrl', 'hours', 'tour', 'url'];
 const EMPTY = { CITY_ATTRACTIONS: {}, GUIDES: {}, PARK_ROADS: { parks: {} }, AIR: { rides: {}, places: {}, operators: {} }, US_CAMPS: { parks: {} }, DRIVING: { countries: {} }, TRANSIT: { cities: {} },
   CLIMATE: {}, UNI_LISTS: {}, SOS: { countries: {}, regions: {}, cities: {}, consular: [], at: {} }, CHECKS: { stops: {} }, NOTICES: {} };
-const ROUTING = { ROAD_LINES: null, ROAD_COUNTRIES: null, PORT_ROADS: null, WINTER: null, LODGING: null, VISIT_HOURS: {}, STAYS: { stops: {}, sights: {} }, HOPS: { airports: {}, airlines: {}, routes: {}, eu: {} }, FERRIES: { ports: {}, firms: {}, lines: [] },
+const ROUTING = { ROAD_LINES: null, ROAD_COUNTRIES: null, PORT_ROADS: null, WINTER: null, LODGING: null, VISIT_HOURS: {}, STAYS: { stops: {}, sights: {} }, HOPS: { airports: {}, airlines: {}, routes: {}, eu: {} }, FERRIES: { ports: {}, firms: {}, lines: [] }, FERRY_WAYS: {},
   PASSES: { atb: {}, passes: {}, stops: {} }, COSTS: { fuel: {}, tolls: {}, tickets: {}, areas: {}, crossings: [] }, CRUISE: { lines: {}, ports: {} } };
 const parts = { places: {}, routes: { SIGHT_COUNTS: Object.fromEntries(Object.entries(data.CITY_ATTRACTIONS).map(([id, list]) => [id, list.length])) }, cards: {} };
 for (const [key, value] of Object.entries(data)) {
