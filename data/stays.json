@@ -386,10 +386,12 @@
   },
   "glacier": {
    "min": 8,
-   "basis": "official",
-   "note": "向陽大道一日行程；地方旅遊局建議至少兩三天",
-   "url": "https://www.nps.gov/tripideas/glacier-whole-day-scenic.htm",
-   "title": "A Whole Day in Glacier for a Sightseer"
+   "max": 24,
+   "basis": "guide",
+   "note": "官方一日行程只走向陽大道；加上Many Glacier和洛根山口健行要三天",
+   "url": "https://www.shakaguide.com/article/glacier/glacier-national-park-itinerary-3-days",
+   "title": "Glacier National Park Travel Guide: 3-Day Itinerary - Shaka Guide",
+   "checked": "2026-12-27"
   },
   "glacierbay": {
    "min": 8,
