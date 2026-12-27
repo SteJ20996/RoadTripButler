@@ -121,13 +121,13 @@ for (const c of Object.values(data.DRIVING.countries)) { delete c.why; delete c.
 // What helps on the road there, by country: renting, fuel, parking and so on. The kinds are named in src/app.js.
 {
   const { countries } = JSON.parse(read('data/drive_tips.json'));
-  for (const [code, kinds] of Object.entries(countries)) data.DRIVING.countries[code].tips = Object.fromEntries(Object.entries(kinds).map(([k, list]) => [k, list.map(({ text, url }) => ({ text, url }))]));
+  for (const [code, kinds] of Object.entries(countries)) data.DRIVING.countries[code].tips = Object.fromEntries(Object.entries(kinds).map(([k, list]) => [k, list.map(({ text, url, seen }) => ({ text, url, ...(seen && { unread: true }) }))]));
 }
 // Where cars are limited by hour, by permit or altogether. The quotes and doubts stay in the file.
 {
   const { checked, stops } = JSON.parse(read('data/city_limits.json'));
   for (const id of Object.keys(stops)) if (!data.POIS[id]) throw new Error(`city_limits.json: unknown stop ${id}`);
-  data.LIMITS = { checked, stops: Object.fromEntries(Object.entries(stops).map(([id, { text, days, hours, url, title }]) => [id, { text, ...(days && { days }), ...(hours && { hours }), url, title }])) };
+  data.LIMITS = { checked, stops: Object.fromEntries(Object.entries(stops).map(([id, { page_date, until, quote, note, ...x }]) => [id, x])) };
 }
 data.TRANSIT = JSON.parse(read('data/transit.json'));
 for (const id of Object.keys(data.TRANSIT.cities)) if (data.POIS[id]?.type !== 'city') throw new Error(`transit.json: ${id} is not a city`);

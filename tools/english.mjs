@@ -20,7 +20,7 @@ export function cardTexts(d) {
     ...(g.viewpoints || []).flatMap(x => [['viewpoint', only(x.name)], ['viewpoint note', x.note], ['walk', x.walk]]),
     ...(g.wildlife || []).flatMap(x => [['animal', x.name], ['animal warning', x.note]]),
     ...(g.hazards || []).flatMap(x => [['hazard', x.name], ['hazard warning', x.note]]),
-    ...(g.camps || []).flatMap(x => [['campground', only(x.name)], ['campground season', x.season], ['campground booking', x.reserve]])];
+    ...(g.camps || []).flatMap(x => [['campground', only(x.name)], ['campground season', x.season], ['campground price', x.price], ['campground booking', x.reserve]])];
   const ride = r => !r ? [] : [['park and ride', r.verdict], ...r.park.flatMap(x => [['parking lot', x.name], ['ride into town', x.ride], ['parking cost', x.cost], ['height limit', x.tall]]), ['transit ticket', r.ticket], ['last train', r.last],
     ...(r.trips || []).flatMap(x => [['day trip', only(x.to)], ['day trip by', x.by]])];
   const road = h => h ? [['breakdown', h.how], ['towing cost', h.cost]] : [];

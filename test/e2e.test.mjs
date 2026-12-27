@@ -467,26 +467,62 @@ test('browser', opts, async s => {
       assert.match(await text(p, '#legend'), /停車換乘/);
     }),
     s.test('limits for cars: in the day list, sharper when the trip arrives in those hours, and first thing on the card', async t => {
-      const { stops } = JSON.parse(readFileSync(new URL('../data/city_limits.json', import.meta.url), 'utf8')), { countries } = JSON.parse(readFileSync(new URL('../data/drive_tips.json', import.meta.url), 'utf8'));
-      const trip = { origin: 'tianjin', selected: ['tianjin', 'beijing'], states: [], group: 'EA' };
+      const { stops } = JSON.parse(readFileSync(new URL('../data/city_limits.json', import.meta.url), 'utf8')), trip = { origin: 'tianjin', selected: ['tianjin', 'beijing'], states: [], group: 'EA' };
       const p = await open(t, { state: trip }), tip = p.locator('#dayList .tip [data-open=beijing]').first();
       assert.equal(await tip.textContent(), '北京限制車輛，點這裡看時段和範圍');
       await tip.click();
       const card = await text(p, '#card .body');
-      assert.ok(card.includes(stops.beijing.text.replace(/\s+/g, ' ')), card.slice(0, 400));
+      assert.ok(card.includes(stops.beijing.text), card.slice(0, 400));
       assert.ok(card.indexOf('車輛限制') < card.indexOf('建議停留'));
-      // what helps on the road, folded away in the country's rules, and all of it in the text to take along
-      await p.evaluate(() => { document.querySelector('#lands').open = true; document.querySelector('#lands [data-land=CN]').open = true; });
-      const box = p.locator('#lands [data-land=CN] .tips');
+      await p.click('[data-card=close]');
+      await p.click('#tripTools [data-tool=export]');
+      assert.ok((await p.inputValue('#exportText')).includes(stops.beijing.text.slice(0, 20)));
+      // with a date: hours on a working day, not at the weekend, and a road shut for a season only in that season
+      const note = async (id, state) => { const q = await open(t, { state: { ...trip, ...state } }); return (await q.locator(`#dayList .tip [data-open=${id}]`).allTextContents()).join(); };
+      assert.match(await note('beijing', { startDate: '2027-03-15', departHour: 6 }), /到北京時正是限行時段（07:00–09:00）/);
+      assert.match(await note('beijing', { startDate: '2027-03-13', departHour: 6 }), /北京限制車輛/);
+      const japan = { origin: 'shizuoka', selected: ['shizuoka', 'mtfuji'] };
+      assert.match(await note('mtfuji', { ...japan, startDate: '2027-08-03' }), /限制車輛/);
+      assert.doesNotMatch(await note('mtfuji', { ...japan, startDate: '2027-11-03' }), /限制車輛/);
+    }),
+    s.test('practical tips: folded away in the rules of the country, all of them in the text to take along', async t => {
+      const { countries } = JSON.parse(readFileSync(new URL('../data/drive_tips.json', import.meta.url), 'utf8')), all = Object.values(countries.JP).flat();
+      const p = await open(t, { state: { origin: 'tokyo', selected: ['tokyo', 'nagoya'], states: [], group: 'EA' } });
+      await p.evaluate(() => { document.querySelector('#lands').open = true; document.querySelector('#lands [data-land=JP]').open = true; });
+      const box = p.locator('#lands [data-land=JP] .tips');
       assert.equal(await box.locator('li').first().isVisible(), false);
       await box.locator('summary').click();
-      assert.equal(await box.locator('li').count(), Object.values(countries.CN).flat().length);
+      assert.equal(await box.locator('li').count(), all.length);
       assert.ok(await box.locator('li').first().isVisible());
-      await p.click('#card [data-card=close]');
       await p.click('#tripTools [data-tool=export]');
       const file = await p.inputValue('#exportText');
-      for (const x of Object.values(countries.CN).flat()) assert.ok(file.includes(x.text.slice(0, 12)), x.text);
-      assert.ok(file.includes(stops.beijing.text.slice(0, 20)));
+      for (const x of all) assert.ok(file.includes(x.text.slice(0, 12)), x.text);
+    }),
+    s.test('campsites nobody gives a position for: told by name, looked up on the map used there, never pinned', async t => {
+      const { cities } = JSON.parse(readFileSync(new URL('../data/rv_cities.json', import.meta.url), 'utf8')), camp = cities.dali.camps.find(c => c.find);
+      const p = await open(t, { state: { origin: 'yunnan', selected: ['yunnan', 'dali', 'xichang'], states: [], group: 'EA', travel: 'rv', camps: true } });
+      const night = p.locator('#dayList .sleep [data-open=dali]', { hasText: camp.name.split(' ')[0] }).first();
+      await night.click();
+      const box = p.locator('#card details[data-section=camps]');
+      if (!await box.evaluate(d => d.open)) await box.locator('summary').click();
+      const row = box.locator('li', { hasText: camp.name.split(' ')[0] }), href = await row.locator('a', { hasText: '在地圖上搜尋名稱' }).getAttribute('href');
+      assert.equal(href, `https://uri.amap.com/search?keyword=${encodeURIComponent(camp.find)}`);
+      assert.match(await row.innerText(), /地圖上沒有標/);
+      assert.equal(await row.locator('[data-go]').count(), 0);
+      await p.click('#tripTools [data-tool=export]');
+      assert.ok((await p.inputValue('#exportText')).includes(camp.find), 'the name to search for goes along');
+    }),
+    s.test('a night in a camper is never put across the water', async t => {
+      const p = await open(t, { state: { origin: 'okayama', selected: ['okayama', 'takamatsu', 'tokushima'], states: [], group: 'EA', travel: 'rv' } });
+      const nights = await p.locator('#dayList .sleep').allTextContents();
+      assert.ok(nights.some(x => x.includes('RVパーク')), 'camps on this side are offered');
+      assert.ok(nights.every(x => !x.includes('小豆島')), nights.join(' | '));
+      const q = await open(t, { state: { origin: 'asahikawa', selected: ['asahikawa', 'wakkanai', 'rishiri'], states: [], group: 'EA', travel: 'rv' } });
+      const ask = q.locator('#dayList .sleep', { hasText: '或要搭船才到' }).first();
+      await ask.locator('[data-open=rishiri]').click(); // the list is on the card, so the night does not say there is nothing
+      assert.match(await q.locator('#card').innerText(), /利尻北麓野営場/);
+      await q.click('#tripTools [data-tool=export]');
+      assert.match(await q.inputValue('#exportText'), /或要搭船才到.*利尻北麓野営場.*0163-82-2394/, 'names and telephone numbers for a reader without a signal');
     }),
     s.test('public transport in mainland China opens Amap, elsewhere Google Maps, also for cities without a car park', async t => {
       const p = await open(t, { state: { origin: 'shanghai', selected: ['shanghai'], states: [], group: 'EA' } });
