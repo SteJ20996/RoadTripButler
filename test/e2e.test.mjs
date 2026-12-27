@@ -1243,6 +1243,33 @@ test('browser', opts, async s => {
       assert.deepEqual(await p.evaluate(() => [scrollY, document.scrollingElement.scrollHeight - innerHeight]), [0, 0]);
     }),
 
+    s.test('at every stop of a day the name, the weather, the time and the score keep clear of one another', async t => {
+      for (const [lang, startDate] of [['en', ''], ['es-MX', '2099-01-20'], ['ar', '']]) {
+        const p = await open(t, { state: { lang, startDate, origin: 'zhengzhou', selected: ['zhengzhou', 'songshan', 'luoyang', 'anyang'], tripDays: 6 } });
+        await p.addStyleTag({ content: '.day { content-visibility: visible !important }' });
+        for (const width of [320, 390, 1100, 1360]) {
+          await p.setViewportSize({ width, height: 900 });
+          const [rows, bad] = await p.evaluate(() => {
+            const rows = [...document.querySelectorAll('#dayList .stop button')], bad = [];
+            for (const b of rows) {
+              const edge = b.getBoundingClientRect(), ink = [...b.querySelectorAll('.nm, .wx, small, .score')].flatMap(e => {
+                const r = document.createRange();
+                r.selectNodeContents(e);
+                return (e.matches('.score') ? [e.getBoundingClientRect()] : [...r.getClientRects()]).map(q => [e, q]); // the dot belongs to the score
+              });
+              for (const [i, [e, x]] of ink.entries()) {
+                if (x.left < edge.left - 1 || x.right > edge.right + 1) bad.push(`${b.innerText} leaves the row`);
+                for (const [f, y] of ink.slice(i + 1)) if (e !== f && Math.min(x.right, y.right) - Math.max(x.left, y.left) > 1 && Math.min(x.bottom, y.bottom) - Math.max(x.top, y.top) > 5) bad.push(`${e.textContent} runs into ${f.textContent}`);
+              }
+            }
+            return [rows.length, bad];
+          });
+          assert.ok(rows > 8, `${lang} ${width}`);
+          assert.deepEqual(bad, [], `${lang} ${width}`);
+        }
+      }
+    }),
+
     s.test('a loop runs either way, with the timing problems of each', async t => {
       const p = await open(t, { state: { startDate: '2099-12-07', departHour: 8 } });
       const names = () => p.locator('#dayList .stop .nm').allTextContents();
