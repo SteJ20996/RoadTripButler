@@ -1040,6 +1040,7 @@ function createCore(DATA) {
   // sketch of the order, not of the sea route. Each step goes the short way round; a line over the antimeridian comes
   // twice, as seaPaths does.
   function cruisePaths(v) {
+    if (v.way) return [v.way]; // drawn by hand, round the land
     const at = id => [POIS[id].lat, POIS[id].lon], pts = [at(v.port), ...v.at, at(v.to || v.port)], line = [pts[0]];
     for (const [lat, lon] of pts.slice(1)) line.push([lat, lon + 360 * Math.round((line.at(-1)[1] - lon) / 360)]);
     const lons = line.map(p => p[1]), over = Math.max(...lons) > 180 ? -360 : Math.min(...lons) < -180 ? 360 : 0;

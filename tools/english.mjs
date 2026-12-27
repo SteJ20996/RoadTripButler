@@ -1,5 +1,5 @@
 // The Chinese texts that data/english.txt gives in English: everything on the cards of stops and universities, the safety zones, the
-// driving rules, the emergency numbers, the park guides, park-and-ride, the ferries, the sights, the flights and the cruises. Exactly as the page asks for them, so a text that
+// driving rules, the emergency numbers, the park guides, park-and-ride, the ferries, the sights, the flights, the cruises and Antarctica. Exactly as the page asks for them, so a text that
 // changes loses its translation, and `node build.mjs` stops until it has a new one.
 //   node build.mjs && node tools/english.mjs      lists what has no translation, by stop or country
 import { readFileSync } from 'node:fs';
@@ -62,6 +62,9 @@ export function cardTexts(d) {
     ...p.trips.flatMap(x => [['cruise', x.name], ...[...x.calls, ...(x.scenic || []), x.ends_at].map(y => ['port of call', only(y)]), ['where it ends', x.to_note], ['cruise note', x.plan_note], ['sailing', x.price?.sailing], ...(x.others || []).map(y => ['other company', y])])]);
   for (const l of Object.values(d.CRUISE.lines)) add(`cruise line ${l.latin}`, [...l.emergency.flatMap(e => [['phone hours', e.hours], ['phone note', e.note]]), ['no emergency number', l.emergency_note], ['on board', l.onboard?.text],
     ...l.incidents.map(x => ['accident', x.what]), ...l.actions.map(x => ['penalty', x.what])]);
+  for (const [id, s] of Object.entries(d.ICE.sites)) add(`antarctica ${id}`, [['what there is', s.what], ['rules here', s.rule]]);
+  for (const [id, w] of Object.entries(d.ICE.ways)) add(`way to antarctica ${id}`, [['way', w.name], ['what it is', w.what], ...w.firms.map(f => ['company note', f.note]), ...(w.prices || []).map(p => ['price of', p.what])]);
+  for (const g of d.ICE.rules) add(`antarctica ${g.key}`, g.list.map(r => ['rule', r.zh]));
   add('road numbers', Object.values(d.HWY_CORRIDORS).map(c => ['road', c.hwy]));
   return groups;
 }

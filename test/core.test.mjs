@@ -1539,12 +1539,12 @@ const CRUISE = JSON.parse(read('data/cruise.json'));
 const CALLS = JSON.parse(read('data/cruise_calls.json'));
 const withPorts = addPorts({ ...D, POIS: { ...D.POIS }, ZONES: {} }, CRUISE, JSON.parse(read('data/port_roads.json')), CALLS, JSON.parse(read('data/road_times.json')));
 const sea = new Function(read('src/core.js') + ';return createCore')()(withPorts);
-const SAY = text.STRINGS, isDay = s => /^20\d\d-\d\d-\d\d$/.test(s) && s <= CRUISE.checked, isLink = x => /^https:\/\/\S+$/.test(x.url) && x.title;
+const SAY = text.STRINGS, isDay = (s, checked = CRUISE.checked) => /^20\d\d-\d\d-\d\d$/.test(s) && s <= checked, isLink = x => /^https:\/\/\S+$/.test(x.url) && x.title;
 
 test('cruise ports: every cruise names where it goes, when, for how long and who sails it, with a page', () => {
   const ports = Object.entries(CRUISE.ports);
   assert.ok(ports.length >= 45, `only ${ports.length} ports`);
-  assert.ok(isDay(CRUISE.checked));
+  assert.ok(isDay(CRUISE.checked) && [...ports.map(([, p]) => p), ...Object.values(CRUISE.lines)].every(x => !x.checked || x.checked > CRUISE.checked), 'a date of its own only where it is later');
   for (const [key, port] of ports) {
     const id = `port_${key}`, p = withPorts.POIS[id], near = withPorts.POIS[p.near];
     assert.equal(p.type, 'port', id);
@@ -1564,7 +1564,7 @@ test('cruise ports: every cruise names where it goes, when, for how long and who
       assert.ok(x.nights[0] >= 1 && x.nights[0] <= x.nights[1] && x.months.every(m => m >= 1 && m <= 12), where);
       assert.ok(x.lines.length || x.others?.length, `${where}: who sails it`);
       for (const k of x.lines) assert.ok(CRUISE.lines[k], `${where}: ${k}`);
-      if (x.price) assert.ok(x.price.from > 0 && /^[A-Z]{3}$/.test(x.price.cur) && SAY[`cabin_${x.price.cabin}`] && isDay(x.price.seen) && isLink(x.price), `${where}: price`);
+      if (x.price) assert.ok(x.price.from > 0 && /^[A-Z]{3}$/.test(x.price.cur) && SAY[`cabin_${x.price.cabin}`] && isDay(x.price.seen, port.checked) && isLink(x.price), `${where}: price`);
     }
   }
 });
@@ -1591,6 +1591,40 @@ test('cruise lines: emergency numbers to dial, and each safety record with an of
   assert.ok(lines.reduce((n, [, l]) => n + (l.vsp || []).length, 0) >= 100, 'sanitation scores');
   assert.equal(CRUISE.cvssa.quarters.length, 4);
   assert.ok(CRUISE.cvssa.quarters.every(q => /^20\d\dQ[1-4]$/.test(q.q) && isLink(q)));
+});
+
+test('Antarctica: every place and way there says what it is, by which rules and on whose word', () => {
+  const { checked, sites, ways, rules } = JSON.parse(read('data/antarctica.json')), places = Object.entries(sites), day = s => isDay(s, checked);
+  assert.ok(day(checked) && places.length >= 40, `${places.length} places`);
+  for (const [id, s] of places) {
+    assert.ok(/\p{Script=Han}/u.test(s.zh) && !/\p{Script=Han}/u.test(s.en) && SAY[`ice_${s.area}`] && s.what && s.rule, id);
+    assert.ok(s.lat >= -90 && s.lat < -51 && Math.abs(s.lon) <= 180, `${id}: ${s.lat}, ${s.lon}`);
+    assert.ok(s.sources.length && s.sources.every(isLink), `${id}: sources`);
+    assert.ok(!withPorts.POIS[id], `${id} would be taken for a stop`);
+  }
+  assert.equal(new Set(places.map(([, s]) => s.zh)).size, places.length);
+  const reached = new Set();
+  for (const [id, w] of Object.entries(ways)) {
+    assert.ok(['ship', 'both', 'fly', 'over'].includes(w.kind) && w.name && w.what && w.from.length && w.from.every(x => x.zh && x.en), id);
+    const long = w.nights || w.days || w.hours;
+    assert.ok(long[0] <= long[1] && (w.months || []).every(m => m >= 1 && m <= 12), `${id}: how long and when`);
+    assert.ok(w.firms.length && w.firms.every(f => (f.name || CRUISE.lines[f.line]) && /^https:/.test(f.url)) && w.sources.every(isLink), `${id}: firms`);
+    for (const x of w.prices || []) assert.ok(x.what && x.from > 0 && /^[A-Z]{3}$/.test(x.cur) && day(x.seen) && /^https:/.test(x.url), `${id}: ${x.what}`);
+    assert.ok(w.lines.length && w.lines.every(l => l.length > 1 && l.every(([lat, lon]) => lat >= -90 && lat <= 0 && Math.abs(lon) <= 360 && Number.isFinite(lat + lon))), `${id}: line`);
+    for (const l of w.lines) for (let i = 1; i < l.length; i++) assert.ok(Math.abs(l[i][1] - l[i - 1][1]) < 180, `${id}: the line jumps round the world`);
+    for (const k of w.sites) { assert.ok(sites[k], `${id}: ${k}`); reached.add(k); }
+    // the voyage that can be put into a trip is one of its port's cruises
+    if (w.trip) assert.ok(withPorts.CRUISE.ports[w.trip[0]].trips.some(x => x.name === w.trip[1]), `${id}: ${w.trip}`);
+  }
+  assert.ok(reached.size >= 40, `no way leads to ${places.map(([id]) => id).filter(id => !reached.has(id))}`);
+  assert.deepEqual(rules.map(g => g.key), ['permit', 'season', 'ashore', 'health', 'rescue', 'record', 'numbers']);
+  const list = rules.flatMap(g => g.list);
+  for (const x of list) assert.ok(x.zh && (isLink(x) || !x.url && /沒有查到/.test(x.zh)) && (!x.tel || [x.tel].flat().every(n => /^\+\d{6,16}$/.test(n.replace(/[ ()-]/g, '')))), x.zh);
+  assert.equal(list.filter(x => !x.url).length, 1, 'only for Taiwan is there no rule to point to');
+  // The treaty leaves every claim open, and so does this.
+  const words = JSON.stringify({ sites, ways, rules }).replaceAll(/"(url|title)":"[^"]*"/g, '');
+  assert.doesNotMatch(words, /屬於(英國|阿根廷|智利|挪威|法國|澳洲|紐西蘭)|(英國|阿根廷|智利|澳洲|紐西蘭)的?(領土|屬地)/);
+  for (const [i] of [...words.matchAll(/福克蘭/g)].map(m => [m.index])) assert.match(words.slice(i, i + 16), /馬爾維納斯/);
 });
 
 test('cruise ports change nothing for those who did not ask for them', () => {
@@ -2325,7 +2359,7 @@ test('the page carries its data in the order they are needed, and says which ver
   for (const id of ['la', 'zion']) assert.ok(places.POIS[id].name && !places.POIS[id].summary && cards.POIS[id].summary && cards.POIS[id].truth.fact, id);
   // Whatever comes last leaves an empty place for the app to begin with, or it would stop at the start.
   for (const key of [...Object.keys(routes), ...Object.keys(cards)]) assert.ok(key in places || ['ROAD_LINES', 'ROAD_COUNTRIES', 'PORT_ROADS', 'SIGHT_COUNTS', 'WINTER', 'LODGING'].includes(key), key);
-  assert.ok(Buffer.byteLength(page.slice(0, at('routes'))) < 2.2e6, 'what a first visit waits for stays small');
+  assert.ok(Buffer.byteLength(page.slice(0, at('routes'))) < 2.25e6, 'what a first visit waits for stays small');
   assert.equal(page.match(/<meta name="version" content="(\w+)">/)[1], read('version.txt').trim());
   assert.ok(page.slice(0, 5000).includes('<meta name="version"') && page.trimEnd().endsWith('</html>'), 'as sw.js looks for it');
   const { icons } = JSON.parse(read('manifest.webmanifest'));
