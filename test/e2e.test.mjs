@@ -1366,6 +1366,22 @@ test('browser', opts, async s => {
       assert.ok(xs.length > 380, `${xs.length} pins`);
       for (let x = 400; x < 1900; x += 375) assert.ok(xs.some(v => v >= x && v < x + 375), `pins from ${x}`);
     }),
+    s.test('phone: no name on the route is cut off at an edge or hidden behind the buttons', async t => {
+      for (const [lang, size, ids] of [['zh-TW', [375, 600], 'chengdu.siguniang.ruoergai.jiuzhaigou.jianmenguan.langzhong'], ['zh-TW', [375, 600], 'oslo.jotunheimen.geiranger.alesund.bergen.preikestolen'], ['en', [390, 664], 'chongqing.wulong.enshi.wushan.yichang']]) {
+        const p = await open(t, { state: { lang }, phone: true, hash: `#trip?o=${ids.split('.')[0]}&s=${ids}` });
+        await p.setViewportSize({ width: size[0], height: size[1] });
+        await p.waitForTimeout(400);
+        await p.tap('#overviewBtn');
+        await p.waitForTimeout(700);
+        const names = await p.evaluate(() => {
+          const box = e => e.getBoundingClientRect(), all = box(document.querySelector('#stage')), bars = [...document.querySelectorAll('.map-top > *')].map(box);
+          return [...document.querySelectorAll('#leafletMap .lbl.poi:not(.off)')].map(e => [e.textContent, box(e), box(e.parentElement.querySelector('.item'))]).filter(([, b]) => b.right > all.left && b.left < all.right && b.bottom > all.top && b.top < all.bottom)
+            .map(([name, b]) => [name, b.left >= all.left && b.right <= all.right && !bars.some(k => b.left < k.right && b.right > k.left && b.top < k.bottom)]);
+        });
+        assert.ok(names.length, ids);
+        assert.deepEqual(names.filter(x => !x[1]), [], ids);
+      }
+    }),
     s.test('small and crowded stops wait until the map is zoomed in; a card or the trip brings one out', async t => {
       const p = await open(t, { google: true, state: { lang: 'en', origin: 'tokyo', selected: ['tokyo'], states: [] } });
       const to = async z => { for (let now; (now = +await text(p, '#zoomLevel')) !== z;) { await p.click(now > z ? '#zoomOut' : '#zoomIn'); await p.waitForTimeout(350); } };
