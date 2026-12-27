@@ -1311,10 +1311,12 @@ function createCore(DATA) {
   }
 
   // Ready-made trips to begin a plan with: the presets that make one journey, and routes of one country, state or region
-  // with stops of their own. Those with an end go one way instead of round.
+  // with stops of their own. Those with an end go one way instead of round. day: an ordinary one in the middle of the
+  // best season, by which a route is laid out until the traveller gives a date, in the app and on the route's own page.
   const TOURS = Object.entries(DATA.TOURS?.trips || {}).map(([id, x]) => {
     const preset = REGION_PRESETS.find(r => r.id === id);
-    return { ...x, id, preset, origin: x.origin || preset.origin, end: x.end || '', stops: x.stops || presetStops(preset), top: DATA.TOURS.top.indexOf(id) + 1 };
+    return { ...x, id, preset, origin: x.origin || preset.origin, end: x.end || '', stops: x.stops || presetStops(preset), top: DATA.TOURS.top.indexOf(id) + 1,
+      day: `2027-${String(x.months ? x.months[x.months.length >> 1] : 6).padStart(2, '0')}-15` };
   });
   const tour = id => TOURS.find(x => x.id === id);
 
@@ -1546,7 +1548,7 @@ function createCore(DATA) {
   // TOP, the Tongan pa'anga, is left out: it is also the English word in titles such as "TOP 3". Its prices are read from T$ or 潘加.
   const CODES = [...new Set(Object.values(MONEY)), 'EUR', 'MOP'].filter(code => code !== 'TOP').join('|');
   const SIGNS = { 'US$': 'USD', '$US': 'USD', 'CA$': 'CAD', 'C$': 'CAD', 'A$': 'AUD', 'AU$': 'AUD', 'NZ$': 'NZD', 'HK$': 'HKD', 'NT$': 'TWD', 'S$': 'SGD', 'R$': 'BRL', 'MOP$': 'MOP', 'S/': 'PEN', RM: 'MYR', 'N$': 'NAD', 'FJ$': 'FJD', 'WS$': 'WST', 'T$': 'TOP', 'B$': 'BND', KSh: 'KES', TSh: 'TZS', '₹': 'INR', '₪': 'ILS', '₴': 'UAH', '€': 'EUR', '£': 'GBP', '₩': 'KRW', '₱': 'PHP', '฿': 'THB', '₺': 'TRY', '₫': 'VND', 'zł': 'PLN', 'Kč': 'CZK', Ft: 'HUF' };
-  const WORDS = [[/^美[元金]/, 'USD'], [/^[歐欧]元/, 'EUR'], [/^日[圓圆元]/, 'JPY'], [/^[韓韩][元圜]/, 'KRW'], [/^英[鎊镑]/, 'GBP'], [/^澳[元幣币]/, 'AUD'], [/^[紐纽][元幣币]/, 'NZD'], [/^加[元幣币]/, 'CAD'],
+  const WORDS = [[/^美[元金]/, 'USD'], [/^[歐欧]元/, 'EUR'], [/^日[圓圆元]/, 'JPY'], [/^[韓韩][元圜]/, 'KRW'], [/^英[鎊镑]/, 'GBP'], [/^澳[元幣币]/, 'AUD'], [/^[紐纽][元幣币]|^新西兰元/, 'NZD'], [/^加[元幣币]/, 'CAD'],
     [/^港[元幣币]/, 'HKD'], [/^澳[門门][元幣币]/, 'MOP'], [/^新?[台臺][幣币]/, 'TWD'], [/^人民[幣币]/, 'CNY'], [/^(瑞士)?法郎|^瑞郎/, 'CHF'], [/^[茲兹][羅罗]提/, 'PLN'], [/^列伊/, 'RON'], [/^福林/, 'HUF'], [/^泰[銖铢]/, 'THB'], [/^里拉/, 'TRY'],
     [/^瑞典克朗/, 'SEK'], [/^挪威克朗/, 'NOK'], [/^丹[麥麦]克朗/, 'DKK'], [/^捷克克朗/, 'CZK'], [/^冰[島岛]克朗/, 'ISK'],
     [/^印度[盧卢]比/, 'INR'], [/^尼泊[爾尔][盧卢]比/, 'NPR'], [/^斯里[蘭兰]卡[盧卢]比/, 'LKR'], [/^(模里西斯|毛里求斯)[盧卢]比/, 'MUR'], [/^新?[謝谢]克[爾尔]/, 'ILS'], [/^格里夫[納纳]/, 'UAH'],
@@ -1558,7 +1560,7 @@ function createCore(DATA) {
   const PRICE = (() => {
     const n = String.raw`(\d{1,3}(?:,\d{3})+(?:\.\d+)?|\d+(?:\.\d+)?)\s?([萬万億亿])?`, to = String.raw`\s?(?:[–~～-]|至|到)\s?`;
     const before = String.raw`(?:${CODES})\s?\$?|(?:US|CA|C|AU|A|NZ|HK|NT|S|R|MOP|N|FJ|WS|T|B)\$|S\/|RM|KSh|TSh|Rs\.?|R(?=\s?\d)|[$€£¥₩₱฿₺₫₹₪₴]`;
-    const after = String.raw`美[元金]|[歐欧日韓韩澳紐纽加港]元|[日][圓圆]|[韓韩]圜|英[鎊镑]|[澳紐纽加港][幣币]|澳[門门][元幣币]|新?[台臺][幣币]|人民[幣币]|(?:瑞士)?法郎|瑞郎|(?:瑞典|挪威|丹[麥麦]|捷克|冰[島岛])?克朗|[茲兹][羅罗]提|列伊|福林|[披比]索|泰[銖铢]|里拉|迪拉姆|(?:印度|尼泊[爾尔]|斯里[蘭兰]卡|模里西斯|毛里求斯)?[盧卢]比|新?[謝谢]克[爾尔]|格里夫[納纳]|(?:肯亞|肯尼亚|坦尚尼亞|坦桑尼亚)?先令|[蘭兰]特|[納纳]米比[亞亚]元|普拉|克瓦查|里[蘭兰]吉尼|洛蒂|基普|(?:汶[萊莱]|文莱)元|斐[濟济]元|塔拉|潘加|瓦[圖图]|太平洋法郎|列克|[代第][納纳][爾尔]|元(?![旦宵月素件])|[圓圆](?![形頂顶環环柱弧窗拱丘山])|(?:${CODES})(?![A-Za-z])|US\$|\$US|[€£]|\$(?!\d)|zł|Kč|Ft(?![A-Za-z])|kr(?![A-Za-z])`;
+    const after = String.raw`美[元金]|[歐欧日韓韩澳紐纽加港]元|新西兰元|[日][圓圆]|[韓韩]圜|英[鎊镑]|[澳紐纽加港][幣币]|澳[門门][元幣币]|新?[台臺][幣币]|人民[幣币]|(?:瑞士)?法郎|瑞郎|(?:瑞典|挪威|丹[麥麦]|捷克|冰[島岛])?克朗|[茲兹][羅罗]提|列伊|福林|[披比]索|泰[銖铢]|里拉|迪拉姆|(?:印度|尼泊[爾尔]|斯里[蘭兰]卡|模里西斯|毛里求斯)?[盧卢]比|新?[謝谢]克[爾尔]|格里夫[納纳]|(?:肯亞|肯尼亚|坦尚尼亞|坦桑尼亚)?先令|[蘭兰]特|[納纳]米比[亞亚]元|普拉|克瓦查|里[蘭兰]吉尼|洛蒂|基普|(?:汶[萊莱]|文莱)元|斐[濟济]元|塔拉|潘加|瓦[圖图]|太平洋法郎|列克|[代第][納纳][爾尔]|元(?![旦宵月素件])|[圓圆](?![形頂顶環环柱弧窗拱丘山])|(?:${CODES})(?![A-Za-z])|US\$|\$US|[€£]|\$(?!\d)|zł|Kč|Ft(?![A-Za-z])|kr(?![A-Za-z])`;
     return new RegExp(String.raw`(?<![A-Za-z$])(${before})\s?${n}(?:${to}(?:${before})?\s?${n}(?![\d:：月年日時时點点]|\/\d))?\+?|(?<![\d.,/:$€£¥A-Za-z])${n}(?:${to}${n})?\s?(${after})`, 'g');
   })();
   const amount = (n, unit) => +n.replace(/,/g, '') * (!unit ? 1 : /[萬万]/.test(unit) ? 1e4 : 1e8);

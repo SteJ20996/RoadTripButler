@@ -132,8 +132,10 @@ npm run test:e2e
 | `data/names_extra.txt` | 原始資料沒有的 158 站韓、日、法、西語站名（後來補的） |
 | `data/names_pt_ar.txt` | 葡萄牙文和阿拉伯文的名稱：1,117 站與港口、270 所大學、132 個州省與地區、137 條推薦路線、7 處收費橋隧。漏了任何一個，`node build.mjs` 就會停下來 |
 | `data/t2s_chars.json` | 繁轉簡字表（後來補的） |
+| `data/cn_words.txt` | 台灣用詞和大陸用詞的對照，458 組，一行一組；只有一個詞的那行是例外，照原樣不改 |
 | `src/core.js` | 座標轉換、跨海判斷、排程，不碰畫面；其中的中國大陸範圍用 `tools/china_outline.py` 產生 |
 | `src/i18n.js` | 九種語言的介面文字 |
+| `src/simplified.js` | 繁體轉簡體：先換字，再換成大陸用詞。介面、語言頁、路線頁都用這一份 |
 | `data/english.txt` | 所有說明文字的英文，一行一句：中文、Tab、英文 |
 | `tools/english.mjs` | 列出哪些中文需要英文，`node tools/english.mjs` 會印出還缺的 |
 | `src/app.js` | 介面與兩個地圖引擎 |
@@ -146,6 +148,7 @@ npm run test:e2e
 | `vendor/overpass/` | 內嵌的英數字型。上下比例用 `tools/font_metrics.py` 調過，字才會落在按鈕正中間；換新版字型後要重跑一次 |
 | `build.mjs` | 合併成單一 HTML |
 | `src/intro.js` | 程式載入前先執行：決定語言，顯示網站名稱和一句說明 |
+| `tools/cn_words.mjs` | 讀 `data/cn_words.txt`，格式錯或同一個詞寫了兩次就停止 |
 | `tools/pages.mjs` | 九種語言的搜尋頁、`sitemap.xml` 和 `robots.txt`，由 `build.mjs` 一起產生 |
 | `tools/route_pages.mjs` | 每條推薦路線一頁（英文、繁體、簡體），產生到 `en/`、`zh-hant/`、`zh-hans/` |
 | `tools/share.mjs` | 網站圖示（`favicon.png`、`favicon.ico`、`icon-512.png`、`icon-mask-512.png`）和 `share/` 裡九張分享圖片；介面改樣子以後重跑（需要 Playwright） |
@@ -193,6 +196,14 @@ npm run test:e2e
 ## 九種語言
 
 繁體中文、簡體中文、英文、韓文、日文、法文、西班牙文（墨西哥）、葡萄牙文（巴西）、阿拉伯文。每句介面文字在 `src/i18n.js` 都有八欄，簡體由繁體轉換；少一欄測試就不通過。
+
+**簡體不只換字，也換詞。** 以前只換字，所以簡體頁寫著「纽西兰」「克罗埃西亚」「公尺」，大陸讀者看了彆扭，搜「新西兰」也找不到。現在照 `data/cn_words.txt` 換成大陸說法。
+
+- **較長的詞先比對**，例外也寫在同一份表裡。例如「機車」換成「摩托车」，但「蒸汽機車」不動。
+- **搜尋兩種說法都認得**：打「佛罗伦斯」或「佛罗伦萨」都找得到。
+- **對照表是人工整理的。** 先用 [OpenCC](https://github.com/BYVoid/OpenCC) 找出差異，再逐一看過上下文；OpenCC 只用來找，沒有收進網頁，因為它會把「資料」一律改成「数据」、「核心」改成「内核」。它也漏掉不少地名，例如龍坡邦、宿霧、鄂圖曼，這些是另外列名單查的。
+- **還可能有漏的。** 站名、路線、港口和機場的名稱全部看過；8,183 個景點的名稱和說明只檢查了表上的詞，少見的音譯可能還是台灣寫法。
+- 大陸也通用的詞沒有改，例如「线上」「资料」「大溪地」「天空岛」。
 
 **葡萄牙文和阿拉伯文的名稱怎麼來的：** 站名由語言模型寫，再和 [Wikidata](https://www.wikidata.org/)（CC0）的條目名稱比對，列出不同的看過一遍，改掉 8 處。1,117 個站名裡，阿拉伯文有 554 個可以比，361 個完全相同；葡萄牙文 578 個可以比，479 個相同。大學名稱直接取自 Wikidata，另外改正或補上 59 所。州省、推薦路線和橋隧的名稱由語言模型寫，沒有比對過。
 
@@ -302,13 +313,14 @@ npm run test:e2e
   - 兩件事不矛盾：Google 說那個狀態[只代表有資格出現，不保證會出現](https://support.google.com/webmasters/answer/9012289)。
   - 專案 12 月 23 日才建立，sitemap 26 日才送出。Google 說新網站[通常要一兩天到幾週，至少等一週再當成有問題](https://support.google.com/webmasters/answer/7474347)；[重複要求索引不會變快](https://developers.google.com/search/docs/crawling-indexing/ask-google-to-recrawl)。
   - 那天也用 Googlebot 的名稱抓過首頁、語言頁、`robots.txt` 和 sitemap，全部正常，沒有 `noindex`、阻擋或驗證頁。用同樣名稱不等於真的 Googlebot，Cloudflare 對兩者可能不同；真正的抓取結果仍要看 Search Console。
-- **Bing 在 2026-12-26 登記**，從 Search Console 匯入 [Bing Webmaster Tools](https://www.bing.com/webmasters)。sitemap 有沒有一起帶過去還沒確認。Search Console 只管 Google；Edge 預設用的是 Bing。
+- **Bing 在 2026-12-26 登記**，從 Search Console 匯入 [Bing Webmaster Tools](https://www.bing.com/webmasters)。sitemap 之後手動加上，並送出首頁、英文、簡體和繁體頁這四個網址。Search Console 只管 Google；Edge 預設用的是 Bing。
 
 ### 每條路線一頁
 
 有人會搜「北海道自駕 8 天」，不會搜我們的名字。以前這種搜尋沒有一頁可以給他看：路線在語言頁上只有一行，完整內容又在 Google 讀不完的地圖裡。現在 168 條推薦路線各有一頁，例如 [`/en/jp-hokkaido`](https://roadtripbutler.com/en/jp-hokkaido)、[`/zh-hant/jp-hokkaido`](https://roadtripbutler.com/zh-hant/jp-hokkaido)。
 
 - **內容：** 每天從哪裡開到哪裡、里程和時間；每一站的簡介、建議停留、開放時間、封閉與限制、預約、實際情況；最多五個景點；外交部警示與臨時公告；出處和查證日期；同一國的其他路線。全部來自地圖用的同一份資料，不另外寫，所以不會兩邊說法不同。
+- **每天怎麼排也和地圖一樣。** 原本兩邊分配站點的方法不同，168 條裡有 23 條的順序或過夜地點對不上。現在路線頁直接用地圖的排法（`planTrip`）。還沒選日期時，兩邊都照該路線季節中間那個月的 15 日來排；選了日期，地圖就照那天的日照和開放時間重排，可能和路線頁不同。
 - **路線圖是線條加編號，沒有底圖。** 底圖的圖磚不能存進網頁裡再散布。站太近時編號會推開一點，所以位置是示意。
 - **停留時間和行程有落差時會寫出來。** 例如札幌與北海道建議至少 4 天，行程只排 4 小時，頁面會說明要加天數。
 - **只有英文、繁體和簡體中文。** 說明文字只有這兩種語言，其他語言做出來會是一頁英文套上翻譯過的標題。

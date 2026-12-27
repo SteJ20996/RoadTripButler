@@ -107,7 +107,7 @@ export function routePage({ core, data, x, lang, path, site, say, t, esc, name, 
   const chain = legs => legs.map((l, i) => `${i && legs[i - 1].to === l.from ? '' : `${i ? '<br>' : ''}${link(l.from)}`} → ${link(l.to)}${l.parts > 1 ? ` (${l.part}/${l.parts})` : ''}`).join('');
   const dayRow = (d, i) => {
     const how = howFar(d.legs, time, (dist, h) => `${dist}${comma}${h}`, true) || own.none;
-    return `<li><b>${esc(t('dayN', { n: i + 1 }))}</b><p>${chain(d.legs) || link(d.at || x.origin)}<span>${esc(how)}</span></p></li>`;
+    return `<li><b>${esc(t('dayN', { n: i + 1 }))}</b><p>${chain(d.legs) || link(d.stay || x.origin)}<span>${esc(how)}</span></p></li>`;
   };
   // Where the texts of a stop were read, each page once. Sights nobody looked up one by one go back to Wikivoyage, as on their cards.
   const pagesOf = (p, sights, g) => {
