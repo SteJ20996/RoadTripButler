@@ -64,6 +64,9 @@ async function open(t, { state = {}, phone, locale = 'en-US', google, roads = CL
   return page;
 }
 const text = (page, sel) => page.locator(sel).first().innerText();
+// A number of days is typed into its box. The plan follows a moment later.
+const calm = page => page.waitForSelector('#planSummary:not([aria-busy=true])', { state: 'attached' });
+const count = async (page, id, n) => { await page.fill(id, `${n}`); await page.press(id, 'Enter'); await calm(page); };
 // The plan button asks for a start first; from there the trip on the map can be taken up again.
 const replan = async page => { await page.click('[data-tool=plan]'); await page.click('[data-again]'); };
 const fly = async (page, id) => {
@@ -510,19 +513,24 @@ test('browser', opts, async s => {
       const [days, off, stops] = await now();
       assert.ok(off >= 2, `${off}`);
       assert.equal(stops, west.length);
-      assert.ok(await p.locator('#restSlider').isHidden());
+      assert.ok(await p.locator('#restBox').isHidden());
       assert.match(await text(p, '#figDistance'), new RegExp(`休息 ${off} 天`));
       await p.click('#restWho [data-rest=own]');
       assert.deepEqual(await now(), [days, off, stops], 'the own number begins with the days off there are');
-      await slide('#restSlider', off + 3);
+      await count(p, '#restBox', off + 3);
       assert.deepEqual(await now(), [days + 3, off + 3, stops]);
-      assert.equal(await text(p, '#restOut'), `${off + 3} 天`);
+      assert.equal(await p.inputValue('#restBox'), `${off + 3}`);
       assert.match(await text(p, '#restNote'), /站不會變/);
+      // however many are asked for, the trip stays within the days its miles are good for: 45 from 3,000 miles
+      assert.ok(+(await p.textContent('#figDistance')).match(/([\d,]+) 英里/)[1].replace(',', '') >= 3000);
+      await count(p, '#restBox', 300);
+      assert.deepEqual([(await now())[0], (await now())[2]], [45, stops]);
+      await count(p, '#restBox', off + 3);
       // The plan screen keeps the days and gives up stops instead.
       await p.click('#tab-trip');
       await replan(p);
       await p.click('#planMoreBtn');
-      await slide('#planDaysSlider', 14);
+      await count(p, '#planDaysBox', 14);
       await p.click('#planRestWho [data-rest="-1"]');
       const rests = () => p.$$eval('#planPreview li', l => [l.length, l.filter(x => /不開長途/.test(x.textContent)).length]);
       const size = async () => +(await text(p, '#planSummary')).match(/(\d+) 站/)[1];
@@ -530,27 +538,27 @@ test('browser', opts, async s => {
       assert.equal(await text(p, '#planRestOut'), '2 天');
       const many = await size();
       await p.click('#planRestWho [data-rest=own]');
-      await slide('#planRestSlider', 6);
+      await count(p, '#planRestBox', 6);
       assert.deepEqual(await rests(), [14, 6]);
       assert.ok(await size() < many);
       assert.match(await text(p, '#planMoreNow'), /休息 6 天/);
-      await slide('#planDaysSlider', 4);
-      assert.equal(await text(p, '#planRestOut'), '3 天', 'a day is left to drive');
-      await slide('#planDaysSlider', 14);
+      await count(p, '#planDaysBox', 4);
+      assert.equal(await p.inputValue('#planRestBox'), '3', 'a day is left to drive');
+      await count(p, '#planDaysBox', 14);
       assert.deepEqual(await rests(), [14, 6], 'the number asked for comes back with the days');
       // A ready-made route keeps every stop and gets longer.
       await p.click('#planTour button');
       await p.fill('#originSearch', '山西');
       await p.click('[data-tour=cn_shanxi]');
-      const long = +await p.inputValue('#planDaysSlider'), all = await size();
-      await slide('#planRestSlider', 1);
-      assert.ok(+await p.inputValue('#planDaysSlider') < long);
+      const long = +await p.inputValue('#planDaysBox'), all = await size();
+      await count(p, '#planRestBox', 1);
+      assert.ok(+await p.inputValue('#planDaysBox') < long);
       assert.equal(await size(), all);
       // The wish goes onto the map, through a reload and into a link.
       await p.click('#planTour button');
       await p.click('#originBody [data-tour=""]');
-      await slide('#planDaysSlider', 10);
-      await slide('#planRestSlider', 3);
+      await count(p, '#planDaysBox', 10);
+      await count(p, '#planRestBox', 3);
       await p.click('#planApply');
       assert.deepEqual((await now()).slice(0, 2), [10, 3]);
       await p.reload();
@@ -570,14 +578,14 @@ test('browser', opts, async s => {
       await p.fill('#originSearch', 'las vegas');
       await p.keyboard.press('Enter');
       const slide = (id, v) => p.$eval(id, (el, v) => { el.value = v; el.dispatchEvent(new Event('input', { bubbles: true })); }, v);
-      await slide('#planDaysSlider', 4);
+      await count(p, '#planDaysBox', 4);
       await slide('#planRadiusSlider', 275);
       const wide = await text(p, '#planPreview');
       assert.match(wide, /拉斯維加斯/);
       assert.equal(await p.locator('#planPreview li').count(), 4);
       await slide('#planRadiusSlider', 700);
       assert.notEqual(await text(p, '#planPreview'), wide, 'the radius changes the stops');
-      await slide('#planDaysSlider', 1);
+      await count(p, '#planDaysBox', 1);
       assert.ok(await p.isDisabled('#planApply'), 'Las Vegas and back does not fit in a day');
       assert.match(await text(p, '#planSummary'), /光是開這段路/);
       await p.click('#planSummary [data-days]');
@@ -591,7 +599,7 @@ test('browser', opts, async s => {
       await p.click('[data-field=planEnd]');
       await p.fill('#originSearch', 'san francisco');
       await p.keyboard.press('Enter');
-      await slide('#planDaysSlider', 5);
+      await count(p, '#planDaysBox', 5);
       await p.click('#planApply');
       assert.equal(await text(p, '#endName'), '舊金山');
     }),
@@ -599,7 +607,7 @@ test('browser', opts, async s => {
     s.test('ready-made trips: the best first, then by continent, country and state; one fills in the plan, which can still be changed', async t => {
       const p = await open(t, { state: { hello: true, started: false, lang: 'zh-TW', origin: '', selected: [], states: [] } });
       const rows = () => p.$$eval('#originBody [data-tour]:not(.none)', l => l.map(b => b.dataset.tour)), value = f => text(p, `[data-field=${f}] b`), saved = () => p.evaluate(() => JSON.parse(localStorage.sjrt01_state));
-      const days = n => p.$eval('#planDaysSlider', (el, n) => { el.value = n; el.dispatchEvent(new Event('input', { bubbles: true })); }, n);
+      const days = n => count(p, '#planDaysBox', n);
       const { top, trips } = JSON.parse(readFileSync(new URL('../data/tours.json', import.meta.url), 'utf8'));
       // someone without an idea finds them from the start picker too
       await p.click('[data-field=planOrigin]');
@@ -711,42 +719,101 @@ test('browser', opts, async s => {
       await replan(p);
       await p.click('#planMoreBtn');
       const slide = (id, v) => p.$eval(id, (el, v) => { el.value = v; el.dispatchEvent(new Event('input', { bubbles: true })); }, v);
-      const days = () => p.$eval('#planDaysSlider', el => [+el.value, +el.max]);
+      const days = async () => +await p.inputValue('#planDaysBox');
       const cap = async () => { const [, mi, most] = (await text(p, '#planDaysCap')).match(/^總里程 ([\d,]+) 英里，最多可排 (\d+) 天/); return [+mi.replace(/,/g, ''), +most]; };
       const tier = mi => mi >= 20000 ? 365 : mi >= 12000 ? 180 : mi >= 7000 ? 90 : mi >= 5000 ? 60 : mi >= 3000 ? 45 : 30;
-      await slide('#planDaysSlider', 5);
-      assert.deepEqual(await days(), [5, 30], 'five days cannot drive 3,000 miles');
+      await count(p, '#planDaysBox', 5);
       assert.match(await text(p, '#planDaysCap'), /最多可排 30 天；總里程滿 3,000 英里可排到 45 天$/);
-      await slide('#planRadiusSlider', 3000);
-      // while a hand holds the slider only its number follows; letting go plans
-      const held = await p.$eval('#planDaysSlider', el => {
+      // while a hand holds a slider only its number follows; letting go plans
+      const held = await p.$eval('#planRadiusSlider', el => {
+        const now = document.querySelector('#planPreview').textContent;
         el.dispatchEvent(new PointerEvent('pointerdown', { bubbles: true }));
-        el.value = 12;
+        el.value = 3000;
         el.dispatchEvent(new Event('input', { bubbles: true }));
-        return [document.querySelector('#planDaysOut').textContent, document.querySelector('#planSummary').textContent];
+        return [document.querySelector('#planRadiusOut').textContent, document.querySelector('#planPreview').textContent === now];
       });
-      assert.equal(held[0], '12 天');
-      assert.match(held[1], /^5 天/);
-      assert.match(await p.$eval('#planDaysSlider', el => { dispatchEvent(new PointerEvent('pointerup')); return document.querySelector('#planSummary').textContent; }), /^12 天/);
-      await slide('#planDaysSlider', 30);
+      assert.match(held[0], /3,000 英里/);
+      assert.ok(held[1]);
+      assert.ok(await p.evaluate(() => { const box = document.querySelector('#planPreview'), was = box.textContent; dispatchEvent(new PointerEvent('pointerup')); return box.textContent !== was; }));
+      await count(p, '#planDaysBox', 30);
       let [mi, most] = await cap();
       assert.ok(mi >= 3000, 'a month across the West is a long drive');
       assert.equal(most, tier(mi));
-      assert.deepEqual(await days(), [30, most]);
       assert.match(await text(p, '#planSummary'), new RegExp(`^30 天.*，${mi.toLocaleString('en')} 英里$`), 'the total is the one in the summary');
-      await slide('#planDaysSlider', most);
-      assert.equal((await days())[0], most);
-      [mi] = await cap();
-      assert.ok(tier(mi) >= most);
+      // any length can be asked for at once; what the drive cannot fill comes down, and the page says so
+      await p.click('[data-pick="365"]');
+      await calm(p);
+      const long = await days();
+      [mi, most] = await cap();
+      assert.ok(long > 45 && long <= tier(mi), `${long} days for ${mi} miles`);
+      assert.equal(await p.isVisible('#planDaysCut'), long < 365);
       // a small range cannot fill those days with driving, so they come down to what its miles allow
       await slide('#planRadiusSlider', 150);
       [mi, most] = await cap();
       assert.ok(mi < 3000);
-      assert.deepEqual(await days(), [30, 30]);
+      assert.deepEqual([await days(), most], [30, 30]);
+      assert.match(await text(p, '#planDaysCut'), new RegExp(`^這趟排不滿 ${long < 365 ? 365 : long} 天，先排 30 天。想玩更久，打開「進階偏好」把範圍加大。$`));
+      await p.click('[data-pick="7"]');
+      await calm(p);
+      assert.ok(await p.isHidden('#planDaysCut'));
+      await count(p, '#planDaysBox', 30);
       await p.click('#planApply');
       assert.ok(await p.locator('.day').count() <= 30);
     }),
 
+    s.test('the days of a trip are typed, picked or moved by one', async t => {
+      const p = await open(t, { phone: true });
+      await p.evaluate(() => document.querySelector('[data-tool=plan]').click());
+      await p.click('[data-again]');
+      const box = () => p.inputValue('#planDaysBox'), on = () => p.$$eval('#planDaysPick [aria-pressed=true]', l => l.map(b => b.textContent)), planned = async () => (await text(p, '#planSummary')).match(/^\d+/)[0];
+      assert.deepEqual(await p.$$eval('#planDaysPick button', l => l.map(b => +b.textContent)), [3, 5, 7, 10, 14, 21, 30, 45, 60, 90, 180, 365]);
+      await p.tap('[data-pick="14"]');
+      await calm(p);
+      assert.deepEqual([await box(), await on(), await planned()], ['14', ['14'], '14']);
+      // several presses in a row plan once
+      const step = by => p.tap(`#planDialog .count:has(#planDaysBox) [data-step="${by}"]`);
+      await step(1);
+      await step(1);
+      assert.deepEqual([await box(), await on()], ['16', []]);
+      await calm(p);
+      assert.equal(await planned(), '16');
+      await step(-1);
+      await calm(p);
+      assert.equal(await planned(), '15');
+      // the quicker the presses, the more days each one is; a pause begins at one day again
+      const quick = (by, n) => p.evaluate(([by, n]) => {
+        const b = document.querySelector(`#planDialog .count:has(#planDaysBox) [data-step="${by}"]`), out = [];
+        for (let i = 0; i < n; i++) { b.click(); out.push(+document.querySelector('#planDaysBox').value); }
+        return out;
+      }, [by, n]);
+      await count(p, '#planDaysBox', 5);
+      await p.waitForTimeout(320);
+      assert.deepEqual(await quick(1, 16), [6, 7, 8, 10, 12, 14, 20, 25, 30, 40, 50, 60, 70, 80, 120, 150]);
+      assert.deepEqual(await quick(-1, 4), [149, 148, 147, 144], 'the other button begins anew');
+      await p.waitForTimeout(320);
+      assert.deepEqual(await quick(-1, 1), [143]);
+      await calm(p);
+      await count(p, '#planDaysBox', 15);
+      // a tap marks the number, so what is typed takes its place, and Enter puts the keyboard away
+      await p.tap('#planDaysBox');
+      await p.keyboard.type('8');
+      await p.keyboard.press('Enter');
+      await calm(p);
+      assert.deepEqual([await box(), await planned(), await p.evaluate(() => document.activeElement.id)], ['8', '8', '']);
+      // an emptied box gets its number back; nothing goes below one day
+      await p.fill('#planDaysBox', '');
+      await p.locator('#planDaysBox').blur();
+      assert.equal(await box(), '8');
+      await count(p, '#planDaysBox', 0);
+      assert.equal(await box(), '1');
+      assert.equal(await p.getAttribute('#planDialog .count:has(#planDaysBox) [data-step="-1"]', 'aria-disabled'), 'true');
+      await p.tap('#planDialog .count:has(#planDaysBox) [data-step="-1"]', { force: true });
+      assert.equal(await box(), '1');
+      // sixteen pixels, or an iPhone zooms the page in; and both margins stay equal
+      assert.ok(await p.$eval('#planDaysBox', el => parseFloat(getComputedStyle(el).fontSize)) >= 16);
+      const [l, r, w] = await p.evaluate(() => { const a = document.querySelector('#planDaysPick').getBoundingClientRect(); return [a.left, innerWidth - a.right, document.querySelector('.count:has(#planDaysBox) .step').getBoundingClientRect().right - a.right]; });
+      assert.ok(Math.abs(l - r) < 1 && Math.abs(w) < 1, `${l} ${r} ${w}`);
+    }),
     s.test('the year round North America brings its day to set off and its ferries, and takes them away again', async t => {
       const p = await open(t, { state: { hello: true, started: false, lang: 'zh-TW', origin: '', selected: [], states: [] } });
       const saved = () => p.evaluate(() => JSON.parse(localStorage.sjrt01_state)), pick = async (name, id) => { await p.click('[data-field=planTour]'); await p.fill('#originSearch', name); await p.click(`[data-tour=${id}]`); };
@@ -756,7 +823,7 @@ test('browser', opts, async s => {
       assert.match(await text(p, '[data-tour=na_year]'), /365 天[\s\S]*建議 ?12月/);
       await p.click('[data-tour=na_year]');
       assert.match(await p.inputValue('#planDate'), /^20\d\d-12-01$/);
-      assert.equal(await p.$eval('#planDaysSlider', el => `${el.value}/${el.max}`), '365/365');
+      assert.equal(await p.inputValue('#planDaysBox'), '365');
       assert.match(await text(p, '#planDaysCap'), /最多可排 365 天$/);
       assert.match(await text(p, '.tour-note'), /免簽（ESTA）一次最多待 90 天/);
       assert.equal(await p.locator('.tour-note .off').count(), 0, 'a year has every month in it: only the first one counts');
@@ -932,7 +999,7 @@ test('browser', opts, async s => {
     }),
     s.test('a planned trip lasts as long as was asked for, and says when nothing changed', async t => {
       const p = await open(t, { state: { origin: 'beijing', selected: ['beijing', 'xian', 'shanghai'], end: 'shanghai', started: true, group: 'EA', states: [], mixPct: 20, idealHours: 8.5 } });
-      const days = v => p.$eval('#planDaysSlider', (el, v) => { el.value = v; el.dispatchEvent(new Event('input', { bubbles: true })); }, v);
+      const days = v => count(p, '#planDaysBox', v);
       await replan(p);
       await days(8);
       assert.match(await text(p, '#planReplaces'), /會取代/);
@@ -959,7 +1026,7 @@ test('browser', opts, async s => {
       // Uluru: Kings Canyon, Alice Springs and Coober Pedy are all that is in reach, so a five-day loop has days to spare.
       const p = await open(t, { state: { origin: 'uluru', selected: ['uluru'], started: true, group: 'OC', states: [] } });
       await replan(p);
-      await p.$eval('#planDaysSlider', el => { el.value = 5; el.dispatchEvent(new Event('input', { bubbles: true })); });
+      await count(p, '#planDaysBox', 5);
       await p.click('#planApply');
       assert.match(await text(p, '#dayList'), /玩一天，不開長途/);
     }),
@@ -1148,7 +1215,7 @@ test('browser', opts, async s => {
       await p.click('#resetBtn');
       assert.equal(await p.locator('#recentSelect option').count(), 2, 'an empty map is not a route');
       await replan(p);
-      assert.equal(await p.inputValue('#planDaysSlider'), '5');
+      assert.equal(await p.inputValue('#planDaysBox'), '5');
       await p.click('#planDialog [data-close]');
       await p.selectOption('#recentSelect', '0');
       assert.equal(await text(p, '#endName'), 'Salt Lake City');
@@ -1404,7 +1471,7 @@ test('browser', opts, async s => {
       await p.fill('#planDate', '');
       assert.equal(await shown(), any);
       await p.fill('#planDate', '2020-01-01');
-      await p.focus('#planDaysSlider');
+      await p.focus('#planDaysBox');
       assert.equal(await p.inputValue('#planDate'), '', 'a day gone by does not stay in the box');
       await p.fill('#planDate', day);
       assert.equal(await shown(), winter);
