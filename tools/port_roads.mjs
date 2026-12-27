@@ -18,7 +18,7 @@ const miles = (p, q) => Math.hypot(p.lat - q.lat, (p.lon - q.lon) * Math.cos(p.l
 
 if (mode === 'pairs') {
   let D = JSON.parse(read('data/sjrt01_full_geo_data.json'));
-  for (const f of ['east_parks', 'world_stops', 'more_stops', 'asia_stops']) D = addStops(D, JSON.parse(read(`data/${f}.json`)));
+  for (const f of ['east_parks', 'world_stops', 'more_stops', 'asia_stops', 'extra_stops']) D = addStops(D, JSON.parse(read(`data/${f}.json`)));
   movePins(D, JSON.parse(read('data/card_checks.json')));
   const cruise = JSON.parse(read('data/cruise.json'));
   const P = addPorts({ ...D, POIS: { ...D.POIS }, ZONES: {} }, cruise).POIS;

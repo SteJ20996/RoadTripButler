@@ -31,6 +31,7 @@ addStops(data, JSON.parse(read('data/east_parks.json')));
 addStops(data, JSON.parse(read('data/world_stops.json')));
 addStops(data, JSON.parse(read('data/more_stops.json')));
 addStops(data, JSON.parse(read('data/asia_stops.json')));
+addStops(data, JSON.parse(read('data/extra_stops.json')));
 addSights(data, JSON.parse(read('data/city_sights.json')));
 addSights(data, JSON.parse(read('data/asia_sights.json')));
 markMedia(data);

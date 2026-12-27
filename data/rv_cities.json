@@ -4344,6 +4344,94 @@
      "url": "https://www.stadt-zuerich.ch/dam/web/de/politik-verwaltung/politik-recht/amtliche-sammlung/551/110/551.110-apv-09-2025-v5.pdf"
     }
    ]
+  },
+  "montauk": {
+   "checked": "2026-12-27",
+   "camps": [
+    {
+     "name": "Hither Hills State Park",
+     "lat": 41.00928,
+     "lon": -72.01088,
+     "rv": true,
+     "hookups": false,
+     "season": "2026 年開 4/10–11/22；2027-04-08 以前關閉",
+     "reserve": "ReserveAmerica 可提前 9 個月訂，在大西洋沙灘旁，189 個營位；查到的營位沒有水電，長 20 到 30 呎（6–9 公尺），不能帶寵物",
+     "bookUrl": "https://newyorkstateparks.reserveamerica.com/camping/hither-hills-state-park/r/campgroundDetails.do?contractCode=NY&parkId=297",
+     "url": "https://parks.ny.gov/visit/state-parks/hither-hills-state-park"
+    }
+   ],
+   "rules": [
+    {
+     "name": "露營車停車",
+     "note": "Hither Hills 的一般停車場，週五到週日不准露營車和拖車停放。",
+     "url": "https://parks.ny.gov/visit/state-parks/hither-hills-state-park"
+    },
+    {
+     "name": "紐約州公園道",
+     "note": "小客車拖任何拖車都禁行，商用車也禁；部分橋下淨高只有 6 呎 11 吋",
+     "url": "https://dot.ny.gov/divisions/operations/traffic/tsmo/parkways"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Hither Hills State Park (New York State Parks)",
+     "url": "https://parks.ny.gov/visit/state-parks/hither-hills-state-park"
+    },
+    {
+     "title": "Hither Hills campground (ReserveAmerica)",
+     "url": "https://newyorkstateparks.reserveamerica.com/camping/hither-hills-state-park/r/campgroundDetails.do?contractCode=NY&parkId=297"
+    },
+    {
+     "title": "New York State DOT: Parkways",
+     "url": "https://dot.ny.gov/divisions/operations/traffic/tsmo/parkways"
+    }
+   ]
+  },
+  "riverhead": {
+   "checked": "2026-12-27",
+   "camps": [
+    {
+     "name": "Wildwood State Park",
+     "lat": 40.9604,
+     "lon": -72.7956,
+     "rv": true,
+     "season": "2026 年開 4/16–10/11",
+     "reserve": "拖車和帳篷營位，紐約州居民一晚 20 到 37 美元，外州另加 5 美元；有沒有水電，官網沒寫，訂位前先問",
+     "bookUrl": "https://parks.ny.gov/visit/state-parks/wildwood-state-park",
+     "url": "https://parks.ny.gov/visit/state-parks/wildwood-state-park"
+    },
+    {
+     "name": "Indian Island County Park",
+     "lat": 40.92667,
+     "lon": -72.62556,
+     "rv": true,
+     "dump": true,
+     "showers": true,
+     "reserve": "薩福克郡的公園，約 100 個帳篷和拖車營位，打 631-852-3232 問季節和費用",
+     "url": "https://www.iloveny.com/listing/indian-island-county-park-riverhead/4287/"
+    }
+   ],
+   "rules": [
+    {
+     "name": "紐約州公園道",
+     "note": "小客車拖任何拖車都禁行，商用車也禁；部分橋下淨高只有 6 呎 11 吋",
+     "url": "https://dot.ny.gov/divisions/operations/traffic/tsmo/parkways"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wildwood State Park (New York State Parks)",
+     "url": "https://parks.ny.gov/visit/state-parks/wildwood-state-park"
+    },
+    {
+     "title": "I LOVE NY: Indian Island County Park",
+     "url": "https://www.iloveny.com/listing/indian-island-county-park-riverhead/4287/"
+    },
+    {
+     "title": "New York State DOT: Parkways",
+     "url": "https://dot.ny.gov/divisions/operations/traffic/tsmo/parkways"
+    }
+   ]
   }
  }
 }

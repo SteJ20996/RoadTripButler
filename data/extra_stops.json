@@ -1,0 +1,210 @@
+{
+ "note": "Stops asked for one at a time after the four batches: Long Island, New York. Positions come from Wikidata (CC0); the safety score is worked out in tools/add_stops.mjs. See README.",
+ "checked": "2026-12-27",
+ "overviews": {
+  "all50": [],
+  "all_na": []
+ },
+ "stops": {
+  "huntington": {
+   "name": "亨廷頓 Huntington",
+   "state": "NY",
+   "type": "city",
+   "lat": 40.86806,
+   "lon": -73.42611,
+   "summary": "長島北岸的小鎮，郊外散著二十世紀初的莊園、惠特曼故居、老羅斯福故居和卡姆塞特海濱公園",
+   "hours": "范德比爾特博物館 週五 12:00–16:00、週末 11:00–16:00；海克舍美術館 週四–日 12:00–17:00；惠特曼故居 冬季週三–五 13:00–16:00、週末 11:00–16:00",
+   "cutoff": "各館多半週一、週二不開。卡姆塞特公園 2026 年 4 到 10 月分時段收停車費，每車 8 美元；2027 年日期未公布",
+   "reserve": "老羅斯福故居只賣預售票（Recreation.gov），奧海卡城堡導覽也要先訂",
+   "resUrl": "https://www.nps.gov/sahi/planyourvisit/touring-theodore-roosevelt-s-home.htm",
+   "truth": {
+    "badge": "景點分散，要一處一處開",
+    "fact": "村中心不大，莊園、故居和公園散在方圓約 11 公里內，彼此不好走路到。多數館午後才開門，一天排兩三處比較實際。"
+   },
+   "i18n": {
+    "ko": "헌팅턴",
+    "ja": "ハンティントン",
+    "fr": "Huntington",
+    "es": "Huntington"
+   },
+   "sources": [
+    {
+     "title": "Suffolk County Vanderbilt Museum: Welcome",
+     "url": "https://www.vanderbiltmuseum.org/welcome-to-the-vanderbilt/"
+    },
+    {
+     "title": "The Heckscher Museum of Art",
+     "url": "https://www.heckscher.org/"
+    },
+    {
+     "title": "Walt Whitman Birthplace",
+     "url": "https://www.waltwhitman.org/"
+    },
+    {
+     "title": "Caumsett State Historic Park Preserve (New York State Parks)",
+     "url": "https://parks.ny.gov/visit/state-parks/caumsett-state-historic-park-preserve"
+    },
+    {
+     "title": "Touring Theodore Roosevelt's Home (NPS)",
+     "url": "https://www.nps.gov/sahi/planyourvisit/touring-theodore-roosevelt-s-home.htm"
+    },
+    {
+     "title": "Oheka Castle: Mansion Tours",
+     "url": "https://www.oheka.com/mansion-tours.htm"
+    }
+   ]
+  },
+  "stonybrook": {
+   "name": "石溪 Stony Brook",
+   "state": "NY",
+   "type": "city",
+   "lat": 40.91722,
+   "lon": -73.14583,
+   "summary": "長島北岸的殖民風小村，有白色木屋商店街、水車磨坊和馬車博物館；隔壁是石溪大學，傑佛遜港有汽車渡輪到康乃狄克州",
+   "hours": "長島博物館 週四 11:30–19:00、週五–日 12:00–17:00（2026-12-21 起冬休，2027-02-11 重開）；磨坊 4–10 月有導覽",
+   "cutoff": "港灣路（Harbor Road）與磨坊池的重建工程到 2026 年 12 月還在申請許可，磨坊附近可能要繞路",
+   "reserve": "濕地遊船要先打 631-751-2244 訂位；其他不必預約",
+   "resUrl": "https://wmho.org/discovery-wetlands-cruise/",
+   "truth": {
+    "badge": "可以搭渡輪離開長島",
+    "fact": "傑佛遜港到布里奇波特約 1 小時 15 分，小客車連駕駛單程 78 到 80 美元，另加燃油附加費。要去新英格蘭，不必開回紐約市。車長超過 20 呎（6.1 公尺）要打電話訂。"
+   },
+   "i18n": {
+    "ko": "스토니브룩",
+    "ja": "ストーニーブルック",
+    "fr": "Stony Brook",
+    "es": "Stony Brook"
+   },
+   "sources": [
+    {
+     "title": "The Long Island Museum: Hours & Admission",
+     "url": "https://longislandmuseum.org/plan-your-visit/hours-admission-fees/"
+    },
+    {
+     "title": "Ward Melville Heritage Organization",
+     "url": "https://wmho.org/"
+    },
+    {
+     "title": "WMHO: Harbor Road & Mill Pond updates",
+     "url": "https://wmho.org/road-to-recovery-harbor-rd-mill-pond-updates/"
+    },
+    {
+     "title": "WMHO: Discovery Wetlands Cruise",
+     "url": "https://wmho.org/discovery-wetlands-cruise/"
+    },
+    {
+     "title": "Bridgeport & Port Jefferson Ferry: Tickets",
+     "url": "https://www.88844ferry.com/ferry-experience/tickets"
+    },
+    {
+     "title": "Bridgeport & Port Jefferson Ferry: Schedule & Fares",
+     "url": "https://www.88844ferry.com/schedule"
+    }
+   ]
+  },
+  "riverhead": {
+   "name": "里弗黑德 Riverhead",
+   "state": "NY",
+   "type": "city",
+   "lat": 40.9175,
+   "lon": -72.66083,
+   "summary": "長島東端的分岔口：往北是北叉的酒莊和東方角渡輪，往南是漢普頓和蒙托克；鎮上有長島水族館",
+   "hours": "長島水族館 每日 10:00–16:00，聖誕節休；Hallockville 農莊 5–10 月週六 10:00–15:00 有導覽",
+   "cutoff": "Splish Splash 水上樂園 2027-05-29 才開季；Wildwood 州立公園營地 2026 年只開 4/16–10/11，2027 年日期未公布",
+   "reserve": "水族館可線上買票，不必預約；東方角渡輪 5 到 9 月建議先訂",
+   "resUrl": "https://www.longislandaquarium.com/tickets-aquatic-adventures/",
+   "truth": {
+    "badge": "東邊有汽車渡輪",
+    "fact": "東方角到新倫敦約 1 小時 20 分，小客車連駕駛單程約 72 到 76 美元，另加燃油附加費；車長超過 23 呎（7 公尺）按長度計價。從里弗黑德開到碼頭約 30 英里、50 分鐘。"
+   },
+   "i18n": {
+    "ko": "리버헤드",
+    "ja": "リバーヘッド",
+    "fr": "Riverhead",
+    "es": "Riverhead"
+   },
+   "sources": [
+    {
+     "title": "Long Island Aquarium: Tickets",
+     "url": "https://www.longislandaquarium.com/tickets-aquatic-adventures/"
+    },
+    {
+     "title": "Long Island Aquarium: Directions & Parking",
+     "url": "https://www.longislandaquarium.com/plan-your-visit/directions-parking/"
+    },
+    {
+     "title": "Hallockville Museum Farm: Hours & Tours",
+     "url": "https://hallockville.org/hours-tours/"
+    },
+    {
+     "title": "Wildwood State Park (New York State Parks)",
+     "url": "https://parks.ny.gov/visit/state-parks/wildwood-state-park"
+    },
+    {
+     "title": "Splish Splash: Press Room",
+     "url": "https://www.splishsplash.com/press/"
+    },
+    {
+     "title": "Cross Sound Ferry: Fares",
+     "url": "https://www.longislandferry.com/commonhtml/fares.html"
+    },
+    {
+     "title": "Cross Sound Ferry: FAQ",
+     "url": "https://www.longislandferry.com/Common/faq.aspx"
+    }
+   ]
+  },
+  "montauk": {
+   "name": "蒙托克 Montauk",
+   "state": "NY",
+   "type": "city",
+   "lat": 41.03833,
+   "lon": -71.95056,
+   "summary": "長島最東端的漁港和衝浪小鎮，有 1796 年完工的燈塔、陡峭的海崖和一連串州立公園",
+   "hours": "州立公園全年日出–日落；燈塔博物館 2026 年 4–6 月和 9 月每日 10:30–16:30，7 月到 9/6 週末延到 18:30；秋末起縮短，冬天先查官網",
+   "cutoff": "蒙托克角和卡姆希羅公園 2026 年 4/4–11/11 收停車費，每車 8 美元，5/23–10/12 天天收；燈塔另外買票，成人 15 美元",
+   "reserve": "Hither Hills 海邊營地可提前 9 個月在 ReserveAmerica 預訂；2026 年開 4/10–11/22",
+   "resUrl": "https://newyorkstateparks.reserveamerica.com/camping/hither-hills-state-park/r/campgroundDetails.do?contractCode=NY&parkId=297",
+   "truth": {
+    "badge": "外地車海灘停車貴",
+    "fact": "鎮屬海灘要停車許可。外地車可停 Kirk Park 海灘，2025 年報導一天 35 美元。本站的住宿估算用的是全郡平均，蒙托克夏天可能高出很多。"
+   },
+   "i18n": {
+    "ko": "몬탁",
+    "ja": "モントーク",
+    "fr": "Montauk",
+    "es": "Montauk"
+   },
+   "sources": [
+    {
+     "title": "Montauk Point State Park (New York State Parks)",
+     "url": "https://parks.ny.gov/visit/state-parks/montauk-point-state-park"
+    },
+    {
+     "title": "Camp Hero State Park (New York State Parks)",
+     "url": "https://parks.ny.gov/visit/state-parks/camp-hero-state-park"
+    },
+    {
+     "title": "Hither Hills State Park (New York State Parks)",
+     "url": "https://parks.ny.gov/visit/state-parks/hither-hills-state-park"
+    },
+    {
+     "title": "Montauk Historical Society: Hours for the Season",
+     "url": "https://montaukhistoricalsociety.org/montauk-point-lighthouse/hours-for-the-season/"
+    },
+    {
+     "title": "Montauk Historical Society: Plan Your Lighthouse Visit",
+     "url": "https://montaukhistoricalsociety.org/montauk-point-lighthouse/plan-your-lighthouse-visit/"
+    },
+    {
+     "title": "Dan's Papers, July 2025: Hamptons Beach Guide",
+     "url": "https://www.danspapers.com/2025/07/hamptons-beach-guide-2025"
+    },
+    {
+     "title": "The East Hampton Star, June 2024: Paid Parking Begins in Montauk",
+     "url": "https://www.easthamptonstar.com/government/2024613/paid-parking-begins-montauk"
+    }
+   ]
+  }
+ }
+}
