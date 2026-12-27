@@ -58,7 +58,7 @@ a { color: var(--act); text-underline-offset: 3px; }
 #card .body, #pickPlace .body, #originBody, #planDialog .scroll, #exportDialog .scroll { --pad: 18px; padding-block: 0 20px; padding-inline: var(--pad) max(0px, calc(var(--pad) - var(--sb))); }
 /* Paragraphs in Chinese and Japanese fill the line to both edges. Not other scripts, which would show holes between the
    words, nor lists full of names in English, where the few characters between them would be pulled apart. */
-:is(:lang(zh), :lang(ja)) :is(.hello p, .hello-list span, .hint, .sleep, .cut p, #card .body > p, .guide details > p, #planSummary) { text-align: justify; }
+:is(:lang(zh), :lang(ja)) :is(.hello p, .hello-list span, .hint, .sleep, .cut p, #card .body > p, .guide details > p) { text-align: justify; }
 :focus-visible { outline: 3px solid #5b8def; outline-offset: 2px; }
 .probe { position: absolute; left: 0; top: 0; width: 60px; height: 30px; visibility: hidden; }
 .probe i { display: block; height: 1px; }
@@ -109,6 +109,17 @@ a { color: var(--act); text-underline-offset: 3px; }
 
 /* ---- itinerary strip: the same cased line the map draws ---- */
 .day { content-visibility: auto; contain-intrinsic-size: auto 190px; padding-bottom: 18px; }
+/* the bar that jumps through a long trip */
+#dayJump { position: sticky; top: 0; z-index: 3; margin: 0 0 6px; padding: 8px 0; background: var(--bg); }
+#dayJump div { display: flex; height: 42px; border: 1px solid var(--line); border-radius: 10px; }
+#dayJump button { flex: none; width: 46px; display: grid; place-items: center; }
+#dayJump button::before { content: ""; width: 8px; height: 8px; border: solid var(--act); border-width: 0 0 2px 2px; rotate: 45deg; translate: 2px 0; }
+#dayJump button[data-jump="1"]::before { rotate: 225deg; translate: -2px 0; }
+[dir=rtl] #dayJump button::before { rotate: 225deg; translate: -2px 0; }
+[dir=rtl] #dayJump button[data-jump="1"]::before { rotate: 45deg; translate: 2px 0; }
+#dayJump button[aria-disabled=true] { cursor: default; }
+#dayJump button[aria-disabled=true]::before { border-color: var(--line); }
+#dayJump select { flex: 1; --up: 0px; border-inline: 1px solid var(--line); border-radius: 0; font-weight: 650; text-overflow: ellipsis; font-variant-numeric: tabular-nums; }
 .day-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 10px; width: 100%; text-align: start; padding: 6px 0; margin-bottom: 4px; }
 .day-head:hover b { text-decoration: underline; text-underline-offset: 4px; }
 .day-head b { font-size: 17px; font-weight: 750; }
@@ -404,6 +415,7 @@ table.vsp em { font-style: normal; font-weight: 650; }
 .leaflet-container .leaflet-control-attribution a { color: #1c4fa8; }
 .pin { display: grid; place-items: center; width: 24px; height: 24px; border-radius: 50%; background: var(--sign); color: #fff; border: 2px solid #fff; font: 700 12px/1 Overpass, sans-serif; box-shadow: 0 1px 4px rgb(0 0 0 / .45); }
 .pin.park { border-radius: 7px; }
+.pin.long { letter-spacing: -.06em; font-size: 10px; } /* a hundred stops and more */
 .pin:is(.start, .end) { width: 32px; height: 32px; font-size: 16px; outline: 2px solid var(--sign); }
 .lbl { position: absolute; left: 0; top: 0; translate: -50% -50%; white-space: nowrap; background: rgb(255 255 255 / .94); color: #15181d; font-size: 13px; font-weight: 650; line-height: 1.25; padding: 2px 7px; border-radius: 5px; box-shadow: 0 1px 3px rgb(0 0 0 / .35); pointer-events: none; }
 .lbl.poi { translate: -50% calc(-100% - 15px); }
@@ -414,6 +426,7 @@ table.vsp em { font-style: normal; font-weight: 650; }
 .lbl.off { visibility: hidden; }
 .bed { width: 16px; height: 16px; border-radius: 50%; background: #fff; border: 4px solid #15181d; box-shadow: 0 0 3px rgb(0 0 0 / .5); }
 .near .item .pin { width: 20px; height: 20px; font-size: 11px; outline: 0; }
+.near .item .pin.long { font-size: 9px; }
 .far .pin:not(.start, .end) { width: 15px; height: 15px; font-size: 0; }
 .far .pin:not(.start, .end).park { border-radius: 5px; }
 .far .lbl.poi { translate: -50% calc(-100% - 11px); }
@@ -472,10 +485,12 @@ dialog ol { padding-inline-start: 20px; margin: 8px 0; }
 .field::after { content: ""; width: 7px; height: 7px; margin-inline-end: 1.5px; border: solid var(--muted); border-width: 2px 2px 0 0; rotate: 45deg; }
 .field-row input[type=date] { min-width: 9.5em; min-height: 40px; } /* Safari shows an empty one as nothing at all */
 .field-row input { padding: 8px 10px; border: 1px solid var(--line); border-radius: 8px; background: var(--bg); color: var(--ink); font: inherit; }
-#planSummary { margin-top: 14px; padding-top: 14px; border-top: 1px solid var(--line); }
+#planSummary { margin-bottom: 10px; line-height: 1.4; }
+#planDialog footer #planReplaces { text-align: center; }
+#planResult:has(> :not(:empty)) { margin-top: 16px; padding-top: 2px; border-top: 1px solid var(--line); }
 #planPreview p { margin-top: 6px; }
-#planPreview ol { list-style: none; padding: 0; margin: 10px 0; }
-#planPreview li { display: grid; grid-template-columns: 4.6em 1fr; gap: 8px; padding: 5px 0; line-height: 1.5; }
+#planPreview ol { list-style: none; padding: 0; margin: 10px 0; display: grid; grid-template-columns: minmax(4.6em, max-content) 1fr; gap: 0 8px; }
+#planPreview li { grid-column: 1 / -1; display: grid; grid-template-columns: subgrid; padding: 5px 0; line-height: 1.5; }
 #planPreview i { font-style: normal; color: var(--muted); }
 /* The routes to choose from, in the plan window and beside the itinerary. */
 .ways { list-style: none; display: grid; gap: 6px; }
