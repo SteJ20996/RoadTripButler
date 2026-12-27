@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="version" content="95ffd5ad1808">
+<meta name="version" content="7a0466374945">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>RoadTrip Butler: Free Road Trip Planner and Map</title>
 <meta name="description" content="Free road trip planner: choose a start, an end, and the number of days to get each day’s route, driving time, and overnight stop. 170 suggested trips worldwide, RV campgrounds, park entrances, and city safety zones.">
@@ -5533,7 +5533,7 @@ function jumpHtml() {
   return `<nav id="dayJump" aria-label="${esc(t('dayJump'))}"><div><button type="button" data-jump="-1" aria-label="${esc(t('dayJumpBack'))}"></button><select aria-label="${esc(t('dayJump'))}">${
     from.map((i, k) => `<option value="${i}">${esc(name(i, k))}</option>`).join('')}</select><button type="button" data-jump="1" aria-label="${esc(t('dayJumpOn'))}"></button></div></nav>`;
 }
-const jumpBlock = i => [...$('dayList').querySelectorAll('.day')].findLast(el => +el.dataset.from <= i);
+const jumpBlock = i => [...$('dayList').querySelectorAll('.day')].findLast(el => +el.dataset.first <= i);
 let jumpedTo = -1; // where the last jump left the list: near its end a month may not reach the top, and is the one in view all the same
 function showJump(i) {
   const [back, on] = $('dayJump').querySelectorAll('button'), pick = $('dayJump').querySelector('select');
@@ -5583,7 +5583,7 @@ function renderTrip() {
           (l.part < l.parts ? nightRow() : stopRow(l.to, timeText(at) + (stay && ` · ${stay}`), notes))).join('');
     }
     const totals = d.stay ? '' : `<span>${dots(distText(d.miles), hoursText(d.driveHours + d.seaHours))}</span>`;
-    return `<section class="day" data-from="${i}" data-run="${run}" style="--c:${d.color}">
+    return `<section class="day" data-first="${i}" data-run="${run}" style="--c:${d.color}">
       <button type="button" class="day-head" data-day="${i}" title="${esc(t('showDay', { n: i + 1 }))}"><b>${esc(runName(i, run))}</b>${state.startDate ? `<span>${esc(runDates(i, run))}</span>` : ''}${totals}${d.overIdeal ? `<em>${esc(t('overIdeal'))}</em>` : ''}</button>
       <ol class="strip" style="--c:${d.color}">${rows}</ol>${i < plan.days.length - 1 ? nightHtml(d, i) : ''}${navHtml(d)}
     </section>`;
@@ -5610,7 +5610,7 @@ function voyageHtml(d, i) {
   const car = v.to ? `<p>${esc(t('crNoCar', { name: nameOf(POIS[v.to]) }))}</p>`
     : `<p><b>${esc(t('crParkWhile'))}</b> ${port.parking ? `${esc(content(port.parking.text))} ${outLink(port.parking.url, pageName(port.parking))}` : esc(content(port.parking_none))}</p>`;
   const dates = state.startDate ? dateText(plan.clock.days[i].day) + (last > i ? ` – ${dateText(plan.clock.days[last].day)}` : '') : '';
-  return `<section class="day" data-from="${i}" data-run="${last - i + 1}" style="--c:${d.color}">
+  return `<section class="day" data-first="${i}" data-run="${last - i + 1}" style="--c:${d.color}">
       <button type="button" class="day-head" data-ship title="${esc(t('showDay', { n: i + 1 }))}"><b>${esc(last > i ? t('crSpan', { a: i + 1, b: last + 1 }) : t('dayN', { n: i + 1 }))}</b>${dates ? `<span>${esc(dates)}</span>` : ''}<span>${esc(t('crAboard', { n: v.nights }))}</span></button>
       <ol class="strip" style="--c:${d.color}">${rows}</ol>
       <div class="cruise-box">${nights}<p>${esc(t('crLines') + colon())}${lines.join(listSep())}</p>${readable() ? `${car}${x.to_note ? `<p>${esc(content(x.to_note))}</p>` : ''}${x.plan_note ? `<p>${esc(content(x.plan_note))}</p>` : ''}` : waiting('cards')}
@@ -5619,7 +5619,7 @@ function voyageHtml(d, i) {
 }
 // The morning the ship comes in, when nothing is left to drive.
 function ashoreHtml(d, i) {
-  return `<section class="day" data-from="${i}" data-run="1" style="--c:${d.color}">
+  return `<section class="day" data-first="${i}" data-run="1" style="--c:${d.color}">
       <button type="button" class="day-head" data-day="${i}" title="${esc(t('showDay', { n: i + 1 }))}"><b>${esc(t('dayN', { n: i + 1 }))}</b>${state.startDate ? `<span>${esc(dateText(plan.clock.days[i].day))}</span>` : ''}</button>
       <ol class="strip" style="--c:${d.color}">${stopRow(d.cruise.to, '', [{ info: true, text: t('crAshoreEnd') }])}</ol>
     </section>`;

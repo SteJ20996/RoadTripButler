@@ -445,6 +445,8 @@ test('browser', opts, async s => {
       const north = readFileSync(new URL('../data/areas.txt', import.meta.url), 'utf8').match(/^EA-CN-HL\|.*\|(.+)$/m)[1].split(',');
       await p.click('#stateList [data-state=EA-CN-HL]');
       assert.equal(await p.locator('#placeList [data-open]').count(), north.length);
+      // the rows have no text to read until the browser has drawn them once
+      await p.waitForFunction(() => document.querySelector('#placeList').innerText);
       assert.match(await text(p, '#placeList'), /哈爾濱\s*中國 黑龍江/);
       await p.click('#placeList [data-open=harbin]');
       assert.match(await text(p, '#card .body'), /外國駕照\s*中國大陸不能直接用境外駕照開車/);
@@ -775,8 +777,8 @@ test('browser', opts, async s => {
         assert.deepEqual([names[0], names[1], names.at(-1)], ['12月 · 第 1–31 天', '1月 · 第 32–62 天', '11月 · 第 337–365 天']);
         // each jump leaves the day right under the bar, near or far, and the bar says where the list is
         const now = () => p.evaluate(() => {
-          const bar = document.querySelector('#dayJump'), pick = bar.querySelector('select'), day = [...document.querySelectorAll('#dayList .day')].findLast(d => +d.dataset.from <= +pick.value);
-          return [pick.selectedIndex, Math.round(day.getBoundingClientRect().top - bar.getBoundingClientRect().bottom), +day.dataset.from <= +pick.value && +pick.value < +day.dataset.from + +day.dataset.run];
+          const bar = document.querySelector('#dayJump'), pick = bar.querySelector('select'), day = [...document.querySelectorAll('#dayList .day')].findLast(d => +d.dataset.first <= +pick.value);
+          return [pick.selectedIndex, Math.round(day.getBoundingClientRect().top - bar.getBoundingClientRect().bottom), +day.dataset.first <= +pick.value && +pick.value < +day.dataset.first + +day.dataset.run];
         });
         for (const k of [7, 2, 11, 1]) {
           await p.selectOption('#dayJump select', { index: k });
@@ -795,7 +797,7 @@ test('browser', opts, async s => {
         await p.waitForTimeout(250);
         assert.equal((await now())[0], 0);
         assert.equal(await p.getAttribute('#dayJump [data-jump="-1"]', 'aria-disabled'), 'true');
-        const two = await p.evaluate(() => { const d = [...document.querySelectorAll('#dayList .day')].find(d => +d.dataset.run > 1); return [+d.dataset.from + 1, +d.dataset.run, d.querySelector('.day-head').textContent, d.querySelector('.leg.none').textContent]; });
+        const two = await p.evaluate(() => { const d = [...document.querySelectorAll('#dayList .day')].find(d => +d.dataset.run > 1); return [+d.dataset.first + 1, +d.dataset.run, d.querySelector('.day-head').textContent, d.querySelector('.leg.none').textContent]; });
         assert.ok(two[2].startsWith(`第 ${two[0]}–${two[0] + two[1] - 1} 天`), two[2]);
         assert.match(two[3], new RegExp(`玩 ${two[1]} 天，不開長途`));
         // without a date it goes by every thirtieth day; a month or less has no bar
@@ -840,8 +842,13 @@ test('browser', opts, async s => {
       await p.waitForTimeout(320);
       assert.deepEqual(await quick(1, 16), [6, 7, 8, 10, 12, 14, 20, 25, 30, 40, 50, 60, 70, 80, 120, 150]);
       assert.deepEqual(await quick(-1, 4), [149, 148, 147, 144], 'the other button begins anew');
+      // by now the days may have been cut to what the miles allow, so the press is measured from the number it found
       await p.waitForTimeout(320);
-      assert.deepEqual(await quick(-1, 1), [143]);
+      assert.equal(await p.evaluate(() => {
+        const box = document.querySelector('#planDaysBox'), was = +box.value;
+        document.querySelector('#planDialog .count:has(#planDaysBox) [data-step="-1"]').click();
+        return was - box.value;
+      }), 1);
       await calm(p);
       await count(p, '#planDaysBox', 15);
       // a tap marks the number, so what is typed takes its place, and Enter puts the keyboard away
