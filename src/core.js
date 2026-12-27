@@ -878,7 +878,8 @@ function createCore(DATA) {
   // The limit is the most a traveller will put up with, not a day to aim for: EU rules let a lorry driver drive nine hours
   // a day. So where the number of days is given and leaves room, no day goes over nine hours, or over the ideal if that is more.
   const LONG_DAY = 9;
-  const buildItinerary = opts => calmly(opts, x => x.voyage ? cruiseTrip(x, false) : itinerary(x));
+  const layOut = opts => calmly(opts, x => x.voyage ? cruiseTrip(x, false) : itinerary(x));
+  const buildItinerary = opts => ownStays(layOut(opts), opts);
   function calmly(opts, make) {
     for (let most = Math.max(opts.idealHours, LONG_DAY); opts.days && most < opts.limitHours; most += 0.5) {
       const plan = make({ ...opts, limitHours: most });
@@ -920,24 +921,57 @@ function createCore(DATA) {
       if (spread && spread.length + Math.max(0, off - staysIn(spread)) <= room) { groups = spread; break; }
     }
 
-    const days = groups.map(({ legs: list, morning = '', stay }) => {
-      const sum = (key, keep = () => true) => list.reduce((s, l) => keep(l) ? s + l[key] : s, 0);
-      return { legs: list, miles: sum('miles'), driveHours: sum('hours', l => !l.sea) + sum('drive', l => l.sea && l.way), seaHours: sum('hours', l => l.sea) - sum('drive', l => l.sea && l.way), morning, ...(stay && { stay, owed: true }) }; // owed: the only visit to that stop
-    });
-    const empty = { legs: [], miles: 0, driveHours: 0, seaHours: 0 };
-    if (opts.originPlay) days.unshift({ ...empty, stay: opts.origin });
+    const days = groups.map(({ legs: list, morning = '', stay }) => ({ ...driveOf(list), morning, ...(stay && { stay, owed: true }) })); // owed: the only visit to that stop
+    if (opts.originPlay) days.unshift({ ...BLANK(), stay: opts.origin });
     const home = opts.originPlay ? '' : opts.origin;
     breakDrives(days, off - staysIn(groups), home);
     const driving = days.length;
     if (opts.rest !== false && driving < (opts.days || 0)) restDays(days, opts.days - driving, home, opts.days > MONTHS_LONG);
-    if (!days.length) days.push({ ...empty });
+    if (!days.length) days.push(BLANK());
 
-    const palette = opts.colorMode === 'week' ? WEEK_COLORS : DAY_COLORS;
+    return { route, days: paint(days, opts), driving };
+  }
+  const BLANK = () => ({ legs: [], miles: 0, driveHours: 0, seaHours: 0 });
+  function driveOf(list) {
+    const sum = (key, keep = () => true) => list.reduce((s, l) => keep(l) ? s + l[key] : s, 0);
+    return { legs: list, miles: sum('miles'), driveHours: sum('hours', l => !l.sea) + sum('drive', l => l.sea && l.way), seaHours: sum('hours', l => l.sea) - sum('drive', l => l.sea && l.way) };
+  }
+  function paint(days, { colorMode, idealHours }) {
+    const palette = colorMode === 'week' ? WEEK_COLORS : DAY_COLORS;
     days.forEach((d, i) => {
-      d.color = palette[(opts.colorMode === 'week' ? Math.floor(i / 7) : i) % palette.length];
-      d.overIdeal = d.driveHours > ideal + 0.05;
+      d.color = palette[(colorMode === 'week' ? Math.floor(i / 7) : i) % palette.length];
+      d.overIdeal = d.driveHours > idealHours + 0.05;
     });
-    return { route, days, driving };
+    return days;
+  }
+  // opts.stays: { id: n }, the whole days the traveller wants at a stop, whatever our advice is. The trip is laid out as if there were
+  // none, and only these stops are set right afterwards: no other stop gains or loses a day, and the trip grows or shrinks by the
+  // difference (`added`). A stop in the middle of a day's drive takes the night as well, so that day becomes two.
+  function ownStays(plan, opts) {
+    if (!plan.route.some(id => opts.stays?.[id] >= 0)) return plan;
+    const { days } = plan, before = days.length, home = opts.originPlay ? '' : opts.origin;
+    const gets = (l, id) => l.to === id && l.part === l.parts;
+    for (const id of new Set(plan.route)) {
+      const n = opts.stays?.[id], first = days.findIndex(d => d.stay === id);
+      if (!(n >= 0) || id === home) continue;
+      if (first < 0) {
+        const i = n ? days.findIndex(d => !d.cruise && d.legs.some(l => gets(l, id))) : -1;
+        if (i < 0) continue;
+        const d = days[i], k = d.legs.findIndex(l => gets(l, id)) + 1;
+        if (k < d.legs.length) days.splice(i, 1, { ...d, ...driveOf(d.legs.slice(0, k)) }, { ...BLANK(), ...driveOf(d.legs.slice(k)), morning: '' });
+        addStays(days, i, id, n);
+        continue;
+      }
+      let had = 1;
+      while (days[first + had]?.stay === id) had++;
+      const want = Math.max(n, first ? 0 : 1); // the day at the start is a wish of its own
+      if (want >= had) days.splice(first + had, 0, ...Array.from({ length: want - had }, () => ({ ...BLANK(), stay: id })));
+      else {
+        const [gone] = days.splice(first + want, had - want), next = days[first];
+        if (!want && gone.owed && next?.legs.length && !next.cruise) next.morning = id; // it is seen before the drive goes on
+      }
+    }
+    return { ...plan, days: paint(days, opts), added: days.length - before, ...(plan.voyage && { voyage: { ...plan.voyage, firstNight: days.findIndex(d => d.cruise) } }) };
   }
   // ---------------------------------------------------------------- a cruise inside the trip
   // opts.voyage: { port, to, nights, at }: the port the ship sails from, the stop or port where a one-way cruise ends
@@ -949,7 +983,7 @@ function createCore(DATA) {
   // cannot make anyone miss the ship; only a short drive straight to the port is left for the morning of boarding. Then a day for each night on
   // board. The morning after the last night the ship is in, and that day's drive starts from there, or, with nothing
   // left to drive, it is a day of its own.
-  const BLANK = () => ({ legs: [], miles: 0, driveHours: 0, seaHours: 0 }), BOARD_HOURS = 2;
+  const BOARD_HOURS = 2;
   function cruiseTrip(opts, timed) {
     const v = opts.voyage, from = v.port, to = v.to || v.port, nights = v.nights;
     const origin = opts.origin, end = opts.end || origin;
@@ -965,8 +999,8 @@ function createCore(DATA) {
       first = from === origin ? [origin] : optimizeRoute(before, origin, from);
       second = optimizeRoute(ids.filter(id => !before.includes(id)), to, end);
     }
-    const base = { ...opts, voyage: null, reverse: false, rest: false, days: 0, restDays: 0 }, later = n => iso => iso && new Date(utcDay(iso) + n * DAY_MS).toISOString().slice(0, 10);
-    const short = (route, more) => route.length > 1 ? buildItinerary({ ...base, ...more, route }) : null;
+    const base = { ...opts, voyage: null, stays: null, reverse: false, rest: false, days: 0, restDays: 0 }, later = n => iso => iso && new Date(utcDay(iso) + n * DAY_MS).toISOString().slice(0, 10);
+    const short = (route, more) => route.length > 1 ? layOut({ ...base, ...more, route }) : null;
     const drive = p => p ? p.days.reduce((s, d) => s + d.driveHours, 0) : 0;
     // As short as each half goes, to share out the days the trip has to spare by the hours each half drives.
     const after = { originPlay: false, dayStops: opts.dayStops };
@@ -984,7 +1018,7 @@ function createCore(DATA) {
     const off = a || b ? Math.max(0, restWish({ ...opts, days: opts.days && Math.max(1, opts.days - nights) }, drives, left + offA + offB) - offA - offB) : 0;
     const spare = Math.max(0, off, left), toFirst = n => a && b ? Math.round(n * drive(a) / (drive(a) + drive(b) || 1)) : a ? n : 0;
     const toA = toFirst(spare), restA = Math.min(toA, toFirst(off));
-    const make = (route, more) => (timed ? retime : buildItinerary)({ ...base, ...more, route, rest: opts.rest });
+    const make = (route, more) => (timed ? retime : layOut)({ ...base, ...more, route, rest: opts.rest });
     if (a && (timed || toA)) a = make(ahead, { days: a.days.length + toA, restDays: offA + restA });
     const lenA = a ? a.days.length : head, shift = later(lenA + nights);
     if (b && (timed || spare - toA)) b = make(second, { ...after, days: b.days.length + spare - toA, restDays: offB + off - restA, startDate: shift(opts.startDate), today: shift(opts.today) });
@@ -998,11 +1032,7 @@ function createCore(DATA) {
     }
     if (b) days.push({ ...b.days[0], ashore: to }, ...b.days.slice(1));
     else days.push({ ...BLANK(), cruise: { ...ship, ashore: true } });
-    const palette = opts.colorMode === 'week' ? WEEK_COLORS : DAY_COLORS;
-    days.forEach((d, i) => {
-      d.color = palette[(opts.colorMode === 'week' ? Math.floor(i / 7) : i) % palette.length];
-      d.overIdeal = d.driveHours > opts.idealHours + 0.05;
-    });
+    paint(days, opts);
     const driving = (a ? a.driving : head) + nights + (b ? b.driving : 1);
     return { route: [...first, ...second], days, driving, voyage: { ...v, firstNight }, ...(timed && { extraHours: (a?.extraHours || 0) + (b?.extraHours || 0) }) };
   }
@@ -1029,7 +1059,7 @@ function createCore(DATA) {
   function addStays(days, i, id, n) {
     const owed = days[i + 1]?.morning === id;
     if (owed) days[i + 1].morning = ''; // the free day is when it is seen
-    days.splice(i + 1, 0, ...Array.from({ length: n }, () => ({ legs: [], miles: 0, driveHours: 0, seaHours: 0, stay: id, owed })));
+    days.splice(i + 1, 0, ...Array.from({ length: n }, () => ({ ...BLANK(), stay: id, owed })));
   }
   // Our advice is a day off after six days of driving at the most, about one a week. That is what EU rules make of a lorry
   // driver's week, so for a holiday it is the least. Nobody has measured what a traveller needs.
@@ -1296,7 +1326,7 @@ function createCore(DATA) {
 
   // Moves the stops that cause trouble a few places earlier or later when that helps more than the extra driving costs.
   function retime(opts) {
-    if (opts.voyage) return calmly(opts, x => cruiseTrip(x, true));
+    if (opts.voyage) return ownStays(calmly(opts, x => cruiseTrip(x, true)), opts);
     const plan = r => buildItinerary({ ...opts, route: r });
     const drive = p => p.days.reduce((s, d) => s + d.driveHours + d.seaHours, 0);
     let best = buildItinerary(opts), time = clock(best, opts);
@@ -1488,7 +1518,7 @@ function createCore(DATA) {
   // With `widest`, the radius grows up to that when the places inside it do not fill the days, but never across water.
   const DAY_STOPS = 4; // most stops in a day
   // The days a set of stops takes at this pace, none of them free but the days off the traveller asked for.
-  const wholeTrip = (opts, ids, dayStops = DAY_STOPS, days = 0) => buildItinerary({ ...opts, end: opts.end || opts.origin, selectedIds: ids, days, rest: !!days, restDays: Math.max(0, opts.restDays || 0), dayStops });
+  const wholeTrip = (opts, ids, dayStops = DAY_STOPS, days = 0) => layOut({ ...opts, end: opts.end || opts.origin, selectedIds: ids, days, rest: !!days, restDays: Math.max(0, opts.restDays || 0), dayStops });
   // Days over nine hours come in only where the trip cannot do without them.
   function planTrip(opts) {
     if (opts.way && !opts.avoid) opts = { ...opts, avoid: planTrip({ ...opts, way: 0 }).stops };
@@ -1550,7 +1580,7 @@ function createCore(DATA) {
   function planWithin(ask) {
     const opts = { ...ask, free: !ask.only }, { origin, days, radius } = opts, end = opts.end || origin;
     const fixed = opts.via && opts.via !== origin && opts.via !== end ? [opts.via] : [];
-    const build = (stops, more) => buildItinerary({ ...opts, end, selectedIds: stops, days: undefined, rest: false, restDays: 0, dayStops: DAY_STOPS, ...more });
+    const build = (stops, more) => layOut({ ...opts, end, selectedIds: stops, days: undefined, rest: false, restDays: 0, dayStops: DAY_STOPS, ...more });
     // The days off are kept free before any stop is picked, and not filled with stops.
     const offIn = plan => staysIn(plan.days) - (opts.originPlay ? 1 : 0), nights = opts.voyage?.nights || 0;
     const bare = build(fixed), drives = bare.days.length - offIn(bare), off = restWish({ ...opts, days: Math.max(1, days - nights) }, 0, days - drives);
@@ -1653,7 +1683,7 @@ function createCore(DATA) {
       pool = ranked.slice(at + 1); // what does not fit now never will
     }
     // Of the two ways round a loop, take the one that meets fewer closed gates and rush hours.
-    const plan = build(stops, { days, rest: true, restDays: opts.restDays }), back = !opts.voyage && !tour(opts.tour)?.inOrder && end === origin && stops.length > 1 && buildItinerary({ ...opts, days, dayStops: DAY_STOPS, route: [...plan.route].reverse() });
+    const plan = build(stops, { days, rest: true, restDays: opts.restDays }), back = !opts.voyage && !tour(opts.tour)?.inOrder && end === origin && stops.length > 1 && layOut({ ...opts, days, dayStops: DAY_STOPS, route: [...plan.route].reverse() });
     const reverse = !!back && back.days.length <= days && offIn(back) >= Math.min(off, offIn(plan)) && clock(back, opts).score < clock(plan, opts).score;
     return { stops, minDays, reverse, radius, ...(reverse ? back : plan) };
   }
