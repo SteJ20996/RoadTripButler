@@ -38,6 +38,7 @@ const STRINGS = {
   overIdeal: ['超過理想時數', 'Over your ideal hours', '권장 시간 초과', '理想時間を超過', 'Au-delà de l’idéal', 'Más de lo ideal', 'Acima das horas ideais', 'أكثر من ساعاتك المفضّلة'],
   showDay: ['在地圖上看第 {n} 天', 'Show day {n} on the map', '지도에서 {n}일차 보기', '{n} 日目を地図で表示', 'Voir le jour {n} sur la carte', 'Ver el día {n} en el mapa', 'Ver o dia {n} no mapa', 'عرض اليوم {n} على الخريطة'],
   stayDays: ['在 {name} 玩 {days}，不開長途', 'Explore {name} for {days}, no long drive', '{name}에서 {days} 둘러보기, 장거리 운전 없음', '{name} を {days}間観光、長距離運転なし', 'Visite de {name} pendant {days}, sans long trajet', 'Recorre {name} durante {days}, sin manejo largo', 'Conhecer {name} por {days}, sem dirigir muito', 'استكشاف {name} لمدة {days} من دون قيادة طويلة'],
+  today: ['今天', 'Today', '오늘', '今日', 'Aujourd’hui', 'Hoy', 'Hoje', 'اليوم'],
   dayJump: ['跳到哪一段', 'Jump to', '이동할 구간', '表示する期間', 'Aller à', 'Ir a', 'Ir para', 'انتقال إلى'],
   dayJumpBack: ['前一段', 'Previous part', '이전 구간', '前の期間', 'Période précédente', 'Tramo anterior', 'Trecho anterior', 'الفترة السابقة'],
   dayJumpOn: ['後一段', 'Next part', '다음 구간', '次の期間', 'Période suivante', 'Tramo siguiente', 'Trecho seguinte', 'الفترة التالية'],
