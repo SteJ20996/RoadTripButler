@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="version" content="8e38af8da80a">
+<meta name="version" content="5fddf78b920f">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>RoadTrip Butler: Free Road Trip Planner and Map</title>
 <meta name="description" content="Free road trip planner: choose a start, an end, and the number of days to get each day’s route, driving time, and overnight stop. 168 suggested trips worldwide, RV campgrounds, park entrances, and city safety zones.">
@@ -1349,6 +1349,8 @@ summary { cursor: pointer; padding: 6px 0; font-weight: 600; }
 .facts > [open] { margin-bottom: 14px; }
 #lands > summary, #costs > summary { font-size: 15px; font-weight: 700; }
 #lands > summary small, #costs > summary small { margin-inline-start: 8px; color: var(--muted); font-weight: 500; white-space: nowrap; }
+#costs > summary { display: flex; flex-wrap: wrap; align-items: baseline; column-gap: 8px; } /* the sum on a line of its own if it needs one; two or three currencies take two */
+#costs > summary small { margin: 0; white-space: normal; }
 #lands .guide { font-size: 14px; }
 #lands .hint { margin-top: 6px; }
 #costs { font-size: 14px; }
@@ -8065,11 +8067,34 @@ function oneFingerZoom(map) {
   return () => !!pull;
 }
 
+// The map has a top and a bottom; sideways it goes on for ever. The pictures end at 85 degrees. South of the last stop there is
+// first only sea and then the white of Antarctica, so near by the map ends at 60 degrees; far off it reaches just so much
+// further that the last stop can still stand in the middle.
+const TOP = 85.0511, BOTTOM = -60;
+function keepInside(map) {
+  const limit = map._limitCenter;
+  const last = [Math.min(...Object.values(POIS).map(p => p.lat)), 0];
+  const bounds = zoom => L.latLngBounds([Math.max(-TOP, Math.min(BOTTOM, map.unproject(map.project(last, zoom).add([0, map.getSize().y / 2]), zoom).lat)), -Infinity], [TOP, Infinity]);
+  map._limitCenter = (center, zoom) => limit.call(map, center, zoom, bounds(zoom));
+  // Leaflet itself only brings the map back once a zoom is over, so the blank beyond the edge would show meanwhile.
+  for (const name of ['_move', '_animateZoom']) {
+    const own = map[name];
+    map[name] = (center, zoom = map.getZoom(), ...rest) => own.call(map, map._limitCenter(center, zoom), zoom, ...rest);
+  }
+  // A finger stops a map that still glides. Leaflet stops it only at the first move, and then counts from the wrong place.
+  map.dragging._draggable.on('down', () => map._panAnim?.stop());
+  // For a finger that draws the map. On a tall screen the smallest map would be lower than the screen, so it stays larger there.
+  const fresh = () => { map.options.maxBounds = bounds(map.getZoom()); map.setMinZoom(Math.max(2, Math.ceil(Math.log2(map.getSize().y / 256)))); };
+  map.on('zoomend resize', fresh);
+  fresh();
+}
+
 const leafletEngine = {
   map: null, tiles: [], lines: [], marks: [], cityKey: '',
   init() {
     if (this.map) return;
-    const map = this.map = L.map('leafletMap', { center: [36.8, -115.6], zoom: 5, zoomControl: false, minZoom: 2, maxZoom: 18 });
+    const map = this.map = L.map('leafletMap', { center: [36.8, -115.6], zoom: 5, zoomControl: false, minZoom: 2, maxZoom: 18, maxBoundsViscosity: 1, bounceAtZoomLimits: false });
+    keepInside(map);
     map.attributionControl.setPrefix('<a href="https://leafletjs.com" target="_blank" rel="noopener">Leaflet</a>');
     map.createPane('zones').style.zIndex = 390; // below the faded route line
     this.routes = L.layerGroup().addTo(map);
@@ -8196,7 +8221,7 @@ const googleEngine = {
     if (this.map) return;
     const g = google.maps;
     const map = this.map = new g.Map($('googleMap'), {
-      center: { lat: 36.8, lng: -115.6 }, zoom: 5, minZoom: 2, disableDefaultUI: true, clickableIcons: false, gestureHandling: 'greedy',
+      center: { lat: 36.8, lng: -115.6 }, zoom: 5, minZoom: 2, restriction: { latLngBounds: { north: TOP, south: -TOP, west: -180, east: 180 }, strictBounds: true }, disableDefaultUI: true, clickableIcons: false, gestureHandling: 'greedy',
       streetViewControl: true, streetViewControlOptions: { position: g.ControlPosition.RIGHT_CENTER }
     });
     this.info = new g.InfoWindow();
@@ -8828,7 +8853,7 @@ document.querySelectorAll('[name=engine]').forEach(r => r.addEventListener('chan
 }));
 on('keyForm', 'submit', e => { e.preventDefault(); loadGoogle($('keyInput').value.trim()); });
 on('engineDialog', 'click', e => { if (e.target === e.currentTarget || e.target.closest('[data-close]')) $('engineDialog').close(); });
-addEventListener('resize', () => { if (state.engine === 'leaflet') leafletEngine.map.invalidateSize(); });
+new ResizeObserver(() => { if (state.engine === 'leaflet') leafletEngine.map?.invalidateSize(); }).observe($('leafletMap')); // the window, or the sheet below it on a phone
 
 // ===================================================================== welcome card
 // What the site is and what it can do: once for everyone, those who came before it too, and again from the question mark.

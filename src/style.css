@@ -650,6 +650,8 @@ summary { cursor: pointer; padding: 6px 0; font-weight: 600; }
 .facts > [open] { margin-bottom: 14px; }
 #lands > summary, #costs > summary { font-size: 15px; font-weight: 700; }
 #lands > summary small, #costs > summary small { margin-inline-start: 8px; color: var(--muted); font-weight: 500; white-space: nowrap; }
+#costs > summary { display: flex; flex-wrap: wrap; align-items: baseline; column-gap: 8px; } /* the sum on a line of its own if it needs one; two or three currencies take two */
+#costs > summary small { margin: 0; white-space: normal; }
 #lands .guide { font-size: 14px; }
 #lands .hint { margin-top: 6px; }
 #costs { font-size: 14px; }
