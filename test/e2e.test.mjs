@@ -466,6 +466,28 @@ test('browser', opts, async s => {
       await p.waitForFunction(n => document.querySelectorAll('#leafletMap .spot.lot').length >= n, lots.paris.park.length);
       assert.match(await text(p, '#legend'), /停車換乘/);
     }),
+    s.test('limits for cars: in the day list, sharper when the trip arrives in those hours, and first thing on the card', async t => {
+      const { stops } = JSON.parse(readFileSync(new URL('../data/city_limits.json', import.meta.url), 'utf8')), { countries } = JSON.parse(readFileSync(new URL('../data/drive_tips.json', import.meta.url), 'utf8'));
+      const trip = { origin: 'tianjin', selected: ['tianjin', 'beijing'], states: [], group: 'EA' };
+      const p = await open(t, { state: trip }), tip = p.locator('#dayList .tip [data-open=beijing]').first();
+      assert.equal(await tip.textContent(), '北京限制車輛，點這裡看時段和範圍');
+      await tip.click();
+      const card = await text(p, '#card .body');
+      assert.ok(card.includes(stops.beijing.text.replace(/\s+/g, ' ')), card.slice(0, 400));
+      assert.ok(card.indexOf('車輛限制') < card.indexOf('建議停留'));
+      // what helps on the road, folded away in the country's rules, and all of it in the text to take along
+      await p.evaluate(() => { document.querySelector('#lands').open = true; document.querySelector('#lands [data-land=CN]').open = true; });
+      const box = p.locator('#lands [data-land=CN] .tips');
+      assert.equal(await box.locator('li').first().isVisible(), false);
+      await box.locator('summary').click();
+      assert.equal(await box.locator('li').count(), Object.values(countries.CN).flat().length);
+      assert.ok(await box.locator('li').first().isVisible());
+      await p.click('#card [data-card=close]');
+      await p.click('#tripTools [data-tool=export]');
+      const file = await p.inputValue('#exportText');
+      for (const x of Object.values(countries.CN).flat()) assert.ok(file.includes(x.text.slice(0, 12)), x.text);
+      assert.ok(file.includes(stops.beijing.text.slice(0, 20)));
+    }),
     s.test('public transport in mainland China opens Amap, elsewhere Google Maps, also for cities without a car park', async t => {
       const p = await open(t, { state: { origin: 'shanghai', selected: ['shanghai'], states: [], group: 'EA' } });
       const link = async id => {

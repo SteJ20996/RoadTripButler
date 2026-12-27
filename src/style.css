@@ -336,8 +336,8 @@ legend { font-weight: 700; font-size: 16px; padding: 0; margin-bottom: 8px; }
 .sos-lines span { color: var(--muted); font-size: 12px; }
 .sos-lines small { display: block; color: var(--muted); font-size: 13px; }
 .guide.sos > details > :not(summary) { margin-inline-start: 12px; margin-inline-end: 12px; }
-.guide.sos details.home { border: 1px solid var(--line); border-radius: 9px; margin-bottom: 12px; }
-.guide.sos details.home > :not(summary) { margin-inline-start: 12px; margin-inline-end: 12px; }
+:is(.guide.sos details.home, .guide details.tips) { border: 1px solid var(--line); border-radius: 9px; margin-bottom: 12px; }
+:is(.guide.sos details.home, .guide details.tips) > :not(summary) { margin-inline-start: 12px; margin-inline-end: 12px; }
 .foods { list-style: none; }
 .foods li { padding: 8px 0; border-bottom: 1px solid var(--line); font-size: 14px; }
 .foods li:last-child { border: 0; }

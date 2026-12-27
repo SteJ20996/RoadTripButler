@@ -778,6 +778,24 @@ const STRINGS = {
   costNote: ['概略估算。油價是 {d} 前後的平均，過路費按每公里平均計，門票是成人價，不含其他年票與優惠。', 'A rough estimate. Fuel prices are averages from around {d}, tolls an average per kilometre, tickets the adult price without other passes or discounts.', '대략적인 추정입니다. 유가는 {d} 무렵의 평균, 통행료는 km당 평균, 입장료는 성인 기준이며 다른 패스와 할인은 제외했습니다.', 'おおよその見積もりです。燃料は {d} 前後の平均、通行料は1kmあたりの平均、入場料は大人料金で、他のパスや割引は含みません。', 'Estimation approximative : prix moyens du carburant vers le {d}, péages moyens au kilomètre, entrées au tarif adulte sans autres pass ni réductions.', 'Cálculo aproximado: precios medios del combustible hacia el {d}, peajes medios por kilómetro y entradas de adulto sin otros pases ni descuentos.', 'Estimativa aproximada. Os preços de combustível são médias de cerca de {d}, os pedágios uma média por quilômetro, os ingressos o preço de adulto sem outros passes ou descontos.', 'تقدير تقريبي. أسعار الوقود متوسطات قرابة {d}، والرسوم متوسط لكل كيلومتر، والتذاكر بسعر البالغين من دون بطاقات أو خصومات أخرى.'],
   costNoDate: ['沒有出發日期，門票用最貴季節的價格。', 'Without a start date, tickets use the dearest season.', '출발일이 없으면 가장 비싼 시즌 요금을 씁니다.', '出発日がない場合は最も高い季節の料金です。', 'Sans date de départ, les entrées sont au tarif de haute saison.', 'Sin fecha de salida se usa la tarifa de temporada alta.', 'Sem data de início, os ingressos usam a temporada mais cara.', 'من دون تاريخ بداية تُحسب التذاكر بأغلى موسم.'],
   drvFine: ['容易被罰或有危險的規定', 'Easy to be fined for, or dangerous', '벌금이나 위험이 따르기 쉬운 규정', '罰金や危険につながりやすい規則', 'Amendes fréquentes et dangers', 'Multas frecuentes y peligros', 'Fácil de levar multa, ou perigoso', 'سهل أن تُغرَّم عليه أو خطر'],
+  // what helps on the road, by country (data/drive_tips.json), and the limits of single places (data/city_limits.json)
+  tips: ['租車、加油、停車等實用資訊', 'Practical tips: renting, fuel, parking', '실용 정보: 렌터카, 주유, 주차', '役立つ情報：レンタカー、給油、駐車', 'Infos pratiques : location, carburant, parking', 'Datos prácticos: alquiler, gasolina, aparcamiento', 'Dicas práticas: aluguel, combustível, estacionamento', 'معلومات عملية: الاستئجار والوقود والوقوف'],
+  tip_rent: ['租車和保險', 'Renting and insurance', '렌터카와 보험', 'レンタカーと保険', 'Location et assurance', 'Alquiler y seguro', 'Aluguel e seguro', 'استئجار السيارة والتأمين'],
+  tip_nav: ['導航', 'Navigation', '내비게이션', 'カーナビ', 'Navigation', 'Navegación', 'Navegação', 'الملاحة'],
+  tip_fuel: ['加油', 'Fuel', '주유', '給油', 'Carburant', 'Combustible', 'Combustível', 'الوقود'],
+  tip_ev: ['電動車充電', 'Charging an electric car', '전기차 충전', 'EV の充電', 'Recharge électrique', 'Carga de coches eléctricos', 'Recarga de carro elétrico', 'شحن السيارة الكهربائية'],
+  tip_park: ['停車', 'Parking', '주차', '駐車', 'Stationnement', 'Aparcamiento', 'Estacionamento', 'الوقوف'],
+  tip_sleep: ['在車上過夜', 'Sleeping in the car', '차박', '車中泊', 'Dormir dans la voiture', 'Dormir en el coche', 'Dormir no carro', 'النوم في السيارة'],
+  tip_rv: ['露營車', 'Campers', '캠핑카', 'キャンピングカー', 'Camping-car', 'Autocaravana', 'Motorhome', 'عربة التخييم'],
+  tip_snow: ['雪胎和雪鏈', 'Winter tyres and chains', '겨울용 타이어와 체인', '冬用タイヤとチェーン', 'Pneus neige et chaînes', 'Neumáticos de invierno y cadenas', 'Pneus de inverno e correntes', 'إطارات الشتاء والسلاسل'],
+  tip_mountain: ['山路管制', 'Mountain road controls', '산길 통제', '山道の規制', 'Routes de montagne', 'Carreteras de montaña', 'Estradas de montanha', 'طرق الجبال'],
+  tip_altitude: ['高海拔', 'High altitude', '고산 지대', '高地', 'Haute altitude', 'Gran altitud', 'Grande altitude', 'المرتفعات العالية'],
+  tip_animals: ['路上的動物', 'Animals on the road', '도로의 동물', '道路の動物', 'Animaux sur la route', 'Animales en la carretera', 'Animais na estrada', 'الحيوانات على الطريق'],
+  tip_border: ['證件和帶車過境', 'Permits and borders', '허가와 경계 통과', '許可証と越境', 'Permis et frontières', 'Permisos y fronteras', 'Permissões e fronteiras', 'التصاريح والحدود'],
+  tip_busy: ['容易塞車的日子', 'Busy days', '막히는 날', '混雑する日', 'Jours chargés', 'Días de más tráfico', 'Dias de trânsito intenso', 'أيام الازدحام'],
+  limits: ['車輛限制', 'Limits for cars', '차량 제한', '車の規制', 'Restrictions pour les voitures', 'Restricciones a los coches', 'Restrições a carros', 'قيود على السيارات'],
+  limitsTip: ['{name}限制車輛，點這裡看時段和範圍', '{name} limits cars. See when and where', '{name}: 차량 제한 있음. 시간과 구역 보기', '{name}は車の規制あり。時間と範囲を見る', '{name} : voitures limitées. Voir quand et où', '{name} limita los coches. Ver cuándo y dónde', '{name} restringe carros. Veja quando e onde', '{name}: قيود على السيارات. اعرف المواعيد والمناطق'],
+  limitsNow: ['到{name}時正是限行時段（{h}），先看你的車能不能開', 'You reach {name} during its limited hours ({h}). Check that your car may drive', '{name} 도착이 제한 시간({h})입니다. 운행 가능한지 확인하세요', '{name}に着くのは規制時間（{h}）です。走れる車か確認を', 'Arrivée à {name} pendant les heures limitées ({h}). Vérifiez que votre voiture peut rouler', 'Llegas a {name} en horas restringidas ({h}). Comprueba si tu coche puede circular', 'Você chega a {name} no horário restrito ({h}). Veja se seu carro pode circular', 'ستصل إلى {name} في ساعات التقييد ({h}). تأكد أن سيارتك مسموح لها'],
   licence: ['外國駕照', 'Foreign licences', '해외 면허', '外国の運転免許', 'Permis étrangers', 'Licencias extranjeras', 'Carteiras de motorista estrangeiras', 'رخص القيادة الأجنبية'],
   cutoff: ['最後入場與截停', 'Last entry and cut-offs', '입장 마감', '最終入場・締切', 'Dernière entrée', 'Última entrada y cierres', 'Última entrada e horários-limite', 'آخر دخول ومواعيد الإيقاف'],
   booking: ['預約', 'Booking', '예약', '予約', 'Réservation', 'Reservación', 'Reserva', 'الحجز'],
@@ -1076,7 +1094,25 @@ const LICENCE_NOTES = {
     'À Taïwan, un permis international d’un pays lié par un accord de réciprocité vaut 30 jours. Au-delà, il faut d’abord le faire enregistrer dans un bureau des véhicules.',
     'En Taiwán, un permiso internacional de un país con acuerdo de reciprocidad vale 30 días. Para más tiempo hay que registrarlo antes en una oficina de vehículos.',
     'Em Taiwan, uma permissão internacional de um país com acordo de reciprocidade vale por 30 dias. Para mais tempo, é preciso registrá-la antes em um escritório de veículos.',
-    'في تايوان تسري رخصة القيادة الدولية الصادرة من دولة بينها وبين تايوان اتفاق معاملة بالمثل لمدة 30 يومًا. وللمدة الأطول يجب تسجيلها أولًا لدى إدارة المركبات.'] }
+    'في تايوان تسري رخصة القيادة الدولية الصادرة من دولة بينها وبين تايوان اتفاق معاملة بالمثل لمدة 30 يومًا. وللمدة الأطول يجب تسجيلها أولًا لدى إدارة المركبات.'] },
+  HK: { url: 'https://www.td.gov.hk/en/public_services/licences_and_permits/driving_licences/how_to_apply_for_a_driving_licence/driving_in_hong_kong_for_overseas_driving_licence_/index_t.html', site: 'td.gov.hk', text: [
+    '在香港，旅客可以用香港以外核發的有效駕照或國際駕照開車，從最近一次入境起最長12個月。開私家車要滿18歲。',
+    'In Hong Kong visitors may drive on a valid licence or an international permit issued elsewhere, for up to 12 months from their latest entry. The minimum age for a private car is 18.',
+    '홍콩에서는 여행자가 홍콩 밖에서 발급된 유효한 면허나 국제운전면허증으로 마지막 입국일부터 최장 12개월간 운전할 수 있습니다. 승용차는 만 18세 이상이어야 합니다.',
+    '香港では、旅行者は香港以外で発行された有効な免許か国際運転免許証で、直近の入境から最長12か月運転できます。自家用車は18歳以上です。',
+    'À Hong Kong, les visiteurs peuvent conduire avec un permis valide ou un permis international délivré ailleurs, pendant 12 mois au plus après leur dernière entrée. Il faut avoir 18 ans pour une voiture.',
+    'En Hong Kong los visitantes pueden conducir con una licencia válida o un permiso internacional emitidos fuera, hasta 12 meses desde su última entrada. La edad mínima para un coche es de 18 años.',
+    'Em Hong Kong, visitantes podem dirigir com habilitação válida ou permissão internacional emitida fora de lá, por até 12 meses a partir da última entrada. A idade mínima para carro é 18 anos.',
+    'في هونغ كونغ يمكن للزوار القيادة برخصة سارية أو رخصة دولية صادرة من خارجها، حتى 12 شهرًا من آخر دخول. والحد الأدنى للسن لقيادة سيارة خاصة هو 18 عامًا.'] },
+  MO: { url: 'https://bo.dsaj.gov.mo/bo/i/2007/19/lei03_cn.asp', site: 'bo.dsaj.gov.mo', text: [
+    '在澳門可以用國際駕照，或依國際公約有同等效力的外國駕照。其他地方的駕照要看有沒有互惠，沒有的要先通過特別考試。停留超過14天還要開車，得先到治安警察局登記。',
+    'Macau accepts international permits, and foreign licences that a treaty puts on the same footing. Other licences count only where there is a reciprocal agreement, or after a special test. To drive after more than 14 days, register with the police first.',
+    '마카오에서는 국제운전면허증이나 조약에 따라 같은 효력이 있는 외국 면허로 운전할 수 있습니다. 그 밖의 면허는 상호 인정이 있어야 하며, 없으면 특별 시험을 통과해야 합니다. 14일을 넘겨 운전하려면 먼저 치안경찰국에 등록해야 합니다.',
+    'マカオでは国際運転免許証か、条約で同じ効力を持つ外国免許で運転できます。それ以外の免許は相互承認があるものに限られ、ない場合は特別試験が必要です。14日を超えて運転するなら、先に治安警察局で登録します。',
+    'Macao accepte les permis internationaux et les permis étrangers qu’un traité leur assimile. Les autres ne valent qu’en cas de réciprocité, ou après un examen spécial. Pour conduire au-delà de 14 jours, il faut d’abord s’enregistrer auprès de la police.',
+    'Macao acepta permisos internacionales y licencias extranjeras que un tratado equipara a ellos. Las demás valen solo si hay reciprocidad, o tras un examen especial. Para conducir pasados 14 días hay que registrarse antes en la policía.',
+    'Macau aceita permissões internacionais e habilitações estrangeiras que um tratado equipara a elas. As demais só valem se houver reciprocidade, ou após um exame especial. Para dirigir depois de 14 dias, registre-se antes na polícia.',
+    'تقبل ماكاو الرخص الدولية والرخص الأجنبية التي تساويها بها اتفاقية دولية. أما غيرها فلا يُقبل إلا بوجود معاملة بالمثل أو بعد اختبار خاص. وللقيادة بعد مرور 14 يومًا يجب التسجيل أولًا لدى الشرطة.'] }
 };
 
 const PRESET_NAMES = {

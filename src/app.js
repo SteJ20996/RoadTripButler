@@ -584,6 +584,7 @@ function dayFacts(d, i) {
       l, borders: tripLands().borders.get(l) || [], shut: winterNotes(l, rec.day),
       at: rec.stops[k], stay: rec.stays[k] ? t('stayHere', { h: visitText(rec.stays[k]) }) : '',
       notes: l.part < l.parts ? [] : [...bad.filter(x => x.id === l.to && !leaving(x)), ...(l.at?.[l.to] ? [{ text: t('legAt', { place: guideName(l.at[l.to]) }) }] : []), ...shutAt(l.to),
+        ...limitNote(l.to, rec.stops[k], rec.day),
         ...(TRANSIT.cities[l.to] ? [{ info: true, lot: true, id: l.to, text: t('lotTip', { name: content(TRANSIT.cities[l.to].park[0].name) }) }] : []),
         ...(l === last && rec.tomorrow ? [{ info: true, text: t(rec.tomorrow === 'shut' ? 'nextMorning' : 'nextMorningLate') }] : [])]
     }))
@@ -1717,7 +1718,7 @@ function factsHtml(x) {
 }
 // A foreign licence is worth something different in every country of East Asia.
 function licenceHtml(p) {
-  const n = LICENCE_NOTES[core.countryOf(p)];
+  const n = LICENCE_NOTES[core.countryAt(p)];
   if (!n) return '';
   const s = n.text[LANG_COL[state.lang]];
   return `<h3>${esc(t('licence'))}</h3><p>${esc(content(s))}</p><p>${outLink(n.url, content(n.site))}</p>`;
@@ -1984,6 +1985,22 @@ function rideLink(from, to) {
 const lotFacts = (x, id) => `<span>${esc(content(x.ride))}</span>${x.cost ? `<span>${esc(content(x.cost))}</span>` : ''}
   <b class="${x.overnight === true ? '' : 'dim'}">${esc(t(x.overnight === true ? 'lotNight' : x.overnight === false ? 'lotNoNight' : 'lotNightUnknown'))}</b>${x.tall ? `<b>${esc(content(x.tall))}</b>` : ''}${x.near ? `<span class="dim">${esc(t('lotNear'))}</span>` : ''}
   <span class="acts">${directions(x)}${rideLink(x, POIS[id])}${outLink(x.url, t('details'))}</span>`;
+// Where cars from elsewhere, or all cars, may not go at some hours or not without a permit.
+const { LIMITS } = DATA;
+// The hours a trip arrives in, when they are limited on that weekday. Holidays and working Saturdays are not known here.
+function limitedAt(id, at, day) {
+  const x = LIMITS.stops[id], clock = ((at % 24) + 24) % 24, hour = s => +s.slice(0, 2) + s.slice(3) / 60;
+  return x?.hours?.length && state.startDate && (x.days || [0, 1, 2, 3, 4, 5, 6]).includes(new Date(day + Math.floor(at / 24) * 864e5).getUTCDay()) && x.hours.find(([a, b]) => clock >= hour(a) && clock < hour(b)) || null;
+}
+function limitNote(id, at, day) {
+  if (!LIMITS.stops[id]) return [];
+  const now = limitedAt(id, at, day), name = nameOf(POIS[id]);
+  return [{ info: !now, limit: true, id, text: now ? t('limitsNow', { name, h: digits(now.join('–')) }) : t('limitsTip', { name }) }];
+}
+function limitHtml(id) {
+  const x = LIMITS.stops[id];
+  return x ? `<h3>${esc(t('limits'))}</h3><p>${esc(content(x.text))}</p>${sourceHtml({ checked: LIMITS.checked, sources: [{ title: x.title, url: x.url }] })}` : '';
+}
 function transitHtml(id) {
   const p = POIS[id], r = TRANSIT.cities[id];
   if (p.type !== 'city') return '';
@@ -2145,11 +2162,18 @@ function ruleRows(code) {
     ...c.rules.map(x => ['drvFine', content(x.text), [x.url, t('details')]])
   ].filter(([, text]) => text);
 }
+// What helps on the road there: renting, fuel, parking and so on, folded away under one line.
+const TIP_KINDS = ['rent', 'nav', 'fuel', 'ev', 'park', 'sleep', 'rv', 'snow', 'mountain', 'altitude', 'animals', 'border', 'busy'];
+const tipsOf = code => TIP_KINDS.filter(k => RULES[code].tips?.[k]).map(k => [k, RULES[code].tips[k]]);
+function tipsHtml(code) {
+  const list = tipsOf(code);
+  return list.length ? `<details class="tips"><summary>${esc(t('tips'))}</summary>${list.map(([k, rows]) => `<p><b>${esc(t(`tip_${k}`))}</b></p><ul class="lines">${rows.map(x => `<li>${esc(content(x.text))} ${outLink(x.url, t('details'))}</li>`).join('')}</ul>`).join('')}</details>` : '';
+}
 function rulesHtml(code) {
   const rows = ruleRows(code), one = ([, text, link]) => `${esc(text)}${link ? ` ${outLink(link[0], link[1])}` : ''}`, fines = rows.filter(([k]) => k === 'drvFine'), n = LICENCE_NOTES[code];
   return rows.filter(([k]) => k !== 'drvFine').map(x => `<p><b>${esc(t(x[0]))}</b><br>${one(x)}</p>`).join('') +
     (fines.length ? `<p><b>${esc(t('drvFine'))}</b></p><ul class="lines">${fines.map(x => `<li>${one(x)}</li>`).join('')}</ul>` : '') +
-    (n ? `<p><b>${esc(t('licence'))}</b><br>${esc(content(n.text[LANG_COL[state.lang]]))} ${outLink(n.url, content(n.site))}</p>` : '') +
+    (n ? `<p><b>${esc(t('licence'))}</b><br>${esc(content(n.text[LANG_COL[state.lang]]))} ${outLink(n.url, content(n.site))}</p>` : '') + tipsHtml(code) +
     sourceHtml({ checked: DATA.DRIVING.checked, sources: RULES[code].sources });
 }
 // The countries of this trip in driving order, and what changes at every border. A country without a stop is only passed.
@@ -2467,6 +2491,7 @@ function tripText(full = true, part = null) {
       row(t('crSchedule'), port.schedule?.url);
       row(t('officialSite'), port.url);
     }
+    if (LIMITS.stops[id]) row(t('limits'), say(LIMITS.stops[id].text, id));
     if (gate) row(t('bestGate'), `${guideName((g.entrances.find(e => e.lat === gate.lat && e.lon === gate.lon) || g.entrances[0]).name)} (${place(gate)})`);
     row(t('hours'), say(p.hours, id));
     row(t('cutoff'), say(p.cutoff, id));
@@ -2547,6 +2572,7 @@ function tripText(full = true, part = null) {
     for (const [k, text, link] of rows) if (k !== 'drvFine' && (full || k !== 'spd')) put(`  - ${pair(t(k), inMoney(text, landMoney(code)))}${link && ['toll', 'warn'].includes(k) ? ` ${link[0]}` : ''}`);
     if (full && fines.length) put(`  - ${pair(t('drvFine'), fines.join(semi()))}`);
     if (full && LICENCE_NOTES[code]) put(`  - ${pair(t('licence'), content(LICENCE_NOTES[code].text[LANG_COL[state.lang]]))}`);
+    if (full && stopsIn.has(code)) for (const [k, rows] of tipsOf(code)) put(`  - ${pair(t(`tip_${k}`), inMoney(rows.map(x => content(x.text).trim()).join(/^(zh|ja)/.test(state.lang) ? '' : ' '), landMoney(code)))}`);
     const h = SOS.countries[code]?.highway;
     if (h) put(`  - ${pair(t('sosRoad'), inMoney(`${content(h.how)} ${content(h.cost)}`, landMoney(code)))}`);
   }
@@ -2564,7 +2590,7 @@ function tripText(full = true, part = null) {
         put(`  ↓ ${and(legRoad(l), distText(l.miles), hoursText(l.hours), legPart(l), legBoat(l))}`, ...borders.map(x => `  ! ${x.text}`), ...shut.map(x => `  ! ${x.text} ${x.url}`), ...(l.way || l.part === 1 ? crossingLines(l) : []));
         if (l.part < l.parts) return put(t('overnight'));
         const home = last && k === f.legs.length - 1 && !state.end;
-        put(`${timeText(at)} ${title(l.to)}${stay ? ` | ${stay}` : ''}`, ...notes.filter(n => !n.lot).map(n => `  ! ${n.text}`), ...(home ? [] : facts(l.to, i)));
+        put(`${timeText(at)} ${title(l.to)}${stay ? ` | ${stay}` : ''}`, ...notes.filter(n => !n.lot && !(n.limit && n.info)).map(n => `  ! ${n.text}`), ...(home ? [] : facts(l.to, i)));
       });
     }
     if (d.cruise?.night === 1) put(...voyageLines(d, i));
@@ -2745,7 +2771,7 @@ function poiCard(id) {
   const notice = DATA.NOTICES?.[id], warn = p.advisory;
   let body = warn ? `<div class="cut advised ${warn.level}"><h3>${esc(t(`warn_${warn.level}`))}</h3><p>${esc(content(warn.text))}</p>${sourceHtml({ checked: warn.updated, sources: [{ title: 'GOV.UK', url: warn.url }] })}</div>` : '';
   body += notice ? `<div class="cut"><h3>${esc(t('notice'))}</h3><p>${esc(content(notice.text))}</p>${sourceHtml(notice)}</div>` : '';
-  body += `<p>${esc(content(p.summary))}</p>${stayHtml(DATA.STAYS.stops[id], id)}${sightsHtml(id)}${airHtml(id)}${ferriesHtml(id)}${hopsHtml(id)}${transitHtml(id)}${weatherHtml(id)}${passHtml(id)}${parkHtml(id)}`;
+  body += `<p>${esc(content(p.summary))}</p>${limitHtml(id)}${stayHtml(DATA.STAYS.stops[id], id)}${sightsHtml(id)}${airHtml(id)}${ferriesHtml(id)}${hopsHtml(id)}${transitHtml(id)}${weatherHtml(id)}${passHtml(id)}${parkHtml(id)}`;
   body += `<h3>${esc(t('truth'))}</h3><p><b>${esc(content(noEmoji(p.truth.badge)))}</b><br>${esc(content(p.truth.fact))}</p>${p.estimated ? `<p class="hint">${esc(t({ advisory: 'safetyAdvisedNote', country: 'safetyCountryNote' }[p.safetyCap] || 'safetyGuessNote'))}</p>` : ''}`;
   const check = DATA.CHECKS.stops[id];
   body += factsHtml(p) + (check ? sourceHtml({ checked: DATA.CHECKS.checked, sources: check.sources }) + (check.open ? `<p class="hint">${esc(t('cardOpen'))}</p>` : '') : '') + licenceHtml(p) + landHtml(p) + sosHtml(p);

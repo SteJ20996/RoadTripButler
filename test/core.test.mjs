@@ -381,9 +381,9 @@ test('emergency numbers: every country, the states, provinces and cities whose m
 });
 
 test('the note on foreign licences covers East Asia in every language', () => {
-  assert.deepEqual(Object.keys(text.LICENCE_NOTES).sort(), ['CN', 'JP', 'KR', 'TW']);
+  assert.deepEqual(Object.keys(text.LICENCE_NOTES).sort(), ['CN', 'HK', 'JP', 'KR', 'MO', 'TW']);
   for (const [iso, n] of Object.entries(text.LICENCE_NOTES)) {
-    assert.ok(P.some(p => core.countryOf(p) === iso), iso);
+    assert.ok(P.some(p => core.countryAt(p) === iso), iso);
     assert.ok(n.text.length === 8 && new Set(n.text).size === 8 && n.text.every(s => s.length > 30), iso);
     assert.match(n.url, /^https:/);
   }
@@ -542,6 +542,35 @@ test('visitors never see the internal project code', () => {
   const page = read('index.html');
   assert.ok(!page.includes('SJRT') && !page.includes('GCJ-02 偏移'));
   assert.match(page, /<title>RoadTrip Butler/);
+});
+
+test('practical tips cover all of East Asia, each with its source', () => {
+  const { countries, checked } = JSON.parse(read('data/drive_tips.json')), KINDS = read('src/app.js').match(/const TIP_KINDS = \[(.*?)\]/)[1].match(/\w+/g);
+  assert.match(checked, /^\d{4}-\d\d-\d\d$/);
+  for (const c of ['CN', 'JP', 'KR', 'TW', 'HK', 'MO']) {
+    assert.ok(countries[c], c);
+    for (const k of ['rent', 'nav', 'fuel', 'park']) assert.ok(countries[c][k]?.length, `${c} ${k}`);
+  }
+  for (const [c, kinds] of Object.entries(countries)) for (const [k, list] of Object.entries(kinds)) {
+    assert.ok(DRIVING.countries[c] && KINDS.includes(k), `${c} ${k}`);
+    for (const x of list) {
+      assert.match(x.url, /^https?:\/\//);
+      assert.ok(x.title && x.text.endsWith('。') && x.text.length <= 130, `${c} ${k}: ${x.text}`);
+    }
+  }
+});
+
+test('limits for cars name the place, the hours and the source', () => {
+  const { stops, checked } = JSON.parse(read('data/city_limits.json')), hour = h => /^([01]\d|2[0-4]):[0-5]\d$/.test(h);
+  assert.match(checked, /^\d{4}-\d\d-\d\d$/);
+  for (const id of ['beijing', 'shanghai', 'chengdu']) assert.ok(stops[id], id);
+  for (const [id, x] of Object.entries(stops)) {
+    assert.ok(D.POIS[id], id);
+    assert.ok(x.text.endsWith('。') && x.text.length <= 160 && x.title, id);
+    assert.match(x.url, /^https?:\/\//);
+    if (x.days) assert.ok(x.days.length && x.days.every(d => d >= 0 && d <= 6), id);
+    for (const [a, b] of x.hours || []) assert.ok(hour(a) && hour(b) && a < b, `${id} ${a}`);
+  }
 });
 
 test('park guides are complete, sourced and safe to act on', () => {
