@@ -251,7 +251,7 @@ const seasonDay = id => core.tour(id)?.day || today();
 const tripOpts = change => ({
   origin: state.origin, end: state.end, selectedIds: state.selected, idealHours: state.idealHours, limitHours: state.limitHours,
   originPlay: state.originPlay, restDays: state.restDays, free: state.planned && !state.tour, colorMode: state.colorMode, days: state.tripDays, reverse: state.reverse,
-  startDate: state.startDate, today: seasonDay(state.tour), departHour: state.departHour, keepCar: state.keepCar, voyage: voyageOf(), ...change
+  startDate: state.startDate, today: seasonDay(state.tour), departHour: state.departHour, keepCar: state.keepCar, voyage: voyageOf(), tour: state.tour, ...change
 });
 // Reordering tries many variants, so very long trips keep the shortest route.
 const canRetime = () => state.selected.length <= 30;
@@ -408,7 +408,7 @@ function renderTools() {
   let html = tool('plan', t('planOpen')) + (plan.route.length > 1 ? tool('share', t('shareTrip'), 'shareNote') + tool('export', t('xpButton'), 'xpButtonNote') : '');
   const ways = state.planned && state.tripDays && !state.tour && !state.voyage && plan.route.length > 1;
   if (ways) html += tool('ways', t('waysOpen', { days: daysText(state.tripDays) }), 'waysOpenNote', ` aria-controls="tripWays" aria-expanded="${waysOpen}"`);
-  if (loop && plan.route.length > 3 && !plan.voyage) {
+  if (loop && plan.route.length > 3 && !plan.voyage && !core.tour(state.tour)?.inOrder) { // a route that follows the seasons has one way round
     const other = state.timed ? solve(tripOpts({ reverse: !state.reverse }), true) : solve(tripOpts({ route: [...plan.route].reverse() }));
     const [ahead, back] = state.reverse ? [other, plan] : [plan, other];
     html += `<div class="segmented dir" role="group" aria-label="${esc(t('dirTitle'))}">${[ahead, back].map((p, i) =>
@@ -805,9 +805,12 @@ function tourTrip(x) {
   if (!tourTrips.has(key)) tourTrips.set(key, easyTour(x, x.origin, x.end));
   return tourTrips.get(key);
 }
-const wholeTour = (x, origin, end, perDay, prefs = draft.prefs) => core.wholeTrip({ ...tripOpts(), ...prefs, today: x.day, origin, end, reverse: false, voyage: null }, x.stops, perDay);
+const wholeTour = (x, origin, end, perDay, prefs = draft.prefs, days = 0) => core.wholeTrip({ ...tripOpts(), ...prefs, ...(x.keepCar && { keepCar: true }), today: x.day, origin, end, reverse: false, voyage: null, tour: x.id }, x.stops, perDay, days);
 // The days suggested leave time to look around: a new place a day on a short route, two on a long one.
-const easyTour = (x, origin, end, prefs) => wholeTour(x, origin, end, x.stops.length <= 8 ? 1 : 2, prefs);
+// One that follows the seasons says itself how long it takes.
+const easyTour = (x, origin, end, prefs) => wholeTour(x, origin, end, x.stops.length <= 8 ? 1 : 2, prefs, x.days);
+// The months a route suits, or for one that follows the seasons the month to set off in.
+const tourWhen = x => t(x.start ? 'tourSetOff' : 'tourSeason', { m: monthsText(x.months) });
 const tourName = x => !x.names ? shortName(x.preset) : state.lang.startsWith('zh') ? content(x.names[0]) : x.names[LANG_COL[state.lang]];
 const tourMiles = trip => trip.days.reduce((s, d) => s + d.miles, 0);
 const tourDays = trip => Math.min(trip.days.length, mostDays(tourMiles(trip)));
@@ -818,7 +821,7 @@ const tourAway = (x, id, stops = x.stops) => Math.min(...stops.map(s => core.str
 const tourNear = (x, id) => tourAway(x, id, x.stops.filter(s => core.seaLegType(id, s) !== 'flight'));
 function tourRow(x) {
   const trip = tourTrip(x), legs = trip.days.flatMap(d => d.legs), by = kind => legs.filter(l => l.sea === kind).length;
-  const facts = [x.months && t('tourSeason', { m: monthsText(x.months) }), t('placesN', { n: x.stops.length }), distText(tourMiles(trip), x.origin), t('tourDrive', { h: hoursText(Math.round(trip.days.reduce((s, d) => s + d.driveHours, 0))) }),
+  const facts = [x.months && tourWhen(x), t('placesN', { n: x.stops.length }), distText(tourMiles(trip), x.origin), t('tourDrive', { h: hoursText(Math.round(trip.days.reduce((s, d) => s + d.driveHours, 0))) }),
     by('flight') && t('tourFlights', { n: by('flight') }), by('ferry') && t('tourFerries', { n: by('ferry') })];
   return `<li><button type="button" data-tour="${x.id}"${x.id === draft.tour ? ' aria-current="true"' : ''}><b>${esc(tourName(x))}</b><span class="rank">${esc(t('tourAbout', { days: daysText(trip.days.length) }))}</span>
     <small>${esc(x.see.map(id => nameOf(POIS[id])).join(listSep()))}</small><small>${dots(...facts)}</small></button></li>`;
@@ -827,9 +830,9 @@ function tourRow(x) {
 function tourNote(x) {
   if (!x.months) return '';
   const months = new Set(), from = draft.prefs.startDate;
-  if (from) for (let i = 0; i < draft.days; i++) months.add(new Date(Date.parse(from) + i * 864e5).getUTCMonth() + 1);
+  if (from) for (let i = 0; i < (x.start ? 1 : draft.days); i++) months.add(new Date(Date.parse(from) + i * 864e5).getUTCMonth() + 1);
   const off = [...months].filter(m => !x.months.includes(m));
-  return `<div class="tour-note"><p><b>${esc(t('tourSeason', { m: monthsText(x.months) }))}</b> ${esc(x.why.map(w => t(`why_${w}`)).join(' '))}${x.driver ? ` ${esc(t('tourDriver'))}` : ''}</p>
+  return `<div class="tour-note"><p><b>${esc(tourWhen(x))}</b> ${esc(x.why.map(w => t(`why_${w}`)).join(' '))}${x.driver ? ` ${esc(t('tourDriver'))}` : ''}</p>
     ${off.length ? `<p class="off">${esc(t('tourOff', { m: monthsText(off) }))}</p>` : ''}
     ${x.note ? `<p>${esc(state.lang.startsWith('zh') ? content(x.note[0]) : x.note[1])} ${outLink(x.note[3], pageName({ url: x.note[3], title: x.note[2] }))}</p>` : ''}
     <p class="hint">${esc(t('tourFrom'))} ${x.sources.map(([title, url]) => `<a href="${esc(url)}" target="_blank" rel="noopener">${esc(pageName({ url, title }))}</a>`).join(listSep())}</p></div>`;
@@ -868,9 +871,23 @@ function renderTours(q) {
   $('originBody').innerHTML = (by ? `<div class="tour-by">${by}</div>` : '') + Object.entries(sections).map(([code, xs]) => [code, xs, code ? countryName(code) : t('tourMixed')])
     .sort((a, b) => (!a[0] - !b[0]) * mixedFirst || b[1].length - a[1].length || byName(a[2], b[2])).map(([, xs, title]) => part(title, xs)).join('');
 }
+// A route that follows the seasons brings the day to set off and keeps the car on the ferries. Both go again with the route, unless they
+// were changed since.
+function lend(x) {
+  const p = draft.prefs, { startDate, keepCar } = draft.lent || {};
+  if (startDate && p.startDate === startDate) p.startDate = '';
+  if (keepCar) p.keepCar = false;
+  draft.lent = {};
+  if (x?.start && !p.startDate) {
+    const now = today(), day = now.slice(0, 4) + x.start.slice(4);
+    p.startDate = draft.lent.startDate = day >= now ? day : +now.slice(0, 4) + 1 + x.start.slice(4);
+  }
+  if (x?.keepCar && !p.keepCar) p.keepCar = draft.lent.keepCar = true;
+}
 // A route brings its own start, end and days. A loop may begin at any of its stops, so a start on it stays.
 function chooseTour(id) {
   const x = core.tour(id);
+  lend(x);
   if (!x) return setDraft({ tour: '' });
   const [origin, end] = !x.end ? [x.stops.includes(draft.origin) ? draft.origin : x.origin, ''] : draft.origin === x.end ? [x.end, x.origin] : [x.origin, x.end];
   setDraft({ tour: id, origin, end, loop: !end, via: '', days: tourDays(easyTour(x, origin, end)) });
@@ -1087,8 +1104,9 @@ const daysText = n => new Intl.NumberFormat(locale(), { style: 'unit', unit: 'da
 const WIDEST_LOOP = 1000, WIDEST_LINE = 400; // miles: as far as the planner looks by itself
 const MOST_LOOP = 3000, MOST_LINE = 2000; // miles: as far as the range slider goes
 const roundUp = mi => Math.ceil(mi / 25) * 25;
-// Days a trip may last: a month for any trip, and more once its drive is long enough to fill them (total miles -> most days).
-const DAY_TIERS = [[7000, 90], [5000, 60], [3000, 45], [0, 30]];
+// Days a trip may last: a month for any trip, and more once its drive is long enough to fill them (total miles -> most days). A whole
+// year is for a drive round a continent, at some 55 miles a day.
+const DAY_TIERS = [[20000, 365], [12000, 180], [7000, 90], [5000, 60], [3000, 45], [0, 30]];
 const MOST_DAYS = DAY_TIERS[0][1], BASE_DAYS = DAY_TIERS[DAY_TIERS.length - 1][1];
 const mostDays = mi => DAY_TIERS.find(([least]) => mi >= least)[1];
 const rangeText = (loop, mi, id) => loop ? t('planDrive', { d: distText(mi, id), h: hoursText(mi / core.crowMph(id)) }) : t('planLine', { d: distText(mi, id) });
@@ -1234,7 +1252,7 @@ function renderPlan() {
   // Fewer days than the days off asked for leave room for fewer; the number asked for is back with the days.
   const restDays = draft.restDays = tour ? prefs.restDays : Math.min(prefs.restDays, restMost(prefs, days));
   const wishes = { ...tripOpts(), ...prefs, restDays, today: seasonDay(draft.tour), origin, end: loop ? '' : end, via, days, radius: start, widest: draft.rangeSet ? 0 : loop ? WIDEST_LOOP : WIDEST_LINE,
-    only: tour?.stops, voyage: !tour && voyageFits(origin) ? voyageOf() : null, way: draft.way };
+    only: tour?.stops, voyage: !tour && voyageFits(origin) ? voyageOf() : null, way: draft.way, tour: draft.tour };
   const r = draft.result = !ready || !HERE.has('routes') ? null : core.planTrip(wishes);
   if (draft.way && r && (r.route.length < 2 || tour || wishes.voyage)) { draft.way = 0; return renderPlan(); } // nothing on that side any more
   // More than a month only once the drive is long enough. A change that shortens it brings the days down with it.
@@ -1245,7 +1263,7 @@ function renderPlan() {
   Object.assign($('planDaysSlider'), { max: cap, value: days });
   $('planDaysOut').textContent = daysText(days);
   const tiers = DAY_TIERS.slice(0, -1).reverse(), up = tiers.find(([, most]) => most > cap);
-  $('planDaysCap').textContent = !fitted ? t('planCapRule', { base: daysText(BASE_DAYS), ...Object.fromEntries(tiers.flatMap(([mi, most], i) => [['abc'[i], d(mi)], ['xyz'[i], daysText(most)]])) })
+  $('planDaysCap').textContent = !fitted ? t('planCapRule', { base: daysText(BASE_DAYS), list: tiers.map(([mi, most]) => t('planCapTier', { d: d(mi), days: daysText(most) })).join(listSep()) })
     : up ? t('planCapNext', { d: d(total), days: daysText(cap), next: d(up[0]), more: daysText(up[1]) }) : t('planCapTop', { d: d(total), days: daysText(cap) });
   // The slider moves in round numbers of the unit the traveller reads.
   const range = $('planRadiusSlider'), unit = miles ? 1 : 1.609344, step = miles ? 25 : 50, value = r ? r.radius : start;

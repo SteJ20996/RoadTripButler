@@ -4481,6 +4481,92 @@
     }
    ]
   },
+  "CA-YT": {
+   "lines": [
+    {
+     "kind": "patrol",
+     "name": "衛星電話報案 Yukon",
+     "tel": "+18676689911",
+     "show": "867-668-9911",
+     "note": "離開城鎮多半沒有手機訊號，衛星電話改撥這支",
+     "url": "https://www.travelyukon.com/sites/default/files/2026-05/YG-Tourism-Travel-the-Yukon-Safely-Booklet-EN.pdf",
+     "title": "Travel the Yukon safely (Government of Yukon, May 2026, PDF)"
+    },
+    {
+     "kind": "roads",
+     "name": "路況 511 Yukon",
+     "tel": "511",
+     "show": "511",
+     "note": "封路、路況、施工與渡輪狀態。手機撥 511，省外看網站",
+     "url": "https://www.travelyukon.com/sites/default/files/2026-05/YG-Tourism-Travel-the-Yukon-Safely-Booklet-EN.pdf",
+     "title": "Travel the Yukon safely (Government of Yukon, May 2026, PDF)",
+     "web": "https://511yukon.ca/"
+    },
+    {
+     "kind": "road",
+     "name": "道路救援 BCAA／CAA",
+     "tel": "+18002224357",
+     "show": "1-800-222-4357",
+     "note": "BCAA 的服務範圍包含育空，CAA、AAA 會員先問自己的方案。基本會員只免費拖 5 公里，Plus 160 公里",
+     "url": "https://www.bcaa.com/automotive/rd/new-tow-partner-submission-form",
+     "title": "New Tow Partner Submission Form | BCAA"
+    },
+    {
+     "kind": "patrol",
+     "name": "皇家騎警 白馬市",
+     "tel": "+18676675555",
+     "show": "(867) 667-5555",
+     "note": "非緊急；緊急撥 911",
+     "url": "https://rcmp.ca/en/yukon/detachments",
+     "title": "Yukon RCMP detachment locations | Royal Canadian Mounted Police"
+    },
+    {
+     "kind": "patrol",
+     "name": "皇家騎警 沃森湖",
+     "tel": "+18675365555",
+     "show": "(867) 536-5555",
+     "note": "非緊急；緊急撥 911",
+     "url": "https://rcmp.ca/en/yukon/detachments",
+     "title": "Yukon RCMP detachment locations | Royal Canadian Mounted Police"
+    },
+    {
+     "kind": "patrol",
+     "name": "皇家騎警 道森市",
+     "tel": "+18679935555",
+     "show": "(867) 993-5555",
+     "note": "非緊急；緊急撥 911",
+     "url": "https://rcmp.ca/en/yukon/detachments",
+     "title": "Yukon RCMP detachment locations | Royal Canadian Mounted Police"
+    },
+    {
+     "kind": "patrol",
+     "name": "皇家騎警 海恩斯章克申",
+     "tel": "+18676345555",
+     "show": "(867) 634-5555",
+     "note": "非緊急；緊急撥 911",
+     "url": "https://rcmp.ca/en/yukon/detachments",
+     "title": "Yukon RCMP detachment locations | Royal Canadian Mounted Police"
+    },
+    {
+     "kind": "medical",
+     "name": "健康諮詢 811 HealthLine",
+     "tel": "811",
+     "show": "811",
+     "note": "24 小時護理師，全境可撥",
+     "url": "https://www.travelyukon.com/sites/default/files/2026-05/YG-Tourism-Travel-the-Yukon-Safely-Booklet-EN.pdf",
+     "title": "Travel the Yukon safely (Government of Yukon, May 2026, PDF)"
+    },
+    {
+     "kind": "medical",
+     "name": "白馬市總醫院",
+     "tel": "+18673938700",
+     "show": "(867) 393-8700",
+     "note": "24 小時急診。全育空只有白馬市、道森市、沃森湖有醫院",
+     "url": "https://yukonhospitals.ca/en/about-us/contact-us",
+     "title": "Contact Us | Yukon Hospitals"
+    }
+   ]
+  },
   "US-AL": {
    "lines": [
     {

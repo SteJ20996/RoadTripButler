@@ -25,7 +25,7 @@ for (const a of ours) {
   for (let q = 0; q < 8; q++) { const b = near.find(b => side(b) === q); if (b) add(a, b); }
 }
 const inOurs = new Set(ours);
-for (const c of [core, now]) for (const t of c.TOURS) c.optimizeRoute(t.stops, t.origin, t.end || t.origin).forEach((b, i, r) => { if (i && inOurs.has(b) && inOurs.has(r[i - 1]) && b !== r[i - 1] && !core.seaLegType(r[i - 1], b)) add(r[i - 1], b); });
+for (const c of [core, now]) for (const t of c.TOURS) c.stopOrder(t.stops, t.origin, t.end || t.origin, t.id).forEach((b, i, r) => { if (i && inOurs.has(b) && inOurs.has(r[i - 1]) && b !== r[i - 1] && !core.seaLegType(r[i - 1], b)) add(r[i - 1], b); });
 const drawn = new Set(D.ROAD_LINES.roads.slice(D.ROAD_LINES.gaps).map(r => r.split(' ', 2).sort().join(' ')));
 const out = [...pairs].map(([key, [a, b]]) => {
   const leg = core.legInfo(a, b), road = core.roadBetween(a, b);

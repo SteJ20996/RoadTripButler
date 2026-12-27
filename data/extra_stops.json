@@ -1,9 +1,12 @@
 {
- "note": "Stops asked for one at a time after the four batches: Long Island, New York. Positions come from Wikidata (CC0); the safety score is worked out in tools/add_stops.mjs. See README.",
+ "note": "Stops asked for one at a time after the four batches: Long Island, New York; and the Alaska Highway, the Yukon, the Lynn Canal, El Paso, Ciudad Juárez and Thunder Bay, for the year-long loop of North America. Positions come from Wikidata (CC0); the safety score is worked out in tools/add_stops.mjs. See README.",
  "checked": "2026-12-27",
  "overviews": {
   "all50": [],
-  "all_na": []
+  "all_na": [
+   "CA-YT"
+  ],
+  "alaska": []
  },
  "stops": {
   "huntington": {
@@ -203,6 +206,898 @@
     {
      "title": "The East Hampton Star, June 2024: Paid Parking Begins in Montauk",
      "url": "https://www.easthamptonstar.com/government/2024613/paid-parking-begins-montauk"
+    }
+   ]
+  },
+  "dawsoncreek": {
+   "name": "道森克里克 Dawson Creek",
+   "state": "CA-BC",
+   "type": "city",
+   "lat": 55.76056,
+   "lon": -120.23556,
+   "summary": "阿拉斯加公路的起點城市，看零哩標、老車站博物館和穀倉改成的美術館，也是北上前加油、採買、倒汙水的地方。",
+   "hours": "遊客中心（老車站內）冬季週二至週六 08:30–16:30。美術館週二至週五 10:00–17:00、週六 12:00–16:00，7、8 月時間不同。拓荒村只在夏季開放。",
+   "cutoff": "往南到喬治王子城 404 公里，往北到納爾遜堡 453 公里，沿途城鎮很少，先加滿油。97 號公路 10 月 1 日至 4 月 30 日須用冬季胎。基斯卡蒂諾彎橋不通車，別照舊地圖開舊公路過河。",
+   "reserve": "市區景點不用預約。夏天要水電營位，先打電話給露營場；基斯卡蒂諾營地不收預約，先到先住。",
+   "resUrl": "https://www.tourismdawsoncreek.com/plan/visitor-information-centre/",
+   "truth": {
+    "badge": "零哩標有兩個，彎橋不能開車",
+    "fact": "公路真正的起點是老車站旁的零哩石堆，常被拍的零哩柱則在市中心 10 街與 102 大道口，兩處相距幾百公尺，可以走路一起看。彎木橋只開放行人，車停南側再走上橋，別打算開車過去。"
+   },
+   "i18n": {
+    "ko": "도슨크리크",
+    "ja": "ドーソンクリーク",
+    "fr": "Dawson Creek",
+    "es": "Dawson Creek"
+   },
+   "sources": [
+    {
+     "title": "Visitor Information Centre (Tourism Dawson Creek)",
+     "url": "https://www.tourismdawsoncreek.com/plan/visitor-information-centre/"
+    },
+    {
+     "title": "2026 Dawson Creek Visitor Guide (Tourism Dawson Creek)",
+     "url": "https://www.tourismdawsoncreek.com/media/k4pgvpu4/2026-dawson-creek-visitor-guide.pdf"
+    },
+    {
+     "title": "Dawson Creek Visitor Centre returns to the NAR Station Museum (Tourism Dawson Creek)",
+     "url": "https://www.tourismdawsoncreek.com/news/posts/dawson-creek-visitor-centre-returns-to-the-nar-station-museum-opening-december-8-2026/"
+    },
+    {
+     "title": "Getting Here (Tourism Dawson Creek)",
+     "url": "https://www.tourismdawsoncreek.com/plan/getting-here/"
+    },
+    {
+     "title": "Kiskatinaw Park (BC Parks)",
+     "url": "https://bcparks.ca/kiskatinaw-park/"
+    },
+    {
+     "title": "Winter tire and chain-up routes (Province of British Columbia)",
+     "url": "https://www2.gov.bc.ca/gov/content/transportation/driving-and-cycling/traveller-information/seasonal/winter-driving/winter-tire-and-chain-up-routes"
+    },
+    {
+     "title": "Contact (Dawson Creek Art Gallery)",
+     "url": "https://dcartgallery.ca/contact/"
+    }
+   ]
+  },
+  "princegeorge": {
+   "name": "喬治王子城 Prince George",
+   "state": "CA-BC",
+   "type": "city",
+   "lat": 53.91306,
+   "lon": -122.74528,
+   "summary": "97 號與 16 號公路的交會城市，有鐵路博物館、科學館和河邊步道，適合休息一天、補給。去育空可續走 97 號，或在基特旺加改走 37 號。",
+   "hours": "科學館每天 09:00–17:00（12 月 24–25 日休）。鐵路博物館週三至週日 11:00–16:00。雙河美術館週一休。遊客中心 9 月至 5 月週末不開。",
+   "cutoff": "走 37 號去育空：從 16 號公路到省界 725 公里，加油最長間隔 270 公里，手機只在三個城鎮有訊號。10 月 1 日至 4 月 30 日，97 號、37 號和往西的 16 號公路都須用冬季胎。",
+   "reserve": "市區景點不用預約。附近省立公園的營位可在抵達前 3 個月內向 BC Parks 預訂。",
+   "resUrl": "https://tourismpg.com/plan-your-visit/visitor-information-centre/",
+   "truth": {
+    "badge": "去育空有兩條路，小火車已停駛",
+    "fact": "去育空不一定要走道森克里克：沿 16 號往西到基特旺加，轉斯圖爾特—卡西爾公路（37 號）是另一條路，但服務點更少。公園裡的 1912 年小火車因軌道問題，2026 年起不載客，2027 年是否恢復未公布。"
+   },
+   "i18n": {
+    "ko": "프린스조지",
+    "ja": "プリンスジョージ",
+    "fr": "Prince George",
+    "es": "Prince George"
+   },
+   "sources": [
+    {
+     "title": "Visitor Information Centre (Tourism Prince George)",
+     "url": "https://tourismpg.com/plan-your-visit/visitor-information-centre/"
+    },
+    {
+     "title": "Highway 37 Stewart-Cassiar (Province of British Columbia)",
+     "url": "https://www2.gov.bc.ca/gov/content/transportation/driving-and-cycling/traveller-information/routes-and-driving-conditions/highway-37-stewart-cassiar"
+    },
+    {
+     "title": "Highway 37 Available Services (Province of British Columbia)",
+     "url": "https://www2.gov.bc.ca/gov/content/transportation/driving-and-cycling/traveller-information/routes-and-driving-conditions/highway-37-stewart-cassiar/available-services"
+    },
+    {
+     "title": "Winter tire and chain-up routes (Province of British Columbia)",
+     "url": "https://www2.gov.bc.ca/gov/content/transportation/driving-and-cycling/traveller-information/seasonal/winter-driving/winter-tire-and-chain-up-routes"
+    },
+    {
+     "title": "Hours (The Exploration Place)",
+     "url": "https://theexplorationplace.com/hours/"
+    },
+    {
+     "title": "Admission & Hours (Central BC Railway & Forestry Museum)",
+     "url": "https://pgrfm.bc.ca/visit/admission-hours/"
+    },
+    {
+     "title": "Fort George Railway (The Exploration Place)",
+     "url": "https://theexplorationplace.com/fort-george-railway/"
+    },
+    {
+     "title": "Hours & Admission (Two Rivers Gallery)",
+     "url": "https://tworiversgallery.ca/visit/hours-admission/"
+    }
+   ]
+  },
+  "liardhotsprings": {
+   "name": "利亞德溫泉與蒙喬湖 Liard River Hot Springs",
+   "state": "CA-BC",
+   "type": "park",
+   "lat": 59.41988,
+   "lon": -126.08983,
+   "summary": "阿拉斯加公路旁的省立公園，走木棧道穿過溫水沼澤去泡天然溫泉；往南 60 公里是翠綠色的蒙喬湖，路上常見野牛和石羊。",
+   "hours": "溫泉池全年開放，每天 07:00–22:30，22:00 後不再進場，沒有救生員。蒙喬湖的兩個省立營地 2027 年 5 月 1 日至 9 月 15 日開放。",
+   "cutoff": "最後一個大鎮是南邊約 310 公里的納爾遜堡，採買、修車在那裡做完。555 公里處以北到育空沒有手機訊號，冬季加油站更少。10 月 1 日至 4 月 30 日須用冬季胎。夜裡野牛站在路上很難看見，天黑前收車。",
+   "reserve": "泡溫泉不用預約。夏天營地常一早就滿，53 個營位中 21 個可在抵達前 3 個月內向 BC Parks 預訂。",
+   "resUrl": "https://bcparks.ca/liard-river-hot-springs-park/",
+   "truth": {
+    "badge": "營地有防熊電網，溫泉池沒有",
+    "fact": "這一帶常有熊，園方用約 2.4 公尺高的電網圍住營地、停車場和員工區；木棧道和溫泉池不在園方列出的範圍內。食物鎖進硬殼車，天黑後別單獨走棧道。池水 42–52°C，下水前先用手試溫。"
+   },
+   "i18n": {
+    "ko": "리어드강 온천",
+    "ja": "リアード川温泉",
+    "fr": "Parc provincial Liard River Hot Springs",
+    "es": "Aguas termales del río Liard"
+   },
+   "sources": [
+    {
+     "title": "Liard River Hot Springs Park (BC Parks)",
+     "url": "https://bcparks.ca/liard-river-hot-springs-park/"
+    },
+    {
+     "title": "Liard River Hot Springs Park electric fence (BC Parks)",
+     "url": "https://nrs.objectstore.gov.bc.ca/kuwyyf/safety_electric_fence_a7431d86e1.pdf"
+    },
+    {
+     "title": "Muncho Lake Park (BC Parks)",
+     "url": "https://bcparks.ca/muncho-lake-park/"
+    },
+    {
+     "title": "Alaska Highway: information for motorists (Government of Canada)",
+     "url": "https://www.canada.ca/en/public-services-procurement/services/infrastructure-buildings/bridges-docks-dams/alaska-highway/information-motorists-trucking-traffic.html"
+    },
+    {
+     "title": "Winter tire and chain-up routes (Province of British Columbia)",
+     "url": "https://www2.gov.bc.ca/gov/content/transportation/driving-and-cycling/traveller-information/seasonal/winter-driving/winter-tire-and-chain-up-routes"
+    },
+    {
+     "title": "Wood bison and vehicle collisions (Wildlife Collision Prevention Program)",
+     "url": "https://wildlifecollisions.ca/bison-roads/wood-bison-vehicle-collisions.htm"
+    },
+    {
+     "title": "Frontcountry camping reservations (BC Parks)",
+     "url": "https://bcparks.ca/reservations/frontcountry-camping/"
+    }
+   ]
+  },
+  "watsonlake": {
+   "name": "沃森湖 Watson Lake",
+   "state": "CA-YT",
+   "type": "city",
+   "lat": 60.06337,
+   "lon": -128.71484,
+   "summary": "從卑詩省走阿拉斯加公路進育空的第一個鎮，約 1,200 人。看約 10 萬面牌子釘成的路牌森林，補滿油再往白馬市、37 號或 4 號公路。",
+   "hours": "路牌森林在戶外。遊客中心與北極光中心同一棟，2026 年 5/1–9/30 每日 08:00–20:00，影片整點放映，末場 19:00。2027 年時間還沒公布。",
+   "cutoff": "37 號公路往南到 Dease Lake，270 公里沒有加油站。4 號公路往北到 Ross River，376 公里碎石路沒有任何服務。兩條路都要先在鎮上加滿。10 月到隔年 4 月遊客中心不開。",
+   "reserve": "景點都不用預約。沃森湖營地全部先到先得；私營露營車營地出發前先打電話。",
+   "resUrl": "https://www.travelyukon.com/en/discover-yukon/regions-communities/watson-lake",
+   "truth": {
+    "badge": "路牌森林 2027 年要施工",
+    "fact": "鎮公所 2026 年 10 月招標整修路牌森林步道和懷伊湖步道，工期到 2027/10/15 前，夏天可能局部封閉，哪幾段還沒公布。鎮上能看的就是招牌、極光影片和湖邊步道，半天夠用，剩下的時間留給加油和採買。"
+   },
+   "i18n": {
+    "ko": "왓슨레이크",
+    "ja": "ワトソンレイク",
+    "fr": "Watson Lake",
+    "es": "Watson Lake"
+   },
+   "sources": [
+    {
+     "title": "Visitors - Watson Lake, YT",
+     "url": "https://watsonlake.ca/?SEC=52EBECF2-0BE1-4872-A560-C7938ED410A8"
+    },
+    {
+     "title": "Northern Lights Centre - Yukon Historical and Museums Association",
+     "url": "https://www.heritageyukon.ca/our-heritage/heritage-places/northern-lights-centre/"
+    },
+    {
+     "title": "Watson Lake Visitor Information Centre | Travel Yukon",
+     "url": "https://www.travelyukon.com/en/see-and-do/experience-providers/watson-lake-visitor-information-centre"
+    },
+    {
+     "title": "Sanidumps, Campgrounds and RV Parks - Watson Lake, YT",
+     "url": "https://watsonlake.ca/campgrounds-rv-parks"
+    },
+    {
+     "title": "Highway 37 Available Services - Province of British Columbia",
+     "url": "https://www2.gov.bc.ca/gov/content/transportation/driving-and-cycling/traveller-information/routes-and-driving-conditions/highway-37-stewart-cassiar/available-services"
+    },
+    {
+     "title": "Yukon wildlife viewing guide (Government of Yukon)",
+     "url": "https://yukon.ca/sites/default/files/env/env-yukon-wildlife-viewing-guide.pdf"
+    },
+    {
+     "title": "RFT 2026-011 Addendum No. 2: Wye Lake Trail and Sign Post Forest Trail Improvements (Town of Watson Lake)",
+     "url": "https://watsonlake.ca/uploads/dm/161768/Addendum2.pdf"
+    },
+    {
+     "title": "Watson Lake Campground | Government of Yukon",
+     "url": "https://yukon.ca/en/outdoor-recreation-and-wildlife/camping/site/watson-lake-campground"
+    }
+   ]
+  },
+  "whitehorse": {
+   "name": "白馬市 Whitehorse",
+   "state": "CA-YT",
+   "type": "city",
+   "lat": 60.71722,
+   "lon": -135.05583,
+   "summary": "育空首府，也是阿拉斯加公路與克朗代克公路的分岔點。看野生動物、冰河時期化石、玄武岩峽谷，順便補給、修車。",
+   "hours": "麥克布萊德博物館全年開，冬季週二至六 10:30–17:00。野生動物保護區 5/8 起每日 10:00–18:00，11/1 起 11:00–17:00。白令陸橋中心 2026 年夏季只開週二至六。",
+   "cutoff": "往道森市約 525 公里，沿途加油點少、多半沒手機訊號，出城前加滿。市區街上睡在車裡會被罰 100 加元。邁爾斯峽谷的路只在 5–10 月開放。",
+   "reserve": "溫泉先上網訂，比現場便宜 10 加元。野生動物保護區的導覽車打 867-456-7300 訂位，其他不用預約。",
+   "resUrl": "https://www.travelyukon.com/en/discover-yukon/regions-communities/whitehorse-0",
+   "truth": {
+    "badge": "克朗代克號關到 2029 年",
+    "fact": "明信片上的明輪船克朗代克號 2026 年起封閉整修，至少到 2029 年 3 月，2027 年只能從外面看。不少行程表還寫著進船參觀，別照排。時間改給城外 30 分鐘的野生動物保護區，或白令陸橋中心和邁爾斯峽谷。"
+   },
+   "i18n": {
+    "ko": "화이트호스",
+    "ja": "ホワイトホース",
+    "fr": "Whitehorse",
+    "es": "Whitehorse"
+   },
+   "sources": [
+    {
+     "title": "MacBride Museum | Visit | Hours of Operation and Tickets",
+     "url": "https://macbridemuseum.com/visit/hours"
+    },
+    {
+     "title": "Hours, Tours and Tickets – Yukon Wildlife Preserve",
+     "url": "https://yukonwildlife.ca/visit/hours-tours-and-tickets/"
+    },
+    {
+     "title": "Hours & Admissions | Yukon Beringia Interpretive Centre",
+     "url": "https://beringia.com/visit/hours-admissions"
+    },
+    {
+     "title": "S.S. Klondike National Historic Site | Travel Yukon",
+     "url": "https://www.travelyukon.com/en/see-and-do/experience-providers/ss-klondike-national-historic-site"
+    },
+    {
+     "title": "S.S. Klondike National Historic Site (Parks Canada)",
+     "url": "https://parks.canada.ca/lhn-nhs/yt/ssklondike"
+    },
+    {
+     "title": "Rates – Eclipse Nordic Hotsprings",
+     "url": "https://eclipsenordichotsprings.ca/rates/"
+    },
+    {
+     "title": "City of Whitehorse Traffic Bylaw 2013-34 (consolidated to June 24, 2025)",
+     "url": "https://www.whitehorse.ca/wp-content/uploads/2022/06/Traffic-Bylaw.pdf"
+    },
+    {
+     "title": "Getting Here - Explore Dawson City Yukon",
+     "url": "https://dawsoncity.ca/plan-your-trip/getting-here/"
+    }
+   ]
+  },
+  "dawsoncity": {
+   "name": "道森市 Dawson City",
+   "state": "CA-YT",
+   "type": "city",
+   "lat": 64.06075,
+   "lon": -139.43167,
+   "summary": "1896 年淘金潮留下的木造小鎮，2023 年起與周邊原住民遺址同列世界遺產。看挖金船、淘金、登圓頂山，夏天可接阿拉斯加。",
+   "hours": "四號挖金船 2026 年 5/18–9/7 有導覽，6 月起 10:00、13:00、15:00。博物館夏季每日 09:00–17:00，9 月中到 5 月中只開平日。賭場 5–9 月每晚營業。",
+   "cutoff": "往阿拉斯加要先搭免費渡輪過育空河，約 5 月中到 10 月中、24 小時開。加方小金溪口岸 2027/5/21 開，9/15 關；美方 Poker Creek 2026 年只開育空時間 09:00–19:00。過了晚上 7 點就得折返。",
+   "reserve": "挖金船導覽在遊客中心或現場買票。渡輪不能預約，大車旺季要排隊。兩個政府營地都先到先得。",
+   "resUrl": "https://dawsoncity.ca/plan-your-trip/getting-here/",
+   "truth": {
+    "badge": "10 月到 5 月多半關著",
+    "fact": "這個鎮靠夏天運作：渡輪約 10 月中停駛，往阿拉斯加的口岸 9/15 關，挖金船導覽到 9 月初。冬天只剩博物館平日和賭場部分週末。丹諾加卓文化中心在 2026 年的館所名錄上標示整修關閉，2027 年是否重開還沒公布。"
+   },
+   "i18n": {
+    "ko": "도슨시티",
+    "ja": "ドーソン・シティ",
+    "fr": "Dawson City",
+    "es": "Dawson City"
+   },
+   "sources": [
+    {
+     "title": "Getting Here - Dawson City Yukon",
+     "url": "https://dawsoncity.ca/plan-your-trip/getting-here/"
+    },
+    {
+     "title": "Frequently Asked Questions - Dawson City Yukon",
+     "url": "https://dawsoncity.ca/discover-dawson/frequently-asked-questions/"
+    },
+    {
+     "title": "Find sailing times for Yukon ferries | Government of Yukon",
+     "url": "https://yukon.ca/en/driving-and-transportation/travel-yukon/find-sailing-times-yukon-ferries"
+    },
+    {
+     "title": "Little Gold Creek port of entry closes for the season on September 15 (CBSA, 2026)",
+     "url": "https://www.canada.ca/en/border-services-agency/news/2026/09/little-gold-creek-port-of-entry-closes-for-the-season-on-september-15.html"
+    },
+    {
+     "title": "CBP Announces the Opening of Poker Creek Port of Entry/Hours of Operation (2026)",
+     "url": "https://www.cbp.gov/newsroom/local-media-release/cbp-announces-opening-poker-creek-port-entry/hours-operation"
+    },
+    {
+     "title": "Interpretive program schedule - Klondike National Historic Sites (Parks Canada)",
+     "url": "https://parks.canada.ca/lhn-nhs/yt/klondike/visit/sched"
+    },
+    {
+     "title": "Visit – Dawson City Museum",
+     "url": "https://dawsonmuseum.ca/pages/visit"
+    },
+    {
+     "title": "Tr’ondëk-Klondike - UNESCO World Heritage Centre",
+     "url": "https://whc.unesco.org/en/list/1564"
+    }
+   ]
+  },
+  "kluane": {
+   "name": "克魯恩國家公園 Kluane National Park",
+   "state": "CA-YT",
+   "type": "park",
+   "lat": 60.76247,
+   "lon": -137.51468,
+   "summary": "加拿大最高峰洛根山和大片冰原所在。多數人停在公路邊的凱瑟琳湖，走短步道、找大角羊和灰熊，或搭小飛機看冰川。",
+   "hours": "遊客中心 2026 年：海恩斯章克申 5/15–9/20 每日 09:00–17:00，Thechàl Dhâl' 5/20–9/6 每日 10:00–16:00。2027 年 5 月重開，日期未定。",
+   "cutoff": "公園裡沒有穿越公路，也幾乎沒有手機訊號。海恩斯章克申往阿拉斯加邊界前的 Beaver Creek 約 292 公里、開 4 小時，路面受永凍土影響起伏大。往南到阿拉斯加 Haines 的路冬天會因雪崩封閉，口岸夜間不開。",
+   "reserve": "凱瑟琳湖營地 2027 年訂位從 1/13 08:00（育空時間）開始，只有一半左右車位可訂。觀光飛行先打電話。",
+   "resUrl": "https://www.travelyukon.com/en/see-and-do/experience-providers/kluane-national-park-and-reserve-visitor-centre-da-ku-centre",
+   "truth": {
+    "badge": "冰原開車看不到，要搭飛機",
+    "fact": "照片裡的冰川和洛根山在公園深處，車開不到，一般人只能搭小飛機，1 小時 360 加元起，還要看天氣，最好留兩天彈性。只開車的話，凱瑟琳湖加一條短步道半天就夠；想看山景要爬國王寶座，來回 4–6 小時。"
+   },
+   "i18n": {
+    "ko": "클루아니 국립공원 및 보호구역",
+    "ja": "クルアーニー国立公園",
+    "fr": "Parc national et réserve de parc national Kluane",
+    "es": "Parque nacional Kluane"
+   },
+   "sources": [
+    {
+     "title": "Kluane National Park and Reserve Visitor Centre in the Da Kų Centre | Travel Yukon",
+     "url": "https://www.travelyukon.com/en/see-and-do/experience-providers/kluane-national-park-and-reserve-visitor-centre-da-ku-centre"
+    },
+    {
+     "title": "Visitor centres - Kluane National Park and Reserve (Parks Canada)",
+     "url": "https://parks.canada.ca/pn-np/yt/kluane/visit/services/info"
+    },
+    {
+     "title": "The Thechàl Dhâl Visitor Centre | Travel Yukon",
+     "url": "https://www.travelyukon.com/en/see-and-do/experience-providers/thechal-dhal-visitor-centre"
+    },
+    {
+     "title": "Fees - Kluane National Park and Reserve (Parks Canada)",
+     "url": "https://parks.canada.ca/pn-np/yt/kluane/visit/tarifs-fees"
+    },
+    {
+     "title": "Kathleen Lake - Kluane National Park and Reserve (Parks Canada)",
+     "url": "https://parks.canada.ca/pn-np/yt/kluane/visit/services/kathleen"
+    },
+    {
+     "title": "Parks Canada reservations - Plan your visit",
+     "url": "https://parks.canada.ca/voyage-travel/reserve"
+    },
+    {
+     "title": "Kluane Glacier Air Tours | Glacier Air Tours in Yukon",
+     "url": "https://kluaneglacierairtours.com/"
+    },
+    {
+     "title": "Alaska Highway Road Trip itinerary | Travel Yukon",
+     "url": "https://www.travelyukon.com/en/see-and-do/itineraries/alaska-highway-road-trip-itinerary"
+    }
+   ]
+  },
+  "tok": {
+   "name": "托克 Tok",
+   "state": "AK",
+   "type": "city",
+   "lat": 63.3367,
+   "lon": -142.9856,
+   "summary": "沿阿拉斯加公路從加拿大過來遇到的第一個城鎮，往費爾班克斯和往安克拉治的路在這裡分開。停下來加油、補貨、問路況，附近有湖和短步道。",
+   "hours": "遊客中心 5 月 15 日到 9 月 15 日週一到週五 8:00–17:00，週末和冬天不開。美國 Alcan 邊境關口在東邊約 92 英里，全年 24 小時開放。",
+   "cutoff": "去 Chicken 和道森市的 Taylor 公路過 60 英里後是碎石路，油站少、訊號差，10 月中到 4 月不養護。加拿大 Little Gold Creek 關口 2027 年 5 月 21 日開，往年 9 月 15 日關，晚上不開。",
+   "reserve": "鎮上不用預約。州立營地不能預約，先到先用；要水電的私人營地，夏天先打電話。",
+   "resUrl": "https://www.explorefairbanks.com/listing/tok-chamber-of-commerce/11225/",
+   "truth": {
+    "badge": "補給站，不是景點",
+    "fact": "這裡是加油、睡一晚的中繼站。去 Chicken 單程約 78 英里，後段是碎石路，要留一整天，租的車也不一定准開。泰特林保護區現在把遊客中心的地址寫在鎮上；邊境旁的舊木屋 2027 年開不開沒有公布，別專程去。"
+   },
+   "i18n": {
+    "ko": "톡",
+    "ja": "トック",
+    "fr": "Tok",
+    "es": "Tok"
+   },
+   "sources": [
+    {
+     "title": "Tok Alaska Public Lands Information Center (National Park Service)",
+     "url": "https://www.nps.gov/anch/planyourvisit/tok-alaska-public-lands-information-center-taplic.htm"
+    },
+    {
+     "title": "Operating Hours & Seasons (Alaska Public Lands, National Park Service)",
+     "url": "https://www.nps.gov/anch/planyourvisit/hours.htm"
+    },
+    {
+     "title": "Alcan, Alaska - 3104 (U.S. Customs and Border Protection)",
+     "url": "https://www.cbp.gov/about/contact/ports/alcan-alaska-3104"
+    },
+    {
+     "title": "Taylor Highway (Alaska DOT&PF)",
+     "url": "https://dot.alaska.gov/highways/taylor/"
+    },
+    {
+     "title": "The Taylor Highway is Now Open for Public Travel (Alaska DOT&PF, April 2026)",
+     "url": "https://dot.alaska.gov/comm/pressbox/arch2026/PR26-0009.shtml"
+    },
+    {
+     "title": "Little Gold Creek port of entry closes for the season on September 15 (Canada.ca)",
+     "url": "https://www.canada.ca/en/border-services-agency/news/2026/09/little-gold-creek-port-of-entry-closes-for-the-season-on-september-15.html"
+    },
+    {
+     "title": "Tetlin National Wildlife Refuge (U.S. Fish & Wildlife Service)",
+     "url": "https://www.fws.gov/locations/tetlin-national-wildlife-refuge"
+    },
+    {
+     "title": "Find a Rental Car (Alaska Auto Rental)",
+     "url": "https://www.alaskaautorental.com/"
+    }
+   ]
+  },
+  "fairbanks": {
+   "name": "費爾班克斯 Fairbanks",
+   "state": "AK",
+   "type": "city",
+   "lat": 64.8436,
+   "lon": -147.7231,
+   "summary": "阿拉斯加內陸的大城，沿阿拉斯加公路北上的人多在這裡休整。夏天看博物館、坐內河船、體驗整夜不黑；8 月下旬到 4 月看極光。",
+   "hours": "北方博物館 9 到 5 月每天 9:00–17:30，6 到 8 月到 19:00。Morris Thompson 遊客中心全年開放。內河船和 Alaskaland 的商店約 5 月到 9 月才開。",
+   "cutoff": "珍娜溫泉在 60 英里外，路是柏油但有凍脹起伏，過了 Two Rivers 就沒有油站。往北的 Dalton 公路和 Steese 公路 82 英里之後，有租車公司不准一般車開。古董車博物館冬天只開週三和週日 12:00–16:00。",
+   "reserve": "內河船建議先向船公司訂，2027 年的船票已開賣。博物館和遊客中心不用預約。",
+   "resUrl": "https://www.explorefairbanks.com/",
+   "truth": {
+    "badge": "夏天看不到極光",
+    "fact": "5 月 17 日到 7 月 27 日整夜都不全黑，看不到極光；極光季是 8 月 21 日到 4 月 21 日。旅遊局說連住三晚、每晚熬夜出門，看到的機率超過九成，但那是宣傳數字，遇到陰天就沒有，也得離開市區燈光。"
+   },
+   "i18n": {
+    "ko": "페어뱅크스",
+    "ja": "フェアバンクス",
+    "fr": "Fairbanks",
+    "es": "Fairbanks"
+   },
+   "sources": [
+    {
+     "title": "Hours & Admission (University of Alaska Museum of the North)",
+     "url": "https://www.uaf.edu/museum/plan-your-visit/hours/index.php"
+    },
+    {
+     "title": "Contact and hours (Morris Thompson Cultural & Visitors Center)",
+     "url": "https://morristhompsoncenter.org/contact/"
+    },
+    {
+     "title": "Alaskaland (Fairbanks North Star Borough)",
+     "url": "https://www.fnsb.gov/pioneerpark"
+    },
+    {
+     "title": "Pool House (Chena Hot Springs Resort)",
+     "url": "https://www.chenahotsprings.com/pool-house/"
+    },
+    {
+     "title": "Riverboat Discovery",
+     "url": "https://www.riverboatdiscovery.com/"
+    },
+    {
+     "title": "Aurora Season (Explore Fairbanks)",
+     "url": "https://www.explorefairbanks.com/explore-the-area/aurora-season/"
+    },
+    {
+     "title": "Midnight Sun Season (Explore Fairbanks)",
+     "url": "https://www.explorefairbanks.com/explore-the-area/midnight-sun-season/"
+    },
+    {
+     "title": "Find a Rental Car (Alaska Auto Rental)",
+     "url": "https://www.alaskaautorental.com/"
+    }
+   ]
+  },
+  "wrangellstelias": {
+   "name": "蘭格爾—聖伊萊亞斯國家公園 Wrangell–St. Elias National Park",
+   "state": "AK",
+   "type": "park",
+   "lat": 62.0196,
+   "lon": -145.3721,
+   "summary": "遊客中心在理查森公路旁，公園在東邊的群山裡。順路看展覽、走短步道、遠眺蘭格爾山脈；要到 Kennecott 銅礦鎮，單程再開約 4 小時。",
+   "hours": "2027 年遊客中心 5 月 10 日到 9 月 19 日 9:00–17:00，17:00 鎖門。Kennecott 遊客中心 5 月 22 日到 9 月 12 日，時間相同。10 到 4 月全關。",
+   "cutoff": "McCarthy Road 60 英里碎石路，單程約 3 小時，坑洞多，沒加油站也沒手機訊號，最後要走橋進去。公園處不建議露營車開，多數租車公司禁止走碎石路。冬天不常剷雪，2026 年 5 月 8 日才開放。",
+   "reserve": "進公園不用預約，也不用買票。去 Kennecott 的接駁車、選礦廠導覽和住宿要先訂。",
+   "resUrl": "https://www.nps.gov/wrst/planyourvisit/hours.htm",
+   "truth": {
+    "badge": "遊客中心還不在公園裡",
+    "fact": "照片裡的紅色選礦廠在 Kennecott，離遊客中心約 4 小時車程，當天來回會很趕，至少留兩天。不想自己開碎石路，可以搭接駁廂型車一日來回，7:30 從 Copper Center 出發，19:30 回來。"
+   },
+   "i18n": {
+    "ko": "랭겔·세인트엘리어스 국립공원",
+    "ja": "ランゲル・セントエライアス国立公園",
+    "fr": "Parc national de Wrangell–Saint-Élie",
+    "es": "Parque nacional Wrangell-San Elías"
+   },
+   "sources": [
+    {
+     "title": "Operating Hours & Seasons (Wrangell-St. Elias National Park & Preserve)",
+     "url": "https://www.nps.gov/wrst/planyourvisit/hours.htm"
+    },
+    {
+     "title": "Fees & Passes (Wrangell-St. Elias National Park & Preserve)",
+     "url": "https://www.nps.gov/wrst/planyourvisit/fees.htm"
+    },
+    {
+     "title": "Driving Park Roads (Wrangell-St. Elias National Park & Preserve)",
+     "url": "https://www.nps.gov/wrst/planyourvisit/driving-park-roads.htm"
+    },
+    {
+     "title": "Wrangell-St. Elias Visitor Center (National Park Service)",
+     "url": "https://www.nps.gov/wrst/planyourvisit/wrangell-st-elias-visitor-center.htm"
+    },
+    {
+     "title": "Travel Times Between Visitor Services Areas (National Park Service)",
+     "url": "https://www.nps.gov/wrst/planyourvisit/travel-times-between-visitor-services-areas.htm"
+    },
+    {
+     "title": "The McCarthy Road is Now Open for Public Travel (Alaska DOT&PF, May 8, 2026)",
+     "url": "https://dot.alaska.gov/comm/pressbox/arch2026/PR26-0014.shtml"
+    },
+    {
+     "title": "Kennicott River Bridge (National Park Service)",
+     "url": "https://www.nps.gov/places/000/kennicott-river-bridge.htm"
+    },
+    {
+     "title": "Trip Itinerary, Schedule, & Rates (Kennicott Shuttle)",
+     "url": "https://kennicottshuttle.com/trip-itinerary/"
+    }
+   ]
+  },
+  "haines": {
+   "name": "海恩斯 Haines",
+   "state": "AK",
+   "type": "city",
+   "through": "CA",
+   "lat": 59.2339,
+   "lon": -135.4469,
+   "summary": "峽灣北端的小鎮，東南阿拉斯加少數有公路可到的地方。看老軍營、河邊的棕熊、秋冬聚集的白頭海鵰；開車的人常在這裡接渡輪去史凱威或朱諾。",
+   "hours": "棕熊約 6 月中到 10 月，白頭海鵰 10 到 12 月最多。鎚子博物館 5 月中到 9 月中 10:00–17:00；謝爾登博物館目前週三到週六 10:00–15:00，2027 年夏天未公布。",
+   "cutoff": "往加拿大的關口在 40 英里外，美方 7:00–23:00，半夜不開。到史凱威開車要繞約 350 英里；渡輪只要 1 小時，但夏天約一天一班。冬天公路會因雪崩關閉，2026 年 12 月 23 日就關了幾小時。",
+   "reserve": "帶車搭渡輪要先向州營渡輪訂位；2027 年夏天的班表還是草案，還不能訂。州立營地不能預約，先到先用。",
+   "resUrl": "https://www.visithaines.com/getting-to-haines/",
+   "truth": {
+    "badge": "路邊就看得到熊，也很擠",
+    "fact": "棕熊在離鎮約 10 英里的奇爾庫特河抓鮭魚，7 到 9 月初傍晚較常見。河邊路窄，常擠滿休旅車和遊覽車，也有人靠得太近。車停進停車格，留在路這一側。想看上千隻老鷹要 10 月以後來，夏天只有幾百隻。"
+   },
+   "i18n": {
+    "ko": "헤인스",
+    "ja": "ヘインズ",
+    "fr": "Haines",
+    "es": "Haines"
+   },
+   "sources": [
+    {
+     "title": "Getting to Haines (Visit Haines)",
+     "url": "https://www.visithaines.com/getting-to-haines/"
+    },
+    {
+     "title": "State Parks & Preserves (Visit Haines)",
+     "url": "https://www.visithaines.com/things-to-do/outdoors/state-parks-and-preserves/"
+    },
+    {
+     "title": "Chilkat Bald Eagle Preserve (Visit Haines)",
+     "url": "https://www.visithaines.com/plan-your-visit/nearby/chilkat-bald-eagle-preserve/"
+    },
+    {
+     "title": "Dalton Cache, Alaska - 3106 (U.S. Customs and Border Protection)",
+     "url": "https://www.cbp.gov/about/contact/ports/dalton-cache-alaska-3106"
+    },
+    {
+     "title": "Alaska DOT&PF and AMHS Seek Public Review of Summer 2027 Ferry Schedule (Alaska DOT&PF)",
+     "url": "https://dot.alaska.gov/comm/pressbox/arch2026/PR26-0031.shtml"
+    },
+    {
+     "title": "Haines Skagway Fast Ferry",
+     "url": "https://hainesskagwayfastferry.com/"
+    },
+    {
+     "title": "Avalanche closes Haines Highway for hours (Alaska’s News Source)",
+     "url": "https://www.alaskasnewssource.com/2026/12/23/haines-highway-closes-due-avalanche-debris/"
+    },
+    {
+     "title": "Visit the Hammer Museum (Hammer Museum)",
+     "url": "https://www.hammermuseum.org/visit-the-hammer-museum/"
+    }
+   ]
+  },
+  "skagway": {
+   "name": "史凱威 Skagway",
+   "state": "AK",
+   "type": "city",
+   "through": "CA",
+   "lat": 59.4545,
+   "lon": -135.3178,
+   "summary": "淘金潮留下的港口小鎮，公路與白山鐵路從這裡翻過山口進加拿大。看百老匯街老屋、搭火車，再開 9 英里到代亞鬼城。",
+   "hours": "國家公園遊客中心 5 月到 9 月每天 09:00–16:30，10 月只在有郵輪的日子開，冬天關。白山鐵路山口線 2027 年行駛 4 月 23 日到 10 月 6 日，頭尾幾天停開。",
+   "cutoff": "加拿大弗雷澤（Fraser）口岸到 2027 年 3 月 14 日為止是 09:00–01:00（太平洋時間），之後的時段未公布；美國史凱威口岸 07:00–23:00。過了時間就得在另一邊過夜。南克朗代克公路會因土石流和雪崩臨時封閉。",
+   "reserve": "火車票向白山鐵路官網訂，郵輪日先訂。鎮上兩座露營車營地 2027 年的訂位從 2027 年 1 月開放。",
+   "resUrl": "https://wpyr.com/excursions/",
+   "truth": {
+    "badge": "夏天是郵輪的鎮",
+    "fact": "國家公園說 5 月初到 9 月底每天至少一艘郵輪，最多約 11,000 人同時進城。想安靜就早上船班到之前或傍晚走百老匯街，中午去代亞。10 月到 4 月很安靜，但火車、博物館多半也關了。"
+   },
+   "i18n": {
+    "ko": "스캐그웨이",
+    "ja": "スカグウェイ",
+    "fr": "Skagway",
+    "es": "Skagway"
+   },
+   "sources": [
+    {
+     "title": "Excursions - White Pass & Yukon Route Railway",
+     "url": "https://wpyr.com/excursions/"
+    },
+    {
+     "title": "White Pass Summit Excursion - White Pass & Yukon Route Railway",
+     "url": "https://wpyr.com/excursions/product/summit-excursion/"
+    },
+    {
+     "title": "Visitor center hours, NPS place data for Klondike Gold Rush National Historical Park",
+     "url": "https://www.nps.gov/klgo/klgo_linked_data.json"
+    },
+    {
+     "title": "Basic Information - Klondike Gold Rush National Historical Park (U.S. National Park Service)",
+     "url": "https://www.nps.gov/klgo/planyourvisit/basicinfo.htm"
+    },
+    {
+     "title": "The CBSA is adjusting hours of service at nine land ports of entry in British Columbia - Canada.ca",
+     "url": "https://www.canada.ca/en/border-services-agency/news/2026/10/the-cbsa-is-adjusting-hours-of-service-at-nine-land-ports-of-entry-in-british-columbia.html"
+    },
+    {
+     "title": "Skagway, Alaska - 3103 | U.S. Customs and Border Protection",
+     "url": "https://www.cbp.gov/about/contact/ports/skagway-alaska-3103"
+    },
+    {
+     "title": "Rockslides have battered Skagway's biggest cruise ship dock. What else is at risk? - Alaska Public Media",
+     "url": "https://alaskapublic.org/news/alaska-desk/2025-08-22/rockslides-have-battered-skagways-biggest-cruise-ship-dock-what-else-is-at-risk"
+    }
+   ]
+  },
+  "juneau": {
+   "name": "朱諾 Juneau",
+   "state": "AK",
+   "type": "city",
+   "lat": 58.3,
+   "lon": -134.41611,
+   "summary": "阿拉斯加州首府，沒有公路通到外面，車只能上州營渡輪。看冰河與瀑布、州博物館，再從奧克灣出海看鯨魚。",
+   "hours": "冰河遊客中心 2025 年是 5 月到 9 月週日到週五 10:00–17:00，冬天只開週五、週六；2027 年未公布。州博物館冬季週二到週六 10:00–16:00，夏季較長。",
+   "cutoff": "進出只有渡輪或飛機，碼頭在奧克灣，離市中心 13 英里。2027 年 5 月 1 日到 9 月 30 日的船班還是草案，寫每週 6 班往返林恩運河（海恩斯、史凱威）。線上訂位在開船前 4 小時截止。",
+   "reserve": "帶車的船位最先訂，班表一開放就訂；冰河遊客中心不用預約。賞鯨、峽灣船和營地也先訂。",
+   "resUrl": "https://dot.alaska.gov/amhs/index.shtml",
+   "truth": {
+    "badge": "纜車 2027 年全年停駛",
+    "fact": "Goldbelt 纜車整個 2027 年旅遊季關閉整修，老照片裡的山頂景要自己走步道上去。門登霍爾冰河從 2025 年 11 月起已不再碰到湖水，岸邊看到的是遠處的冰舌和掘金瀑布，不是冰崖入水。"
+   },
+   "i18n": {
+    "ko": "주노",
+    "ja": "ジュノー",
+    "fr": "Juneau",
+    "es": "Juneau"
+   },
+   "sources": [
+    {
+     "title": "Mendenhall Glacier Visitor Center - Travel Juneau",
+     "url": "https://www.traveljuneau.com/listing/mendenhall-glacier-visitor-center/44784/"
+    },
+    {
+     "title": "Mendenhall Glacier has officially receded from Mendenhall Lake - KTOO",
+     "url": "https://www.ktoo.org/2025/11/25/mendenhall-glacier-has-officially-receded-from-mendenhall-lake/"
+    },
+    {
+     "title": "Goldbelt Tram (official site, closure notice)",
+     "url": "https://www.goldbelttram.com/"
+    },
+    {
+     "title": "Alaska cruise guests lose Juneau tram for entire 2027 season - Cruise Hive",
+     "url": "https://www.cruisehive.com/alaska-cruise-guests-lose-juneau-tram-for-entire-2027-season/228321"
+    },
+    {
+     "title": "Summer 2027 draft operating schedule considerations - Alaska Marine Highway System",
+     "url": "https://dot.alaska.gov/amhs/doc/summer-considerations-2027.pdf"
+    },
+    {
+     "title": "Alaska Marine Highway System - The Alaska State Ferry",
+     "url": "https://dot.alaska.gov/amhs/index.shtml"
+    },
+    {
+     "title": "Visit the Alaska State Museum in Juneau - Alaska State Libraries, Archives & Museums",
+     "url": "https://lam.alaska.gov/asm-info"
+    },
+    {
+     "title": "'A big sense of relief': Juneau neighborhoods spared major damage in glacial outburst flood - Alaska Public Media",
+     "url": "https://alaskapublic.org/news/2026-08-14/a-big-sense-of-relief-juneau-neighborhoods-spared-major-damage-in-glacial-outburst-flood"
+    }
+   ]
+  },
+  "elpaso": {
+   "name": "艾爾帕索 El Paso",
+   "state": "TX",
+   "type": "city",
+   "lat": 31.7587,
+   "lon": -106.4869,
+   "summary": "德州西端的邊境城市，富蘭克林山直插市區，河對岸就是墨西哥華雷斯城。看山路夜景、三座老教堂、岩畫和免費博物館。",
+   "hours": "富蘭克林山州立公園每天 08:00–17:00，4 月到 9 月初的週五到週日 06:30 開門。市中心美術館、歷史博物館免費，週一、週二休。伊斯雷塔教堂週日不開放參觀。",
+   "cutoff": "走去華雷斯城的橋就在市中心，過去收 0.50 美元，回美國要排隊受檢，先看 CBP 等候時間。開車過去要先買墨西哥保險，露營車每軸 5 美元。胡艾科坦克每天只放 70 人自由進北山，11 月到 3 月和週末常滿。",
+   "reserve": "胡艾科坦克打 512-389-8911 訂，最早 3 個月前；導覽至少 1 週前。富蘭克林山先上網訂日票，常客滿。",
+   "resUrl": "https://tpwd.texas.gov/state-parks/hueco-tanks",
+   "truth": {
+    "badge": "景點分散，要有車",
+    "fact": "山在北邊、岩畫在東邊、教堂線在東南，一天排兩區就好。舊照片裡的懷勒纜車 2018 年起停駛，重建還沒完成；馬格芬故居整修到 2027 年底，只開遊客中心。夏天中午別上山。"
+   },
+   "i18n": {
+    "ko": "엘패소",
+    "ja": "エル・パソ",
+    "fr": "El Paso",
+    "es": "El Paso"
+   },
+   "sources": [
+    {
+     "title": "Franklin Mountains State Park - Texas Parks & Wildlife Department",
+     "url": "https://tpwd.texas.gov/state-parks/franklin-mountains"
+    },
+    {
+     "title": "Hueco Tanks State Park & Historic Site - Texas Parks & Wildlife Department",
+     "url": "https://tpwd.texas.gov/state-parks/hueco-tanks"
+    },
+    {
+     "title": "Plan Your Visit - El Paso Museum of Art",
+     "url": "https://epma.art/visit"
+    },
+    {
+     "title": "FAQs - El Paso Mission Trail Association",
+     "url": "https://www.elpasomissions.org/faqs"
+    },
+    {
+     "title": "International Bridges Toll Rates by Border Crossing - City of El Paso",
+     "url": "https://www.elpasotexas.gov/international-bridges/toll-rates-by-border-crossing"
+    },
+    {
+     "title": "FAQ: Auto insurance - Texas Department of Insurance",
+     "url": "https://tdi.texas.gov/consumer/auto-insurance-faq.html"
+    },
+    {
+     "title": "Magoffin Home State Historic Site - Texas Historical Commission",
+     "url": "https://thc.texas.gov/historic-sites/magoffin-home"
+    },
+    {
+     "title": "Wyler Aerial Tramway Updates - Texas Parks & Wildlife Department",
+     "url": "https://tpwd.texas.gov/state-parks/wyler-aerial-tramway/updates"
+    }
+   ]
+  },
+  "ciudadjuarez": {
+   "name": "華雷斯城 Ciudad Juárez",
+   "state": "MX-CHH",
+   "type": "city",
+   "advisory": {
+    "level": "essential",
+    "text": "英國外交部建議非必要不要前往奇瓦瓦州；例外有華雷斯的邊境口岸（經 45 號收費公路）和奇瓦瓦市等，華雷斯市區與機場不在例外名單。",
+    "url": "https://www.gov.uk/foreign-travel-advice/mexico",
+    "updated": "2026-11-24"
+   },
+   "lat": 31.73858,
+   "lon": -106.48679,
+   "summary": "艾爾帕索對岸的墨西哥邊境城市。從橋頭走進老城，看革命博物館、1659 年起的傳教站和老酒吧。各國都發了旅遊警示。",
+   "hours": "革命博物館週二到週日 09:00–17:00，免費。美術館 2026 年 8 月起只開 16:00–21:00。Paso del Norte 橋 24 小時開放，但只適合白天去、天黑前回來。",
+   "cutoff": "Paso del Norte 橋往南只給行人，開車過去走 Stanton 橋。過橋費去程行人 0.50 美元、小客車 3.50 美元。回美國要排隊：2026 年 12 月 27 日凌晨 2 點，汽車 75 分鐘、行人 3 分鐘。",
+   "reserve": "不用預約。台灣護照要先有墨西哥簽證，或美、加、日、英、申根的實體簽證；ESTA 不算。",
+   "resUrl": "https://bwt.cbp.gov/",
+   "truth": {
+    "badge": "只在白天，走路過去",
+    "fact": "美國列奇瓦瓦州第 3 級「重新考慮前往」（2026 年 6 月報導），雇員只能待在劃定區域；加拿大 12 月 3 日也說非必要別去。州政府統計 2026 年 1 到 11 月 477 人遇害，比 2021 年同期少 66%。"
+   },
+   "i18n": {
+    "ko": "시우다드후아레스",
+    "ja": "シウダー・フアレス",
+    "fr": "Ciudad Juárez",
+    "es": "Ciudad Juárez"
+   },
+   "sources": [
+    {
+     "title": "Mexico travel advice: Warnings and insurance - GOV.UK",
+     "url": "https://www.gov.uk/foreign-travel-advice/mexico"
+    },
+    {
+     "title": "Reconsidera viajar por terrorismo: actualiza EU alerta sobre Chihuahua - Tiempo La Noticia Digital",
+     "url": "https://www.tiempo.com.mx/local/reconsidera-viajar-terrorismo-actualiza-eu-advertencia-sobre-chihuahua-junio-2026/"
+    },
+    {
+     "title": "Travel advice and advisories for Mexico - Government of Canada",
+     "url": "https://travel.gc.ca/destinations/mexico"
+    },
+    {
+     "title": "International Bridges - City of El Paso",
+     "url": "https://www.elpasotexas.gov/international-bridges"
+    },
+    {
+     "title": "International Bridges Toll Rates by Border Crossing - City of El Paso",
+     "url": "https://www.elpasotexas.gov/international-bridges/toll-rates-by-border-crossing"
+    },
+    {
+     "title": "CBP Border Wait Times: El Paso - Paso Del Norte",
+     "url": "https://bwt.cbp.gov/api/bwtRss/rssbyportnum/HTML/ALL/240202"
+    },
+    {
+     "title": "墨西哥簽證及入境須知 - 外交部領事事務局",
+     "url": "https://www.boca.gov.tw/sp-foof-countrycp-01-98-dc6ec-1.html"
+    },
+    {
+     "title": "Reporta SSPE reducción del 66% en homicidios en Juárez - Tiempo La Noticia Digital",
+     "url": "https://www.tiempo.com.mx/local/reporta-sspe-reduccion-del-66-en-homicidios-en-juarez-2026/"
+    }
+   ]
+  },
+  "thunderbay": {
+   "name": "桑德貝 Thunder Bay",
+   "state": "CA-ON",
+   "type": "city",
+   "lat": 48.38222,
+   "lon": -89.24611,
+   "summary": "蘇必略湖西北岸的城市，也譯雷灣，橫貫加拿大公路從這裡過；可看沉睡巨人半島、卡卡貝卡瀑布和重建的皮毛貿易堡壘。",
+   "hours": "威廉堡 2027 年 5 月 15 日至 9 月 26 日每天 10:00–17:00，其餘月份只有平日導覽。烏米特峽谷 5 月 21 日至 10 月 29 日。沉睡巨人、卡卡貝卡瀑布全年可進。",
+   "cutoff": "往東過尼皮貢、往西往德賴登的公路，冬天遇風雪常整段封閉，幾乎沒有替代道路，出發前查 Ontario 511，多留一天。麥凱山 11 月 11 日後關到春天，紫水晶礦只開 6 月 1 日至 10 月 1 日。",
+   "reserve": "威廉堡營地 2027 年營位 1 月 4 日 10:00 開訂。省立公園營位提前 5 個月訂，車輛許可提前 5 天買。",
+   "resUrl": "https://fwhp.ca/plan-your-visit/hours-admission/",
+   "truth": {
+    "badge": "沉睡巨人遠看容易，走上去要一天",
+    "fact": "從市區看到的沉睡巨人是湖灣對面的山影。要走上去得先開 75 公里到公園，巨人頂步道來回 21.8 公里，多數人走 6–10 小時。時間不夠，改走 2.4 公里的海獅岩步道，約 1 小時就能看到湖邊石拱。"
+   },
+   "i18n": {
+    "ko": "선더베이",
+    "ja": "サンダーベイ",
+    "fr": "Thunder Bay",
+    "es": "Thunder Bay"
+   },
+   "sources": [
+    {
+     "title": "Hours & Admission (Fort William Historical Park)",
+     "url": "https://fwhp.ca/plan-your-visit/hours-admission/"
+    },
+    {
+     "title": "2027 operating dates (Ontario Parks)",
+     "url": "https://www.ontarioparks.ca/operatingdates/2027"
+    },
+    {
+     "title": "Sleeping Giant activities (Ontario Parks)",
+     "url": "https://www.ontarioparks.ca/park/sleepinggiant/activities"
+    },
+    {
+     "title": "Sleeping Giant camping (Ontario Parks)",
+     "url": "https://www.ontarioparks.ca/park/sleepinggiant/camping"
+    },
+    {
+     "title": "Kakabeka Falls activities (Ontario Parks)",
+     "url": "https://www.ontarioparks.ca/park/kakabekafalls/activities"
+    },
+    {
+     "title": "FWFN newsletter, October 2026: Anemki Wajiw (Mount McKay) hours (Fort William First Nation)",
+     "url": "https://fwfn.com/wp-content/uploads/2026/10/FWFN-October-Newsletter-2026.pdf"
+    },
+    {
+     "title": "Amethyst Mine Panorama",
+     "url": "https://www.amethystmine.com/"
+    },
+    {
+     "title": "Winter closures and crashes on Highways 11 and 17, 2025-26 (NetNewsLedger)",
+     "url": "https://www.netnewsledger.com/?p=211006"
     }
    ]
   }

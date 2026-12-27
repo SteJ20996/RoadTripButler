@@ -90,7 +90,7 @@ function createCore(DATA) {
     oneOf('ushuaia')                                            // Tierra del Fuego: the Primera Angostura ferry across the Strait of Magellan
   ];
   const FLIGHT_LANDMASS = [
-    inState('AK'), inState('CA-NL'), inState('EU-IS'), p => p.state === 'EU-UK' && !onIreland(p), onIreland,
+    inState('CA-NL'), inState('EU-IS'), p => p.state === 'EU-UK' && !onIreland(p), onIreland,
     inState('EA-JP'), inState('EA-TW'), inState('EA-KR'), inState('OC-AU'), inState('EU-CY'),
     inState('MEA-MA'), inState('MEA-AE'), inState('MEA-TR'), inState('MEA-MU'), inState('MEA-RE'),
     among('MEA-ZA', 'MEA-NA', 'MEA-BW', 'MEA-ZM', 'MEA-SZ'),   // southern Africa, one road network
@@ -109,7 +109,7 @@ function createCore(DATA) {
     oneOf('auckland', 'rotorua', 'tongariro', 'wellington'),    // Cook Strait
     oneOf('maui', 'haleakala'),                                 // the only two stops sharing a Hawaiian island
     oneOf('okinawa'), oneOf('yakushima'), oneOf('ishigaki'), oneOf('sapporo'), oneOf('jeju'), oneOf('penghu'), oneOf('kinmen'),
-    oneOf('amami'), oneOf('miyakojima'), oneOf('matsu'), oneOf('santorini'), oneOf('crete'), oneOf('sanya'), oneOf('glacierbay'),
+    oneOf('amami'), oneOf('miyakojima'), oneOf('matsu'), oneOf('santorini'), oneOf('crete'), oneOf('sanya'), oneOf('glacierbay'), oneOf('juneau'),
     oneOf('komodo'), oneOf('palawan'), oneOf('galapagos'), oneOf('laketoba'), oneOf('bohol'), oneOf('kotakinabalu'), oneOf('kuching'), oneOf('brunei'), // Sumatra, Borneo: Malaysian rental cars may not enter Brunei, which lies between Sabah and Sarawak
     oneOf('madeira'), oneOf('tenerife'), oneOf('rhodes'), oneOf('zanzibar'), oneOf('tanna'), oneOf('borabora'), oneOf('rapanui'),
     oneOf('honolulu'), oneOf('kauai'), oneOf('hawaiivolcanoes')
@@ -121,7 +121,9 @@ function createCore(DATA) {
     [oneOf('beppu', 'kunisaki'), oneOf('matsuyama', 'uwajima')], // Kyushu to Shikoku: Saganoseki to Misaki, Beppu to Yawatahama
     [oneOf('nagasaki'), oneOf('amakusa')],                      // Kuchinotsu to Oniike
     [oneOf('wellington'), oneOf('abeltasman', 'kaikoura')],     // Cook Strait, Wellington to Picton
-    [oneOf('aomori', 'osorezan'), oneOf('hakodate')]            // Tsugaru Strait: Aomori or Oma to Hakodate
+    [oneOf('aomori', 'osorezan'), oneOf('hakodate')],           // Tsugaru Strait: Aomori or Oma to Hakodate
+    [oneOf('haines', 'skagway'), oneOf('juneau')],              // the Alaska Marine Highway up Lynn Canal
+    [oneOf('haines'), oneOf('skagway')]                         // the same, an hour instead of 350 miles by way of the Yukon
   ];
   // Boats for people without a car, where nobody flies: the hop between these places alone.
   const FOOT_FERRIES = [
@@ -139,6 +141,9 @@ function createCore(DATA) {
     if (isFinland(a) && !isFinland(b)) return 'flight';
     return isScandinavia(a) && isBaltic(b) ? 'flight' : null;
   }
+  // Alaska, the Yukon and the far north of British Columbia meet the other roads of the continent at the foot of the Alaska
+  // Highway. It is a week's drive from Seattle to Anchorage, so only a trip that goes by a stop at the foot drives up; others fly.
+  const inFarNW = p => p.state === 'AK' || p.state === 'CA-YT' || p.id === 'liardhotsprings', atFoot = oneOf('dawsoncreek', 'princegeorge');
   const isYucatan = p => p.state === 'MX-QROO' || p.state === 'MX-YUC';
   const isBajaSur = inState('MX-BCS');
 
@@ -159,6 +164,7 @@ function createCore(DATA) {
     if ([...CAR_FERRIES, ...FOOT_FERRIES].some(([from, to]) => from(a) && to(b) || from(b) && to(a))) return 'ferry';
     if ([a, b].map(countryOf).sort().join() === 'KH,TH') return 'flight'; // the land border is shut (UK Foreign Office, December 2026), and with it the way to the Thai ferries
     if (FLIGHT_LANDMASS.some(t => only(t, a, b))) return 'flight';
+    if (only(inFarNW, a, b) && !atFoot(a) && !atFoot(b)) return 'flight';
     if (FERRY_LANDMASS.some(t => only(t, a, b))) return 'ferry';
     if (only(inState('EU-GR'), a, b) && (a.lon < 15 || b.lon < 15)) return 'flight';
     // Southern Italy and the far shore of the Adriatic and Ionian seas: the car ferries from Bari and Brindisi to Dubrovnik,
@@ -800,6 +806,29 @@ function createCore(DATA) {
     }
     return best;
   }
+  // The order of the stops of a trip. A ready-made route that follows the seasons keeps its own, or the shortest way round
+  // would reach Alaska in the winter: from another start it is the same circle, and a stop it does not have goes in where it
+  // costs least.
+  function stopOrder(ids, origin, end = origin, tourId = '') {
+    const list = tour(tourId)?.inOrder && tour(tourId).stops;
+    if (!list) return optimizeRoute(ids, origin, end);
+    const cost = (a, b) => straightMiles(POIS[a], POIS[b]) + (seaLegType(a, b) ? SEA_PENALTY_MI : 0);
+    const put = (route, id) => {
+      let at = 1, least = Infinity;
+      for (let i = 1; i < route.length; i++) {
+        const more = cost(route[i - 1], id) + cost(id, route[i]) - cost(route[i - 1], route[i]);
+        if (more < least) [at, least] = [i, more];
+      }
+      route.splice(at, 0, id);
+    };
+    const ring = [...list, list[0]];
+    if (!list.includes(origin)) put(ring, origin);
+    ring.pop();
+    const at = ring.indexOf(origin), want = new Set(ids);
+    const route = [origin, ...[...ring.slice(at + 1), ...ring.slice(0, at)].filter(id => want.has(id) && id !== end), end], has = new Set(route);
+    for (const id of want) if (!has.has(id) && POIS[id]) put(route, id);
+    return route.length === 2 && end === origin ? [origin] : route;
+  }
   // Takes one, two or three stops in a row out of the tour and puts them where they cost least, either way round.
   function moveStops(tour, cost) {
     for (let size = 1; size <= 3; size++) {
@@ -859,7 +888,7 @@ function createCore(DATA) {
   }
   function itinerary(opts) {
     const ideal = opts.idealHours, limit = Math.max(opts.idealHours, opts.limitHours);
-    const route = opts.route || optimizeRoute(opts.selectedIds, opts.origin, opts.end || opts.origin);
+    const route = opts.route || stopOrder(opts.selectedIds, opts.origin, opts.end || opts.origin, opts.tour);
     if (opts.reverse && !opts.route && route[0] === route[route.length - 1]) route.reverse();
     const legs = [];
     for (let i = 0; i < route.length - 1; i++) {
@@ -900,7 +929,7 @@ function createCore(DATA) {
     const home = opts.originPlay ? '' : opts.origin;
     breakDrives(days, off - staysIn(groups), home);
     const driving = days.length;
-    if (opts.rest !== false && driving < (opts.days || 0)) restDays(days, opts.days - driving, home);
+    if (opts.rest !== false && driving < (opts.days || 0)) restDays(days, opts.days - driving, home, opts.days > MONTHS_LONG);
     if (!days.length) days.push({ ...empty });
 
     const palette = opts.colorMode === 'week' ? WEEK_COLORS : DAY_COLORS;
@@ -927,7 +956,7 @@ function createCore(DATA) {
     const ids = [...new Set(opts.selectedIds || [])].filter(id => POIS[id] && ![origin, end, from, to].includes(id));
     let first, second;
     if (to === from) {
-      const route = optimizeRoute(from === origin || from === end ? ids : [...ids, from], origin, end);
+      const route = stopOrder(from === origin || from === end ? ids : [...ids, from], origin, end, opts.tour);
       const at = from === origin ? 0 : route.lastIndexOf(from);
       [first, second] = [route.slice(0, at + 1), route.slice(at)];
     } else {
@@ -989,8 +1018,8 @@ function createCore(DATA) {
 
   // Whole days a stop is worth beyond the hours a driving day leaves for it: what its sources suggest, or for a city
   // one day for every five sights we list.
-  const SIGHTS = DATA.CITY_ATTRACTIONS || {}, sightsAt = id => DATA.SIGHT_COUNTS?.[id] ?? (SIGHTS[id] || []).length, REST_MOST = 2;
-  const restRoom = id => Math.min(REST_MOST, STAYS[id] ? Math.round(((STAYS[id].max || STAYS[id].min) - planStay(id)) / 8)
+  const SIGHTS = DATA.CITY_ATTRACTIONS || {}, sightsAt = id => DATA.SIGHT_COUNTS?.[id] ?? (SIGHTS[id] || []).length, REST_MOST = 2, REST_LONG = 7;
+  const restRoom = (id, most = REST_MOST) => Math.min(most, STAYS[id] ? Math.round(((STAYS[id].max || STAYS[id].min) - planStay(id)) / 8)
     : POIS[id].type === 'city' ? Math.floor(sightsAt(id) / 5) : 0);
   // The longest its sources say to stay, in hours.
   const longest = id => STAYS[id] ? STAYS[id].max || STAYS[id].min : sightsAt(id) * 8 / 5;
@@ -1036,16 +1065,26 @@ function createCore(DATA) {
     for (const x of nights.slice().reverse()) addStays(days, x.i, x.id, picks.filter(y => y === x).length);
   }
   // Puts up to `spare` days without driving after the days that end at a stop: one for each stop before a second for
-  // any, and first where there is most to see. Nobody needs a day off at home.
-  function restDays(days, spare, home) {
+  // any, and first where there is most to see. Nobody needs a day off at home. On a trip of more than three months the
+  // stops then take as many as their sources suggest, up to a week, and what is left goes round the stops once more:
+  // over half a year or a year there is washing to do and a car to service.
+  const MONTHS_LONG = 90;
+  function restDays(days, spare, home, long) {
     const room = new Map(), had = new Map(), extra = new Map(), count = id => (had.get(id) || 0) + (extra.get(id) || 0);
     const share = ([id, left]) => left / (1 + count(id)); // spread over the stops
-    for (const d of days) if (endsAt(d) && endsAt(d) !== home && !room.has(endsAt(d))) room.set(endsAt(d), restRoom(endsAt(d)));
+    const fill = most => {
+      for (const d of days) if (endsAt(d) && endsAt(d) !== home) room.set(endsAt(d), most(endsAt(d)));
+      for (; spare > 0; spare--) {
+        const [id] = [...room].filter(([x, left]) => left > count(x)).sort((a, b) => share(b) - share(a) || longest(b[0]) - longest(a[0]))[0] || [''];
+        if (!id) break;
+        extra.set(id, (extra.get(id) || 0) + 1);
+      }
+    };
     for (const d of days) if (d.stay) had.set(d.stay, (had.get(d.stay) || 0) + 1);
-    for (; spare > 0; spare--) {
-      const [id] = [...room].filter(([x, left]) => left > count(x)).sort((a, b) => share(b) - share(a) || longest(b[0]) - longest(a[0]))[0] || [''];
-      if (!id) break;
-      extra.set(id, (extra.get(id) || 0) + 1);
+    fill(id => restRoom(id));
+    if (long) {
+      fill(id => restRoom(id, REST_LONG));
+      fill(id => Math.min(REST_LONG, restRoom(id, REST_LONG) + 1));
     }
     for (let i = days.length - 1; i >= 0; i--) {
       const id = endsAt(days[i]), n = extra.get(id);
@@ -1391,11 +1430,13 @@ function createCore(DATA) {
 
   // Ready-made trips to begin a plan with: the presets that make one journey, and routes of one country, state or region
   // with stops of their own. Those with an end go one way instead of round. day: an ordinary one in the middle of the
-  // best season, by which a route is laid out until the traveller gives a date, in the app and on the route's own page.
+  // best season, or the day to set off on for a route that follows the seasons (`start`), by which a route is laid out until
+  // the traveller gives a date, in the app and on the route's own page. inOrder: its stops are visited in the order they
+  // are listed. days: how long it takes, where that is more than its drives and a look at each stop.
   const TOURS = Object.entries(DATA.TOURS?.trips || {}).map(([id, x]) => {
     const preset = REGION_PRESETS.find(r => r.id === id);
     return { ...x, id, preset, origin: x.origin || preset.origin, end: x.end || '', stops: x.stops || presetStops(preset), top: DATA.TOURS.top.indexOf(id) + 1,
-      day: `2027-${String(x.months ? x.months[x.months.length >> 1] : 6).padStart(2, '0')}-15` };
+      day: x.start || `2027-${String(x.months ? x.months[x.months.length >> 1] : 6).padStart(2, '0')}-15` };
   });
   const tour = id => TOURS.find(x => x.id === id);
 
@@ -1447,7 +1488,7 @@ function createCore(DATA) {
   // With `widest`, the radius grows up to that when the places inside it do not fill the days, but never across water.
   const DAY_STOPS = 4; // most stops in a day
   // The days a set of stops takes at this pace, none of them free but the days off the traveller asked for.
-  const wholeTrip = (opts, ids, dayStops = DAY_STOPS) => buildItinerary({ ...opts, end: opts.end || opts.origin, selectedIds: ids, days: 0, rest: false, restDays: Math.max(0, opts.restDays || 0), dayStops });
+  const wholeTrip = (opts, ids, dayStops = DAY_STOPS, days = 0) => buildItinerary({ ...opts, end: opts.end || opts.origin, selectedIds: ids, days, rest: !!days, restDays: Math.max(0, opts.restDays || 0), dayStops });
   // Days over nine hours come in only where the trip cannot do without them.
   function planTrip(opts) {
     if (opts.way && !opts.avoid) opts = { ...opts, avoid: planTrip({ ...opts, way: 0 }).stops };
@@ -1530,11 +1571,13 @@ function createCore(DATA) {
     const given = [origin, ...fixed, end], countries = new Set(given.map(id => countryOf(POIS[id])));
     const inReach = end === origin ? p => straightMiles(POIS[origin], p) <= opts.radius
       : p => given.slice(1).some((b, i) => nearLine(POIS[given[i]], POIS[b], p, opts.radius));
+    // Haines and Skagway are in Alaska, but the road there runs through Canada (`through`).
+    const through = p => p.through || '', home = through(POIS[origin]), abroad = p => through(p) !== home && !countries.has(p.through || home);
     // An island that takes the whole day by boat, on the boat's own timetable, is only visited when asked for.
     const near = opts.only ? opts.only.filter(id => !given.includes(id)).map(id => POIS[id]) : Object.values(POIS).filter(p => !given.includes(p.id) && chosenFor(p) && inReach(p) && !outOfReach(p.id) &&
       (p.type === 'city' ? opts.mixPct > 0 : opts.mixPct < 100) &&
       // North American borders need papers and often other insurance, so crossing one is the traveller's call
-      (continentOf(p) !== 'NA' || countries.has(countryOf(p))) && (!advisedAgainst(p) || countries.has(countryOf(p))));
+      (continentOf(p) !== 'NA' || countries.has(countryOf(p)) && !abroad(p)) && (!advisedAgainst(p) || countries.has(countryOf(p))));
     const byRoad = near.filter(p => !seaLegType(origin, p.id) || !seaLegType(end, p.id)), wanted = onWay(opts);
     // The small places added to fill the map come second: they join once no better-known one fits any more.
     const all = opts.only ? near : (opts.roadOnly || byRoad.length >= 4 ? byRoad : near).filter(wanted);
@@ -1579,7 +1622,7 @@ function createCore(DATA) {
       return hours;
     };
     for (pool of rounds) while (pool.length) {
-      const route = optimizeRoute(stops, origin, end), legs = route.slice(1).map((b, i) => hop(route[i], b));
+      const route = stopOrder(stops, origin, end, opts.tour), legs = route.slice(1).map((b, i) => hop(route[i], b));
       // The extra hours of fitting p into the leg where it costs least. A long trip has a hundred legs and most lie far
       // from p: a leg that even at the least cannot beat the best one found is not worked out on the road map.
       const detour = p => {
@@ -1595,13 +1638,22 @@ function createCore(DATA) {
         return best;
       };
       const ranked = pool.map(p => ({ p, v: worth(p) / (1 + detour(p)) })).sort((a, b) => b.v - a.v).map(x => x.p);
-      const at = ranked.findIndex(p => fits(build([...stops, p.id])));
+      // Half a year has room for a hundred stops and more: there the best few join at once, an eighth of what the trip has,
+      // and once none of the next dozen fits the rest of the days is for staying longer.
+      let few = days > MONTHS_LONG ? Math.min(ranked.length, stops.length >> 3) : 0;
+      while (few > 1 && !fits(build([...stops, ...ranked.slice(0, few).map(p => p.id)]))) few >>= 1;
+      if (few > 1) {
+        stops.push(...ranked.slice(0, few).map(p => p.id));
+        pool = ranked.slice(few);
+        continue;
+      }
+      const at = (days > MONTHS_LONG ? ranked.slice(0, 12) : ranked).findIndex(p => fits(build([...stops, p.id])));
       if (at < 0) break;
       stops.push(ranked[at].id);
       pool = ranked.slice(at + 1); // what does not fit now never will
     }
     // Of the two ways round a loop, take the one that meets fewer closed gates and rush hours.
-    const plan = build(stops, { days, rest: true, restDays: opts.restDays }), back = !opts.voyage && end === origin && stops.length > 1 && buildItinerary({ ...opts, days, dayStops: DAY_STOPS, route: [...plan.route].reverse() });
+    const plan = build(stops, { days, rest: true, restDays: opts.restDays }), back = !opts.voyage && !tour(opts.tour)?.inOrder && end === origin && stops.length > 1 && buildItinerary({ ...opts, days, dayStops: DAY_STOPS, route: [...plan.route].reverse() });
     const reverse = !!back && back.days.length <= days && offIn(back) >= Math.min(off, offIn(plan)) && clock(back, opts).score < clock(plan, opts).score;
     return { stops, minDays, reverse, radius, ...(reverse ? back : plan) };
   }
@@ -1880,7 +1932,7 @@ function createCore(DATA) {
 
   return {
     REGION_PRESETS, continentOf, countryOf, countryAt, landsBetween, isInMainlandChina, wgs84ToGcj02, straightMiles, seaLegType,
-    legInfo, crossingPaths, drivePaths, shipsOn, byFerry, deckHours, partyFare, keepCar: on => { onDeck = !!on; }, crowMph, corridor, roadBetween, roadPath, slicePath, seaPaths, cruisePaths, optimizeRoute, buildItinerary: inSeason(buildItinerary), planTrip: inSeason(planTrip), waysFor, otherWays, heading, bearing, wholeTrip: inSeason(wholeTrip), TOURS, tour, clock, retime: inSeason(retime), season, WINTER, reverseHwy, visitHours, sunTime, zoneOffset, planStay, roadSpan, decodeLine, sharesRoad, followsRoad, poisInStates,
+    legInfo, crossingPaths, drivePaths, shipsOn, byFerry, deckHours, partyFare, keepCar: on => { onDeck = !!on; }, crowMph, corridor, roadBetween, roadPath, slicePath, seaPaths, cruisePaths, optimizeRoute, stopOrder, buildItinerary: inSeason(buildItinerary), planTrip: inSeason(planTrip), waysFor, otherWays, heading, bearing, wholeTrip: inSeason(wholeTrip), TOURS, tour, clock, retime: inSeason(retime), season, WINTER, reverseHwy, visitHours, sunTime, zoneOffset, planStay, roadSpan, decodeLine, sharesRoad, followsRoad, poisInStates,
     presetStops, nearbyIds, autoSelect, scoreTier, currencyOf, findPrices, tripCosts, nightsOf, nightPrice, priceOn, cheapestPasses, milesByLand, airportsOf, hopBetween
   };
 }

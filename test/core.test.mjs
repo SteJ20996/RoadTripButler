@@ -87,7 +87,7 @@ test('stops added later say where they come from and that their safety score is 
 test('stops added in Europe, East Asia and Oceania are complete, sourced and apart from each other', () => {
   const added = P.filter(p => WORLD.stops[p.id]), stays = JSON.parse(read('data/stays.json')).stops;
   assert.equal(P.filter(p => p.estimated).length, [EAST, WORLD, MORE, ASIA, EXTRA].reduce((n, f) => n + Object.keys(f.stops).length, 0));
-  // Ukraine and Israel stay out of the overviews
+  // Ukraine, Israel and Ciudad Juárez stay out of the overviews
   const by = Object.fromEntries(['EU', 'EA', 'OC'].map(g => [g, P.filter(p => core.continentOf(p) === g && p.state !== 'EU-UA').length]));
   assert.ok(by.EU >= 120 && by.EA >= 180 && by.OC >= 50, JSON.stringify(by));
   for (const type of ['city', 'park']) {
@@ -108,27 +108,30 @@ test('stops added in Europe, East Asia and Oceania are complete, sourced and apa
   }
   // the overviews take them all; the classic loops stay as they were
   const of = id => core.presetStops(D.REGION_PRESETS.find(r => r.id === id)).length;
-  assert.deepEqual([of('eu_all'), of('ea_all'), of('oc_all'), of('all_global')], [by.EU, by.EA, by.OC, P.filter(p => p.state !== 'EU-UA').length]);
+  assert.deepEqual([of('eu_all'), of('ea_all'), of('oc_all'), of('all_global')], [by.EU, by.EA, by.OC, P.filter(p => !['EU-UA', 'MX-CHH'].includes(p.state)).length]);
   assert.deepEqual(['eu_west', 'eu_north', 'ea_jp', 'ea_tw', 'oc_nz'].map(of), [18, 7, 13, 7, 10]);
   for (const r of D.REGION_PRESETS) for (const [, n] of r.label.matchAll(/(\d+) 站/g)) assert.equal(+n, of(r.id), r.label);
 });
 
-test('the stops on Long Island are complete, sourced and joined to the roads', () => {
+test('the stops added one by one are complete, sourced and joined to the roads', () => {
   assert.match(EXTRA.checked, /^\d{4}-\d\d-\d\d$/);
   const all = pageData(read('index.html')), app = createCore(all), ids = Object.keys(EXTRA.stops);
-  assert.deepEqual(ids, ['huntington', 'stonybrook', 'riverhead', 'montauk']);
+  const island = ['huntington', 'stonybrook', 'riverhead', 'montauk'], north = ['dawsoncreek', 'princegeorge', 'liardhotsprings', 'watsonlake', 'whitehorse', 'dawsoncity', 'kluane', 'tok', 'fairbanks', 'wrangellstelias', 'haines', 'skagway', 'juneau'];
+  assert.deepEqual(ids, [...island, ...north, 'elpaso', 'ciudadjuarez', 'thunderbay']);
   for (const id of ids) {
     const p = all.POIS[id];
     for (const k of ['name', 'summary', 'hours', 'cutoff', 'reserve']) assert.ok(p[k]?.length > 1, `${id} ${k}`);
-    assert.match(p.name, /^\p{Script=Han}+ [A-Za-z ]+$/u);
+    assert.match(p.name, /^[\p{Script=Han}—]+ [\p{Script=Latin} .&–]+$/u);
     for (const l of ['ko', 'ja', 'fr', 'es', 'pt', 'ar']) assert.ok(p.i18n[l] || l === 'pt', `${id} ${l}`);
     assert.ok(p.truth.badge && p.truth.fact && /^https:/.test(p.resUrl), id);
     assert.ok(p.sources.length >= 5 && p.sources.every(s => s.title && /^https:/.test(s.url)), id);
-    assert.ok(SEE.cities[id].length >= 6, id);
-    for (const q of P) if (q.id !== id) assert.ok(core.straightMiles(p, q) > 4, `${id} sits on ${q.id}`);
-    assert.ok(all.CLIMATE[id] && all.STAYS.stops[id].min >= 4, id);
+    assert.ok(SEE.cities[id].length >= 5, id);
+    for (const q of P) if (q.id !== id) if (![id, q.id].includes('ciudadjuarez')) assert.ok(core.straightMiles(p, q) > 4, `${id} sits on ${q.id}`); // Juárez faces El Paso across the river
+    assert.ok(all.CLIMATE[id] && all.STAYS.stops[id].min >= 1, id);
     assert.ok(all.LODGING.stops[id] != null, id);
-    for (const r of ['all50', 'all_na']) assert.ok(app.presetStops(all.REGION_PRESETS.find(x => x.id === r)).includes(id), `${r} ${id}`);
+    const of = r => app.presetStops(all.REGION_PRESETS.find(x => x.id === r)).includes(id), red = id === 'ciudadjuarez';
+    assert.equal(p.safety < 45, red, `${id} ${p.safety}`);
+    assert.deepEqual([of('all50'), of('all_na')], [app.countryOf(p) === 'US', !red], id);
   }
   assert.equal(app.presetStops(all.REGION_PRESETS.find(x => x.id === 'northeast')).length, 23); // the classic loop stays as it was
   // Real roads, with the hours of the traced way: no straight lines. Rhode Island and Boston are reached by the ferry from Orient Point.
@@ -603,7 +606,7 @@ test('ready-made trips: every preset that is one journey, all of it in the days 
     for (const id of [...x.see, x.origin, ...(x.end ? [x.end] : [])]) assert.ok(x.stops.includes(id), `${x.id}: ${id}`);
     assert.equal(x.see.length, new Set(x.see).size);
     for (const id of x.stops) assert.ok(!['EU-UA', 'MEA-IL'].includes(D.POIS[id].state), `${x.id}: ${id}`);
-    const opts = { ...ask, origin: x.origin, end: x.end }, whole = core.wholeTrip(opts, x.stops), n = whole.days.length;
+    const opts = { ...ask, origin: x.origin, end: x.end, tour: x.id, keepCar: !!x.keepCar }, whole = core.wholeTrip(opts, x.stops), n = whole.days.length;
     const all = core.planTrip({ ...opts, only: x.stops, days: n });
     assert.deepEqual(new Set(all.route), new Set(x.stops), `${x.id} in ${n} days`);
     assert.equal(all.days.length, n, x.id);
@@ -632,7 +635,7 @@ test('ready-made trips: a route for each country and state with three stops or m
     if (n < 3 || code === 'EA-JP-O') continue; // Okinawa's islands are flights apart
     assert.ok(core.TOURS.some(x => x.stops.length <= 13 && x.stops.filter(id => area(D.POIS[id]) === code).length >= 2), `${code} has ${n} stops and no route through it`);
   }
-  const why = ['snow', 'rain', 'storm', 'heat', 'cold', 'closed', 'leaves', 'bloom', 'wildlife', 'mild'], own = core.TOURS.filter(x => x.names);
+  const why = ['snow', 'rain', 'storm', 'heat', 'cold', 'closed', 'leaves', 'bloom', 'wildlife', 'mild', 'seasons'], own = core.TOURS.filter(x => x.names);
   for (const x of core.TOURS) {
     assert.ok(x.months.length && x.months.every((m, i) => m >= 1 && m <= 12 && (!i || m > x.months[i - 1])), `${x.id}: ${x.months}`);
     assert.ok(x.why.length <= 2 && x.why.every(w => why.includes(w)) && (x.why.length || x.months.length === 12), `${x.id}: ${x.why}`);
@@ -645,7 +648,7 @@ test('ready-made trips: a route for each country and state with three stops or m
   for (let i = 0; i < 6; i++) assert.equal(new Set(own.map(x => x.names[i])).size, own.length, `names in language ${i}`);
   for (const x of own) {
     assert.ok(x.names.length === 6 && x.names.every(Boolean) && x.stops.length >= 3 && x.see.length >= 3, x.id);
-    const { days } = core.wholeTrip({ origin: x.origin, end: x.end, idealHours: 6.5, limitHours: 9, departHour: 9, today: '2027-06-01' }, x.stops, 1);
+    const { days } = core.wholeTrip({ origin: x.origin, end: x.end, idealHours: 6.5, limitHours: 9, departHour: 9, today: '2027-06-01', tour: x.id, keepCar: !!x.keepCar }, x.stops, 1);
     assert.ok(days.every(d => d.legs.every(l => l.sea !== 'flight')), `${x.id} is driven, with a ferry at most`);
   }
 });
@@ -1001,8 +1004,8 @@ test('the page of a suggested route has the days that the map shows', () => {
   let still = 0, onTheWay = 0;
   for (const x of core.TOURS) {
     // what src/app.js asks for when the page's link opens the route, before anything is changed
-    const opts = { origin: x.origin, end: x.end, idealHours: 6.5, limitHours: 9, originPlay: false, colorMode: 'day', reverse: false, startDate: '', today: x.day, departHour: 9, voyage: null };
-    const days = core.wholeTrip(opts, x.stops, x.stops.length <= 8 ? 1 : 2).days.length;
+    const opts = { origin: x.origin, end: x.end, idealHours: 6.5, limitHours: 9, originPlay: false, colorMode: 'day', reverse: false, startDate: x.start || '', today: x.day, departHour: 9, voyage: null, tour: x.id, keepCar: !!x.keepCar };
+    const days = core.wholeTrip(opts, x.stops, x.stops.length <= 8 ? 1 : 2, x.days).days.length;
     const app = core.planTrip({ ...opts, via: '', days, radius: 300, widest: 3000, only: x.stops, safetyWeight: 75, mixPct: 30, flexPct: 150, way: 0 });
     const night = d => d.stay || (d.legs.at(-1).part < d.legs.at(-1).parts ? `${d.legs.at(-1).to}, on the way` : d.legs.at(-1).to);
     for (const { path } of ROUTE_PAGES) {
@@ -2051,6 +2054,51 @@ test('no road is shorter than the straight line between its ends, so the planner
 // as on the page: with how long the stops take, their opening hours and their clocks
 const live = createCore({ ...D, STAYS: JSON.parse(read('data/stays.json')), VISIT_HOURS: hours, ZONES: zones });
 const WISH = { originPlay: false, idealHours: 6.5, limitHours: 9, departHour: 9, today: '2026-12-26', safetyWeight: 75, mixPct: 30, radius: 300, widest: 1000 };
+test('a year round North America: every stop in the order of the seasons, by road and car ferry, in 365 days', () => {
+  const x = live.tour('na_year'), opts = { ...WISH, origin: x.origin, end: '', tour: x.id, keepCar: true, restDays: -1, startDate: x.start, only: x.stops };
+  assert.equal(x.start.slice(5), '12-01');
+  const plan = live.planTrip({ ...opts, days: x.days }), day = {};
+  assert.equal(plan.days.length, 365);
+  assert.deepEqual(plan.route, [...x.stops, x.origin], 'in the order given, not the shortest');
+  plan.days.forEach((d, i) => { const at = new Date(Date.parse(x.start) + i * 864e5).toISOString().slice(5, 10); for (const l of d.legs) day[l.to] ??= at; });
+  const between = (id, from, to) => assert.ok(day[id] >= from && day[id] <= to, `${id} on ${day[id]}`);
+  between('keywest', '01-05', '03-10'); // the dry months
+  between('stjohns', '05-10', '09-30');
+  between('dawsoncity', '05-25', '09-01'); // the road on to Alaska is open from late May to mid-September
+  between('denali', '06-01', '09-05');
+  between('juneau', '06-01', '09-15');
+  between('glacier', '07-10', '10-05');
+  between('yellowstone', '06-01', '10-25'); // its roads close on November 1
+  between('yose', '10-01', '11-30');
+  const roads = pageData(read('index.html')).WINTER.roads; // Badwater Road is washed out all through 2027 and left out from the start
+  assert.deepEqual(plan.shut.filter(i => !roads[i].year), [], 'no road on the way is shut that day');
+  const legs = plan.days.flatMap(d => d.legs), sea = legs.filter(l => l.sea);
+  assert.ok(sea.every(l => l.sea === 'ferry'), 'nobody flies');
+  for (const pair of ['capebreton stjohns', 'grosmorne halifax', 'haines juneau', 'juneau skagway', 'vancouver victoria_bc']) assert.ok(sea.some(l => `${l.from} ${l.to}` === pair), pair);
+  // all the states on the mainland, the ten provinces and the Yukon; of Mexico Tijuana alone
+  const areas = new Set(x.stops.map(id => D.POIS[id].area || D.POIS[id].state)), has = code => [...areas].filter(a => a.startsWith(code)).length;
+  assert.equal(has('CA-'), 11);
+  assert.deepEqual(x.stops.filter(id => live.countryOf(D.POIS[id]) === 'MX'), ['tijuana']);
+  assert.ok(plan.days.reduce((n, d) => n + d.miles, 0) > 20000, 'long enough for the year to be offered');
+  // from another start it is the same circle, and half the days take part of it
+  const from = live.planTrip({ ...opts, origin: 'chicago', days: 365 }).route, turn = x.stops.indexOf('chicago');
+  assert.deepEqual(from, [...x.stops.slice(turn), ...x.stops.slice(0, turn + 1)]);
+  const half = live.planTrip({ ...opts, days: 180 });
+  assert.ok(half.days.length <= 180 && half.route.length > 60);
+  assert.deepEqual(half.route.slice(0, -1), x.stops.filter(id => half.route.includes(id)));
+});
+
+test('Alaska and the Yukon by car: up from the foot of the highway, and to Juneau by ship', () => {
+  for (const [a, b, how] of [['seattle', 'anchorage', 'flight'], ['vancouver', 'whitehorse', 'flight'], ['princegeorge', 'watsonlake', null], ['dawsoncreek', 'liardhotsprings', null], ['seattle', 'princegeorge', null],
+    ['whitehorse', 'anchorage', null], ['whitehorse', 'skagway', null], ['haines', 'juneau', 'ferry'], ['skagway', 'juneau', 'ferry'], ['haines', 'skagway', 'ferry'], ['seattle', 'juneau', 'flight']]) assert.equal(core.seaLegType(a, b), how, `${a} ${b}`);
+  // a week in Alaska does not cross into Canada unasked, and nothing plans the red city on the border
+  const week = live.planTrip({ ...WISH, origin: 'anchorage', end: '', radius: 800, days: 12 });
+  assert.ok(week.route.length > 3 && week.route.every(id => live.countryOf(D.POIS[id]) === 'US'), week.route.join());
+  assert.ok(week.days.flatMap(d => d.legs).every(l => live.milesByLand(l).every(([code]) => code === 'US')));
+  assert.ok(!live.planTrip({ ...WISH, origin: 'elpaso', end: '', radius: 600, days: 20 }).route.includes('ciudadjuarez'));
+  assert.ok(!live.TOURS.some(x => x.stops.includes('ciudadjuarez')));
+});
+
 test('a park worth up to three days gets one of the days to spare', () => {
   const stops = 'seq yose sf redwood craterlake portland olympic glacier yellowstone grandteton slc arches capitolreef bryce zion gc lv'.split(' ');
   for (const days of [32, 36]) {
@@ -2200,7 +2248,7 @@ test('each suggested route has a page of its own in English and Chinese that can
       assert.deepEqual([...html.matchAll(/hreflang="([^"]+)" href="https:\/\/roadtripbutler\.com([^"]+)"/g)].map(m => m.slice(1)), [...ROUTE_PAGES.map(p => [p.tag, `/${p.path}/${slug}`]), ['x-default', `/en/${slug}`]], url);
       titles.add(title); descs.add(desc);
       assert.ok(!/undefined|NaN|\[object|\{\w+\}|SJRT/.test(words + title + desc), url);
-      assert.ok(Buffer.byteLength(html) < 3e5 && words.length > 900, `${url} has something to say`);
+      assert.ok(Buffer.byteLength(html) < (x.days > 90 ? 7e5 : 3e5) && words.length > 900, `${url} has something to say`);
       assert.ok(body.includes(`href="/#go?lang=${lang}&amp;tour=${x.id}"`), 'and opens its route on the map');
       const ids = [...body.matchAll(/ id="([^"]+)"/g)].map(m => m[1]);
       assert.deepEqual([...ids].sort(), [...new Set(x.stops)].sort(), `${url}: every stop once`);

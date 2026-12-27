@@ -4432,6 +4432,1180 @@
      "url": "https://dot.ny.gov/divisions/operations/traffic/tsmo/parkways"
     }
    ]
+  },
+  "dawsoncreek": {
+   "checked": "2026-12-27",
+   "camps": [
+    {
+     "name": "Mile 0 Campground",
+     "lat": 55.76808,
+     "lon": -120.25888,
+     "rv": true,
+     "hookups": true,
+     "dump": true,
+     "showers": true,
+     "season": "5 月至 10 月",
+     "reserve": "電話 250-782-2590。80 個全接頭直通車位；費用未公布。",
+     "bookUrl": "https://www.tourismdawsoncreek.com/stay/campgrounds-and-rv-parks/",
+     "url": "https://www.tourismdawsoncreek.com/stay/campgrounds-and-rv-parks/"
+    },
+    {
+     "name": "Northern Lights RV Park & Cabins",
+     "lat": 55.7663,
+     "lon": -120.29141,
+     "rv": true,
+     "hookups": true,
+     "dump": true,
+     "showers": true,
+     "season": "全年",
+     "reserve": "向露營場訂。92 個全接頭直通車位，冬天也開；費用未公布。",
+     "bookUrl": "https://www.tourismdawsoncreek.com/stay/campgrounds-and-rv-parks/",
+     "url": "https://www.tourismdawsoncreek.com/stay/campgrounds-and-rv-parks/"
+    },
+    {
+     "name": "Kiskatinaw Park",
+     "lat": 55.96,
+     "lon": -120.5637,
+     "rv": true,
+     "season": "2027 年 5 月 19 日至 9 月 15 日",
+     "reserve": "28 個營位全部先到先住。2026 年每晚 20 加元，非卑詩省居民每次住宿另加 20 加元。只有旱廁和手壓水泵。",
+     "bookUrl": "https://bcparks.ca/kiskatinaw-park/",
+     "url": "https://bcparks.ca/kiskatinaw-park/"
+    }
+   ],
+   "rules": [
+    {
+     "name": "冬季胎",
+     "note": "10 月 1 日至 4 月 30 日，97 號公路（喬治王子城—道森克里克—育空）和基特旺加以北的 37 號公路都要用冬季胎（M+S 或雪花標誌）或帶鏈條，露營車也一樣。",
+     "url": "https://www2.gov.bc.ca/gov/content/transportation/driving-and-cycling/traveller-information/seasonal/winter-driving/winter-tire-and-chain-up-routes"
+    },
+    {
+     "name": "休息區不能過夜",
+     "note": "卑詩省的省級公路休息區禁止過夜露營，累了要開到露營場。",
+     "url": "https://www2.gov.bc.ca/gov/content/transportation/driving-and-cycling/traveller-information/provincial-rest-areas"
+    },
+    {
+     "name": "免費倒汙水站",
+     "note": "市府在 212 115 Ave 有全年開放的免費倒汙水站，5 月至 10 月也能加清水。",
+     "url": "https://www.tourismdawsoncreek.com/stay/campgrounds-and-rv-parks/rv-services-and-supplies/"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Mile 0 Campground",
+     "url": "https://www.tourismdawsoncreek.com/stay/campgrounds-and-rv-parks/"
+    },
+    {
+     "title": "Kiskatinaw Park (BC Parks)",
+     "url": "https://bcparks.ca/kiskatinaw-park/"
+    },
+    {
+     "title": "Winter tire and chain-up routes (Province of British Columbia)",
+     "url": "https://www2.gov.bc.ca/gov/content/transportation/driving-and-cycling/traveller-information/seasonal/winter-driving/winter-tire-and-chain-up-routes"
+    },
+    {
+     "title": "www2.gov.bc.ca",
+     "url": "https://www2.gov.bc.ca/gov/content/transportation/driving-and-cycling/traveller-information/provincial-rest-areas"
+    },
+    {
+     "title": "tourismdawsoncreek.com",
+     "url": "https://www.tourismdawsoncreek.com/stay/campgrounds-and-rv-parks/rv-services-and-supplies/"
+    }
+   ]
+  },
+  "princegeorge": {
+   "checked": "2026-12-27",
+   "camps": [
+    {
+     "name": "Blue Cedars RV Park",
+     "lat": 53.8594,
+     "lon": -122.8212,
+     "rv": true,
+     "hookups": true,
+     "showers": true,
+     "season": "全年",
+     "reserve": "向露營場訂。59 個全接頭、23 個水電車位，有洗衣間；網站沒有列費用。",
+     "bookUrl": "https://bluecedarsrvpark.com/",
+     "url": "https://bluecedarsrvpark.com/"
+    },
+    {
+     "name": "Crooked River Park",
+     "lat": 54.47323,
+     "lon": -122.67132,
+     "rv": true,
+     "dump": true,
+     "showers": true,
+     "season": "2027 年 5 月 12 日至 9 月 13 日",
+     "reserve": "65 個營位，29 個可在抵達前 3 個月內預訂。2026 年每晚 22 加元，非卑詩省居民每次住宿另加 20 加元；倒汙水 5 加元。",
+     "bookUrl": "https://camping.bcparks.ca/",
+     "url": "https://bcparks.ca/crooked-river-park/"
+    },
+    {
+     "name": "Purden Lake Park",
+     "lat": 53.92796,
+     "lon": -121.90831,
+     "rv": true,
+     "dump": true,
+     "season": "2027 年 5 月 3 日至 9 月 23 日",
+     "reserve": "78 個營位，41 個可在抵達前 3 個月內預訂。2026 年每晚 22 加元，非卑詩省居民每次住宿另加 20 加元；倒汙水 5 加元。",
+     "bookUrl": "https://camping.bcparks.ca/",
+     "url": "https://bcparks.ca/purden-lake-park/"
+    }
+   ],
+   "rules": [
+    {
+     "name": "大型車路邊停車",
+     "note": "市府停車條例規定，超過 5,500 公斤或 7.5 公尺的車和拖車，在住宅區等街道一天最多停 3 小時。查到的是 2019 年版本，過夜請去露營場。",
+     "url": "https://courthouselibrary.ca/sites/default/files/inline-files/BL6056_BYLAW-CONSOLIDATED-2019-DECEMBER.PDF"
+    },
+    {
+     "name": "37 號公路過夜",
+     "note": "37 號公路的休息區、路邊停車處和砂石場都不准過夜露營。春末和初秋也可能下雪，路上有熊、馴鹿和駝鹿。",
+     "url": "https://www2.gov.bc.ca/gov/content/transportation/driving-and-cycling/traveller-information/routes-and-driving-conditions/highway-37-stewart-cassiar/driving-tips"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Blue Cedars RV Park",
+     "url": "https://bluecedarsrvpark.com/"
+    },
+    {
+     "title": "Crooked River Park",
+     "url": "https://bcparks.ca/crooked-river-park/"
+    },
+    {
+     "title": "Purden Lake Park",
+     "url": "https://bcparks.ca/purden-lake-park/"
+    },
+    {
+     "title": "courthouselibrary.ca",
+     "url": "https://courthouselibrary.ca/sites/default/files/inline-files/BL6056_BYLAW-CONSOLIDATED-2019-DECEMBER.PDF"
+    },
+    {
+     "title": "www2.gov.bc.ca",
+     "url": "https://www2.gov.bc.ca/gov/content/transportation/driving-and-cycling/traveller-information/routes-and-driving-conditions/highway-37-stewart-cassiar/driving-tips"
+    }
+   ]
+  },
+  "liardhotsprings": {
+   "checked": "2026-12-27",
+   "camps": [
+    {
+     "name": "Liard River Hot Springs Campground",
+     "lat": 59.41988,
+     "lon": -126.08983,
+     "rv": true,
+     "season": "全年；冬季只有旱廁、水龍頭關閉",
+     "reserve": "每晚 26 加元，感恩節後至 4 月 30 日 16 加元，非卑詩省居民每次住宿另加 20 加元（2026 年）。現場只收現金。5 月 1 日至 10 月 11 日有 21 個營位可預訂。",
+     "bookUrl": "https://camping.bcparks.ca/",
+     "url": "https://bcparks.ca/liard-river-hot-springs-park/"
+    },
+    {
+     "name": "Strawberry Flats & MacDonald Campgrounds (Muncho Lake)",
+     "lat": 58.93322,
+     "lon": -125.7684,
+     "rv": true,
+     "season": "2027 年 5 月 1 日至 9 月 15 日",
+     "reserve": "兩處各 15 個營位，各 5 個可預訂。旺季每晚 29、平季 20 加元，非卑詩省居民每次住宿另加 20 加元（2026 年）；現場收現金。飲水自備。",
+     "bookUrl": "https://camping.bcparks.ca/",
+     "url": "https://bcparks.ca/muncho-lake-park/"
+    },
+    {
+     "name": "Northern Rockies Lodge RV Park",
+     "lat": 59.01,
+     "lon": -125.774,
+     "rv": true,
+     "hookups": true,
+     "dump": true,
+     "showers": true,
+     "season": "全年；秋季到春季只供電",
+     "reserve": "向旅館訂。夏季每晚 90–100 加元，40 英尺以上另加 12.50 加元；冬季 60 加元（網站未寫年份）。有洗衣間和加油站。",
+     "bookUrl": "https://www.northernrockieslodge.com/rvpark",
+     "url": "https://www.northernrockieslodge.com/rvpark"
+    }
+   ],
+   "rules": [
+    {
+     "name": "冬季胎",
+     "note": "10 月 1 日至 4 月 30 日，97 號公路往北到育空和基特旺加以北的 37 號公路都要用冬季胎（M+S 或雪花標誌）或帶鏈條，露營車也一樣。",
+     "url": "https://www2.gov.bc.ca/gov/content/transportation/driving-and-cycling/traveller-information/seasonal/winter-driving/winter-tire-and-chain-up-routes"
+    },
+    {
+     "name": "加油站間距",
+     "note": "政府列出的夏季加油點在公路 648、698、708、764、823、908 公里處；冬季少了 823 公里那站，764 到 908 公里之間沒有油。營業時間要先打電話確認。",
+     "url": "https://www.canada.ca/en/public-services-procurement/services/infrastructure-buildings/bridges-docks-dams/alaska-highway/information-motorists-trucking-traffic.html"
+    },
+    {
+     "name": "路上的野牛和石羊",
+     "note": "這群野牛約百頭，有時整群走在公路上，被車撞是主要死因；牠們的眼睛夜裡很少反光。蒙喬湖和石山公園路段常有石羊和馴鹿，要看就整台車停到路外。",
+     "url": "https://wildlifecollisions.ca/bison-roads/wood-bison-vehicle-collisions.htm"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Liard River Hot Springs Park (BC Parks)",
+     "url": "https://bcparks.ca/liard-river-hot-springs-park/"
+    },
+    {
+     "title": "Muncho Lake Park (BC Parks)",
+     "url": "https://bcparks.ca/muncho-lake-park/"
+    },
+    {
+     "title": "Northern Rockies Lodge RV Park",
+     "url": "https://www.northernrockieslodge.com/rvpark"
+    },
+    {
+     "title": "Winter tire and chain-up routes (Province of British Columbia)",
+     "url": "https://www2.gov.bc.ca/gov/content/transportation/driving-and-cycling/traveller-information/seasonal/winter-driving/winter-tire-and-chain-up-routes"
+    },
+    {
+     "title": "Alaska Highway: information for motorists (Government of Canada)",
+     "url": "https://www.canada.ca/en/public-services-procurement/services/infrastructure-buildings/bridges-docks-dams/alaska-highway/information-motorists-trucking-traffic.html"
+    },
+    {
+     "title": "Wood bison and vehicle collisions (Wildlife Collision Prevention Program)",
+     "url": "https://wildlifecollisions.ca/bison-roads/wood-bison-vehicle-collisions.htm"
+    }
+   ]
+  },
+  "watsonlake": {
+   "checked": "2026-12-27",
+   "camps": [
+    {
+     "name": "Baby Nugget RV Park (Nugget City)",
+     "lat": 60.02726,
+     "lon": -129.08052,
+     "rv": true,
+     "hookups": true,
+     "dump": true,
+     "showers": true,
+     "season": "5–10 月，看天氣",
+     "reserve": "電話 867-536-2307，價格沒有公布。直通車位，15／30／50 安培",
+     "bookUrl": "https://www.travelyukon.com/en/see-and-do/experience-providers/baby-nugget-rv-park-nugget-city",
+     "url": "https://www.travelyukon.com/en/see-and-do/experience-providers/baby-nugget-rv-park-nugget-city"
+    },
+    {
+     "name": "Watson Lake Campground",
+     "lat": 60.0813,
+     "lon": -128.82115,
+     "rv": true,
+     "season": "2026 年 5/8–10/1，2027 年未公布",
+     "reserve": "不能預約，到場自行登記。每晚 18 加元（2026 年），附柴火",
+     "bookUrl": "https://www.travelyukon.com/en/see-and-do/experience-providers/watson-lake-campground",
+     "url": "https://www.travelyukon.com/en/see-and-do/experience-providers/watson-lake-campground"
+    }
+   ],
+   "rules": [
+    {
+     "name": "三十七號公路不能路邊過夜",
+     "note": "卑詩省的休息區、路邊停車帶和採石坑都不准過夜露營，要開到營地。",
+     "url": "https://www2.gov.bc.ca/gov/content/transportation/driving-and-cycling/traveller-information/routes-and-driving-conditions/highway-37-stewart-cassiar/available-services"
+    },
+    {
+     "name": "康諾路不適合露營車",
+     "note": "從 4 號公路接南康諾路的捷徑沿途沒有設施，育空旅遊局說不建議露營車走。北康諾路是 CanaDream 等租車公司的禁行路。",
+     "url": "https://www.travelyukon.com/sites/default/files/2024-10/Campbell%20Canol.pdf"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Baby Nugget RV Park at Nugget City | Travel Yukon",
+     "url": "https://www.travelyukon.com/en/see-and-do/experience-providers/baby-nugget-rv-park-nugget-city"
+    },
+    {
+     "title": "Watson Lake Campground",
+     "url": "https://www.travelyukon.com/en/see-and-do/experience-providers/watson-lake-campground"
+    },
+    {
+     "title": "Highway 37 Available Services - Province of British Columbia",
+     "url": "https://www2.gov.bc.ca/gov/content/transportation/driving-and-cycling/traveller-information/routes-and-driving-conditions/highway-37-stewart-cassiar/available-services"
+    },
+    {
+     "title": "travelyukon.com",
+     "url": "https://www.travelyukon.com/sites/default/files/2024-10/Campbell%20Canol.pdf"
+    }
+   ]
+  },
+  "whitehorse": {
+   "checked": "2026-12-27",
+   "camps": [
+    {
+     "name": "Pioneer RV Park",
+     "lat": 60.64938,
+     "lon": -135.01791,
+     "rv": true,
+     "hookups": true,
+     "dump": true,
+     "showers": true,
+     "season": "5/15–9/30，看天氣",
+     "reserve": "電話 (867) 668-5944，18 加元起（未註明年份）。84 個全接管車位，50 個直通，離市中心 7 分鐘",
+     "bookUrl": "https://www.travelyukon.com/en/see-and-do/experience-providers/pioneer-rv-park",
+     "url": "https://www.travelyukon.com/en/see-and-do/experience-providers/pioneer-rv-park"
+    },
+    {
+     "name": "Caribou RV Park",
+     "lat": 60.59742,
+     "lon": -134.85178,
+     "rv": true,
+     "hookups": true,
+     "dump": true,
+     "showers": true,
+     "season": "全年；4 月中到 9 月中有櫃台，冬天自助登記",
+     "reserve": "電話 867-668-2961，28 加元起（未註明年份）。水電接頭，在往卡克羅斯的岔路口",
+     "bookUrl": "https://www.travelyukon.com/en/see-and-do/experience-providers/caribou-rv-park",
+     "url": "https://www.travelyukon.com/en/see-and-do/experience-providers/caribou-rv-park"
+    },
+    {
+     "name": "Wolf Creek Campground",
+     "lat": 60.60719,
+     "lon": -134.94415,
+     "rv": true,
+     "hookups": false,
+     "season": "2026 年 5/8–10/1，2027 年未公布",
+     "reserve": "46 個車位一半可預約，每晚 18 加元（2026 年）。2026 年是 4/8 09:00 開放訂位",
+     "bookUrl": "https://yukon.goingtocamp.com/",
+     "url": "https://www.travelyukon.com/en/see-and-do/experience-providers/wolf-creek-campground"
+    }
+   ],
+   "rules": [
+    {
+     "name": "市區街上不能睡車",
+     "note": "交通條例第 36 條禁止把車停在市區道路上過夜住宿，罰 100 加元。市有公園綠地也不准露營，包含露營車。",
+     "url": "https://www.whitehorse.ca/wp-content/uploads/2022/06/Traffic-Bylaw.pdf"
+    },
+    {
+     "name": "市區營地不收大車",
+     "note": "Robert Service 營地只有帳篷位和 17 個 6 公尺以內的車位，沒有電。2026 年整年關閉，市府說 2027 年重開。",
+     "url": "https://www.whitehorse.ca/living-in-whitehorse/parks-recreation/robert-service-campground/"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Pioneer RV Park",
+     "url": "https://www.travelyukon.com/en/see-and-do/experience-providers/pioneer-rv-park"
+    },
+    {
+     "title": "Caribou RV Park",
+     "url": "https://www.travelyukon.com/en/see-and-do/experience-providers/caribou-rv-park"
+    },
+    {
+     "title": "Wolf Creek Campground",
+     "url": "https://www.travelyukon.com/en/see-and-do/experience-providers/wolf-creek-campground"
+    },
+    {
+     "title": "City of Whitehorse Traffic Bylaw 2013-34 (consolidated to June 24, 2025)",
+     "url": "https://www.whitehorse.ca/wp-content/uploads/2022/06/Traffic-Bylaw.pdf"
+    },
+    {
+     "title": "whitehorse.ca",
+     "url": "https://www.whitehorse.ca/living-in-whitehorse/parks-recreation/robert-service-campground/"
+    }
+   ]
+  },
+  "dawsoncity": {
+   "checked": "2026-12-27",
+   "camps": [
+    {
+     "name": "Bonanza Gold RV Park",
+     "lat": 64.04116,
+     "lon": -139.40385,
+     "rv": true,
+     "hookups": true,
+     "dump": true,
+     "showers": true,
+     "season": "旅館全年營業；車位季節沒有寫明，冬天先打電話",
+     "reserve": "電話 867-993-6789，20 加元起（未註明年份）。有全接管與直通車位，15／30 安培",
+     "bookUrl": "https://www.travelyukon.com/en/see-and-do/experience-providers/bonanza-gold-motel-and-rv-park",
+     "url": "https://www.travelyukon.com/en/see-and-do/experience-providers/bonanza-gold-motel-and-rv-park"
+    },
+    {
+     "name": "Dawson City RV Park and Campground",
+     "lat": 64.04155,
+     "lon": -139.40739,
+     "rv": true,
+     "hookups": true,
+     "dump": true,
+     "showers": true,
+     "season": "夏季，日期未公布",
+     "reserve": "電話 (867) 993-5142，18 加元起（未註明年份）。有加油、丙烷和商店",
+     "bookUrl": "https://www.travelyukon.com/en/see-and-do/experience-providers/dawson-city-rv-park-and-campground",
+     "url": "https://www.travelyukon.com/en/see-and-do/experience-providers/dawson-city-rv-park-and-campground"
+    },
+    {
+     "name": "Yukon River Campground",
+     "lat": 64.07267,
+     "lon": -139.43753,
+     "rv": true,
+     "hookups": false,
+     "season": "2026 年 5/14–10/1，2027 年未公布",
+     "reserve": "不能預約，每晚 18 加元（2026 年）。102 個車位、20 個直通，在渡輪對岸，渡輪停駛就到不了",
+     "bookUrl": "https://www.travelyukon.com/en/see-and-do/experience-providers/yukon-river-campground",
+     "url": "https://www.travelyukon.com/en/see-and-do/experience-providers/yukon-river-campground"
+    },
+    {
+     "name": "Klondike River Campground",
+     "lat": 64.04979,
+     "lon": -139.11329,
+     "rv": true,
+     "hookups": false,
+     "season": "2026 年 5/20–10/1，2027 年未公布",
+     "reserve": "不能預約，每晚 18 加元（2026 年）。35 個車位、只有 2 個直通，鎮外 20 公里",
+     "bookUrl": "https://www.travelyukon.com/en/see-and-do/experience-providers/klondike-river-campground",
+     "url": "https://www.travelyukon.com/en/see-and-do/experience-providers/klondike-river-campground"
+    }
+   ],
+   "rules": [
+    {
+     "name": "鎮上不能路邊過夜",
+     "note": "道森市只准在指定營地露營，街上停車不得超過 24 小時，違規會開單拖吊。",
+     "url": "https://cityofdawson.ca/p/common-concerns"
+    },
+    {
+     "name": "租來的露營車去阿拉斯加",
+     "note": "CanaDream 要先買北方附加費並取得同意，未經同意罰 1,500 加元、保險失效。Taylor 公路往 Eagle 那段一律禁行。",
+     "url": "https://www.canadream.com/faqs/northern-surcharge-us-travel-and-prohibited-travel-routes/"
+    },
+    {
+     "name": "登普斯特公路與墓碑山",
+     "note": "去墓碑山公園走碎石的登普斯特公路，離道森 112 公里。CanaDream 只准 5/16–9/14 開上去。",
+     "url": "https://www.canadream.com/faqs/northern-surcharge-us-travel-and-prohibited-travel-routes/"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Bonanza Gold RV Park",
+     "url": "https://www.travelyukon.com/en/see-and-do/experience-providers/bonanza-gold-motel-and-rv-park"
+    },
+    {
+     "title": "Dawson City RV Park and Campground",
+     "url": "https://www.travelyukon.com/en/see-and-do/experience-providers/dawson-city-rv-park-and-campground"
+    },
+    {
+     "title": "Yukon River Campground",
+     "url": "https://www.travelyukon.com/en/see-and-do/experience-providers/yukon-river-campground"
+    },
+    {
+     "title": "Klondike River Campground",
+     "url": "https://www.travelyukon.com/en/see-and-do/experience-providers/klondike-river-campground"
+    },
+    {
+     "title": "cityofdawson.ca",
+     "url": "https://cityofdawson.ca/p/common-concerns"
+    },
+    {
+     "title": "canadream.com",
+     "url": "https://www.canadream.com/faqs/northern-surcharge-us-travel-and-prohibited-travel-routes/"
+    }
+   ]
+  },
+  "kluane": {
+   "checked": "2026-12-27",
+   "camps": [
+    {
+     "name": "Kathleen Lake Campground (Parks Canada)",
+     "lat": 60.57946,
+     "lon": -137.21583,
+     "rv": true,
+     "hookups": false,
+     "showers": false,
+     "season": "2026 年 5/15–9/20，2027 年 5 月重開，日期未公布",
+     "reserve": "20–39 號可訂，2027 年 1/13 08:00 開放；1–19 號先到先得。每晚 30 加元含柴火（2026 年）。車長限 30 英尺，沒有直通車位",
+     "bookUrl": "https://reservation.pc.gc.ca/",
+     "url": "https://parks.canada.ca/pn-np/yt/kluane/visit/services/kathleen/emplacements-campsites"
+    },
+    {
+     "name": "Pine Lake Campground (Government of Yukon)",
+     "lat": 60.79867,
+     "lon": -137.48887,
+     "rv": true,
+     "hookups": false,
+     "season": "2026 年 5/8–10/1，2027 年未公布",
+     "reserve": "一半車位可訂，2026 年 4/8 09:00 開放；每晚 18 加元（2026 年）。有直通車位",
+     "bookUrl": "https://yukon.goingtocamp.com/",
+     "url": "https://www.travelyukon.com/en/see-and-do/experience-providers/pine-lake-campground"
+    }
+   ],
+   "rules": [
+    {
+     "name": "凱瑟琳湖營地限車長",
+     "note": "露營車最長 30 英尺（約 9 公尺），沒有水電接頭、淋浴，也沒有直通車位；較長的車只有 7 號和 13 號放得下。發電機 23:00–07:00 禁用。",
+     "url": "https://parks.canada.ca/pn-np/yt/kluane/visit/services/kathleen/emplacements-campsites"
+    },
+    {
+     "name": "遇到熊別停車圍觀",
+     "note": "公園局建議看到路邊有熊就別停；真要停，留在車上、關窗，保持 30–100 公尺。食物和垃圾鎖在車裡或防熊箱。",
+     "url": "https://parks.canada.ca/pn-np/yt/kluane/securite-safety/ours-bears"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Kathleen Lake Campground (Parks Canada)",
+     "url": "https://parks.canada.ca/pn-np/yt/kluane/visit/services/kathleen/emplacements-campsites"
+    },
+    {
+     "title": "Pine Lake Campground | Travel Yukon",
+     "url": "https://www.travelyukon.com/en/see-and-do/experience-providers/pine-lake-campground"
+    },
+    {
+     "title": "You are in bear country - Kluane National Park and Reserve (Parks Canada)",
+     "url": "https://parks.canada.ca/pn-np/yt/kluane/securite-safety/ours-bears"
+    }
+   ]
+  },
+  "tok": {
+   "checked": "2026-12-27",
+   "camps": [
+    {
+     "name": "Tok River State Recreation Site",
+     "lat": 63.3255,
+     "lon": -142.8336,
+     "rv": true,
+     "reserve": "不能預約，每晚 20 美元。27 個位，其中 6 個停得下 60 英尺的車。",
+     "url": "https://dnr.alaska.gov/parks/aspunits/northern/tokrvsrs.htm"
+    },
+    {
+     "name": "Moon Lake State Recreation Site",
+     "lat": 63.3748,
+     "lon": -143.5444,
+     "rv": true,
+     "reserve": "不能預約，每晚 20 美元，約 15 個位。",
+     "url": "https://dnr.alaska.gov/parks/aspunits/northern/moonlksrs.htm"
+    },
+    {
+     "name": "Eagle Trail State Recreation Site",
+     "lat": 63.164,
+     "lon": -143.2122,
+     "rv": true,
+     "reserve": "不能預約，每晚 20 美元。35 個位，只有 5 個停得下大型露營車。",
+     "url": "https://dnr.alaska.gov/parks/aspunits/northern/eagletrailsrs.htm"
+    },
+    {
+     "name": "Lakeview Campground (Tetlin Refuge)",
+     "lat": 62.9643,
+     "lon": -141.6403,
+     "rv": true,
+     "season": "約 4 月到 10 月。",
+     "reserve": "不能預約，11 個位，車長不超過 30 英尺，沒有飲水。",
+     "url": "https://www.fws.gov/locations/tetlin-national-wildlife-refuge/camping"
+    }
+   ],
+   "rules": [
+    {
+     "name": "租車走碎石路",
+     "note": "Taylor 公路和 Top of the World 公路能不能走，看租車公司。Alaska Auto Rental 要租指定的碎石路車款，一般車開進去每天罰 300 美元、保險失效。GoNorth 的車全部准走碎石路，也可過邊境。",
+     "url": "https://www.alaskaautorental.com/"
+    },
+    {
+     "name": "路邊過夜",
+     "note": "州公路的休息站和路邊停車區，停車或露營不能超過現場標示的時間。",
+     "url": "https://www.law.cornell.edu/regulations/alaska/17-AAC-05.045"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Tok River State Recreation Site (Alaska State Parks)",
+     "url": "https://dnr.alaska.gov/parks/aspunits/northern/tokrvsrs.htm"
+    },
+    {
+     "title": "Moon Lake State Recreation Site (Alaska State Parks)",
+     "url": "https://dnr.alaska.gov/parks/aspunits/northern/moonlksrs.htm"
+    },
+    {
+     "title": "Eagle Trail State Recreation Site (Alaska State Parks)",
+     "url": "https://dnr.alaska.gov/parks/aspunits/northern/eagletrailsrs.htm"
+    },
+    {
+     "title": "Camping (Tetlin National Wildlife Refuge)",
+     "url": "https://www.fws.gov/locations/tetlin-national-wildlife-refuge/camping"
+    },
+    {
+     "title": "Find a Rental Car (Alaska Auto Rental)",
+     "url": "https://www.alaskaautorental.com/"
+    },
+    {
+     "title": "law.cornell.edu",
+     "url": "https://www.law.cornell.edu/regulations/alaska/17-AAC-05.045"
+    }
+   ]
+  },
+  "fairbanks": {
+   "checked": "2026-12-27",
+   "camps": [
+    {
+     "name": "River’s Edge RV Park",
+     "lat": 64.8392,
+     "lon": -147.833,
+     "rv": true,
+     "hookups": true,
+     "dump": true,
+     "showers": true,
+     "season": "2027 年 5 月 13 日到 9 月 15 日。",
+     "reserve": "官網預約。全套水電每晚約 87 到 92 美元，只有水電約 82 美元（官網未標年份）。",
+     "bookUrl": "https://www.riversedge.net/fairbanks-rv-park",
+     "url": "https://www.riversedge.net/"
+    },
+    {
+     "name": "Tanana Valley Campground & RV Park",
+     "lat": 64.8632,
+     "lon": -147.7573,
+     "rv": true,
+     "hookups": true,
+     "dump": true,
+     "season": "夏季營業，2027 年日期未公布。",
+     "reserve": "2027 年每晚 45 到 75 美元，30 安培 60 美元，不收帳篷。7 月 30 日到 8 月 8 日園遊會較吵。",
+     "url": "https://www.tvsfa.org/p/campground/campground2"
+    },
+    {
+     "name": "Fairbanks / Chena River KOA",
+     "lat": 64.8349,
+     "lon": -147.5102,
+     "rv": true,
+     "hookups": true,
+     "reserve": "官網預約，有全套水電的直進直出位，在往北極鎮的路上。",
+     "bookUrl": "https://koa.com/campgrounds/fairbanks/",
+     "url": "https://koa.com/campgrounds/fairbanks/"
+    },
+    {
+     "name": "Alaskaland RV Parking",
+     "lat": 64.8394,
+     "lon": -147.7746,
+     "rv": true,
+     "hookups": false,
+     "season": "5 月到 9 月。",
+     "reserve": "不能預約，每晚 12 美元，連續最多 5 晚。就是停車場，不能搭帳篷、不能睡在一般車裡。",
+     "url": "https://www.fnsb.gov/684/RV-Parking"
+    }
+   ],
+   "rules": [
+    {
+     "name": "Chena River 州立遊憩區",
+     "note": "市區這個州立營地已改為只限白天使用，7:00–23:00，不能再過夜；舊的營地清單還寫可以露營。",
+     "url": "https://dnr.alaska.gov/parks/aspunits/northern/chenariversrs.htm"
+    },
+    {
+     "name": "租車走碎石路",
+     "note": "Dalton 公路、Steese 公路 82 英里之後等碎石路，Alaska Auto Rental 只准指定的碎石路車款；一般車開進去每天罰 300 美元，保險失效。",
+     "url": "https://www.alaskaautorental.com/"
+    }
+   ],
+   "sources": [
+    {
+     "title": "River’s Edge RV Park",
+     "url": "https://www.riversedge.net/"
+    },
+    {
+     "title": "Tanana Valley Campground & RV Park",
+     "url": "https://www.tvsfa.org/p/campground/campground2"
+    },
+    {
+     "title": "Fairbanks / Chena River KOA",
+     "url": "https://koa.com/campgrounds/fairbanks/"
+    },
+    {
+     "title": "Alaskaland RV Parking",
+     "url": "https://www.fnsb.gov/684/RV-Parking"
+    },
+    {
+     "title": "dnr.alaska.gov",
+     "url": "https://dnr.alaska.gov/parks/aspunits/northern/chenariversrs.htm"
+    },
+    {
+     "title": "Find a Rental Car (Alaska Auto Rental)",
+     "url": "https://www.alaskaautorental.com/"
+    }
+   ]
+  },
+  "wrangellstelias": {
+   "checked": "2026-12-27",
+   "camps": [
+    {
+     "name": "Dry Creek State Recreation Site",
+     "lat": 62.1566,
+     "lon": -145.481,
+     "rv": true,
+     "season": "通常 5 月中到 9 月中。",
+     "reserve": "不能預約，先到先用，每晚 20 美元。各種長度的露營車都停得下。",
+     "url": "https://dnr.alaska.gov/parks/aspunits/matsu/drycreeksrs.htm"
+    },
+    {
+     "name": "Squirrel Creek State Recreation Site",
+     "lat": 61.6635,
+     "lon": -145.169,
+     "rv": true,
+     "reserve": "不能預約，先到先用，每晚 25 美元。",
+     "url": "https://dnr.alaska.gov/parks/aspunits/matsu/squircksrs.htm"
+    },
+    {
+     "name": "Liberty Falls State Recreation Site",
+     "lat": 61.621,
+     "lon": -144.5485,
+     "rv": true,
+     "reserve": "不能預約，10 個位，每晚 25 美元。車重上限 8 噸，大型露營車不要進。",
+     "url": "https://dnr.alaska.gov/parks/aspunits/matsu/libertyflsrs.htm"
+    },
+    {
+     "name": "Kendesnii Campground",
+     "lat": 62.5298,
+     "lon": -143.2588,
+     "rv": true,
+     "hookups": false,
+     "season": "全年開放。",
+     "reserve": "公園唯一的公營營地，免費，不能預約，10 個位，適合中小型露營車。在 Nabesna Road 27.8 英里的碎石路上，沒有水和油。",
+     "url": "https://www.nps.gov/wrst/planyourvisit/camping-along-the-nabesna-road.htm"
+    }
+   ],
+   "rules": [
+    {
+     "name": "兩條碎石路和露營車",
+     "note": "公園處不建議露營車和大型車開 McCarthy Road 和 Nabesna Road。要帶全尺寸備胎和千斤頂。",
+     "url": "https://www.nps.gov/wrst/planyourvisit/driving-park-roads.htm"
+    },
+    {
+     "name": "租車限制",
+     "note": "多數大租車公司禁止開碎石路。Alaska Auto Rental 要租指定的碎石路車款才准走這兩條路，一般車開進去每天罰 300 美元，保險也失效。",
+     "url": "https://www.alaskaautorental.com/"
+    },
+    {
+     "name": "遊客中心不能過夜",
+     "note": "遊客中心停車場 17:00 鎖門，不能過夜。McCarthy Road 59 英里的資訊站也不能過夜。",
+     "url": "https://www.nps.gov/wrst/planyourvisit/wrangell-st-elias-visitor-center.htm"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Dry Creek State Recreation Site",
+     "url": "https://dnr.alaska.gov/parks/aspunits/matsu/drycreeksrs.htm"
+    },
+    {
+     "title": "Squirrel Creek State Recreation Site",
+     "url": "https://dnr.alaska.gov/parks/aspunits/matsu/squircksrs.htm"
+    },
+    {
+     "title": "Liberty Falls State Recreation Site (Alaska State Parks)",
+     "url": "https://dnr.alaska.gov/parks/aspunits/matsu/libertyflsrs.htm"
+    },
+    {
+     "title": "Kendesnii Campground",
+     "url": "https://www.nps.gov/wrst/planyourvisit/camping-along-the-nabesna-road.htm"
+    },
+    {
+     "title": "Driving Park Roads (Wrangell-St. Elias National Park & Preserve)",
+     "url": "https://www.nps.gov/wrst/planyourvisit/driving-park-roads.htm"
+    },
+    {
+     "title": "alaskaautorental.com",
+     "url": "https://www.alaskaautorental.com/"
+    },
+    {
+     "title": "Wrangell-St. Elias Visitor Center (National Park Service)",
+     "url": "https://www.nps.gov/wrst/planyourvisit/wrangell-st-elias-visitor-center.htm"
+    }
+   ]
+  },
+  "haines": {
+   "checked": "2026-12-27",
+   "camps": [
+    {
+     "name": "Haines Hitch-Up RV Park",
+     "lat": 59.2357,
+     "lon": -135.4593,
+     "rv": true,
+     "hookups": true,
+     "season": "夏季營業，2027 年日期未查到。",
+     "reserve": "旅遊局建議夏天先訂，直接向營地問。",
+     "url": "https://www.visithaines.com/places-to-stay/campgrounds-and-rv-parks/"
+    },
+    {
+     "name": "Chilkoot Lake State Recreation Site",
+     "lat": 59.3356,
+     "lon": -135.5664,
+     "rv": true,
+     "season": "2026 年到 8 月 11 日才開放露營，2027 年開放日期未公布。",
+     "reserve": "不能預約，先到先用。32 個位，每晚 20 美元，車長上限 35 英尺。這裡熊多，食物鎖進防熊箱。",
+     "url": "https://dnr.alaska.gov/parks/aspunits/southeast/chilkootlksrs.htm"
+    },
+    {
+     "name": "Chilkat State Park",
+     "lat": 59.1445,
+     "lon": -135.3779,
+     "rv": true,
+     "reserve": "不能預約，先到先用。35 個位，每晚 20 美元，車長上限 35 英尺；進場的碎石路很陡。",
+     "url": "https://dnr.alaska.gov/parks/aspunits/southeast/chilkatsp.htm"
+    }
+   ],
+   "rules": [
+    {
+     "name": "路邊過夜",
+     "note": "州公路的休息站和路邊停車區，停車或露營不能超過現場標示的時間。Portage Cove 營地只給帳篷，車輛不能過夜。",
+     "url": "https://www.law.cornell.edu/regulations/alaska/17-AAC-05.045"
+    },
+    {
+     "name": "露營車上渡輪",
+     "note": "車長超過 25 英尺，極低潮時過車艙門可能擦到車尾；瓦斯要關好。海恩斯碼頭要提早 2 小時報到。",
+     "url": "https://dot.alaska.gov/amhs/policies.shtml"
+    },
+    {
+     "name": "邊境時間差",
+     "note": "加拿大 Pleasant Camp 關口到 2027 年 3 月 14 日為 9:00–1:00（卑詩省時間），和美方同時開關；之後的時間未公布。",
+     "url": "https://www.canada.ca/en/border-services-agency/news/2026/10/the-cbsa-is-adjusting-hours-of-service-at-nine-land-ports-of-entry-in-british-columbia.html"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Campgrounds & RV Parks in Haines, Alaska (Visit Haines)",
+     "url": "https://www.visithaines.com/places-to-stay/campgrounds-and-rv-parks/"
+    },
+    {
+     "title": "Chilkoot Lake State Recreation Site (Alaska State Parks)",
+     "url": "https://dnr.alaska.gov/parks/aspunits/southeast/chilkootlksrs.htm"
+    },
+    {
+     "title": "Chilkat State Park (Alaska State Parks)",
+     "url": "https://dnr.alaska.gov/parks/aspunits/southeast/chilkatsp.htm"
+    },
+    {
+     "title": "law.cornell.edu",
+     "url": "https://www.law.cornell.edu/regulations/alaska/17-AAC-05.045"
+    },
+    {
+     "title": "dot.alaska.gov",
+     "url": "https://dot.alaska.gov/amhs/policies.shtml"
+    },
+    {
+     "title": "canada.ca",
+     "url": "https://www.canada.ca/en/border-services-agency/news/2026/10/the-cbsa-is-adjusting-hours-of-service-at-nine-land-ports-of-entry-in-british-columbia.html"
+    }
+   ]
+  },
+  "skagway": {
+   "checked": "2026-12-27",
+   "camps": [
+    {
+     "name": "Pullen Creek RV Park",
+     "lat": 59.45221,
+     "lon": -135.32122,
+     "rv": true,
+     "hookups": true,
+     "dump": true,
+     "showers": true,
+     "season": "4 月 15 日到 10 月 15 日",
+     "reserve": "官網訂位，2027 年訂位 2027 年 1 月開放。每晚 75 美元（網站現價，未註明年份），30 安培電與水，場內沒有接污水。只收卡。",
+     "bookUrl": "https://app.fireflyreservations.com/reserve/property/SkagwayRVParks",
+     "url": "https://skagwayrvparks.com/pullen-creek-rv-park/"
+    },
+    {
+     "name": "Garden City RV Park",
+     "lat": 59.46149,
+     "lon": -135.30668,
+     "rv": true,
+     "hookups": true,
+     "dump": true,
+     "showers": true,
+     "season": "4 月 15 日到 10 月 15 日",
+     "reserve": "官網訂位。每晚 50 美元（網站現價，未註明年份），只有 30 安培電，水在加水站加。State 街施工，改走 Main 街入口。",
+     "bookUrl": "https://app.fireflyreservations.com/reserve/property/SkagwayRVParks",
+     "url": "https://skagwayrvparks.com/garden-city-rv-park/"
+    },
+    {
+     "name": "Dyea Campground",
+     "lat": 59.50725,
+     "lon": -135.3505,
+     "rv": true,
+     "hookups": false,
+     "season": "沒有積雪時全年開放",
+     "reserve": "不能預約，先到先選，每晚 10 美元。22 個營位，沒有電也沒有飲用水；車輛或拖車不得超過 26 英尺。",
+     "url": "https://www.nps.gov/klgo/planyourvisit/fees.htm"
+    }
+   ],
+   "rules": [
+    {
+     "name": "代亞路車長限制",
+     "note": "超過 26 英尺的車輛或拖車，不能進代亞路到 Nelson Slough 之間的園區道路，也不能進代亞營地。大型露營車停在鎮上，改搭接駁車或騎車去。",
+     "url": "https://www.nps.gov/locations/alaska/upload/2026-KLGO-Superintendent-s-Compendium-508.pdf"
+    },
+    {
+     "name": "南克朗代克公路封路",
+     "note": "2026 年 8 月 11 日多處土石流，封閉第 24 到 106 公里。出發前看 511yukon.ca 與阿拉斯加 511。",
+     "url": "https://www.cbc.ca/news/canada/north/mudslide-south-klondike-closed-aug-11-9.7229001"
+    },
+    {
+     "name": "鐵路碼頭禁止行人",
+     "note": "山壁落石，2022 年夏天起行人不得走上鐵路碼頭，旅客改搭接駁車或小船。不要走去碼頭看船。",
+     "url": "https://alaskapublic.org/news/alaska-desk/2025-08-22/rockslides-have-battered-skagways-biggest-cruise-ship-dock-what-else-is-at-risk"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Pullen Creek RV Park",
+     "url": "https://skagwayrvparks.com/pullen-creek-rv-park/"
+    },
+    {
+     "title": "Garden City RV Park",
+     "url": "https://skagwayrvparks.com/garden-city-rv-park/"
+    },
+    {
+     "title": "Fees & Passes - Klondike Gold Rush National Historical Park (U.S. National Park Service)",
+     "url": "https://www.nps.gov/klgo/planyourvisit/fees.htm"
+    },
+    {
+     "title": "nps.gov",
+     "url": "https://www.nps.gov/locations/alaska/upload/2026-KLGO-Superintendent-s-Compendium-508.pdf"
+    },
+    {
+     "title": "cbc.ca",
+     "url": "https://www.cbc.ca/news/canada/north/mudslide-south-klondike-closed-aug-11-9.7229001"
+    },
+    {
+     "title": "Rockslides have battered Skagway's biggest cruise ship dock. What else is at risk? - Alaska Public Media",
+     "url": "https://alaskapublic.org/news/alaska-desk/2025-08-22/rockslides-have-battered-skagways-biggest-cruise-ship-dock-what-else-is-at-risk"
+    }
+   ]
+  },
+  "juneau": {
+   "checked": "2026-12-27",
+   "camps": [
+    {
+     "name": "Mendenhall Campground",
+     "lat": 58.41389,
+     "lon": -134.56111,
+     "rv": true,
+     "hookups": true,
+     "dump": true,
+     "showers": true,
+     "season": "2026 年是 5 月 15 日到 9 月 15 日；2027 年未確認",
+     "reserve": "Recreation.gov 訂位，最早 6 個月前開放。67 個營位，9 個全接、9 個只有水電。入口大門 22:00–07:00 關閉，晚到進不去。",
+     "bookUrl": "https://www.recreation.gov/camping/campgrounds/234504",
+     "url": "https://www.recreation.gov/camping/campgrounds/234504"
+    },
+    {
+     "name": "Glacier Nalu Campground",
+     "lat": 58.4041,
+     "lon": -134.60588,
+     "rv": true,
+     "hookups": true,
+     "showers": true,
+     "season": "夏季營運；2027 年日期請向營地確認",
+     "reserve": "向營地訂位。離渡輪碼頭 3.7 英里，離市中心 14 英里；晚班船到或早班船走，住這裡最近。",
+     "url": "https://www.traveljuneau.com/listing/glacier-nalu-campground/43338/"
+    }
+   ],
+   "rules": [
+    {
+     "name": "街上停車",
+     "note": "市法規定拖車不得在市區街道停超過 1 小時，任何車輛無人看管超過 48 小時會被處理。過夜請進營地。",
+     "url": "https://juneau.org/police/jpd-psa-individual-view/entry/118763"
+    },
+    {
+     "name": "帶車搭渡輪",
+     "note": "官網寫朱諾到海恩斯 4 小時 30 分，海恩斯到史凱威 1 小時。拖車組按連結後全長計價，訂位時長度報錯可能不能上船；船班也會因天候改期。",
+     "url": "https://dot.alaska.gov/amhs/policies.shtml"
+    },
+    {
+     "name": "八月冰河洪水",
+     "note": "冰壩湖近年 8 月都會潰決，門登霍爾河水位在 2025 年創下 16.65 英尺紀錄，2026 年 8 月 13 日為 14.7 英尺。湖邊營地和河岸步道可能臨時關閉。",
+     "url": "https://alaskapublic.org/news/2026-08-14/a-big-sense-of-relief-juneau-neighborhoods-spared-major-damage-in-glacial-outburst-flood"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Mendenhall Campground",
+     "url": "https://www.recreation.gov/camping/campgrounds/234504"
+    },
+    {
+     "title": "Glacier Nalu Campground",
+     "url": "https://www.traveljuneau.com/listing/glacier-nalu-campground/43338/"
+    },
+    {
+     "title": "juneau.org",
+     "url": "https://juneau.org/police/jpd-psa-individual-view/entry/118763"
+    },
+    {
+     "title": "dot.alaska.gov",
+     "url": "https://dot.alaska.gov/amhs/policies.shtml"
+    },
+    {
+     "title": "'A big sense of relief': Juneau neighborhoods spared major damage in glacial outburst flood - Alaska Public Media",
+     "url": "https://alaskapublic.org/news/2026-08-14/a-big-sense-of-relief-juneau-neighborhoods-spared-major-damage-in-glacial-outburst-flood"
+    }
+   ]
+  },
+  "elpaso": {
+   "checked": "2026-12-27",
+   "camps": [
+    {
+     "name": "Hueco Tanks State Park & Historic Site",
+     "lat": 31.926453,
+     "lon": -106.042437,
+     "rv": true,
+     "hookups": true,
+     "dump": true,
+     "showers": true,
+     "season": "全年",
+     "reserve": "只能打 512-389-8911 訂，最早 3 個月前，最多連住 3 晚。16 個水電營位（50 安培）每晚 16 美元，入園費另計。",
+     "url": "https://tpwd.texas.gov/state-parks/hueco-tanks/fees-facilities/campsites"
+    },
+    {
+     "name": "Franklin Mountains State Park RV sites (Tom Mays Unit)",
+     "lat": 31.908166,
+     "lon": -106.525458,
+     "rv": true,
+     "hookups": false,
+     "reserve": "線上訂位。只有 5 個露營車位，沒水沒電，每晚 10 美元，入園費另計。大門關了就出不去也進不來，先問門禁。",
+     "url": "https://tpwd.texas.gov/state-parks/franklin-mountains/fees-facilities/campsites"
+    },
+    {
+     "name": "Mission RV Park",
+     "lat": 31.70002,
+     "lon": -106.28134,
+     "rv": true,
+     "hookups": true,
+     "showers": true,
+     "season": "全年",
+     "reserve": "打 915-859-1133 或上官網訂位，188 個營位，平均長 60 到 70 英尺，在 I-10 旁。官網沒寫價格。",
+     "bookUrl": "https://missionrvparklp.com/reservations/",
+     "url": "https://missionrvparklp.com/"
+    }
+   ],
+   "rules": [
+    {
+     "name": "開車進墨西哥的保險",
+     "note": "德州保險局說墨西哥不承認美國車險，開車過去要另買墨西哥的責任險。租來的車先問公司准不准過境。",
+     "url": "https://tdi.texas.gov/consumer/auto-insurance-faq.html"
+    },
+    {
+     "name": "過橋費",
+     "note": "往華雷斯方向：行人 0.50 美元或 10 披索，小客車 3.50 美元，露營車每軸 5 美元。回程另付墨西哥那側的過橋費。",
+     "url": "https://www.elpasotexas.gov/international-bridges/toll-rates-by-border-crossing"
+    },
+    {
+     "name": "查米薩爾停車場",
+     "note": "不要把車停在查米薩爾過夜或停著去墨西哥：關門後車子會被拖走，過夜停車禁止。",
+     "url": "https://www.nps.gov/cham/learn/management/compendium.htm"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Hueco Tanks State Park & Historic Site",
+     "url": "https://tpwd.texas.gov/state-parks/hueco-tanks/fees-facilities/campsites"
+    },
+    {
+     "title": "Franklin Mountains State Park Campsites - Texas Parks & Wildlife Department",
+     "url": "https://tpwd.texas.gov/state-parks/franklin-mountains/fees-facilities/campsites"
+    },
+    {
+     "title": "Mission RV Park",
+     "url": "https://missionrvparklp.com/"
+    },
+    {
+     "title": "FAQ: Auto insurance - Texas Department of Insurance",
+     "url": "https://tdi.texas.gov/consumer/auto-insurance-faq.html"
+    },
+    {
+     "title": "International Bridges Toll Rates by Border Crossing - City of El Paso",
+     "url": "https://www.elpasotexas.gov/international-bridges/toll-rates-by-border-crossing"
+    },
+    {
+     "title": "Superintendent's Compendium - Chamizal National Memorial (U.S. National Park Service)",
+     "url": "https://www.nps.gov/cham/learn/management/compendium.htm"
+    }
+   ]
+  },
+  "thunderbay": {
+   "checked": "2026-12-27",
+   "camps": [
+    {
+     "name": "Fort William Historical Park Campground",
+     "lat": 48.34278,
+     "lon": -89.35833,
+     "rv": true,
+     "hookups": true,
+     "dump": true,
+     "showers": true,
+     "season": "2027 年 5 月 21 日至 10 月 11 日",
+     "reserve": "2027 年 1 月 4 日 10:00 開訂。有水電每晚 40 加元、沒有水電 25 加元，另加稅。沒有汙水接頭，入口旁有倒汙水站。",
+     "bookUrl": "https://fwhp.ca/campground/",
+     "url": "https://fwhp.ca/campground/"
+    },
+    {
+     "name": "Kakabeka Falls Provincial Park",
+     "lat": 48.39861,
+     "lon": -89.62667,
+     "rv": true,
+     "hookups": true,
+     "dump": true,
+     "showers": true,
+     "season": "2027 年 5 月 14 日至 10 月 12 日",
+     "reserve": "最早提前 5 個月，07:00（東部時間）開訂。Whispering Hills 區有電。2027 年有電營位每晚含稅 43.79–59.33 加元，依園區等級。",
+     "bookUrl": "https://reservations.ontarioparks.ca/",
+     "url": "https://www.ontarioparks.ca/park/kakabekafalls/camping"
+    },
+    {
+     "name": "Marie Louise Lake Campground (Sleeping Giant)",
+     "lat": 48.36017,
+     "lon": -88.79807,
+     "rv": true,
+     "hookups": true,
+     "showers": true,
+     "season": "2027 年 5 月 21 日至 10 月 19 日",
+     "reserve": "200 個營位，近半數有電，最早提前 5 個月訂。2027 年有電營位每晚含稅 43.79–59.33 加元，依園區等級。",
+     "bookUrl": "https://reservations.ontarioparks.ca/",
+     "url": "https://www.ontarioparks.ca/park/sleepinggiant/camping"
+    },
+    {
+     "name": "Trowbridge Falls Campground",
+     "lat": 48.48917,
+     "lon": -89.18722,
+     "rv": true,
+     "hookups": true,
+     "season": "2026 年 5 月 29 日至 9 月 7 日，2027 年未公布",
+     "reserve": "市立營地，新年後開放預訂。2026 年有接頭 41–72 加元、無接頭 26–37 加元，另加稅和 5 加元訂位費。",
+     "bookUrl": "https://www.thunderbay.ca/campgrounds",
+     "url": "https://www.thunderbay.ca/campgrounds"
+    }
+   ],
+   "rules": [
+    {
+     "name": "市區街道停車",
+     "note": "車長或連同拖車超過 7 公尺，除了上下貨不能停在市區街道；拖車不能單獨停。11 月 15 日至 4 月 30 日，有標示的街道 02:00–07:00 禁停。",
+     "url": "https://www.thunderbay.ca/city-services/parking/parking-regulations/"
+    },
+    {
+     "name": "威廉堡停車場不能過夜",
+     "note": "威廉堡歷史公園的停車場不准露營車過夜，要過夜請訂旁邊的營地。冬季改從 King Road 入口進。",
+     "url": "https://fwhp.ca/plan-your-visit/travel-information/"
+    },
+    {
+     "name": "去奇佩瓦公園的橋太窄",
+     "note": "市府提醒露營車和拖車不要走 James Street 橋，改走 61 號公路接 Chippewa Road；有些導航會帶你走那座橋。",
+     "url": "https://www.thunderbay.ca/campgrounds"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Fort William Historical Park Campground",
+     "url": "https://fwhp.ca/campground/"
+    },
+    {
+     "title": "Kakabeka Falls Provincial Park",
+     "url": "https://www.ontarioparks.ca/park/kakabekafalls/camping"
+    },
+    {
+     "title": "Sleeping Giant camping (Ontario Parks)",
+     "url": "https://www.ontarioparks.ca/park/sleepinggiant/camping"
+    },
+    {
+     "title": "Trowbridge Falls Campground",
+     "url": "https://www.thunderbay.ca/campgrounds"
+    },
+    {
+     "title": "thunderbay.ca",
+     "url": "https://www.thunderbay.ca/city-services/parking/parking-regulations/"
+    },
+    {
+     "title": "fwhp.ca",
+     "url": "https://fwhp.ca/plan-your-visit/travel-information/"
+    }
+   ]
   }
  }
 }

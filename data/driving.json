@@ -732,7 +732,7 @@
    "alcohol": {
     "limit": 0.08,
     "novice": 0,
-    "note": "多數省 0.05 起就吊照或扣車，薩省 0.04，魁省 0.08"
+    "note": "多數省 0.05 起就吊照或扣車，薩省 0.04，魁省和育空 0.08"
    },
    "speed": {
     "unit": "km/h",
@@ -784,11 +784,15 @@
     {
      "title": "407 ETR: Rental cars",
      "url": "https://407etr.com/en/rental-car"
+    },
+    {
+     "title": "Yukon: Impaired driving consequences",
+     "url": "https://yukon.ca/en/driving-and-transportation/driving-offences-and-penalties/find-out-about-driving-impaired"
     }
    ],
    "why": "Criminal limit is 0.08 federally. Provinces add administrative penalties: BC, Alberta, Manitoba, Ontario and others from 0.05 (Ontario: 7-day suspension on first occurrence since 1 Jan 2026), Saskatchewan from 0.04, Quebec only at 0.08 (0.05 is just a proposal). The note must be shown with the number: a visitor loses car and licence from 0.05 in most provinces. New drivers: zero in the provinces checked. Speed limits are provincial, so null. Confederation Bridge: 20 CAD since 1 Aug 2025.",
    "unsure": [
-    "Yukon has no 0.05 rule according to a 2024 CCSA brief; not rechecked for 2026.",
+    "Yukon: the government page, read in search results on 2026-12-27, sets penalties from 0.08 and names no 0.05 rule, but police may suspend for 24 hours on suspicion.",
     "An older report names Nunavut as an exception to the zero limit for new drivers.",
     "A25 and A30 toll amounts for 2026 were found only on third-party pages with conflicting figures, so no amount is given.",
     "407 ETR 5.30 CAD camera charge and the Confederation Bridge toll were seen only in search results."

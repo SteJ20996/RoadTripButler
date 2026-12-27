@@ -120,6 +120,11 @@ honolulu | dod | 202 | Isle of Oahu
 haleakala,maui | dod | 354 | Isle of Maui
 hawaiivolcanoes | dod | 199 | Hilo
 kauai | dod | 350 | Isle of Kauai
+fairbanks | dod | 279;12-3:199 | Fairbanks（4 月中起漲價）
+juneau | dod | 274;11-1:239 | Juneau
+skagway | dod | 199;5-9:275 | Skagway
+tok,haines | dod | 239 | Tok、Haines
+wrangellstelias | dod | 239 | Copper Center、Glennallen、McCarthy 同價
 CN | mof | 330 | 多數省份「其他地區」的標準
 CN-BJ | mof | 500 | 北京
 CN-TJ | mof | 380 | 天津
@@ -213,6 +218,7 @@ JP-03,JP-06,JP-17,JP-18,JP-36 | jp | 10000 | 岩手県、山形県、石川県�
 JP-07,JP-31,JP-35 | jp | 9000 | 福島県、鳥取県、山口県
 @cbre | CAD | 1 | 2025-12-31 | CBRE Hotels National Market Report, December 2025 | https://s3.ca-central-1.amazonaws.com/gananoque.ca/s3fs-public/meetings/supporting-materials/CBRE%20Hotels%20National%20Market%20Report%20-%20December%202025.pdf | 2025 年實際平均房價（CBRE 抽樣的旅館）；未含稅
 @ontario | CAD | 1 | 2025-12-31 | Hotel Statistics, December 2025 (Government of Ontario) | https://data.ontario.ca/dataset/hotel-statistics | 安大略省各旅遊區 2025 年實際平均房價；未含稅
+@yukon | CAD | 1 | 2026-10-31 | Hotel performance, Yukon tourism indicators (Government of Yukon) | https://open-data-static-files.service.yukon.ca/tourism-indicators/hotel-stats.html | 育空政府公布的每月實際平均房價（CBRE 抽樣）；未含稅
 @dbc | CAD | 1 | 2024-12-31 | Regional Profiles 2026 (Destination British Columbia) | https://www.destinationbc.ca/content/uploads/2026/08/DBC-Regional-Profile-KR-2026.pdf | 卑詩省各區 2024 年實際平均房價（CoStar 抽樣）；未含稅
 CA | cbre | 213 | 全國
 CA-AB | cbre | 161 | 省平均，不含山區度假村
@@ -236,6 +242,7 @@ niagara_ca | cbre | 216 | 尼加拉瀑布
 algonquin | ontario | 227 | 馬斯科卡、阿岡昆
 bruce | ontario | 171 | 布魯斯半島、喬治亞灣
 killarney | ontario | 173 | 北安大略
+thunderbay | ontario | 173 | 北安大略
 thousandislands | ontario | 169 | 安大略東南
 CA-QC | cbre | 208 | 蒙特婁與魁北克市以外
 montreal | cbre | 237 | 大蒙特婁
@@ -244,6 +251,7 @@ CA-NB | cbre | 160 | 省平均
 CA-NS | cbre | 167 | 哈利法克斯以外
 halifax | cbre | 222 | 哈利法克斯
 CA-PE | cbre | 218 | 省平均
+CA-YT | yukon | 198;5-9:256 | 全區約 600 間客房，2025 年 11 月到 2026 年 10 月
 CA-NL | cbre | 182 | 省平均
 stjohns | cbre | 185 | 聖約翰斯
 @ine | EUR | 1 | 2025-12-31 | Coyuntura Turística Hotelera, año 2025 (INE) | https://www.ine.es/prensa/anexo_tablas/es/CTH2025.xlsx | 西班牙統計局：2025 年各自治區所有旅館的實際平均房價
