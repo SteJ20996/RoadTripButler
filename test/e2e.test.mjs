@@ -500,6 +500,67 @@ test('browser', opts, async s => {
       assert.equal(await last(), '舊金山');
     }),
 
+    s.test('the days without driving are our advice or a number of one’s own', async t => {
+      const west = ['la', 'seq', 'yose', 'sf', 'redwood', 'craterlake', 'portland', 'olympic', 'glacier', 'yellowstone', 'slc', 'arches', 'zion', 'gc'];
+      const p = await open(t, { state: { origin: 'la', selected: west, group: 'NA', states: [] } });
+      const slide = (id, v) => p.$eval(id, (el, v) => { el.value = v; for (const e of ['input', 'change']) el.dispatchEvent(new Event(e, { bubbles: true })); }, v);
+      const now = async () => [+await p.textContent('#figDays'), await p.locator('#dayList .leg.none').count(), +await p.textContent('#figStops')];
+      // Stops picked by hand all stay, and the trip grows by the days off.
+      await p.click('#tab-prefs');
+      const [days, off, stops] = await now();
+      assert.ok(off >= 2, `${off}`);
+      assert.equal(stops, west.length);
+      assert.ok(await p.locator('#restSlider').isHidden());
+      assert.match(await text(p, '#figDistance'), new RegExp(`休息 ${off} 天`));
+      await p.click('#restWho [data-rest=own]');
+      assert.deepEqual(await now(), [days, off, stops], 'the own number begins with the days off there are');
+      await slide('#restSlider', off + 3);
+      assert.deepEqual(await now(), [days + 3, off + 3, stops]);
+      assert.equal(await text(p, '#restOut'), `${off + 3} 天`);
+      assert.match(await text(p, '#restNote'), /站不會變/);
+      // The plan screen keeps the days and gives up stops instead.
+      await p.click('#tab-trip');
+      await replan(p);
+      await p.click('#planMoreBtn');
+      await slide('#planDaysSlider', 14);
+      await p.click('#planRestWho [data-rest="-1"]');
+      const rests = () => p.$$eval('#planPreview li', l => [l.length, l.filter(x => /不開長途/.test(x.textContent)).length]);
+      const size = async () => +(await text(p, '#planSummary')).match(/(\d+) 站/)[1];
+      assert.deepEqual(await rests(), [14, 2]);
+      assert.equal(await text(p, '#planRestOut'), '2 天');
+      const many = await size();
+      await p.click('#planRestWho [data-rest=own]');
+      await slide('#planRestSlider', 6);
+      assert.deepEqual(await rests(), [14, 6]);
+      assert.ok(await size() < many);
+      assert.match(await text(p, '#planMoreNow'), /休息 6 天/);
+      await slide('#planDaysSlider', 4);
+      assert.equal(await text(p, '#planRestOut'), '3 天', 'a day is left to drive');
+      await slide('#planDaysSlider', 14);
+      assert.deepEqual(await rests(), [14, 6], 'the number asked for comes back with the days');
+      // A ready-made route keeps every stop and gets longer.
+      await p.click('#planTour button');
+      await p.fill('#originSearch', '山西');
+      await p.click('[data-tour=cn_shanxi]');
+      const long = +await p.inputValue('#planDaysSlider'), all = await size();
+      await slide('#planRestSlider', 1);
+      assert.ok(+await p.inputValue('#planDaysSlider') < long);
+      assert.equal(await size(), all);
+      // The wish goes onto the map, through a reload and into a link.
+      await p.click('#planTour button');
+      await p.click('#originBody [data-tour=""]');
+      await slide('#planDaysSlider', 10);
+      await slide('#planRestSlider', 3);
+      await p.click('#planApply');
+      assert.deepEqual((await now()).slice(0, 2), [10, 3]);
+      await p.reload();
+      await p.waitForSelector('#dayList .leg.none', { state: 'attached' });
+      assert.deepEqual((await now()).slice(0, 2), [10, 3]);
+      const link = await open(t, { state: {}, hash: '#trip?o=la&s=la.lv.zion&restDays=2' });
+      assert.equal(await link.locator('#dayList .leg.none').count(), 2);
+      const wrong = await open(t, { state: {}, hash: '#trip?o=la&s=la.lv.zion&restDays=999' });
+      assert.equal(await wrong.locator('#dayList .leg.none').count(), 0);
+    }),
     s.test('a trip is planned from days, a must-visit and a radius', async t => {
       const p = await open(t);
       await replan(p);
@@ -990,8 +1051,8 @@ test('browser', opts, async s => {
       const second = [...new Set(await names())];
       assert.equal(second[1], first.at(-1));
       assert.ok(await p.locator('#dayList .tip.bad').count());
-      // set out at ten, and another order of the stops fits the clock better
-      const late = await open(t, { state: { startDate: '2099-12-07', departHour: 10 } });
+      // set out at ten without a day off, and another order of the stops fits the clock better
+      const late = await open(t, { state: { startDate: '2099-12-07', departHour: 10, restDays: 0 } });
       const problems = async () => +(await text(late, '#tripTools .dir [aria-pressed=true]')).match(/(\d+) 處/)?.[1] || 0;
       const before = await problems();
       await late.click('#tripTools [data-tool=timed]');

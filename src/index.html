@@ -97,6 +97,15 @@
           <p class="hint" data-t="limitHint"></p>
           <p class="hint" data-t="limitRare"></p>
         </fieldset>
+        <fieldset id="restPrefs">
+          <div class="slider"><span id="restLabel" data-t="restDays"></span><output id="restOut"></output></div>
+          <div id="restWho" class="segmented" role="group" aria-labelledby="restLabel">
+            <button type="button" data-rest="-1" data-t="restAuto"></button>
+            <button type="button" data-rest="own" data-t="restOwn"></button>
+          </div>
+          <input type="range" class="rest-slider" id="restSlider" min="0" step="1" aria-labelledby="restLabel" hidden>
+          <p id="restNote" class="hint slider-note"></p>
+        </fieldset>
         <fieldset>
           <legend data-t="autoTitle"></legend>
           <p class="hint" data-t="autoHint"></p>
@@ -258,6 +267,13 @@
       <label class="slider"><span data-t="planIdeal"></span><output id="planIdealOut"></output><input type="range" data-pref="idealHours" min="3" max="10" step="0.5"></label>
       <label class="slider"><span data-t="planLimit"></span><output id="planLimitOut"></output><input type="range" data-pref="limitHours" min="4" max="14" step="0.5"></label>
       <p id="planLimitNote" class="hint slider-note" data-t="limitRare" hidden></p>
+      <div class="slider"><span id="planRestLabel" data-t="restDays"></span><output id="planRestOut"></output></div>
+      <div id="planRestWho" class="segmented" role="group" aria-labelledby="planRestLabel">
+        <button type="button" data-rest="-1" data-t="restAuto"></button>
+        <button type="button" data-rest="own" data-t="restOwn"></button>
+      </div>
+      <input type="range" class="rest-slider" id="planRestSlider" min="0" step="1" aria-labelledby="planRestLabel" hidden>
+      <p id="planRestNote" class="hint slider-note"></p>
       <label class="slider"><span data-t="mix"></span><output id="planMixOut"></output><input type="range" data-pref="mixPct" min="0" max="100" step="10"></label>
       <label class="slider"><span data-t="safetyWeight"></span><output id="planSafetyOut"></output><input type="range" data-pref="safetyWeight" min="0" max="100" step="5"></label>
       <div id="planTravel" class="segmented">

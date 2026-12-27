@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="version" content="6addbc3bc577">
+<meta name="version" content="0c8a1c168c1a">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>RoadTrip Butler: Free Road Trip Planner and Map</title>
 <meta name="description" content="Free road trip planner: choose a start, an end, and the number of days to get each day’s route, driving time, and overnight stop. 168 suggested trips worldwide, RV campgrounds, park entrances, and city safety zones.">
@@ -896,6 +896,11 @@ legend { font-weight: 700; font-size: 16px; padding: 0; margin-bottom: 8px; }
 .slider output { font-weight: 650; font-variant-numeric: tabular-nums; text-align: end; }
 .slider input { grid-column: 1 / -1; width: 100%; height: 30px; margin: 0; accent-color: var(--act); cursor: pointer; }
 .slider-note { margin: 0; font-size: 12.5px; }
+.rest-slider { display: block; width: 100%; height: 30px; margin: 4px 0 0; accent-color: var(--act); cursor: pointer; }
+.rest-slider[hidden] { display: none; }
+.segmented + .rest-slider + .slider-note { margin-top: 6px; }
+#restPrefs .slider { margin: 0 0 8px; align-items: baseline; }
+#restPrefs .slider span { font-weight: 700; font-size: 16px; }
 .slider-note + .field-row { margin-top: 12px; }
 #planDateNote { margin-top: 4px; }
 .axis { display: flex; justify-content: space-between; color: var(--muted); font-size: 13px; }
@@ -1434,6 +1439,7 @@ dl.ride .link { padding: 0; min-height: 0; text-align: start; }
 #planMoreBtn[aria-expanded=true]::after { rotate: 225deg; translate: 0 2px; }
 #planMore { padding: 2px 14px 10px; margin-top: 8px; background: var(--sunk); border-radius: 10px; }
 #planMore .segmented { margin-top: 14px; background: var(--bg); }
+#planMore .slider + .segmented { margin-top: 6px; }
 #planMore .segmented [aria-pressed=true] { background: var(--act); color: var(--act-ink); }
 .stop .wx { font-style: normal; font-size: 13px; color: var(--muted); font-variant-numeric: tabular-nums; white-space: nowrap; }
 .forecast { list-style: none; padding: 0; margin: 6px 0 10px; }
@@ -1638,6 +1644,15 @@ dl.ride .link { padding: 0; min-height: 0; text-align: start; }
           <p class="hint" data-t="limitHint"></p>
           <p class="hint" data-t="limitRare"></p>
         </fieldset>
+        <fieldset id="restPrefs">
+          <div class="slider"><span id="restLabel" data-t="restDays"></span><output id="restOut"></output></div>
+          <div id="restWho" class="segmented" role="group" aria-labelledby="restLabel">
+            <button type="button" data-rest="-1" data-t="restAuto"></button>
+            <button type="button" data-rest="own" data-t="restOwn"></button>
+          </div>
+          <input type="range" class="rest-slider" id="restSlider" min="0" step="1" aria-labelledby="restLabel" hidden>
+          <p id="restNote" class="hint slider-note"></p>
+        </fieldset>
         <fieldset>
           <legend data-t="autoTitle"></legend>
           <p class="hint" data-t="autoHint"></p>
@@ -1799,6 +1814,13 @@ dl.ride .link { padding: 0; min-height: 0; text-align: start; }
       <label class="slider"><span data-t="planIdeal"></span><output id="planIdealOut"></output><input type="range" data-pref="idealHours" min="3" max="10" step="0.5"></label>
       <label class="slider"><span data-t="planLimit"></span><output id="planLimitOut"></output><input type="range" data-pref="limitHours" min="4" max="14" step="0.5"></label>
       <p id="planLimitNote" class="hint slider-note" data-t="limitRare" hidden></p>
+      <div class="slider"><span id="planRestLabel" data-t="restDays"></span><output id="planRestOut"></output></div>
+      <div id="planRestWho" class="segmented" role="group" aria-labelledby="planRestLabel">
+        <button type="button" data-rest="-1" data-t="restAuto"></button>
+        <button type="button" data-rest="own" data-t="restOwn"></button>
+      </div>
+      <input type="range" class="rest-slider" id="planRestSlider" min="0" step="1" aria-labelledby="planRestLabel" hidden>
+      <p id="planRestNote" class="hint slider-note"></p>
       <label class="slider"><span data-t="mix"></span><output id="planMixOut"></output><input type="range" data-pref="mixPct" min="0" max="100" step="10"></label>
       <label class="slider"><span data-t="safetyWeight"></span><output id="planSafetyOut"></output><input type="range" data-pref="safetyWeight" min="0" max="100" step="5"></label>
       <div id="planTravel" class="segmented">
@@ -2715,6 +2737,9 @@ function createCore(DATA) {
   // and the visit opens the next one (`morning`); a visit and a long drive that do not fit together get a day each.
   // days spreads a short trip over that many days; it never squeezes a long one. Days that are still left are spent
   // at the stops with the most to see, unless rest is false. `driving` counts the days before those.
+  // restDays is how many days without driving the traveller wants, the first one at the start (originPlay) not among them:
+  // a number of their own, which the trip grows by where the days do not leave room, or -1 for our advice, which never
+  // takes a day from stops the traveller picked. `free` says the planner picked them.
   // The limit is the most a traveller will put up with, not a day to aim for: EU rules let a lorry driver drive nine hours
   // a day. So where the number of days is given and leaves room, no day goes over nine hours, or over the ideal if that is more.
   const LONG_DAY = 9;
@@ -2754,8 +2779,11 @@ function createCore(DATA) {
     }
     const rules = dayRules(opts, ideal, limit);
     let groups = fillDays(legs, rules);
-    const want = Math.min(Math.max(legs.length, groups.length), (opts.days || 0) - (opts.originPlay ? 1 : 0));
-    if (want && want >= groups.length) groups = spreadDays(legs, want, rules) || groups;
+    const room = (opts.days || 0) - (opts.originPlay ? 1 : 0), drives = groups.length - staysIn(groups), off = restWish(opts, drives, room - drives);
+    for (let want = Math.min(Math.max(legs.length, groups.length), room); want && want >= groups.length; want--) {
+      const spread = spreadDays(legs, want, rules);
+      if (spread && spread.length + Math.max(0, off - staysIn(spread)) <= room) { groups = spread; break; }
+    }
 
     const days = groups.map(({ legs: list, morning = '', stay }) => {
       const sum = (key, keep = () => true) => list.reduce((s, l) => keep(l) ? s + l[key] : s, 0);
@@ -2763,8 +2791,10 @@ function createCore(DATA) {
     });
     const empty = { legs: [], miles: 0, driveHours: 0, seaHours: 0 };
     if (opts.originPlay) days.unshift({ ...empty, stay: opts.origin });
+    const home = opts.originPlay ? '' : opts.origin;
+    breakDrives(days, off - staysIn(groups), home);
     const driving = days.length;
-    if (opts.rest !== false && driving < (opts.days || 0)) restDays(days, opts.days - driving, opts.originPlay ? '' : opts.origin);
+    if (opts.rest !== false && driving < (opts.days || 0)) restDays(days, opts.days - driving, home);
     if (!days.length) days.push({ ...empty });
 
     const palette = opts.colorMode === 'week' ? WEEK_COLORS : DAY_COLORS;
@@ -2800,7 +2830,7 @@ function createCore(DATA) {
       first = from === origin ? [origin] : optimizeRoute(before, origin, from);
       second = optimizeRoute(ids.filter(id => !before.includes(id)), to, end);
     }
-    const base = { ...opts, voyage: null, reverse: false, rest: false, days: 0 }, later = n => iso => iso && new Date(utcDay(iso) + n * DAY_MS).toISOString().slice(0, 10);
+    const base = { ...opts, voyage: null, reverse: false, rest: false, days: 0, restDays: 0 }, later = n => iso => iso && new Date(utcDay(iso) + n * DAY_MS).toISOString().slice(0, 10);
     const short = (route, more) => route.length > 1 ? buildItinerary({ ...base, ...more, route }) : null;
     const drive = p => p ? p.days.reduce((s, d) => s + d.driveHours, 0) : 0;
     // As short as each half goes, to share out the days the trip has to spare by the hours each half drives.
@@ -2812,12 +2842,17 @@ function createCore(DATA) {
       countryOf(POIS[leg.from]) === countryOf(POIS[leg.to]) && go.driveHours <= BOARD_HOURS ? go : null;
     const ahead = board ? first.slice(0, -1) : first;
     let a = short(ahead, {}), b = short(second, after);
-    const head = a ? a.days.length : opts.originPlay ? 1 : 0, spare = Math.max(0, (opts.days || 0) - head - nights - (b ? b.days.length : 1));
-    const toA = a && b ? Math.round(spare * drive(a) / (drive(a) + drive(b) || 1)) : a ? spare : 0;
+    const head = a ? a.days.length : opts.originPlay ? 1 : 0, left = (opts.days || 0) - head - nights - (b ? b.days.length : 1);
+    // The days off are for the drive: at sea nobody is at the wheel.
+    const offA = a ? staysIn(a.days) - (opts.originPlay ? 1 : 0) : 0, offB = b ? staysIn(b.days) : 0;
+    const drives = (a ? a.days.length - staysIn(a.days) : 0) + (b ? b.days.length : 0) - offB;
+    const off = a || b ? Math.max(0, restWish({ ...opts, days: opts.days && Math.max(1, opts.days - nights) }, drives, left + offA + offB) - offA - offB) : 0;
+    const spare = Math.max(0, off, left), toFirst = n => a && b ? Math.round(n * drive(a) / (drive(a) + drive(b) || 1)) : a ? n : 0;
+    const toA = toFirst(spare), restA = Math.min(toA, toFirst(off));
     const make = (route, more) => (timed ? retime : buildItinerary)({ ...base, ...more, route, rest: opts.rest });
-    if (a && (timed || toA)) a = make(ahead, { days: a.days.length + toA });
+    if (a && (timed || toA)) a = make(ahead, { days: a.days.length + toA, restDays: offA + restA });
     const lenA = a ? a.days.length : head, shift = later(lenA + nights);
-    if (b && (timed || spare - toA)) b = make(second, { ...after, days: b.days.length + spare - toA, startDate: shift(opts.startDate), today: shift(opts.today) });
+    if (b && (timed || spare - toA)) b = make(second, { ...after, days: b.days.length + spare - toA, restDays: offB + off - restA, startDate: shift(opts.startDate), today: shift(opts.today) });
     else if (b) b = short(second, { ...after, startDate: shift(opts.startDate), today: shift(opts.today) });
 
     const ship = { port: from, to, nights }, days = a ? [...a.days] : opts.originPlay ? [{ ...BLANK(), stay: origin }] : [];
@@ -2853,13 +2888,53 @@ function createCore(DATA) {
     : POIS[id].type === 'city' ? Math.floor(sightsAt(id) / 5) : 0);
   // The longest its sources say to stay, in hours.
   const longest = id => STAYS[id] ? STAYS[id].max || STAYS[id].min : sightsAt(id) * 8 / 5;
+  const staysIn = days => days.filter(d => d.stay).length;
+  // The stop a day ends at, or none when the night is on the way.
+  const endsAt = d => d.stay || (d.legs.length && d.legs[d.legs.length - 1].part === d.legs[d.legs.length - 1].parts ? d.legs[d.legs.length - 1].to : '');
+  function addStays(days, i, id, n) {
+    const owed = days[i + 1]?.morning === id;
+    if (owed) days[i + 1].morning = ''; // the free day is when it is seen
+    days.splice(i + 1, 0, ...Array.from({ length: n }, () => ({ legs: [], miles: 0, driveHours: 0, seaHours: 0, stay: id, owed })));
+  }
+  // Our advice is a day off after six days of driving at the most, about one a week. That is what EU rules make of a lorry
+  // driver's week, so for a holiday it is the least. Nobody has measured what a traveller needs.
+  const DRIVE_RUN = 6;
+  const restWish = ({ restDays, days, free }, drives, most) => restDays >= 0 ? restDays : restDays !== -1 ? 0
+    : !days ? Math.max(0, Math.ceil(drives / DRIVE_RUN) - 1) : free ? Math.max(0, Math.min(most, Math.floor(days / (DRIVE_RUN + 1)))) : 0;
+  // Puts n days off where they cut the driving into runs as even as can be, though a day or two sooner or later for a
+  // stop that is worth the day.
+  function breakDrives(days, n, home) {
+    if (n <= 0) return;
+    let driven = 0;
+    const cuts = [], nights = [];
+    days.forEach((d, i) => {
+      if (d.stay) cuts.push(driven); else driven++;
+      const id = endsAt(d);
+      if (id && id !== home && days[i + 1]?.stay !== id) nights.push({ i, id, at: driven, left: restRoom(id) - days.filter(x => x.stay === id).length });
+    });
+    if (!nights.length) return;
+    const pull = (driven / (n + 1)) ** 2 / 4;
+    // Driving days in a row between two days off, squared, with the days that were off already in between.
+    const runs = (a, b) => { let sum = 0, from = a; for (const c of cuts) if (c > a && c < b) { sum += (c - from) ** 2; from = c; } return sum + (b - from) ** 2; };
+    const worth = (x, again) => (POIS[x.id].safety < 45 ? -2 : 0) + (again ? (x.left > 1 ? 0 : -1) : x.left > 0 ? 0.5 + Math.min(1, longest(x.id) / 48) / 2 : 0);
+    let best = nights.map(x => ({ cost: runs(0, x.at) - pull * worth(x), picks: [x] }));
+    for (let k = 1; k < n; k++) best = nights.map((x, j) => {
+      let low = null;
+      for (let p = 0; p <= j; p++) {
+        const cost = best[p].cost + runs(nights[p].at, x.at) - pull * worth(x, p === j);
+        if (!low || cost < low.cost) low = { cost, from: p };
+      }
+      return { cost: low.cost, picks: [...best[low.from].picks, x] };
+    });
+    const { picks } = best.reduce((a, b, j) => b.cost + runs(nights[j].at, driven) < a.cost ? { cost: b.cost + runs(nights[j].at, driven), picks: b.picks } : a, { cost: Infinity });
+    for (const x of nights.slice().reverse()) addStays(days, x.i, x.id, picks.filter(y => y === x).length);
+  }
   // Puts up to `spare` days without driving after the days that end at a stop: one for each stop before a second for
   // any, and first where there is most to see. Nobody needs a day off at home.
   function restDays(days, spare, home) {
     const room = new Map(), had = new Map(), extra = new Map(), count = id => (had.get(id) || 0) + (extra.get(id) || 0);
     const share = ([id, left]) => left / (1 + count(id)); // spread over the stops
-    const at = d => d.stay || (d.legs.length && d.legs[d.legs.length - 1].part === d.legs[d.legs.length - 1].parts ? d.legs[d.legs.length - 1].to : '');
-    for (const d of days) if (at(d) && at(d) !== home && !room.has(at(d))) room.set(at(d), restRoom(at(d)));
+    for (const d of days) if (endsAt(d) && endsAt(d) !== home && !room.has(endsAt(d))) room.set(endsAt(d), restRoom(endsAt(d)));
     for (const d of days) if (d.stay) had.set(d.stay, (had.get(d.stay) || 0) + 1);
     for (; spare > 0; spare--) {
       const [id] = [...room].filter(([x, left]) => left > count(x)).sort((a, b) => share(b) - share(a) || longest(b[0]) - longest(a[0]))[0] || [''];
@@ -2867,11 +2942,8 @@ function createCore(DATA) {
       extra.set(id, (extra.get(id) || 0) + 1);
     }
     for (let i = days.length - 1; i >= 0; i--) {
-      const id = at(days[i]), n = extra.get(id);
-      if (!n || days.findIndex(d => at(d) === id) !== i) continue;
-      const owed = days[i + 1]?.morning === id;
-      if (owed) days[i + 1].morning = ''; // the free day is when it is seen
-      days.splice(i + 1, 0, ...Array.from({ length: n }, () => ({ legs: [], miles: 0, driveHours: 0, seaHours: 0, stay: id, owed })));
+      const id = endsAt(days[i]), n = extra.get(id);
+      if (n && days.findIndex(d => endsAt(d) === id) === i) addStays(days, i, id, n);
     }
   }
   // What fits into one day, by the clock at the place. Without a start date the opening hours are today's.
@@ -3268,8 +3340,8 @@ function createCore(DATA) {
   // A loop stays within `radius` miles of the start; a one-way trip within `radius` of the line to its end.
   // With `widest`, the radius grows up to that when the places inside it do not fill the days, but never across water.
   const DAY_STOPS = 4; // most stops in a day
-  // The days a set of stops takes at this pace, none of them free.
-  const wholeTrip = (opts, ids, dayStops = DAY_STOPS) => buildItinerary({ ...opts, end: opts.end || opts.origin, selectedIds: ids, days: 0, rest: false, dayStops });
+  // The days a set of stops takes at this pace, none of them free but the days off the traveller asked for.
+  const wholeTrip = (opts, ids, dayStops = DAY_STOPS) => buildItinerary({ ...opts, end: opts.end || opts.origin, selectedIds: ids, days: 0, rest: false, restDays: Math.max(0, opts.restDays || 0), dayStops });
   // Days over nine hours come in only where the trip cannot do without them.
   function planTrip(opts) {
     if (opts.way && !opts.avoid) opts = { ...opts, avoid: planTrip({ ...opts, way: 0 }).stops };
@@ -3328,12 +3400,16 @@ function createCore(DATA) {
     }
     return best;
   }
-  function planWithin(opts) {
-    const { origin, days, radius } = opts, end = opts.end || origin;
+  function planWithin(ask) {
+    const opts = { ...ask, free: !ask.only }, { origin, days, radius } = opts, end = opts.end || origin;
     const fixed = opts.via && opts.via !== origin && opts.via !== end ? [opts.via] : [];
-    const build = (stops, spread, rest = false) => buildItinerary({ ...opts, end, selectedIds: stops, days: spread, rest, dayStops: DAY_STOPS });
-    const minDays = build(fixed).days.length;
-    if (minDays > days) return { stops: fixed, minDays, radius, ...build(fixed) };
+    const build = (stops, more) => buildItinerary({ ...opts, end, selectedIds: stops, days: undefined, rest: false, restDays: 0, dayStops: DAY_STOPS, ...more });
+    // The days off are kept free before any stop is picked, and not filled with stops.
+    const offIn = plan => staysIn(plan.days) - (opts.originPlay ? 1 : 0), nights = opts.voyage?.nights || 0;
+    const bare = build(fixed), drives = bare.days.length - offIn(bare), off = restWish({ ...opts, days: Math.max(1, days - nights) }, 0, days - drives);
+    const daysOf = plan => plan.days.length + Math.max(0, off - offIn(plan));
+    const minDays = opts.restDays > 0 ? daysOf(bare) : bare.days.length; // our advice makes no trip impossible
+    if (minDays > days) return { stops: fixed, minDays, radius, ...bare };
 
     // Hours between two places, kept for this plan: a long trip asks for the same pairs millions of times.
     const memo = new Map();
@@ -3364,7 +3440,7 @@ function createCore(DATA) {
       const cities = stops.filter(id => POIS[id].type === 'city').length, short = cities < stops.length * opts.mixPct / 100;
       return (1 - weight + weight * Math.max(0.1, (p.safety - 40) / 50) + (CITY_MICRO[p.id] ? 0.15 : 0)) * ((p.type === 'city') === short ? 1.4 : 1) * (opts.avoid?.includes(p.id) ? SEEN_WORTH : 1);
     };
-    const fits = plan => plan.days.length <= days;
+    const fits = plan => daysOf(plan) <= days;
     if (opts.only && fits(build([...stops, ...pool.map(p => p.id)]))) {
       stops.push(...pool.map(p => p.id));
       rounds[0] = pool = [];
@@ -3419,8 +3495,8 @@ function createCore(DATA) {
       pool = ranked.slice(at + 1); // what does not fit now never will
     }
     // Of the two ways round a loop, take the one that meets fewer closed gates and rush hours.
-    const plan = build(stops, days, true), back = !opts.voyage && end === origin && stops.length > 1 && buildItinerary({ ...opts, days, dayStops: DAY_STOPS, route: [...plan.route].reverse() });
-    const reverse = !!back && fits(back) && clock(back, opts).score < clock(plan, opts).score;
+    const plan = build(stops, { days, rest: true, restDays: opts.restDays }), back = !opts.voyage && end === origin && stops.length > 1 && buildItinerary({ ...opts, days, dayStops: DAY_STOPS, route: [...plan.route].reverse() });
+    const reverse = !!back && back.days.length <= days && offIn(back) >= Math.min(off, offIn(plan)) && clock(back, opts).score < clock(plan, opts).score;
     return { stops, minDays, reverse, radius, ...(reverse ? back : plan) };
   }
   // Within `miles` of the straight line from a to b, and not a drive back past either end.
@@ -4092,6 +4168,15 @@ const STRINGS = {
   hoursTitle: ['每日駕駛時數', 'Driving hours a day', '하루 운전 시간', '1 日の運転時間', 'Heures de route par jour', 'Horas de manejo al día', 'Horas ao volante por dia', 'ساعات القيادة في اليوم'],
   idealHours: ['理想', 'Ideal', '권장', '理想', 'Idéal', 'Ideal', 'Ideal', 'المفضّل'],
   limitHours: ['極限', 'Limit', '최대', '上限', 'Maximum', 'Máximo', 'Limite', 'الأقصى'],
+  restDays: ['想休息的天數', 'Days without driving', '운전하지 않는 날', '運転しない日', 'Jours sans conduire', 'Días sin conducir', 'Dias sem dirigir', 'أيام بلا قيادة'],
+  restAuto: ['系統推薦', 'Recommended', '추천', 'おすすめ', 'Conseillé', 'Recomendado', 'Recomendado', 'الموصى به'],
+  restOwn: ['自己選', 'I’ll choose', '직접 선택', '自分で選ぶ', 'Je choisis', 'Yo elijo', 'Eu escolho', 'أختار بنفسي'],
+  restNow: ['休息 {days}', '{days} without driving', '운전 없는 날 {days}', '運転しない日 {days}', '{days} sans conduire', '{days} sin conducir', '{days} sem dirigir', '{days} بلا قيادة'],
+  restAutoNote: ['大約每週休息一天，不開車，留在附近最值得多待的站。', 'About one day a week, spent at a nearby stop worth more time.', '일주일에 하루쯤, 근처에서 오래 머물 만한 곳에서 쉽니다.', '週に 1 日ほど、近くの見どころの多い場所でゆっくりします。', 'Environ un jour par semaine, à une étape proche qui mérite plus de temps.', 'Cerca de un día por semana, en una parada cercana que merece más tiempo.', 'Cerca de um dia por semana, numa parada próxima que merece mais tempo.', 'نحو يوم في الأسبوع، في محطة قريبة تستحق وقتًا أطول.'],
+  restAutoLeft: ['站都排進去後，多出來的日子才休息。想多休息，就自己選天數。', 'Only days left over after every stop are free. Choose a number to rest more.', '모든 장소를 넣고 남는 날에만 쉽니다. 더 쉬려면 일수를 직접 고르세요.', 'すべての場所を回って余った日だけ休みます。もっと休むなら日数を選んでください。', 'Seuls les jours restants après toutes les étapes sont libres. Choisissez un nombre pour vous reposer plus.', 'Solo quedan libres los días que sobran después de todas las paradas. Elige un número para descansar más.', 'Só ficam livres os dias que sobram depois de todas as paradas. Escolha um número para descansar mais.', 'لا يبقى للراحة إلا ما يزيد من الأيام بعد كل المحطات. اختر عددًا لراحة أكثر.'],
+  restOwnPlan: ['總天數不變：休息越多，排進的站越少。', 'The trip stays as long: more days off mean fewer stops.', '전체 일수는 그대로입니다. 많이 쉴수록 들르는 곳이 줄어듭니다.', '全体の日数は変わりません。休む日が増えると立ち寄り先が減ります。', 'La durée ne change pas : plus de repos, moins d’étapes.', 'La duración no cambia: más descanso, menos paradas.', 'A duração não muda: mais descanso, menos paradas.', 'مدة الرحلة ثابتة: راحة أكثر تعني محطات أقل.'],
+  restOwnHand: ['站不會變，行程會跟著加長或縮短。', 'Your stops stay. The trip gets longer or shorter.', '장소는 그대로이고, 여행 일수가 늘거나 줄어듭니다.', '立ち寄り先はそのままで、日数が増減します。', 'Vos étapes restent. Le voyage s’allonge ou se raccourcit.', 'Tus paradas se mantienen. El viaje se alarga o se acorta.', 'Suas paradas ficam. A viagem fica mais longa ou mais curta.', 'تبقى محطاتك كما هي، وتطول الرحلة أو تقصر.'],
+  restReal: ['照目前的天數和站，實際會休息 {days}。', 'With these days and stops, the trip has {days} without driving.', '현재 일수와 장소로는 운전하지 않는 날이 {days}입니다.', '今の日数と場所では、運転しない日は {days} です。', 'Avec ces jours et ces étapes, le voyage compte {days} sans conduire.', 'Con estos días y paradas, el viaje tiene {days} sin conducir.', 'Com estes dias e paradas, a viagem tem {days} sem dirigir.', 'بهذه الأيام والمحطات، في الرحلة {days} بلا قيادة.'],
   hoursPlanned: ['調整後，會在 {days} 內重新挑站：開得久就走得遠，開得少就留在附近。', 'Changing this picks stops again within {days}: longer days reach further, shorter days stay close.', '바꾸면 {days} 안에서 장소를 다시 고릅니다. 오래 운전할수록 멀리, 짧을수록 가까이 갑니다.', '変更すると {days} の中で立ち寄り先を選び直します。長いほど遠くへ、短いほど近くを回ります。', 'Un changement choisit de nouveau les étapes sur {days} : plus de route, plus loin ; moins de route, plus près.', 'Al cambiarlo se eligen de nuevo las paradas en {days}: más horas, más lejos; menos horas, más cerca.', 'Mudar isto escolhe de novo as paradas para {days}: dias mais longos vão mais longe, dias curtos ficam perto.', 'تغيير هذا يعيد اختيار المحطات ضمن {days}: الأيام الأطول تصل أبعد والأقصر تبقى قريبة.'],
   hoursByHand: ['你選的站不會變，天數會跟著每日時數增減。', 'Your stops stay. The number of days follows the hours.', '선택한 장소는 그대로 두고, 운전 시간에 따라 일수가 바뀝니다.', '選んだ場所はそのままで、運転時間に合わせて日数が変わります。', 'Vos étapes restent. Le nombre de jours suit les heures.', 'Tus paradas se mantienen. El número de días cambia según las horas.', 'Suas paradas ficam. O número de dias acompanha as horas.', 'تبقى محطاتك كما هي، ويتبع عدد الأيام ساعات القيادة.'],
   unitTitle: ['單位', 'Units', '단위', '単位', 'Unités', 'Unidades', 'Unidades', 'الوحدات'],
@@ -4790,6 +4875,7 @@ const store = {
 const DEFAULTS = {
   lang: '', labelMode: 'sys', base: 'roadmap',
   origin: '', selected: [], // nobody has a start until they choose one
+  restDays: -1, // days without driving: -1 for our advice, or the traveller's own number
   originPlay: false, keepCar: false, // keepCar: bring the car across by ferry where one could also fly
   idealHours: 6.5, limitHours: 9, colorMode: 'day',
   safetyWeight: 75, mixPct: 30, flexPct: 150,
@@ -5019,7 +5105,7 @@ function toast(msg) {
 const seasonDay = id => core.tour(id)?.day || today();
 const tripOpts = change => ({
   origin: state.origin, end: state.end, selectedIds: state.selected, idealHours: state.idealHours, limitHours: state.limitHours,
-  originPlay: state.originPlay, colorMode: state.colorMode, days: state.tripDays, reverse: state.reverse,
+  originPlay: state.originPlay, restDays: state.restDays, free: state.planned && !state.tour, colorMode: state.colorMode, days: state.tripDays, reverse: state.reverse,
   startDate: state.startDate, today: seasonDay(state.tour), departHour: state.departHour, keepCar: state.keepCar, voyage: voyageOf(), ...change
 });
 // Reordering tries many variants, so very long trips keep the shortest route.
@@ -5147,7 +5233,7 @@ function renderSummary() {
   const both = [unitFmt(miles, 'mile', 0), unitFmt(miles * 1.609344, 'kilometer', 0)];
   if (!usesMiles()) both.reverse();
   renderScale(); // in the same unit
-  $('figDistance').innerHTML = dots(both.join(' / '), sea && t('seaHours', { h: sea.toFixed(1) }), plan.voyage && t('crAboard', { n: plan.voyage.nights }));
+  $('figDistance').innerHTML = dots(both.join(' / '), sea && t('seaHours', { h: sea.toFixed(1) }), plan.voyage && t('crAboard', { n: plan.voyage.nights }), offDays(plan, state) && t('restNow', { days: daysText(offDays(plan, state)) }));
 }
 
 function pinHtml(id, tag = 'i') {
@@ -5570,13 +5656,13 @@ function originRows(list, line) {
 const tourTrips = new Map();
 // The trip as it comes out at the hours a day the traveller drives, from where it begins by itself.
 function tourTrip(x) {
-  const p = draft.prefs, key = [x.id, p.idealHours, p.limitHours, p.departHour, p.startDate, p.originPlay, p.keepCar].join();
+  const p = draft.prefs, key = [x.id, p.idealHours, p.limitHours, p.restDays, p.departHour, p.startDate, p.originPlay, p.keepCar].join();
   if (!tourTrips.has(key)) tourTrips.set(key, easyTour(x, x.origin, x.end));
   return tourTrips.get(key);
 }
-const wholeTour = (x, origin, end, perDay) => core.wholeTrip({ ...tripOpts(), ...draft.prefs, today: x.day, origin, end, reverse: false, voyage: null }, x.stops, perDay);
+const wholeTour = (x, origin, end, perDay, prefs = draft.prefs) => core.wholeTrip({ ...tripOpts(), ...prefs, today: x.day, origin, end, reverse: false, voyage: null }, x.stops, perDay);
 // The days suggested leave time to look around: a new place a day on a short route, two on a long one.
-const easyTour = (x, origin, end) => wholeTour(x, origin, end, x.stops.length <= 8 ? 1 : 2);
+const easyTour = (x, origin, end, prefs) => wholeTour(x, origin, end, x.stops.length <= 8 ? 1 : 2, prefs);
 const tourName = x => !x.names ? shortName(x.preset) : state.lang.startsWith('zh') ? content(x.names[0]) : x.names[LANG_COL[state.lang]];
 const tourMiles = trip => trip.days.reduce((s, d) => s + d.miles, 0);
 const tourDays = trip => Math.min(trip.days.length, mostDays(tourMiles(trip)));
@@ -5875,6 +5961,29 @@ function prefLabels(prefs) {
   for (const [id, text] of [['planIdealOut', hoursText(prefs.idealHours)], ['planLimitOut', hoursText(prefs.limitHours)], ['planMixOut', mix], ['planSafetyOut', `${prefs.safetyWeight}%`], ['planDepartOut', timeText(prefs.departHour)]]) $(id).textContent = text;
   return mix;
 }
+// ===================================================================== days without driving
+// The day at the start for those who fly in is a wish of its own and not counted here.
+const offDays = (p, prefs) => p.days.filter(d => d.stay).length - (prefs.originPlay ? 1 : 0);
+// At least one day is left to drive. Where the stops are fixed the trip grows by the days off, so there it is only a sensible end of the slider.
+const restMost = (prefs, days) => days ? Math.max(0, days - (prefs.originPlay ? 2 : 1)) : 14;
+// The control stands on the plan screen and among the preferences. `days` is 0 where the stops are fixed rather than the days.
+function restLabels(pre, prefs, trip, days, freely) {
+  const own = prefs.restDays >= 0, off = trip ? offDays(trip, prefs) : 0;
+  press(`#${pre}Who button`, 'rest', own ? 'own' : '-1');
+  $(`${pre}Out`).textContent = own ? daysText(prefs.restDays) : trip ? daysText(off) : '';
+  $(`${pre}Slider`).hidden = !own;
+  if (own) Object.assign($(`${pre}Slider`), { max: Math.max(restMost(prefs, days), prefs.restDays), value: prefs.restDays, ariaValueText: daysText(prefs.restDays) });
+  $(`${pre}Note`).textContent = own && trip && off !== prefs.restDays ? t('restReal', { days: daysText(off) }) : t(own ? days ? 'restOwnPlan' : 'restOwnHand' : freely ? 'restAutoNote' : 'restAutoLeft');
+}
+// What a press on the two buttons means: our advice, or a number that begins with the days off the trip has now.
+const restPick = (who, prefs, trip) => who === '-1' ? -1 : prefs.restDays >= 0 ? prefs.restDays : trip ? offDays(trip, prefs) : 0;
+// Days off are added to a ready-made route, not taken from its stops. One that is already cut short keeps its days.
+const tourGrown = (x, trip, origin, end, prefs) => x && trip && x.stops.every(id => trip.route.includes(id)) ? tourDays(easyTour(x, origin, end, prefs)) : 0;
+function restChanged() {
+  if (state.planned) state.tripDays = tourGrown(core.tour(state.tour), plan, state.origin, state.end, {}) || state.tripDays;
+  hoursChanged();
+}
+
 // ===================================================================== other routes for the same start and days
 // The routes tried for one set of wishes, kept because planning a long trip eight times over takes a moment. A few at a
 // time, so the page stays quick to the touch meanwhile.
@@ -5935,7 +6044,7 @@ function showWays(box, opts, first, bare) {
   });
 }
 
-const PLAN_PREFS = ['idealHours', 'limitHours', 'mixPct', 'safetyWeight', 'travel', 'startDate', 'departHour', 'originPlay', 'keepCar'];
+const PLAN_PREFS = ['idealHours', 'limitHours', 'restDays', 'mixPct', 'safetyWeight', 'travel', 'startDate', 'departHour', 'originPlay', 'keepCar'];
 // The first visit starts here with three questions; everything else waits behind the advanced button.
 function openPlan(change = {}) {
   endTap();
@@ -5977,7 +6086,9 @@ function renderPlan() {
   $('planLang').value = state.lang;
 
   const start = loop ? draft.radius : draft.detour, ready = origin && (loop || end);
-  const wishes = { ...tripOpts(), ...prefs, today: seasonDay(draft.tour), origin, end: loop ? '' : end, via, days, radius: start, widest: draft.rangeSet ? 0 : loop ? WIDEST_LOOP : WIDEST_LINE,
+  // Fewer days than the days off asked for leave room for fewer; the number asked for is back with the days.
+  const restDays = draft.restDays = tour ? prefs.restDays : Math.min(prefs.restDays, restMost(prefs, days));
+  const wishes = { ...tripOpts(), ...prefs, restDays, today: seasonDay(draft.tour), origin, end: loop ? '' : end, via, days, radius: start, widest: draft.rangeSet ? 0 : loop ? WIDEST_LOOP : WIDEST_LINE,
     only: tour?.stops, voyage: !tour && voyageFits(origin) ? voyageOf() : null, way: draft.way };
   const r = draft.result = !ready || !HERE.has('routes') ? null : core.planTrip(wishes);
   if (draft.way && r && (r.route.length < 2 || tour || wishes.voyage)) { draft.way = 0; return renderPlan(); } // nothing on that side any more
@@ -6001,18 +6112,18 @@ function renderPlan() {
   $('planRadiusLabel').textContent = t(loop ? 'planRadius' : 'planDetour');
   $('planRadiusOut').textContent = rangeText(loop, value, origin);
 
-  const mix = prefLabels(prefs);
+  const mix = prefLabels(prefs), use = !!r && r.route.length > 1 && r.minDays <= days;
+  restLabels('planRest', { ...prefs, restDays }, use ? r : null, tour ? 0 : days, !tour);
   // Once, when a first route shows: the hours at the wheel, hotels or an RV, and cities or parks are behind this button.
   const tip = !!r && r.route.length > 1 && !state.moreTip && !draft.more;
   $('planMoreTip').hidden = !tip;
   if (tip) { $('planMoreTip').textContent = t('planMoreTip', { more: t('planMore') }); draft.tipped = true; }
   $('planMoreBtn').setAttribute('aria-expanded', draft.more);
   $('planMore').hidden = !draft.more;
-  $('planMoreNow').textContent = t('planMoreNow', { h: hoursText(prefs.idealHours), mix, r: tour ? t('tourOnly') : t(loop ? 'planWithin' : 'planOffLine', { d: d(value) }) });
+  $('planMoreNow').textContent = t('planMoreNow', { h: hoursText(prefs.idealHours), mix, r: tour ? t('tourOnly') : t(loop ? 'planWithin' : 'planOffLine', { d: d(value) }) }) + (use && offDays(r, prefs) ? ` · ${t('restNow', { days: daysText(offDays(r, prefs)) })}` : '');
   press('#planTravel button', 'travel', prefs.travel);
 
   const say = html => { $('planSummary').innerHTML = html; };
-  const use = !!r && r.route.length > 1 && r.minDays <= days;
   const same = use && state.origin === origin && String(r.route) === String(plan.route) && r.days.length === plan.days.length;
   $('planApply').disabled = !use;
   $('planReplaces').hidden = !use || first || plan.route.length < 2;
@@ -6044,7 +6155,7 @@ function applyPlan() {
   const { origin, end, via, loop, days, radius, detour, rangeSet, result } = draft, before = `${plan.route} ${plan.days.length}`;
   keepRoute();
   if (origin !== state.origin) rememberStart(origin);
-  Object.assign(state, FRESH, draft.prefs, { origin, end: loop ? '' : end, via, tripDays: days, radius, detour, rangeSet, preset: '', planned: true, way: draft.way, tour: draft.tour, voyage: !draft.tour && voyageFits(origin) ? state.voyage : null });
+  Object.assign(state, FRESH, draft.prefs, { restDays: draft.restDays, origin, end: loop ? '' : end, via, tripDays: days, radius, detour, rangeSet, preset: '', planned: true, way: draft.way, tour: draft.tour, voyage: !draft.tour && voyageFits(origin) ? state.voyage : null });
   takePlan(result);
   $('planDialog').close();
   renderPrefs();
@@ -6145,6 +6256,7 @@ function renderPrefs() {
   set('idealSlider', state.idealHours, 'idealOut', hoursText(state.idealHours));
   set('limitSlider', state.limitHours, 'limitOut', hoursText(state.limitHours));
   $('hoursEffect').textContent = t(state.planned ? 'hoursPlanned' : 'hoursByHand', { days: daysText(state.tripDays || plan.days.length) });
+  restLabels('rest', state, plan.route.length > 1 ? plan : null, state.planned && !state.tour ? state.tripDays : 0, state.planned ? !state.tour : !state.tripDays);
   set('safetySlider', state.safetyWeight, 'safetyOut', `${state.safetyWeight}%`);
   set('mixSlider', state.mixPct, 'mixOut', t('mixValue', { p: 100 - state.mixPct, c: state.mixPct }));
   set('flexSlider', state.flexPct, 'flexOut', `${state.flexPct}%`);
@@ -6881,7 +6993,7 @@ function shareLink() {
   return `${/^https?:$/.test(location.protocol) ? location.origin + location.pathname : SITE}#trip?${q}`;
 }
 // Limits of the sliders: a link is written by anyone.
-const SHARED_LIMITS = { tripDays: [0, MOST_DAYS], radius: [50, 3000], detour: [25, 2000], idealHours: [3, 10], limitHours: [4, 14], mixPct: [0, 100], safetyWeight: [0, 100], departHour: [5, 12], way: [0, 360] };
+const SHARED_LIMITS = { tripDays: [0, MOST_DAYS], radius: [50, 3000], detour: [25, 2000], idealHours: [3, 10], limitHours: [4, 14], mixPct: [0, 100], safetyWeight: [0, 100], departHour: [5, 12], way: [0, 360], restDays: [-1, MOST_DAYS] };
 function readShared(hash) {
   if (!hash.startsWith('#trip?')) return null;
   const q = new URLSearchParams(hash.slice(6)), known = id => Object.hasOwn(POIS, id || ''), r = {};
@@ -6895,6 +7007,7 @@ function readShared(hash) {
   }
   Object.assign(r, { origin: q.get('o'), end: known(q.get('e')) && q.get('e') !== q.get('o') ? q.get('e') : '', selected: [...new Set((q.get('s') || '').split('.').filter(known))],
     via: known(q.get('via')) ? q.get('via') : '', tour: core.tour(q.get('tour')) ? q.get('tour') : '', travel: q.get('travel') === 'rv' ? 'rv' : 'car', startDate: /^\d{4}-\d\d-\d\d$/.test(q.get('startDate')) && !isNaN(Date.parse(q.get('startDate'))) ? q.get('startDate') : '' });
+  r.restDays = Math.round(r.restDays);
   const [port, nights, ...name] = (q.get('cruise') || '').split('~');
   r.voyage = cleanVoyage({ port, nights: +nights, trip: name.join('~') });
   if (!r.selected.includes(r.origin)) r.selected.unshift(r.origin);
@@ -8618,6 +8731,14 @@ on('planDialog', 'input', e => {
   prefLabels(p);
   planLater();
 });
+const draftRest = n => {
+  const p = draft.prefs, before = draft.result;
+  p.restDays = n;
+  $('planRestOut').textContent = n < 0 ? '' : daysText(n);
+  draft.days = tourGrown(core.tour(draft.tour), before, draft.origin, draft.loop ? '' : draft.end) || draft.days;
+};
+pickFrom('planRestWho', 'rest', who => { draftRest(restPick(who, draft.prefs, draft.result)); renderPlan(); });
+on('planRestSlider', 'input', e => { draftRest(+e.target.value); planLater(); });
 on('planDate', 'blur', () => showDay($('planDate'), draft.prefs.startDate));
 on('planLang', 'change', e => { $('langSelect').value = e.target.value; $('langSelect').dispatchEvent(new Event('change')); renderPlan(); });
 on('planDialog', 'close', () => { clearTimeout(planTimer); planTimer = 0; state.started = true; state.moreTip ||= draft.tipped; save(); });
@@ -8710,6 +8831,9 @@ slider('departSlider', 'departHour', () => tripChanged());
 slider('idealSlider', 'idealHours', () => { state.limitHours = Math.max(state.limitHours, state.idealHours); hoursChanged(); });
 slider('limitSlider', 'limitHours', () => { state.idealHours = Math.min(state.limitHours, state.idealHours); hoursChanged(); });
 for (const id of ['idealSlider', 'limitSlider']) on(id, 'change', hoursSettled);
+pickFrom('restWho', 'rest', who => { state.restDays = restPick(who, state, plan); restChanged(); });
+slider('restSlider', 'restDays', restChanged);
+on('restSlider', 'change', fitRoute);
 on('hoursSee', 'click', () => { openSheet(false); fitRoute(); });
 let sliderRoute = ''; // what a slider picked last
 for (const [id, key] of [['safetySlider', 'safetyWeight'], ['mixSlider', 'mixPct'], ['flexSlider', 'flexPct']]) {

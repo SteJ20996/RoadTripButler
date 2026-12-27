@@ -197,6 +197,11 @@ legend { font-weight: 700; font-size: 16px; padding: 0; margin-bottom: 8px; }
 .slider output { font-weight: 650; font-variant-numeric: tabular-nums; text-align: end; }
 .slider input { grid-column: 1 / -1; width: 100%; height: 30px; margin: 0; accent-color: var(--act); cursor: pointer; }
 .slider-note { margin: 0; font-size: 12.5px; }
+.rest-slider { display: block; width: 100%; height: 30px; margin: 4px 0 0; accent-color: var(--act); cursor: pointer; }
+.rest-slider[hidden] { display: none; }
+.segmented + .rest-slider + .slider-note { margin-top: 6px; }
+#restPrefs .slider { margin: 0 0 8px; align-items: baseline; }
+#restPrefs .slider span { font-weight: 700; font-size: 16px; }
 .slider-note + .field-row { margin-top: 12px; }
 #planDateNote { margin-top: 4px; }
 .axis { display: flex; justify-content: space-between; color: var(--muted); font-size: 13px; }
@@ -735,6 +740,7 @@ dl.ride .link { padding: 0; min-height: 0; text-align: start; }
 #planMoreBtn[aria-expanded=true]::after { rotate: 225deg; translate: 0 2px; }
 #planMore { padding: 2px 14px 10px; margin-top: 8px; background: var(--sunk); border-radius: 10px; }
 #planMore .segmented { margin-top: 14px; background: var(--bg); }
+#planMore .slider + .segmented { margin-top: 6px; }
 #planMore .segmented [aria-pressed=true] { background: var(--act); color: var(--act-ink); }
 .stop .wx { font-style: normal; font-size: 13px; color: var(--muted); font-variant-numeric: tabular-nums; white-space: nowrap; }
 .forecast { list-style: none; padding: 0; margin: 6px 0 10px; }
