@@ -155,7 +155,7 @@ test('browser', opts, async s => {
       assert.equal(Object.keys(res).length, 52);
       assert.equal(res.all_global, 317 + 39 + ADDED - ADVISED);
       assert.equal(res.ea_jp, 13, 'a classic loop stays one that can be driven');
-      assert.equal(res.all_na, 181 + 39 + BATCHES[3].length - 1); // and the stops added one by one, without Ciudad Juárez
+      assert.equal(res.all_na, 181 + 39 + BATCHES[3].filter(p => p.state !== 'EA-CN').length - 1); // and the stops added one by one, without those in China and Ciudad Juárez
       assert.equal(res.sa_patagonia, 5);
     }),
     s.test('all nine languages, and label modes leave the interface alone', async t => {
