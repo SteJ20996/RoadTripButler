@@ -1121,6 +1121,11 @@ test('Simplified Chinese says what the mainland says', () => {
   const says = { 紐西蘭: '新西兰', 東格里羅國家公園: '汤加里罗国家公园', 艾菲爾鐵塔: '埃菲尔铁塔', 南韓駕照: '韩国驾照', 阿聯民航局: '阿联酋民航局', 阿聯酋航空: '阿联酋航空', 不收帳篷: '不收帐篷', 平日尖峰: '平日高峰', 尖峰石陣: '尖峰石阵', 三尖峰: '三尖峰', 克羅埃西亞海岸: '克罗地亚海岸', '寮國：永珍到龍坡邦': '老挝：万象到琅勃拉邦', '高 68 公尺，寬 12 呎 6 吋': '高 68 米，宽 12 英尺 6 英寸', 義大利麵: '意大利面', 新南威爾斯州: '新南威尔士州',
     露營車和機車: '房车和摩托车', 沒有網路也能打開: '没有网络也能打开', 請先在網路上買票: '请先在网上买票', 可以搭機場巴士: '可以搭机场巴士', 計畫: '计划', 著名: '著名', 看著: '看着', 乾隆: '乾隆' };
   for (const [from, to] of Object.entries(says)) assert.equal(toSimplified(from), to);
+  // The line for Taiwan's travellers in need, and who the residents' fares to its islands are for; Traditional keeps the words of the pages.
+  const sos = JSON.parse(read('data/emergency.json')).consular.find(x => x.for === 'TW'), notes = Object.values(D.HOPS.routes).map(r => r.note).filter(n => n?.includes('中華民國國民'));
+  assert.deepEqual([sos.name, toSimplified(sos.name), toSimplified(sos.title), sos.tel], ['臺灣外交部 旅外國人急難救助', '台湾 旅外急难救助', '旅外国人急难救助服务专线', '+886800085095']);
+  assert.equal(notes.length, 8);
+  for (const n of notes) assert.match(toSimplified(n), /离岛居民票只给设籍当地的台湾居民；其他旅客买全额票或促销票/);
   // Longer words that only look like one of the list.
   for (const [from, to] of Object.entries({ 蒸汽機車: '蒸汽机车', 羅伯斯角: '罗伯斯角', 可照官網路線走: '可照官网路线走', 辦公分區: '办公分区', 一級方程式賽車: '一级方程式赛车', 厄瓜多爾: '厄瓜多尔', 科瓦東加湖: '科瓦东加湖', 志賀高原: '志贺高原', 圓山大飯店: '圆山大饭店', 莫內達宮: '莫内达宫', 哥德堡: '哥德堡' })) assert.equal(toSimplified(from), to);
   // Each entry is in simplified characters and comes out as the list says, and what comes out is not changed again.
