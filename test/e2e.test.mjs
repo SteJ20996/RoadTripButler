@@ -542,6 +542,21 @@ test('browser', opts, async s => {
       assert.match(en, /Foreign licenses/);
       assert.match(en, /€83/);
     }),
+    s.test('Europe: where to leave the car and where to camp, for a trip in a camper', async t => {
+      const { stops: lots } = JSON.parse(readFileSync(new URL('../data/parking.json', import.meta.url), 'utf8')), { cities } = JSON.parse(readFileSync(new URL('../data/rv_cities.json', import.meta.url), 'utf8'));
+      const trip = { origin: 'zagreb', selected: ['zagreb', 'plitvice', 'split'], states: [], group: 'EU', travel: 'rv', camps: true };
+      const p = await open(t, { state: trip });
+      assert.match(await text(p, '#dayList'), new RegExp(cities.split.camps[0].name));
+      await p.locator('#dayList [data-open=plitvice]').first().click();
+      assert.ok((await text(p, '#card .body')).includes(lots.plitvice.text));
+      const box = p.locator('#card details[data-section=camps]');
+      if (!await box.evaluate(d => d.open)) await box.locator('summary').click();
+      const list = await box.innerText();
+      for (const c of cities.plitvice.camps) assert.ok(list.includes(c.name), c.name);
+      const q = await open(t, { state: { ...trip, lang: 'en' } });
+      await q.locator('#dayList [data-open=plitvice]').first().click();
+      assert.match(await text(q, '#card .body'), /Where to leave the car[^]*€1\.50/);
+    }),
     s.test('campsites nobody gives a position for: told by name, looked up on the map used there, never pinned', async t => {
       const { cities } = JSON.parse(readFileSync(new URL('../data/rv_cities.json', import.meta.url), 'utf8')), camp = cities.dali.camps.find(c => c.find);
       const p = await open(t, { state: { origin: 'yunnan', selected: ['yunnan', 'dali', 'xichang'], states: [], group: 'EA', travel: 'rv', camps: true } });
