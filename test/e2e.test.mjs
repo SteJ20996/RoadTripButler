@@ -65,6 +65,8 @@ async function open(t, { state = {}, phone, locale = 'en-US', google, roads = CL
   return page;
 }
 const text = (page, sel) => page.locator(sel).first().innerText();
+// The rows of the place list are drawn only when they come into view, a moment after they are written.
+const listed = async p => { await p.waitForFunction(() => document.querySelector('#placeList').innerText); return text(p, '#placeList'); };
 // Days in a row at one stop are one block, so a block says how many days it has.
 const runs = (page, sel) => page.$$eval(sel, l => l.reduce((s, x) => s + +x.closest('[data-run]').dataset.run, 0));
 // A number of days is typed into its box. The plan follows a moment later.
@@ -184,7 +186,7 @@ test('browser', opts, async s => {
       const p = await open(t, { state: { lang: 'zh-CN' } });
       await p.click('#tab-places');
       await p.fill('#placeSearch', '乾坤');
-      assert.match(await text(p, '#placeList'), /乾坤湾/); // 乾 is written 干 in other words
+      assert.match(await listed(p), /乾坤湾/); // 乾 is written 干 in other words
       for (const id of ['la', 'nyc']) {
         await p.fill('#placeSearch', D.POIS[id].name.split(' ').slice(1).join(' '));
         await p.click(`#placeList [data-open=${id}]`);
@@ -224,7 +226,7 @@ test('browser', opts, async s => {
       await p.click('#tab-places');
       for (const typed of ['佛罗伦萨', '佛罗伦斯', '佛羅倫斯', 'Florence']) {
         await p.fill('#placeSearch', typed);
-        assert.match(await text(p, '#placeList'), /佛罗伦萨与托斯卡纳/, typed);
+        assert.match(await listed(p), /佛罗伦萨与托斯卡纳/, typed);
       }
       await p.click('#placeList [data-open=florence]');
       const said = await p.locator('#app').innerText();
@@ -235,7 +237,7 @@ test('browser', opts, async s => {
         await p.click('#tab-places');
         for (const typed of ['悉尼', '雪梨']) {
           await p.fill('#placeSearch', typed);
-          assert.match(await text(p, '#placeList'), name, `${lang}: ${typed}`);
+          assert.match(await listed(p), name, `${lang}: ${typed}`);
         }
         for (const [typed, id] of [['阿德萊德', 'adelaide'], ['阿得雷德', 'adelaide'], ['弗雷澤島', 'kgari'], ['東加里羅', 'tongariro'], ['湯加里羅', 'tongariro'], ['吉羅卡斯特', 'gjirokaster'], ['托斯卡納', 'florence'], ['博卡拉', 'pokhara'], ['波卡拉', 'pokhara'], ['雷克雅未克', 'reykjavik'], ['泰姬陵', 'agra'], ['蒂卡波', 'tekapo'], ['特卡波', 'tekapo']]) {
           await p.fill('#placeSearch', typed);
@@ -492,8 +494,7 @@ test('browser', opts, async s => {
       await p.click('#stateList [data-state=EA-CN-HL]');
       assert.equal(await p.locator('#placeList [data-open]').count(), north.length);
       // the rows have no text to read until the browser has drawn them once
-      await p.waitForFunction(() => document.querySelector('#placeList').innerText);
-      assert.match(await text(p, '#placeList'), /哈爾濱\s*中國 黑龍江/);
+      assert.match(await listed(p), /哈爾濱\s*中國 黑龍江/);
       await p.click('#placeList [data-open=harbin]');
       assert.match(await text(p, '#card .body'), /外國駕照\s*中國大陸不能直接用境外駕照開車/);
       await p.click('#card [data-card=close]');
@@ -3032,6 +3033,48 @@ test('browser', opts, async s => {
         assert.match(await written(q), /Carnival/);
       }
     }),
+    s.test('opening the page leaves out what nobody sees yet: the list of places, the pins of small stops, the English', async t => {
+      const p = await open(t, { state: { lang: 'zh-TW', origin: '', selected: [], states: [], group: 'EA' } });
+      const to = async z => { for (let now; (now = +await text(p, '#zoomLevel')) !== z;) { await p.click(now > z ? '#zoomOut' : '#zoomIn'); await p.waitForTimeout(350); } };
+      const small = () => p.locator('#leafletMap .dot:is(.from7, .from8, .from9)').count(), seen = () => p.evaluate(() => [...document.querySelectorAll('#leafletMap .dot.from7')].filter(e => { const r = e.getBoundingClientRect(); return r.width && r.left > 400 && r.right < innerWidth && r.top > 0 && r.bottom < innerHeight; }).length);
+      assert.equal(await p.locator('#placeList > *').count(), 0);
+      await to(6);
+      assert.equal(await small(), 0);
+      await to(7);
+      const some = await seen();
+      assert.ok(some > 10, `${some} small stops around Tokyo`);
+      assert.ok(await small() < 200, 'not those of the other side of the world');
+      // a map moved elsewhere brings those that are there
+      await p.evaluate(() => { document.querySelector('#leafletMap .dot[data-stop=osaka], #leafletMap .dot[data-stop=kyoto]').kept = true; });
+      const box = await p.locator('#stage').boundingBox();
+      for (let i = 0; i < 2; i++) { await p.mouse.move(box.x + 200, box.y + 400); await p.mouse.down(); await p.mouse.move(box.x + 750, box.y + 400, { steps: 5 }); await p.waitForTimeout(150); await p.mouse.up(); await p.waitForTimeout(350); }
+      assert.ok(await seen() > 3, 'west of Japan');
+      // a stop that looks the same keeps its pin when the trip changes
+      await p.click('#tab-places');
+      assert.ok(await p.locator('#placeList > li').count() > 50);
+      await p.fill('#placeSearch', '奈良');
+      await p.click('#placeList [data-pick=nara]');
+      assert.ok(await p.evaluate(() => [...document.querySelectorAll('#leafletMap .dot')].some(e => e.kept)));
+      assert.equal(await p.locator('#leafletMap .pin').count(), 1, 'the first stop on an empty map is the start');
+      // the English stays as it came until it is read
+      assert.equal(await p.locator('#data-english').count(), 1);
+      await p.selectOption('#langSelect', 'en');
+      await p.fill('#placeSearch', 'Nara');
+      await p.click('#placeList [data-open=nara]');
+      assert.equal(await p.locator('#data-english').count(), 0);
+      assert.match(await text(p, '#card'), /A thousand wild deer wander/);
+    }),
+    s.test('choosing a start: the first tiles keep clear of the buttons above them, in every part of the world', async t => {
+      for (const phone of [false, true]) {
+        const p = await open(t, { phone, state: { origin: '', selected: [], states: [] } });
+        await p.evaluate(() => document.querySelector('#originBtn').click());
+        for (const b of await p.locator('#originRegions button').all()) {
+          await b.click();
+          const gaps = await p.evaluate(() => { const all = [...document.querySelector('#originBody').children].map(e => e.getBoundingClientRect()).filter(r => r.height); return all.slice(1).map((r, i) => Math.round(r.top - all[i].bottom)); });
+          assert.ok(gaps.length && Math.min(...gaps) >= 8, `${await b.innerText()}: ${gaps}`);
+        }
+      }
+    }),
     s.test('a reader of English waits for the English of the cards, not a reader of Chinese', async t => {
       const at = HTML.indexOf('<script type="application/json" id="data-english"'), go = [];
       const s = await serve(t, async r => { r.write(HTML.slice(0, at)); await new Promise(ok => go.push(ok)); r.end(HTML.slice(at)); });
@@ -3057,7 +3100,7 @@ test('browser', opts, async s => {
       }
     }),
     s.test('a connection that breaks off leaves a usable trip, and says what may be missing', async t => {
-      const s = await serve(t, r => r.end(HTML.slice(0, HTML.indexOf('id="data-cards"') + 5e5)));
+      const s = await serve(t, r => r.end(HTML.slice(0, HTML.indexOf('id="data-cards-1"') + 5e5)));
       const p = await visitor(t, {}, { serviceWorkers: 'block' });
       await p.goto(s.url);
       assert.ok(await p.locator('#dayList .day').count() > 2);
@@ -3115,7 +3158,7 @@ test('browser', opts, async s => {
       const sent = [];
       let answer = r => r.abort();
       const p = await open(t, { report: r => { sent.push(r.request().postDataJSON()); return answer(r); }, phone: true, state: { lang: 'en' } });
-      await p.evaluate(() => document.querySelector('#placeList [data-open=zion]').click());
+      await p.evaluate(() => { document.querySelector('#tab-places').click(); document.querySelector('#placeList [data-open=zion]').click(); });
       const box = p.locator('#card .report'), news = box.locator('[role=status]'), send = box.getByRole('button', { name: 'Send' });
       assert.equal(await box.locator('form').isVisible(), false);
       await box.locator('summary').click();
@@ -3144,7 +3187,7 @@ test('browser', opts, async s => {
       assert.equal(version, VERSION.trim());
       assert.deepEqual(rest, { about: 'price', message: 'It is $35 per car', source: '', website: '', card: '錫安國家公園 Zion', key: 'zion/', lang: 'en' });
       // another card starts with an empty box
-      await p.evaluate(() => document.querySelector('#placeList [data-open=bryce]').click());
+      await p.evaluate(() => { document.querySelector('#tab-places').click(); document.querySelector('#placeList [data-open=bryce]').click(); });
       assert.equal(await box.locator('textarea').inputValue(), '');
     }),
     s.test('a start can be chosen on the map, and the stops nearest to that point are offered', async t => {
@@ -3240,7 +3283,8 @@ test('browser', opts, async s => {
       await p.mouse.move(650, 300, { steps: 6 });
       await p.mouse.up();
       await p.waitForFunction(() => !document.getElementById('locateBtn').classList.contains('follow'));
-      const away = await mid();
+      let away = await mid(); // the map glides on for a moment after the hand lets go
+      for (let last = -1; last !== away;) { last = away; await p.waitForTimeout(150); away = await mid(); }
       assert.ok(away > 100);
       await p.context().setGeolocation({ latitude: 39.991, longitude: -105.2, accuracy: 15 });
       await p.waitForTimeout(500);

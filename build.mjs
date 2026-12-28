@@ -250,8 +250,27 @@ const ENGLISH = Object.fromEntries(texts.map(zh => [text.textKey(zh), english.ge
 if (Object.keys(ENGLISH).length !== texts.length) throw new Error('two texts share a key: change textKey in src/i18n.js');
 parts.places.ENGLISH = {};
 parts.english = { ENGLISH };
-const store = part => `<script type="application/json" id="data-${part}">${json(parts[part])}</script>`;
-const later = part => `${store(part)}\n<script>dispatchEvent(new CustomEvent('data', { detail: '${part}' }))</script>`;
+const store = (id, value) => `<script type="application/json" id="data-${id}">${json(value)}</script>`;
+const say = (event, id) => `<script>dispatchEvent(new CustomEvent('${event}', { detail: '${id}' }))</script>`;
+// A large part in pieces of up to 2 MB; the page puts them together again (src/load.js). Lists are never cut, only what has names.
+const PIECE = 2e6;
+const isMap = x => !!x && typeof x === 'object' && !Array.isArray(x);
+function piecesOf(value) {
+  const all = [{}];
+  let size = 0;
+  const add = (key, sub, x) => {
+    const n = JSON.stringify(x).length;
+    if (size && size + n > PIECE) { all.push({}); size = 0; }
+    size += n;
+    if (sub === null) all.at(-1)[key] = x; else (all.at(-1)[key] ||= {})[sub] = x;
+  };
+  for (const [key, x] of Object.entries(value)) isMap(x) && Object.keys(x).length ? Object.entries(x).forEach(([sub, y]) => add(key, sub, y)) : add(key, null, x);
+  return all;
+}
+const later = part => {
+  const all = part === 'english' ? [parts.english] : piecesOf(parts[part]); // the English is read in one go, or not at all
+  return all.map((x, i) => i < all.length - 1 ? `${store(`${part}-${i + 1}`, x)}\n${say('piece', `${part}-${i + 1}`)}` : `${store(part, x)}\n${say('data', part)}`).join('\n');
+};
 const cnWords = readWords(read('data/cn_words.txt'));
 const app = `(() => {\n'use strict';\nfunction startApp() {\nconst EXTRA_NAMES = ${json(names)};\nconst STATES = ${json(states)};\nconst T2S = ${read('data/t2s_chars.json').trim()};\nconst CN_WORDS = ${json(cnWords)};\nconst SPELLINGS = ${json(lines(read('data/tw_names.txt')).map(l => l.slice(0, 2)))};\n${read('src/simplified.js')}\n${read('src/core.js')}\n${read('src/i18n.js')}\n${read('src/app.js')}\n}\n${read('src/load.js')}\n})();`;
 
@@ -260,7 +279,7 @@ const page = read('src/index.html')
   .replace('<!-- build:head -->', () => `${headOf({ lang: 'en', tag: 'en', title: 'RoadTrip Butler: Free Road Trip Planner and Map' }, routes)}\n<link rel="manifest" href="manifest.webmanifest">\n${SITE_NAME}`)
   .replace('<!-- build:intro -->', () => `${introOf(routes)}\n${script(read('src/intro.js'))}`)
   .replace('<!-- build:styles -->', () => `<style>\n${leafletCss}\n${fonts}\n:root { --logo: ${LOGO_CSS}; }\n${read('src/style.css')}</style>`)
-  .replace('<!-- build:scripts -->', () => `${script(read('vendor/leaflet/leaflet.js').replace(/\/\/# sourceMappingURL.*/, ''))}\n${store('places')}\n${script(app)}\n${later('routes')}\n${later('cards')}\n${later('english')}`);
+  .replace('<!-- build:scripts -->', () => `${script(read('vendor/leaflet/leaflet.js').replace(/\/\/# sourceMappingURL.*/, ''))}\n${store('places', parts.places)}\n${script(app)}\n${later('routes')}\n${later('cards')}\n${later('english')}`);
 // Which version this is, for sw.js to see that there is a new one without fetching it.
 const version = createHash('sha256').update(page).digest('hex').slice(0, 12), html = page.replace('<meta charset="UTF-8">\n', m => `${m}<meta name="version" content="${version}">\n`);
 writeFileSync(new URL('version.txt', import.meta.url), `${version}\n`);

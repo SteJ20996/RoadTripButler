@@ -431,7 +431,6 @@ function createCore(DATA) {
   // Natural Earth's few roads serve only drives that leave them. Elsewhere the minutes only tell which way is quicker, but for
   // the last rows, from GAPS on: each is the road between two stops where Natural Earth has none, or one far too long.
   const TIMED = LINES.timed ?? Infinity, GAPS = LINES.gaps ?? Infinity, TIMED_LANDS = ['CN', 'HK', 'MO', 'JP', 'KR', 'TW'];
-  const network = new Map(); // junction or stop -> [{ to, miles, minutes, hours, timed, land, name, row, back, through }]
   // Miles per country in driving order. A stretch with one code lies in that country all the way.
   const THROUGH = DATA.ROAD_COUNTRIES || { roads: '', corridors: {} };
   const milesIn = (text, miles) => text ? text.split(' ').map(x => { const [, code, d] = x.match(/^(\w\w)([\d.]*)$/); return [code, d ? +d : miles]; }) : [];
@@ -444,25 +443,36 @@ function createCore(DATA) {
   // minutes: where they are driving times a mile counts six seconds on top, or a way 50 miles longer would win by a minute.
   const withCodes = edge => Object.assign(edge, { codes: edge.through.map(([code]) => code), closed: edge.through.some(([code]) => CLOSED.includes(code)),
     cost: edge.minutes + edge.miles / 10 });
+  // Junction or stop -> its roads [{ to, miles, minutes, hours, timed, land, name, row, back, through }]. A road is read when a search first comes
+  // past it: there are some 15,000, and reading them all at once held up a phone each time the page opened.
+  const PORT_ROADS = DATA.PORT_ROADS || { roads: [], ports: [] }, OWN = LINES.roads.length, rowsAt = new Map(), detours = new Map(), edges = new Map();
+  const rowOf = i => i < OWN ? LINES.roads[i] : PORT_ROADS.roads[i - OWN], put = (map, id, x) => { map.has(id) ? map.get(id).push(x) : map.set(id, [x]); };
+  for (let i = 0; i < OWN + PORT_ROADS.roads.length; i++) {
+    const row = rowOf(i), one = row.indexOf(' '), two = row.indexOf(' ', one + 1);
+    put(rowsAt, row.slice(0, one), i);
+    put(rowsAt, row.slice(one + 1, two), i);
+  }
   // The roads traced from a cruise port to its nearest stops (portOnly) meet near the port, so a leg between two other stops never uses them.
-  [...LINES.roads, ...(DATA.PORT_ROADS?.roads || []).map((row, j) => [row, DATA.PORT_ROADS.ports[j].split(' ')])].forEach((row, i) => {
-    const portOnly = Array.isArray(row) ? row[1] : null;
-    if (portOnly) row = row[0];
-    const [a, b, miles, minutes, land, name] = row.split(' ', 6);
-    const timed = !portOnly && i >= TIMED;
-    const edge = withCodes({ miles: +miles, minutes: +minutes, hours: minutes / 60, timed, fast: portOnly ? 0 : fastOf(i), whole: !portOnly && i >= GAPS, land, name: name === '-' ? '' : name.replace('_', ' '), boat: portOnly ? '' : LINES.boats?.[i], row, portOnly, over: portOnly ? null : over(WINTER.rows[i]), through: milesIn(land === '-' ? roadLands[i] : land, +miles) });
-    if (barred(edge.through)) return;
-    for (const [from, to, back] of [[a, b, false], [b, a, true]]) {
-      if (!network.has(from)) network.set(from, []);
-      network.get(from).push({ ...edge, to, back });
-    }
-  });
+  function roadFrom(id, i) {
+    const row = rowOf(i), portOnly = i < OWN ? null : PORT_ROADS.ports[i - OWN].split(' '), [a, b, miles, minutes, land, name] = row.split(' ', 6);
+    const through = milesIn(land === '-' ? roadLands[i] : land, +miles);
+    if (barred(through)) return null;
+    return withCodes({ miles: +miles, minutes: +minutes, hours: minutes / 60, timed: !portOnly && i >= TIMED, fast: portOnly ? 0 : fastOf(i), whole: !portOnly && i >= GAPS, land, name: name === '-' ? '' : name.replace('_', ' '),
+      boat: portOnly ? '' : LINES.boats?.[i], row, portOnly, over: portOnly ? null : over(WINTER.rows[i]), through, to: id === a ? b : a, back: id !== a });
+  }
   // The ways round, each between two stops: taken only while a road the usual way needs is shut.
   for (const w of WINTER.ways) {
     const [a, b, miles, minutes] = w.row.split(' ', 4);
     const edge = withCodes({ miles: +miles, minutes: +minutes, hours: minutes / 60, timed: !!w.timed, fast: w.fast ? (w.fast.charCodeAt(0) - 48) / 50 : 0, whole: true, land: '-', name: '', boat: w.boat, row: w.row,
       over: w.over?.length ? w.over : null, instead: w.instead, at: w.at, through: milesIn(w.lands, +miles) });
-    if (!barred(edge.through)) for (const [from, to, back] of [[a, b, false], [b, a, true]]) network.get(from)?.push({ ...edge, to, back });
+    if (!barred(edge.through)) for (const [from, to, back] of [[a, b, false], [b, a, true]]) put(detours, from, { ...edge, to, back });
+  }
+  function roadsAt(id) {
+    if (!edges.has(id)) {
+      const list = (rowsAt.get(id) || []).map(i => roadFrom(id, i)).filter(Boolean);
+      edges.set(id, list.length ? [...list, ...detours.get(id) || []] : list);
+    }
+    return edges.get(id);
   }
   const usable = e => shutNow.length ? !anyShut(e.over) && (!e.instead || anyShut(e.instead)) : !e.instead;
   // Quickest way from one stop to the others, given the countries the trip may use. The search stops once `to` is settled
@@ -503,7 +513,7 @@ function createCore(DATA) {
       if (minutes > here.minutes) continue;
       here.done = true;
       if (at !== from && POIS[at] && isExtra(POIS[at])) continue; // a road may end at a port or a university, never pass through one
-      for (const e of network.get(at) || []) {
+      for (const e of roadsAt(at)) {
         if (e.portOnly && !e.portOnly.some(id => ends.includes(id)) || timedOnly && !e.timed || !usable(e)) continue;
         const shut = (e.closed || china) && e.codes.some(barredFor);
         const m = minutes + e.cost * (shut ? DETOUR : e.land === '-' || lands.includes(e.land) || e.land === 'MO' && lands.includes('HK') ? 1 : ABROAD);
@@ -543,10 +553,7 @@ function createCore(DATA) {
     const link = (to, part, extra, pts, from, till) => { // from one part of the road's length to the other
       const miles = road.miles * part + extra, minutes = road.minutes * part + extra / SPUR_MPH * 60;
       const edge = withCodes({ miles, minutes, hours: minutes / 60, timed: road.timed, fast: road.fast, land: road.land, through: road.through, name: road.name, line: pts, over: over(road.shut.filter(x => x[1] < till && x[2] > from)) });
-      for (const [from, end, back] of [[id, to, false], [to, id, true]]) {
-        if (!network.has(from)) network.set(from, []);
-        network.get(from).push({ ...edge, to: end, back });
-      }
+      for (const [from, end, back] of [[id, to, false], [to, id, true]]) roadsAt(from).push({ ...edge, to: end, back });
     };
     link(road.a, upTo(i), spur, [[lat, lon], ...road.pts.slice(0, i + 1).reverse()], 0, upTo(i));
     link(road.b, 1 - upTo(i), spur, [[lat, lon], ...road.pts.slice(i)], upTo(i), 1);
@@ -599,7 +606,7 @@ function createCore(DATA) {
     joinRoad(aId);
     joinRoad(bId);
     // A road traced between these very stops is the way, though Natural Earth's minutes may promise a quicker one further round.
-    const whole = network.get(aId)?.filter(e => e.whole && e.to === bId && usable(e)).sort((x, y) => x.cost - y.cost)[0], edges = whole ? [whole] : [];
+    const whole = roadsAt(aId).filter(e => e.whole && e.to === bId && usable(e)).sort((x, y) => x.cost - y.cost)[0], edges = whole ? [whole] : [];
     if (!whole && !shutNow.length && corridor(aId, bId)) return null; // a corridor that could not be traced keeps its own line
     if (!whole) {
       const best = ways(aId, [countryOf(a), countryOf(b)], bId);

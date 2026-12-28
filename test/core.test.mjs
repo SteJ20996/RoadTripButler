@@ -2511,13 +2511,17 @@ test('each suggested route has a page of its own in English and Chinese that can
 });
 
 test('the page carries its data in the order they are needed, and says which version it is', () => {
-  const page = read('index.html'), at = part => page.indexOf(`<script type="application/json" id="data-${part}">`), part = p => JSON.parse(page.slice(page.indexOf('>', at(p)) + 1, page.indexOf('</script>', at(p))));
+  const page = read('index.html'), ids = [...page.matchAll(/<script type="application\/json" id="data-([\w-]+)">/g)], at = part => ids.find(m => m[1].replace(/-\d+$/, '') === part)?.index, part = p => pageData(page, [p]);
   const [places, routes, cards] = ['places', 'routes', 'cards'].map(part);
   assert.ok(at('places') > 0 && at('places') < page.indexOf('function startApp()') && page.indexOf('function startApp()') < at('routes') && at('routes') < at('cards'));
   assert.deepEqual(Object.keys(places.POIS), Object.keys(cards.POIS));
   assert.ok(Object.keys(D.POIS).every(id => id in places.POIS));
   assert.ok(routes.ROAD_LINES.roads.length > 900 && !places.ROAD_LINES, 'no figures without the roads');
   for (const id of ['la', 'zion']) assert.ok(places.POIS[id].name && !places.POIS[id].summary && cards.POIS[id].summary && cards.POIS[id].truth.fact, id);
+  // A large part comes in pieces, each told of as it arrives, and only the last one says that the part is here.
+  for (const [, id] of ids.slice(1)) assert.ok(page.includes(`</script>\n<script>dispatchEvent(new CustomEvent('${/-\d+$/.test(id) ? 'piece' : 'data'}', { detail: '${id}' }))</script>`), id);
+  assert.deepEqual(ids.map(m => m[1]).filter(id => !/-\d+$/.test(id)), ['places', 'routes', 'cards', 'english']);
+  for (const { index, 1: id } of ids) assert.ok(id === 'english' || page.indexOf('</script>', index) - index < 2.2e6, `${id} is short enough to read in one go`);
   // Whatever comes last leaves an empty place for the app to begin with, or it would stop at the start.
   for (const key of [...Object.keys(routes), ...Object.keys(cards)]) assert.ok(key in places || ['ROAD_LINES', 'ROAD_COUNTRIES', 'PORT_ROADS', 'SIGHT_COUNTS', 'WINTER', 'LODGING'].includes(key), key);
   assert.ok(Buffer.byteLength(page.slice(0, at('routes'))) < 2.3e6, 'what a first visit waits for stays small');

@@ -1,5 +1,7 @@
 /* Colour carries meaning here. Green, yellow and red belong to safety; blue, indigo and
    violet belong to the route. Everything else is neutral, plus the blue road sign. */
+/* How much of the sheet shows on a phone; app.js measures it. It is not handed down, or a change would be worked out again for each pin on the map. */
+@property --peek { syntax: "<length>"; inherits: false; initial-value: 160px; }
 :root {
   color-scheme: light dark;
   --bg: light-dark(#ffffff, #14171c);
@@ -534,7 +536,7 @@ ul.ways li small { display: flex; flex-wrap: wrap; gap: 0 12px; color: var(--mut
 .dir button { flex: 1 1 0; min-width: 0; display: grid; text-align: center; }
 .dir b { font-weight: inherit; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .dir small { font-size: 12.5px; font-weight: 400; color: var(--muted); }
-.chips + .tiles { margin-top: 18px; }
+#originBody > :not(h3) + .tiles { margin-top: 18px; } /* a heading keeps its own distance */
 .tiles { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
 .tiles button { display: grid; align-content: center; min-height: 56px; padding-block: 7px; padding-inline: 12px 24px; border: 1px solid var(--line); border-radius: 10px; text-align: start; line-height: 1.3; position: relative; }
 .tiles button:hover { border-color: var(--muted); }
