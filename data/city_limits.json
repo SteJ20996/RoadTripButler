@@ -4179,6 +4179,869 @@
    "quote": "o centro histórico de Paraty é fechado para veículos",
    "note": "Commercial blog. Several news features of 2026 (search) say the same. No city decree found.",
    "checked": "2026-12-28"
+  },
+  "la": {
+   "text": "濱海公路（PCH，加州 1 號公路）2026 年 12 月 24 日晚坍方，馬里布以北 Las Posas Road 到 Sycamore Canyon Road 雙向全封，沒有重開日期。往聖塔芭芭拉改走 US-101。",
+   "url": "https://dot.ca.gov/caltrans-near-me/district-7/district-7-news/d7-pch-full-closure-sycamore-canyon-landslide-122526",
+   "title": "加州交通局第 7 區：PCH 於 Sycamore Canyon 坍方全線封閉",
+   "page_date": "2026-12-25",
+   "quote": "this stretch will remain closed until debris removal and repair work to restore the roadway can take place. There is no estimated time of reopening.",
+   "note": "US-101 as the way round is our map advice, the Caltrans page only gives the closure points.",
+   "ends": "2027-03-31",
+   "checked": "2026-12-28"
+  },
+  "bigsur": {
+   "text": "Bixby Bridge 橋頭與 Old Coast Road 從 2026 年 8 月 6 日起一年內禁止停車，違停會開單。1 號公路沿線不得在路邊過夜，違規露營罰 1,000 美元。",
+   "url": "https://www.seemonterey.com/plan-your-visit/travel-alert/",
+   "title": "蒙特雷郡旅遊局：旅遊警示",
+   "page_date": "2026-12",
+   "quote": "Starting August 6, 2026, the County of Monterey implemented a 12-month no-parking zone near Bixby Bridge, including Old Coast Road. … Monterey County has increased the fine for illegal camping to $1,000",
+   "ends": "2027-08-05",
+   "checked": "2026-12-28"
+  },
+  "sedona": {
+   "text": "塞多納到弗拉格斯塔夫的 89A 公路在 Pine Flat 營地到 Oak Creek Vista 之間約 3 英里仍封閉（2026 年 11 月洪水），2027 年 1 月動工，可能修到 2027 年底。兩地往來走 I-17 和 SR 179。",
+   "url": "https://www.knau.org/knau-and-arizona-news/2026-12-22/repairs-to-flood-damaged-sr-89a-slated-to-start-in-january",
+   "title": "KNAU 亞利桑那公共電台：89A 公路水災修復工程 1 月動工",
+   "page_date": "2026-12-22",
+   "quote": "A three-mile stretch of the highway between Pine Flat Campground and the Oak Creek Scenic Vista Overlook south of Flagstaff is still closed",
+   "note": "Same closure for the stop flag. Shuttle: trailhead routes run Thursday to Sunday all year (sedonashuttle.com), search extracts say the Cathedral Rock and Soldier Pass lots close while the shuttle runs, city page answered 403.",
+   "ends": "2027-12-31",
+   "checked": "2026-12-28"
+  },
+  "flag": {
+   "text": "11 月 1 日到 4 月 1 日，全市街道和巷弄午夜到早上 7 點禁止停車，沒下雪也照樣開單，下雪時多半直接拖吊。住民宿請先確認有自己的車位。",
+   "days": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "hours": [
+    [
+     "00:00",
+     "07:00"
+    ]
+   ],
+   "season": [
+    [
+     "01-01",
+     "04-01"
+    ],
+    [
+     "11-01",
+     "12-31"
+    ]
+   ],
+   "url": "https://www.flagstaff.az.gov/4881/Winter-Parking-Ordinance",
+   "title": "弗拉格斯塔夫市政府：冬季停車條例",
+   "quote": "there is NO PARKING on city streets or alleyways from midnight to 7:00 a.m. from November 1 to April 1. This restriction is enforced whether it is snowing or not.",
+   "note": "A few downtown streets listed on the same page have other hours, signs decide.",
+   "checked": "2026-12-28"
+  },
+  "jacksonhole": {
+   "text": "走 WY-22 翻 Teton Pass：露營車、任何拖車和 10,000 磅以上的車，要先在 safepass.wyoroad.info 上網完成自我認證。11 月 15 日到 4 月 1 日任何拖車都不准上山，改走 Swan Valley 和 Alpine。",
+   "quiet": true,
+   "url": "https://whp.wyo.gov/commercial-carrier/mountain-road-information",
+   "title": "懷俄明州公路巡警：山區道路資訊",
+   "quote": "All drivers of motorhomes, campers, recreational vehicles (RVs), vehicles pulling trailers … MUST CERTIFY with the WY 22 Safe Pass Program before driving those vehicles on Teton Pass. … No trailers of any kind are allowed on the pass between November 15 and April 1 each winter.",
+   "note": "Certification in force since October 1, 2026, free, valid one year (ksl.com, cowboystatedaily.com). The FAQ of the state says rental RVs are included and gives the way round.",
+   "checked": "2026-12-28"
+  },
+  "aspen": {
+   "text": "獨立山口（CO 82，阿斯彭到 Twin Lakes）不准總長 35 英尺以上的露營車或連結車通行，夏天也一樣。冬天整段封閉，要多繞好幾個小時。",
+   "quiet": true,
+   "url": "https://www.codot.gov/news/2026/may2026/independence-pass-open-may21",
+   "title": "科羅拉多州交通廳：獨立山口 2026 年通車公告",
+   "page_date": "2026-05-19",
+   "quote": "commercial and recreational vehicles 35 feet or longer are prohibited on Independence Pass … applies to vehicles and trailers with a combined length of more than 35 feet.",
+   "checked": "2026-12-28"
+  },
+  "denver": {
+   "text": "沿 I-70 往西約 190 公里的 Hanging Lake：全年都要先買時段許可（每人 12 美元，年份不明），沒有許可不能停進那個休息站，超過 25 英尺的車一律不准進。",
+   "quiet": true,
+   "url": "https://visitglenwood.com/hanginglake/",
+   "title": "格倫伍德泉旅遊局：Hanging Lake 步道許可",
+   "quote": "NO VEHICLES OVER 25 FEET IN LENGTH WILL BE ALLOWED. … only people with permits will be allowed to park at the Hanging Lake rest area.",
+   "note": "About 190 km from the stop denver and 55 km from aspen, which already has its own rule.",
+   "checked": "2026-12-28"
+  },
+  "whitesands": {
+   "text": "Dunes Drive 第 3 到 5.5 英里是安全管制段，不准停車、不准下車，路南側也不准走進去，解除時間未定。要拍照和滑沙請開到後段。",
+   "quiet": true,
+   "url": "https://www.nps.gov/whsa/planyourvisit/conditions.htm",
+   "title": "美國國家公園管理局：白沙國家公園最新狀況",
+   "page_date": "2026-04-30",
+   "quote": "A safety corridor starting at mile 3 and ending at mile 5.5 will be in place until further notice. Within the safety corridor stopiing, parking, or exiting a motor vehicle is prohibited",
+   "checked": "2026-12-28"
+  },
+  "carlsbad": {
+   "text": "Walnut Canyon Desert Drive 景觀土路因水災毀損封閉，修復時間未定（官網 2025 年 5 月公告，2026 年 12 月仍在）。往遊客中心和洞窟的主要道路照常通行。",
+   "quiet": true,
+   "url": "https://www.nps.gov/cave/planyourvisit/conditions.htm",
+   "title": "美國國家公園管理局：卡爾斯巴德洞窟最新狀況",
+   "page_date": "2025-05-05",
+   "quote": "Walnut Canyon Desert Drive Closed Due to Flood Damage. It is unknown when repairs will begin or the length of time to complete.",
+   "note": "The page still shows this on 2026-12-28, its last change is May 5, 2025.",
+   "checked": "2026-12-28"
+  },
+  "saguaro": {
+   "text": "寬 8.5 英尺以上，或拖車組總長 40 英尺以上的車，不准開進東區 Cactus Forest 環線，也不准走西區的 Golden Gate Road 和 Hohokam Road。",
+   "quiet": true,
+   "url": "https://www.nps.gov/sagu/learn/management/compendium.htm",
+   "title": "美國國家公園管理局：仙人掌國家公園園長公告",
+   "quote": "Vehicles in excess of 102 inches (8.5 feet) wide and/or towing a vehicle, trailer, semitrailer, etc. for a combined total length of 40 feet or longer are prohibited from traveling on the Cactus Forest Loop Drive.",
+   "note": "Also closed to vehicles for good: Golden Gate Road between Sendero Esperanza trailhead and Picture Rocks Road (conditions page, September 9, 2026).",
+   "checked": "2026-12-28"
+  },
+  "greatbasin": {
+   "text": "Wheeler Peak 景觀公路過了 Upper Lehman Creek 營地後，車長超過 24 英尺不准上去。24 英尺以下的車可以拖 24 英尺以下的拖車。",
+   "quiet": true,
+   "url": "https://www.nps.gov/grba/planyourvisit/conditions.htm",
+   "title": "美國國家公園管理局：大盆地國家公園最新狀況",
+   "quote": "No vehicles over 24 feet in length allowed beyond Upper Lehman Creek Campground, due to sharp curves and steep grades.",
+   "checked": "2026-12-28"
+  },
+  "napa": {
+   "text": "納帕市區街道：露營車、拖車，以及長逾 20 英尺、寬或高逾 85 英寸的車，最多停 4 小時，之後要開到 1/4 英里外，72 小時內不能再停回來。",
+   "quiet": true,
+   "url": "https://ecode360.com/43392341",
+   "title": "納帕市法規：第 10.36 章 停車規定",
+   "quote": "No person shall stop, park, or leave standing on any public street … for a period longer than four consecutive hours at which point it must relocate for a period of at least 72 hours.",
+   "checked": "2026-12-28"
+  },
+  "bonn": {
+   "text": "春天鹽層潮濕或積水時，土地管理局會封閉鹽灘不准開車，日期只看現場告示。賽車和包場期間（2026 年有排定日期）一般人只能走到入口牌子前 100 英尺。",
+   "quiet": true,
+   "url": "https://www.blm.gov/visit/bonneville-salt-flats",
+   "title": "美國土地管理局：博納維爾鹽灘",
+   "page_date": "2026",
+   "quote": "Motor vehicle use is limited by seasonal closure during the spring when the salt is moist or has standing water on the surface. Closure dates may vary and will be posted by sign.",
+   "note": "Event dates for 2027 are not on the page yet.",
+   "checked": "2026-12-28"
+  },
+  "hawaiivolcanoes": {
+   "text": "茂納凱亞（Mauna Kea）山頂路：過了 9,200 英尺的遊客站，兩輪驅動車不准再往上。日落後 30 分鐘到日出前 30 分鐘山頂清場。租車能不能上山先問租車公司。",
+   "quiet": true,
+   "url": "https://hilo.hawaii.edu/maunakea/visitor-information/important-things-to-know",
+   "title": "夏威夷大學希洛分校茂納凱亞管理中心：行前須知",
+   "quote": "2-wheel drive vehicles are not permitted above the Visitor Information Station. … The summit area is closed to visitors 30 minutes after sunset to 30 minutes before sunrise.",
+   "checked": "2026-12-28"
+  },
+  "maui": {
+   "text": "哈納往南繞回的 Piʻilani 公路（過 Kīpahulu 後）和西茂宜 Kahekili 公路部分路段，多家租車合約不准開。在那裡故障，保險和道路救援都可能不認，取車時先看合約。",
+   "quiet": true,
+   "url": "https://wheninyourstate.com/hawaii/maui/remote-roads-in-maui-are-causing-trouble-for-unprepared-visitors/",
+   "title": "When In Your State：茂宜島偏遠道路讓遊客受困",
+   "page_date": "2026-05-28",
+   "quote": "Many rental car companies in Maui clearly ban drivers from using Piilani Highway and parts of Kahekili Highway. These restrictions are listed in rental agreements",
+   "note": "Travel site, no contract of a rental company was found on a page. Not a government rule.",
+   "checked": "2026-12-28"
+  },
+  "kauai": {
+   "text": "Kōkeʻe 與威美亞峽谷州立公園颶風後 2026 年 11 月 7 日重開，只開白天，服務減少，Kōkeʻe 營地關閉。Polihale 等其他州立公園與露營 11 月 12 日公告仍關閉。",
+   "quiet": true,
+   "url": "https://dlnr.hawaii.gov/dsp/important-park-notices/",
+   "title": "夏威夷州立公園處：重要公告",
+   "page_date": "2026-11-12",
+   "quote": "Reopened November 7 during daylight hours with reduced services. … All other State Parks and camping. Remain closed, according to the November 12 notice.",
+   "note": "Hāʻena reopened October 15, Kalalau November 2 with permit. Polihale is named as closed in the September notice on the same page.",
+   "ends": "2027-06-30",
+   "checked": "2026-12-28"
+  },
+  "honolulu": {
+   "text": "夏威夷州法：晚上 6 點到早上 6 點，不准在停在道路或公有地的車裡睡覺，露營車也一樣，私人土地要地主同意。想睡車上只能住准許停車過夜的營地。",
+   "quiet": true,
+   "url": "https://data.capitol.hawaii.gov/hrscurrent/Vol05_Ch0261-0319/HRS0291C/HRS_0291C-0112.htm",
+   "title": "夏威夷州議會：州法第 291C-112 條",
+   "quote": "No person shall use any vehicle for purposes of human habitation … while the vehicle is parked on any roadway, street, or highway or other public property between the hours of 6:00 p.m. and 6:00 a.m.",
+   "note": "Holds on every island: also for maui, haleakala, kauai and hawaiivolcanoes.",
+   "checked": "2026-12-28"
+  },
+  "hb": {
+   "text": "US-89 路邊禁止停車，違者開單並拖吊，也不准在路邊上下車，一定要停進官方停車場。露營車同價 10 美元（年份不明），國家公園年票不適用，不能過夜。",
+   "quiet": true,
+   "url": "https://horseshoebend.co/",
+   "title": "佩吉市政府：Horseshoe Bend 停車與開放時間",
+   "quote": "There is absolutely no parking anywhere along Hwy 89 … Vehicles parked along the highway will be ticketed and towed. … prohibiting passenger drop-offs and pickups at the Horseshoe Bend entrance or along the Highway 89 corridor",
+   "note": "cityofpage.org/hsb leads to this page. Larger RVs have their own lot. The ban on overnight stays is from horseshoebend.com/parking-fees/, a site that also sells tours.",
+   "checked": "2026-12-28"
+  },
+  "bozeman": {
+   "text": "往 Hyalite Canyon 的唯一車道每年 4 月 1 日到 5 月 15 日禁止機動車通行，5 月 16 日重開，期間只能步行或騎單車進去。",
+   "quiet": true,
+   "url": "https://www.explorebigsky.com/hyalite-canyon-road-to-close-for-seasonal-non-motorized-recreational-access",
+   "title": "Explore Big Sky：Hyalite Canyon 道路季節性封閉",
+   "page_date": "2026-03-30",
+   "quote": "remain closed to motor vehicles April 1 through May 15, with a scheduled reopening May 16. This closure is enacted annually",
+   "checked": "2026-12-28"
+  },
+  "anchorage": {
+   "text": "去惠提爾（Whittier）要走單線隧道，和火車共用，每次只放行一個方向約 15 分鐘。冬季（10 月到 4 月）7:00–22:45，夏季 5:30–23:15，錯過就得在另一頭過夜。車寬限 10 英尺、高 14 英尺。",
+   "quiet": true,
+   "url": "https://dot.alaska.gov/creg/whittiertunnel/schedule.shtml",
+   "title": "阿拉斯加州交通廳：惠提爾隧道時刻表",
+   "quote": "Open daily 7:00 am to 10:45 pm. The gates are locked at 11:00 pm. … May 1 to September 30: Open daily 5:30 am to 11:15 pm",
+   "note": "Size limits from vehiclesize.shtml of the same site, 75 ft long, 80 ft accepted. Return toll US$13 for cars and RVs under 28 ft, US$22 for RVs of 28 ft or more (tolls.shtml, year unknown). About 95 km from the stop.",
+   "checked": "2026-12-28"
+  },
+  "sb": {
+   "text": "聖塔芭芭拉市區街道禁停大型車：長逾 25 英尺、寬逾 80 英寸或高逾 82 英寸，露營車和多數廂型露營車都算。連白天短停也不行，除非持市府許可。",
+   "quiet": true,
+   "url": "https://santabarbaraca.gov/sites/default/files/documents/Police/Training%20Bulletins/Oversize%20Vehicle%20Parking%20Restrictions.pdf",
+   "title": "聖塔芭芭拉警察局：大型車停車限制",
+   "page_date": "2017-09-07",
+   "quote": "An “oversized vehicle” is any vehicle or combination of vehicles … that exceeds 25 feet long OR 80 inches wide OR 82 inches high. … All oversized vehicles are prohibited from parking in the public right-of-way per SBMC 10.44.220 (B)",
+   "note": "2017 page. Search extracts of the city site show the same sizes, and a change to the rule was proposed in April 2026.",
+   "checked": "2026-12-28"
+  },
+  "blackcanyon": {
+   "text": "往谷底的 East Portal Road 又陡又彎，露營車或拖車組超過 23 英尺不能走。East Portal 和北緣營地的露營車限長 22 英尺。",
+   "quiet": true,
+   "url": "https://www.nps.gov/blca/learn/management/superintendents-compendium.htm",
+   "title": "美國國家公園管理局：甘尼森黑峽谷園長公告",
+   "quote": "the steep access road to East Portal Road cannot safely accommodate recreational vehicles or combination of vehicles and trailer longer than 23 feet.",
+   "checked": "2026-12-28"
+  },
+  "tahoe": {
+   "text": "翡翠灣（Emerald Bay）不准停在 89 號公路路面，違停會拖吊。州立公園停車場日出到日落開放，每小時 3 美元、一天 10 美元，建議 9 點前或 15 點後到。",
+   "quiet": true,
+   "url": "https://www.parks.ca.gov/?page_id=506",
+   "title": "加州州立公園：Emerald Bay 州立公園",
+   "page_date": "2026-12-27",
+   "quote": "Please park in allowed parking areas and do not park on the Highway 89 roadway. Illegally parked vehicles will be towed.",
+   "checked": "2026-12-28"
+  },
+  "gardengods": {
+   "text": "園區大多單行道，不准停在行人單車道上。露營車和拖車只能停 1 號停車場（Overflow Lot）和 Balanced Rock 旁的 16 號停車場，其他停車場不是為大車設計的。",
+   "quiet": true,
+   "url": "https://gardenofgods.com/park-info/park-rules/",
+   "title": "眾神花園遊客中心：公園規則",
+   "page_date": "2026",
+   "quote": "Parking Lot 1 (Overflow Lot) and Parking Lot 16 (located near Balanced Rock and the Trading Post), are the only lots designed for larger vehicles and trailers.",
+   "checked": "2026-12-28"
+  },
+  "slc": {
+   "text": "往 Big 和 Little Cottonwood 峽谷滑雪：入口黃燈閃爍時（暴風雪前 24 小時就可能開始），兩輪驅動車要裝三峰雪花標誌的雪胎或帶雪鏈，四輪驅動車至少 M+S 胎，胎紋 5/32 英寸，否則開單。",
+   "quiet": true,
+   "url": "https://cottonwoodcanyons.udot.utah.gov/traction-law/",
+   "title": "猶他州交通廳：Cottonwood 峽谷輪胎規定",
+   "page_date": "2025-10",
+   "quote": "UDOT may put restrictions in place 24 hours before a storm begins, and the Cottonwood Canyons have a “Class 3” designation … 2WD vehicles: 3PMSF tires on all wheels. Traction devices on at least the drive wheels are also acceptable.",
+   "note": "Rental cars seldom come with such tires, ask first. Alta also requires parking reservations Friday to Sunday and on holidays, 8 a.m. to 1 p.m., in 2026-27 (search extract of alta.com).",
+   "checked": "2026-12-28"
+  },
+  "parkcity": {
+   "text": "帕克城外圍 Summit 郡管道路，11 月 15 日到 4 月 15 日禁止停在路邊。隔壁 Wasatch 郡 11 月 1 日到 4 月 1 日，23 點到 6 點禁停。車請停住宿的車位。",
+   "quiet": true,
+   "url": "https://www.kpcw.org/summit-county/2026-11-10/winter-parking-restriction-return-to-wasatch-back-through-april",
+   "title": "KPCW 電台：Wasatch Back 冬季停車限制到 4 月",
+   "page_date": "2026-11-10",
+   "quote": "Summit County follows a similar schedule, banning on-street parking on county roads from Nov. 15 through April 15.",
+   "note": "County roads only. Streets of Park City itself follow city rules and signs, the city page answered 404.",
+   "checked": "2026-12-28"
+  },
+  "hoover": {
+   "text": "露營車、拖車組和大型車要開過壩頂，停亞利桑那側：9 號停車場 10 美元（年份不明），13 和 14 號免費。內華達側停車樓只收小車。所有車都要先過安檢。",
+   "quiet": true,
+   "url": "https://www.usbr.gov/lc/hooverdam/service/directions.html",
+   "title": "美國墾務局：胡佛水壩交通與停車",
+   "quote": "Oversized vehicles, recreational vehicles, and vehicles with trailers must park on the Arizona side of the dam, Lot #9 (fee $10 per vehicle), #13, and #14 (no charge).",
+   "checked": "2026-12-28"
+  },
+  "sf": {
+   "text": "去繆爾森林別開露營車或拖車：停車場沒有露營車和拖車的位子，山路又窄又彎，1 號公路這段限長 35 英尺。改開小車、搭接駁車，兩者都要先預約。",
+   "quiet": true,
+   "url": "https://www.nps.gov/muwo/faqs.htm",
+   "title": "美國國家公園管理局：繆爾森林常見問題",
+   "quote": "The California Highway Patrol limits vehicles to no longer than 35 feet on Highway 1. There are no parking places for RVs and cars/trucks with trailers in the parking lots.",
+   "checked": "2026-12-28"
+  },
+  "cannonbeach": {
+   "text": "佳能海灘市界內的沙灘禁止過夜，睡在露營車、拖車或汽車裡也算。過夜請進營地或露營車園區。",
+   "quiet": true,
+   "url": "https://oregon.public.law/rules/oar_736-030-0020",
+   "title": "奧勒岡州行政規則：OAR 736-030-0020 禁止露營",
+   "quote": "Overnight camping, including overnight sleeping in tents, driftwood shelters, sleeping bags, recreational vehicles, trailers or automobiles, on the ocean shore within the city limits of Cannon Beach … is prohibited.",
+   "note": "Copy of the state rule on a law site, read on December 27, 2026 by that site. The rule for city streets was not found on a page.",
+   "checked": "2026-12-28"
+  },
+  "windcave": {
+   "text": "黑山的景觀公路隧道很窄。Needles Highway 的 Needles Eye 隧道寬 8 英尺（2.4 公尺）、高 9 英尺 9 英寸（3 公尺），初雪後封閉，最早 4/1 重開。Iron Mountain Road 最低的隧道高 10 英尺 9 英寸（3.3 公尺）。",
+   "quiet": true,
+   "url": "https://gfp.sd.gov/csp-scenic-drives/",
+   "title": "南達科他州野生動物與公園局：卡斯特州立公園景觀公路",
+   "quote": "Needles Highway closes to vehicles with the first snow of the season and does not reopen until April 1, or later depending on conditions.",
+   "checked": "2026-12-28"
+  },
+  "hotsprings": {
+   "text": "園內山路限車長 30 英尺（9.1 公尺）。溫泉山路、北山路和西山山頂路每天 22:00 到早上 8:00 禁止車輛進入。",
+   "quiet": true,
+   "url": "https://www.nps.gov/hosp/learn/management/superintendents-compendium.htm",
+   "title": "美國國家公園管理局：溫泉國家公園管理規則",
+   "quote": "The following areas are closed to the vehicle traffic from 10 p.m. to 8 a.m.: Hot Springs Mountain Road North Mountain Road West Mountain Summit Road",
+   "note": "Length limit: https://www.nps.gov/hosp/planyourvisit/gettingaround.htm \"Vehicle length limit is 30 feet\"",
+   "checked": "2026-12-28"
+  },
+  "mammothcave": {
+   "text": "綠河渡輪 6:00 到 18:00 開，車和拖車長度不得超過 16 英尺（4.9 公尺）、總重不得超過 12 噸。水位太高或太低會停駛，要繞 Brownsville 的 70 號公路。先打渡輪專線 270-758-2166。",
+   "quiet": true,
+   "url": "https://www.nps.gov/maca/planyourvisit/directions.htm",
+   "title": "美國國家公園管理局：猛獁洞交通",
+   "quote": "Vehicles and trailers boarding the ferry must not exceed 12 tons and have a length no more than 16 feet.",
+   "checked": "2026-12-28"
+  },
+  "montpelier": {
+   "text": "VT 108 的 Smugglers' Notch 山口，單體車超過 40 英尺（12.2 公尺）、聯結車加拖車超過 45 英尺（13.7 公尺）禁行。2026 年 7 月起罰 10,000 美元，堵住交通罰 20,000 美元。冬天州政府會視天候封路。",
+   "quiet": true,
+   "url": "https://legislature.vermont.gov/statutes/section/23/013/01006b",
+   "title": "佛蒙特州議會：州法第 23 篇第 1006b 條",
+   "quote": "Single-frame motor vehicles over 40 feet in length and tractor units with one or more attached trailers over 45 feet in total length are prohibited from operating on the Smugglers’ Notch segment of Vermont Route 108.",
+   "note": "Start of the higher penalty (July 1, 2026): vtdigger.org, June 7, 2026",
+   "checked": "2026-12-28"
+  },
+  "concord": {
+   "text": "華盛頓山汽車公路不准露營車、拖車和雙後輪車上山。車寬最多 93 英寸（2.36 公尺，後照鏡可折），軸距最多 176 英寸（4.47 公尺），收費亭會量可疑的車。",
+   "quiet": true,
+   "url": "https://mt-washington.com/vehicle-restrictions/",
+   "title": "華盛頓山汽車公路：車輛限制",
+   "quote": "No trailers, RV’s, or motorhomes.",
+   "checked": "2026-12-28"
+  },
+  "hartford": {
+   "text": "康州 Merritt、Wilbur Cross 和 Milford 三條公園道禁止高過 8 英尺（2.4 公尺）、長過 24 英尺（7.3 公尺）或寬過 7 英尺 6 英寸（2.3 公尺）的車。露營車和任何拖車都不准上去，導航要設定避開。",
+   "quiet": true,
+   "url": "https://portal.ct.gov/dot/travel-gateway/roads-and-highways/parkway-restrictions",
+   "title": "康乃狄克州交通廳：公園道限制",
+   "quote": "is more than 8 feet tall is more than 24 feet long",
+   "checked": "2026-12-28"
+  },
+  "huntington": {
+   "text": "紐約州的公園道（Parkway）只准小客車走，拖任何拖車都不行，有些橋下只有 6 英尺 11 英寸（2.1 公尺）。導航常會帶過去，開露營車要先避開。亨廷頓鎮立海灘的停車證只賣給居民（2026 年）。",
+   "quiet": true,
+   "url": "https://dot.ny.gov/divisions/operations/traffic/tsmo/parkways",
+   "title": "紐約州交通廳：公園道",
+   "quote": "passenger vehicles that are towing trailers are not allowed",
+   "note": "Beach permits: https://www.huntingtonny.gov/beaches \"Beach permit available to residents only.\"",
+   "checked": "2026-12-28"
+  },
+  "stonybrook": {
+   "text": "紐約州的公園道只准小客車走，拖任何拖車都不行，有些橋下只有 6 英尺 11 英寸（2.1 公尺）。導航常會帶過去，開露營車或拖著拖車要先避開，改走一般公路。",
+   "quiet": true,
+   "url": "https://dot.ny.gov/divisions/operations/traffic/tsmo/parkways",
+   "title": "紐約州交通廳：公園道",
+   "quote": "passenger vehicles that are towing trailers are not allowed",
+   "checked": "2026-12-28"
+  },
+  "jerseycity": {
+   "text": "裝丙烷瓶的露營車和露營拖車，不准走荷蘭隧道、林肯隧道和華盛頓大橋下層。荷蘭隧道限高 12 英尺 6 英寸（3.8 公尺），也禁所有拖車。華盛頓大橋上層不在丙烷禁令內。",
+   "quiet": true,
+   "url": "https://www.panynj.gov/content/dam/bridges-tunnels/traffic-rules-and-regulations/TBT%20Traffic%20Rules%20%20Regulations_2_17_2026.pdf",
+   "title": "紐約與紐澤西港務局：隧道橋梁交通規則",
+   "page_date": "2026-02-17",
+   "quote": "Vehicles carrying propane or propane tanks are prohibited from traveling through the George Washington Bridge Lower Level, Lincoln Tunnel, or Holland Tunnel.",
+   "note": "Tunnel height: Truckers' Guide, April 2026",
+   "checked": "2026-12-28"
+  },
+  "baltimore": {
+   "text": "I-695 的 Key Bridge 2024 年被船撞斷，新橋目標 2030 年通車。改走 I-95 或 I-895 隧道，但隧道不准帶每瓶超過 10 磅的丙烷，I-895 限高 13 英尺 6 英寸（4.1 公尺）。帶丙烷的露營車走 I-695 西段。",
+   "quiet": true,
+   "url": "https://mdta.maryland.gov/keybridgenews",
+   "title": "馬里蘭州運輸局：Key Bridge 消息",
+   "quote": "I-695 Outer Loop closed at MD 173 (exit 1) and Inner Loop closed at at MD 151/North Point Boulevard (exit 42).",
+   "note": "Opening goal: https://keybridgerebuild.com/faq/ ; tunnel limits: https://mdta.maryland.gov/TunnelRestrictionsAndVehiclePermits",
+   "checked": "2026-12-28"
+  },
+  "neworleans": {
+   "text": "法語區（Vieux Carré）的車長上限是 36 英尺（11 公尺），連拖車一起算。城裡其他地方單車 40 英尺（12.2 公尺）、拖車組合 65 英尺（19.8 公尺）。大型露營車停在區外走進去。",
+   "quiet": true,
+   "url": "https://nola.gov/oversized-load-permit/",
+   "title": "紐奧良市政府：超大車許可",
+   "quote": "The maximum legal length of any single vehicle is 40’ (36’ in the Vieux Carre’). The maximum legal length of a combination of vehicles is 65’ (36’ in the Vieux Carre’).",
+   "checked": "2026-12-28"
+  },
+  "charlotte": {
+   "text": "I-77 快速車道禁止三軸以上的車，也禁止拖兩軸以上拖車的車。沒有 NC Quick Pass 帳戶，過路費加倍。車長 22 英尺（6.7 公尺）以上另收較高費率。",
+   "quiet": true,
+   "url": "https://www.ncquickpass.com/i77-north/",
+   "title": "NC Quick Pass：I-77 北段快速車道",
+   "quote": "Vehicles with more than two axles or a two-axle vehicle hauling a trailer with two or more axles may not use the I-77 Express Lanes.",
+   "checked": "2026-12-28"
+  },
+  "asheville": {
+   "text": "藍嶺公路冬天分段封閉。2026/12/20 的路況：Craggy Gardens 隧道一帶（364.5–367.6 英里）和 411.9–423.2 英里因維修封閉，兩邊還有天候封路。最低的隧道路邊只有 13 英尺（4 公尺）高。",
+   "quiet": true,
+   "url": "https://www.nps.gov/blri/planyourvisit/roadclosures.htm",
+   "title": "美國國家公園管理局：藍嶺公路路況與封閉",
+   "page_date": "2026-12-20",
+   "quote": "South of Craggy Gardens Tunnel to North of Craggy Gardens Picnic Area Closed Road Maintenance",
+   "note": "Tunnel heights: https://www.nps.gov/blri/planyourvisit/tunnel-heights.htm (Craggy Pinnacle 13 feet 0 inches)",
+   "ends": "2027-04-30",
+   "checked": "2026-12-28"
+  },
+  "smokies": {
+   "text": "公園東邊的 I-40（Pigeon River Gorge，北卡與田納西州界）因颶風 Helene 受損，2026 年 9 月仍是雙向各一線窄車道、降低速限，四線全開預計要到 2029 年。往 Asheville 要多留時間。",
+   "quiet": true,
+   "url": "https://wlos.com/news/local/2-years-hurricane-tropical-storm-helene-2-billion-dollars-rebuild-interstate-40-four-lanes-expected-2029-pigeon-river-gorge-recovery-highway-damage-ncdot",
+   "title": "WLOS 電視台：I-40 重建預計 2029 年恢復四線",
+   "page_date": "2026-09-23",
+   "quote": "One lane is open in each direction, with narrow lanes, limited shoulders and a reduced speed limit.",
+   "checked": "2026-12-28"
+  },
+  "providence": {
+   "text": "I-195 的華盛頓橋還在重建，雙向各三線都擠在東向橋上，會塞車（2026/12/26 公告）。去 Newport 的 Pell Bridge 小客車 4 美元，沒有 E-ZPass 拍車牌收 6 美元，拖著拖車按軸數再加。",
+   "quiet": true,
+   "url": "https://www.dot.ri.gov/travel/traveladvisories.php",
+   "title": "羅德島州交通廳：交通公告",
+   "page_date": "2026-12-26",
+   "quote": "three lanes of travel eastbound and three lanes of travel westbound – all operating on the eastbound Washington Bridge. Expect delays.",
+   "note": "Pell Bridge toll: https://www.ritba.org/tolls-2/ E-ZPass $2.00 per axle, video toll $3.00 per axle",
+   "checked": "2026-12-28"
+  },
+  "savannah": {
+   "text": "Tybee 島的市立停車場一律禁停露營車。小客車每小時 4 美元，每天 8:00–20:00 收費，不收現金。上島只有 US-80 一條路，大潮會淹水封路，2026/11/25 才封過。",
+   "quiet": true,
+   "url": "https://cityoftybee.org/465/Parking-Services",
+   "title": "泰碧島市政府：停車服務",
+   "quote": "RVs/Campers and motorhomes are NOT allowed in ANY city parking lots, regardless of permit status.",
+   "note": "US-80 closure: https://www.wtoc.com/2026/11/25/coastal-flooding-highway-80-reopens-following-high-tide-tybee-island/ ; no other road: search extract of the same station",
+   "checked": "2026-12-28"
+  },
+  "philadelphia": {
+   "text": "河邊的 Martin Luther King Jr. Drive 週末不通車。2026 年是 3/28 到 11/29，每週六 7:00 到週一 7:00 封閉，部分大活動週末例外。2027 年日期未公布。",
+   "quiet": true,
+   "url": "https://www.phila.gov/2026-03-26-city-announces-mlk-drive-seasonal-weekend-closure-for-recreation-will-return-on-march-28/",
+   "title": "費城市政府：MLK Drive 週末封路",
+   "page_date": "2026-03-25",
+   "quote": "will be in place every Saturday at 7 a.m. through Monday at 7 a.m. until November 29",
+   "checked": "2026-12-28"
+  },
+  "dc": {
+   "text": "Rock Creek Parkway 平日尖峰變成單行：6:45–9:30 只能往南，15:45–18:30 只能往北，國定假日除外。園內道路禁止卡車和巴士。",
+   "quiet": true,
+   "url": "https://www.nps.gov/rocr/planyourvisit/rules-and-regulations.htm",
+   "title": "美國國家公園管理局：岩溪公園規則",
+   "quote": "Rock Creek and Potomac Parkway traffic is one way southbound from 6:45 a.m. to 9:30 a.m. on weekdays.",
+   "checked": "2026-12-28"
+  },
+  "chicago": {
+   "text": "每年 12 月 1 日到 4 月 1 日，每天 3:00 到 7:00 有 107 英里的主要街道禁止停車，沒下雪也照拖。拖吊至少 250 美元，罰單 60 美元，保管每天 50 美元（2026 年冬）。過夜停車先看路牌。",
+   "days": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "hours": [
+    [
+     "03:00",
+     "07:00"
+    ]
+   ],
+   "season": [
+    [
+     "01-01",
+     "04-01"
+    ],
+    [
+     "12-01",
+     "12-31"
+    ]
+   ],
+   "url": "https://www.chicago.gov/city/en/depts/streets/provdrs/traffic/news/2026/november/-chicago-s-winter-overnight-parking-ban-begins-december-1-.html",
+   "title": "芝加哥市政府：冬季夜間禁停 12/1 開始",
+   "page_date": "2026-11-27",
+   "quote": "The parking ban is enforced regardless of snow on 107 miles of main streets throughout the city during the hours of 3:00 a.m. to 7:00 a.m.",
+   "checked": "2026-12-28"
+  },
+  "milwaukee": {
+   "text": "市區街道週一到週六 2:00–6:00 禁止停車，要先申請過夜許可。訪客可免費申請臨時許可，最多 3 晚，30 天內不得超過 3 晚。12/1 到 3/1 許多街道要按單雙號換邊停。",
+   "days": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "hours": [
+    [
+     "02:00",
+     "06:00"
+    ]
+   ],
+   "url": "https://city.milwaukee.gov/Parking/ParkingRegulations",
+   "title": "密爾瓦基市政府：停車規定",
+   "quote": "There is no parking on city streets between 2 a.m. and 6 a.m. Monday through Saturday unless a vehicle has: Overnight Parking Permit Temporary Night Parking Permission",
+   "note": "Visitor permission: https://mpw.milwaukee.gov/services/np_permission",
+   "checked": "2026-12-28"
+  },
+  "minneapolis": {
+   "text": "市府宣布降雪緊急（Snow Emergency）後三天分區禁停：第一晚 21:00 起除雪緊急路線兩側，第二天 8:00–20:00 雙號側和公園道，第三天單號側。拖吊費 222 美元，保管每天 18 美元。2026/12/23 才宣布過一次。",
+   "quiet": true,
+   "url": "https://www.minneapolismn.gov/news/2026/december/snow-emerg-dec/",
+   "title": "明尼亞波利斯市政府：宣布降雪緊急",
+   "page_date": "2026-12-23",
+   "quote": "Do not park on EITHER side of a Snow Emergency route until 8 a.m., or the street is fully plowed.",
+   "note": "Tow fees: https://www.minneapolismn.gov/getting-around/parking-driving/impound-lot/",
+   "checked": "2026-12-28"
+  },
+  "keywest": {
+   "text": "露營車、拖車和長過 20 英尺（6.1 公尺）的車，不准停在西嶼的街道和市立停車場，白天也不行。把車留在營地，改搭大眾運輸進老城。",
+   "quiet": true,
+   "url": "https://www.cityofkeywest-fl.gov/332/Tour-Bus-Motor-Coach-Parking-Information",
+   "title": "西嶼市政府：巴士、RV 與露營車停車",
+   "quote": "in excess of twenty (20) feet in length or seven feet in width",
+   "note": "City FAQ: vehicles over 20 feet cannot legally park on City streets or in City managed lots",
+   "checked": "2026-12-28"
+  },
+  "outerbanks": {
+   "text": "北邊 Corolla 到 Carova 的四驅沙灘是另一套規定：5 月第二個週六到 9 月最後一個週六，停沙灘要郡政府的停車證，一週 50 美元，每週只賣 300 張，只在網路上賣。2026 年 4/1 開賣，2027 年未公布。",
+   "quiet": true,
+   "url": "https://currituckcountync.gov/beach-parking/",
+   "title": "柯里塔克郡政府：沙灘行車與停車",
+   "quote": "Vehicles MUST have a county-issued Beach Parking Permit properly displayed to park on the beach from the second Saturday of May through the last Saturday in September.",
+   "note": "Season given for 2027 (second Saturday of May = May 8, last Saturday of September = September 25)",
+   "checked": "2026-12-28"
+  },
+  "dover": {
+   "text": "要把車開上州立公園的沙灘，得買釣魚用的 Surf Fishing 許可：2027 年外州車一年 180 美元，德拉瓦州車 90 美元。一般入園券不能開上沙灘。",
+   "quiet": true,
+   "url": "https://news.delaware.gov/2026/11/24/delaware-state-parks-launches-2027-sale-of-annual-and-surf-fishing-passes/",
+   "title": "德拉瓦州政府新聞：2027 年州立公園年票與釣魚許可開賣",
+   "page_date": "2026-11-24",
+   "quote": "The one-year permit is $90 for residents and $180 for non-residents",
+   "note": "No beach access with the annual pass: search extract of news.delaware.gov",
+   "checked": "2026-12-28"
+  },
+  "capecod": {
+   "text": "租來的車一律不准開上鱈魚角國家海岸的沙灘車道，沒有例外。自己的四驅車要先在 Race Point 受檢並買許可：7 天 50 美元、一季 150 美元（2026 年）。6、7 月水鳥築巢，可開路段會縮短。",
+   "quiet": true,
+   "url": "https://www.nps.gov/caco/planyourvisit/orv-permits.htm",
+   "title": "美國國家公園管理局：鱈魚角越野車許可",
+   "quote": "Rental vehicles are never permited on the ORV corridor. There are no exceptions.",
+   "checked": "2026-12-28"
+  },
+  "montauk": {
+   "text": "漢普頓的海灘停車要證。東漢普頓村 2027/5/15–9/15 要外地人停車證，每張 750 美元，2/1 上午 9 點網路開賣。南安普頓鎮 2027/5/15 起要證，外地人全季 500 美元（2026 年價），部分海灘可用手機付單日。",
+   "quiet": true,
+   "url": "https://easthamptonvillage.gov/non-resident-parking-permits",
+   "title": "東漢普頓村政府：非居民海灘停車證",
+   "quote": "Permits are needed May 15, 2027, to September 15, 2027",
+   "note": "Southampton: https://www.southamptontownny.gov/355/Beach-Parking-Permit",
+   "checked": "2026-12-28"
+  },
+  "riverhead": {
+   "text": "北叉 Southold 鎮的鎮立海灘（New Suffolk、Town Beach、Klipp Park）只准有鎮停車證的車停。外地人改去 Mattituck 公園區的海灘，單日停車 35 美元，但不含 Breakwater 和 Bailie 兩處。",
+   "quiet": true,
+   "url": "https://www.southoldtownny.gov/269/Parking-Permits",
+   "title": "南霍德鎮政府：停車證",
+   "quote": "ample parking facilities are available by resident town parking permit only",
+   "note": "Day passes: https://www.mattituckparks.gov/permits",
+   "checked": "2026-12-28"
+  },
+  "detroit": {
+   "text": "開車上 Belle Isle 要密西根州休閒護照，2027 年外州車一天 12 美元。人多時橋會關約 2 小時，只出不進。去加拿大的 Gordie Howe 新橋 2026/7/27 通車，小客車 5.75 美元，大型車按軸收 8.75 美元。",
+   "quiet": true,
+   "url": "https://www.michigan.gov/dnr/buy-and-apply/rec-pp",
+   "title": "密西根州自然資源廳：休閒護照",
+   "quote": "Daily $12 - good for entry and re-entry to any state park for the day.",
+   "note": "Bridge closures: belleisleconservancy.org/plan-your-visit ; tolls: gordiehoweinternationalbridge.com ; opening day: clickondetroit.com, July 27, 2026 (search)",
+   "checked": "2026-12-28"
+  },
+  "buffalo": {
+   "text": "去加拿大的彩虹橋准露營車和拖車，禁貨車。只有往加拿大方向收費：小客車 6 美元，露營車每軸 6 美元，拖車每軸另加 6 美元。Whirlpool 橋只給 NEXUS 會員走，別跟導航開過去。",
+   "quiet": true,
+   "url": "https://www.niagarafallsbridges.com/crossing-info/toll-cost-vehicle-definitions",
+   "title": "尼加拉瀑布橋梁委員會：過橋費與車種",
+   "quote": "RV/Limo per Axle $6.00 $8.50 *Note: Tolls are paid one way into Canada.",
+   "note": "Vehicle types: https://www.niagarafallsbridges.com/crossing-info/which-bridge-do-i-take",
+   "checked": "2026-12-28"
+  },
+  "charleston": {
+   "text": "市立停車場只有遊客中心停車塔（63 Mary Street）一樓收露營車和拖車，從 Mary Street 入口進，限高 12 英尺 8 英寸（3.9 公尺）。其他市立停車塔不准拖車。",
+   "quiet": true,
+   "url": "https://charleston-sc.gov/1025/Where-to-Park",
+   "title": "查爾斯頓市政府：停車地點",
+   "unread": true,
+   "quote": "No trailers except in Visitors' Center Garage - RV Parking Stalls.",
+   "checked": "2026-12-28"
+  },
+  "austin": {
+   "text": "183A、290、71 和 MoPac 快速車道等收費路不收現金，拍車牌寄帳單。沒有電子標籤多付 50%，每張帳單加 1 美元，外州車牌再加 1 美元。租車先問租車公司怎麼收。",
+   "quiet": true,
+   "url": "https://www.mobilityauthority.com/pay-your-toll/options/payment-program/",
+   "title": "德州中部地區交通局：付費方式",
+   "quote": "Toll rates for Pay By Mail customers are 50 percent higher than electronic toll tag rates to cover additional processing costs.",
+   "checked": "2026-12-28"
+  },
+  "dallas": {
+   "text": "達拉斯一帶 NTTA 的收費路全線不收現金，拍車牌寄 ZipCash 帳單，費率是 TollTag 的兩倍。租車先問租車公司怎麼代收。",
+   "quiet": true,
+   "url": "https://www.ntta.org/",
+   "title": "北德州收費公路局：首頁",
+   "quote": "non-TollTag (ZipCash) customers pay twice as much",
+   "note": "Cashless network since 2010: search extract of ntta.org",
+   "checked": "2026-12-28"
+  },
+  "houston": {
+   "text": "哈里斯郡收費路不收現金，沒有 EZ TAG 可在 hctra.org 或 app 用車牌付，費率較高。Tomball Tollway 只給有德州通用電子標籤的車走，沒有標籤別上去。",
+   "quiet": true,
+   "url": "https://www.hctra.org/Tomball",
+   "title": "哈里斯郡收費公路局：Tomball Tollway",
+   "unread": true,
+   "quote": "The Tomball Tollway is EZ TAG-only.",
+   "checked": "2026-12-28"
+  },
+  "okc": {
+   "text": "奧克拉荷馬 12 條收費公路全部不收現金，別在路上找收費亭。沒有 PIKEPASS 會拍車牌寄 PlatePay 帳單，費率較高，也可以到 platepay.com 用車牌自己付。",
+   "quiet": true,
+   "url": "https://www.platepay.com/",
+   "title": "奧克拉荷馬收費公路局：PlatePay",
+   "quote": "The PlatePay rate is higher than the PIKEPASS rate.",
+   "note": "12 turnpikes: https://oklahoma.gov/ota/media/newsroom/2024/november/open-road-tolling-rolls-out-with-a-fresh-new-look.html",
+   "checked": "2026-12-28"
+  },
+  "wichita": {
+   "text": "堪薩斯收費公路（Kansas Turnpike）2024/7/1 起不收現金。沒有相容的電子標籤就拍車牌寄帳單，也可以到 DriveKS.com 用車牌付。租車先問租車公司怎麼代收。",
+   "quiet": true,
+   "url": "https://ksturnpike.com/tolling",
+   "title": "堪薩斯收費公路局：收費",
+   "unread": true,
+   "quote": "tolls can be paid using a compatible transponder like KTAG or a mailed bill using license plate information",
+   "note": "The site refuses automated reading, facts from search extracts (ksturnpike.com, kcur.org, nytollsinfo.com)",
+   "checked": "2026-12-28"
+  },
+  "louisville": {
+   "text": "過俄亥俄河的 Lincoln、Kennedy（I-65）和 Lewis and Clark（KY 841）三座橋收費，不停車、不收現金。沒有帳戶的小客車每次 5.57 美元，有感應器 2.79 美元，用到 2027 年 6 月底。",
+   "quiet": true,
+   "url": "https://riverlink.com/2026/06/15/reminder-new-toll-rates-effective-july-1-5/",
+   "title": "RiverLink：7 月 1 日起新費率",
+   "page_date": "2026-06-15",
+   "quote": "Drivers in passenger vehicles with transponders and prepaid accounts in good standing save 50% off the standard toll of $5.57 per crossing.",
+   "ends": "2027-06-30",
+   "checked": "2026-12-28"
+  },
+  "pittsburgh": {
+   "text": "賓州收費公路 2027 年 1 月起全線改成行進間感應收費，不停車也不收現金。沒有 E-ZPass 就拍車牌寄帳單，費用是兩倍。2027/1/3 起漲 3.5%。租車先問租車公司怎麼代收。",
+   "quiet": true,
+   "url": "https://www.paturnpike.com/all-electronic-tolling/open-road-tolling",
+   "title": "賓州收費公路：開放式收費",
+   "quote": "Open Road Tolling (ORT) is live east of Reading and on the entire Northeast Extension. It will launch statewide in January 2027.",
+   "note": "Increase and double price: https://www.wpxi.com/news/local/pa-turnpike-commission-approves-35-toll-increase/GGRGTM423RAVNOMCUD5KEFJU6Q/",
+   "checked": "2026-12-28"
+  },
+  "atlanta": {
+   "text": "I-75、I-85 等路段的快速車道（Express Lanes）要有 Peach Pass，或 E-ZPass、SunPass 等相容感應器。沒有感應器開進去，每次補過路費再加 25 美元。租車沒有感應器就走一般車道。",
+   "quiet": true,
+   "url": "https://peachpass.com/pay-toll-violations/?tab=pay-a-violation",
+   "title": "Peach Pass：違規補繳",
+   "quote": "an administrative fee of $25 per violation to recover the cost of collecting the toll",
+   "note": "Compatible tags: https://peachpass.com/faqs/",
+   "checked": "2026-12-28"
+  },
+  "miami": {
+   "text": "佛州收費公路（Turnpike）主線不收現金。沒有 SunPass 等感應器就拍車牌，帳單寄給車主，另加 2.50 美元手續費。租車先問清楚租車公司的收費方案，每家不同。",
+   "quiet": true,
+   "url": "https://floridasturnpike.com/tolls/electronic-toll-collection/",
+   "title": "佛羅里達收費公路局：電子收費",
+   "quote": "is then mailed to the registered owner of the vehicle, including a $2.50 administrative charge",
+   "checked": "2026-12-28"
+  },
+  "orlando": {
+   "text": "奧蘭多一帶的 CFX 快速道路（408、417、429、528 等）全面不收現金，收費口停下來也付不了。沒有 E-PASS 就拍車牌寄帳單，最多貴一倍。租車先問租車公司的收費方案。",
+   "quiet": true,
+   "url": "https://www.cfxway.com/e-pass/cashless-tolling/",
+   "title": "中佛羅里達快速道路局：無現金收費",
+   "quote": "cash is no longer accepted at toll booths or toll machines.",
+   "checked": "2026-12-28"
+  },
+  "mv": {
+   "text": "17 英里環線 2026 年 11 月 6 日起只開放導覽團，私家車不能進（10 月洪水後，恢復日期未公布）。到遊客中心可以自己開車。露營車、廂型露營車、機車與大型 SUV 平時也不准進環線。",
+   "url": "https://navajonationparks.org/navajo-tribal-parks/monument-valley/",
+   "title": "Navajo Nation Parks: Monument Valley",
+   "quote": "While visiting the Monument Valley, the 17-mile loop is open to Guided Tours only.",
+   "note": "The date is from the flood page of the tourism office of San Juan County, Utah, read in search only (it refuses automated reading): \"17-mile scenic drive and back country will re-open to tour guides and vendors only on Friday, Nov 6th. Private vehicles will not be permitted\". The line on the park page has no date.",
+   "ends": "2027-06-30",
+   "checked": "2026-12-28"
+  },
+  "vancouver": {
+   "text": "北岸的西摩山公園（Mount Seymour）停車要免費預約：2026 年 12 月 18 日至 2027 年 1 月 3 日每天，1 月 9 日至 3 月 29 日的週末與假日。分上午與下午場，前兩天 07:00 上網搶，16:00 後到免約。",
+   "quiet": true,
+   "url": "https://bcparks.ca/reservations/day-use-passes/",
+   "title": "卑詩省公園局（BC Parks）：單日通行證",
+   "quote": "Day-use vehicle passes are required during the peak winter season for visitors to Mount Seymour Park parking in lots P1 and Lower P5.",
+   "note": "Golden Ears Park, east of the city, needed vehicle passes from May 15 to September 7, 2026 (Friday to Monday until 3:30 p.m.). The BC government release of December 8, 2026 (https://news.gov.bc.ca/releases/2026ENV0042-001171) gives March 28 as the last day.",
+   "ends": "2027-03-29",
+   "checked": "2026-12-28"
+  },
+  "whistler": {
+   "text": "雪季到 2027 年 4 月 4 日，週末與連假 06:00 至 10:30 停上方 6、7 號停車場或 Creekside P2 要先免費預約，10:30 後開放。夏季加里波第公園 3 個登山口的車要單日通行證（2026 年 6 月 12 日至 10 月 12 日）。",
+   "quiet": true,
+   "url": "https://www.whistlerblackcombparking.com/faqs",
+   "title": "Whistler Blackcomb 停車：2026/27 冬季停車問答",
+   "quote": "From opening day through the first weekend of April 2027, 6:00 AM to 10:30 AM on weekends and holiday Mondays. After 10:30 AM, lots open to all vehicles.",
+   "note": "Upper Lot 8 and Creekside P3, P4 and the surface over-height area stay first come, first served. Cars with four or more people have their own lot (Upper Lot 6, Creekside P1). Garibaldi: https://bcparks.ca/reservations/day-use-passes/ (Diamond Head and Rubble Creek Friday to Monday and holidays, Cheakamus daily June 13 to September 7). Joffre Lakes was closed June 20 to 27 and September 8 to 30, 2026. No 2027 dates for either yet.",
+   "checked": "2026-12-28"
+  },
+  "montreal": {
+   "text": "下雪後清運路雪時，掛出的橘色臨時牌所示時段禁停：白天 7 至 19 點、夜間 19 至隔天 7 點，沒移走會被拖吊。清運期間 16 處市有停車場 19:00 至隔天 07:00 免費，多在植物園、奧運園區和地鐵站旁。",
+   "quiet": true,
+   "url": "https://montreal.ca/en/articles/how-to-park-your-car-winter-4145",
+   "title": "蒙特婁市：冬天如何停車",
+   "quote": "Daytime operations: 7 a.m. to 7 p.m. Signs go up the evening before. Nighttime operations: 7 p.m. to 7 a.m. Signs go up before 3 p.m. the same day.",
+   "note": "Free lots: https://www.agencemobilitedurable.ca/en/practical-info/snow-clearing (page).",
+   "checked": "2026-12-28"
+  },
+  "quebec_city": {
+   "text": "11 月 1 日至 4 月 15 日，路口橘燈閃爍時該街禁停，停車場要改停別處。舊城兩區（拉丁區、聖路易街以南）2026 年 6 月 8 日至 8 月 31 日每天 11:00 至 23:00 不准外來車進入，2027 年日期未公布。",
+   "quiet": true,
+   "url": "https://www.ville.quebec.qc.ca/citoyens/mobilite/active/rues/zones-apaisees.aspx",
+   "title": "魁北克市政府：舊魁北克車輛管制區（Zones apaisées）",
+   "quote": "Chaque jour, de 11 h à 23 h, ces zones seront fermées à la circulation automobile, sauf pour les personnes autorisées.",
+   "note": "Snow: https://www.ville.quebec.qc.ca/citoyens/mobilite/stationnement/deneigement/index.aspx and the info sheet AC-000227 (season November 1 to April 15), both pages. The zones as data: days 0 to 6, 11:00 to 23:00, 06-08 to 08-31, left out of the fields because 2027 is not announced.",
+   "checked": "2026-12-28"
+  },
+  "ottawa": {
+   "text": "11 月 15 日至 4 月 1 日，預報下雪 7 公分以上或凍雨時，市府可宣布全市街道禁停：夜間 19:00 至隔天 07:00，白天 10:00 至 19:00。違者罰 125 加元並可能拖吊，請改停市有停車場。",
+   "season": [
+    [
+     "11-15",
+     "12-31"
+    ],
+    [
+     "01-01",
+     "04-01"
+    ]
+   ],
+   "url": "https://ottawa.ca/en/parking-roads-and-travel/parking/winter-parking/winter-weather-parking-bans",
+   "title": "渥太華市政府：冬季天候停車禁令",
+   "unread": true,
+   "quote": "Between November 15 and April 1, the City may declare a Winter Weather Parking Ban",
+   "note": "The fine is from CTV reports of winter 2025/26, CA$105 if paid early.",
+   "checked": "2026-12-28"
+  },
+  "winnipeg": {
+   "text": "冬季路線禁停令生效後（11 月至 4 月，提前 7 天公告），掛 WINTER ROUTE 或 SNOW ROUTE 牌的路 02:00 至 07:00 禁停，罰 100 加元並可能拖吊。住宅區除雪期間另外分區禁停，罰 200 加元。",
+   "season": [
+    [
+     "11-01",
+     "12-31"
+    ],
+    [
+     "01-01",
+     "04-30"
+    ]
+   ],
+   "url": "https://legacy.winnipeg.ca/publicworks/snow/winter-parking-bans.stm",
+   "title": "溫尼伯市政府：冬季停車禁令",
+   "quote": "Once the ban is in effect, you may not park on designated winter routes between 2 a.m. and 7 a.m.",
+   "note": "Fines: https://legacy.winnipeg.ca/publicworks/snow/winter-parking-ban-tickets.stm (page). On the day we read it no ban was in effect. It ran December 3, 2025 to April 2, 2026 last winter.",
+   "checked": "2026-12-28"
+  },
+  "halifax": {
+   "text": "2026 年 12 月 15 日至 2027 年 4 月 15 日，市府遇雪宣布後，街道 01:00 至 06:00 禁停。妨礙除雪的車隨時可被拖走，過夜請停飯店或室內停車場。",
+   "season": [
+    [
+     "12-15",
+     "12-31"
+    ],
+    [
+     "01-01",
+     "04-15"
+    ]
+   ],
+   "url": "https://www.halifax.ca/transportation/winter-operations/parking-ban",
+   "title": "哈利法克斯市政府：冬季夜間停車禁令",
+   "quote": "The 2026/27 municipal overnight winter parking ban season will begin on Tuesday, Dec. 15, 2026, and continue until Thursday, April 15, 2027.",
+   "note": "Earlier winters ended on March 31.",
+   "ends": "2027-04-15",
+   "checked": "2026-12-28"
+  },
+  "stjohns": {
+   "text": "2027 年 1 月 4 日至 4 月 10 日，不管有沒有下雪，街道夜間禁停：市中心 Water、Duckworth 街 04:00 至 06:00，其他街道 00:30 至 07:30，罰 75 加元。部分窄街 12 月至 3 月整天禁停。",
+   "season": [
+    [
+     "01-04",
+     "04-10"
+    ]
+   ],
+   "url": "https://www.stjohns.ca/resident-services/parking/winter-parking/",
+   "title": "聖約翰斯市政府：冬季停車",
+   "quote": "2027 Dates: Monday, January 4 until Saturday, April 10",
+   "ends": "2027-04-10",
+   "checked": "2026-12-28"
+  },
+  "charlottetown": {
+   "text": "11 月 15 日至 4 月 15 日，市區街道 23:00 至隔天 06:00 禁停，除雪時執行，會開單或拖吊。過夜請停住處或停車場。",
+   "season": [
+    [
+     "11-15",
+     "12-31"
+    ],
+    [
+     "01-01",
+     "04-15"
+    ]
+   ],
+   "url": "https://www.charlottetown.ca/resident_services/transportation_infrastructure/parking",
+   "title": "夏洛特敦市政府：停車",
+   "quote": "On-street parking in the City is prohibited between 11 p.m. and 6 a.m. from November 15 to April 15 each year.",
+   "checked": "2026-12-28"
+  },
+  "merida": {
+   "text": "每週日 8:00 至 12:30，Paseo de Montejo 和老城部分街道封給自行車（Bici-Ruta），汽車不能進。每月第一個週六 18:00 至 22:00，Paseo de Montejo 也封街。",
+   "days": [
+    0
+   ],
+   "hours": [
+    [
+     "08:00",
+     "12:30"
+    ]
+   ],
+   "url": "https://www.yucatan.com.mx/merida/2026/07/31/biciruta-nocturna-merida-horario.html",
+   "title": "尤卡坦日報：梅里達夜間自行車路線時間",
+   "page_date": "2026-07-31",
+   "quote": "El horario es de 8:00 am a 12:30 del día",
+   "note": "Route longer since 2026-06-28. Calle 50-A between 59 and 57 is closed Thursday to Sunday from 17:00.",
+   "checked": "2026-12-28"
+  },
+  "cdmx": {
+   "text": "外國和外州車牌平日 5:00 至 11:00、週六 5:00 至 22:00 不能進，另依尾數每週停一天到 22:00：一 5、6，二 7、8，三 3、4，四 1、2，五 9、0。2011 年後的車可上網免費申請觀光通行證。租車看貼紙，0 和 00 不受限（2026 年下半年規定）。",
+   "url": "https://proyectos.sedema.cdmx.gob.mx/datos/storage/app/media/gacetas/GOCDMX_26-07-01_DGCA.pdf",
+   "title": "墨西哥城政府公報：2026 年下半年車輛驗證規定",
+   "page_date": "2026-07-01",
+   "note": "Digits and hours: N+ 2026-12-09, https://www.nmas.com.mx/ciudad-de-mexico/movilidad/como-funciona-hoy-no-circula-foraneos-con-sin-contingencia-cdmx-guia/ . Pass: https://paseturistico.cdmx.gob.mx , 14 days once or 7 days twice per half-year, not for plates of the State of Mexico, Hidalgo, Morelos, Puebla, Querétaro and Tlaxcala, void on smog alert days. Valid for July to December 2026. The programme for the first half of 2027 was not out on 2026-12-24. Two different time windows, so no days/hours fields.",
+   "ends": "2027-06-30",
+   "checked": "2026-12-28"
+  },
+  "tulum": {
+   "text": "汽車要先訂好 Parque del Jaguar 裡的海灘俱樂部、餐廳或旅館，才能開進遺址旁的海灘區，園內沒有公共停車場（2026 年 7 月）。沒預訂就停在外面走進去，或搭 20 披索的接駁車。",
+   "quiet": true,
+   "url": "https://www.unotv.com/estados/quintana-roo/aunque-el-acceso-es-gratuito-estacionarse-en-las-playas-del-parque-del-jaguar-si-cuesta-y-se-necesita-reservacion/",
+   "title": "Uno TV：Parque del Jaguar 海灘停車要預訂",
+   "page_date": "2026-07-23",
+   "quote": "Si quiere ingresar su vehículo al Área Natural Protegida, necesita tener una reservación",
+   "note": "Also Tulum Times (updated 2026-10-25), https://tulumtimes.com/es/no-parking-parque-del-jaguar-beach-clubs : a parking lot is planned but not built. Foreign visitors pay 265 pesos.",
+   "checked": "2026-12-28"
+  },
+  "ensenada": {
+   "text": "5 號公路 San Felipe 到 Puertecitos 之間 66 公里處的橋 2026 年 11 月 24 日坍塌，12 月 25 日仍封閉。交通部在旁邊開了便道，說各種車都能過，露營車先問路況。往南走 1 號公路不受影響。",
+   "quiet": true,
+   "url": "https://jornadabc.com.mx/bajacalifornia/colapsa-puente-en-carretera-san-felipe-puertecitos-sict-habilita-ruta-alterna",
+   "title": "La Jornada BC：San Felipe–Puertecitos 公路橋坍塌與替代道路（2026-11-24）",
+   "page_date": "2026-12-26",
+   "quote": "habilitó una ruta alterna a un costado de la estructura, por la que pueden transitar todo tipo de vehículos",
+   "note": "No reopening date given. Check again before release.",
+   "ends": "2027-06-30",
+   "checked": "2026-12-28"
   }
  }
 }

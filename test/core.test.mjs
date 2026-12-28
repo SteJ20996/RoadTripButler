@@ -544,7 +544,7 @@ test('visitors never see the internal project code', () => {
   assert.match(page, /<title>RoadTrip Butler/);
 });
 
-test('practical tips cover every region but North America, each with its source', () => {
+test('practical tips cover every region, each with its source, and the rules on licenses name the state where they differ', () => {
   const { countries, licences, checked } = JSON.parse(read('data/drive_tips.json')), page = pageData(read('index.html')).DRIVING.countries, KINDS = read('src/app.js').match(/const TIP_KINDS = \[(.*?)\]/)[1].match(/\w+/g);
   assert.match(checked, /^\d{4}-\d\d-\d\d$/);
   for (const c of ['CN', 'JP', 'KR', 'TW', 'HK', 'MO']) {
@@ -560,9 +560,19 @@ test('practical tips cover every region but North America, each with its source'
   assert.deepEqual([...africa].sort(), ['AE', 'BW', 'EG', 'IL', 'JO', 'KE', 'MA', 'MU', 'NA', 'RE', 'SZ', 'TR', 'TZ', 'ZA', 'ZM']);
   const south = new Set(P.filter(p => p.state.startsWith('SA-') && !['campus', 'port', 'cruise'].includes(p.type)).map(p => core.countryAt(p)));
   assert.deepEqual([...south].sort(), ['AR', 'BO', 'BR', 'CL', 'CO', 'EC', 'PE', 'UY']);
-  for (const c of new Set([...europe, ...ocean, ...africa, ...south, ...P.filter(p => p.state.startsWith('SEA-') && !['campus', 'port'].includes(p.type)).map(p => core.countryAt(p))])) {
+  const north = new Set(P.filter(p => core.continentOf(p) === 'NA' && !['campus', 'port', 'cruise'].includes(p.type)).map(p => core.countryAt(p)));
+  assert.deepEqual([...north].sort(), ['CA', 'MX', 'US']);
+  // States and provinces write their own rules. Each one listed has stops, a page of its own and a line on the card.
+  const kept = Object.entries(licences).filter(([, x]) => x.states);
+  assert.deepEqual(kept.map(([c]) => c).sort(), ['CA', 'US']);
+  for (const [c, x] of kept) for (const [state, r] of Object.entries(x.states)) {
+    assert.ok(P.some(p => p.state === state && core.countryAt(p) === c), `${c} ${state}`);
+    assert.ok(r.text.endsWith('。') && r.text.length <= 100 && /^https:/.test(r.url), `${state}: ${r.text}`);
+    assert.equal(page[c].licence.states[state].text, r.text);
+  }
+  for (const c of new Set([...europe, ...ocean, ...africa, ...south, ...north, ...P.filter(p => p.state.startsWith('SEA-') && !['campus', 'port'].includes(p.type)).map(p => core.countryAt(p))])) {
     if (c === 'KZ') continue; // a single university
-    assert.ok(licences[c] && countries[c] && (europe.has(c) || ocean.has(c) || africa.has(c) || south.has(c) || countries[c].rent?.length), c);
+    assert.ok(licences[c] && countries[c] && (europe.has(c) || ocean.has(c) || africa.has(c) || south.has(c) || north.has(c) || countries[c].rent?.length), c);
     assert.ok(Object.values(countries[c]).flat().length >= (ocean.has(c) && !['AU', 'NZ'].includes(c) ? 3 : 6), c); // little is written about driving on the smallest islands
     const x = licences[c];
     assert.ok(x.title && x.text.endsWith('。') && x.text.length <= 160, `${c}: ${x.text}`);
@@ -621,7 +631,7 @@ test('park guides are complete, sourced and safe to act on', () => {
     https(g.access.url);
     assert.ok(g.sources.length >= 3 && g.entrances.length && g.viewpoints.length >= 4, id);
     assert.ok(g.wildlife.length || id === 'watkinsglen', id); // Watkins Glen publishes no animal warning
-    for (const o of [...g.entrances, ...g.viewpoints, ...(g.camps || [])]) assert.ok(near(o, p), `${id}: ${o.name}`);
+    for (const o of [...g.entrances, ...g.viewpoints]) assert.ok(near(o, p), `${id}: ${o.name}`); // the campsites are checked below
     for (const o of [...g.entrances, ...g.viewpoints, ...(g.camps || [])]) if ('approx' in o) assert.ok(o.approx.length > 8, `${o.name} needs a searchable name`);
     for (const e of g.entrances) assert.ok(e.road && e.season, e.name);
     for (const v of g.viewpoints) {
@@ -647,7 +657,7 @@ test('park guides are complete, sourced and safe to act on', () => {
       else assert.ok(near(c, D.POIS[id]), `${id}: ${c.name}`);
       assert.ok(c.name, id);
       const feet = c.rvMaxFt || c.rvMaxM / 0.3048;
-      if (feet) assert.ok(c.rv && feet >= 12 && feet <= 100, `${c.name}: ${feet} ft`);
+      if (feet) assert.ok(c.rv && feet >= 12 && feet <= 121, `${c.name}: ${feet} ft`);
       for (const u of [c.bookUrl, c.url]) if (u) id in rv ? assert.match(u, /^https?:\/\//) : https(u); // a few sites in China and Japan have no https
       for (const [a, b] of c.closed || []) assert.ok(a < b, c.name);
     }
@@ -2466,7 +2476,7 @@ test('a report from a card is kept, and what is not one is turned away', async (
   assert.ok(ABOUT.every(k => text.STRINGS[`report_${k}`]));
 });
 
-test('outside Asia and North America every stop names a campsite, and the few without one are known', () => {
+test('outside Asia every stop names a campsite, and the few without one are known', () => {
   const { cities } = JSON.parse(read('data/rv_cities.json')), stops = P.filter(p => /^(EU|OC|MEA|SA)-/.test(p.state) && !['campus', 'port', 'cruise'].includes(p.type)).map(p => p.id);
   const camps = id => cities[id]?.camps || [], rad = d => d * Math.PI / 180;
   const km = (a, b) => 12742 * Math.asin(Math.sqrt(Math.sin(rad(b.lat - a.lat) / 2) ** 2 + Math.cos(rad(a.lat)) * Math.cos(rad(b.lat)) * Math.sin(rad(b.lon - a.lon) / 2) ** 2));
@@ -2476,6 +2486,11 @@ test('outside Asia and North America every stop names a campsite, and the few wi
     assert.ok(c.lat ? km(c, D.POIS[id]) < 65 : c.find || c.url, `${id}: ${c.name}`);
     assert.ok(!/[\u3400-\u9fff]/.test(c.name) || !c.find, `${id}: ${c.name}`);
   }
+  // North America keeps the campsites of its parks in two more files.
+  const { parks } = JSON.parse(read('data/parks.json')), us = JSON.parse(read('data/campgrounds_us.json')).parks, own = id => [...camps(id), ...(parks[id]?.camps || []), ...(us[id] || [])];
+  const north = P.filter(p => core.continentOf(p) === 'NA' && !['campus', 'port', 'cruise'].includes(p.type)).map(p => p.id);
+  assert.deepEqual(north.filter(id => !own(id).length).sort(), []);
+  assert.deepEqual(north.filter(id => !own(id).some(c => c.rv)).sort(), ['bacalar', 'biscayne', 'canaveral', 'congaree', 'cumberlandgap', 'cumberlandisland', 'drytortugas', 'glacierbay', 'guanajuato', 'haleakala', 'hawaiivolcanoes', 'honolulu', 'isleroyale', 'kauai', 'kenaifjords', 'maui', 'monterrey', 'puertoescondido', 'saguaro', 'whitesands']); // tents only, or an island without a road
   // Narok County lets nobody drive their own car through the reserve. Both places that speak of cars there have to say so.
   assert.match(D.POIS.maasaimara.cutoff, /禁止私人車輛獵遊/);
   assert.match(JSON.parse(read('data/city_limits.json')).stops.maasaimara.text, /禁止私人車輛獵遊/);

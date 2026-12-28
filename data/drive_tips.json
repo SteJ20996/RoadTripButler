@@ -686,6 +686,153 @@
    "quote": "Coréia do Sul | Reciprocidade",
    "note": "Rule: Contran Resolution 933/2022, articles 2 and 3 (portaldotransito.com.br and the PDF at the Goiás state Detran, pages). The Goiás list (Portaria 1063/2021, version of December 2022) also has no Taiwan, China, Hong Kong or Japan. The national list sits on www.gov.br, which was not read, so it may have changed. A newer resolution 1.020/2025 is mentioned by one site and was not verified.",
    "checked": "2026-12-28"
+  },
+  "US": {
+   "text": "沒有全國規定，各州自訂。多數州接受外國駕照，常見期限 1 年，猶他州 6 個月、阿拉斯加 90 天。德州、麻州要求非英文駕照附英譯或國際駕照。租車公司也常要求，台灣、日本、韓國駕照請加帶國際駕照。中國大陸沒有國際駕照，請帶英譯本並先問租車公司。",
+   "url": "https://www.usa.gov/visitors-driving",
+   "title": "美國政府入口網 USA.gov：非公民在美國開車",
+   "page_date": "2026-04-14",
+   "quote": "Not every U.S. state requires an IDP. Contact the state department of motor vehicles for each state you plan to drive in to see if they require an IDP.",
+   "note": "The IDP must be issued at home before the trip. An IDP alone is never enough. Hawaii names only licenses from countries in the 1949 Geneva Convention: the UN list has Japan, Korea, and Hong Kong and Macau by extension, not mainland China, and declares Taiwan's 1957 accession void at China's request, so Taiwanese drivers should carry the IDP. Hong Kong licenses are in English and Chinese. Sixt US requires an IDP with every license in non-Latin letters (https://www.sixt.com/help-center/sections/driver-license-and-age/, page). tw_na.txt covers exchange only.",
+   "checked": "2026-12-28",
+   "states": {
+    "CA": {
+     "text": "滿 18 歲的旅客可用家鄉的有效駕照開車，到期前都有效。監理局沒有要求國際駕照，也不把國際駕照當駕照。",
+     "url": "https://www.dmv.ca.gov/portal/file/fast-facts-5-requirements-for-a-california-drivers-license/",
+     "quote": "If you are a visitor in California over 18 years old and have a valid DL from your home state or country, you may drive in this state without getting a California DL as long as your home state DL remains valid."
+    },
+    "NV": {
+     "text": "承認有效的外國駕照。國際駕照不是必要，但建議帶著當翻譯，單獨使用無效。",
+     "url": "https://dmv.nv.gov/faqs.htm",
+     "quote": "An International Driver License (IDL) is not required, but it is recommended as a translation."
+    },
+    "AZ": {
+     "text": "可用本國的有效駕照開車。國際駕照不是必要，但建議帶，因為上面有英文。",
+     "url": "https://azdot.gov/faq/what-needed-person-another-country-drive-arizona",
+     "seen": "search",
+     "quote": "An international permit is not required but is recommended, since it can be printed in English and used in conjunction with the driver license from the other country."
+    },
+    "UT": {
+     "text": "滿 16 歲、持外國有效駕照，最多開 6 個月。駕駛手冊沒有提到國際駕照。",
+     "url": "https://dld.utah.gov/wp-content/uploads/Driver-Handbook-2026.pdf",
+     "quote": "Visitors with a valid out-of-state or out-of-country driver license may drive in Utah for up to six months."
+    },
+    "HI": {
+     "text": "1949 年日內瓦公約國的駕照配護照，入境美國後 1 年內有效，須滿 18 歲。檀香山市府強烈建議加帶國際駕照。中國大陸不是公約國，先問租車公司。",
+     "url": "https://www.honolulu.gov/csd/drivers-license-faq/",
+     "quote": "It is strongly recommended that the foreign licensed driver possess an International Driving Permit (IDP) to avoid language barriers between the foreign driver and Hawaii's law enforcement officials."
+    },
+    "WA": {
+     "text": "外國駕照最多用 1 年。官網沒有提到國際駕照。",
+     "url": "https://dol.wa.gov/driver-licenses-and-permits/driver-training-and-testing/do-i-need-take-test",
+     "quote": "If you're just visiting Washington, you may use your out-of-country driver license for up to 1 year."
+    },
+    "OR": {
+     "text": "可用外國的有效駕照開車。官網沒有寫期限，也沒有提到國際駕照。",
+     "url": "https://www.oregon.gov/odot/dmv/pages/new2or/moving.aspx",
+     "quote": "As a visitor, you can legally drive in Oregon if you have a valid driver's license from: Any U.S. state, territory or the District of Columbia. Another country."
+    },
+    "FL": {
+     "text": "必須帶居住國發給本人的有效駕照，不要求國際駕照。州政府建議先問租車公司的要求。",
+     "url": "https://www.flhsmv.gov/driver-licenses-id-cards/visiting-florida-faqs/",
+     "quote": "Visitors to Florida who wish to drive while here are required to have in their immediate possession a valid driver license issued in his or her name from their country of residence."
+    },
+    "NY": {
+     "text": "任何國家的有效駕照都可以。國際駕照不是必要，但警察看得懂，帶著有幫助。",
+     "url": "https://dmv.ny.gov/driver-license/driving-in-new-york-state",
+     "quote": "If you have a driver license from another country you do not need to have an International Driving Permit, but it is helpful."
+    },
+    "TX": {
+     "text": "依國際協定，外國有效駕照最多用 1 年，限 18 到 75 歲。駕照要附英文翻譯，國際駕照可以當翻譯。",
+     "url": "https://www.dps.texas.gov/section/driver-license/driving-privilege-reciprocity",
+     "quote": "Every driver must have a valid driver permit, license, or international permit issued by an authorized authority and be translated into English."
+    },
+    "GA": {
+     "text": "滿 16 歲的旅客可用本國的有效駕照開車，警察可能要看護照或簽證。只有持非英文駕照的外國學生才規定要國際駕照。",
+     "url": "https://dds.georgia.gov/section-1-general-licensing-information",
+     "quote": "A nonresident who is at least 16 years of age and who has in his or her immediate possession a valid license issued to him or her in his or her home state or country."
+    },
+    "IL": {
+     "text": "停留期間可用本國的有效駕照開車。州政府不承認單獨使用的國際駕照。",
+     "url": "https://www.ilsos.gov/services/newresidents/newresidentshowdoi.html",
+     "seen": "search",
+     "quote": "Illinois does not recognize the international driver's license."
+    },
+    "MA": {
+     "text": "承認國家的旅客入境美國後可開 1 年。駕照不是英文，要附國際駕照或英文翻譯，只有國際駕照不能開車。",
+     "url": "https://www.mass.gov/info-details/driving-in-massachusetts-on-a-foreign-drivers-license",
+     "seen": "search",
+     "quote": "Complete this form if your driver's license is not in English and you do not have an IDP."
+    },
+    "AK": {
+     "text": "可用外國的有效駕照開車，最多 90 天。不要求國際駕照，但駕照不是英文應附翻譯，最好由使館翻譯。",
+     "url": "https://dmv.alaska.gov/general-information/visiting-or-new-to-alaska/",
+     "seen": "search",
+     "quote": "Visitors with a valid out-of-state or foreign driver license may drive in Alaska for up to 90 days."
+    }
+   }
+  },
+  "CA": {
+   "text": "各省自訂。外國有效駕照可開的期限：安大略與曼尼托巴 3 個月、卑詩與魁北克 6 個月、新斯科細亞 180 天、亞伯達 1 年。駕照不是英文或法文時，台灣、香港、日本、韓國請帶國際駕照，中國大陸沒有國際駕照，請帶英譯本並先問租車公司。",
+   "url": "https://www.alberta.ca/exchange-non-alberta-licences",
+   "title": "亞伯達省政府：換發外省與外國駕照",
+   "quote": "If your licence is not in English, it is strongly recommended that you carry an International Driver's Permit (IDP)",
+   "note": "There is no federal page we could read (canada.ca refuses automated reading). No province names licenses from mainland China, Taiwan, Hong Kong, Japan or Korea for visitors. Enterprise Canada recommends an IDP for licenses in non-Latin letters and also takes a typed professional translation (https://www.enterprise.ca/en/help/faqs/drivers-license-requirements-us-canada.html, search). Hong Kong licenses are printed in English and Chinese.",
+   "checked": "2026-12-28",
+   "states": {
+    "CA-BC": {
+     "text": "可用外國的有效駕照開車，最多 6 個月。官網沒有提到國際駕照。",
+     "url": "https://www2.gov.bc.ca/gov/content/transportation/driving-and-cycling/roadsafetybc/high-risk/without-valid-dl",
+     "quote": "If you are a visitor to B.C., you can drive for up to 6 months if you hold a valid foreign or out-of-province licence."
+    },
+    "CA-AB": {
+     "text": "可用有效駕照開車，最多 1 年。駕照不是英文時，強烈建議同時帶國際駕照。",
+     "url": "https://www.alberta.ca/exchange-non-alberta-licences",
+     "quote": "Visitors from another jurisdiction can drive … for up to one year."
+    },
+    "CA-ON": {
+     "text": "停留不到 3 個月，滿 16 歲用本國的有效駕照就可以。超過 3 個月，要有本國發的國際駕照。",
+     "url": "https://www.ontario.ca/page/drive-ontario-visitors",
+     "quote": "If you are visiting Ontario for less than three months, you can use a valid driver's licence from your own province, state or country."
+    },
+    "CA-QC": {
+     "text": "外國駕照在有效期內可用 6 個月。停留更久要國際駕照，駕照是英文或法文的不用。",
+     "url": "https://saaq.gouv.qc.ca/en/drivers-licences/international-driving-permit",
+     "quote": "You are allowed to drive on Québec roads with your foreign driver's licence for six months, provided the licence is valid."
+    },
+    "CA-NS": {
+     "text": "滿 16 歲用有效駕照，最多開 180 天。監理處較舊的頁面寫 90 天。",
+     "url": "https://novascotia.ca/exchange-your-out-of-province-drivers-licence/"
+    },
+    "CA-MB": {
+     "text": "可用有效駕照開車，最多 3 個月。",
+     "url": "https://www.mpi.mb.ca/mpi-expands-drivers-licence-exchange-to-26-new-european-countries/"
+    },
+    "CA-SK": {
+     "text": "可用本國駕照開車。駕照不是英文或法文時，建議帶國際駕照或正式翻譯。",
+     "url": "https://sgi.sk.ca/outofprov",
+     "seen": "search"
+    },
+    "CA-PE": {
+     "text": "在旅客簽證的期限內都可以開車。強烈建議帶國際駕照。",
+     "url": "https://www.princeedwardisland.ca/en/information/transportation-and-infrastructure/driving-with-an-out-of-province-license",
+     "seen": "search"
+    },
+    "CA-NL": {
+     "text": "可用有效駕照開車，最多 3 個月。",
+     "url": "https://www.gov.nl.ca/motorregistration/new-residents-and-visitors/licence-application-process/",
+     "seen": "search"
+    }
+   }
+  },
+  "MX": {
+   "text": "聯邦公路規則要求外國駕駛帶本國駕照和合法停留證明，沒提國際駕照。墨西哥不是日內瓦公約國，日本外務省和韓國使館說本國發的國際駕照在此無效，日方還說須有當地駕照。中國大陸的駕照，使館要求先做雙認證（2020 年）。台灣官方建議帶國際駕照。",
+   "url": "https://sidof.segob.gob.mx/notas/docFuente/5278684",
+   "title": "墨西哥聯邦公報：聯邦公路交通規則第 89 條",
+   "page_date": "2012-11-22",
+   "quote": "y ser titulares de la respectiva licencia de manejo que les haya otorgado la autoridad competente de su domicilio",
+   "note": "Sources disagree. Federal regulation Art. 89 (amended 2026-08-13, license part unchanged). GOV.UK (2026-11-24): UK photocard license is enough, paper license may need the 1926 IDP, https://www.gov.uk/foreign-travel-advice/mexico/safety-and-security . Japan MOFA (2026-02-09): Japanese IDP not valid, Mexican license needed, only given to long-term residents, https://www.anzen.mofa.go.jp/info/pcsafetymeasure_264.html . Korean embassy (2018-09): Korean IDP not recognised, Korean license accepted in most states, https://overseas.mofa.go.kr/mx-ko/brd/m_5936/view.do?seq=1346524 . Chinese embassy (2020-01-10): license with double certification, https://mx.china-embassy.gov.cn/lmbf/lsfw1/202001/t20200110_10247476.htm . Taiwan BOCA (2022-06-21): apply for an international permit, show documents but do not hand them over, https://www.boca.gov.tw/sp-foof-countrycp-01-98-dc6ec-05-1.html . Hertz Mexico guide 2026: home license is good for the whole tourist stay, IDP advised when the license is not in the Latin alphabet. Nothing found for Hong Kong.",
+   "checked": "2026-12-28"
   }
  },
  "countries": {
@@ -8034,6 +8181,326 @@
      "url": "https://www.infomoney.com.br/brasil/quando-e-carnaval-2027/",
      "title": "InfoMoney：2027 年嘉年華日期",
      "page_date": "2026"
+    }
+   ]
+  },
+  "US": {
+   "rent": [
+    {
+     "text": "在美國租的 Enterprise 和 Hertz 不准開進墨西哥，Avis 只限美國居民用企業代碼並加買保險。去加拿大多半可以，取車時要說，並索取非居民保險卡（黃卡）。",
+     "url": "https://www.avis.com/en/help/usa-faqs/driving-to-mexico-canada",
+     "title": "Avis：在美國租車開往墨西哥或加拿大"
+    }
+   ],
+   "laws": [
+    {
+     "text": "紐約州分隔島對向的車遇到校車閃紅燈也要停，初犯罰 250 至 400 美元，可併處最多 30 天監禁。密西根州有實體分隔時對向不必停。",
+     "url": "https://dmv.ny.gov/more-info/school-bus-safety",
+     "title": "紐約州監理所（DMV）：校車安全"
+    },
+    {
+     "text": "50 州都有讓道法：路邊有閃燈的警車、救護車或拖吊車，要換到隔壁車道，換不了就減速。罰款各州差很多，佛州 30 美元起，維吉尼亞州最高 2,500 美元（2025 年）。",
+     "url": "https://www.nhtsa.gov/move-over-its-law",
+     "title": "美國國家公路交通安全局（NHTSA）：Move Over 讓道法",
+     "seen": "search"
+    },
+    {
+     "text": "多數州不准車內有開過的酒，乘客喝也不行，請把開過的酒鎖進後車廂。大麻在部分州合法，但依聯邦法仍違法，不可帶過州界或國界。",
+     "url": "https://www.cbp.gov/newsroom/local-media-release/know-you-go-cbp-offers-crucial-border-crossing-advice-ahead",
+     "title": "美國海關（CBP）：感恩節前過境提醒",
+     "page_date": "2026-11-20"
+    }
+   ],
+   "nav": [
+    {
+     "text": "死亡谷等偏遠公園多數路段沒有手機訊號，汽車導航曾把遊客帶到死路或封閉道路。出發前下載離線地圖和公園 App，並帶紙本地圖。",
+     "url": "https://www.nps.gov/deva/planyourvisit/directions.htm",
+     "title": "美國國家公園局（NPS）：死亡谷國家公園交通"
+    }
+   ],
+   "fuel": [
+    {
+     "text": "加油機常要 5 碼郵遞區號，外國卡多半過不了。選 Pay Inside，進店告訴店員油槍號碼並先付一筆金額，沒用完的會退回卡片。有感應標誌的可試手機支付。",
+     "url": "https://holacarrentals.com/en-gb/blogs/car-rental-united-states/foreign-card-us-gas-pump-zip-code-tips",
+     "title": "Hola Car Rentals：外國卡在美國加油"
+    },
+    {
+     "text": "猶他州 70 號州際公路 Green River 到 Salina 之間 110 英里（約 177 公里）沒有加油站，是全國州際公路最長的無服務路段。上路前先加滿。",
+     "url": "https://historytogo.utah.gov/post/interstate-70/",
+     "title": "猶他州歷史處：70 號州際公路"
+    }
+   ],
+   "park": [
+    {
+     "text": "舊金山警方提醒：抵達景點前就把東西收進後車廂，行李寄放飯店，不要留在車上。2026 年 7 月漁人碼頭仍有租車被砸窗。",
+     "url": "https://www.sanfranciscopolice.org/prevent-auto-break-ins-know-how-respond",
+     "title": "舊金山警察局：防範砸車竊盜"
+    }
+   ],
+   "sleep": [
+    {
+     "text": "休息區規定各州不同：加州和華盛頓州 24 小時內最多停 8 小時，佛州 3 小時。華盛頓州、佛州和猶他州都禁止露營，但猶他州可以停久一點補眠。",
+     "url": "https://app.leg.wa.gov/rcw/default.aspx?cite=47.38.020",
+     "title": "華盛頓州法規 RCW 47.38.020：休息區使用限制"
+    },
+    {
+     "text": "夏威夷州法禁止 18:00 至 06:00 在公共道路或公有地的車內過夜睡覺，要睡車上請訂合法營地。",
+     "url": "https://www.capitol.hawaii.gov/hrscurrent/vol05_Ch0261-0319/HRS0291C/HRS_0291C-0112.htm",
+     "title": "夏威夷州議會：州法 291C-112",
+     "seen": "search"
+    }
+   ],
+   "rv": [
+    {
+     "text": "載丙烷的露營車不可走紐約的 Lincoln、Holland 隧道和 George Washington 橋下層。巴爾的摩港的兩條隧道也禁止超過 10 磅的丙烷瓶，要改走 I-695 西段。",
+     "url": "https://www.panynj.gov/content/dam/bridges-tunnels/traffic-rules-and-regulations/TBT%20Traffic%20Rules%20%20Regulations_2_17_2026.pdf",
+     "title": "紐約與紐澤西港務局：隧道與橋梁交通規則（2026 年 2 月）",
+     "page_date": "2026-02"
+    },
+    {
+     "text": "山路限長差很多：冰川國家公園 Going-to-the-Sun 中段與阿卡迪亞 Cadillac 山路限 6.4 公尺（21 英尺），紅杉 198 號進山段不建議逾 6.7 公尺（22 英尺）。先量車再選路線。",
+     "url": "https://www.nps.gov/glac/planyourvisit/gtsrinfo.htm",
+     "title": "美國國家公園局（NPS）：Going-to-the-Sun 公路須知"
+    },
+    {
+     "text": "租露營車先看禁行區。Road Bear 6 月 1 日至 9 月 30 日不准進死亡谷，也不准走碎石路、進紐約市中心或墨西哥。去加拿大要在訂車時說明。",
+     "url": "https://www.roadbearrv.com/faqs",
+     "title": "Road Bear RV：租車常見問題"
+    }
+   ],
+   "rain": [
+    {
+     "text": "很多州規定開雨刷就要開頭燈，紐約州和佛州都是，日行燈不算。遇到淹水路面就回頭，30 公分的急流就能沖走多數汽車。",
+     "url": "https://www.weather.gov/safety/flood-turn-around-dont-drown",
+     "title": "美國國家氣象局（NWS）：遇淹水請回頭"
+    }
+   ],
+   "snow": [
+    {
+     "text": "科羅拉多州 9 月 1 日至 5 月 31 日，I-70 的 Dotsero 至 Morrison 段要有胎紋 3/16 英寸以上的雪地或全天候胎，不然要帶雪鏈，違者罰 100 美元加 33 美元。",
+     "url": "https://www.codot.gov/travel/winter-driving/tractionlaw",
+     "title": "科羅拉多州運輸部：小客車抓地力與雪鏈規定"
+    },
+    {
+     "text": "加州山區管制時，R-2 級除了四輪都是雪胎的四輪驅動車，都要上鏈，四驅車也要帶著鏈。奧勒岡州不照標誌帶雪鏈或雪胎，最高罰 800 美元。",
+     "url": "https://dot.ca.gov/travel/winter-driving-tips/chain-controls",
+     "title": "加州運輸部（Caltrans）：雪鏈管制"
+    }
+   ],
+   "animals": [
+    {
+     "text": "夜裡在開放放牧區要放慢，黑牛很難看見。愛達荷州等地牛隻有路權，撞死牛的駕駛可能要賠，牛主人不賠你的車。",
+     "url": "https://itd.idaho.gov/news/four-cows-killed-on-sh-51-in-last-month-drivers-need-to-stay-alert-when-driving-on-open-range/",
+     "title": "愛達荷州運輸部：SH-51 公路撞牛事故",
+     "page_date": "2024-12-09"
+    }
+   ],
+   "busy": [
+    {
+     "text": "2027 年連假：5 月 31 日陣亡將士紀念日、7 月 5 日國慶補假、9 月 6 日勞動節、11 月 25 日感恩節。營地和公園最早額滿，路上也最塞。",
+     "url": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
+     "title": "美國人事管理局（OPM）：2027 年聯邦假日"
+    }
+   ]
+  },
+  "CA": {
+   "rent": [
+    {
+     "text": "安維斯（Avis）加拿大 21 歲起可租，21 至 24 歲每天加收 25 加元。車可開進美國，不可進墨西哥，走未鋪面道路保險失效（2026 年 7 月條款）。",
+     "url": "https://www.canadianaffair.com/uploads/2026/07/avis-tc-for-website-at-14jul26.pdf",
+     "title": "Canadian Affair 旅行社：安維斯加拿大租車條款",
+     "page_date": "2026-07-14"
+    },
+    {
+     "text": "安維斯通常在 11 月 1 日至 3 月 31 日不接受卑詩省與亞伯達省之間甲地租乙地還。魁北克以外要雪胎得另外要求，每天 20 加元，取車才知道有沒有。",
+     "url": "https://www.canadianaffair.com/uploads/2026/07/avis-tc-for-website-at-14jul26.pdf",
+     "title": "Canadian Affair 旅行社：安維斯加拿大租車條款",
+     "page_date": "2026-07-14"
+    }
+   ],
+   "laws": [
+    {
+     "text": "開車時手持手機，安大略首次罰 615 加元、上法庭敗訴最高 1,000 加元，並吊照 3 天。亞伯達罰 390 加元。",
+     "url": "https://www.ontario.ca/page/distracted-driving",
+     "title": "安大略省政府：分心駕駛"
+    },
+    {
+     "text": "安大略 2027 年 1 月 1 日起，遇到閃黃燈停著的道路維修車、垃圾車、道路救援車，也要減速並讓出一條車道。首次違規罰 400 至 2,000 加元。",
+     "url": "https://www.ontario.ca/page/driving-near-emergency-vehicles-tow-trucks-and-work-vehicles",
+     "title": "安大略省政府：行經緊急車、拖吊車與工程車"
+    },
+    {
+     "text": "校車閃紅燈或伸出停止牌時，沒有中央分隔島的路兩個方向都要停，在後面的車至少隔 20 公尺。安大略首次違規罰 400 至 2,000 加元。",
+     "url": "https://www.ontario.ca/page/school-bus-safety",
+     "title": "安大略省政府：校車安全"
+    }
+   ],
+   "ev": [
+    {
+     "text": "魁北克公共快充一次約 15 至 30 加元，Electric Circuit 每度 0.38 至 0.62 加元（2026 年查）。用電動車過 A25、A30 橋的免費優惠到 2027 年 3 月底。",
+     "url": "https://www.quebec.ca/en/transports/electric-transportation/charging/locations-costs",
+     "title": "魁北克政府：充電地點與費用"
+    }
+   ],
+   "sleep": [
+    {
+     "text": "魁北克公路休息區最多停 4 小時，不可過夜，也不准搭帳篷。只有依法休息的大卡車司機例外。",
+     "url": "https://www.quebec511.info/en/diffusion/haltes/default.aspx",
+     "title": "魁北克 511：各區休息區",
+     "seen": "search"
+    },
+    {
+     "text": "住卑詩省省立公園營地，非卑詩省居民每次另付 20 加元，網路訂位每晚另加 6 加元，最多 18 加元（2026 年 5 月 15 日起）。",
+     "url": "https://bcparks.ca/reservations/camping-fees/",
+     "title": "卑詩省公園局（BC Parks）：露營費用"
+    }
+   ],
+   "rv": [
+    {
+     "text": "CanaDream 露營車租金每晚只含 100 公里，超過另計。開進美國要先付費加購，沒有事先同意就沒有保險。拉布拉多公路全線禁行。",
+     "url": "https://www.canadream.com/faqs/northern-surcharge-us-travel-and-prohibited-travel-routes/",
+     "title": "CanaDream：北方附加費、赴美與禁行路線"
+    }
+   ],
+   "mountain": [
+    {
+     "text": "1 號公路雷夫斯托克至戈爾登的羅傑斯隘口，冬天控制雪崩會封路 2 至 8 小時或更久，沒有替代道路。出發前查 DriveBC。",
+     "url": "https://parks.canada.ca/pn-np/bc/glacier/visit/hiver-winter/conduite-driving",
+     "title": "加拿大公園局：羅傑斯隘口冬季行車",
+     "seen": "search"
+    }
+   ],
+   "animals": [
+    {
+     "text": "卑詩省 2024 年有 12,519 起撞上野生動物的車禍，是十年來最多。黃昏到清晨最難看見，減速並留意路邊反光的眼睛。",
+     "url": "https://icbc.com/about-icbc/newsroom/2026-04-29-wildlife-collisions",
+     "title": "卑詩省保險局（ICBC）：春季野生動物上路",
+     "page_date": "2026-04-29"
+    }
+   ],
+   "border": [
+    {
+     "text": "大麻在加拿大合法，但帶過國境進出都違法，含大麻油。防狼噴霧和電擊器禁止帶入加拿大，食物與武器都要申報。",
+     "url": "https://www.cbsa-asfc.gc.ca/travel-voyage/checklist-aidememoire-eng.html",
+     "title": "加拿大邊境服務局：過境提醒清單"
+    }
+   ],
+   "busy": [
+    {
+     "text": "2027 年 6 月 18 日至 9 月 6 日國家公園免費，只限加拿大公民與永久居民。外國旅客照付，班夫成人每天 12.25 加元（2026 年價）。",
+     "url": "https://www.rmoutlook.com/banff/ottawa-limits-free-national-park-admission-to-canadians-permanent-residents-13112575",
+     "title": "Rocky Mountain Outlook：國家公園免費入園限公民與永久居民",
+     "page_date": "2026-12-09"
+    },
+    {
+     "text": "2027 年連假：維多利亞日 5 月 24 日、勞動節 9 月 6 日、感恩節 10 月 11 日都是週一，國慶 7 月 1 日是週四。營地與渡輪提早訂。",
+     "url": "https://taskroom.saskatchewan.ca/employee-resources/709-designated-holidays",
+     "title": "薩斯喀徹溫省政府：指定假日"
+    }
+   ]
+  },
+  "MX": {
+   "rent": [
+    {
+     "text": "美國租的車多半不能開進墨西哥。Budget 只讓美國居民從德州、亞利桑那和加州的部分門市開去，還要買墨西哥責任險，外國遊客買不到。",
+     "url": "https://www.budget.com/en/customer-care/faqs/global/locations",
+     "title": "Budget：租車地點常見問題",
+     "page_date": "2026"
+    },
+    {
+     "text": "在墨西哥租車一定要有當地的第三人責任險。聯邦法規定，所有開上聯邦公路的車都要投保。",
+     "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LCPAF.pdf",
+     "title": "墨西哥眾議院：道路、橋梁與聯邦汽車運輸法第 63 條之二"
+    }
+   ],
+   "laws": [
+    {
+     "text": "聯邦公路的罰單用網路或到國民警衛隊辦公室繳，不要把現金交給警員。當場承認違規減 25%，15 個工作日內繳清再減 25%。",
+     "url": "https://dof.gob.mx/nota_detalle.php?codigo=5796297&fecha=13/08/2026",
+     "title": "墨西哥聯邦公報：聯邦公路交通規則修正（2026 年 8 月 13 日）",
+     "page_date": "2026-08-13"
+    },
+    {
+     "text": "遇警察攔車，加拿大政府 2026 年 12 月建議不要交出錢或護照，請對方開可以之後繳的書面罰單，並記下警員姓名、警徽和巡邏車號碼。",
+     "url": "https://travel.gc.ca/destinations/mexico",
+     "title": "加拿大政府：墨西哥旅遊警示",
+     "page_date": "2026-12-03"
+    }
+   ],
+   "nav": [
+    {
+     "text": "付費公路上故障打 074（CAPUFE，24 小時）。主要公路的 Ángeles Verdes 道路救援打 078，每天 8:00 至 20:00，也提供旅遊資訊。",
+     "url": "https://www.telediario.mx/comunidad/casetas-y-operativos-guanajuato-en-vacaciones-decembrinas-2026",
+     "title": "Telediario：2026 年 12 月假期收費站與公路勤務",
+     "page_date": "2026-12"
+    }
+   ],
+   "fuel": [
+    {
+     "text": "政府 2026 年 11 月 27 日公告，加油和過路費日後可能只收電子付款，還沒有實施日期。出發前確認，現金和卡片都帶著。",
+     "url": "https://www.nmas.com.mx/economia/a-partir-cuando-eliminan-pagos-dinero-efectivo-gasolineras-casetas-carreteras-mexico/",
+     "title": "N+：加油站與收費站何時取消現金",
+     "page_date": "2026-11-27"
+    },
+    {
+     "text": "下加州 1 號公路過了 El Rosario，下一座正式加油站可能在 200 公里外，要到 Guerrero Negro 附近才有，途中也常沒有手機訊號。先加滿。",
+     "url": "https://www.thetraveler.org/driving-bajas-highway-1-complete-tijuana-cabo-road-trip-guide/",
+     "title": "The Traveler：下加州 1 號公路自駕指南",
+     "page_date": "2026-12-21"
+    }
+   ],
+   "park": [
+    {
+     "text": "加拿大政府 2026 年 12 月提醒，自己的車和租來的車都不要留貴重物品，後車廂也不行，休息和加油只選人多的地方。",
+     "url": "https://travel.gc.ca/destinations/mexico",
+     "title": "加拿大政府：墨西哥旅遊警示",
+     "page_date": "2026-12-03"
+    }
+   ],
+   "sleep": [
+    {
+     "text": "加拿大政府 2026 年 12 月建議，過夜只選大城、可靠的旅館或有管理的營地。露營車、休旅車和皮卡是劫車的目標。",
+     "url": "https://travel.gc.ca/destinations/mexico",
+     "title": "加拿大政府：墨西哥旅遊警示",
+     "page_date": "2026-12-03"
+    }
+   ],
+   "night": [
+    {
+     "text": "天黑後不要開長途。加拿大政府 2026 年 12 月建議只走付費公路（路號後有 D），出發前先加滿油，路障和檢查哨一定要停。",
+     "url": "https://travel.gc.ca/destinations/mexico",
+     "title": "加拿大政府：墨西哥旅遊警示",
+     "page_date": "2026-12-03"
+    }
+   ],
+   "rain": [
+    {
+     "text": "太平洋和大西洋兩岸的颶風季通常是 6 月到 11 月，會造成淹水、山崩和道路中斷。這幾個月開海岸公路，每天先看警報。",
+     "url": "https://www.gov.uk/foreign-travel-advice/mexico/safety-and-security",
+     "title": "英國外交部：墨西哥安全須知",
+     "page_date": "2026-11-24"
+    }
+   ],
+   "border": [
+    {
+     "text": "開自己的車離開邊境區，要先向 Banjercito 辦暫時進口許可：2026 年窗口 51 美元、網路 45 美元，另加稅，並付押金。離境前要去註銷才退押金。",
+     "url": "https://consulmex.sre.gob.mx/houston/index.php/avisos/109-informacion-tramite-de-permisos",
+     "title": "墨西哥駐休士頓總領事館：車輛暫時進口許可說明",
+     "page_date": "2026-12-16"
+    },
+    {
+     "text": "整個下加州半島、索諾拉州西北部（到 Guaymas 一帶）和金塔納羅奧州不用車輛進口許可。從下加州搭渡輪把車運到本土就要辦。",
+     "url": "https://www.bajabound.com/travel-guide/mexican-vehicle-permits",
+     "title": "Baja Bound：墨西哥車輛進口許可說明",
+     "page_date": "2026"
+    }
+   ],
+   "busy": [
+    {
+     "text": "2027 年聖週是 3 月 21 日到 28 日，學校 3 月 22 日到 4 月 3 日放假。連假的週一是 2 月 1 日、3 月 15 日和 11 月 15 日。",
+     "url": "https://www.tvazteca.com/aztecanoticias/calendario-de-dias-festivos-2027-en-mexico-lista-completa-de-puentes-descansos-obligatorios-semana-santa-y-dia-de-muertos/",
+     "title": "TV Azteca：2027 年墨西哥假日表",
+     "page_date": "2026-12"
     }
    ]
   }

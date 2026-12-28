@@ -144,9 +144,9 @@
   "sedona": {
    "fix": {
     "hours": "滑岩州立公園 約 2-11 月 08:00-18:00、冬季 09:00-17:00；每車（1-4 人）5-9 月 $30、10-4 月 $20",
-    "cutoff": "滑岩公園閉園前 1 小時停止入園與戲水；2026-05 起客滿不得在 89A 公路排隊，且只准乘車入園；山火後水質與戲水區開放先查官網"
+    "cutoff": "滑岩公園閉園前 1 小時停止入園與戲水，只准乘車入園，客滿不得在 89A 公路排隊。2026 年 12 月查：園內沒有飲用水，廁所關閉，改用流動廁所。89A 從塞多納只能開到公園一帶，去弗拉格斯塔夫要走 I-17。紅岩州立公園因水災關閉"
    },
-   "why": "hours: 8-17/19 -> 8-18 and winter 9-17, 2026 fees added; cutoff: new entry rule from 2026-05-01 (no queue on 89A, vehicles only) and Pocket Fire flood debris; trail 'sunrise-sunset' dropped as unsupported",
+   "why": "hours: 8-17/19 -> 8-18 and winter 9-17, 2026 fees added; cutoff: new entry rule from 2026-05-01 (no queue on 89A, vehicles only) and Pocket Fire flood debris; trail 'sunrise-sunset' dropped as unsupported cutoff (2026-12-28): flood of November 2026: SR 89A shut for 3 miles (KNAU, December 22), no water at Slide Rock, Red Rock State Park closed",
    "sources": [
     {
      "title": "Arizona State Parks: Slide Rock",
@@ -159,6 +159,14 @@
     {
      "title": "AZFamily, 2026-09-17: why officials say don't swim",
      "url": "https://www.azfamily.com/2026/09/17/slide-rock-reopens-after-flooding-heres-why-officials-say-dont-swim/?outputType=amp"
+    },
+    {
+     "title": "Arizona State Parks: Slide Rock",
+     "url": "https://azstateparks.com/slide-rock/"
+    },
+    {
+     "title": "Arizona State Parks: Red Rock State Park",
+     "url": "https://azstateparks.com/red-rock/"
     }
    ]
   },
@@ -392,10 +400,10 @@
     "lon": -110.11195,
     "summary": "納瓦霍部落公園西部史詩巨岩（每人每日 US$10、每車另收 US$15，不適用國家公園年卡）。",
     "hours": "環線土路：3/8-4/30 07:00-20:00；5-9 月 07:00-19:00；10 月中起 08:00-17:00（感恩節、聖誕、元旦閉園）",
-    "cutoff": "環線最後入場：10/17 起 14:30、3/8-4/30 與 10 月上旬 15:30、5-9 月 16:30。露營車、廂型露營車、機車與大型 SUV 禁入環線",
-    "reserve": "先到先入。官網有一行寫環線只開放導覽團，較新的頁面與 2026 年報導仍准自駕，出發前先致電"
+    "cutoff": "2026 年 10 月洪水後，17 英里環線 11 月 6 日起只開放導覽團，私家車不能進，沒查到恢復日期（12 月 28 日）。環線最後入場：10/17 起 14:30、3/8-4/30 與 10 月上旬 15:30、5-9 月 16:30。露營車、廂型露營車、機車與大型 SUV 禁入環線",
+    "reserve": "園區先到先入。環線要跟導覽團，業者名單在官網，也可到遊客中心下層停車場找。想自己開進環線，先致電公園處"
    },
-   "why": "lat, lon: the desert north of the park (1.1 miles from a public road) -> the visitor centre of the tribal park (position: Overture Maps). summary: $8 per person -> $10 per person and day plus $15 per vehicle. cutoff: spring and early October limits and the ban on RVs, camper vans, motorcycles and large SUVs were missing. reserve: one line on the park page (in a paragraph that still asks for masks) says guided tours only; the operators page and a July 2026 report still price the loop for private cars",
+   "why": "lat, lon: the desert north of the park (1.1 miles from a public road) -> the visitor centre of the tribal park (position: Overture Maps). summary: $8 per person -> $10 per person and day plus $15 per vehicle. cutoff: spring and early October limits and the ban on RVs, camper vans, motorcycles and large SUVs were missing. reserve: one line on the park page (in a paragraph that still asks for masks) says guided tours only; the operators page and a July 2026 report still price the loop for private cars cutoff (2026-12-28): the tourism office of San Juan County (Utah) announced on November 6, 2026 that only tour guides and vendors may use the drive (read in search, the page refuses automated reading); the park page says guided tours only reserve (2026-12-28): private cars are shut out since the flood of October 2026",
    "open": "whether private cars may drive the loop",
    "sources": [
     {
@@ -639,10 +647,10 @@
   "bigsur": {
    "fix": {
     "hours": "CA-1 於 2026/1/14 全線重開，但仍有單線管制與臨時封閉；赫斯特城堡導覽 09:00 起（感恩/聖誕/元旦閉館）",
-    "cutoff": "赫斯特城堡須提前 20 分鐘到，遲到不退費；CA-1 不建議夜駕，出發前先查 Caltrans 封路",
+    "cutoff": "2027 年 1 月 4 日起 Julia Pfeiffer Burns 州立公園主入口因橋梁緊急加固關閉，車和人都不能進，看不到 McWay 瀑布的觀景點，重開日期未公布。赫斯特城堡須提前 20 分鐘到，遲到不退費；CA-1 不建議夜駕，出發前先查 Caltrans 封路",
     "reserve": "赫斯特城堡強烈建議預約"
    },
-   "why": "hours: CA-1 \"all day\" -> reopened end to end 14 Jan 2026, but Caltrans lists one-way controls and night closures in Dec 2026. cutoff: \"night driving forbidden\" is not a rule -> advice only. reserve: \"must book\" -> strongly recommended, tickets are sold on arrival if any are left.",
+   "why": "hours: CA-1 \"all day\" -> reopened end to end 14 Jan 2026, but Caltrans lists one-way controls and night closures in Dec 2026. cutoff: \"night driving forbidden\" is not a rule -> advice only. reserve: \"must book\" -> strongly recommended, tickets are sold on arrival if any are left. cutoff (2026-12-28): notice of December 18, 2026; the page still lists Partington Cove, Tan Bark and Tin House as open",
    "sources": [
     {
      "title": "Caltrans District 5, 14 Jan 2026",
@@ -655,6 +663,10 @@
     {
      "title": "Hearst Castle: ticket information",
      "url": "https://hearstcastle.org/reserve/ticket-information/"
+    },
+    {
+     "title": "California State Parks: Julia Pfeiffer Burns",
+     "url": "https://www.parks.ca.gov/?page_id=578"
     }
    ]
   },
@@ -1133,9 +1145,10 @@
    "fix": {
     "lat": 32.174212,
     "lon": -104.445855,
-    "hours": "遊客中心每日 09:00–17:00（感恩節、聖誕、元旦休）；入洞 09:30–14:30，步行與電梯都到 14:30，末班電梯 16:45 出洞"
+    "hours": "遊客中心每日 09:00–17:00（感恩節、聖誕、元旦休）；入洞 09:30–14:30，步行與電梯都到 14:30，末班電梯 16:45 出洞",
+    "cutoff": "入洞必須有時段票。官網強烈建議先在 Recreation.gov 預約（$1/人，提前 30 天開放），那只是選入洞時間，到遊客中心還要另買門票；當天最後售票 14:15。旺季沒預約可能沒有位子"
    },
-   "why": "lat, lon: the desert south of the caverns (2.6 miles from a public road) -> the visitor centre, at the coordinates the park gives. hours: visitor center 08:00 -> 09:00; last elevator down 15:30 -> 14:30 (NPS and Recreation.gov). The US$1 timed entry is confirmed as required",
+   "why": "lat, lon: the desert south of the caverns (2.6 miles from a public road) -> the visitor centre, at the coordinates the park gives. hours: visitor center 08:00 -> 09:00; last elevator down 15:30 -> 14:30 (NPS and Recreation.gov). The US$1 timed entry is confirmed as required cutoff (2026-12-28): the park says that reservations are strongly recommended, not that nobody gets in without one",
    "sources": [
     {
      "title": "Carlsbad Caverns hours",
@@ -1548,10 +1561,10 @@
   },
   "montgomery": {
    "fix": {
-    "hours": "Legacy Museum 週三-一 09:00-17:00（週二休；感恩節、聖誕、元旦休館，12/24 與 12/31 提早至 12:00）",
+    "hours": "Legacy Museum 週三-一 09:00-17:00，2027/3/14–11/7 開到 18:00（週二休；感恩節、聖誕、元旦休館，12/24 與 12/31 提早至 12:00）",
     "cutoff": "Legacy Museum 最後入場 16:00；$5 一票通四處遺址、博物館須選時段，建議網上先買，現場當日票有限"
    },
-   "why": "hours: Wed-Sun, closed Mon and Tue -> Wed-Mon, closed Tue; cutoff: last entry 15:30 -> 16:00 and 'must buy online' -> recommended, $5 (EJI Legacy Sites visit page and FAQ)",
+   "why": "hours: Wed-Sun, closed Mon and Tue -> Wed-Mon, closed Tue; cutoff: last entry 15:30 -> 16:00 and 'must buy online' -> recommended, $5 (EJI Legacy Sites visit page and FAQ) hours (2026-12-28): longer hours from March 14 to November 7, 2027",
    "sources": [
     {
      "title": "EJI Legacy Sites: Visit",
@@ -1875,9 +1888,10 @@
   },
   "pittsburgh": {
    "fix": {
-    "hours": "Duquesne Incline 百年纜車每日 06:30-00:30（只收現金、不找零）；卡內基自然歷史博物館 10:00-17:00（週二休）"
+    "hours": "Duquesne Incline 百年纜車每日 06:30-00:30（只收現金、不找零）；卡內基自然歷史博物館 10:00-17:00（週二休）",
+    "cutoff": "落水山莊（Fallingwater，車程 1.5h）週三休館且必須提前預約；2027/1/2–3/5 只能看外觀和庭園，屋內導覽 3/6 開始"
    },
-   "why": "hours: incline starts 05:30 -> 06:30, exact cash only, per the operator. Carnegie and Fallingwater closing days confirmed.",
+   "why": "hours: incline starts 05:30 -> 06:30, exact cash only, per the operator. Carnegie and Fallingwater closing days confirmed. cutoff (2026-12-28): no tours of the house from January 2 to March 5, 2027",
    "sources": [
     {
      "title": "Duquesne Incline",
@@ -1895,9 +1909,9 @@
   },
   "jerseycity": {
    "fix": {
-    "cutoff": "2026 年過河進曼哈頓 E-ZPass 尖峰 $16.79、無 E-ZPass 約 $23，60 街以南另收擁堵費；建議停澤西市搭 PATH"
+    "cutoff": "2027/1/3 起過河進曼哈頓 E-ZPass 尖峰 $17.67、無 E-ZPass $24.18，60 街以南另收擁堵費；建議停澤西市搭 PATH"
    },
-   "why": "cutoff: 'about $16+' -> $16.79 peak E-ZPass and $23.30 without a tag from Jan 2026, plus the congestion toll, per ROI-NJ and the Port Authority. Liberty State Park hours confirmed.",
+   "why": "cutoff: 'about $16+' -> $16.79 peak E-ZPass and $23.30 without a tag from Jan 2026, plus the congestion toll, per ROI-NJ and the Port Authority. Liberty State Park hours confirmed. cutoff (2026-12-28): tolls rise on January 3, 2027",
    "sources": [
     {
      "title": "ROI-NJ, 5 Jan 2026: toll increases",
@@ -1910,6 +1924,10 @@
     {
      "title": "Time Out: Liberty State Park hours",
      "url": "https://www.timeout.com/jersey-city/attractions/liberty-state-park"
+    },
+    {
+     "title": "Time Out 紐約：港務局 2027 年調漲過橋費",
+     "url": "https://www.timeout.com/newyork/news/port-authority-is-jacking-up-tolls-and-fares-next-yearwhat-ny-and-nj-drivers-need-to-know-122326"
     }
    ]
   },
@@ -2463,10 +2481,10 @@
   "fundy": {
    "fix": {
     "summary": "新布藍茲維省芬迪灣，世界最高潮汐（園內潮差約 9–12 公尺），低潮可在海底漫步、高潮看船隻浮起。",
-    "hours": "公園全年 24h；2026 年成人 CA$10；遊客中心 5/15–10/12 08:00–19:45，10/27 起冬季 09:00–16:45（週五六至 18:45）",
+    "hours": "公園全年 24h；2026 年成人 CA$10（2027/6/18–9/6 只有加拿大公民與永久居民免費）；遊客中心 5/15–10/12 08:00–19:45，10/27 起冬季 09:00–16:45（週五六至 18:45）",
     "cutoff": "先查當日潮汐表，漲潮極快，低潮後別久留海底；Point Wolfe 廊橋 2026/9/8 起封閉，橋後海灘到不了"
    },
-   "why": "summary: 16 m -> Parks Canada gives 9-12 m for the park. hours: \"May-Oct 09:00-17:00\" -> visitor centre is open all year with these hours. cutoff: \"leave 2 hours before\" is on no official page -> plain warning; bridge closure added.",
+   "why": "summary: 16 m -> Parks Canada gives 9-12 m for the park. hours: \"May-Oct 09:00-17:00\" -> visitor centre is open all year with these hours. cutoff: \"leave 2 hours before\" is on no official page -> plain warning; bridge closure added. hours (2026-12-28): free entry in summer 2027 is for residents only",
    "sources": [
     {
      "title": "Parks Canada: Fundy hours",
@@ -2479,6 +2497,10 @@
     {
      "title": "Parks Canada: Point Wolfe covered bridge",
      "url": "https://parks.canada.ca/pn-np/nb/fundy/visit/pont-couvert-covered-bridge"
+    },
+    {
+     "title": "Rocky Mountain Outlook：國家公園免費入園限公民與永久居民",
+     "url": "https://www.rmoutlook.com/banff/ottawa-limits-free-national-park-admission-to-canadians-permanent-residents-13112575"
     }
    ]
   },
@@ -2514,12 +2536,12 @@
    "fix": {
     "lat": 46.646414,
     "lon": -60.950784,
-    "hours": "公路全年 24h；成人每日 CA$10；Skyline 停車 CA$9.50，網路預約加手續費共 CA$13",
+    "hours": "公路全年 24h；成人每日 CA$10（2027/6/18–9/6 只有加拿大公民與永久居民免費）；Skyline 停車 CA$9.50，網路預約加手續費共 CA$13",
     "cutoff": "Skyline 停車 2027/6/18–10/24 必須預約，2/10 08:00（大西洋時間）開放；陡坡髮夾彎不建議大型拖掛車夜間行駛",
     "reserve": "必須預約（Skyline 停車 6/18–10/24）",
     "fact": "逆時針開走靠海外側、視野最好，順時針走靠山內側較輕鬆；10 月中旬楓葉季懸崖海景配漫山紅黃葉堪稱東岸第一。"
    },
-   "why": "lat, lon: the plateau (4.9 miles from a public road) -> the Chéticamp entrance on the Cabot Trail (position: data/parks.json). cutoff/reserve: \"recommended\" -> parking reservation is required 18 Jun-24 Oct 2027. hours: total online price added, 2026 walk-up price dropped. fact: directions were swapped: clockwise is the inside lane, counter-clockwise the ocean-side lane.",
+   "why": "lat, lon: the plateau (4.9 miles from a public road) -> the Chéticamp entrance on the Cabot Trail (position: data/parks.json). cutoff/reserve: \"recommended\" -> parking reservation is required 18 Jun-24 Oct 2027. hours: total online price added, 2026 walk-up price dropped. fact: directions were swapped: clockwise is the inside lane, counter-clockwise the ocean-side lane. hours (2026-12-28): free entry in summer 2027 is for residents only",
    "sources": [
     {
      "title": "Parks Canada: Skyline Trail",
@@ -2536,6 +2558,10 @@
     {
      "title": "Parks Canada: Cape Breton Highlands hours",
      "url": "https://parks.canada.ca/pn-np/ns/cbreton/visit/heures-hours"
+    },
+    {
+     "title": "Rocky Mountain Outlook：國家公園免費入園限公民與永久居民",
+     "url": "https://www.rmoutlook.com/banff/ottawa-limits-free-national-park-admission-to-canadians-permanent-residents-13112575"
     }
    ]
   },
@@ -2584,12 +2610,12 @@
    "fix": {
     "lat": 49.57221,
     "lon": -57.87504,
-    "hours": "公園全年 24h；成人每日 CA$12.25（11/1–5/15 減為 CA$10）；峽灣遊船約 5 月中至 10 月中",
+    "hours": "公園全年 24h；成人每日 CA$12.25（11/1–5/15 減為 CA$10；2027/6/18–9/6 只有加拿大公民與永久居民免費）；峽灣遊船約 5 月中至 10 月中",
     "cutoff": "Western Brook Pond 遊船建議先訂票；停車場到碼頭要走 3 公里、約 45 分鐘，請預留時間",
     "reserve": "建議提前預約（峽灣遊船）",
     "fact": "紅褐色裸露地函山脈與有600公尺高瀑布的冰蝕峽灣實景極度震撼，唯一門檻是路途遙遠且渡輪＋船票都要提早規劃。"
    },
-   "why": "lat, lon: the roadless Long Range (8.0 miles from a public road) -> the Visitor Centre at Rocky Harbour, open all year (position: data/parks.json). hours: reduced winter fee added; boat season \"end of May\" -> mid-May (checked_access; last 2026 sailing 10 Oct). cutoff: \"no refund if late\" unsupported -> removed. reserve: \"must\" -> recommended, as in checked_access. fact: cliffs of 1,000 m had no source -> the 2,000 ft (600 m) waterfalls the park names.",
+   "why": "lat, lon: the roadless Long Range (8.0 miles from a public road) -> the Visitor Centre at Rocky Harbour, open all year (position: data/parks.json). hours: reduced winter fee added; boat season \"end of May\" -> mid-May (checked_access; last 2026 sailing 10 Oct). cutoff: \"no refund if late\" unsupported -> removed. reserve: \"must\" -> recommended, as in checked_access. fact: cliffs of 1,000 m had no source -> the 2,000 ft (600 m) waterfalls the park names. hours (2026-12-28): free entry in summer 2027 is for residents only",
    "sources": [
     {
      "title": "Parks Canada: Gros Morne fees",
@@ -2606,6 +2632,10 @@
     {
      "title": "Parks Canada: Gros Morne",
      "url": "https://parks.canada.ca/pn-np/nl/grosmorne"
+    },
+    {
+     "title": "Rocky Mountain Outlook：國家公園免費入園限公民與永久居民",
+     "url": "https://www.rmoutlook.com/banff/ottawa-limits-free-national-park-admission-to-canadians-permanent-residents-13112575"
     }
    ]
   },
@@ -2743,8 +2773,16 @@
     {
      "title": "INAH Teotihuacan",
      "url": "https://lugares.inah.gob.mx/en/node/5617"
+    },
+    {
+     "title": "Infobae México：INAH 2027 年新票價",
+     "url": "https://www.infobae.com/mexico/2026/12/25/inah-anuncia-nuevas-tarifas-para-museos-y-zonas-arqueologicas-en-2027/"
     }
-   ]
+   ],
+   "fix": {
+    "hours": "每日 08:00-17:00（INAH 外籍門票 2026 年 210 MXN，2027 年起 215 MXN；週日僅墨西哥公民免費）"
+   },
+   "why": "hours (2026-12-28): new prices from January 1, 2027"
   },
   "oaxaca": {
    "sources": [
@@ -2767,8 +2805,16 @@
     {
      "title": "Ferryscanner: Cancun - Isla Mujeres",
      "url": "https://www.ferryscanner.com/es/rutas-ferry/ferry-cancun-todos-los-puertos-isla-mujeres"
+    },
+    {
+     "title": "Mexico News Daily：墨西哥馬尾藻",
+     "url": "https://mexiconewsdaily.com/news/sargassum-seaweed-mexico-drop/"
     }
-   ]
+   ],
+   "fix": {
+    "cutoff": "5-9 月常有馬尾藻（Sargassum）沖上沙灘影響海色，2026 年 6、7 月是有紀錄以來最多的年份之一，2027 年可能 1 月就開始；機場計程車喊價嚴重建議先訂正規接駁或租車"
+   },
+   "why": "cutoff (2026-12-28): 2026 was one of the worst years on record"
   },
   "tulum": {
    "fix": {
@@ -2795,9 +2841,10 @@
   "chichenitza": {
    "fix": {
     "lat": 20.68263,
-    "lon": -88.57187
+    "lon": -88.57187,
+    "hours": "每日 08:00-17:00（2026 外籍總門票 697 MXN = INAH 105 + 州票 592；停車 124 MXN；INAH 的部分 2027 年起調漲）"
    },
-   "why": "lat, lon: fields 2 miles from the ruins -> the entrance to the ruins (position: Overture Maps).",
+   "why": "lat, lon: fields 2 miles from the ruins -> the entrance to the ruins (position: Overture Maps). hours (2026-12-28): new prices from January 1, 2027, the state part was not found",
    "sources": [
     {
      "title": "INAH Chichén Itzá",
@@ -2806,6 +2853,10 @@
     {
      "title": "Diario de Yucatán 2026/4/30 estacionamiento",
      "url": "https://www.yucatan.com.mx/yucatan/2026/04/30/aumentan-precios-en-el-corchito-y-el-estacionamiento-de-chichen-itza.html"
+    },
+    {
+     "title": "Infobae México：INAH 2027 年新票價",
+     "url": "https://www.infobae.com/mexico/2026/12/25/inah-anuncia-nuevas-tarifas-para-museos-y-zonas-arqueologicas-en-2027/"
     }
    ]
   },
@@ -3898,10 +3949,10 @@
    "fix": {
     "lat": 22.13029,
     "lon": -159.6576,
-    "hours": "威美亞峽谷全天；Hāʻena 州立公園（Kalalau 步道起點）07:00–18:45，4/1 至勞動節開到 19:45；停車場 06:30 開",
+    "hours": "威美亞峽谷與 Kōkeʻe 州立公園颶風後 2026/11/7 重開，只在白天開放；Hāʻena 州立公園（Kalalau 步道起點）07:00–18:45，4/1 至勞動節開到 19:45；停車場 06:30 開",
     "cutoff": "Hāʻena 停車與接駁票提前 30 天、夏威夷時間 00:00 開放，停車位常當下售完；看納帕利海岸最推薦搭無門直升機或雙體船"
    },
-   "why": "lat, lon: the roadless middle of the island (5.1 miles from a public road) -> the Kōkeʻe museum, past Waimea Canyon and before the Kalalau Lookout over Nā Pali. The canyon lookout itself was closed for construction in July 2025 with no reopening announced (position: Overture Maps). hours: 06:30-18:00 -> park 07:00-18:45 (summer to 19:45), parking lot from 06:30 (State Parks, gohaena). cutoff: release time is midnight Hawaii time",
+   "why": "lat, lon: the roadless middle of the island (5.1 miles from a public road) -> the Kōkeʻe museum, past Waimea Canyon and before the Kalalau Lookout over Nā Pali. The canyon lookout itself was closed for construction in July 2025 with no reopening announced (position: Overture Maps). hours: 06:30-18:00 -> park 07:00-18:45 (summer to 19:45), parking lot from 06:30 (State Parks, gohaena). cutoff: release time is midnight Hawaii time hours (2026-12-28): reopened in daylight hours only",
    "sources": [
     {
      "title": "Hāʻena State Park",
@@ -3914,6 +3965,10 @@
     {
      "title": "Hawaiʻi State Parks: Kōkeʻe",
      "url": "https://dlnr.hawaii.gov/dsp/parks/kauai/kokee-state-park/"
+    },
+    {
+     "title": "夏威夷州立公園：重要公告",
+     "url": "https://dlnr.hawaii.gov/dsp/important-park-notices/"
     }
    ]
   },
@@ -4085,9 +4140,9 @@
   },
   "puertovallarta": {
    "fix": {
-    "cutoff": "哈利斯科州 2026 年列美國國務院 Level 3（重新考慮前往），2 月曾有幫派封路；出城往瓜達拉哈拉請走白天收費高速"
+    "cutoff": "哈利斯科州 2026 年列美國國務院 Level 3（重新考慮前往），2 月曾有幫派封路，12 月 1 日美國又因 Tepic 附近封路燒車發安全警示；出城往瓜達拉哈拉請走白天收費高速"
    },
-   "why": "cutoff: 'safety is steady' -> Level 3 state and the February 2026 cartel roadblocks, per a university travel alert and June 2026 news. Whale season Dec-Mar confirmed.",
+   "why": "cutoff: 'safety is steady' -> Level 3 state and the February 2026 cartel roadblocks, per a university travel alert and June 2026 news. Whale season Dec-Mar confirmed. cutoff (2026-12-28): security alert of December 1, 2026",
    "sources": [
     {
      "title": "University of Maryland Baltimore travel alert, Feb 2026",
@@ -4100,14 +4155,18 @@
     {
      "title": "Cronica, 3 Dec 2026: whale season 2026-27",
      "url": "https://www.cronica.com.mx/negocios/2026/12/03/temporada-de-ballenas-jorobadas-2026-2027-en-jalisco-fechas-donde-verlas-y-que-debes-saber/"
+    },
+    {
+     "title": "Mexico News Daily：美國警告 Nayarit 和 Jalisco 封路",
+     "url": "https://mexiconewsdaily.com/travel/us-warns-travelers-narcoblockades-nayarit-jalisco-after-capture-el-chino/"
     }
    ]
   },
   "puertoescondido": {
    "fix": {
-    "cutoff": "Oaxaca–Puerto Escondido 高速（2024 年通車）約 2.5–3.5 小時；2026 年 3 月曾因抗爭封路，先查路況並白天行駛；Zicatela 離岸流極強切勿下海"
+    "cutoff": "Oaxaca–Puerto Escondido 高速（2024 年通車）約 2.5–3.5 小時；2026 年 3 月、9 月和 11 月 24 至 26 日都因抗爭封路，先查路況並白天行駛；Zicatela 離岸流極強切勿下海"
    },
-   "why": "cutoff: \"newly opened\" -> opened in 2024; blockades closed the whole highway in March 2026, with detours of up to 6 hours",
+   "why": "cutoff: \"newly opened\" -> opened in 2024; blockades closed the whole highway in March 2026, with detours of up to 6 hours cutoff (2026-12-28): blocked again in September and November",
    "sources": [
     {
      "title": "ADN40 2026/3/10 Barranca Larga-Ventanilla",
@@ -4116,6 +4175,10 @@
     {
      "title": "Mexico News Daily: highway opens",
      "url": "https://mexiconewsdaily.com/news/protesters-block-oaxaca-puerto-escondido-highway-day-after-it-opens"
+    },
+    {
+     "title": "Quadratín Oaxaca：海岸高速公路封鎖 3 天後重開",
+     "url": "https://oaxaca.quadratin.com.mx/reabren-autopista-a-la-costa-de-oaxaca-luego-de-3-dias-de-bloqueo/"
     }
    ]
   },

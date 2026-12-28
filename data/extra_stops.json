@@ -114,7 +114,7 @@
    "lon": -72.66083,
    "summary": "長島東端的分岔口：往北是北叉的酒莊和東方角渡輪，往南是漢普頓和蒙托克；鎮上有長島水族館",
    "hours": "長島水族館 每日 10:00–16:00，聖誕節休；Hallockville 農莊 5–10 月週六 10:00–15:00 有導覽",
-   "cutoff": "Splish Splash 水上樂園 2027-05-29 才開季；Wildwood 州立公園營地 2026 年只開 4/16–10/11，2027 年日期未公布",
+   "cutoff": "Splish Splash 水上樂園 2027-05-29 才開季；Wildwood 州立公園營地 2027 年開 4/16–10/10，最早 9 個月前可訂",
    "reserve": "水族館可線上買票，不必預約；東方角渡輪 5 到 9 月建議先訂",
    "resUrl": "https://www.longislandaquarium.com/tickets-aquatic-adventures/",
    "truth": {
@@ -155,6 +155,10 @@
     {
      "title": "Cross Sound Ferry: FAQ",
      "url": "https://www.longislandferry.com/Common/faq.aspx"
+    },
+    {
+     "title": "紐約州立公園訂位網：Wildwood 州立公園",
+     "url": "https://newyorkstateparks.reserveamerica.com/camping/wildwood-state-park/r/campgroundDetails.do?contractCode=NY&parkId=288"
     }
    ]
   },
@@ -1003,7 +1007,7 @@
    "resUrl": "https://bwt.cbp.gov/",
    "truth": {
     "badge": "只在白天，走路過去",
-    "fact": "美國列奇瓦瓦州第 3 級「重新考慮前往」（2026 年 6 月報導），雇員只能待在劃定區域；加拿大 12 月 3 日也說非必要別去。州政府統計 2026 年 1 到 11 月 477 人遇害，比 2021 年同期少 66%。"
+    "fact": "美國列奇瓦瓦州第 3 級「重新考慮前往」（2026 年 6 月報導），雇員只能待在劃定區域；加拿大 12 月 3 日也說非必要別去，英國 11 月 24 日相同，但華雷斯城口岸除外。州政府統計 2026 年 1 到 11 月 477 人遇害，比 2021 年同期少 66%。"
    },
    "i18n": {
     "ko": "시우다드후아레스",
@@ -1043,6 +1047,10 @@
     {
      "title": "Reporta SSPE reducción del 66% en homicidios en Juárez - Tiempo La Noticia Digital",
      "url": "https://www.tiempo.com.mx/local/reporta-sspe-reduccion-del-66-en-homicidios-en-juarez-2026/"
+    },
+    {
+     "title": "英國外交部：墨西哥各州風險",
+     "url": "https://www.gov.uk/foreign-travel-advice/mexico/regional-risks"
     }
    ]
   },

@@ -38,7 +38,7 @@ export function cardTexts(d) {
   }
   for (const [code, c] of Object.entries(d.DRIVING.countries)) {
     const s = d.SOS.countries[code];
-    add(`country ${code}`, [['alcohol', c.alcohol.note], ['speed', c.speed.note], ['tolls', c.toll.text], ['toll page', c.toll.site], ...c.rules.map(x => ['rule', x.text]), ['licence', c.licence?.text], ...Object.values(c.tips || {}).flatMap(list => list.map(x => ['driving tip', x.text])), ...road(s?.highway), ...lines(s?.lines), ...(s?.tips || []).map(x => ['tip', x])]);
+    add(`country ${code}`, [['alcohol', c.alcohol.note], ['speed', c.speed.note], ['tolls', c.toll.text], ['toll page', c.toll.site], ...c.rules.map(x => ['rule', x.text]), ['licence', c.licence?.text], ...Object.values(c.licence?.states || {}).map(x => ['licence', x.text]), ...Object.values(c.tips || {}).flatMap(list => list.map(x => ['driving tip', x.text])), ...road(s?.highway), ...lines(s?.lines), ...(s?.tips || []).map(x => ['tip', x])]);
   }
   for (const [code, r] of Object.entries(d.SOS.regions)) add(`region ${code}`, [['region', r.name?.zh], ...road(r.highway), ...lines(r.lines)]);
   for (const [id, r] of Object.entries(d.SOS.cities)) add(`city ${id}`, [...road(r.highway), ...lines(r.lines)]);
