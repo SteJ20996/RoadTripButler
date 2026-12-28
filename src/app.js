@@ -2425,6 +2425,16 @@ function shareLink() {
   if (state.voyage) q.set('cruise', [state.voyage.port, state.voyage.nights, state.voyage.trip].join('~'));
   return `${/^https?:$/.test(location.protocol) ? location.origin + location.pathname : SITE}#trip?${q}`;
 }
+// A chat shows a link with the picture of the page it leads to. A suggested route that was left as it is goes by its own page, which
+// has a picture of its own and hands whoever opens it on to the map, see tools/route_pages.mjs.
+const PAGE_OF = { 'zh-TW': 'zh-hant', 'zh-CN': 'zh-hans' };
+function routeLink() {
+  const link = shareLink(), x = core.tour(state.tour), stops = new Set(plan.route);
+  if (!x || state.voyage || !/^https:\/\/[^/]+\/#/.test(link) || state.origin !== x.origin || state.end !== x.end || stops.size !== x.stops.length || !x.stops.every(id => stops.has(id))) return link;
+  const plain = core.plainTour(x), miles = trip => trip.days.reduce((s, d) => s + d.miles, 0);
+  if (plain.days.length !== plan.days.length || Math.abs(miles(plain) / miles(plan) - 1) > .05) return link; // the picture would say something else
+  return link.replace('#', `${PAGE_OF[state.lang] || 'en'}/${x.id.replaceAll('_', '-')}#`);
+}
 // Limits of the sliders: a link is written by anyone.
 const SHARED_LIMITS = { tripDays: [0, MOST_DAYS], radius: [50, 3000], detour: [25, 2000], idealHours: [3, 10], limitHours: [4, 14], mixPct: [0, 100], safetyWeight: [0, 100], departHour: [5, 12], way: [0, 360], restDays: [-1, MOST_DAYS] };
 function readShared(hash) {
@@ -2673,7 +2683,7 @@ async function copyExport() {
 }
 // The link alone: on a phone to the app of choice, elsewhere copied. Where neither works it is shown, to be copied by hand.
 async function shareTrip() {
-  const url = shareLink(), route = routeTitle(thisRoute());
+  const url = routeLink(), route = routeTitle(thisRoute());
   if (navigator.share && matchMedia('(pointer: coarse)').matches) {
     try { return await navigator.share({ title: `RoadTrip Butler | ${route}`, text: route, url }); } catch (e) { if (e.name === 'AbortError') return; }
   }

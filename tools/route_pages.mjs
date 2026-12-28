@@ -138,6 +138,7 @@ ${from.length ? `<p class="src">${esc(when ? fill(own.source, { d: day(when) }) 
 <html lang="${en ? 'en' : lang === 'zh-CN' ? 'zh-Hans' : 'zh-Hant'}">
 <head>
 <meta charset="UTF-8">
+<script>if (location.hash.startsWith('#trip?')) location.replace('/' + location.hash)</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 ${head({ title: title.length > 45 ? title : `${title} | RoadTrip Butler`, desc: `${about}${en ? ' ' : ''}${own.desc}` })}
 <script type="application/ld+json">${JSON.stringify(ld).replace(/</g, '\\u003c')}</script>

@@ -2,7 +2,7 @@
 // routes, each a link that opens it on the map. The app itself is one address in nine languages, and more bytes than
 // Googlebot reads of a page, so a search can find neither its words nor its other languages.
 import { createHash } from 'node:crypto';
-import { readFileSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
 import { LOGO_CSS } from './logo.mjs';
 import { ROUTE_LANGS, routePage, slugOf } from './route_pages.mjs';
 export const SITE = 'https://roadtripbutler.com';
@@ -69,6 +69,7 @@ export const titleOf = lang => `RoadTrip Butler${/^zh/.test(lang) ? ' ' : lang =
 const alternates = (pages, tail, rest) => `${pages.map(p => `<link rel="alternate" hreflang="${p.tag}" href="${SITE}/${p.path}${tail}">`).join('\n')}\n<link rel="alternate" hreflang="x-default" href="${SITE}/${rest}">`;
 export const ROUTE_PAGES = PAGES.filter(p => ROUTE_LANGS.includes(p.lang)); // the languages with a page for each route
 // The picture shown with a link. Its address changes with it, as the services that show links keep a picture by its address.
+// A route has one of its own, by tools/route_pictures.mjs; until that has drawn it, the page shows the one of its language.
 const pictureOf = path => `/share/${path}.jpg?v=${createHash('sha256').update(readFileSync(new URL(`../share/${path}.jpg`, import.meta.url))).digest('hex').slice(0, 8)}`;
 // What every page says of itself in its head. An address of its own for the icon: Google shows none that is written into the page.
 // slug: the page of one route.
@@ -86,7 +87,7 @@ ${slug ? alternates(ROUTE_PAGES, tail, `en${tail}`) : alternates(PAGES, '', '')}
 <meta property="og:url" content="${url}">
 <meta property="og:title" content="${title}">
 <meta property="og:description" content="${desc}">
-<meta property="og:image" content="${SITE}${pictureOf(path || PAGES.find(p => p.tag === tag).path)}">
+<meta property="og:image" content="${SITE}${pictureOf(slug && existsSync(new URL(`../share/${path}/${slug}.jpg`, import.meta.url)) ? path + tail : path || PAGES.find(p => p.tag === tag).path)}">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">`;
@@ -133,21 +134,21 @@ footer { margin-top: 44px; padding-block: 22px 40px; border-top: 1px solid var(-
 footer p { margin: 0 0 14px; }
 `;
 
+// Every route with its trip, and what is told of it in the lists.
+export const tripsOf = (core, POIS) => core.TOURS.map(x => {
+  const trip = core.plainTour(x);
+  const sum = k => trip.days.reduce((s, d) => s + d[k], 0), legs = trip.days.flatMap(d => d.legs), by = kind => legs.filter(l => l.sea === kind).length;
+  return { ...x, trip, days: trip.days.length, miles: sum('miles'), hours: Math.round(sum('driveHours')), flights: by('flight'), ferries: by('ferry'), lands: [...new Set(x.stops.map(id => core.countryOf(POIS[id])))],
+    // a short route names all its stops in order, a long one those worth it most
+    shown: x.stops.length <= 12 ? [...new Set(trip.route)] : x.see };
+});
+
 // The pages by file name. text: STRINGS, PRESET_NAMES and LANG_COL of src/i18n.js; toSimplified: src/simplified.js.
 // english: Chinese text → English, of data/english.txt.
 export function makePages({ core, data, names, text, toSimplified, english }) {
   const { POIS } = data, { STRINGS, PRESET_NAMES, LANG_COL } = text;
   const FIELD = { ko: 'ko', ja: 'ja', 'fr-FR': 'fr', 'es-MX': 'es', 'pt-BR': 'pt', ar: 'ar' };
-  // Every route as the app lays it out before a date is chosen, with the preferences it begins with:
-  // first how many days it takes, then the stops spread over them, see easyTour and renderPlan in src/app.js.
-  const trips = core.TOURS.map(x => {
-    const opts = { origin: x.origin, end: x.end, idealHours: 6.5, limitHours: 9, originPlay: false, colorMode: 'day', reverse: false, startDate: x.start || '', today: x.day, departHour: 9, voyage: null, tour: x.id, keepCar: !!x.keepCar };
-    const trip = core.planTrip({ ...opts, days: core.wholeTrip(opts, x.stops, x.stops.length <= 8 ? 1 : 2, x.days).days.length, only: x.stops, safetyWeight: 75, mixPct: 30 });
-    const sum = k => trip.days.reduce((s, d) => s + d[k], 0), legs = trip.days.flatMap(d => d.legs), by = kind => legs.filter(l => l.sea === kind).length;
-    return { ...x, trip, days: trip.days.length, miles: sum('miles'), hours: Math.round(sum('driveHours')), flights: by('flight'), ferries: by('ferry'), lands: [...new Set(x.stops.map(id => core.countryOf(POIS[id])))],
-      // a short route names all its stops in order, a long one those worth it most
-      shown: x.stops.length <= 12 ? [...new Set(trip.route)] : x.see };
-  });
+  const trips = tripsOf(core, POIS);
   const files = {}, HAN = /[\u3400-\u9fff]/;
   // The pages of the routes in one language, by file name.
   function routePages(page, { t, cn, country, route, stop, unit, months, order }) {

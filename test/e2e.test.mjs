@@ -1977,6 +1977,31 @@ test('browser', opts, async s => {
       await m.tap('#tripTools [data-tool=share]');
       assert.deepEqual(asked, [url]);
     }),
+    s.test('a suggested route left as it is goes out by its own page, which hands on to the map', async t => {
+      const linkOf = async p => { await p.context().grantPermissions(['clipboard-read', 'clipboard-write'], { origin: new URL(PAGE).origin }); await p.evaluate(() => navigator.clipboard.writeText('')); await p.click('#tripTools [data-tool=share]'); await p.waitForFunction(async () => !!await navigator.clipboard.readText()); return p.evaluate(() => navigator.clipboard.readText()); };
+      const p = await open(t, { state: null, hash: '#go?lang=zh-TW&tour=is_ring' });
+      await p.waitForSelector('#dayList .day');
+      const url = await linkOf(p);
+      assert.ok(url.startsWith(`${PAGE}zh-hant/is-ring#trip?o=reykjavik`), url);
+      // in a language without pages of the routes: the English one
+      await p.selectOption('#langSelect', 'ja');
+      assert.ok((await linkOf(p)).startsWith(`${PAGE}en/is-ring#trip?`));
+      // the page, as a friend opens it: straight to the same trip, and Back does not lead to the page again
+      const q = await open(t, { state: { lang: 'en' } });
+      await q.route(`${PAGE}zh-hant/is-ring`, r => r.fulfill({ contentType: 'text/html; charset=utf-8', body: readFileSync(new URL('../zh-hant/is-ring.html', import.meta.url), 'utf8') }));
+      await q.goto(url);
+      await q.waitForURL(u => u.pathname === '/');
+      await q.waitForFunction(() => JSON.parse(localStorage.sjrt01_state).origin === 'reykjavik');
+      assert.deepEqual(await q.evaluate(() => { const s = JSON.parse(localStorage.sjrt01_state); return [s.tour, [...s.selected].sort()]; }), ['is_ring', ['jokulsarlon', 'myvatn', 'reykjavik', 'snaefellsnes', 'vik']]);
+      await q.goto(`${PAGE}zh-hant/is-ring`); // without a trip behind it, the page stays
+      assert.match(await q.locator('h1').textContent(), /冰島環島/);
+      // more days than the picture says: the address of the app, as for any trip of one's own
+      await q.goto(`${PAGE}#go?lang=zh-TW&tour=is_ring`);
+      await q.waitForSelector('#dayList .day');
+      await q.evaluate(() => { const s = JSON.parse(localStorage.sjrt01_state); localStorage.sjrt01_state = JSON.stringify({ ...s, tripDays: s.tripDays + 2 }); });
+      await q.reload();
+      assert.ok((await linkOf(q)).startsWith(`${PAGE}#trip?`));
+    }),
     s.test('the scale follows the zoom, the latitude and the unit, on both maps', async t => {
       const p = await open(t, { google: true });
       // the length the bar claims against the true length of its pixels at the middle of the map

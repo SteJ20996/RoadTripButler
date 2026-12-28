@@ -1470,6 +1470,12 @@ function createCore(DATA) {
       day: x.start || `2027-${String(x.months ? x.months[x.months.length >> 1] : 6).padStart(2, '0')}-15` };
   });
   const tour = id => TOURS.find(x => x.id === id);
+  // A suggested route with the preferences the app begins with, before a date is chosen: what its own page and its picture show.
+  // First how many days it takes, then the stops spread over them, see easyTour and renderPlan in src/app.js.
+  function plainTour(x) {
+    const opts = { origin: x.origin, end: x.end, idealHours: 6.5, limitHours: 9, originPlay: false, colorMode: 'day', reverse: false, startDate: x.start || '', today: x.day, departHour: 9, voyage: null, tour: x.id, keepCar: !!x.keepCar };
+    return inSeason(planTrip)({ ...opts, days: inSeason(wholeTrip)(opts, x.stops, x.stops.length <= 8 ? 1 : 2, x.days).days.length, only: x.stops, safetyWeight: 75, mixPct: 30 });
+  }
 
   // Places for a trip that starts somewhere new, nearest first. Those across the water count
   // only when too few can be reached by road.
@@ -1963,7 +1969,7 @@ function createCore(DATA) {
 
   return {
     REGION_PRESETS, continentOf, countryOf, countryAt, landsBetween, isInMainlandChina, wgs84ToGcj02, straightMiles, seaLegType,
-    legInfo, crossingPaths, drivePaths, shipsOn, byFerry, deckHours, partyFare, keepCar: on => { onDeck = !!on; }, crowMph, corridor, roadBetween, roadPath, slicePath, seaPaths, cruisePaths, optimizeRoute, stopOrder, buildItinerary: inSeason(buildItinerary), planTrip: inSeason(planTrip), waysFor, otherWays, heading, bearing, wholeTrip: inSeason(wholeTrip), TOURS, tour, clock, retime: inSeason(retime), season, WINTER, reverseHwy, visitHours, sunTime, zoneOffset, planStay, roadSpan, decodeLine, sharesRoad, followsRoad, poisInStates,
+    legInfo, crossingPaths, drivePaths, shipsOn, byFerry, deckHours, partyFare, keepCar: on => { onDeck = !!on; }, crowMph, corridor, roadBetween, roadPath, slicePath, seaPaths, cruisePaths, optimizeRoute, stopOrder, buildItinerary: inSeason(buildItinerary), planTrip: inSeason(planTrip), waysFor, otherWays, heading, bearing, wholeTrip: inSeason(wholeTrip), TOURS, tour, plainTour, clock, retime: inSeason(retime), season, WINTER, reverseHwy, visitHours, sunTime, zoneOffset, planStay, roadSpan, decodeLine, sharesRoad, followsRoad, poisInStates,
     presetStops, nearbyIds, autoSelect, scoreTier, currencyOf, findPrices, tripCosts, nightsOf, nightPrice, priceOn, cheapestPasses, milesByLand, airportsOf, hopBetween
   };
 }
