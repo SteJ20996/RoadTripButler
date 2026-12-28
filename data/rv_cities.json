@@ -22250,6 +22250,2785 @@
      "url": "https://www.pincamp.com/campings/camping-ljubanista-ohrid"
     }
    ]
+  },
+  "greatoceanroad": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Princetown Recreation Reserve",
+     "lat": -38.69853,
+     "lon": 143.15805,
+     "rv": true,
+     "hookups": true,
+     "reserve": "一定要先訂，可線上或電話。在十二門徒岩東邊 6 公里，有烤肉設備與露營廚房。離本站直線約 6 公里",
+     "url": "https://greatoceanroadparks.com.au/find-a-park/princetown"
+    },
+    {
+     "name": "Port Campbell Recreation Reserve",
+     "lat": -38.61696,
+     "lon": 143.00087,
+     "rv": true,
+     "hookups": true,
+     "reserve": "一定要先訂，可線上或電話。在坎貝爾港鎮上，離國家公園 11 公里，有露營廚房與洗衣設備。離本站直線約 11 公里",
+     "url": "https://greatoceanroadparks.com.au/find-a-park/port-campbell"
+    },
+    {
+     "name": "NRMA Port Campbell Holiday Park",
+     "lat": -38.6181,
+     "lon": 142.99552,
+     "rv": true,
+     "hookups": true,
+     "reserve": "線上預訂。商業園區，地址 30 Morris Street，有通電營位與露營廚房。離本站直線約 11 公里",
+     "url": "https://www.big4.com.au/caravan-parks/vic/great-ocean-road/nrma-port-campbell-holiday-park"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "大洋路露營園區：普林斯頓保留地",
+     "url": "https://greatoceanroadparks.com.au/find-a-park/princetown"
+    },
+    {
+     "title": "大洋路露營園區：坎貝爾港保留地",
+     "url": "https://greatoceanroadparks.com.au/find-a-park/port-campbell"
+    },
+    {
+     "title": "BIG4 假日園區：NRMA 坎貝爾港假日園區",
+     "url": "https://www.big4.com.au/caravan-parks/vic/great-ocean-road/nrma-port-campbell-holiday-park"
+    }
+   ]
+  },
+  "cradlemountain": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Discovery Resorts - Cradle Mountain",
+     "lat": -41.58018,
+     "lon": 145.93784,
+     "rv": true,
+     "hookups": true,
+     "reserve": "線上預訂。公園外最近的營地，有露營廚房與排污點。進山要到遊客中心換接駁車。離本站直線約 7 公里",
+     "url": "https://www.discoveryholidayparks.com.au/caravan-parks/tasmania/north-west/cradle-mountain"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Discovery Parks：搖籃山",
+     "url": "https://www.discoveryholidayparks.com.au/caravan-parks/tasmania/north-west/cradle-mountain"
+    }
+   ]
+  },
+  "canberra": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Cotter Campground",
+     "lat": -35.32584,
+     "lon": 148.94753,
+     "rv": true,
+     "water": true,
+     "showers": true,
+     "reserve": "一定要先訂，不能帶狗。首都領地政府的營地，大型露營車也能停，有熱水淋浴、飲用水與沖水廁所。離本站直線約 17 公里",
+     "bookUrl": "https://actparks.bookeasy.com/cotter-campground#/accom/132235",
+     "url": "https://visitcanberra.com.au/accommodation/56b23aee266140594567dc14/cotter-campground"
+    },
+    {
+     "name": "Exhibition Park in Canberra (EPIC) Campground",
+     "lat": -35.23293,
+     "lon": 149.14578,
+     "rv": true,
+     "hookups": true,
+     "season": "2027/1/18 前、2/8 至 3/1、3/15 至 4/5、12/6 起關閉",
+     "price": "兩人每晚通電 45 澳元、不通電 40 澳元，每多 1 人 5 澳元（2026 年網頁）",
+     "reserve": "線上、電郵或電話訂。遇活動整區關閉，季節欄是已公布的 2027 年日期。離本站直線約 7 公里",
+     "bookUrl": "https://bookingsau.newbook.cloud/exhibitionparkincanberra/index.php",
+     "url": "https://exhibitionparkincanberra.com.au/camping/rates-reservations/"
+    },
+    {
+     "name": "Discovery Parks - Canberra",
+     "lat": -35.22648,
+     "lon": 149.15524,
+     "rv": true,
+     "hookups": true,
+     "reserve": "線上預訂。商業園區，有露營廚房與排污點。離本站直線約 7 公里",
+     "url": "https://www.discoveryholidayparks.com.au/caravan-parks/australian-capital-territory/canberra/canberra"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "坎培拉旅遊局：科特營地",
+     "url": "https://visitcanberra.com.au/accommodation/56b23aee266140594567dc14/cotter-campground"
+    },
+    {
+     "title": "坎培拉展覽公園：露營價格與預訂",
+     "url": "https://exhibitionparkincanberra.com.au/camping/rates-reservations/"
+    },
+    {
+     "title": "Discovery Parks：坎培拉",
+     "url": "https://www.discoveryholidayparks.com.au/caravan-parks/australian-capital-territory/canberra/canberra"
+    }
+   ]
+  },
+  "bluemountains": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Blackheath Tourist Park",
+     "lat": -33.63779,
+     "lon": 150.29063,
+     "rv": true,
+     "hookups": true,
+     "reserve": "線上預訂。在黑荒原鎮上，有通電與不通電營位。離本站直線約 2 公里",
+     "url": "https://www.visitnsw.com/destinations/blue-mountains/katoomba-area/blackheath/accommodation/blackheath-tourist-park"
+    },
+    {
+     "name": "Katoomba Falls Tourist Park",
+     "lat": -33.72455,
+     "lon": 150.3077,
+     "rv": true,
+     "hookups": true,
+     "reserve": "線上預訂。地址 101 Katoomba Falls Road，有通電營位與露營位。離本站直線約 10 公里",
+     "url": "https://www.visitnsw.com/destinations/blue-mountains/katoomba-area/katoomba/accommodation/katoomba-falls-tourist-park"
+    },
+    {
+     "name": "Euroka Campground",
+     "lat": -33.79903,
+     "lon": 150.61861,
+     "tent": true,
+     "price": "另付入園費每車每天 8 澳元（2026 年網頁）",
+     "reserve": "先上網訂，只能搭帳篷，沒有水。園門夏令 8:30 至 19:00、其餘月份至 18:00，晚到進不去。離本站直線約 34 公里",
+     "url": "https://www.nationalparks.nsw.gov.au/camping-and-accommodation/campgrounds/euroka-campground"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "新南威爾斯州旅遊局：黑荒原旅遊園區",
+     "url": "https://www.visitnsw.com/destinations/blue-mountains/katoomba-area/blackheath/accommodation/blackheath-tourist-park"
+    },
+    {
+     "title": "新南威爾斯州旅遊局：卡通巴瀑布旅遊園區",
+     "url": "https://www.visitnsw.com/destinations/blue-mountains/katoomba-area/katoomba/accommodation/katoomba-falls-tourist-park"
+    },
+    {
+     "title": "新南威爾斯州國家公園局：尤羅卡營地",
+     "url": "https://www.nationalparks.nsw.gov.au/camping-and-accommodation/campgrounds/euroka-campground"
+    }
+   ]
+  },
+  "jervisbay": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Green Patch, Booderee National Park",
+     "lat": -35.13858,
+     "lon": 150.72272,
+     "rv": true,
+     "water": true,
+     "showers": true,
+     "price": "一般營位每晚 35 至 100 澳元，大型營位 70 至 180 澳元（2026 年網頁）",
+     "reserve": "先上網訂，全部不通電，有熱水淋浴。營費已含入園費。價格依旺季、平季、淡季分三級。離本站直線約 12 公里",
+     "bookUrl": "https://book.parksaustralia.gov.au/book/booderee/",
+     "url": "https://booderee.gov.au/camping/camping-booderee/"
+    },
+    {
+     "name": "Tasman Holiday Parks - Jervis Bay",
+     "lat": -35.02287,
+     "lon": 150.66094,
+     "rv": true,
+     "hookups": true,
+     "reserve": "線上預訂。商業園區，地址 785 Woollamia Road，有通電營位。離本站直線約 2 公里",
+     "url": "https://www.big4.com.au/caravan-parks/nsw/south-coast/tasman-holiday-parks-jervis-bay"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "布德里國家公園：露營",
+     "url": "https://booderee.gov.au/camping/camping-booderee/"
+    },
+    {
+     "title": "BIG4 假日園區：塔斯曼假日園區傑維斯灣",
+     "url": "https://www.big4.com.au/caravan-parks/nsw/south-coast/tasman-holiday-parks-jervis-bay"
+    }
+   ]
+  },
+  "snowymountains": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Thredbo Diggings Campground",
+     "lat": -36.4471,
+     "lon": 148.42537,
+     "rv": true,
+     "price": "營位免費，訂位費 6 澳元，另付入園費（2026 年網頁）",
+     "reserve": "先上網訂，共 41 個營位，拖車與露營車可停。沒有飲水，最多住 14 天。離本站直線約 18 公里",
+     "url": "https://www.nationalparks.nsw.gov.au/camping-and-accommodation/campgrounds/thredbo-diggings-campground"
+    },
+    {
+     "name": "Ngarigo Campground",
+     "lat": -36.45878,
+     "lon": 148.3837,
+     "rv": true,
+     "price": "營位免費，訂位費 6 澳元，另付入園費（2026 年網頁）",
+     "reserve": "先上網訂，共 30 個營位。沒有飲水，最多住 14 天。離本站直線約 22 公里",
+     "url": "https://www.nationalparks.nsw.gov.au/camping-and-accommodation/campgrounds/ngarigo-campground"
+    },
+    {
+     "name": "Discovery Parks - Jindabyne",
+     "lat": -36.41081,
+     "lon": 148.59572,
+     "rv": true,
+     "hookups": true,
+     "reserve": "線上預訂。湖邊鎮上的商業園區，有通電營位與排污點。離本站直線約 2 公里",
+     "url": "https://www.discoveryholidayparks.com.au/caravan-parks/new-south-wales/snowy-mountains/jindabyne"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "新南威爾斯州國家公園局：特雷德博挖掘地營地",
+     "url": "https://www.nationalparks.nsw.gov.au/camping-and-accommodation/campgrounds/thredbo-diggings-campground"
+    },
+    {
+     "title": "新南威爾斯州國家公園局：恩加里戈營地",
+     "url": "https://www.nationalparks.nsw.gov.au/camping-and-accommodation/campgrounds/ngarigo-campground"
+    },
+    {
+     "title": "Discovery Parks：金德拜恩",
+     "url": "https://www.discoveryholidayparks.com.au/caravan-parks/new-south-wales/snowy-mountains/jindabyne"
+    }
+   ]
+  },
+  "kgari": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Cathedrals on Fraser",
+     "find": "Cathedrals on Fraser, K'gari QLD",
+     "rv": true,
+     "hookups": true,
+     "showers": true,
+     "reserve": "先上網訂，要開高底盤四驅車上島才到得了。有圍籬、商店、加油與露營廚房，在島的東岸",
+     "url": "https://www.cathedralsonfraser.com.au/"
+    },
+    {
+     "name": "Dundubara Camping Area",
+     "find": "Dundubara camping area, K'gari QLD",
+     "showers": true,
+     "tent": true,
+     "price": "每人每晚 7.75 澳元，一家 31 澳元（2026/7/1 起）",
+     "reserve": "先向昆士蘭州國家公園局買營位與車輛通行證，再訂渡輪。有圍籬，只能開四驅車到",
+     "unread": true,
+     "url": "https://parks.qld.gov.au/parks/kgari-fraser/camping/dundubara-tent"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "大教堂露營園區：官方網站",
+     "url": "https://www.cathedralsonfraser.com.au/"
+    },
+    {
+     "title": "昆士蘭州國家公園局：敦度巴拉營地",
+     "url": "https://parks.qld.gov.au/parks/kgari-fraser/camping/dundubara-tent"
+    }
+   ]
+  },
+  "grampians": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Borough Huts Campground",
+     "lat": -37.22418,
+     "lon": 142.53945,
+     "rv": true,
+     "price": "2027/6/30 前線上預訂半價，金額以預約頁為準",
+     "reserve": "先上網訂，全年開放。帳篷位 30 個、可開入的車位 5 個，水要自己帶。在霍爾斯加普南邊 10 公里。離本站直線約 9 公里",
+     "bookUrl": "https://bookings.parks.vic.gov.au/borough-huts-campground",
+     "url": "https://www.parks.vic.gov.au/places-to-see/parks/grampians-national-park/where-to-stay/borough-huts-campground"
+    },
+    {
+     "name": "Smiths Mill Campground",
+     "lat": -37.10786,
+     "lon": 142.42321,
+     "rv": true,
+     "price": "2027/6/30 前線上預訂半價，金額以預約頁為準",
+     "reserve": "先上網訂。帳篷位 28 個、可開入的車位 5 個，有簡易淋浴。在麥肯齊瀑布一帶，瀑布本身關到 2027 年秋天（3 至 5 月）。離本站直線約 9 公里",
+     "bookUrl": "https://bookings.parks.vic.gov.au/smiths-mill-campground",
+     "url": "https://www.parks.vic.gov.au/places-to-see/parks/grampians-national-park/where-to-stay/smiths-mill-campground"
+    },
+    {
+     "name": "Jimmy Creek Campground",
+     "lat": -37.37191,
+     "lon": 142.50336,
+     "rv": true,
+     "price": "2027/6/30 前線上預訂半價，金額以預約頁為準",
+     "reserve": "先上網訂。帳篷位 13 個、可開入的車位 8 個，有冷水淋浴。離本站直線約 26 公里",
+     "bookUrl": "https://bookings.parks.vic.gov.au/jimmy-creek-campground",
+     "url": "https://www.parks.vic.gov.au/places-to-see/parks/grampians-national-park/where-to-stay/jimmy-creek-campground"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "維多利亞州公園局：博羅小屋營地",
+     "url": "https://www.parks.vic.gov.au/places-to-see/parks/grampians-national-park/where-to-stay/borough-huts-campground"
+    },
+    {
+     "title": "維多利亞州公園局：史密斯磨坊營地",
+     "url": "https://www.parks.vic.gov.au/places-to-see/parks/grampians-national-park/where-to-stay/smiths-mill-campground"
+    },
+    {
+     "title": "維多利亞州公園局：吉米溪營地",
+     "url": "https://www.parks.vic.gov.au/places-to-see/parks/grampians-national-park/where-to-stay/jimmy-creek-campground"
+    }
+   ]
+  },
+  "wilsonsprom": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Tidal River Campground",
+     "lat": -39.02909,
+     "lon": 146.31984,
+     "rv": true,
+     "price": "2027/6/30 前線上預訂半價，金額以預約頁為準",
+     "reserve": "先上網訂，共 484 個營位。12/20 至 1/24 至少訂 7 晚。園內沒有加油站與充電站，不能生火。離本站直線約 1 公里",
+     "bookUrl": "https://bookings.parks.vic.gov.au/tidal-river-campground",
+     "url": "https://www.parks.vic.gov.au/places-to-see/parks/wilsons-promontory-national-park/where-to-stay/tidal-river-campground"
+    },
+    {
+     "name": "BIG4 Wilsons Prom Holiday Park",
+     "lat": -38.81162,
+     "lon": 146.26663,
+     "rv": true,
+     "hookups": true,
+     "reserve": "線上預訂。在 Yanakie，地址 390 Foley Road，離公園入口 6 公里，有通電營位。離本站直線約 25 公里",
+     "url": "https://www.big4.com.au/caravan-parks/vic/gippsland/wilsons-prom-holiday-park"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "維多利亞州公園局：潮汐河營地",
+     "url": "https://www.parks.vic.gov.au/places-to-see/parks/wilsons-promontory-national-park/where-to-stay/tidal-river-campground"
+    },
+    {
+     "title": "BIG4 假日園區：威爾遜岬假日園區",
+     "url": "https://www.big4.com.au/caravan-parks/vic/gippsland/wilsons-prom-holiday-park"
+    }
+   ]
+  },
+  "freycinet": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Richardsons Beach and Honeymoon Bay Camping",
+     "lat": -42.12465,
+     "lon": 148.29742,
+     "rv": true,
+     "hookups": true,
+     "water": true,
+     "showers": true,
+     "season": "蜜月灣只在暑假與復活節開放",
+     "price": "每晚通電車位 35 澳元、帳篷位 24 澳元、蜜月灣 18 澳元（2026 年網頁）",
+     "reserve": "先上網訂，另付入園費。12/18 至 2/10 最多住 10 晚。1 至 18 號位可停車並通電，熱水淋浴投幣 2 澳元。離本站直線約 1 公里",
+     "bookUrl": "https://book.parks.tas.gov.au/parks/freycinet-national-park-campgrounds",
+     "url": "https://parks.tas.gov.au/explore-our-parks/freycinet-national-park/richardsons-beach-and-honeymoon-bay-camping"
+    },
+    {
+     "name": "Friendly Beaches Camping (Isaacs Point)",
+     "find": "Isaacs Point campground, Friendly Beaches TAS",
+     "rv": true,
+     "reserve": "不必訂，先到先得，最多 14 晚。只有坑式廁所，沒有水，不能生火。岔路在科爾斯灣前約 19 公里",
+     "url": "https://parks.tas.gov.au/explore-our-parks/freycinet-national-park/friendly-beaches-camping-(isaacs-point)"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "塔斯馬尼亞州公園局：理查森海灘與蜜月灣露營",
+     "url": "https://parks.tas.gov.au/explore-our-parks/freycinet-national-park/richardsons-beach-and-honeymoon-bay-camping"
+    },
+    {
+     "title": "塔斯馬尼亞州公園局：友善海灘露營",
+     "url": "https://parks.tas.gov.au/explore-our-parks/freycinet-national-park/friendly-beaches-camping-(isaacs-point)"
+    }
+   ]
+  },
+  "launceston": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "BIG4 Launceston Holiday Park",
+     "lat": -41.4564,
+     "lon": 147.1415,
+     "rv": true,
+     "hookups": true,
+     "reserve": "線上預訂。離市區近，有露營車專用碎石位、露營廚房，也能換瓦斯瓶。離本站直線約 1 公里",
+     "url": "https://www.big4.com.au/caravan-parks/tas/launceston-north-tamar-valley/launceston-holiday-park"
+    },
+    {
+     "name": "BIG4 Low Head Tourist Park",
+     "lat": -41.08344,
+     "lon": 146.81195,
+     "rv": true,
+     "rvMaxM": 12,
+     "hookups": true,
+     "reserve": "線上預訂。在塔馬河口，離朗塞斯頓車程約 45 分鐘，有露營廚房與排污點。離本站直線約 49 公里",
+     "url": "https://www.big4.com.au/caravan-parks/tas/launceston-north-tamar-valley/low-head-tourist-park"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "BIG4 假日園區：朗塞斯頓假日園區",
+     "url": "https://www.big4.com.au/caravan-parks/tas/launceston-north-tamar-valley/launceston-holiday-park"
+    },
+    {
+     "title": "BIG4 假日園區：低岬旅遊園區",
+     "url": "https://www.big4.com.au/caravan-parks/tas/launceston-north-tamar-valley/low-head-tourist-park"
+    }
+   ]
+  },
+  "strahan": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Strahan Beach Tourist Park",
+     "lat": -42.15316,
+     "lon": 145.3159,
+     "rv": true,
+     "hookups": true,
+     "reserve": "線上預訂。在鎮邊海灘旁，有通電與不通電營位和露營廚房。離本站直線約 1 公里",
+     "url": "https://gdayparks.com.au/parks/tasmania/west-coast/strahan-beach-tourist-park"
+    },
+    {
+     "name": "Macquarie Heads Camping Ground",
+     "lat": -42.21811,
+     "lon": 145.23912,
+     "rv": true,
+     "price": "每車每晚 35 澳元，一週 190 澳元（2026 年網頁）",
+     "reserve": "不必訂，到場在管理員屋外掃碼刷卡，不收現金。議會經營，水與柴火要自己帶。離本站直線約 10 公里",
+     "url": "https://www.westcoast.tas.gov.au/facilities-and-recreation/caravaning-and-camping/macquarie-heads-camp-ground/"
+    },
+    {
+     "name": "BIG4 Strahan Holiday Retreat",
+     "lat": -42.15223,
+     "lon": 145.32008,
+     "rv": true,
+     "hookups": true,
+     "reserve": "線上預訂。商業園區，有露營廚房。離本站直線約 1 公里",
+     "url": "https://www.big4.com.au/caravan-parks/tas/strahan-the-west-coast/strahan-holiday-retreat"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "G'day Parks：斯特拉恩海灘旅遊園區",
+     "url": "https://gdayparks.com.au/parks/tasmania/west-coast/strahan-beach-tourist-park"
+    },
+    {
+     "title": "西海岸市議會：麥夸里岬營地",
+     "url": "https://www.westcoast.tas.gov.au/facilities-and-recreation/caravaning-and-camping/macquarie-heads-camp-ground/"
+    },
+    {
+     "title": "BIG4 假日園區：斯特拉恩假日園區",
+     "url": "https://www.big4.com.au/caravan-parks/tas/strahan-the-west-coast/strahan-holiday-retreat"
+    }
+   ]
+  },
+  "portarthur": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Fortescue Bay Camping",
+     "lat": -43.14298,
+     "lon": 147.96165,
+     "rv": true,
+     "showers": true,
+     "price": "每營位每晚 24 澳元，最多 6 人（2026 年網頁）",
+     "reserve": "先上網訂，180 天前開放，另付入園費。末段 12 公里是碎石路，水要煮沸。2026/12/28 官方說營地仍開。離本站直線約 9 公里",
+     "bookUrl": "https://book.parks.tas.gov.au/parks/fortescue-bay-campgrounds",
+     "url": "https://parks.tas.gov.au/explore-our-parks/tasman-national-park/fortescue-bay-camping"
+    },
+    {
+     "name": "Lime Bay State Reserve Camping",
+     "find": "Lime Bay campground, Tasman Peninsula TAS",
+     "rv": true,
+     "price": "每營位每晚 18 澳元，最多 6 人（2026 年網頁）",
+     "reserve": "用公園局網頁的預約鍵先訂。最多住 28 天，發電機 21:00 前關。末段 6.5 公里是未鋪路面",
+     "bookUrl": "https://book.parks.tas.gov.au/parks/lime-bay-state-reserve-campground",
+     "url": "https://parks.tas.gov.au/explore-our-parks/lime-bay-state-reserve/lime-bay-camping"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "塔斯馬尼亞州公園局：福蒂斯丘灣露營",
+     "url": "https://parks.tas.gov.au/explore-our-parks/tasman-national-park/fortescue-bay-camping"
+    },
+    {
+     "title": "塔斯馬尼亞州公園局：萊姆灣露營",
+     "url": "https://parks.tas.gov.au/explore-our-parks/lime-bay-state-reserve/lime-bay-camping"
+    }
+   ]
+  },
+  "bayoffires": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Bay of Fires Conservation Area Camping",
+     "lat": -41.23732,
+     "lon": 148.2904,
+     "rv": true,
+     "price": "免費（2026 年網頁）",
+     "reserve": "免費，不必訂。只有坑式廁所，沒有水。車上污水到聖海倫斯 Tully 街與 Young 街口的排污站倒。離本站直線約 2 公里",
+     "url": "https://parks.tas.gov.au/explore-our-parks/bay-of-fires-conservation-area/bay-of-fires-camping"
+    },
+    {
+     "name": "Mount William National Park Camping",
+     "lat": -40.97021,
+     "lon": 148.31165,
+     "tent": true,
+     "price": "每營位每晚 18 澳元，最多 6 人（2026 年網頁）",
+     "reserve": "先上網訂，另付入園費。沒有飲水與電，路窄，大型拖車不宜。位置是深溪營地。離本站直線約 31 公里",
+     "bookUrl": "https://book.parks.tas.gov.au/parks/mount-william-national-park-campgrounds",
+     "url": "https://parks.tas.gov.au/explore-our-parks/mount-william-national-park/mount-william-camping"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "塔斯馬尼亞州公園局：火焰灣露營",
+     "url": "https://parks.tas.gov.au/explore-our-parks/bay-of-fires-conservation-area/bay-of-fires-camping"
+    },
+    {
+     "title": "塔斯馬尼亞州公園局：威廉山露營",
+     "url": "https://parks.tas.gov.au/explore-our-parks/mount-william-national-park/mount-william-camping"
+    }
+   ]
+  },
+  "phillipisland": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "BIG4 Ingenia Holidays Phillip Island",
+     "lat": -38.51689,
+     "lon": 145.3573,
+     "rv": true,
+     "hookups": true,
+     "reserve": "線上預訂。在紐黑文，地址 24 Old Bridge Drive，有可直接開過的通電位與露營廚房。離本站直線約 13 公里",
+     "url": "https://www.big4.com.au/caravan-parks/vic/phillip-island-gippsland/ingenia-holidays-phillip-island"
+    },
+    {
+     "name": "Beach Park Tourist Caravan Park",
+     "find": "Beach Park Tourist Caravan Park, Cowes VIC",
+     "rv": true,
+     "reserve": "向園區訂。在朝北的海灘旁，離考斯鎮 800 公尺，有 50 個草地營位與可直接開過的鋪面車位",
+     "url": "https://www.visitphillipisland.com.au/products/beach-park-tourist-caravan-park"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "BIG4 假日園區：Ingenia 菲利普島園區",
+     "url": "https://www.big4.com.au/caravan-parks/vic/phillip-island-gippsland/ingenia-holidays-phillip-island"
+    },
+    {
+     "title": "菲利普島旅遊局：海灘公園露營園區",
+     "url": "https://www.visitphillipisland.com.au/products/beach-park-tourist-caravan-park"
+    }
+   ]
+  },
+  "bright": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Lake Catani Campground",
+     "lat": -36.73501,
+     "lon": 146.8116,
+     "rv": true,
+     "showers": true,
+     "season": "11 月初至 4 月底開放並須預訂，6 至 8 月是免費雪地露營",
+     "reserve": "先上網訂，共 47 個營位，小型露營車可停。有熱水淋浴，飲水要自己帶。冬天只能滑雪進去。離本站直線約 14 公里",
+     "bookUrl": "https://bookings.parks.vic.gov.au/lake-catani-campground",
+     "url": "https://www.parks.vic.gov.au/places-to-see/parks/mount-buffalo-national-park/where-to-stay/lake-catani-campground"
+    },
+    {
+     "name": "Bright (Riverside) Holiday Park",
+     "lat": -36.72452,
+     "lon": 146.95944,
+     "rv": true,
+     "hookups": true,
+     "price": "每晚 45 澳元起（年份不明）",
+     "reserve": "向園區訂。在河邊，走得到鎮中心。離本站直線約 1 公里",
+     "url": "https://www.visitbright.com.au/listing/bright-riverside-holiday-park-bright/"
+    },
+    {
+     "name": "Discovery Parks - Bright",
+     "lat": -36.7738,
+     "lon": 147.03311,
+     "rv": true,
+     "hookups": true,
+     "reserve": "線上預訂。在 Freeburgh，地址 15 Websters Lane，有排污點。離本站直線約 8 公里",
+     "url": "https://www.discoveryholidayparks.com.au/caravan-parks/victoria/high-country/bright"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "維多利亞州公園局：卡塔尼湖營地",
+     "url": "https://www.parks.vic.gov.au/places-to-see/parks/mount-buffalo-national-park/where-to-stay/lake-catani-campground"
+    },
+    {
+     "title": "布萊特旅遊局：布萊特河畔假日園區",
+     "url": "https://www.visitbright.com.au/listing/bright-riverside-holiday-park-bright/"
+    },
+    {
+     "title": "Discovery Parks：布萊特",
+     "url": "https://www.discoveryholidayparks.com.au/caravan-parks/victoria/high-country/bright"
+    }
+   ]
+  },
+  "byronbay": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "First Sun Holiday Park",
+     "lat": -28.6417,
+     "lon": 153.61155,
+     "rv": true,
+     "hookups": true,
+     "reserve": "線上預訂。就在拜倫灣海灘邊，有通電與不通電營位。離本站直線約 1 公里",
+     "bookUrl": "https://bookingsau.newbook.cloud/firstsunholidaypark/index.php",
+     "url": "https://www.visitnsw.com/destinations/north-coast/byron-bay-area/byron-bay/accommodation/first-sun-holiday-park"
+    },
+    {
+     "name": "Suffolk Beachfront Holiday Park",
+     "lat": -28.69111,
+     "lon": 153.61303,
+     "rv": true,
+     "hookups": true,
+     "reserve": "線上預訂。在拜倫灣鎮南邊約 5 公里的海灘旁，有通電營位。離本站直線約 5 公里",
+     "url": "https://www.visitnsw.com/destinations/north-coast/byron-bay-area/byron-bay/accommodation/suffolk-beachfront-holiday-park"
+    },
+    {
+     "name": "Rummery Park Campground",
+     "lat": -28.59911,
+     "lon": 153.3779,
+     "rv": true,
+     "reserve": "先上網訂，共 18 個營位，靠近明揚瀑布。沒有水，營地內沒有手機訊號，出發前先訂好。離本站直線約 24 公里",
+     "url": "https://www.nationalparks.nsw.gov.au/camping-and-accommodation/campgrounds/rummery-park-campground"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "新南威爾斯州旅遊局：第一陽光假日園區",
+     "url": "https://www.visitnsw.com/destinations/north-coast/byron-bay-area/byron-bay/accommodation/first-sun-holiday-park"
+    },
+    {
+     "title": "新南威爾斯州旅遊局：薩福克海灘假日園區",
+     "url": "https://www.visitnsw.com/destinations/north-coast/byron-bay-area/byron-bay/accommodation/suffolk-beachfront-holiday-park"
+    },
+    {
+     "title": "新南威爾斯州國家公園局：拉默里公園營地",
+     "url": "https://www.nationalparks.nsw.gov.au/camping-and-accommodation/campgrounds/rummery-park-campground"
+    }
+   ]
+  },
+  "huntervalley": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Eureka Escapes Hunter Valley",
+     "lat": -32.83035,
+     "lon": 151.33782,
+     "rv": true,
+     "hookups": true,
+     "reserve": "線上預訂。在塞斯諾克，地址 137 Mount View Road，有可直接開過的通電位與充電樁。離本站直線約 5 公里",
+     "url": "https://www.big4.com.au/caravan-parks/nsw/hunter/eureka-escapes-hunter-valley"
+    },
+    {
+     "name": "Finchley Campground",
+     "lat": -32.98024,
+     "lon": 151.0131,
+     "tent": true,
+     "price": "營位免費，訂位費 6 澳元（2026 年網頁）",
+     "reserve": "先上網訂，在延戈國家公園，只有 4 個帳篷位，沒有水。離本站直線約 38 公里",
+     "url": "https://www.nationalparks.nsw.gov.au/camping-and-accommodation/campgrounds/finchley-campground"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "BIG4 假日園區：Eureka Escapes 獵人谷",
+     "url": "https://www.big4.com.au/caravan-parks/nsw/hunter/eureka-escapes-hunter-valley"
+    },
+    {
+     "title": "新南威爾斯州國家公園局：芬奇利營地",
+     "url": "https://www.nationalparks.nsw.gov.au/camping-and-accommodation/campgrounds/finchley-campground"
+    }
+   ]
+  },
+  "portstephens": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Fingal Bay Holiday Park",
+     "lat": -32.74689,
+     "lon": 152.16936,
+     "rv": true,
+     "hookups": true,
+     "reserve": "線上預訂。在芬格爾灣海灘對面，有通電營位。離本站直線約 4 公里",
+     "url": "https://www.visitnsw.com/destinations/north-coast/port-stephens-area/accommodation/fingal-bay-holiday-park"
+    },
+    {
+     "name": "BIG4 Bays Holiday Park",
+     "lat": -32.7568,
+     "lon": 152.06664,
+     "rv": true,
+     "hookups": true,
+     "reserve": "線上預訂。在安娜灣，離沃里米沙丘近，有通電與不通電營位和露營廚房。離本站直線約 8 公里",
+     "url": "https://www.big4.com.au/caravan-parks/nsw/north-coast/bays-holiday-park"
+    },
+    {
+     "name": "Shoal Bay Holiday Park",
+     "lat": -32.72002,
+     "lon": 152.17073,
+     "rv": true,
+     "reserve": "線上預訂。就在淺灘灣海灘對面，走幾步到村裡的店家。離本站直線約 2 公里",
+     "url": "https://www.visitnsw.com/destinations/north-coast/port-stephens-area/shoal-bay/accommodation/shoal-bay-holiday-park"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "新南威爾斯州旅遊局：芬格爾灣假日園區",
+     "url": "https://www.visitnsw.com/destinations/north-coast/port-stephens-area/accommodation/fingal-bay-holiday-park"
+    },
+    {
+     "title": "BIG4 假日園區：海灣假日園區",
+     "url": "https://www.big4.com.au/caravan-parks/nsw/north-coast/bays-holiday-park"
+    },
+    {
+     "title": "新南威爾斯州旅遊局：淺灘灣假日園區",
+     "url": "https://www.visitnsw.com/destinations/north-coast/port-stephens-area/shoal-bay/accommodation/shoal-bay-holiday-park"
+    }
+   ]
+  },
+  "brokenhill": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Broken Hill Tourist Park",
+     "lat": -31.96111,
+     "lon": 141.43695,
+     "rv": true,
+     "hookups": true,
+     "reserve": "線上預訂。在市區西側，有通電與不通電營位、露營廚房、泳池與排污點。離本站直線約 2 公里",
+     "url": "https://gdayparks.com.au/parks/new-south-wales/outback-nsw/broken-hill-tourist-park"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "G'day Parks：布羅肯希爾旅遊園區",
+     "url": "https://gdayparks.com.au/parks/new-south-wales/outback-nsw/broken-hill-tourist-park"
+    }
+   ]
+  },
+  "noosa": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Ingenia Holidays Noosa North",
+     "lat": -26.37957,
+     "lon": 153.03753,
+     "rv": true,
+     "hookups": true,
+     "reserve": "線上預訂。在蒂旺廷渡輪碼頭旁，地址 143 Moorindil Street，有通電營位與露營廚房。離本站直線約 5 公里",
+     "url": "https://www.big4.com.au/caravan-parks/qld/sunshine-coast/ingenia-holidays-noosa-north"
+    },
+    {
+     "name": "BIG4 Park Lane Noosa North Shore",
+     "lat": -26.35326,
+     "lon": 153.04476,
+     "rv": true,
+     "hookups": true,
+     "reserve": "線上預訂。要搭車渡過河，每車單程 18 澳元。有通電營位。離本站直線約 6 公里",
+     "url": "https://www.big4.com.au/caravan-parks/qld/sunshine-coast/noosa-north-shore-retreat"
+    },
+    {
+     "name": "Noosa North Shore Beachfront Campground",
+     "find": "Noosa North Shore Beachfront Campground, Teewah QLD",
+     "rv": true,
+     "hookups": true,
+     "reserve": "一定要先訂。議會經營，在海灘旁，通電位很少，要搭車渡過河",
+     "url": "https://www.visitnoosa.com.au/directory/noosa-north-shore-beachfront-campground"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "BIG4 假日園區：Ingenia 努沙北園區",
+     "url": "https://www.big4.com.au/caravan-parks/qld/sunshine-coast/ingenia-holidays-noosa-north"
+    },
+    {
+     "title": "BIG4 假日園區：努沙北岸園區",
+     "url": "https://www.big4.com.au/caravan-parks/qld/sunshine-coast/noosa-north-shore-retreat"
+    },
+    {
+     "title": "努沙旅遊局：努沙北岸海灘營地",
+     "url": "https://www.visitnoosa.com.au/directory/noosa-north-shore-beachfront-campground"
+    }
+   ]
+  },
+  "carnarvongorge": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "BIG4 Carnarvon Gorge Holiday Park",
+     "lat": -25.07094,
+     "lon": 148.27105,
+     "rv": true,
+     "hookups": true,
+     "reserve": "線上預訂。舊名 Takarakka，在公園外約 4 公里，有餐廳與露營廚房，不能帶寵物。離本站直線約 4 公里",
+     "url": "https://www.big4.com.au/caravan-parks/qld/central-qld-highlands/carnarvon-gorge-holiday-park"
+    },
+    {
+     "name": "Carnarvon Gorge Camping Area",
+     "find": "Carnarvon Gorge camping area visitor centre QLD",
+     "tent": true,
+     "season": "只在復活節、6 至 7 月與 9 至 10 月的昆州學校假期開放",
+     "reserve": "先上網訂，可提前 12 個月，共 35 位，最多 5 晚。拖車與大型露營車不宜",
+     "unread": true,
+     "url": "https://parks.qld.gov.au/parks/carnarvon-gorge/camping/carnarvon-gorge"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "BIG4 假日園區：卡那封峽谷假日園區",
+     "url": "https://www.big4.com.au/caravan-parks/qld/central-qld-highlands/carnarvon-gorge-holiday-park"
+    },
+    {
+     "title": "昆士蘭州國家公園局：卡那封峽谷營地",
+     "url": "https://parks.qld.gov.au/parks/carnarvon-gorge/camping/carnarvon-gorge"
+    }
+   ]
+  },
+  "agnes": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "1770 Camping Ground",
+     "lat": -24.16217,
+     "lon": 151.88499,
+     "rv": true,
+     "water": true,
+     "reserve": "用網站表單或電話訂。在 1770 鎮的海灘上，部分營位有水與灰水孔。離本站直線約 6 公里",
+     "url": "https://1770campingground.com.au/contact-us/"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "1770 露營地：聯絡我們",
+     "url": "https://1770campingground.com.au/contact-us/"
+    }
+   ]
+  },
+  "barossa": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Discovery Parks - Barossa Valley",
+     "lat": -34.52922,
+     "lon": 138.95152,
+     "rv": true,
+     "hookups": true,
+     "showers": true,
+     "price": "每晚 50 澳元起（年份不明）",
+     "reserve": "線上預訂。在塔南達，有通電與不通電營位、露營廚房與排污點。離本站直線約 1 公里",
+     "url": "https://southaustralia.com/products/barossa/accommodation/discovery-parks-barossa-valley"
+    },
+    {
+     "name": "BIG4 Barossa Tourist Park",
+     "lat": -34.46864,
+     "lon": 139.00162,
+     "rv": true,
+     "hookups": true,
+     "reserve": "線上預訂。在努里烏特帕，地址 7 Penrice Road，通電營位 12:00 起入住。離本站直線約 7 公里",
+     "url": "https://www.big4.com.au/caravan-parks/sa/barossa/barossa-tourist-park"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "南澳州旅遊局：Discovery 巴羅莎谷園區",
+     "url": "https://southaustralia.com/products/barossa/accommodation/discovery-parks-barossa-valley"
+    },
+    {
+     "title": "BIG4 假日園區：巴羅莎旅遊園區",
+     "url": "https://www.big4.com.au/caravan-parks/sa/barossa/barossa-tourist-park"
+    }
+   ]
+  },
+  "kangarooisland": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Brown Beach Camp Ground",
+     "lat": -35.79286,
+     "lon": 137.85679,
+     "rv": true,
+     "hookups": true,
+     "showers": true,
+     "price": "兩人每晚不通電 22.50 澳元、通電 35 澳元，每多 1 人 7.50 澳元（年份不明）",
+     "reserve": "線上預訂。在 Hog Bay Road 旁的隱密海灘，淋浴一次 2 澳元。離本站直線約 25 公里",
+     "url": "https://southaustralia.com/products/kangaroo-island/accommodation/brown-beach-camp-ground"
+    },
+    {
+     "name": "Vivonne Bay Camp Ground",
+     "lat": -35.98438,
+     "lon": 137.17682,
+     "rv": true,
+     "hookups": true,
+     "showers": true,
+     "price": "兩人每晚不通電 22.50 澳元、通電 35 澳元，每多 1 人 7.50 澳元（年份不明）",
+     "reserve": "線上預訂。走得到長海灘，在往海豹灣與弗林德斯蔡斯的南岸，淋浴一次 2 澳元。離本站直線約 56 公里",
+     "url": "https://southaustralia.com/products/kangaroo-island/accommodation/vivonne-bay-camp-ground"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "南澳州旅遊局：布朗海灘營地",
+     "url": "https://southaustralia.com/products/kangaroo-island/accommodation/brown-beach-camp-ground"
+    },
+    {
+     "title": "南澳州旅遊局：維沃尼灣營地",
+     "url": "https://southaustralia.com/products/kangaroo-island/accommodation/vivonne-bay-camp-ground"
+    }
+   ]
+  },
+  "whitsundays": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Discovery Parks - Airlie Beach",
+     "lat": -20.28312,
+     "lon": 148.73891,
+     "rv": true,
+     "reserve": "露營位在園區官網訂。在 Shute Harbour 路 2634 號，往渡輪碼頭的路上，有排污站與洗衣房。離本站直線約 3 公里",
+     "bookUrl": "https://www.discoveryholidayparks.com.au/caravan-parks/queensland/whitsundays/airlie-beach",
+     "url": "https://www.discoveryholidayparks.com.au/caravan-parks/queensland/whitsundays/airlie-beach"
+    },
+    {
+     "name": "Proserpine RV Park",
+     "find": "126 Main Street Proserpine QLD RV Park",
+     "rv": true,
+     "water": true,
+     "season": "4 月 1 日到 11 月 30 日開放",
+     "price": "免費",
+     "reserve": "不用訂，到了用現場的 QR code 登記。有水和排污站，沒有廁所、淋浴和電，在 Main 街 126 號",
+     "unread": true,
+     "url": "https://www.whitsundayrc.qld.gov.au/Community-and-Environment/Facilities-and-Recreation/Camping-Holiday-Parks-and-RV-Parks/Free-RV-Parks"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Discovery 度假園區：Discovery 艾爾利海灘園區",
+     "url": "https://www.discoveryholidayparks.com.au/caravan-parks/queensland/whitsundays/airlie-beach"
+    },
+    {
+     "title": "聖靈群島地方議會：免費露營車公園",
+     "url": "https://www.whitsundayrc.qld.gov.au/Community-and-Environment/Facilities-and-Recreation/Camping-Holiday-Parks-and-RV-Parks/Free-RV-Parks"
+    }
+   ]
+  },
+  "cairns": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Crystal Cascades Holiday Park",
+     "find": "Crystal Cascades Holiday Park Cairns",
+     "rv": true,
+     "hookups": true,
+     "price": "供電營位約 60 澳元一晚（訂位平台，年份不明）",
+     "reserve": "在園區官網訂。在 Redlynch 的 The Rocks 路 14 號，有供電營位、附衛浴的營位和帳篷區",
+     "bookUrl": "https://crystalcascades.com.au/",
+     "url": "https://crystalcascades.com.au/"
+    },
+    {
+     "name": "Rotary Park, Babinda",
+     "find": "Rotary Park Babinda QLD campground",
+     "rv": true,
+     "price": "免費",
+     "reserve": "不能訂，先到先用，最多住 72 小時，14 天內不能再回來。在凱恩斯南邊約 60 公里",
+     "unread": true,
+     "url": "https://www.cairns.qld.gov.au/experience-cairns/parks-beaches-community-venues/camping-and-caravan"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Crystal Cascades 度假園區：首頁",
+     "url": "https://crystalcascades.com.au/"
+    },
+    {
+     "title": "凱恩斯議會：露營與露營車園區",
+     "url": "https://www.cairns.qld.gov.au/experience-cairns/parks-beaches-community-venues/camping-and-caravan"
+    }
+   ]
+  },
+  "townsville": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Discovery Parks - Townsville",
+     "lat": -19.31744,
+     "lon": 146.81213,
+     "rv": true,
+     "reserve": "露營位在園區官網訂。在 Wulguru 的 University 路 6 號，有排污站與洗衣房。離本站直線約 6 公里",
+     "bookUrl": "https://www.discoveryholidayparks.com.au/caravan-parks/queensland/townsville/townsville",
+     "url": "https://www.discoveryholidayparks.com.au/caravan-parks/queensland/townsville/townsville"
+    },
+    {
+     "name": "Big Crystal Creek camping area",
+     "find": "Big Crystal Creek camping area Paluma Range National Park",
+     "tent": true,
+     "season": "雨季溪水上漲時路會斷，先查公園公告",
+     "reserve": "要先在昆士蘭國家公園網站訂並付費，把訂位號碼掛在營位上。小型露營拖車可以進，大型露營車不行",
+     "unread": true,
+     "url": "https://parks.qld.gov.au/parks/paluma-range/camping/big-crystal-creek"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Discovery 度假園區：Discovery 湯斯維爾園區",
+     "url": "https://www.discoveryholidayparks.com.au/caravan-parks/queensland/townsville/townsville"
+    },
+    {
+     "title": "昆士蘭國家公園：Big Crystal Creek 露營區",
+     "url": "https://parks.qld.gov.au/parks/paluma-range/camping/big-crystal-creek"
+    }
+   ]
+  },
+  "daintree": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Cape Tribulation Camping",
+     "lat": -16.09535,
+     "lon": 145.46307,
+     "rv": true,
+     "hookups": true,
+     "reserve": "在官網訂，海灘邊有供電和無供電營位。營地說附近河口有鹹水鱷，不要在海灘游泳。離本站直線約 16 公里",
+     "bookUrl": "https://www.capetribcamping.com.au/",
+     "url": "https://www.capetribcamping.com.au/contact-us/"
+    },
+    {
+     "name": "Daintree Rainforest Village",
+     "lat": -16.19116,
+     "lon": 145.4151,
+     "rv": true,
+     "hookups": true,
+     "water": true,
+     "showers": true,
+     "season": "2027 年 2 月 5 日到 28 日休園，3 月 1 日重開",
+     "price": "兩人無電 50 澳元，供電 60 至 70 澳元（2026 年 7 月起）",
+     "reserve": "在官網訂，同一處有商店和加油站，也是渡河後唯一的加油站。離本站直線約 5 公里",
+     "bookUrl": "https://daintreerainforestvillage.com.au/",
+     "url": "https://daintreerainforestvillage.com.au/camping-rates/"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "苦難角露營區：聯絡我們",
+     "url": "https://www.capetribcamping.com.au/contact-us/"
+    },
+    {
+     "title": "戴恩樹雨林村：露營價格",
+     "url": "https://daintreerainforestvillage.com.au/camping-rates/"
+    }
+   ]
+  },
+  "uluru": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Ayers Rock Campground",
+     "find": "Ayers Rock Campground Yulara",
+     "rv": true,
+     "hookups": true,
+     "water": true,
+     "showers": true,
+     "price": "供電營位每晚 60 澳元起，無電 55 澳元起，只搭帳篷 30 澳元起（2026 年）",
+     "reserve": "在度假村官網訂，離烏魯魯 20 公里，在尤拉拉度假區內，是離國家公園最近的營地，園內不能露營",
+     "bookUrl": "https://www.ayersrockresort.com.au/accommodation/ayers-rock-campground",
+     "url": "https://www.ayersrockresort.com.au/accommodation/ayers-rock-campground"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "艾爾斯岩度假村：營地",
+     "url": "https://www.ayersrockresort.com.au/accommodation/ayers-rock-campground"
+    }
+   ]
+  },
+  "kingscanyon": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Discovery Resorts - Kings Canyon",
+     "lat": -24.25031,
+     "lon": 131.51208,
+     "rv": true,
+     "hookups": true,
+     "reserve": "露營位在官網訂。離瓦塔卡國家公園入口 7 公里，有游泳池、洗衣房和加油站。離本站直線約 6 公里",
+     "bookUrl": "https://www.discoveryholidayparks.com.au/caravan-parks/northern-territory/lasseter/uluru-kings-canyon",
+     "url": "https://www.discoveryholidayparks.com.au/caravan-parks/northern-territory/lasseter/uluru-kings-canyon"
+    },
+    {
+     "name": "Kings Creek Station",
+     "find": "Kings Creek Station Luritja Road NT",
+     "rv": true,
+     "hookups": true,
+     "season": "2026 年 11 月 1 日起休業，2027 年 3 月 1 日重開",
+     "price": "兩人供電 82 澳元，無電 72 澳元（2026 年網頁價）",
+     "reserve": "在官網填表訂位，離國王峽谷約 36 公里，也賣 Mereenie Loop 許可證",
+     "bookUrl": "https://kingscreekstation.com.au/camping-contact-form/",
+     "url": "https://kingscreekstation.com.au/"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Discovery 度假園區：Discovery 國王峽谷度假村營地",
+     "url": "https://www.discoveryholidayparks.com.au/caravan-parks/northern-territory/lasseter/uluru-kings-canyon"
+    },
+    {
+     "title": "國王溪牧場：首頁",
+     "url": "https://kingscreekstation.com.au/"
+    }
+   ]
+  },
+  "alicesprings": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Discovery Parks - Alice Springs",
+     "lat": -23.73386,
+     "lon": 133.87007,
+     "rv": true,
+     "reserve": "露營位在園區官網訂。在 Palm Place 25 號，離市中心開車很近，有排污站、洗衣房和家庭浴室。離本站直線約 4 公里",
+     "bookUrl": "https://www.discoveryholidayparks.com.au/caravan-parks/northern-territory/alice-springs/alice-springs",
+     "url": "https://www.discoveryholidayparks.com.au/caravan-parks/northern-territory/alice-springs/alice-springs"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Discovery 度假園區：Discovery 愛麗斯泉園區",
+     "url": "https://www.discoveryholidayparks.com.au/caravan-parks/northern-territory/alice-springs/alice-springs"
+    }
+   ]
+  },
+  "darwin": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Discovery Parks - Darwin",
+     "lat": -12.42702,
+     "lon": 130.90105,
+     "rv": true,
+     "hookups": true,
+     "reserve": "露營位在園區官網訂。在 Winnellie 的 Farrell Crescent 11 號，有供電營位、排污站和洗衣房。離本站直線約 8 公里",
+     "bookUrl": "https://www.discoveryholidayparks.com.au/caravan-parks/northern-territory/darwin/darwin",
+     "url": "https://www.discoveryholidayparks.com.au/caravan-parks/northern-territory/darwin/darwin"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Discovery 度假園區：Discovery 達爾文園區",
+     "url": "https://www.discoveryholidayparks.com.au/caravan-parks/northern-territory/darwin/darwin"
+    }
+   ]
+  },
+  "kakadu": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Cooinda Campground and Caravan Park",
+     "lat": -12.90557,
+     "lon": 132.52131,
+     "rv": true,
+     "hookups": true,
+     "water": true,
+     "showers": true,
+     "season": "全年開放",
+     "reserve": "在 Kakadu Tourism 官網訂，有 100 個供電和 200 個無電營位，靠近黃水潭遊船，水邊要防鱷魚。離本站直線約 41 公里",
+     "bookUrl": "https://kakadutourism.com/stay/yellow-water-campground",
+     "url": "https://kakadu.gov.au/stay/camping-caravans/caravans/cooinda-campground-caravan-park/"
+    },
+    {
+     "name": "Aurora Kakadu Lodge",
+     "lat": -12.66411,
+     "lon": 132.83653,
+     "rv": true,
+     "hookups": true,
+     "reserve": "露營位不接受預訂，到了再選，有供電和無電草地營位。在 Jabiru，有游泳池。離本站直線約 2 公里",
+     "url": "https://aurorakakadulodge.com.au/"
+    },
+    {
+     "name": "Merl Campground",
+     "lat": -12.42588,
+     "lon": 132.95738,
+     "rv": true,
+     "showers": true,
+     "season": "只在乾季開，雨季關閉",
+     "price": "每位成人 15 澳元，兩人 30 澳元（2026 年 12 月網頁價）",
+     "reserve": "不用訂，先到先得，現場向管理員付錢。離烏比爾岩畫 3 公里，沒有飲用水，附近有鱷魚。離本站直線約 32 公里",
+     "url": "https://kakadu.gov.au/stay/camping-caravans/caravans/merl-campground/"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "卡卡杜國家公園：Cooinda 營地",
+     "url": "https://kakadu.gov.au/stay/camping-caravans/caravans/cooinda-campground-caravan-park/"
+    },
+    {
+     "title": "Aurora 卡卡杜旅館：首頁",
+     "url": "https://aurorakakadulodge.com.au/"
+    },
+    {
+     "title": "卡卡杜國家公園：Merl 營地",
+     "url": "https://kakadu.gov.au/stay/camping-caravans/caravans/merl-campground/"
+    }
+   ]
+  },
+  "litchfield": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Wangi Falls Campground",
+     "find": "Wangi Falls Campground Litchfield National Park",
+     "rv": true,
+     "water": true,
+     "showers": true,
+     "season": "全年開放，通常 10 月到 3 月瀑布不能下水",
+     "price": "成人每人 15 澳元，兩人 30 澳元（年份不明）",
+     "reserve": "一定要先上網訂，到了現場不能付錢，外地遊客另要公園通行證。無供電，走柏油路就到",
+     "bookUrl": "https://parkbookings.nt.gov.au/",
+     "url": "https://northernterritory.com/darwin-and-surrounds/destinations/litchfield-national-park/camping-in-litchfield-national-park"
+    },
+    {
+     "name": "Florence Falls 2WD Campground",
+     "find": "Florence Falls 2WD Campground Litchfield National Park",
+     "rv": true,
+     "showers": true,
+     "season": "全年開放",
+     "price": "成人每人 15 澳元，兩人 30 澳元（年份不明）",
+     "reserve": "一定要先上網訂。有廁所和太陽能淋浴，沒有電，小型露營車和拖車都能進",
+     "bookUrl": "https://parkbookings.nt.gov.au/",
+     "url": "https://northernterritory.com/darwin-and-surrounds/see-and-do/florence-falls"
+    },
+    {
+     "name": "Litchfield Tourist Park",
+     "lat": -13.02473,
+     "lon": 130.95411,
+     "rv": true,
+     "hookups": true,
+     "season": "每天營業，耶誕節和節禮日櫃台不開",
+     "reserve": "在官網訂，在通往國家公園的柏油主路上，有供電營位、咖啡店和排污站。離本站直線約 6 公里",
+     "bookUrl": "https://www.litchfieldtouristpark.com.au/",
+     "url": "https://www.litchfieldtouristpark.com.au/"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "北領地旅遊局：利奇菲爾德露營",
+     "url": "https://northernterritory.com/darwin-and-surrounds/destinations/litchfield-national-park/camping-in-litchfield-national-park"
+    },
+    {
+     "title": "北領地旅遊局：佛羅倫斯瀑布",
+     "url": "https://northernterritory.com/darwin-and-surrounds/see-and-do/florence-falls"
+    },
+    {
+     "title": "利奇菲爾德旅遊園區：首頁",
+     "url": "https://www.litchfieldtouristpark.com.au/"
+    }
+   ]
+  },
+  "katherine": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Nitmiluk Campground",
+     "find": "Nitmiluk Campground Katherine Gorge",
+     "rv": true,
+     "hookups": true,
+     "showers": true,
+     "reserve": "在 Nitmiluk Tours 官網訂，走 10 分鐘到遊船碼頭。長過 7 公尺的車另有營位",
+     "bookUrl": "https://www.nitmiluktours.com.au/accommodation/campground/",
+     "url": "https://www.nitmiluktours.com.au/accommodation/campground/"
+    },
+    {
+     "name": "Discovery Parks - Katherine",
+     "lat": -14.43101,
+     "lon": 132.29549,
+     "rv": true,
+     "hookups": true,
+     "reserve": "露營位在園區官網訂。在 Gorge 路 257 號，往峽谷的路上，有大型供電營位和排污站。離本站直線約 19 公里",
+     "bookUrl": "https://www.discoveryholidayparks.com.au/caravan-parks/northern-territory/katherine-daly/katherine",
+     "url": "https://www.discoveryholidayparks.com.au/caravan-parks/northern-territory/katherine-daly/katherine"
+    },
+    {
+     "name": "Discovery Parks - Katherine River",
+     "lat": -14.48845,
+     "lon": 132.24876,
+     "rv": true,
+     "hookups": true,
+     "reserve": "露營位在園區官網訂。在凱瑟琳鎮上，有供電營位、排污站和洗衣房。離本站直線約 27 公里",
+     "bookUrl": "https://www.discoveryholidayparks.com.au/caravan-parks/northern-territory/katherine-daly/katherine-river",
+     "url": "https://www.discoveryholidayparks.com.au/caravan-parks/northern-territory/katherine-daly/katherine-river"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Nitmiluk Tours：營地",
+     "url": "https://www.nitmiluktours.com.au/accommodation/campground/"
+    },
+    {
+     "title": "Discovery 度假園區：Discovery 凱瑟琳園區",
+     "url": "https://www.discoveryholidayparks.com.au/caravan-parks/northern-territory/katherine-daly/katherine"
+    },
+    {
+     "title": "Discovery 度假園區：Discovery 凱瑟琳河園區",
+     "url": "https://www.discoveryholidayparks.com.au/caravan-parks/northern-territory/katherine-daly/katherine-river"
+    }
+   ]
+  },
+  "kununurra": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Discovery Parks - Lake Kununurra",
+     "lat": -15.79148,
+     "lon": 128.72092,
+     "rv": true,
+     "reserve": "露營位在園區官網訂。在湖邊的 Lakeview 路，有排污站和洗衣房，雨季櫃台 9:00 至 15:00。離本站直線約 3 公里",
+     "bookUrl": "https://www.discoveryholidayparks.com.au/caravan-parks/western-australia/north-west/lake-kununurra",
+     "url": "https://www.discoveryholidayparks.com.au/caravan-parks/western-australia/north-west/lake-kununurra"
+    },
+    {
+     "name": "Discovery Resorts - Lake Argyle",
+     "lat": -16.11303,
+     "lon": 128.73987,
+     "rv": true,
+     "reserve": "露營位在官網訂。在阿蓋爾湖邊，有無邊際泳池、露營廚房、洗衣房和遊湖船。離本站直線約 38 公里",
+     "bookUrl": "https://www.discoveryholidayparks.com.au/caravan-parks/western-australia/north-west/lake-argyle",
+     "url": "https://www.discoveryholidayparks.com.au/caravan-parks/western-australia/north-west/lake-argyle"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Discovery 度假園區：Discovery 庫努納拉湖園區",
+     "url": "https://www.discoveryholidayparks.com.au/caravan-parks/western-australia/north-west/lake-kununurra"
+    },
+    {
+     "title": "Discovery 度假園區：Discovery 阿蓋爾湖度假村營地",
+     "url": "https://www.discoveryholidayparks.com.au/caravan-parks/western-australia/north-west/lake-argyle"
+    }
+   ]
+  },
+  "purnululu": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Walardi Campground",
+     "lat": -17.5216,
+     "lon": 128.301,
+     "rv": true,
+     "season": "通常 4 月到 11 月開，看路況和天氣，訂位只開放 5 月到 9 月",
+     "price": "每位成人 15 澳元，兩人 30 澳元，另加每車 18 澳元（2026 年 12 月網頁價）",
+     "reserve": "要先在 Park Stay WA 訂，最早 180 天前。37 個無電營位，只有高底盤四驅車進得去，不准用發電機。離本站直線約 35 公里",
+     "bookUrl": "https://parkstay.dbca.wa.gov.au/search-availability/campground/?site_id=27",
+     "url": "https://exploreparks.dbca.wa.gov.au/site/walardi-campground"
+    },
+    {
+     "name": "Kurrajong Campground, Purnululu",
+     "lat": -17.3872,
+     "lon": 128.33,
+     "rv": true,
+     "season": "通常 4 月到 11 月開，看路況和天氣，訂位只開放 5 月到 9 月",
+     "price": "每位成人 15 澳元，兩人 30 澳元，另加每車 18 澳元（2026 年 12 月網頁價）",
+     "reserve": "要先在 Park Stay WA 訂。約 100 個無電營位，在公園北側、離針鼴峽谷近，只有高底盤四驅車進得去。離本站直線約 37 公里",
+     "bookUrl": "https://parkstay.dbca.wa.gov.au/",
+     "url": "https://exploreparks.dbca.wa.gov.au/site/kurrajong-campground-purnululu"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "西澳國家公園網站：Walardi 營地",
+     "url": "https://exploreparks.dbca.wa.gov.au/site/walardi-campground"
+    },
+    {
+     "title": "西澳國家公園網站：Kurrajong 營地",
+     "url": "https://exploreparks.dbca.wa.gov.au/site/kurrajong-campground-purnululu"
+    }
+   ]
+  },
+  "broome": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Discovery Parks - Broome",
+     "lat": -17.96964,
+     "lon": 122.2337,
+     "rv": true,
+     "reserve": "露營位在園區官網訂。在 Walcott 街 91 號，有海景、排污站和洗衣房。離本站直線約 1 公里",
+     "bookUrl": "https://www.discoveryholidayparks.com.au/caravan-parks/western-australia/north-west/broome",
+     "url": "https://www.discoveryholidayparks.com.au/caravan-parks/western-australia/north-west/broome"
+    },
+    {
+     "name": "RAC Cable Beach Holiday Park",
+     "lat": -17.93564,
+     "lon": 122.2142,
+     "rv": true,
+     "hookups": true,
+     "water": true,
+     "reserve": "在 RAC 官網訂。走幾分鐘到凱布爾海灘，供電營位有水龍頭和灰水排水口，有 19 公尺泳池。離本站直線約 4 公里",
+     "bookUrl": "https://parksandresorts.rac.com.au/cable-beach/",
+     "url": "https://parksandresorts.rac.com.au/cable-beach/accommodation-and-sites/caravan-park/"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Discovery 度假園區：Discovery 布魯姆園區",
+     "url": "https://www.discoveryholidayparks.com.au/caravan-parks/western-australia/north-west/broome"
+    },
+    {
+     "title": "RAC 度假園區：凱布爾海灘營位",
+     "url": "https://parksandresorts.rac.com.au/cable-beach/accommodation-and-sites/caravan-park/"
+    }
+   ]
+  },
+  "karijini": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Dales Campground",
+     "lat": -22.4707,
+     "lon": 118.552,
+     "rv": true,
+     "price": "每位成人 16 澳元，兩人 32 澳元，另加每車 18 澳元（2026 年 12 月網頁價）",
+     "reserve": "一定要先在 Park Stay WA 訂，最早 180 天前。153 個無電砂石營位，沒有飲用水，附近常有澳洲野犬。離本站直線約 9 公里",
+     "bookUrl": "https://parkstay.dbca.wa.gov.au/search-availability/campground/?site_id=139",
+     "url": "https://exploreparks.dbca.wa.gov.au/site/dales-campground"
+    },
+    {
+     "name": "Karijini Eco Retreat",
+     "lat": -22.3872,
+     "lon": 118.263,
+     "rv": true,
+     "showers": true,
+     "season": "全年可住，餐廳 11 月 1 日到 3 月 31 日不開",
+     "reserve": "在度假村官網訂。無電營位，有共用淋浴、沖水馬桶和露營廚房。離本站直線約 23 公里",
+     "url": "https://exploreparks.dbca.wa.gov.au/site/karijini-eco-retreat"
+    },
+    {
+     "name": "Karijini Overflow Campground",
+     "lat": -22.4875,
+     "lon": 118.47639,
+     "rv": true,
+     "season": "只在 4 月到 10 月開",
+     "price": "每位成人 16 澳元，兩人 32 澳元，另加每車 18 澳元（2026 年 12 月網頁價）",
+     "reserve": "在 Park Stay WA 訂，只能住 1 至 2 晚。沒有劃位、沒有電和飲用水，排污要去 Dales 營地。離本站直線約 2 公里",
+     "bookUrl": "https://parkstay.dbca.wa.gov.au/search-availability/campground/?site_id=140",
+     "url": "https://exploreparks.dbca.wa.gov.au/site/karijini-overflow-campground"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "西澳國家公園網站：Dales 營地",
+     "url": "https://exploreparks.dbca.wa.gov.au/site/dales-campground"
+    },
+    {
+     "title": "西澳國家公園網站：卡里吉尼生態度假村",
+     "url": "https://exploreparks.dbca.wa.gov.au/site/karijini-eco-retreat"
+    },
+    {
+     "title": "西澳國家公園網站：卡里吉尼備用營地",
+     "url": "https://exploreparks.dbca.wa.gov.au/site/karijini-overflow-campground"
+    }
+   ]
+  },
+  "ningaloo": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Osprey Bay Campground",
+     "lat": -22.2378,
+     "lon": 113.84,
+     "rv": true,
+     "price": "每位成人 16 澳元，兩人 32 澳元，另加每車 18 澳元（2026 年 12 月網頁價）",
+     "reserve": "在 Park Stay WA 訂，每月第一個週二 10:00（珀斯時間）開放。46 個無電海邊營位，沒有飲用水。離本站直線約 45 公里",
+     "bookUrl": "https://parkstay.dbca.wa.gov.au/search-availability/campground/?site_id=33",
+     "url": "https://exploreparks.dbca.wa.gov.au/site/osprey-bay-campground"
+    },
+    {
+     "name": "RAC Exmouth Cape Holiday Park",
+     "lat": -21.93858,
+     "lon": 114.13232,
+     "rv": true,
+     "hookups": true,
+     "water": true,
+     "reserve": "在 RAC 官網訂，在 Exmouth 鎮南約 1 公里。供電營位有水和灰水排水口，也有附衛浴的營位。離本站直線約 1 公里",
+     "bookUrl": "https://parksandresorts.rac.com.au/exmouth/",
+     "url": "https://parksandresorts.rac.com.au/exmouth/contact-us/"
+    },
+    {
+     "name": "Mesa Campground",
+     "lat": -22.0058,
+     "lon": 113.928,
+     "rv": true,
+     "price": "每位成人 16 澳元，兩人 32 澳元，另加每車 18 澳元（2026 年 12 月網頁價）",
+     "reserve": "在 Park Stay WA 訂，每月第一個週二開放新日期。23 個無電營位，大型露營車也停得下，沒有飲用水。離本站直線約 22 公里",
+     "bookUrl": "https://parkstay.dbca.wa.gov.au/",
+     "url": "https://exploreparks.dbca.wa.gov.au/site/mesa-campground"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "西澳國家公園網站：Osprey Bay 營地",
+     "url": "https://exploreparks.dbca.wa.gov.au/site/osprey-bay-campground"
+    },
+    {
+     "title": "RAC 度假園區：Exmouth 聯絡我們",
+     "url": "https://parksandresorts.rac.com.au/exmouth/contact-us/"
+    },
+    {
+     "title": "西澳國家公園網站：Mesa 營地",
+     "url": "https://exploreparks.dbca.wa.gov.au/site/mesa-campground"
+    }
+   ]
+  },
+  "sharkbay": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "RAC Monkey Mia Dolphin Resort",
+     "lat": -25.79367,
+     "lon": 113.71837,
+     "rv": true,
+     "hookups": true,
+     "water": true,
+     "reserve": "在 RAC 官網訂，走路就到看海豚的沙灘。拖車要用供電營位，無電營位只給帳篷和小型露營車。離本站直線約 1 公里",
+     "bookUrl": "https://parksandresorts.rac.com.au/monkey-mia/",
+     "url": "https://parksandresorts.rac.com.au/monkey-mia/accommodation-and-sites/caravan-park/"
+    },
+    {
+     "name": "Fowlers Campground",
+     "find": "Fowlers Camp Denham Shark Bay WA",
+     "rv": true,
+     "price": "每位成人 10.50 澳元，兩人 21 澳元（2026 年 12 月網頁價）",
+     "reserve": "一定要先在 Park Stay WA 訂，當天也可以，只能住一晚。沒有任何設施，要自備密封式化學馬桶",
+     "bookUrl": "https://parkstay.dbca.wa.gov.au/",
+     "url": "https://exploreparks.dbca.wa.gov.au/site/fowlers-campground"
+    },
+    {
+     "name": "Big Lagoon Campground",
+     "lat": -25.7747,
+     "lon": 113.476,
+     "tent": true,
+     "price": "每位成人 16 澳元，兩人 32 澳元，另加每車 18 澳元（2026 年 12 月網頁價）",
+     "reserve": "要先在 Park Stay WA 訂。只有高底盤四驅車開得進軟沙路，大型拖車不行，只有旱廁。離本站直線約 24 公里",
+     "bookUrl": "https://parkstay.dbca.wa.gov.au/",
+     "url": "https://exploreparks.dbca.wa.gov.au/site/big-lagoon-campground"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "RAC 度假園區：猴子米亞營位",
+     "url": "https://parksandresorts.rac.com.au/monkey-mia/accommodation-and-sites/caravan-park/"
+    },
+    {
+     "title": "西澳國家公園網站：Fowlers 營地",
+     "url": "https://exploreparks.dbca.wa.gov.au/site/fowlers-campground"
+    },
+    {
+     "title": "西澳國家公園網站：Big Lagoon 營地",
+     "url": "https://exploreparks.dbca.wa.gov.au/site/big-lagoon-campground"
+    }
+   ]
+  },
+  "kalbarri": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Anchorage Caravan Park, Kalbarri",
+     "lat": -27.69911,
+     "lon": 114.17296,
+     "rv": true,
+     "hookups": true,
+     "water": true,
+     "price": "兩人供電供水 53 澳元，無電 45 澳元（年份不明）",
+     "reserve": "在園區官網訂，在默奇森河口邊。無電營位不收露營拖車，最長 5 公尺。國家公園內沒有找到營地。離本站直線約 1 公里",
+     "bookUrl": "https://www.kalbarrianchorage.com.au/",
+     "url": "https://www.kalbarrianchorage.com.au/"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Kalbarri Anchorage 園區：首頁",
+     "url": "https://www.kalbarrianchorage.com.au/"
+    }
+   ]
+  },
+  "nambung": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "RAC Cervantes Holiday Park",
+     "lat": -30.4979,
+     "lon": 115.06694,
+     "rv": true,
+     "hookups": true,
+     "water": true,
+     "reserve": "在 RAC 官網訂，在塞萬提斯，走路可到海邊，離尖峰石陣幾分鐘車程。國家公園內不能露營。離本站直線約 14 公里",
+     "bookUrl": "https://parksandresorts.rac.com.au/cervantes/",
+     "url": "https://parksandresorts.rac.com.au/cervantes/accommodation-and-sites/caravan-park/"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "RAC 度假園區：塞萬提斯營位",
+     "url": "https://parksandresorts.rac.com.au/cervantes/accommodation-and-sites/caravan-park/"
+    }
+   ]
+  },
+  "margaretriver": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Conto Campground",
+     "lat": -34.08057,
+     "lon": 115.01605,
+     "rv": true,
+     "price": "每位成人 21 澳元，兩人 42 澳元，不收入園費（2026 年 12 月網頁價）",
+     "reserve": "在 Park Stay WA 訂，當天也可以。露營車只能訂碎石地的營區，例如 Chuditch，其他區只給帳篷。離本站直線約 15 公里",
+     "bookUrl": "https://parkstay.dbca.wa.gov.au/",
+     "url": "https://exploreparks.dbca.wa.gov.au/site/conto-campground"
+    },
+    {
+     "name": "Jarrahdene Campground",
+     "lat": -34.11622,
+     "lon": 115.08604,
+     "rv": true,
+     "price": "每位成人 21 澳元，兩人 42 澳元，不收入園費（2026 年 12 月網頁價）",
+     "reserve": "在 Park Stay WA 訂。36 個無電林間營位，有化學馬桶排污站，沒有飲用水，不准用發電機。離本站直線約 18 公里",
+     "bookUrl": "https://parkstay.dbca.wa.gov.au/",
+     "url": "https://exploreparks.dbca.wa.gov.au/site/jarrahdene-campground"
+    },
+    {
+     "name": "Discovery Parks - Margaret River",
+     "lat": -33.81092,
+     "lon": 115.1226,
+     "rv": true,
+     "reserve": "露營位在園區官網訂。在 Cowaramup 的農場旁，離瑪格麗特河鎮 15 分鐘車程，有排污站和洗衣房。離本站直線約 16 公里",
+     "bookUrl": "https://www.discoveryholidayparks.com.au/caravan-parks/western-australia/south-west/margaret-river",
+     "url": "https://www.discoveryholidayparks.com.au/caravan-parks/western-australia/south-west/margaret-river"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "西澳國家公園網站：Conto 營地",
+     "url": "https://exploreparks.dbca.wa.gov.au/site/conto-campground"
+    },
+    {
+     "title": "西澳國家公園網站：Jarrahdene 營地",
+     "url": "https://exploreparks.dbca.wa.gov.au/site/jarrahdene-campground"
+    },
+    {
+     "title": "Discovery 度假園區：Discovery 瑪格麗特河園區",
+     "url": "https://www.discoveryholidayparks.com.au/caravan-parks/western-australia/south-west/margaret-river"
+    }
+   ]
+  },
+  "pemberton": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Drafty's Campground",
+     "lat": -34.5108,
+     "lon": 115.947,
+     "rv": true,
+     "price": "每位成人 16 澳元，兩人 32 澳元，另加每車 18 澳元（2026 年 12 月網頁價）",
+     "reserve": "在 Park Stay WA 訂。22 個無電營位在沃倫河邊的卡里樹林裡，營位大小差很多，先看說明。離本站直線約 11 公里",
+     "bookUrl": "https://parkstay.dbca.wa.gov.au/",
+     "url": "https://exploreparks.dbca.wa.gov.au/site/draftys-campground"
+    },
+    {
+     "name": "RAC Karri Valley Resort",
+     "lat": -34.42057,
+     "lon": 115.85088,
+     "rv": true,
+     "hookups": true,
+     "water": true,
+     "reserve": "在 RAC 官網訂，離彭伯頓 22 公里。無電營位只給小型露營車和帳篷，不收拖車。離本站直線約 17 公里",
+     "bookUrl": "https://parksandresorts.rac.com.au/karri-valley/",
+     "url": "https://parksandresorts.rac.com.au/karri-valley/accommodation-and-sites/caravan-park/"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "西澳國家公園網站：Drafty's 營地",
+     "url": "https://exploreparks.dbca.wa.gov.au/site/draftys-campground"
+    },
+    {
+     "title": "RAC 度假園區：卡里谷營位",
+     "url": "https://parksandresorts.rac.com.au/karri-valley/accommodation-and-sites/caravan-park/"
+    }
+   ]
+  },
+  "albany_au": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Cosy Corner East Campground",
+     "find": "Cosy Corner East campground Albany WA",
+     "rv": true,
+     "water": true,
+     "price": "每個營位 15 澳元，含 2 大 2 小（年份不明）",
+     "reserve": "不能訂，先到先得。在奧爾巴尼西邊 35 公里，兩驅車可到，上層有 21 個露營車位，水不能喝",
+     "url": "https://www.albany.wa.gov.au/community-places/parks-outdoor-recreation/camping.aspx"
+    },
+    {
+     "name": "BIG4 Middleton Beach Holiday Park",
+     "lat": -35.02308,
+     "lon": 117.91503,
+     "rv": true,
+     "hookups": true,
+     "water": true,
+     "reserve": "在園區官網訂，直接在米德爾頓海灘邊。有附衛浴的營位、供電營位和大型無電營位。離本站直線約 3 公里",
+     "bookUrl": "https://www.big4middletonbeach.com.au/",
+     "url": "https://www.big4middletonbeach.com.au/"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "奧爾巴尼市政府：露營",
+     "url": "https://www.albany.wa.gov.au/community-places/parks-outdoor-recreation/camping.aspx"
+    },
+    {
+     "title": "BIG4 米德爾頓海灘：首頁",
+     "url": "https://www.big4middletonbeach.com.au/"
+    }
+   ]
+  },
+  "esperance": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Lucky Bay Campground",
+     "lat": -33.9906,
+     "lon": 122.22,
+     "rv": true,
+     "showers": true,
+     "price": "每位成人 21 澳元，兩人 42 澳元，另加每車 18 澳元（2026 年 12 月網頁價）",
+     "reserve": "在 Park Stay WA 訂，最早 180 天前。56 個無電營位，有淋浴但不保證熱水，沒有飲用水，到場再挑空位。離本站直線約 33 公里",
+     "bookUrl": "https://parkstay.dbca.wa.gov.au/search-availability/campground/?site_id=43",
+     "url": "https://exploreparks.dbca.wa.gov.au/site/lucky-bay-campground"
+    },
+    {
+     "name": "Le Grand Beach Campground",
+     "lat": -33.9794,
+     "lon": 122.12,
+     "rv": true,
+     "price": "每位成人 21 澳元，兩人 42 澳元，另加每車 18 澳元（2026 年 12 月網頁價）",
+     "reserve": "在 Park Stay WA 訂，在大帝角國家公園內，只有 14 個無電營位。離本站直線約 25 公里",
+     "bookUrl": "https://parkstay.dbca.wa.gov.au/",
+     "url": "https://exploreparks.dbca.wa.gov.au/site/le-grand-beach-campground"
+    },
+    {
+     "name": "RAC Esperance Holiday Park",
+     "lat": -33.84487,
+     "lon": 121.90176,
+     "rv": true,
+     "hookups": true,
+     "water": true,
+     "reserve": "在 RAC 官網訂，在鎮上海灣對面，走路到鎮中心。水泥地營位適合大車，帳篷有專用營位。離本站直線約 2 公里",
+     "bookUrl": "https://parksandresorts.rac.com.au/esperance/",
+     "url": "https://parksandresorts.rac.com.au/esperance/"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "西澳國家公園網站：幸運灣營地",
+     "url": "https://exploreparks.dbca.wa.gov.au/site/lucky-bay-campground"
+    },
+    {
+     "title": "西澳國家公園網站：Le Grand Beach 營地",
+     "url": "https://exploreparks.dbca.wa.gov.au/site/le-grand-beach-campground"
+    },
+    {
+     "title": "RAC 度假園區：埃斯佩蘭斯",
+     "url": "https://parksandresorts.rac.com.au/esperance/"
+    }
+   ]
+  },
+  "cooberpedy": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Riba's Underground Camping and Caravan Park",
+     "lat": -29.03656,
+     "lon": 134.80487,
+     "rv": true,
+     "hookups": true,
+     "season": "夏季休園，2027 年 3 月 1 日重開，已可訂位",
+     "reserve": "在官網訂，可以在地下洞裡搭帳篷，外面也有供電和無電營位，晚上有礦坑導覽，離鎮上 5 分鐘車程。離本站直線約 5 公里",
+     "bookUrl": "https://www.camp-underground.com.au/",
+     "url": "https://www.camp-underground.com.au/"
+    },
+    {
+     "name": "BIG4 Stuart Range Outback Resort",
+     "lat": -29.02277,
+     "lon": 134.75665,
+     "rv": true,
+     "hookups": true,
+     "reserve": "在 BIG4 官網訂。部分供電營位有接水，沒有接水的可用園內投幣取水機。離本站直線約 1 公里",
+     "bookUrl": "https://www.big4.com.au/caravan-parks/sa/coober-pedy",
+     "url": "https://southaustralia.com/products/flinders-ranges-and-outback/accommodation/big4-stuart-range-outback-resort"
+    },
+    {
+     "name": "Oasis Tourist Park and Tours",
+     "lat": -29.0016,
+     "lon": 134.73501,
+     "rv": true,
+     "hookups": true,
+     "price": "兩人供電 42 澳元起，無電 35 澳元起（年份不明）",
+     "reserve": "向園區訂位，接水一晚另加 5 澳元，有游泳池、露營廚房和烤肉區。離本站直線約 2 公里",
+     "url": "https://southaustralia.com/products/flinders-ranges-and-outback/accommodation/oasis-tourist-park-and-tours"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Riba 地下露營園區：首頁",
+     "url": "https://www.camp-underground.com.au/"
+    },
+    {
+     "title": "南澳旅遊局：斯圖亞特山脈內陸度假村",
+     "url": "https://southaustralia.com/products/flinders-ranges-and-outback/accommodation/big4-stuart-range-outback-resort"
+    },
+    {
+     "title": "南澳旅遊局：綠洲旅遊園區",
+     "url": "https://southaustralia.com/products/flinders-ranges-and-outback/accommodation/oasis-tourist-park-and-tours"
+    }
+   ]
+  },
+  "flinders": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Discovery Resorts - Wilpena Pound",
+     "lat": -31.52954,
+     "lon": 138.6003,
+     "rv": true,
+     "hookups": true,
+     "showers": true,
+     "reserve": "露營位在官網訂，在國家公園裡、步道入口旁，有供電營位、淋浴、加油和商店，另要入園費。離本站直線約 1 公里",
+     "bookUrl": "https://www.discoveryholidayparks.com.au/caravan-parks/south-australia/flinders-ranges-and-outback/wilpena-pound",
+     "url": "https://www.discoveryholidayparks.com.au/caravan-parks/south-australia/flinders-ranges-and-outback/wilpena-pound"
+    },
+    {
+     "name": "Trezona Campground",
+     "lat": -31.33101,
+     "lon": 138.62772,
+     "rv": true,
+     "price": "每晚 12.30 澳元起，另加入園費每車 14.40 澳元（2026 年）",
+     "reserve": "要在進園前上南澳國家公園網站訂。15 個營位，適合高底盤兩驅車，2027 年 3 月 24 日前禁生柴火。離本站直線約 22 公里",
+     "bookUrl": "https://www.parks.sa.gov.au/book-and-pay/book-now",
+     "url": "https://www.parks.sa.gov.au/parks/ikara-flinders-ranges-national-park"
+    },
+    {
+     "name": "Rawnsley Park Station",
+     "lat": -31.64812,
+     "lon": 138.60201,
+     "rv": true,
+     "hookups": true,
+     "reserve": "在牧場官網訂，在國家公園南邊外面，有供電營位和安靜的野營區。離本站直線約 13 公里",
+     "bookUrl": "https://www.rawnsleypark.com.au/",
+     "url": "https://www.rawnsleypark.com.au/"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Discovery 度假園區：威爾佩納龐德度假村營地",
+     "url": "https://www.discoveryholidayparks.com.au/caravan-parks/south-australia/flinders-ranges-and-outback/wilpena-pound"
+    },
+    {
+     "title": "南澳國家公園：弗林德斯山脈國家公園",
+     "url": "https://www.parks.sa.gov.au/parks/ikara-flinders-ranges-national-park"
+    },
+    {
+     "title": "羅恩斯利牧場：首頁",
+     "url": "https://www.rawnsleypark.com.au/"
+    }
+   ]
+  },
+  "portlincoln": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Surfleet Campground",
+     "find": "Surfleet Cove Campground Lincoln National Park",
+     "rv": true,
+     "price": "每晚 23.10 澳元起，另加入園費每車 14.40 澳元（2026 年）",
+     "reserve": "要在進園前上南澳國家公園網站訂。19 個營位，露營車可進，有廁所，水不能喝，不准生火",
+     "bookUrl": "https://www.parks.sa.gov.au/book-and-pay/book-now",
+     "url": "https://www.parks.sa.gov.au/parks/lincoln-national-park"
+    },
+    {
+     "name": "Port Lincoln Tourist Park",
+     "lat": -34.72778,
+     "lon": 135.88286,
+     "rv": true,
+     "hookups": true,
+     "reserve": "在園區官網訂，在 Hindmarsh 街 11 號海邊，多數營位看得到波士頓灣，有游泳池和碼頭。離本站直線約 2 公里",
+     "bookUrl": "https://www.portlincolntouristpark.com.au/",
+     "url": "https://southaustralia.com/products/eyre-peninsula/accommodation/port-lincoln-tourist-park"
+    },
+    {
+     "name": "Axel Stenross Boat Ramp RV area",
+     "find": "Axel Stenross Boat Ramp Port Lincoln",
+     "rv": true,
+     "price": "每晚許可證 13.50 澳元（年份不明）",
+     "reserve": "先向林肯港遊客中心買許可證，只收有自己廁所和水箱的車，指定區以外不准過夜",
+     "unread": true,
+     "url": "https://www.portlincoln.sa.gov.au/discover/port-lincoln-dump-point"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "南澳國家公園：林肯國家公園",
+     "url": "https://www.parks.sa.gov.au/parks/lincoln-national-park"
+    },
+    {
+     "title": "南澳旅遊局：林肯港旅遊園區",
+     "url": "https://southaustralia.com/products/eyre-peninsula/accommodation/port-lincoln-tourist-park"
+    },
+    {
+     "title": "林肯港市政府：自給式露營車過夜",
+     "url": "https://www.portlincoln.sa.gov.au/discover/port-lincoln-dump-point"
+    }
+   ]
+  },
+  "rotorua": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Lake Ōkareka Campsite",
+     "lat": -38.16204,
+     "lon": 176.36073,
+     "rv": true,
+     "rvMaxM": 6,
+     "price": "兩位成人 36 紐元（2026/27 年度）",
+     "reserve": "不能預訂，先到先停，只有 12 個位。離羅托魯瓦 15 分鐘，湖水要煮沸才能喝",
+     "bookUrl": "https://bookings.doc.govt.nz/",
+     "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/bay-of-plenty/places/lake-okareka-scenic-reserve/things-to-do/lake-okareka-campsite/"
+    },
+    {
+     "name": "Rerewhakaaitu Brett Road Campsite",
+     "lat": -38.29974,
+     "lon": 176.48146,
+     "rv": true,
+     "price": "兩位成人 30 紐元（2026/27 年度）",
+     "reserve": "保育部網站預訂，當天 20:00 前可訂。羅托魯瓦東南 29 公里的湖邊，飲水自備",
+     "bookUrl": "https://bookings.doc.govt.nz/",
+     "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/bay-of-plenty/places/lake-rerewhakaaitu-recreation-reserve/things-to-do/rerewhakaaitu-brett-road-campsite/"
+    },
+    {
+     "name": "Blue Lake TOP 10 Holiday Park",
+     "lat": -38.18714,
+     "lon": 176.33246,
+     "rv": true,
+     "hookups": true,
+     "reserve": "公園網站預訂。723 Tarawera Road 藍湖旁，離市區直線約 9 公里，有電源位和帳篷位",
+     "bookUrl": "https://hampshireholidayparks.co.nz/blue-lake/accommodation/powered-sites",
+     "url": "https://hampshireholidayparks.co.nz/blue-lake/accommodation/powered-sites"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "紐西蘭保育部（DOC）：Lake Ōkareka 營地",
+     "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/bay-of-plenty/places/lake-okareka-scenic-reserve/things-to-do/lake-okareka-campsite/"
+    },
+    {
+     "title": "紐西蘭保育部（DOC）：Rerewhakaaitu Brett Road 營地",
+     "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/bay-of-plenty/places/lake-rerewhakaaitu-recreation-reserve/things-to-do/rerewhakaaitu-brett-road-campsite/"
+    },
+    {
+     "title": "Hampshire Holiday Parks：Blue Lake TOP 10 電源位",
+     "url": "https://hampshireholidayparks.co.nz/blue-lake/accommodation/powered-sites"
+    }
+   ]
+  },
+  "tongariro": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Mangahuia Campsite",
+     "lat": -39.18006,
+     "lon": 175.46979,
+     "rv": true,
+     "price": "兩位成人 36 紐元（2026/27 年度）",
+     "reserve": "保育部網站預訂，全年可訂。SH47 旁，國家公園村東 6 公里，21 個位中 15 個可停露營車，碎石路進出",
+     "bookUrl": "https://bookings.doc.govt.nz/",
+     "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/central-north-island/places/tongariro-national-park/things-to-do/campsites/mangahuia-campsite/"
+    },
+    {
+     "name": "Mangawhero Campsite",
+     "lat": -39.39169,
+     "lon": 175.4308,
+     "rv": true,
+     "price": "兩位成人 36 紐元（2026/27 年度）",
+     "reserve": "保育部網站預訂。離 Ohakune 鎮 2 公里的森林裡，12 個位中 6 個可停露營車",
+     "bookUrl": "https://bookings.doc.govt.nz/",
+     "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/central-north-island/places/tongariro-national-park/things-to-do/campsites/mangawhero-campsite/"
+    },
+    {
+     "name": "Whakapapa Holiday Park",
+     "find": "Whakapapa Holiday Park, State Highway 48, Whakapapa Village",
+     "rv": true,
+     "hookups": true,
+     "showers": true,
+     "reserve": "公園網站預訂。在國家公園中心的 Whakapapa 村，SH48 旁，步道一分鐘可到。帳篷位只收 1 至 2 人帳，車不能停旁邊",
+     "bookUrl": "https://www.whakapapa.net.nz/",
+     "url": "https://www.whakapapa.net.nz/"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "紐西蘭保育部（DOC）：Mangahuia 營地",
+     "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/central-north-island/places/tongariro-national-park/things-to-do/campsites/mangahuia-campsite/"
+    },
+    {
+     "title": "紐西蘭保育部（DOC）：Mangawhero 營地",
+     "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/central-north-island/places/tongariro-national-park/things-to-do/campsites/mangawhero-campsite/"
+    },
+    {
+     "title": "Whakapapa 假日公園：首頁",
+     "url": "https://www.whakapapa.net.nz/"
+    }
+   ]
+  },
+  "abeltasman": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Mārahau Beach Camp",
+     "lat": -41.00505,
+     "lon": 173.00877,
+     "rv": true,
+     "hookups": true,
+     "showers": true,
+     "price": "40 至 95 紐元（年份不明，熱水淋浴 4 分鐘 1 紐元）",
+     "reserve": "營地網站預訂。在馬拉豪海灘旁，隔壁就是水上計程車和獨木舟的出發點，55 個電源位",
+     "bookUrl": "https://www.nelsontasman.nz/accommodation/abel-tasman-marahau-beach-camp/",
+     "url": "https://www.nelsontasman.nz/accommodation/abel-tasman-marahau-beach-camp/"
+    },
+    {
+     "name": "Old MacDonald's Holiday Park",
+     "lat": -40.99298,
+     "lon": 173.00081,
+     "rv": true,
+     "hookups": true,
+     "reserve": "業者網站預訂。在馬拉豪步道入口旁的農場，有停車保管，適合走多日步道的人",
+     "bookUrl": "https://www.nelsontasman.nz/accommodation/old-macdonalds-holiday-park/",
+     "url": "https://www.nelsontasman.nz/accommodation/old-macdonalds-holiday-park/"
+    },
+    {
+     "name": "Tōtaranui Campground",
+     "lat": -40.81861,
+     "lon": 173.00491,
+     "rv": true,
+     "price": "兩位成人 36 紐元（2026/27 年度）",
+     "reserve": "保育部網站預訂，旺季半年前就滿。離尼爾森 160 公里，最後 12 公里碎石路，離馬拉豪開車很遠",
+     "bookUrl": "https://bookings.doc.govt.nz/",
+     "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/nelson-tasman/places/abel-tasman-national-park/things-to-do/campsites/totaranui-campground/"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "尼爾森塔斯曼旅遊局：Mārahau Beach Camp",
+     "url": "https://www.nelsontasman.nz/accommodation/abel-tasman-marahau-beach-camp/"
+    },
+    {
+     "title": "尼爾森塔斯曼旅遊局：Old MacDonald's 假日公園",
+     "url": "https://www.nelsontasman.nz/accommodation/old-macdonalds-holiday-park/"
+    },
+    {
+     "title": "紐西蘭保育部（DOC）：Tōtaranui 營地",
+     "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/nelson-tasman/places/abel-tasman-national-park/things-to-do/campsites/totaranui-campground/"
+    }
+   ]
+  },
+  "tekapo": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Lakes Edge Holiday Park",
+     "find": "Lakes Edge Holiday Park, 2 Lakeside Drive, Lake Tekapo",
+     "rv": true,
+     "hookups": true,
+     "water": true,
+     "showers": true,
+     "reserve": "公園網站預訂，旺季很早就滿。在蒂卡波湖邊，原名 Lake Tekapo Holiday Park，有飲水、排污站和免費熱水淋浴",
+     "bookUrl": "https://lakesedgeholidaypark.co.nz/holiday-park-accommodation/powered-and-non-powered-sites/",
+     "url": "https://lakesedgeholidaypark.co.nz/holiday-park-accommodation/holiday-park-facilities/"
+    },
+    {
+     "name": "Lake Poaka Campsite",
+     "lat": -44.20552,
+     "lon": 170.0931,
+     "rv": true,
+     "price": "免費",
+     "reserve": "免費，不能預訂，最多住 4 晚。從 SH8 走運河旁碎石路 2.5 公里，只有旱廁，離蒂卡波約 38 公里（直線）",
+     "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/canterbury/places/twizel-area/things-to-do/lake-poaka-campsite/"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Lakes Edge 假日公園：設施",
+     "url": "https://lakesedgeholidaypark.co.nz/holiday-park-accommodation/holiday-park-facilities/"
+    },
+    {
+     "title": "紐西蘭保育部（DOC）：Lake Poaka 營地",
+     "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/canterbury/places/twizel-area/things-to-do/lake-poaka-campsite/"
+    }
+   ]
+  },
+  "mtcook": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "White Horse Hill Campsite",
+     "lat": -43.71965,
+     "lon": 170.09147,
+     "rv": true,
+     "water": true,
+     "price": "兩位成人 40 紐元（2026/27 年度）",
+     "reserve": "保育部網站預訂，全年常滿。就在胡克谷步道口，離庫克山村 2.5 公里，6–8 月停水，無排污",
+     "bookUrl": "https://bookings.doc.govt.nz/",
+     "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/canterbury/places/aoraki-mount-cook-national-park/things-to-do/white-horse-hill-campground/"
+    },
+    {
+     "name": "Glentanner Park Centre",
+     "find": "Glentanner Park Centre, State Highway 80, Mount Cook",
+     "rv": true,
+     "hookups": true,
+     "water": true,
+     "reserve": "公園網站預訂。在普卡基湖邊的 SH80 上，離國家公園 18 公里，有水有電，排污要到 Twizel 或蒂卡波",
+     "bookUrl": "https://www.glentanner.co.nz/power-sites/",
+     "url": "https://www.glentanner.co.nz/power-sites/"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "紐西蘭保育部（DOC）：White Horse Hill 營地",
+     "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/canterbury/places/aoraki-mount-cook-national-park/things-to-do/white-horse-hill-campground/"
+    },
+    {
+     "title": "Glentanner 公園：電源位",
+     "url": "https://www.glentanner.co.nz/power-sites/"
+    }
+   ]
+  },
+  "milfordsound": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Milford Sound Lodge Campervan Park",
+     "find": "Milford Sound Lodge, State Highway 94, Milford Sound",
+     "rv": true,
+     "hookups": true,
+     "reserve": "官網預訂，2027 年 3 月底前已滿。米佛唯一能過夜的露營車位，20 個電源位，限自給式車輛，不收帳篷",
+     "bookUrl": "https://milfordlodge.com/stay/campervans/",
+     "url": "https://milfordlodge.com/stay/campervans/"
+    },
+    {
+     "name": "Cascade Creek Campsite",
+     "lat": -44.89421,
+     "lon": 168.07529,
+     "rv": true,
+     "price": "兩位成人 36 紐元（2026/27 年度）",
+     "reserve": "保育部網站預訂。蒂阿瑙北 71 公里，離米佛約 48 公里，是最近的大營地，適合大車，旺季有免費接駁車在此上車",
+     "bookUrl": "https://bookings.doc.govt.nz/",
+     "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/fiordland/places/fiordland-national-park/things-to-do/campsites/cascade-creek-campsite/"
+    },
+    {
+     "name": "Deer Flat Campsite",
+     "lat": -44.9995,
+     "lon": 168.00793,
+     "rv": true,
+     "price": "兩位成人 36 紐元（2026/27 年度）",
+     "reserve": "保育部網站預訂。蒂阿瑙北 62 公里的 Eglinton 河邊，15 個位，碎石路進出",
+     "bookUrl": "https://bookings.doc.govt.nz/",
+     "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/fiordland/places/fiordland-national-park/things-to-do/campsites/deer-flat-campsite/"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Milford Sound Lodge：露營車位",
+     "url": "https://milfordlodge.com/stay/campervans/"
+    },
+    {
+     "title": "紐西蘭保育部（DOC）：Cascade Creek 營地",
+     "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/fiordland/places/fiordland-national-park/things-to-do/campsites/cascade-creek-campsite/"
+    },
+    {
+     "title": "紐西蘭保育部（DOC）：Deer Flat 營地",
+     "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/fiordland/places/fiordland-national-park/things-to-do/campsites/deer-flat-campsite/"
+    }
+   ]
+  },
+  "bayofislands": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Paihia TOP 10 Holiday Park",
+     "lat": -35.30084,
+     "lon": 174.09963,
+     "rv": true,
+     "reserve": "公園網站預訂。派希亞南邊的海邊，離鎮中心直線約 2 公里，有帳篷位和露營車位",
+     "bookUrl": "https://www.paihiatop10.co.nz/",
+     "url": "https://www.paihiatop10.co.nz/"
+    },
+    {
+     "name": "Puriri Bay (Whangaruru North Head) Campsite",
+     "lat": -35.36474,
+     "lon": 174.3601,
+     "rv": true,
+     "price": "兩位成人 40 紐元（2026/27 年度）",
+     "reserve": "保育部網站預訂，暑假很早就滿。在 Whangaruru 港口的海灣，離派希亞直線 26 公里，路較繞",
+     "bookUrl": "https://bookings.doc.govt.nz/",
+     "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/northland/places/whangaruru-north-head-scenic-reserve/things-to-do/puriri-bay-whangaruru-north-head-campsite/"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Paihia TOP 10 假日公園：首頁",
+     "url": "https://www.paihiatop10.co.nz/"
+    },
+    {
+     "title": "紐西蘭保育部（DOC）：Puriri Bay 營地",
+     "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/northland/places/whangaruru-north-head-scenic-reserve/things-to-do/puriri-bay-whangaruru-north-head-campsite/"
+    }
+   ]
+  },
+  "waitomo": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Waitomo TOP 10 Holiday Park",
+     "lat": -38.26003,
+     "lon": 175.11028,
+     "rv": true,
+     "hookups": true,
+     "showers": true,
+     "reserve": "公園網站預訂。在懷托摩村內，離螢火蟲洞 600 公尺，車長超過 8 公尺先聯絡櫃台",
+     "bookUrl": "https://waitomopark.co.nz/accommodation/sites/motorhome-powered-sites/",
+     "url": "https://waitomopark.co.nz/accommodation/sites/motorhome-powered-sites/"
+    },
+    {
+     "name": "Ōtorohanga Kiwi Holiday Park",
+     "find": "Otorohanga Kiwi Holiday Park, Otorohanga",
+     "rv": true,
+     "hookups": true,
+     "showers": true,
+     "reserve": "公園網站預訂。在懷托摩東北邊的奧托羅杭加鎮上，有電源位、無電位和帳篷位",
+     "bookUrl": "https://www.kiwiholidaypark.co.nz/",
+     "url": "https://www.kiwiholidaypark.co.nz/"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Waitomo TOP 10 假日公園：露營車電源位",
+     "url": "https://waitomopark.co.nz/accommodation/sites/motorhome-powered-sites/"
+    },
+    {
+     "title": "Ōtorohanga Kiwi 假日公園：首頁",
+     "url": "https://www.kiwiholidaypark.co.nz/"
+    }
+   ]
+  },
+  "taranaki": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Fitzroy Beach Holiday Park",
+     "lat": -39.04505,
+     "lon": 174.09916,
+     "rv": true,
+     "rvMaxM": 14,
+     "hookups": true,
+     "showers": true,
+     "reserve": "公園網站預訂。新普利茅斯唯一在海灘邊的假日公園，離北埃格蒙特登山口直線約 25 公里",
+     "bookUrl": "https://fitzroybeach.co.nz/accommodation/sites/powered-sites/",
+     "url": "https://fitzroybeach.co.nz/accommodation/sites/powered-sites/"
+    },
+    {
+     "name": "Belt Road Seaside Holiday Park",
+     "lat": -39.05789,
+     "lon": 174.0552,
+     "rv": true,
+     "rvMaxM": 14,
+     "hookups": true,
+     "showers": true,
+     "reserve": "公園網站預訂。俯瞰塔斯曼海，走路可到新普利茅斯市中心",
+     "bookUrl": "https://beltroad.co.nz/accommodation/sites/powered-sites/",
+     "url": "https://beltroad.co.nz/accommodation/sites/powered-sites/"
+    },
+    {
+     "name": "Stratford Plateau Car Park",
+     "find": "Stratford Plateau car park, Pembroke Road, Taranaki",
+     "rv": true,
+     "price": "免費",
+     "reserve": "免費車宿，不用預訂。在 Pembroke Road 盡頭的山上，保育部明說可以過夜，北埃格蒙特則禁止",
+     "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/taranaki/places/te-papa-kura-o-taranaki/north-egmont-area/"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Fitzroy Beach 假日公園：電源位",
+     "url": "https://fitzroybeach.co.nz/accommodation/sites/powered-sites/"
+    },
+    {
+     "title": "Belt Road Seaside 假日公園：電源位",
+     "url": "https://beltroad.co.nz/accommodation/sites/powered-sites/"
+    },
+    {
+     "title": "紐西蘭保育部（DOC）：北埃格蒙特",
+     "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/taranaki/places/te-papa-kura-o-taranaki/north-egmont-area/"
+    }
+   ]
+  },
+  "napier": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Kennedy Park Resort",
+     "lat": -39.50441,
+     "lon": 176.89973,
+     "rv": true,
+     "hookups": true,
+     "showers": true,
+     "reserve": "官網預訂。離納皮爾市中心直線約 2 公里，92 個電源位，有兩座泳池和餐廳，不可帶寵物",
+     "bookUrl": "https://www.kennedypark.co.nz/accommodation/powered-campsites/",
+     "url": "https://www.kennedypark.co.nz/accommodation/powered-campsites/"
+    },
+    {
+     "name": "Lake Tūtira Campsite",
+     "lat": -39.23329,
+     "lon": 176.89277,
+     "rv": true,
+     "price": "免費",
+     "reserve": "免費，不能預訂，全年開放。SH2 上，離 Bay View 31 公里的湖邊，湖水有時有毒藻",
+     "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/hawkes-bay/places/tutira-area/things-to-do/lake-tutira-campsite/"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Kennedy Park 度假公園：電源營位",
+     "url": "https://www.kennedypark.co.nz/accommodation/powered-campsites/"
+    },
+    {
+     "title": "紐西蘭保育部（DOC）：Lake Tūtira 營地",
+     "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/hawkes-bay/places/tutira-area/things-to-do/lake-tutira-campsite/"
+    }
+   ]
+  },
+  "kaikoura": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Kaikōura TOP 10 Holiday Park",
+     "lat": -42.39625,
+     "lon": 173.67998,
+     "rv": true,
+     "rvMaxM": 8,
+     "hookups": true,
+     "showers": true,
+     "reserve": "公園網站預訂。在鎮中心 34 Beach Road，走路可到賞鯨公司，車位分 5 公尺和 8 公尺，有排污站",
+     "bookUrl": "https://hampshireholidayparks.co.nz/kaikoura/accommodation/powered-sites",
+     "url": "https://hampshireholidayparks.co.nz/kaikoura/accommodation/powered-sites"
+    },
+    {
+     "name": "Puhi Puhi Campsite",
+     "lat": -42.27013,
+     "lon": 173.73766,
+     "tent": true,
+     "price": "兩位成人 30 紐元（2026/27 年度）",
+     "reserve": "保育部網站預訂，只有 6 個位。凱庫拉北 9 公里轉 Puhi Puhi Valley Road 再 6 公里，先查議會路況",
+     "bookUrl": "https://bookings.doc.govt.nz/",
+     "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/marlborough/places/puhi-puhi-scenic-reserve/things-to-do/campsites/puhi-puhi-campsite/"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Hampshire Holiday Parks：Kaikōura TOP 10 電源位",
+     "url": "https://hampshireholidayparks.co.nz/kaikoura/accommodation/powered-sites"
+    },
+    {
+     "title": "紐西蘭保育部（DOC）：Puhi Puhi 營地",
+     "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/marlborough/places/puhi-puhi-scenic-reserve/things-to-do/campsites/puhi-puhi-campsite/"
+    }
+   ]
+  },
+  "punakaiki": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Punakaiki Beach Camp",
+     "lat": -42.10755,
+     "lon": 171.33635,
+     "rv": true,
+     "hookups": true,
+     "water": true,
+     "showers": true,
+     "reserve": "營地網站預訂。離薄餅岩約 1 公里，走一分鐘到海灘，30 個電源位，有排污站和飲水",
+     "bookUrl": "https://www.punakaikibeachcamp.co.nz/campsites/",
+     "url": "https://www.punakaikibeachcamp.co.nz/campsites/"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Punakaiki Beach Camp：營位",
+     "url": "https://www.punakaikibeachcamp.co.nz/campsites/"
+    }
+   ]
+  },
+  "franzjosef": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Otto/MacDonalds Campsite",
+     "lat": -43.29862,
+     "lon": 170.22523,
+     "rv": true,
+     "price": "兩位成人 36 紐元（2026/27 年度）",
+     "reserve": "全年都要先在保育部網站訂好再去，營地訊號差。SH6 上，法蘭士約瑟夫北 15 公里的 Mapourika 湖邊",
+     "bookUrl": "https://bookings.doc.govt.nz/",
+     "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/west-coast/places/westland-tai-poutini-national-park/things-to-do/campsites/otto-macdonalds-campsite/"
+    },
+    {
+     "name": "Rainforest Holiday Park",
+     "lat": -43.3858,
+     "lon": 170.1839,
+     "rv": true,
+     "hookups": true,
+     "price": "露營車電源位每晚 40 紐元起（年份不明）",
+     "reserve": "官網預訂。在法蘭士約瑟夫鎮上的雨林裡，走路可到餐廳",
+     "bookUrl": "https://rainforest.nz/holiday-park/",
+     "url": "https://rainforest.nz/holiday-park/"
+    },
+    {
+     "name": "Gillespies Beach Campsite",
+     "lat": -43.40805,
+     "lon": 169.82862,
+     "tent": true,
+     "price": "兩位成人 36 紐元（2026/27 年度）",
+     "reserve": "保育部網站預訂，只有 8 個位。福克斯冰河鎮外 21 公里的海邊，過半是窄碎石路，露營車不宜",
+     "bookUrl": "https://bookings.doc.govt.nz/",
+     "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/west-coast/places/gillespies-beach/things-to-do/campsites/gillespies-beach-campsite/"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "紐西蘭保育部（DOC）：Otto/MacDonalds 營地",
+     "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/west-coast/places/westland-tai-poutini-national-park/things-to-do/campsites/otto-macdonalds-campsite/"
+    },
+    {
+     "title": "Rainforest：假日公園",
+     "url": "https://rainforest.nz/holiday-park/"
+    },
+    {
+     "title": "紐西蘭保育部（DOC）：Gillespies Beach 營地",
+     "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/west-coast/places/gillespies-beach/things-to-do/campsites/gillespies-beach-campsite/"
+    }
+   ]
+  },
+  "teanau": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Te Anau Lakeview Holiday Park",
+     "lat": -45.42605,
+     "lon": 167.71884,
+     "rv": true,
+     "hookups": true,
+     "showers": true,
+     "reserve": "公園網站預訂。蒂阿瑙湖邊，走路可到鎮上，電源位和帳篷位都有",
+     "bookUrl": "https://teanauholidaypark.co.nz/rooms/te-anau-powered-sites-non-powered-camp-sites/",
+     "url": "https://teanauholidaypark.co.nz/rooms/te-anau-powered-sites-non-powered-camp-sites/"
+    },
+    {
+     "name": "Henry Creek Campsite",
+     "lat": -45.23161,
+     "lon": 167.81184,
+     "rv": true,
+     "price": "兩位成人 36 紐元（2026/27 年度）",
+     "reserve": "保育部網站預訂。往米佛公路上，蒂阿瑙北 23 公里的湖邊，是離鎮最近的保育部營地，露營車好停",
+     "bookUrl": "https://bookings.doc.govt.nz/",
+     "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/fiordland/places/fiordland-national-park/things-to-do/campsites/henry-creek-campsite/"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Te Anau Lakeview 假日公園：營位",
+     "url": "https://teanauholidaypark.co.nz/rooms/te-anau-powered-sites-non-powered-camp-sites/"
+    },
+    {
+     "title": "紐西蘭保育部（DOC）：Henry Creek 營地",
+     "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/fiordland/places/fiordland-national-park/things-to-do/campsites/henry-creek-campsite/"
+    }
+   ]
+  },
+  "dunedin": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Dunedin Holiday Park",
+     "lat": -45.90514,
+     "lon": 170.51507,
+     "rv": true,
+     "hookups": true,
+     "showers": true,
+     "reserve": "公園網站預訂。41 Victoria Road，聖基爾達海灘旁，離市中心幾分鐘車程，65 個電源位，有排污站",
+     "bookUrl": "https://dunedinholidaypark.co.nz/",
+     "url": "https://dunedinholidaypark.co.nz/facilities/"
+    },
+    {
+     "name": "Portobello Village Tourist Park",
+     "find": "Portobello Village Tourist Park, Portobello, Dunedin",
+     "rv": true,
+     "hookups": true,
+     "reserve": "公園網站預訂。在奧塔哥半島的 Portobello，去信天翁中心最方便，電源位和帳篷位都有",
+     "bookUrl": "https://www.portobellopark.co.nz/",
+     "url": "https://www.portobellopark.co.nz/"
+    },
+    {
+     "name": "Trotters Gorge Campsite",
+     "lat": -45.40448,
+     "lon": 170.78875,
+     "tent": true,
+     "season": "冬季閘門關閉，只能步行進入",
+     "price": "兩位成人 30 紐元（2026/27 年度）",
+     "reserve": "保育部網站預訂，10 個位。摩拉基大圓石南邊，離但尼丁直線 57 公里，冬天閘門關閉不能開車進去",
+     "bookUrl": "https://bookings.doc.govt.nz/",
+     "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/otago/places/moeraki-area/things-to-do/trotters-gorge-campsite/"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Dunedin 假日公園：設施",
+     "url": "https://dunedinholidaypark.co.nz/facilities/"
+    },
+    {
+     "title": "Portobello Village Tourist Park：首頁",
+     "url": "https://www.portobellopark.co.nz/"
+    },
+    {
+     "title": "紐西蘭保育部（DOC）：Trotters Gorge 營地",
+     "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/otago/places/moeraki-area/things-to-do/trotters-gorge-campsite/"
+    }
+   ]
+  },
+  "catlins": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Papatowai Campsite",
+     "lat": -46.56075,
+     "lon": 169.46994,
+     "rv": true,
+     "price": "兩位成人 30 紐元（2026/27 年度）",
+     "reserve": "保育部網站預訂。Papatowai 村的樹林裡，走路到海灘和河口，全程鋪面，露營車可進，手機訊號弱",
+     "bookUrl": "https://bookings.doc.govt.nz/",
+     "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/otago/places/catlins-coastal-area/things-to-do/papatowai-campsite/"
+    },
+    {
+     "name": "Purakaunui Bay Campsite",
+     "lat": -46.54502,
+     "lon": 169.61183,
+     "tent": true,
+     "price": "兩位成人 30 紐元（2026/27 年度）",
+     "reserve": "保育部網站預訂。懸崖海灣旁，離 Purakaunui 瀑布不遠，只適合一般車加帳篷，沒有手機訊號",
+     "bookUrl": "https://bookings.doc.govt.nz/",
+     "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/otago/places/catlins-coastal-area/things-to-do/purakaunui-bay-campsite/"
+    },
+    {
+     "name": "Tawanui Campsite",
+     "lat": -46.45836,
+     "lon": 169.49317,
+     "rv": true,
+     "price": "兩位成人 20 紐元（2026/27 年度）",
+     "reserve": "保育部網站預訂。在 Ōwaka 內陸的河邊，有 60 個位，窄碎石路，沒有訊號",
+     "bookUrl": "https://bookings.doc.govt.nz/",
+     "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/otago/places/catlins-coastal-area/things-to-do/tawanui-campsite/"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "紐西蘭保育部（DOC）：Papatowai 營地",
+     "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/otago/places/catlins-coastal-area/things-to-do/papatowai-campsite/"
+    },
+    {
+     "title": "紐西蘭保育部（DOC）：Purakaunui Bay 營地",
+     "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/otago/places/catlins-coastal-area/things-to-do/purakaunui-bay-campsite/"
+    },
+    {
+     "title": "紐西蘭保育部（DOC）：Tawanui 營地",
+     "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/otago/places/catlins-coastal-area/things-to-do/tawanui-campsite/"
+    }
+   ]
+  },
+  "noumea": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Camping des Bois du Sud",
+     "lat": -22.17309,
+     "lon": 166.76245,
+     "water": true,
+     "tent": true,
+     "season": "全年，8:00 至 17:00 接待",
+     "reserve": "必須先電話預約 +687 98 57 51，只收現金，不可帶寵物。15 個位，在藍河公園附近的雨林溪邊",
+     "url": "https://www.nouvellecaledonie.travel/offres/camping-des-bois-du-sud-yate-fr-4713630/"
+    },
+    {
+     "name": "Parc Provincial de la Rivière Bleue",
+     "lat": -22.15025,
+     "lon": 166.73127,
+     "tent": true,
+     "price": "成人每晚 400 太平洋法郎，另付門票 3,000",
+     "reserve": "先向公園確認營位。下午 2 點前要入園，座標是公園入口一帶",
+     "url": "https://www.nouvellecaledonie.travel/offres/parc-provincial-de-la-riviere-bleue-yate-fr-5899559/"
+    },
+    {
+     "name": "Camping de la Nétcha",
+     "lat": -22.22232,
+     "lon": 166.84693,
+     "tent": true,
+     "season": "全年，8:00 至 17:00 接待",
+     "reserve": "最晚前一天電話預約 +687 45 99 78，只收現金。10 個位在河邊，帳篷自備，離努美阿直線約 42 公里",
+     "url": "https://www.nouvellecaledonie.travel/offres/camping-de-la-netcha-yate-fr-4713619/"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "新喀里多尼亞旅遊局：Bois du Sud 營地",
+     "url": "https://www.nouvellecaledonie.travel/offres/camping-des-bois-du-sud-yate-fr-4713630/"
+    },
+    {
+     "title": "新喀里多尼亞旅遊局：藍河省立公園",
+     "url": "https://www.nouvellecaledonie.travel/offres/parc-provincial-de-la-riviere-bleue-yate-fr-5899559/"
+    },
+    {
+     "title": "新喀里多尼亞旅遊局：Nétcha 營地",
+     "url": "https://www.nouvellecaledonie.travel/offres/camping-de-la-netcha-yate-fr-4713619/"
+    }
+   ]
+  },
+  "tahiti": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Camping Tahiti Iti",
+     "lat": -17.75354,
+     "lon": -149.3179,
+     "rv": true,
+     "showers": true,
+     "price": "每人每晚約 1,800 太平洋法郎（年份不明）",
+     "reserve": "電話預約 +689 89 56 33 59，只收現金。在大溪地小島 Mitirapa 海灘旁，6 個帳篷位、1 個露營車位，有熱水淋浴和廚房",
+     "url": "https://tahititourisme.pf/sejourner/ou-dormir/camping/camping-tahiti-iti-taiarapu-ouest-fr-3375548/"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "大溪地旅遊局：Camping Tahiti Iti",
+     "url": "https://tahititourisme.pf/sejourner/ou-dormir/camping/camping-tahiti-iti-taiarapu-ouest-fr-3375548/"
+    }
+   ]
+  },
+  "moorea": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Camping Nelson",
+     "find": "Camping Nelson, PK 27.1, Haapiti, Moorea",
+     "tent": true,
+     "price": "每人每晚 2,500 太平洋法郎（2024 年）",
+     "reserve": "寫信到官網上的信箱預約。在西北岸 Haapiti 的潟湖邊，帳篷要自備，另有小屋和房間",
+     "url": "https://camping-nelson-vidal-pf-clients-980a9b366865a95546f22fb3de1668e.gitlab.io/en"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Camping Nelson：首頁",
+     "url": "https://camping-nelson-vidal-pf-clients-980a9b366865a95546f22fb3de1668e.gitlab.io/en"
+    }
+   ]
   }
  }
 }

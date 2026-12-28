@@ -7985,7 +7985,7 @@
    "lon": 147.8474,
    "summary": "塔斯曼半島上的流放犯監獄遺址，懲教所廢墟、館舍與花園散布港灣山坡；周邊有塔斯曼拱門、怪洞等海蝕地形。",
    "hours": "遺址與館舍09:00–17:00（耶誕節休）；幽靈導覽週三至週日晚間",
-   "cutoff": "2026-12-22起因皮勒角山火，三岬步道、豪伊角步道與福蒂斯丘灣路封閉至另行通知；保護區內避免夜間開車",
+   "cutoff": "皮勒角山火使三岬步道、豪伊角步道、舊皮勒角步道與瀑布灣到福蒂斯丘灣的海岸步道封閉，重開日未公布；2026/12/28公告說福蒂斯丘灣營地與船坡道仍開；保護區內避免夜間開車",
    "reserve": "門票建議線上預購；幽靈導覽必須預約",
    "resUrl": "https://portarthur.org.au/port-arthur-entry/",
    "truth": {
@@ -8018,6 +8018,10 @@
     {
      "title": "Port Arthur Historic Site – OpenStreetMap",
      "url": "https://www.openstreetmap.org/way/189733698"
+    },
+    {
+     "title": "塔斯馬尼亞州公園局：公園警示",
+     "url": "https://parks.tas.gov.au/explore-our-parks/know-before-you-go/alerts"
     }
    ]
   },
@@ -8938,7 +8942,7 @@
    "resUrl": "https://nt.gov.au/parks/find-a-park/litchfield-national-park",
    "truth": {
     "badge": "雨季常不能游泳",
-    "fact": "萬吉瀑布等水潭雨季常因水位與鱷魚風險禁止游泳，一般5–10月才開放；四驅景點2027年預計5–7月才重開。"
+    "fact": "萬吉瀑布等水潭雨季常因水位與鱷魚風險禁止游泳，一般5–10月才開放；四驅景點預計2027年7月才重開。"
    },
    "i18n": {
     "ko": "리치필드 국립공원",
@@ -8970,6 +8974,10 @@
     {
      "title": "Litchfield National Park – Wikivoyage",
      "url": "https://en.wikivoyage.org/wiki/Litchfield_National_Park"
+    },
+    {
+     "title": "北領地政府：利奇菲爾德國家公園開放狀態",
+     "url": "https://nt.gov.au/parks/regions/darwin/check-park-open-darwin/litchfield-national-park"
     }
    ]
   },
@@ -9234,7 +9242,7 @@
    "lon": 169.22362,
    "summary": "萬那杜南部的火山島，亞蘇爾火山頻繁噴發，可隨嚮導站上火口緣看熔岩；西岸白草區有藍洞浮潛點與可游泳的海蝕洞。",
    "hours": "火山團多在午後出發、晚上8點左右返回，日落時段最佳",
-   "cutoff": "從維拉港搭小飛機前往（英國外交部稱萬那杜航空停飛，先確認航班）；圖釘在坦納機場，多由住宿派四驅車接送，到火山約1.5小時。",
+   "cutoff": "從維拉港搭萬那杜航空前往，2026年3月起每日一班約40分鐘（英國外交部網頁仍寫停飛，先向航空公司確認）；圖釘在坦納機場，多由住宿派四驅車接送，到火山約1.5小時。",
    "reserve": "火山團須經住宿或旅行社預訂官方嚮導",
    "resUrl": "https://www.vanuatu.travel/things-to-do/volcanos",
    "truth": {
@@ -9267,6 +9275,10 @@
     {
      "title": "Week 53: Tanna, Vanuatu – vakantio travel blog (2026)",
      "url": "https://vakantio.de/en/blog/zackundperle/woche-53-tanna-vanuatu"
+    },
+    {
+     "title": "Volcano Guide：亞蘇爾火山",
+     "url": "https://volcano-guide.com/en/mount-yasur/"
     }
    ]
   },

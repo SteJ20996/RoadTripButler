@@ -18108,11 +18108,15 @@
    ]
   },
   "tanna": {
-   "note": "亞蘇爾火山警戒到第 2 級，火山口就關閉。Air Taxi Vanuatu 在 2024 年 7 月維拉港附近墜機（一名乘客死亡）後被民航局暫停執照，沒有查到恢復，沒有列入。",
+   "note": "萬那杜氣象地質局把亞蘇爾火山列為第 2 級警戒（2026/12/28 網頁），導覽網站說這一級火口緣照常可上去，第 3 級起只能到停車場。Air Taxi Vanuatu 在 2024 年 7 月維拉港附近墜機（一名乘客死亡）後被民航局暫停執照，沒有查到恢復，沒有列入。",
    "rules": [
     {
-     "what": "火山警戒等級與能不能上火山口",
-     "url": "https://www.unity-airlines.com/faq.html"
+     "what": "火山警戒等級",
+     "url": "https://www.vmgd.gov.vu/vmgd/index.php/geohazards/volcano"
+    },
+    {
+     "what": "各級能不能上火山口",
+     "url": "https://volcano-guide.com/en/mount-yasur/"
     },
     {
      "what": "Air Taxi Vanuatu 執照暫停",

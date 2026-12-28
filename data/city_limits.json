@@ -3056,6 +3056,441 @@
    "page_date": "2026",
    "note": "Curfew hours can change overnight, the regional military administration decides. ",
    "checked": "2026-12-28"
+  },
+  "cradlemountain": {
+   "text": "自駕車不能進鴿子湖路。管制從第一班接駁車前 15 分鐘起，到末班車離開鴿子湖後 30 分鐘止。盛夏約 7:55 至 19:30，冬天約 8:30 至 16:30。車停遊客中心換接駁車。",
+   "url": "https://parks.tas.gov.au/explore-our-parks/cradle-mountain/cradle-mountain-shuttle-bus-information",
+   "title": "塔斯馬尼亞州公園局：搖籃山接駁車",
+   "quote": "Private vehicle access is restricted 15 minutes prior to the first shuttle departure from the visitor centre, until 30 minutes after the last shuttle departs from Dove Lake each day.",
+   "note": "hours 用盛夏最長的一段（12 月下旬至 2 月）。其他月份較短：5 月中至 9 月初 8:30 至 16:30，10 月至 11 月 8:00 至 18:00",
+   "checked": "2026-12-28"
+  },
+  "greatoceanroad": {
+   "text": "十二門徒岩要先上網預約才能進停車場，入口在 Booringa Road 的柵欄。夏天停車場 6:00 至 21:00 可進，之後只能出。遊客中心最後入場 19:00。",
+   "url": "https://www.twelveapostles.org.au/plan-your-visit/",
+   "title": "大洋路公園管理局：十二門徒岩行前規劃",
+   "quote": "Car park hours 6:00 AM – 9:00 PM (cars can exit any time)",
+   "note": "時間是 2026/12/28 頁面所示。Jamieson、Curtis、Kennet 等林道自 1 月水災後仍封",
+   "checked": "2026-12-28"
+  },
+  "kgari": {
+   "text": "開車上島要先買車輛通行證，1 個月內約 61.80 澳元（2026/7/1 起），露營另買。只有高底盤四驅車能開，租車多半不准上島，先問租車公司。",
+   "url": "https://www.legislation.qld.gov.au/view/whole/pdf/inforce/2026-07-04/sl-2024-0199",
+   "title": "昆士蘭州法規：2024 年遊憩區管理規則附表 3",
+   "quote": "Vehicle access permit for a recreation area ... for a term of not more than 1 month 54.55",
+   "note": "54.55 計費單位乘 2026/27 年每單位 1.133 澳元，自行換算，和旅遊指南寫的 61.80 相同。每單位金額見於搜尋結果",
+   "checked": "2026-12-28"
+  },
+  "noosa": {
+   "text": "開車上努沙北岸與蒂瓦海灘要先買庫魯拉車輛通行證，1 天約 15.40 澳元，7 天內約 39.25 澳元（2026/7/1 起）。沒買罰 518 澳元。只限四驅車。",
+   "url": "https://www.legislation.qld.gov.au/view/whole/pdf/inforce/2026-07-04/sl-2024-0199",
+   "title": "昆士蘭州法規：2024 年遊憩區管理規則附表 3",
+   "quote": "Vehicle access permit for Cooloola Recreation Area only ... not more than 1 day ... if obtained using the internet 13.60",
+   "note": "計費單位乘 1.133 澳元自行換算，1 天價是上網買的價。罰款 518 澳元見昆州國家公園局頁的搜尋結果",
+   "checked": "2026-12-28"
+  },
+  "grampians": {
+   "text": "火災危險達最高級 Catastrophic 的日子整座公園關閉，2026/12/29 就關一天。麥肯齊瀑布的停車場與步道封到 2027 年秋天（3 至 5 月），堡壘岩與煙囪壺等步道也未開。",
+   "url": "https://www.parks.vic.gov.au/places-to-see/parks/grampians-national-park",
+   "title": "維多利亞州公園局：格蘭屏國家公園",
+   "page_date": "2026-12-24",
+   "until": "麥肯齊瀑布到 2027 年秋天（3 至 5 月）",
+   "quote": "This park is closed on Tuesday 29 December, due to a Catastrophic Fire Danger Rating.",
+   "checked": "2026-12-28"
+  },
+  "bright": {
+   "text": "水牛山國家公園部分區域 2027/2/1 至 2/5 與 2/8 至 2/12 關閉，直升機在園內獵鹿。要去的話避開這兩週或先查公告。",
+   "quiet": true,
+   "url": "https://www.parks.vic.gov.au/places-to-see/parks/mount-buffalo-national-park",
+   "title": "維多利亞州公園局：水牛山國家公園",
+   "ends": "2027-02-12",
+   "checked": "2026-12-28"
+  },
+  "bluemountains": {
+   "text": "藍山東側格倫布魯克區 Bruce Road 園門夜間關閉。10 月第一個週日到 4 月第一個週日 8:30 至 19:00 開，其他月份到 18:00。每車每天 8 澳元（2026 年）。",
+   "quiet": true,
+   "url": "https://www.nationalparks.nsw.gov.au/camping-and-accommodation/campgrounds/euroka-campground",
+   "title": "新南威爾斯州國家公園局：尤羅卡營地",
+   "quote": "First Sunday in October to first Sunday in April 8.30am to 7pm",
+   "note": "只影響格倫布魯克，不影響三姊妹岩與黑荒原，所以不填 hours",
+   "checked": "2026-12-28"
+  },
+  "sydney": {
+   "text": "雪梨北邊庫靈蓋公園的 West Head 園門夜間關閉，夏令時間 20:30 至 6:00，其他月份 18:00 至 6:00。每車每天 12 澳元（2026 年），看夕陽要留時間出來。",
+   "quiet": true,
+   "url": "https://www.nationalparks.nsw.gov.au/camping-and-accommodation/campgrounds/the-basin-campground",
+   "title": "新南威爾斯州國家公園局：盆地營地",
+   "quote": "Gates to West Head are closed from 8.30pm to 6am during daylight savings periods, and from 6pm to 6am the rest of the year.",
+   "checked": "2026-12-28"
+  },
+  "snowymountains": {
+   "text": "6 月到 10 月的長週末之間，Khancoban 到 Cabramurra 的路和許多小路封閉，走西側要繞。這段時間二驅車進 Kosciuszko Road 一定要帶雪鏈，沒帶可能被罰。",
+   "season": [
+    [
+     "06-11",
+     "10-04"
+    ]
+   ],
+   "url": "https://www.nationalparks.nsw.gov.au/safety/alpine-safety/snow-driving",
+   "title": "新南威爾斯州國家公園局：雪地行車與雪鏈",
+   "quote": "The road from Khancoban to Cabramurra and many of Kosciuszko National Park's minor roads are closed in winter.",
+   "note": "2027 年日期由國王誕辰 6/14 與勞動節 10/4 推得。該頁只說冬天封，實際封路日看公告",
+   "checked": "2026-12-28"
+  },
+  "jervisbay": {
+   "text": "進布德里國家公園每車要有通行證，日票 20 澳元（2026 年）。園門收費站關閉，請先上網買，或到遊客中心、傑維斯灣超市旁的行動車買。",
+   "url": "https://booderee.gov.au/plan/park-passes-permits/",
+   "title": "布德里國家公園：通行證與許可",
+   "quote": "The Booderee National Park entry station is currently closed.",
+   "checked": "2026-12-28"
+  },
+  "kangarooisland": {
+   "text": "弗林德斯蔡斯國家公園按人收費，不按車，大人 13 澳元、小孩 7.50 澳元、一家 33 澳元（2026 年）。強風時會關神奇岩與旗艦拱門。West Bay Road 後段限四驅車，雨後會封。",
+   "quiet": true,
+   "url": "https://www.parks.sa.gov.au/parks/flinders-chase-national-park",
+   "title": "南澳州國家公園局：弗林德斯蔡斯國家公園",
+   "checked": "2026-12-28"
+  },
+  "agnes": {
+   "text": "阿格尼斯沃特的工人海灘（Workman's Beach）2026 年檢討後改為只限白天使用，不能再過夜露營。要住請去 1770 露營地或鎮上園區。",
+   "quiet": true,
+   "url": "https://www.gladstone.qld.gov.au/",
+   "title": "格拉德斯通地方政府：工人海灘露營區",
+   "unread": true,
+   "note": "議會網站拒絕自動讀取，依搜尋結果",
+   "checked": "2026-12-28"
+  },
+  "whitsundays": {
+   "text": "漢密爾頓島沒有私家車，遊客靠走路、接駁車或租高爾夫球車移動，租球車要滿 21 歲並帶有效駕照。租來的車留在艾爾利海灘那一側，再搭船過去。",
+   "url": "https://www.hamiltonisland.com.au/things-to-do/getting-around",
+   "title": "漢密爾頓島官網：島上交通",
+   "unread": true,
+   "quote": "The entire island is refreshingly car-free",
+   "checked": "2026-12-28"
+  },
+  "daintree": {
+   "text": "戴恩樹河渡輪每天 5:00 至 24:00 開，半夜車子過不了河。苦難角再往北的 Bloomfield 路約 33 公里沒鋪柏油，要四驅車，兩驅車只能開到 Emmagen Creek。Noah Beach 國家公園營地雨季關閉，這次到 2027 年 3 月 25 日。",
+   "days": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "hours": [
+    [
+     "00:00",
+     "05:00"
+    ]
+   ],
+   "url": "https://daintreeferry.com.au/",
+   "title": "戴恩樹渡輪：首頁",
+   "quote": "Operates from 5 AM to Midnight daily.",
+   "note": "Bloomfield: https://www.capetribcamping.com.au/faqs/ (page). Noah Beach closed 18 Dec 2026 to 25 Mar 2027: https://parks.qld.gov.au/park-alerts/27326 (search). A tropical low with a cyclone watch near Port Douglas and Cooktown was reported for 27 Dec 2026: https://deeparrival.com/news/cyclone-watch-port-douglas-cooktown-december-27-2026/ (page), the ferry can stop in floods or strong wind.",
+   "checked": "2026-12-28"
+  },
+  "uluru": {
+   "text": "國家公園晚上關門，所有訪客要在關門前離開，園內不能露營。12 月到 2 月開 5:00 至 21:00，6 月和 7 月開 6:30 至 19:30，其他月份介於中間。社區有喪事（Sorry Business）時，公園可能臨時關閉半天到一天。",
+   "days": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "hours": [
+    [
+     "00:00",
+     "05:00"
+    ],
+    [
+     "21:00",
+     "24:00"
+    ]
+   ],
+   "url": "https://uluru.gov.au/about/opening-hours/",
+   "title": "烏魯魯國家公園：開放時間",
+   "quote": "The park closes at night, and all visitors must leave the park by closing time.",
+   "note": "hours = widest opening of the year (Dec to Feb), gates shut earlier in other months. Sorry Business closures in 2026: 25 June until 14:00, 26 June all day (uluru.gov.au news).",
+   "checked": "2026-12-28"
+  },
+  "kingscanyon": {
+   "text": "從愛麗斯泉走 Mereenie Loop 要先買許可證，每車 5 澳元，買了 3 天內有效，只能親自到愛麗斯泉遊客中心、Glen Helen、Hermannsburg 或國王峽谷度假村等處買。沿路不准露營，車子要四驅或可越野的全驅，租車先問准不准開。",
+   "url": "https://www.discovercentralaustralia.com/things-to-do/4-wheel-driving/mereenie-loop",
+   "title": "中澳旅遊局：Mereenie Loop",
+   "quote": "You must hold a valid permit to drive on the Mereenie Loop. Permits are roughly $5 per vehicle and valid for three days from the time of purchase.",
+   "note": "A second page of the same tourist office says the permit costs $5.00 (page).",
+   "checked": "2026-12-28"
+  },
+  "kakadu": {
+   "text": "2026 年 12 月 28 日的公告：Oenpelli 路淹水，烏比爾岩畫、卡希爾渡口、黃水潭步道和停車場都關閉，多數公園營地也因雨季關閉。布隆奎岩畫還開著，大門每天 7:00 至 19:00。公園提醒在任何水邊都要防鱷魚。",
+   "url": "https://kakadu.gov.au/news/access-and-alerts/",
+   "title": "卡卡杜國家公園：通行與警示",
+   "page_date": "2026-12-28",
+   "quote": "Oenpelli Road is closed due to flooding at Magela Creek, with water levels exceeding 1.2 metres.",
+   "note": "No reopening dates are given. The park updates this report daily.",
+   "checked": "2026-12-28"
+  },
+  "litchfield": {
+   "text": "雷諾茲河四驅路線、齊亞內拉瀑布和 Sandy Creek 營地雨季關閉，官方預計 2027 年 7 月才重開。失落之城的路也封閉待修。萬吉瀑布營地全年開，但通常 10 月到 3 月不能下水，因為水流強，也可能有鹹水鱷。",
+   "quiet": true,
+   "url": "https://nt.gov.au/parks/regions/darwin/check-park-open-darwin/litchfield-national-park",
+   "title": "北領地政府：利奇菲爾德國家公園開放狀態",
+   "unread": true,
+   "until": "2027 年 7 月（預估）",
+   "quote": "The forecast opening is July 2027, pending water levels receding.",
+   "note": "Swimming and crocodile sentence: https://northernterritory.com/darwin-and-surrounds/see-and-do/wangi-falls (page). The NT status page listed swimming at Wangi as open in early December 2026 (search), the stricter general rule is used.",
+   "checked": "2026-12-28"
+  },
+  "kununurra": {
+   "text": "吉布河路雨季封閉，通常是 12 月到 4 月，2027 年的開放日還沒公布。往班古魯班古魯的春溪小路只准高底盤四驅車，那座國家公園通常 11 月到 4 月也關閉。",
+   "season": [
+    [
+     "01-01",
+     "04-30"
+    ],
+    [
+     "12-01",
+     "12-31"
+    ]
+   ],
+   "url": "https://www.mainroads.wa.gov.au/gibb-river-rd",
+   "title": "西澳公路局：開吉布河路",
+   "quote": "Gibb River Road is often closed during the wet season, which generally runs from December to April",
+   "note": "Found by search. The Main Roads address answered 404 on 28 Dec 2026, so the link needs a check. El Questro announces early April 2027 for its own season.",
+   "checked": "2026-12-28"
+  },
+  "purnululu": {
+   "text": "公園因雨季淹水，通常 11 月到 4 月關閉，營地只能訂 5 月到 9 月。入園的春溪小路 53 公里沒鋪柏油，只准高底盤四驅車，拖車限單軸，單程要 1.5 至 3 小時。園內沒有油，要帶夠開 300 公里的量。",
+   "season": [
+    [
+     "01-01",
+     "04-30"
+    ],
+    [
+     "11-01",
+     "12-31"
+    ]
+   ],
+   "url": "https://exploreparks.dbca.wa.gov.au/park/purnululu-national-park",
+   "title": "西澳國家公園網站：波奴魯魯國家公園",
+   "quote": "The park closes generally between November to April due to wet season rain events and flooding.",
+   "checked": "2026-12-28"
+  },
+  "broome": {
+   "text": "凱布爾海灘北側的下車坡道因整修關閉，要等公告才重開，整修期間車子改從甘索姆角下沙灘。坡道平常 12 月到 2 月也全天關閉，保護海龜產卵。布魯姆全境沒有免費露營，睡在車上也算露營。",
+   "url": "https://www.visitbroome.com.au/discover/broome-1",
+   "title": "布魯姆遊客中心：認識布魯姆",
+   "quote": "The Cable Beach vehicle access ramp is closed as part of Stage 2 of the Walmanyjun Cable Beach Foreshore Redevelopment and will remain closed until further notice.",
+   "note": "The Shire page says closed until mid to late 2026 (search), the visitor center says until further notice, the stricter one is used. Camping rule: broome.wa.gov.au (search).",
+   "checked": "2026-12-28"
+  },
+  "karijini": {
+   "text": "園方公告：韋阿諾峽谷、漢考克峽谷和 Oxer 觀景台因大雨從 2026/12/26 起關閉，重開日未公布。新聞說 Dales 峽谷、福特斯庫瀑布和蕨池也因暴洪與落石風險關閉。出發前查公園公告。",
+   "url": "https://deeparrival.com/news/karijini-gorges-closed-dales-weano-hancock-december-25-2026/",
+   "title": "Deep Arrival 旅遊新聞：卡里吉尼峽谷關閉",
+   "page_date": "2026-12-25",
+   "quote": "No reopening date has been published.",
+   "note": "News report, the official alert of 26 Dec 2026 for the Weano area was only seen in a search result. alerts.dbca.wa.gov.au was down for maintenance on 28 Dec 2026.",
+   "checked": "2026-12-28"
+  },
+  "ningaloo": {
+   "text": "Yardie Creek 以南的營地只有四驅車到得了。2026 年氣旋過後，Nyinggulara 國家公園和 Shothole Canyon 還沒重開。14 Mile 營地 2027 年 1 月 1 日起關閉，另有 3 座營地 3 月 15 日才重開。",
+   "url": "https://exploreparks.dbca.wa.gov.au/park/cape-range-national-park",
+   "title": "西澳國家公園網站：Cape Range 國家公園",
+   "quote": "The entire campground will be closed from January 1 2027, for cyclone recovery works.",
+   "note": "Seasonal closure from 1 Nov 2026 to 15 Mar 2027: DBCA campsite trial FAQ, August 2026 (page). Shothole Canyon still closed: trekningaloo.com.au current conditions (undated).",
+   "checked": "2026-12-28"
+  },
+  "sharkbay": {
+   "text": "佩隆國家公園過了牧場遺址就是單線深軟沙路，一定要高底盤四驅車，露營車和大型拖車不能進去。Fowlers 等海邊營地要先訂，只能住一晚，還要自備密封式化學馬桶。",
+   "url": "https://exploreparks.dbca.wa.gov.au/park/francois-peron-national-park",
+   "title": "西澳國家公園網站：佩隆國家公園",
+   "quote": "A high-clearance, four-wheel drive is essential to travel beyond the Peron Heritage Precinct.",
+   "note": "Fowlers: https://exploreparks.dbca.wa.gov.au/site/fowlers-campground (page).",
+   "checked": "2026-12-28"
+  },
+  "perth": {
+   "text": "國王公園辦自行車賽，2027 年 1 月 9 日 4:00 至 17:30 和 10 日 4:00 至 19:30，園內道路全部封閉，Fraser 大道從 8 日 22:00 封到 10 日半夜。平常園內停車免費，但不能停了車再走出公園。",
+   "url": "https://www.bgpa.wa.gov.au/notices",
+   "title": "國王公園管理局：公告",
+   "quote": "All internal roads (May Drive, Forrest Drive, Lovekin Drive, Saw Avenue, Pool Avenue) within Kings Park will be closed to ALL vehicles.",
+   "note": "Concert evenings in the 2026/27 summer also close several lots and roads.",
+   "ends": "2027-01-10",
+   "checked": "2026-12-28"
+  },
+  "margaretriver": {
+   "text": "奧古斯塔與瑪格麗特河郡全境不准免費露營，在海灘、保護區、路邊和停車場搭帳篷或睡在車上都不行，違者會受罰。只能住指定的營地或度假園區。",
+   "quiet": true,
+   "url": "https://www.amrshire.wa.gov.au/recreation-leisure/tourists-and-visitors/holiday-parks-and-campgrounds",
+   "title": "奧古斯塔瑪格麗特河郡：度假園區與營地",
+   "quote": "free camping is not permitted anywhere in the shire. This includes in tents and vehicles on beaches, reserves, streets and in car parks.",
+   "checked": "2026-12-28"
+  },
+  "esperance": {
+   "text": "埃斯佩蘭斯郡內沒有免費營地，在指定營地以外過夜最高罰 2,000 澳元。鎮上的臨時營地是給找不到地方住的過路旅客用的，不能預訂，最多住 4 晚，每個營位兩人 45 澳元。",
+   "quiet": true,
+   "url": "https://www.esperance.wa.gov.au/illegal-camping.aspx",
+   "title": "埃斯佩蘭斯郡：違規露營",
+   "quote": "Rangers readily carry out patrols and can issue on-the-spot fines for illegal camping (up to $2,000)",
+   "note": "Overflow campground page of the Shire: from 21 December 2026 (page).",
+   "checked": "2026-12-28"
+  },
+  "cooberpedy": {
+   "text": "坎庫分離台地（Kanku-Breakaways）園內不准露營。災難級火險日公園關閉，極端級火險日也可能關閉，夏天出發前先查火險等級。",
+   "quiet": true,
+   "url": "https://www.parks.sa.gov.au/parks/kanku-breakaways-conservation-park",
+   "title": "南澳國家公園：坎庫分離台地保育公園",
+   "quote": "This park is closed on days of Catastrophic Fire Danger and may also be closed on days of Extreme Fire Danger.",
+   "checked": "2026-12-28"
+  },
+  "flinders": {
+   "text": "公園在災難級火險日關閉，極端級火險日也可能關閉。2026 年 10 月 15 日到 2027 年 3 月 24 日禁止生柴火。入園費和營位都要在到達前先付清。",
+   "quiet": true,
+   "url": "https://www.parks.sa.gov.au/parks/ikara-flinders-ranges-national-park",
+   "title": "南澳國家公園：弗林德斯山脈國家公園",
+   "quote": "This park is closed on days of Catastrophic Fire Danger and may also be closed on days of Extreme Fire Danger.",
+   "checked": "2026-12-28"
+  },
+  "portlincoln": {
+   "text": "記憶灣荒野區一天只放 15 輛車，要先預訂，再到林肯港遊客中心領鑰匙，只有四驅車到得了，露營拖車不適合。林肯國家公園的 Sleaford Wanna 四驅路線西側出入口被沙丘擋住，要走正門。",
+   "quiet": true,
+   "url": "https://www.parks.sa.gov.au/parks/memory-cove-wilderness-protection-area",
+   "title": "南澳國家公園：記憶灣荒野保護區",
+   "quote": "access to Memory Cove is limited to 15 vehicles a day",
+   "note": "Sleaford: https://www.parks.sa.gov.au/parks/lincoln-national-park (page).",
+   "checked": "2026-12-28"
+  },
+  "auckland": {
+   "text": "奧克蘭海港大橋 2026/12/26 到 2027/1/11 全天施工，北向車道縮減，Curran Street 北向匝道與 Stafford Road 出口封閉。往島嶼灣多留時間，照路標改道。",
+   "url": "https://www.journeys.nzta.govt.nz/traffic-bulletins/auckland-harbour-bridge-summer-works-expect-delays",
+   "title": "紐西蘭交通局（NZTA）：奧克蘭海港大橋夏季施工",
+   "page_date": "2026-12-22",
+   "quote": "24/7 holiday closures taking place from Boxing Day Saturday 26 December until Monday 11 January for resurfacing and structural works",
+   "ends": "2027-01-11",
+   "checked": "2026-12-28"
+  },
+  "tongariro": {
+   "text": "10 月底到 5 月中，起點 Mangatepopo 最多停 4 小時，終點 Ketetahi 只有 5 格。可停 SH46 旁的私人收費停車場，票含到起點的接駁車。走全程要先上網免費登記。",
+   "season": [
+    [
+     "01-01",
+     "05-15"
+    ],
+    [
+     "10-23",
+     "12-31"
+    ]
+   ],
+   "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/central-north-island/places/tongariro-national-park/things-to-do/tracks/tongariro-alpine-crossing/getting-there/",
+   "title": "紐西蘭保育部（DOC）：東格里羅越嶺交通",
+   "quote": "Between late October (Labour weekend) and mid May, parking is limited to 4 hr max. You cannot leave your car while you complete the crossing.",
+   "note": "Season dates approximate: Labour weekend 2027 starts 23 October.",
+   "checked": "2026-12-28"
+  },
+  "mtcook": {
+   "text": "White Horse Hill 停車場不可過夜，有營位的車要停在營區內，否則要付停車費。塔斯曼冰河停車場 2026/12/14 起每半小時 2.5、全日 20 紐元，Ball Hut Road 多數租車公司禁行。",
+   "url": "https://www.doc.govt.nz/paid-parking",
+   "title": "紐西蘭保育部（DOC）：收費停車場",
+   "page_date": "2026-12",
+   "quote": "Camping overnight in the car park is not permitted, even if you pay a car park charge or have a permit.",
+   "checked": "2026-12-28"
+  },
+  "queenstown": {
+   "text": "皇冠山脈公路是往瓦納卡的捷徑，Britz 等露營車公司禁行，請改走 SH6 經克倫威爾。冬季惡劣天候會關閘門，積雪時沒裝雪鏈可罰 750 紐元。",
+   "url": "https://www.qldc.govt.nz/2026/may/motorists-reminded-to-carry-and-fit-chains-as-new-winter-enforcement-begins",
+   "title": "皇后鎮湖區議會：冬季雪鏈新執法",
+   "page_date": "2026-05",
+   "quote": "gates on the Crown Range Road may be closed during severe weather",
+   "note": "The ban for campers: britz.com road restrictions.",
+   "checked": "2026-12-28"
+  },
+  "milfordsound": {
+   "text": "2026/12/27–2027/1/10 有免費接駁車從 Knobs Flat 到米佛，停車也免費，須先上網訂位。1/7–13 有 6 處鋪路，另有 3 晚封路日期未定。荷里福德路口到 The Chasm 因雪崩危險禁止停車。",
+   "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/fiordland/places/fiordland-national-park/places-to-go/milford-sound-piopiotahi-area/milford-road-journey-tips/",
+   "title": "紐西蘭保育部（DOC）：米佛公路行車須知",
+   "page_date": "2026-12",
+   "quote": "While the service and parking at Knobs Flat are free, seats must be booked online in advance.",
+   "note": "Reseal works and night closures: discoverfiordland.com. NZTA closed The Divide to Hollyford Road at night (20:00 to 05:00) on weekdays from 9 November to 18 December 2026.",
+   "checked": "2026-12-28"
+  },
+  "teanau": {
+   "text": "Hollyford Road 因風災只能開到 Marian 停車場，之後封閉到另行通知。凱普勒步道 Control Gates 停車場 2026/12/14 起每半小時 2.5、全日 20 紐元，不可過夜。",
+   "url": "https://verifiedmiles.com/destinations/new-zealand/milford-road-sh94-closures-planning/",
+   "title": "Verified Miles：米佛公路封閉與夜間施工",
+   "page_date": "2026-12-17",
+   "quote": "Hollyford Road was closed past the Marian car park because",
+   "note": "Commercial travel page that quotes the NZTA status page of 17 December 2026. Kepler fee: doc.govt.nz/paid-parking.",
+   "checked": "2026-12-28"
+  },
+  "franzjosef": {
+   "text": "往 Gillespies Beach 的路過半是狹窄碎石路，保育部說不適合露營車和拖車。冰河停車場禁止過夜，付費也不行。",
+   "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/west-coast/places/gillespies-beach/things-to-do/campsites/gillespies-beach-campsite/",
+   "title": "紐西蘭保育部（DOC）：Gillespies Beach 營地",
+   "quote": "Over half of the journey is on narrow, gravel road. Keep left and keep your speed to a minimum. Not suitable for campervans or caravans.",
+   "checked": "2026-12-28"
+  },
+  "punakaiki": {
+   "text": "往韋斯特波特和尼爾森的 SH6 Granity Narrows，2027/2/9–3/5 平日 9:15 到 15:00 封閉，只在 10、11、12、13、14 點各放行 15 分鐘，沒有替代道路。",
+   "season": [
+    [
+     "02-09",
+     "03-05"
+    ]
+   ],
+   "url": "https://www.journeys.nzta.govt.nz/traffic-bulletins/daytime-closures-on-state-highway-6-at-granity-narrows-from-february",
+   "title": "紐西蘭交通局（NZTA）：Granity Narrows 白天封閉",
+   "page_date": "2026-12-15",
+   "quote": "State Highway 6 at Granity Narrows will close on weekdays from Tuesday, 9 February to Friday, 5 March 2027",
+   "note": "The closed section is on SH6 about 6 km west of Kawatiri Junction, on the way to Murchison and Nelson, not at Punakaiki itself, so no days and hours are given.",
+   "ends": "2027-03-05",
+   "checked": "2026-12-28"
+  },
+  "taranaki": {
+   "text": "從懷卡托走 SH3 南下，Awakau Road 附近的 Kuriwera Stream 橋 2027/1/12 起重建到 1 月底，單向放行，尖峰最多等 15 分鐘。",
+   "url": "https://www.journeys.nzta.govt.nz/traffic-bulletins/travelling-between-waikato-and-taranaki-these-holidays-plan-your-journey",
+   "title": "紐西蘭交通局（NZTA）：懷卡托到塔拉納基假期交通",
+   "page_date": "2026-12-22",
+   "quote": "Road rebuilding work is scheduled to resume on Tuesday 12 January, with completion expected by the end of January, weather permitting.",
+   "ends": "2027-01-31",
+   "checked": "2026-12-28"
+  },
+  "abeltasman": {
+   "text": "托塔拉努伊最後 12 公里是狹窄多彎的碎石路，露營車可走。到 Awaroa 的路更差，常淹水，保育部不建議開車去，請改搭水上計程車。",
+   "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/nelson-tasman/places/abel-tasman-national-park/things-to-do/tracks/abel-tasman-coast-track/getting-there/",
+   "title": "紐西蘭保育部（DOC）：亞伯塔斯曼海岸步道交通",
+   "quote": "The last 12 km of road is rough, unsealed and prone to flooding. It is not recommended as an entrance to the Park.",
+   "checked": "2026-12-28"
+  },
+  "catlins": {
+   "text": "普拉考努伊灣的路狹窄又是碎石，草地潮濕，保育部說露營車和重車不適合進去，請改住有鋪面道路的 Papatowai 營地。",
+   "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/otago/places/catlins-coastal-area/things-to-do/purakaunui-bay-campsite/",
+   "title": "紐西蘭保育部（DOC）：Purakaunui Bay 營地",
+   "quote": "The campsite is unsuitable for campervans and heavy vehicles.",
+   "checked": "2026-12-28"
+  },
+  "tanna": {
+   "text": "上亞蘇爾火山每人 9,750 瓦圖，在山腳入口付瓦圖現金並登記（2026 年 9 月）。從入口搭車到火口下停車場再加 1,000 瓦圖。活動增強時火口緣會關閉。",
+   "quiet": true,
+   "url": "https://volcano-guide.com/en/mount-yasur/",
+   "title": "Volcano Guide：亞蘇爾火山 2026",
+   "page_date": "2026-09",
+   "quote": "Entry per person at the entrance station, cash in vatu | 9,750 VUV",
+   "note": "Commercial guide, no official price page found.",
+   "checked": "2026-12-28"
+  },
+  "noumea": {
+   "text": "2024 年動亂後已趨平靜，但集會可能突然封路。英國外交部點名機場路、努美阿以南過 Saint-Louis 的 RT1、Koné 以北的 RT1、Bourail 以東的 RT3 和 Boulouparis 以東的 RP4。買賣與運送酒類、燃油仍有限制。",
+   "url": "https://www.gov.uk/foreign-travel-advice/new-caledonia/travel-advice-safety-and-security",
+   "title": "英國外交部（FCDO）：新喀里多尼亞安全須知",
+   "page_date": "2025-12-10",
+   "quote": "Certain roads may have an increased risk of protests taking place on them, such as routes to the airport",
+   "note": "Also RPN2 east of Koné and RP5 east of Fonwhary. No closed road and no curfew was found for December 2026. Clashes in Koumac at the end of November 2026 led to a local ban on alcohol sales until 6 December.",
+   "checked": "2026-12-28"
   }
  }
 }

@@ -1997,19 +1997,21 @@ const lotFacts = (x, id) => `<span>${esc(content(x.ride))}</span>${x.cost ? `<sp
 // Where cars from elsewhere, or all cars, may not go at some hours or not without a permit. `quiet` ones are told on the card only:
 // they hold back few travellers, or nobody could say whether they still apply.
 const { LIMITS } = DATA;
+// Road works and closures with a last day (`ends`) are no longer told once that day has passed.
+const limitOf = (id, on = today()) => { const x = LIMITS.stops[id]; return x && !(x.ends < on) ? x : null; };
 // The hours a trip arrives in, when they are limited on that weekday. Holidays and working Saturdays are not known here.
 function limitedAt(id, at, day) {
   const x = LIMITS.stops[id], clock = ((at % 24) + 24) % 24, hour = s => +s.slice(0, 2) + s.slice(3) / 60;
   return x.hours && state.startDate && x.days.includes(new Date(day + Math.floor(at / 24) * 864e5).getUTCDay()) && x.hours.find(([a, b]) => clock >= hour(a) && clock < hour(b)) || null;
 }
 function limitNote(id, at, day) {
-  const x = LIMITS.stops[id], date = new Date(day + Math.floor(at / 24) * 864e5).toISOString().slice(5, 10);
+  const on = new Date(day + Math.floor(at / 24) * 864e5).toISOString().slice(0, 10), date = on.slice(5), x = limitOf(id, state.startDate ? on : today());
   if (!x || x.quiet || state.startDate && x.season && !x.season.some(([a, b]) => date >= a && date <= b)) return [];
   const now = limitedAt(id, at, day), name = nameOf(POIS[id]);
   return [{ info: !now, limit: true, id, text: now ? t('limitsNow', { name, h: digits(now.join('–')) }) : t('limitsTip', { name }) }];
 }
 function limitHtml(id) {
-  const x = LIMITS.stops[id];
+  const x = limitOf(id);
   return x ? `<h3>${esc(t('limits'))}</h3><p>${esc(content(x.text))}</p>${x.unread ? `<p class="hint">${esc(t('unread'))}</p>` : ''}${sourceHtml({ checked: x.checked || LIMITS.checked, sources: [{ title: x.title, url: x.url }] })}` : '';
 }
 // Where to leave the car. Half of China's answers come from drivers and travel sites, which the card says.
@@ -2507,7 +2509,7 @@ function tripText(full = true, part = null) {
       row(t('crSchedule'), port.schedule?.url);
       row(t('officialSite'), port.url);
     }
-    if (LIMITS.stops[id]) row(t('limits'), say(LIMITS.stops[id].text, id));
+    if (limitOf(id)) row(t('limits'), say(limitOf(id).text, id));
     if (DATA.PARKING.stops[id]) row(t('parkCar'), say(DATA.PARKING.stops[id].text, id));
     if (gate) row(t('bestGate'), `${guideName((g.entrances.find(e => e.lat === gate.lat && e.lon === gate.lon) || g.entrances[0]).name)} (${place(gate)})`);
     row(t('hours'), say(p.hours, id));

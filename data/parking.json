@@ -2725,6 +2725,338 @@
    "page_date": "2024-05-08",
    "quote": "Відповідно до рішення, змінюється плата за паркування, яка становитиме 15 грн/год.",
    "note": "Rate in force since May 9, 2024. No newer official rate found."
+  },
+  "greatoceanroad": {
+   "text": "十二門徒岩停在遊客中心旁的大停車場，由 Booringa Road 進。一定要先預約，2027/4/12 前免費。",
+   "url": "https://www.twelveapostles.org.au/plan-your-visit/",
+   "title": "大洋路公園管理局：十二門徒岩行前規劃",
+   "quote": "visitor parking through the boom gate on Booringa Road",
+   "note": "免費期限見於搜尋結果，維州新政府檢討收費中"
+  },
+  "cradlemountain": {
+   "text": "車停公園外的遊客中心，換接駁車到鴿子湖。沒買 Icon 票的大人付 15.50 澳元，72 小時有效（2026 年）。",
+   "url": "https://parks.tas.gov.au/explore-our-parks/cradle-mountain/cradle-mountain-shuttle-bus-information",
+   "title": "塔斯馬尼亞州公園局：搖籃山接駁車",
+   "quote": "A $15.50 fee applies to all adult visitors, 18 years and over"
+  },
+  "bluemountains": {
+   "text": "卡通巴可停 Scenic World 的免費立體停車場，限高 2 公尺，露營車進不去。三樓有 4 支 11 kW 充電樁。",
+   "url": "https://www.scenicworld.com.au/getting-here",
+   "title": "Scenic World：交通與停車",
+   "quote": "Park in our free multi-storey car park. Please note that the maximum clearance is 2m.",
+   "note": "年份不明。迴聲角由市議會收費，各網站金額不一，沒有官方頁可讀"
+  },
+  "snowymountains": {
+   "text": "進公園每車每天 17 澳元，6 月到 10 月長週末之間 29 澳元（2026 年），24 小時有效，有票才能停園內。",
+   "url": "https://www.nationalparks.nsw.gov.au/visit-a-park/parks/kosciuszko-national-park/visitor-info",
+   "title": "新南威爾斯州國家公園局：科修斯科國家公園",
+   "quote": "Winter peak From Friday June long weekend to Monday October long weekend: $29 per vehicle per day (24hrs)"
+  },
+  "kgari": {
+   "text": "一般租車留在 River Heads。翠鳥灣度假村的保全停車場 1 晚 30、2 晚 55、3 晚 80 澳元（年份不明），要先訂，再搭渡輪。",
+   "url": "https://www.kingfisherbay.com/getting-here/",
+   "title": "翠鳥灣度假村：如何前往",
+   "quote": "$30 | $55 | $80 | 105 | $130 | $155 |",
+   "note": "度假村自己的頁面，說明對象是住客。島上沒有保全停車場（昆州國家公園局，搜尋結果）"
+  },
+  "strahan": {
+   "text": "遊船碼頭旁 10 Esplanade 是議會收費停車場，走約 250 公尺。每小時 1.10 澳元（年份不明），用 EasyPark 或掃碼付。",
+   "url": "https://www.worldheritagecruises.com.au/faq",
+   "title": "世界遺產遊船：常見問題",
+   "hearsay": true,
+   "quote": "Council paid parking is located at 10 Esplanade, Strahan , approximately 250m from the terminal, and uses the EasyPark App",
+   "note": "位置與付款方式讀自該頁，每小時金額只見於搜尋結果。遊船公司的說明，不是議會"
+  },
+  "phillipisland": {
+   "text": "企鵝遊行有免費停車場。諾比斯的停車場與木棧道有開，遊客中心關閉。兩地之間的 The Boulevard 不准停車。",
+   "url": "https://www.penguins.org.au/attractions/penguin-parade/",
+   "title": "菲利普島自然公園：企鵝遊行",
+   "quote": "Free car parking on site."
+  },
+  "huntervalley": {
+   "text": "獵人谷花園有免費停車場，入園另買票。McDonalds Road 上的 Brokenwood 酒莊也有免費停車位。",
+   "url": "https://www.huntervalleygardens.com.au/?p=11388",
+   "title": "獵人谷花園：常見問題",
+   "unread": true,
+   "quote": "For visitors there is free parking available",
+   "note": "年份不明。Brokenwood 一句見新州旅遊局頁的搜尋結果"
+  },
+  "brokenhill": {
+   "text": "沙漠雕塑區可一路開到山上的雕塑旁停車。按人收費，大人 10 澳元、一家 25 澳元（年份不明），只收感應卡。",
+   "url": "https://www.visitbrokenhill.com/Play/Living-Desert-State-Park/Sunset-Sculptures",
+   "title": "布羅肯希爾旅遊局：夕陽雕塑",
+   "unread": true,
+   "note": "其他網站寫每人 6 澳元（2022 年），取較高者"
+  },
+  "noosa": {
+   "text": "國家公園岬角入口停車場限 4 小時，常滿。改搭免費 Go Noosa 環線公車，7:00 至 19:00 每 15 分鐘一班。",
+   "url": "https://www.visitnoosa.com.au/getting-around",
+   "title": "努沙旅遊局：當地交通",
+   "unread": true,
+   "quote": "Running every 15 minutes from 7am – 7pm then every 30 minutes from 7pm – 10pm.",
+   "note": "4 小時限制見昆州國家公園局頁的搜尋結果。Lions Park 臨時停車場 2026 年 7 月起取消"
+  },
+  "carnarvongorge": {
+   "text": "步道從峽谷遊客區出發，車停那裡的公共停車場，24 小時開放但沒有人看管。遊客中心 8:00 至 16:00。",
+   "url": "https://parks.qld.gov.au/parks/carnarvon-gorge/attractions/carnarvon-gorge-visitor-area",
+   "title": "昆士蘭州國家公園局：卡那封峽谷遊客區",
+   "unread": true
+  },
+  "agnes": {
+   "text": "阿格尼斯沃特主海灘可停 5 Agnes Street 的新停車場，49 個車位。露營車停旁邊 Agnes Street 路邊的專用位。",
+   "url": "https://www.gladstone.qld.gov.au/Living-Here/Services/Works-and-Projects/Agnes-Water-Beach-Visitor-Carpark",
+   "title": "格拉德斯通地方政府：阿格尼斯沃特海灘遊客停車場",
+   "unread": true,
+   "note": "議會工程頁寫 2026/4/30 完工，未寫收費與時限"
+  },
+  "adelaide": {
+   "text": "UPark Central Market 在 60 Gouger Street。週六市場時段 1 小時 2、2 小時 7、最高 50 澳元，國定假日全天 8 澳元（2026 年）。",
+   "url": "https://www.upark.com.au/car-parks/central-market/",
+   "title": "阿德萊德市 UPark：中央市場停車場",
+   "quote": "Daily maximum or lost ticket | $50.00",
+   "note": "市府經營。週六一詞見於搜尋結果，頁面分頁標籤讀不到，週一至週五的時段價也讀不到。工程中部分區域限制進出"
+  },
+  "whitsundays": {
+   "text": "艾爾利海灘的 Waterson Way 停車場可以免費停很久，走到主街不到 5 分鐘。主街車格有時限，海濱等停車場要在機器或 EasyPark app 付費。",
+   "url": "https://www.whitsundayrc.qld.gov.au/Economic-Development-Business-and-Planning/Business-and-Regulations/Parking",
+   "title": "聖靈群島地方議會：停車",
+   "unread": true,
+   "quote": "free long-term options such as Council's Waterson Way car park, located less than five minutes' walk from Airlie Beach Main Street",
+   "note": "The council site refuses automated reading. Hourly prices were found only on a travel site."
+  },
+  "cairns": {
+   "text": "市中心的議會停車場多半每小時 2.40 澳元，一天最多 6 澳元，2026 年 7 月起適用。潟湖旁的 Southern Esplanade 停車場也是每小時 2.40 澳元。",
+   "url": "https://www.cairns.qld.gov.au/water-waste-and-roads/parking/off-street-carparks",
+   "title": "凱恩斯議會：路外停車場",
+   "unread": true,
+   "quote": "$2.40 an hour, capped at $6 for all day parking",
+   "note": "Grafton Street A$6.50 a day, Lake Street A$1.50 per hour, at most A$10. Lots at the cruise terminal are private."
+  },
+  "townsville": {
+   "text": "市區議會停車格每小時 2 澳元，一天 10 澳元（2026/27 年度）。搭船去磁島，車可停 Breakwater 碼頭停車場，每個日曆日 9 澳元（2025 年），沒有圍欄。",
+   "url": "https://sealink.com.au/magnetic-island/faqs",
+   "title": "SeaLink 渡輪公司：磁島常見問題",
+   "unread": true,
+   "quote": "car parking available at the Breakwater Terminal starting from $9.00 per day",
+   "note": "Council fees: townsville.qld.gov.au fees and charges 2026-27 regulatory services (search)."
+  },
+  "uluru": {
+   "text": "園內道路都鋪了柏油，兩驅車可以開。環岩步道從 Mala 停車場出發，看日落停 Car Sunset 觀景區，學校假期很熱鬧。車子要在公園關門前離開。",
+   "url": "https://uluru.gov.au/things-do/activities/sunrise-sunset/uluru-car-sunset-viewing-area/",
+   "title": "烏魯魯國家公園：汽車日落觀景區",
+   "quote": "The car sunset area is very lively during school holidays.",
+   "note": "Roads: uluru.gov.au getting around (page)."
+  },
+  "kingscanyon": {
+   "text": "環崖步道從國王峽谷停車場出發，也走回同一處，園內不准過夜。外地遊客要先上網買北領地公園通行證，每位成人 1 日 10 澳元、3 日 20 澳元（2026 年）。",
+   "url": "https://nt.gov.au/parks/find-a-park/watarrka-national-park",
+   "title": "北領地政府：瓦塔卡國家公園",
+   "unread": true,
+   "quote": "follows the rim around before descending to the car park",
+   "note": "Pass prices: NT park by-laws of March 2026 (page)."
+  },
+  "darwin": {
+   "text": "市中心露天停車場平日 8:00 至 17:00 一天 5.10 至 5.50 澳元，立體停車場限高約 2.3 公尺。濱海區會議中心地下停車場一天 5 澳元。",
+   "url": "https://www.darwin.nt.gov.au/resident-services/parking/off-street-parking-fees",
+   "title": "達爾文市政府：路外停車場費用",
+   "quote": "Dragonfly Multi-storey Car Park (Max Height - 2.3 meters)",
+   "note": "Waterfront: https://www.waterfront.nt.gov.au/parking (page). Both pages undated, opened in December 2026."
+  },
+  "kakadu": {
+   "text": "先上網買通行證，7 天有效，每位成人 11 月到 5 月 14 日 25 澳元，其餘月份 40 澳元。布隆奎岩畫的大門 7:00 至 19:00 開。黃水潭停車場 2026/12/28 因淹水關閉。",
+   "url": "https://kakadu.gov.au/plan/passes/",
+   "title": "卡卡杜國家公園：通行證",
+   "quote": "$25 per pass",
+   "note": "Gates and closure: access report of 28 Dec 2026."
+  },
+  "litchfield": {
+   "text": "萬吉瀑布的停車場就在瀑布旁，3 公里環線步道也回到那裡。外地遊客要先上網買北領地公園通行證，每位成人 1 日 10 澳元、3 日 20 澳元（2026 年）。",
+   "url": "https://northernterritory.com/darwin-and-surrounds/see-and-do/wangi-falls",
+   "title": "北領地旅遊局：萬吉瀑布",
+   "quote": "The 3 km loop walk takes you up and over the falls and back to the carpark",
+   "note": "Pass prices: NT park by-laws of March 2026 (page)."
+  },
+  "kununurra": {
+   "text": "鎮旁的米瑞瑪國家公園每車收 18 澳元，最多 12 人，同一天也可以進其他西澳國家公園（2026 年 12 月網頁價）。",
+   "url": "https://exploreparks.dbca.wa.gov.au/park/mirima-national-park",
+   "title": "西澳國家公園網站：米瑞瑪國家公園",
+   "quote": "$18.00 per vehicle"
+  },
+  "purnululu": {
+   "text": "兩驅車進不去。四驅車入園每車 18 澳元，可在訂營位時付。看針鼴峽谷停 Echidna 停車場，南邊的峽谷步道從 Piccaninny 停車場出發。",
+   "url": "https://exploreparks.dbca.wa.gov.au/park/purnululu-national-park",
+   "title": "西澳國家公園網站：波奴魯魯國家公園",
+   "quote": "The Echidna Chasm walk trail is 2 kilometres return from the carpark"
+  },
+  "broome": {
+   "text": "唐人街的 Short 街和 Paspaley 購物中心有不限時的停車格，其他車格看告示牌。去凱布爾海灘，車停在海灘停車場再走下沙灘。",
+   "url": "https://www.broome.wa.gov.au/Shire-Services/Roads-and-Parking/Parking-in-Chinatown",
+   "title": "布魯姆郡：唐人街停車",
+   "unread": true,
+   "quote": "untimed bays along Short Street and inside the Paspaley Shopping Complex",
+   "note": "Cable Beach lot: visitbroome.com.au (page)."
+  },
+  "ningaloo": {
+   "text": "Turquoise Bay 有兩個停車場：Bay Loop 是海灣，Drift Loop 是漂流浮潛的起點，兩邊都可能有強流。進 Cape Range 國家公園每車 18 澳元。",
+   "url": "https://exploreparks.dbca.wa.gov.au/site/turquoise-bay",
+   "title": "西澳國家公園網站：Turquoise Bay",
+   "quote": "Park at the Drift Loop parking area to access the popular drift snorkelling site south of Turquoise Bay's sandy point."
+  },
+  "sharkbay": {
+   "text": "猴子米亞按人收費，成人 15 澳元、兒童 5 澳元、一家 35 澳元，24 小時有效，公園通行證不能用。佩隆國家公園另收每車 18 澳元。",
+   "url": "https://exploreparks.dbca.wa.gov.au/attraction-fees",
+   "title": "西澳國家公園網站：景點收費",
+   "quote": "Park entry purchased at other parks and Park Passes are not valid for entry."
+  },
+  "perth": {
+   "text": "市區 The Quay 停車場週末一天 15 澳元，平日最高 51 澳元。國王公園免費。去羅特尼斯島可停弗里曼特爾 Emma Place 1 號，一天 14 澳元。",
+   "url": "https://www.wilsonparking.com.au/parking-locations/western-australia/fremantle/rottnest-express-car-park",
+   "title": "Wilson 停車場：Rottnest Express 停車場",
+   "quote": "Car - per day $14.00",
+   "note": "The Quay: wilsonparking.com.au (page). Kings Park: https://www.bgpa.wa.gov.au/transport (page). Main lot there: Wadjuk Carpark."
+  },
+  "margaretriver": {
+   "text": "瑪格麗特河和郡內各鎮都有很多免費停車位，主街只有少數車格限停 30 分鐘。露營車排污站在 Gloucester 公園西側入口。",
+   "url": "https://www.amrshire.wa.gov.au/recreation-leisure/tourists-and-visitors/public-facilities-and-parking",
+   "title": "奧古斯塔瑪格麗特河郡：公共設施與停車",
+   "quote": "There is ample free parking in all towns in the Shire."
+  },
+  "pemberton": {
+   "text": "格洛斯特樹在鎮南 3 公里，一路都是柏油路。每車收 18 澳元，同一天也可以進沃倫和大比德拉普國家公園（2026 年 12 月網頁價）。",
+   "url": "https://exploreparks.dbca.wa.gov.au/park/gloucester-national-park",
+   "title": "西澳國家公園網站：格洛斯特國家公園",
+   "quote": "Gloucester National Park is accessible via sealed roads. It is located 3km South of Pemberton."
+  },
+  "esperance": {
+   "text": "幸運灣在大帝角國家公園內，每車收 18 澳元，最多 12 人，同一天可進其他西澳國家公園。園內沒有垃圾桶，垃圾要自己帶走。",
+   "url": "https://exploreparks.dbca.wa.gov.au/park/cape-le-grand-national-park",
+   "title": "西澳國家公園網站：大帝角國家公園",
+   "quote": "$18.00 per vehicle"
+  },
+  "flinders": {
+   "text": "進園每車 14.40 澳元（2026 年），到達前先上網付。Wilpena Pound 的步道從遊客中心旁出發，Bunyeroo 停車場在北邊 18 公里。",
+   "url": "https://www.parks.sa.gov.au/parks/ikara-flinders-ranges-national-park",
+   "title": "南澳國家公園：弗林德斯山脈國家公園",
+   "quote": "Vehicle entry: $14.40 per vehicle"
+  },
+  "portlincoln": {
+   "text": "鎮中心 Tasman Terrace 有 200 多個車位（2021 年議會資料）。林肯國家公園每車 14.40 澳元（2026 年），進園前要先付。",
+   "url": "https://www.parks.sa.gov.au/parks/lincoln-national-park",
+   "title": "南澳國家公園：林肯國家公園",
+   "quote": "Vehicle entry: $14.40 per vehicle",
+   "note": "Town spaces: CBD parking plan of the City of Port Lincoln, 2021 (search). Whether they are free or timed was not found."
+  },
+  "rotorua": {
+   "text": "市中心登記車牌後第 1 小時免費，之後每小時 2 紐元（2026 年）。紅木森林停遊客中心旁，不可過夜。",
+   "url": "https://www.rotorualakescouncil.nz/roads-transport/parking/parking-changes-2026",
+   "title": "羅托魯瓦湖區議會：2026 年停車變更",
+   "unread": true,
+   "page_date": "2026",
+   "quote": "Casual parking prices for under 3 hours have not changed. They are still $2 per hour.",
+   "note": "The council site refuses automated reading, taken from search extracts. Redwoods: britz.com guide and redwoods.co.nz trail map (May 2026) by search. No parking fee found for the Redwoods, none confirmed as free. Hobbiton has its own lot, not checked."
+  },
+  "abeltasman": {
+   "text": "馬拉豪、托塔拉努伊和懷努伊路底有保育部停車場，自負風險，禁止車宿。水上計程車與獨木舟業者有客用停車場。",
+   "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/nelson-tasman/places/abel-tasman-national-park/things-to-do/tracks/abel-tasman-coast-track/getting-there/",
+   "title": "紐西蘭保育部（DOC）：亞伯塔斯曼海岸步道交通",
+   "quote": "DOC provides a carpark at Marahau, Totaranui and Wainui road ends. Cars are parked at your own risk. There is strictly no freedom camping.",
+   "note": "No fee is named and the site is not on the DOC list of paid lots."
+  },
+  "christchurch": {
+   "text": "市中心停 Lichfield Street 立體停車場，白天每小時 4.8 紐元，24 小時最多 17 紐元（2026/27 年度）。",
+   "url": "https://www.ccc.govt.nz/the-council/plans-strategies-policies-and-bylaws/plans/long-term-plan-and-annual-plans/fees-and-charges/fees-streets-and-transport",
+   "title": "基督城市議會：街道與交通收費",
+   "unread": true,
+   "page_date": "2026",
+   "quote": "Casual hourly rate (6am to 6pm Monday to Sunday) | $4.80 per hour or part thereof",
+   "note": "The council site returns an empty shell, taken from a search extract."
+  },
+  "tekapo": {
+   "text": "鎮上目前沒有收費停車。議會已通過試辦，2027 年復活節起湖邊部分車格收費 12 個月，價格未公布。",
+   "url": "https://www.scoop.co.nz/stories/AK2610/S00083/tekapo-paid-parking-pilot-to-begin-next-easter.htm",
+   "title": "Scoop：蒂卡波湖復活節起試辦付費停車",
+   "page_date": "2026-10",
+   "quote": "Councillors approved the pilot to run for 12 months from Easter next year.",
+   "note": "That parking is free today follows from the text (the 2024 bylaw has no paid parking). Which spaces are in the trial is not stated."
+  },
+  "napier": {
+   "text": "市中心多為停車計時器或先繳費取票，也有限時免費格，路邊每小時約 2 紐元（2024 年），看清楚牌子。",
+   "url": "https://www.napier.govt.nz/services/parking/",
+   "title": "納皮爾市議會：停車",
+   "quote": "Much of the parking in Napier's cbd is metered, requires a pay and display ticket, or is free but with time limits.",
+   "note": "The price of NZ$2 per hour comes from a 2024 NZ Herald search extract, not from the council page."
+  },
+  "nadi": {
+   "text": "楠迪機場第 1 小時 2.45 斐濟元，之後每半小時 2.45，24 小時 48.90 斐濟元（2025 年）。市區計時車格正在擴大。",
+   "url": "https://airportsfiji.com/userfiles/File/Carpark%20010825.pdf",
+   "title": "斐濟機場公司：停車場費率",
+   "page_date": "2025-08",
+   "quote": "$2.45 for the 1st hour and thereafter $2.45 for each half hour",
+   "note": "Date taken from the file name (010825). A car left without paying is clamped for FJ$55. Town: fbcnews.com.fj, July 2026, cabinet approved more metered parking in Nadi, no price given. No fee found for Port Denarau."
+  },
+  "suva": {
+   "text": "市議會停車場 2026 年起改用 Bula Parki 手機付費，路邊計時器有些壞了。價格未查到，違停罰 100 斐濟元。",
+   "url": "https://www.fbcnews.com.fj/news/suva-introduces-real-time-monitoring-for-city-parking/",
+   "title": "斐濟廣播公司（FBC）：蘇瓦停車即時監控",
+   "page_date": "2026-01",
+   "quote": "the parking platform will first be rolled out in council-owned car parks and will extend to inner city areas once certain law amendments are made",
+   "note": "Fine: fijisun.com.fj. A search extract gives January 2026 as the start."
+  },
+  "apia": {
+   "text": "海灘路 ANZ 銀行到 SNPF 廣場一段要投幣，週一到週五 8:00 至 16:00，假日免費。市區另有免費車格。",
+   "url": "https://lta.gov.ws/parking-meters/",
+   "title": "薩摩亞陸運局（LTA）：停車計時器",
+   "page_date": "2019-12-02",
+   "quote": "The Operation hours are from Mondays to Fridays 8 am – 4 pm except for public holidays.",
+   "note": "Price only in old news extracts: WST 1 for the first 15 minutes, coins only. Free spaces elsewhere: Samoa Observer extract that quotes the authority. A later article says many meters do not work."
+  },
+  "nukualofa": {
+   "text": "市區沒查到收費停車。路邊只能停左側，離斑馬線 6 公尺、路口 10 公尺內禁停。",
+   "url": "https://tongapocketguide.com/how-to-drive-in-tonga",
+   "title": "Tonga Pocket Guide：在東加開車",
+   "hearsay": true,
+   "quote": "You can park on the side of the road only on the leftmost side",
+   "note": "Travel guide. No page of the town or ministry found on fees."
+  },
+  "portvila": {
+   "text": "部分路邊車格由市府收費，每小時 100 瓦圖（年份不明）。震後市中心仍有工地，看現場標示。",
+   "url": "https://www.loopvanuatu.com/node/89274",
+   "title": "Loop Vanuatu：維拉港保留車格收費",
+   "hearsay": true,
+   "quote": "They are charging drivers Vt100 an hour.",
+   "note": "News extract without a date, about George Kalsakau Drive. The page itself could not be opened."
+  },
+  "tanna": {
+   "text": "圖釘是機場，火山多由住宿派四驅車接送。入口有登記站，車可開到火口下的停車場。",
+   "url": "https://volcano-guide.com/en/mount-yasur/",
+   "title": "Volcano Guide：亞蘇爾火山 2026",
+   "hearsay": true,
+   "page_date": "2026-09",
+   "quote": "Ride from the entrance to the parking area on the cone, per person (instead of 35–45 minutes on foot)"
+  },
+  "noumea": {
+   "text": "市中心和拉丁區路邊收費，在機器輸入車牌付款，不必放票，也可用 Flowbird 手機程式。費率看機器螢幕。",
+   "url": "https://noumea.nc/sites/default/files/presses-2024/09/189-ip-application-flowbird-paiement-du-stationnement_0.pdf",
+   "title": "努美阿市政府：用 Flowbird 付停車費",
+   "page_date": "2024-09",
+   "quote": "Les tarifs de stationnement au centre-ville et au quartier Latin de Nouméa restent inchangés",
+   "note": "Plate entry and price on the screen: city press release 015 of February 2024. No page with the price itself could be read."
+  },
+  "tahiti": {
+   "text": "市府、Pomare 和 Tarahoi 停車場第 1 小時 100 太平洋法郎，之後每半小時 100，全日 1,000。後兩處週末免費。",
+   "url": "https://www.papeete.pf/stationnement/",
+   "title": "帕皮提市政府：停車",
+   "page_date": "2019-08",
+   "quote": "100 francs pour la première heure",
+   "note": "Prices \"au 1er août 2019\", still on the city page in December 2026. Weekend: free from Saturday 6:00 to Monday 6:00. Street spaces: about XPF 150 per hour, 2 hours at most, weekdays 8:00 to 17:00 and Saturday until noon (news extracts)."
+  },
+  "rarotonga": {
+   "text": "旁加努伊市場有指定停車區，週六早上很滿。沒查到島上有收費停車。",
+   "url": "https://cookislands.travel/node/409",
+   "title": "庫克群島旅遊局：旁加努伊市場",
+   "page_date": "2026",
+   "quote": "If you're driving, simply find a spot in the designated market parking area.",
+   "note": "That it fills up comes from traveler reports. The page does not say if it is free."
   }
  }
 }

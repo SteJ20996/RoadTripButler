@@ -4623,10 +4623,10 @@
   },
   "greatoceanroad": {
    "fix": {
-    "hours": "十二門徒岩須先上網預約，預定 2027/4/12 起成人收 A$23（新州政府檢討中）；遊客中心夏令 08:00–20:00、其餘至 17:00",
+    "hours": "十二門徒岩須先上網預約，預定 2027/4/12 起成人收 A$23（維多利亞州新政府檢討中）；遊客中心夏令 08:00–20:00、其餘至 17:00",
     "reserve": "十二門徒岩須預約；直升機與旺季海景民宿建議預訂"
    },
-   "why": "hours: 'Twelve Apostles free all day' -> booking required since 16 Oct 2026, A$23 adult fee scheduled from 12 Apr 2027, centre hours added; reserve: booking added. Time Out 7 Oct 2026, The Nightly, and the card's own fee note.",
+   "why": "hours: 'Twelve Apostles free all day' -> booking required since 16 Oct 2026, A$23 adult fee scheduled from 12 Apr 2027, centre hours added; reserve: booking added. Time Out 7 Oct 2026, The Nightly, and the card's own fee note. hours (2026-12-28): 「新州政府」會被看成新南威爾斯州政府，改寫清楚。",
    "sources": [
     {
      "title": "Time Out - New Twelve Apostles precinct opens",
@@ -4789,9 +4789,9 @@
   },
   "cradlemountain": {
    "fix": {
-    "cutoff": "接駁車行駛時段（盛夏 08:10–19:00、冬季 08:45–16:00）禁止私家車駛入鴿子湖路，須在遊客中心轉搭；天氣瞬變，夏季亦須帶防風雨衣"
+    "cutoff": "接駁車首班前 15 分鐘到末班離開鴿子湖後 30 分鐘（盛夏約 07:55–19:30、冬季約 08:30–16:30）禁止私家車駛入鴿子湖路，須在遊客中心轉搭；天氣瞬變，夏季亦須帶防風雨衣"
    },
-   "why": "cutoff: car ban '08:00-18:00' -> follows the shuttle timetable, which changes by season (08:10-19:00 late Dec-Feb, 08:45-16:00 mid-May-Sep); Tasmania Parks shuttle page.",
+   "why": "cutoff: car ban '08:00-18:00' -> follows the shuttle timetable, which changes by season (08:10-19:00 late Dec-Feb, 08:45-16:00 mid-May-Sep); Tasmania Parks shuttle page. cutoff (2026-12-28): 管制比接駁車時段長。",
    "sources": [
     {
      "title": "Parks Tasmania - Cradle Mountain shuttle bus",
