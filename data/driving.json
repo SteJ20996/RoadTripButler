@@ -26,7 +26,7 @@
     "kinds": [
      "electronic"
     ],
-    "text": "杜拜 Salik 每次 4 迪拉姆，週一至六 6–10、16–20 時 6 迪拉姆，凌晨 1–6 時免費。阿布達比 Darb 每次 4 迪拉姆。沒有收費亭；租車公司代付並加手續費，Darb 未登記的車 10 天後開罰。",
+    "text": "杜拜 Salik 含稅每次 4.2 迪拉姆，週一至六 6–10、16–20 時 6.3 迪拉姆，凌晨 1–6 時免費。阿布達比 Darb 每次 4 迪拉姆，舊門只在週一至六 7–9、15–19 時收，Ghantoot 和 Al Qurm 兩座新門全天收。沒有收費亭；租車公司代付並加手續費，Darb 未登記的車 10 天後開罰。",
     "url": "https://admobility.gov.ae/en/darb",
     "site": "Darb（阿布達比）"
    },
@@ -64,6 +64,10 @@
     {
      "title": "The National: Abu Dhabi road tolls, 28 Apr 2026",
      "url": "https://www.thenationalnews.com/news/uae/2026/04/28/abu-dhabi-road-tolls-what-are-the-charges-fines-and-how-to-register-as-new-gates-are-introduced/"
+    },
+    {
+     "title": "海灣新聞：杜拜停車與 Salik 漲價，何時開車停車免費",
+     "url": "https://gulfnews.com/living-in-uae/transport/dubai-parking-and-salik-go-up-here-is-when-to-drive-and-park-for-free-1.500559586"
     }
    ],
    "why": "GOV.UK: driving with any amount of alcohol is illegal. No national default speed; each emirate signs its roads. Abu Dhabi has no 20 km/h tolerance, the other emirates do. Salik: 6 AED at peak, 4 AED off-peak, 4 AED all day on Sundays, free 1 to 6 am, plus 5 % VAT; Ramadan hours differ. Darb: the older gates charge Mon-Sat 7-9 and 15-19 and no longer have a daily cap (since 1 Sept 2025); two gates added on 4 May 2026 (Ghantoot, Wahat Al Karama Street) charge 24 hours a day. Unregistered cars on Darb: 10 days of grace, then 100, 200, 400 AED.",
@@ -5254,7 +5258,7 @@
     "kinds": [
      "some"
     ],
-    "text": "境內道路不收費。外國登記車輛入境須辦臨時進口許可，並繳國家道路安全基金費40普拉，效期到當年12月底。往尚比亞走Kazungula大橋，小客車單程約150普拉。在當地租車不用繳。",
+    "text": "境內道路不收費。外國登記車輛入境須辦臨時進口許可，並繳國家道路安全基金費40普拉，效期到當年12月底。往尚比亞走Kazungula大橋，小客車單程150普拉（2021年價目，沒查到更新的）。在當地租車不用繳。",
     "url": "https://www.burs.org.bw/index.php/customsexcisemain/customs-clearance/clearance-of-motor-vehicles",
     "site": "BURS"
    },
@@ -5288,6 +5292,10 @@
     {
      "title": "Alan Rogers: driving tips Botswana",
      "url": "https://worldwide.alanrogers.com/planning/driving-tips/botswana"
+    },
+    {
+     "title": "Freight News：Kazungula 大橋收費公布",
+     "url": "https://www.freightnews.co.za/article/border-beat-kazungula-bridge-tolls-announced"
     }
    ],
    "why": "Emergency: FCDO (6 Nov 2026) police 999, ambulance 997, fire 998. Alcohol: S.I. 95 of 2013 sets 50 mg/100 ml blood (0.22 mg/L breath) and 25 mg for public service vehicle drivers (WHO Africa also reports the cut from 0.08 to 0.05); travel guides still quoting 0.08 are outdated. Speed: 120 on tarred roads, 60 in towns and villages (Alan Rogers, Crown Relocations); one guide says 100/50. Border: BURS lists the National Road Safety Fund levy P40 (expires end of December) for foreign vehicles plus a temporary import permit; Kazungula Bridge car fare ~P150 is a 'proposed fee' figure.",
@@ -6019,9 +6027,9 @@
     "fire": "112"
    },
    "alcohol": {
-    "limit": 0.05,
+    "limit": 0.079,
     "novice": null,
-    "note": ""
+    "note": "法律條文寫 0.079，呼氣每公升 0.37 毫克。網路上常見的 0.05 沒查到法源，喝酒就不要開車"
    },
    "speed": {
     "unit": "km/h",
@@ -6032,7 +6040,7 @@
    },
    "toll": {
     "kinds": [
-     "some"
+     "none"
     ],
     "text": "境內道路不收費。外國登記車輛入境時在邊境繳跨境道路費，小客車每次534納米比亞元（2026年8月起），許可證須留在車上、出境時繳回，違者最高罰4,000元。在當地租車不用繳。",
     "url": "https://www.rfanam.com.na/cbc-cross-border-charges/",
@@ -6072,6 +6080,10 @@
     {
      "title": "Alan Rogers: driving tips Namibia",
      "url": "https://worldwide.alanrogers.com/planning/driving-tips/namibia"
+    },
+    {
+     "title": "納米比亞道路交通與運輸法（1999 年第 22 號法，第 82 條）",
+     "url": "https://www.lac.org.na/laws/annoSTAT/Road%20Traffic%20and%20Transport%20Act%2022%20of%201999.pdf"
     }
    ],
    "why": "Emergency: FCDO lists '10111, 999, 112 (ambulance, fire, police)'; 112 used as the all-services number, 10111 is the police line. Alcohol 0.05 g/100 ml as given by most current guides; WHO 2017 lists 0.079 and one guide 0.037, so the figure is not confirmed from the Act. Speed: 60 urban, 120 on tar, 100 on gravel (Wikipedia citing the Road Traffic regulations); many rental firms and FCDO advise 80 on gravel, especially in the rainy season. Border: Road Fund Administration CBC tariff effective 1 Aug 2026, N$534 per entry for cars, bakkies and minibuses, permit kept in the vehicle and handed in on exit, fines up to N$4,000.",
@@ -6380,7 +6392,7 @@
    },
    "toll": {
     "kinds": [
-     "some"
+     "none"
     ],
     "text": "境內道路不收費。外國登記車輛每次入境須在邊境繳道路通行費，小客車150里蘭吉尼、機車80里蘭吉尼（2025年10月起）。在當地租車不用繳。",
     "url": "https://independentnews.co.sz/27184/news/new-toll-fees-take-effect-at-eswatini-borders/",

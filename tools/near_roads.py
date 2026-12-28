@@ -39,6 +39,9 @@ WANT = rt.WANT + ['routes']
 KEEP_OFF = [((16, -35, 33, -22), {'R335', 'R538'}.__contains__), ((-25, 63, -13, 67), lambda ref: ref[:1] == 'F' and ref[1:2].isdigit())]
 # Bridges the map still has though no car may cross: La Linda on the Rio Grande, shut since 1997.
 GONE = [(-102.86, 29.42, -102.79, 29.47)]
+# Between Isebania and Namanga nobody but the local people may cross from Kenya into Tanzania: the post at Bologonja, on the Sand River
+# between the Maasai Mara and the Serengeti, has been shut to visitors since 1977 (masaimara.co.ke, 2026). The border is a straight line.
+GONE += [(lon, -1.25 - 0.558 * (lon + 0.05 - 34.47) - 0.12, lon + 0.1, -1.25 - 0.558 * (lon + 0.05 - 34.47) + 0.12) for lon in np.arange(34.6, 36.4, 0.1)]
 # A road in a third country counts as this many times longer: one behind a border without checks as it is, one behind any other border double
 # (a visa, the queue, the papers of the rental car), those of North America and the closed ones as in the page.
 OPEN = [set('AT BE BG HR CZ DK EE FI FR DE GR HU IS IT LV LI LT LU MT NL NO PL PT RO SK SI ES SE CH MC SM VA AD'.split()), {'GB', 'IE'}]

@@ -5379,9 +5379,9 @@
   },
   "serengeti": {
    "fix": {
-    "cutoff": "塞倫蓋蒂可以自駕，但路況差，多數人跟嚮導的四驅車；恩戈羅恩戈羅須由業者先辦許可。門票只收信用卡不收現金；疫苗與防瘧用藥先問醫師"
+    "cutoff": "塞倫蓋蒂可以自駕，但路況差，多數人跟嚮導的四驅車，門票只收信用卡。恩戈羅恩戈羅須由業者先辦許可，自駕下火山口還要請巡守員同車，US$40只收現金。疫苗與防瘧用藥先問醫師"
    },
-   "why": "cutoff: \"must go with a licensed guide\" -> self-drive is allowed in the Serengeti, Ngorongoro needs a permit arranged by an operator, gates take cards only",
+   "why": "cutoff: \"must go with a licensed guide\" -> self-drive is allowed in the Serengeti, Ngorongoro needs a permit arranged by an operator, gates take cards only cutoff (2026-12-28): the ranger fee is in cash, which our no-cash text hid.",
    "sources": [
     {
      "title": "Roadtrip Africa: self-driving the Serengeti",
@@ -5390,14 +5390,18 @@
     {
      "title": "Serengeti fees 2026",
      "url": "https://www.serengetiparktanzania.com/information/serengeti-national-park-fees-2023-2024/"
+    },
+    {
+     "title": "Roadtrip Africa：恩戈羅恩戈羅火山口",
+     "url": "https://www.roadtripafrica.com/tanzania/travel-guide/ngorongoro-crater"
     }
    ]
   },
   "capetown": {
    "fix": {
-    "hours": "桌山纜車夏季約 07:30–20:00、冬季 08:30–18:00（遇強風立即停運）；好望角 06:00–18:00（4–9 月 07:00–17:00）"
+    "hours": "桌山纜車夏季約 07:30–20:00、冬季 08:30–18:00（遇強風立即停運），2026/12/15 起票只在網路上賣，現場買不到；好望角 06:00–18:00（4–9 月 07:00–17:00）"
    },
-   "why": "hours: cableway hours are seasonal (07:30 first car on 2026-12-22; 08:30-18:00 in May 2026); Cape Point gate 07:00-17:00 April-September (operators). Fees agree with checked_fee.",
+   "why": "hours: cableway hours are seasonal (07:30 first car on 2026-12-22; 08:30-18:00 in May 2026); Cape Point gate 07:00-17:00 April-September (operators). Fees agree with checked_fee. hours (2026-12-28): cableway tickets are sold online only since December 15, 2026.",
    "sources": [
     {
      "title": "Table Mountain Aerial Cableway",
@@ -5410,6 +5414,10 @@
     {
      "title": "SANParks: Table Mountain fees",
      "url": "https://www.sanparks.org/parks/table-mountain/rates-entry-fees"
+    },
+    {
+     "title": "Time Out 開普敦：桌山纜車新購票規定",
+     "url": "https://www.timeout.com/cape-town/news/visiting-table-mountain-this-summer-new-ticket-rules-kick-in-this-december-112626"
     }
    ]
   },

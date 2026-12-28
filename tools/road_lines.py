@@ -54,8 +54,9 @@ AVOID_REGIONS = {
     'PS-WBK': 'the West Bank', 'PS-GZZ': 'Gaza',
 }
 # A line of the map that is no road: straight over the mountains from Torres del Paine to El Calafate. Overture Maps has none there,
-# and with it the drive was 81 miles instead of 166.
-NOT_THERE = shapely.Point(-72.459, -50.942).buffer(0.02)
+# and with it the drive was 81 miles instead of 166. And one that is shut: from the Serengeti over the Sand River into the Maasai Mara,
+# where visitors may not cross (see GONE in near_roads.py). It was 80 miles, the way round by Isebania is 271.
+NOT_THERE = shapely.union_all([shapely.Point(-72.459, -50.942).buffer(0.02), shapely.Point(35.15, -1.63).buffer(0.1)])
 EXCEPT = [(34.90, 31.80, 35.06, 31.88)]  # west, south, east, north
 UKRAINE_WEST = ('UA-46', 'UA-21', 'UA-26', 'UA-61', 'UA-77')  # Lviv, Zakarpattia, Ivano-Frankivsk, Ternopil, Chernivtsi
 AVOID_BORDERS = [('IND', 'PAK', 10), ('THA', 'KHM', 20)]  # km either side

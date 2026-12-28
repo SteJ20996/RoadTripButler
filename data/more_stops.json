@@ -3386,7 +3386,7 @@
    "lon": 35.52472,
    "summary": "以湖西岸的太巴列為據點環湖：迦百農、五餅二魚堂、亞伯山懸崖觀景，南端約旦河畔有受洗處。",
    "hours": "亞伯山國家公園夏季08-17時、冬季08-16時，週五提早1小時；懸崖步道閉園前3小時截止",
-   "cutoff": "勿北上越過91號公路（以北與戈蘭高地北部FCDO勸阻一切前往）；以色列租車不得開入約旦；週五下午起景點提早關",
+   "cutoff": "勿北上：英國勸阻前往89號公路（納哈里亞到Dalton）以北，再往東是91號公路以北，德國從85號公路起就強烈勸阻；以色列租車不得開入約旦；週五下午起景點提早關",
    "reserve": "亞伯山等國家公園建議線上預約時段",
    "resUrl": "https://en.parks.org.il/reserve-park/arbel-national-park-and-nature-reserve/",
    "truth": {
@@ -3425,6 +3425,10 @@
     {
      "title": "Tiberias (Q151920) - Wikidata",
      "url": "https://www.wikidata.org/wiki/Q151920"
+    },
+    {
+     "title": "德國外交部：以色列旅遊與安全資訊",
+     "url": "https://www.auswaertiges-amt.de/opendata/travelwarning/203814"
     }
    ]
   },
@@ -3437,7 +3441,7 @@
    "lon": 35.36151,
    "summary": "死海西岸：希律王山頂要塞馬薩達可搭纜車或走蛇徑上山，北有隱基底綠洲，南有公共海灘與所多瑪山。",
    "hours": "馬薩達夏季08:00-17:00、冬季08:00-16:00，週五提早1小時；閉園前1小時停止入場",
-   "cutoff": "從耶路撒冷走1號公路東段會穿越西岸，FCDO豁免清單未列此段，可改經阿拉德31號公路；冬春秋有山洪，勿入乾河谷",
+   "cutoff": "從耶路撒冷走1號公路接90號公路會穿越西岸：德國說以色列租車可走這兩條，英國的豁免範圍寫耶利哥及其以南，沒點名1號公路東段。可改走阿拉德的31號公路。冬春秋有山洪，勿入乾河谷",
    "reserve": "隱基底須預先登記；馬薩達建議預約時段",
    "resUrl": "https://en.parks.org.il/reserve-park/masada-national-park/",
    "truth": {
@@ -3484,6 +3488,10 @@
     {
      "title": "Israel travel advice: safety and security - GOV.UK",
      "url": "https://www.gov.uk/foreign-travel-advice/israel/safety-and-security"
+    },
+    {
+     "title": "德國外交部：以色列旅遊與安全資訊",
+     "url": "https://www.auswaertiges-amt.de/opendata/travelwarning/203814"
     }
    ]
   },
@@ -3844,7 +3852,7 @@
    "lon": 29.52058,
    "summary": "南非與賴索托之間的高山保護區：巨人城堡看桑人岩畫與鬍鷲，北段皇家納塔爾有圓形劇場斷崖步道。",
    "hours": "巨人城堡門10–3月05:00、4–9月06:00開，22:00關（2025/26）",
-   "cutoff": "薩尼山口兩國邊檢之間是陡峭碎石路，只准四輪驅動車，邊境時間說法不一（06–18或08–16）；鐵鍊梯步道午後常有雷雨。",
+   "cutoff": "薩尼山口兩國邊檢之間是陡峭碎石路，只准四輪驅動車，邊境平時06:00–18:00開，節日會延長；鐵鍊梯步道午後常有雷雨。",
    "reserve": "鬍鷲觀察屋與甘帕斯岩畫須事先向營地預約",
    "resUrl": "https://kznwildlife.com/ecotourism-home/item/giants-castle-resort.html",
    "truth": {
@@ -3881,6 +3889,10 @@
     {
      "title": "Wild Card cluster type and fees (CapeNature)",
      "url": "https://capenature.co.za/uploads/files/Wild-Card-cluster-type-and-fees-2024_2025.pdf"
+    },
+    {
+     "title": "IOL：邊境管理局復活節提醒",
+     "url": "https://iol.co.za/news/south-africa/2026-04-02-travelling-this-easter-heres-what-the-bma-wants-you-to-know/"
     }
    ]
   },
@@ -3892,7 +3904,7 @@
    "lat": -34.03556,
    "lon": 23.04889,
    "summary": "N2沿線的海岸與原生林：克尼斯納潟湖與海岬、普利登堡灣羅貝格半島的海豹群、齊齊卡馬風暴河口吊橋。",
-   "hours": "風暴河口入口9–4月07:00–18:00、5–8月08:00–17:00；羅貝格07:00–20:00",
+   "hours": "風暴河口入口9–4月07:00–18:00、5–8月08:00–17:00；羅貝格官網寫07:00–20:00又寫全年07:00–18:00，請18:00前離開",
    "cutoff": "N2齊齊卡馬收費站小客車R73（2026-03起）；風暴河口入口只收卡；2026年5月水災曾關閉多條步道，出發前查SANParks公告。",
    "reserve": "奧特步道須提前預訂（約可早一年）；一日遊無需預約",
    "resUrl": "https://www.sanparks.org/parks/garden-route/notifications",
@@ -4025,7 +4037,7 @@
    "lat": -26.49783,
    "lon": 31.18572,
    "summary": "姆利爾瓦尼保護區沒有大型掠食動物，可健行、騎單車或騎馬；谷地有曼滕加文化村與手工藝坊，東部赫拉內有獅與犀牛。",
-   "hours": "姆利爾瓦尼桑韋尼門24小時（夜間路線），門口接待06:00–17:00",
+   "hours": "姆利爾瓦尼和赫拉內的一日遊客06:00–18:00；姆利爾瓦尼桑韋尼門24小時是給已訂房的住客",
    "cutoff": "南非租車入境須帶租車公司授權信、車籍與保險文件，邊境收外國車道路費；赫拉內所在盧邦博區11–5月有瘧疾風險。",
    "reserve": "一日入園無需預約",
    "resUrl": "https://www.biggameparks.org/",
@@ -4059,6 +4071,10 @@
     {
      "title": "Mlilwane Wildlife Sanctuary – Wikipedia",
      "url": "https://en.wikipedia.org/wiki/Mlilwane_Wildlife_Sanctuary"
+    },
+    {
+     "title": "Big Game Parks：價格",
+     "url": "https://biggameparks.org/rates"
     }
    ]
   },
@@ -4111,7 +4127,7 @@
    "lon": 15.79849,
    "summary": "納米布沙漠中被高大沙丘圍繞的白色黏土盆地；旁邊死亡谷立著約900年前發芽的枯樹，沿途有45號等編號沙丘。",
    "hours": "Sesriem外門日出開、日落關；住園內者可走內門，日出前1小時至日落後1小時",
-   "cutoff": "最後5公里沙地只准四驅車，一般車停2x4停車場改搭接駁車（來回約N$250）；夏季10點後沙面極燙；指南建議在Solitaire先加滿油。",
+   "cutoff": "最後5公里沙地只准四驅車，一般車停2x4停車場改搭接駁車（公營NWR每人180納米比亞元，民營250）；夏季10點後沙面極燙；指南建議在Solitaire先加滿油。",
    "reserve": "園內營地與Sossus Dune Lodge經NWR預訂",
    "resUrl": "https://www.nwr.com.na/",
    "truth": {
@@ -4144,6 +4160,10 @@
     {
      "title": "Sesriem (OpenStreetMap)",
      "url": "https://www.openstreetmap.org/node/4289452797"
+    },
+    {
+     "title": "納米比亞野生動物度假村（NWR）：塞斯瑞姆營地",
+     "url": "https://www.nwr.com.na/resorts/sesriem-campsite/"
     }
    ]
   },
@@ -4454,7 +4474,7 @@
    "lon": 32.89973,
    "summary": "尼羅河第一瀑布旁的努比亞城市，可搭船上菲萊神殿、象島與植物園，參觀努比亞博物館與未完成方尖碑。",
    "hours": "菲萊神殿07:00開，15:00最後入場；努比亞博物館09:00開，16:00最後入場",
-   "cutoff": "往南約280公里的阿布辛貝，外國人自駕常被警方勸阻（說法不一），多搭清晨車隊或包車附司機；城外勿夜間開車",
+   "cutoff": "往南約280公里的阿布辛貝：旅人說公路只在5至17時開放，有3個檢查哨，2026年3月有人自己開租車來回，也有人被擋下，多數人包車附司機。城外勿夜間開車",
    "reserve": "無需預約，可在官方售票網站預先購票",
    "resUrl": "https://egymonuments.com/details/PhilaeTemple",
    "truth": {
@@ -4497,6 +4517,10 @@
     {
      "title": "How Many Days Should You Spend in Aswan? A Practical Guide",
      "url": "https://www.egypttoursplus.com/how-many-days-in-aswan/"
+    },
+    {
+     "title": "Traveltipzone：如何去阿布辛貝",
+     "url": "https://traveltipzone.com/how-to-get-to-abu-simbel/"
     }
    ]
   },
@@ -4509,7 +4533,7 @@
    "lon": -4.98402,
    "summary": "世界遺產費茲巴利舊城是汽車進不去的巷弄迷宮，有布伊納尼亞經學院、卡魯因清真寺與舒瓦拉皮革染坊。",
    "hours": "阿塔林經學院08:00–18:00；巴塔博物館09:00–17:00，週二休館（2026年9月）",
-   "cutoff": "舊城不能開車，只能在布日盧門、巴塔廣場等處下車並停城外停車場；須1968年版國際駕照，不收1949年版",
+   "cutoff": "舊城不能開車，只能在布日盧門、巴塔廣場等處下車並停城外停車場；英國說須1968年版國際駕照、不收1949年版，法國說外國駕照本身可用1年，先請租車公司書面確認",
    "reserve": "無需預約",
    "resUrl": "https://www.visitmorocco.com/en/travel/fez",
    "truth": {
@@ -4542,6 +4566,10 @@
     {
      "title": "Bab Boujloud - OpenStreetMap",
      "url": "https://www.openstreetmap.org/way/574667510"
+    },
+    {
+     "title": "法國外交部：摩洛哥旅遊建議，實用資訊",
+     "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/maroc/conseils-aux-voyageurs-informations-utiles"
     }
    ]
   },
@@ -4595,7 +4623,7 @@
    "lon": -9.7687,
    "summary": "大西洋岸的白牆藍窗舊城，城牆砲台面海，漁港可買海鮮請人代烤，長沙灘風大，適合風箏衝浪與風浪板。",
    "hours": "港口堡壘09:00–17:00，外國人門票60迪拉姆（2019年6月資料）",
-   "cutoff": "舊城禁行汽車，車停馬拉喀什門或斯巴門外有人看守的停車場，先付費；須1968年版國際駕照，不收1949年版",
+   "cutoff": "舊城禁行汽車，車停馬拉喀什門或斯巴門外有人看守的停車場，先付費；英國說須1968年版國際駕照、不收1949年版，法國說外國駕照本身可用1年，先請租車公司書面確認",
    "reserve": "格納瓦音樂節2027年6月24–26日舉行，期間住宿宜早訂",
    "resUrl": "https://www.visitmorocco.com/en/travel/essaouira",
    "truth": {
@@ -4628,6 +4656,10 @@
     {
      "title": "Festival Gnaoua et Musiques du Monde: communiqué de clôture 2026",
      "url": "https://www.festival-gnaoua.net/wp-content/uploads/2026/07/CP-CLOTURE-VUK.pdf"
+    },
+    {
+     "title": "法國外交部：摩洛哥旅遊建議，實用資訊",
+     "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/maroc/conseils-aux-voyageurs-informations-utiles"
     }
    ]
   },
@@ -4835,7 +4867,7 @@
    "lon": 35.33743,
    "summary": "肯亞西南部納羅克郡的國家保護區，馬拉河與支流塔勒克河、桑德河流經；牛羚大遷徙通常在7至10月抵達。",
    "hours": "門票只在06:00–18:00有效，不論幾點入園；住園外者須在18:00前出園",
-   "cutoff": "納羅克至塞克納尼門已鋪柏油；園內須四驅車，限速50公里且有測速照相；坦尚尼亞車牌車輛目前禁入；園內只有營地能加油",
+   "cutoff": "納羅克郡一側2024年6月起禁止私人車輛獵遊，須搭有嚮導的獵遊車；只有馬拉三角區可開自己的四驅車。限速50公里且有測速照相，坦尚尼亞車牌目前禁入，園內只有營地能加油；從塞倫蓋蒂不能直接過境，須繞Isebania口岸，約436公里",
    "reserve": "可先在KAPS線上刷卡買票；馬拉三角區不收現金",
    "resUrl": "https://www.maratriangle.org/conservation-fees-1",
    "truth": {
@@ -4872,6 +4904,14 @@
     {
      "title": "Sekenani Gate - OpenStreetMap",
      "url": "https://www.openstreetmap.org/way/329371476"
+    },
+    {
+     "title": "Mara Hilltop：自駕馬賽馬拉",
+     "url": "https://marahilltop.com/blog/self-drive-masai-mara/"
+    },
+    {
+     "title": "masaimara.co.ke：Sand River 大門與關閉的邊境",
+     "url": "https://masaimara.co.ke/gates/sand-river/"
     }
    ]
   },
@@ -4925,7 +4965,7 @@
    "lon": 55.44696,
    "summary": "法國海外省，島上有常噴發的富爾奈斯火山與錫拉奧等冰斗山谷，首府聖但尼在北岸；島雖小，山路開車時間常比預期長。",
    "hours": "火山區宜清晨到，近中午常起霧；從火山口圍區大門走到火山口約4小時",
-   "cutoff": "靠右行駛；往錫拉奧的RN5有420個彎與窄暗隧道，盲彎要按喇叭；暴雨時避開山路；火山噴發時禁止進入火山口圍區",
+   "cutoff": "靠右行駛；往錫拉奧的RN5有420個彎與窄暗隧道，盲彎要按喇叭；暴雨時避開山路；火山一進入警戒，火山口圍區就清場關閉，2026年10月26日重開後上半部只能走兩條標示步道",
    "reserve": "無需預約",
    "resUrl": "https://en.reunion.fr/",
    "truth": {
@@ -4966,6 +5006,10 @@
     {
      "title": "Saint-Denis - OpenStreetMap",
      "url": "https://www.openstreetmap.org/relation/192468"
+    },
+    {
+     "title": "Fournaise.info：火山最新消息",
+     "url": "https://fournaise.info/actus/"
     }
    ]
   },
