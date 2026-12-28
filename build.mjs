@@ -45,10 +45,13 @@ for (const [id, list] of Object.entries(foods.cities)) {
   micro.foods = [...(micro.foods || []), ...list.map(({ name, why, lat, lon, url, title }) => ({ name, why, lat, lon, url, title, checked: foods.checked }))];
 }
 
-// Two original texts name the project's internal code or a map standard; visitors get plain words.
+// Two original texts name the project's internal code or a map standard; visitors get plain words. And Sydney has one name in Traditional
+// Chinese, the one of the routes and of every later text; Simplified Chinese writes 悉尼, see data/cn_words.txt.
+const opera = data.CITY_MICRO.sydney.viral.find(x => x.name.includes('Sydney Opera House'));
 for (const [o, key, from, to] of [
   [data.CITY_MICRO.shanghai.zones[0], 'note', 'Google 路圖有 GCJ-02 偏移，SJRT01 已自動校正', 'Google 路圖在中國大陸會偏移，本站已自動校正'],
   [data.POIS.beijing, 'summary', 'Google 地圖中國大陸路網採用 GCJ-02 偏移且更新滯後', 'Google 地圖在中國大陸的道路位置會偏移，更新也較慢'],
+  ...[[data.POIS.sydney, 'name'], [data.POIS.sydney, 'summary'], [data.POIS.sydney, 'cutoff'], [opera, 'name']].map(at => [...at, '悉尼', '雪梨']),
 ]) {
   if (!o[key].includes(from)) throw new Error(`text to reword not found: ${from}`);
   o[key] = o[key].replace(from, to);

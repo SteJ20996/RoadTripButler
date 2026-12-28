@@ -201,6 +201,18 @@ test('browser', opts, async s => {
       await p.click('#placeList [data-open=florence]');
       const said = await p.locator('#app').innerText();
       assert.doesNotMatch(said, /佛罗伦斯|公尺|公车|义大利/);
+      // Sydney: 悉尼 in one Chinese, 雪梨 in the other, though the original card had the mainland's name
+      for (const [lang, name, other] of [['zh-CN', /悉尼与蓝山/, /雪梨/], ['zh-TW', /雪梨與藍山/, /悉尼/]]) {
+        await p.selectOption('#langSelect', lang);
+        await p.click('#tab-places');
+        for (const typed of ['悉尼', '雪梨']) {
+          await p.fill('#placeSearch', typed);
+          assert.match(await text(p, '#placeList'), name, `${lang}: ${typed}`);
+        }
+        await p.click('#placeList [data-open=sydney]');
+        assert.match(await p.locator('#card').innerText(), name);
+        assert.doesNotMatch((await p.locator('#card').innerText()).replace(/悉尼(蓝山实拍|与蓝山避雷攻略)/g, ''), other, lang); // the tags are for sites in Simplified Chinese
+      }
     }),
     s.test('zooming into a city shows zones and fades the route to 0.34', async t => {
       const p = await open(t);
