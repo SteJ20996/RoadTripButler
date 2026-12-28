@@ -191,6 +191,34 @@ test('browser', opts, async s => {
         assert.doesNotMatch(await p.locator('#app').innerText(), /[園區國門車點際應時間開館預約話實灣億導覽訊]/);
       }
     }),
+    s.test('Simplified Chinese lists Hong Kong, Macau and Taiwan under China; the other languages keep them apart', async t => {
+      const heads = p => p.$$eval('#originBody h3', l => l.map(h => h.textContent)), lands = p => p.$$eval('#tourLand option', l => l.map(o => o.value).sort());
+      const p = await open(t, { state: { lang: 'zh-CN' } }), east = async (open, back) => { await p.click(open); if (back) await p.click(back); await p.click('#originRegions [data-region=EA]'); };
+      const shut = () => p.click('#originDialog [data-close]');
+      await east('#originBtn');
+      assert.deepEqual(await heads(p), ['中国', '日本', '韩国']);
+      const tiles = await p.$$eval('#originBody .tiles', l => [...l[0].querySelectorAll('b')].map(b => b.textContent));
+      assert.deepEqual(tiles.slice(-6), ['香港, 澳门', '台湾北部', '台湾中部', '台湾南部', '台湾东部', '台湾离岛'], 'after the provinces, each with a name that says where it is');
+      await p.click('#originBody [data-area=EA-TW-N]');
+      assert.equal(await text(p, '#originTitle'), '台湾北部');
+      await p.fill('#originSearch', '中国');
+      for (const id of ['beijing', 'hongkong', 'macau', 'taipei']) assert.ok(await p.locator(`#originBody [data-origin=${id}]`).count(), id);
+      await shut();
+      // flights and ferries: the crossings between Fujian and the islands are no longer a pair of countries
+      await p.click('#tab-places');
+      for (const b of ['#airBtn', '#hopBtn', '#ferryBtn']) {
+        await east(b);
+        assert.deepEqual([await lands(p), (await heads(p)).filter(h => /台湾|香港|澳门/.test(h))], [['', 'CN', 'JP', 'KR'], []], b);
+        await shut();
+      }
+      await p.selectOption('#langSelect', 'zh-TW');
+      await east('#originBtn');
+      assert.deepEqual(await heads(p), ['中國', '日本', '南韓', '台灣']);
+      await shut();
+      await p.click('#tab-places');
+      await east('#ferryBtn');
+      assert.deepEqual(await lands(p), ['', 'CN', 'JP', 'KR', 'TW']);
+    }),
     s.test('Simplified Chinese names places as the mainland does, and finds them by either name', async t => {
       const p = await open(t, { state: { lang: 'zh-CN' } });
       await p.click('#tab-places');

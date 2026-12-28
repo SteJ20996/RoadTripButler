@@ -2345,6 +2345,22 @@ test('a high limit is not used up: no day goes over nine hours where the days al
   assert.ok(long.minDays <= 2 && long.route.includes(via) && long.days.every(d => d.driveHours > 9), via);
 });
 
+test('Simplified Chinese lists Hong Kong, Macau and Taiwan under China, and no other language does', () => {
+  for (const code of ['HK', 'MO', 'TW']) for (const { lang } of PAGES) assert.equal(core.listedUnder(code, lang), lang === 'zh-CN' ? 'CN' : code, `${code} ${lang}`);
+  for (const code of ['CN', 'JP', 'KR', 'US']) assert.equal(core.listedUnder(code, 'zh-CN'), code);
+  const under = (path, id) => { const html = read(`${path}.html`); return [...html.slice(0, html.indexOf(`/${path}/${id}"`)).matchAll(/<h4>([^<]+)<\/h4>/g)].pop()[1]; };
+  for (const id of ['ea-tw', 'tw-loop']) {
+    assert.deepEqual(['zh-hans', 'zh-hant', 'en'].map(path => under(path, id)), ['中国', '台灣', 'Taiwan'], id);
+    const page = path => read(`${path}/${id}.html`).match(/<nav class="crumbs">[\s\S]*?<\/nav>/)[0].split(' / ').pop();
+    assert.deepEqual(['zh-hans', 'zh-hant', 'en'].map(page), ['中国</nav>', '台灣</nav>', 'Taiwan</nav>'], id);
+    assert.ok(read(`zh-hans/${id}.html`).includes(`更多路线：中国</h2>\n<ul><li><a href="/zh-hans/${id === 'ea-tw' ? 'tw-loop' : 'ea-tw'}">`), 'the other route round the island first');
+  }
+  assert.ok(!/<h4>(台湾|香港|澳门)/.test(read('zh-hans.html')));
+  // only the lists: the rules of the road and the numbers to call stay those of each place
+  for (const code of ['HK', 'MO', 'TW']) assert.ok(DRIVING.countries[code] && JSON.parse(read('data/emergency.json')).countries[code], code);
+  assert.deepEqual(['taipei', 'hongkong', 'macau'].map(id => core.countryAt(D.POIS[id])), ['TW', 'HK', 'MO']);
+});
+
 test('each language has a page of its own for search engines, and they all point to one another', () => {
   const links = html => [...html.matchAll(/<link rel="alternate" hreflang="([^"]+)" href="([^"]+)">/g)].map(m => m.slice(1)), one = (html, re) => { const all = [...html.matchAll(re)]; assert.equal(all.length, 1, String(re)); return all[0][1]; };
   const app = read('index.html'), all = [...PAGES.map(p => [p.tag, `${SITE}/${p.path}`]), ['x-default', `${SITE}/`]], n = Object.keys(D.TOURS.trips).length, titles = new Set(), descs = new Set();
