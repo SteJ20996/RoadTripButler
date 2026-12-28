@@ -544,7 +544,7 @@ test('visitors never see the internal project code', () => {
   assert.match(page, /<title>RoadTrip Butler/);
 });
 
-test('practical tips cover Asia, Europe, Oceania, the Middle East and Africa, each with its source', () => {
+test('practical tips cover every region but North America, each with its source', () => {
   const { countries, licences, checked } = JSON.parse(read('data/drive_tips.json')), page = pageData(read('index.html')).DRIVING.countries, KINDS = read('src/app.js').match(/const TIP_KINDS = \[(.*?)\]/)[1].match(/\w+/g);
   assert.match(checked, /^\d{4}-\d\d-\d\d$/);
   for (const c of ['CN', 'JP', 'KR', 'TW', 'HK', 'MO']) {
@@ -558,9 +558,11 @@ test('practical tips cover Asia, Europe, Oceania, the Middle East and Africa, ea
   assert.deepEqual([...ocean].sort(), ['AU', 'CK', 'FJ', 'NC', 'NZ', 'PF', 'TO', 'VU', 'WS']);
   const africa = new Set(P.filter(p => p.state.startsWith('MEA-') && !['campus', 'port', 'cruise'].includes(p.type)).map(p => core.countryAt(p)));
   assert.deepEqual([...africa].sort(), ['AE', 'BW', 'EG', 'IL', 'JO', 'KE', 'MA', 'MU', 'NA', 'RE', 'SZ', 'TR', 'TZ', 'ZA', 'ZM']);
-  for (const c of new Set([...europe, ...ocean, ...africa, ...P.filter(p => p.state.startsWith('SEA-') && !['campus', 'port'].includes(p.type)).map(p => core.countryAt(p))])) {
+  const south = new Set(P.filter(p => p.state.startsWith('SA-') && !['campus', 'port', 'cruise'].includes(p.type)).map(p => core.countryAt(p)));
+  assert.deepEqual([...south].sort(), ['AR', 'BO', 'BR', 'CL', 'CO', 'EC', 'PE', 'UY']);
+  for (const c of new Set([...europe, ...ocean, ...africa, ...south, ...P.filter(p => p.state.startsWith('SEA-') && !['campus', 'port'].includes(p.type)).map(p => core.countryAt(p))])) {
     if (c === 'KZ') continue; // a single university
-    assert.ok(licences[c] && countries[c] && (europe.has(c) || ocean.has(c) || africa.has(c) || countries[c].rent?.length), c);
+    assert.ok(licences[c] && countries[c] && (europe.has(c) || ocean.has(c) || africa.has(c) || south.has(c) || countries[c].rent?.length), c);
     assert.ok(Object.values(countries[c]).flat().length >= (ocean.has(c) && !['AU', 'NZ'].includes(c) ? 3 : 6), c); // little is written about driving on the smallest islands
     const x = licences[c];
     assert.ok(x.title && x.text.endsWith('。') && x.text.length <= 160, `${c}: ${x.text}`);
@@ -2464,12 +2466,12 @@ test('a report from a card is kept, and what is not one is turned away', async (
   assert.ok(ABOUT.every(k => text.STRINGS[`report_${k}`]));
 });
 
-test('Europe, Oceania, the Middle East and Africa: every stop names a campsite, and the few without one are known', () => {
-  const { cities } = JSON.parse(read('data/rv_cities.json')), stops = P.filter(p => /^(EU|OC|MEA)-/.test(p.state) && !['campus', 'port', 'cruise'].includes(p.type)).map(p => p.id);
+test('outside Asia and North America every stop names a campsite, and the few without one are known', () => {
+  const { cities } = JSON.parse(read('data/rv_cities.json')), stops = P.filter(p => /^(EU|OC|MEA|SA)-/.test(p.state) && !['campus', 'port', 'cruise'].includes(p.type)).map(p => p.id);
   const camps = id => cities[id]?.camps || [], rad = d => d * Math.PI / 180;
   const km = (a, b) => 12742 * Math.asin(Math.sqrt(Math.sin(rad(b.lat - a.lat) / 2) ** 2 + Math.cos(rad(a.lat)) * Math.cos(rad(b.lat)) * Math.sin(rad(b.lon - a.lon) / 2) ** 2));
-  assert.deepEqual(stops.filter(id => !camps(id).length).sort(), ['amman', 'apia', 'aswan', 'borabora', 'cairo', 'chernivtsi', 'deadsea_jo', 'dubai', 'luxor', 'lviv', 'mauritius', 'nadi', 'nukualofa', 'petra', 'portvila', 'rarotonga', 'rhodes', 'suva', 'tanna', 'ternopil', 'uzhhorod', 'yaremche', 'zanzibar']);
-  assert.deepEqual(stops.filter(id => camps(id).length && !camps(id).some(c => c.rv)).sort(), ['arusha', 'eswatini', 'etosha', 'jerusalem', 'livingstone', 'maasaimara', 'madeira', 'mitzperamon', 'moorea', 'noumea', 'okavango', 'reunion', 'santorini', 'serengeti', 'sossusvlei', 'tarangire', 'valletta']); // tents only, or the campsite does not say
+  assert.deepEqual(stops.filter(id => !camps(id).length).sort(), ['amman', 'apia', 'aswan', 'atacama', 'borabora', 'buenosaires', 'cairo', 'cartagena', 'chernivtsi', 'coyhaique', 'deadsea_jo', 'dubai', 'elqui', 'galapagos', 'huaraz', 'humahuaca', 'iguazu', 'luxor', 'lviv', 'mauritius', 'mendoza', 'nadi', 'nukualofa', 'petra', 'portvila', 'rarotonga', 'rhodes', 'suva', 'tanna', 'ternopil', 'uzhhorod', 'yaremche', 'zanzibar']);
+  assert.deepEqual(stops.filter(id => camps(id).length && !camps(id).some(c => c.rv)).sort(), ['arusha', 'eswatini', 'etosha', 'jerusalem', 'livingstone', 'maasaimara', 'madeira', 'mitzperamon', 'moorea', 'noumea', 'okavango', 'rapanui', 'reunion', 'santiago', 'santorini', 'serengeti', 'sossusvlei', 'tarangire', 'valletta', 'valparaiso']); // tents only, or the campsite does not say
   for (const id of stops) for (const c of camps(id)) {
     assert.ok(c.lat ? km(c, D.POIS[id]) < 65 : c.find || c.url, `${id}: ${c.name}`);
     assert.ok(!/[\u3400-\u9fff]/.test(c.name) || !c.find, `${id}: ${c.name}`);
@@ -2482,6 +2484,13 @@ test('Europe, Oceania, the Middle East and Africa: every stop names a campsite, 
     assert.ok(core.legInfo(id, 'maasaimara').miles > least, id);
     assert.ok(core.roadPath(id, 'maasaimara').every(([lat, lon]) => Math.hypot(lat + 1.63, lon - 35.15) > 0.15), id);
   }
+  // Agua Negra, the pass from Elqui to San Juan, is under snow: the way to Mendoza goes by Los Libertadores.
+  assert.ok(core.roadPath('elqui', 'mendoza').every(([lat, lon]) => Math.hypot(lat + 30.19, lon + 69.82) > 0.3));
+  // Buenos Aires has let cars into its center around the clock since 2020. Old articles still tell of the limit, so it must not come back as a rule with hours.
+  const limits = JSON.parse(read('data/city_limits.json')).stops;
+  assert.ok(limits.buenosaires.quiet && !limits.buenosaires.hours && /暫停/.test(limits.buenosaires.text));
+  // News of a closed road goes out of date: it has to end by itself.
+  for (const id of ['nazca', 'banos', 'colonia']) assert.match(limits[id].ends, /^2027-03-/, id);
   // Two old addresses of campsites now belong to a casino and to an advertiser.
   for (const f of ['rv_cities', 'parking', 'city_limits', 'drive_tips']) assert.ok(!/camping-absalon\.dk|portonbiondirovinj\.com/.test(read(`data/${f}.json`)), f);
 });
