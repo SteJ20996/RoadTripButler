@@ -700,7 +700,7 @@
     "note": "訂位"
    },
    "licence": {
-    "what": "國家公園處列為可在德納利冰河降落的特許業者",
+    "what": "國家公園處列為可在丹奈利冰河降落的特許業者",
     "url": "https://www.nps.gov/dena/planyourvisit/flightseeing.htm"
    },
    "accidents": [
@@ -708,7 +708,7 @@
      "date": "2018-08-04",
      "deaths": 5,
      "injured": 0,
-     "what": "DHC-2 觀光機在德納利國家公園撞山，機上 5 人罹難；殘骸沒有取回，NTSB 無法確定全部原因",
+     "what": "DHC-2 觀光機在丹奈利國家公園撞山，機上 5 人罹難；殘骸沒有取回，NTSB 無法確定全部原因",
      "url": "https://data.ntsb.gov/avdata",
      "title": "NTSB 航空事故資料庫下載頁，案號 ANC18FA063"
     }
@@ -726,7 +726,7 @@
     "note": "訂位"
    },
    "licence": {
-    "what": "國家公園處列為可在德納利冰河降落的特許業者",
+    "what": "國家公園處列為可在丹奈利冰河降落的特許業者",
     "url": "https://www.nps.gov/dena/planyourvisit/flightseeing.htm"
    },
    "accidents": [
@@ -752,7 +752,7 @@
     "note": "訂位"
    },
    "licence": {
-    "what": "國家公園處列為可在德納利冰河降落的特許業者",
+    "what": "國家公園處列為可在丹奈利冰河降落的特許業者",
     "url": "https://www.nps.gov/dena/planyourvisit/flightseeing.htm"
    },
    "accidents": [],
@@ -3878,7 +3878,7 @@
      "date": "2020-01-29",
      "deaths": 0,
      "injured": 0,
-     "what": "訓練飛行的塞斯納 206 在 K'gari 東岸外海迫降，機上兩名飛行員游泳上岸；當月另一架 GA8 載七名遊客降落沙灘時衝出跑道、鼻輪折斷",
+     "what": "訓練飛行的賽斯納 206 在 K'gari 東岸外海迫降，機上兩名飛行員游泳上岸；當月另一架 GA8 載七名遊客降落沙灘時衝出跑道、鼻輪折斷",
      "url": "https://www.inkl.com/news/pilot-who-had-lucky-escape-after-ditching-plane-in-ocean-defends-company-s-safety-record",
      "title": "Pilot who had lucky escape after ditching plane in ocean defends company's safety record (ABC/inkl)",
      "news": true
@@ -3939,7 +3939,7 @@
      "news": true
     }
    ],
-   "safety_note": "沒有找到水上飛機載客死亡的紀錄。ATSB 另有一筆 2024 年 5 月 7 日 塞斯納 208 在塔爾伯特灣碰到船屋的紀錄（未調查，只看到摘要）；更早有一架向它出租的水上飛機在訓練時沉沒。2020 年 7 月 4 日 前老闆 Troy Thomas 私人駕駛的直升機在布魯姆墜毀，兩人死亡，不是這家的遊客飛行。澳洲民航局（CASA）的業者名冊與運輸安全局（ATSB）的網站沒能讀到，所以執照與事故紀錄沒有逐筆核對。"
+   "safety_note": "沒有找到水上飛機載客死亡的紀錄。ATSB 另有一筆 2024 年 5 月 7 日 賽斯納 208 在塔爾伯特灣碰到船屋的紀錄（未調查，只看到摘要）；更早有一架向它出租的水上飛機在訓練時沉沒。2020 年 7 月 4 日 前老闆 Troy Thomas 私人駕駛的直升機在布魯姆墜毀，兩人死亡，不是這家的遊客飛行。澳洲民航局（CASA）的業者名冊與運輸安全局（ATSB）的網站沒能讀到，所以執照與事故紀錄沒有逐筆核對。"
   },
   "frontier": {
    "name": "Frontier 直升機（原 KAS Helicopters）",
@@ -6509,14 +6509,14 @@
    {
     "op": "k2",
     "kind": "plane",
-    "name": "德納利小飛機，降落冰河",
+    "name": "丹奈利小飛機，降落冰河",
     "latin": "Denali Flyer with Glacier Landing",
     "from": {
      "name": "Talkeetna 機場",
      "lat": 62.320499,
      "lon": -150.09399
     },
-    "sees": "德納利峰、Ruth 冰河、Great Gorge 冰峽",
+    "sees": "丹奈利峰、Ruth 冰河、Great Gorge 冰峽",
     "air_min": null,
     "total_h": 1.75,
     "price": {
@@ -6551,14 +6551,14 @@
    {
     "op": "tat",
     "kind": "plane",
-    "name": "德納利南面小飛機",
+    "name": "丹奈利南面小飛機",
     "latin": "Southside Explorer",
     "from": {
      "name": "Talkeetna 機場",
      "lat": 62.320499,
      "lon": -150.09399
     },
-    "sees": "德納利南面、Great Gorge 冰峽",
+    "sees": "丹奈利南面、Great Gorge 冰峽",
     "air_min": 60,
     "total_h": null,
     "price": {
@@ -6586,14 +6586,14 @@
    {
     "op": "flydenali",
     "kind": "plane",
-    "name": "Healy 出發德納利小飛機，降落 Ruth 冰河",
+    "name": "Healy 出發丹奈利小飛機，降落 Ruth 冰河",
     "latin": "Denali Glacier Landing",
     "from": {
      "name": "Healy River 機場（公園入口北邊）",
      "lat": 63.86722,
      "lon": -148.96937
     },
-    "sees": "德納利峰、阿拉斯加山脈、Ruth 冰河",
+    "sees": "丹奈利峰、阿拉斯加山脈、Ruth 冰河",
     "air_min": 100,
     "total_h": null,
     "price": {
@@ -6645,7 +6645,7 @@
     "limits": "",
     "weather": "",
     "book": "要先訂",
-    "note": "價格取自阿拉斯加旅遊網站 alaska.org，訂前請看業者官網。另有 3 小時德納利航程 625 美元、1.5 小時冰河與野生動物航程 415 美元。",
+    "note": "價格取自阿拉斯加旅遊網站 alaska.org，訂前請看業者官網。另有 3 小時丹奈利航程 625 美元、1.5 小時冰河與野生動物航程 415 美元。",
     "url": "https://www.alaska.org/detail/rusts-flightseeing",
     "checked": "2026-12-25"
    },
@@ -15711,14 +15711,14 @@
    {
     "op": "islandhoppers",
     "kind": "helicopter",
-    "name": "瑪瑪努卡群島與高地直升機 30 分鐘",
+    "name": "馬馬努卡群島與高地直升機 30 分鐘",
     "latin": "30-Minute Scenic Tour (Islands and Highlands)",
     "from": {
      "name": "納迪機場旁 Island Hoppers 候機室，Bradfield Drive",
      "lat": -17.7618,
      "lon": 177.4378
     },
-    "sees": "瑪瑪努卡群島、珊瑚礁、埃文斯山脈",
+    "sees": "馬馬努卡群島、珊瑚礁、埃文斯山脈",
     "air_min": 30,
     "total_h": null,
     "price": {
@@ -15740,14 +15740,14 @@
    {
     "op": "helitoursfiji",
     "kind": "helicopter",
-    "name": "瑪瑪努卡群島直升機 25 分鐘",
+    "name": "馬馬努卡群島直升機 25 分鐘",
     "latin": "Mamanuca Island Teaser",
     "from": {
      "name": "納迪或德納勞（訂位時確認）",
      "lat": -17.7618,
      "lon": 177.4378
     },
-    "sees": "瑪瑪努卡群島、珊瑚礁",
+    "sees": "馬馬努卡群島、珊瑚礁",
     "air_min": 25,
     "total_h": null,
     "price": {
@@ -17127,7 +17127,7 @@
    "note": "只有國家公園處的特許業者能載客降落公園冰河：Fly Denali、Sheldon Air Service、K2 Aviation、Talkeetna Air Taxi。Denali Air 可以飛，但不能降落冰河。",
    "rules": [
     {
-     "what": "德納利空中觀光特許業者名單（2025 年 2 月更新）",
+     "what": "丹奈利空中觀光特許業者名單（2025 年 2 月更新）",
      "url": "https://www.nps.gov/dena/planyourvisit/flightseeing.htm"
     }
    ]
@@ -18012,7 +18012,7 @@
    ]
   },
   "agnes": {
-   "note": "以前從這裡飛到中島（Middle Island）沙灘的行程已經沒有了：2017 年 1 月 10 日 Wyndham Aviation 的塞斯納 172 在檢查沙灘跑道時熄火墜落，一名乘客死亡、三人重傷，CASA 停止了它的許可，公司後來自己申請註銷。",
+   "note": "以前從這裡飛到中島（Middle Island）沙灘的行程已經沒有了：2017 年 1 月 10 日 Wyndham Aviation 的賽斯納 172 在檢查沙灘跑道時熄火墜落，一名乘客死亡、三人重傷，CASA 停止了它的許可，公司後來自己申請註銷。",
    "rules": [
     {
      "what": "2017 年中島事故與許可被停（Australian Aviation）",
@@ -18034,7 +18034,7 @@
    ]
   },
   "perth": {
-   "note": "2025 年 1 月 7 日 Swan River Seaplanes 的塞斯納 208 水上飛機在羅特尼斯島湯姆森灣起飛時墜海，三人死亡。ATSB 仍在調查；這家的網站在 2026 年 12 月打不開，沒有查到恢復飛行的消息，所以這裡不列水上飛機。",
+   "note": "2025 年 1 月 7 日 Swan River Seaplanes 的賽斯納 208 水上飛機在羅特尼斯島湯姆森灣起飛時墜海，三人死亡。ATSB 仍在調查；這家的網站在 2026 年 12 月打不開，沒有查到恢復飛行的消息，所以這裡不列水上飛機。",
    "rules": [
     {
      "what": "羅特尼斯島水上飛機事故一週年（西澳警方）",

@@ -209,7 +209,7 @@ test('browser', opts, async s => {
           await p.fill('#placeSearch', typed);
           assert.match(await text(p, '#placeList'), name, `${lang}: ${typed}`);
         }
-        for (const [typed, id] of [['阿德萊德', 'adelaide'], ['阿得雷德', 'adelaide'], ['弗雷澤島', 'kgari'], ['東加里羅', 'tongariro'], ['湯加里羅', 'tongariro'], ['吉羅卡斯特', 'gjirokaster'], ['托斯卡納', 'florence'], ['泰姬陵', 'agra'], ['蒂卡波', 'tekapo'], ['特卡波', 'tekapo']]) {
+        for (const [typed, id] of [['阿德萊德', 'adelaide'], ['阿得雷德', 'adelaide'], ['弗雷澤島', 'kgari'], ['東加里羅', 'tongariro'], ['湯加里羅', 'tongariro'], ['吉羅卡斯特', 'gjirokaster'], ['托斯卡納', 'florence'], ['博卡拉', 'pokhara'], ['波卡拉', 'pokhara'], ['雷克雅未克', 'reykjavik'], ['泰姬陵', 'agra'], ['蒂卡波', 'tekapo'], ['特卡波', 'tekapo']]) {
           await p.fill('#placeSearch', typed);
           assert.ok(await p.locator(`#placeList [data-open=${id}]`).count(), `${lang}: ${typed}`);
         }

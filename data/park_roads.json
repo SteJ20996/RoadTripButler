@@ -2649,7 +2649,7 @@
   "denali": {
    "roads": [
     {
-     "name": "迪納利公園道路前段 Denali Park Road, Mile 3–13",
+     "name": "丹奈利公園道路前段 Denali Park Road, Mile 3–13",
      "stretch": "從3英里處公園總部到13英里處山景休息區",
      "from": "09-30",
      "to": "02-15",
@@ -2666,7 +2666,7 @@
      ]
     },
     {
-     "name": "迪納利公園道路野人河段 Denali Park Road, Mile 13–15",
+     "name": "丹奈利公園道路野人河段 Denali Park Road, Mile 13–15",
      "stretch": "從13英里處山景休息區到15英里處野人河",
      "from": "09-30",
      "to": "04-30",
@@ -2683,7 +2683,7 @@
      ]
     },
     {
-     "name": "迪納利公園道路後段 Denali Park Road beyond Mile 15",
+     "name": "丹奈利公園道路後段 Denali Park Road beyond Mile 15",
      "stretch": "從15英里處野人河檢查站到坎蒂什納（Kantishna）",
      "from": "01-01",
      "to": "12-31",
@@ -2706,7 +2706,7 @@
     "title": "Bus Trips: How to Explore Denali - Denali National Park & Preserve"
    },
    "drive": {
-    "name": "迪納利公園道路 Denali Park Road",
+    "name": "丹奈利公園道路 Denali Park Road",
     "stops": [
      "11 英里停車彎 Mile 11 Pullout",
      "山景休息區 Mountain Vista",
@@ -3036,7 +3036,7 @@
     },
     {
      "name": "冰原大道雪胎規定 Icefields Parkway (93N) winter tyres",
-     "stretch": "從露易絲湖往北到賈斯珀全線",
+     "stretch": "從露易絲湖往北到傑士伯全線",
      "from": "11-01",
      "to": "03-31",
      "fixed": true,
@@ -3238,7 +3238,7 @@
     },
     {
      "name": "冰原大道雪胎規定 Icefields Parkway (93N) winter tyres",
-     "stretch": "從賈斯珀往南到露易絲湖全線",
+     "stretch": "從傑士伯往南到露易絲湖全線",
      "from": "11-01",
      "to": "03-31",
      "fixed": true,
@@ -3261,12 +3261,12 @@
    ],
    "gate": {
     "name": "冰原大道北口 Icefields Parkway Gate",
-    "why": "依官方資料判斷：在賈斯珀鎮南約6公里，往南就是大道上各景點",
+    "why": "依官方資料判斷：在傑士伯鎮南約6公里，往南就是大道上各景點",
     "url": "https://parks.canada.ca/pn-np/ab/jasper/visit/tarifs-fees/portes-gates",
     "title": "Park passes - Jasper National Park"
    },
    "drive": {
-    "name": "冰原大道賈斯珀段 Icefields Parkway",
+    "name": "冰原大道傑士伯段 Icefields Parkway",
     "stops": [
      "阿薩巴斯卡瀑布 Athabasca Falls",
      "山羊與冰川觀景台 Goats and Glaciers",
