@@ -2458,3 +2458,17 @@ test('a report from a card is kept, and what is not one is turned away', async (
   assert.deepEqual(offered, ABOUT);
   assert.ok(ABOUT.every(k => text.STRINGS[`report_${k}`]));
 });
+
+test('Europe: every stop names a campsite, and the few without one are known', () => {
+  const { cities } = JSON.parse(read('data/rv_cities.json')), stops = P.filter(p => p.state.startsWith('EU-') && !['campus', 'port', 'cruise'].includes(p.type)).map(p => p.id);
+  const camps = id => cities[id]?.camps || [], rad = d => d * Math.PI / 180;
+  const km = (a, b) => 12742 * Math.asin(Math.sqrt(Math.sin(rad(b.lat - a.lat) / 2) ** 2 + Math.cos(rad(a.lat)) * Math.cos(rad(b.lat)) * Math.sin(rad(b.lon - a.lon) / 2) ** 2));
+  assert.deepEqual(stops.filter(id => !camps(id).length).sort(), ['chernivtsi', 'lviv', 'rhodes', 'ternopil', 'uzhhorod', 'yaremche']);
+  assert.deepEqual(stops.filter(id => camps(id).length && !camps(id).some(c => c.rv)).sort(), ['madeira', 'santorini', 'valletta']); // tents only, or the campsite does not say
+  for (const id of stops) for (const c of camps(id)) {
+    assert.ok(c.lat ? km(c, D.POIS[id]) < 60 : c.find || c.url, `${id}: ${c.name}`);
+    assert.ok(!/[\u3400-\u9fff]/.test(c.name) || !c.find, `${id}: ${c.name}`);
+  }
+  // Two old addresses of campsites now belong to a casino and to an advertiser.
+  for (const f of ['rv_cities', 'parking', 'city_limits', 'drive_tips']) assert.ok(!/camping-absalon\.dk|portonbiondirovinj\.com/.test(read(`data/${f}.json`)), f);
+});
