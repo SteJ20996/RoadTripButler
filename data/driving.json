@@ -2174,7 +2174,7 @@
    },
    "rules": [
     {
-     "text": "要帶國際駕照和本國駕照，用外國駕照可以開多久各邦不同。",
+     "text": "要帶 1949 年版國際駕照和本國駕照，只帶外國駕照無效，可以開多久各邦不同。",
      "url": "https://www.gov.uk/foreign-travel-advice/india/safety-and-security"
     },
     {
@@ -2755,7 +2755,7 @@
      "booths",
      "some"
     ],
-    "text": "永珍到萬榮的高速公路要收費，2026 年起小客車每公里約 1,500 基普，全程 109 公里約 163,500 基普。沒有查到可靠的付款方式說明，請先備好現金。",
+    "text": "永珍到萬榮的高速公路要收費，2026 年起小客車每公里約 1,500 基普，全程 109 公里約 163,500 基普。收費站可付現金，也可以先辦 ETC 儲值（非官方資料）。",
     "url": "https://laotiantimes.com/2026/01/02/updated-toll-charges-begin-on-vientiane-vang-vieng-expressway/",
     "site": "The Laotian Times"
    },
@@ -2793,6 +2793,10 @@
     {
      "title": "英國外交部旅遊建議：寮國",
      "url": "https://www.gov.uk/foreign-travel-advice/laos/safety-and-security"
+    },
+    {
+     "title": "Hobo Maps：中寮高速公路資訊（非官方）",
+     "url": "https://hobomaps.com/Lao-ChinaExpresswayInfo.html"
     }
    ],
    "why": "Alcohol: Land Traffic Law of 2012, art. 20, 50 mg/100 ml blood or 0.24 mg/L breath for private cars, zero for paid drivers. A draft alcohol law of Oct 2026 would set zero for all; no report of its adoption. Speed: art. 19, passenger cars 40 in town and 90 outside; the state news agency (2026) gives 80-120 on expressways and 30-40 in urban areas. Toll: Laotian Times, rates from 1 Jan 2026. Emergency: gov.json.",
@@ -3467,7 +3471,7 @@
    },
    "rules": [
     {
-     "text": "2027 年 1 月 4 日起，外國車有未繳的罰單就不能出境。",
+     "text": "2027 年 1 月 4 日起，外國車有未繳的罰單就不能出境，第一階段只在柔佛的兩個關口實施。",
      "url": "https://mothership.sg/2026/12/malaysia-deny-exit/"
     },
     {
@@ -4939,7 +4943,7 @@
    "alcohol": {
     "limit": 0,
     "novice": null,
-    "note": "完全不能喝酒，喝一點也會受罰。"
+    "note": "喝一點也會受罰。"
    },
    "speed": {
     "unit": "km/h",
@@ -4966,7 +4970,7 @@
      "url": "https://vov.vn/o-to-xe-may/tu-van/vuot-den-do-co-the-bi-xu-phat-tu-18-20-trieu-dong-post1160084.vov"
     },
     {
-     "text": "要帶 1968 年版國際駕照和本國駕照，車子要有第三責任險。",
+     "text": "只認 1968 年公約締約國核發的國際駕照，要同時帶本國駕照，車子要有第三責任險。",
      "url": "https://www.gov.uk/foreign-travel-advice/vietnam/safety-and-security"
     }
    ],
@@ -5164,9 +5168,9 @@
     "kinds": [
      "none"
     ],
-    "text": "汶萊道路與淡布隆大橋都不收費。從馬來西亞走陸路進出，小客車每趟單程付3汶萊元口岸服務費（2022年公告），機車免付。",
-    "url": "https://www.thevibes.com/articles/business/79439/brunei-to-scrap-ees-charge-for-individuals-starting-monday",
-    "site": "The Vibes"
+    "text": "汶萊道路與淡布隆大橋都不收費。從馬來西亞走陸路進出，小客車每趟單程付3汶萊元口岸服務費（2026年12月），要先在EES網站登記和付款，機車免付。",
+    "url": "https://policystreet.com.my/en/blog/malaysia-drive-brunei-checklist-guide",
+    "site": "PolicyStreet"
    },
    "rules": [
     {

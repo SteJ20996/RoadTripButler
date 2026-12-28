@@ -498,6 +498,27 @@ test('browser', opts, async s => {
       const file = await p.inputValue('#exportText');
       for (const x of all) assert.ok(file.includes(x.text.slice(0, 12)), x.text);
     }),
+    s.test('South and Southeast Asia: whose licence is good, the tips of the region, and the rules of each stop, in Chinese and English', async t => {
+      const { countries, licences } = JSON.parse(readFileSync(new URL('../data/drive_tips.json', import.meta.url), 'utf8')), { stops: lots } = JSON.parse(readFileSync(new URL('../data/parking.json', import.meta.url), 'utf8'));
+      const trip = { origin: 'hanoi', selected: ['hanoi', 'hoian'], states: [], group: 'SEA', startDate: '2027-02-02' };
+      const p = await open(t, { state: trip });
+      await p.evaluate(() => { document.querySelector('#lands').open = true; for (const d of document.querySelectorAll('#lands [data-land=VN], #lands [data-land=VN] details')) d.open = true; });
+      const land = await text(p, '#lands [data-land=VN]');
+      for (const x of [licences.VN.text, countries.VN.scooter[0].text, '租機車', '晚上開車', '雨季、淹水和霾害']) assert.ok(land.includes(x), x);
+      await p.locator('#dayList [data-open=hoian]').first().click();
+      const card = await text(p, '#card .body');
+      for (const x of ['車輛限制', '車停哪裡', lots.hoian.text, licences.VN.text]) assert.ok(card.includes(x), x);
+      await p.click('[data-card=close]');
+      await p.click('#tripTools [data-tool=export]');
+      const file = await p.inputValue('#exportText');
+      assert.ok(file.includes(licences.VN.text) && file.includes(countries.VN.rain[0].text.slice(0, 12)));
+      const q = await open(t, { state: { ...trip, lang: 'en' } });
+      await q.locator('#dayList [data-open=hoian]').first().click();
+      const en = await text(q, '#card .body');
+      assert.match(en, /Foreign licenses/);
+      assert.match(en, /issued by.*1968/);
+      assert.match(en, /Limits for cars/);
+    }),
     s.test('campsites nobody gives a position for: told by name, looked up on the map used there, never pinned', async t => {
       const { cities } = JSON.parse(readFileSync(new URL('../data/rv_cities.json', import.meta.url), 'utf8')), camp = cities.dali.camps.find(c => c.find);
       const p = await open(t, { state: { origin: 'yunnan', selected: ['yunnan', 'dali', 'xichang'], states: [], group: 'EA', travel: 'rv', camps: true } });

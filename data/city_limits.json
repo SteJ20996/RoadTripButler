@@ -777,6 +777,389 @@
    "until": "全年",
    "quote": "富山側から入られる場合は、立山駅で駐車し、立山ケーブルカーにお乗りください。",
    "note": "2026 年營業到 11 月 30 日，2027 年日期沒有查。代駕送車一般車約 24,000 日圓（搜尋摘要）。"
+  },
+  "chiangmai": {
+   "text": "週日步行街：古城裡從塔佩門往西的 Ratchadamnoen 路每週日 16:00 到約 22:30 封街，汽車不能進。住在這條路上的人要在 16:00 前把車停好。",
+   "days": [
+    0
+   ],
+   "hours": [
+    [
+     "16:00",
+     "22:30"
+    ]
+   ],
+   "url": "https://www.eastinhotelsresidences.com/eastintanchiangmai/attractions/sunday-walking-street-chiang-mai",
+   "title": "Eastin Tan 清邁飯店：週日步行街",
+   "quote": "takes place every Sunday from 16:00 until around midnight. The road is closed to traffic during this time",
+   "note": "The hotel says until around midnight, other sources and our own card about 22:30.",
+   "checked": "2026-12-28"
+  },
+  "phuket": {
+   "text": "普吉老城的塔朗路（Thalang Road）每週日傍晚約 16:00 到 22:00 辦步行街，整條封街，車子要停遠一點走進去。",
+   "days": [
+    0
+   ],
+   "hours": [
+    [
+     "16:00",
+     "22:00"
+    ]
+   ],
+   "url": "https://asterofasia.com/blog/phuket-old-town-half-day-sunday-market",
+   "title": "Aster of Asia：普吉老城半日與週日市集",
+   "note": "Hours from a search result of The Phuket Express (2023), whose page refused.",
+   "checked": "2026-12-28"
+  },
+  "khaoyai": {
+   "text": "六輪以上的車、雙層巴士、高度超過 3.5 公尺的車和拖掛式露營車不能進園。大門 06:00 到 18:00 開放，天黑後不能開車在園內找動物。",
+   "url": "https://www.khaoyainationalpark.com/en/plan-your-visit/getting-here/park-entry-fees",
+   "title": "考艾國家公園：門票與車輛費",
+   "note": "The ban on driving after dark is from visitthailandtoday.com.",
+   "checked": "2026-12-28"
+  },
+  "luangprabang": {
+   "text": "2026 年 3 月 7 日起，廂型車、小客車、嘟嘟車沒有許可不能進 Sisavangvong 路中段。送布施的車要在 07:00 前離開，河邊停車位只給居民。違者罰款，累犯可扣車。",
+   "url": "https://sea-daily.com/luang-prabang-tightens-traffic-control-in-unesco-heritage-zone/",
+   "title": "SEA Daily：龍坡邦世界遺產區加強交通管制",
+   "page_date": "2026-03-08",
+   "quote": "Additional restrictions prohibit vans, passenger cars and tuk-tuks from entering the central stretch of Sisavangvong Road without a permit.",
+   "note": "Applies all day, no fixed hours given. Vans may stop 5 minutes on the Mekong and Nam Khan roads. Fines rise to LAK 1,000,000 for the third offence. First step of 2 Feb 2026: https://laotiantimes.com/2026/02/10/luang-prabang-to-restrict-tour-vans-from-city-centre-end-riverside-parking/",
+   "checked": "2026-12-28"
+  },
+  "siemreap": {
+   "text": "吳哥窟正門前 300 公尺的路不准汽車進入（2016 年）。園區道路兩旁禁止停車，只能停指定停車場（2021 年）。旅遊網站都說遊客不能自己開車遊園，請包車附司機，或搭嘟嘟車。",
+   "url": "https://www.stuff.co.nz/motoring/news/79633604/cambodia-bars-cars-near-angkor-wat-temple-to-ease-congestion",
+   "title": "Stuff：柬埔寨禁止汽車開到吳哥窟前",
+   "unread": true,
+   "page_date": "2016-05",
+   "note": "Parking ban: Phnom Penh Post, 2021 (search, page refused). Self-drive: https://angkorwat-guide.com/plan-your-visit/faq/ says \"generally not permitted for tourists\". No text of the park authority APSARA was found.",
+   "checked": "2026-12-28"
+  },
+  "phnompenh": {
+   "text": "河濱的西索瓦碼頭路每週六、日 18:00 到 23:00 封街當步行街，從郵局旁的 94 街到皇宮。2026 年 12 月 31 日到 2027 年 1 月 3 日每晚都封。",
+   "days": [
+    0,
+    6
+   ],
+   "hours": [
+    [
+     "18:00",
+     "23:00"
+    ]
+   ],
+   "url": "https://www.cambodgemag.com/en/post/chaktomuk-walk-street-new-year-2027-phnom-penh",
+   "title": "Cambodge Mag：金邊步行街跨年連開四晚",
+   "page_date": "2026-12",
+   "quote": "every weekend, Preah Sisowath Quay is closed to traffic from Street 94 (Baksey Chamkrong), near the Post Office, to the Royal Palace",
+   "note": "Also open on extra evenings at Khmer New Year and in November.",
+   "checked": "2026-12-28"
+  },
+  "hanoi": {
+   "text": "週五、六、日 19:00 至 24:00，還劍湖北側老城區禁止所有車輛。2027 年 1 月 1 日起，還劍坊與南門坊的低排放區（3.6 平方公里）全天禁止未達第 4 級排放標準的汽油車和柴油車。",
+   "days": [
+    5,
+    6,
+    0
+   ],
+   "hours": [
+    [
+     "19:00",
+     "24:00"
+    ]
+   ],
+   "url": "https://vnexpress.net/ha-noi-cam-xe-om-cong-nghe-chay-xang-vao-vung-phat-thai-thap-5158880.html",
+   "title": "VnExpress：河內低排放區禁止汽油叫車機車進入",
+   "page_date": "2026-12-22",
+   "until": "2027-12-31",
+   "quote": "cấm phương tiện giao thông đường bộ lưu thông từ 19h đến 24h vào thứ sáu, thứ bảy và chủ nhật hàng tuần",
+   "note": "days and hours are for the walking streets, the emission rule is all day. From 1 Jan 2028 the zone grows to all of Ring Road 1 and motorbikes below level 3 are banned. Petrol ride-hailing motorbikes are banned from 1 Jan 2027, private motorbikes are only asked to stay away. Second source: nhandan.vn post1013093, 26 Dec 2026.",
+   "checked": "2026-12-28"
+  },
+  "hoian": {
+   "text": "會安古城中心街道（陳富街、阮太學街、白藤街一帶）每天 09:00 至 21:30（冬季到 21:00）只准行人和自行車。當地租車行說汽車全天不能進。潘珠楨街部分路段 17:30 起也封閉，車要停在外圍。",
+   "days": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "hours": [
+    [
+     "09:00",
+     "21:30"
+    ]
+   ],
+   "url": "https://danangfantasticity.com/en/discovery/hoi-an-ancient-town-entrance-tickets-2026",
+   "title": "峴港旅遊推廣網：2026 年會安古城門票",
+   "page_date": "2026",
+   "quote": "Within the Ancient Town area, pedestrian hours are from 09:00 to 21:30 in summer and 09:00 to 21:00 in winter.",
+   "note": "Hours from the Da Nang tourism site. That cars are barred all day comes from a local scooter rental site in Hoi An (https://hoianit.com/gio-cam-xe-pho-co-hoi-an/, page, 18 Dec 2026), which gives 09:00–11:00 and 15:00–21:30 for motorbikes. Other 2026 pages say 15:00–21:30. The strictest reading is used. hours holds the summer time.",
+   "checked": "2026-12-28"
+  },
+  "danang": {
+   "text": "龍橋每週六、日 21:00 有噴火秀，國定假日也有，表演時橋面禁止車輛通行，約 20:45 起封橋。開車過韓江請改走其他橋。",
+   "days": [
+    6,
+    0
+   ],
+   "hours": [
+    [
+     "20:45",
+     "21:15"
+    ]
+   ],
+   "url": "https://www.vietnamtourism.com/vi/cau-rong-o-a-nang-gio-phun-lua-va-nhung-iem-chup-anh-ep-nhat",
+   "title": "Vietnamtourism.com：峴港龍橋噴火時間",
+   "page_date": "2026-10-21",
+   "quote": "Trong chương trình, đường đóng với xe cộ",
+   "note": "Commercial travel site. The show lasts 10 to 15 minutes. The 20:45 closing comes from a search result, the reopening at about 21:15 is our estimate from the length of the show. Some sources add Friday.",
+   "checked": "2026-12-28"
+  },
+  "manila": {
+   "text": "平日 07:00 至 10:00、17:00 至 20:00 依車牌尾數限行，租車和外地車都算：週一 1、2，週二 3、4，週三 5、6，週四 7、8，週五 9、0，罰 300 披索。馬卡蒂市 07:00 至 19:00 都限行，初犯 1,000 披索。",
+   "days": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "hours": [
+    [
+     "07:00",
+     "10:00"
+    ],
+    [
+     "17:00",
+     "20:00"
+    ]
+   ],
+   "url": "https://www.expressway.ph/violations/number-coding",
+   "title": "Expressway.PH：馬尼拉大都會車牌限行",
+   "page_date": "2026-12-27",
+   "quote": "MMDA roads: 7:00 to 10:00 AM and 5:00 to 8:00 PM, window 10:01 AM to 4:59 PM. Makati: 7:00 AM to 7:00 PM, no window.",
+   "note": "Not on weekends and public holidays. Expressways and Skyway are exempt, their exit ramps are not. Exempt: electric cars, full and plug-in hybrids, motorcycles, public transport, Grab cars. Rental cars are not on the exempt list, and the Europcar terms tell renters to plan for the coding day. The page is not official, the MMDA site refused reading (403). Philstar, 22 Dec 2026: suspended on 24, 25, 30 and 31 Dec 2026 and 1 Jan 2027.",
+   "checked": "2026-12-28"
+  },
+  "malacca": {
+   "text": "旅遊網站寫，老城的紅屋廣場周圍每週五 18:00 到週日午夜封街，車子進不去。範圍有 Jalan Istana、Jalan Gereja、Jalan Laksamana 等路。住在裡面的人要在週五 17:00 前開進去，週日午夜後才能開出來。",
+   "url": "https://tourismmelaka.pages.dev/travel-info/drive",
+   "title": "TourismMelaka.com：麻六甲開車與停車",
+   "quote": "The heritage streets are closed to traffic every weekend for a continuous 54-hour window.",
+   "note": "Travel site, not the city council, and undated. No official page found in two searches. No days or hours set because the closure runs through without a break.",
+   "checked": "2026-12-28"
+  },
+  "bali": {
+   "text": "2027 年 3 月 8 日 06:00 到 3 月 9 日 06:00 是寧靜日，全島不能開車也不能外出，村里的巡守員會攔人。機場關閉，往年往爪哇和龍目島的渡輪也停開。前一晚各地有遊行。",
+   "season": [
+    [
+     "03-08",
+     "03-09"
+    ]
+   ],
+   "url": "https://bali.com/bali/travel-guide/culture/nyepi-balinese-new-year/",
+   "title": "Bali.com：2027 年寧靜日規則",
+   "until": "2027-03-09",
+   "quote": "All outdoor activities – visiting the beach, walking the streets, using vehicles – are prohibited.",
+   "note": "Date confirmed by the holiday decree on setneg.go.id. Airport hours also on the Kempinski page. The ferry stop is the 2026 pattern (RRI in search results), 2027 not announced yet.",
+   "checked": "2026-12-28"
+  },
+  "bromo": {
+   "text": "國家公園 2027 年有六段時間封閉，停止所有旅遊活動：1 月 6 至 7 日、3 月 7 至 8 日、3 月 9 至 10 日、3 月 29 日至 4 月 1 日、5 月 20 至 23 日、12 月 14 至 15 日。",
+   "season": [
+    [
+     "01-06",
+     "01-07"
+    ],
+    [
+     "03-07",
+     "03-10"
+    ],
+    [
+     "03-29",
+     "04-01"
+    ],
+    [
+     "05-20",
+     "05-23"
+    ],
+    [
+     "12-14",
+     "12-15"
+    ]
+   ],
+   "url": "https://jatimtimes.com/baca/3331355781/20261223/180600/jadwal-penutupan-bromo-dan-semeru-selama-2027-catat-ya",
+   "title": "JatimTIMES：2027 年布羅莫與塞梅魯封閉日期",
+   "page_date": "2026-12-23",
+   "until": "2027-12-31",
+   "quote": "Selama periode tersebut, seluruh aktivitas wisata di dalam kawasan akan dihentikan sementara.",
+   "note": "Decree SK 103/2026 of the park of 22 December 2026, quoted by JatimTIMES and Tirto. The park says dates can change. That vehicles are kept out is stated by Kompas (2026-11-24) for the January closure.",
+   "checked": "2026-12-28"
+  },
+  "delhi": {
+   "text": "2026 年 11 月 1 日至 2027 年 1 月 31 日，外地登記且不符 BS-VI 標準的汽柴油車不能進德里。BS-VI、電動車和 CNG 車可以進。取車時先請租車公司確認。空污第三級時再禁 BS-III 汽油車和 BS-IV 柴油車。",
+   "season": [
+    [
+     "11-01",
+     "12-31"
+    ],
+    [
+     "01-01",
+     "01-31"
+    ]
+   ],
+   "url": "https://newsd.in/delhi-vehicle-ban-2026-check-which-petrol-and-diesel-cars-can-enter-from-november-1/amp/",
+   "title": "Newsd：2026 年 11 月起哪些車能進德里",
+   "until": "2027 年 1 月 31 日，之後看新公告",
+   "quote": "Vehicles registered outside the national capital which are not Bharat Stage VI (BS-VI) compliant will be banned from entering the city until January 31 2027.",
+   "note": "No official text was found. A car dealer (https://shivagroup.co/newsroom/delhi-entry-ban-non-bs6-vehicles-ghaziabad-noida, 2026-12-22) says the same, adds that passing through is banned too and names a fine of up to INR 20,000. Stage III was lifted on 17 November 2026 and can return within a day.",
+   "checked": "2026-12-28"
+  },
+  "agra": {
+   "text": "泰姬陵周圍 500 公尺禁止燃油車進入，車停東門或西門停車場，再轉搭電動巴士。",
+   "url": "https://tajmahal.gov.in/dos-and-donts.aspx",
+   "title": "泰姬瑪哈陵官方網站：參觀須知",
+   "quote": "No Polluting vehicles are allowed within 500 mts. radius of Taj Mahal.",
+   "checked": "2026-12-28"
+  },
+  "jaisalmer": {
+   "text": "2026 年 11 月起，每天 10:00 至 17:00 車輛不能進入城堡，住戶和旅館也一樣。住在城堡內請在這段時間外進出，或在山腳下車。",
+   "days": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "hours": [
+    [
+     "10:00",
+     "17:00"
+    ]
+   ],
+   "url": "https://www.etvbharat.com/hi/state/jaisalmer-historic-sonar-fort-vehicle-entry-closed-from-10-am-to-5-pm-rjs26111206040",
+   "title": "ETV Bharat：齋沙默爾城堡 10:00 至 17:00 禁止車輛進入",
+   "page_date": "2026-11-12",
+   "quote": "अब सुबह 10 बजे से शाम 5 बजे तक सोनार दुर्ग में वाहनों का प्रवेश बंद रहेगा",
+   "note": "A police order for the tourist season, no end date given. The city also plans a tax on tourist vehicles, INR 100 for a five-seater car (Free Press Journal, 2026-01-24). No page says it has started.",
+   "checked": "2026-12-28"
+  },
+  "ranthambore": {
+   "text": "私家車不能進公園。往城堡和神廟的路 2025 年 5 月起也禁止私家車，只有當地 RJ25 車牌的車、計程車和吉普車可開。",
+   "url": "https://ranthamboretigerresort.com/ranthambore-trinetra-ganesh-temple-guide/",
+   "title": "Ranthambore Tiger Resort：神廟交通指南",
+   "page_date": "2026-12-09",
+   "quote": "private cars registered outside Sawai Madhopur are not permitted to drive up to the fort base",
+   "note": "The ban of May 2025 is in India TV (https://www.indiatvnews.com/news/india/rajasthan-ranthambore-and-sariska-tiger-reserves-impose-ban-on-private-vehicles-entry-2025-05-08-989319).",
+   "checked": "2026-12-28"
+  },
+  "leh": {
+   "text": "外地租來的自駕車可開到列城，但計程車工會不准開去努布拉、班公湖和措莫里里。外國人去這些地方要保護區許可，須 2 人以上，最長 15 天。中國大陸國民須先由德里核准。",
+   "url": "https://discoverwithdheeraj.com/rented-self-drive-cars-in-leh-ladakh-banned-other-updates/",
+   "title": "Discover With Dheeraj：拉達克禁止外地自駕租車",
+   "page_date": "2026-12-09",
+   "quote": "Rented self-drive cars from outside Ladakh are not allowed for local sightseeing to Nubra Valley , Pangong Tso , and Tso Moriri .",
+   "note": "A travel blog that is kept up to date. It says the union enforces this, it is not a law. Permit: https://discoverwithdheeraj.com/protected-area-permit-in-ladakh-for-foreigners/ (2026-11-14), about INR 600–750 per person, from a Leh agent or lahdclehpermit.in under Overseas Registration. The page does not mention Taiwan.",
+   "checked": "2026-12-28"
+  },
+  "manali": {
+   "text": "開車上羅唐山口要先在 rohtangpermits.hp.gov.in 買許可，550 盧比，每天限 1,200 輛，車齡 10 年內，週二常封路維修。冬季封閉。走阿塔爾隧道不用許可。",
+   "url": "https://discoverwithdheeraj.com/rohtang-pass-permit-guide-2026/",
+   "title": "Discover With Dheeraj：2026 年羅唐山口許可指南",
+   "page_date": "2026-12-26",
+   "quote": "The Tourism quota is 1,200 vehicles a day.",
+   "note": "The official portal answers with an error, its text was seen in search results with the same figures. The Tuesday closure was relaxed at times, so no days field is set. Rohtang to Gramphu has been banned since 8 December 2026.",
+   "checked": "2026-12-28"
+  },
+  "varanasi": {
+   "text": "汽車到不了維什瓦納特神廟和達薩斯瓦梅朵河壇。硬開進舊城可能罰 500 至 2,000 盧比。車停 Maidagin 或 Benia Bagh。",
+   "url": "https://ayodhyavaranasiguide.com/how-to-commute-in-varanasi",
+   "title": "Ayodhya Varanasi Guides：2026 年瓦拉納西交通",
+   "page_date": "2026",
+   "quote": "No four-wheeler can reach the temple or Dashashwamedh Ghat.",
+   "note": "A tour guide's page. On festival days such as Dev Deepawali more roads are kept for walkers (search result).",
+   "checked": "2026-12-28"
+  },
+  "rishikesh": {
+   "text": "旺季週末警方會把從哈里德瓦和德拉敦來的車改道，經 Nepali Farm、Natraj Chowk 和外環到 Tapovan。每年夏季的 Kanwar 朝聖期間管制更多，2027 年是 7 月 19 至 31 日。",
+   "url": "https://www.business-standard.com/india-news/weekend-traffic-curbs-in-place-for-mussoorie-rishikesh-amid-tourist-rush-126062000303_1.html",
+   "title": "商業標準報：穆索里和瑞詩凱詩週末交通管制",
+   "page_date": "2026-06-20",
+   "note": "The plan was for a weekend in June 2026. Dates of the pilgrimage from hindutone.com.",
+   "checked": "2026-12-28"
+  },
+  "kochi_in": {
+   "text": "每年 12 月 31 日跨年晚會，下午起限制車輛進入科欽堡。2026 年是 15:00 起，周邊設約 20 處停車場，再步行進去。渡輪水上地鐵 19:00 停駛。",
+   "season": [
+    [
+     "12-31",
+     "12-31"
+    ]
+   ],
+   "url": "https://livekerala.com/blog/fort-kochi-new-year-2027-cochin-carnival-pappanji/",
+   "title": "Live Kerala：科欽堡 2027 年跨年",
+   "page_date": "2026-12-24",
+   "until": "2026 年 12 月 31 日，下一年看新公告",
+   "quote": "Police plan to restrict traffic towards Fort Kochi from 3 pm, with 13 traffic block points and about 20 parking areas in and around the town.",
+   "note": "The end of the closure is not given.",
+   "checked": "2026-12-28"
+  },
+  "munnar": {
+   "text": "2026 年 8 月起，Althara 等路段不准路邊停車，須進停車場。週末和假日大型巴士要停在舊蒙納。",
+   "url": "https://www.onmanorama.com/travel/kerala/2026/06/21/munnar-new-traffic-regulations-implemented.html",
+   "title": "Onmanorama：蒙納新交通規定",
+   "page_date": "2026-06-24",
+   "quote": "Roadside parking at Anchanchal and Althara areas will be brought within parking lots for traffic control.",
+   "note": "Announced in June 2026 for 1 August. No later report on how it works was found.",
+   "checked": "2026-12-28"
+  },
+  "pokhara": {
+   "text": "加德滿都來的普里特維公路拓寬施工，常每天固定封路幾小時，時段每幾週就改。2026 年 12 月 27 至 31 日是 12:00 至 16:00，在 Benighat Rorang 的 Khahare 橋附近。出發前先查。",
+   "url": "https://www.en.meroauto.com/mugling-nagdhunga-road-to-remain-closed-for-4-hours-daily-for-five-days-from-today/",
+   "title": "MeroAuto：Mugling 至 Nagdhunga 公路每日封閉 4 小時",
+   "page_date": "2026-12-26",
+   "until": "2026 年 12 月 31 日，之後看新公告",
+   "note": "Closures on this road change every few weeks. Also applies to the way to Chitwan as far as Mugling.",
+   "checked": "2026-12-28"
+  },
+  "chitwan": {
+   "text": "Narayangadh 至 Mugling 公路整治山崩，2026 年 11 月 29 日起每天 11:00 至 16:00 封閉，結束日期未定。出發前先查有沒有恢復通車。",
+   "url": "https://english.pardafas.com/narayangadh-mugling-road-to-remain-closed-for-five-hours-daily-from-today/",
+   "title": "Pardafas：Narayangadh 至 Mugling 公路每日封閉 5 小時",
+   "page_date": "2026-11-29",
+   "note": "At least 15 days from 29 November, until further notice. Not confirmed for the last week of December.",
+   "checked": "2026-12-28"
+  },
+  "yala": {
+   "text": "私家車和租來的車不能開進公園，只能搭登記過的吉普車。",
+   "url": "https://srilankatourhelp.org/entries/view/530",
+   "title": "Sri Lanka Tour Help：2026 年雅拉遊園指南",
+   "page_date": "2026-06-03",
+   "quote": "You are required to hire a registered jeep to enter Yala — private vehicles are not permitted inside the park.",
+   "note": "A travel site. Lakpura says the same on 2026-12-14. The page of the wildlife department was not readable.",
+   "checked": "2026-12-28"
+  },
+  "kandy": {
+   "text": "佛牙節遊行期間，佛牙寺周圍道路約 18:30 至 22:30 封閉，車停在外圍再走進去。2026 年是 8 月 18 至 28 日，日期隨月相改變，2027 年的還沒公布。",
+   "season": [
+    [
+     "07-15",
+     "08-31"
+    ]
+   ],
+   "url": "https://lankatravel.run.place/Blogs/blog-kandy-guide",
+   "title": "TRAVEL Lanka：康提公路指南",
+   "page_date": "2026-06-03",
+   "until": "2027 年日期未公布",
+   "quote": "major roads around the Temple of the Tooth close for evening processions from around 6:30–10:30 PM",
+   "note": "The season is a wide window on purpose, because the festival moves with the moon.",
+   "checked": "2026-12-28"
   }
  }
 }
