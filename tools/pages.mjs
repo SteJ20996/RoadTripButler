@@ -151,7 +151,7 @@ export function makePages({ core, data, names, text, toSimplified, english }) {
   const trips = tripsOf(core, POIS);
   const files = {}, HAN = /[\u3400-\u9fff]/;
   // The pages of the routes in one language, by file name.
-  function routePages(page, { t, cn, country, route, stop, unit, months, order }) {
+  function routePages(page, { t, cn, country, listed, route, stop, unit, months, order }) {
     const { lang, path } = page, en = lang === 'en', out = {};
     const say = s => { if (!en) return cn(s); const e = HAN.test(s) ? english.get(s) : s; if (!e) throw new Error(`no English for: ${s}`); return e; };
     say.title = (s, url) => !en ? cn(s) : HAN.test(s) || /[\u3040-\u30ff]/.test(s) ? new URL(url).host.replace(/^www\./, '') : s; // as pageName in src/app.js
@@ -163,8 +163,9 @@ export function makePages({ core, data, names, text, toSimplified, english }) {
       langs: slug => ROUTE_PAGES.filter(p => p !== page).map(p => `<a href="/${p.path}/${slug}" hreflang="${p.tag}" lang="${p.tag}">${p.name}</a>`).join(' '),
     };
     for (const x of trips) {
-      const land = x.lands.length > 1 ? t('tourMixed') : country(x.lands[0]), slug = slugOf(x.id);
-      const near = trips.filter(y => y !== x && (x.lands.length > 1 ? y.lands.length > 1 : y.lands.length === 1 && y.lands[0] === x.lands[0])).map(y => [route(y), y.id]).sort((a, b) => order(a[0], b[0]));
+      const under = listed(x), land = under ? country(under) : t('tourMixed'), slug = slugOf(x.id);
+      const far = y => y.lands[0] === x.lands[0] ? 0 : 1; // Taiwan's own routes first, although all are listed under China
+      const near = trips.filter(y => y !== x && listed(y) === under).sort((a, b) => (under && far(a) - far(b)) || order(route(a), route(b))).map(y => [route(y), y.id]);
       out[`${path}/${slug}.html`] = routePage({ core, data, x, lang, path, site: SITE, say, t, esc, name: route(x), stop, unit, facts, near, land, head: own => headOf({ ...page, ...own }, 0, slug), style: STYLE });
     }
     return out;
@@ -183,6 +184,7 @@ export function makePages({ core, data, names, text, toSimplified, english }) {
       for (let m = 1; m <= 12; m++) if (has.has(m) && !has.has(prev(m))) { let end = m; while (has.has(next(end))) end = next(end); runs.push(end === m ? month(m) : `${month(m)}–${month(end)}`); }
       return runs.join(comma);
     };
+    const listed = x => { const lands = new Set(x.lands.map(iso => core.listedUnder(iso, lang))); return lands.size > 1 ? '' : [...lands][0]; }; // '' through several countries
     const country = iso => new Intl.DisplayNames([loc], { type: 'region' }).of(iso);
     const stop = id => { const p = POIS[id]; return zh ? (lang === 'zh-CN' && p.cn) || cn(p.zh) : { ...names[id], ...p.i18n }[FIELD[lang]] || p.latinName; };
     const route = x => {
@@ -198,7 +200,8 @@ export function makePages({ core, data, names, text, toSimplified, english }) {
     const order = new Intl.Collator(loc).compare;
     const parts = ['NA', 'EU', 'EA', 'OC', 'SEA', 'MEA', 'SA'].map(g => {
       const groups = {};
-      for (const x of trips) if (core.continentOf(POIS[x.origin]) === g) (groups[x.lands.length > 1 ? '' : x.lands[0]] ||= []).push(x);
+      for (const x of trips) if (core.continentOf(POIS[x.origin]) === g) (groups[listed(x)] ||= []).push(x);
+      groups.CN?.sort((a, b) => core.CHINA.indexOf(a.lands[0]) - core.CHINA.indexOf(b.lands[0])); // the provinces, then Taiwan
       const lists = Object.entries(groups).map(([code, xs]) => [code, xs, code ? country(code) : t('tourMixed')]).sort((a, b) => !!a[0] - !!b[0] || b[1].length - a[1].length || order(a[2], b[2]));
       return lists.length ? `<h3 id="${g.toLowerCase()}">${esc(t('reg' + g))}</h3>\n${lists.map(([, xs, name]) => `<h4>${esc(name)}</h4>\n<ul class="routes">\n${xs.map(row).join('\n')}\n</ul>`).join('\n')}` : '';
     });
@@ -235,7 +238,7 @@ ${parts.join('\n')}
 </body>
 </html>
 `;
-    if (ownPages) Object.assign(files, routePages(page, { t, cn, country, route, stop, unit, months, order }));
+    if (ownPages) Object.assign(files, routePages(page, { t, cn, country, listed, route, stop, unit, months, order }));
   }
   files['sitemap.xml'] = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${['', ...PAGES.map(p => p.path), ...ROUTE_PAGES.flatMap(p => trips.map(x => `${p.path}/${slugOf(x.id)}`))].map(p => `<url><loc>${SITE}/${p}</loc></url>`).join('\n')}\n</urlset>\n`;
   files['robots.txt'] = `User-agent: *\nAllow: /\n\nSitemap: ${SITE}/sitemap.xml\n`;

@@ -28,6 +28,10 @@ function createCore(DATA) {
     return code === 'UK' ? 'GB' : code;
   }
 
+  // The country a place is listed under. In Simplified Chinese, Hong Kong, Macau and Taiwan stand with China. Only for lists: the rules
+  // of the road, the emergency numbers and the money keep to countryOf and countryAt.
+  const CHINA = ['CN', 'HK', 'MO', 'TW'];
+  const listedUnder = (country, lang) => lang === 'zh-CN' && CHINA.includes(country) ? 'CN' : country;
   const countryAt = p => p.id === 'macau' ? 'MO' : countryOf(p); // Macau shares Hong Kong's region but not its rules
 
   // ---------------------------------------------------------------- WGS-84 -> GCJ-02
@@ -1968,7 +1972,7 @@ function createCore(DATA) {
   }
 
   return {
-    REGION_PRESETS, continentOf, countryOf, countryAt, landsBetween, isInMainlandChina, wgs84ToGcj02, straightMiles, seaLegType,
+    REGION_PRESETS, continentOf, countryOf, countryAt, listedUnder, CHINA, landsBetween, isInMainlandChina, wgs84ToGcj02, straightMiles, seaLegType,
     legInfo, crossingPaths, drivePaths, shipsOn, byFerry, deckHours, partyFare, keepCar: on => { onDeck = !!on; }, crowMph, corridor, roadBetween, roadPath, slicePath, seaPaths, cruisePaths, optimizeRoute, stopOrder, buildItinerary: inSeason(buildItinerary), planTrip: inSeason(planTrip), waysFor, otherWays, heading, bearing, wholeTrip: inSeason(wholeTrip), TOURS, tour, plainTour, clock, retime: inSeason(retime), season, WINTER, reverseHwy, visitHours, sunTime, zoneOffset, planStay, roadSpan, decodeLine, sharesRoad, followsRoad, poisInStates,
     presetStops, nearbyIds, autoSelect, scoreTier, currencyOf, findPrices, tripCosts, nightsOf, nightPrice, priceOn, cheapestPasses, milesByLand, airportsOf, hopBetween
   };
