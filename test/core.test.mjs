@@ -12,6 +12,7 @@ import { PAGES, ROUTE_PAGES, SITE, TEXTS } from '../tools/pages.mjs';
 import { markOf, routePictures } from '../tools/route_pictures.mjs';
 import { slugOf } from '../tools/route_pages.mjs';
 import { readWords } from '../tools/cn_words.mjs';
+import { makeNames, nameAll } from '../tools/tw_names.mjs';
 import { addWinter } from '../tools/winter.mjs';
 import { setZooms, setSightZooms, pixelsApart, gap, FIRST, SMALL_FROM, LAST, APART, CLOSE, WELL_KNOWN } from '../tools/zoom_from.mjs';
 const read = p => readFileSync(new URL('../' + p, import.meta.url), 'utf8');
@@ -1100,19 +1101,28 @@ test('the page of a suggested route has the days that the map shows', () => {
   assert.ok(still && onTheWay, 'some days have no drive, and some nights are between two stops');
 });
 
-test('Sydney has one name in Traditional Chinese', () => {
-  const { POIS, CITY_MICRO, CITY_ATTRACTIONS, TOURS } = pageData(read('index.html')), said = JSON.stringify([POIS, CITY_MICRO, CITY_ATTRACTIONS, TOURS]).replaceAll('悉尼蓝山实拍', '').replace(/"cn":"[^"]*"/g, '');
-  assert.ok(!said.includes('悉尼') && POIS.sydney.name.startsWith('雪梨與藍山') && toSimplified(POIS.sydney.name).startsWith('悉尼与蓝山'));
-  for (const f of ['zh-hant.html', 'zh-hant/au-coast.html', 'zh-hant/au-pacific.html']) assert.ok(read(f).includes('雪梨與藍山') && !read(f).includes('悉尼'), f);
+test('a place has one name in Traditional Chinese', () => {
+  const list = read('data/tw_names.txt'), names = makeNames(list), D = pageData(read('index.html')), said = JSON.stringify(D);
+  // every text of the page, and the pages for search engines, already use the names of the list
+  assert.equal(JSON.stringify(nameAll(D, names)), said);
+  for (const f of ['zh-hant.html', ...readdirSync(new URL('../zh-hant/', import.meta.url)).map(f => `zh-hant/${f}`)]) assert.equal(names(read(f)), read(f), f);
+  assert.ok(D.POIS.sydney.name.startsWith('雪梨與藍山') && D.POIS.perth.name.startsWith('伯斯') && D.POIS.harpersferry.name.startsWith('哈珀斯費里'));
+  // Simplified Chinese keeps the mainland's
+  for (const [id, cn] of Object.entries({ sydney: '悉尼与蓝山', perth: '珀斯与', serengeti: '塞伦盖蒂与', buffalo: '尼亚加拉瀑布', porto: '波尔图与杜罗河谷', rotorua: '罗托鲁瓦与霍比屯', tongariro: '汤加里罗与', florence: '佛罗伦萨与托斯卡纳' })) assert.ok(toSimplified(D.POIS[id].name).startsWith(cn), id);
+  assert.equal(toSimplified('波多黎各、尼加拉瓜、陶波多留一天'), '波多黎各、尼加拉瓜、陶波多留一天');
   assert.ok(read('zh-hans/au-coast.html').includes('悉尼与蓝山'));
+  // each line is used: the name to use stands somewhere, and it is not itself on the left
+  const rows = list.split('\n').filter(l => l && l[0] !== '#').map(l => l.split(' '));
+  assert.equal(new Set(rows.map(r => r[0])).size, rows.length);
+  for (const [from, to] of rows) assert.ok(names(to) === to && said.includes(to), `${from} ${to}`);
 });
 
 test('Simplified Chinese says what the mainland says', () => {
-  const says = { 紐西蘭: '新西兰', 克羅埃西亞海岸: '克罗地亚海岸', '寮國：永珍到龍坡邦': '老挝：万象到琅勃拉邦', '高 68 公尺，寬 12 呎 6 吋': '高 68 米，宽 12 英尺 6 英寸', 義大利麵: '意大利面', 新南威爾斯州: '新南威尔士州',
+  const says = { 紐西蘭: '新西兰', 東格里羅國家公園: '汤加里罗国家公园', 克羅埃西亞海岸: '克罗地亚海岸', '寮國：永珍到龍坡邦': '老挝：万象到琅勃拉邦', '高 68 公尺，寬 12 呎 6 吋': '高 68 米，宽 12 英尺 6 英寸', 義大利麵: '意大利面', 新南威爾斯州: '新南威尔士州',
     露營車和機車: '房车和摩托车', 沒有網路也能打開: '没有网络也能打开', 請先在網路上買票: '请先在网上买票', 可以搭機場巴士: '可以搭机场巴士', 計畫: '计划', 著名: '著名', 看著: '看着', 乾隆: '乾隆' };
   for (const [from, to] of Object.entries(says)) assert.equal(toSimplified(from), to);
   // Longer words that only look like one of the list.
-  for (const [from, to] of Object.entries({ 蒸汽機車: '蒸汽机车', 羅伯斯角: '罗伯斯角', 可照官網路線走: '可照官网路线走', 辦公分區: '办公分区', 一級方程式賽車: '一级方程式赛车', 厄瓜多爾: '厄瓜多尔', 科瓦東加湖: '科瓦东加湖', 東加里羅國家公園: '东加里罗国家公园', 志賀高原: '志贺高原', 圓山大飯店: '圆山大饭店', 莫內達宮: '莫内达宫', 哥德堡: '哥德堡' })) assert.equal(toSimplified(from), to);
+  for (const [from, to] of Object.entries({ 蒸汽機車: '蒸汽机车', 羅伯斯角: '罗伯斯角', 可照官網路線走: '可照官网路线走', 辦公分區: '办公分区', 一級方程式賽車: '一级方程式赛车', 厄瓜多爾: '厄瓜多尔', 科瓦東加湖: '科瓦东加湖', 志賀高原: '志贺高原', 圓山大飯店: '圆山大饭店', 莫內達宮: '莫内达宫', 哥德堡: '哥德堡' })) assert.equal(toSimplified(from), to);
   // Each entry is in simplified characters and comes out as the list says, and what comes out is not changed again.
   for (const [from, to] of Object.entries(WORDS)) {
     assert.equal(toChars(from), from, from);

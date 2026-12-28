@@ -43,7 +43,7 @@ export function routePictures({ core, data, read, toSimplified }) {
       const [flights, ferries] = [/(?:搭機 |乘机 |flights: )(\d+)/, /(?:渡[輪轮] |ferries: )(\d+)/].map(r => +(told.match(r)?.[1] || 0));
       const sum = [put(w.sum[0], { n: days.length }), flights || ferries ? put(w.sum[1], { dist }) : dist, ...[flights, ferries].map((n, i) => n && put(w.sum[i + 2], { n }).replace(/^1 (flight|ferr)(s|ies)/, (_, a) => a === 'ferr' ? '1 ferry' : `1 ${a}`))].filter(Boolean).join(' · ');
       const stop = Object.fromEntries([...html.matchAll(/<section class="stop" id="(\w+)">\n<h3>\d+\. (.*?)(?: <small>.*?<\/small>)?<\/h3>([\s\S]*?)<\/section>/g)].map(([, id, title, body]) => {
-        const sights = [...body.matchAll(/<li><b>([\s\S]*?)<\/b>/g)].map(m => plainText(m[1])).map(s => zh ? s.match(NAME)?.[1] || s : s);
+        const sights = [...body.matchAll(/<li><b>([\s\S]*?)<\/b>/g)].map(m => plainText(m[1])).map(s => zh ? (s.match(NAME)?.[1] || s).replace(/[與与]$/, '') : s); // "沙丘停車場與 Medano Creek"
         return [id, { id, name: plainText(title), sights: sights.length ? sights : named[id]?.[lang] || [] }];
       }));
       const short = id => stop[id].name.split(zh ? /[與与・]|（| \/ / : / & | and |, | \(| \/ /)[0].trim();

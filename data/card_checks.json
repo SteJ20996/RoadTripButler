@@ -398,7 +398,7 @@
    "fix": {
     "lat": 36.98245,
     "lon": -110.11195,
-    "summary": "納瓦霍部落公園西部史詩巨岩（每人每日 US$10、每車另收 US$15，不適用國家公園年卡）。",
+    "summary": "納瓦荷部落公園西部史詩巨岩（每人每日 US$10、每車另收 US$15，不適用國家公園年卡）。",
     "hours": "環線土路：3/8-4/30 07:00-20:00；5-9 月 07:00-19:00；10 月中起 08:00-17:00（感恩節、聖誕、元旦閉園）",
     "cutoff": "2026 年 10 月洪水後，17 英里環線 11 月 6 日起只開放導覽團，私家車不能進，沒查到恢復日期（12 月 28 日）。環線最後入場：10/17 起 14:30、3/8-4/30 與 10 月上旬 15:30、5-9 月 16:30。露營車、廂型露營車、機車與大型 SUV 禁入環線",
     "reserve": "園區先到先入。環線要跟導覽團，業者名單在官網，也可到遊客中心下層停車場找。想自己開進環線，先致電公園處"
@@ -1955,7 +1955,7 @@
    "fix": {
     "lat": 43.08637,
     "lon": -79.06649,
-    "hours": "尼亞加拉州立公園 24h；霧中少女號 2026 年航季 4/24–11/8，09:00 起、依月份至 16:00–20:00；風之洞全年開放"
+    "hours": "尼加拉州立公園 24h；霧中少女號 2026 年航季 4/24–11/8，09:00 起、依月份至 16:00–20:00；風之洞全年開放"
    },
    "why": "lat, lon: downtown Buffalo, 17 miles from the falls the card is about -> the welcome centre at Prospect Point, Niagara Falls State Park (position: Overture Maps). hours: boat 09:00-18:00/20:00 -> 2026 season 24 Apr-8 Nov, from 09:00, closing 16:00 (Nov) to 20:00 (midsummer); Cave of the Winds open all year; operators' schedule pages.",
    "sources": [
@@ -3166,7 +3166,7 @@
   "london": {
    "fix": {
     "hours": "大英博物館 10:00–17:00（週五至 20:30，免費）；倫敦塔 09:00–17:30（冬季至 16:30）",
-    "cutoff": "市中心壅塞費（Congestion Charge）2026 年起 £18/天，不達標車輛另付 ULEZ £12.5/天；建議市內搭地鐵、出城往牛津/科茨沃爾德再取車"
+    "cutoff": "市中心壅塞費（Congestion Charge）2026 年起 £18/天，不達標車輛另付 ULEZ £12.5/天；建議市內搭地鐵、出城往牛津/科茲窩再取車"
    },
    "why": "cutoff: Congestion Charge GBP 15 -> GBP 18 a day since 2026-01-02; ULEZ GBP 12.50 applies to non-compliant cars. hours: Tower of London closes 16:30 in winter.",
    "sources": [
@@ -4884,8 +4884,8 @@
   },
   "rotorua": {
    "fix": {
-    "hours": "霍比屯為固定梯次導覽（12/25 休）；懷奧塔普 08:30–16:30，15:00 停止入園（Lady Knox 10:15 噴發，09:45 前到）",
-    "cutoff": "霍比屯所有導覽都含 Bagshot Row 哈比屋室內參觀，不必另購票；旺季請儘早上官網訂梯次；羅托魯瓦市區有濃郁硫磺味屬正常現象"
+    "hours": "哈比村為固定梯次導覽（12/25 休）；懷奧塔普 08:30–16:30，15:00 停止入園（Lady Knox 10:15 噴發，09:45 前到）",
+    "cutoff": "哈比村所有導覽都含 Bagshot Row 哈比屋室內參觀，不必另購票；旺季請儘早上官網訂梯次；羅托魯瓦市區有濃郁硫磺味屬正常現象"
    },
    "why": "cutoff: a separate, scarce 'Bag End interior tour' ticket -> the hobbit-hole interior is on Bagshot Row and included in all tours; hours: Wai-O-Tapu last entry 15:00 and arrive by 09:45 added, Hobbiton '09:00-15:30' dropped (not on any page read). Operators' pages.",
    "sources": [
@@ -5442,7 +5442,7 @@
   },
   "serengeti": {
    "fix": {
-    "cutoff": "塞倫蓋蒂可以自駕，但路況差，多數人跟嚮導的四驅車，門票只收信用卡。恩戈羅恩戈羅須由業者先辦許可，自駕下火山口還要請巡守員同車，US$40只收現金。疫苗與防瘧用藥先問醫師"
+    "cutoff": "塞倫蓋提可以自駕，但路況差，多數人跟嚮導的四驅車，門票只收信用卡。恩戈羅恩戈羅須由業者先辦許可，自駕下火山口還要請巡守員同車，US$40只收現金。疫苗與防瘧用藥先問醫師"
    },
    "why": "cutoff: \"must go with a licensed guide\" -> self-drive is allowed in the Serengeti, Ngorongoro needs a permit arranged by an operator, gates take cards only cutoff (2026-12-28): the ranger fee is in cash, which our no-cash text hid.",
    "sources": [

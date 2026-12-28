@@ -9,6 +9,7 @@ import { cardTexts, readEnglish } from './tools/english.mjs';
 import { readWords } from './tools/cn_words.mjs';
 import { LOGO_CSS } from './tools/logo.mjs';
 import { headOf, introOf, makePages, SITE_NAME } from './tools/pages.mjs';
+import { lines, makeNames, nameAll } from './tools/tw_names.mjs';
 import { addWinter } from './tools/winter.mjs';
 import { setIceZooms, setSightZooms, setZooms } from './tools/zoom_from.mjs';
 const read = p => readFileSync(new URL(p, import.meta.url), 'utf8');
@@ -16,7 +17,8 @@ const b64 = p => readFileSync(new URL(p, import.meta.url)).toString('base64');
 
 const all = JSON.parse(read('data/sjrt01_full_geo_data.json'));
 const keep = ['POIS', 'CITY_MICRO', 'HWY_CORRIDORS', 'CITY_ATTRACTIONS', 'REGION_PRESETS', 'DAY_COLORS', 'WEEK_COLORS'];
-const data = Object.fromEntries(keep.map(k => [k, all[k]]));
+// One name for a place: the original cards often write the mainland's, the texts added later the one used in Taiwan.
+const data = nameAll(Object.fromEntries(keep.map(k => [k, all[k]])), makeNames(read('data/tw_names.txt')));
 // Later research is kept apart from the original catalogue and may only add to it.
 const more = JSON.parse(read('data/expansion_eu_ea.json'));
 for (const [id, city] of Object.entries(more.cities)) {
@@ -45,13 +47,10 @@ for (const [id, list] of Object.entries(foods.cities)) {
   micro.foods = [...(micro.foods || []), ...list.map(({ name, why, lat, lon, url, title }) => ({ name, why, lat, lon, url, title, checked: foods.checked }))];
 }
 
-// Two original texts name the project's internal code or a map standard; visitors get plain words. And Sydney has one name in Traditional
-// Chinese, the one of the routes and of every later text; Simplified Chinese writes 悉尼, see data/cn_words.txt.
-const opera = data.CITY_MICRO.sydney.viral.find(x => x.name.includes('Sydney Opera House'));
+// Two original texts name the project's internal code or a map standard; visitors get plain words.
 for (const [o, key, from, to] of [
   [data.CITY_MICRO.shanghai.zones[0], 'note', 'Google 路圖有 GCJ-02 偏移，SJRT01 已自動校正', 'Google 路圖在中國大陸會偏移，本站已自動校正'],
   [data.POIS.beijing, 'summary', 'Google 地圖中國大陸路網採用 GCJ-02 偏移且更新滯後', 'Google 地圖在中國大陸的道路位置會偏移，更新也較慢'],
-  ...[[data.POIS.sydney, 'name'], [data.POIS.sydney, 'summary'], [data.POIS.sydney, 'cutoff'], [opera, 'name']].map(at => [...at, '悉尼', '雪梨']),
 ]) {
   if (!o[key].includes(from)) throw new Error(`text to reword not found: ${from}`);
   o[key] = o[key].replace(from, to);
@@ -254,7 +253,7 @@ parts.english = { ENGLISH };
 const store = part => `<script type="application/json" id="data-${part}">${json(parts[part])}</script>`;
 const later = part => `${store(part)}\n<script>dispatchEvent(new CustomEvent('data', { detail: '${part}' }))</script>`;
 const cnWords = readWords(read('data/cn_words.txt'));
-const app = `(() => {\n'use strict';\nfunction startApp() {\nconst EXTRA_NAMES = ${json(names)};\nconst STATES = ${json(states)};\nconst T2S = ${read('data/t2s_chars.json').trim()};\nconst CN_WORDS = ${json(cnWords)};\n${read('src/simplified.js')}\n${read('src/core.js')}\n${read('src/i18n.js')}\n${read('src/app.js')}\n}\n${read('src/load.js')}\n})();`;
+const app = `(() => {\n'use strict';\nfunction startApp() {\nconst EXTRA_NAMES = ${json(names)};\nconst STATES = ${json(states)};\nconst T2S = ${read('data/t2s_chars.json').trim()};\nconst CN_WORDS = ${json(cnWords)};\nconst SPELLINGS = ${json(lines(read('data/tw_names.txt')).map(l => l.slice(0, 2)))};\n${read('src/simplified.js')}\n${read('src/core.js')}\n${read('src/i18n.js')}\n${read('src/app.js')}\n}\n${read('src/load.js')}\n})();`;
 
 const routes = Object.keys(trips).length;
 const page = read('src/index.html')
