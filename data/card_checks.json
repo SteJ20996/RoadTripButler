@@ -5425,9 +5425,10 @@
    "fix": {
     "lat": -13.51671,
     "lon": -71.97882,
-    "hours": "馬丘比丘約 06:00–17:00（來源不一）；外國成人一般線 2026 年 S/152、2027 年起 S/163，加登山線 S/200、S/211；接駁巴士往返約 US$24"
+    "hours": "馬丘比丘約 06:00–17:00（來源不一）；外國成人一般線 2026 年 S/152、2027 年起 S/163，加登山線 S/200、S/211；接駁巴士往返約 US$24",
+    "cutoff": "門票僅於官方 tuboleto.cultura.pe 實名分線分時段發售，旺季 6–9 月「Circuit 2 經典明信片線」常提前 4–5 個月售罄！2026/12/15 起可提前最多 365 天買。庫斯科海拔 3,400m 務必先住聖谷（2,800m）適應防高反"
    },
-   "why": "lat, lon: Machu Picchu, which no road from Cusco reaches (1.3 miles from a public road) -> the Plaza de Armas of Cusco, as the way on to Machu Picchu is by train, bus or on foot. hours: 'S/152-163, S/200-211' as one 2026 range -> S/152 (S/200 with a mountain) in 2026, S/163 (S/211) from 1 Jan 2027; bus US$24 confirmed by a guide checked Nov 2026.",
+   "why": "lat, lon: Machu Picchu, which no road from Cusco reaches (1.3 miles from a public road) -> the Plaza de Armas of Cusco, as the way on to Machu Picchu is by train, bus or on foot. hours: 'S/152-163, S/200-211' as one 2026 range -> S/152 (S/200 with a mountain) in 2026, S/163 (S/211) from 1 Jan 2027; bus US$24 confirmed by a guide checked Nov 2026. cutoff (2026-12-28): 2026 年 12 月 15 日起改為連續售票，最多提前 365 天。",
    "sources": [
     {
      "title": "El Universo - Machu Picchu, tarifas 2027",
@@ -5444,6 +5445,10 @@
     {
      "title": "Wikipedia: Plaza de Armas del Cuzco",
      "url": "https://es.wikipedia.org/wiki/Plaza_de_Armas_del_Cuzco"
+    },
+    {
+     "title": "Pauta：馬丘比丘 2027 年售票新制（2026-12-05）",
+     "url": "https://www.pauta.cl/actualidad/2026/12/05/machu-picchu-modifica-su-sistema-de-venta-de-entradas-conoce-las-nuevas-condiciones-de-acceso-para-2027.html"
     }
    ]
   },
@@ -5498,8 +5503,16 @@
     {
      "title": "PuntoTicket - Valle de la Luna",
      "url": "https://www.puntoticket.com/valle-de-la-luna"
+    },
+    {
+     "title": "塔蒂奧間歇泉官網",
+     "url": "https://eltatio.net/"
     }
-   ]
+   ],
+   "fix": {
+    "cutoff": "多數景點海拔 2,500–4,300m 且日夜溫差達 25°C（白天短袖、清晨零下），注意防曬補水與防高反；自駕選高底盤 SUV，去塔蒂奧間歇泉園方只准四驅車"
+   },
+   "why": "cutoff (2026-12-28): 官網寫明只准 4×4 車輛進入。"
   },
   "santiago": {
    "fix": {
@@ -5551,10 +5564,10 @@
   "iguazu": {
    "fix": {
     "hours": "阿根廷側 08:00–18:00、16:00 停止入園（2027/2/28 前提早 07:00 開）；巴西側 09:00 開、末班車 16:00；各排 1 天",
-    "cutoff": "阿根廷側魔鬼咽喉步道 2026/8/3 起因高水位拆除，12/21 當地消息仍未重開，巴西側已重開；出發前查官網。跨境帶護照並確認巴西簽證；長鼻浣熊會搶食，切勿餵食",
+    "cutoff": "阿根廷側魔鬼咽喉步道 2026/8/3 起因高水位拆除，12/26 當地消息仍沒有重開日期，巴西側已重開；出發前查官網。跨境帶護照並確認巴西簽證；長鼻浣熊會搶食，切勿餵食",
     "reserve": "巴西側門票只在網上賣、須選日期時段；衝瀑船建議預訂"
    },
-   "why": "hours: both sides 08:00-18:00 -> Argentine last entry 16:00 and summer opening 07:00; Brazilian side opens 09:00, last boarding 16:00; cutoff: Garganta del Diablo reported closed by high water on 21 Dec 2026; reserve: Brazilian tickets are sold online only. Park notices, Brasilturis Jul 2026, Sir Chandler 21 Dec 2026.. Closure of the Argentine walkway since 3 August confirmed by newspapers; the Brazilian one reopened 31 October",
+   "why": "hours: both sides 08:00-18:00 -> Argentine last entry 16:00 and summer opening 07:00; Brazilian side opens 09:00, last boarding 16:00; cutoff: Garganta del Diablo reported closed by high water on 21 Dec 2026; reserve: Brazilian tickets are sold online only. Park notices, Brasilturis Jul 2026, Sir Chandler 21 Dec 2026.. Closure of the Argentine walkway since 3 August confirmed by newspapers; the Brazilian one reopened 31 October cutoff (2026-12-28): 更新到 12 月 26 日的消息。",
    "open": "no official date for the Argentine walkway",
    "sources": [
     {
@@ -5576,6 +5589,10 @@
     {
      "title": "La Voz de Cataratas: reabrieron la pasarela en Foz",
      "url": "https://lavozdecataratas.com/2026/11/01/foz-de-iguazu-reabrieron-la-pasarela-a-la-garganta-del-diablo-tras-la-crecida/"
+    },
+    {
+     "title": "Guía3：魔鬼咽喉關閉情況",
+     "url": "https://www.guia3.com/guia/garganta-del-diablo-cerrada-agosto-2026"
     }
    ]
   },

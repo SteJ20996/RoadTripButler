@@ -600,7 +600,7 @@
    "alcohol": {
     "limit": 0.05,
     "novice": null,
-    "note": ""
+    "note": "法令上限；驗出酒精但沒超過也不能繼續開。加拿大政府寫 0.00"
    },
    "speed": {
     "unit": "km/h",
@@ -647,6 +647,10 @@
     {
      "title": "GOV.UK: Bolivia, safety and security",
      "url": "https://www.gov.uk/foreign-travel-advice/bolivia/safety-and-security"
+    },
+    {
+     "title": "Decreto Supremo 1347 (Reglamento a la Ley 259), art. 13",
+     "url": "https://www.lexivox.org/norms/BO-DS-N1347.html"
     }
    ],
    "why": "0.50 g per 1,000 ml of blood under DS 1347, confirmed by the traffic police in 2023; no change found since. Speed: DS 3045 of January 2017 raised the limit outside towns for private cars to 110 on paved and 80 on unpaved roads, 'until a technical study is finished'; a 2018 decree still quotes it. Before that it was 80 and 70. Emergency numbers match GOV.UK; Los Tiempos (March 2026) also gives 110 or 911 for police and 119 for fire.",

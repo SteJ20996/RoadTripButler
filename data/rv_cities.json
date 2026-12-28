@@ -26205,6 +26205,1124 @@
      "url": "https://namibweb.com/livingstonesafarilodge.htm"
     }
    ]
+  },
+  "patagonia_cl": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Camping Pehoé",
+     "find": "Camping Pehoé Torres del Paine",
+     "rv": true,
+     "water": true,
+     "showers": true,
+     "season": "約 9 月底起，營地分兩區陸續開放",
+     "price": "每人每晚 24,000 披索，家庭位 50,000 披索（年份不明）",
+     "reserve": "上官網訂位。在百內公園 Pehoé 湖邊，有 49 個帶遮棚的位子，園內准許露營車過夜的營地之一，禁止生火",
+     "bookUrl": "https://campingpehoe.com/reservas/",
+     "url": "https://campingpehoe.com/rooms/sitio-de-camping/"
+    },
+    {
+     "name": "Camp Laguna Azul",
+     "lat": -50.8728,
+     "lon": -72.73913,
+     "rv": true,
+     "showers": true,
+     "season": "10/1 至 2027/5/15",
+     "reserve": "用官網或 WhatsApp 洽訂，價格要詢問。在公園東北側，離主要入口 40 公里，沒有公車，安靜而且正對三塔",
+     "bookUrl": "https://camplagunaazul.com/",
+     "url": "https://camplagunaazul.com/"
+    },
+    {
+     "name": "Camping Serrano (Caja Los Andes)",
+     "find": "Camping Serrano Caja Los Andes Torres del Paine",
+     "rv": true,
+     "showers": true,
+     "season": "到 2027/4/30",
+     "reserve": "向 Caja Los Andes 旅遊部門訂位。在公園南側 Serrano 一帶，露營車位可排灰水與黑水，價格要詢問",
+     "bookUrl": "https://www.turismocajalosandes.cl/",
+     "url": "https://parquetorresdelpaine.cl/wp-content/uploads/2026/11/boletin-pntp-2026-2027-3-reduced.pdf"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Pehoé 營地官網：露營位",
+     "url": "https://campingpehoe.com/rooms/sitio-de-camping/"
+    },
+    {
+     "title": "Laguna Azul 營地官網：露營與露營車位",
+     "url": "https://camplagunaazul.com/"
+    },
+    {
+     "title": "智利百內國家公園：2026–2027 旺季通報",
+     "url": "https://parquetorresdelpaine.cl/wp-content/uploads/2026/11/boletin-pntp-2026-2027-3-reduced.pdf"
+    }
+   ]
+  },
+  "santiago": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Camping Cascada de las Ánimas",
+     "find": "Cascada de las Animas San Alfonso Cajon del Maipo",
+     "hookups": true,
+     "water": true,
+     "showers": true,
+     "tent": true,
+     "season": "全年，11 月至 3 月為旺季",
+     "price": "旺季平日 1 晚每人 25,000 披索，五六日兩晚 60,000 披索（2026 年）",
+     "reserve": "兩晚起可預訂，先付全額，平日單晚先到先住。在邁波峽谷 San Alfonso 河邊，只有 10 個帶棚位子，未說明可否停露營車",
+     "bookUrl": "https://cascadadelasanimas.cl/alojamiento/camping-y-picnic/",
+     "url": "https://cascadadelasanimas.cl/alojamiento/camping-y-picnic/"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Cascada de las Ánimas 官網：露營與野餐",
+     "url": "https://cascadadelasanimas.cl/alojamiento/camping-y-picnic/"
+    }
+   ]
+  },
+  "valparaiso": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Camping Posada del Parque",
+     "find": "Camping Posada del Parque Concon",
+     "tent": true,
+     "price": "兩位成人每晚 25,000 披索起（2026 年）",
+     "reserve": "可在 Pitchup 訂位。在孔孔市郊的安靜莊園，離孔孔約 10 分鐘，露營車能否進場請先問",
+     "hearsay": true,
+     "url": "https://www.pitchup.com/es/campsites/chile/valparaiso/valparaiso/concon/"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Pitchup：孔孔的營地",
+     "url": "https://www.pitchup.com/es/campsites/chile/valparaiso/valparaiso/concon/"
+    }
+   ]
+  },
+  "pucon": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Roda Camp Camper Park",
+     "find": "Roda Camp Camper Park Pasaje Guacolda Pucon",
+     "rv": true,
+     "hookups": true,
+     "water": true,
+     "showers": true,
+     "reserve": "先聯絡營地確認有位與價格。在普孔鎮內 Pasaje Guacolda，位子大，每個位子都有水、電與排水接頭",
+     "hearsay": true,
+     "url": "https://www.campercontact.com/en/md/160322"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Campercontact：Roda Camp Camper Park",
+     "url": "https://www.campercontact.com/en/md/160322"
+    }
+   ]
+  },
+  "puertovaras": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Camping Barlovento Ensenada",
+     "lat": -41.2077,
+     "lon": -72.53822,
+     "rv": true,
+     "hookups": true,
+     "showers": true,
+     "season": "全年",
+     "price": "每人 12,000 披索起（2026 年）",
+     "reserve": "用 WhatsApp 訂位，中午 12 點入住。在 Llanquihue 湖邊的 225 號公路旁，離巴拉斯港 44 公里，28 個帶棚位子都有電",
+     "bookUrl": "https://www.raftingriopetrohue.cl/en/camping-ensenada/",
+     "url": "https://www.raftingriopetrohue.cl/en/camping-ensenada/"
+    },
+    {
+     "name": "Patagonfox Motorhome Camping",
+     "find": "Patagonfox Motorhome Camping Ralun",
+     "rv": true,
+     "hookups": true,
+     "season": "9 月至 3 月",
+     "price": "每晚 40,000 披索起（2026 年）",
+     "reserve": "透過 carretera-austral.cl 洽業者訂位。在 Ralún 的 Petrohué 河邊、V-69 公路旁，是走南方公路北段的起點",
+     "hearsay": true,
+     "bookUrl": "https://carretera-austral.cl/producto/camper-park-en-ralun-puerto-varas/",
+     "url": "https://carretera-austral.cl/producto/camper-park-en-ralun-puerto-varas/"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Barlovento Ensenada 官網：湖邊營地",
+     "url": "https://www.raftingriopetrohue.cl/en/camping-ensenada/"
+    },
+    {
+     "title": "carretera-austral.cl：Ralún 露營車營地",
+     "url": "https://carretera-austral.cl/producto/camper-park-en-ralun-puerto-varas/"
+    }
+   ]
+  },
+  "rapanui": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Camping Mihinoa",
+     "find": "Camping Mihinoa Hanga Roa",
+     "tent": true,
+     "price": "每人每晚 15,000 披索，自備帳篷 13,000 披索（年份不明）",
+     "reserve": "向營地直接訂位，先匯一半房費。在漢加羅阿鎮海邊，可租帳篷與睡袋，也有青年旅館床位",
+     "unread": true,
+     "bookUrl": "https://www.campingmihinoa.com/",
+     "url": "https://www.campingmihinoa.com/"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Mihinoa 營地官網：住宿與露營價格",
+     "url": "https://www.campingmihinoa.com/"
+    }
+   ]
+  },
+  "elcalafate": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Poincenot, De Agostini and Laguna Capri camps",
+     "find": "Campamento Poincenot El Chalten",
+     "tent": true,
+     "price": "每位成人每晚 30,000 披索（2026 年 11 月），公園門票另計",
+     "reserve": "三處要各自上網訂位付款，有空位可訂到前一天。在 El Chaltén 步道上，只能走路進去，車留在鎮上",
+     "hearsay": true,
+     "url": "https://el-chalten.org/where-to-stay/"
+    },
+    {
+     "name": "Camping El Relincho",
+     "find": "Camping El Relincho El Chalten",
+     "rv": true,
+     "hookups": true,
+     "water": true,
+     "showers": true,
+     "price": "每人 22,000 披索，車輛加 3,000 披索（2026 年 2 月）",
+     "reserve": "先聯絡營地，旺季可能要住兩晚起。在 El Chaltén 鎮上 San Martín 大道 545 號，離中心 400 公尺，走路可到步道口",
+     "hearsay": true,
+     "url": "https://ioverlander.com/places/1eaa9814-4658-49f6-b9d6-798414dae1a5"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "el-chalten.org：El Chaltén 住宿與營地",
+     "url": "https://el-chalten.org/where-to-stay/"
+    },
+    {
+     "title": "iOverlander：El Relincho 營地",
+     "url": "https://ioverlander.com/places/1eaa9814-4658-49f6-b9d6-798414dae1a5"
+    }
+   ]
+  },
+  "bariloche": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Camping Los Baqueanos",
+     "lat": -41.24401,
+     "lon": -71.4539,
+     "rv": true,
+     "hookups": true,
+     "water": true,
+     "showers": true,
+     "price": "12 歲以上每人 45,000 披索（2026 年 12 月）",
+     "reserve": "打電話 0294 423 0556 或上官網聯絡。在國家公園內 Gutiérrez 湖南岸、40 號公路旁，離市區開車約 40 分鐘",
+     "bookUrl": "https://www.complejobaqueanos.com.ar/",
+     "url": "https://www.economicasbariloche.com.ar/noticias/2026/12/18/31978-los-cinco-mejores-campings-de-bariloche-y-la-zona-tarifas-servicios-y-contactos"
+    },
+    {
+     "name": "Cirse Club de Lago",
+     "lat": -41.093,
+     "lon": -71.455,
+     "rv": true,
+     "hookups": true,
+     "showers": true,
+     "price": "每人 25,000 披索，付現 20,000 披索（2026 年 12 月）",
+     "reserve": "直接向營地訂位。在 Bustillo 大道 14.5 公里的湖邊，離市區約 20 分鐘，有露營車區。2027/1/28 有音樂節活動，當天會很吵",
+     "bookUrl": "https://www.cirseclubdelago.com/",
+     "url": "https://www.cirseclubdelago.com/"
+    },
+    {
+     "name": "Camping Los Caiquenes",
+     "lat": -41.3544,
+     "lon": -71.57025,
+     "showers": true,
+     "tent": true,
+     "price": "14 歲以上每人 40,000 披索（2026 年 12 月）",
+     "reserve": "上官網聯絡訂位。在 Mascardi 湖南岸往 Tronador 山的路上，營位沒有電，只能在餐廳充電，露營車能否停要先問",
+     "bookUrl": "https://www.campingloscaiquenes.com.ar/tarifas/",
+     "url": "https://www.campingloscaiquenes.com.ar/tarifas/"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Económicas Bariloche：巴里洛切五處營地價格",
+     "url": "https://www.economicasbariloche.com.ar/noticias/2026/12/18/31978-los-cinco-mejores-campings-de-bariloche-y-la-zona-tarifas-servicios-y-contactos"
+    },
+    {
+     "title": "Cirse Club de Lago 官網：營地與露營車",
+     "url": "https://www.cirseclubdelago.com/"
+    },
+    {
+     "title": "Los Caiquenes 營地官網：價格",
+     "url": "https://www.campingloscaiquenes.com.ar/tarifas/"
+    }
+   ]
+  },
+  "salta": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Camping Municipal Carlos Xamena",
+     "find": "Camping Municipal Carlos Xamena Salta",
+     "rv": true,
+     "season": "12/7 起為夏季開放期",
+     "price": "露營車每天 12,000 披索，每人加 5,000 披索（2026 年 12 月）",
+     "reserve": "到現場售票口登記。在薩爾塔市內，有大泳池與保全。夏天每天約 3,000 人來玩水，白天很吵",
+     "url": "https://elmonterizo.com/el-camping-municipal-mas-elegido-de-salta-recibe-3000-personas-por-dia-cuanto-sale-la-entrada"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "El Monterizo：薩爾塔最受歡迎的市立營地",
+     "url": "https://elmonterizo.com/el-camping-municipal-mas-elegido-de-salta-recibe-3000-personas-por-dia-cuanto-sale-la-entrada"
+    }
+   ]
+  },
+  "ushuaia": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Centro Hípico Ushuaia motorhome area",
+     "find": "Centro Hipico Ushuaia",
+     "rv": true,
+     "reserve": "打電話 +54 2901 304343 洽詢。市府核准的露營車過夜處，可停 30 至 40 輛，價格與水電要詢問",
+     "url": "https://turismoushuaia.com/contenidos/donde-acampar/"
+    },
+    {
+     "name": "Camping Municipal Ushuaia",
+     "find": "Camping Municipal Ushuaia Ruta 3",
+     "rv": true,
+     "reserve": "先問旅遊局，WhatsApp +54 9 2901 535070。市府核准帳篷與露營車過夜，只能用爐具，禁止生火",
+     "url": "https://turismoushuaia.com/contenidos/donde-acampar/"
+    },
+    {
+     "name": "Tierra del Fuego National Park campsites",
+     "find": "Camping Laguna Verde Parque Nacional Tierra del Fuego",
+     "tent": true,
+     "price": "公園門票 40,000 披索（2026 年 11 月），露營者 48 小時內有效",
+     "reserve": "入園時登記露營。有 Laguna Verde、Los Cauquenes、Río Pipo、Ensenada 四處，名額有限，只能用爐具",
+     "url": "https://turismoushuaia.com/wp-content/uploads/2026/11/1-QUE-HACER-HOY-03.11.26-1.pdf"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "烏斯懷亞旅遊局：露營與露營車地點",
+     "url": "https://turismoushuaia.com/contenidos/donde-acampar/"
+    },
+    {
+     "title": "烏斯懷亞旅遊局：今日活動指南",
+     "url": "https://turismoushuaia.com/wp-content/uploads/2026/11/1-QUE-HACER-HOY-03.11.26-1.pdf"
+    }
+   ]
+  },
+  "puertomadryn": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Camping ACA Punta Cuevas",
+     "find": "Camping ACA Punta Cuevas Puerto Madryn",
+     "rv": true,
+     "hookups": true,
+     "water": true,
+     "season": "全年",
+     "price": "露營車非會員每晚 44,000 披索（2026 年 1 至 2 月）",
+     "reserve": "現場或向營地洽詢，06:00 至 01:00 可進出，10:00 前退位。在馬德林港南邊海岸、Ecocentro 對面，有 244 個位子",
+     "hearsay": true,
+     "url": "https://www.mapafurgocasa.com/area/camping-aca-puerto-madrynpuerto-madryn"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Mapa Furgocasa：馬德林港 ACA 營地",
+     "url": "https://www.mapafurgocasa.com/area/camping-aca-puerto-madrynpuerto-madryn"
+    }
+   ]
+  },
+  "montevideo": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Camping Parque Punta Espinillo",
+     "lat": -34.82866,
+     "lon": -56.42867,
+     "rv": true,
+     "hookups": true,
+     "showers": true,
+     "season": "旺季開放，到觀光週（復活節週）最後一天",
+     "reserve": "先用 WhatsApp 094 407 137 詢問。市立公園裡的收費營地，靠近沙灘，離市中心約 20 至 30 公里",
+     "url": "https://montevideo.gub.uy/institucional/dependencias/parque-punta-espinillo"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "蒙特維多市政府：Punta Espinillo 公園",
+     "url": "https://montevideo.gub.uy/institucional/dependencias/parque-punta-espinillo"
+    }
+   ]
+  },
+  "colonia": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Colonia municipal motorhome area",
+     "find": "Camping municipal motorhome Colonia del Sacramento Zapican",
+     "rv": true,
+     "season": "全年",
+     "price": "免費（2025 年 12 月）",
+     "reserve": "不能預訂。在 Real de San Carlos 海灘附近，插座很少，可排灰水，公廁在約 100 公尺外，08:00 至 20:00 開",
+     "hearsay": true,
+     "url": "https://park4night.com/en/place/119512"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "park4night：科洛尼亞市立露營車區",
+     "url": "https://park4night.com/en/place/119512"
+    }
+   ]
+  },
+  "lima": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Refugio Lima",
+     "lat": -12.0972,
+     "lon": -76.7806,
+     "rv": true,
+     "hookups": true,
+     "water": true,
+     "showers": true,
+     "reserve": "用 WhatsApp 聯絡業主預約，在 Cieneguilla，離利馬市中心直線約 29 公里，有人看守",
+     "bookUrl": "https://refugiolima.com/",
+     "url": "https://refugiolima.com/"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Refugio Lima：首頁",
+     "url": "https://refugiolima.com/"
+    }
+   ]
+  },
+  "nazca": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Nazca Lodge",
+     "find": "Nazca Lodge, Hacienda Curve Alto, Nasca",
+     "rv": true,
+     "hookups": true,
+     "water": true,
+     "showers": true,
+     "price": "每人每晚 S/ 50（2023 年）",
+     "reserve": "向旅館預約，離納斯卡鎮中心約 3 公里，13:00 起入場，有泳池",
+     "bookUrl": "https://nazcalodge.com/campamento-para-casas-rodantes-en-nasca/",
+     "url": "https://nazcalodge.com/campamento-para-casas-rodantes-en-nasca/"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Nazca Lodge：納斯卡露營車營地",
+     "url": "https://nazcalodge.com/campamento-para-casas-rodantes-en-nasca/"
+    }
+   ]
+  },
+  "cusco": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Quinta Lala Camping",
+     "find": "Quinta Lala Camping, Saqsaywaman, Cusco",
+     "rv": true,
+     "hookups": true,
+     "water": true,
+     "showers": true,
+     "season": "全年",
+     "price": "每人 S/ 15，車另加 S/ 15（年份不明）",
+     "reserve": "直接到場或電話詢問，在庫斯科上方的 Saqsaywaman 遺址旁，約 25 個車位",
+     "hearsay": true,
+     "url": "https://park4night.com/en/place/80146"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "park4night：Quinta Lala 營地",
+     "url": "https://park4night.com/en/place/80146"
+    }
+   ]
+  },
+  "sacredvalley": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Finca Intiquilla",
+     "find": "Finca Intiquilla, Urubamba",
+     "rv": true,
+     "price": "每人 10 美元（年份不明）",
+     "reserve": "用 WhatsApp 聯絡業主，在烏魯班巴往奧揚泰坦博的公路 17 公里處，營地在農莊後方",
+     "hearsay": true,
+     "url": "https://app.ioverlander.com/places/142394-finca-intiquilla"
+    },
+    {
+     "name": "Ollantaytambo Garage",
+     "find": "Ollantaytambo Garage, Ollantaytambo",
+     "rv": true,
+     "showers": true,
+     "price": "每車 24 小時 S/ 30（2024 年）",
+     "reserve": "直接到場，在奧揚泰坦博鎮上，淋浴另付 S/ 5，適合搭火車去馬丘比丘時停車",
+     "hearsay": true,
+     "url": "https://ioverlander.com/places/198627-ollantaytambo-garage"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "iOverlander：Finca Intiquilla",
+     "url": "https://app.ioverlander.com/places/142394-finca-intiquilla"
+    },
+    {
+     "title": "iOverlander：Ollantaytambo Garage",
+     "url": "https://ioverlander.com/places/198627-ollantaytambo-garage"
+    }
+   ]
+  },
+  "arequipa": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Lion AQP Hostel",
+     "find": "Lion AQP Hostel, Arequipa",
+     "rv": true,
+     "rvMaxM": 6,
+     "reserve": "先聯絡旅館，最多停 3 輛露營車，車長 6 公尺以內，價格沒查到",
+     "hearsay": true,
+     "url": "https://ioverlander.com/places/73445-lion-aqp-hostel-cheap-overnight-parking"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "iOverlander：Lion AQP Hostel",
+     "url": "https://ioverlander.com/places/73445-lion-aqp-hostel-cheap-overnight-parking"
+    }
+   ]
+  },
+  "colca": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "La Granja del Colca",
+     "find": "La Granja del Colca, Cabanaconde",
+     "rv": true,
+     "price": "每人 S/ 30–35（年份不明）",
+     "reserve": "直接詢問業主，在 Cabanaconde 村，靠近十字鷹觀景台",
+     "hearsay": true,
+     "url": "https://ioverlander.com/places/44423-la-granja-del-colca"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "iOverlander：La Granja del Colca",
+     "url": "https://ioverlander.com/places/44423-la-granja-del-colca"
+    }
+   ]
+  },
+  "puno": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Hospedaje Felix, Llachón",
+     "find": "Hospedaje Felix, Llachón, Capachica",
+     "rv": true,
+     "price": "車上過夜每人 S/ 10（年份不明）",
+     "reserve": "直接詢問主人，在的的喀喀湖 Capachica 半島的 Llachón 村",
+     "hearsay": true,
+     "url": "https://ioverlander.com/places/b53949cc-d052-4d75-9ddc-de0434766edd"
+    },
+    {
+     "name": "Xima Hotel Puno",
+     "find": "Xima Hotel, Puno",
+     "rv": true,
+     "price": "每輛露營車 S/ 50–60（2024 年）",
+     "reserve": "向飯店櫃檯詢問，在普諾市外的湖邊",
+     "hearsay": true,
+     "url": "https://ioverlander.com/places/182546-xima-hotel"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "iOverlander：Hospedaje Felix",
+     "url": "https://ioverlander.com/places/b53949cc-d052-4d75-9ddc-de0434766edd"
+    },
+    {
+     "title": "iOverlander：Xima Hotel",
+     "url": "https://ioverlander.com/places/182546-xima-hotel"
+    }
+   ]
+  },
+  "paracas": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Paracas Camp",
+     "find": "Paracas Camp, Paracas",
+     "rv": true,
+     "hookups": true,
+     "price": "每人 S/ 20，用電加 S/ 10（年份不明）",
+     "reserve": "直接詢問業主，在帕拉卡斯鎮上，保護區內不能過夜",
+     "hearsay": true,
+     "url": "https://ioverlander.com/places/165697-paracas-camp"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "iOverlander：Paracas Camp",
+     "url": "https://ioverlander.com/places/165697-paracas-camp"
+    }
+   ]
+  },
+  "lapaz_bo": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Hotel Oberland Camping",
+     "lat": -16.57419,
+     "lon": -68.08318,
+     "rv": true,
+     "hookups": true,
+     "water": true,
+     "showers": true,
+     "price": "每人 BOB 60（年份不明）",
+     "reserve": "向飯店預約，在 Mallasa，離拉巴斯市中心直線約 10 公里，海拔約 3,200 公尺，24 小時有人看守",
+     "bookUrl": "https://h-oberland.com/es/",
+     "url": "https://h-oberland.com/es/"
+    },
+    {
+     "name": "Colibri Camping",
+     "find": "Colibri Camping, Jupapina, La Paz",
+     "rv": true,
+     "rvMaxM": 7,
+     "showers": true,
+     "price": "每人 BOB 55（年份不明）",
+     "reserve": "先聯絡業主，在 Jupapina 山谷，車長 7 公尺、高 3.4 公尺以內",
+     "hearsay": true,
+     "url": "https://ioverlander.com/places/3400-colibri-camping"
+    },
+    {
+     "name": "Camping Las Lomas",
+     "find": "Camping Las Lomas, La Paz, Bolivia",
+     "rv": true,
+     "hookups": true,
+     "water": true,
+     "showers": true,
+     "price": "每人 BOB 50（年份不明）",
+     "reserve": "先用 WhatsApp 問有沒有位子，有熱水淋浴、廚房和洗衣機",
+     "hearsay": true,
+     "url": "https://ioverlander.com/places/72773-camping-las-lomas"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Hotel Oberland：露營與客房",
+     "url": "https://h-oberland.com/es/"
+    },
+    {
+     "title": "iOverlander：Colibri Camping",
+     "url": "https://ioverlander.com/places/3400-colibri-camping"
+    },
+    {
+     "title": "iOverlander：Camping Las Lomas",
+     "url": "https://ioverlander.com/places/72773-camping-las-lomas"
+    }
+   ]
+  },
+  "uyuni": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "UY-Storage Camping Workshop",
+     "find": "UY-Storage, Uyuni",
+     "rv": true,
+     "showers": true,
+     "price": "露營車連兩人 15 美元（2024 年）",
+     "reserve": "先聯絡業主，在烏尤尼鎮，有人看守，有修車間和洗衣機",
+     "hearsay": true,
+     "url": "https://ioverlander.com/places/20748-uy-storage-camping-workshop"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "iOverlander：UY-Storage 停車與營地",
+     "url": "https://ioverlander.com/places/20748-uy-storage-camping-workshop"
+    }
+   ]
+  },
+  "sucre": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Camping Alberto y Felicidad",
+     "find": "Camping Alberto y Felicidad, Sucre",
+     "rv": true,
+     "price": "兩人連車 BOB 100（年份不明）",
+     "reserve": "先聯絡主人，在蘇克雷市區的院子裡，車位少",
+     "hearsay": true,
+     "url": "https://ioverlander.com/places/52212349-48c7-4f05-8560-d0ce316a0a1f"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "iOverlander：Camping Alberto y Felicidad",
+     "url": "https://ioverlander.com/places/52212349-48c7-4f05-8560-d0ce316a0a1f"
+    }
+   ]
+  },
+  "quito": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Coda Vista",
+     "find": "Coda Vista camping, Quito",
+     "rv": true,
+     "reserve": "先聯絡業主，海拔約 3,000 公尺的私人營地，可俯瞰基多和科多帕希火山，價格沒查到",
+     "hearsay": true,
+     "url": "https://app.ioverlander.com/places/213617-coda-vista"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "iOverlander：Coda Vista",
+     "url": "https://app.ioverlander.com/places/213617-coda-vista"
+    }
+   ]
+  },
+  "cotopaxi": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "La Rinconada Campground",
+     "find": "La Rinconada camping, Parque Nacional Cotopaxi",
+     "rv": true,
+     "showers": true,
+     "price": "每人 3 美元（年份不明）",
+     "reserve": "在公園南邊 Caspi 入口登記，15:00 前入園，海拔約 3,500 公尺，火山活動時禁止露營",
+     "hearsay": true,
+     "url": "https://app.ioverlander.com/places/175796-la-rinconada"
+    },
+    {
+     "name": "Secret Garden Cotopaxi",
+     "find": "Secret Garden Cotopaxi hostel, Pedregal",
+     "water": true,
+     "showers": true,
+     "tent": true,
+     "price": "自帶帳篷 42.50 美元起，含三餐和一項活動",
+     "reserve": "在旅館官網預訂，在公園北邊，只收帳篷",
+     "bookUrl": "https://www.secretgardencotopaxi.com/",
+     "url": "https://www.secretgardencotopaxi.com/"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "iOverlander：La Rinconada 營地",
+     "url": "https://app.ioverlander.com/places/175796-la-rinconada"
+    },
+    {
+     "title": "Secret Garden Cotopaxi：住宿與露營",
+     "url": "https://www.secretgardencotopaxi.com/"
+    }
+   ]
+  },
+  "banos": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "La Kntera",
+     "find": "La Kntera camping, Baños de Agua Santa",
+     "rv": true,
+     "water": true,
+     "showers": true,
+     "price": "每人 5 美元（年份不明）",
+     "reserve": "先聯絡業主，在巴尼奧斯，收帳篷和露營車，有熱水淋浴和飲用水",
+     "hearsay": true,
+     "url": "https://ioverlander.com/places/221624-la-kntera"
+    },
+    {
+     "name": "Camping Los Quindes",
+     "find": "Camping Los Quindes, Río Verde, Baños",
+     "showers": true,
+     "tent": true,
+     "reserve": "先聯絡業主，在瀑布之路上的 Río Verde，入口窄，大型露營車進不去",
+     "hearsay": true,
+     "url": "https://ioverlander.com/places/81-pequeno-paraiso"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "iOverlander：La Kntera",
+     "url": "https://ioverlander.com/places/221624-la-kntera"
+    },
+    {
+     "title": "iOverlander：Camping Los Quindes",
+     "url": "https://ioverlander.com/places/81-pequeno-paraiso"
+    }
+   ]
+  },
+  "cuenca": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Cajas National Park Visitor Center Campground",
+     "find": "Laguna Toreadora visitor center, Parque Nacional Cajas",
+     "rv": true,
+     "water": true,
+     "price": "外國人每人 4 美元（年份不明）",
+     "reserve": "在遊客中心登記，大門 16:30 關，夜間有警衛，在昆卡西邊的高山上，夜裡很冷",
+     "hearsay": true,
+     "url": "https://ioverlander.com/places/321-pn-cajas-visitor-center-campground"
+    },
+    {
+     "name": "Cabañas y Camping Yanuncay",
+     "find": "Cabañas Yanuncay, Cuenca",
+     "rv": true,
+     "reserve": "先聯絡業主，在昆卡市區西南的 Yanuncay 河邊，價格沒查到",
+     "hearsay": true,
+     "url": "https://ioverlander.com/places/320-cabanas-yanuncay"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "iOverlander：卡哈斯遊客中心營地",
+     "url": "https://ioverlander.com/places/321-pn-cajas-visitor-center-campground"
+    },
+    {
+     "title": "iOverlander：Cabañas y Camping Yanuncay",
+     "url": "https://ioverlander.com/places/320-cabanas-yanuncay"
+    }
+   ]
+  },
+  "bogota": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "La Esperanza Zona de Camping",
+     "find": "La Esperanza Zona de Camping, Guatavita",
+     "rv": true,
+     "price": "每人 COP 10,000（年份不明）",
+     "reserve": "先聯絡業主，在波哥大東北的 Guatavita，以帳篷為主，只有幾塊平地可停車",
+     "hearsay": true,
+     "url": "https://ioverlander.com/places/33060-la-esperanza-zona-de-camping-y-cabana"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "iOverlander：La Esperanza 營地",
+     "url": "https://ioverlander.com/places/33060-la-esperanza-zona-de-camping-y-cabana"
+    }
+   ]
+  },
+  "medellin": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Finca Camping La Dicha",
+     "find": "Hostal Finca Camping La Dicha, Guatapé",
+     "rv": true,
+     "hookups": true,
+     "price": "每人 COP 20,000（年份不明）",
+     "reserve": "先聯絡業主，在麥德林東邊約 2 小時的瓜塔佩，有 220 V 電和泳池",
+     "hearsay": true,
+     "url": "https://ioverlander.com/places/84640-hostal-finca-camping-la-dicha"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "iOverlander：La Dicha 營地",
+     "url": "https://ioverlander.com/places/84640-hostal-finca-camping-la-dicha"
+    }
+   ]
+  },
+  "salento": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "La Posada del Cucú",
+     "find": "La Posada del Cucú, Salento, Quindío",
+     "rv": true,
+     "price": "每晚 40 美元起（年份不明）",
+     "reserve": "在 Pitchup 網站預訂，在薩倫托鎮外，收帳篷和露營車",
+     "hearsay": true,
+     "bookUrl": "https://www.pitchup.com/en-us/campsites/colombia/central/quindio/salento/la-posada-del-cucu/",
+     "url": "https://www.pitchup.com/en-us/campsites/colombia/central/quindio/salento/la-posada-del-cucu/"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Pitchup：La Posada del Cucú",
+     "url": "https://www.pitchup.com/en-us/campsites/colombia/central/quindio/salento/la-posada-del-cucu/"
+    }
+   ]
+  },
+  "rio": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Fazenda Alegria",
+     "find": "Fazenda Alegria, Vargem Pequena, Rio de Janeiro",
+     "rv": true,
+     "hookups": true,
+     "water": true,
+     "reserve": "在官網或 WhatsApp 預約，在 Vargem Pequena，離市中心直線約 30 公里，靠近 Recreio 海灘",
+     "bookUrl": "https://www.fazendaalegria.com.br/",
+     "url": "https://www.fazendaalegria.com.br/"
+    },
+    {
+     "name": "Fritz House RV Park",
+     "find": "Fritz House motorhome, Rio de Janeiro",
+     "rv": true,
+     "hookups": true,
+     "water": true,
+     "showers": true,
+     "reserve": "用 WhatsApp 預約，圍牆內的場地，大門高 4.10 公尺、寬 4 公尺，只收露營車",
+     "hearsay": true,
+     "url": "https://guia.mycamp.com.br/guia/apoio-rv-fritz-house-rio-de-janeiro"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Fazenda Alegria：里約露營與住宿",
+     "url": "https://www.fazendaalegria.com.br/"
+    },
+    {
+     "title": "MyCamp：Fritz House 露營車場",
+     "url": "https://guia.mycamp.com.br/guia/apoio-rv-fritz-house-rio-de-janeiro"
+    }
+   ]
+  },
+  "paraty": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Piratas Cabanas",
+     "find": "Piratas Cabanas, Paraty-Mirim",
+     "rv": true,
+     "hookups": true,
+     "showers": true,
+     "reserve": "用 WhatsApp 預約，在 Paraty-Mirim，離海灘 300 公尺，有 2 間熱水淋浴和早餐咖啡館",
+     "hearsay": true,
+     "url": "https://guia.mycamp.com.br/guia/camping-piratas-cabanas"
+    },
+    {
+     "name": "Camping Clube do Brasil RJ-04 Paraty",
+     "find": "Camping Clube do Brasil Paraty, Praia do Pontal",
+     "rv": true,
+     "hookups": true,
+     "water": true,
+     "showers": true,
+     "price": "每晚 R$ 75（2023 年）",
+     "reserve": "先打電話，在 Pontal 海灘，走路可到老城，旺季吵",
+     "hearsay": true,
+     "url": "https://guia.mycamp.com.br/guia/camping-ccb-paraty"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "MyCamp：Piratas Cabanas 營地",
+     "url": "https://guia.mycamp.com.br/guia/camping-piratas-cabanas"
+    },
+    {
+     "title": "MyCamp：CCB 帕拉蒂營地",
+     "url": "https://guia.mycamp.com.br/guia/camping-ccb-paraty"
+    }
+   ]
+  },
+  "ouropreto": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Parque Estadual do Itacolomi Campground",
+     "find": "Parque Estadual do Itacolomi, Ouro Preto",
+     "showers": true,
+     "tent": true,
+     "price": "3×3 公尺營位 R$ 75、5×5 公尺 R$ 120（2026 年）",
+     "reserve": "向公園預約，2026 年 4 月新開，只收帳篷，在歐魯普雷圖旁，靠近山頂步道口",
+     "url": "https://catracalivre.com.br/viagem-livre/saiba-quanto-custa-acampar-no-parque-do-itacolomi-em-minas-gerais/"
+    },
+    {
+     "name": "Camping do Chará",
+     "find": "Camping do Chará, Chapada, Ouro Preto",
+     "rv": true,
+     "hookups": true,
+     "showers": true,
+     "price": "每人 R$ 35（2021 年）",
+     "reserve": "用 WhatsApp 預約，在 Chapada 村，離歐魯普雷圖直線約 11 公里，附近有瀑布",
+     "hearsay": true,
+     "url": "https://guia.mycamp.com.br/guia/camping-do-chara-chapada"
+    },
+    {
+     "name": "Luau das Montanhas",
+     "find": "Luau das Montanhas, Chapada, Ouro Preto",
+     "rv": true,
+     "hookups": true,
+     "showers": true,
+     "price": "每人 R$ 35（2021 年）",
+     "reserve": "用 WhatsApp 預約，在 Chapada，離 Castelinho 瀑布 500 公尺",
+     "hearsay": true,
+     "url": "https://guia.mycamp.com.br/guia/camping-luau-das-montanhas"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Catraca Livre：伊塔科洛米公園露營價格",
+     "url": "https://catracalivre.com.br/viagem-livre/saiba-quanto-custa-acampar-no-parque-do-itacolomi-em-minas-gerais/"
+    },
+    {
+     "title": "MyCamp：Camping do Chará 營地",
+     "url": "https://guia.mycamp.com.br/guia/camping-do-chara-chapada"
+    },
+    {
+     "title": "MyCamp：Luau das Montanhas 營地",
+     "url": "https://guia.mycamp.com.br/guia/camping-luau-das-montanhas"
+    }
+   ]
+  },
+  "florianopolis": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Camping Rio Vermelho",
+     "find": "Camping Rio Vermelho Quilombo Vidal Martins, Florianópolis",
+     "rv": true,
+     "hookups": true,
+     "showers": true,
+     "season": "全年",
+     "price": "每人 R$ 50–65（2024 年）",
+     "reserve": "先聯絡營地，由 Vidal Martins 社區經營，在 Moçambique 海灘旁的樹林裡，全年開放",
+     "hearsay": true,
+     "url": "https://guia.mycamp.com.br/guia/camping-rio-vermelho"
+    },
+    {
+     "name": "Red River Motorhome",
+     "find": "Red River Motorhome, Ingleses, Florianópolis",
+     "rv": true,
+     "hookups": true,
+     "water": true,
+     "showers": true,
+     "reserve": "用 WhatsApp 預約，在島的北部，每個車位有水、排水和獨立電表，有泳池",
+     "hearsay": true,
+     "url": "https://guia.mycamp.com.br/guia/apoio-rv-red-river-motorhome-florianopolis"
+    },
+    {
+     "name": "Marine Ecopark",
+     "find": "Marine Ecopark, Ribeirão da Ilha, Florianópolis",
+     "rv": true,
+     "hookups": true,
+     "showers": true,
+     "season": "全年",
+     "reserve": "必須先預約，在島南部的 Ribeirão da Ilha 水邊，全年開放",
+     "hearsay": true,
+     "url": "https://guia.mycamp.com.br/guia/apoio-rv-marine-ecopark-florianopolis"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "MyCamp：Rio Vermelho 營地",
+     "url": "https://guia.mycamp.com.br/guia/camping-rio-vermelho"
+    },
+    {
+     "title": "MyCamp：Red River 露營車營地",
+     "url": "https://guia.mycamp.com.br/guia/apoio-rv-red-river-motorhome-florianopolis"
+    },
+    {
+     "title": "MyCamp：Marine Ecopark 露營車場",
+     "url": "https://guia.mycamp.com.br/guia/apoio-rv-marine-ecopark-florianopolis"
+    }
+   ]
+  },
+  "bonito": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Bosque das Águas",
+     "find": "Camping Bosque das Águas, Bonito MS",
+     "rv": true,
+     "season": "全年",
+     "reserve": "用 WhatsApp 預約，在往 Guia Lopes 的公路 7 公里處，有自己的 Formoso 河岸",
+     "hearsay": true,
+     "url": "https://guia.mycamp.com.br/guia/camping-bosque-das-aguas"
+    },
+    {
+     "name": "Balneário do Gordo",
+     "find": "Balneário do Gordo, Bonito MS",
+     "rv": true,
+     "hookups": true,
+     "showers": true,
+     "reserve": "先打電話，離鎮 16 公里，其中 8 公里是柏油路，在 Formoso 河邊",
+     "hearsay": true,
+     "url": "https://guia.mycamp.com.br/guia/camping-do-gordo"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "MyCamp：Bosque das Águas 營地",
+     "url": "https://guia.mycamp.com.br/guia/camping-bosque-das-aguas"
+    },
+    {
+     "title": "MyCamp：Balneário do Gordo 營地",
+     "url": "https://guia.mycamp.com.br/guia/camping-do-gordo"
+    }
+   ]
   }
  }
 }
