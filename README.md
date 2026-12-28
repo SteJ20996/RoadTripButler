@@ -161,9 +161,11 @@ npm run test:e2e
 | `tools/share.mjs` | 網站圖示（`favicon.png`、`favicon.ico`、`icon-512.png`、`icon-mask-512.png`）和 `share/` 裡九張分享圖片。圖裡的路線由規劃器算出來，**路線或那三站的資料改了就重跑**，再執行一次 `build.mjs`（需要 Playwright，並連得上 Esri 圖磚和 Google Fonts） |
 | `tools/route_pictures.mjs` | 路線頁的分享圖片：176 條路線各一張，繁體、簡體、英文共 528 張，存到 `share/zh-hant/`、`share/zh-hans/`、`share/en/`。只重畫內容變過的；後面加 `all` 全部重畫，加路線代號（例如 `is-ring`）只畫那一條。畫完會列出站名互相擋住或放不下的圖（需要 Playwright，並連得上 Esri 圖磚和 Google Fonts） |
 | `tools/picture.mjs` | 上面兩個程式共用的版面、地圖畫法和底圖出處 |
+| `tools/photos.py` | 卡片上的照片：照 `data/photos.json` 下載原圖，做成 `photos/<站>.webp`（卡片上的橫條）和 `photos/<站>-l.webp`（點開的整張） |
+| `data/photos.json` | 每張照片的作者、出處頁面、原圖網址、圖說、取景高度和查證日期；沒有照片的站寫原因 |
 | `data/route_pictures.json` | 每張路線圖片依內容算出的記號，用來找出要重畫的（程式產生） |
 | `data/route_sights.txt` | 路線圖片上，頁面沒有景點清單的站要寫哪些景點；名稱都出自那一站自己的說明，測試會比對 |
-| `wrangler.jsonc`、`.assetsignore` | Cloudflare 的發布設定：網域，以及只公開 `index.html`、九個語言頁、`sitemap.xml`、`robots.txt`、`sw.js`、`version.txt`、`manifest.webmanifest`、圖示和分享圖片（含三個語言資料夾裡的路線圖片） |
+| `wrangler.jsonc`、`.assetsignore` | Cloudflare 的發布設定：網域，以及只公開 `index.html`、九個語言頁、`sitemap.xml`、`robots.txt`、`sw.js`、`version.txt`、`manifest.webmanifest`、圖示、分享圖片（含三個語言資料夾裡的路線圖片）和 `photos/` 裡的卡片照片 |
 
 ## 不能改壞的規則
 
@@ -532,6 +534,41 @@ npm run test:e2e
 - **三個政府網站拒絕自動讀取**：育空政府、加拿大公園局、加拿大邊境服務署。這些日期讀自搜尋結果裡的官方文字，不是整頁讀過。
 - **托克到道森市的車程沒有官方數字。** 照路面推算是 4.3 小時，但約 65 英里沒鋪柏油，還要等渡輪和過海關。論壇上開過的人說法差很多：[有人拖著露營車只花 4 小時，並說旅遊書寫的 7 小時太久](https://community.goodsam.com/discussions/bucketlistdestinationsforum-board/top-of-world-highway/1876250)，[也有人查到 5 到 7 小時，甚至 12 到 14 小時](https://forum.slowtwitch.com/t/top-of-the-world-highway-tok-to-dawson-city/1296901)。這裡取 5.5 小時，是折衷，不是查到的數字。
 - **育空的住宿費用的是[育空政府的旅館統計](https://open-data-static-files.service.yukon.ca/tourism-indicators/hotel-stats.html)**：5 到 9 月平均 256 加元，其他月份 198 加元。樣本約 600 間房，多半在白馬市，小鎮的實際價格可能差很多。
+
+## 卡片上的照片
+
+美國 73 個國家公園站點，卡片最上面有一張照片，點一下看整張。先做這一批，因為名氣大，授權也最清楚。
+
+**怎麼選：**
+
+- **只用署名為國家公園管理局（NPS）或其人員的照片。** [NPS 的聲明](https://www.nps.gov/aboutus/disclaimer.htm)說，它自己製作的內容一般屬於公有領域，希望使用者註明出處；別人提供的內容不算在內。所以遊客、友好團體、駐村藝術家和攝影比賽的照片都不用，頁面上沒有寫作者的也不用。
+- 看得出長相的人、NPS 的箭頭標誌都不用。箭頭標誌要另外申請許可。
+- 原圖至少 1600 像素寬。
+- 圖說只寫 NPS 頁面上有的事，或卡片裡已經查證過的事。
+
+**解析度：** 卡片上的橫條是 1280×533，一般手機和高解析度螢幕都清楚，多半約 120 KB。點開的整張最長邊 2048 像素，多半約 400 KB；原圖不夠大的照原圖，最小的是 1600×1200。
+
+**不拖慢首頁：** 照片是分開的檔案，打開卡片才下載橫條，點了才下載整張。首頁只多了作者和圖說的文字。沒有網路時卡片就不放照片，其他內容不變。
+
+**限制：**
+
+- **聲明說的是「一般」，不是每一張都逐一確認過。** NPS 的頁面沒有替每張照片標示授權，這裡是照署名判斷。署名後面有人名的 37 張，頁面也沒有說那個人是職員還是志工。有人提出異議時，先把那張拿掉。
+- 照片是某一天的樣子，不代表現在：夏威夷火山的噴發不是隨時都有，印第安納沙丘那張是 2006 年拍的。有這種差別時，圖說會寫。
+- 大南叉（Big South Fork）沒有照片：有署名的最大只有 1020 像素寬。國王峽谷用的是祖瓦特草原，其他幾張不是太小就是沒有署名。
+- 羚羊谷沒有照片：它在納瓦荷族的土地上，不歸 NPS 管。
+- 其他國家和城市還沒做。各國對建築物照片的規定不同，得一張一張查。
+
+**加一張照片：** 在 `data/photos.json` 寫好作者、頁面、原圖和圖說，圖說的英文加進 `data/english.txt`，然後：
+
+```bash
+mkdir -p ~/photo-originals && python3 -I tools/photos.py ~/photo-originals zion
+```
+
+```bash
+node build.mjs
+```
+
+`from` 是橫條從多高的地方取：0 最上面，1 最下面。`keep` 是只留上面多少，用來裁掉下方的人。
 
 ## 城市景點
 

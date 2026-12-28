@@ -37,12 +37,13 @@ async function open(t, { state = {}, phone, locale = 'en-US', google, roads = CL
   const page = await ctx.newPage(), errors = [], urls = [];
   if (more.now) await page.clock.setFixedTime(more.now);
   page.on('pageerror', e => errors.push(e.message));
-  page.on('console', m => { if (m.type() === 'error' && !(more.report && /429|ERR_FAILED/.test(m.text())) && !(tilesUpTo < 99 && /404/.test(m.text())) && !(!rates && /ERR_FAILED/.test(m.text()))) errors.push(m.text()); });
+  page.on('console', m => { if (m.type() === 'error' && !(more.report && /429|ERR_FAILED/.test(m.text())) && !(tilesUpTo < 99 && /404/.test(m.text())) && !((!rates || more.photos) && /ERR_FAILED/.test(m.text()))) errors.push(m.text()); });
   await ctx.route(/^https?:/, r => {
     const u = r.request().url();
     if (u.split('#')[0] === PAGE) return r.fulfill({ contentType: 'text/html; charset=utf-8', body: HTML });
     urls.push(u);
     if (+u.match(/arcgisonline.*\/tile\/(\d+)/)?.[1] > tilesUpTo) return r.fulfill({ status: 404 });
+    if (u.startsWith(`${PAGE}photos/`)) return more.photos?.off ? r.abort() : r.fulfill({ contentType: 'image/webp', body: readFileSync(new URL(`..${new URL(u).pathname}`, import.meta.url)) });
     if (u.includes('arcgisonline')) return r.fulfill({ contentType: 'image/png', body: PNG });
     if (google && u.includes('maps.googleapis.com')) return r.fulfill({ contentType: 'text/javascript', body: FAKE });
     if (u.includes('services1.arcgis.com')) return r.fulfill({ json: u.includes('/query') ? roads || {} : { editingInfo: { lastEditDate: Date.now() } }, headers: { 'access-control-allow-origin': '*' } });
@@ -3490,6 +3491,90 @@ test('browser', opts, async s => {
         assert.equal(JSON.parse(await state()).origin, '');
         assert.equal(p.url(), now);
       }
+    }),
+    s.test('a photo comes with the card and opens large', async t => {
+      const seen = p => p.urls.filter(u => u.includes('/photos/')).map(u => u.split('/').pop()), box = '#card .photo', big = '#photoDialog img';
+      const show = async (p, id, typed) => { await p.click('#tab-places'); await p.fill('#placeSearch', typed); await p.click(`#placeList [data-open=${id}]`); };
+      const loaded = (p, sel) => p.waitForFunction(x => document.querySelector(x)?.naturalWidth, sel);
+      const { photos } = JSON.parse(readFileSync(new URL('../data/photos.json', import.meta.url), 'utf8'));
+      const p = await open(t);
+      await show(p, 'sf', '舊金山');
+      assert.equal(await p.locator(box).count(), 0, 'a city has none');
+      assert.deepEqual(seen(p), [], 'nothing is fetched before a card with a photo opens');
+      await show(p, 'arches', '拱門國家公園');
+      await loaded(p, `${box} img`);
+      assert.deepEqual(seen(p), ['arches.webp']);
+      assert.ok(await p.evaluate(() => document.querySelector('#card .body').firstElementChild.matches('.photo')));
+      assert.match((await text(p, `${box} figcaption`)).replace(/\s+/g, ' '), /^精緻拱門 照片：NPS$/);
+      // The rates arrive a moment after a currency is chosen and draw the card again: the picture stays the same one, and keeps the focus.
+      await p.evaluate(() => {
+        const s = document.querySelector('#card [data-currency]'), b = document.querySelector('#card .photo button');
+        b.mark = 1;
+        s.value = 'TWD';
+        s.dispatchEvent(new Event('change', { bubbles: true }));
+        b.focus();
+      });
+      await p.waitForSelector('#card .fx', { state: 'attached' });
+      assert.ok(await p.evaluate(() => document.activeElement.matches('#card .photo button') && document.activeElement.mark === 1));
+      await p.click(`${box} button`);
+      await loaded(p, big);
+      assert.deepEqual(seen(p), ['arches.webp', 'arches-l.webp']);
+      const [w, h] = photos.arches.size, r = await p.locator(big).boundingBox(), view = p.viewportSize();
+      assert.ok(Math.abs(r.width / r.height - w / h) < 0.01 && r.height > view.height * 0.7, 'the whole photo, as large as fits');
+      const d = await p.locator('#photoDialog').boundingBox();
+      assert.ok(d.y >= 0 && d.y + d.height <= view.height, 'nothing to scroll');
+      assert.match(await text(p, '#photoDialog .told'), /精緻拱門\s+照片：NPS.*美國國家公園管理局（NPS）作品，公有領域/s);
+      assert.equal(await p.getAttribute('#photoDialog a', 'href'), photos.arches.page);
+      await p.keyboard.press('Escape');
+      assert.ok(await p.isHidden('#photoDialog') && await p.isVisible('#card'), 'only the photo closes');
+      assert.ok(await p.evaluate(() => document.activeElement.matches('#card .photo button')));
+      await p.click(`${box} button`);
+      await p.click('#photoDialog [data-close]');
+      assert.ok(await p.isHidden('#photoDialog'));
+      for (const [lang, by, close] of [['en', 'Photo: NPS', 'Close'], ['zh-CN', '照片：NPS', '关闭'], ['ar', 'الصورة: NPS', 'إغلاق'], ['fr-FR', 'Photo : NPS', 'Fermer']]) {
+        await p.selectOption('#langSelect', lang);
+        await loaded(p, `${box} img`);
+        const says = (await text(p, `${box} figcaption`)).replace(/[\u2068\u2069]/g, '');
+        assert.ok(says.includes(by) && says.includes(lang === 'zh-CN' ? '精致拱门' : 'Delicate Arch'), `${lang}: ${says}`);
+        await p.click(`${box} button`);
+        assert.equal(await p.getAttribute('#photoDialog [data-close]', 'aria-label'), close);
+        await p.keyboard.press('Escape');
+      }
+      // A phone: as far from the left edge as from the right, a quarter of the screen at most, and the large one from edge to edge.
+      const m = await open(t, { phone: true, state: { lang: 'en', selected: ['la', 'yellowstone', 'delawaregap'] } });
+      for (const id of ['yellowstone', 'delawaregap']) {
+        await m.evaluate(x => document.querySelector(`#dayList [data-open=${x}]`).click(), id);
+        await loaded(m, `${box} img`);
+        const c = await m.locator('#card').boundingBox(), f = await m.locator(`${box} button`).boundingBox(), whole = await m.locator(box).boundingBox();
+        assert.ok(Math.abs(f.x - c.x - (c.x + c.width - f.x - f.width)) < 1, 'even margins');
+        assert.ok(whole.height < 211 && !await m.evaluate(() => document.querySelector('#card .body').scrollWidth > document.querySelector('#card .body').clientWidth));
+        await m.click(`${box} button`);
+        await loaded(m, big);
+        const i = await m.locator(big).boundingBox(), v = m.viewportSize();
+        assert.ok(i.x === 0 && Math.abs(i.width - v.width) < 1 && i.y >= 0 && i.y + i.height <= v.height, id);
+        await m.click('#photoDialog [data-close]');
+      }
+    }),
+    s.test('without a signal a card does without its photo', async t => {
+      const photos = { off: true }, p = await open(t, { photos });
+      const show = () => p.evaluate(() => document.querySelector('#dayList [data-open=zion]').click());
+      await show();
+      await p.waitForFunction(() => document.querySelector('#card .photo')?.hidden);
+      assert.match(await text(p, '#card .body'), /錫安|公園/);
+      await p.selectOption('#card [data-currency]', 'TWD');
+      await p.waitForSelector('#card .fx', { state: 'attached' });
+      assert.ok(await p.isHidden('#card .photo'), 'stays away while the card is open');
+      photos.off = false;
+      await show();
+      await p.waitForFunction(() => document.querySelector('#card .photo img').naturalWidth);
+      assert.ok(await p.isVisible('#card .photo'), 'is asked for again the next time');
+      photos.off = true;
+      await p.click('#card .photo button');
+      await p.waitForFunction(() => /大圖沒有載下來/.test(document.querySelector('#photoDialog').innerText));
+      photos.off = false;
+      await p.click('#photoDialog [data-close]');
+      await p.click('#card .photo button');
+      await p.waitForFunction(() => document.querySelector('#photoDialog img')?.naturalWidth);
     })
   ]);
 });

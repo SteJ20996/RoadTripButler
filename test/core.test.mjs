@@ -2406,7 +2406,7 @@ test('each language has a page of its own for search engines, and they all point
   assert.deepEqual([...read('sitemap.xml').matchAll(/<loc>([^<]+)</g)].map(m => m[1]), [`${SITE}/`, ...PAGES.map(p => `${SITE}/${p.path}`), ...ROUTE_PAGES.flatMap(p => core.TOURS.map(x => `${SITE}/${p.path}/${slugOf(x.id)}`))]);
   assert.ok(read('robots.txt').includes(`Sitemap: ${SITE}/sitemap.xml`) && !read('robots.txt').includes('Disallow'));
   assert.deepEqual(Object.keys(TEXTS).sort(), Object.keys(text.LANG_COL).sort());
-  assert.deepEqual(open.filter(f => !/^(share|en|zh-hans|zh-hant)\//.test(f)).sort(), ['index.html', 'version.txt', 'sw.js', 'manifest.webmanifest', 'icon-512.png', 'icon-mask-512.png', 'sitemap.xml', 'robots.txt', 'favicon.png', 'favicon.ico', ...PAGES.map(p => `${p.path}.html`)].sort(), 'nothing else is published');
+  assert.deepEqual(open.filter(f => !/^(share|en|zh-hans|zh-hant)\//.test(f)).sort(), ['index.html', 'version.txt', 'sw.js', 'manifest.webmanifest', 'icon-512.png', 'icon-mask-512.png', 'sitemap.xml', 'robots.txt', 'favicon.png', 'favicon.ico', 'photos/', 'photos/*.webp', ...PAGES.map(p => `${p.path}.html`)].sort(), 'nothing else is published');
 });
 
 test('the same logo stands on every page, and is there for browsers and search engines', () => {
@@ -2594,4 +2594,33 @@ test('outside Asia every stop names a campsite, and the few without one are know
   for (const id of ['nazca', 'banos', 'colonia']) assert.match(limits[id].ends, /^2027-03-/, id);
   // Two old addresses of campsites now belong to a casino and to an advertiser.
   for (const f of ['rv_cities', 'parking', 'city_limits', 'drive_tips']) assert.ok(!/camping-absalon\.dk|portonbiondirovinj\.com/.test(read(`data/${f}.json`)), f);
+});
+
+test('every photo is sharp, free to use and says where it comes from', () => {
+  const { photos, none, checked } = JSON.parse(read('data/photos.json')), page = pageData(read('index.html')), english = readEnglish(read('data/english.txt'));
+  assert.match(checked, /^20\d\d-\d\d-\d\d$/);
+  assert.ok(Object.keys(photos).length >= 73);
+  for (const [id, why] of Object.entries(none)) assert.ok(page.POIS[id] && !photos[id] && why, id);
+  for (const [id, p] of Object.entries(photos)) {
+    assert.equal(core.countryOf(page.POIS[id]), 'US', id);
+    // Public domain only when the Park Service or its staff took it. Visitors, friends' groups and contest entries keep their rights.
+    assert.match(p.by, /^NPS( \/ [A-Z][\p{L}. ]+)?$/u, id);
+    assert.doesNotMatch(p.by, /visitor|friends|courtesy|contest|artist|photo|©/i, id);
+    assert.match(p.page, /^https:\/\/www\.nps\.gov\/(\w+\/)+[\w-]+\.htm$/, id);
+    assert.match(p.image, /^https:\/\/www\.nps\.gov\/[\w/.-]+\.jpe?g$/i, id);
+    assert.ok(p.caption.length <= 40 && english.get(p.caption), id);
+    assert.deepEqual(page.PHOTOS[id], { by: p.by, caption: p.caption, page: p.page, size: p.size }, id);
+    for (const [end, size, most] of [['', [1280, 533], 34e4], ['-l', p.size, 13e5]]) {
+      const file = readFileSync(new URL(`../photos/${id}${end}.webp`, import.meta.url));
+      assert.equal(file.toString('latin1', 8, 16), 'WEBPVP8 ', `${id}: a plain picture, with nothing about the camera or the place in it`);
+      assert.deepEqual([file.readUInt16LE(26) & 0x3fff, file.readUInt16LE(28) & 0x3fff], size, `${id}${end}`);
+      assert.ok(file.length < most, `${id}${end}: ${file.length}`);
+    }
+    assert.ok(Math.max(...p.size) >= 1600 && Math.min(...p.size) >= 600, `${id}: too small to be enlarged`);
+  }
+  assert.deepEqual(readdirSync(new URL('../photos/', import.meta.url)).sort(), Object.keys(photos).flatMap(id => [`${id}.webp`, `${id}-l.webp`]).sort());
+  const ignore = read('.assetsignore').split('\n');
+  assert.ok(ignore.includes('!photos/') && ignore.includes('!photos/*.webp'), 'published');
+  // Fetched when a card opens, never with the page.
+  assert.ok(!/photos\/[a-z]+(-l)?\.webp/.test(read('index.html')));
 });
