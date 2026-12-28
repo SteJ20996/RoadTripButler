@@ -544,7 +544,7 @@ test('visitors never see the internal project code', () => {
   assert.match(page, /<title>RoadTrip Butler/);
 });
 
-test('practical tips cover East, South and Southeast Asia and Europe, each with its source', () => {
+test('practical tips cover Asia, Europe and Oceania, each with its source', () => {
   const { countries, licences, checked } = JSON.parse(read('data/drive_tips.json')), page = pageData(read('index.html')).DRIVING.countries, KINDS = read('src/app.js').match(/const TIP_KINDS = \[(.*?)\]/)[1].match(/\w+/g);
   assert.match(checked, /^\d{4}-\d\d-\d\d$/);
   for (const c of ['CN', 'JP', 'KR', 'TW', 'HK', 'MO']) {
@@ -554,10 +554,12 @@ test('practical tips cover East, South and Southeast Asia and Europe, each with 
   // Every country of a finished region says whose licence is good there, and what a visitor at the wheel has to know. Asia also says what renting is like.
   const europe = new Set(P.filter(p => p.state.startsWith('EU-') && !['campus', 'port', 'cruise'].includes(p.type)).map(p => core.countryAt(p)));
   assert.equal(europe.size, 37);
-  for (const c of new Set([...europe, ...P.filter(p => p.state.startsWith('SEA-') && !['campus', 'port'].includes(p.type)).map(p => core.countryAt(p))])) {
+  const ocean = new Set(P.filter(p => p.state.startsWith('OC-') && !['campus', 'port', 'cruise'].includes(p.type)).map(p => core.countryAt(p)));
+  assert.deepEqual([...ocean].sort(), ['AU', 'CK', 'FJ', 'NC', 'NZ', 'PF', 'TO', 'VU', 'WS']);
+  for (const c of new Set([...europe, ...ocean, ...P.filter(p => p.state.startsWith('SEA-') && !['campus', 'port'].includes(p.type)).map(p => core.countryAt(p))])) {
     if (c === 'KZ') continue; // a single university
-    assert.ok(licences[c] && countries[c] && (europe.has(c) || countries[c].rent?.length), c);
-    assert.ok(Object.values(countries[c]).flat().length >= 6, c);
+    assert.ok(licences[c] && countries[c] && (europe.has(c) || ocean.has(c) || countries[c].rent?.length), c);
+    assert.ok(Object.values(countries[c]).flat().length >= (ocean.has(c) && !['AU', 'NZ'].includes(c) ? 3 : 6), c); // little is written about driving on the smallest islands
     const x = licences[c];
     assert.ok(x.title && x.text.endsWith('。') && x.text.length <= 160, `${c}: ${x.text}`);
     assert.match(x.url, /^https?:\/\//);
@@ -586,6 +588,7 @@ test('limits for cars name the place, the hours and the source', () => {
     if (x.days) assert.ok(x.days.length && x.days.every(d => d >= 0 && d <= 6), id);
     for (const [a, b] of x.season || []) assert.ok(/^\d\d-\d\d$/.test(a) && /^\d\d-\d\d$/.test(b) && a <= b, id);
     assert.ok(!(x.quiet && (x.hours || x.season)), id);
+    if (x.ends) assert.match(x.ends, /^20\d\d-\d\d-\d\d$/, id);
     for (const [a, b] of x.hours || []) assert.ok(hour(a) && hour(b) && a < b, `${id} ${a}`);
   }
 });
@@ -2459,12 +2462,12 @@ test('a report from a card is kept, and what is not one is turned away', async (
   assert.ok(ABOUT.every(k => text.STRINGS[`report_${k}`]));
 });
 
-test('Europe: every stop names a campsite, and the few without one are known', () => {
-  const { cities } = JSON.parse(read('data/rv_cities.json')), stops = P.filter(p => p.state.startsWith('EU-') && !['campus', 'port', 'cruise'].includes(p.type)).map(p => p.id);
+test('Europe and Oceania: every stop names a campsite, and the few without one are known', () => {
+  const { cities } = JSON.parse(read('data/rv_cities.json')), stops = P.filter(p => /^(EU|OC)-/.test(p.state) && !['campus', 'port', 'cruise'].includes(p.type)).map(p => p.id);
   const camps = id => cities[id]?.camps || [], rad = d => d * Math.PI / 180;
   const km = (a, b) => 12742 * Math.asin(Math.sqrt(Math.sin(rad(b.lat - a.lat) / 2) ** 2 + Math.cos(rad(a.lat)) * Math.cos(rad(b.lat)) * Math.sin(rad(b.lon - a.lon) / 2) ** 2));
-  assert.deepEqual(stops.filter(id => !camps(id).length).sort(), ['chernivtsi', 'lviv', 'rhodes', 'ternopil', 'uzhhorod', 'yaremche']);
-  assert.deepEqual(stops.filter(id => camps(id).length && !camps(id).some(c => c.rv)).sort(), ['madeira', 'santorini', 'valletta']); // tents only, or the campsite does not say
+  assert.deepEqual(stops.filter(id => !camps(id).length).sort(), ['apia', 'borabora', 'chernivtsi', 'lviv', 'nadi', 'nukualofa', 'portvila', 'rarotonga', 'rhodes', 'suva', 'tanna', 'ternopil', 'uzhhorod', 'yaremche']);
+  assert.deepEqual(stops.filter(id => camps(id).length && !camps(id).some(c => c.rv)).sort(), ['madeira', 'moorea', 'noumea', 'santorini', 'valletta']); // tents only, or the campsite does not say
   for (const id of stops) for (const c of camps(id)) {
     assert.ok(c.lat ? km(c, D.POIS[id]) < 60 : c.find || c.url, `${id}: ${c.name}`);
     assert.ok(!/[\u3400-\u9fff]/.test(c.name) || !c.find, `${id}: ${c.name}`);

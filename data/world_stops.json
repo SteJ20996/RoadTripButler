@@ -7070,7 +7070,7 @@
    "lat": -25.41341,
    "lon": 152.91354,
    "summary": "整座島都是沙：可游泳的淡水湖、東岸沙灘公路、馬希諾號沉船與雨林步道。車從赫維灣南邊的River Heads上渡輪。",
-   "hours": "River Heads開船9:00、13:00、15:45；島上回程8:00、10:15、14:30、17:00。",
+   "hours": "River Heads開船7:00（只載車）、9:00、13:00、15:45；島上回程8:00、10:15、14:30、17:00。",
    "cutoff": "只有高底盤四驅車能上島，多數租車合約不准；沙灘只在低潮前後2小時開，高潮前後3小時要避開。",
    "reserve": "車輛渡輪必須預購；車輛通行證上島前先買",
    "resUrl": "https://sealink.com.au/kgari-fraser-island/ferry-information/ferry-timetable",
@@ -7112,6 +7112,10 @@
     {
      "title": "OpenStreetMap: River Heads",
      "url": "https://www.openstreetmap.org/node/6035839598"
+    },
+    {
+     "title": "翠鳥灣度假村：如何前往",
+     "url": "https://www.kingfisherbay.com/getting-here/"
     }
    ]
   },
@@ -7225,7 +7229,7 @@
    "lat": -12.67548,
    "lon": 132.81716,
    "summary": "烏比爾與布隆奎的原住民岩畫、黃水潭濕地的鳥類與鱷魚，乾季還有斷崖下的瀑布。",
-   "hours": "博瓦利遊客中心4–10月9:00–17:00、11–3月10:00–16:00；烏比爾雨季14:00才開，到日落。",
+   "hours": "博瓦利遊客中心4–10月9:00–17:00、11–3月10:00–16:00（2026/12/28公告寫9:00–17:00）；烏比爾雨季14:00才開，到日落。",
    "cutoff": "雨季約11–4月，卡希爾渡口與許多路段淹水封閉；瀑布道路要四驅且只在乾季開；水邊有鹹水鱷，連涉水都不行。",
    "reserve": "通行證先上網買，入園要備好證明",
    "resUrl": "https://parksaustralia.gov.au/kakadu/plan/passes",
@@ -7259,6 +7263,10 @@
     {
      "title": "Kakadu: frequently asked questions",
      "url": "https://kakadu.gov.au/about/frequently-asked-questions/"
+    },
+    {
+     "title": "卡卡杜國家公園：通行與警示",
+     "url": "https://kakadu.gov.au/news/access-and-alerts/"
     }
    ]
   },
@@ -8195,7 +8203,7 @@
    "lon": 170.18193,
    "summary": "雨林山谷上方的冰河，步道只能遠看，要踩冰得搭直升機；往南 20 多公里是福克斯冰河與倒映庫克山的馬瑟森湖。",
    "hours": "谷地步道全天可走；西岸野生動物中心每日 8:30–19:00。",
-   "cutoff": "冰河停車場每半小時 2.5、全日 20 紐元，不可過夜。大雨會封冰河支線與 SH6；往瓦納卡的 Haast–Makarora 段 2026/12/5 才因土石流封路。",
+   "cutoff": "冰河停車場每半小時 2.5、全日 20 紐元，不可過夜。大雨會封冰河支線與 SH6；往瓦納卡的 Haast–Makarora 段 2026/12/5 曾因土石流封閉，12 月底已通車。",
    "reserve": "直升機冰河健行先訂，並留備用日",
    "resUrl": "https://www.franzjosefglacier.com/choose-your-experience/glacier-heli-hike/",
    "truth": {
@@ -8228,6 +8236,10 @@
     {
      "title": "OpenStreetMap – Franz Josef",
      "url": "https://www.openstreetmap.org/node/176971775"
+    },
+    {
+     "title": "Live Roads：6 號公路路況",
+     "url": "https://liveroads.nz/road/sh6"
     }
    ]
   },

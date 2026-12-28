@@ -35,6 +35,7 @@ async function open(t, { state = {}, phone, locale = 'en-US', google, roads = CL
   const ctx = await browser.newContext({ locale, serviceWorkers: 'block', ...(more.geo && { geolocation: more.geo, permissions: ['geolocation'] }), ...(phone ? { viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true } : { viewport: { width: 1280, height: 800 } }) });
   ctx.setDefaultTimeout(8000);
   const page = await ctx.newPage(), errors = [], urls = [];
+  if (more.now) await page.clock.setFixedTime(more.now);
   page.on('pageerror', e => errors.push(e.message));
   page.on('console', m => { if (m.type() === 'error' && !(more.report && /429|ERR_FAILED/.test(m.text())) && !(tilesUpTo < 99 && /404/.test(m.text())) && !(!rates && /ERR_FAILED/.test(m.text()))) errors.push(m.text()); });
   await ctx.route(/^https?:/, r => {
@@ -484,6 +485,24 @@ test('browser', opts, async s => {
       const japan = { origin: 'shizuoka', selected: ['shizuoka', 'mtfuji'] };
       assert.match(await note('mtfuji', { ...japan, startDate: '2027-08-03' }), /限制車輛/);
       assert.doesNotMatch(await note('mtfuji', { ...japan, startDate: '2027-11-03' }), /限制車輛/);
+    }),
+    s.test('Oceania: whose licence is good, and road works that are told until their last day', async t => {
+      const { countries, licences } = JSON.parse(readFileSync(new URL('../data/drive_tips.json', import.meta.url), 'utf8')), { stops } = JSON.parse(readFileSync(new URL('../data/city_limits.json', import.meta.url), 'utf8'));
+      const works = stops.auckland, trip = { origin: 'rotorua', selected: ['rotorua', 'auckland'], states: [], group: 'OC' }, note = async p => (await p.locator('#dayList .tip [data-open=auckland]').allTextContents()).join();
+      const day = n => new Date(Date.parse(works.ends) + n * 864e5), at = (now, state) => open(t, { state: { ...trip, ...state }, now });
+      const before = await at(day(-5), {});
+      assert.match(await note(before), /奧克蘭限制車輛/);
+      await before.locator('#dayList [data-open=auckland]').first().click();
+      const card = await text(before, '#card .body');
+      assert.ok(card.includes(works.text) && card.includes(licences.NZ.text), card.slice(0, 300));
+      assert.doesNotMatch(await note(await at(day(-5), { startDate: day(20).toISOString().slice(0, 10) })), /限制車輛/); // the trip begins when the works are over
+      const after = await at(day(2), {});
+      assert.doesNotMatch(await note(after), /限制車輛/);
+      await after.locator('#dayList [data-open=auckland]').first().click();
+      assert.ok(!(await text(after, '#card .body')).includes(works.text));
+      await after.evaluate(() => { document.querySelector('#lands').open = true; for (const d of document.querySelectorAll('#lands [data-land=NZ], #lands [data-land=NZ] details')) d.open = true; });
+      const land = await text(after, '#lands [data-land=NZ]');
+      for (const x of Object.values(countries.NZ).flat()) assert.ok(land.includes(x.text), x.text);
     }),
     s.test('practical tips: folded away in the rules of the country, all of them in the text to take along', async t => {
       const { countries } = JSON.parse(readFileSync(new URL('../data/drive_tips.json', import.meta.url), 'utf8')), all = Object.values(countries.JP).flat();
