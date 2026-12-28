@@ -2187,10 +2187,8 @@ function chooseCurrency(code) {
 function pricesChanged() {
   $('currency').value = state.currency;
   $('currencyNote').innerHTML = rateNote();
-  const choosing = document.activeElement?.closest('#card, #costs')?.id;
   renderTrip();
   renderCard();
-  if (choosing) $(choosing).querySelector('[data-currency]')?.focus({ preventScroll: true });
 }
 
 // ===================================================================== driving rules by country
@@ -2842,10 +2840,27 @@ async function loadTripWeather() {
   }
 }
 
+// One photo on top of a card, fetched when the card opens: a strip of it, and the whole of it on a tap (tools/photos.py).
+function photoHtml(id) {
+  const p = DATA.PHOTOS[id];
+  if (!p) return '';
+  const what = content(p.caption);
+  return `<figure class="photo" data-key="${state.lang} ${id}"><button type="button" data-card="photo" aria-label="${esc(t('photoOpen', { what }))}"><img src="photos/${id}.webp" width="1280" height="533" alt=""></button>
+    <figcaption><span>${esc(what)}</span> <span>${esc(t('photoBy', { by: p.by }))}</span></figcaption></figure>`;
+}
+function openPhoto(id) {
+  const p = DATA.PHOTOS[id], [w, h] = p.size, box = $('photoDialog');
+  box.style.setProperty('--w', w);
+  box.style.setProperty('--h', h);
+  box.innerHTML = `<div class="shown"><p role="status">${esc(t('loading'))}</p><img src="photos/${id}-l.webp" width="${w}" height="${h}" alt=""></div><button type="button" class="x" data-close aria-label="${esc(t('close'))}">×</button>
+    <div class="told"><h2 id="photoTitle">${esc(content(p.caption))}</h2><p>${esc(t('photoBy', { by: p.by }))}<i class="sep"></i>${esc(t('photoFree'))}<i class="sep"></i><a href="${esc(p.page)}" target="_blank" rel="noopener">nps.gov</a></p></div>`;
+  box.showModal();
+}
+
 function poiCard(id) {
   const p = POIS[id], micro = CITY_MICRO[id];
   const notice = DATA.NOTICES?.[id], warn = p.advisory;
-  let body = warn ? `<div class="cut advised ${warn.level}"><h3>${esc(t(`warn_${warn.level}`))}</h3><p>${esc(content(warn.text))}</p>${sourceHtml({ checked: warn.updated, sources: [{ title: 'GOV.UK', url: warn.url }] })}</div>` : '';
+  let body = photoHtml(id) + (warn ? `<div class="cut advised ${warn.level}"><h3>${esc(t(`warn_${warn.level}`))}</h3><p>${esc(content(warn.text))}</p>${sourceHtml({ checked: warn.updated, sources: [{ title: 'GOV.UK', url: warn.url }] })}</div>` : '');
   body += notice ? `<div class="cut"><h3>${esc(t('notice'))}</h3><p>${esc(content(notice.text))}</p>${sourceHtml(notice)}</div>` : '';
   body += `<p>${esc(content(p.summary))}</p>${limitHtml(id)}${parkingHtml(id)}${stayHtml(DATA.STAYS.stops[id], id)}${sightsHtml(id)}${airHtml(id)}${ferriesHtml(id)}${hopsHtml(id)}${transitHtml(id)}${weatherHtml(id)}${passHtml(id)}${parkHtml(id)}`;
   body += `<h3>${esc(t('truth'))}</h3><p><b>${esc(content(noEmoji(p.truth.badge)))}</b><br>${esc(content(p.truth.fact))}</p>${p.estimated ? `<p class="hint">${esc(t({ advisory: 'safetyAdvisedNote', country: 'safetyCountryNote' }[p.safetyCap] || 'safetyGuessNote'))}</p>` : ''}`;
@@ -3467,8 +3482,10 @@ function renderCard() {
   el.hidden = !c;
   if (!c) return;
   const top = el.querySelector('.body')?.scrollTop || 0, asked = el.querySelector('.report'), typing = asked?.contains(document.activeElement) ? document.activeElement : null,
-    choosing = document.activeElement?.matches('#card [data-currency]');
+    photo = el.querySelector('.photo'), held = ['[data-currency]', '.photo button'].find(x => document.activeElement?.matches(`#card ${x}`));
   el.innerHTML = !here('cards') ? `${c.ice ? cardHead(t('regAN'), '') : cardHead(nameOf(POIS[c.id]), esc(placeLine(POIS[c.id])))}<div class="body">${waiting('cards')}</div>` : c.ice ? iceCard(c.ice) : c.sight ? sightCard(c.id, c.sight) : c.line ? lineCard(c.id, c.line) : c.ride != null ? rideCard(c.id, c.ride) : c.hop ? hopCard(c.id, c.hop) : isCampus(POIS[c.id]) ? campusCard(c.id) : isPort(POIS[c.id]) ? portCard(c.id) : poiCard(c.id);
+  const again = el.querySelector('.photo');
+  if (photo && again?.dataset.key === photo.dataset.key) again.replaceWith(photo); // the same picture stays, so that it does not blink
   el.dataset.key = c.ice ? `antarctica/${c.ice}` : `${c.id}/${c.sight || c.line || c.ride || c.hop || ''}`;
   cardPrices(el.querySelector('.body'), c.id);
   if (here('cards') && /^https?:$/.test(location.protocol)) {
@@ -3477,7 +3494,7 @@ function renderCard() {
     el.querySelector('.body').append(asked?.dataset.key === key ? asked : reportBox(key));
     typing?.focus({ preventScroll: true });
   }
-  if (choosing) el.querySelector('[data-currency]')?.focus({ preventScroll: true });
+  if (held) el.querySelector(held)?.focus({ preventScroll: true });
   el.querySelector('.body').scrollTop = top;
 }
 let cardOpener = null;
@@ -3488,6 +3505,7 @@ function openCard(id, sight = null, line = null, ride = null, hop = null, ice = 
   if (!ice) loadLive(id);
   if (!ice) loadWeather(id);
   loadRates();
+  $('card').querySelector('.photo[hidden]')?.remove(); // did not load the last time: try again
   renderCard();
   onlyWays(...waysOfCard());
   $('card').querySelector('.body').scrollTop = 0;
@@ -4588,6 +4606,7 @@ on('card', 'click', e => {
   if (b.dataset.line) return openCard(id, null, b.dataset.line);
   if (b.dataset.ride) return openCard(id, null, null, +b.dataset.ride);
   if (b.dataset.hop) return openCard(id, null, null, null, b.dataset.hop);
+  if (b.dataset.card === 'photo') return openPhoto(id);
   if (b.dataset.card === 'air') return openAir(id);
   if (b.dataset.card === 'hops') return openHops(id);
   if (b.dataset.card === 'ferries') return openFerries(id);
@@ -4596,6 +4615,11 @@ on('card', 'click', e => {
   ({ close: closeCard, back: () => openCard(id), toggle: () => toggleStop(id), voyage: () => addVoyage(b.dataset.port || id, +b.dataset.trip), unvoyage: removeVoyage, origin: () => chooseOrigin(id), end: () => chooseEnd(id), loop: () => setEnd(''), fly: () => flyToCity(id), lots: () => flyToLots(id), park: () => flyToPark(id), drive: () => flyToDrive(id), date: showDate, sights: () => showSights(id),
     show: () => { const at = state.card.sight ? CITY_ATTRACTIONS[id].find(x => x.id === state.card.sight) : POIS[id]; goToPoint(at.lat, at.lon); } })[b.dataset.card]();
 });
+// Without a signal there is no photo: the card does without, the large one says so. Neither event bubbles, so listen on the way down.
+$('card').addEventListener('error', e => { if (e.target.closest?.('.photo')) e.target.closest('.photo').hidden = true; }, true);
+$('photoDialog').addEventListener('error', e => { if (e.target.matches?.('img')) { e.target.hidden = true; $('photoDialog').querySelector('[role=status]').textContent = t('photoFailed'); } }, true);
+on('photoDialog', 'click', e => { if (e.target === e.currentTarget || e.target.closest('[data-close]')) $('photoDialog').close(); });
+on('photoDialog', 'close', () => { $('photoDialog').textContent = ''; $('card').querySelector('.photo button')?.focus({ preventScroll: true }); });
 on('card', 'submit', e => { e.preventDefault(); sendReport(e.target); });
 document.addEventListener('keydown', e => { if (e.key === 'Escape' && state.card && !document.querySelector('dialog[open]') && !e.target.closest?.('.report form')) closeCard(); });
 

@@ -1,0 +1,46 @@
+"""The photos on the cards, from data/photos.json: photos/<stop>.webp, the strip on the card, and photos/<stop>-l.webp, the whole photo.
+
+  python3 -I tools/photos.py KEPT [stop ...]
+
+KEPT is a folder for the originals; what is not there yet is downloaded. Writes the size of each large picture back into data/photos.json.
+"""
+import io, json, os, subprocess, sys
+from concurrent.futures import ThreadPoolExecutor
+from PIL import Image, ImageCms, ImageOps
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+FILE, OUT = os.path.join(ROOT, 'data', 'photos.json'), os.path.join(ROOT, 'photos')
+STRIP, LARGE, LEAST = (1280, 533), 2048, 1600  # pixels: sharp on a phone that packs three into one, and over a whole desktop screen
+kept, only = sys.argv[1], sys.argv[2:]
+text = open(FILE, encoding='utf8').read()
+photos = json.loads(text)['photos']
+
+
+def original(stop):
+    path = os.path.join(kept, stop + '.jpg')
+    if not os.path.exists(path):
+        subprocess.run(['curl', '-sSfL', '-m', '60', '-A', 'road-map-builder/1.0', '-o', path, photos[stop]['image'] + '?maxWidth=2400&maxHeight=2400&quality=92'], check=True)
+    im = ImageOps.exif_transpose(Image.open(path))
+    if im.info.get('icc_profile'):  # the colours of the camera's own profile would come out dull without it
+        im = ImageCms.profileToProfile(im, ImageCms.ImageCmsProfile(io.BytesIO(im.info['icc_profile'])), ImageCms.createProfile('sRGB'), outputMode='RGB')
+    return im.convert('RGB')
+
+
+def make(stop):
+    p, im = photos[stop], original(stop)
+    im = im.crop((0, 0, im.width, round(im.height * p.get('keep', 1))))
+    if im.width < LEAST:
+        raise SystemExit(f'{stop}: only {im.width} pixels wide')
+    w, h = min(im.width, im.height * STRIP[0] / STRIP[1]), min(im.height, im.width * STRIP[1] / STRIP[0])
+    x, y = (im.width - w) / 2, (im.height - h) * p.get('from', .5)
+    im.resize(STRIP, Image.LANCZOS, box=(x, y, x + w, y + h)).save(os.path.join(OUT, stop + '.webp'), quality=80, method=6)
+    im.thumbnail((LARGE, LARGE), Image.LANCZOS)
+    im.save(os.path.join(OUT, stop + '-l.webp'), quality=80, method=6)
+    p['size'] = im.size
+
+
+os.makedirs(OUT, exist_ok=True)
+with ThreadPoolExecutor(4) as pool:
+    list(pool.map(make, only or photos))
+head = text[:text.index('"photos": {')]
+open(FILE, 'w', encoding='utf8').write(head + '"photos": {\n' + ',\n'.join(f'{json.dumps(k)}: {json.dumps(p, ensure_ascii=False)}' for k, p in photos.items()) + '\n}\n}\n')
