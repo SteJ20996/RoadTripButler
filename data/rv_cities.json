@@ -25029,6 +25029,1182 @@
      "url": "https://camping-nelson-vidal-pf-clients-980a9b366865a95546f22fb3de1668e.gitlab.io/en"
     }
    ]
+  },
+  "abudhabi": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Yas Kite Beach RV site",
+     "find": "Yas Kite Beach RV parking Abu Dhabi",
+     "rv": true,
+     "hookups": true,
+     "water": true,
+     "price": "每車位每天 150 迪拉姆含水電與汙水，不含服務 100 迪拉姆（2026 年）",
+     "reserve": "在 Abu Dhabi Maritime 的網站預約，15:00 入場、12:00 離場。在亞斯島海邊，離市中心約 30 公里，只收露營車",
+     "bookUrl": "https://marinabooking.admaritime.ae/#/dashboard/home",
+     "url": "https://visitabudhabi.ae/en/plan-your-trip/article-hub/abu-dhabi-rv-camping-guide"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "阿布達比旅遊局：露營車指南",
+     "url": "https://visitabudhabi.ae/en/plan-your-trip/article-hub/abu-dhabi-rv-camping-guide"
+    }
+   ]
+  },
+  "istanbul": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Florya Caravan Park",
+     "find": "Florya Karavan Park Istanbul",
+     "rv": true,
+     "rvMaxM": 12,
+     "hookups": true,
+     "water": true,
+     "showers": true,
+     "price": "兩人一車 35 歐元（目錄估價，年份不明）",
+     "reserve": "離舊城約 23 公里，搭地鐵進城。只收露營車，不能搭帳篷，先打電話問空位",
+     "hearsay": true,
+     "url": "https://www.campercontact.com/en/turkey/istanbul/kucukcekmece/161307/florya-caravan-park"
+    },
+    {
+     "name": "Bosphorus Caravan Park",
+     "find": "Bosphorus Caravan Park Kuruçeşme Muallim Naci Caddesi 99",
+     "rv": true,
+     "hookups": true,
+     "water": true,
+     "showers": true,
+     "price": "兩人一車 1,700 里拉（目錄估價，年份不明）",
+     "reserve": "在歐洲岸 Kuruçeşme 海邊，離舊城約 10 公里。只能倒馬桶汙水，不能排灰水，旅人說旁邊酒吧晚上很吵",
+     "hearsay": true,
+     "url": "https://www.campercontact.com/en/turkey/istanbul/besiktas/158755/bosphorus-caravan-park"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Campercontact：Florya Caravan Park",
+     "url": "https://www.campercontact.com/en/turkey/istanbul/kucukcekmece/161307/florya-caravan-park"
+    },
+    {
+     "title": "Campercontact：Bosphorus Caravan Park",
+     "url": "https://www.campercontact.com/en/turkey/istanbul/besiktas/158755/bosphorus-caravan-park"
+    }
+   ]
+  },
+  "cappadocia": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Kaya Camping Caravaning",
+     "find": "Kaya Camping Caravaning Göreme",
+     "rv": true,
+     "rvMaxM": 12,
+     "hookups": true,
+     "water": true,
+     "showers": true,
+     "price": "兩人一車 750 里拉（目錄估價，年份不明）",
+     "reserve": "離格雷梅約 2 公里，可俯瞰山谷，有泳池，約 80 個車位。目錄沒有線上預約，直接聯絡營地",
+     "hearsay": true,
+     "url": "https://www.campercontact.com/en/turkey/nevsehir/urgup/21538/kaya-camping-caravaning"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Campercontact：Kaya Camping Caravaning",
+     "url": "https://www.campercontact.com/en/turkey/nevsehir/urgup/21538/kaya-camping-caravaning"
+    }
+   ]
+  },
+  "jerusalem": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Castel Night Campground",
+     "find": "Castel National Site campground Israel",
+     "water": true,
+     "showers": true,
+     "tent": true,
+     "price": "成人 64 謝克爾、兒童 47 謝克爾（2026 年）",
+     "reserve": "耶路撒冷以西約 10 公里，有熱水淋浴和照明。只收網路預約，冬季以外的價格不同",
+     "unread": true,
+     "bookUrl": "https://www.parks.org.il/camping/%D7%97%D7%A0%D7%99%D7%95%D7%9F-%D7%9C%D7%99%D7%9C%D7%94-%D7%94%D7%A7%D7%A1%D7%98%D7%9C/",
+     "url": "https://www.parks.org.il/camping/%D7%97%D7%A0%D7%99%D7%95%D7%9F-%D7%9C%D7%99%D7%9C%D7%94-%D7%94%D7%A7%D7%A1%D7%98%D7%9C/"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "以色列自然公園管理局：Castel 夜間營地",
+     "url": "https://www.parks.org.il/camping/%D7%97%D7%A0%D7%99%D7%95%D7%9F-%D7%9C%D7%99%D7%9C%D7%94-%D7%94%D7%A7%D7%A1%D7%98%D7%9C/"
+    }
+   ]
+  },
+  "telaviv": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Mekorot HaYarkon (Yarkon Sources) Night Campground",
+     "find": "Yarkon Sources National Park campground",
+     "rv": true,
+     "hookups": true,
+     "price": "露營車位兩人 230 謝克爾，帳篷成人 64 謝克爾（2026 年）",
+     "reserve": "特拉維夫東北約 20 公里。露營車位有電，沒有接水。只收網路預約",
+     "unread": true,
+     "bookUrl": "https://www.parks.org.il/camping/%D7%97%D7%A0%D7%99%D7%95%D7%9F-%D7%9C%D7%99%D7%9C%D7%94-%D7%92%D7%9F-%D7%9C%D7%90%D7%95%D7%9E%D7%99-%D7%99%D7%A8%D7%A7%D7%95%D7%9F/",
+     "url": "https://www.parks.org.il/camping/%D7%97%D7%A0%D7%99%D7%95%D7%9F-%D7%9C%D7%99%D7%9C%D7%94-%D7%92%D7%9F-%D7%9C%D7%90%D7%95%D7%9E%D7%99-%D7%99%D7%A8%D7%A7%D7%95%D7%9F/"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "以色列自然公園管理局：Mekorot HaYarkon 夜間營地",
+     "url": "https://www.parks.org.il/camping/%D7%97%D7%A0%D7%99%D7%95%D7%9F-%D7%9C%D7%99%D7%9C%D7%94-%D7%92%D7%9F-%D7%9C%D7%90%D7%95%D7%9E%D7%99-%D7%99%D7%A8%D7%A7%D7%95%D7%9F/"
+    }
+   ]
+  },
+  "haifa": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Mishmar HaCarmel Farm Night Campground",
+     "find": "Mishmar HaCarmel Farm campground Carmel",
+     "rv": true,
+     "hookups": true,
+     "water": true,
+     "price": "帳篷成人 64 謝克爾、兒童 47 謝克爾（2026 年）",
+     "reserve": "在海法南邊的迦密山上，約 20 公里。露營車位有水電，價格在預約時顯示。只收網路預約",
+     "unread": true,
+     "bookUrl": "https://www.parks.org.il/camping/%D7%97%D7%A0%D7%99%D7%95%D7%9F-%D7%9C%D7%99%D7%9C%D7%94-%D7%97%D7%95%D7%95%D7%AA-%D7%9E%D7%A9%D7%9E%D7%A8-%D7%94%D7%9B%D7%A8%D7%9E%D7%9C/",
+     "url": "https://www.parks.org.il/camping/%D7%97%D7%A0%D7%99%D7%95%D7%9F-%D7%9C%D7%99%D7%9C%D7%94-%D7%97%D7%95%D7%95%D7%AA-%D7%9E%D7%A9%D7%9E%D7%A8-%D7%94%D7%9B%D7%A8%D7%9E%D7%9C/"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "以色列自然公園管理局：Mishmar HaCarmel 農場夜間營地",
+     "url": "https://www.parks.org.il/camping/%D7%97%D7%A0%D7%99%D7%95%D7%9F-%D7%9C%D7%99%D7%9C%D7%94-%D7%97%D7%95%D7%95%D7%AA-%D7%9E%D7%A9%D7%9E%D7%A8-%D7%94%D7%9B%D7%A8%D7%9E%D7%9C/"
+    }
+   ]
+  },
+  "galilee": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Kochav HaYarden (Belvoir) Night Campground",
+     "find": "Kochav HaYarden National Park Belvoir campground",
+     "water": true,
+     "tent": true,
+     "price": "成人 47 謝克爾、兒童 35 謝克爾（2026 年）",
+     "reserve": "在太巴列南邊約 25 公里的山崖上，俯瞰約旦河谷，有搭帳平台、水龍頭和廁所。只收網路預約",
+     "bookUrl": "https://www.parks.org.il/camping/%D7%97%D7%A0%D7%99%D7%95%D7%9F-%D7%9C%D7%99%D7%9C%D7%94-%D7%92%D7%9F-%D7%9C%D7%90%D7%95%D7%9E%D7%99-%D7%9B%D7%95%D7%9B%D7%91-%D7%94%D7%99%D7%A8%D7%93%D7%9F/",
+     "url": "https://www.mako.co.il/news-money/2026_q3/Article-30f68b71b7de0a1027.htm"
+    },
+    {
+     "name": "Maayan Harod Night Campground",
+     "find": "Maayan Harod National Park campground",
+     "rv": true,
+     "hookups": true,
+     "water": true,
+     "price": "露營車位兩人 305 謝克爾，帳篷成人 76 謝克爾（2026 年）",
+     "reserve": "在基利波山腳，離太巴列約 40 公里，露營車位有水電。只收網路預約",
+     "unread": true,
+     "bookUrl": "https://www.parks.org.il/camping/%D7%97%D7%A0%D7%99%D7%95%D7%9F-%D7%9C%D7%99%D7%9C%D7%94-%D7%92%D7%9F-%D7%9C%D7%90%D7%95%D7%9E%D7%99-%D7%9E%D7%A2%D7%99%D7%99%D7%9F-%D7%97%D7%A8%D7%95%D7%93/",
+     "url": "https://www.parks.org.il/camping/%D7%97%D7%A0%D7%99%D7%95%D7%9F-%D7%9C%D7%99%D7%9C%D7%94-%D7%92%D7%9F-%D7%9C%D7%90%D7%95%D7%9E%D7%99-%D7%9E%D7%A2%D7%99%D7%99%D7%9F-%D7%97%D7%A8%D7%95%D7%93/"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "N12：露營真的比旅館便宜嗎",
+     "url": "https://www.mako.co.il/news-money/2026_q3/Article-30f68b71b7de0a1027.htm"
+    },
+    {
+     "title": "以色列自然公園管理局：Maayan Harod 夜間營地",
+     "url": "https://www.parks.org.il/camping/%D7%97%D7%A0%D7%99%D7%95%D7%9F-%D7%9C%D7%99%D7%9C%D7%94-%D7%92%D7%9F-%D7%9C%D7%90%D7%95%D7%9E%D7%99-%D7%9E%D7%A2%D7%99%D7%99%D7%9F-%D7%97%D7%A8%D7%95%D7%93/"
+    }
+   ]
+  },
+  "deadsea_il": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Masada West Night Campground",
+     "find": "Masada West campground Route 3199",
+     "rv": true,
+     "water": true,
+     "showers": true,
+     "price": "帳篷成人 64 謝克爾、兒童 47 謝克爾（2026 年）",
+     "reserve": "在馬薩達西側，只能從阿拉德走 3199 號公路到，走斜坡步道可看日出。只收網路預約，週末至少兩晚",
+     "unread": true,
+     "bookUrl": "https://www.parks.org.il/camping/%D7%97%D7%A0%D7%99%D7%95%D7%9F-%D7%9C%D7%99%D7%9C%D7%94-%D7%92%D7%9F-%D7%9C%D7%90%D7%95%D7%9E%D7%99-%D7%9E%D7%A6%D7%93%D7%94-%D7%9E%D7%A2%D7%A8%D7%91-%D7%9E%D7%97%D7%A0%D7%94-%D7%9E%D7%A6%D7%93%D7%94/",
+     "url": "https://www.parks.org.il/camping/%D7%97%D7%A0%D7%99%D7%95%D7%9F-%D7%9C%D7%99%D7%9C%D7%94-%D7%92%D7%9F-%D7%9C%D7%90%D7%95%D7%9E%D7%99-%D7%9E%D7%A6%D7%93%D7%94-%D7%9E%D7%A2%D7%A8%D7%91-%D7%9E%D7%97%D7%A0%D7%94-%D7%9E%D7%A6%D7%93%D7%94/"
+    },
+    {
+     "name": "Dory Caravan Ein Gedi",
+     "lat": 31.45119,
+     "lon": 35.38357,
+     "rv": true,
+     "hookups": true,
+     "reserve": "在隱基底集體農場，離馬薩達約 20 公里。有接電的露營車位，也出租帳篷和床墊，要先電話預約",
+     "url": "https://www.deadsea.co.il/accommodations/dory-caravan-ein-gedi/?lang=en"
+    },
+    {
+     "name": "Badolina Ein Gedi Camping",
+     "lat": 31.45119,
+     "lon": 35.38357,
+     "water": true,
+     "showers": true,
+     "tent": true,
+     "reserve": "在隱基底集體農場下方，可自帶帳篷，有共用廚房和淋浴，走路到 Arugot 溪谷。導航輸入 Dead Sea Camping",
+     "url": "https://www.deadsea.co.il/accommodations/badolina-ein-gedi-camping/?lang=en"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "以色列自然公園管理局：馬薩達西側夜間營地",
+     "url": "https://www.parks.org.il/camping/%D7%97%D7%A0%D7%99%D7%95%D7%9F-%D7%9C%D7%99%D7%9C%D7%94-%D7%92%D7%9F-%D7%9C%D7%90%D7%95%D7%9E%D7%99-%D7%9E%D7%A6%D7%93%D7%94-%D7%9E%D7%A2%D7%A8%D7%91-%D7%9E%D7%97%D7%A0%D7%94-%D7%9E%D7%A6%D7%93%D7%94/"
+    },
+    {
+     "title": "死海之地官網：Dory Caravan Ein Gedi",
+     "url": "https://www.deadsea.co.il/accommodations/dory-caravan-ein-gedi/?lang=en"
+    },
+    {
+     "title": "死海之地官網：Badolina Ein-Gedi Camping",
+     "url": "https://www.deadsea.co.il/accommodations/badolina-ein-gedi-camping/?lang=en"
+    }
+   ]
+  },
+  "mitzperamon": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Be'erot Night Campground, Ramon Crater",
+     "find": "Be'erot campground Ramon Crater",
+     "water": true,
+     "showers": true,
+     "tent": true,
+     "price": "成人 64 謝克爾（2026 年冬季）",
+     "reserve": "在拉蒙坑裡，離鎮上約 20 公里，有廁所和淋浴。是坑內合法過夜的地方，只收網路預約",
+     "unread": true,
+     "bookUrl": "https://www.parks.org.il/camping/%D7%97%D7%A0%D7%99%D7%95%D7%9F-%D7%9C%D7%99%D7%9C%D7%94-%D7%97%D7%90%D7%9F-%D7%91%D7%90%D7%A8%D7%95%D7%AA-%D7%9E%D7%9B%D7%AA%D7%A9-%D7%A8%D7%9E%D7%95%D7%9F/",
+     "url": "https://www.parks.org.il/camping/%D7%97%D7%A0%D7%99%D7%95%D7%9F-%D7%9C%D7%99%D7%9C%D7%94-%D7%97%D7%90%D7%9F-%D7%91%D7%90%D7%A8%D7%95%D7%AA-%D7%9E%D7%9B%D7%AA%D7%A9-%D7%A8%D7%9E%D7%95%D7%9F/"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "以色列自然公園管理局：Be'erot 夜間營地",
+     "url": "https://www.parks.org.il/camping/%D7%97%D7%A0%D7%99%D7%95%D7%9F-%D7%9C%D7%99%D7%9C%D7%94-%D7%97%D7%90%D7%9F-%D7%91%D7%90%D7%A8%D7%95%D7%AA-%D7%9E%D7%9B%D7%AA%D7%A9-%D7%A8%D7%9E%D7%95%D7%9F/"
+    }
+   ]
+  },
+  "eilat": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Timna Park Camping and Caravan Site",
+     "find": "Timna Park Lake camping",
+     "rv": true,
+     "reserve": "埃拉特以北約 20 公里的亭納湖邊，有 6 個露營車位。先在官網預約，15:00 入住，最好 16:30 前到",
+     "bookUrl": "https://parktimna.co.il/en/timna-park-accomodation/caravan-docking/",
+     "url": "https://parktimna.co.il/en/timna-park-accomodation/caravan-docking/"
+    },
+    {
+     "name": "Hai-Bar Yotvata Night Campground",
+     "find": "Hai-Bar Yotvata campground",
+     "tent": true,
+     "price": "成人 64 謝克爾、兒童 47 謝克爾（2026 年）",
+     "reserve": "埃拉特以北約 40 公里的野生動物保護區旁，也出租含床墊的家庭帳。只收網路預約",
+     "bookUrl": "https://www.parks.org.il/camping/%D7%97%D7%A0%D7%99%D7%95%D7%9F-%D7%9C%D7%99%D7%9C%D7%94-%D7%97%D7%99-%D7%91%D7%A8-%D7%99%D7%95%D7%98%D7%91%D7%AA%D7%94/",
+     "url": "https://www.mako.co.il/news-money/2026_q3/Article-30f68b71b7de0a1027.htm"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "亭納公園：露營車位",
+     "url": "https://parktimna.co.il/en/timna-park-accomodation/caravan-docking/"
+    },
+    {
+     "title": "N12：露營真的比旅館便宜嗎",
+     "url": "https://www.mako.co.il/news-money/2026_q3/Article-30f68b71b7de0a1027.htm"
+    }
+   ]
+  },
+  "marrakech": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Camping Le Relais de Marrakech",
+     "find": "Camping Le Relais de Marrakech",
+     "rv": true,
+     "hookups": true,
+     "water": true,
+     "showers": true,
+     "price": "2 人 100 迪拉姆，7 至 8 月 200 迪拉姆，電費另計（2026 年）",
+     "reserve": "離市中心 11 公里，有泳池、熱水與洗衣機。100 個車位，路邊車聲吵",
+     "hearsay": true,
+     "url": "https://www.campercontact.com/en/md/19026"
+    },
+    {
+     "name": "Camping Ferdaous",
+     "find": "Camping Ferdaous Marrakech",
+     "rv": true,
+     "hookups": true,
+     "water": true,
+     "showers": true,
+     "price": "2 人約 86 迪拉姆（2026 年）",
+     "reserve": "在 N9 往卡薩布蘭加方向，離市中心 9 公里，300 個車位，有泳池。旅客說衛浴老舊",
+     "hearsay": true,
+     "url": "https://www.campercontact.com/en/md/19010"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Campercontact：Camping Le Relais de Marrakech",
+     "url": "https://www.campercontact.com/en/md/19026"
+    },
+    {
+     "title": "Campercontact：Camping Ferdaous",
+     "url": "https://www.campercontact.com/en/md/19010"
+    }
+   ]
+  },
+  "fes": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Camping Le Diamant Vert",
+     "find": "Camping Diamant Vert Fes Ain Chkef",
+     "rv": true,
+     "hookups": true,
+     "water": true,
+     "showers": true,
+     "price": "2 人 120 至 180 迪拉姆，7 至 8 月最貴（2026 年）",
+     "reserve": "在 Ain Chkef，離市區 4 公里，200 個車位，樹蔭多，有泳池與洗衣機，可搭帳篷",
+     "hearsay": true,
+     "url": "https://www.campercontact.com/en/md/19027"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Campercontact：Camping Le Diamant Vert",
+     "url": "https://www.campercontact.com/en/md/19027"
+    }
+   ]
+  },
+  "chefchaouen": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Camping Azilan",
+     "find": "Camping Azilan Chefchaouen",
+     "rv": true,
+     "hookups": true,
+     "water": true,
+     "showers": true,
+     "price": "2 人 135 迪拉姆，電與熱水澡另計（2026 年）",
+     "reserve": "在城上方山坡，走到老城約 1.5 公里，50 個車位，旺季擁擠，衛浴老舊",
+     "hearsay": true,
+     "url": "https://www.campercontact.com/en/md/19368"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Campercontact：Camping Azilan",
+     "url": "https://www.campercontact.com/en/md/19368"
+    }
+   ]
+  },
+  "essaouira": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Camping Esprit Nature",
+     "find": "Camping Esprit Nature Ounagha",
+     "rv": true,
+     "hookups": true,
+     "water": true,
+     "showers": true,
+     "price": "2 人 110 迪拉姆，電費另計（2026 年）",
+     "reserve": "在 Ounagha，離索維拉 19 公里，最後一段是搓板土路，30 個車位，有泳池與洗衣機",
+     "hearsay": true,
+     "url": "https://www.campercontact.com/en/md/20810"
+    },
+    {
+     "name": "Camping Soleil Kaouki",
+     "find": "Camping Soleil Kaouki Sidi Kaouki",
+     "rv": true,
+     "hookups": true,
+     "water": true,
+     "showers": true,
+     "price": "2 人約 82 迪拉姆，水電另計（2026 年）",
+     "reserve": "在南邊的 Sidi Kaouki，離海灘 100 公尺，80 個車位。2026 年 12 月海濱是大工地",
+     "hearsay": true,
+     "url": "https://www.campercontact.com/en/md/62404"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Campercontact：Camping Esprit Nature",
+     "url": "https://www.campercontact.com/en/md/20810"
+    },
+    {
+     "title": "Campercontact：Camping Soleil Kaouki",
+     "url": "https://www.campercontact.com/en/md/62404"
+    }
+   ]
+  },
+  "aitbenhaddou": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Camping Municipal Ouarzazate",
+     "find": "Camping Municipal Ouarzazate",
+     "rv": true,
+     "hookups": true,
+     "water": true,
+     "showers": true,
+     "price": "2 人 70 迪拉姆，電費另計（2026 年）",
+     "reserve": "在瓦爾札札特城東，離艾本哈杜約 30 公里，100 個車位，衛浴乾淨，附餐廳",
+     "hearsay": true,
+     "url": "https://www.campercontact.com/en/md/19509"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Campercontact：Camping Municipal Ouarzazate",
+     "url": "https://www.campercontact.com/en/md/19509"
+    }
+   ]
+  },
+  "merzouga": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Auberge Camping Sahara",
+     "find": "Auberge Sahara Hassilabied Merzouga",
+     "rv": true,
+     "hookups": true,
+     "price": "2 人約 70 迪拉姆，電費另計（2026 年）",
+     "reserve": "在哈西拉比耶德，緊鄰厄爾切比沙丘，有泳池與餐廳，可在棕櫚樹下搭帳篷。先打電話確認",
+     "hearsay": true,
+     "url": "https://stellplatz.info/en/rv-park/auberge-camping-sahara-1"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Stellplatz.info：Auberge Camping Sahara",
+     "url": "https://stellplatz.info/en/rv-park/auberge-camping-sahara-1"
+    }
+   ]
+  },
+  "serengeti": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Seronera Public Campsites",
+     "find": "Seronera Public Campsite Serengeti",
+     "showers": true,
+     "tent": true,
+     "price": "2 人約 US$71，門票另計（年份不明）",
+     "reserve": "在塞倫蓋蒂中部，不能預訂，到大門付費時分配。只有蹲坑廁所與桶裝淋浴，食物和水都自備",
+     "hearsay": true,
+     "url": "https://roadtripafrica.com/en/tanzania/practical-info/camping/"
+    },
+    {
+     "name": "Simba Public Campsite A",
+     "find": "Simba Campsite Ngorongoro crater rim",
+     "showers": true,
+     "tent": true,
+     "reserve": "在恩戈羅恩戈羅火山口邊緣約 2,300 公尺高，夜裡很冷。須請業者先辦許可。沒有圍欄，天黑後待在帳篷",
+     "hearsay": true,
+     "url": "https://www.roadtripafrica.com/tanzania/travel-guide/ngorongoro-crater"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Roadtrip Africa：坦尚尼亞露營",
+     "url": "https://roadtripafrica.com/en/tanzania/practical-info/camping/"
+    },
+    {
+     "title": "Roadtrip Africa：恩戈羅恩戈羅火山口",
+     "url": "https://www.roadtripafrica.com/tanzania/travel-guide/ngorongoro-crater"
+    }
+   ]
+  },
+  "arusha": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Twiga Lodge Campsite",
+     "find": "Twiga Lodge Campsite Arusha National Park",
+     "showers": true,
+     "tent": true,
+     "price": "2 人約 US$30（年份不明）",
+     "reserve": "在阿魯沙國家公園大門附近，草地營位，有熱水澡，主人可代買公園門票。先打電話確認",
+     "hearsay": true,
+     "url": "https://app.ioverlander.com/places/134986-twiga-lodge-campsite"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "iOverlander：Twiga Lodge Campsite",
+     "url": "https://app.ioverlander.com/places/134986-twiga-lodge-campsite"
+    }
+   ]
+  },
+  "tarangire": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Tarangire Public Campsites",
+     "find": "Tarangire public campsite",
+     "tent": true,
+     "price": "2 人約 US$71，門票另計（年份不明）",
+     "reserve": "在國家公園內，不用預訂，到大門付費時分配。只有空地，帳篷、水、食物和電都要自備",
+     "hearsay": true,
+     "url": "https://roadtripafrica.com/en/tanzania/practical-info/camping/"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Roadtrip Africa：坦尚尼亞露營",
+     "url": "https://roadtripafrica.com/en/tanzania/practical-info/camping/"
+    }
+   ]
+  },
+  "maasaimara": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Oloololo Public Campsite, Mara Triangle",
+     "find": "Oloololo campsite Mara Triangle",
+     "tent": true,
+     "price": "2 人每晚 US$80，門票另計（2026 年）",
+     "reserve": "向馬拉三角區管理處免費預訂。須雇 2 名巡守員守夜，整晚 5,000 肯亞先令，帶齊水和食物",
+     "hearsay": true,
+     "url": "https://businessradar.co.ke/mara-triangle-camping-fees/"
+    },
+    {
+     "name": "Eluai Public Campsite, Mara Triangle",
+     "find": "Eluai campsite Mara Triangle",
+     "tent": true,
+     "price": "2 人每晚 US$80，門票另計（2026 年）",
+     "reserve": "向馬拉三角區管理處免費預訂，須雇 2 名巡守員守夜。只能開四驅車進來",
+     "hearsay": true,
+     "url": "https://businessradar.co.ke/mara-triangle-camping-fees/"
+    },
+    {
+     "name": "Iseiya Public Campsite, Mara Triangle",
+     "find": "Iseiya campsite Mara Triangle",
+     "tent": true,
+     "price": "2 人每晚 US$80，門票另計（2026 年）",
+     "reserve": "向馬拉三角區管理處免費預訂，須雇 2 名巡守員守夜。只能開四驅車進來",
+     "hearsay": true,
+     "url": "https://businessradar.co.ke/mara-triangle-camping-fees/"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Business Radar：馬拉三角區露營費",
+     "url": "https://businessradar.co.ke/mara-triangle-camping-fees/"
+    }
+   ]
+  },
+  "reunion": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Camping de l’Étang-Salé",
+     "lat": -21.26261,
+     "lon": 55.33542,
+     "tent": true,
+     "season": "1 月 2 日到 12 月 26 日",
+     "price": "每位 20 歐元，加雙人帳篷 2 歐元（2026 年）",
+     "reserve": "離聖但尼直線約 45 公里，靠黑沙灘，70 個營位。電話 0262 91 75 86 預訂，付 50% 訂金，不收狗",
+     "url": "https://www.civis.re/index.php/pratiques?id=95"
+    },
+    {
+     "name": "Camping Le Relax",
+     "lat": -21.06202,
+     "lon": 55.51066,
+     "showers": true,
+     "tent": true,
+     "price": "2 人 24 歐元（2026 年）",
+     "reserve": "在薩拉濟冰斗的 Hell-Bourg，離聖但尼直線約 22 公里，6 個營位，有熱水與廚房。電話 0692 66 58 89",
+     "url": "https://en.reunion.fr/offers/camping-le-relax-salazie-en-559891/"
+    },
+    {
+     "name": "Camping Chez Julien",
+     "lat": -21.14277,
+     "lon": 55.47266,
+     "tent": true,
+     "price": "2 人 16 歐元（2026 年）",
+     "reserve": "在錫拉奧，離聖但尼直線約 30 公里，6 個營位，可租帳篷，有烤肉區。電話 0692 37 12 62",
+     "url": "https://en.reunion.fr/offers/camping-chez-julien-cilaos-en-559384/"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "CIVIS 南部市鎮聯合會：Étang-Salé 露營場",
+     "url": "https://www.civis.re/index.php/pratiques?id=95"
+    },
+    {
+     "title": "留尼旺旅遊局：Camping Le Relax",
+     "url": "https://en.reunion.fr/offers/camping-le-relax-salazie-en-559891/"
+    },
+    {
+     "title": "留尼旺旅遊局：Camping chez Julien",
+     "url": "https://en.reunion.fr/offers/camping-chez-julien-cilaos-en-559384/"
+    }
+   ]
+  },
+  "capetown": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Ou Skip Holiday Resort",
+     "lat": -33.7128,
+     "lon": 18.4469,
+     "rv": true,
+     "hookups": true,
+     "water": true,
+     "showers": true,
+     "season": "全年",
+     "price": "2 人營位含電 325 至 870 蘭特（2026/27 年）",
+     "reserve": "在 Melkbosstrand，離開普敦 30 公里。電話或電郵訂，旺季至少住 5 晚，不准帶寵物",
+     "bookUrl": "https://www.ouskip.co.za/",
+     "url": "https://www.ouskip.co.za/caravan-sites/"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Ou Skip：露營車營位",
+     "url": "https://www.ouskip.co.za/caravan-sites/"
+    }
+   ]
+  },
+  "johannesburg": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Hornbill Lodge Camping",
+     "find": "Hornbill Lodge Magaliesburg",
+     "rv": true,
+     "hookups": true,
+     "showers": true,
+     "price": "2 人每晚 390 蘭特（年份不明）",
+     "reserve": "在馬加利斯堡的 R24 路旁，沿馬加利斯河。營位有電，會聽到車聲，淋浴間約 100 公尺遠",
+     "bookUrl": "https://www.hornbill.co.za/",
+     "url": "https://www.hornbill.co.za/camping-caravanning"
+    },
+    {
+     "name": "Imbabali Retreat Camping",
+     "find": "Imbabali Retreat Magaliesburg",
+     "rv": true,
+     "water": true,
+     "showers": true,
+     "price": "帳篷每人 180 蘭特，露營車每人 410 蘭特（2026 年網頁）",
+     "reserve": "在馬加利斯堡山腳的水壩旁。帳篷和露營車都收，露營車按人計價較貴，先打電話訂",
+     "url": "https://imbabali.co.za/caravan-camping-imbabali-retreat-venue-magaliesburg/"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Hornbill Lodge：露營與露營車",
+     "url": "https://www.hornbill.co.za/camping-caravanning"
+    },
+    {
+     "title": "Imbabali：馬加利斯堡露營",
+     "url": "https://imbabali.co.za/caravan-camping-imbabali-retreat-venue-magaliesburg/"
+    }
+   ]
+  },
+  "kruger": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Skukuza Rest Camp",
+     "find": "Skukuza Rest Camp Kruger National Park",
+     "rv": true,
+     "hookups": true,
+     "price": "每營位 423 至 551 蘭特，門票另計（2026/27 年）",
+     "reserve": "離 Paul Kruger 門 12 公里。每位有電，限 6 人和一輛露營車，或一車一帳。旺季要提早數月在 SANParks 網站訂",
+     "hearsay": true,
+     "bookUrl": "https://www.sanparks.org/",
+     "url": "https://www.krugerpark.co.za/Kruger-National-Park-Lodging-&-Camping-Guide/skukuza-camp-accommodation.html"
+    },
+    {
+     "name": "Lower Sabie Rest Camp",
+     "find": "Lower Sabie Rest Camp Kruger National Park",
+     "rv": true,
+     "hookups": true,
+     "price": "每營位 488 至 552 蘭特，門票另計（2026/27 年）",
+     "reserve": "在薩比河邊，34 個有電營位，帳篷和拖車都收。用 SANParks 網站訂，訂了營位就不受一日遊名額限制",
+     "hearsay": true,
+     "bookUrl": "https://www.sanparks.org/",
+     "url": "https://www.krugerpark.co.za/Kruger-National-Park-Lodging-&-Camping-Guide/lower-sabie-camp-accommodation.html"
+    },
+    {
+     "name": "Berg-en-Dal Rest Camp",
+     "find": "Berg-en-Dal Rest Camp Kruger National Park",
+     "rv": true,
+     "hookups": true,
+     "price": "每營位 424 至 552 蘭特，門票另計（2026/27 年）",
+     "reserve": "在公園南部，營位有電，帳篷和拖車都收。用 SANParks 網站訂，訂了營位就不受一日遊名額限制",
+     "hearsay": true,
+     "bookUrl": "https://www.sanparks.org/",
+     "url": "https://www.krugerpark.co.za/Kruger-National-Park-Lodging-&-Camping-Guide/berg-en-dal-camp-accommodation.html"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "KrugerPark.co.za：斯庫庫扎營地住宿與營位",
+     "url": "https://www.krugerpark.co.za/Kruger-National-Park-Lodging-&-Camping-Guide/skukuza-camp-accommodation.html"
+    },
+    {
+     "title": "KrugerPark.co.za：下薩比營地住宿與營位",
+     "url": "https://www.krugerpark.co.za/Kruger-National-Park-Lodging-&-Camping-Guide/lower-sabie-camp-accommodation.html"
+    },
+    {
+     "title": "KrugerPark.co.za：Berg-en-Dal 營地住宿與營位",
+     "url": "https://www.krugerpark.co.za/Kruger-National-Park-Lodging-&-Camping-Guide/berg-en-dal-camp-accommodation.html"
+    }
+   ]
+  },
+  "panorama": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Forever Resort Blyde Canyon",
+     "lat": -24.58221,
+     "lon": 30.77037,
+     "rv": true,
+     "hookups": true,
+     "reserve": "在 R532 旁。30 個有電營位，每位附烤肉架，網站或電話訂，價格要另外問",
+     "bookUrl": "https://www.foreverblydecanyon.co.za/",
+     "url": "https://www.foreverblydecanyon.co.za/contact.php"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Forever 度假村：布萊德峽谷，聯絡與位置",
+     "url": "https://www.foreverblydecanyon.co.za/contact.php"
+    }
+   ]
+  },
+  "drakensberg": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Monks Cowl Campsite",
+     "find": "Monks Cowl campsite Drakensberg",
+     "rv": true,
+     "hookups": true,
+     "price": "有電營位 390 蘭特起（3 人以內，2025/26 年）",
+     "reserve": "在 Winterton 一帶，直接打 036 468 1103 訂。大門全年 06:00 至 18:00，18 個營位有電，可健行",
+     "bookUrl": "https://www.kznwildlife.com/",
+     "url": "https://drakensberghikes.com/images/downloads/EKZNW_2025_2026.pdf"
+    },
+    {
+     "name": "Injisuthi Campsite",
+     "find": "Injisuthi camp Drakensberg",
+     "tent": true,
+     "price": "每人 160 蘭特（2025/26 年）",
+     "reserve": "營位沒有電，可健行。電話 036 431 9000，大門 10 至 3 月 19:00 關，4 至 9 月 18:00 關",
+     "bookUrl": "https://www.kznwildlife.com/",
+     "url": "https://drakensberghikes.com/images/downloads/EKZNW_2025_2026.pdf"
+    },
+    {
+     "name": "Mahai Campsite, Royal Natal",
+     "find": "Mahai campsite Royal Natal National Park",
+     "rv": true,
+     "hookups": true,
+     "water": true,
+     "price": "2 人有電營位 360 蘭特起（2025/26 年）",
+     "reserve": "在北段的皇家納塔爾，離 Bergville 45 公里，離巨人城堡較遠。電話 036 438 6310，住客 24 小時可進出",
+     "bookUrl": "https://www.kznwildlife.com/",
+     "url": "https://drakensberghikes.com/images/downloads/EKZNW_2025_2026.pdf"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Ezemvelo 野生動物局：2025/26 年價目表",
+     "url": "https://drakensberghikes.com/images/downloads/EKZNW_2025_2026.pdf"
+    }
+   ]
+  },
+  "gardenroute": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Woodbourne Resort",
+     "lat": -34.07113,
+     "lon": 23.06929,
+     "rv": true,
+     "hookups": true,
+     "reserve": "在克尼斯納海岬（The Heads），離市區約 5 公里。草地有樹蔭和電，不准帶寵物，12 月和 1 月很滿",
+     "bookUrl": "https://www.woodbourneknysna.com/contact-us.html",
+     "url": "https://www.woodbourneknysna.com/camping-and-rates.html"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Woodbourne：露營與價格",
+     "url": "https://www.woodbourneknysna.com/camping-and-rates.html"
+    }
+   ]
+  },
+  "addo": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Addo Main Rest Camp",
+     "find": "Addo Main Rest Camp Addo Elephant National Park",
+     "rv": true,
+     "hookups": true,
+     "reserve": "在公園大門旁，營區有夜間打燈的水塘可看大象。用 SANParks 網站訂",
+     "hearsay": true,
+     "bookUrl": "https://www.sanparks.org/",
+     "url": "https://www.sanparks.org/parks/addo-elephant/camps/addo"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "南非國家公園管理局：阿多主營地",
+     "url": "https://www.sanparks.org/parks/addo-elephant/camps/addo"
+    }
+   ]
+  },
+  "stellenbosch": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Berg River Resort",
+     "find": "Berg River Resort Paarl",
+     "rv": true,
+     "hookups": true,
+     "showers": true,
+     "price": "2 人每晚 275 蘭特起（年份不明）",
+     "reserve": "在帕爾外 3.5 公里的伯格河邊，182 個有電營位，全區禁放音樂。先打電話確認空位和價格",
+     "hearsay": true,
+     "url": "https://www.lekkerkampplekke.com/accommodation/berg-river-resort/"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "LekkeR Kampplekke：伯格河度假營地",
+     "url": "https://www.lekkerkampplekke.com/accommodation/berg-river-resort/"
+    }
+   ]
+  },
+  "eswatini": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Mlilwane Rest Camp",
+     "find": "Mlilwane Rest Camp Eswatini",
+     "tent": true,
+     "season": "全年",
+     "price": "2 人每晚 360 蘭特，保育費另計（2026 年）",
+     "reserve": "在埃祖爾韋尼谷的保護區內，沒有大型掠食動物。電郵 reservations@biggameparks.org 訂，不收現金",
+     "bookUrl": "https://biggameparks.org/",
+     "url": "https://biggameparks.org/rates"
+    },
+    {
+     "name": "Ndlovu Camp, Hlane",
+     "find": "Ndlovu Camp Hlane Royal National Park",
+     "tent": true,
+     "price": "2 人每晚 360 蘭特，保育費另計（2026 年）",
+     "reserve": "在東部赫拉內保護區，區內有獅和犀牛，11 至 5 月有瘧疾風險。用電郵訂，不收現金",
+     "bookUrl": "https://biggameparks.org/",
+     "url": "https://biggameparks.org/rates"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Big Game Parks：價格",
+     "url": "https://biggameparks.org/rates"
+    }
+   ]
+  },
+  "windhoek": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Urban Camp",
+     "lat": -22.55465,
+     "lon": 17.09308,
+     "showers": true,
+     "tent": true,
+     "reserve": "在市區 Schanzen Road 2 號，走路 5 分鐘到餐廳。有泳池和 Wi-Fi，電郵 booking@urbancamp.net",
+     "bookUrl": "https://www.urbancamp.net/",
+     "url": "https://www.urbancamp.net/contents/en-us/front.html"
+    },
+    {
+     "name": "Arebbusch Travel Lodge",
+     "find": "Arebbusch Travel Lodge Windhoek",
+     "rv": true,
+     "hookups": true,
+     "water": true,
+     "showers": true,
+     "reserve": "每位有電，區內有水龍頭和露營車廁所排放處，每位最多 6 人。就在 B1 公路旁，會吵",
+     "bookUrl": "https://www.arebbusch.com/",
+     "url": "https://www.arebbusch.com/windhoek-accommodation/self-catering-accommodation-in-windhoek/camping-caravanning-sites-in-windhoek/"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Urban Camp：首頁",
+     "url": "https://www.urbancamp.net/contents/en-us/front.html"
+    },
+    {
+     "title": "Arebbusch：露營與露營車位",
+     "url": "https://www.arebbusch.com/windhoek-accommodation/self-catering-accommodation-in-windhoek/camping-caravanning-sites-in-windhoek/"
+    }
+   ]
+  },
+  "sossusvlei": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Sesriem Campsite",
+     "lat": -24.48627,
+     "lon": 15.79909,
+     "water": true,
+     "tent": true,
+     "season": "全年",
+     "price": "2 人每晚 1,340 納米比亞元，門票另計（2026/27 年）",
+     "reserve": "在公園門內，可比外面的人早 1 小時去沙丘。有加油站。線上訂位壞了時寫信給 reservations@nwr.com.na",
+     "bookUrl": "https://www.nwr.com.na/",
+     "url": "https://www.nwr.com.na/resorts/sesriem-campsite/"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "納米比亞野生動物度假村（NWR）：塞斯瑞姆營地",
+     "url": "https://www.nwr.com.na/resorts/sesriem-campsite/"
+    }
+   ]
+  },
+  "swakopmund": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Alte Brücke Holiday Resort",
+     "lat": -22.68638,
+     "lon": 14.52285,
+     "rv": true,
+     "hookups": true,
+     "water": true,
+     "showers": true,
+     "reserve": "36 個草地營位，每位有自己的衛浴、電和洗手台，也有 Wi-Fi。電郵 info@altebrucke.com，價格要問",
+     "bookUrl": "https://altebrucke.com/",
+     "url": "https://altebrucke.com/camp-caravan/"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Alte Brücke：露營與露營車",
+     "url": "https://altebrucke.com/camp-caravan/"
+    }
+   ]
+  },
+  "etosha": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Okaukuejo Resort",
+     "lat": -19.17875,
+     "lon": 15.91899,
+     "tent": true,
+     "season": "全年",
+     "price": "2 人每晚 920 至 1,120 納米比亞元，門票另計（2026/27 年）",
+     "reserve": "離南側大門 17 公里，營區內有水塘可看動物。有餐廳、商店和泳池，7 至 10 月較貴",
+     "bookUrl": "https://www.nwr.com.na/",
+     "url": "https://www.nwr.com.na/resorts/okaukuejo-resort/"
+    },
+    {
+     "name": "Halali Resort",
+     "lat": -19.03672,
+     "lon": 16.47013,
+     "hookups": true,
+     "water": true,
+     "tent": true,
+     "season": "全年",
+     "price": "2 人每晚 920 至 1,100 納米比亞元，門票另計（2026/27 年）",
+     "reserve": "在園區中段，離奧卡奎約直線約 60 公里。58 個有水電的營位，附近有 Moringa 水塘",
+     "bookUrl": "https://www.nwr.com.na/",
+     "url": "https://www.nwr.com.na/resorts/halali-resort/"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "納米比亞野生動物度假村（NWR）：奧卡奎約營地",
+     "url": "https://www.nwr.com.na/resorts/okaukuejo-resort/"
+    },
+    {
+     "title": "納米比亞野生動物度假村（NWR）：哈拉利營地",
+     "url": "https://www.nwr.com.na/resorts/halali-resort/"
+    }
+   ]
+  },
+  "okavango": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Audi Camp",
+     "find": "Audi Camp Maun",
+     "hookups": true,
+     "showers": true,
+     "tent": true,
+     "price": "2 人每晚 370 普拉，有電營位多 100（年份不明）",
+     "reserve": "在馬翁往莫雷米的路上，離馬翁 12 公里。有泳池、餐廳和大淋浴間。電話 +267 6860 599",
+     "bookUrl": "https://www.audisafaris.com/",
+     "url": "https://www.audisafaris.com/audi-camps/index.html"
+    },
+    {
+     "name": "Sitatunga Camp",
+     "find": "Sitatunga Camp Maun",
+     "tent": true,
+     "price": "2 人每晚 280 至 360 普拉（年份不明）",
+     "reserve": "在馬翁附近，旅人說部分新營位有自己的衛浴。訂位網站也查得到，出發前先確認",
+     "hearsay": true,
+     "url": "https://app.ioverlander.com/places/22819-sitatunga-camp"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Audi Safaris：Audi Camp",
+     "url": "https://www.audisafaris.com/audi-camps/index.html"
+    },
+    {
+     "title": "iOverlander：Sitatunga Camp",
+     "url": "https://app.ioverlander.com/places/22819-sitatunga-camp"
+    }
+   ]
+  },
+  "chobe": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Senyati Safari Camp",
+     "lat": -17.87218,
+     "lon": 25.23612,
+     "rv": true,
+     "hookups": true,
+     "water": true,
+     "showers": true,
+     "reserve": "在卡薩內南方，離喬貝這一站直線約 12 公里。每位有自己的衛浴、熱水和電，還有水塘。電郵 senyatisafaricamp@gmail.com",
+     "bookUrl": "https://senyati.com/",
+     "url": "https://senyati.com/stay/"
+    },
+    {
+     "name": "Ihaha Campsite",
+     "find": "Ihaha Campsite Chobe National Park",
+     "tent": true,
+     "price": "2 人每晚 100 美元，門票另計（2026 年）",
+     "reserve": "在公園內的喬貝河岸，沙路只能開四驅。由民營業者 Kwalate Safaris 經營，先訂好才能過夜",
+     "hearsay": true,
+     "url": "https://visitchobepark.com/costs/"
+    },
+    {
+     "name": "Thebe River Safaris",
+     "find": "Thebe River Safaris Kasane",
+     "showers": true,
+     "tent": true,
+     "reserve": "在卡薩內鎮上，靠近喬貝河，到公園門口約 15 分鐘。有餐廳和泳池，也辦遊河，網站可訂",
+     "bookUrl": "https://theberiversafaris.com/",
+     "url": "https://theberiversafaris.com/"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Senyati Safari Camp：住宿",
+     "url": "https://senyati.com/stay/"
+    },
+    {
+     "title": "Visit Chobe Park：喬貝要花多少錢",
+     "url": "https://visitchobepark.com/costs/"
+    },
+    {
+     "title": "Thebe River Safaris：首頁",
+     "url": "https://theberiversafaris.com/"
+    }
+   ]
+  },
+  "livingstone": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "The Victoria Falls Waterfront",
+     "find": "The Victoria Falls Waterfront Livingstone",
+     "hookups": true,
+     "water": true,
+     "showers": true,
+     "tent": true,
+     "price": "2 人每晚 30 美元（2026 年旺季）",
+     "reserve": "在尚比西河邊、瀑布上游約 3 公里。有電、洗滌處和火坑，還有泳池和餐廳，晚上可能很吵",
+     "hearsay": true,
+     "bookUrl": "https://www.thevictoriafallswaterfront.com/",
+     "url": "https://plotinsider.com/lifestyle/where-to-stay-in-livingstone/"
+    },
+    {
+     "name": "Livingstone Safari Lodge & Campsite",
+     "find": "Livingstone Safari Lodge Campsite",
+     "hookups": true,
+     "water": true,
+     "showers": true,
+     "tent": true,
+     "reserve": "在莫西奧圖尼亞公園對面。每位都有歐規和南非規插座，也有附自己衛浴的營位，價格寫信問",
+     "hearsay": true,
+     "bookUrl": "https://namibweb.com/livingstonesafarilodge.htm",
+     "url": "https://namibweb.com/livingstonesafarilodge.htm"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Plot Insider：李文斯頓住宿",
+     "url": "https://plotinsider.com/lifestyle/where-to-stay-in-livingstone/"
+    },
+    {
+     "title": "Namibweb：Livingstone Safari Lodge",
+     "url": "https://namibweb.com/livingstonesafarilodge.htm"
+    }
+   ]
   }
  }
 }
