@@ -2010,6 +2010,11 @@ function limitHtml(id) {
   const x = LIMITS.stops[id];
   return x ? `<h3>${esc(t('limits'))}</h3><p>${esc(content(x.text))}</p>${x.unread ? `<p class="hint">${esc(t('unread'))}</p>` : ''}${sourceHtml({ checked: LIMITS.checked, sources: [{ title: x.title, url: x.url }] })}` : '';
 }
+// Where to leave the car. Half of China's answers come from drivers and travel sites, which the card says.
+function parkingHtml(id) {
+  const { checked, stops } = DATA.PARKING, x = stops[id];
+  return x ? `<h3>${esc(t('parkCar'))}</h3><p>${esc(content(x.text))}</p>${x.hearsay || x.unread ? `<p class="hint">${esc(t(x.hearsay ? 'parkHearsay' : 'unread'))}</p>` : ''}${sourceHtml({ checked, sources: [{ title: x.title, url: x.url }] })}` : '';
+}
 function transitHtml(id) {
   const p = POIS[id], r = TRANSIT.cities[id];
   if (p.type !== 'city') return '';
@@ -2501,6 +2506,7 @@ function tripText(full = true, part = null) {
       row(t('officialSite'), port.url);
     }
     if (LIMITS.stops[id]) row(t('limits'), say(LIMITS.stops[id].text, id));
+    if (DATA.PARKING.stops[id]) row(t('parkCar'), say(DATA.PARKING.stops[id].text, id));
     if (gate) row(t('bestGate'), `${guideName((g.entrances.find(e => e.lat === gate.lat && e.lon === gate.lon) || g.entrances[0]).name)} (${place(gate)})`);
     row(t('hours'), say(p.hours, id));
     row(t('cutoff'), say(p.cutoff, id));
@@ -2781,7 +2787,7 @@ function poiCard(id) {
   const notice = DATA.NOTICES?.[id], warn = p.advisory;
   let body = warn ? `<div class="cut advised ${warn.level}"><h3>${esc(t(`warn_${warn.level}`))}</h3><p>${esc(content(warn.text))}</p>${sourceHtml({ checked: warn.updated, sources: [{ title: 'GOV.UK', url: warn.url }] })}</div>` : '';
   body += notice ? `<div class="cut"><h3>${esc(t('notice'))}</h3><p>${esc(content(notice.text))}</p>${sourceHtml(notice)}</div>` : '';
-  body += `<p>${esc(content(p.summary))}</p>${limitHtml(id)}${stayHtml(DATA.STAYS.stops[id], id)}${sightsHtml(id)}${airHtml(id)}${ferriesHtml(id)}${hopsHtml(id)}${transitHtml(id)}${weatherHtml(id)}${passHtml(id)}${parkHtml(id)}`;
+  body += `<p>${esc(content(p.summary))}</p>${limitHtml(id)}${parkingHtml(id)}${stayHtml(DATA.STAYS.stops[id], id)}${sightsHtml(id)}${airHtml(id)}${ferriesHtml(id)}${hopsHtml(id)}${transitHtml(id)}${weatherHtml(id)}${passHtml(id)}${parkHtml(id)}`;
   body += `<h3>${esc(t('truth'))}</h3><p><b>${esc(content(noEmoji(p.truth.badge)))}</b><br>${esc(content(p.truth.fact))}</p>${p.estimated ? `<p class="hint">${esc(t({ advisory: 'safetyAdvisedNote', country: 'safetyCountryNote' }[p.safetyCap] || 'safetyGuessNote'))}</p>` : ''}`;
   const check = DATA.CHECKS.stops[id];
   body += factsHtml(p) + (check ? sourceHtml({ checked: DATA.CHECKS.checked, sources: check.sources }) + (check.open ? `<p class="hint">${esc(t('cardOpen'))}</p>` : '') : '') + licenceHtml(p) + landHtml(p) + sosHtml(p);

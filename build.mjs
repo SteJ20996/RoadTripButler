@@ -129,6 +129,12 @@ for (const c of Object.values(data.DRIVING.countries)) { delete c.why; delete c.
   for (const id of Object.keys(stops)) if (!data.POIS[id]) throw new Error(`city_limits.json: unknown stop ${id}`);
   data.LIMITS = { checked, stops: Object.fromEntries(Object.entries(stops).map(([id, { page_date, until, quote, note, ...x }]) => [id, x])) };
 }
+// Where to leave the car, for stops that said nothing about it.
+{
+  const { checked, stops } = JSON.parse(read('data/parking.json'));
+  for (const id of Object.keys(stops)) if (!data.POIS[id]) throw new Error(`parking.json: unknown stop ${id}`);
+  data.PARKING = { checked, stops: Object.fromEntries(Object.entries(stops).map(([id, { page_date, quote, note, ...x }]) => [id, x])) };
+}
 data.TRANSIT = JSON.parse(read('data/transit.json'));
 for (const id of Object.keys(data.TRANSIT.cities)) if (data.POIS[id]?.type !== 'city') throw new Error(`transit.json: ${id} is not a city`);
 
@@ -203,7 +209,7 @@ const json = v => JSON.stringify(v).replace(/</g, '\\u003c');
 const script = code => `<script>\n${code.replace(/<\/script/gi, '<\\/script')}\n</script>`;
 // The data in the order they are needed, see src/load.js. What comes last leaves empty lists behind, for the app to begin with.
 const CARD_ONLY = ['sources', 'truth', 'cutoff', 'summary', 'why', 'reserve', 'resUrl', 'hours', 'tour', 'url'];
-const EMPTY = { CITY_ATTRACTIONS: {}, GUIDES: {}, PARK_ROADS: { parks: {} }, AIR: { rides: {}, places: {}, operators: {} }, US_CAMPS: { parks: {} }, DRIVING: { countries: {} }, TRANSIT: { cities: {} }, LIMITS: { stops: {} },
+const EMPTY = { CITY_ATTRACTIONS: {}, GUIDES: {}, PARK_ROADS: { parks: {} }, AIR: { rides: {}, places: {}, operators: {} }, US_CAMPS: { parks: {} }, DRIVING: { countries: {} }, TRANSIT: { cities: {} }, LIMITS: { stops: {} }, PARKING: { stops: {} },
   CLIMATE: {}, UNI_LISTS: {}, SOS: { countries: {}, regions: {}, cities: {}, consular: [], at: {} }, CHECKS: { stops: {} }, NOTICES: {} };
 const ROUTING = { ROAD_LINES: null, ROAD_COUNTRIES: null, PORT_ROADS: null, WINTER: null, LODGING: null, VISIT_HOURS: {}, STAYS: { stops: {}, sights: {} }, HOPS: { airports: {}, airlines: {}, routes: {}, eu: {} }, FERRIES: { ports: {}, firms: {}, lines: [] }, FERRY_WAYS: {},
   PASSES: { atb: {}, passes: {}, stops: {} }, COSTS: { fuel: {}, tolls: {}, tickets: {}, areas: {}, crossings: [] }, CRUISE: { lines: {}, ports: {} } };

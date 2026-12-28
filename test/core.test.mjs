@@ -576,6 +576,18 @@ test('limits for cars name the place, the hours and the source', () => {
   }
 });
 
+test('where to leave the car: short, sourced, and honest about who says so', () => {
+  const { stops, checked } = JSON.parse(read('data/parking.json')), page = pageData(read('index.html')).PARKING;
+  assert.match(checked, /^\d{4}-\d\d-\d\d$/);
+  for (const [id, x] of Object.entries(stops)) {
+    assert.ok(D.POIS[id], id);
+    assert.ok(x.text.endsWith('。') && x.text.length <= 125 && x.title, id);
+    assert.match(x.url, /^https?:\/\//);
+    assert.ok(!(x.hearsay && x.unread), id); // the card shows one note, the stronger one
+    for (const k of ['note', 'quote', 'page_date']) assert.ok(!(k in page.stops[id]), `${id}: ${k} is for whoever checks the data`);
+  }
+});
+
 test('park guides are complete, sourced and safe to act on', () => {
   const { parks } = JSON.parse(read('data/parks.json')), { cities: rv } = JSON.parse(read('data/rv_cities.json')), us = JSON.parse(read('data/campgrounds_us.json')).parks;
   const near = (o, p) => Math.hypot(o.lat - p.lat, (o.lon - p.lon) * Math.cos(p.lat * Math.PI / 180)) < 1.4; // about 150 km
