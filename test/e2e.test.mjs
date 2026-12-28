@@ -455,8 +455,8 @@ test('browser', opts, async s => {
     s.test('park and ride: where to leave the car, on the card, on the map and in the day list', async t => {
       const lots = JSON.parse(readFileSync(new URL('../data/transit.json', import.meta.url), 'utf8')).cities;
       const p = await open(t, { state: { origin: 'lyon', end: 'paris', selected: ['lyon', 'paris'], states: [], group: 'EU' } });
-      const tip = p.locator('#dayList .tip [data-open=paris]');
-      assert.ok((await tip.textContent()).includes(lots.paris.park[0].name));
+      const tips = p.locator('#dayList .tip [data-open=paris]'), tip = tips.filter({ hasText: '停車換乘' });
+      assert.deepEqual(await tips.allTextContents(), ['巴黎限制車輛，點這裡看時段和範圍', `停車換乘：${lots.paris.park[0].name}`]); // why not to drive in, then where to leave the car
       await tip.click();
       assert.equal(await p.locator('#card .lots > li').count(), lots.paris.park.length);
       assert.match(await text(p, '#card .body'), /停車換乘/);
@@ -518,6 +518,29 @@ test('browser', opts, async s => {
       assert.match(en, /Foreign licenses/);
       assert.match(en, /issued by.*1968/);
       assert.match(en, /Limits for cars/);
+    }),
+    s.test('Europe: whose licence is good, a closed old town in the hours it is closed, and rules that need no warning', async t => {
+      const { countries, licences } = JSON.parse(readFileSync(new URL('../data/drive_tips.json', import.meta.url), 'utf8')), { stops } = JSON.parse(readFileSync(new URL('../data/city_limits.json', import.meta.url), 'utf8'));
+      const trip = { origin: 'salzburg', selected: ['salzburg', 'vienna', 'florence'], states: [], group: 'EU' };
+      const p = await open(t, { state: { ...trip, startDate: '2027-11-02' } });
+      await p.evaluate(() => { document.querySelector('#lands').open = true; for (const d of document.querySelectorAll('#lands [data-land=AT], #lands [data-land=AT] details, #lands [data-land=IT]')) d.open = true; });
+      const land = await text(p, '#lands [data-land=AT]');
+      for (const x of [licences.AT.text, ...Object.values(countries.AT).flat().map(x => x.text)]) assert.ok(land.includes(x), x);
+      assert.ok((await text(p, '#lands [data-land=IT]')).includes(licences.IT.text));
+      const notes = (await p.locator('#dayList .tip').allTextContents()).join('|');
+      assert.match(notes, /佛羅倫斯/);
+      assert.doesNotMatch(notes, /維也納限制車輛|薩爾斯堡限制車輛/); // nothing to fear in Vienna yet, and Salzburg shuts out cars only in summer
+      await p.locator('#dayList [data-open=vienna]').first().click();
+      const card = await text(p, '#card .body');
+      assert.ok(card.includes(stops.vienna.text) && card.includes(licences.AT.text), card.slice(0, 300));
+      const summer = await open(t, { state: { ...trip, startDate: '2027-07-06' } });
+      assert.match((await summer.locator('#dayList .tip').allTextContents()).join('|'), /薩爾斯堡限制車輛/);
+      const q = await open(t, { state: { ...trip, lang: 'en' } });
+      await q.locator('#dayList [data-open=florence]').first().click();
+      const en = await text(q, '#card .body');
+      assert.match(en, /Limits for cars/);
+      assert.match(en, /Foreign licenses/);
+      assert.match(en, /€83/);
     }),
     s.test('campsites nobody gives a position for: told by name, looked up on the map used there, never pinned', async t => {
       const { cities } = JSON.parse(readFileSync(new URL('../data/rv_cities.json', import.meta.url), 'utf8')), camp = cities.dali.camps.find(c => c.find);
@@ -2562,7 +2585,7 @@ test('browser', opts, async s => {
       const rows = p.locator('#lands [data-land]');
       await p.click('#lands > summary');
       assert.deepEqual(await rows.evaluateAll(l => l.map(x => x.dataset.land)), ['DE', 'AT', 'IT']);
-      assert.match(await rows.nth(1).locator('summary').innerText(), /奧地利[^]*只路過[^]*靠右行駛[^]*112[^]*要通行證/);
+      assert.match(await rows.nth(1).locator('summary').first().innerText(), /奧地利[^]*只路過[^]*靠右行駛[^]*112[^]*要通行證/);
       const tip = p.locator('.strip [data-rules=AT]');
       assert.match(await tip.innerText(), /途中經過奧地利：.*先買通行證/);
       assert.equal(await tip.count(), 1, 'told once, not again on the way back');

@@ -232,7 +232,7 @@
    "lon": -5.48,
    "summary": "聖艾夫斯的沙灘、漁港與泰特美術館；往西有崖上露天劇場與蘭茲角，南岸有退潮可走到的聖邁克爾山。",
    "hours": "泰特聖艾夫斯週二至日 10:00–16:20、末場 16:00；聖邁克爾山城堡 2027/3/19 前休館",
-   "cutoff": "聖艾夫斯 Tregenna Place 10:00–16:00 限行、Tregenna Hill 禁止北向（試行）；夏天車位少，可停 St Erth 站搭火車約 10 分鐘",
+   "cutoff": "聖艾夫斯 Tregenna Place 10:00–16:00 限行（可開到住處卸行李）、Tregenna Hill 禁止北向（試行）；夏天車位少，可停 St Erth 站搭火車約 10 分鐘",
    "reserve": "米納克劇場參觀票約 2 個月前釋出，建議先訂",
    "resUrl": "https://stivestowncouncil-cornwall.gov.uk/info-page/parking-in-st-ives/",
    "truth": {
@@ -277,12 +277,12 @@
    "lon": -6.192,
    "summary": "斯托爾老人岩柱、奎朗山崩地形、仙女池與尼斯特角燈塔，以波特里為據點開車分區走。",
    "hours": "登維根城堡 2026 年為 3/26–10/15 每日 10:00–17:30、末場 17:00；戶外景點不關門",
-   "cutoff": "A855 在 Uig 以北 2026/10/2 起坍方封閉，未查到重開消息，行前查 Traffic Scotland；單線道多，會車處禁停；加油靠波特里",
+   "cutoff": "A855 在 Uig 以北的坍方已修好，2026/10/7 重開；大雨後行前仍查 Traffic Scotland；單線道多，會車處禁停；加油靠波特里",
    "reserve": "戶外景點無需預約；登維根城堡可線上訂票",
    "resUrl": "https://www.dunvegancastle.com/visit/",
    "truth": {
     "badge": "戶外免費但停車收費",
-    "fact": "仙女池停車轎車 £8、露營車 £10，車長上限 8 公尺；斯托爾 6 小時 £5（2026 年曾提案調為 £6）。"
+    "fact": "仙女池停車轎車 £8、露營車 £10，車長上限 8 公尺；斯托爾 2026/4/1 起 6 小時 £6、12 小時 £8。"
    },
    "i18n": {
     "ko": "스카이섬",
@@ -314,6 +314,14 @@
     {
      "title": "Wikipedia: Portree",
      "url": "https://en.wikipedia.org/wiki/Portree"
+    },
+    {
+     "title": "STV News：斯凱島坍方道路六天後重開（2026/10/7）",
+     "url": "https://news.stv.tv/highlands-islands/skye-road-reopens-to-traffic-six-days-after-landslip"
+    },
+    {
+     "title": "Scottish Tourism Alliance：斯凱島停車費（2026 年）",
+     "url": "https://www.scotlandtourism.org/isle-of-skye/"
     }
    ]
   },
@@ -417,7 +425,7 @@
    "lon": -6.51167,
    "summary": "約四萬根六角玄武岩柱排成的海岸，沿線還有繩橋、懸崖城堡廢墟與白沙灣。",
    "hours": "石柱海岸日出至日落可步行進入；遊客中心 12 月為 10:00–16:00",
-   "cutoff": "現場停車場只給購票者與會員，Causeway Coast Way 停車場每車 £12；接駁巴士 12、1 月停駛；黑暗樹籬路段禁車，最高罰 £1,000",
+   "cutoff": "現場停車場只給購票者與會員，Causeway Coast Way 停車場每車 £12；接駁巴士 12、1 月停駛；黑暗樹籬路段禁車，請停旁邊的 Dark Hedges Estate",
    "reserve": "繩橋須先訂時段票；石柱步行無需預約",
    "resUrl": "https://www.nationaltrust.org.uk/visit/northern-ireland/giants-causeway",
    "truth": {
@@ -446,6 +454,10 @@
     {
      "title": "Wikipedia: Dark Hedges",
      "url": "https://en.wikipedia.org/wiki/Dark_Hedges"
+    },
+    {
+     "title": "堤道海岸與峽谷遺產信託：黑暗樹籬",
+     "url": "https://ccght.org/project/the-dark-hedges/"
     }
    ]
   },
@@ -458,7 +470,7 @@
    "lon": -6.26028,
    "summary": "利菲河兩岸的愛爾蘭首都：三一學院與《凱爾斯書》、基爾曼罕監獄、吉尼斯倉庫，外圍有霍斯海岬。",
    "hours": "《凱爾斯書》週一至四 8:30–18:30、週日 9:00–18:30；吉尼斯倉庫週一至四末場 17:00",
-   "cutoff": "M50 無收費亭，隔日 20:00 前上 eFlow 繳 €3.80（2026）；Bachelors Walk、Aston Quay 河岸 7:00–19:00 一般車禁入",
+   "cutoff": "M50 無收費亭，隔日 20:00 前上 eFlow 繳 €3.80（2026）；7:00–19:00 河岸不准直行：北岸 Bachelors Walk 不能接 Eden Quay，南岸 Burgh Quay 不能接 Aston Quay",
    "reserve": "基爾曼罕監獄 28 天前開賣，須先訂；《凱爾斯書》採分時票",
    "resUrl": "https://www.kilmainhamgaolmuseum.ie/faq/",
    "truth": {
@@ -495,6 +507,10 @@
     {
      "title": "Guinness Storehouse: FAQ",
      "url": "https://www.guinness-storehouse.com/en/faq"
+    },
+    {
+     "title": "RTÉ：都柏林市中心私家車禁令（2024/8/25）",
+     "url": "https://www.rte.ie/news/ireland/2024/0825/1466567-dublin-city/"
     }
    ]
   },
@@ -813,7 +829,7 @@
    "lat": 43.78,
    "lon": 6.34167,
    "summary": "石灰岩峽谷與碧綠河水：沿崖頂公路停觀景點，或走馬特爾步道下到谷底，西端湖面可租船划進峽谷口。",
-   "hours": "峽谷全年可看；稜線公路 D23 中段 2026/11/22–2027/3/26 封閉",
+   "hours": "峽谷全年可看；稜線公路 D23 中段封閉到 2027/3/26（起日一說 11/22、一說 11/27）",
    "cutoff": "D23 有一段只准順時針單行，限高 3.6、限長 12 公尺，超過 7 公尺的車很難過彎；山上沒有加油站，先加滿；冬季備冬胎或雪鏈",
    "reserve": "夏季租船與步道接駁車建議先訂",
    "resUrl": "https://www.verdontourisme.com/en/preparer-mon-sejour/discover-verdon/discover-destination/les-gorges-du-verdon/les-gorges-du-verdon-en-voiture/",
@@ -843,6 +859,10 @@
     {
      "title": "Wikidata: La Palud-sur-Verdon",
      "url": "https://www.wikidata.org/wiki/Q1018654"
+    },
+    {
+     "title": "Gorges du Verdon：山脊路冬季封閉",
+     "url": "https://gorgesduverdon.org/fr/blog/route-des-cretes-winter-closure-2026-27/"
     }
    ]
   },
@@ -1505,7 +1525,7 @@
    "lon": 13.045,
    "summary": "山崖上的要塞、莫札特出生地、糧食胡同與米拉貝爾花園；南邊有海爾布倫宮的機關噴泉與溫特斯貝格山纜車。",
    "hours": "要塞5–9月8:30–20:00，其餘月份9:30–17:00；莫札特出生地每日9:00–17:30，7–8月延長。",
-   "cutoff": "7–8月市中心不讓外地車進入（2026年罰80歐元，2027年細節未公布），請停P+R，一日7.5歐元含公車。高速公路要電子通行券。",
+   "cutoff": "7–8月市中心不讓外地車進入（2026年罰80歐元，2027年細節未公布），請停P+R，7–8月一日7.5歐元、其他月份15歐元，都含公車。高速公路要電子通行券。",
    "reserve": "無需預約；夏季音樂節期間住宿提早訂",
    "resUrl": "https://www.salzburg.info/en/travel-info/arrival-traffic/car/park-ride",
    "truth": {
@@ -1542,6 +1562,10 @@
     {
      "title": "ADAC: Salzburg sperrt Touristen-Autos aus",
      "url": "https://www.adac.de/news/reise-salzburg-sperrt-touristen-autos-aus/"
+    },
+    {
+     "title": "salzburg24：薩爾斯堡夏季封閉內城（2026 年 6 月）",
+     "url": "https://www.salzburg24.at/news/salzburg/stadt/salzburg-riegelt-die-innenstadt-ab-wer-darf-durchfahren-und-wer-muss-draussen-bleiben-art-330214"
     }
    ]
   },
@@ -2065,7 +2089,7 @@
    "lon": 13.36126,
    "summary": "阿拉伯與諾曼風格並存的西西里首府：金色馬賽克禮拜堂、紅圓頂教堂、街頭市場，山上有蒙雷阿萊大教堂。",
    "hours": "帕拉提那禮拜堂週一至週六 8:30–16:30、週日 8:30–12:30；王宮房間週二、三不開",
-   "cutoff": "老城 ZTL：週一至週四 8:00–20:00；週五與週末夜間也管制，5–10 月更長。日票 5 歐元，要在當天啟用；柴油 Euro 3 以下不能買。",
+   "cutoff": "老城 ZTL：週一至週四 8:00–20:00；週五與週末夜間也管制，5–10 月更長。日票 5 歐元，進入前或第一次被拍後 24 小時內啟用；柴油 Euro 3 以下不能買。",
    "reserve": "無需預約；帕拉提那禮拜堂可先上網買票",
    "resUrl": "https://turismo.comune.palermo.it/js/server/uploads/new/_17112025093804.pdf",
    "truth": {
@@ -2094,6 +2118,10 @@
     {
      "title": "ZTL Palermo 2026（Autovia）",
      "url": "https://www.autovia.it/en/ztl-palermo-guide/"
+    },
+    {
+     "title": "SicurAUTO：巴勒摩 ZTL 時段與地圖",
+     "url": "https://www.sicurauto.it/news/traffico-e-viabilita/ztl-palermo-orari-zone-e-mappa/"
     }
    ]
   },
@@ -2159,7 +2187,7 @@
    "lon": -2.935,
    "summary": "巴斯克大城與海灣度假城：古根漢美術館、老街 pintxos 酒吧、百年懸索渡橋，往東一小時多是貝殼海灘。",
    "hours": "古根漢週二至週日 10:00–19:00，多數週一休；2026 年復活節與夏季到 20:00",
-   "cutoff": "畢爾包市中心低排放區：週一至五 7:00–20:00，老車禁入。聖塞巴斯提安市中心：外國車牌每輛都要先上網申請許可，沒辦就開進去會被罰。",
+   "cutoff": "畢爾包市中心低排放區：週一至五 7:00–20:00，無標籤與 B 標籤的車禁入，直接開進地下停車場除外。聖塞巴斯提安市中心：外國車牌每輛都要先上網申請許可，沒辦就開進去會被罰。",
    "reserve": "古根漢建議先買票；海上教堂管制日要免費預約",
    "resUrl": "https://www.guggenheim-bilbao.eus/en/hours-and-admission",
    "truth": {
@@ -2196,6 +2224,10 @@
     {
      "title": "Full Suitcase: Bilbao – San Sebastian Itinerary",
      "url": "https://fullsuitcase.com/bilbao-san-sebastian-itinerary-2-days/"
+    },
+    {
+     "title": "Orain（EITB）：巴斯克地區低排放區一覽（2026/7/9）",
+     "url": "https://orain.eus/es/actualidad/sociedad/2026/07/09/radiografia-las-zonas-bajas-emisiones-en-euskal-herria-multan-este-verano/"
     }
    ]
   },
@@ -2368,7 +2400,7 @@
    "lon": -4.78,
    "summary": "摩爾人哈里發的舊都，清真寺裡蓋著主教座堂；猶太區白牆窄巷、羅馬橋，城外有王城遺址。",
    "hours": "清真寺主教座堂依季節與彌撒調整，週日分兩段；維亞納宮、王城遺址週一休",
-   "cutoff": "老城全天候低排放區，只有 0、ECO 標籤的車能進；住老城把車牌給旅館登記，否則停城外，罰 200 歐元。",
+   "cutoff": "老城全天候低排放區，0、ECO 標籤的車能進，B、C 標籤只有開往區內停車場時能進；住老城把車牌給旅館登記，否則停城外，罰 200 歐元。",
    "reserve": "清真寺主教座堂先上官網買票",
    "resUrl": "https://www.mezquita-catedraldecordoba.es/en/",
    "truth": {
@@ -2405,6 +2437,10 @@
     {
      "title": "Destinationless Travel: One or Two Days in Cordoba",
      "url": "https://destinationlesstravel.com/one-or-two-days-in-cordoba-itinerary/"
+    },
+    {
+     "title": "Ecomovilidad：哥多華低排放區",
+     "url": "https://ecomovilidad.es/zonas-de-bajas-emisiones/cordoba/cordoba/"
     }
    ]
   },
@@ -2417,7 +2453,7 @@
    "lon": -8.53333,
    "summary": "朝聖之路的終點，石砌老城圍著主教座堂；2027 年是聖年，聖門全年開放，人會比平常多。",
    "hours": "主教座堂每天開；博物館與榮耀之門 10:00–20:00 要票；市場週日休",
-   "cutoff": "老城大多是步行區，車停外圍停車場走進去。2027/7/25 聖雅各日剛好是週日，7 月下旬人最多。低排放區規定沒查到，訂房時請問旅館車能開到哪。",
+   "cutoff": "老城大多是步行區，車停外圍停車場走進去。2027/7/25 聖雅各日剛好是週日，7 月下旬人最多。2024/10/4 起老城全年只准有市府許可的車進，與環保標籤無關，訂房時請旅館代辦短暫通行。",
    "reserve": "榮耀之門要先訂時段；聖年住宿盡早訂",
    "resUrl": "https://visitas.catedraldesantiago.es/",
    "truth": {
@@ -2446,6 +2482,10 @@
     {
      "title": "The World Was Here First: Santiago de Compostela",
      "url": "https://www.theworldwasherefirst.com/santiago-de-compostela-itinerary/"
+    },
+    {
+     "title": "Ecomovilidad：聖地牙哥德孔波斯特拉低排放區",
+     "url": "https://ecomovilidad.es/zonas-de-bajas-emisiones/la-coruna/santiago-de-compostela/"
     }
    ]
   },
@@ -2613,7 +2653,7 @@
    "lon": 16.44,
    "summary": "羅馬皇帝戴克里先的宮殿變成老城，住家與咖啡座就在宮牆裡；近郊有特羅吉爾、克利斯要塞與克爾卡瀑布。",
    "hours": "宮殿街道全天開放；地下室與教堂 4–10 月約 8:00–20:00，冬季較短",
-   "cutoff": "2027/3/1 起高速公路改無柵欄收費，沒登記的外地車要走黃色車道刷卡綁車牌，走錯最高罰 120 歐元。老城禁車，可停 Gripe 車庫走 5 分鐘。",
+   "cutoff": "2027/3/1 起高速公路預定改無柵欄收費（可能延後），沒登記的外地車要走黃色車道刷卡綁車牌，走錯最高罰 120 歐元。老城禁車，可停 Gripe 車庫走 5 分鐘。",
    "reserve": "老城無需預約；克爾卡夏天先上官網買票",
    "resUrl": "https://npkrka.hr/en_us/",
    "truth": {
@@ -2658,6 +2698,10 @@
     {
      "title": "Chasing the Donkey: How Many Days in Split",
      "url": "https://www.chasingthedonkey.com/how-many-days-in-split-is-enough/"
+    },
+    {
+     "title": "ÖAMTC：克羅埃西亞電子收費延後",
+     "url": "https://www.oeamtc.at/laenderinfo/kroatien/kroatien-umstellung-auf-digitale-maut-84319698"
     }
    ]
   },
@@ -2723,7 +2767,7 @@
    "lon": 17.8075,
    "summary": "內雷特瓦河上的鄂圖曼石拱橋老城，1993 年橋被炸毀、2004 年重建；近郊有泉源修道院、山城與瀑布。",
    "hours": "老城與古橋全天開放；清真寺與博物館白天開，卡拉維察瀑布依月份 7:00 起",
-   "cutoff": "開車全天要開近光燈；11/15–4/15 要有冬季輪胎。綠卡規定各資料說法不一，帶著最保險。夏天比亞查關口常排 30–90 分鐘。",
+   "cutoff": "開車全天要開近光燈；11/1–4/1 要有冬季輪胎。歐盟、塞爾維亞與蒙特內哥羅車牌不必帶綠卡，北馬其頓與阿爾巴尼亞車牌要帶紙本。夏天比亞查關口常排 30–90 分鐘。",
    "reserve": "無需預約",
    "resUrl": "https://kravica.ba/en/for-visitors/",
    "truth": {
@@ -2756,6 +2800,10 @@
     {
      "title": "Chasing the Donkey: One Day in Mostar",
      "url": "https://www.chasingthedonkey.com/one-day-in-mostar-bosnia-and-herzegovina-blog/"
+    },
+    {
+     "title": "波士尼亞綠卡局：外國車輛入境須知",
+     "url": "https://www.bzkbih.ba/en/informacije-za-vozace-stranih-vozila-koja-ulaze-u-bosnu-i-hercegovinu"
     }
    ]
   },
@@ -3119,7 +3167,7 @@
    "lon": 23.32173,
    "summary": "保加利亞首都：涅夫斯基大教堂、羅馬時代的圓形教堂與溫泉浴場老樓；往南約2小時車程是山谷裡的里拉修道院。",
    "hours": "里拉修道院每天7:00–19:30。博亞納教堂：4–10月9:30–18:00、11–3月9:00–17:30。",
-   "cutoff": "冬季12–2月市中心小環內禁老車（約1998年前汽油車、2007年前柴油車）。全國主要公路要電子通行證，7天10歐元，上路前先買。",
+   "cutoff": "冬季12–2月有低排放區：小環內禁環保1、2級的老車，大環內禁1級，罰25–250歐元。全國主要公路要電子通行證，7天10歐元，上路前先買。",
    "reserve": "無需預約；博亞納教堂只在現場售票",
    "resUrl": "https://rilskimanastir.org/en/",
    "truth": {
@@ -3160,6 +3208,10 @@
     {
      "title": "Vignette Bulgarien, ADAC",
      "url": "https://www.adac.de/reise-freizeit/maut-vignette/bulgarien"
+    },
+    {
+     "title": "Sofia：低排放區",
+     "url": "https://www.sofia.bg/en/low-emission-zones"
     }
    ]
   },
@@ -3471,8 +3523,8 @@
    "lat": 62.1019,
    "lon": 7.2072,
    "summary": "15 公里長的世界遺產峽灣，兩岸瀑布直落；村子上方有老鷹之路、高山觀景台，往北接精靈之路。",
-   "hours": "達爾斯尼巴山路約 5 月中–9 月底，24 小時可開；雪或結冰時臨時關。",
-   "cutoff": "63 號公路 Geiranger–Langvatnet 約 11 月到 5 月封閉，精靈之路約 10/11 月到 5 月中封閉。冬天只能從 Eidsdal 走老鷹之路。",
+   "hours": "達爾斯尼巴山路約 5 月下旬–9 月底，24 小時可開，2027 年小客車 420 挪威克朗；雪或結冰時臨時關。",
+   "cutoff": "63 號公路 Geiranger–Langvatnet 約 11 月底到 5 月下旬封閉（2027 年預定 5/21 開），精靈之路約 11 月初到 4 月底封閉（預定 5/1 開）。冬天只能從 Eidsdal 走老鷹之路。",
    "reserve": "遊船夏季先訂；達爾斯尼巴可線上買票",
    "resUrl": "https://www.dalsnibba.no/en/opening-hours-and-prices",
    "truth": {
@@ -3509,6 +3561,14 @@
     {
      "title": "Wikidata – Geiranger",
      "url": "https://www.wikidata.org/wiki/Q1019493"
+    },
+    {
+     "title": "Er stengt：山路開放日曆（2027 年預定）",
+     "url": "https://erstengt.no/apning"
+    },
+    {
+     "title": "Geiranger Skywalk：達爾斯尼巴收費山路（2027 年）",
+     "url": "https://www.geirangerfjord.no/geiranger-skywalk-dalsnibba-2"
     }
    ]
   },

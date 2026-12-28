@@ -201,7 +201,7 @@
    "resUrl": "https://visitmadeira.com/pt/blog/visit-madeira/tudo-o-que-precisas-de-saber-para-caminhar-na-madeira-em-2026/",
    "truth": {
     "badge": "步道要預約付費",
-    "fact": "非居民走分類步道須先預約30分鐘入場時段並付費，2026年每人4.5歐元，阿列魯峰到魯伊沃峰10.5歐元。"
+    "fact": "非居民走分類步道須先預約30分鐘入場時段並付費，每人4.5歐元，阿列魯峰到魯伊沃峰10.5歐元；2027年4月1日起一般步道7.5、部分熱門步道15、阿列魯峰到魯伊沃峰18歐元。"
    },
    "i18n": {
     "ko": "마데이라섬",
@@ -237,6 +237,10 @@
     {
      "title": "Wikivoyage – Madeira (Funchal 32.65, -16.9167)",
      "url": "https://en.wikivoyage.org/wiki/Madeira"
+    },
+    {
+     "title": "Madeira Info：步道預約與費用",
+     "url": "https://madeirainfo.com/trails-booking"
     }
    ]
   },
@@ -288,7 +292,7 @@
    "lon": -4.11833,
    "summary": "馬德里以北約90公里的古城，世界遺產：約西元100年的羅馬引水道橫跨廣場，舊城有晚期哥德式主教座堂，西端崖上是城堡。",
    "hours": "城堡4–10月10:00–19:30、11–3月10:00–18:00，關門前30分停止入場",
-   "cutoff": "舊城多為行人區，引水道下不通車，請停引水道旁地下停車場。低排放區條例2025年5月遭法院撤銷，新條例2026年2月初審，7月時尚未實施。",
+   "cutoff": "舊城多為行人區，引水道下不通車，請停引水道旁地下停車場。新的低排放區條例2026年10月30日已通過，實施與開罰日期未公布。",
    "reserve": "城堡強烈建議官網預訂，塔樓票常售完",
    "resUrl": "https://www.alcazardesegovia.com",
    "truth": {
@@ -321,6 +325,10 @@
     {
      "title": "Wikivoyage – Segovia",
      "url": "https://en.wikivoyage.org/wiki/Segovia"
+    },
+    {
+     "title": "Reurbanismo：塞哥維亞通過新低排放區條例",
+     "url": "https://reurbanismo.es/segovia-aprueba-definitivamente-su-nueva-ordenanza-de-zona-de-bajas-emisiones.htm"
     }
    ]
   },
@@ -598,7 +606,7 @@
    "lon": 4.02861,
    "summary": "香檳區的漢斯有歷代法王加冕的大教堂，城內與南方約25公里的艾佩爾奈都有香檳酒廠，石灰岩地下酒窖與葡萄園山坡列世界遺產。",
    "hours": "大教堂每日07:30起開放、免費，彌撒時參觀受限；酩悅香檳每日09:30–17:00",
-   "cutoff": "漢斯低排放區全天實施，Crit'Air 4、5級車自2023年禁入；外國車也須貼Crit'Air標章（官網3.7歐元起，寄送5–10天），違者罰68歐元。",
+   "cutoff": "漢斯低排放區全天實施，Crit'Air 4、5級車自2023年禁入；外國車也須貼Crit'Air標章（官網含郵資5.11歐元，約10個工作天寄到），違者罰68歐元。",
    "reserve": "多數香檳酒廠須上官網預約，4–10月與週末更要早訂",
    "resUrl": "https://www.moet.com/en-us/visit-us",
    "truth": {
@@ -631,6 +639,10 @@
     {
      "title": "France.fr – 8 cellars where the Champagne sparkles",
      "url": "https://www.france.fr/en/article/8-cellars-where-the-champagne-sparkles/"
+    },
+    {
+     "title": "法國政府服務網：外國車申請 Crit'Air 標章",
+     "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/R59473?lang=en"
     }
    ]
   },
@@ -824,7 +836,7 @@
    "lon": 10.51667,
    "summary": "盧卡老城由文藝復興城牆環繞，可在牆頂步行或騎車；比薩奇蹟廣場有斜塔、主教座堂與洗禮堂。",
    "hours": "比薩斜塔9:00起，2027年1/7–1/31開到18:00；閉館前30分鐘停止入場",
-   "cutoff": "盧卡城牆內為ZTL，2026年1月起進出口都有攝影機，罰單事後寄到租車公司再轉給你；請停城牆外。斜塔遲到不得入場。",
+   "cutoff": "盧卡城牆內A、B區為ZTL，C區一般車可進但要付停車費，2026年1月起進出口都有攝影機，罰單事後寄到租車公司再轉給你；請停城牆外。斜塔遲到不得入場。",
    "reserve": "斜塔須買指定時段票，旺季提早上官網訂；關尼吉塔週末須預約",
    "resUrl": "https://www.opapisa.it/en/tickets/buy/",
    "truth": {
@@ -857,6 +869,10 @@
     {
      "title": "Two days in Lucca – Visit Tuscany",
      "url": "https://www.visittuscany.com/en/itineraries/two-days-in-lucca/"
+    },
+    {
+     "title": "Tyremap：盧卡 ZTL",
+     "url": "https://tyremap.com/it/emission-zones/lucca/"
     }
    ]
   },
@@ -1076,7 +1092,7 @@
    "lon": 7.16667,
    "summary": "摩澤爾河彎上的葡萄酒小鎮，山丘上的帝國城堡俯瞰河谷；周邊有艾爾茨城堡、卡爾蒙特陡坡葡萄園與伯恩卡斯特爾老市集廣場。",
    "hours": "帝國城堡2027年3/13–11/1每天9:30–17:00；2/13–3/12每天10–15時，1–2月初僅部分日子開",
-   "cutoff": "車不能開到帝國城堡，請停恩德特街或品納街停車場再步行15–30分鐘；5–10月有701路接駁車。艾爾茨城堡冬季關閉。",
+   "cutoff": "車不能開到帝國城堡，請停恩德特街或品納街停車場再步行25–45分鐘（城堡官網）；5–10月有701路接駁車。艾爾茨城堡冬季關閉。",
    "reserve": "帝國城堡只能現場買票，不接受預約",
    "resUrl": "https://reichsburg-cochem.de/plan-your-visit/?lang=en",
    "truth": {
@@ -1105,6 +1121,10 @@
     {
      "title": "Burg Eltz – official site",
      "url": "https://burg-eltz.de/en/"
+    },
+    {
+     "title": "科赫姆帝國城堡：開車前往",
+     "url": "https://reichsburg-cochem.de/faq-items/anfahrt-mit-dem-auto/"
     }
    ]
   },
@@ -1924,7 +1944,7 @@
    "lon": 15.97722,
    "summary": "克羅埃西亞首都：雙尖塔主教座堂、上城的洛特爾薩克塔、紅傘攤位的多拉茨市場與拱廊環繞的米羅戈伊公墓",
    "hours": "主教座堂2026年4月重開，每日08:00–19:00；多拉茨市場以上午為主",
-   "cutoff": "市中心一區路邊停車每小時1.60歐元、最多2小時；2027年3月1日起高速公路改電子收費，小客車須先登記車牌與付款方式",
+   "cutoff": "市中心一區路邊停車每小時1.60歐元、最多2小時；2027年3月1日起高速公路預定改電子收費（可能延後），小客車須先登記車牌與付款方式",
    "reserve": "無需預約",
    "resUrl": "https://www.zagrebparking.hr/activities/public-parking-lots/parking-permits-types-and-prices/hourly-parking-permit/432",
    "truth": {
@@ -1961,6 +1981,10 @@
     {
      "title": "How Many Days to Spend in Zagreb – kimkim",
      "url": "https://www.kimkim.com/c/how-many-days-should-you-spend-in-zagreb"
+    },
+    {
+     "title": "ÖAMTC：克羅埃西亞電子收費延後",
+     "url": "https://www.oeamtc.at/laenderinfo/kroatien/kroatien-umstellung-auf-digitale-maut-84319698"
     }
    ]
   },
@@ -1973,7 +1997,7 @@
    "lon": 13.63333,
    "summary": "伊斯特拉半島西岸的老港城：山丘頂的聖尤菲米亞教堂與約60公尺鐘樓、巴塔納船生態博物館，南側有金角森林公園",
    "hours": "巴塔納之家12月10:00–15:00、週六日休（istra.hr）；聖尤菲米亞教堂開放時間依季節而定",
-   "cutoff": "老城為步行區，車輛不能開進；北側Valdibora停車場旺季每小時3.50歐元（2026年9月）；2027年3月1日起高速公路電子收費",
+   "cutoff": "老城為步行區，車輛不能開進；北側Valdibora停車場旺季每小時3.50歐元（2026年9月）；2027年3月1日起高速公路預定電子收費（可能延後）",
    "reserve": "無需預約",
    "resUrl": "https://www.rovinj-tourism.com/en/plan-your-journey/parking-in-rovinj/city-cae-parks",
    "truth": {
@@ -2006,6 +2030,10 @@
     {
      "title": "Church of St. Euphemia, Rovinj – Wikipedia",
      "url": "https://en.wikipedia.org/wiki/Church_of_St._Euphemia,_Rovinj"
+    },
+    {
+     "title": "ÖAMTC：克羅埃西亞電子收費延後",
+     "url": "https://www.oeamtc.at/laenderinfo/kroatien/kroatien-umstellung-auf-digitale-maut-84319698"
     }
    ]
   },
@@ -2017,7 +2045,7 @@
    "lon": 15.2275,
    "summary": "達爾馬提亞北部的半島古城：羅馬廣場遺跡、聖多納圖斯教堂、海浪推動發聲的海風琴與會發光的向太陽致敬",
    "hours": "克爾卡國家公園：Skradin往瀑布的船與Lozovac接駁車只在4/1–10/31行駛（2027年價目表）",
-   "cutoff": "老城半島是步行區，車停城牆外停車場；2027年3月1日起高速公路改電子收費，小客車須先登記車牌與付款方式",
+   "cutoff": "老城半島是步行區，車停城牆外停車場；2027年3月1日起高速公路預定改電子收費（可能延後），小客車須先登記車牌與付款方式",
    "reserve": "無需預約",
    "resUrl": "https://npkrka.hr/en_us/",
    "truth": {
@@ -2050,6 +2078,10 @@
     {
      "title": "The Perfect One Day in Zadar Itinerary",
      "url": "https://www.theworldwasherefirst.com/one-day-in-zadar/"
+    },
+    {
+     "title": "ÖAMTC：克羅埃西亞電子收費延後",
+     "url": "https://www.oeamtc.at/laenderinfo/kroatien/kroatien-umstellung-auf-digitale-maut-84319698"
     }
    ]
   },
@@ -2197,12 +2229,12 @@
    "lon": 20.45694,
    "summary": "多瑙河與薩瓦河交會處的塞爾維亞首都：卡萊梅格丹要塞、聖薩瓦大教堂、特斯拉博物館與南斯拉夫博物館。",
    "hours": "國家博物館週一休館，週四、六12–20時；南斯拉夫博物館週二至日10–18時，週一休館。",
-   "cutoff": "高速公路設收費站（現金、刷卡或ENP電子標籤），不必買貼紙；許多歐盟租車不准開進塞爾維亞；市中心紅黃綠區限停1–3小時。",
+   "cutoff": "高速公路設收費站（現金、刷卡或ENP電子標籤），不必買貼紙；許多歐盟租車不准開進塞爾維亞；市中心紫紅白區限停30分鐘至2小時。",
    "reserve": "無需預約",
    "resUrl": "https://tob.rs/en/info/useful-info/parking",
    "truth": {
     "badge": "路邊停車限時",
-    "fact": "市中心路邊分紅、黃、綠區，最多只能停1、2、3小時，平日7–21時收費，可傳簡訊付費。"
+    "fact": "市中心路邊自2025年7月分紫、紅、白區，限停30、60、120分鐘，週一至六7–22時、週日7–14時收費；外圍黃、綠區限停2、3小時，可傳簡訊付費。"
    },
    "i18n": {
     "ko": "베오그라드",
@@ -2234,6 +2266,10 @@
     {
      "title": "Tolls in Serbia – TollGuru",
      "url": "https://tollguru.com/serbia-toll-roads-toll-calculator"
+    },
+    {
+     "title": "Vreme：Stari grad 停車時間縮短、週日也收費（2025 年）",
+     "url": "https://vreme.com/drustvo/u-starom-gradu-se-skracuje-vreme-za-parkiranje-naplata-parkinga-i-nedeljom/"
     }
    ]
   },
@@ -2380,7 +2416,7 @@
    "lon": 20.80194,
    "summary": "奧赫里德湖畔的老城，坡上散布中世紀教堂，制高點是薩繆爾要塞；沿湖往南可到湖南端的聖瑙姆修道院。",
    "hours": "老城與湖岸步道全天可走；要塞與各教堂分別在入口售票，開放時間未見官方公告。",
-   "cutoff": "市中心幾乎沒有免費車位，停車後收費員會來收費（約每小時25第納爾）；從斯科普里開車約3小時；沒有綠卡須在邊境買保險。",
+   "cutoff": "市中心幾乎沒有免費車位，停車後收費員會來收費（2026年每小時40–50第納爾，最中心4、5、9月100，6–8月150）；從斯科普里開車約3小時；沒有綠卡須在邊境買保險。",
    "reserve": "無需預約",
    "resUrl": "https://ohrid.gov.mk/",
    "truth": {
@@ -2413,6 +2449,10 @@
     {
      "title": "Ohrid – Wikivoyage",
      "url": "https://en.wikivoyage.org/wiki/Ohrid"
+    },
+    {
+     "title": "北馬其頓指南：Skopje 與 Ohrid 停車（2026/10/16）",
+     "url": "https://macedoniaguidebook.com/transport/parking-skopje-ohrid/"
     }
    ]
   },
@@ -2425,7 +2465,7 @@
    "lon": 24.74145,
    "summary": "山丘上的老城有羅馬劇場、晚期古代馬賽克遺址與19世紀商人宅邸；山腳的卡帕納區酒吧、咖啡館林立。",
    "hours": "古羅馬劇場4–10月9:30–18時，11–3月9–17:30，午休12:30–13時；老城街區全天可走。",
-   "cutoff": "保加利亞國道與高速公路都要先買電子通行證，2026年8月起單日5.30歐元、週末6.60歐元；沒買要補繳46.50歐元。",
+   "cutoff": "10–4月市中心小環內禁很舊的車（汽油超過34年、柴油超過24年）；保加利亞國道與高速公路都要先買電子通行證，2026年8月起單日5.30歐元、週末6.60歐元；沒買要補繳46.50歐元。",
    "reserve": "無需預約",
    "resUrl": "https://oldplovdiv.bg/en/tickets",
    "truth": {
@@ -2454,6 +2494,10 @@
     {
      "title": "Kapana district – In Your Pocket",
      "url": "https://inyourpocket.com/bulgaria/plovdiv/venues/kapana-district"
+    },
+    {
+     "title": "BNT：Plovdiv 市中心禁老車",
+     "url": "https://bntnews.bg/news/plovdiv-closes-downtown-for-old-car-traffic-1356400news.html"
     }
    ]
   },
