@@ -772,6 +772,14 @@ function portsNear() {
 
 // ===================================================================== panel: places
 const fold = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+// What is typed may be the mainland's name in Traditional characters, or a spelling the texts do not use (data/tw_names.txt).
+// The words hold the names in Simplified characters too, so those are compared.
+const spellings = SPELLINGS.map(l => l.map(toChars));
+let asked = [''];
+const has = (words, q) => {
+  if (asked[0] !== q) { const c = toChars(q); asked = [q, c, ...spellings.filter(([other]) => c.includes(other)).map(([other, used]) => c.replace(other, used))]; }
+  return asked.some(a => words.includes(a));
+};
 const haystack = new Map(Object.values(POIS).map(p => [p.id,
   fold([p.name, p.cn || '', p.town || '', bothSimplified(`${p.zh} ${p.town || ''}`), p.latinName, p.localName, ...Object.values(p.i18n || {})].join(' '))]));
 
@@ -782,8 +790,8 @@ const areaWords = new Map([...new Set(Object.values(POIS).map(areaOf))].map(code
   return [code, fold([...(STATES[code]?.names || []), ...countries].join(' '))];
 }));
 function findPlaces(q) {
-  const all = Object.values(POIS).filter(isShown), named = all.filter(p => haystack.get(p.id).includes(q));
-  return [...named, ...all.filter(p => areaWords.get(areaOf(p)).includes(q) && !haystack.get(p.id).includes(q))];
+  const all = Object.values(POIS).filter(isShown), named = all.filter(p => has(haystack.get(p.id), q));
+  return [...named, ...all.filter(p => has(areaWords.get(areaOf(p)), q) && !has(haystack.get(p.id), q))];
 }
 function listedPlaces() {
   const q = fold(state.query.trim());
@@ -831,7 +839,7 @@ let sightIndex = null;
 function sightHits(q) {
   if (q.length < 2) return '';
   sightIndex ||= Object.entries(CITY_ATTRACTIONS).flatMap(([city, list]) => list.map(a => ({ city, a, words: fold([a.name, bothSimplified(a.name), ...Object.values(a.i18n || {})].join(' ')) })));
-  return sightIndex.filter(x => x.words.includes(q)).slice(0, 12).map(({ city, a }) =>
+  return sightIndex.filter(x => has(x.words, q)).slice(0, 12).map(({ city, a }) =>
     `<li><button type="button" class="open" data-see="${city}/${a.id}"><b>${esc(sightName(a))}</b><small>${esc(t('attractionIn', { city: nameOf(POIS[city]) }))}</small></button></li>`).join('');
 }
 
@@ -972,7 +980,7 @@ function renderTours(q) {
   const { group, land, area } = picker, rows = list => `<ul class="tours">${list.map(tourRow).join('')}</ul>`, part = (title, list) => list.length ? `<h3>${esc(title)}</h3>${rows(list)}` : '';
   if (q) {
     const words = x => fold([tourName(x), bothSimplified(tourName(x)), x.names?.join(' ') || x.preset.label].join(' '));
-    const found = core.TOURS.filter(x => words(x).includes(q) || x.stops.some(id => haystack.get(id).includes(q) || areaWords.get(areaOf(POIS[id])).includes(q)));
+    const found = core.TOURS.filter(x => has(words(x), q) || x.stops.some(id => has(haystack.get(id), q) || has(areaWords.get(areaOf(POIS[id])), q)));
     $('originBody').innerHTML = found.length ? rows(found) : `<p class="empty">${esc(t('noResults', { q: picker.q.trim() }))}</p>`;
     return;
   }
@@ -2969,7 +2977,7 @@ function renderAir(q) {
       .map(([name, rs]) => `<h3>${esc(name)}</h3><ul class="tours">${rs.sort((a, b) => byName(nameOf(POIS[a.stop]), nameOf(POIS[b.stop]))).map(row).join('')}</ul>`).join('');
   };
   if (q) {
-    const found = all.filter(r => fold([rideName(r), bothSimplified(r.name), r.name, r.latin, flyer(r).name, flyer(r).latin].join(' ')).includes(q) || haystack.get(r.stop).includes(q) || areaWords.get(areaOf(POIS[r.stop])).includes(q));
+    const found = all.filter(r => has(fold([rideName(r), bothSimplified(r.name), r.name, r.latin, flyer(r).name, flyer(r).latin].join(' ')), q) || has(haystack.get(r.stop), q) || has(areaWords.get(areaOf(POIS[r.stop])), q));
     $('originBody').innerHTML = kinds + (found.length ? list(found) : `<p class="empty">${esc(t('noResults', { q: picker.q.trim() }))}</p>`);
     return;
   }
@@ -3121,7 +3129,7 @@ function renderHops(q) {
   };
   if (q) {
     const words = key => fold([...key.split('-').flatMap(c => { const a = HOPS.airports[c]; return [c, a.city[0], bothSimplified(a.city[0]), a.city[1], a.name || '', a.latin || '', nameOf(POIS[a.near])]; }), ...HOPS.routes[key].airlines.flatMap(x => [firm(x.code).name, bothSimplified(firm(x.code).name), firm(x.code).latin]), countryName(hopLand(key))].join(' '));
-    const found = HOP_KEYS.filter(k => words(k).includes(q));
+    const found = HOP_KEYS.filter(k => has(words(k), q));
     $('originBody').innerHTML = found.length ? list(found) : `<p class="empty">${esc(t('noResults', { q: picker.q.trim() }))}</p>`;
     return;
   }
@@ -3148,7 +3156,7 @@ function renderFerries(q) {
   };
   if (q) {
     const words = l => fold([l.a, l.b].flatMap(k => { const p = FERRIES.ports[k]; return [p.name, p.zh || '', bothSimplified(p.zh || ''), p.ja || '', nameOf(POIS[p.near])]; }).concat(l.firms.flatMap(f => { const c = FERRIES.firms[f.code]; return [c.name, c.zh || '', bothSimplified(c.zh || '')]; })).join(' '));
-    const found = all.filter(x => words(x.l).includes(q));
+    const found = all.filter(x => has(words(x.l), q));
     $('originBody').innerHTML = found.length ? list(found) : `<p class="empty">${esc(t('noResults', { q: picker.q.trim() }))}</p>`;
     return;
   }
@@ -3261,8 +3269,8 @@ function iceList() {
 }
 function iceHits(q) {
   if (q.length < 2) return '';
-  const all = fold(['南極洲 南极洲 antarctica', t('regAN')].join(' ')).includes(q);
-  const found = iceIds().filter(id => { const s = ICE.sites[id]; return fold([s.zh, s.alias || '', bothSimplified(`${s.zh} ${s.alias || ''}`), s.en, ...Object.values(s.i18n || {})].join(' ')).includes(q); });
+  const all = has(fold(['南極洲 南极洲 antarctica', t('regAN')].join(' ')), q);
+  const found = iceIds().filter(id => { const s = ICE.sites[id]; return has(fold([s.zh, s.alias || '', bothSimplified(`${s.zh} ${s.alias || ''}`), s.en, ...Object.values(s.i18n || {})].join(' ')), q); });
   return (all || found.length ? `<li><button type="button" class="open" data-ice="guide"><b>${esc(t('iceGuide'))}</b><small>${esc(t('regAN'))}</small></button></li>` : '') + found.slice(0, 12).map(iceSiteRow).join('');
 }
 const openIce = key => openCard(Object.keys(CRUISE.ports).find(id => CRUISE.ports[id].trips.some(x => x.region === 'antarctica')) || PORTS[0].id, null, null, null, null, key);

@@ -209,6 +209,11 @@ test('browser', opts, async s => {
           await p.fill('#placeSearch', typed);
           assert.match(await text(p, '#placeList'), name, `${lang}: ${typed}`);
         }
+        for (const [typed, id] of [['阿德萊德', 'adelaide'], ['阿得雷德', 'adelaide'], ['弗雷澤島', 'kgari'], ['東加里羅', 'tongariro'], ['湯加里羅', 'tongariro'], ['吉羅卡斯特', 'gjirokaster'], ['托斯卡納', 'florence'], ['泰姬陵', 'agra'], ['蒂卡波', 'tekapo'], ['特卡波', 'tekapo']]) {
+          await p.fill('#placeSearch', typed);
+          assert.ok(await p.locator(`#placeList [data-open=${id}]`).count(), `${lang}: ${typed}`);
+        }
+        await p.fill('#placeSearch', '悉尼');
         await p.click('#placeList [data-open=sydney]');
         assert.match(await p.locator('#card').innerText(), name);
         assert.doesNotMatch((await p.locator('#card').innerText()).replace(/悉尼(蓝山实拍|与蓝山避雷攻略)/g, ''), other, lang); // the tags are for sites in Simplified Chinese
@@ -1343,7 +1348,7 @@ test('browser', opts, async s => {
 
     s.test('park roads: the drive, closures for the travel day, and a warning on the way', async t => {
       const p = await open(t, { state: { origin: 'bozeman', selected: ['bozeman', 'yellowstone'], startDate: '2027-02-10' } });
-      assert.match(await p.locator('#dayList').textContent(), /West Entrance Road \/ Grand Loop：通常 .*封閉。已改走別的路.*這段時間開車只能到猛瑪溫泉/);
+      assert.match(await p.locator('#dayList').textContent(), /West Entrance Road \/ Grand Loop：通常 .*封閉。已改走別的路.*這段時間開車只能到猛獁溫泉/);
       assert.match(await p.locator('#dayList').textContent(), /這天通常封閉：.*South Entrance Road/);
       await p.click('#dayList [data-open=yellowstone]');
       const roads = () => p.locator('#card [data-section=roads]').textContent();

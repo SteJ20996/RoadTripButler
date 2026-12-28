@@ -229,7 +229,7 @@ vancouver,port_vancouver | cbre | 287 | 大溫哥華
 whistler | cbre | 434 | 惠斯勒
 victoria_bc | cbre | 273 | 大維多利亞
 tofino | cbre | 272 | 溫哥華島其他地方
-kelowna | cbre | 203 | 基洛納
+kelowna | cbre | 203 | 基隆拿
 yoho | dbc | 185 | 庫特尼落磯山區
 CA-MB | cbre | 185 | 溫尼伯
 CA-SK | cbre | 149 | 省平均
@@ -244,9 +244,9 @@ bruce | ontario | 171 | 布魯斯半島、喬治亞灣
 killarney | ontario | 173 | 北安大略
 thunderbay | ontario | 173 | 北安大略
 thousandislands | ontario | 169 | 安大略東南
-CA-QC | cbre | 208 | 蒙特婁與魁北克市以外
+CA-QC | cbre | 208 | 蒙特婁與魁北克城以外
 montreal | cbre | 237 | 大蒙特婁
-quebec_city,port_quebec | cbre | 245 | 大魁北克市
+quebec_city,port_quebec | cbre | 245 | 魁北克城一帶
 CA-NB | cbre | 160 | 省平均
 CA-NS | cbre | 167 | 哈利法克斯以外
 halifax | cbre | 222 | 哈利法克斯
@@ -347,8 +347,8 @@ krakow | horwath_pl | 426 | 克拉科夫
 GR-A1 | exa | 176.18 | 雅典
 @mhra | EUR | 1 | 2025-12-31 | Malta hotel survey 2025 (MHRA, Deloitte) | https://maltainvest.mt/average-daily-rate-for-maltese-five-star-hotels-rises-to-e219/ | 馬爾他旅館公會：2025 年四星旅館的平均房價
 MT | mhra | 115.2 | 全國
-@ey_ua | USD | 1 | 2025-03-31 | Hotel market in Q1 2025 (EY Ukraine, Interfax-Ukraine) | https://en.interfax.com.ua/news/economic/1095018.html | 2025 年第一季利沃夫的平均房價，西部其他城市用同一個數字
-UA | ey_ua | 75 | 利沃夫
+@ey_ua | USD | 1 | 2025-03-31 | Hotel market in Q1 2025 (EY Ukraine, Interfax-Ukraine) | https://en.interfax.com.ua/news/economic/1095018.html | 2025 年第一季利維夫的平均房價，西部其他城市用同一個數字
+UA | ey_ua | 75 | 利維夫
 @det | AED | 1 | 2025-12-31 | Dubai tourism 2025 (Department of Economy and Tourism) | https://www.mediaoffice.ae/en/news/2026/february/09-02/dubais-tourism-industry-achieves-third-successive-record-breaking-year | 杜拜旅遊局：2025 年所有旅館的平均房價；夏天便宜很多，冬天更貴
 AE | det | 579 | 杜拜；阿布達比沒有單獨數字，用同一個
 @inextenso_ma | MAD | 1 | 2025-12-31 | Hôtellerie au Maroc en 2025 (In Extenso, Le360) | https://fr.le360.ma/economie/recettes-une-annee-2025-record-pour-lhotellerie_NF6TVEFX7JARTCFHZ5XK6AS6SE/ | 2025 年摩洛哥三、四星旅館的平均房價
@@ -420,7 +420,7 @@ IN-DL | hvs_in | 9600 | 德里
 IN-MH | hvs_in | 11000 | 孟買
 @kf_th | THB | 1 | 2025-12-31 | Bangkok and Phuket hotel market, 2H 2025 (Knight Frank) | https://content.knightfrank.com/research/2972/documents/en/bangkok-phuket-hotel-market-2h-2025-12677.pdf | 2025 年旅館抽樣的平均房價
 bangkok | kf_th | 4182 | 曼谷
-phuket,krabi,kohsamui | kf_th | 5788 | 普吉；喀比和蘇梅島用同一個
+phuket,krabi,kohsamui | kf_th | 5788 | 普吉；喀比和蘇美島用同一個
 @dnsw | AUD | 1.1 | 2026-09-30 | Australia’s leading hotel market (Destination NSW, CBRE) | https://www.destinationnsw.com.au/newsroom/australias-leading-hotel-market | 雪梨到 2026 年 9 月止一年的平均房價，未含稅，所以乘一成消費稅
 sydney,port_sydney | dnsw | 346 | 雪梨
 @pca_qld | AUD | 1.1 | 2026-03-31 | 2026 Queensland Hotels Outlook (Property Council, CBRE) | https://www.propertycouncil.com.au/wp-content/uploads/2026/05/2026-Queensland-Hotels-Outlook_PCA-1.pdf | 到 2026 年 3 月止一年的平均房價，未含稅，所以乘一成消費稅
@@ -429,7 +429,7 @@ goldcoast | pca_qld | 288 | 黃金海岸
 townsville | pca_qld | 186 | 湯斯維爾
 @satc | AUD | 1.1 | 2025-12-31 | South Australian Accommodation Summary 2025 (South Australian Tourism Commission, STR) | https://tourism.sa.gov.au/media/hyfo0jmt/south-australian-accommodation-summary-2025.pdf | 2025 年的平均房價，未含稅，所以乘一成消費稅
 AU | satc | 225 | 南澳偏遠地區；全國沒有找到能打開核對的數字，先用這個
-adelaide | satc | 206 | 阿德雷德
+adelaide | satc | 206 | 阿得雷德
 @colliers | AUD | 1.1 | 2026-09-30 | Canberra hotels, January to September 2026 (Colliers, Region Canberra) | https://region.com.au/national-tourism-growth-fails-to-lift-canberras-hotel-sector/1025142/ | 2026 年 1–9 月的平均房價，未含稅，所以乘一成消費稅
 canberra | colliers | 189.13 | 坎培拉
 @jll_nz | NZD | 1.15 | 2025-07-31 | New Zealand Hotel Market Perspectives 2025 (JLL, Hotel Data New Zealand) | https://www.tourismticker.com/wp-content/uploads/2025/08/25-insights-new-zealand-hotel-market-perspectives-2025.pdf | 2025 年 1–7 月的平均房價，未含稅，所以乘 15% 消費稅；沒有分月，南半球夏天更貴

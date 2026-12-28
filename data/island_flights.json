@@ -7,7 +7,7 @@
  "airports": {
   "ADL": {
    "city": [
-    "阿德萊德",
+    "阿得雷德",
     "Adelaide"
    ],
    "lat": -34.9475,
@@ -702,7 +702,7 @@
     "url": "https://www.nps.gov/places/gustavus-dock-ferry-terminal.htm"
    },
    "town": {
-    "what": "到冰川灣國家公園的 Bartlett Cove 約 10 英里（16 公里），是園區唯一的公路。",
+    "what": "到冰河灣國家公園的 Bartlett Cove 約 10 英里（16 公里），是園區唯一的公路。",
     "url": "https://www.nps.gov/glba/planyourvisit/directions.htm"
    },
    "checked": "2026-12-25"
@@ -875,7 +875,7 @@
     "url": "https://www.easterisland.travel/things-to-do/car-rental"
    },
    "town": {
-    "what": "機場就在安加羅阿鎮邊；鎮上很小，可以走路，計程車幾美元。",
+    "what": "機場就在漢加羅阿鎮邊；鎮上很小，可以走路，計程車幾美元。",
     "url": "https://www.easterisland.travel/travel-guide"
    },
    "checked": "2026-12-25"
@@ -1421,7 +1421,7 @@
     "url": "https://maltairport.com/renting-a-car/"
    },
    "town": {
-    "what": "離瓦萊塔直線約 6 公里。機場直達公車 TD4 到瓦萊塔和戈佐快船碼頭，TD2、TD3 到聖朱利安，TD1 到戈佐渡輪碼頭 Ċirkewwa；也有官方計程車。",
+    "what": "離瓦勒他直線約 6 公里。機場直達公車 TD4 到瓦勒他和戈佐快船碼頭，TD2、TD3 到聖朱利安，TD1 到戈佐渡輪碼頭 Ċirkewwa；也有官方計程車。",
     "url": "https://maltairport.com/transport/"
    },
    "checked": "2026-12-25"
@@ -1733,7 +1733,7 @@
   },
   "OPO": {
    "city": [
-    "波爾圖",
+    "波多",
     "Porto"
    ],
    "lat": 41.2481,
@@ -1864,14 +1864,14 @@
   },
   "RAR": {
    "city": [
-    "拉羅湯加島",
+    "拉羅東加島",
     "Rarotonga"
    ],
    "lat": -21.2027,
    "lon": -159.806,
    "near": "rarotonga",
    "isle": true,
-   "name": "拉羅湯加機場",
+   "name": "拉羅東加機場",
    "latin": "Rarotonga International Airport",
    "rental": {
     "what": "可以，Avis 在航廈內。英文國家和歐盟的駕照可以直接開；駕照不是英文的（例如台灣）要辦當地訪客駕照，效期 30 天，出發前 48 小時先上網申請。騎機車另有規定；靠左開車。",
@@ -2045,7 +2045,7 @@
   },
   "SVQ": {
    "city": [
-    "塞維利亞",
+    "塞維亞",
     "Seville"
    ],
    "lat": 37.418,
@@ -2343,7 +2343,7 @@
     "url": "https://www.acrd.bc.ca/cyaz"
    },
    "town": {
-    "what": "在托菲諾南方 11 公里、尤克盧利特北方 30 公里；有 Tofino Taxi 等計程車，先打電話叫車。",
+    "what": "在托菲諾南方 11 公里、烏克盧利特北方 30 公里；有 Tofino Taxi 等計程車，先打電話叫車。",
     "url": "https://www.acrd.bc.ca/cyaz"
    },
    "checked": "2026-12-25"
@@ -3482,7 +3482,7 @@
    ]
   },
   "GZ": {
-   "name": "拉羅湯加航空",
+   "name": "拉羅東加航空",
    "latin": "Air Rarotonga",
    "url": "https://airraro.com/",
    "country": "CK",
@@ -4488,7 +4488,7 @@
     {
      "date": "2009-08-04",
      "deaths": 1,
-     "what": "甲米飛蘇美島的 PG266（ATR 72）落地後偏出跑道，撞上舊塔台，機長死亡。",
+     "what": "喀比飛蘇美島的 PG266（ATR 72）落地後偏出跑道，撞上舊塔台，機長死亡。",
      "url": "https://www.baaa-acro.com/crash/crash-atr72-212a-koh-samui-1-killed",
      "title": "Crash of an ATR72-212A in Koh Samui: 1 killed"
     }
@@ -7833,7 +7833,7 @@
    "stops": "直飛",
    "alt": {
     "kind": "car_ferry",
-    "what": "從曼谷開車南下，從素叻他尼府的董沙（Don Sak）碼頭搭拉差渡輪（Raja Ferry）到蘇美島利巴諾伊碼頭，約 1.5 小時，04:00 到 19:00 每小時一班；汽車、機車都能上船。",
+    "what": "從曼谷開車南下，從素叻他尼府的董沙（Don Sak）碼頭搭拉差渡輪（Raja Ferry）到蘇美島利帕諾伊碼頭，約 1.5 小時，04:00 到 19:00 每小時一班；汽車、機車都能上船。",
     "hours": 1.5,
     "url": "https://www.rajaferryport.com/sailing-schedule",
     "rental": "可以問。National 寫明在泰國境內准許把租的車開上渡輪；別家規定不同，先問清楚保險賠不賠。"
@@ -7865,7 +7865,7 @@
    "stops": "直飛",
    "alt": {
     "kind": "car_ferry",
-    "what": "普吉島有橋接到泰國本土，可以開車到對岸，再從素叻他尼府的董沙（Don Sak）碼頭搭拉差渡輪（Raja Ferry）到蘇美島利巴諾伊碼頭，約 1.5 小時，04:00 到 19:00 每小時一班；汽車、機車都能上船。",
+    "what": "普吉島有橋接到泰國本土，可以開車到對岸，再從素叻他尼府的董沙（Don Sak）碼頭搭拉差渡輪（Raja Ferry）到蘇美島利帕諾伊碼頭，約 1.5 小時，04:00 到 19:00 每小時一班；汽車、機車都能上船。",
     "hours": 1.5,
     "url": "https://www.rajaferryport.com/sailing-schedule",
     "rental": "可以問。National 寫明在泰國境內准許把租的車開上渡輪；別家規定不同，先問清楚保險賠不賠。"
@@ -7912,7 +7912,7 @@
    "stops": "直飛",
    "alt": {
     "kind": "car_ferry",
-    "what": "新加坡到蘇美島要穿過馬來西亞和泰國南部，不順路。真的要開，從素叻他尼府的董沙（Don Sak）碼頭搭拉差渡輪（Raja Ferry）到蘇美島利巴諾伊碼頭，約 1.5 小時，04:00 到 19:00 每小時一班；汽車、機車都能上船。",
+    "what": "新加坡到蘇美島要穿過馬來西亞和泰國南部，不順路。真的要開，從素叻他尼府的董沙（Don Sak）碼頭搭拉差渡輪（Raja Ferry）到蘇美島利帕諾伊碼頭，約 1.5 小時，04:00 到 19:00 每小時一班；汽車、機車都能上船。",
     "hours": 1.5,
     "url": "https://www.rajaferryport.com/sailing-schedule",
     "rental": "可以問。National 寫明在泰國境內准許把租的車開上渡輪；別家規定不同，先問清楚保險賠不賠。"
@@ -9485,7 +9485,7 @@
    "stops": "直飛",
    "alt": {
     "kind": "car_ferry",
-    "what": "羅馬沒有船直接到馬爾他。要先開到西西里南端，再搭 Virtu Ferries 從西西里的波扎洛（Pozzallo）到馬爾他，可載車，約 1 小時 45 分，幾乎每天有船；從卡塔尼亞有接駁巴士到港口。",
+    "what": "羅馬沒有船直接到馬爾他。要先開到西西里南端，再搭 Virtu Ferries 從西西里的波札洛（Pozzallo）到馬爾他，可載車，約 1 小時 45 分，幾乎每天有船；從卡塔尼亞有接駁巴士到港口。",
     "hours": 1.75,
     "url": "https://www.virtuferries.com/schedule/6",
     "rental": "義大利租的車不要帶去馬爾他：Europcar 義大利列出可以開去的國家，裡面沒有馬爾他。馬爾他租的車也不能離開馬爾他（Hertz）。請先還車，到馬爾他再租；馬爾他靠左行駛。",
@@ -9516,7 +9516,7 @@
    "stops": "直飛",
    "alt": {
     "kind": "car_ferry",
-    "what": "Virtu Ferries 從西西里的波扎洛（Pozzallo）到馬爾他，可載車，約 1 小時 45 分，幾乎每天有船；從卡塔尼亞有接駁巴士到港口。",
+    "what": "Virtu Ferries 從西西里的波札洛（Pozzallo）到馬爾他，可載車，約 1 小時 45 分，幾乎每天有船；從卡塔尼亞有接駁巴士到港口。",
     "hours": 1.75,
     "url": "https://www.virtuferries.com/schedule/6",
     "rental": "義大利租的車不要帶去馬爾他：Europcar 義大利列出可以開去的國家，裡面沒有馬爾他。馬爾他租的車也不能離開馬爾他（Hertz）。請先還車，到馬爾他再租；馬爾他靠左行駛。",
@@ -9704,7 +9704,7 @@
     "rental": "西班牙本土租的車，Hertz 和 Sixt 都寫明沒有書面同意不能開到加那利群島；Europcar 的加購保障也只包括加那利各島之間，不包括本土到加那利。請先還車，到島上再租。",
     "rental_url": "https://www.sixt.com/shared/t-c/sixt_ES_en.pdf"
    },
-   "note": "Ryanair 從塞維利亞飛的是南機場（TFS），2027 年 3 到 10 月，單程 29.47 歐元起。",
+   "note": "Ryanair 從塞維亞飛的是南機場（TFS），2027 年 3 到 10 月，單程 29.47 歐元起。",
    "note_urls": [
     "https://www.ryanair.com/gb/en/flights/flights-from-seville-to-tenerife"
    ],
@@ -9976,7 +9976,7 @@
    "stops": "直飛",
    "alt": {
     "kind": "car_ferry",
-    "what": "Stena Line 和 Irish Ferries 從霍利希德（Holyhead）到都柏林，可載車，大船約 3 小時 15 分到 3 小時半，Irish Ferries 的快船約 2 小時出頭；Stena 每天 8 班（雙向合計）。船在 12 月 25、26 日停開。",
+    "what": "Stena Line 和 Irish Ferries 從霍利黑德（Holyhead）到都柏林，可載車，大船約 3 小時 15 分到 3 小時半，Irish Ferries 的快船約 2 小時出頭；Stena 每天 8 班（雙向合計）。船在 12 月 25、26 日停開。",
     "hours": 3.25,
     "url": "https://www.stenaline.ie/routes/dublin-holyhead",
     "rental": "英國租的車要去愛爾蘭共和國：Hertz 要事先同意、付跨境費並拿 VE103B 證明；Europcar 也要書面同意並買跨境套組。愛爾蘭租的車：Sixt 完全不准離開愛爾蘭島（帶去英國本島至少罰 1,250 歐元），Hertz 和 Europcar 要事先同意。多數人在這裡還車再租。",
@@ -10783,7 +10783,7 @@
    "stops": "直飛",
    "alt": {
     "kind": "car_ferry",
-    "what": "SeaLink 載車渡輪：Cape Jervis 到 Penneshaw，每天多班；從阿德萊德開到碼頭約 1.5–2 小時。",
+    "what": "SeaLink 載車渡輪：Cape Jervis 到 Penneshaw，每天多班；從阿得雷德開到碼頭約 1.5–2 小時。",
     "hours": 0.75,
     "url": "https://www.vroomvroomvroom.com.au/rental-information/kangaroo-island/",
     "rental": "Avis、Budget 不准把本土租的車開上島；Europcar、Hertz、Thrifty 一般可以，但限制很多，要先問。也可以在島上另租一輛。"
@@ -11542,7 +11542,7 @@
     "kind": "none",
     "what": "沒有查到載客的渡輪。"
    },
-   "note": "兩家共用班號，在哪一家官網都能買四天的票。上面是大溪地飛拉羅湯加的日子；回程是週二、四、六、日。兩地都在換日線東側，日期和時間都一樣。1、2 月班次可能減少，訂前再看一次。",
+   "note": "兩家共用班號，在哪一家官網都能買四天的票。上面是大溪地飛拉羅東加的日子；回程是週二、四、六、日。兩地都在換日線東側，日期和時間都一樣。1、2 月班次可能減少，訂前再看一次。",
    "note_urls": [
     "https://cookislands.travel/how-to-book/flights",
     "https://airraro.com/",

@@ -901,7 +901,7 @@
      "date": "2020-08-03",
      "deaths": 0,
      "injured": 24,
-     "what": "熱氣球在傑克遜降落時遇到突來強風重落地，2 人重傷、22 人輕傷",
+     "what": "熱氣球在傑克森降落時遇到突來強風重落地，2 人重傷、22 人輕傷",
      "url": "https://data.ntsb.gov/avdata",
      "title": "NTSB 航空事故資料庫下載頁，案號 WPR20CA263"
     },
@@ -1384,7 +1384,7 @@
    "phone": {
     "show": "+1 418-476-4354",
     "tel": "+14184764354",
-    "note": "魁北克市旅遊局列的電話"
+    "note": "魁北克城旅遊局列的電話"
    },
    "licence": null,
    "accidents": [],
@@ -2072,7 +2072,7 @@
    "phone": {
     "show": "+41 33 856 05 60",
     "tel": "+41338560560",
-    "note": "勞特布倫嫩基地"
+    "note": "勞特布魯嫩基地"
    },
    "licence": {
     "what": "瑞士民航局（BAZL）直升機業者名單（2026 年 7 月 28 日 版），CH.AOC.1502",
@@ -2785,7 +2785,7 @@
    "safety_note": "網站沒寫業者證書，也沒找到波札那民航局名單；檢索中沒看到這家的事故，但資料很少。"
   },
   "serengetiballoon": {
-   "name": "塞倫蓋蒂熱氣球公司",
+   "name": "塞倫蓋提熱氣球公司",
    "latin": "Serengeti Balloon Safaris",
    "url": "https://www.balloonsafaris.com/",
    "country": "TZ",
@@ -2799,7 +2799,7 @@
      "date": "2010-09-29",
      "deaths": 2,
      "injured": 8,
-     "what": "載遊客的熱氣球在塞倫蓋蒂墜地，一名美國人、一名丹麥人死亡；官員說可能與強風有關，公司停飛 24 小時後恢復",
+     "what": "載遊客的熱氣球在塞倫蓋提墜地，一名美國人、一名丹麥人死亡；官員說可能與強風有關，公司停飛 24 小時後恢復",
      "url": "https://www.foxnews.com/world/american-dane-die-in-balloon-crash-over-serengeti",
      "title": "American, Dane die in balloon crash over Serengeti（AP）",
      "news": true
@@ -2972,7 +2972,7 @@
     "weak": true
    },
    "accidents": [],
-   "safety_note": "有報導說早年一次在索蘇斯維利降落時翻覆、無人死亡，沒能核對。沒看到死亡事故。"
+   "safety_note": "有報導說早年一次在索蘇斯維雷降落時翻覆、無人死亡，沒能核對。沒看到死亡事故。"
   },
   "cieldafrique": {
    "name": "Ciel d'Afrique 熱氣球",
@@ -4526,7 +4526,7 @@
    "safety_note": "以公司名查法國 BEA 報告與當地新聞，沒有找到點名這家的事故；當地其他超輕型飛機事故有幾則新聞沒寫公司名。"
   },
   "airraro": {
-   "name": "拉羅湯加航空",
+   "name": "拉羅東加航空",
    "latin": "Air Rarotonga",
    "url": "https://airraro.com/",
    "country": "CK",
@@ -6718,7 +6718,7 @@
     "limits": "達 113 公斤加收 150 美元",
     "weather": "天候取消全額退款",
     "book": "要先訂",
-    "note": "飛的是朱諾冰河，不是冰川灣國家公園。頁面沒寫營運月份。",
+    "note": "飛的是朱諾冰河，不是冰河灣國家公園。頁面沒寫營運月份。",
     "url": "https://temscoair.com/juneau-helicopter-tours/mendenhall-glacier/",
     "checked": "2026-12-25"
    },
@@ -6754,14 +6754,14 @@
    {
     "op": "mfs",
     "kind": "plane",
-    "name": "海恩斯出發冰川灣小飛機（東灣）",
+    "name": "海恩斯出發冰河灣小飛機（東灣）",
     "latin": "Glacier Bay East Arm Flightseeing Tour",
     "from": {
      "name": "海恩斯機場",
      "lat": 59.243921,
      "lon": -135.52392
     },
-    "sees": "冰川灣國家公園東灣、冰河與高山",
+    "sees": "冰河灣國家公園東灣、冰河與高山",
     "air_min": 60,
     "total_h": null,
     "price": {
@@ -6783,7 +6783,7 @@
     "limits": "",
     "weather": "天氣不好會改路線，可打電話問當天狀況",
     "book": "要先訂",
-    "note": "真正飛進冰川灣國家公園。西灣航程 1.2 小時，475 美元。沙灘降落可加購 75 美元。",
+    "note": "真正飛進冰河灣國家公園。西灣航程 1.2 小時，475 美元。沙灘降落可加購 75 美元。",
     "url": "https://mountainflyingservice.com/glacier-bay-east-arm-flightseeing-tour",
     "checked": "2026-12-25"
    }
@@ -6858,7 +6858,7 @@
    {
     "op": "wyomingballoon",
     "kind": "balloon",
-    "name": "傑克遜谷日出熱氣球",
+    "name": "傑克森谷日出熱氣球",
     "latin": "Group Hot Air Balloon Ride",
     "from": {
      "name": "Teton Village 集合（起飛場依風向決定）",
@@ -7993,7 +7993,7 @@
    {
     "op": "attitude",
     "kind": "helicopter",
-    "name": "魁北克市直升機 30 分鐘",
+    "name": "魁北克城直升機 30 分鐘",
     "latin": "Attitude-Hélicoptère Panoramic Tour",
     "from": {
      "name": "Neuville 機場（市區西邊）",
@@ -8009,7 +8009,7 @@
     "limits": "",
     "weather": "",
     "book": "先電話訂",
-    "note": "依魁北克市旅遊局的資料；業者官網查的時候打不開，訂前要問價格。地圖標在業者地址，就在 Neuville 機場旁。",
+    "note": "依魁北克城旅遊局的資料；業者官網查的時候打不開，訂前要問價格。地圖標在業者地址，就在 Neuville 機場旁。",
     "url": "https://www.quebec-cite.com/en/businesses/attitude-helicoptere",
     "checked": "2026-12-25"
    }
@@ -9886,7 +9886,7 @@
     "name": "少女峰直升機環景（13 分鐘）",
     "latin": "Jungfrau (13 min)",
     "from": {
-     "name": "勞特布倫嫩直升機場（Heliport Lauterbrunnen）",
+     "name": "勞特布魯嫩直升機場（Heliport Lauterbrunnen）",
      "lat": 46.58541,
      "lon": 7.91347
     },
@@ -9915,7 +9915,7 @@
     "name": "少女峰冰川直升機，冰川上停 10 分鐘",
     "latin": "Glaciers flight with landing (20 min)",
     "from": {
-     "name": "勞特布倫嫩直升機場（Heliport Lauterbrunnen）",
+     "name": "勞特布魯嫩直升機場（Heliport Lauterbrunnen）",
      "lat": 46.58541,
      "lon": 7.91347
     },
@@ -11023,7 +11023,7 @@
      "lat": 41.36427,
      "lon": 2.18299
     },
-    "sees": "巴塞隆納港、哥倫布紀念柱、巴塞羅內塔等海灘、榮耀塔",
+    "sees": "巴塞隆納港、哥倫布紀念柱、巴塞隆內塔等海灘、榮耀塔",
     "air_min": 6,
     "total_h": 0.5,
     "price": {
@@ -11788,7 +11788,7 @@
    {
     "op": "serengetiballoon",
     "kind": "balloon",
-    "name": "塞倫蓋蒂日出熱氣球",
+    "name": "塞倫蓋提日出熱氣球",
     "latin": "Serengeti Balloon Safaris",
     "from": {
      "name": "起飛場每天看風決定；結束後送到塞羅內拉遊客中心",
@@ -11823,7 +11823,7 @@
     "limits": "體重 120 公斤以下；7 歲以上（特殊情況 6 歲）；懷孕、剛動過手術不能搭",
     "weather": "天候或機械因素由業者取消就全額退費，或改隔天",
     "book": "一定要先訂，常客滿；行前 14 天內取消要扣 50% 以上",
-    "note": "塞倫蓋蒂中部全年飛；恩杜圖（恩戈羅恩戈羅側）12 月 20 日到 3 月 31 日；西部、北部的月份網站前後兩段寫得不一樣，訂之前再問",
+    "note": "塞倫蓋提中部全年飛；恩杜圖（恩戈羅恩戈羅側）12 月 20 日到 3 月 31 日；西部、北部的月份網站前後兩段寫得不一樣，訂之前再問",
     "url": "https://www.balloonsafaris.com/book-your-adventure-today",
     "checked": "2026-12-25"
    }
@@ -12086,7 +12086,7 @@
    {
     "op": "namibsky",
     "kind": "balloon",
-    "name": "納米比沙漠日出熱氣球",
+    "name": "納米布沙漠日出熱氣球",
     "latin": "Namib Sky Balloon Safaris",
     "from": {
      "name": "Sesriem 附近，集合點依住宿安排（地圖標在 Sesriem）",
@@ -12134,14 +12134,14 @@
    {
     "op": "scenicair",
     "kind": "plane",
-    "name": "索蘇斯維利沙丘小飛機 2 小時 12 分",
+    "name": "索蘇斯維雷沙丘小飛機 2 小時 12 分",
     "latin": "Sossusvlei Scenic",
     "from": {
      "name": "斯瓦科普蒙德機場 Swakopmund Airport",
      "lat": -22.65966,
      "lon": 14.56798
     },
-    "sees": "索蘇斯維利沙丘群、沙漠峽谷、海岸",
+    "sees": "索蘇斯維雷沙丘群、沙漠峽谷、海岸",
     "air_min": 132,
     "total_h": null,
     "price": null,
@@ -12166,7 +12166,7 @@
      "lat": 31.6295,
      "lon": -7.9811
     },
-    "sees": "Jbilets 丘陵、柏柏村莊、阿特拉斯山",
+    "sees": "Jbilets 丘陵、柏柏村莊、亞特拉斯山",
     "air_min": 50,
     "total_h": null,
     "price": null,
@@ -12202,7 +12202,7 @@
      "lat": 31.6295,
      "lon": -7.9811
     },
-    "sees": "馬拉喀什平原、村莊、阿特拉斯山",
+    "sees": "馬拉喀什平原、村莊、亞特拉斯山",
     "air_min": 60,
     "total_h": 5,
     "price": {
@@ -12231,7 +12231,7 @@
      "lat": 31.6295,
      "lon": -7.9811
     },
-    "sees": "Jbilets 沙漠、阿特拉斯山日出",
+    "sees": "Jbilets 沙漠、亞特拉斯山日出",
     "air_min": 60,
     "total_h": null,
     "price": {
@@ -13490,7 +13490,7 @@
     "name": "利奇菲爾德私人瀑布直升機，降落游泳",
     "latin": "Litchfield Swim n Scenic (LFSS01)",
     "from": {
-     "name": "達爾文／阿德萊德河一帶（訂位時確認起飛點）",
+     "name": "達爾文／阿得雷德河一帶（訂位時確認起飛點）",
      "lat": -12.415,
      "lon": 130.8818
     },
@@ -13525,7 +13525,7 @@
      "lat": -23.7,
      "lon": 133.8667
     },
-    "sees": "內陸沙漠日出、平原與袋鼠；不飛越麥克唐納山脈",
+    "sees": "內陸沙漠日出、平原與袋鼠；不飛越麥克唐奈山脈",
     "air_min": 60,
     "total_h": 4,
     "price": {
@@ -13582,7 +13582,7 @@
     "limits": "",
     "weather": "",
     "book": "要先訂",
-    "note": "頁面沒寫起飛點，地圖標在愛麗斯泉機場；另有吉倫山 20 分鐘 300 澳元、西麥克唐納山脈 60 分鐘 910 澳元",
+    "note": "頁面沒寫起飛點，地圖標在愛麗斯泉機場；另有吉倫山 20 分鐘 300 澳元、西麥克唐奈山脈 60 分鐘 910 澳元",
     "url": "https://www.alicespringshelicopters.com.au/",
     "checked": "2026-12-25"
    }
@@ -14512,7 +14512,7 @@
     "name": "伯斯海灘直升機 15 分鐘",
     "latin": "Beaches Scenic Flight",
     "from": {
-     "name": "希拉利斯船港直升機場 Hillarys Boat Harbour",
+     "name": "希拉里斯船港直升機場 Hillarys Boat Harbour",
      "lat": -31.8248,
      "lon": 115.7345
     },
@@ -14624,7 +14624,7 @@
    {
     "op": "paravion",
     "kind": "plane",
-    "name": "荷巴特出發的西海岸小飛機，停史特拉恩坐船",
+    "name": "荷巴特出發的西海岸小飛機，停斯特拉恩坐船",
     "latin": "Gordon Wild Rivers Explorer",
     "from": {
      "name": "劍橋機場 Cambridge Aerodrome（荷巴特東邊）",
@@ -14659,7 +14659,7 @@
     "limits": "至少四人成行",
     "weather": "",
     "book": "要先訂",
-    "note": "從荷巴特起飛，不是從史特拉恩起飛；價目表有效到 2027 年 3 月 31 日",
+    "note": "從荷巴特起飛，不是從斯特拉恩起飛；價目表有效到 2027 年 3 月 31 日",
     "url": "https://www.paravion.com.au/wp-content/uploads/2025/07/PriceSheets-AllTours-2026-2027_retail_v180725.pdf",
     "checked": "2026-12-25"
    }
@@ -15478,14 +15478,14 @@
    {
     "op": "kaimanawa",
     "kind": "helicopter",
-    "name": "圖朗伊直升機看東加里羅火山群",
+    "name": "圖朗伊直升機看東格里羅火山群",
     "latin": "Kaimanawa Alpine Adventures Scenic Flights",
     "from": {
      "name": "圖朗伊 Tūrangi，Waipakihi Road",
      "lat": -38.9683,
      "lon": 175.814
     },
-    "sees": "中央高原、東加里羅國家公園火山群",
+    "sees": "中央高原、東格里羅國家公園火山群",
     "air_min": null,
     "total_h": null,
     "price": {
@@ -15973,10 +15973,10 @@
    {
     "op": "airraro",
     "kind": "plane",
-    "name": "拉羅湯加環島小飛機",
+    "name": "拉羅東加環島小飛機",
     "latin": "Rarotonga Scenic Flight",
     "from": {
-     "name": "拉羅湯加機場 Rarotonga Airport",
+     "name": "拉羅東加機場 Rarotonga Airport",
      "lat": -21.2027,
      "lon": -159.806
     },
@@ -17133,10 +17133,10 @@
    ]
   },
   "glacierbay": {
-   "note": "飛冰川灣的業者從 Gustavus、Yakutat、朱諾、海恩斯出發。朱諾的直升機大多飛朱諾冰原，不是冰川灣國家公園。",
+   "note": "飛冰河灣的業者從 Gustavus、Yakutat、朱諾、海恩斯出發。朱諾的直升機大多飛朱諾冰原，不是冰河灣國家公園。",
    "rules": [
     {
-     "what": "冰川灣空中觀光說明（2026 年 2 月更新）",
+     "what": "冰河灣空中觀光說明（2026 年 2 月更新）",
      "url": "https://www.nps.gov/glba/planyourvisit/flightseeing.htm"
     }
    ]
@@ -17681,10 +17681,10 @@
    ]
   },
   "serengeti": {
-   "note": "塞倫蓋蒂的熱氣球全年都有，早上飛。另外還有 Miracle Experience 等業者，沒能核對，所以沒有列出。恩戈羅恩戈羅火山口裡不飛，只在恩杜圖一帶（12 月底到 3 月）。",
+   "note": "塞倫蓋提的熱氣球全年都有，早上飛。另外還有 Miracle Experience 等業者，沒能核對，所以沒有列出。恩戈羅恩戈羅火山口裡不飛，只在恩杜圖一帶（12 月底到 3 月）。",
    "rules": [
     {
-     "what": "恩杜圖（恩戈羅恩戈羅保護區／塞倫蓋蒂交界）只在 12 月 20 日到 3 月 31 日飛",
+     "what": "恩杜圖（恩戈羅恩戈羅保護區／塞倫蓋提交界）只在 12 月 20 日到 3 月 31 日飛",
      "url": "https://www.balloonsafaris.com/faqs"
     }
    ]
@@ -18043,7 +18043,7 @@
    ]
   },
   "strahan": {
-   "note": "史特拉恩當地自己的觀光水上飛機與直升機，沒有找到 2026 年還在營運的證據：Strahan Seaplanes and Helicopters 的網站打不開，Strahan Helicopters 的網址會轉到搖籃山直升機。",
+   "note": "斯特拉恩當地自己的觀光水上飛機與直升機，沒有找到 2026 年還在營運的證據：Strahan Seaplanes and Helicopters 的網站打不開，Strahan Helicopters 的網址會轉到搖籃山直升機。",
    "rules": []
   },
   "adelaide": {
