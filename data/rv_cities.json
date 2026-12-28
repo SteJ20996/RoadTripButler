@@ -27323,6 +27323,4469 @@
      "url": "https://guia.mycamp.com.br/guia/camping-do-gordo"
     }
    ]
+  },
+  "sb": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Carpinteria State Beach Campground",
+     "lat": 34.39246,
+     "lon": -119.52101,
+     "rv": true,
+     "hookups": true,
+     "season": "全年，2027 年 2 月 15 日至 3 月 13 日部分關閉",
+     "reserve": "在 ReserveCalifornia 預約，離聖塔芭芭拉直線約 17 公里，就在海邊。2027 年 2 月 15 日到 3 月 13 日維修，四個營區不收預約，只剩少數先到先得",
+     "bookUrl": "https://www.reservecalifornia.com/",
+     "url": "https://www.parks.ca.gov/?page_id=599"
+    },
+    {
+     "name": "El Capitan State Beach Campground",
+     "lat": 34.45971,
+     "lon": -120.02454,
+     "rv": true,
+     "season": "全年",
+     "reserve": "2026 年 6 月整修後重開。2026 年 12 月 1 日到 2027 年 3 月 30 日先到先得，之後在 ReserveCalifornia 預約，離聖塔芭芭拉直線約 30 公里",
+     "bookUrl": "https://www.reservecalifornia.com/",
+     "url": "https://www.parks.ca.gov/?page_id=601"
+    },
+    {
+     "name": "Cachuma Lake Recreation Area Campground",
+     "find": "Cachuma Lake Recreation Area Campground, Highway 154, Santa Barbara, California",
+     "rv": true,
+     "hookups": true,
+     "water": true,
+     "season": "全年",
+     "price": "全接位 4 至 9 月 55 美元，10 至 3 月 50 美元，水電位 50 和 45 美元（2026 年 12 月查）",
+     "reserve": "在郡公園處網站預約，山區湖邊的大營地，有水、電、汙水全接的位子",
+     "bookUrl": "https://www.countyofsb.org/cd-parks-reservations",
+     "url": "https://www.countyofsb.org/cd-parks-cachuma-lake-fees"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "加州州立公園管理局：Carpinteria 州立海灘",
+     "url": "https://www.parks.ca.gov/?page_id=599"
+    },
+    {
+     "title": "加州州立公園管理局：El Capitán 州立海灘",
+     "url": "https://www.parks.ca.gov/?page_id=601"
+    },
+    {
+     "title": "聖塔芭芭拉郡公園處：Cachuma Lake 收費表",
+     "url": "https://www.countyofsb.org/cd-parks-cachuma-lake-fees"
+    }
+   ]
+  },
+  "sedona": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Dead Horse Ranch State Park Campground",
+     "find": "Dead Horse Ranch State Park, Cottonwood, Arizona",
+     "rv": true,
+     "rvMaxM": 19.8,
+     "hookups": true,
+     "water": true,
+     "showers": true,
+     "season": "全年",
+     "price": "有電 50 美元，無電 25 美元（2026 年 12 月查）",
+     "reserve": "在州立公園網站預約，手續費 3.60 美元。在西南邊的 Cottonwood 鎮，春秋常客滿，另有只收帳篷的營區",
+     "bookUrl": "https://azstateparks.com/dead-horse/camping-and-cabins/camping-at-dead-horse-ranch",
+     "url": "https://azstateparks.com/dead-horse/camping-and-cabins/camping-at-dead-horse-ranch"
+    },
+    {
+     "name": "Manzanita Campground",
+     "lat": 34.94167,
+     "lon": -111.74167,
+     "water": true,
+     "tent": true,
+     "season": "全年",
+     "price": "30 美元起（2026 年 12 月查）",
+     "reserve": "在 Recreation.gov 預約，離塞多納直線約 8 公里，在橡樹溪邊。只准帳篷，禁止露營車與拖車。2026 年 11 月水災後 11 至 13 號位無限期關閉",
+     "bookUrl": "https://www.recreation.gov/camping/campgrounds/234287",
+     "url": "https://www.recreation.gov/camping/campgrounds/234287"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "亞利桑那州立公園管理局：Dead Horse Ranch 露營",
+     "url": "https://azstateparks.com/dead-horse/camping-and-cabins/camping-at-dead-horse-ranch"
+    },
+    {
+     "title": "美國聯邦訂位網 Recreation.gov：Manzanita 營地",
+     "url": "https://www.recreation.gov/camping/campgrounds/234287"
+    }
+   ]
+  },
+  "flag": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Flagstaff KOA Holiday",
+     "lat": 35.23419,
+     "lon": -111.57567,
+     "rv": true,
+     "rvMaxM": 22.9,
+     "hookups": true,
+     "season": "全年",
+     "reserve": "在 KOA 網站預約，離弗拉格斯塔夫直線約 8 公里，就在往佩吉的 US-89 旁，I-40 第 201 號出口，冬天也開",
+     "bookUrl": "https://koa.com/campgrounds/flagstaff/",
+     "url": "https://koa.com/campgrounds/flagstaff/"
+    },
+    {
+     "name": "Fort Tuthill County Campground",
+     "lat": 35.14239,
+     "lon": -111.69668,
+     "rv": true,
+     "hookups": true,
+     "water": true,
+     "price": "33 美元起，水和汙水接位 38 美元起（2026 年 12 月查）",
+     "reserve": "在 Campspot 預約，離弗拉格斯塔夫直線約 7 公里，松林裡，有排汙水站，多數位子沒有接頭",
+     "bookUrl": "https://www.campspot.com/park/fort-tuthill-county-campground",
+     "url": "https://www.campspot.com/park/fort-tuthill-county-campground"
+    },
+    {
+     "name": "Bonito Campground",
+     "lat": 35.37043,
+     "lon": -111.5436,
+     "rv": true,
+     "water": true,
+     "price": "36 美元起（2026 年 12 月查）",
+     "reserve": "一半在 Recreation.gov 預約，一半先到先得，離弗拉格斯塔夫直線約 21 公里，就在日落火山口公園收費站前",
+     "bookUrl": "https://www.recreation.gov/camping/campgrounds/271930",
+     "url": "https://www.recreation.gov/camping/campgrounds/271930"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "KOA 連鎖營地：Flagstaff KOA Holiday",
+     "url": "https://koa.com/campgrounds/flagstaff/"
+    },
+    {
+     "title": "Campspot 訂位網：Fort Tuthill 郡立營地",
+     "url": "https://www.campspot.com/park/fort-tuthill-county-campground"
+    },
+    {
+     "title": "美國聯邦訂位網 Recreation.gov：Bonito 營地",
+     "url": "https://www.recreation.gov/camping/campgrounds/271930"
+    }
+   ]
+  },
+  "reno": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Reno KOA Journey at Boomtown",
+     "lat": 39.51555,
+     "lon": -119.96438,
+     "rv": true,
+     "rvMaxM": 16.8,
+     "hookups": true,
+     "reserve": "在 KOA 網站預約，離雷諾直線約 13 公里，I-80 第 4 號出口賭場旁，只收露營車，不收帳篷",
+     "bookUrl": "https://koa.com/campgrounds/reno/",
+     "url": "https://koa.com/campgrounds/reno/"
+    },
+    {
+     "name": "Washoe Lake State Park Campground",
+     "lat": 39.24495,
+     "lon": -119.76108,
+     "rv": true,
+     "rvMaxM": 13.7,
+     "hookups": true,
+     "water": true,
+     "showers": true,
+     "season": "全年",
+     "price": "外州車 20 美元，接水電另加 10 美元（2026 年 12 月查）",
+     "reserve": "在內華達州立公園網站預約，離雷諾直線約 32 公里。A 區有水電接頭，2026 年 12 月公告排汙水站整修停用",
+     "bookUrl": "https://parks.nv.gov/parks/washoe-lake",
+     "url": "https://parks.nv.gov/parks/washoe-lake"
+    },
+    {
+     "name": "Mount Rose Campground",
+     "lat": 39.31228,
+     "lon": -119.89736,
+     "rv": true,
+     "water": true,
+     "price": "32 美元起（2026 年 12 月查）",
+     "reserve": "在 Recreation.gov 預約，離雷諾直線約 25 公里，海拔 9,300 英尺，往太浩湖的路上，只有夏季開，日期看天氣",
+     "bookUrl": "https://www.recreation.gov/camping/campgrounds/232186",
+     "url": "https://www.recreation.gov/camping/campgrounds/232186"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "KOA 連鎖營地：Reno KOA Journey at Boomtown",
+     "url": "https://koa.com/campgrounds/reno/"
+    },
+    {
+     "title": "內華達州立公園管理局：Washoe Lake",
+     "url": "https://parks.nv.gov/parks/washoe-lake"
+    },
+    {
+     "title": "美國聯邦訂位網 Recreation.gov：Mount Rose 營地",
+     "url": "https://www.recreation.gov/camping/campgrounds/232186"
+    }
+   ]
+  },
+  "parkcity": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Jordanelle State Park, Hailstone Campground",
+     "lat": 40.62172,
+     "lon": -111.42737,
+     "rv": true,
+     "hookups": true,
+     "water": true,
+     "showers": true,
+     "season": "5 月 1 日至 10 月 31 日",
+     "reserve": "在猶他州立公園網站預約，離帕克城直線約 7 公里，在水庫邊。McHenry 營區不收露營車與拖車",
+     "bookUrl": "https://stateparks.utah.gov/parks/jordanelle/",
+     "url": "https://stateparks.utah.gov/parks/jordanelle/"
+    },
+    {
+     "name": "Wasatch Mountain State Park Campground",
+     "lat": 40.53303,
+     "lon": -111.4902,
+     "rv": true,
+     "hookups": true,
+     "showers": true,
+     "reserve": "在猶他州立公園網站預約，離帕克城直線約 13 公里，有 122 個營位，部分位子水電汙水全接，還有要另外預約的三溫暖",
+     "bookUrl": "https://stateparks.utah.gov/parks/wasatch-mountain/",
+     "url": "https://stateparks.utah.gov/parks/wasatch-mountain/"
+    },
+    {
+     "name": "Rockport State Park Campground",
+     "lat": 40.75393,
+     "lon": -111.37285,
+     "rv": true,
+     "hookups": true,
+     "showers": true,
+     "reserve": "在猶他州立公園網站預約，離帕克城直線約 16 公里。入口的橋換新，2027 年 1 月第一週起全園關閉約一個月，冬天營地停水",
+     "bookUrl": "https://stateparks.utah.gov/parks/rockport/",
+     "url": "https://stateparks.utah.gov/parks/rockport/"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "猶他州立公園管理局：Jordanelle",
+     "url": "https://stateparks.utah.gov/parks/jordanelle/"
+    },
+    {
+     "title": "猶他州立公園管理局：Wasatch Mountain",
+     "url": "https://stateparks.utah.gov/parks/wasatch-mountain/"
+    },
+    {
+     "title": "猶他州立公園管理局：Rockport",
+     "url": "https://stateparks.utah.gov/parks/rockport/"
+    }
+   ]
+  },
+  "tucson": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Catalina State Park Campground",
+     "find": "Catalina State Park Campground, Tucson, Arizona",
+     "rv": true,
+     "hookups": true,
+     "water": true,
+     "showers": true,
+     "season": "全年",
+     "price": "水電位 50 美元，1 至 3 月 Ringtail 區無水電 25 美元（2026 年 12 月查）",
+     "reserve": "在州立公園網站預約，手續費 3.60 美元。在土桑北邊山腳，車長不限，最多連住 14 晚，全區禁燒木柴",
+     "bookUrl": "https://azstateparks.com/catalina/camping-and-rvs/rv-and-tent-camping",
+     "url": "https://azstateparks.com/catalina/camping-and-rvs/rv-and-tent-camping"
+    },
+    {
+     "name": "Tucson KOA Resort",
+     "lat": 32.15775,
+     "lon": -110.92348,
+     "rv": true,
+     "rvMaxM": 22.3,
+     "hookups": true,
+     "water": true,
+     "season": "全年",
+     "reserve": "在 KOA 網站預約，離土桑市中心直線約 9 公里，I-10 第 264 號出口旁，水電汙水全接，有泳池",
+     "bookUrl": "https://koa.com/campgrounds/tucson/",
+     "url": "https://koa.com/campgrounds/tucson/"
+    },
+    {
+     "name": "Gilbert Ray Campground",
+     "find": "Gilbert Ray Campground, Tucson Mountain Park, Tucson, Arizona",
+     "rv": true,
+     "rvMaxM": 12.2,
+     "hookups": true,
+     "price": "20 美元（旅人 2026 年 7 月回報）",
+     "reserve": "不收預約，先到先得，早上 8 點前到較有位子。在西邊的土桑山公園，連拖車總長限 40 英尺，有電，禁用發電機",
+     "hearsay": true,
+     "bookUrl": "https://campendium.com/gilbert-ray-campground/page/2",
+     "url": "https://campendium.com/gilbert-ray-campground/page/2"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "亞利桑那州立公園管理局：Catalina 露營",
+     "url": "https://azstateparks.com/catalina/camping-and-rvs/rv-and-tent-camping"
+    },
+    {
+     "title": "KOA 連鎖營地：Tucson KOA Resort",
+     "url": "https://koa.com/campgrounds/tucson/"
+    },
+    {
+     "title": "Campendium：Gilbert Ray 營地",
+     "url": "https://campendium.com/gilbert-ray-campground/page/2"
+    }
+   ]
+  },
+  "napa": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Bothe-Napa Valley State Park Campground",
+     "lat": 38.5533,
+     "lon": -122.5257,
+     "rv": true,
+     "reserve": "在 ReserveCalifornia 預約，離納帕市直線約 35 公里，在 Calistoga 與 St. Helena 之間的紅木林裡",
+     "bookUrl": "https://www.reservecalifornia.com/",
+     "url": "https://www.parks.ca.gov/?page_id=477"
+    },
+    {
+     "name": "Skyline Wilderness Park",
+     "find": "Skyline Wilderness Park, 2201 Imola Ave, Napa, California",
+     "rv": true,
+     "hookups": true,
+     "water": true,
+     "showers": true,
+     "season": "全年",
+     "reserve": "在公園網站預約，地址 2201 Imola Ave，就在納帕市東南邊，不能指定位子",
+     "bookUrl": "https://www.skylinepark.org/activities/camping/",
+     "url": "https://www.skylinepark.org/activities/camping/"
+    },
+    {
+     "name": "Napa Valley Expo RV Park",
+     "find": "Napa Valley Expo RV Park, Napa, California",
+     "rv": true,
+     "hookups": true,
+     "water": true,
+     "price": "倒車入位 70 美元，直通位 80 美元（2026 年 12 月查）",
+     "reserve": "在官網預約，只收信用卡，在納帕市的展覽場裡，水電汙水全接，不收帳篷",
+     "bookUrl": "https://www.napavalleyexpo.com/rv-park/",
+     "url": "https://www.napavalleyexpo.com/rv-park/"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "加州州立公園管理局：Bothe-Napa Valley 州立公園",
+     "url": "https://www.parks.ca.gov/?page_id=477"
+    },
+    {
+     "title": "Skyline Wilderness Park：露營",
+     "url": "https://www.skylinepark.org/activities/camping/"
+    },
+    {
+     "title": "Napa Valley Expo：露營車公園",
+     "url": "https://www.napavalleyexpo.com/rv-park/"
+    }
+   ]
+  },
+  "mv": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "The View Campground",
+     "find": "The View Campground, Monument Valley Navajo Tribal Park",
+     "rv": true,
+     "showers": true,
+     "reserve": "在官網或打 435-727-5802 預約，就在部落公園裡的崖邊，露營車位沒有水電，帳篷限 5 乘 8 英尺、每位一頂",
+     "bookUrl": "https://monumentvalleyview.com/campground/",
+     "url": "https://monumentvalleyview.com/campground/"
+    },
+    {
+     "name": "Goulding's Monument Valley Campground and RV Park",
+     "find": "Goulding's Campground, Monument Valley, Utah",
+     "rv": true,
+     "hookups": true,
+     "water": true,
+     "showers": true,
+     "reserve": "在官網預約，在公園入口西邊的 Goulding 小鎮，有超市與淋浴，露營車位水電汙水全接",
+     "bookUrl": "https://gouldings.com/rv-campground/",
+     "url": "https://gouldings.com/rv-campground/"
+    },
+    {
+     "name": "Goosenecks State Park Campground",
+     "lat": 37.17518,
+     "lon": -109.92665,
+     "rv": true,
+     "reserve": "在猶他州立公園網站預約，離紀念碑谷直線約 27 公里，在聖胡安河大彎上方。US-163 已在 2026 年 12 月 21 日重開",
+     "bookUrl": "https://stateparks.utah.gov/parks/goosenecks/",
+     "url": "https://stateparks.utah.gov/parks/goosenecks/"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "The View Hotel：紀念碑谷營地",
+     "url": "https://monumentvalleyview.com/campground/"
+    },
+    {
+     "title": "Goulding's Resort：露營車營地",
+     "url": "https://gouldings.com/rv-campground/"
+    },
+    {
+     "title": "猶他州立公園管理局：Goosenecks",
+     "url": "https://stateparks.utah.gov/parks/goosenecks/"
+    }
+   ]
+  },
+  "fourcorners": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Sleeping Ute RV Park",
+     "lat": 37.20441,
+     "lon": -108.68585,
+     "rv": true,
+     "hookups": true,
+     "water": true,
+     "showers": true,
+     "reserve": "在賭場飯店官網預約，離四角紀念碑直線約 39 公里，在科羅拉多州 Towaoc，附室內泳池、洗衣與商店",
+     "bookUrl": "https://utemountaincasino.com/sleeping-ute-rv-park/",
+     "url": "https://utemountaincasino.com/sleeping-ute-rv-park/"
+    },
+    {
+     "name": "Hovenweep Campground",
+     "lat": 37.3832,
+     "lon": -109.07081,
+     "rv": true,
+     "water": true,
+     "season": "全年，飲水 5 月 1 日至 11 月 1 日",
+     "price": "20 美元起（2026 年 12 月查）",
+     "reserve": "在 Recreation.gov 預約，離四角紀念碑直線約 43 公里，星空很暗。沒有淋浴、接頭與排汙水站，露營車專用位 10 個",
+     "bookUrl": "https://www.recreation.gov/camping/campgrounds/258883",
+     "url": "https://www.recreation.gov/camping/campgrounds/258883"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Ute Mountain Casino：Sleeping Ute 露營車公園",
+     "url": "https://utemountaincasino.com/sleeping-ute-rv-park/"
+    },
+    {
+     "title": "美國聯邦訂位網 Recreation.gov：Hovenweep 營地",
+     "url": "https://www.recreation.gov/camping/campgrounds/258883"
+    }
+   ]
+  },
+  "petrified": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Holbrook / Petrified Forest KOA Journey",
+     "lat": 34.92324,
+     "lon": -110.14352,
+     "rv": true,
+     "rvMaxM": 33.5,
+     "hookups": true,
+     "season": "全年",
+     "reserve": "在 KOA 網站預約，離公園北側直線約 37 公里，I-40 旁，開車約 20 分鐘到公園。國家公園裡沒有可開車進去的營地",
+     "bookUrl": "https://koa.com/campgrounds/holbrook/",
+     "url": "https://koa.com/campgrounds/holbrook/"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "KOA 連鎖營地：Holbrook Petrified Forest KOA",
+     "url": "https://koa.com/campgrounds/holbrook/"
+    }
+   ]
+  },
+  "rrc": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Red Rock Canyon Campground",
+     "lat": 36.13139,
+     "lon": -115.38389,
+     "rv": true,
+     "rvMaxM": 13.7,
+     "water": true,
+     "season": "9 月 1 日至 5 月 31 日",
+     "price": "33 美元，走路進的帳篷位 20 美元（2026 年）",
+     "reserve": "一定要在 Recreation.gov 預約，最早 6 個月前，離環線約 3 英里。沒有接頭與排汙水站，開進環線要另訂時段",
+     "bookUrl": "https://www.recreation.gov/camping/campgrounds/250877",
+     "url": "https://www.recreation.gov/camping/campgrounds/250877"
+    },
+    {
+     "name": "Fletcher View Campground",
+     "lat": 36.26333,
+     "lon": -115.61444,
+     "rv": true,
+     "rvMaxM": 12.2,
+     "hookups": true,
+     "water": true,
+     "season": "全年",
+     "price": "33 美元起（2026 年 12 月查）",
+     "reserve": "在 Recreation.gov 預約或先到先得，離紅岩峽谷直線約 22 公里，在 Kyle Canyon 山上，每位都有電。7 月中到 9 月中可能因山洪臨時關閉",
+     "bookUrl": "https://www.recreation.gov/camping/campgrounds/234005",
+     "url": "https://www.recreation.gov/camping/campgrounds/234005"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "美國聯邦訂位網 Recreation.gov：Red Rock Canyon 營地",
+     "url": "https://www.recreation.gov/camping/campgrounds/250877"
+    },
+    {
+     "title": "美國聯邦訂位網 Recreation.gov：Fletcher View 營地",
+     "url": "https://www.recreation.gov/camping/campgrounds/234005"
+    }
+   ]
+  },
+  "bonn": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Wendover KOA Journey",
+     "lat": 40.73437,
+     "lon": -114.06594,
+     "rv": true,
+     "rvMaxM": 24.4,
+     "hookups": true,
+     "season": "全年",
+     "reserve": "在 KOA 網站預約，離鹽灘直線約 15 公里，在內華達州 West Wendover，賭場後面，冬天也開",
+     "bookUrl": "https://koa.com/campgrounds/wendover/",
+     "url": "https://koa.com/campgrounds/wendover/"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "KOA 連鎖營地：Wendover KOA",
+     "url": "https://koa.com/campgrounds/wendover/"
+    }
+   ]
+  },
+  "bigsur": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Pfeiffer Big Sur State Park Campground",
+     "lat": 36.25281,
+     "lon": -121.78736,
+     "rv": true,
+     "rvMaxM": 9.8,
+     "season": "全年",
+     "reserve": "在 ReserveCalifornia 預約，離大蘇爾村直線約 3 公里，紅木林裡。營地開放，但 2026 年山火後 Pfeiffer Falls 等步道仍封閉。露營車限 32、拖車限 27 英尺",
+     "bookUrl": "https://www.reservecalifornia.com/",
+     "url": "https://www.parks.ca.gov/?page_id=570"
+    },
+    {
+     "name": "Kirk Creek Campground",
+     "lat": 35.99167,
+     "lon": -121.49417,
+     "rv": true,
+     "price": "47 美元起（2026 年 12 月查）",
+     "reserve": "在 Recreation.gov 預約，離大蘇爾村直線約 42 公里，在一號公路海崖上。沒有水、接頭與手機訊號，出發前查公路是否封閉",
+     "bookUrl": "https://www.recreation.gov/camping/campgrounds/233116",
+     "url": "https://www.recreation.gov/camping/campgrounds/233116"
+    },
+    {
+     "name": "Limekiln State Park Campground",
+     "lat": 36.0099,
+     "lon": -121.518,
+     "rv": true,
+     "rvMaxM": 7.3,
+     "reserve": "2026 年 4 月重開，在 ReserveCalifornia 預約，離大蘇爾村直線約 39 公里，在一號公路旁。露營車限 24、拖車限 15 英尺，瀑布步道仍封閉",
+     "bookUrl": "https://www.reservecalifornia.com/",
+     "url": "https://www.parks.ca.gov/?page_id=577"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "加州州立公園管理局：Pfeiffer Big Sur 州立公園",
+     "url": "https://www.parks.ca.gov/?page_id=570"
+    },
+    {
+     "title": "美國聯邦訂位網 Recreation.gov：Kirk Creek 營地",
+     "url": "https://www.recreation.gov/camping/campgrounds/233116"
+    },
+    {
+     "title": "加州州立公園管理局：Limekiln 州立公園",
+     "url": "https://www.parks.ca.gov/?page_id=577"
+    }
+   ]
+  },
+  "tahoe": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Zephyr Cove RV and Campground",
+     "lat": 39.00559,
+     "lon": -119.94582,
+     "rv": true,
+     "rvMaxM": 15.2,
+     "hookups": true,
+     "water": true,
+     "price": "帳篷位 29 美元起（2026 年 12 月查）",
+     "reserve": "在 Recreation.gov 預約，離南岸州界直線約 5 公里，內華達側湖邊，多數露營車位水電汙水全接，露營車位不准搭帳篷",
+     "bookUrl": "https://www.recreation.gov/camping/campgrounds/10300216",
+     "url": "https://www.recreation.gov/camping/campgrounds/10300216"
+    },
+    {
+     "name": "Nevada Beach Campground",
+     "lat": 38.98146,
+     "lon": -119.95154,
+     "rv": true,
+     "rvMaxM": 12.2,
+     "water": true,
+     "price": "50 美元起（2026 年 12 月查）",
+     "reserve": "在 Recreation.gov 預約，離南岸州界直線約 3 公里，就在沙灘旁，沒有接頭，寵物不能上沙灘",
+     "bookUrl": "https://www.recreation.gov/camping/campgrounds/232768",
+     "url": "https://www.recreation.gov/camping/campgrounds/232768"
+    },
+    {
+     "name": "Fallen Leaf Campground",
+     "lat": 38.92638,
+     "lon": -120.04699,
+     "rv": true,
+     "rvMaxM": 12.2,
+     "water": true,
+     "showers": true,
+     "season": "約 5 月中至 10 月中",
+     "price": "50 美元起（2026 年 12 月查）",
+     "reserve": "在 Recreation.gov 預約，離南岸州界直線約 10 公里，靠近翡翠灣，有投幣淋浴，沒有接頭",
+     "bookUrl": "https://www.recreation.gov/camping/campgrounds/232769",
+     "url": "https://www.recreation.gov/camping/campgrounds/232769"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "美國聯邦訂位網 Recreation.gov：Zephyr Cove 營地",
+     "url": "https://www.recreation.gov/camping/campgrounds/10300216"
+    },
+    {
+     "title": "美國聯邦訂位網 Recreation.gov：Nevada Beach 營地",
+     "url": "https://www.recreation.gov/camping/campgrounds/232768"
+    },
+    {
+     "title": "美國聯邦訂位網 Recreation.gov：Fallen Leaf 營地",
+     "url": "https://www.recreation.gov/camping/campgrounds/232769"
+    }
+   ]
+  },
+  "cannonbeach": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Nehalem Bay State Park Campground",
+     "lat": 45.70911,
+     "lon": -123.93151,
+     "rv": true,
+     "hookups": true,
+     "water": true,
+     "showers": true,
+     "price": "水電位 36 至 70 美元（外州居民，2026 年 5 月起）",
+     "reserve": "在州立公園訂位網預約，離佳能海灘直線約 22 公里，有海灘也有海灣，265 個水電位，外州居民多付 25%",
+     "bookUrl": "https://oregonstateparks.reserveamerica.com/camping/nehalem-bay-state-park/r/campgroundDetails.do?contractCode=OR&parkId=402191",
+     "url": "https://stateparks.oregon.gov/index.cfm?do=park.profile&parkId=142"
+    },
+    {
+     "name": "Fort Stevens State Park Campground",
+     "lat": 46.18422,
+     "lon": -123.95682,
+     "rv": true,
+     "hookups": true,
+     "water": true,
+     "showers": true,
+     "price": "全接位 39 至 70 美元，帳篷位 25 至 42 美元（外州居民，2026 年 5 月起）",
+     "reserve": "在州立公園訂位網預約，離佳能海灘直線約 31 公里，靠近哥倫比亞河口，有 174 個全接位。2026 年 12 月公告南側營區施工關閉",
+     "bookUrl": "https://stateparks.oregon.gov/index.cfm?do=park.profile&parkId=129",
+     "url": "https://stateparks.oregon.gov/index.cfm?do=park.profile&parkId=129"
+    },
+    {
+     "name": "Astoria / Warrenton / Seaside KOA Resort",
+     "lat": 46.18428,
+     "lon": -123.95654,
+     "rv": true,
+     "rvMaxM": 27.4,
+     "hookups": true,
+     "water": true,
+     "reserve": "在 KOA 網站預約，離佳能海灘直線約 31 公里，在 Fort Stevens 州立公園對面，水電汙水全接，室內泳池全年開",
+     "bookUrl": "https://koa.com/campgrounds/astoria/",
+     "url": "https://koa.com/campgrounds/astoria/"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "奧勒岡州立公園管理局：Nehalem Bay",
+     "url": "https://stateparks.oregon.gov/index.cfm?do=park.profile&parkId=142"
+    },
+    {
+     "title": "奧勒岡州立公園管理局：Fort Stevens",
+     "url": "https://stateparks.oregon.gov/index.cfm?do=park.profile&parkId=129"
+    },
+    {
+     "title": "KOA 連鎖營地：Astoria/Warrenton/Seaside KOA Resort",
+     "url": "https://koa.com/campgrounds/astoria/"
+    }
+   ]
+  },
+  "multnomah": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Ainsworth State Park Campground",
+     "lat": 45.59844,
+     "lon": -122.04897,
+     "rv": true,
+     "hookups": true,
+     "water": true,
+     "season": "3 月中至 10 月 31 日",
+     "price": "全接位 39 至 70 美元，帳篷位 25 至 42 美元（外州居民，2026 年 5 月起）",
+     "reserve": "在州立公園訂位網預約，離瀑布直線約 7 公里，最近的營地，40 個全接位，帳篷位只有 6 個",
+     "bookUrl": "https://oregonstateparks.reserveamerica.com/camping/ainsworth-state-park/r/campgroundDetails.do?contractCode=OR&parkId=409402",
+     "url": "https://stateparks.oregon.gov/index.cfm?do=park.profile&parkId=105"
+    },
+    {
+     "name": "Cascade Locks / Portland East KOA Holiday",
+     "lat": 45.6778,
+     "lon": -121.8686,
+     "rv": true,
+     "rvMaxM": 33.5,
+     "hookups": true,
+     "season": "3 月 1 日至 10 月 31 日",
+     "reserve": "在 KOA 網站預約，離瀑布直線約 23 公里，I-84 第 44 號出口，導航若帶到 47 號出口也能到",
+     "bookUrl": "https://koa.com/campgrounds/cascade-locks/",
+     "url": "https://koa.com/campgrounds/cascade-locks/"
+    },
+    {
+     "name": "Eagle Creek Campground",
+     "lat": 45.64222,
+     "lon": -121.92528,
+     "rv": true,
+     "rvMaxM": 9.1,
+     "water": true,
+     "price": "15 美元起（2026 年 12 月查）",
+     "reserve": "在 Recreation.gov 預約，離瀑布直線約 17 公里，只有 16 個位子，上山是急彎窄路，拖車限 20 英尺。下方有公路與鐵路，晚上會吵",
+     "bookUrl": "https://www.recreation.gov/camping/campgrounds/122890",
+     "url": "https://www.recreation.gov/camping/campgrounds/122890"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "奧勒岡州立公園管理局：Ainsworth",
+     "url": "https://stateparks.oregon.gov/index.cfm?do=park.profile&parkId=105"
+    },
+    {
+     "title": "KOA 連鎖營地：Cascade Locks",
+     "url": "https://koa.com/campgrounds/cascade-locks/"
+    },
+    {
+     "title": "美國聯邦訂位網 Recreation.gov：Eagle Creek 營地",
+     "url": "https://www.recreation.gov/camping/campgrounds/122890"
+    }
+   ]
+  },
+  "boise": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Boise Riverside RV Park",
+     "find": "Boise Riverside RV Park, 6000 N Glenwood St, Garden City, Idaho",
+     "rv": true,
+     "hookups": true,
+     "water": true,
+     "season": "帳篷位 4 月 1 日至 10 月 1 日",
+     "price": "44 美元起（2026 年）",
+     "reserve": "在官網預約，在西北邊的 Garden City，就在河濱步道旁，可租單車。帳篷位最多住 3 晚",
+     "bookUrl": "https://www.boiseriversidervpark.com/",
+     "url": "https://www.boiseriversidervpark.com/"
+    },
+    {
+     "name": "Boise / Meridian KOA Journey",
+     "lat": 43.60074,
+     "lon": -116.39584,
+     "rv": true,
+     "rvMaxM": 22.9,
+     "hookups": true,
+     "season": "全年",
+     "reserve": "在 KOA 網站預約，離博伊西市中心直線約 13 公里，I-84 第 44 號出口，全年開放",
+     "bookUrl": "https://koa.com/campgrounds/boise/",
+     "url": "https://koa.com/campgrounds/boise/"
+    },
+    {
+     "name": "Macks Creek Campground",
+     "lat": 43.61028,
+     "lon": -115.93806,
+     "rv": true,
+     "rvMaxM": 13.7,
+     "water": true,
+     "season": "5 月至 9 月",
+     "price": "20 美元起（2026 年 12 月查）",
+     "reserve": "一定要在 Recreation.gov 預約，現場不收費，離博伊西市中心直線約 24 公里，在 Lucky Peak 湖邊，手壓井取水，多數只收帳篷",
+     "bookUrl": "https://www.recreation.gov/camping/campgrounds/233313",
+     "url": "https://www.recreation.gov/camping/campgrounds/233313"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Boise Riverside RV Park：官網",
+     "url": "https://www.boiseriversidervpark.com/"
+    },
+    {
+     "title": "KOA 連鎖營地：Boise/Meridian KOA Journey",
+     "url": "https://koa.com/campgrounds/boise/"
+    },
+    {
+     "title": "美國聯邦訂位網 Recreation.gov：Macks Creek 營地",
+     "url": "https://www.recreation.gov/camping/campgrounds/233313"
+    }
+   ]
+  },
+  "shoshone": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Rock Creek RV Park",
+     "find": "Rock Creek RV Park, 900 Addison Ave W, Twin Falls, Idaho",
+     "rv": true,
+     "hookups": true,
+     "water": true,
+     "season": "4 月 1 日至 10 月 31 日",
+     "price": "35 美元（2026 年）",
+     "reserve": "2027 年訂位 1 月 11 日上午 10 點在郡公園處網站開放。在雙瀑市區，只收露營車，不收帳篷，有水電，排汙水站在 1 英里外",
+     "bookUrl": "https://twinfallscounty.org/parks_w/",
+     "url": "https://twinfallscounty.org/parks_w/parks/rock-creek-rv/"
+    },
+    {
+     "name": "Twin Falls / Jerome KOA Holiday",
+     "lat": 42.65962,
+     "lon": -114.44472,
+     "rv": true,
+     "rvMaxM": 24.4,
+     "hookups": true,
+     "season": "全年",
+     "reserve": "在 KOA 網站預約，開車約 20 分鐘到瀑布，I-84 第 173 號出口北邊 1 英里，冬天也開",
+     "bookUrl": "https://koa.com/campgrounds/twin-falls/",
+     "url": "https://koa.com/campgrounds/twin-falls/"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "雙瀑郡公園處：Rock Creek R.V.",
+     "url": "https://twinfallscounty.org/parks_w/parks/rock-creek-rv/"
+    },
+    {
+     "title": "KOA 連鎖營地：Twin Falls / Jerome KOA Holiday",
+     "url": "https://koa.com/campgrounds/twin-falls/"
+    }
+   ]
+  },
+  "bozeman": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Bear Canyon Campground",
+     "find": "Bear Canyon Campground, Bozeman, Montana",
+     "rv": true,
+     "hookups": true,
+     "water": true,
+     "season": "5 月 1 日至 10 月 1 日",
+     "price": "直通位 85 至 95 美元，倒車位 55 至 65 美元，帳篷 35 至 40 美元，未稅（2026 年）",
+     "reserve": "打 406-587-1575 預約，直通位水電汙水全接，倒車位限 28 英尺以下",
+     "bookUrl": "https://bearcanyoncampground.com/rates/",
+     "url": "https://bearcanyoncampground.com/rates/"
+    },
+    {
+     "name": "Langohr Campground",
+     "lat": 45.53361,
+     "lon": -111.015,
+     "rv": true,
+     "rvMaxM": 13.7,
+     "water": true,
+     "price": "28 美元起（2026 年 12 月查）",
+     "reserve": "在 Recreation.gov 預約，離博茲曼直線約 16 公里，在 Hyalite 峽谷。熊多，食物要鎖進車裡，沒有淋浴與排汙水站",
+     "bookUrl": "https://www.recreation.gov/camping/campgrounds/233745",
+     "url": "https://www.recreation.gov/camping/campgrounds/233745"
+    },
+    {
+     "name": "Missouri Headwaters State Park Campground",
+     "lat": 45.92013,
+     "lon": -111.49989,
+     "rv": true,
+     "season": "全年，冬天只有 3 個位子",
+     "reserve": "夏季在州立公園網站預約，離博茲曼直線約 45 公里，三條河匯成密蘇里河的地方，17 個營位。冬天只剩 3 個，先到先得，沒有水",
+     "bookUrl": "https://fwp.mt.gov/stateparks/missouri-headwaters",
+     "url": "https://fwp.mt.gov/stateparks/missouri-headwaters"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Bear Canyon Campground：收費表",
+     "url": "https://bearcanyoncampground.com/rates/"
+    },
+    {
+     "title": "美國聯邦訂位網 Recreation.gov：Langohr 營地",
+     "url": "https://www.recreation.gov/camping/campgrounds/233745"
+    },
+    {
+     "title": "蒙大拿州漁獵與公園局：Missouri Headwaters",
+     "url": "https://fwp.mt.gov/stateparks/missouri-headwaters"
+    }
+   ]
+  },
+  "helena": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "White Sandy Campground",
+     "lat": 46.74094,
+     "lon": -111.88876,
+     "rv": true,
+     "rvMaxM": 15.2,
+     "water": true,
+     "price": "每輛車或每頂帳篷 25 美元（2026 年）",
+     "reserve": "一定要在 Recreation.gov 預約，離海倫娜直線約 19 公里，在 Hauser 湖邊，碎石位子又長又平，沒有接頭，有響尾蛇",
+     "bookUrl": "https://www.recreation.gov/camping/campgrounds/261822",
+     "url": "https://www.recreation.gov/camping/campgrounds/261822"
+    },
+    {
+     "name": "Helena North KOA Journey",
+     "lat": 46.70558,
+     "lon": -112.02919,
+     "rv": true,
+     "hookups": true,
+     "reserve": "在 KOA 網站預約，離海倫娜直線約 12 公里，I-15 第 200 號出口旁",
+     "bookUrl": "https://koa.com/campgrounds/helena-north/",
+     "url": "https://koa.com/campgrounds/helena-north/"
+    },
+    {
+     "name": "Black Sandy State Park Campground",
+     "lat": 46.74553,
+     "lon": -111.88621,
+     "rv": true,
+     "rvMaxM": 10.7,
+     "hookups": true,
+     "season": "供電 5 月 1 日至 11 月 30 日",
+     "reserve": "在州立公園網站最晚前一天預約，離海倫娜直線約 20 公里，在 Hauser 水庫邊，29 個位子有電，夏季週末很滿",
+     "bookUrl": "https://fwp.mt.gov/stateparks/black-sandy",
+     "url": "https://fwp.mt.gov/stateparks/black-sandy"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "美國聯邦訂位網 Recreation.gov：White Sandy 營地",
+     "url": "https://www.recreation.gov/camping/campgrounds/261822"
+    },
+    {
+     "title": "KOA 連鎖營地：Helena North KOA Journey",
+     "url": "https://koa.com/campgrounds/helena-north/"
+    },
+    {
+     "title": "蒙大拿州漁獵與公園局：Black Sandy",
+     "url": "https://fwp.mt.gov/stateparks/black-sandy"
+    }
+   ]
+  },
+  "gardengods": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Garden of the Gods RV Resort",
+     "lat": 38.8575,
+     "lon": -104.8862,
+     "rv": true,
+     "hookups": true,
+     "season": "全年",
+     "reserve": "在官網預約，離眾神花園直線約 3 公里，在西科羅拉多大道，也收帳篷，4 月 15 日到 9 月 15 日最多住 14 晚",
+     "bookUrl": "https://thousandtrails.com/colorado/garden-of-the-gods-rv-resort",
+     "url": "https://thousandtrails.com/colorado/garden-of-the-gods-rv-resort"
+    },
+    {
+     "name": "Cheyenne Mountain State Park Campground",
+     "lat": 38.7352,
+     "lon": -104.81945,
+     "rv": true,
+     "hookups": true,
+     "water": true,
+     "showers": true,
+     "season": "全年",
+     "price": "21 至 41 美元（2026 年 12 月查），另加每車入園 10 至 15 美元",
+     "reserve": "一定要在州公園網站預約，最早 6 個月前，離眾神花園直線約 16 公里。每天另付入園費，11 月到 4 月淋浴間關閉",
+     "bookUrl": "https://cpw.state.co.us/state-parks/cheyenne-mountain-state-park/cheyenne-mountain-state-park-camping-lodging",
+     "url": "https://cpw.state.co.us/state-parks/cheyenne-mountain-state-park/cheyenne-mountain-state-park-camping-lodging"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Thousand Trails：Garden of the Gods RV Resort",
+     "url": "https://thousandtrails.com/colorado/garden-of-the-gods-rv-resort"
+    },
+    {
+     "title": "科羅拉多州公園與野生動物局：Cheyenne Mountain 露營",
+     "url": "https://cpw.state.co.us/state-parks/cheyenne-mountain-state-park/cheyenne-mountain-state-park-camping-lodging"
+    }
+   ]
+  },
+  "abq": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Coronado Campground",
+     "find": "Coronado Campground, Bernalillo, New Mexico",
+     "rv": true,
+     "hookups": true,
+     "water": true,
+     "showers": true,
+     "season": "全年，部分區域 11 月至 3 月關閉",
+     "price": "水電位 35 至 40 美元，帳篷 20 至 25 美元（年份不明）",
+     "reserve": "在鎮公所網站預約，在北邊 Bernalillo 鎮的格蘭河邊。10 月熱氣球節期間電位價錢加倍",
+     "bookUrl": "https://www.tobnm.gov/departments/coronado_campground/",
+     "url": "https://www.tobnm.gov/departments/coronado_campground/"
+    },
+    {
+     "name": "Albuquerque KOA Journey",
+     "lat": 35.0722,
+     "lon": -106.50839,
+     "rv": true,
+     "rvMaxM": 24.4,
+     "hookups": true,
+     "season": "全年",
+     "reserve": "在 KOA 網站預約，離市中心直線約 13 公里，在城東 66 號公路旁，I-40 第 166 號出口",
+     "bookUrl": "https://koa.com/campgrounds/albuquerque/",
+     "url": "https://koa.com/campgrounds/albuquerque/"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Bernalillo 鎮公所：Coronado Campground",
+     "url": "https://www.tobnm.gov/departments/coronado_campground/"
+    },
+    {
+     "title": "KOA 連鎖營地：Albuquerque KOA Journey",
+     "url": "https://koa.com/campgrounds/albuquerque/"
+    }
+   ]
+  },
+  "carlsbad": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "White's City RV Park",
+     "find": "White's City RV Park, Whites City, New Mexico",
+     "rv": true,
+     "hookups": true,
+     "water": true,
+     "reserve": "不收預約，到場登記，離洞窟最近的營地，每位都能直通，有水電汙水接頭。電話 575-785-2291",
+     "bookUrl": "https://whitescitynm.squarespace.com/23-sackett-way",
+     "url": "https://whitescitynm.squarespace.com/23-sackett-way"
+    },
+    {
+     "name": "Pine Springs Campground, Guadalupe Mountains National Park",
+     "lat": 31.89553,
+     "lon": -104.82603,
+     "rv": true,
+     "rvMaxM": 15.2,
+     "season": "全年",
+     "price": "20 美元起（2026 年 12 月查）",
+     "reserve": "在 Recreation.gov 預約，離洞窟直線約 47 公里，在德州瓜達露佩山國家公園，13 個露營車位、20 個帳篷位，全區禁火，先加滿油。入園每人另付 10 美元",
+     "bookUrl": "https://www.recreation.gov/camping/campgrounds/258851",
+     "url": "https://www.recreation.gov/camping/campgrounds/258851"
+    },
+    {
+     "name": "Carlsbad KOA Holiday",
+     "lat": 32.58646,
+     "lon": -104.41623,
+     "rv": true,
+     "rvMaxM": 22.9,
+     "hookups": true,
+     "season": "全年",
+     "reserve": "在 KOA 網站預約，離洞窟直線約 46 公里，在卡爾斯巴德城北邊，直通位 30 與 50 安培",
+     "bookUrl": "https://koa.com/campgrounds/carlsbad/",
+     "url": "https://koa.com/campgrounds/carlsbad/"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "White's City：露營車公園與營地",
+     "url": "https://whitescitynm.squarespace.com/23-sackett-way"
+    },
+    {
+     "title": "美國聯邦訂位網 Recreation.gov：Pine Springs 營地",
+     "url": "https://www.recreation.gov/camping/campgrounds/258851"
+    },
+    {
+     "title": "KOA 連鎖營地：Carlsbad KOA",
+     "url": "https://koa.com/campgrounds/carlsbad/"
+    }
+   ]
+  },
+  "anchorage": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Eagle River Campground",
+     "find": "Eagle River Campground, Hiland Road, Anchorage, Alaska",
+     "rv": true,
+     "water": true,
+     "season": "夏季，2027 年日期未公布",
+     "price": "20 美元（2026 年 12 月查）",
+     "reserve": "先到先得，在市區北邊 12 英里、Glenn 公路 Hiland Road 出口，57 個位子，最多住 3 晚。冬天關閉，排汙水站損壞停用",
+     "bookUrl": "https://dnr.alaska.gov/parks/aspunits/chugach/eaglerivercamp.htm",
+     "url": "https://dnr.alaska.gov/parks/aspunits/chugach/eaglerivercamp.htm"
+    },
+    {
+     "name": "Bird Creek Campground",
+     "find": "Bird Creek Campground, Seward Highway, Anchorage, Alaska",
+     "rv": true,
+     "water": true,
+     "season": "夏季，2027 年日期未公布",
+     "price": "20 美元（2026 年 12 月查）",
+     "reserve": "先到先得，不能預約，在市區南邊的 Bird Creek，接單車道，24 個位子，最多住 7 晚",
+     "bookUrl": "https://dnr.alaska.gov/parks/aspunits/chugach/birdcreekcamp.htm",
+     "url": "https://dnr.alaska.gov/parks/aspunits/chugach/birdcreekcamp.htm"
+    },
+    {
+     "name": "Golden Nugget RV Park",
+     "find": "Golden Nugget RV Park, Anchorage, Alaska",
+     "rv": true,
+     "hookups": true,
+     "water": true,
+     "showers": true,
+     "season": "約 5 月 15 日至 9 月 15 日",
+     "reserve": "在官網預約，在市區內，215 個全接位，收大型車與車隊。冬天只留給長租客",
+     "bookUrl": "https://goldennuggetrvpark.com/",
+     "url": "https://goldennuggetrvpark.com/"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "阿拉斯加州天然資源廳：Eagle River 營地",
+     "url": "https://dnr.alaska.gov/parks/aspunits/chugach/eaglerivercamp.htm"
+    },
+    {
+     "title": "阿拉斯加州天然資源廳：Bird Creek 營地",
+     "url": "https://dnr.alaska.gov/parks/aspunits/chugach/birdcreekcamp.htm"
+    },
+    {
+     "title": "Golden Nugget RV Park：官網",
+     "url": "https://goldennuggetrvpark.com/"
+    }
+   ]
+  },
+  "honolulu": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Hoomaluhia Botanical Garden Campground",
+     "find": "Hoʻomaluhia Botanical Garden, 45-680 Luluku Rd, Kaneohe, Hawaii",
+     "tent": true,
+     "season": "只有週五至週一",
+     "price": "每個營位 32 美元，週五至週一（2026 年 12 月查）",
+     "reserve": "兩週前的週五下午 5 點在 pros.hnl.info 開放，只有週五到週一，最多 3 頂帳篷、3 輛車，禁止睡車上",
+     "bookUrl": "https://pros.hnl.info/",
+     "url": "https://www.honolulu.gov/dpr/honolulu-botanical-gardens/hoomaluhia-botanical-garden/"
+    },
+    {
+     "name": "Malaekahana State Recreation Area Campground, Kalanai Section",
+     "lat": 21.65597,
+     "lon": -157.92845,
+     "tent": true,
+     "season": "週五至週二晚",
+     "price": "非居民每個營位 30 美元（2026 年 12 月查）",
+     "reserve": "在 explore.ehawaii.gov 註冊後預約，離檀香山直線約 40 公里，在北岸 Lāʻie 旁的海灘。週三、週四晚不開，禁止睡車上，北邊 Kahuku 區施工",
+     "bookUrl": "https://explore.ehawaii.gov",
+     "url": "https://dlnr.hawaii.gov/dsp/parks/oahu/malaekahana-state-recreation-area/"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "檀香山市公園處：Hoʻomaluhia 植物園",
+     "url": "https://www.honolulu.gov/dpr/honolulu-botanical-gardens/hoomaluhia-botanical-garden/"
+    },
+    {
+     "title": "夏威夷州立公園處：Mālaekahana",
+     "url": "https://dlnr.hawaii.gov/dsp/parks/oahu/malaekahana-state-recreation-area/"
+    }
+   ]
+  },
+  "jacksonhole": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Gros Ventre Campground",
+     "lat": 43.62046,
+     "lon": -110.6698,
+     "rv": true,
+     "rvMaxM": 13.7,
+     "water": true,
+     "season": "4 月底至 10 月初",
+     "price": "59 美元起（2026 年 12 月查）",
+     "reserve": "一定要在 Recreation.gov 預約，最早 6 個月前，離傑克遜鎮直線約 17 公里，在大提頓國家公園南邊。有排汙水站，沒有淋浴，只有 10 個無障礙位有電",
+     "bookUrl": "https://www.recreation.gov/camping/campgrounds/247661",
+     "url": "https://www.recreation.gov/camping/campgrounds/247661"
+    },
+    {
+     "name": "Snake River Cabins and RV Village",
+     "lat": 43.34087,
+     "lon": -110.72348,
+     "rv": true,
+     "rvMaxM": 9.1,
+     "hookups": true,
+     "water": true,
+     "showers": true,
+     "reserve": "在官網預約，離傑克遜鎮直線約 16 公里，在鎮南邊的蛇河邊。位子小，露營車限 30 英尺，更長的車去 Alpine 的姊妹營地（75 英尺）",
+     "bookUrl": "https://www.snakeriverpark.com/rvs-tents/",
+     "url": "https://www.snakeriverpark.com/rvs-tents/"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "美國聯邦訂位網 Recreation.gov：Gros Ventre 營地",
+     "url": "https://www.recreation.gov/camping/campgrounds/247661"
+    },
+    {
+     "title": "Snake River Cabins & RV Village：露營車與帳篷",
+     "url": "https://www.snakeriverpark.com/rvs-tents/"
+    }
+   ]
+  },
+  "aspen": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Silver Bell Campground",
+     "lat": 39.14167,
+     "lon": -106.89167,
+     "rv": true,
+     "rvMaxM": 9.1,
+     "price": "33 美元起，另加車證 10 美元（2026 年 12 月查）",
+     "reserve": "部分位子在 Recreation.gov 預約，其餘當天先到先得，離阿斯彭直線約 8 公里，在褐鈴山路上。另付 10 美元車證，住這裡可自己開車進褐鈴山。沒有飲水",
+     "bookUrl": "https://www.recreation.gov/camping/campgrounds/231882",
+     "url": "https://www.recreation.gov/camping/campgrounds/231882"
+    },
+    {
+     "name": "Difficult Campground",
+     "lat": 39.14167,
+     "lon": -106.77083,
+     "rv": true,
+     "rvMaxM": 12.2,
+     "water": true,
+     "season": "約 5 月中至 9 月底（2026 年為 5 月 13 日至 9 月 27 日）",
+     "price": "40 美元起（2026 年 12 月查）",
+     "reserve": "在 Recreation.gov 預約，離阿斯彭直線約 7 公里，在 82 號公路往 Independence Pass 的路上，熊每天出沒，食物要鎖好",
+     "bookUrl": "https://www.recreation.gov/camping/campgrounds/231880",
+     "url": "https://www.recreation.gov/camping/campgrounds/231880"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "美國聯邦訂位網 Recreation.gov：Silver Bell 營地",
+     "url": "https://www.recreation.gov/camping/campgrounds/231882"
+    },
+    {
+     "title": "美國聯邦訂位網 Recreation.gov：Difficult 營地",
+     "url": "https://www.recreation.gov/camping/campgrounds/231880"
+    }
+   ]
+  },
+  "kauai": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Lydgate Beach Park Campground",
+     "find": "Lydgate Beach Park Campground, Wailua, Kauai, Hawaii",
+     "tent": true,
+     "season": "每週二、三關閉",
+     "price": "非居民每個營位 25 美元（2023 年規則）",
+     "reserve": "向考艾郡公園處申請許可，在東岸 Wailua。每週二、三維修關閉。州立的 Kōkeʻe 營地關到 2027 年春天，Polihale 也停收",
+     "unread": true,
+     "bookUrl": "https://www.kauai.gov/Visitors/Camping-Information",
+     "url": "https://www.kauai.gov/files/assets/public/parks-and-rec/documents/cok-campground-guidelines-and-rules-2023.pdf"
+    },
+    {
+     "name": "Anini Beach Park Campground",
+     "find": "Anini Beach Park, Kilauea, Kauai, Hawaii",
+     "tent": true,
+     "season": "每週三起關閉維修",
+     "price": "非居民大人每人 3 美元（2023 年規則）",
+     "reserve": "向考艾郡公園處申請許可，在北岸。每週三上午 10 點起關閉維修，只准搭帳篷",
+     "unread": true,
+     "bookUrl": "https://www.kauai.gov/Visitors/Camping-Information",
+     "url": "https://www.kauai.gov/files/assets/public/parks-and-rec/documents/cok-campground-guidelines-and-rules-2023.pdf"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "考艾郡政府：營地規則與收費",
+     "url": "https://www.kauai.gov/files/assets/public/parks-and-rec/documents/cok-campground-guidelines-and-rules-2023.pdf"
+    }
+   ]
+  },
+  "houston": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Houston / Med Center KOA Holiday",
+     "lat": 29.6263,
+     "lon": -95.416,
+     "rv": true,
+     "rvMaxM": 19.8,
+     "hookups": true,
+     "season": "全年",
+     "reserve": "網路或電話預訂。在市區南邊的醫學中心附近，有全接電水汙水的車位，也有帳篷位。離這一站直線約 14 公里",
+     "bookUrl": "https://koa.com/campgrounds/houston/reserve/",
+     "url": "https://koa.com/campgrounds/houston/"
+    },
+    {
+     "name": "Brazos Bend State Park",
+     "lat": 29.371,
+     "lon": -95.63192,
+     "rv": true,
+     "hookups": true,
+     "water": true,
+     "showers": true,
+     "price": "電水營位每晚 25 美元，另加每人每天 7 美元入園費（2026 年 12 月查）",
+     "reserve": "網路預訂，常滿，過夜和當天入園都建議先訂。沼澤裡看得到野生短吻鱷。離這一站直線約 44 公里",
+     "bookUrl": "https://texasstateparks.reserveamerica.com/brazos-bend-state-park/r/facilityDetails.do?contractCode=TX&parkId=1200072",
+     "url": "https://tpwd.texas.gov/state-parks/brazos-bend/fees-facilities/campsites"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "KOA 營地：休士頓醫學中心 KOA 營地",
+     "url": "https://koa.com/campgrounds/houston/"
+    },
+    {
+     "title": "德州公園與野生動物部：布拉索斯灣州立公園營位",
+     "url": "https://tpwd.texas.gov/state-parks/brazos-bend/fees-facilities/campsites"
+    }
+   ]
+  },
+  "dallas": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Cedar Hill State Park",
+     "lat": 32.62172,
+     "lon": -96.97909,
+     "rv": true,
+     "hookups": true,
+     "water": true,
+     "price": "全接每晚 30 美元、電水 25 美元，另加入園費（2026 年 12 月查）",
+     "reserve": "網路預訂。在 Joe Pool 湖邊，147 個全接營位、192 個有電水的營位。離這一站直線約 27 公里",
+     "bookUrl": "https://texasstateparks.reserveamerica.com/cedar-hill-state-park/r/facilityDetails.do?contractCode=TX&parkId=1200114",
+     "url": "https://tpwd.texas.gov/state-parks/cedar-hill/fees-facilities/campsites"
+    },
+    {
+     "name": "Dallas / Arlington KOA Holiday",
+     "lat": 32.69986,
+     "lon": -97.12211,
+     "rv": true,
+     "rvMaxM": 24.4,
+     "hookups": true,
+     "showers": true,
+     "season": "全年",
+     "reserve": "網路或電話預訂。在達拉斯與沃斯堡中間的阿靈頓，離球場和六旗樂園近。離這一站直線約 34 公里",
+     "bookUrl": "https://koa.com/campgrounds/dallas-arlington/reserve/",
+     "url": "https://koa.com/campgrounds/dallas-arlington/"
+    },
+    {
+     "name": "Loyd Park, Joe Pool Lake",
+     "find": "Loyd Park Grand Prairie Texas campground",
+     "rv": true,
+     "hookups": true,
+     "reserve": "網路預訂。大草原市的市立湖邊營地，有露營車位、帳篷位和小屋。全接的車位不多",
+     "bookUrl": "https://www.loydpark.com/",
+     "url": "https://www.loydpark.com/"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "德州公園與野生動物部：雪松山州立公園營位",
+     "url": "https://tpwd.texas.gov/state-parks/cedar-hill/fees-facilities/campsites"
+    },
+    {
+     "title": "KOA 營地：達拉斯阿靈頓 KOA 營地",
+     "url": "https://koa.com/campgrounds/dallas-arlington/"
+    },
+    {
+     "title": "大草原市：Loyd Park 露營區",
+     "url": "https://www.loydpark.com/"
+    }
+   ]
+  },
+  "okc": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Lake Thunderbird State Park",
+     "lat": 35.23262,
+     "lon": -97.24793,
+     "rv": true,
+     "hookups": true,
+     "water": true,
+     "showers": true,
+     "season": "全年",
+     "reserve": "網路預訂或電話 877-657-2757。在 Norman 東邊，200 多個露營車位，30 個全接，也有原始帳篷位。離這一站直線約 36 公里",
+     "url": "https://www.travelok.com/state-parks/lake-thunderbird-state-park"
+    },
+    {
+     "name": "Oklahoma City East KOA Holiday",
+     "lat": 35.40296,
+     "lon": -97.26486,
+     "rv": true,
+     "rvMaxM": 27.4,
+     "hookups": true,
+     "showers": true,
+     "season": "全年",
+     "reserve": "網路或電話預訂。在 I-40 旁的 Choctaw，有全接車位。離這一站直線約 23 公里",
+     "bookUrl": "https://koa.com/campgrounds/oklahoma-city/reserve/",
+     "url": "https://koa.com/campgrounds/oklahoma-city/"
+    },
+    {
+     "name": "Arcadia Lake, Central State Park",
+     "find": "Central State Park Arcadia Lake Edmond Oklahoma",
+     "rv": true,
+     "hookups": true,
+     "price": "全接每晚 40 美元（2026 年 12 月查）",
+     "reserve": "網路最早 3 個月前訂，週末至少 2 晚。10 個全接、72 個有電營位、63 個原始營位",
+     "bookUrl": "https://www.edmondok.gov/1877/Online-Campsite-Reservations",
+     "url": "https://www.edmondok.gov/353/Full-Hook-up-Campsites"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "奧克拉荷馬州觀光局：雷鳥湖州立公園",
+     "url": "https://www.travelok.com/state-parks/lake-thunderbird-state-park"
+    },
+    {
+     "title": "KOA 營地：奧克拉荷馬市東 KOA 營地",
+     "url": "https://koa.com/campgrounds/oklahoma-city/"
+    },
+    {
+     "title": "艾德蒙市政府：阿卡迪亞湖全接營位",
+     "url": "https://www.edmondok.gov/353/Full-Hook-up-Campsites"
+    }
+   ]
+  },
+  "wichita": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Lake Afton Park",
+     "find": "Lake Afton Park Goddard Kansas",
+     "rv": true,
+     "hookups": true,
+     "water": true,
+     "price": "無電 13 美元、有電 17 美元、電水 19.50 美元，另加每車 5 美元（2026 年 12 月查）",
+     "reserve": "在公園辦公室或自助繳費站買許可。每位限 1 輛露營車。只有 16 個營位接得到水。在威奇托西南邊",
+     "url": "https://www.sedgwickcounty.org/parks/lake-afton-park/park-fees/"
+    },
+    {
+     "name": "El Dorado State Park",
+     "find": "El Dorado State Park Kansas",
+     "rv": true,
+     "hookups": true,
+     "water": true,
+     "price": "每晚 17.75 美元，接電水另加 11 至 15 美元，還要入園證（2026/11/1 起）",
+     "reserve": "在 CampItKS.gov 或 App 預訂，2027 年的位子已於 2026/12/16 開放。約 70 個全接、197 個電水營位，另有原始營位",
+     "unread": true,
+     "bookUrl": "https://campitks.gov/",
+     "url": "https://www.ksoutdoors.gov/Home/Components/News/News/56/346"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "塞奇威克郡：阿夫頓湖公園收費",
+     "url": "https://www.sedgwickcounty.org/parks/lake-afton-park/park-fees/"
+    },
+    {
+     "title": "堪薩斯州野生動物與公園部：2027 年營位預訂",
+     "url": "https://www.ksoutdoors.gov/Home/Components/News/News/56/346"
+    }
+   ]
+  },
+  "omaha": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "West Omaha / NE Lincoln KOA Holiday",
+     "lat": 41.09508,
+     "lon": -96.26411,
+     "rv": true,
+     "rvMaxM": 24.4,
+     "hookups": true,
+     "showers": true,
+     "season": "全年",
+     "reserve": "網路或電話預訂。在奧馬哈與林肯之間的 Gretna，靠近 I-80。離這一站直線約 28 公里",
+     "bookUrl": "https://koa.com/campgrounds/west-omaha/reserve/",
+     "url": "https://koa.com/campgrounds/west-omaha/"
+    },
+    {
+     "name": "Lake Cunningham Campground",
+     "find": "Lake Cunningham Campground Omaha Nebraska",
+     "rv": true,
+     "hookups": true,
+     "season": "4/17 至 11/1（2026 年）",
+     "price": "每晚 37 至 52 美元，稅費另計（AAA 列的價，年份不明）",
+     "reserve": "網路預訂。在奧馬哈市北邊的湖畔，41 個水泥地露營車位有 20、30、50 安培電，場內有排汙站",
+     "hearsay": true,
+     "bookUrl": "https://roverpass.com/c/glenn-cunningham-lake-campground-omaha-ne",
+     "url": "https://roverpass.com/c/glenn-cunningham-lake-campground-omaha-ne"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "KOA 營地：西奧馬哈 KOA 營地",
+     "url": "https://koa.com/campgrounds/west-omaha/"
+    },
+    {
+     "title": "RoverPass：康寧漢湖營地",
+     "url": "https://roverpass.com/c/glenn-cunningham-lake-campground-omaha-ne"
+    }
+   ]
+  },
+  "minneapolis": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Baker Campground",
+     "lat": 45.01677,
+     "lon": -93.63957,
+     "rv": true,
+     "hookups": true,
+     "showers": true,
+     "season": "2027 年 4/23 開放，秋季關閉",
+     "price": "無電 27 美元、30 安培 35 美元、50 安培 38 美元，含稅（2026 年 12 月查）",
+     "reserve": "網路預訂，120 天前開放，一定要先訂。200 多個營位，在明尼阿波利斯西邊的湖邊保留區。離這一站直線約 30 公里",
+     "bookUrl": "https://go.threeriversparks.org/ThreeRiversWeb/",
+     "url": "https://www.threeriversparks.org/location/baker-campground"
+    },
+    {
+     "name": "Lebanon Hills Campground",
+     "find": "Lebanon Hills Campground 12100 Johnny Cake Ridge Road Apple Valley Minnesota",
+     "rv": true,
+     "hookups": true,
+     "water": true,
+     "price": "無電 28 美元、有電 35 美元、全接 45 至 47 美元，另收訂位費 8 美元（2026 年 12 月查）",
+     "reserve": "2027 年的位子 3/9 上午 9 點（中部時間）開放預訂。在 Eagan，離美國購物中心和動物園近。外人用排汙站 15 美元",
+     "bookUrl": "https://dakotacountymn.gov/parks/activities/camping",
+     "url": "https://dakotacountymn.gov/parks/parks-trails/lebanon-hills/lebanon-hills-campground"
+    },
+    {
+     "name": "Minneapolis Northwest KOA Journey",
+     "lat": 45.14474,
+     "lon": -93.52097,
+     "rv": true,
+     "rvMaxM": 22.9,
+     "hookups": true,
+     "showers": true,
+     "season": "4/15 至 10/14",
+     "reserve": "網路或電話預訂。在西北郊的 Maple Grove，有直進直出的車位。離這一站直線約 28 公里",
+     "bookUrl": "https://koa.com/campgrounds/minneapolis-northwest/reserve/",
+     "url": "https://koa.com/campgrounds/minneapolis-northwest/"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "三河公園區：貝克營地",
+     "url": "https://www.threeriversparks.org/location/baker-campground"
+    },
+    {
+     "title": "達科他郡：黎巴嫩丘營地",
+     "url": "https://dakotacountymn.gov/parks/parks-trails/lebanon-hills/lebanon-hills-campground"
+    },
+    {
+     "title": "KOA 營地：明尼阿波利斯西北 KOA 營地",
+     "url": "https://koa.com/campgrounds/minneapolis-northwest/"
+    }
+   ]
+  },
+  "desmoines": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Walnut Woods State Park",
+     "lat": 41.54073,
+     "lon": -93.74419,
+     "rv": true,
+     "hookups": true,
+     "reserve": "一定要先訂，全部營位都可網路預訂。每個營位都有電，8 個全接，沒有淋浴。部分營位只准露營車。就在西狄蒙旁。離這一站直線約 12 公里",
+     "bookUrl": "https://iowastateparks.reserveamerica.com/camping/Walnut_Woods_State_Park/r/campgroundDetails.do?contractCode=IA&parkId=610133",
+     "url": "https://www.iowadnr.gov/places-go/state-parks/all-parks/walnut-woods-state-park"
+    },
+    {
+     "name": "Jester Park",
+     "lat": 41.78204,
+     "lon": -93.78601,
+     "rv": true,
+     "hookups": true,
+     "reserve": "部分營位可在 mycountyparks.com 預訂。在 Saylorville 湖西岸，園裡養野牛和麋鹿。有電營位和排汙站。離這一站直線約 27 公里",
+     "bookUrl": "https://www.mycountyparks.com/County/Polk/Park/Jester-Park",
+     "url": "https://www.mycountyparks.com/County/Polk/Park/Jester-Park"
+    },
+    {
+     "name": "Des Moines West KOA Holiday",
+     "lat": 41.54191,
+     "lon": -94.07956,
+     "rv": true,
+     "rvMaxM": 22.9,
+     "hookups": true,
+     "showers": true,
+     "season": "全年",
+     "reserve": "網路或電話預訂。在 I-80 旁的 Adel，有全接車位。離這一站直線約 39 公里",
+     "bookUrl": "https://koa.com/campgrounds/des-moines/reserve/",
+     "url": "https://koa.com/campgrounds/des-moines/"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "愛荷華州自然資源部：胡桃林州立公園",
+     "url": "https://www.iowadnr.gov/places-go/state-parks/all-parks/walnut-woods-state-park"
+    },
+    {
+     "title": "波克郡保育局：傑斯特公園",
+     "url": "https://www.mycountyparks.com/County/Polk/Park/Jester-Park"
+    },
+    {
+     "title": "KOA 營地：狄蒙西 KOA 營地",
+     "url": "https://koa.com/campgrounds/des-moines/"
+    }
+   ]
+  },
+  "stlouis": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "St. Louis N.E. / Granite City KOA Journey",
+     "lat": 38.7619,
+     "lon": -90.1155,
+     "rv": true,
+     "rvMaxM": 21.3,
+     "hookups": true,
+     "showers": true,
+     "season": "4/1 至 10/31",
+     "reserve": "網路或電話預訂。在河對岸的伊利諾州 Granite City，離大拱門比西邊的 KOA 近。離這一站直線約 16 公里",
+     "bookUrl": "https://koa.com/campgrounds/st-louis-ne/reserve/",
+     "url": "https://koa.com/campgrounds/st-louis-ne/"
+    },
+    {
+     "name": "St. Louis West / Historic Route 66 KOA Holiday",
+     "lat": 38.50093,
+     "lon": -90.68895,
+     "rv": true,
+     "rvMaxM": 27.4,
+     "hookups": true,
+     "showers": true,
+     "season": "全年",
+     "reserve": "網路或電話預訂。在 Eureka，靠近六旗樂園，全年開放，有全接車位。離這一站直線約 46 公里",
+     "bookUrl": "https://koa.com/campgrounds/st-louis-west/reserve/",
+     "url": "https://koa.com/campgrounds/st-louis-west/"
+    },
+    {
+     "name": "Dr. Edmund A. Babler Memorial State Park",
+     "find": "Babler Memorial State Park campground Wildwood Missouri",
+     "rv": true,
+     "hookups": true,
+     "water": true,
+     "showers": true,
+     "season": "全年（淋浴 4/1 至 10/31）",
+     "price": "無電 15 美元、有電 29 美元、全接 35 美元（2027 年旺季）",
+     "reserve": "網路或電話 877-422-6766 預訂，最早 12 個月前。營地全年開放，淋浴只有 4/1 到 10/31 有水。在 Wildwood",
+     "bookUrl": "https://icampmo1.usedirect.com/MSPWeb/",
+     "url": "https://mostateparks.com/park/babler/camping"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "KOA 營地：聖路易斯東北 KOA 營地",
+     "url": "https://koa.com/campgrounds/st-louis-ne/"
+    },
+    {
+     "title": "KOA 營地：聖路易斯西 66 號公路 KOA 營地",
+     "url": "https://koa.com/campgrounds/st-louis-west/"
+    },
+    {
+     "title": "密蘇里州立公園：巴布勒公園露營",
+     "url": "https://mostateparks.com/park/babler/camping"
+    }
+   ]
+  },
+  "kansascity": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Weston Bend State Park",
+     "find": "Weston Bend State Park campground Weston Missouri",
+     "rv": true,
+     "hookups": true,
+     "water": true,
+     "showers": true,
+     "season": "全年（11/1 至 4/14 為淡季）",
+     "price": "無電 15 美元、有電 27 至 29 美元、全接 35 美元（2027 年旺季）",
+     "reserve": "網路或電話 877-422-6766 預訂，最早 12 個月前。2026 年整修後重開，新增 15 個全接營位。大門旺季 21:00、淡季 18:00 關",
+     "bookUrl": "https://icampmo1.usedirect.com/MSPWeb/",
+     "url": "https://mostateparks.com/park/weston-bend-state-park/weston-bend-state-park/camping"
+    },
+    {
+     "name": "Longview Campground, Jackson County",
+     "find": "Longview Lake Campground Lee's Summit Missouri",
+     "rv": true,
+     "hookups": true,
+     "water": true,
+     "season": "4/1 至 9/30",
+     "price": "無電 31 美元、有電 34 美元、電水 37 美元、全接 42 至 52 美元（年份不明）",
+     "reserve": "網路或電話 816-503-4805 預訂，只收信用卡，週末和假日不接受臨時進場。郡立湖邊營地，在市區東南邊的 Lee’s Summit",
+     "unread": true,
+     "url": "https://www.makeyourdayhere.com/Facilities/Longview-Campground"
+    },
+    {
+     "name": "Kansas City West / Lawrence KOA Holiday",
+     "lat": 38.99833,
+     "lon": -95.22865,
+     "rv": true,
+     "rvMaxM": 19.8,
+     "hookups": true,
+     "showers": true,
+     "season": "全年",
+     "reserve": "網路或電話預訂。在堪薩斯州 Lawrence。4/15 前帳篷位沒有水。離這一站直線約 60 公里",
+     "bookUrl": "https://koa.com/campgrounds/kansas-city-west/reserve/",
+     "url": "https://koa.com/campgrounds/kansas-city-west/"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "密蘇里州立公園：韋斯頓灣公園露營",
+     "url": "https://mostateparks.com/park/weston-bend-state-park/weston-bend-state-park/camping"
+    },
+    {
+     "title": "傑克遜郡公園與遊憩：朗維尤營地",
+     "url": "https://www.makeyourdayhere.com/Facilities/Longview-Campground"
+    },
+    {
+     "title": "KOA 營地：堪薩斯城西 KOA 營地",
+     "url": "https://koa.com/campgrounds/kansas-city-west/"
+    }
+   ]
+  },
+  "milwaukee": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Wisconsin State Fair RV Park",
+     "find": "Wisconsin State Fair RV Park West Allis",
+     "rv": true,
+     "hookups": true,
+     "water": true,
+     "season": "全年",
+     "price": "全接 55 美元、電水 47 美元，稅另計（2026 年）",
+     "reserve": "在 Reserve America 或向營地辦公室預訂。在西艾利斯，離市中心近，只收露營車。州博覽會與賽車週末訂了不退，2026 年是 8/6 到 8/16 與 8/28 到 8/30",
+     "unread": true,
+     "url": "https://wistatefair.com/wsfp/rv-park/"
+    },
+    {
+     "name": "Ottawa Lake Campground, Kettle Moraine Southern Unit",
+     "lat": 42.9365,
+     "lon": -88.4739,
+     "rv": true,
+     "hookups": true,
+     "reserve": "在 Wisconsin State Park System 網站預訂。州有林的湖邊營地，在密爾瓦基西南邊。進場的車都要貼入園證。離這一站直線約 43 公里",
+     "bookUrl": "https://wisconsin.goingtocamp.com/",
+     "url": "https://dnr.wisconsin.gov/topic/parks/kms/recreation/camping"
+    },
+    {
+     "name": "Harrington Beach State Park",
+     "find": "Harrington Beach State Park campground Belgium Wisconsin",
+     "rv": true,
+     "hookups": true,
+     "showers": true,
+     "reserve": "在 Wisconsin State Park System 網站預訂。在密爾瓦基北邊的密西根湖岸，69 個營位，31 個有電。進場的車都要貼入園證",
+     "bookUrl": "https://wisconsin.goingtocamp.com/",
+     "url": "https://dnr.wisconsin.gov/topic/parks/harringtonbeach/recreation/camping"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "威斯康辛州博覽會公園：RV 營地",
+     "url": "https://wistatefair.com/wsfp/rv-park/"
+    },
+    {
+     "title": "威斯康辛州自然資源部：冰磧南區州有林露營",
+     "url": "https://dnr.wisconsin.gov/topic/parks/kms/recreation/camping"
+    },
+    {
+     "title": "威斯康辛州自然資源部：哈靈頓海灘州立公園露營",
+     "url": "https://dnr.wisconsin.gov/topic/parks/harringtonbeach/recreation/camping"
+    }
+   ]
+  },
+  "detroit": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Pontiac Lake Recreation Area Modern Campground",
+     "lat": 42.68647,
+     "lon": -83.47275,
+     "rv": true,
+     "hookups": true,
+     "showers": true,
+     "reserve": "網路或電話 800-447-2757 預訂。2026 年因工程關閉，州政府公告下一季重開，訂位前先查。離這一站直線約 46 公里",
+     "bookUrl": "https://midnrreservations.com/",
+     "url": "https://www.michigan.gov/recsearch/parks/pontiaclake"
+    },
+    {
+     "name": "Proud Lake Recreation Area Modern Campground",
+     "lat": 42.55929,
+     "lon": -83.5288,
+     "rv": true,
+     "hookups": true,
+     "reserve": "網路或電話 800-447-2757 預訂。在休倫河邊，離底特律市中心車程約 40 分鐘。所有車要有遊憩通行證。離這一站直線約 40 公里",
+     "bookUrl": "https://midnrreservations.com/",
+     "url": "https://www.michigan.gov/recsearch/parks/proudlake"
+    },
+    {
+     "name": "Detroit / Ann Arbor KOA Holiday",
+     "lat": 42.19243,
+     "lon": -83.56597,
+     "rv": true,
+     "rvMaxM": 13.7,
+     "hookups": true,
+     "showers": true,
+     "season": "全年",
+     "reserve": "網路或電話預訂。在 Ypsilanti，靠近 I-94，全年開放。離這一站直線約 44 公里",
+     "bookUrl": "https://koa.com/campgrounds/detroit/reserve/",
+     "url": "https://koa.com/campgrounds/detroit/"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "密西根州自然資源部：龐蒂亞克湖州立遊憩區",
+     "url": "https://www.michigan.gov/recsearch/parks/pontiaclake"
+    },
+    {
+     "title": "密西根州自然資源部：驕傲湖州立遊憩區",
+     "url": "https://www.michigan.gov/recsearch/parks/proudlake"
+    },
+    {
+     "title": "KOA 營地：底特律 KOA 營地",
+     "url": "https://koa.com/campgrounds/detroit/"
+    }
+   ]
+  },
+  "indianapolis": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Indianapolis KOA Holiday",
+     "lat": 39.81602,
+     "lon": -85.91125,
+     "rv": true,
+     "rvMaxM": 36.6,
+     "hookups": true,
+     "season": "3/11 至 10/31",
+     "reserve": "網路或電話預訂。在東邊的 Greenfield，I-70 旁，離市中心最近的一處。離這一站直線約 21 公里",
+     "bookUrl": "https://koa.com/campgrounds/indianapolis/reserve/",
+     "url": "https://koa.com/campgrounds/indianapolis/"
+    },
+    {
+     "name": "Mounds State Park",
+     "lat": 40.09576,
+     "lon": -85.62007,
+     "rv": true,
+     "hookups": true,
+     "season": "全年",
+     "price": "每晚 26 至 45 美元（2026 年 12 月查）",
+     "reserve": "網路預訂，最早 6 個月前。在 Anderson 的白河邊，75 個有電營位，有原住民土丘遺址。每位限 1 輛車。離這一站直線約 57 公里",
+     "bookUrl": "https://indianastateparks.reserveamerica.com/camping/mounds-state-park/r/campgroundDetails.do?contractCode=IN&parkId=570027",
+     "url": "https://indianastateparks.reserveamerica.com/camping/mounds-state-park/r/campgroundDetails.do?contractCode=IN&parkId=570027"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "KOA 營地：印第安納波利斯東 KOA 營地",
+     "url": "https://koa.com/campgrounds/indianapolis/"
+    },
+    {
+     "title": "印第安納州立公園：土丘州立公園訂位頁",
+     "url": "https://indianastateparks.reserveamerica.com/camping/mounds-state-park/r/campgroundDetails.do?contractCode=IN&parkId=570027"
+    }
+   ]
+  },
+  "louisville": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Louisville North Campground",
+     "lat": 38.27959,
+     "lon": -85.75421,
+     "rv": true,
+     "rvMaxM": 21.3,
+     "hookups": true,
+     "reserve": "網路或電話預訂。在印第安納州 Clarksville，離路易維爾市中心只有幾分鐘車程。直進直出最長 21 公尺。離這一站直線約 7 公里",
+     "url": "https://www.louisvillenorthcampground.com/"
+    },
+    {
+     "name": "Charlestown State Park",
+     "lat": 38.43111,
+     "lon": -85.645,
+     "rv": true,
+     "hookups": true,
+     "water": true,
+     "season": "全年",
+     "price": "有電 33 至 43 美元、全接 33 至 54 美元（至 2027/12/27）",
+     "reserve": "網路預訂。在俄亥俄河北岸的印第安納州，129 個有電、57 個全接營位，全年開放。每位限 1 輛車。離這一站直線約 25 公里",
+     "bookUrl": "https://indianastateparks.reserveamerica.com/camping/charlestown-state-park/r/campgroundDetails.do?contractCode=IN&parkId=570044",
+     "url": "https://indianastateparks.reserveamerica.com/camping/charlestown-state-park/r/campgroundDetails.do?contractCode=IN&parkId=570044"
+    },
+    {
+     "name": "Taylorsville Lake State Park",
+     "lat": 38.0292,
+     "lon": -85.25576,
+     "rv": true,
+     "hookups": true,
+     "season": "2027 年 3 月中旬開放",
+     "reserve": "網路預訂。在市區東南邊的湖畔。冬季關閉，訂位頁寫關到 2027/3/14。離這一站直線約 47 公里",
+     "bookUrl": "https://kentuckystateparks.reserveamerica.com/camping/taylorsville-lake-state-park/r/campgroundDetails.do?contractCode=KY&parkId=91825",
+     "url": "https://kentuckystateparks.reserveamerica.com/camping/taylorsville-lake-state-park/r/campgroundDetails.do?contractCode=KY&parkId=91825"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "路易維爾北營地：首頁",
+     "url": "https://www.louisvillenorthcampground.com/"
+    },
+    {
+     "title": "印第安納州立公園：查爾斯敦州立公園訂位頁",
+     "url": "https://indianastateparks.reserveamerica.com/camping/charlestown-state-park/r/campgroundDetails.do?contractCode=IN&parkId=570044"
+    },
+    {
+     "title": "肯塔基州立公園：泰勒斯維爾湖州立公園訂位頁",
+     "url": "https://kentuckystateparks.reserveamerica.com/camping/taylorsville-lake-state-park/r/campgroundDetails.do?contractCode=KY&parkId=91825"
+    }
+   ]
+  },
+  "cleveland": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Streetsboro / Cleveland SE KOA Holiday",
+     "lat": 41.23983,
+     "lon": -81.38744,
+     "rv": true,
+     "rvMaxM": 29.0,
+     "hookups": true,
+     "showers": true,
+     "season": "2027/4/28 起，11 月上旬關閉",
+     "reserve": "網路或電話預訂。在 Streetsboro，離凱霍加谷國家公園也近，有全接車位。離這一站直線約 36 公里",
+     "bookUrl": "https://koa.com/campgrounds/streetsboro/reserve/",
+     "url": "https://koa.com/campgrounds/streetsboro/"
+    },
+    {
+     "name": "Punderson State Park",
+     "find": "Punderson State Park campground Newbury Ohio",
+     "rv": true,
+     "hookups": true,
+     "water": true,
+     "showers": true,
+     "reserve": "一定要先訂，網路或電話 866-644-6727，最早 6 個月前。20 個全接、137 個有電、15 個無電營位。10/31 起停水",
+     "unread": true,
+     "bookUrl": "https://www.reserveohio.com/",
+     "url": "https://ohiodnr.gov/go-and-do/plan-a-visit/find-a-property/punderson-state-park-campground"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "KOA 營地：克里夫蘭東南 KOA 營地",
+     "url": "https://koa.com/campgrounds/streetsboro/"
+    },
+    {
+     "title": "俄亥俄州自然資源部：龐德森州立公園營地",
+     "url": "https://ohiodnr.gov/go-and-do/plan-a-visit/find-a-property/punderson-state-park-campground"
+    }
+   ]
+  },
+  "columbus": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Alum Creek State Park",
+     "find": "Alum Creek State Park campground Delaware Ohio",
+     "rv": true,
+     "hookups": true,
+     "water": true,
+     "showers": true,
+     "season": "全年，11/1 至 4/15 只開部分營位",
+     "reserve": "一定要先訂，網路或電話 866-644-6727，最早 6 個月前，沒有現場登記。286 個有電、37 個全接營位，在市區北邊的水庫旁",
+     "unread": true,
+     "bookUrl": "https://www.reserveohio.com/",
+     "url": "https://ohiodnr.gov/go-and-do/plan-a-visit/find-a-property/alum-creek-state-park-campground"
+    },
+    {
+     "name": "Buckeye Lake / Columbus East KOA Holiday",
+     "lat": 39.92912,
+     "lon": -82.49603,
+     "rv": true,
+     "rvMaxM": 25.9,
+     "hookups": true,
+     "showers": true,
+     "season": "全年",
+     "reserve": "網路或電話預訂。在市區東邊，I-70 旁，全年開放。離這一站直線約 43 公里",
+     "bookUrl": "https://koa.com/campgrounds/buckeye-lake/reserve/",
+     "url": "https://koa.com/campgrounds/buckeye-lake/"
+    },
+    {
+     "name": "Sunbury / Columbus North KOA Holiday",
+     "lat": 40.33792,
+     "lon": -82.7938,
+     "rv": true,
+     "rvMaxM": 33.5,
+     "hookups": true,
+     "showers": true,
+     "season": "4/17 至 10/31",
+     "reserve": "網路或電話預訂。在市區北邊的 Sunbury，長車也停得下。離這一站直線約 42 公里",
+     "bookUrl": "https://koa.com/campgrounds/sunbury/reserve/",
+     "url": "https://koa.com/campgrounds/sunbury/"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "俄亥俄州自然資源部：阿勒姆溪州立公園營地",
+     "url": "https://ohiodnr.gov/go-and-do/plan-a-visit/find-a-property/alum-creek-state-park-campground"
+    },
+    {
+     "title": "KOA 營地：哥倫布東七葉樹湖 KOA 營地",
+     "url": "https://koa.com/campgrounds/buckeye-lake/"
+    },
+    {
+     "title": "KOA 營地：哥倫布北 KOA 營地",
+     "url": "https://koa.com/campgrounds/sunbury/"
+    }
+   ]
+  },
+  "jackson_ms": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "LeFleur’s Bluff State Park",
+     "lat": 32.33157,
+     "lon": -90.15039,
+     "rv": true,
+     "hookups": true,
+     "water": true,
+     "showers": true,
+     "reserve": "在 reserve.mdwfp.com 預訂。就在傑克遜市內的河邊，28 個電水營位、30 個帳篷位。河水上漲時會關閉，去前先查。離這一站直線約 6 公里",
+     "bookUrl": "https://reserve.mdwfp.com/",
+     "url": "https://www.mdwfp.com/parks-destinations/park/lefleurs-bluff-state-park"
+    },
+    {
+     "name": "Timberlake Campground, Ross Barnett Reservoir",
+     "find": "Timberlake Campground Brandon Mississippi",
+     "rv": true,
+     "hookups": true,
+     "water": true,
+     "price": "全接 40 美元、可訂的好位 45 美元、小型露營車 35 美元（2026 年 12 月查）",
+     "reserve": "電話 601-992-9100 或網路預訂。在水庫南岸的 Brandon，全接車位多，離市區近",
+     "url": "https://www.therez.ms.gov/parks-recreation/camping/timberlake"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "密西西比州野生動物漁業與公園部：勒弗勒懸崖州立公園",
+     "url": "https://www.mdwfp.com/parks-destinations/park/lefleurs-bluff-state-park"
+    },
+    {
+     "title": "珍珠河谷供水區：林湖營地",
+     "url": "https://www.therez.ms.gov/parks-recreation/camping/timberlake"
+    }
+   ]
+  },
+  "montgomery": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Gunter Hill Campground",
+     "lat": 32.36667,
+     "lon": -86.46667,
+     "rv": true,
+     "hookups": true,
+     "water": true,
+     "showers": true,
+     "season": "全年",
+     "reserve": "在 Recreation.gov 預訂。陸軍工兵團在阿拉巴馬河邊的營地，142 個有電營位，1 至 75 號是水泥地並接汙水。離這一站直線約 19 公里",
+     "bookUrl": "https://www.recreation.gov/camping/campgrounds/232593",
+     "url": "https://www.recreation.gov/camping/campgrounds/232593"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Recreation.gov：岡特山營地",
+     "url": "https://www.recreation.gov/camping/campgrounds/232593"
+    }
+   ]
+  },
+  "charlotte": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "McDowell Campground",
+     "find": "McDowell Nature Preserve Campground Charlotte North Carolina",
+     "rv": true,
+     "hookups": true,
+     "showers": true,
+     "price": "外縣市露營車位和車邊帳篷位 40 美元、步行營位 25 美元（2026 年 12 月查）",
+     "reserve": "網路預訂。郡立營地，在懷利湖邊，13 個露營車位、33 個車邊帳篷位，另有步行才到得了的營位",
+     "url": "https://parkandrec.mecknc.gov/Places-to-Visit/Camping"
+    },
+    {
+     "name": "Charlotte / Fort Mill KOA Journey",
+     "lat": 35.06165,
+     "lon": -80.9654,
+     "rv": true,
+     "rvMaxM": 22.9,
+     "hookups": true,
+     "showers": true,
+     "season": "全年",
+     "reserve": "網路或電話預訂。在南卡羅來納州 Fort Mill，靠近 I-77 和 Carowinds 樂園。離這一站直線約 20 公里",
+     "bookUrl": "https://koa.com/campgrounds/charlotte/reserve/",
+     "url": "https://koa.com/campgrounds/charlotte/"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "梅克倫堡郡公園與遊憩：露營",
+     "url": "https://parkandrec.mecknc.gov/Places-to-Visit/Camping"
+    },
+    {
+     "title": "KOA 營地：夏洛特／福特米爾 KOA 營地",
+     "url": "https://koa.com/campgrounds/charlotte/"
+    }
+   ]
+  },
+  "savannah": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Skidaway Island State Park",
+     "lat": 31.95833,
+     "lon": -81.0525,
+     "rv": true,
+     "hookups": true,
+     "water": true,
+     "showers": true,
+     "season": "全年",
+     "reserve": "網路預訂，最早 14 個月前。離老城最近。部分營區 2026/2/2 起整修一年，營位編號也改了，訂位時核對。離這一站直線約 14 公里",
+     "bookUrl": "https://gastateparks.reserveamerica.com/camping/skidaway-island-state-park/r/campgroundDetails.do?contractCode=GA&parkId=530191",
+     "url": "https://gastateparks.org/SkidawayIsland"
+    },
+    {
+     "name": "Fort McAllister State Park",
+     "lat": 31.89056,
+     "lon": -81.19583,
+     "rv": true,
+     "hookups": true,
+     "water": true,
+     "showers": true,
+     "reserve": "網路預訂。在 Richmond Hill 的河口濕地旁，67 個帳篷、拖車與露營車位，園內有南北戰爭土堡。離這一站直線約 23 公里",
+     "bookUrl": "https://gastateparks.reserveamerica.com/camping/fort-mcallister-state-park/r/campgroundDetails.do?contractCode=GA&parkId=530156",
+     "url": "https://gastateparks.org/FortMcAllister"
+    },
+    {
+     "name": "Savannah South KOA Holiday",
+     "lat": 31.92088,
+     "lon": -81.33938,
+     "rv": true,
+     "rvMaxM": 21.3,
+     "hookups": true,
+     "showers": true,
+     "season": "全年",
+     "reserve": "網路或電話預訂。在 Richmond Hill，I-95 旁，湖邊營位。離這一站直線約 28 公里",
+     "bookUrl": "https://koa.com/campgrounds/savannah/reserve/",
+     "url": "https://koa.com/campgrounds/savannah/"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "喬治亞州立公園：斯基達威島州立公園",
+     "url": "https://gastateparks.org/SkidawayIsland"
+    },
+    {
+     "title": "喬治亞州立公園：麥卡利斯特堡州立公園",
+     "url": "https://gastateparks.org/FortMcAllister"
+    },
+    {
+     "title": "KOA 營地：薩凡納南 KOA 營地",
+     "url": "https://koa.com/campgrounds/savannah/"
+    }
+   ]
+  },
+  "baltimore": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Washington DC / Capitol KOA Holiday",
+     "lat": 39.06779,
+     "lon": -76.64424,
+     "rv": true,
+     "rvMaxM": 27.4,
+     "hookups": true,
+     "showers": true,
+     "season": "全年",
+     "reserve": "網路或電話預訂。在馬里蘭州 Millersville，巴爾的摩與安納波利斯之間，有全接車位，也是去華盛頓的營地。離這一站直線約 26 公里",
+     "bookUrl": "https://koa.com/campgrounds/washington-dc/reserve/",
+     "url": "https://koa.com/campgrounds/washington-dc/"
+    },
+    {
+     "name": "Patapsco Valley State Park, Hilton Area",
+     "find": "Patapsco Valley State Park Hilton Area Catonsville Maryland",
+     "tent": true,
+     "price": "每晚 18.50 美元起（2026 年 12 月查）",
+     "reserve": "網路預訂。12 個只給帳篷的營位，沒有電，露營車不行。能停露營車的 Hollofield 營區 2026 年整季關閉整修",
+     "bookUrl": "https://parkreservations.maryland.gov/",
+     "url": "https://dnr.maryland.gov/publiclands/pages/central/patapscovalley/hilton/camping.aspx"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "KOA 營地：華盛頓特區／首都 KOA 營地",
+     "url": "https://koa.com/campgrounds/washington-dc/"
+    },
+    {
+     "title": "馬里蘭州自然資源部：帕塔普斯科谷希爾頓營區",
+     "url": "https://dnr.maryland.gov/publiclands/pages/central/patapscovalley/hilton/camping.aspx"
+    }
+   ]
+  },
+  "dover": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Killens Pond State Park",
+     "find": "Killens Pond State Park campground Felton Delaware",
+     "rv": true,
+     "hookups": true,
+     "water": true,
+     "season": "全年",
+     "price": "外州人週末電水位 35 美元、40 美元、48 美元（2026 年冬、春秋、夏）",
+     "reserve": "在 Delaware State Parks 網站預訂，最多住 14 天。在多佛南邊的林間池塘旁，59 個電水營位、17 個步行帳篷位",
+     "unread": true,
+     "url": "https://www.destateparks.com/park/killens-pond/"
+    },
+    {
+     "name": "Cape Henlopen State Park",
+     "find": "Cape Henlopen State Park campground Lewes Delaware",
+     "rv": true,
+     "hookups": true,
+     "water": true,
+     "price": "外州人週末電水位 50 至 66 美元（2024 年價目）",
+     "reserve": "在 Delaware State Parks 網站預訂，夏天要提早搶。在 Lewes 的海灘旁，離開往五月岬的渡輪碼頭近",
+     "unread": true,
+     "url": "https://destateparks.com/reservations/RVandTentCamping"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "德拉瓦州立公園：基倫斯池塘",
+     "url": "https://www.destateparks.com/park/killens-pond/"
+    },
+    {
+     "title": "德拉瓦州立公園：RV 與帳篷露營",
+     "url": "https://destateparks.com/reservations/RVandTentCamping"
+    }
+   ]
+  },
+  "philadelphia": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Philadelphia South / Clarksboro KOA Holiday",
+     "lat": 39.8077,
+     "lon": -75.2367,
+     "rv": true,
+     "rvMaxM": 22.3,
+     "hookups": true,
+     "showers": true,
+     "season": "全年",
+     "reserve": "網路或電話預訂。在紐澤西州 Clarksboro，I-295 旁，離市中心最近的 KOA。離這一站直線約 24 公里",
+     "bookUrl": "https://koa.com/campgrounds/philadelphia-south/reserve/",
+     "url": "https://koa.com/campgrounds/philadelphia-south/"
+    },
+    {
+     "name": "French Creek State Park",
+     "lat": 40.19843,
+     "lon": -75.79327,
+     "rv": true,
+     "hookups": true,
+     "water": true,
+     "showers": true,
+     "season": "全年",
+     "price": "外州人平日有電營位約 32 美元，週末加 4 美元（2026 年 12 月查）",
+     "reserve": "網路或電話 888-727-2757 預訂，最早 11 個月前。228 個營位，44 個全接、41 個有電，全年開放。離這一站直線約 60 公里",
+     "bookUrl": "https://pennsylvaniastateparks.reserveamerica.com/camping/french-creek-state-park/r/campgroundDetails.do?contractCode=PA&parkId=880406",
+     "url": "https://pennsylvaniastateparks.reserveamerica.com/camping/french-creek-state-park/r/campgroundDetails.do?contractCode=PA&parkId=880406"
+    },
+    {
+     "name": "Philadelphia / West Chester KOA Holiday",
+     "lat": 39.92963,
+     "lon": -75.73415,
+     "rv": true,
+     "rvMaxM": 27.4,
+     "hookups": true,
+     "showers": true,
+     "season": "全年",
+     "reserve": "網路或電話預訂。在市區西邊的 Coatesville，有全接車位。離這一站直線約 52 公里",
+     "bookUrl": "https://koa.com/campgrounds/philadelphia/reserve/",
+     "url": "https://koa.com/campgrounds/philadelphia/"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "KOA 營地：費城南 KOA 營地",
+     "url": "https://koa.com/campgrounds/philadelphia-south/"
+    },
+    {
+     "title": "賓州州立公園：法蘭西溪州立公園訂位頁",
+     "url": "https://pennsylvaniastateparks.reserveamerica.com/camping/french-creek-state-park/r/campgroundDetails.do?contractCode=PA&parkId=880406"
+    },
+    {
+     "title": "KOA 營地：費城西 KOA 營地",
+     "url": "https://koa.com/campgrounds/philadelphia/"
+    }
+   ]
+  },
+  "pittsburgh": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Raccoon Creek State Park",
+     "lat": 40.50353,
+     "lon": -80.42473,
+     "rv": true,
+     "hookups": true,
+     "showers": true,
+     "price": "外州人平日有電營位約 32 美元，週末加 4 美元（2026 年 12 月查）",
+     "reserve": "網路或電話 888-727-2757 預訂，最早 11 個月前。市區西邊的大型州立公園，有電營位與無電營位，有淋浴和排汙站。離這一站直線約 38 公里",
+     "bookUrl": "https://pennsylvaniastateparks.reserveamerica.com/camping/raccoon-creek-state-park/r/campgroundDetails.do?contractCode=PA&parkId=880213",
+     "url": "https://pennsylvaniastateparks.reserveamerica.com/camping/raccoon-creek-state-park/r/campgroundDetails.do?contractCode=PA&parkId=880213"
+    },
+    {
+     "name": "Washington / Pittsburgh SW KOA Journey",
+     "lat": 40.15853,
+     "lon": -80.19713,
+     "rv": true,
+     "rvMaxM": 26.2,
+     "hookups": true,
+     "showers": true,
+     "season": "3/15 至 12/1",
+     "reserve": "網路或電話預訂。I-79 與 I-70 交會處附近，走 I-79 的 33 號出口。離這一站直線約 36 公里",
+     "bookUrl": "https://koa.com/campgrounds/washington-pittsburgh/reserve/",
+     "url": "https://koa.com/campgrounds/washington-pittsburgh/"
+    },
+    {
+     "name": "Madison / Pittsburgh S.E. KOA Journey",
+     "lat": 40.22224,
+     "lon": -79.66328,
+     "rv": true,
+     "rvMaxM": 21.3,
+     "hookups": true,
+     "season": "全年",
+     "reserve": "網路或電話預訂。在 I-70 旁的 Ruffs Dale，全年開放。離這一站直線約 36 公里",
+     "bookUrl": "https://koa.com/campgrounds/madison-pittsburgh/reserve/",
+     "url": "https://koa.com/campgrounds/madison-pittsburgh/"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "賓州州立公園：浣熊溪州立公園訂位頁",
+     "url": "https://pennsylvaniastateparks.reserveamerica.com/camping/raccoon-creek-state-park/r/campgroundDetails.do?contractCode=PA&parkId=880213"
+    },
+    {
+     "title": "KOA 營地：匹茲堡西南 KOA 營地",
+     "url": "https://koa.com/campgrounds/washington-pittsburgh/"
+    },
+    {
+     "title": "KOA 營地：匹茲堡東南 KOA 營地",
+     "url": "https://koa.com/campgrounds/madison-pittsburgh/"
+    }
+   ]
+  },
+  "jerseycity": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Liberty Harbor RV Park",
+     "find": "Liberty Harbor RV Park 11 Marin Blvd Jersey City",
+     "rv": true,
+     "hookups": true,
+     "season": "全年",
+     "price": "露營車每晚 135 美元、帳篷 75 美元（年份不明，另有網站列 170 美元起）",
+     "reserve": "電話 201-516-7500 或網路預訂，24 小時可入場。就在澤西市內，走路可到 PATH 車站進曼哈頓。價格先問清楚",
+     "bookUrl": "https://libertyharborrv.com/",
+     "url": "https://www.visithudson.org/liberty-harbor-rv/"
+    },
+    {
+     "name": "Cheesequake State Park",
+     "find": "Cheesequake State Park campground Matawan New Jersey",
+     "rv": true,
+     "showers": true,
+     "season": "4/1 至 10/31",
+     "price": "外州人每晚 25 美元，寵物每隻加 5 美元（2026 年）",
+     "reserve": "在紐澤西州立公園網站預訂。進營區的車限高 11 英尺（3.35 公尺），大多數大型露營車進不去。約 50 個營位，沒有接電。2026 年 7 月起衛浴改建",
+     "unread": true,
+     "bookUrl": "https://camping.nj.gov/",
+     "url": "https://dep.nj.gov/parksandforests/state-park/cheesequake-state-park/"
+    },
+    {
+     "name": "Turkey Swamp Park Family Campground",
+     "find": "Turkey Swamp Park campground 200 Georgia Road Freehold New Jersey",
+     "rv": true,
+     "season": "4/1 至 11/15",
+     "reserve": "電話 732-842-4000 預訂，一部分營位現場先到先得。在 Freehold，帳篷、拖車、露營車都收。主入口 2026/12/28 起封閉，改走 66 Nomoco Road",
+     "unread": true,
+     "url": "https://www.monmouthcountyparks.com/page.aspx?Id=2522"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "哈德遜郡觀光局：Liberty Harbor RV",
+     "url": "https://www.visithudson.org/liberty-harbor-rv/"
+    },
+    {
+     "title": "紐澤西州環保局：起司奎克州立公園",
+     "url": "https://dep.nj.gov/parksandforests/state-park/cheesequake-state-park/"
+    },
+    {
+     "title": "蒙茅斯郡公園系統：火雞沼澤家庭營地",
+     "url": "https://www.monmouthcountyparks.com/page.aspx?Id=2522"
+    }
+   ]
+  },
+  "buffalo": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Four Mile Creek State Park",
+     "lat": 43.27444,
+     "lon": -78.99528,
+     "rv": true,
+     "hookups": true,
+     "showers": true,
+     "season": "2027/5/7 至 10/10",
+     "price": "每晚 20 至 33 美元，外州人加 5 美元",
+     "reserve": "在 ReserveAmerica 紐約州網站預訂。在安大略湖邊，186 個有電營位。憑露營證，附近州立公園停車免費。離這一站直線約 22 公里",
+     "bookUrl": "https://newyorkstateparks.reserveamerica.com/camping/four-mile-creek-state-park/r/campgroundDetails.do?contractCode=NY&parkId=336",
+     "url": "https://newyorkstateparks.reserveamerica.com/camping/four-mile-creek-state-park/r/campgroundDetails.do?contractCode=NY&parkId=336"
+    },
+    {
+     "name": "Niagara Falls / Grand Island KOA Holiday",
+     "lat": 43.03121,
+     "lon": -78.97331,
+     "rv": true,
+     "rvMaxM": 24.4,
+     "hookups": true,
+     "showers": true,
+     "season": "2027/4/1 起，10 月下旬關閉",
+     "reserve": "網路或電話預訂。在格蘭德島，I-190 旁，有全接車位和排汙站。離這一站直線約 10 公里",
+     "bookUrl": "https://koa.com/campgrounds/niagara-falls-new-york/reserve/",
+     "url": "https://koa.com/campgrounds/niagara-falls-new-york/"
+    },
+    {
+     "name": "Niagara Falls North / Lewiston KOA Journey",
+     "lat": 43.20877,
+     "lon": -78.99025,
+     "rv": true,
+     "rvMaxM": 22.9,
+     "hookups": true,
+     "showers": true,
+     "season": "4/15 至 10/17",
+     "reserve": "網路或電話預訂。在瀑布北邊的 Lewiston 與 Youngstown 之間，靠近尼加拉堡。離這一站直線約 15 公里",
+     "bookUrl": "https://koa.com/campgrounds/niagara-falls-north/reserve/",
+     "url": "https://koa.com/campgrounds/niagara-falls-north/"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "紐約州立公園：四英里溪州立公園訂位頁",
+     "url": "https://newyorkstateparks.reserveamerica.com/camping/four-mile-creek-state-park/r/campgroundDetails.do?contractCode=NY&parkId=336"
+    },
+    {
+     "title": "KOA 營地：尼加拉瀑布格蘭德島 KOA 營地",
+     "url": "https://koa.com/campgrounds/niagara-falls-new-york/"
+    },
+    {
+     "title": "KOA 營地：尼加拉瀑布北 KOA 營地",
+     "url": "https://koa.com/campgrounds/niagara-falls-north/"
+    }
+   ]
+  },
+  "hartford": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Black Rock State Park",
+     "lat": 41.65,
+     "lon": -73.09,
+     "rv": true,
+     "showers": true,
+     "season": "2027/5/28 至 10/10",
+     "price": "外州人每晚 27 美元，另加手續費（2026 年 12 月查）",
+     "reserve": "網路預訂，最早 11 個月前。在 Watertown 的林間，離哈特福最近的州立營地之一。禁寵物，禁酒。離這一站直線約 36 公里",
+     "bookUrl": "https://connecticutstateparks.reserveamerica.com/camping/black-rock-state-park/r/campgroundDetails.do?contractCode=CT&parkId=100102",
+     "url": "https://connecticutstateparks.reserveamerica.com/camping/black-rock-state-park/r/campgroundDetails.do?contractCode=CT&parkId=100102"
+    },
+    {
+     "name": "Hammonasset Beach State Park",
+     "lat": 41.27,
+     "lon": -72.56,
+     "rv": true,
+     "hookups": true,
+     "water": true,
+     "showers": true,
+     "season": "2027/5/28 至 10/10",
+     "price": "外州人 30 美元、接電水 45 美元，另加手續費（2026 年 12 月查）",
+     "reserve": "網路預訂，暑假週末要很早訂。康州最大的海灘，558 個營位，88 個接電水。禁寵物。離這一站直線約 56 公里",
+     "bookUrl": "https://connecticutstateparks.reserveamerica.com/camping/hammonasset-beach-state-park/r/campgroundDetails.do?contractCode=CT&parkId=100101",
+     "url": "https://ctparks.com/parks/hammonasset-beach-state-park"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "康乃狄克州立公園：黑岩州立公園訂位頁",
+     "url": "https://connecticutstateparks.reserveamerica.com/camping/black-rock-state-park/r/campgroundDetails.do?contractCode=CT&parkId=100102"
+    },
+    {
+     "title": "康乃狄克州立公園：哈莫納塞特海灘",
+     "url": "https://ctparks.com/parks/hammonasset-beach-state-park"
+    }
+   ]
+  },
+  "providence": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Fishermen’s Memorial State Campground",
+     "find": "Fishermen's Memorial State Park campground Narragansett Rhode Island",
+     "rv": true,
+     "hookups": true,
+     "water": true,
+     "showers": true,
+     "price": "外州人每晚 36 至 55 美元（年份不明）",
+     "reserve": "在羅德島州立公園網站預訂。2026 年底正在換訂位系統，2027 年開放日和訂位日還沒公布。在 Narragansett，近沙灘和往布洛克島的渡輪",
+     "bookUrl": "https://riparks.ri.gov/campgrounds",
+     "url": "https://riparks.ri.gov/campgrounds/camping-area-descriptions-specific-requirements"
+    },
+    {
+     "name": "George Washington State Campground",
+     "find": "George Washington State Campground Chepachet Rhode Island",
+     "rv": true,
+     "showers": true,
+     "price": "外州人每晚 36 美元（年份不明）",
+     "reserve": "同一網站預訂，2027 年日期還沒公布。在 Chepachet 的湖邊樹林，74 個碎石營位，沒有接電水，有沖水廁所和淋浴，排汙站免費",
+     "bookUrl": "https://riparks.ri.gov/campgrounds",
+     "url": "https://riparks.ri.gov/campgrounds/camping-area-descriptions-specific-requirements"
+    },
+    {
+     "name": "Mystic KOA Holiday",
+     "lat": 41.42493,
+     "lon": -71.84516,
+     "rv": true,
+     "rvMaxM": 30.5,
+     "hookups": true,
+     "showers": true,
+     "season": "全年",
+     "reserve": "網路或電話預訂。在康州 North Stonington，I-95 旁，離米斯蒂克海港近，冬天也開。離這一站直線約 57 公里",
+     "bookUrl": "https://koa.com/campgrounds/mystic/reserve/",
+     "url": "https://koa.com/campgrounds/mystic/"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "羅德島州立公園：各營地說明",
+     "url": "https://riparks.ri.gov/campgrounds/camping-area-descriptions-specific-requirements"
+    },
+    {
+     "title": "KOA 營地：米斯蒂克 KOA 營地",
+     "url": "https://koa.com/campgrounds/mystic/"
+    }
+   ]
+  },
+  "montpelier": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Little River State Park",
+     "lat": 44.39007,
+     "lon": -72.76756,
+     "rv": true,
+     "showers": true,
+     "season": "2027 年 5 月下旬至 10 月中旬",
+     "price": "外州人每晚 38 美元、木屋 49 美元（2026 年 12 月查）",
+     "reserve": "在 vtstateparks.com 預訂，最早 11 個月前。在 Waterbury 水庫邊，81 個帳篷與露營車位、20 間三面木屋。沒有接電。離這一站直線約 21 公里",
+     "bookUrl": "https://vtstateparks.com/reservations",
+     "url": "https://www.vtstateparks.com/parks/little-river"
+    },
+    {
+     "name": "Elmore State Park",
+     "lat": 44.54403,
+     "lon": -72.5278,
+     "rv": true,
+     "showers": true,
+     "season": "2027/5/28 至 10/11",
+     "price": "外州人每晚 38 美元、木屋 49 美元（2026 年 12 月查）",
+     "reserve": "在 vtstateparks.com 預訂。小湖旁有沙灘，44 個帳篷與露營車位、15 間三面木屋。沒有接電。離這一站直線約 31 公里",
+     "bookUrl": "https://vtstateparks.com/reservations",
+     "url": "https://www.vtstateparks.com/elmore.html"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "佛蒙特州立公園：小河州立公園",
+     "url": "https://www.vtstateparks.com/parks/little-river"
+    },
+    {
+     "title": "佛蒙特州立公園：艾爾摩州立公園",
+     "url": "https://www.vtstateparks.com/elmore.html"
+    }
+   ]
+  },
+  "concord": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Dry River Campground, Crawford Notch State Park",
+     "lat": 44.1575,
+     "lon": -71.36389,
+     "rv": true,
+     "showers": true,
+     "season": "2027/5/28 至 10/10",
+     "price": "每晚 35 美元，三面木屋 35 至 40 美元（2026 年 12 月查）",
+     "reserve": "網路預訂，最早 11 個月前。在白山 US 302 旁，36 個營位，沒有接電水。每位最多 2 輛車。離這一站直線約 23 公里",
+     "bookUrl": "https://newhampshirestateparks.reserveamerica.com/camping/dry-river-campground/r/campgroundDetails.do?contractCode=NH&parkId=270015",
+     "url": "https://newhampshirestateparks.reserveamerica.com/camping/dry-river-campground/r/campgroundDetails.do?contractCode=NH&parkId=270015"
+    },
+    {
+     "name": "Twin Mountain / Mt. Washington KOA Holiday",
+     "lat": 44.30514,
+     "lon": -71.53288,
+     "rv": true,
+     "rvMaxM": 27.4,
+     "hookups": true,
+     "showers": true,
+     "season": "2027/5/1 起，10 月中旬關閉",
+     "reserve": "網路或電話預訂。在白山北側，近 US 3 與 US 302 路口，有全接車位。離這一站直線約 44 公里",
+     "bookUrl": "https://koa.com/campgrounds/twin-mountain/reserve/",
+     "url": "https://koa.com/campgrounds/twin-mountain/"
+    },
+    {
+     "name": "Hancock Campground, White Mountain National Forest",
+     "find": "Hancock Campground Kancamagus Highway Lincoln New Hampshire",
+     "rv": true,
+     "season": "全年",
+     "price": "每晚 25 至 27 美元（年份不明）",
+     "reserve": "5 月下旬到 10 月中旬的 23 個營位在 Recreation.gov 訂，其餘先到先得。在坎卡馬格斯公路旁，靠近 Lincoln。沒有接電水",
+     "hearsay": true,
+     "bookUrl": "https://www.recreation.gov/camping/campgrounds/10300159",
+     "url": "https://www.recreation.gov/camping/campgrounds/10300159"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "新罕布夏州立公園：乾河營地訂位頁",
+     "url": "https://newhampshirestateparks.reserveamerica.com/camping/dry-river-campground/r/campgroundDetails.do?contractCode=NH&parkId=270015"
+    },
+    {
+     "title": "KOA 營地：雙子山 KOA 營地",
+     "url": "https://koa.com/campgrounds/twin-mountain/"
+    },
+    {
+     "title": "Recreation.gov：漢考克營地",
+     "url": "https://www.recreation.gov/camping/campgrounds/10300159"
+    }
+   ]
+  },
+  "keywest": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Boyd’s Key West Campground",
+     "find": "Boyd's Key West Campground 6401 Maloney Avenue Key West",
+     "rv": true,
+     "hookups": true,
+     "water": true,
+     "showers": true,
+     "season": "全年",
+     "reserve": "電話 305-294-1465 或網路預訂，冬天很早就滿。在基韋斯特隔壁的 Stock Island，離老城最近，有全接車位和帳篷位。取消收 25 美元",
+     "bookUrl": "https://boydscampground.com/reservation-form/",
+     "url": "https://www.boydscampground.com/stay/"
+    },
+    {
+     "name": "Sugarloaf Key / Key West KOA Resort",
+     "lat": 24.65852,
+     "lon": -81.51869,
+     "rv": true,
+     "rvMaxM": 25.9,
+     "hookups": true,
+     "showers": true,
+     "season": "全年",
+     "reserve": "網路或電話預訂。在 US 1 里程 20 附近的海邊，有全接車位。離這一站直線約 29 公里",
+     "bookUrl": "https://koa.com/campgrounds/sugarloaf-key/reserve/",
+     "url": "https://koa.com/campgrounds/sugarloaf-key/"
+    },
+    {
+     "name": "Bahia Honda State Park",
+     "find": "Bahia Honda State Park campground Big Pine Key Florida",
+     "rv": true,
+     "hookups": true,
+     "water": true,
+     "showers": true,
+     "price": "每晚 36 美元加稅，露營車加 7 美元水電費，訂位費 6.70 美元（年份不明）",
+     "reserve": "網路預訂，最早 11 個月前，非常難訂。在 US 1 里程 37，沙灘有名。Sandspur 區車長限 23 英尺（7 公尺）",
+     "unread": true,
+     "bookUrl": "https://reserve.floridastateparks.org/",
+     "url": "https://www.floridastateparks.org/parks-and-trails/bahia-honda-state-park/hours-fees"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "博伊德基韋斯特營地：住宿",
+     "url": "https://www.boydscampground.com/stay/"
+    },
+    {
+     "title": "KOA 營地：蔗糖島 KOA 營地",
+     "url": "https://koa.com/campgrounds/sugarloaf-key/"
+    },
+    {
+     "title": "佛羅里達州立公園：巴伊亞本田州立公園時間與收費",
+     "url": "https://www.floridastateparks.org/parks-and-trails/bahia-honda-state-park/hours-fees"
+    }
+   ]
+  },
+  "charleston": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "The Campground at James Island County Park",
+     "lat": 32.73611,
+     "lon": -79.99,
+     "rv": true,
+     "hookups": true,
+     "water": true,
+     "showers": true,
+     "season": "全年",
+     "price": "全接 80 至 90 美元、帳篷 38 至 43 美元，冬季燈會期間較貴（2026 年 12 月查）",
+     "reserve": "網路或電話預訂，全接車位多。離老城最近。Riverland Drive 樹枝低，會刮到高車，改走 Camp Road。離這一站直線約 7 公里",
+     "bookUrl": "https://charlestoncountyparks.reserveamerica.com/campgroundDetails.do?contractCode=CHST&parkId=1240020&tti=Campsite",
+     "url": "https://www.ccprc.com/campground/campground/"
+    },
+    {
+     "name": "Mount Pleasant / Charleston KOA Holiday",
+     "lat": 32.86614,
+     "lon": -79.77594,
+     "rv": true,
+     "rvMaxM": 24.4,
+     "hookups": true,
+     "showers": true,
+     "season": "全年",
+     "reserve": "網路或電話預訂。在 US 17 旁的湖邊，過橋進老城，離棕櫚島沙灘也近。離這一站直線約 18 公里",
+     "bookUrl": "https://koa.com/campgrounds/mount-pleasant-charleston/reserve/",
+     "url": "https://koa.com/campgrounds/mount-pleasant-charleston/"
+    },
+    {
+     "name": "Charleston KOA Holiday",
+     "lat": 32.9852,
+     "lon": -80.0918,
+     "rv": true,
+     "rvMaxM": 18.3,
+     "hookups": true,
+     "showers": true,
+     "season": "全年",
+     "reserve": "網路或電話預訂。在內陸的 Ladson，I-26 附近。離這一站直線約 28 公里",
+     "bookUrl": "https://koa.com/campgrounds/charleston/reserve/",
+     "url": "https://koa.com/campgrounds/charleston/"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "查爾斯頓郡公園委員會：詹姆斯島營地",
+     "url": "https://www.ccprc.com/campground/campground/"
+    },
+    {
+     "title": "KOA 營地：芒特普萊森特 KOA 營地",
+     "url": "https://koa.com/campgrounds/mount-pleasant-charleston/"
+    },
+    {
+     "title": "KOA 營地：查爾斯頓拉德森 KOA 營地",
+     "url": "https://koa.com/campgrounds/charleston/"
+    }
+   ]
+  },
+  "huntington": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Battle Row Campground",
+     "lat": 40.76195,
+     "lon": -73.45202,
+     "rv": true,
+     "rvMaxM": 12.2,
+     "hookups": true,
+     "water": true,
+     "showers": true,
+     "season": "全年",
+     "reserve": "電話 516-572-8690。拿騷郡在 Old Bethpage 的營地，64 個營位，車長到 40 英尺（12.2 公尺），52 個接電水。冬天只收露營車。離這一站直線約 12 公里",
+     "url": "https://www.nassaucountyny.gov/2811/Battle-Row-Campground"
+    },
+    {
+     "name": "Heckscher State Park",
+     "lat": 40.70833,
+     "lon": -73.16639,
+     "rv": true,
+     "showers": true,
+     "season": "5/22 至 9/6（2026 年）",
+     "reserve": "在 ReserveAmerica 紐約州網站預訂。在長島南岸的大南灣邊，有沙灘和步道。營位禁寵物，沒有接電水。離這一站直線約 28 公里",
+     "bookUrl": "https://newyorkstateparks.reserveamerica.com/camping/heckscher-state-park/r/campgroundDetails.do?contractCode=NY&parkId=277",
+     "url": "https://parks.ny.gov/visit/state-parks/heckscher-state-park"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "拿騷郡政府：戰鬥路營地",
+     "url": "https://www.nassaucountyny.gov/2811/Battle-Row-Campground"
+    },
+    {
+     "title": "紐約州立公園：赫克舍州立公園",
+     "url": "https://parks.ny.gov/visit/state-parks/heckscher-state-park"
+    }
+   ]
+  },
+  "stonybrook": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Heckscher State Park",
+     "lat": 40.70833,
+     "lon": -73.16639,
+     "rv": true,
+     "showers": true,
+     "season": "5/22 至 9/6（2026 年）",
+     "reserve": "在 ReserveAmerica 紐約州網站預訂。在長島南岸的大南灣邊，有沙灘和步道。營位禁寵物，沒有接電水。離這一站直線約 23 公里",
+     "bookUrl": "https://newyorkstateparks.reserveamerica.com/camping/heckscher-state-park/r/campgroundDetails.do?contractCode=NY&parkId=277",
+     "url": "https://parks.ny.gov/visit/state-parks/heckscher-state-park"
+    },
+    {
+     "name": "Wildwood State Park",
+     "lat": 40.96083,
+     "lon": -72.79639,
+     "rv": true,
+     "hookups": true,
+     "showers": true,
+     "season": "2027/4/16 至 10/10",
+     "price": "每晚 20 至 37 美元，外州人加 5 美元",
+     "reserve": "在 ReserveAmerica 紐約州網站預訂。在長島北岸的懸崖沙灘上，樹林營位，有全接車位，也有帳篷區。離這一站直線約 30 公里",
+     "bookUrl": "https://newyorkstateparks.reserveamerica.com/camping/wildwood-state-park/r/campgroundDetails.do?contractCode=NY&parkId=288",
+     "url": "https://newyorkstateparks.reserveamerica.com/camping/wildwood-state-park/r/campgroundDetails.do?contractCode=NY&parkId=288"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "紐約州立公園：赫克舍州立公園",
+     "url": "https://parks.ny.gov/visit/state-parks/heckscher-state-park"
+    },
+    {
+     "title": "紐約州立公園：野林州立公園訂位頁",
+     "url": "https://newyorkstateparks.reserveamerica.com/camping/wildwood-state-park/r/campgroundDetails.do?contractCode=NY&parkId=288"
+    }
+   ]
+  },
+  "victoria_bc": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Goldstream Park",
+     "lat": 48.47185,
+     "lon": -123.55508,
+     "rv": true,
+     "water": true,
+     "showers": true,
+     "season": "全年（冬季設施減少）",
+     "price": "夏季 51 加元、春秋 35 加元、冬季 13 加元，非卑詩省居民每次另加 20 加元（2026 年）",
+     "reserve": "卑詩公園網站訂位，市中心西北 16 公里，有 600 年的道格拉斯冷杉，無水電接頭，倒汙水 5 加元，新入口在 Amy Road",
+     "bookUrl": "https://camping.bcparks.ca/",
+     "url": "https://bcparks.ca/goldstream-park/"
+    },
+    {
+     "name": "Fort Victoria RV Park",
+     "lat": 48.46055,
+     "lon": -123.44254,
+     "rv": true,
+     "hookups": true,
+     "water": true,
+     "showers": true,
+     "season": "全年",
+     "price": "85 加元加 5% 稅（2026 年 6 月至 2027 年 5 月）",
+     "reserve": "寫信或打電話訂，每筆訂位費 15 加元，離市中心直線約 7 公里，全接頭到 50 安培，不收帳篷，浴室 1 月 15 日前整修",
+     "bookUrl": "https://fortvictoria.ca/rates-and-policies/",
+     "url": "https://fortvictoria.ca/rates-and-policies/"
+    },
+    {
+     "name": "Weir's Beach RV Resort",
+     "lat": 48.35205,
+     "lon": -123.54545,
+     "rv": true,
+     "hookups": true,
+     "water": true,
+     "showers": true,
+     "season": "全年",
+     "reserve": "官網或電話訂，在 Metchosin 的海灘邊，離市中心直線約 16 公里，全接頭，價格要問",
+     "bookUrl": "https://www.weirsbeachrvresort.com/",
+     "url": "https://www.weirsbeachrvresort.com/"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "卑詩省公園局（BC Parks）：Goldstream 公園",
+     "url": "https://bcparks.ca/goldstream-park/"
+    },
+    {
+     "title": "Fort Victoria RV Park：價格與規定",
+     "url": "https://fortvictoria.ca/rates-and-policies/"
+    },
+    {
+     "title": "Weir's Beach RV Resort：首頁",
+     "url": "https://www.weirsbeachrvresort.com/"
+    }
+   ]
+  },
+  "kelowna": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Bear Creek Park",
+     "lat": 49.92884,
+     "lon": -119.5168,
+     "rv": true,
+     "hookups": true,
+     "water": true,
+     "showers": true,
+     "season": "約 3 月底至 10 月中（2027 年日期看官網）",
+     "price": "夏季 51 加元、春秋 35 加元，30 安培電加 8 加元、50 安培加 10 加元，外省人每次加 20 加元（2026 年）",
+     "reserve": "卑詩公園網站訂位，旺季必訂，湖對岸，97 號公路轉入 9 公里，143 位中 55 位有電，7 位可直通並接 50 安培和水",
+     "bookUrl": "https://camping.bcparks.ca/",
+     "url": "https://bcparks.ca/bear-creek-park/"
+    },
+    {
+     "name": "Peachland RV Park",
+     "lat": 49.81483,
+     "lon": -119.75934,
+     "rv": true,
+     "hookups": true,
+     "water": true,
+     "season": "網站也列冬季週租價，日期訂位時確認",
+     "price": "55 至 64 加元（2026 年 12 月查）",
+     "reserve": "Campspot 網站訂位，基洛納西南直線約 21 公里，30 與 50 安培全接頭，部分車位可停 50 英尺車，不收帳篷",
+     "bookUrl": "https://www.campspot.com/park/peachland-rv-park",
+     "url": "https://www.campspot.com/park/peachland-rv-park"
+    },
+    {
+     "name": "Okanagan Lake Park",
+     "lat": 49.68579,
+     "lon": -119.72548,
+     "rv": true,
+     "water": true,
+     "showers": true,
+     "season": "春季至秋季（日期看官網）",
+     "price": "夏季 51 加元、春秋 35 加元，外省人每次加 20 加元（2026 年）",
+     "reserve": "卑詩公園網站訂位，Summerland 以北 11 公里的湖邊，離基洛納直線約 27 公里，無水電接頭",
+     "bookUrl": "https://camping.bcparks.ca/",
+     "url": "https://bcparks.ca/okanagan-lake-park/"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "卑詩省公園局（BC Parks）：Bear Creek 公園",
+     "url": "https://bcparks.ca/bear-creek-park/"
+    },
+    {
+     "title": "Campspot：Peachland RV Park",
+     "url": "https://www.campspot.com/park/peachland-rv-park"
+    },
+    {
+     "title": "卑詩省公園局（BC Parks）：Okanagan Lake 公園",
+     "url": "https://bcparks.ca/okanagan-lake-park/"
+    }
+   ]
+  },
+  "saskatoon": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Gordon Howe Campground",
+     "lat": 52.10718,
+     "lon": -106.69323,
+     "rv": true,
+     "hookups": true,
+     "water": true,
+     "showers": true,
+     "season": "2027 年 4 月 16 日起，2026 年開到 10 月 12 日",
+     "price": "電加水 43 加元（15 安培）、48 加元（30 安培）、53 加元（50 安培），帳篷 28 加元，含稅（2026 年）",
+     "reserve": "市府網站或電話 1-866-855-6655 訂，2026 年是 4 月 11 日開放，市中心西南直線約 3 公里，136 個電位，12 個帳篷位",
+     "bookUrl": "https://www.saskatoon.ca/parks-recreation-attractions/recreational-facilities-sport-fields/gordon-howe-campground",
+     "url": "https://www.saskatoon.ca/parks-recreation-attractions/recreational-facilities-sport-fields/gordon-howe-campground"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "薩斯卡通市政府：Gordon Howe 營地",
+     "url": "https://www.saskatoon.ca/parks-recreation-attractions/recreational-facilities-sport-fields/gordon-howe-campground"
+    }
+   ]
+  },
+  "regina": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Kings Acres Campground",
+     "lat": 50.44814,
+     "lon": -104.51433,
+     "rv": true,
+     "hookups": true,
+     "water": true,
+     "showers": true,
+     "season": "全年（10 至 4 月要提前一週訂）",
+     "price": "約 67 加元（2025 年旅客回報）",
+     "reserve": "官網或電話 306-522-1619 訂，每筆加 5 加元，市區東緣 Victoria 大道，離市中心直線約 8 公里，帳篷須另外獲准",
+     "hearsay": true,
+     "bookUrl": "https://kings-acres-campground.squarespace.com/park-rates",
+     "url": "https://kings-acres-campground.squarespace.com/park-rates"
+    },
+    {
+     "name": "Emerald Park / Regina East KOA Journey",
+     "lat": 50.44972,
+     "lon": -104.35392,
+     "rv": true,
+     "rvMaxM": 25.9,
+     "hookups": true,
+     "season": "日期看 KOA 網站",
+     "reserve": "KOA 網站訂位，里賈納以東直線約 19 公里，正在轉為 KOA 加盟，最長 85 英尺，50 安培",
+     "bookUrl": "https://koa.com/campgrounds/emerald-park/",
+     "url": "https://koa.com/campgrounds/emerald-park/"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Kings Acres Campground：價格",
+     "url": "https://kings-acres-campground.squarespace.com/park-rates"
+    },
+    {
+     "title": "KOA：Emerald Park 營地",
+     "url": "https://koa.com/campgrounds/emerald-park/"
+    }
+   ]
+  },
+  "winnipeg": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Birds Hill Provincial Park",
+     "lat": 50.0244,
+     "lon": -96.8836,
+     "rv": true,
+     "hookups": true,
+     "water": true,
+     "showers": true,
+     "season": "2026 年 5 月 8 日至 10 月 12 日，2027 年未公布",
+     "price": "無電 11.55 至 23.65 加元、有電 17.85 至 29.95 加元、全接頭 25.20 至 27.30 加元（2026 年）",
+     "reserve": "曼省公園網站訂位（2026 年 4 月 14 日開放），59 號公路東北 24 公里，車輛證每天 9.50 加元，7 月民謠節期間至少訂 3 晚",
+     "bookUrl": "https://www.gov.mb.ca/sd/parks/",
+     "url": "https://www.travelmanitoba.com/directory/birds-hill-provincial-park/"
+    },
+    {
+     "name": "Winnipeg West KOA",
+     "lat": 49.88675,
+     "lon": -97.50892,
+     "rv": true,
+     "rvMaxM": 22.9,
+     "hookups": true,
+     "water": true,
+     "showers": true,
+     "season": "4 月 21 日至 10 月 15 日",
+     "reserve": "KOA 網站訂位，1 號公路上，溫尼伯以西 13 公里，最長 75 英尺，50 安培，有直通位和帳篷位",
+     "bookUrl": "https://koa.com/campgrounds/winnipeg-west/",
+     "url": "https://koa.com/campgrounds/winnipeg-west/"
+    },
+    {
+     "name": "Arrowhead RV Park",
+     "lat": 49.69691,
+     "lon": -96.98386,
+     "rv": true,
+     "hookups": true,
+     "water": true,
+     "showers": true,
+     "season": "日期與價格問營地",
+     "reserve": "官網或電話訂，溫尼伯以南 13 公里，全部是全接頭車位，30 與 50 安培，有洗衣房",
+     "bookUrl": "https://arrowheadrvpark.ca/",
+     "url": "https://arrowheadrvpark.ca/driving-directions/"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "曼尼托巴旅遊局：Birds Hill 省立公園",
+     "url": "https://www.travelmanitoba.com/directory/birds-hill-provincial-park/"
+    },
+    {
+     "title": "KOA：Winnipeg West 營地",
+     "url": "https://koa.com/campgrounds/winnipeg-west/"
+    },
+    {
+     "title": "Arrowhead RV Park：交通",
+     "url": "https://arrowheadrvpark.ca/driving-directions/"
+    }
+   ]
+  },
+  "niagara_ca": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Niagara Falls KOA Holiday",
+     "lat": 43.08889,
+     "lon": -79.14206,
+     "rv": true,
+     "rvMaxM": 30.5,
+     "hookups": true,
+     "water": true,
+     "showers": true,
+     "season": "4 月 9 日至 10 月 25 日",
+     "reserve": "KOA 網站訂位，Lundy's Lane 上，離瀑布 4.8 公里，最長 100 英尺，50 安培，有帳篷位",
+     "bookUrl": "https://koa.com/campgrounds/niagara-falls-ontario/",
+     "url": "https://koa.com/campgrounds/niagara-falls-ontario/"
+    },
+    {
+     "name": "Yogi Bear's Jellystone Park Niagara Falls",
+     "lat": 43.05004,
+     "lon": -79.12027,
+     "rv": true,
+     "hookups": true,
+     "water": true,
+     "showers": true,
+     "season": "2027 年 4 月 3 日至 10 月 11 日",
+     "price": "接水電車位 75 加元起，帳篷位 65 加元起（2026 年 12 月查）",
+     "reserve": "官網或 Campspot 訂位，8676 Oakwood Drive，6 月 25 日至 9 月 5 日每天有接駁車到瀑布，有兒童水樂園",
+     "bookUrl": "https://jellystoneniagara.ca/rates-specials/",
+     "url": "https://jellystoneniagara.ca/rates-specials/"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "KOA：尼加拉瀑布（安大略）營地",
+     "url": "https://koa.com/campgrounds/niagara-falls-ontario/"
+    },
+    {
+     "title": "Jellystone Park Niagara Falls：2027 年價格與優惠",
+     "url": "https://jellystoneniagara.ca/rates-specials/"
+    }
+   ]
+  },
+  "ottawa": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Gatineau Park, Philippe Lake",
+     "lat": 45.61085,
+     "lon": -76.01156,
+     "rv": true,
+     "rvMaxM": 9.8,
+     "hookups": true,
+     "water": true,
+     "season": "2026 年 6 月 12 日至 10 月 12 日，2027 年未公布",
+     "price": "有水電 56 加元、無水電 45 加元，另加訂位費 11.50 加元（2026 年）",
+     "reserve": "國家首都委員會網站訂位，魁北克側，渥太華西北直線約 32 公里，最長 32 英尺，只有約 30 個水電位",
+     "bookUrl": "https://ncc-ccn.gc.ca/places/summer-camping-rates-and-fees",
+     "url": "https://ncc-ccn.gc.ca/places/summer-camping-rates-and-fees"
+    },
+    {
+     "name": "Rideau River Provincial Park",
+     "lat": 45.05985,
+     "lon": -75.67165,
+     "rv": true,
+     "hookups": true,
+     "water": true,
+     "showers": true,
+     "season": "2026 年 5 月 8 日至 10 月 13 日，2027 年看官網",
+     "price": "有電 43.79 至 59.33 加元、無電 38.70 至 52.55 加元，含稅（2027 年）",
+     "reserve": "安大略公園網站訂位，渥太華以南約 40 分鐘車程，近 200 個平坦車位，四分之一有電",
+     "bookUrl": "https://reservations.ontarioparks.ca/",
+     "url": "https://www.ontarioparks.ca/park/rideauriver/camping"
+    },
+    {
+     "name": "Wesley Clover Parks Campground",
+     "find": "Wesley Clover Parks Campground, 411 Corkstown Road, Ottawa, ON",
+     "rv": true,
+     "hookups": true,
+     "water": true,
+     "season": "5 月至 10 月",
+     "price": "露營車位 53 至 70 加元（年份不明）",
+     "reserve": "官網訂位，411 Corkstown Road，417 公路旁，是離渥太華市區最近的大營地",
+     "unread": true,
+     "bookUrl": "https://wesleycloverparks.com/",
+     "url": "https://wesleycloverparks.com/"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "國家首都委員會：加蒂諾公園夏季露營費用",
+     "url": "https://ncc-ccn.gc.ca/places/summer-camping-rates-and-fees"
+    },
+    {
+     "title": "安大略公園局：Rideau River 露營",
+     "url": "https://www.ontarioparks.ca/park/rideauriver/camping"
+    },
+    {
+     "title": "Wesley Clover Parks：露營",
+     "url": "https://wesleycloverparks.com/"
+    }
+   ]
+  },
+  "quebec_city": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Québec City KOA Holiday",
+     "lat": 46.70179,
+     "lon": -71.29988,
+     "rv": true,
+     "rvMaxM": 22.9,
+     "hookups": true,
+     "season": "4 月 23 日至 10 月 19 日",
+     "reserve": "KOA 網站訂位，684 Chemin Olivier，河南岸，離舊城直線約 14 公里，最長 75 英尺，50 安培，有付費接駁車進城",
+     "bookUrl": "https://koa.com/campgrounds/quebec-city/",
+     "url": "https://koa.com/campgrounds/quebec-city/"
+    },
+    {
+     "name": "Centre de plein air de Beauport",
+     "lat": 46.90299,
+     "lon": -71.18016,
+     "rv": true,
+     "hookups": true,
+     "water": true,
+     "showers": true,
+     "season": "6 月第一個週末至勞動節（2027 年 9 月 6 日）",
+     "price": "無接頭 50 加元、兩項 59 加元、三項 63 加元，非市民加收 50%（年份不明）",
+     "reserve": "campin.ca 訂位，約 3 月中開放，舊城東北直線約 11 公里，30 安培，淋浴免費",
+     "bookUrl": "https://campin.ca/",
+     "url": "https://www.ville.quebec.qc.ca/citoyens/loisirs_sports/parcs/centre_plein_air_beauport"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "KOA：魁北克市營地",
+     "url": "https://koa.com/campgrounds/quebec-city/"
+    },
+    {
+     "title": "魁北克市政府：Beauport 戶外中心",
+     "url": "https://www.ville.quebec.qc.ca/citoyens/loisirs_sports/parcs/centre_plein_air_beauport"
+    }
+   ]
+  },
+  "fredericton": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Hartt Island RV Resort",
+     "lat": 45.96621,
+     "lon": -66.74374,
+     "rv": true,
+     "hookups": true,
+     "water": true,
+     "showers": true,
+     "season": "2026 年 5 月 15 日至 10 月 15 日，2027 年看官網",
+     "price": "73 至 81 加元（2026 年）",
+     "reserve": "Campspot 網站訂位，聖約翰河邊，離市中心直線約 6 公里，沒有帳篷位，水上樂園每人 10 加元",
+     "bookUrl": "https://www.campspot.com/park/hartt-island-rv-resort-fredericton-nb",
+     "url": "https://www.campspot.com/park/hartt-island-rv-resort-fredericton-nb"
+    },
+    {
+     "name": "Mactaquac Provincial Park",
+     "lat": 45.95307,
+     "lon": -66.88562,
+     "rv": true,
+     "hookups": true,
+     "water": true,
+     "showers": true,
+     "season": "2026 年 5 月 15 日至 10 月 11 日，2027 年看官網",
+     "price": "旺季無接頭 37.03 加元、30 安培 49.37 加元、50 安培加汙水 80.22 加元，未稅（2026 年）",
+     "reserve": "新不倫瑞克公園網站訂位，市區以西直線約 17 公里，300 多位，有淡水沙灘",
+     "bookUrl": "https://www.parcsnbparks.ca/parks/mactaquac-provincial-park/",
+     "url": "https://www.parcsnbparks.ca/parks/mactaquac-provincial-park/fees-passes/"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Campspot：Hartt Island RV Resort",
+     "url": "https://www.campspot.com/park/hartt-island-rv-resort-fredericton-nb"
+    },
+    {
+     "title": "新不倫瑞克省立公園：Mactaquac 費用",
+     "url": "https://www.parcsnbparks.ca/parks/mactaquac-provincial-park/fees-passes/"
+    }
+   ]
+  },
+  "halifax": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Shubie Campground",
+     "lat": 44.70687,
+     "lon": -63.5532,
+     "rv": true,
+     "hookups": true,
+     "water": true,
+     "season": "2027 年 5 月 14 日至 10 月 11 日",
+     "price": "帳篷 45 加元、水電 53 至 65 加元、含抽汙水 67 至 75 加元（2027 年）",
+     "reserve": "官網訂位，Dartmouth 湖邊，離哈利法克斯市中心最近，直線約 7 公里，抽汙水車位要住 3 天以上，長車先問長度",
+     "bookUrl": "https://www.shubiecampground.com/sites-rates",
+     "url": "https://www.shubiecampground.com/sites-rates"
+    },
+    {
+     "name": "Halifax West KOA",
+     "lat": 44.8323,
+     "lon": -63.78368,
+     "rv": true,
+     "rvMaxM": 36.6,
+     "hookups": true,
+     "season": "4 月 20 日至 11 月 15 日",
+     "reserve": "KOA 網站訂位，市區西北直線約 26 公里，最長 120 英尺，50 安培，春秋開得比別家久",
+     "bookUrl": "https://koa.com/campgrounds/halifax-west/",
+     "url": "https://koa.com/campgrounds/halifax-west/"
+    },
+    {
+     "name": "Porters Lake Provincial Park",
+     "find": "Porters Lake Provincial Park, 1160 West Porters Lake Road, Porters Lake, NS B3E 1L3",
+     "rv": true,
+     "hookups": true,
+     "water": true,
+     "showers": true,
+     "season": "2026 年 5 月 15 日至 10 月 12 日，2027 年看官網",
+     "price": "無接頭 26.50 加元、有接頭 35.30 加元，另加訂位費 8.95 加元（2026 年）",
+     "reserve": "新斯科細亞公園網站訂位，1160 West Porters Lake Road，湖邊，可游泳划船，只有 10 個 30 安培車位",
+     "bookUrl": "https://parks.novascotia.ca/",
+     "url": "https://parks.novascotia.ca/park/porters-lake"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Shubie Campground：2027 年車位與價格",
+     "url": "https://www.shubiecampground.com/sites-rates"
+    },
+    {
+     "title": "KOA：Halifax West 營地",
+     "url": "https://koa.com/campgrounds/halifax-west/"
+    },
+    {
+     "title": "新斯科細亞省立公園：Porters Lake",
+     "url": "https://parks.novascotia.ca/park/porters-lake"
+    }
+   ]
+  },
+  "charlottetown": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Holiday Haven Campground",
+     "lat": 46.21336,
+     "lon": -63.18714,
+     "rv": true,
+     "season": "5 月 22 日至 9 月 27 日（日期請向營地確認）",
+     "reserve": "官網或電話 902-566-2421 訂，Cornwall 的 West River 河邊，離市中心直線約 6 公里，有大泳池",
+     "bookUrl": "https://www.tourismpei.com/where-to-stay/holiday-haven-campground",
+     "url": "https://www.tourismpei.com/where-to-stay/holiday-haven-campground"
+    },
+    {
+     "name": "Bayside RV Campground",
+     "lat": 46.40338,
+     "lon": -63.23906,
+     "rv": true,
+     "hookups": true,
+     "water": true,
+     "season": "5 月 29 日至 9 月 20 日",
+     "price": "全接頭 49 加元、兩項 44 加元（2026 年查，年份不明）",
+     "reserve": "官網或電話訂，Oyster Bed Bridge，夏洛特敦與北岸海灘之間，離市區約 15 分鐘",
+     "bookUrl": "https://www.tourismpei.com/where-to-stay/bayside-rv-campground",
+     "url": "https://www.tourismpei.com/where-to-stay/bayside-rv-campground"
+    },
+    {
+     "name": "Cabot Beach Provincial Park",
+     "find": "Cabot Beach Provincial Park, Malpeque, PE",
+     "rv": true,
+     "hookups": true,
+     "water": true,
+     "showers": true,
+     "season": "2026 年 6 月 5 日至 10 月 4 日，2027 年看官網",
+     "price": "38 加元、45 加元或 50 加元，依接頭而定，另加 15% 稅與 6 加元訂位費（2026 年）",
+     "reserve": "省立公園網站訂位，面對 Malpeque 灣，有救生員的沙灘、洗衣房和淋浴",
+     "bookUrl": "https://www.princeedwardisland.ca/en/topic/provincial-parks",
+     "url": "https://www.tourismpei.com/what-to-do/beaches-parks/cabot-beach-provincial-park"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "愛德華王子島旅遊局：Holiday Haven 營地",
+     "url": "https://www.tourismpei.com/where-to-stay/holiday-haven-campground"
+    },
+    {
+     "title": "愛德華王子島旅遊局：Bayside RV 營地",
+     "url": "https://www.tourismpei.com/where-to-stay/bayside-rv-campground"
+    },
+    {
+     "title": "愛德華王子島旅遊局：Cabot Beach 省立公園",
+     "url": "https://www.tourismpei.com/what-to-do/beaches-parks/cabot-beach-provincial-park"
+    }
+   ]
+  },
+  "stjohns": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Pippy Park Campground",
+     "lat": 47.58182,
+     "lon": -52.73206,
+     "rv": true,
+     "hookups": true,
+     "water": true,
+     "showers": true,
+     "season": "約 5 月中至 10 月中",
+     "price": "無接頭 31.52 加元、有電 37.39 加元、全接頭 44.78 至 49.56 加元，加 15% 稅（2026 年）",
+     "reserve": "官網已可訂 2027 年，加 2 加元，在市區內，1 號公路 46 號出口，217 位，倒汙水免費",
+     "bookUrl": "https://www.pippypark.com/what-to-do/camping/",
+     "url": "https://www.pippypark.com/what-to-do/camping/"
+    },
+    {
+     "name": "Butter Pot Provincial Park",
+     "lat": 47.39057,
+     "lon": -53.05863,
+     "rv": true,
+     "water": true,
+     "showers": true,
+     "season": "2026 年 5 月 15 日至 9 月 14 日，2027 年未公布",
+     "price": "20.15 加元（2026 年）",
+     "reserve": "ParksNL 網站或 1-877-214-2267 訂，約 4 月第三週開放，1 號公路上，離聖約翰斯約半小時，179 位都沒有接頭",
+     "bookUrl": "https://www.parksnl.ca/reservations/",
+     "url": "https://www.newfoundlandlabrador.com/plan-and-book/campgrounds-and-parks/210494"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Pippy Park：露營",
+     "url": "https://www.pippypark.com/what-to-do/camping/"
+    },
+    {
+     "title": "紐芬蘭與拉布拉多旅遊局：Butter Pot 省立公園",
+     "url": "https://www.newfoundlandlabrador.com/plan-and-book/campgrounds-and-parks/210494"
+    }
+   ]
+  },
+  "whistler": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Whistler RV Park & Campground",
+     "lat": 50.0458,
+     "lon": -123.13167,
+     "rv": true,
+     "hookups": true,
+     "water": true,
+     "showers": true,
+     "season": "露營車全年，帳篷 5 至 9 月",
+     "price": "車位 75 至 94 加元（5 至 10 月）、70 加元（冬季），帳篷 55 加元，未稅（2026 年 12 月查）",
+     "reserve": "官網訂位，99 號公路旁，惠斯勒村以南 17 公里，全接頭 15 至 50 安培，連假車位 95 至 105 加元",
+     "bookUrl": "https://whistlerrvpark.com/rates/",
+     "url": "https://whistlerrvpark.com/rates/"
+    },
+    {
+     "name": "Nairn Falls Park",
+     "lat": 50.29041,
+     "lon": -122.82948,
+     "rv": true,
+     "season": "春季至秋季（日期看官網）",
+     "price": "旺季 32 加元、淡季 22 加元，外省人每次加 20 加元（2026 年）",
+     "reserve": "卑詩公園網站訂位，惠斯勒以北 32 公里，近 Pemberton，走路可到瀑布，無接頭、淋浴與直通位",
+     "bookUrl": "https://camping.bcparks.ca/",
+     "url": "https://bcparks.ca/nairn-falls-park/"
+    },
+    {
+     "name": "Alice Lake Park",
+     "lat": 49.7822,
+     "lon": -123.11749,
+     "rv": true,
+     "hookups": true,
+     "water": true,
+     "showers": true,
+     "season": "春季至秋季（日期看官網）",
+     "price": "夏季 51 加元、春秋 35 加元，有電加 8 加元，外省人每次加 20 加元（2026 年）",
+     "reserve": "卑詩公園網站訂位，Squamish 以北 13 公里，惠斯勒以南直線約 39 公里，96 位中 55 位有 30 安培電",
+     "bookUrl": "https://camping.bcparks.ca/",
+     "url": "https://bcparks.ca/alice-lake-park/"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Whistler RV Park：價格",
+     "url": "https://whistlerrvpark.com/rates/"
+    },
+    {
+     "title": "卑詩省公園局（BC Parks）：Nairn Falls 公園",
+     "url": "https://bcparks.ca/nairn-falls-park/"
+    },
+    {
+     "title": "卑詩省公園局（BC Parks）：Alice Lake 公園",
+     "url": "https://bcparks.ca/alice-lake-park/"
+    }
+   ]
+  },
+  "drumheller": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Dinosaur RV Park",
+     "lat": 51.47213,
+     "lon": -112.71351,
+     "rv": true,
+     "hookups": true,
+     "water": true,
+     "showers": true,
+     "season": "日期看訂位頁",
+     "price": "45 加元起（2026 年 12 月查）",
+     "reserve": "Campspot 網站訂位，500 North Dinosaur Trail，離鎮中心直線約 1 公里，146 個車位，119 個有汙水接頭，沒有帳篷位",
+     "bookUrl": "https://www.campspot.com/park/dinosaur-rv-park",
+     "url": "https://www.campspot.com/park/dinosaur-rv-park"
+    },
+    {
+     "name": "Drumheller / Dinosaur Trail KOA",
+     "lat": 51.50341,
+     "lon": -112.8315,
+     "rv": true,
+     "rvMaxM": 13.7,
+     "hookups": true,
+     "water": true,
+     "showers": true,
+     "season": "5 月 14 日至 10 月 11 日",
+     "reserve": "KOA 網站訂位，恐龍步道公路上的河邊，離鎮上直線約 10 公里，最長 45 英尺，50 安培，有戶外泳池",
+     "bookUrl": "https://koa.com/campgrounds/drumheller/",
+     "url": "https://koa.com/campgrounds/drumheller/"
+    },
+    {
+     "name": "Bleriot Ferry Provincial Recreation Area",
+     "lat": 51.56636,
+     "lon": -112.88736,
+     "rv": true,
+     "season": "5 月 21 日至 9 月 6 日",
+     "price": "25 加元（2026 年 12 月查）",
+     "reserve": "不收訂位，先到先得，只收剛好的現金或支票，28 位，無水無電，在紅鹿河免費渡輪旁，離鎮直線約 17 公里",
+     "bookUrl": "https://albertaparks.ca/parks/central/bleriot-ferry-pra/information-facilities/camping/bleriot-ferry/",
+     "url": "https://albertaparks.ca/parks/central/bleriot-ferry-pra/information-facilities/camping/bleriot-ferry/"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Campspot：Dinosaur RV Park（德蘭赫勒）",
+     "url": "https://www.campspot.com/park/dinosaur-rv-park"
+    },
+    {
+     "title": "KOA：Drumheller 營地",
+     "url": "https://koa.com/campgrounds/drumheller/"
+    },
+    {
+     "title": "亞伯達公園局：Bleriot Ferry 營地",
+     "url": "https://albertaparks.ca/parks/central/bleriot-ferry-pra/information-facilities/camping/bleriot-ferry/"
+    }
+   ]
+  },
+  "monttremblant": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Parc national du Mont-Tremblant, La Diable sector (Sepaq)",
+     "lat": 46.26153,
+     "lon": -74.50963,
+     "rv": true,
+     "hookups": true,
+     "water": true,
+     "showers": true,
+     "season": "2027 年 5 月 7 日至 10 月 18 日",
+     "price": "最高 73.25 加元（2027 年）",
+     "reserve": "sepaq.com 訂位，2027 年已開放，度假村東北直線約 8 公里，在國家公園內，15 與 30 安培，淋浴免費",
+     "bookUrl": "https://www.sepaq.com/pq/mot/",
+     "url": "https://www.bonjourquebec.com/en/listing/accommodation/camping-parc-national-du-mont-tremblant-de-la-diable-sepaq/027l"
+    },
+    {
+     "name": "Camping de la Diable",
+     "lat": 46.12798,
+     "lon": -74.60494,
+     "rv": true,
+     "hookups": true,
+     "water": true,
+     "showers": true,
+     "season": "2027 年 5 月 16 日至 10 月 13 日（待確認）",
+     "price": "最高 84 加元（2027 年）",
+     "reserve": "campingdiable.ca 或電話訂，離度假村直線約 9 公里，迪亞布勒河邊，30 與 50 安培，淋浴要付費",
+     "bookUrl": "https://campingdiable.ca/",
+     "url": "https://www.bonjourquebec.com/en/listing/accommodation/camping-de-la-diable/028q"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "魁北克旅遊局 Bonjour Québec：塔伯拉山國家公園 La Diable 營地",
+     "url": "https://www.bonjourquebec.com/en/listing/accommodation/camping-parc-national-du-mont-tremblant-de-la-diable-sepaq/027l"
+    },
+    {
+     "title": "魁北克旅遊局 Bonjour Québec：Camping de la Diable",
+     "url": "https://www.bonjourquebec.com/en/listing/accommodation/camping-de-la-diable/028q"
+    }
+   ]
+  },
+  "tijuana": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Tijuana River Valley Regional Park Campground",
+     "lat": 32.54559,
+     "lon": -117.10337,
+     "rv": true,
+     "price": "無接電車位 36 美元，帳篷 33 美元（2026 年 1 月價目表）",
+     "reserve": "在郡公園網站預訂。在邊界北側的美國境內，部分營位整修中，郡政府公布河谷的空氣和水質，先看再去。離這一站直線約 6 公里",
+     "bookUrl": "https://parksres.sdcounty.ca.gov/reservation/camping",
+     "url": "https://www.sdparks.org/content/sdparks/en/park-pages/TijuanaRiverValleyRegionalParkCampground.html"
+    },
+    {
+     "name": "Sweetwater Summit Regional Park Campground",
+     "lat": 32.68347,
+     "lon": -117.00165,
+     "rv": true,
+     "hookups": true,
+     "water": true,
+     "showers": true,
+     "price": "全接 42 美元，水電 39 美元，帳篷 33 美元（2026 年 1 月價目表）",
+     "reserve": "在郡公園網站預訂。在美國 Bonita，112 個營位，投幣淋浴。離這一站直線約 17 公里",
+     "bookUrl": "https://parksres.sdcounty.ca.gov/reservation/camping",
+     "url": "https://www.sdparks.org/content/sdparks/en/park-pages/SweetwaterSummit.html"
+    },
+    {
+     "name": "Sun Outdoors San Diego Bay",
+     "lat": 32.6397,
+     "lon": -117.10116,
+     "rv": true,
+     "hookups": true,
+     "water": true,
+     "showers": true,
+     "price": "全接車位 99 美元起（2026 年 12 月查）",
+     "reserve": "網路預訂。在美國 Chula Vista 海灣邊，246 個單位，收大型露營車，不收帳篷。離這一站直線約 13 公里",
+     "bookUrl": "https://www.hipcamp.com/en-US/land/california-sun-outdoors-san-diego-bay-j29hy80l",
+     "url": "https://www.hipcamp.com/en-US/land/california-sun-outdoors-san-diego-bay-j29hy80l"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "聖地牙哥郡公園局：Tijuana River Valley 營地",
+     "url": "https://www.sdparks.org/content/sdparks/en/park-pages/TijuanaRiverValleyRegionalParkCampground.html"
+    },
+    {
+     "title": "聖地牙哥郡公園局：Sweetwater Summit 區域公園",
+     "url": "https://www.sdparks.org/content/sdparks/en/park-pages/SweetwaterSummit.html"
+    },
+    {
+     "title": "Hipcamp：Sun Outdoors San Diego Bay 營地預訂頁",
+     "url": "https://www.hipcamp.com/en-US/land/california-sun-outdoors-san-diego-bay-j29hy80l"
+    }
+   ]
+  },
+  "ensenada": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Ramona Beach RV Park",
+     "find": "Ramona Beach RV Park Ensenada",
+     "rv": true,
+     "hookups": true,
+     "water": true,
+     "showers": true,
+     "price": "30 美元（住客 2026 年 5 月回報）",
+     "reserve": "直接到場或電話聯絡。在 Tijuana 往 Ensenada 公路 104 公里處的海邊，全接水電汙水，有淋浴，也收帳篷",
+     "hearsay": true,
+     "url": "https://campendium.com/ramona-beach-rv-park"
+    },
+    {
+     "name": "Camping Village de San Miguel",
+     "find": "Camping San Miguel Ensenada Baja California",
+     "rv": true,
+     "hookups": true,
+     "showers": true,
+     "price": "頁面沒寫價格，先問",
+     "reserve": "直接到場。在城北海邊，離市中心 12 公里，15 安培插電，有廁所和冷水淋浴",
+     "hearsay": true,
+     "url": "https://www.campercontact.com/en/md/70100"
+    },
+    {
+     "name": "Rancho Mi Refugio",
+     "find": "Rancho Mi Refugio Ensenada Baja California",
+     "rv": true,
+     "hookups": true,
+     "water": true,
+     "showers": true,
+     "price": "5 美元（住客 2026 年 5 月回報）",
+     "reserve": "直接到場。在城南，靠近 La Bufadora 噴泉的公路，20 安培插電，有水和淋浴，也收帳篷",
+     "hearsay": true,
+     "url": "https://campendium.com/rancho-mi-refugio"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Campendium：Ramona Beach RV Park",
+     "url": "https://campendium.com/ramona-beach-rv-park"
+    },
+    {
+     "title": "Campercontact：Camping Village de San Miguel",
+     "url": "https://www.campercontact.com/en/md/70100"
+    },
+    {
+     "title": "Campendium：Rancho Mi Refugio",
+     "url": "https://campendium.com/rancho-mi-refugio"
+    }
+   ]
+  },
+  "valledeguadalupe": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "El Valle RV Park",
+     "lat": 32.02038,
+     "lon": -116.73929,
+     "rv": true,
+     "hookups": true,
+     "water": true,
+     "showers": true,
+     "price": "600 披索（2026 年 12 月查）",
+     "reserve": "在 Hipcamp 預訂，至少 1 晚。全接水電汙水，有淋浴，只收露營車。離這一站直線約 18 公里",
+     "bookUrl": "https://www.hipcamp.com/en-US/land/el-valle-rv-park-ex9hl7dr",
+     "url": "https://www.hipcamp.com/en-US/land/el-valle-rv-park-ex9hl7dr"
+    },
+    {
+     "name": "Glamping Airstreams",
+     "lat": 32.01133,
+     "lon": -116.65547,
+     "rv": true,
+     "hookups": true,
+     "water": true,
+     "showers": true,
+     "price": "帳篷 400 披索，露營車 650 披索（2026 年 12 月查）",
+     "reserve": "在 Hipcamp 預訂。部分車位全接，插電 15 安培，有淋浴和公用廚房。離這一站直線約 12 公里",
+     "bookUrl": "https://www.hipcamp.com/en-US/land/glamping-airstreams-r57h97ro",
+     "url": "https://www.hipcamp.com/en-US/land/glamping-airstreams-r57h97ro"
+    },
+    {
+     "name": "Guadalupe RV Park",
+     "find": "Guadalupe RV Park Valle de Guadalupe",
+     "rv": true,
+     "hookups": true,
+     "water": true,
+     "showers": true,
+     "price": "20 美元（住客 2026 年 5 月回報）",
+     "reserve": "在 Facebook 聯絡。就在酒莊谷地裡，30 安培插電，有水、排汙口和淋浴，也收帳篷",
+     "hearsay": true,
+     "url": "https://campendium.com/guadalupe-rv-park"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Hipcamp：El Valle RV Park 營地預訂頁",
+     "url": "https://www.hipcamp.com/en-US/land/el-valle-rv-park-ex9hl7dr"
+    },
+    {
+     "title": "Hipcamp：Glamping Airstreams 營地預訂頁",
+     "url": "https://www.hipcamp.com/en-US/land/glamping-airstreams-r57h97ro"
+    },
+    {
+     "title": "Campendium：Guadalupe RV Park",
+     "url": "https://campendium.com/guadalupe-rv-park"
+    }
+   ]
+  },
+  "lapaz": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "El Andariego RV Park",
+     "lat": 24.16027,
+     "lon": -110.30704,
+     "rv": true,
+     "rvMaxM": 9.7,
+     "hookups": true,
+     "water": true,
+     "showers": true,
+     "price": "帳篷或無接電 500 披索，全接 750 披索（2026 年 12 月查）",
+     "reserve": "在 Hipcamp 預訂。在城裡，13 個營位，車長最多 32 英尺，有排汙口。離這一站直線約 2 公里",
+     "bookUrl": "https://www.hipcamp.com/en-US/land/el-andariego-rv-park-y0zhqvj8",
+     "url": "https://www.hipcamp.com/en-US/land/el-andariego-rv-park-y0zhqvj8"
+    },
+    {
+     "name": "Campestre Maranatha",
+     "find": "Campestre Maranatha La Paz BCS",
+     "rv": true,
+     "hookups": true,
+     "water": true,
+     "showers": true,
+     "price": "36 美元（住客 2026 年 5 月回報）",
+     "reserve": "直接聯絡營地。在城區西南邊，全接，30 和 50 安培插電，有熱水淋浴，也有較便宜的無接電車位",
+     "hearsay": true,
+     "url": "https://campendium.com/campestre-maranatha"
+    },
+    {
+     "name": "Jimmy & Yudy's Place",
+     "lat": 23.79909,
+     "lon": -110.10888,
+     "rv": true,
+     "hookups": true,
+     "showers": true,
+     "price": "帳篷或露營車 500 披索（2026 年 12 月查）",
+     "reserve": "在 Hipcamp 預訂。在南邊的礦業老鎮 El Triunfo，有插電、熱水淋浴和公用廚房。離這一站直線約 43 公里",
+     "bookUrl": "https://www.hipcamp.com/en-US/land/jimmy-yudy-s-place-6p0hxded",
+     "url": "https://www.hipcamp.com/en-US/land/jimmy-yudy-s-place-6p0hxded"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Hipcamp：El Andariego RV Park 營地預訂頁",
+     "url": "https://www.hipcamp.com/en-US/land/el-andariego-rv-park-y0zhqvj8"
+    },
+    {
+     "title": "Campendium：Campestre Maranatha",
+     "url": "https://campendium.com/campestre-maranatha"
+    },
+    {
+     "title": "Hipcamp：Jimmy & Yudy's Place 營地預訂頁",
+     "url": "https://www.hipcamp.com/en-US/land/jimmy-yudy-s-place-6p0hxded"
+    }
+   ]
+  },
+  "loscabos": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Casa Caravan RV Resort",
+     "lat": 23.34437,
+     "lon": -110.16585,
+     "rv": true,
+     "rvMaxM": 10.9,
+     "hookups": true,
+     "water": true,
+     "showers": true,
+     "price": "750 披索（2026 年 12 月查）",
+     "reserve": "在 Hipcamp 預訂。在 Cerritos 海灘附近，13 個全接車位，最長 36 英尺，有泳池，不收帳篷。離這一站直線約 58 公里",
+     "bookUrl": "https://www.hipcamp.com/en-US/land/casa-caravan-rv-resort-nelh1o00",
+     "url": "https://www.hipcamp.com/en-US/land/casa-caravan-rv-resort-nelh1o00"
+    },
+    {
+     "name": "Camp Cerritos",
+     "lat": 23.33971,
+     "lon": -110.16626,
+     "rv": true,
+     "hookups": true,
+     "water": true,
+     "showers": true,
+     "price": "全接 750，廂型車 650，頁面只寫 $ 沒寫幣別（2026 年 12 月查）",
+     "reserve": "在 Hipcamp 預訂。Cerritos 海灘，5 個全接車位和 1 個無接電位，有熱水淋浴。離這一站直線約 58 公里",
+     "bookUrl": "https://www.hipcamp.com/en-US/land/camp-cerritos-nelhr00n",
+     "url": "https://www.hipcamp.com/en-US/land/camp-cerritos-nelhr00n"
+    },
+    {
+     "name": "EL Reposo",
+     "lat": 23.33246,
+     "lon": -110.16438,
+     "rv": true,
+     "hookups": true,
+     "water": true,
+     "showers": true,
+     "price": "500 披索（2026 年 12 月查）",
+     "reserve": "在 Hipcamp 預訂。Cerritos 海灘附近只有 2 個全接車位，適合廂型車和小型露營車。離這一站直線約 57 公里",
+     "bookUrl": "https://www.hipcamp.com/en-US/land/el-reposo-9mxhmekn",
+     "url": "https://www.hipcamp.com/en-US/land/el-reposo-9mxhmekn"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Hipcamp：Casa Caravan RV Resort 營地預訂頁",
+     "url": "https://www.hipcamp.com/en-US/land/casa-caravan-rv-resort-nelh1o00"
+    },
+    {
+     "title": "Hipcamp：Camp Cerritos 營地預訂頁",
+     "url": "https://www.hipcamp.com/en-US/land/camp-cerritos-nelhr00n"
+    },
+    {
+     "title": "Hipcamp：EL Reposo 營地預訂頁",
+     "url": "https://www.hipcamp.com/en-US/land/el-reposo-9mxhmekn"
+    }
+   ]
+  },
+  "monterrey": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "La Posada en el Potrero Chico",
+     "find": "La Posada en el Potrero Chico Hidalgo Nuevo León",
+     "showers": true,
+     "tent": true,
+     "price": "每人 165 披索，原價 330 披索（2026 年 12 月查）",
+     "reserve": "一定要先訂，自備帳篷，沒提露營車。在攀岩峽谷旁，離城約 1 小時。加拿大 2026 年 12 月建議避開大都會區以外的新萊昂州",
+     "bookUrl": "https://mkt.elpotrerochico.com.mx/",
+     "url": "https://mkt.elpotrerochico.com.mx/"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "La Posada en el Potrero Chico：官方網站",
+     "url": "https://mkt.elpotrerochico.com.mx/"
+    }
+   ]
+  },
+  "guadalajara": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Destiladora Tequila Puntual",
+     "lat": 20.87028,
+     "lon": -103.82754,
+     "rv": true,
+     "hookups": true,
+     "water": true,
+     "showers": true,
+     "price": "600 披索（2026 年 12 月查）",
+     "reserve": "在 Hipcamp 預訂。在 Tequila 鎮外的龍舌蘭田，有插電、水、熱水淋浴和泳池。離這一站直線約 55 公里",
+     "bookUrl": "https://www.hipcamp.com/en-US/land/destiladora-tequila-puntual-6p0hxw8w",
+     "url": "https://www.hipcamp.com/en-US/land/destiladora-tequila-puntual-6p0hxw8w"
+    },
+    {
+     "name": "Roca Azul RV Park",
+     "find": "Roca Azul Jocotepec Jalisco",
+     "rv": true,
+     "hookups": true,
+     "water": true,
+     "price": "500 披索（2026 年 9 月）",
+     "reserve": "用電郵或 WhatsApp 預訂。在 Chapala 湖西端，全接，不收帳篷。加拿大 2026 年 12 月建議避開離 Michoacán 州界 50 公里內的地區",
+     "hearsay": true,
+     "url": "https://ontheroadin.com/roca-azul/"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Hipcamp：Destiladora Tequila Puntual 營地預訂頁",
+     "url": "https://www.hipcamp.com/en-US/land/destiladora-tequila-puntual-6p0hxw8w"
+    },
+    {
+     "title": "On the Road in Mexico：Roca Azul RV Park",
+     "url": "https://ontheroadin.com/roca-azul/"
+    }
+   ]
+  },
+  "puertovallarta": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "La Peñita RV Park",
+     "find": "La Peñita RV Park Nayarit",
+     "rv": true,
+     "hookups": true,
+     "water": true,
+     "season": "全年",
+     "price": "650 至 850 披索（2026 至 2027 年）",
+     "reserve": "用官網表單、電話或 WhatsApp 預訂，全年開放。北邊約 1 小時的海邊，全接，插電 20 安培。超過 9.5 公尺的車先問",
+     "bookUrl": "https://lapenitarvpark.com/",
+     "url": "https://lapenitarvpark.com/"
+    },
+    {
+     "name": "Terreno44",
+     "lat": 20.89984,
+     "lon": -105.41035,
+     "rv": true,
+     "hookups": true,
+     "water": true,
+     "showers": true,
+     "price": "400 披索（2026 年 12 月查）",
+     "reserve": "在 Hipcamp 預訂。在 San Francisco 鎮（Nayarit 州），只有 1 個車位，有插電、水和淋浴。離這一站直線約 33 公里",
+     "bookUrl": "https://www.hipcamp.com/en-US/land/terreno44-kk9hqz7m",
+     "url": "https://www.hipcamp.com/en-US/land/terreno44-kk9hqz7m"
+    },
+    {
+     "name": "Sayulita Trailer Park & Bungalows",
+     "lat": 20.87134,
+     "lon": -105.4369,
+     "rv": true,
+     "hookups": true,
+     "water": true,
+     "showers": true,
+     "price": "官網沒寫價格，先問",
+     "reserve": "用官網聯絡。就在 Sayulita 海灘，全接，30 和 50 安培，主要收長住。離這一站直線約 33 公里",
+     "bookUrl": "https://www.sayupark.com/",
+     "url": "https://www.sayupark.com/"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "La Peñita RV Park：官方網站",
+     "url": "https://lapenitarvpark.com/"
+    },
+    {
+     "title": "Hipcamp：Terreno44 營地預訂頁",
+     "url": "https://www.hipcamp.com/en-US/land/terreno44-kk9hqz7m"
+    },
+    {
+     "title": "Sayulita Trailer Park & Bungalows：官方網站",
+     "url": "https://www.sayupark.com/"
+    }
+   ]
+  },
+  "sanmiguel": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "ZenZontle GlampingSMA Campground",
+     "lat": 20.97046,
+     "lon": -100.79189,
+     "rv": true,
+     "water": true,
+     "showers": true,
+     "price": "帳篷位 600 披索（2026 年 12 月查）",
+     "reserve": "一定要先訂。在溫泉區 Xote，也可停露營車，有飲用水和淋浴，沒有接電和排汙口。離這一站直線約 8 公里",
+     "bookUrl": "https://www.hipcamp.com/en-US/land/zenzontle-glampingsma-campground-r57hkjzj",
+     "url": "https://www.hipcamp.com/en-US/land/zenzontle-glampingsma-campground-r57hkjzj"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Hipcamp：ZenZontle GlampingSMA Campground 營地預訂頁",
+     "url": "https://www.hipcamp.com/en-US/land/zenzontle-glampingsma-campground-r57hkjzj"
+    }
+   ]
+  },
+  "guanajuato": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Presa de Peralillo (Rancho Peralillo)",
+     "find": "Presa de Peralillo Guanajuato",
+     "tent": true,
+     "price": "入場每人 40 披索（2026 年 6 月）",
+     "reserve": "在 Rancho Peralillo 的社群網頁問。離城 16 公里的聖羅莎山區，自備帳篷，沒提露營車",
+     "url": "https://periodicocorreo.com.mx/vida-publica/2026/jun/05/donde-acampar-en-guanajuato-estas-vacaciones-de-verano-2026-158604.html"
+    },
+    {
+     "name": "Parque Ecoturístico Xúmu",
+     "find": "Parque Xúmu Santa Rosa de Lima Guanajuato",
+     "tent": true,
+     "price": "頁面沒寫價格，先問",
+     "reserve": "先和公園聯絡。在聖羅莎山區的樹林裡，有帳篷營區、桌椅和小木屋，沒提露營車",
+     "hearsay": true,
+     "url": "https://programadestinosmexico.com/2/es/experiencias-en-la-naturaleza/parque-ecoturistico-xumu-guanajuato/"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Periódico Correo：2026 年夏天在瓜納華托哪裡露營",
+     "url": "https://periodicocorreo.com.mx/vida-publica/2026/jun/05/donde-acampar-en-guanajuato-estas-vacaciones-de-verano-2026-158604.html"
+    },
+    {
+     "title": "Programa Destinos México：瓜納華托 Xúmu 生態公園",
+     "url": "https://programadestinosmexico.com/2/es/experiencias-en-la-naturaleza/parque-ecoturistico-xumu-guanajuato/"
+    }
+   ]
+  },
+  "cdmx": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Parque Ejidal San Nicolás Totolapan",
+     "lat": 19.24959,
+     "lon": -99.2578,
+     "water": true,
+     "showers": true,
+     "tent": true,
+     "season": "全年",
+     "price": "每人 200 披索（2026 年 12 月查）",
+     "reserve": "不必預訂，19:00 前要進營區，到隔天 7:00 不能進出。城南山上的森林，自備帳篷，沒提露營車，有熱水淋浴和守衛。離這一站直線約 24 公里",
+     "url": "https://sites.google.com/view/parquesannicolas/campismo"
+    },
+    {
+     "name": "RV Trailer Park Sun Set Teotihuacan",
+     "lat": 19.68538,
+     "lon": -98.85595,
+     "rv": true,
+     "hookups": true,
+     "water": true,
+     "showers": true,
+     "price": "350 披索（2026 年 12 月查）",
+     "reserve": "在 Hipcamp 預訂。在金字塔旁，露營車不必開進市區，全接，有熱水淋浴，也收帳篷。離這一站直線約 41 公里",
+     "bookUrl": "https://www.hipcamp.com/en-US/land/rv-trailer-park-sun-set-teotihuacan-xryhrdo2",
+     "url": "https://www.hipcamp.com/en-US/land/rv-trailer-park-sun-set-teotihuacan-xryhrdo2"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "San Nicolás Totolapan 公園：露營區",
+     "url": "https://sites.google.com/view/parquesannicolas/campismo"
+    },
+    {
+     "title": "Hipcamp：RV Trailer Park Sun Set Teotihuacan 營地預訂頁",
+     "url": "https://www.hipcamp.com/en-US/land/rv-trailer-park-sun-set-teotihuacan-xryhrdo2"
+    }
+   ]
+  },
+  "teotihuacan": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "RV Trailer Park Sun Set Teotihuacan",
+     "lat": 19.68538,
+     "lon": -98.85595,
+     "rv": true,
+     "hookups": true,
+     "water": true,
+     "showers": true,
+     "price": "350 披索（2026 年 12 月查）",
+     "reserve": "在 Hipcamp 預訂。離遺址約 5 分鐘，全接，有熱水淋浴、廚房和空地，也收帳篷。離這一站直線約 2 公里",
+     "bookUrl": "https://www.hipcamp.com/en-US/land/rv-trailer-park-sun-set-teotihuacan-xryhrdo2",
+     "url": "https://www.hipcamp.com/en-US/land/rv-trailer-park-sun-set-teotihuacan-xryhrdo2"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Hipcamp：RV Trailer Park Sun Set Teotihuacan 營地預訂頁",
+     "url": "https://www.hipcamp.com/en-US/land/rv-trailer-park-sun-set-teotihuacan-xryhrdo2"
+    }
+   ]
+  },
+  "oaxaca": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "El Rancho RV Park",
+     "lat": 17.05388,
+     "lon": -96.64219,
+     "rv": true,
+     "hookups": true,
+     "water": true,
+     "showers": true,
+     "price": "350 披索（住客 2026 年 5 月回報）",
+     "reserve": "用電郵預訂。走路 15 分鐘到 Tule 大樹，全接，30 安培，有泳池，也收帳篷。離這一站直線約 9 公里",
+     "bookUrl": "https://elranchorvpark.mx/",
+     "url": "https://elranchorvpark.mx/"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "El Rancho RV Park：官方網站",
+     "url": "https://elranchorvpark.mx/"
+    }
+   ]
+  },
+  "puertoescondido": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Villa Ventanilla",
+     "lat": 15.67164,
+     "lon": -96.58313,
+     "tent": true,
+     "price": "帳篷 450 披索（2026 年 12 月查）",
+     "reserve": "在 Hipcamp 預訂，至少 2 晚。在東邊 Ventanilla 紅樹林旁，只收帳篷，有生態廁所，淋浴整修中。離這一站直線約 57 公里",
+     "bookUrl": "https://www.hipcamp.com/en-US/land/villa-ventanilla-kk9hdmnk",
+     "url": "https://www.hipcamp.com/en-US/land/villa-ventanilla-kk9hdmnk"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Hipcamp：Villa Ventanilla 營地預訂頁",
+     "url": "https://www.hipcamp.com/en-US/land/villa-ventanilla-kk9hdmnk"
+    }
+   ]
+  },
+  "cancun": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Camping Cancún RV",
+     "lat": 21.08627,
+     "lon": -87.00388,
+     "rv": true,
+     "hookups": true,
+     "water": true,
+     "price": "官網沒寫價格，先問",
+     "reserve": "用電郵預訂。在 180 號免費公路 298 公里處，全接，有泳池，也收帳篷。官網寫週一不開，抵達時間先問。離這一站直線約 20 公里",
+     "url": "https://www.campingcancunrv.com/contact"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Camping Cancún RV：聯絡資訊",
+     "url": "https://www.campingcancunrv.com/contact"
+    }
+   ]
+  },
+  "tulum": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Cenote Yax-Kin Camping",
+     "lat": 20.29952,
+     "lon": -87.37772,
+     "rv": true,
+     "showers": true,
+     "price": "成人 600 披索，兒童 300 披索（2026 年 12 月查）",
+     "reserve": "先聯絡。17:00 前到才能下天坑游泳。可租帳篷，露營車先問停哪一區，沒提接電。離這一站直線約 11 公里",
+     "url": "https://www.cenoteyaxkin.com/index.php/gear"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Cenote Yax-Kin：露營價格和規則",
+     "url": "https://www.cenoteyaxkin.com/index.php/gear"
+    }
+   ]
+  },
+  "chichenitza": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Cenote Suytun Camping",
+     "find": "Cenote Suytun Valladolid Yucatán",
+     "rv": true,
+     "price": "帳篷每人 350 披索，露營車 2 人 800 披索（年份不明）",
+     "reserve": "先聯絡。在 Valladolid 往 Ticuch 公路 8 公里處，含天坑門票，多 1 人加 150 披索",
+     "unread": true,
+     "url": "https://cenotessuytun.com/suytun-camping"
+    },
+    {
+     "name": "Santuario Anamu",
+     "lat": 20.75866,
+     "lon": -88.00884,
+     "rv": true,
+     "water": true,
+     "showers": true,
+     "price": "350 披索（2026 年 12 月查）",
+     "reserve": "在 Hipcamp 預訂。在 Valladolid 外約 30 公里的樹林，1 個帳篷或露營車位，有飲用水、淋浴和廚房。離這一站直線約 59 公里",
+     "bookUrl": "https://www.hipcamp.com/en-US/land/santuario-anamu-6p0hmppl",
+     "url": "https://www.hipcamp.com/en-US/land/santuario-anamu-6p0hmppl"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Cenote Suytun：露營",
+     "url": "https://cenotessuytun.com/suytun-camping"
+    },
+    {
+     "title": "Hipcamp：Santuario Anamu 營地預訂頁",
+     "url": "https://www.hipcamp.com/en-US/land/santuario-anamu-6p0hmppl"
+    }
+   ]
+  },
+  "merida": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Camping & Cabañas Chelem",
+     "find": "Camping & Cabañas Chelem Yucatán",
+     "showers": true,
+     "tent": true,
+     "season": "全年",
+     "price": "自備帳篷每人 150 披索（2022 年）",
+     "reserve": "電話或訂房網站預訂。離梅里達 45 分鐘的海邊，有泳池和淋浴，沒提露營車",
+     "url": "https://yucatan.travel/en/experience/306-camp-at-chelem/"
+    },
+    {
+     "name": "Xbalché Eco Hotel & RV Park",
+     "find": "Xbalché Eco Hotel RV Park Canicab",
+     "rv": true,
+     "price": "沒查到車位價格，先問",
+     "reserve": "在訂房網站聯絡。在 Canicab 村，離主教座堂約 26 公里，有泳池。接電接水先問清楚",
+     "hearsay": true,
+     "url": "https://www.booking.com/hotel/mx/xbalche.html"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "尤卡坦州旅遊局：在 Chelem 露營",
+     "url": "https://yucatan.travel/en/experience/306-camp-at-chelem/"
+    },
+    {
+     "title": "Booking.com：Xbalche eco hotel & RV park",
+     "url": "https://www.booking.com/hotel/mx/xbalche.html"
+    }
+   ]
+  },
+  "bacalar": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Cabañas, Hostal & Camping Magic Bacalar",
+     "lat": 18.68582,
+     "lon": -88.38609,
+     "tent": true,
+     "price": "頁面沒寫價格，先問",
+     "reserve": "電話或 WhatsApp 預訂。離湖 30 公尺，可用自己的帳篷或租用，沒提露營車。離這一站直線約 1 公里",
+     "url": "https://www.magicbacalar.com/alojamiento-hostal-camping/"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Magic Bacalar：青年旅館與露營",
+     "url": "https://www.magicbacalar.com/alojamiento-hostal-camping/"
+    }
+   ]
+  },
+  "ciudadjuarez": {
+   "checked": "2026-12-28",
+   "camps": [
+    {
+     "name": "Franklin Mountains State Park Campground",
+     "lat": 31.90817,
+     "lon": -106.52546,
+     "rv": true,
+     "price": "10 美元，另加入園費 5 美元（2026 年 12 月查）",
+     "reserve": "加拿大 2026 年 12 月 3 日說非必要別去奇瓦瓦州，美國列第 3 級，所以只列美國側。網路預訂，5 個車位、14 個帳篷位，沒水沒電。離這一站直線約 19 公里",
+     "bookUrl": "https://texasstateparks.reserveamerica.com/franklin-mountains-state-park/r/facilityDetails.do?contractCode=TX&parkId=1200020",
+     "url": "https://tpwd.texas.gov/state-parks/franklin-mountains/fees-facilities/campsites"
+    },
+    {
+     "name": "El Paso Roadrunner RV Park",
+     "lat": 31.74721,
+     "lon": -106.34136,
+     "rv": true,
+     "hookups": true,
+     "water": true,
+     "showers": true,
+     "price": "54 美元起（2026 年 8 月起）",
+     "reserve": "網路預訂。在艾爾帕索市區東邊 I-10 旁，全接，有淋浴和洗衣，車況不好會拒收。離這一站直線約 14 公里",
+     "bookUrl": "https://www.campspot.com/park/el-paso-roadrunner-rv-park-el-paso-tx",
+     "url": "https://www.elpasoroadrunnerrv.com/"
+    },
+    {
+     "name": "Hueco Tanks State Park Campground",
+     "lat": 31.92645,
+     "lon": -106.04244,
+     "rv": true,
+     "hookups": true,
+     "water": true,
+     "showers": true,
+     "price": "有電 16 美元，無電 12 美元，另加入園費（2026 年 12 月查）",
+     "reserve": "打 +1 512-389-8911 預訂，最多住 3 晚。在艾爾帕索東邊，看岩畫，缺水時營位減少，不准生火。離這一站直線約 47 公里",
+     "url": "https://tpwd.texas.gov/state-parks/hueco-tanks/fees-facilities/campsites"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "德州公園與野生動物部：富蘭克林山州立公園營位",
+     "url": "https://tpwd.texas.gov/state-parks/franklin-mountains/fees-facilities/campsites"
+    },
+    {
+     "title": "El Paso Roadrunner RV Park：官方網站",
+     "url": "https://www.elpasoroadrunnerrv.com/"
+    },
+    {
+     "title": "德州公園與野生動物部：Hueco Tanks 州立公園營位",
+     "url": "https://tpwd.texas.gov/state-parks/hueco-tanks/fees-facilities/campsites"
+    }
+   ]
   }
  }
 }

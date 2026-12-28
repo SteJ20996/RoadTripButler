@@ -504,6 +504,27 @@ test('browser', opts, async s => {
       const land = await text(after, '#lands [data-land=NZ]');
       for (const x of Object.values(countries.NZ).flat()) assert.ok(land.includes(x.text), x.text);
     }),
+    s.test('North America: the rule on licenses of each state on the way, and a road washed out by a flood', async t => {
+      const { licences } = JSON.parse(readFileSync(new URL('../data/drive_tips.json', import.meta.url), 'utf8')), { stops } = JSON.parse(readFileSync(new URL('../data/city_limits.json', import.meta.url), 'utf8')), { US } = licences;
+      const trip = { origin: 'lv', selected: ['lv', 'flag', 'sedona', 'mv'], states: [], group: 'NA', startDate: '2027-03-04' }, now = new Date('2027-01-05T12:00:00Z');
+      const p = await open(t, { state: trip, now }), days = await text(p, '#dayList');
+      assert.match(days, /橡樹溪峽谷 89A 公路.*：封閉中，預計到 2027年12月31日。已改走別的路，多 \d+ 英里/);
+      assert.doesNotMatch(days, /通常 1月1日/);
+      assert.match(days, /紀念碑谷限制車輛/);
+      await p.click('#dayList [data-open=mv]');
+      const card = await text(p, '#card .body');
+      for (const x of [stops.mv.text, US.text, `亞利桑那州 ${US.states.AZ.text}`]) assert.ok(card.includes(x), x);
+      assert.ok(!card.includes(US.states.NV.text));
+      await p.evaluate(() => { document.querySelector('#lands').open = true; document.querySelector('#lands [data-land=US]').open = true; });
+      const land = await text(p, '#lands [data-land=US]');
+      for (const x of [`內華達州 ${US.states.NV.text}`, `亞利桑那州 ${US.states.AZ.text}`]) assert.ok(land.includes(x), x);
+      assert.ok(!land.includes(US.states.TX.text)); // no stop in Texas
+      await p.click('#tripTools [data-tool=export]');
+      const file = await p.inputValue('#exportText');
+      assert.ok(file.includes(US.states.NV.text) && file.includes(US.states.AZ.text) && !file.includes(US.states.TX.text));
+      const en = await open(t, { state: { ...trip, lang: 'en' }, now });
+      assert.match(await text(en, '#dayList'), /AZ-89A, Oak Creek Canyon is closed, probably until Dec 31, 2027\. This drive goes another way: \d+ mi/);
+    }),
     s.test('practical tips: folded away in the rules of the country, all of them in the text to take along', async t => {
       const { countries } = JSON.parse(readFileSync(new URL('../data/drive_tips.json', import.meta.url), 'utf8')), all = Object.values(countries.JP).flat();
       const p = await open(t, { state: { origin: 'tokyo', selected: ['tokyo', 'nagoya'], states: [], group: 'EA' } });

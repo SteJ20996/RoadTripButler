@@ -3057,7 +3057,7 @@
    "checked": "2026-12-23",
    "access": {
     "need": "seasonal",
-    "note": "2027 年夏季全園不用預約車輛。自己開車到 Logan Pass，7 月 7 日至 9 月 12 日限停 3 小時，不可過夜。搭 Logan Pass 接駁車一定要先買票，2 歲以上每人一張，手續費 1 美元，園內不賣：6 月 7 日早上 8 點（山區夏令時間）起開放未來 30 天的票，7 月 6 日起每晚 7 點放隔天的票，在 Recreation.gov 或 877-444-6777 購買。Many Glacier、Two Medicine、North Fork 客滿時會暫時管制進入。",
+    "note": "2027 年夏季全園不用預約車輛。自己開車到 Logan Pass，7 月 7 日至 9 月 12 日限停 3 小時，不可過夜。搭 Logan Pass 接駁車一定要先買票，2 歲以上每人一張，手續費 1 美元，園內不賣：6 月 7 日早上 8 點（山區夏令時間）起開放未來 30 天的票，7 月 6 日起每晚 7 點放隔天的票，在 Recreation.gov 或 877-444-6777 購買。Many Glacier、Two Medicine、North Fork 客滿時會暫時管制進入。每車 20 至 35 美元，非美國居民 16 歲以上每人另加 100 美元，持年票者除外，不收現金。",
     "url": "https://www.nps.gov/glac/learn/news/glacier-national-park-announces-2027-summer-operations.htm"
    },
    "entrances": [
@@ -3228,6 +3228,10 @@
     {
      "title": "Glacier: Safety",
      "url": "https://www.nps.gov/glac/planyourvisit/safety.htm"
+    },
+    {
+     "title": "Glacier: Entrance Fees",
+     "url": "https://www.nps.gov/glac/planyourvisit/fees.htm"
     }
    ]
   },
@@ -6169,7 +6173,7 @@
    "checked": "2026-12-23",
    "access": {
     "need": "timed",
-    "note": "2027 年的預約規定到 2026 年 12 月 23 日還沒公布。2026 年的做法：5 月 22 日至 10 月 12 日，上午 9 點到下午 2 點進園要 Timed Entry；要走 Bear Lake Road 則要 Timed Entry+ Bear Lake Road，5 月 22 日至 10 月 18 日，上午 5 點到下午 6 點。在 Recreation.gov 或 877-444-6777 預約，手續費 2 美元，每月 1 日早上 8 點放下一期，前一晚 7 點再放一批，現場不賣。時段以外進園不用預約。",
+    "note": "2027 年的預約規定到 2026 年 12 月 23 日還沒公布。2026 年的做法：5 月 22 日至 10 月 12 日，上午 9 點到下午 2 點進園要 Timed Entry；要走 Bear Lake Road 則要 Timed Entry+ Bear Lake Road，5 月 22 日至 10 月 18 日，上午 5 點到下午 6 點。在 Recreation.gov 或 877-444-6777 預約，手續費 2 美元，每月 1 日早上 8 點放下一期，前一晚 7 點再放一批，現場不賣。時段以外進園不用預約。門票 15 至 35 美元，非美國居民 16 歲以上每人另加 100 美元，持年票者除外，不收現金。",
     "url": "https://www.nps.gov/romo/planyourvisit/timed-entry-permit-system.htm"
    },
    "entrances": [
@@ -6330,6 +6334,10 @@
     {
      "title": "Bear Lake",
      "url": "https://www.nps.gov/places/bear-lake.htm"
+    },
+    {
+     "title": "Rocky Mountain: Entrance Fees",
+     "url": "https://www.nps.gov/romo/planyourvisit/fees.htm"
     }
    ]
   },
@@ -8566,6 +8574,39 @@
     {
      "title": "Apostle Islands Cruises Fares & Schedules",
      "url": "https://www.apostleisland.com/fares-schedules/"
+    },
+    {
+     "title": "羅素鎮：小沙灣遊憩區",
+     "url": "https://www.townofrussellwi.gov/little-sand-bay-recreation-area/"
+    },
+    {
+     "title": "貝菲爾德市政府：達林普爾營地",
+     "url": "https://www.cityofbayfield.com/dalrymple-campground.html"
+    }
+   ],
+   "camps": [
+    {
+     "name": "Little Sand Bay Campground, Town of Russell",
+     "lat": 46.94617,
+     "lon": -90.88825,
+     "rv": true,
+     "hookups": true,
+     "showers": true,
+     "reserve": "在 Campspot 預訂。32 個有電露營車位、14 個帳篷位，就在國家湖岸的小沙灣，看得到使徒群島。有排汙站，淋浴另收費。離這一站直線約 16 公里",
+     "bookUrl": "https://www.campspot.com/book/Little-Sand-Bay-Campground",
+     "url": "https://www.townofrussellwi.gov/little-sand-bay-recreation-area/"
+    },
+    {
+     "name": "Dalrymple Campground, City of Bayfield",
+     "lat": 46.8108,
+     "lon": -90.8182,
+     "rv": true,
+     "rvMaxM": 7.6,
+     "hookups": true,
+     "season": "5 月中旬至 10 月中旬",
+     "price": "每晚 30 美元（2026 年 12 月查）",
+     "reserve": "不能訂，先到先得。就在 Bayfield 鎮北的湖邊，34 個營位，多數有電，沒有淋浴。市政府不建議超過 25 英尺（7.6 公尺）的露營車",
+     "url": "https://www.cityofbayfield.com/dalrymple-campground.html"
     }
    ]
   },
@@ -9859,6 +9900,54 @@
     {
      "title": "Proposed Work: Cape Cod Bridges Program (MassDOT)",
      "url": "https://www.mass.gov/info-details/proposed-work-cape-cod-bridges-program"
+    },
+    {
+     "title": "麻州保育遊憩部：尼克森州立公園",
+     "url": "https://www.mass.gov/locations/nickerson-state-park"
+    },
+    {
+     "title": "大西洋橡樹營地：首頁",
+     "url": "https://atlanticoaks.com/"
+    },
+    {
+     "title": "麻州保育遊憩部：威爾夫利特谷州立營地",
+     "url": "https://www.mass.gov/locations/wellfleet-hollow-state-campground"
+    }
+   ],
+   "camps": [
+    {
+     "name": "Nickerson State Park",
+     "find": "Nickerson State Park campground Brewster Massachusetts",
+     "rv": true,
+     "showers": true,
+     "season": "2026 年 4 月中旬至 10/25",
+     "price": "外州人每晚 70 美元，麻州居民 22 美元（2026 年）",
+     "reserve": "在 ReserveAmerica 預訂，4 個月前開放。在 Brewster 的湖泊松林裡，400 多個營位，沒有接電水，有排汙站。帳篷、拖車、露營車都收",
+     "unread": true,
+     "bookUrl": "https://massdcrcamping.reserveamerica.com/",
+     "url": "https://www.mass.gov/locations/nickerson-state-park"
+    },
+    {
+     "name": "Atlantic Oaks Campground",
+     "find": "Atlantic Oaks Campground Eastham Massachusetts",
+     "rv": true,
+     "hookups": true,
+     "water": true,
+     "showers": true,
+     "season": "5/1 起開放",
+     "reserve": "電話 508-255-1437 或網路預訂。在 Eastham 的 US 6 旁，靠近國家海岸入口與自行車道，直進直出車位有全接",
+     "bookUrl": "https://atlanticoaks.com/",
+     "url": "https://atlanticoaks.com/"
+    },
+    {
+     "name": "Wellfleet Hollow State Campground",
+     "find": "Wellfleet Hollow State Campground Wellfleet Massachusetts",
+     "tent": true,
+     "price": "外州人每晚 70 美元，麻州居民 22 美元（2026 年）",
+     "reserve": "在 ReserveAmerica 預訂，4 個月前開放。每位限 1 輛車、1 頂帳篷，適合帳篷，開露營車別訂。就在國家海岸中段",
+     "unread": true,
+     "bookUrl": "https://massdcrcamping.reserveamerica.com/",
+     "url": "https://www.mass.gov/locations/wellfleet-hollow-state-campground"
     }
    ]
   },
@@ -11088,6 +11177,41 @@
     {
      "title": "7 Ways to Safely Watch Wildlife",
      "url": "https://www.nps.gov/subjects/watchingwildlife/7ways.htm"
+    },
+    {
+     "title": "賓州州立公園：喀里多尼亞州立公園訂位頁",
+     "url": "https://pennsylvaniastateparks.reserveamerica.com/camping/caledonia-state-park/r/campgroundDetails.do?contractCode=PA&parkId=880303"
+    },
+    {
+     "title": "KOA 營地：蓋茨堡 KOA 營地",
+     "url": "https://koa.com/campgrounds/gettysburg/"
+    }
+   ],
+   "camps": [
+    {
+     "name": "Caledonia State Park",
+     "lat": 39.9087,
+     "lon": -77.4781,
+     "rv": true,
+     "hookups": true,
+     "showers": true,
+     "price": "外州人平日有電營位約 32 美元，週末加 4 美元（2026 年 12 月查）",
+     "reserve": "網路或電話 888-727-2757 預訂，最早 11 個月前。在戰場西邊的山裡，US 30 與 PA 233 路口，阿帕拉契步道穿過公園。離這一站直線約 24 公里",
+     "bookUrl": "https://pennsylvaniastateparks.reserveamerica.com/camping/caledonia-state-park/r/campgroundDetails.do?contractCode=PA&parkId=880303",
+     "url": "https://pennsylvaniastateparks.reserveamerica.com/camping/caledonia-state-park/r/campgroundDetails.do?contractCode=PA&parkId=880303"
+    },
+    {
+     "name": "Gettysburg / Battlefield KOA Holiday",
+     "lat": 39.82837,
+     "lon": -77.3319,
+     "rv": true,
+     "rvMaxM": 25.9,
+     "hookups": true,
+     "showers": true,
+     "season": "4/1 至 11/13",
+     "reserve": "網路或電話預訂。在鎮西邊的林間，有全接車位。離這一站直線約 9 公里",
+     "bookUrl": "https://koa.com/campgrounds/gettysburg/reserve/",
+     "url": "https://koa.com/campgrounds/gettysburg/"
     }
    ]
   },
@@ -11388,6 +11512,56 @@
     {
      "title": "7 Ways to Safely Watch Wildlife",
      "url": "https://www.nps.gov/subjects/watchingwildlife/7ways.htm"
+    },
+    {
+     "title": "KOA 營地：哈珀斯渡口 KOA 營地",
+     "url": "https://koa.com/campgrounds/harpers-ferry/"
+    },
+    {
+     "title": "不倫瑞克家庭營地：首頁",
+     "url": "https://www.potomacrivercampground.com/"
+    },
+    {
+     "title": "馬里蘭州立公園：格林布賴爾州立公園訂位頁",
+     "url": "https://parkreservations.maryland.gov/camping/greenbrier-state-park/r/campgroundDetails.do?contractCode=MD&parkId=380112"
+    }
+   ],
+   "camps": [
+    {
+     "name": "Harpers Ferry / Civil War Battlefields KOA Holiday",
+     "lat": 39.31686,
+     "lon": -77.76339,
+     "rv": true,
+     "rvMaxM": 22.9,
+     "hookups": true,
+     "showers": true,
+     "season": "全年",
+     "reserve": "網路或電話預訂。就在國家歷史公園入口旁，全年開放，有全接車位。離這一站直線約 1 公里",
+     "bookUrl": "https://koa.com/campgrounds/harpers-ferry/reserve/",
+     "url": "https://koa.com/campgrounds/harpers-ferry/"
+    },
+    {
+     "name": "Brunswick Family Campground",
+     "lat": 39.30655,
+     "lon": -77.61306,
+     "rv": true,
+     "season": "3/27 至 11/8（2026 年）",
+     "reserve": "網路預訂。夾在波多馬克河與 C&O 運河步道中間，100 多個營位，單車客也常住。離這一站直線約 12 公里",
+     "bookUrl": "https://www.potomacrivercampground.com/",
+     "url": "https://www.potomacrivercampground.com/"
+    },
+    {
+     "name": "Greenbrier State Park",
+     "lat": 39.54766,
+     "lon": -77.61016,
+     "rv": true,
+     "hookups": true,
+     "showers": true,
+     "season": "2027/4/2 至 10/30",
+     "price": "無電 21.50 至 22.50 美元、有電 27.50 至 28.50 美元（2027 年）",
+     "reserve": "在馬里蘭州立公園網站預訂，最早 1 年前。164 個營位，一個營區有電，有湖可游泳。在 US 40 旁。離這一站直線約 29 公里",
+     "bookUrl": "https://parkreservations.maryland.gov/",
+     "url": "https://parkreservations.maryland.gov/camping/greenbrier-state-park/r/campgroundDetails.do?contractCode=MD&parkId=380112"
     }
    ]
   },
@@ -14389,6 +14563,51 @@
     {
      "title": "Oberholtzer Trail",
      "url": "https://www.nps.gov/thingstodo/oberholtzer-trail.htm"
+    },
+    {
+     "title": "明尼蘇達州自然資源部：州有林營地收費",
+     "url": "https://www.dnr.state.mn.us/state-forests/fees-reservations.html"
+    },
+    {
+     "title": "箭頭旅館度假村：RV 位",
+     "url": "https://arrowheadlodgeresort.com/rv-sites/"
+    },
+    {
+     "title": "阿什卡南度假村：RV 位",
+     "url": "https://ashkanam.com/lodging/rv-campground/"
+    }
+   ],
+   "camps": [
+    {
+     "name": "Woodenfrog State Forest Campground",
+     "find": "Woodenfrog State Forest Campground Ray Minnesota",
+     "rv": true,
+     "price": "每晚 17 至 22 美元（2026 年）",
+     "reserve": "不能訂，當天先到先得，入住前付費。在卡貝托加馬湖邊。沒有接電",
+     "url": "https://www.dnr.state.mn.us/state-forests/fees-reservations.html"
+    },
+    {
+     "name": "Arrowhead Lodge Resort RV Sites",
+     "find": "Arrowhead Lodge Resort Kabetogama Minnesota",
+     "rv": true,
+     "rvMaxM": 15.2,
+     "hookups": true,
+     "water": true,
+     "price": "每晚 50 美元，停船再加 10 美元（2026 年 12 月查）",
+     "reserve": "網路或電話預訂。在卡貝托加馬湖邊，4 個全接露營車位，車長可到 50 英尺（15.2 公尺），不准搭帳篷",
+     "bookUrl": "https://arrowheadlodgeresort.com/booking/",
+     "url": "https://arrowheadlodgeresort.com/rv-sites/"
+    },
+    {
+     "name": "Ash Ka Nam Resort RV Sites",
+     "find": "Ash Ka Nam Resort 10209 Ash River Trail Orr Minnesota",
+     "rv": true,
+     "hookups": true,
+     "water": true,
+     "season": "5/1 至 10/1，看天氣",
+     "price": "每晚 60 美元、每週 385 美元（2026 年 12 月查）",
+     "reserve": "電話 800-950-1081 預訂。在 Ash River，每位接電水和汙水，沒有公用淋浴和廁所",
+     "url": "https://ashkanam.com/lodging/rv-campground/"
     }
    ]
   },

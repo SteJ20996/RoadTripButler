@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-26",
+ "checked": "2026-12-28",
  "roads": [
   {
    "name": "國道 292 號志賀草津道路 Route 292, Shiga-Kusatsu Highway",
@@ -692,6 +692,33 @@
     "{aafKb`arYul@nz@|Cfn@ff@~y@nKfBnw@oc@lSsEpLnEnHd\\_BbaAgW|VmQxh@wLrhAkr@r_Dcw@ra@sX|m@mXtpAnYnmGiT`kCqg@|jBuc@p`A_s@r]ugAhsBcU|eC|LfsA}O`gCma@jh@wlArqDup@xg@qX~d@ua@nyCp@z_Da`@fhDkAlpAiR~p@k]`d@u[fmA}MvbBq]lnAcOtkA}y@|~BkTQuQfVvQlsFzWd}@l`@h^~Txh@U~r@qT~v@xQh|CaVj^uVj`B{IfEm[eLa\\fbAwC|vAwzAlaIlCnxC}]va@sNjj@jHhoBi^h}EwA|fBvl@jfFb[di@j_@rxEzk@rzA|V{a@|`@|S`i@l|@zNjgAhm@fhAmMl}@OxeAfZ|vDoK`~C`h@nhDkAl`FjGt_@x`@pu@tFrvB`q@bWzf@_C`TrHzWb_C~RgJrZgh@|RfFvWv\\jBd`A~v@xoC|O`jAjWhQ|JbXJb_F{Tdl@uCfe@zMtrAdSjn@ySftGrFbS`XExJrtAt]xg@vMfaA}`@riAdNztBaXnt@{FzuAhFpV~SxL`EfPkDraCpaAzsC{UfvCjX`j@jc@dpB{Ili@t@`gAfIvYfd@~a@lRb`AkYbv@yJbfAtEpwCh]zoBjg@`o@bZf}@{Tr~CgW|_AiHbcAyDh~GoNtwA_l@~uCoGjrB}WxsAw[xbFuc@vqBaWyD{e@p`@eJzpAhKvdCe]tLcUfv@}m@tCsYnQaRr`@kHncAgFbCmb@_RsSpPwW{GsS|{CaSnXuPcOk@ru@mRpg@zBd_A_K`bB`G`pA"
    ],
    "km": 133
+  },
+  {
+   "name": "橡樹溪峽谷 89A 公路 AZ-89A, Oak Creek Canyon",
+   "stretch": "塞多納北邊的 Pine Flat 營地到 Oak Creek Vista 觀景台，約 5 公里",
+   "from": "01-01",
+   "to": "12-31",
+   "year": 2027,
+   "guess": true,
+   "url": "https://www.knau.org/knau-and-arizona-news/2026-12-22/repairs-to-flood-damaged-sr-89a-slated-to-start-in-january",
+   "title": "KNAU：89A 公路洪水毀損路段 1 月動工（2026-12-22）",
+   "ref": "89A",
+   "seen": "2026 年 11 月初洪水後封閉，2027 年 1 月動工，工期可能占 2027 年大半，沒有重開日期",
+   "checked": "2026-12-28",
+   "via": [
+    [
+     35.0125,
+     -111.7386
+    ],
+    [
+     35.0307,
+     -111.7338
+    ]
+   ],
+   "line": [
+    "ciutEpy~hT}nA}LqA|a@oAkTaJsA~GjEE`H}ApGyLjHfLaSyEaAcGrLsEyAnC}Ee@}]cD_EyHN"
+   ],
+   "km": 5
   }
  ],
  "stops": {
