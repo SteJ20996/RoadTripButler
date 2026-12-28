@@ -70,13 +70,13 @@ export function cardTexts(d) {
 }
 export const readEnglish = text => new Map(text.split('\n').filter(l => l && !l.startsWith('# ')).map(l => l.split('\t')).map(([zh, en]) => [zh, en]));
 
-// The data as they stand in the page, its parts put together again.
-export function pageData(page) {
+// The data as they stand in the page, its parts and the pieces of the large ones put together again.
+export function pageData(page, parts = ['places', 'routes', 'cards', 'english']) {
   const data = {};
   const isMap = x => !!x && typeof x === 'object' && !Array.isArray(x), fill = (a, b) => { for (const [k, v] of Object.entries(b)) if (isMap(a[k]) && isMap(v)) fill(a[k], v); else a[k] = v; };
-  for (const part of ['places', 'routes', 'cards', 'english']) {
-    const open = `id="data-${part}">`, at = page.indexOf(open) + open.length;
-    if (at >= open.length) fill(data, JSON.parse(page.slice(at, page.indexOf('</script>', at))));
+  for (const part of parts) for (const m of page.matchAll(new RegExp(`id="data-${part}(-\\d+)?">`, 'g'))) {
+    const at = m.index + m[0].length;
+    fill(data, JSON.parse(page.slice(at, page.indexOf('</script>', at))));
   }
   return data;
 }

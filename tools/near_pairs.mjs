@@ -4,8 +4,9 @@
 // Neighbours are the eight nearest stops, the next one in each of eight directions, and every leg of the suggested trips, both as the
 // page plans them now and as it did before the last run, whose new roads change the order of a few.
 import { readFileSync, writeFileSync } from 'node:fs';
+import { pageData } from './english.mjs';
 const read = p => readFileSync(new URL('../' + p, import.meta.url), 'utf8');
-const page = read('index.html'), store = part => { const open = `id="data-${part}">`, at = page.indexOf(open) + open.length; return JSON.parse(page.slice(at, page.indexOf('</script>', at))); };
+const page = read('index.html'), store = part => pageData(page, [part]);
 const data = () => ({ ...store('places'), ...store('routes') });
 const D = data(), createCore = new Function(read('src/core.js') + ';return createCore')(), now = createCore(data());
 // Without what the last run added.
