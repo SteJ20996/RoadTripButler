@@ -9,6 +9,7 @@ import { lodgingFor, readLodging } from '../tools/lodging.mjs';
 import { cardTexts, pageData, readEnglish, HAN } from '../tools/english.mjs';
 import { ICON_CSS, LOGO_CSS } from '../tools/logo.mjs';
 import { PAGES, ROUTE_PAGES, SITE, TEXTS } from '../tools/pages.mjs';
+import { markOf, routePictures } from '../tools/route_pictures.mjs';
 import { slugOf } from '../tools/route_pages.mjs';
 import { readWords } from '../tools/cn_words.mjs';
 import { addWinter } from '../tools/winter.mjs';
@@ -2385,6 +2386,49 @@ test('the same logo stands on every page, and is there for browsers and search e
   assert.deepEqual([0, 1, 2].map(i => ico[6 + 16 * i]), [16, 32, 48]);
   for (const i of [0, 1, 2]) assert.equal(ico.subarray(ico.readUInt32LE(18 + 16 * i)).subarray(1, 4).toString(), 'PNG');
   assert.match(home, /<link rel="icon"[^>]*favicon\.png">\n<link rel="icon"[^>]*favicon\.ico">/);
+});
+
+test('each page of a suggested route is shared with a picture of that route', () => {
+  const data = pageData(read('index.html')), core = new Function(`${read('src/core.js')};return createCore`)()(data), pictures = routePictures({ core, data, read, toSimplified }), marks = JSON.parse(read('data/route_pictures.json')), ignore = read('.assetsignore').split('\n');
+  assert.deepEqual(Object.keys(marks), Object.keys(pictures), 'every route in every language, and none that is gone');
+  assert.deepEqual(Object.keys(pictures).filter(k => marks[k] !== markOf(pictures[k])), [], 'the route or its words have changed: node tools/route_pictures.mjs, then build again');
+  const seen = new Set();
+  for (const { path, lang } of ROUTE_PAGES) {
+    assert.ok(ignore.includes(`!share/${path}/`) && ignore.includes(`!share/${path}/*.jpg`), 'published');
+    assert.deepEqual(readdirSync(new URL(`../share/${path}/`, import.meta.url)).sort(), core.TOURS.map(x => `${slugOf(x.id)}.jpg`).sort());
+    for (const x of core.TOURS) {
+      const key = `${path}/${slugOf(x.id)}`, html = read(`${key}.html`), p = pictures[key], jpg = readFileSync(new URL(`../share/${key}.jpg`, import.meta.url)), mark = createHash('sha256').update(jpg).digest('hex').slice(0, 8);
+      assert.ok(html.includes(`<meta property="og:image" content="${SITE}/share/${key}.jpg?v=${mark}">`), `${key}: build again`);
+      const frame = jpg.indexOf(Buffer.from([0xff, 0xc0]));
+      assert.deepEqual([jpg.readUInt16BE(frame + 7), jpg.readUInt16BE(frame + 5)], [1200, 630]);
+      assert.ok(jpg.length < 3e5, key); // some chats leave out what is larger
+      seen.add(mark);
+      // It says what the page says.
+      const title = html.match(/<title>([^<]+)</)[1].replace(/&amp;/g, '&').replace(/&#39;/g, "'");
+      assert.ok(title.includes(p.name) && title.includes(p.sum.split(' ')[0]) && html.replace(/\s/g, '').includes(p.sum.split(' · ')[1].replace(/\s/g, '')), `${key}: ${p.name}, ${p.sum}`);
+      assert.ok(p.stops.length >= Math.min(3, x.stops.length - 1) && p.stops.every(s => s.sights.length), `${key} has something to say of each`);
+      if (x.end && x.end !== x.origin) assert.ok(p.map.pins.length > 1 && p.stops.at(-1).days.includes(`${x.days || core.plainTour(x).days.length}`), `${key} shows where it ends`);
+      if (lang === 'zh-CN') { const said = JSON.stringify([p.name, p.sum, p.stops, p.chips, p.free, p.credit]); assert.equal(toSimplified(said), said); }
+      // A route in China stands on no map, and a line over the water or through the air is a dashed one.
+      assert.equal(p.map.plain, x.stops.some(id => core.countryOf(data.POIS[id]) === 'CN'), key);
+      const lons = p.map.lines.flatMap(l => l.pts.map(q => q[1]));
+      assert.ok(Math.max(...lons) - Math.min(...lons) < 180, key);
+    }
+  }
+  assert.equal(seen.size, Object.keys(pictures).length, 'no two are the same');
+  // The sights written down for stops without a list are named in the text of their page, and none is written down in vain.
+  const wanted = new Set(Object.values(pictures).flatMap(p => p.stops.map(s => s.id)));
+  for (const [id, zh, en] of read('data/route_sights.txt').trim().split('\n').map(l => l.split('\t'))) {
+    const x = core.TOURS.find(y => y.stops.includes(id)), text = path => read(`${path}/${slugOf(x.id)}.html`).split(`id="${id}"`)[1].split('</section>')[0].replace(/&amp;/g, '&').replace(/&#39;/g, "'").toLowerCase();
+    assert.ok(wanted.has(id) && !text('en').includes('<li><b>'), id);
+    for (const [path, names] of [['zh-hant', zh.split('、')], ['zh-hans', toSimplified(zh).split('、')], ['en', en.split(' · ')]]) for (const n of names) assert.ok(text(path).includes(n.toLowerCase()), `${id}: ${n}`);
+  }
+  const of = id => pictures[`zh-hant/${id}`];
+  assert.deepEqual([of('hawaii').sum, pictures['zh-hans/hawaii'].sum, pictures['en/oc-pacific'].sum, of('is-ring').sum], ['5 天 · 開車 28 英里 · 搭機 4 段', '5 天 · 开车 28 英里 · 乘机 4 段', '11 days · 185 km by car · 9 flights · 1 ferry', '5 天 · 1,477 公里'], 'what is flown or sailed is not driven');
+  assert.ok(of('hawaii').map.lines.filter(l => !l.sea).length === 1 && of('is-ring').map.lines.every(l => !l.sea) && of('hr-coast').map.lines.some(l => l.sea));
+  // A rule is only told when it holds all the way: Utah and Scotland have limits of their own.
+  assert.ok(of('is-ring').chips.includes('酒測上限 0.02%') && !of('us-ut5').chips.join().includes('酒測') && !of('gb-highlands').chips.join().includes('酒測') && of('eu-west').chips.includes('經過 4 國') && !of('oc-pacific').chips.join().includes('國'));
+  assert.ok(of('jp-hokkaido').chips.includes('報警 110') && of('is-ring').chips.includes('緊急電話 112'));
 });
 
 test('each suggested route has a page of its own in English and Chinese that can stand alone', () => {

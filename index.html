@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="version" content="48773b588246">
+<meta name="version" content="652a3face264">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>RoadTrip Butler: Free Road Trip Planner and Map</title>
 <meta name="description" content="Free road trip planner: choose a start, an end, and the number of days to get each day’s route, driving time, and overnight stop. 176 suggested trips worldwide, RV campgrounds, park entrances, and city safety zones.">
@@ -25,7 +25,7 @@
 <meta property="og:url" content="https://roadtripbutler.com/">
 <meta property="og:title" content="RoadTrip Butler: Free Road Trip Planner and Map">
 <meta property="og:description" content="Free road trip planner: choose a start, an end, and the number of days to get each day’s route, driving time, and overnight stop. 176 suggested trips worldwide, RV campgrounds, park entrances, and city safety zones.">
-<meta property="og:image" content="https://roadtripbutler.com/share/en.jpg?v=f177ac52">
+<meta property="og:image" content="https://roadtripbutler.com/share/en.jpg?v=a7e647fd">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
@@ -3415,6 +3415,12 @@ function createCore(DATA) {
       day: x.start || `2027-${String(x.months ? x.months[x.months.length >> 1] : 6).padStart(2, '0')}-15` };
   });
   const tour = id => TOURS.find(x => x.id === id);
+  // A suggested route with the preferences the app begins with, before a date is chosen: what its own page and its picture show.
+  // First how many days it takes, then the stops spread over them, see easyTour and renderPlan in src/app.js.
+  function plainTour(x) {
+    const opts = { origin: x.origin, end: x.end, idealHours: 6.5, limitHours: 9, originPlay: false, colorMode: 'day', reverse: false, startDate: x.start || '', today: x.day, departHour: 9, voyage: null, tour: x.id, keepCar: !!x.keepCar };
+    return inSeason(planTrip)({ ...opts, days: inSeason(wholeTrip)(opts, x.stops, x.stops.length <= 8 ? 1 : 2, x.days).days.length, only: x.stops, safetyWeight: 75, mixPct: 30 });
+  }
 
   // Places for a trip that starts somewhere new, nearest first. Those across the water count
   // only when too few can be reached by road.
@@ -3908,7 +3914,7 @@ function createCore(DATA) {
 
   return {
     REGION_PRESETS, continentOf, countryOf, countryAt, landsBetween, isInMainlandChina, wgs84ToGcj02, straightMiles, seaLegType,
-    legInfo, crossingPaths, drivePaths, shipsOn, byFerry, deckHours, partyFare, keepCar: on => { onDeck = !!on; }, crowMph, corridor, roadBetween, roadPath, slicePath, seaPaths, cruisePaths, optimizeRoute, stopOrder, buildItinerary: inSeason(buildItinerary), planTrip: inSeason(planTrip), waysFor, otherWays, heading, bearing, wholeTrip: inSeason(wholeTrip), TOURS, tour, clock, retime: inSeason(retime), season, WINTER, reverseHwy, visitHours, sunTime, zoneOffset, planStay, roadSpan, decodeLine, sharesRoad, followsRoad, poisInStates,
+    legInfo, crossingPaths, drivePaths, shipsOn, byFerry, deckHours, partyFare, keepCar: on => { onDeck = !!on; }, crowMph, corridor, roadBetween, roadPath, slicePath, seaPaths, cruisePaths, optimizeRoute, stopOrder, buildItinerary: inSeason(buildItinerary), planTrip: inSeason(planTrip), waysFor, otherWays, heading, bearing, wholeTrip: inSeason(wholeTrip), TOURS, tour, plainTour, clock, retime: inSeason(retime), season, WINTER, reverseHwy, visitHours, sunTime, zoneOffset, planStay, roadSpan, decodeLine, sharesRoad, followsRoad, poisInStates,
     presetStops, nearbyIds, autoSelect, scoreTier, currencyOf, findPrices, tripCosts, nightsOf, nightPrice, priceOn, cheapestPasses, milesByLand, airportsOf, hopBetween
   };
 }
@@ -7525,6 +7531,16 @@ function shareLink() {
   if (state.voyage) q.set('cruise', [state.voyage.port, state.voyage.nights, state.voyage.trip].join('~'));
   return `${/^https?:$/.test(location.protocol) ? location.origin + location.pathname : SITE}#trip?${q}`;
 }
+// A chat shows a link with the picture of the page it leads to. A suggested route that was left as it is goes by its own page, which
+// has a picture of its own and hands whoever opens it on to the map, see tools/route_pages.mjs.
+const PAGE_OF = { 'zh-TW': 'zh-hant', 'zh-CN': 'zh-hans' };
+function routeLink() {
+  const link = shareLink(), x = core.tour(state.tour), stops = new Set(plan.route);
+  if (!x || state.voyage || !/^https:\/\/[^/]+\/#/.test(link) || state.origin !== x.origin || state.end !== x.end || stops.size !== x.stops.length || !x.stops.every(id => stops.has(id))) return link;
+  const plain = core.plainTour(x), miles = trip => trip.days.reduce((s, d) => s + d.miles, 0);
+  if (plain.days.length !== plan.days.length || Math.abs(miles(plain) / miles(plan) - 1) > .05) return link; // the picture would say something else
+  return link.replace('#', `${PAGE_OF[state.lang] || 'en'}/${x.id.replaceAll('_', '-')}#`);
+}
 // Limits of the sliders: a link is written by anyone.
 const SHARED_LIMITS = { tripDays: [0, MOST_DAYS], radius: [50, 3000], detour: [25, 2000], idealHours: [3, 10], limitHours: [4, 14], mixPct: [0, 100], safetyWeight: [0, 100], departHour: [5, 12], way: [0, 360], restDays: [-1, MOST_DAYS] };
 function readShared(hash) {
@@ -7773,7 +7789,7 @@ async function copyExport() {
 }
 // The link alone: on a phone to the app of choice, elsewhere copied. Where neither works it is shown, to be copied by hand.
 async function shareTrip() {
-  const url = shareLink(), route = routeTitle(thisRoute());
+  const url = routeLink(), route = routeTitle(thisRoute());
   if (navigator.share && matchMedia('(pointer: coarse)').matches) {
     try { return await navigator.share({ title: `RoadTrip Butler | ${route}`, text: route, url }); } catch (e) { if (e.name === 'AbortError') return; }
   }
