@@ -1160,6 +1160,1902 @@
    "quote": "major roads around the Temple of the Tooth close for evening processions from around 6:30–10:30 PM",
    "note": "The season is a wide window on purpose, because the festival moves with the moon.",
    "checked": "2026-12-28"
+  },
+  "paris": {
+   "text": "第 1 至 4 區大半街道是限行區，禁止直接穿越，要去飯店、停車場或景點的車可以進。A86 環線內平日 8:00 至 20:00 每輛車都要有 Crit'Air 標章，3 級以上的舊車禁行。兩項目前都只宣導，環線內 2028 年起開罰。取租車時先看擋風玻璃。",
+   "url": "https://www.paris.fr/pages/paris-cree-une-zone-apaisee-dans-le-centre-de-la-capitale-20426",
+   "title": "巴黎市政府：市中心限制通行區（ZTL）",
+   "page_date": "2026-09-28",
+   "quote": "Aucune verbalisation n'est actuellement mise en œuvre.",
+   "note": "ZTL since 5 Nov 2024: arrondissements 1-4 without the Grands Boulevards, the islands and the western right-bank quays. Fine later 135 euros. Update date of the page seen in search. ZFE from https://www.metropolegrandparis.fr/fr/la-zone-faibles-emissions-metropolitaine : checks are only informative until 31 Dec 2027 (order AP/2026/504 of 30 Nov 2026 moves the fines to 1 Jan 2028). automobile-actu.com says a missing sticker can already be fined.",
+   "checked": "2026-12-28"
+  },
+  "nice": {
+   "text": "尼斯市區不限制小客車。往東到摩納哥時，岩山老城只准摩納哥與濱海阿爾卑斯省車牌上去，其他車停山腳的 Pêcheurs 停車場。聖保羅德旺斯村內只有居民和住村內飯店的車能進，請停村外付費停車場。",
+   "quiet": true,
+   "url": "https://www.saint-pauldevence.com/en/business-area/car-parks-parking/",
+   "title": "聖保羅德旺斯觀光局：停車場",
+   "quote": "Cars are not allowed into the village. The only exceptions are the cars of Saint-Paul's residents and those of clients staying in hotels within the village walls.",
+   "note": "Monaco rule only seen in search (Routard, undated). Nice: https://www.nice.fr/demarches/circuler-dans-la-zfe-vignette-critair/ says light vehicles are not concerned since 18 Apr 2025, but the page still asks for a sticker inside the zone.",
+   "checked": "2026-12-28"
+  },
+  "montstmichel": {
+   "text": "自用車不能開到島上，全年都要停在 2.5 公里外的停車場，再搭免費接駁車或步行。2027 年 3 至 6 月與 9、10 月小客車停 24 小時 22 歐元，7、8 月 28 歐元，前 30 分鐘免費，網路預訂便宜 2 歐元。",
+   "url": "https://montsaintmichel.gouv.fr/acceder-au-mont-saint-michel/horaires-et-tarifs",
+   "title": "聖米歇爾山官方網站：停車時間與票價",
+   "note": "Rate of 1 Mar-30 Jun and 1 Sep-1 Nov 2027: 16 euros up to 3 h, 19 up to 6 h, 22 up to 24 h. Jul-Aug: 20, 24, 28. Winter 14. Motorhomes 18, 25, 30. Parking is free 18:30-3:00 from September to June. The online discount depends on the hour in mid season. Hotels at La Caserne have their own rate.",
+   "checked": "2026-12-28"
+  },
+  "chamonix": {
+   "text": "沒查到市區禁車的規定。5 月 1 日至 10 月 31 日露營車不可在全鎮公共道路與停車場過夜，7 公尺以上改停 Grépon，較短的停露營車專用場。白朗峰隧道 2027 年秋天預定全封約 15 週，日期未定，去義大利要改道。",
+   "quiet": true,
+   "url": "https://www.chamonix.fr/wp-content/uploads/2026/08/cp-stationnement-camping-car-1.pdf",
+   "title": "夏慕尼市政府：露營車停放新規定",
+   "page_date": "2026-08-07",
+   "note": "Order no. 2026.00652 of 5 Aug 2026. Tunnel: https://www.chamonix.net/english/news/tunnel-du-mont-blanc-15-weeks-closure-autumn-2027-2028 , same again in 2028.",
+   "checked": "2026-12-28"
+  },
+  "provence": {
+   "text": "亞維儂藝術節期間，城牆內 12:00 至隔日 2:00 只准登記過的居民等車輛進入，2026 年是 7 月 4 日至 25 日，2027 年日期未公布。請停 Piot 或 Italiens 停車場再搭免費接駁車。",
+   "days": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "hours": [
+    [
+     "00:00",
+     "02:00"
+    ],
+    [
+     "12:00",
+     "24:00"
+    ]
+   ],
+   "season": [
+    [
+     "07-04",
+     "07-25"
+    ]
+   ],
+   "url": "https://www.avignon.fr/fileadmin/actualites/Documents/2026/07_Juillet/Images/FestivalCirculation__003_.pdf",
+   "title": "亞維儂市政府：藝術節期間交通管制",
+   "page_date": "2026-07",
+   "note": "Dates and hours are those of 2026. Outside the festival Avignon has bollards on some streets. The low-emission zone project of Grand Avignon is suspended (search).",
+   "checked": "2026-12-28"
+  },
+  "bordeaux": {
+   "text": "市中心徒步區由升降柱管制，只有居民、業者與行動不便者可進，訪客請停地下停車場或城外轉乘停車場。環線內低排放區每輛車都要有 Crit'Air 標章，沒有等級的 1997 年以前舊車禁行，罰 68 歐元。",
+   "url": "https://www.bordeaux.fr/bordeaux-en-voiture-et-a-moto",
+   "title": "波爾多市政府：在波爾多開車與騎機車",
+   "note": "The low-emission part is from search only (Bordeaux Métropole FAQ and tyremap). Rental cars are recent enough, only the sticker matters.",
+   "checked": "2026-12-28"
+  },
+  "lyon": {
+   "text": "半島區週五 20:00 至週一 6:00、平日 20:00 至 6:00 只准住戶等有許可的車進入，平日白天 2026 年 12 月 9 日起開放。住半島區的飯店先請飯店給通行碼，或停區外停車場。全市 Crit'Air 3 級以上舊車禁行，罰 68 歐元。",
+   "days": [
+    0,
+    6
+   ],
+   "hours": [
+    [
+     "00:00",
+     "24:00"
+    ]
+   ],
+   "url": "https://www.grandlyon.com/actualite/de-nouvelles-mesures-pour-sauver-les-commerces-et-rouvrir-la-presquile",
+   "title": "里昂都會區：重新開放半島區的新措施",
+   "page_date": "2026-11-30",
+   "quote": "Les restrictions d'accès à la ZTL s'appliquent donc de 20h à 6h en semaine et les weekends du vendredi 20h au lundi à 6h.",
+   "note": "days and hours only show Saturday and Sunday. The weekday nights 20:00-6:00 are in the text. Rue Grenette is open day and night toward the Rhône. Also in force on public holidays (retropoledelyon.fr). 18 public garages can be reached without entering the zone. ZFE: https://zfe.grandlyon.com/ , fine from selectra.",
+   "checked": "2026-12-28"
+  },
+  "strasbourg": {
+   "text": "整個都會區全天是低排放區，沒有 Crit'Air 標章的車和 4、5 級舊車禁行。3 級原定 2027 年 1 月 1 日起禁行，都會區打算延到 2028 年 1 月 1 日，正式命令尚未查到。租車多半沒問題，開舊車的人出發前要再查。",
+   "quiet": true,
+   "url": "https://www.strasbourg.eu/-/zfe-vers-un-report-de-l-interdiction-des-crit-air-3",
+   "title": "史特拉斯堡都會區：低排放區延後禁行 Crit'Air 3",
+   "page_date": "2026-10-08",
+   "note": "Public consultation 26 Oct-15 Nov 2026, order was expected before the end of 2026. France 3 of 8 Oct 2026 says the same.",
+   "checked": "2026-12-28"
+  },
+  "marseille": {
+   "text": "夏天 7:00 至 19:00 開往 Sormiou、Morgiou、Callelongue 峽灣的路不准訪客開車，2026 年是 6 月 12 日至 8 月 30 日每天，9 月週末也管。改搭 20、22、23 路公車再步行。卡西斯到拉西奧塔的山脊路 D141 週日封閉。",
+   "days": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "hours": [
+    [
+     "07:00",
+     "19:00"
+    ]
+   ],
+   "season": [
+    [
+     "06-12",
+     "08-30"
+    ]
+   ],
+   "url": "https://calanques-parcnational.fr/actualites/fermeture-des-routes-de-sormiou-morgiou-et-callelongue-calendrier-juin-septembre-2026",
+   "title": "卡朗格國家公園：Sormiou、Morgiou、Callelongue 道路封閉日程",
+   "page_date": "2026-06-03",
+   "note": "Calendar of 2026 (also 5-7 June, and dates in April and May). In September only Sormiou and Morgiou. The 2027 calendar is not out. D141: https://calanques-parcnational.fr/fermeture-des-routes-dacces . City center low-emission zone: sticker needed, Crit'Air 0-3 allowed, 68 euros (https://www.marseille-tourisme.com/en/marseille-sustainable/low-emission-zone/).",
+   "checked": "2026-12-28"
+  },
+  "verdon": {
+   "text": "北岸山脊路 D23 中段約 4.7 公里冬天封閉，這次到 2027 年 3 月 26 日為止。開放期間 Jas d'Aire 到 La Maline 只能單向走。D952 與 Point Sublime 觀景台全年可到。",
+   "season": [
+    [
+     "01-01",
+     "03-26"
+    ],
+    [
+     "11-27",
+     "12-31"
+    ]
+   ],
+   "url": "https://gorgesduverdon.org/fr/blog/route-des-cretes-winter-closure-2026-27/",
+   "title": "Gorges du Verdon：山脊路冬季封閉",
+   "page_date": "2026-10-15",
+   "until": "2027-03-26",
+   "note": "This page gives Friday 27 Nov 2026 to Friday 26 Mar 2027. A regional notice says from 22 Nov 2026. The end date is the same.",
+   "checked": "2026-12-28"
+  },
+  "normandy": {
+   "text": "從巴黎來若經過盧昂，那裡 13 個市鎮全天是低排放區，每輛車都要有 Crit'Air 標章，沒有等級和 4、5 級舊車禁行，罰 68 歐元。",
+   "quiet": true,
+   "url": "https://zfe.metropole-rouen-normandie.fr/sites/default/files/2026-03/ZFEm_detail_V20260309_0.pdf",
+   "title": "盧昂諾曼第都會區：低排放區說明",
+   "page_date": "2026-03-09",
+   "quote": "La ZFE-m est effective 24h/24 et 7j/7.",
+   "note": "Free 24 h pass up to 24 times a year for banned cars, sticker still needed.",
+   "checked": "2026-12-28"
+  },
+  "corsica": {
+   "text": "科爾特的 Restonica 山谷 5 月 1 日至 9 月 30 日不准自用車開過 Tuani，要從科爾特搭接駁巴士，來回 4 歐元，須先用 App 預約，這是 2026 年的規定。博尼法喬上城夏天改徒步區，請停城外停車場。",
+   "season": [
+    [
+     "05-01",
+     "09-30"
+    ]
+   ],
+   "url": "https://www.isula.corsica/Navetta-Restonica-C13_a4624.html",
+   "title": "科西嘉行政區：Restonica 接駁車 C13",
+   "page_date": "2026",
+   "note": "The car ban above Tuani is from https://www.studio-corte.fr/en/navette-restonica-lacs-2026 (search). Shuttle 6:30-20:00, free under 8. The road was partly washed away in November 2023. Bonifacio: https://corsicalovers.fr/ou-se-garer-bonifacio-parking/ says June to September, the official 2026 town map shows a summer pedestrian zone.",
+   "checked": "2026-12-28"
+  },
+  "champagne": {
+   "text": "漢斯市區全天是低排放區，每輛車都要有 Crit'Air 標章，沒有等級和 4、5 級舊車禁行，罰 68 歐元。3 級舊車的禁令已延到 2029 年。租車時先看擋風玻璃有沒有標章。",
+   "quiet": true,
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F33371?lang=en",
+   "title": "法國政府服務網：Crit'Air 空氣品質標章",
+   "unread": true,
+   "page_date": "2026-12-04",
+   "note": "The page gives the sticker duty and the 68 euro fine. The Reims classes and the 2029 date are from search only (AMF, 13 March).",
+   "checked": "2026-12-28"
+  },
+  "colmar": {
+   "text": "老城徒步區只在 18:00 至隔日 11:00 准許必要車輛進入，住老城飯店要趁這段時間卸行李，再停市區停車場。11 月下旬至 12 月 29 日聖誕市集期間，市集營業時整個市中心不准開車。",
+   "days": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "hours": [
+    [
+     "11:00",
+     "18:00"
+    ]
+   ],
+   "url": "https://www.colmar.fr/reglementation-aire-pietonne",
+   "title": "科爾馬市政府：徒步區規定",
+   "quote": "La circulation des véhicules nécessaires à la desserte interne dans les aires piétonnes est autorisée de 18h à 11h le lendemain.",
+   "note": "Christmas market closure from https://www.festivalenfrance.com/festival/marche-de-noel-de-colmar (25 Nov-29 Dec 2026). The page does not name hotel guests.",
+   "checked": "2026-12-28"
+  },
+  "annecy": {
+   "text": "大安錫低排放區全天每輛車都要有 Crit'Air 標章，只有沒有等級的舊車禁行，2028 年起才禁 5 級。A41 高速公路不受限。老城是徒步區，請停外圍地下停車場。",
+   "quiet": true,
+   "url": "https://www.connexionfrance.com/driving/changes-coming-to-several-french-low-emission-zones-in-2027/824972",
+   "title": "The Connexion：2027 年法國多個低排放區的變動",
+   "unread": true,
+   "page_date": "2026-10-30",
+   "note": "The page gives the sticker duty in all zones. Annecy classes are from search and from our own text.",
+   "checked": "2026-12-28"
+  },
+  "rome": {
+   "text": "歷史中心 ZTL 平日 6:30 至 18:00、週六 14 至 18 時、週五六 23 至 3 時禁外來車。Tridente 平日到 19:00，Trastevere 6:30 至 10:00 和週末夜間。12 月 7 日至 26 日加長。住區內先請旅館登記車牌，違者罰 83 至 332 歐元。",
+   "days": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "hours": [
+    [
+     "06:30",
+     "18:00"
+    ]
+   ],
+   "url": "https://romamobilita.it/muoversi-a-roma/ztl-in-centro/",
+   "title": "羅馬交通局：市中心 ZTL",
+   "page_date": "2026-12-02",
+   "quote": "6.30-18.00 da lunedì a venerdì (esclusi i festivi)",
+   "note": "Night ZTL is off in August. Christmas 2026: December 7–26 daily 6:30–20:00 for Centro Storico and Tridente. Electric cars need a permit since July 1, 2026. Fascia Verde since November 1, 2026: Monday to Saturday all day, gasoline up to Euro 2 and diesel up to Euro 3, plus ecological Sundays January 24, February 21 and March 21, 2027. Fine amount seen in search and on autovia.it.",
+   "checked": "2026-12-28"
+  },
+  "florence": {
+   "text": "老城 ZTL 平日 7:30 至 20:00、週六 7:30 至 16:00 禁外來車。4 月第一個週四（2027 年是 4 月 1 日）到 10 月初，週四至週六夜間 23 至 3 時也禁。住區內請旅館在進入後 3 小時內登記車牌。罰 83 至 333 歐元，沒登記就停電車站外圍。",
+   "days": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "hours": [
+    [
+     "07:30",
+     "20:00"
+    ]
+   ],
+   "url": "https://www.feelflorence.it/sites/default/files/2025-07/ZTL%20MAP.pdf",
+   "title": "佛羅倫斯市府 Feel Florence：ZTL 地圖",
+   "page_date": "2025-07",
+   "quote": "no later than 3 hours after entering the ZTL",
+   "note": "Fine and night hours: sicurauto.it, April 1, 2026. Pedestrian areas and bus lanes are closed 24 hours even for registered guests.",
+   "checked": "2026-12-28"
+  },
+  "venice": {
+   "text": "本島沒有車道，車只能開到羅馬廣場或 Tronchetto 停車場。2027 年 3 月 26 日至 8 月 15 日間有 72 天，8:30 至 16:30 進城的一日客要付 5 歐元，抵達前 9 天內才付是 10 歐元。過夜旅客免付，但要上網登記。",
+   "season": [
+    [
+     "03-26",
+     "08-15"
+    ]
+   ],
+   "url": "https://www.ladige.it/attualita/ticket-venezia-le-tariffe-saranno-invariate-per-il-2027-vsxa238n",
+   "title": "L'Adige：威尼斯 2027 年進城費不漲價",
+   "page_date": "2026-11-20",
+   "quote": "Le giornate in cui verrà applicato il contributo saranno 72, dal 26 marzo al 15 agosto, nella fascia oraria 8.30-16.30",
+   "note": "The fee is on people, not cars. The official site cda.ve.it refused automated reading. Voucher for overnight guests: smoobu.com.",
+   "checked": "2026-12-28"
+  },
+  "dolomites": {
+   "text": "Braies 湖 2026 年 7 月 1 日至 9 月 15 日，9 至 16 時要先上網預約才能開進山谷，2027 年夏天照樣管制，日期春天公布。Tre Cime 收費路只能先上網預約，小客車 40 歐元（2026 年），約 5 月底至 10 月底開放。Gardena 山口擬設限行區，尚未定案。",
+   "season": [
+    [
+     "07-01",
+     "09-15"
+    ]
+   ],
+   "url": "https://www.prags.bz/en",
+   "title": "普拉格斯山谷旅遊局：交通管制",
+   "quote": "Traffic regulation will be in place again during the summer months of 2027",
+   "note": "Tre Cime: dolomiti.it, June 8, 2026, pass.auronzo.info, motorhome €60, valid 12 hours. Prato Piazza (Plätzwiese): December 25, 2026 to March 29, 2027 toll road, private cars only before 10:00 and after 15:00 (prags.bz, hours seen in search). Sella, Pordoi, Campolongo and Gardena passes are closed to motor traffic on June 5 and September 11, 2027, 9:00–16:00 (tour-magazin.de). Dolomites Bike Day June 19, 2027 on Campolongo, Falzarego and Valparola (altabadia.org, search). Gardena: insella.it August 19, 2026, ÖAMTC. No general ban on the Sella Pass found.",
+   "checked": "2026-12-28"
+  },
+  "amalfi": {
+   "text": "SS163 的 Vietri 至 Positano 段旺季 10 至 18 時單雙號限行，單日禁尾數單號、雙日禁雙號，租車和外國車牌也算。2026 年是復活節、4 月底至 5 月初、6 至 7 月與 10 月假日、8 至 9 月每天。露營車全年 6:30 至 24:00 禁行。",
+   "season": [
+    [
+     "04-24",
+     "05-02"
+    ],
+    [
+     "06-01",
+     "10-31"
+    ]
+   ],
+   "url": "https://www.adac.de/news/amalfikueste-pkw-fahrverbot/",
+   "title": "ADAC：阿馬爾菲海岸小客車限行",
+   "page_date": "2026",
+   "note": "The last digit counts. Guests with a booking are exempt only on the day of arrival and departure, with proof. Motorcycles are exempt. Motorhome ban and vehicles over 10.36 m: ANAS ordinance 2019 on archivio.comune.amalfi.sa.it. No 2027 calendar was published by December 28, 2026. If the pattern stays, Holy Week 2027 is March 21–28.",
+   "checked": "2026-12-28"
+  },
+  "cinqueterre": {
+   "text": "五個漁村中心都禁止非居民的車，停車場在村外，走路 10 至 15 分鐘，車位少又貴。把車停在 La Spezia 或 Levanto 再搭火車。2027 年 1 月 9 至 10 日和 2 月 6 至 7 日，Corniglia 至 La Spezia 停駛火車。",
+   "days": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "hours": [
+    [
+     "00:00",
+     "24:00"
+    ]
+   ],
+   "url": "https://www.autovia.it/cinque-terre-in-auto-parcheggi-paese-per-paese/",
+   "title": "Autovia：開車去五漁村，各村停車",
+   "page_date": "2026-11",
+   "note": "lecinqueterre.org confirms that the five villages are closed to non-residents' traffic. Monterosso lots €3 an hour, €30 for 24 hours in 2026.",
+   "checked": "2026-12-28"
+  },
+  "milan": {
+   "text": "Area C 市中心平日 7:30 至 19:30 每天 7.5 歐元，隔天午夜前付清，晚付要 22.5 歐元，車長超過 7.5 公尺不能進。Area B 涵蓋大半個市區，只擋舊車。時尚區 ZTL 全天、Isola 每晚 19:30 至 6:00 禁外來車，買票也不能進。",
+   "url": "https://www.sicurauto.it/news/traffico-e-viabilita/ztl-a-milano-mappa-regole-e-orari/",
+   "title": "SicurAUTO：米蘭 ZTL 地圖、規則與時段",
+   "page_date": "2026-12-15",
+   "note": "Late ticket within 7 days. Fines in the fashion district since September 15, 2025, in Isola since September 7, 2026. Navigli 20:00–7:00, Arco della Pace 22:00–4:00. Changes: April 1, 2027 garage discount tickets only digital, October 1, 2027 old motorcycles banned, October 1, 2028 gasoline Euro 4 and diesel Euro 6 A–C banned in Area B. No hours field because a ticket lets you in.",
+   "checked": "2026-12-28"
+  },
+  "naples": {
+   "text": "老城分成 9 個 ZTL。Centro Antico 多數入口每天 9 至 17 時禁外來車，Via del Sole 晚到 22 時或凌晨 2 時，耶穌廣場一帶全天。海邊 Belledonne 與 Martiri 每天 19 至 7 時。旅館或車庫可代為登記車牌，否則罰 83 至 332 歐元。",
+   "days": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "hours": [
+    [
+     "09:00",
+     "17:00"
+    ]
+   ],
+   "url": "https://www.autovia.it/ztl-napoli-guida-completa/",
+   "title": "Autovia：拿坡里 ZTL 完整指南",
+   "page_date": "2026-10",
+   "note": "The guide quotes pages of the Comune as of October 1, 2026, TCS confirms the hours. Via del Sole: Monday to Thursday to 22:00, Friday to Sunday and holidays to 2:00. New since July 10, 2026: Via Ferdinando Russo in Posillipo (July and August 8:00–19:00). Marechiaro is seasonal.",
+   "checked": "2026-12-28"
+  },
+  "verona": {
+   "text": "老城 ZTL 對外地車全天關閉，已沒有免費時段，2026 年 9 月起 Piazza Bra 等新入口也開罰。住區內旅館，進城前請旅館登記車牌，短租公寓不適用。罰 83 至 332 歐元，車停城牆外。Santo Stefano 區 11 月 9 日起也有 ZTL。",
+   "days": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "hours": [
+    [
+     "00:00",
+     "24:00"
+    ]
+   ],
+   "url": "https://www.autovia.it/ztl-verona-guida-completa/",
+   "title": "Autovia：維洛納 ZTL 完整指南",
+   "page_date": "2026",
+   "note": "Santo Stefano: closed 9:00–12:30, 14:00–17:30 and 20:00–7:00. Winter air rules October to April, weekdays 8:30–19:30, hit gasoline Euro 0–1 and diesel Euro 0–4. Diesel Euro 5 postponed to October 1, 2027.",
+   "checked": "2026-12-28"
+  },
+  "bologna": {
+   "text": "老城 ZTL 每天 7 至 20 時，外來車要先買票並啟用才能進，1 天 6 歐元、連續 4 天 15 歐元，進去後才買無效。票不含停車。大學區 T、U 等區全天禁車。住區內旅館請先登記車牌。售票改由 Sosty 負責，外國人要先產生義大利稅號。",
+   "url": "https://www.sostyscarl.it/accesso-temporaneo-alla-ztl-a/",
+   "title": "Sosty：波隆那 ZTL 臨時通行票",
+   "page_date": "2026",
+   "quote": "Un ticket acquistato dopo l'ingresso non rende valido l'accesso.",
+   "note": "Sosty runs the service since August 1, 2026. The tax code uses the foreign state as birthplace and province EE. Petrol Euro 0–2 and diesel Euro 0–4 excluded (ÖAMTC). Hotel guests: sicurauto.it. No hours field because a ticket lets you in.",
+   "checked": "2026-12-28"
+  },
+  "valdorcia": {
+   "text": "西恩納老城 ZTL 全年全天有攝影機。住區內的旅館可登記車牌，每天最多進 2 次、每次 45 分鐘，只能卸行李。沒登記罰 83 至 332 歐元，請停城外。San Gimignano 自 2026 年 5 月 1 日起也有攝影機管制的 ZTL。",
+   "days": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "hours": [
+    [
+     "00:00",
+     "24:00"
+    ]
+   ],
+   "url": "https://tyremap.com/it/emission-zones/siena/",
+   "title": "Tyremap：西恩納 ZTL",
+   "note": "San Gimignano: town brochure April 2026 (san-gimignano-api.cloud.municipiumapp.it). The official Siena page refused automated reading.",
+   "checked": "2026-12-28"
+  },
+  "matera": {
+   "text": "石窟區 ZTL 9 月 16 日至 6 月 30 日每天 10:00 至 20:30，7 月 1 日至 9 月 15 日到 24:00。市中心 Centro 與 San Biagio 全天不能進。住石窟區的人先請旅館登記車牌，其他人把車停在新城再走進去。",
+   "days": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "hours": [
+    [
+     "10:00",
+     "20:30"
+    ]
+   ],
+   "url": "https://www.fleetmagazine.com/dove-parcheggiare-a-matera-anche-gratis/",
+   "title": "Fleet Magazine：馬泰拉停車",
+   "page_date": "2026",
+   "note": "Centro, San Biagio and the evening zones (Ridola, Casalnuovo, Prefettura 20:30–24:00): materawelcome.it.",
+   "checked": "2026-12-28"
+  },
+  "alberobello": {
+   "text": "特魯洛石屋所在的蒙蒂區與小艾亞區巷弄是 ZTL，有攝影機，住宿客要先請房東登記車牌，其他人停村外付費停車場。Bari 老城 ZTL 不發遊客通行證，住旅館也不例外。Ostuni 夏天白天和晚上也禁外來車。",
+   "url": "https://tyremap.com/it/emission-zones/alberobello/",
+   "title": "Tyremap：阿爾貝羅貝洛 ZTL",
+   "note": "Exact hours in Alberobello are not clearly published. Ostuni summer: weekdays 10:00–14:00 and 17:00–24:00, holidays 10:00–24:00, and Bari: autovia.it guide to ZTLs in Puglia (search).",
+   "checked": "2026-12-28"
+  },
+  "palermo": {
+   "text": "老城 ZTL 平日 8 至 20 時，11 月至 4 月加上週五、六 23 至 6 時，5 至 10 月週五晚間不中斷，週六從 20 時起。通行票 1 天 5 歐元，進入前或第一次被拍後 24 小時內啟用。週日白天不管制。Mondello 海灘 2026 年夏天晚上也試行 ZTL。",
+   "url": "https://www.sicurauto.it/news/traffico-e-viabilita/ztl-palermo-orari-zone-e-mappa/",
+   "title": "SicurAUTO：巴勒摩 ZTL 時段與地圖",
+   "page_date": "2026",
+   "note": "Hybrid cars €2.50. Petrol Euro 0–2 and diesel Euro 0–3 get no pass. ztl.comune.palermo.it: Ordinance 43 of December 15, 2026 suspends the night ZTL on January 2, 2027. No hours field because a pass lets you in.",
+   "checked": "2026-12-28"
+  },
+  "etna": {
+   "text": "陶爾米納老城 ZTL 全年全天有攝影機和升降柱，旅館登記車牌才可進，罰 83 至 332 歐元。火山活動時，Fornazzo 往 Rifugio Citelli 的 Mareneve 公路會封路，2026 年 1 月和 8 月都封過，8 月 20 日前後重開，上山前先查公告。",
+   "url": "https://tyremap.com/it/emission-zones/taormina/",
+   "title": "Tyremap：陶爾米納 ZTL",
+   "note": "Road closures: La Sicilia January 7 and August 13, 2026, reopening La Sicilia August 2026 (article 3067211). No report on the state of the road in December 2026 was found.",
+   "checked": "2026-12-28"
+  },
+  "como": {
+   "text": "科莫城牆內全區是 ZTL，全年全天有攝影機。住區內旅館的客人，入住和退房各可進一次、每次 45 分鐘，旅館要先登記車牌。沒登記罰 83 至 332 歐元，把車停在城牆外或搭火車來。",
+   "days": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "hours": [
+    [
+     "00:00",
+     "24:00"
+    ]
+   ],
+   "url": "https://tyremap.com/it/emission-zones/como/",
+   "title": "Tyremap：科莫 ZTL",
+   "page_date": "2026-09-27",
+   "note": "Ordinance 11/2017. Il Giorno, December 24, 2026: the permit rules for shops and couriers are being changed.",
+   "checked": "2026-12-28"
+  },
+  "lucca": {
+   "text": "盧卡城內 A、B 區只准有許可的車，住宿客要先請旅館登記車牌。C 區在城牆內但一般車可進，限寬 2.2 公尺、長 6.5 公尺。比薩斜塔周圍的 ZTL 全年全天關閉，旅館要在進入後 10 小時內登記。兩地都罰 83 至 332 歐元。",
+   "days": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "hours": [
+    [
+     "00:00",
+     "24:00"
+    ]
+   ],
+   "url": "https://tyremap.com/it/emission-zones/lucca/",
+   "title": "Tyremap：盧卡 ZTL",
+   "note": "The page cites the city's Disciplinare 2024. Exit cameras in Lucca since January 19, 2026 (search). Pisa: autovia.it guide, park at Via Pietrasantina. Stadium ZTL in Pisa on home match days from 2 hours before kickoff.",
+   "checked": "2026-12-28"
+  },
+  "sardinia": {
+   "text": "路不禁車，但幾個熱門海灘夏天限人數，要先上網預約才能進：San Teodoro 的 Cala Brandinchi 與 Lu Impostu、Stintino 的 La Pelosa，以及 Caprera 島的 Cala Coticcio 和 Cala Brigantina。沒訂到就別開過去。",
+   "quiet": true,
+   "url": "https://www.greenme.it/viaggi/italia/sardegna-2026-tutte-le-spiagge-a-numero-chiuso-come-prenotare-gia-da-ora-e-quanto-costa/",
+   "title": "greenMe：2026 年薩丁尼亞限人數海灘",
+   "page_date": "2026-04-04",
+   "note": "2026 rules. The 2027 booking dates are not published yet.",
+   "checked": "2026-12-28"
+  },
+  "lecce": {
+   "text": "老城 ZTL 平日只在 10 至 13 時、16:30 至 20 時開放，其餘時間和週日假日全天禁外來車，拿坡里門一帶每天全天禁。旅館可在入住與退房日申請通行，每次最多 20 分鐘，車牌要提前 48 小時給。罰 83 至 332 歐元。",
+   "days": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "hours": [
+    [
+     "00:00",
+     "10:00"
+    ],
+    [
+     "13:00",
+     "16:30"
+    ],
+    [
+     "20:00",
+     "24:00"
+    ]
+   ],
+   "url": "https://www.autovia.it/ztl-lecce-guida-completa/",
+   "title": "Autovia：萊切 ZTL 完整指南",
+   "page_date": "2026",
+   "note": "Hours since August 1, 2025. Three more streets got gates in March 2026. Sundays and holidays are closed 24 hours, not shown in the hours field. Weekdays are read as Monday to Saturday (giorni feriali).",
+   "checked": "2026-12-28"
+  },
+  "garda": {
+   "text": "Sirmione 半島古城夏季只准事先登記的車牌進入，2026 年是 3 月 23 日至 10 月 13 日。其中 31 天的 14 至 19 時全面禁車，多為春夏週日和連假。2027 年日期尚未公布。Tremosine 的 Strada della Forra 只能上山單向開。",
+   "season": [
+    [
+     "03-23",
+     "10-13"
+    ]
+   ],
+   "url": "https://visitsirmione.com/en/limited-traffic-zone/",
+   "title": "西爾苗內旅遊局：限行區",
+   "page_date": "2026-03-27",
+   "note": "Extra ban December 27–28, 2026, 16:00–19:00. Strada della Forra (SP38): ADAC March 13, 2026, height limit 3 m, over 7.5 t banned (promobil 2025).",
+   "checked": "2026-12-28"
+  },
+  "barcelona": {
+   "text": "平日 7:00 至 20:00 環線內與鄰近市鎮是低排放區。西班牙租車都有標籤，可直接進。外國車牌一律要先上網登記，符合標準就不限次數，不符合的每年最多買 10 天日票，違規罰 200 歐元。",
+   "url": "https://ajuntament.barcelona.cat/qualitataire/en/low-emission-zone/vehicles-foreign-number-plate",
+   "title": "巴塞隆納市政府：外國車牌與低排放區",
+   "quote": "you must register beforehand and check that you comply with the necessary environmental requisites",
+   "note": "Hours and fine from https://ajuntament.barcelona.cat/qualitataire/en/low-emission-zone/what-barcelona-ring-roads-low-emission-zone . The fine rises by 30 percent during pollution episodes. A ban on B-label cars from 2028 is reported but not settled.",
+   "checked": "2026-12-28"
+  },
+  "madrid": {
+   "text": "市中心 Centro 區全天有攝影機，B、C 標籤的車只能開到區內停車場或飯店，不可穿越，違規罰 200 歐元。沒有標籤的外地車全市都不能開。0 與 ECO 標籤可自由進出。外國車牌沒有查到登記辦法，建議停在區外。",
+   "url": "https://madridurbana.net/blog/matricula-extranjera-zbe-madrid",
+   "title": "Madrid Urbana：外國車牌與馬德里低排放區",
+   "page_date": "2026",
+   "note": "madrid.es does not open for us. Ordinance 2/2026 in force since 7 April 2026. Class A banned in the whole municipality since 1 Jan 2025. Only stickers of Germany, Austria, Denmark and France are recognized for foreign cars. The temporary exemption for class A only covers cars registered and taxed in Madrid since 1 January 2022.",
+   "checked": "2026-12-28"
+  },
+  "granada": {
+   "text": "阿爾拜辛、薩克羅蒙特、Realejo 與大教堂一帶有升降柱與車牌攝影機，未登記的車不可進。住裡面的飯店，要在開進去之前把車牌給飯店登記。只去阿爾罕布拉宮就走外環公路，不要穿過市中心。",
+   "url": "https://apartamentosreyescatolicos.com/guias/llegar-en-coche-al-centro-de-granada/",
+   "title": "Apartamentos Reyes Católicos：開車到格拉納達市中心",
+   "page_date": "2026-08-16",
+   "note": "A hotel page that quotes the city traffic center. The zone (ZAR) covers 136 ha, hours differ by gate. The low-emission zone (24 h, fines since 1 Oct 2025) only bans cars that are both without a label and not taxed in Granada. The official site has a certificate error, so it was not opened. No procedure for foreign plates found.",
+   "checked": "2026-12-28"
+  },
+  "seville": {
+   "text": "老城 Puñonrostro 到公爵廣場一帶 32 條街 2027 年 1 月起由車牌攝影機管制，過完聖誕交通期與宣導期後開罰，最高 200 歐元。要去區內公共停車場的車可進，住裡面的飯店會替客人登記車牌，請先給車號。",
+   "url": "https://lavozdesevilla.es/sevilla-restringe-trafico-32-calles-centro-multas-200-euros-enero-2027/",
+   "title": "La Voz de Sevilla：塞維亞 2027 年 1 月起管制市中心 32 條街",
+   "page_date": "2026-10-01",
+   "note": "The city confirms the system on sevilla.org. The exact first day of fines was not found. The low-emission zone only covers Isla de la Cartuja, Monday to Friday 7:00-19:00, cars without a label, 200 euros.",
+   "checked": "2026-12-28"
+  },
+  "bilbao": {
+   "text": "平日 7:00 至 20:00 市中心低排放區不准無標籤與 B 標籤的車進入，違規罰 200 歐元，直接開進地下停車場除外，週末與假日不限。外國車牌要先向市府申請，或停在區外再搭地鐵。",
+   "url": "https://orain.eus/es/actualidad/sociedad/2026/07/09/radiografia-las-zonas-bajas-emisiones-en-euskal-herria-multan-este-verano/",
+   "title": "Orain（EITB）：巴斯克地區低排放區一覽",
+   "page_date": "2026-07-09",
+   "note": "B label banned since June 2025. The zone is due to grow from 0.64 to 0.82 square km in September 2027. The rule on foreign plates is from a 2024 summary of the ordinance by the trade body Cecobi. A rental with a C label is not affected.",
+   "checked": "2026-12-28"
+  },
+  "valencia": {
+   "text": "瓦倫西亞沒有低排放區，2027 年 1 月 1 日也不會開始，現有攝影機只計算車流。要注意的是老城北側的住戶專用街道，車牌攝影機會開罰，請停在老城外圍或循指標開進公共停車場。",
+   "quiet": true,
+   "url": "https://iambiente.es/2026/12/03/zona-bajas-emisiones-valencia-2027/",
+   "title": "iAmbiente：瓦倫西亞低排放區 2027 年現況",
+   "page_date": "2026-12-03",
+   "quote": "Valencia no tiene ordenanza de Zona de Bajas Emisiones (ZBE)",
+   "note": "The residents-only area is from our own site text (have_ES.json), not checked again.",
+   "checked": "2026-12-28"
+  },
+  "picosdeeuropa": {
+   "text": "通往 Covadonga 雙湖的 CO-4 公路旺季整天不准自用車上去，2026 年是 6 月 1 日至 10 月 18 日，另有復活節、五月週末與 12 月 1 至 8 日。請從 Cangas de Onís 搭巴士，並先訂位。2027 年日期未公布。",
+   "season": [
+    [
+     "06-01",
+     "10-18"
+    ]
+   ],
+   "url": "https://www.turismocangasdeonis.com/acceso-a-lagos.html",
+   "title": "Cangas de Onís 觀光局：前往雙湖",
+   "page_date": "2026",
+   "quote": "Prohibido el acceso a vehículos particulares en temporadas de regulación (corte de carretera total).",
+   "note": "Exceptions in 2026: 6 June, the afternoon of 24 July, 25 July, 8 September. First bus up 8:00, last up 17:45, last down 20:50 in high season. The road to Covadonga itself stays open. Outside these days the road is open until the lots are full. The page gives no hours, so no days and hours here. season holds only the long block.",
+   "checked": "2026-12-28"
+  },
+  "ronda": {
+   "text": "沒在隆達登記的車不可開過新橋 Puente Nuevo，也不可進橋邊管制區，有車牌攝影機。導航常帶你過橋，請改走外環道，停在城外圍。住管制區內的飯店，抵達前先請飯店登記車牌。",
+   "url": "https://rondatoday.com/puente-nuevo-vehicle-access-restrictions-in-ronda/",
+   "title": "Ronda Today：新橋車輛管制",
+   "page_date": "2026-08-24",
+   "quote": "Visitors driving vehicles that are not registered and taxed in Ronda should not cross the bridge or enter the restricted area without prior authorisation.",
+   "note": "Fine of 70 euros seen only in search. Rental firms add an administration fee.",
+   "checked": "2026-12-28"
+  },
+  "cordoba_es": {
+   "text": "清真寺周圍的老城全天管制，有車牌攝影機。0 與 ECO 標籤可自由進，B、C 標籤只有開往區內停車場時可進，其他車要許可。住老城飯店先把車牌給飯店登記，違規罰 200 歐元。",
+   "url": "https://ecomovilidad.es/zonas-de-bajas-emisiones/cordoba/cordoba/",
+   "title": "Ecomovilidad：哥多華低排放區",
+   "page_date": "2026-10",
+   "note": "In force since 18 February 2023, same area as the older ACIRE zone.",
+   "checked": "2026-12-28"
+  },
+  "santiago_es": {
+   "text": "老城 Cidade Histórica 全年只准有市府許可的車進入，與環保標籤無關，11 個入口有升降柱，另 5 個入口有攝影機。訪客請停老城外的停車場，住老城的人先問飯店能否申請短暫通行，最多 20 分鐘。",
+   "url": "https://ecomovilidad.es/zonas-de-bajas-emisiones/la-coruna/santiago-de-compostela/",
+   "title": "Ecomovilidad：聖地牙哥德孔波斯特拉低排放區",
+   "page_date": "2026-10",
+   "note": "Since 4 October 2024. Deliveries on working days 7:00-10:00 need no permit.",
+   "checked": "2026-12-28"
+  },
+  "toledo": {
+   "text": "老城入口的升降柱會讀車牌，只放行有許可的車。預計 2027 年 1 月生效的新規定改為全年全天管制，並提高違停罰款。請停城牆外停車場，再搭手扶梯或公車上山，住老城的人先請飯店登記車牌。",
+   "url": "https://tutoledo.com/modificacion-ordenanza-movilidad-toledo-casco-historico/",
+   "title": "TuToledo：托雷多老城交通條例修正",
+   "page_date": "2026-10",
+   "note": "Only deliveries from 8:00 to 11:00 are excepted. Fine for parking in the residents' green zone goes from 60 to 100 euros. The start date was not confirmed. No low-emission zone yet.",
+   "checked": "2026-12-28"
+  },
+  "segovia": {
+   "text": "市議會 2026 年 10 月 30 日通過新的低排放區條例，開始管制與開罰的日期尚未公布，目前沒有查到禁止訪客車輛的規定。老城街道窄，請停水道橋附近的停車場再步行，出發前再查一次。",
+   "quiet": true,
+   "url": "https://reurbanismo.es/segovia-aprueba-definitivamente-su-nueva-ordenanza-de-zona-de-bajas-emisiones.htm",
+   "title": "Reurbanismo：塞哥維亞通過新低排放區條例",
+   "page_date": "2026-11",
+   "quote": "El Pleno de Segovia aprobó definitivamente el 30 de octubre la Ordenanza Reguladora de la Zona de Bajas Emisiones",
+   "checked": "2026-12-28"
+  },
+  "sansebastian": {
+   "text": "貝殼灣到烏魯梅亞河之間是低排放區，所有外國車牌，連電動車在內，都要先上網取得許可，2006 年 1 月 1 日以後登記的車可通過，許可到 2027 年底有效。違規罰 200 歐元。西班牙租車不必申請。",
+   "url": "https://www.donostia.eus/en/movilidad/zona-bajas-emisiones/solicita-autorizacion/foreing-vehicles",
+   "title": "聖塞巴斯提安市政府：外國車牌進入低排放區",
+   "quote": "Vehicles with foreign license plates: authorization required",
+   "note": "From 2028: gasoline after 1 Jan 2006, diesel after 1 Jan 2014. No confirmation is sent unless something is missing. Zone about 1.2 square km (orain.eus).",
+   "checked": "2026-12-28"
+  },
+  "mallorca": {
+   "text": "開往福門托燈塔的 Ma-2210 在 2026 年 5 月 15 日至 10 月 18 日每天 10:00 至 22:00 過了沙灘就不准開車，罰 100 至 200 歐元，請改搭 334 路公車。帕爾馬市中心 2027 年起禁行無標籤與 B 標籤的車，外國車牌要先申請。",
+   "days": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "hours": [
+    [
+     "10:00",
+     "22:00"
+    ]
+   ],
+   "season": [
+    [
+     "05-15",
+     "10-18"
+    ]
+   ],
+   "url": "https://traficohoy.com/carretera-formentor-cortada-en-2026-fechas-horarios-que-vehiculos-pueden-pasar-y-como-llegar-al-faro/",
+   "title": "Tráfico Hoy：2026 年福門托公路管制",
+   "page_date": "2026-05",
+   "note": "The road to Formentor beach stays open while its lot of 300 spaces has room. The 2027 dates are not out. Palma: https://mobipalma.mobi/informacion-zona-bajas-emisiones-zbe/ , 200 euros, public garages can be reached by marked routes without a permit, hotels register guests. No limit found for Sa Calobra.",
+   "checked": "2026-12-28"
+  },
+  "tenerife": {
+   "text": "通往特諾角的 TF-445 因 2026 年 10 月 29 日落石封閉，搶修估計要 4 個月，平時自用車也常被管制，要搭 369 路公車。森林火災警報時，馬斯卡的 TF-436 在 9:00 至 16:00 不准觀光客開車進入。泰德公路目前可自由開。",
+   "url": "https://diariodeavisos.elespanol.com/2026/11/carretera-punta-de-teno-horarios-restricciones/",
+   "title": "Diario de Avisos：特諾角公路搶修與通行時間",
+   "page_date": "2026-11",
+   "note": "Masca: eldiario.es, started 30 July 2026, only while an alert is on, so no days and hours. Teide access control is put off to the first half of 2028 (https://diariodeavisos.elespanol.com/2026/12/control-accesos-teide-2028/). Bus 369 and the usual ban on private cars at Teno are from search.",
+   "checked": "2026-12-28"
+  },
+  "malaga": {
+   "text": "馬拉加目前任何車都能進低排放區。安達魯西亞高等法院推翻只罰外地車的條文後，市府從 2026 年 10 月 14 日起停止開罰，新條例還沒有日期。老城徒步街道仍不可開進去，請停外圍停車場。",
+   "quiet": true,
+   "url": "https://www.motor16.com/las-ultimas-noticias/zbe-malaga-sin-multas/",
+   "title": "Motor16：馬拉加低排放區停止開罰",
+   "page_date": "2026-12-07",
+   "quote": "cualquier coche puede entrar, tenga o no etiqueta",
+   "checked": "2026-12-28"
+  },
+  "lisbon": {
+   "text": "辛特拉的佩納宮與摩爾城堡道路全面禁止自用車，辛特拉老城只准居民開車。請停 Lourel 等外圍停車場，再搭 434 路公車或步行。里斯本市中心平日 7:00 至 21:00 只禁 2000 年以前的老車，租車不受影響。",
+   "url": "https://www.parquesdesintra.pt/en/plan-your-visit/faqs",
+   "title": "辛特拉公園管理公司：常見問題",
+   "quote": "access to the Moorish Castle and the Pena Palace is prohibited to private vehicles and driving within the historic centre is limited to residents",
+   "note": "Lourel lot: more than 500 free spaces (Câmara de Sintra, 8 July 2026). At Easter 2026 the center was closed from 19 March to 6 April except for residents and hotel guests, which may come back at Easter 2027. Lisbon: zone 1 needs Euro 3, zone 2 Euro 2, plate cameras are being installed (automonitor.pt).",
+   "checked": "2026-12-28"
+  },
+  "porto": {
+   "text": "老城的 Ribeira、Flores、Cedofeita、Carmelitas、Santa Catarina 等街區有升降柱，要先在 ZAAC 網站或 App 登記車牌才能進，還有時間限制。訪客請停外圍停車場，住區內的人先問旅館怎麼登記。",
+   "url": "https://antram.pt/attachments/upload/Informa%C3%A7%C3%B5es%20Rodovi%C3%A1rias/Digital_TripticoA4_vertical_ZAAC_FAQ_Fornecedores.pdf",
+   "title": "波多市政府：車輛管制區 ZAAC 說明",
+   "page_date": "2021-12",
+   "note": "Leaflet of December 2021 for suppliers. Five more areas are planned (dn.pt). The current city FAQ returns 404. No rule for hotel guests and no fine found. Porto has no low-emission zone.",
+   "checked": "2026-12-28"
+  },
+  "madeira": {
+   "text": "路上沒有車輛禁令，但 Pico do Areeiro 等 PR 步道要先上網預約進場時段，沒預約罰 50 歐元，一般步道 4.5 歐元，2027 年 4 月 1 日起 7.5 歐元。Eira do Serrado 到 Pico do Areeiro 的林道目前封閉，請走 ER202。",
+   "quiet": true,
+   "url": "https://madeirainfo.com/trails-booking",
+   "title": "Madeira Info：步道預約與費用",
+   "page_date": "2026-09-13",
+   "note": "PR1 Areeiro to Pico Ruivo: 10.50 euros, 18 from 1 April 2027. The new prices (Portaria 662/2026) and the forest road notice of IFCN (18 December 2026) are from search.",
+   "checked": "2026-12-28"
+  },
+  "munich": {
+   "text": "中環路 Mittlerer Ring 本身和以內都是環保區，須貼綠色貼紙，沒貼罰 100 歐元。Euro 4 以下柴油車有貼紙也不准進，連手續費 128.5 歐元（2025 年）。Euro 5 柴油可進。車太舊就停環外 P+R 搭地鐵。",
+   "url": "https://stadt.muenchen.de/infos/umweltzone-muenchen?lang=de",
+   "title": "慕尼黑市政府：環保區",
+   "quote": "Bis auf Weiteres gilt eine Zufahrtsbeschränkung für Diesel-Fahrzeuge mit den Abgasnormen Diesel, Euro 4/IV und schlechter in der Münchner Umweltzone (inklusive Mittlerer Ring).",
+   "note": "Fine with fees from ADAC, July 10, 2025. Since October 20, 2025 Landshuter Allee is limited to 30 km/h. Rental cars in Germany carry the sticker, foreign rentals usually do not. No end date for the diesel ban found.",
+   "checked": "2026-12-28"
+  },
+  "berlin": {
+   "text": "S-Bahn 環線內（市中心）整天都是環保區，行駛和停車都要貼綠色貼紙，外國車也一樣，沒貼罰 100 歐元。貼紙綁車牌，可向 TÜV、DEKRA 或監理所買。沒貼紙就停環線外 P+R 搭 S-Bahn。",
+   "url": "https://www.berlin.de/sen/uvk/umwelt/luft/luftreinhaltung/umweltzone/",
+   "title": "柏林市政府：環保區",
+   "note": "Points of sale and €5–20 price from ADAC. Rental cars from Germany already have the sticker.",
+   "checked": "2026-12-28"
+  },
+  "cologne": {
+   "text": "市中心和 Lindenthal、Ehrenfeld、Rodenkirchen，加上 Nippes、Mülheim、Kalk 的一部分都是環保區，須貼綠色貼紙，外國車也要，沒貼罰 100 歐元。沒貼紙就停外圍 P+R，搭電車進城。",
+   "url": "https://www.stadt-koeln.de/leben-in-koeln/umwelt-tiere/luft-umweltzone/",
+   "title": "科隆市政府：環保區",
+   "note": "Zone in this size since October 1, 2019. Fine from the UBA and ADAC pages. No plan to scrap it found up to December 2026.",
+   "checked": "2026-12-28"
+  },
+  "neuschwanstein": {
+   "text": "自己的車不能開上新天鵝堡或舊天鵝堡。停山下 P1 至 P4，再走路或搭接駁車上山。小客車 6 小時 12 歐元，之後每小時 1 歐元，最多 16 歐元。露營車和機車只能停 P2。",
+   "url": "https://www.hohenschwangau.de/besucherinformation/parken-ortsplan",
+   "title": "Hohenschwangau 票務中心：停車與地圖",
+   "quote": "Die Auffahrt mit dem eigenen Auto zum Schloss Neuschwanstein oder Schloss Hohenschwangau ist verboten.",
+   "note": "Prices read December 2026. Motorhome €16 for 6 hours, €20 at most. The Bavarian castles office says Neuschwansteinstraße is closed to motor vehicles and bikes.",
+   "checked": "2026-12-28"
+  },
+  "berchtesgaden": {
+   "text": "鷹巢的上山道路一向不開放私家車，鷹巢 2026 年 10 月失火後也關閉，2027 年別排。改開羅斯費爾德全景公路，全年開放，小客車連乘客 9.5 歐元，沿路和停車場禁止在車上過夜。",
+   "url": "https://www.kehlsteinhaus.de/",
+   "title": "鷹巢 Kehlsteinhaus 官網：火災後關閉",
+   "quote": "Niederflurbusse ... verkehren auf der für den privaten Verkehr gesperrten Straße",
+   "note": "berchtesgaden.de press note December 22, 2026: the Bavarian cabinet approved rebuilding, work may start in summer 2027. Rossfeld toll from rossfeldpanoramastrasse.de, undated.",
+   "checked": "2026-12-28"
+  },
+  "rothenburg": {
+   "text": "舊城核心每天 19:00 至 6:00 禁止開車，節慶時還會加長。住舊城旅館的人隨時可以開到門口。其他人停城牆外 P1 至 P5，走幾分鐘就進城。",
+   "days": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "hours": [
+    [
+     "00:00",
+     "06:00"
+    ],
+    [
+     "19:00",
+     "24:00"
+    ]
+   ],
+   "url": "https://www.rothenburg.de/besuchen/mobilitaet/parken",
+   "title": "羅騰堡市政府：停車",
+   "quote": "Unternehmen und Hotels können jederzeit mit dem Auto erreicht werden. Im Kernbereich der Altstadt besteht ein Nachtfahrverbot von 19.00-6.00 Uhr",
+   "checked": "2026-12-28"
+  },
+  "rhinevalley": {
+   "text": "右岸 B42 在 St. Goarshausen 與 Kaub 之間的羅蕾萊岩，2026 年 9 月底起因落石全線封閉，要到 2027 年春天，之後還有約 2 年工程會再封。走左岸 B9，過河搭汽車渡輪。羅蕾萊岩頂的觀景台施工時也關。",
+   "url": "https://ms-aktuell.de/welt/b42-loreley-vollsperrung-27-09-2026/",
+   "title": "ms-aktuell：B42 羅蕾萊全線封閉",
+   "page_date": "2026-09-27",
+   "until": "2027 年春天，日期未定",
+   "note": "State road agency LBM: main works expected to start in spring 2027, about two years, full closure needed. Detour for cars via Nastätten and the Rheinhöhen. End date not fixed.",
+   "checked": "2026-12-28"
+  },
+  "cochem": {
+   "text": "車不能直接開到科赫姆帝國城堡，行動不便的人也不例外，只有計程車可以上去。停城裡 Endertstraße 停車樓或 Pinnerstraße 停車場，走上去約 25 至 45 分鐘。",
+   "url": "https://reichsburg-cochem.de/faq-items/anfahrt-mit-dem-auto/",
+   "title": "科赫姆帝國城堡：開車前往",
+   "page_date": "2024-06-10",
+   "quote": "Bitte beachten Sie, dass eine direkte Anfahrt mit dem Auto nicht möglich ist, auch wenn Sie in Ihrer Mobilität eingeschränkt sind.",
+   "checked": "2026-12-28"
+  },
+  "vienna": {
+   "text": "2027 年還沒有監視器管制的內城限行區，市府預定最早 2028 年才上路。現在只有步行區不能開。路邊停車全市收費：平日 9 至 22 點最多 2 小時，6.8 歐元。最省事是停 P+R 搭地鐵進城。",
+   "quiet": true,
+   "url": "https://www.w24.at/News/2026/7/Verkehrsberuhigte-Innenstadt-Weiter-Warten-auf-die-Umsetzung",
+   "title": "維也納市電視台 W24：內城交通管制仍在等待",
+   "unread": true,
+   "page_date": "2026-07",
+   "note": "The road law was changed on May 1, 2026 (positionen.wienerstadtwerke.at). Planned access: residents, users of public garages, deliveries, taxis. Entry points fall from 34 to 26. Parking price from wien.gv.at, December 21, 2026.",
+   "checked": "2026-12-28"
+  },
+  "salzburg": {
+   "text": "2026 年 7 至 8 月，外地車牌的小客車不能穿越市中心主要道路，罰最多 80 歐元。2027 年是否照舊還沒公布。住老城旅館的出示訂房證明可進。其他人停 P+R，7 至 8 月一天 7.5 歐元，含 5 人公車票。Neutor 隧道封到 2027 年 3 月底。",
+   "season": [
+    [
+     "07-01",
+     "08-31"
+    ]
+   ],
+   "url": "https://www.salzburg24.at/news/salzburg/stadt/salzburg-riegelt-die-innenstadt-ab-wer-darf-durchfahren-und-wer-muss-draussen-bleiben-art-330214",
+   "title": "salzburg24：薩爾斯堡夏季封閉內城",
+   "page_date": "2026-06",
+   "note": "Roads: Imbergstraße, Giselakai, Staatsbrücke, Schwarzstraße, Müllner Hauptstraße, Franz-Josef-Kai, Griesgasse, Rudolfskai, Neutor. Free plates: S, SL, HA, BGL, BGD, REI, LF. ADAC July 1, 2026 says the same. Outside July and August the P+R ticket costs €15. A rental car with an S plate is not stopped. Neutor closure and single lane from April 2027 to August 2030: search result.",
+   "checked": "2026-12-28"
+  },
+  "hallstatt": {
+   "text": "村中心用柵欄封閉，遊客的車都不能進，連住村內旅館的人也不行。當天來回停 P1（全年）或 P2（夏季），不能預約，滿了只能等。住村內的人停 P1，再搭接駁車到旅館。露營車停 P3 或對岸 Obertraun。",
+   "url": "https://www.hallstatt.net/parken-in-hallstatt/",
+   "title": "Hallstatt.net：哈爾施塔特停車",
+   "page_date": "2026",
+   "quote": "Das Ortszentrum von Hallstatt ist daher verkehrsberuhigt und für den Tagesverkehr gesperrt. Auch Gäste von Hotels und Pensionen im Zentrum können nicht einfahren.",
+   "checked": "2026-12-28"
+  },
+  "grossglockner": {
+   "text": "冬天封閉，2027 年 5 月初才開，到 11 月初，遇大雪會延後或臨時關。夜間也關：5 月 6 至 20 點、6 至 8 月 5:30 至 21:00、9 月起 6:00 至 19:30，關門前 45 分鐘停止入場。封閉時改走 Felbertauern 隧道，全年通車。",
+   "season": [
+    [
+     "01-01",
+     "04-30"
+    ],
+    [
+     "11-08",
+     "12-31"
+    ]
+   ],
+   "url": "https://www.grossglockner.at/de/fuer-ihren-besuch/preise-oeffnungszeiten",
+   "title": "大鐘山高山公路官網：票價與開放時間",
+   "page_date": "2026",
+   "quote": "Die Großglockner Hochalpenstraße ist von Anfang Mai bis Anfang November geöffnet. In den Wintermonaten ist die hochalpine Straße gesperrt",
+   "note": "Season dates here are estimates for early May and early November. Felbertauern open all year: ADAC, March 31, 2026.",
+   "checked": "2026-12-28"
+  },
+  "innsbruck": {
+   "text": "2026/12/19 至 2027/11/7 每個週六、週日和假日 7 至 19 點，過境車不准下高速公路抄小路，3/26 和 7/30 也禁。要去當地的人可以下，備好訂房證明。導航叫你繞小路時別聽，留在 A12、A13。",
+   "url": "https://www.adac.de/news/strassensperre/",
+   "title": "ADAC：提洛邦假日禁止繞道",
+   "page_date": "2026-12-21",
+   "quote": "Bis zum 7. November 2027 dürfen Reisende an Samstagen, Sonn- und Feiertagen zwischen 7 und 19 Uhr bestimmte Ausweichstrecken nicht benutzen.",
+   "note": "Districts Imst, Innsbruck, Innsbruck-Land, Kitzbühel, Kufstein and Reutte. In Schwaz and the Zillertal only Saturdays, December 19, 2026 to April 3, 2027. No days and hours fields, because cars with a destination there may pass. Brenner A13 Luegbrücke in 2027: single lane on many days, see the lane calendar.",
+   "checked": "2026-12-28"
+  },
+  "geneva": {
+   "text": "平時沒有限制。空污警報日 6 至 22 點，日內瓦市幾乎全區和 Carouge、Lancy 等地的一部分，只准貼 Stick'AIR 且等級合格的車開，外國車也算，沒貼罰 100 瑞士法郎。標章 5 瑞士法郎，法國 Crit'Air 也可以。",
+   "quiet": true,
+   "url": "https://www.ge.ch/pics-pollution-stick-air-circulation-differenciee/dispositif-perimetre",
+   "title": "日內瓦州政府：空污高峰與 Stick'AIR",
+   "unread": true,
+   "note": "The canton's site refuses automated reading. Fine from Le Temps, August 2025. On July 3, 2026 no alert was active. No days and hours fields, because the rule only starts on alert days.",
+   "checked": "2026-12-28"
+  },
+  "zermatt": {
+   "text": "策馬特不准一般汽車進村，開到 5 公里前的 Täsch 就是終點，擅闖罰 100 瑞士法郎。車停 Matterhorn Terminal（2,100 個室內車位，可上網預訂）或私人停車場，再搭 12 分鐘接駁火車或計程車。",
+   "url": "https://zermatt.swiss/planen-buchen/anreise",
+   "title": "策馬特觀光局：交通",
+   "quote": "Zermatt ist autofrei. Die Zufahrt für den Privatverkehr ist nur bis Täsch erlaubt.",
+   "note": "Fine from the canton of Valais page on the Täsch to Zermatt road (search result).",
+   "checked": "2026-12-28"
+  },
+  "interlaken": {
+   "text": "Wengen 和 Mürren 是無車村，車開不進去。停 Lauterbrunnen 車站旁的停車樓，搭 Wengernalpbahn 上 Wengen，或搭纜車和火車去 Mürren。往南的 Grimsel 山口只在夏天開，約 11 至 6 月封閉。",
+   "url": "https://www.jungfrau.ch/de-ch/wengen/",
+   "title": "少女峰鐵道：無車村 Wengen",
+   "quote": "Im autofreien, nur durch die Wengernalpbahn erschlossenen Lauberhorn-Dorf",
+   "note": "Grimsel dates from TCS, December 28, 2026.",
+   "checked": "2026-12-28"
+  },
+  "engadin": {
+   "text": "Albula 山口冬天封閉，約 12 至 5 月，Flüela 山口也因安全因素封閉。冬天到聖莫里茲走全年通車的 Julier 山口，或搭 Vereina 汽車火車。露營車和拖車就算夏天也不建議走 Albula。",
+   "season": [
+    [
+     "01-01",
+     "05-31"
+    ],
+    [
+     "12-01",
+     "12-31"
+    ]
+   ],
+   "url": "https://www.tcs.ch/de/tools/verkehrsinfo-verkehrslage/paesse-in-der-schweiz.php",
+   "title": "瑞士旅行俱樂部 TCS：瑞士山口路況",
+   "page_date": "2026-12-28",
+   "quote": "Albula Wintersperre für alle Fahrzeuge",
+   "note": "Bernina, Julier and Maloja were open on December 28, 2026.",
+   "checked": "2026-12-28"
+  },
+  "lucerne": {
+   "text": "老城是行人區，外來車不能開進去。住老城旅館的人在入住和退房時可以開到門口卸行李，不必申請，但不能停在門口。市府計畫 2027 年春天在 4 個入口裝升降柱，訂房時先問旅館怎麼登記車牌。瑞吉山也不能開車上去。",
+   "url": "https://www.stadtluzern.ch/_doc/6939955",
+   "title": "琉森市政府：老城升降柱報告",
+   "page_date": "2026-03-04",
+   "until": "升降柱預計 2027 年春天完工，議會表決結果沒查到",
+   "quote": "Grundsätzlich ist die Luzerner Altstadt eine Fussgängerzone und für sämtlichen motorisierten Verkehr gesperrt.",
+   "note": "Exceptions in article 3 of the Altstadtzufahrtsverordnung: deliveries on workdays 6 to 10 a.m., trips of hotel guests on arrival and departure. Bollards at Mühlenplatz, Krongasse, Kapellplatz and Grendel, work in winter 2026/27, finish in spring 2027 if the plan holds. The council was to vote on May 21, 2026, result not found. Postulat 244 asks to end car access for hotel guests altogether. Rigi: reached by cogwheel train or cable car, see rigi.ch.",
+   "checked": "2026-12-28"
+  },
+  "lugano": {
+   "text": "湖邊的 Gandria 是無車村，車開不進村裡。把車停在盧加諾的 Castagnola，沿橄欖樹步道走過去，或從盧加諾搭船。盧加諾市中心沒有低排放區的資料，也沒查到進城費。",
+   "url": "https://www.ticino.ch/en/destinations/villages/gandria",
+   "title": "提契諾州觀光局：Gandria",
+   "quote": "If you come by car, it is best to leave it in Castagnola and follow the Sentiero dell’Olivo along the lake to the old centre",
+   "note": "Blick, undated (search result): a barrier on the access road and fines of CHF 40 to 120 for parking in the wrong place.",
+   "checked": "2026-12-28"
+  },
+  "amsterdam": {
+   "text": "A10 環線內是低排放區，只禁 Euro 4 以下的柴油車，汽油車、電動車和一般租來的車都能進，不用貼紙也不用登記。外國車一樣適用，違規罰 130 歐元，另加 9 歐元手續費。舊柴油露營車停環外。",
+   "quiet": true,
+   "url": "https://www.milieuzones.nl/personen-en-bestelautos",
+   "title": "荷蘭低排放區官網：小客車與廂型車",
+   "note": "Fine from Univé, 2026. ADAC still names €95. The zone inside the A10 from ADAC. A bollard and through-traffic plan for the center was dropped, but on busy days in the Christmas vacation traffic wardens turn cars away from Rokin, Dam and Damrak when the Bijenkorf garage is almost full, and these streets are closed on New Year's Eve (NH Nieuws, December 2026).",
+   "checked": "2026-12-28"
+  },
+  "rotterdam": {
+   "text": "小孩堤防 3/15 至 10/31 只能停 Alblasserdam 的 Transferium，再搭接駁車，停車費 9.75 歐元含接駁，須和門票一起買。冬天才可停入口。露營車改停 Nieuw-Lekkerland，每天 12.5 歐元，不能過夜。鹿特丹對小客車沒有低排放區。",
+   "season": [
+    [
+     "03-15",
+     "10-31"
+    ]
+   ],
+   "url": "https://kinderdijk.nl/en/how-to-get-here/",
+   "title": "小孩堤防官網：交通與停車",
+   "quote": "High season (15 March to 31 October): You can only park at the Transferium in Alblasserdam",
+   "note": "Page undated, read December 28, 2026. In high season the parking ticket can be ordered online with the admission tickets, in low season it cannot. Rotterdam zones for vans and trucks from milieuzones.nl.",
+   "checked": "2026-12-28"
+  },
+  "brussels": {
+   "text": "全區 19 個市鎮整天都是低排放區，監視器拍車牌，外環 R0 除外。柴油 Euro 5 以下、汽油 Euro 2 以下禁入，罰 350 歐元。外國車進城前先上網免費登記，租外國車也要。舊車可買一日票 35 歐元，或停外圍 P+R。",
+   "url": "https://www.adac.de/verkehr/recht/verkehrsvorschriften-ausland/umweltzonen-belgien/",
+   "title": "ADAC：比利時低排放區",
+   "page_date": "2026-10-01",
+   "note": "€350 fines for the newly banned classes since July 1, 2026 (governance.brussels). The minister said in November 2026 that no fines were sent to foreign plates in 2025 and 2026 for lack of owner data, but the rule stands. Day pass at most 24 days a year. Motorhomes must register and may ask for a 5-year exemption. A search result names €150 for a car that is allowed but not registered. Next step on January 1, 2028 according to third parties. Rentals with Belgian plates need no registration.",
+   "checked": "2026-12-28"
+  },
+  "bruges": {
+   "text": "布魯日 2027/2/16 起，每天 13 至 17 點只有獲准的車能進運河內圈，隨時可開出。住宿客請旅館代辦通行證，或預訂 Biekorf、Zilverpand 停車場也能進。其他人停 't Zand、車站或免費 P+R，公車來回 1 歐元。",
+   "days": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "hours": [
+    [
+     "13:00",
+     "17:00"
+    ]
+   ],
+   "url": "https://www.brugge.be/doorendoor",
+   "title": "布魯日市政府：新交通計畫",
+   "page_date": "2026",
+   "quote": "Tussen 13.00 en 17.00 uur mag je de zone voor bestemmingsverkeer niet inrijden, tenzij je een plaats reserveerde in parking Biekorf of Zilverpand.",
+   "note": "Until February 15, 2027 the old rule holds: Katelijnestraat daily 1 to 6 p.m., Geldmuntstraat and Zuidzandstraat on weekends 1 to 6 p.m., watched by cameras. Passes from January 18, 2027. Street parking inside the ring at most 2 hours. No fine amount found. For Ghent see the stop ghent.",
+   "checked": "2026-12-28"
+  },
+  "ghent": {
+   "text": "R40 環線內是低排放區，除荷蘭車外，外國車最晚入區隔天前要上網免費登記，審核最多 14 天，早點辦。汽油 Euro 1、柴油 Euro 4 以下禁入，可買一日票 35 歐元。市中心無車區全天有監視器，不能開進去，換區要走 R40。",
+   "url": "https://stad.gent/en/mobility-ghent/low-emission-zone-ghent/not-authorised-low-emission-zone-these-are-your-options/registration-lez-vehicle-foreign-number-plate",
+   "title": "根特市政府：外國車牌登記低排放區",
+   "quote": "You first have to register the vehicle (except Dutch vehicles).",
+   "note": "Limits by class and day pass (at most 12 a year) from ADAC, October 1, 2026. The registration also counts for Antwerp, not for Brussels. Euro 4 diesels can buy €25 a week. Fine for the car-free core €58 (search result, 2024). Rental cars without registration papers need an official document with plate, first registration and Euro class.",
+   "checked": "2026-12-28"
+  },
+  "luxembourg": {
+   "text": "沒有低排放區，也不收進城費。上城的步行區用升降柱擋車，只有 6 至 10 點放下，其他時間只有獲准的車能進。住步行區內旅館的人先問怎麼送行李。最省事是停市府 P+R，再搭免費公車或電車進城。",
+   "quiet": true,
+   "url": "https://www.vdl.lu/en/getting-around/car",
+   "title": "盧森堡市政府：開車",
+   "quote": "Access and deliveries to pedestrian zones are feasible without issue between 6:00 and 10:00, during which time the bollards remain lowered.",
+   "note": "No days and hours fields, because only the pedestrian streets are closed, not the city. No low-emission zone was found in any source up to December 2026. A cycle lane is being built on Boulevard Roosevelt from January 2027 (search result, Paperjam).",
+   "checked": "2026-12-28"
+  },
+  "london": {
+   "text": "市中心每天 18 英鎊塞車費，平日 7 至 18 時、週末與假日 12 至 18 時，聖誕至元旦不收，第 3 天午夜前付則 21 英鎊。全市另有 ULEZ，柴油未達 Euro 6 或汽油未達 Euro 4 每天 12.5 英鎊，英國租車多半合格。外國車牌要先登記，最多等 10 個工作天。",
+   "url": "https://tfl.gov.uk/modes/driving/congestion-charge",
+   "title": "倫敦交通局：塞車費",
+   "unread": true,
+   "quote": "7:00-18:00 Monday-Friday and 12:00-18:00 Sat-Sun and bank holidays. No charge between Christmas Day and New Year's Day bank holiday (inclusive).",
+   "note": "tfl.gov.uk refuses automated reading, text seen in search. £18 / £21 read on the TfL PDF notice 02/26. TfL plans yearly rises from 2027, no 2027 figure was found by 2026-12-28. Electric cars pay too since 2025-12-25, £13.50 with Auto Pay. Euro 4 petrol / Euro 6 diesel is the ULEZ standard.",
+   "checked": "2026-12-28"
+  },
+  "edinburgh": {
+   "text": "市中心 LEZ 全年全天管制，柴油車要 Euro 6、汽油車要 Euro 4，租車公司的車都新，通常沒問題。外國車不必也不能登記，自己確認即可。不合格不能付費進入，罰 60 英鎊，14 天內付減半，90 天內再犯加倍，小車最高 480 英鎊。",
+   "quiet": true,
+   "url": "https://www.edinburgh.gov.uk/low-emission-zone/lez-works/4",
+   "title": "愛丁堡市議會：在英國以外登記的車輛",
+   "quote": "You do not need to register in advance and there is no mechanism for doing so.",
+   "note": "Fines: https://www.mygov.scot/low-emission-zones/fines (page seen).",
+   "checked": "2026-12-28"
+  },
+  "york": {
+   "text": "城牆內的徒步區每天 10:30 至 17:00 不准一般車進入，肉鋪街、Stonegate 與大教堂旁全天封閉。Coppergate 每天 8 至 18 時只准公車與計程車，相機拍車牌開罰。請停外環 Park & Ride，住舊城的人先問旅館卸行李時間。",
+   "days": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "hours": [
+    [
+     "10:30",
+     "17:00"
+    ]
+   ],
+   "url": "https://www.york.gov.uk/footstreets",
+   "title": "約克市議會：徒步街區",
+   "quote": "Currently, the pedestrian zone footstreet hours are between 10.30am and 5.00pm, 7 days a week.",
+   "note": "Coppergate: https://www.york.gov.uk/coppergate (page seen).",
+   "checked": "2026-12-28"
+  },
+  "bath": {
+   "text": "巴斯市中心的潔淨空氣區全天收費，但小客車與登記為 M1 的露營車免費。登記為 N1 的舊廂型車或露營車每天 9 英鎊，超過 3.5 噸的舊露營車 100 英鎊，要在 6 天內上網付。去牛津另有相機管制點，沒有許可的小客車會被罰 70 英鎊。",
+   "quiet": true,
+   "url": "https://www.bathnes.gov.uk/find-out-bath-clean-air-zone-charges",
+   "title": "巴斯市議會：潔淨空氣區收費",
+   "quote": "Drivers of cars and other vehicles with the vehicle category 'M1' do not need to pay in Bath",
+   "note": "Bristol nearby is class D and does charge older cars. £100 for private motorhomes over 3.5 t: page row was cut in our copy, matches our own text.",
+   "checked": "2026-12-28"
+  },
+  "cotswolds": {
+   "text": "拜伯里 B4225 村口路段 2026 年 5 月 18 日起試行全天禁停，最長 18 個月，其他路段也要加畫雙黃線。去牛津時注意 6 個相機管制點，其中 4 處每天 7 至 19 時，沒有許可的小客車過不去，也不能付費，罰 70 英鎊。車停外環 Park & Ride。",
+   "url": "https://blogs.oxfordshire.gov.uk/traffic-filters/",
+   "title": "牛津郡議會：交通過濾點說明",
+   "page_date": "2026-07-01",
+   "quote": "On Monday 28 September 2026, traffic filters replaced the temporary congestion charge.",
+   "note": "First offence in the first six months (to about 2027-03-28) gets a warning letter only. £35 within 21 days. Vans and motorcycles pass freely. Bibury: Gloucestershire County Council notice, order from 2026-05-18, up to 18 months; TRO consultation closed 2026-12-18.",
+   "checked": "2026-12-28"
+  },
+  "snowdonia": {
+   "text": "Pen y Pass 停車場冬天投幣即可，2027 年復活節（3 月 28 日）起改回全預約，沒訂位不能停。標準車位限長 5 公尺，超過要先聯絡公園，超過 8 公尺停不了。沒訂到就停 Nant Peris 或 Llanberis，改搭 Sherpa'r Wyddfa 公車。",
+   "season": [
+    [
+     "03-26",
+     "11-01"
+    ]
+   ],
+   "url": "https://eryri.gov.wales/visit/snowdon/pen-y-pass-car-park/",
+   "title": "埃里里國家公園：Pen y Pass 停車場",
+   "quote": "It will revert to a pre-booking system at Easter 2027.",
+   "note": "Exact first day not published, season set from Good Friday to 1 November as in 2026. Booking on JustPark, listed at £25 for up to 8 hours in 2026 (search).",
+   "checked": "2026-12-28"
+  },
+  "cornwall": {
+   "text": "聖艾夫斯市中心 Tregenna Place 在 10 至 16 時只准有通行理由的車，住客直接開到旅館卸行李可以。Tregenna Hill 往北只准公車與自行車。2025 年 11 月 17 日起試行，最長 18 個月。遊客請停山上停車場或 St Erth 站搭火車。",
+   "days": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "hours": [
+    [
+     "10:00",
+     "16:00"
+    ]
+   ],
+   "url": "https://letstalk.cornwall.gov.uk/st-ives-town-deal-etro",
+   "title": "康瓦爾郡議會：聖艾夫斯試行交通管制",
+   "until": "2027-05-17",
+   "quote": "a 10am – 4pm Pedestrian & Cycle Zone with access to authorized vehicles only would be introduced as part of the ETRO",
+   "note": "The page names no weekdays, taken as daily. until = 18 months after the start, a decision may come earlier.",
+   "checked": "2026-12-28"
+  },
+  "giantscauseway": {
+   "text": "黑暗樹籬所在的 Bregagh Road 自 2017 年 10 月起全年禁止一般車輛通行，請停旁邊的 Dark Hedges Estate，步行約 2 分鐘。石柱海岸本身沒有車道，車只能停在遊客中心或村內停車場。",
+   "url": "https://ccght.org/project/the-dark-hedges/",
+   "title": "堤道海岸與峽谷遺產信託：黑暗樹籬",
+   "unread": true,
+   "quote": "The Bregagh Road was permanently pedestrianised and closed to general public vehicle traffic since October 2017",
+   "checked": "2026-12-28"
+  },
+  "peakdistrict": {
+   "text": "Castleton 周圍 2026 年起畫雙紅線：Mam Tor 舊路、Rushup Edge 與 Winnats Pass 至 Sparrowpit 全天不准停車，罰 70 英鎊，14 天內 35 英鎊。上德文特河谷 Fairholmes 以北的路，復活節至 10 月週末假日與其餘月份週日禁車。",
+   "url": "https://www.derbyshire.gov.uk/council/news-events/news-updates/news/first-derbyshire-red-routes-included-in-raft-of-new-parking-measures-for-peak-district-tourist-hotspot.aspx",
+   "title": "德比郡議會：峰區首批紅線路段",
+   "page_date": "2026-04",
+   "quote": "vehicles cannot stop or park on the road, verge, or the pavement behind the lines",
+   "note": "Derwent road: https://www.peakdistrict.gov.uk/visiting/visitor-centres/derwent, seen in search (site refuses automated reading).",
+   "checked": "2026-12-28"
+  },
+  "dublin": {
+   "text": "市中心利菲河兩岸每天 7 至 19 時不准私家車直行：北岸 Bachelors Walk 不能接 Eden Quay，南岸 Burgh Quay 不能直行 Aston Quay。Westland Row 也禁止左轉進 Pearse Street。請繞外圍道路，把車停好再走路或搭電車。",
+   "days": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "hours": [
+    [
+     "07:00",
+     "19:00"
+    ]
+   ],
+   "url": "https://www.rte.ie/news/ireland/2024/0825/1466567-dublin-city/",
+   "title": "RTÉ：都柏林市中心私家車禁令上路",
+   "page_date": "2024-08-25",
+   "quote": "On the north quays, cars and delivery vans can no longer travel from Bachelors Walk to Eden Quay. On the south quays, they cannot drive straight from Burgh Quay to Aston Quay.",
+   "note": "Pearse Street / Westland Row since 2025-05-25 (Irish Times, search). The city council site refuses automated reading. No date for the next phase in 2027 found.",
+   "checked": "2026-12-28"
+  },
+  "kerry": {
+   "text": "丁格爾北邊的康納山口（Conor Pass）限重 2 噸、限長 7.2 公尺，露營車過不去，請走 N86。鄧洛山口（Gap of Dunloe）路窄，馬車與行人多，路口立牌請遊客別開車進去，但不是法定禁令。建議停在 Kate Kearney's Cottage，改走路或搭馬車。",
+   "url": "https://dingle-peninsula.ie/explore/conor-pass",
+   "title": "丁格爾半島旅遊網：康納山口",
+   "unread": true,
+   "quote": "The Conor Pass is a mountain pass with length (max. 7.2m) and weight restrictions (max 2 tonnes).",
+   "note": "Many large SUVs also weigh over 2 t. Gap of Dunloe: a guide quotes the county council that the road is public (myirishcousin.com, search).",
+   "checked": "2026-12-28"
+  },
+  "reykjavik": {
+   "text": "環島公路一般車就能開，F 字頭高地道路則冬天全關，約 6 月初至 7 月初起依路段開放，只准四輪傳動。去 Landmannalaugar 夏天要先在 parka.is 訂車位：2026 年為 6 月 20 日至 9 月 13 日的 9 至 16 時，2027 年日期未公布。",
+   "season": [
+    [
+     "06-20",
+     "09-13"
+    ]
+   ],
+   "url": "https://parka.is/parking/landmannalaugar/",
+   "title": "Parka：Landmannalaugar 停車預約",
+   "quote": "Frá 20. júní til og með 13. september 2026 þurfa gestir að bóka fyrirfram bílastæði",
+   "note": "Outside those hours no booking, but the service fee applies all day. Booking for 2026 opened on April 1.",
+   "checked": "2026-12-28"
+  },
+  "vik": {
+   "text": "黑沙灘看警示燈：紅燈時海灘關閉，只能待在觀景區，2026 年 11 月曾在非紅燈時也只開放觀景區。停車 1,000 冰島克朗，用 Parka 付。迪霍拉里上方燈塔路窄又陡，冬天常封，5 月中至 6 月下旬鳥類繁殖期夜間也關。",
+   "quiet": true,
+   "url": "https://foxiecampers.is/reynisfjara-black-sand-beach-closure/",
+   "title": "Foxie Campers：黑沙灘關閉與安全規定",
+   "unread": true,
+   "page_date": "2026-11",
+   "note": "SafeTravel notice of 2026-11-03 limited access to the viewpoint. Status late December not found, check safetravel.is.",
+   "checked": "2026-12-28"
+  },
+  "geiranger": {
+   "text": "往 Langvatn 的 63 號公路通常 11 月 27 日至 5 月 20 日封閉，2027 年預定 5 月 21 日開。精靈之路通常 11 月 4 日關，2027 年預定 5 月 1 日開。達爾斯尼巴收費山路 5 月下旬開，2027 年小客車 420 挪威克朗，機車 200 克朗，不用預約。",
+   "season": [
+    [
+     "01-01",
+     "05-20"
+    ],
+    [
+     "11-27",
+     "12-31"
+    ]
+   ],
+   "url": "https://erstengt.no/apning",
+   "title": "Er stengt：山路開放日曆",
+   "quote": "Geiranger - Langvatn 21. mai 2027 (varslet)",
+   "note": "Dalsnibba price: https://www.geirangerfjord.no/geiranger-skywalk-dalsnibba-2, page seen. Season is for road 63. No limit on private cars in the village found for 2027.",
+   "checked": "2026-12-28"
+  },
+  "jotunheimen": {
+   "text": "55 號公路 Sognefjellet 通常 12 月 1 日至 5 月 1 日封閉，2027 年預定 5 月 1 日開。51 號公路 Valdresflye 通常 12 月 22 日至 4 月 5 日封閉。開放期間遇到風雪也會臨時關或改成車隊通行，出發當天要查路況。",
+   "season": [
+    [
+     "01-01",
+     "04-30"
+    ],
+    [
+     "12-01",
+     "12-31"
+    ]
+   ],
+   "url": "https://erstengt.no/apning",
+   "title": "Er stengt：山路開放日曆",
+   "quote": "Sognefjellet 1. mai 2027 (varslet)",
+   "note": "Convoy driving: Statens vegvesen winter page.",
+   "checked": "2026-12-28"
+  },
+  "bergen": {
+   "text": "去松恩峽灣的 Aurlandsfjellet 山路通常 10 月 16 日至 6 月 1 日封閉，2027 年預定 6 月 1 日開。Stegastein 觀景台自 2025 年 7 月起限停 1 小時。卑爾根市區在 2026 年 11 月 1 日至 2027 年 4 月 4 日用釘胎要付費。",
+   "season": [
+    [
+     "01-01",
+     "05-31"
+    ],
+    [
+     "10-16",
+     "12-31"
+    ]
+   ],
+   "url": "https://erstengt.no/apning",
+   "title": "Er stengt：山路開放日曆",
+   "quote": "Aurlandsfjellet 1. juni 2027 (varslet)",
+   "note": "Stegastein: vegvesen.no, 2025-07-04, page seen, a trial that may have changed. Studded-tire fee in Bergen: norgefokus.org, seen in search, the city page was not found.",
+   "checked": "2026-12-28"
+  },
+  "oslo": {
+   "text": "2026 年 11 月 1 日至 2027 年 4 月 4 日，在奧斯陸全市用釘胎開車要先買 piggdekkoblat：3.5 噸以下每天 35 挪威克朗，一個月 450 克朗，更重的車加倍。用 Bil i Oslo App 或 piggav.no 買。無釘冬胎不用付，租車時先問是哪一種。",
+   "season": [
+    [
+     "01-01",
+     "04-04"
+    ],
+    [
+     "11-01",
+     "12-31"
+    ]
+   ],
+   "url": "https://www.oslo.kommune.no/gate-transport-og-parkering/piggdekkgebyr/",
+   "title": "奧斯陸市政府：釘胎費",
+   "quote": "Fra 1. november 2026 til 4. april 2027 må du ha piggdekkoblat.",
+   "note": "The page lists 35, 450 and 1,400, then 70, 900 and 2,800 kroner. The weight limit of 3.5 tonnes is from norgefokus.org (search).",
+   "checked": "2026-12-28"
+  },
+  "lofoten": {
+   "text": "E10 沿線 8 到 9 處休息區自 2025 年 7 月起限停 2 或 4 小時，不能過夜，依標誌為準。雷訥村內只能停在有標示的停車場，不能停路邊。夏天先查好停車場與營地再進村。",
+   "url": "https://www.vegvesen.no/om-oss/presse/aktuelt/2025/07/parkeringskaos-innforer-strengere-regler-i-lofoten-og-pa-stegastein",
+   "title": "挪威公路局：羅浮敦停車新規定",
+   "page_date": "2025-07-04",
+   "quote": "Nå blir det tidsbegrenset parkering, to eller fire timer, på åtte-ni rasteplasser langs E10",
+   "note": "Started as a trial, no newer official page found. Reine rule from norwaytourism.org, seen in search only. That guide gives a fine of NOK 900, which we could not confirm.",
+   "checked": "2026-12-28"
+  },
+  "preikestolen": {
+   "text": "往 Lysebotn 與謝拉格的 Lysevegen 通常 11 月 30 日至 5 月 20 日封閉，2027 年預定 5 月 1 日開。冬天不能開車過去。去聖壇岩本身的路全年可開，不用預約。",
+   "season": [
+    [
+     "01-01",
+     "04-30"
+    ],
+    [
+     "11-30",
+     "12-31"
+    ]
+   ],
+   "url": "https://erstengt.no/apning",
+   "title": "Er stengt：山路開放日曆",
+   "quote": "Sirdal - Lysebotn 1. mai 2027 (varslet)",
+   "note": "Preikestolen365.com for the parking lot without booking.",
+   "checked": "2026-12-28"
+  },
+  "stockholm": {
+   "text": "平日 6:00 至 18:29 進出市中心或走 Essingeleden 付壅塞稅，每次 11 至 45 瑞典克朗，7 月只收前 5 個平日。沿 Hornsgatan 開，汽油車要 Euro 5、柴油車要 Euro 6。市中心第 3 級環保區（幾乎只准電動車）2026 年 5 月被撤銷，沒有生效。",
+   "season": [
+    [
+     "01-01",
+     "07-07"
+    ],
+    [
+     "08-01",
+     "12-31"
+    ]
+   ],
+   "url": "https://www.transportstyrelsen.se/sv/vagtrafik/fordon/skatter-och-avgifter/trangselskatt/trangselskatt-i-stockholm/",
+   "title": "瑞典運輸署：斯德哥爾摩壅塞稅",
+   "quote": "Under juli månad ska ingen skatt tas ut förutom de fem första vardagarna utom lördag i den månaden.",
+   "note": "High season March 1 to the day before Midsummer Eve and August 15 to November 30. Hornsgatan: trafik.stockholm class 2 page, crossing is allowed. Class 3: county board struck it down on 2026-05-19, the city appealed to Transportstyrelsen, no ruling found (autopower.se 2026-05-20, page seen). Free days for 2027 not on the page yet.",
+   "checked": "2026-12-28"
+  },
+  "helsinki": {
+   "text": "市中心 Lönnrotinkatu 自 2025 年 11 月起禁止釘胎車開進去，也不准停在路邊，只有開進建築內院或停車場才行，試辦到 2028 年春天。冬天的租車多半是釘胎，請繞別條街。",
+   "quiet": true,
+   "url": "https://www.hel.fi/sv/nyheter/dubbdacksforbudet-pa-lonnrotsgatan-skarps-i-november-endast-korning-till-tomterna-ar-tillaten-med",
+   "title": "赫爾辛基市政府：Lönnrotinkatu 釘胎禁令加嚴",
+   "page_date": "2025",
+   "quote": "Körning med dubbdäck är endast tillåten till tomtens innergård och i parkeringsgaragen.",
+   "note": "Swedish street name Lönnrotsgatan. The season is the usual time for studded tires (Traficom), the ban itself has no months on the page.",
+   "checked": "2026-12-28"
+  },
+  "copenhagen": {
+   "text": "環保區只擋舊柴油車：須達 Euro 5 或有微粒濾清器，外國舊柴油車最晚進城當天要上網登記，違者罰 1,500 丹麥克朗，較新的租車都符合。市府另計畫 2027 年在 Indre Vesterbro 只准電動車與氫能車進入，住戶除外，啟用日還沒公布。",
+   "quiet": true,
+   "url": "https://miljoezoner.dk/en/regulations-and-vehicles/rules-for-passenger-cars/",
+   "title": "丹麥環保區官網：小客車規定",
+   "quote": "You must register your vehicle no later than on the same day that you enter the low emission zone.",
+   "note": "That recent rental cars meet Euro 5 is our own conclusion. Not marked few, because the planned zone would stop every gas and diesel car of a visitor. Plan: FDM 2025-08, city memo of 2025-09-01 (start in early 2027 or mid to late 2027), trend.dk (final vote expected at the end of 2026), all pages seen. The vote was not confirmed.",
+   "checked": "2026-12-28"
+  },
+  "athens": {
+   "text": "市中心內環到 2027 年 7 月 23 日有單雙號限行，週一至四 7 至 20 時、週五 7 至 15 時，雙日只准尾數雙號、單日只准單號，違者罰 100 歐元。外國遊客的外國車牌與租車前 40 天免管，但車上要放租約影本。電動與油電車也免管。",
+   "quiet": true,
+   "url": "https://www.taxheaven.gr/circulars/55609/d-o-y-161393-09-10-2026?output=printer",
+   "title": "希臘部會聯合決定：雅典內環限行 2026 至 2027 年",
+   "page_date": "2026-10-09",
+   "until": "2027-07-23",
+   "quote": "Αυτοκίνητα με ξένες πινακίδες Ελλήνων του εξωτερικού και ξένων επισκεπτών της Xώρας για τις πρώτες σαράντα (40) ημέρες της παραμονής τους στην Ελλάδα",
+   "note": "Decision DOY/161393, FEK B 6130/09.10.2026. In force October 12, 2026 to July 23, 2027, not on holidays or on days of a strike of all public transport. Euro 6 cars under 120 g CO2 (NEDC) or 145 g (WLTP) are exempt. Border avenues such as Alexandras are free. Fine: gocar.gr. No hours field because visitors are exempt. The next season normally starts in the fall.",
+   "checked": "2026-12-28"
+  },
+  "santorini": {
+   "text": "從伊亞環路路口下到 Ammoudi 小港的路，到 2027 年 3 月 31 日禁止一般車輛，只准 5 至 10 時的補給車與市府管理的少數接駁車，遊客改走步道。Athinios 渡輪港的緊急區禁停，船班前後有交通管制，早點到。",
+   "url": "https://greekcitytimes.com/2026/04/28/santorini-faces-new-restrictions-amid-volcanic-activity/",
+   "title": "Greek City Times：聖托里尼因火山活動實施新限制",
+   "page_date": "2026-04-28",
+   "until": "2027-03-31",
+   "quote": "authorities ban vehicle circulation on the municipal road leading to the port from the Oia ring road junction",
+   "note": "Joint decision FEK B 2332/27.04.2026. A follow-up decision after March 2027 is possible. No car ban or rental cap in Fira or Oia was found.",
+   "checked": "2026-12-28"
+  },
+  "thessaloniki": {
+   "text": "環城公路高架工程預計 2027 年 5 月中完工。在那之前部分路段會整夜封閉，2026 年的例子是 22:15 至 5:00，偶爾連封 48 小時。往機場或哈爾基迪基方向，出發前查當天公告，多留時間。",
+   "url": "https://www.autotriti.gr/data/news/preview_news/kykloforiakes-rythmiseis-perifereiakh-thessalonikhs-flyover-2026_281984.asp",
+   "title": "AutoTriti：塞薩洛尼基環城公路 FlyOver 交通管制",
+   "page_date": "2026",
+   "until": "2027-05-16",
+   "quote": "Από τις 22:15 έως τις 05:00 η κυκλοφορία θα γίνεται από παρακάμψεις",
+   "note": "Completion May 14 or 16, 2027 and 48-hour closures in March 2026: search results (powergame.gr, cnn.gr). No notice for January 2027 found.",
+   "checked": "2026-12-28"
+  },
+  "crete": {
+   "text": "哈尼亞威尼斯港和周邊堤岸不准一般車進入或停車，老城入口設有自動升降柱，請停老城外再走進去。Elafonisi 海灘保護區也禁車，要停在約 500 至 600 公尺外的停車場再走過去。",
+   "url": "https://news.gtp.gr/2018/04/17/vehicles-banned-chanias-venetian-harbor/",
+   "title": "GTP：哈尼亞威尼斯港禁止車輛進入",
+   "page_date": "2018-04-17",
+   "quote": "all vehicles are banned from entering the Venetian Harbor area",
+   "note": "Supply vehicles only 7:00–9:00. Bollards: patris.gr (undated, project under the recovery fund). Elafonisi: cnn.gr, undated. No newer notice for 2026 was found, so signs on site decide.",
+   "checked": "2026-12-28"
+  },
+  "rhodes": {
+   "text": "中世紀老城內只有持市府通行證的車能進，發給居民、店家、旅館、計程車等，遊客的租車不在內。車停舊商港旁的 Akantia 免費停車場，再走路或搭免費小巴。住城內旅館要先問怎麼卸行李。",
+   "days": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "hours": [
+    [
+     "00:00",
+     "24:00"
+    ]
+   ],
+   "url": "https://tyremap.com/city/rhodes/",
+   "title": "Tyremap：在羅德島開車",
+   "quote": "Cars may not enter the walled Medieval Town without a special entry permit issued by the municipality",
+   "note": "Greek Reporter, May 15, 2026: gate control exists, and new patrols and gate controls are planned for €1.26 million. No fine amount and no rule for Lindos found.",
+   "checked": "2026-12-28"
+  },
+  "paphos": {
+   "text": "阿卡馬斯公園內，Baths of Aphrodite 到 Fontana Amorosa 的林道依計畫只准公務與特定車輛，但沒找到已封路的公告，看現場標誌，或改搭船去藍潟湖。港區酒吧街一帶 2025 年 7 至 10 月每天 18 至 6 時禁車，之後的日期沒查到。",
+   "url": "https://talanews.blogspot.com/2026/02/road-network-in-akamas-department-of.html",
+   "title": "Tala Community News：阿卡馬斯林道的新工程",
+   "page_date": "2026-02",
+   "quote": "this road should have already been closed for private vehicles",
+   "note": "The page repeats a Filenews article. Streets in Kato Paphos: parts of Agiou Antoniou, Apollonos and Dionysou (municipality, July 2025, same site). Road works in the Akamas are planned for 2027, six visitor hubs replace fourteen, no entrance gates for now (Politis, September 2026). A rental guide says private cars were still let in early in 2026, boats leave from Latchi, and the Avakas Gorge trail has been closed since December 6, 2025.",
+   "checked": "2026-12-28"
+  },
+  "valletta": {
+   "text": "古城姆迪納只准有特別許可的居民車進入，車停城門外或 200 公尺外的 Rabat 公車站旁。瓦勒他平日 8 至 14 時開進去，30 分鐘後每小時 0.82 歐元，最高 6.52 歐元，14 時後、週末與假日免費。租車的帳單先寄給車行。",
+   "url": "https://www.maltainfoguide.com/mdina-in-malta.html",
+   "title": "Malta Info Guide：姆迪納",
+   "quote": "Only Mdina residents are allowed inside with their vehicle as they have a special permit",
+   "note": "Valletta charge: freemalta.com (2026), the official site cva.gov.mt refused automated reading. Ask the rental firm how the bill and a fee are charged. No change of the Valletta charge for 2027 was found.",
+   "checked": "2026-12-28"
+  },
+  "krakow": {
+   "text": "低排放區約占全市六成。外國車牌不管多新，都要先上網登記。2005 年起的汽油車、2014 年起的柴油車免費，更舊的車 2027 年一天 15 茲羅提。舊城與卡齊米日另禁外來車，住客有預訂車位才能進，其他人停 P+R。市府想把範圍縮小，還沒通過。",
+   "url": "https://krakow.pl/krakow_open_city/news/307647,245,komunikat,low_emission_zone___vehicles_with_non-polish_license_plates_required_to_register.html",
+   "title": "克拉科夫市政府：外國車牌須登記低排放區",
+   "page_date": "2026-01-29",
+   "quote": "they must be entered in the system regardless of whether they meet the required exhaust emission standards",
+   "note": "Registration at sct.zdmk.krakow.pl needs the registration certificate, make, model, year and emission standard. PLN 2.50 per hour, six hours in a row (PLN 15) cover the rest of the day in 2027, month PLN 250. The council rejected a freeze of the fees in December 2026 (Interia, RMF24, Dziennik). Proposal of 2026-11-17: zone cut from about 196 to 0.99 km² inside the first ring road, needs a council vote, the deputy mayor spoke of February or March 2027 (zdmk.krakow.pl). Until then the current borders apply. Fine up to PLN 500 (gov.pl, in search). Old Town and Kazimierz rules: krakow.pl, 2025-10-23, updated 2026-01-20.",
+   "checked": "2026-12-28"
+  },
+  "warsaw": {
+   "text": "市中心 37 平方公里是低排放區。2000 年起的汽油車與 2009 年起的柴油車可直接開進去，不用貼紙，官網也沒寫外國車要登記。更舊的車一年只能進 4 天，違者最高罰 500 茲羅提。2028 年起門檻提高到汽油 2005 年、柴油 2014 年。",
+   "quiet": true,
+   "url": "https://warszawa19115.pl/web/guest/-/warsaw-low-emission-zone-lez-",
+   "title": "華沙市政府 19115：低排放區",
+   "quote": "If your vehicle meets the requirements, you do not need a sticker.",
+   "note": "The page says nothing about foreign plates. Automatic plate cameras were announced for spring 2026 (Auto Świat, in search), not confirmed. Motorcycles are exempt.",
+   "checked": "2026-12-28"
+  },
+  "gdansk": {
+   "text": "2026 年 6 月 29 日到 8 月 30 日，市中心的管制區擴大，只有持許可的居民與商家能開進去。2027 年的日期還沒公布。車請停 Plac Zebrań Ludowych 的 P+R，全天 25 茲羅提，停車票可讓 5 人免費搭電車進老城。",
+   "season": [
+    [
+     "06-29",
+     "08-30"
+    ]
+   ],
+   "url": "https://amberexpo.pl/en/summer-traffic-arrangements-in-gdansk-city-centre/",
+   "title": "AmberExpo：格但斯克市中心夏季交通安排",
+   "page_date": "2026-06-03",
+   "note": "Season dates are those of 2026. The page does not say what hotel guests must do.",
+   "checked": "2026-12-28"
+  },
+  "wroclaw": {
+   "text": "舊城的鹽廣場 Plac Solny 與 Kiełbaśnicza 街從 2026 年 9 月起試辦夜間禁車，週一到週四 22:00 至 05:00，週五到週日 18:00 至 05:00。住客要請飯店先把車牌報給市警。2027 年是否繼續還沒公布，訂房時先問飯店。",
+   "url": "https://www.wroclaw.pl/dla-mieszkanca/nocny-zakaz-wjazdu-na-pl-solny-od-4-wrzesnia-zmiana-godzin-w-weekendy",
+   "title": "弗羅茨瓦夫市政府：鹽廣場夜間禁止進入",
+   "page_date": "2026-08-28",
+   "note": "Pilot of about two months until the Christmas market, when the square is closed. No days or hours given in the fields because the state in 2027 is unknown. The low-emission zone comes in 2028 at the earliest.",
+   "checked": "2026-12-28"
+  },
+  "zakopane": {
+   "text": "去海洋之眼要先上官網買 Palenica Białczańska 一帶的停車票並填對車牌。當天才買多付 10 茲羅提，熱門日最多再加 20。現場只收卡、有空位才賣，價錢也最高。停好車要再走約 8 公里，電動巴士冬天停駛。",
+   "url": "https://tpn.gov.pl/zwiedzaj/e-bilety",
+   "title": "塔特拉國家公園：電子票與停車票",
+   "note": "Sold at tpn.gov.pl/parkingi-morskie-oko. Refund by e-mail until noon of the day before. Price range PLN 36-75 per car and day seen only in press and blogs, so left out. Staff send cars first to Palenica, then to the road strip, then to Łysa Polana.",
+   "checked": "2026-12-28"
+  },
+  "prague": {
+   "text": "舊城的 Dlouhá、Pařížská、Kozí、Revoluční 等街每晚 22:00 至 06:00 禁車，居民與計程車除外，當場最高罰 2,000 捷克克朗。住客能不能開進去說法不一，請先問飯店。Malá Strana 目前沒有夜間禁令。藍區訪客只能短停，請停 P+R。",
+   "days": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "hours": [
+    [
+     "00:00",
+     "06:00"
+    ],
+    [
+     "22:00",
+     "24:00"
+    ]
+   ],
+   "url": "https://www.praha1.cz/zakaz-nocniho-vjezdu-do-centra-zacal-platit/",
+   "title": "布拉格第 1 區：市中心夜間禁止進入開始實施",
+   "page_date": "2024-07",
+   "quote": "Zákaz vjezdu platí každý den v době nočního klidu, tedy mezi 22 a 6 hodinou.",
+   "note": "In force since 2024-07-24. In proceedings the fine is CZK 1,500-2,500. TheMayor.eu says tourists who stay there may pass, another source says a booking does not replace the sign. Paid entry for Malá Strana and Smetanovo nábřeží (about CZK 200 a day) is only discussed. Pařížská is also closed Friday to Sunday 16:00-22:00 between Široká and the Old Town Square until 2027-01-03 (Expats.cz).",
+   "checked": "2026-12-28"
+  },
+  "ceskykrumlov": {
+   "text": "整個老城是行人區，遊客與住在區內的客人從 2025 年 6 月起都不能開車進去。車停 P1 至 P5，走到廣場約 8 至 15 分鐘。行李請住處來接，或搭計程車。露營車只能停 P7，各停車場都不能預訂。",
+   "url": "https://www.ckrumlov.info/en/cesky-krumlov-pedestrian-zone/",
+   "title": "捷克克魯姆洛夫旅遊局：行人區",
+   "quote": "For visitors to the town and guests staying in accommodation within the pedestrian zone, vehicle access is not permitted.",
+   "note": "Permits come only from the Municipal Office. Parking page of 2026-12-28: P1 CZK 60, P2 and P3 40, P5 30, P7 50 per hour, CZK 290 for 24 hours except P7.",
+   "checked": "2026-12-28"
+  },
+  "kutnahora": {
+   "text": "Barborská 與 Šultysova 街是行人區，不能開進去。Palackého náměstí、Husova 一帶要先買票，最多停 30 分鐘，10 捷克克朗，天天收費。久停用 Václavské náměstí 付費格一天 100 克朗，U Kapličky 停車場一天 20 克朗。",
+   "url": "https://sbirkapp.gov.cz/detail/SPPMRKCHWDG7VTIO/text",
+   "title": "庫特納霍拉市：市區付費停車規定",
+   "page_date": "2026-01-14",
+   "quote": "vjezd, stání v centru města (max. 30 min.) 10,- Kč",
+   "note": "Paid spaces are charged Monday to Friday 7:00-17:00 and Saturday 8:00-12:00, otherwise free. CZK 10 for the first hour, CZK 20 for each further hour. SMS payment costs CZK 5-20 more.",
+   "checked": "2026-12-28"
+  },
+  "tatras": {
+   "text": "通往波普拉德湖的路禁止一般車輛，請把車停在下方再走上去。什特爾布斯凱湖的中央停車場約 350 格，轎車每天 10 歐元、露營車 20 歐元（網頁未註年份）。Tatranská Lomnica 夏天有免費 P+R，每小時有接駁車到 Biela voda 與別利安斯卡洞穴。",
+   "url": "https://www.strbskepleso.sk/parking",
+   "title": "什特爾布斯凱湖旅遊網：停車",
+   "note": "Hourly rate €2 for cars and €4 for motorhomes. Road ban with cameras: TASR (teraz.sk 629313, about 2022), supply cars only before 9:00 and after 17:00. Free P+R: TASR 2026-08-06, daily 7:10-19:10, shuttle fare paid on board, summer season. On peak days police have sent cars down to Tatranská Štrba (SITA, 2021).",
+   "checked": "2026-12-28"
+  },
+  "budapest": {
+   "text": "城堡區可以短暫開進去，但進出之間最多 15 分鐘，還要從同一側離開，超過就收費，所以車請停山下。鏈橋從 2022 年 12 月起不讓小客車走，導航請避開。空氣污染警報時，市區可能臨時禁止歐盟 0 至 4 期的車，請看新聞公告。",
+   "url": "https://budavar.hu/vari-behajtas/",
+   "title": "布達城堡區政府：城堡區車輛進入規定",
+   "quote": "A behajtás és a kihajtás közti időtartam legfeljebb 15 perc lehet.",
+   "note": "Castle rules since 2023-01-01. Smog bans: ADAC (Maut Ungarn), \"Euro 0-4\". How foreign plates are treated in an alert was not found. No permanent low-emission zone found. The road at Várkert Bazár is closed on weekends since May 2024 (444.hu, in search). Chain Bridge: bkk.hu.",
+   "checked": "2026-12-28"
+  },
+  "eger": {
+   "text": "歷史中心是門禁區，包括 Dobó István 廣場、Széchenyi István 街一段與 Eszterházy 廣場，沒有許可證的車不能進去。住在區內要請飯店先把車牌報給市府，每家飯店最多 2 張許可。其他人停在區外的室內停車場，再走進去。",
+   "url": "https://njt.jog.gov.hu/jogszabaly/2022-20-SP-5Y686",
+   "title": "匈牙利國家法規庫：埃格爾市 20/2022 號歷史中心交通規定",
+   "page_date": "2026-06-26",
+   "quote": "A korlátozott forgalmú belváros területére gépjárművel [...] behajtani, ott tartózkodni és várakozni [...] csak az Engedélyező engedélyével, behajtási engedéllyel rendelkező járművel lehet",
+   "note": "City decree 20/2022, version of 2026-06-26. The barrier is open 05:00-10:00, but only for delivery vehicles. Dobó István square is closed even to permit holders. Speed limit 20 km/h. Garages outside the center are recommended by visiteger.com.",
+   "checked": "2026-12-28"
+  },
+  "transfagarasan": {
+   "text": "Piscul Negru 到 Bâlea Cascadă 的高山段在 2026 年 10 月 27 日封閉，要到 2027 年夏天才開，日期沒公布。開放期間每天只准 7 至 21 時通行。Vidraru 水壩施工，8 至 11 時管制，週一到週四 13 至 18 時也管制。冬天請搭纜車上湖。",
+   "days": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "hours": [
+    [
+     "00:00",
+     "07:00"
+    ],
+    [
+     "21:00",
+     "24:00"
+    ]
+   ],
+   "season": [
+    [
+     "07-01",
+     "10-31"
+    ]
+   ],
+   "url": "https://umblu-teleleu.ro/transfagarasan/",
+   "title": "Umblu Teleleu：2027 年特蘭斯法加拉山公路指南",
+   "page_date": "2026-10",
+   "quote": "Sectorul alpin între Piscul Negru (km 108+000) și Bâlea Cascadă (km 130+800) rămâne închis circulației rutiere până în vara anului 2027.",
+   "note": "Official season July 1 to October 31, in fact opened between June 6 and 21 in recent years. Hours and season given are the night ban in the season. Vidraru works since 2026-02-17 at km 61+500 to 61+750, waiting lot at km 56+600, no end date found. In September 2026 the road was also closed on some mornings 7:00-11:00 for events (balealac.ro).",
+   "checked": "2026-12-28"
+  },
+  "transylvania": {
+   "text": "布拉索夫老城 Piața Sfatului 與 Republicii 街一帶是行人區，非住戶的車不能開進去，送貨也只准 6 至 10 時。車請停老城外的付費停車場，再走進去。前往巴萊湖的山路冬天封閉，2027 年夏天才開。",
+   "url": "https://bizbrasov.ro/2026/06/12/centru-vechi-brasov-avocatul-poporului/",
+   "title": "Biz Brașov：布拉索夫老城柵欄爭議",
+   "unread": true,
+   "page_date": "2026-06-12",
+   "note": "The ombudsman asked in June 2026 for changes to the barrier rules, so they may be revised. How hotel guests get in was not found.",
+   "checked": "2026-12-28"
+  },
+  "sibiu": {
+   "text": "大廣場、小廣場與 Huet 廣場一帶有升降柱，市警只放行居民、送貨車與區內飯店的客人。住在裡面要先請飯店登記，其他人把車停在老城外圍再走進去。",
+   "url": "https://www.bursatransport.com/info/access/viewarticle/slug/taxe-acces-sibiu",
+   "title": "BursaTransport：錫比烏進城限制",
+   "unread": true,
+   "page_date": "2026-11-27",
+   "note": "The page is written for trucks (over 2 t banned in the historic center). The bollard rule was stated in the search result, not found in the page text we read.",
+   "checked": "2026-12-28"
+  },
+  "sighisoara": {
+   "text": "城堡區不能開車進去，請停在山下，再走 5 至 10 分鐘上去。最近的是 Anton Pann 街停車場，約 80 格，每小時約 6.8 列伊（網頁未註年份），週日與國定假日免費。住在城堡區的人先問房東停哪裡。夏天週末早上就會停滿。",
+   "url": "https://exploresighisoara.ro/articol/parcare-sighisoara-unde-parchezi-cat-costa",
+   "title": "Explore Sighișoara：錫吉什瓦拉停車指南",
+   "quote": "Accesul cu mașina în Cetatea Sighișoara este restricționat",
+   "note": "Residents, guests with a permit and deliveries at set hours may enter according to another page seen in search. During the medieval festival in late July rules are stricter.",
+   "checked": "2026-12-28"
+  },
+  "sofia": {
+   "text": "2026 年 12 月 1 日到 2027 年 2 月 28 日有低排放區，由約 180 部相機抓拍。小環內禁止環保 1、2 級的老車，大環內禁止 1 級，罰 25 至 250 歐元。查不到環保級的車不算違規，租的新車沒問題。2027 年 12 月起大環也禁 2 級。",
+   "quiet": true,
+   "url": "https://www.sofia.bg/en/low-emission-zones",
+   "title": "索菲亞市政府：低排放區",
+   "quote": "Автомобилите, за чиято екологична категория няма данни, не се считат за нарушители.",
+   "note": "Border boulevards are free to use. Companies pay EUR 200-500. The mayor wants the zone all year round, no decision yet. P+R at the metro stations James Bourchier, Tsarigradsko Shose, Vasil Levski and Beli Dunav.",
+   "checked": "2026-12-28"
+  },
+  "plovdiv": {
+   "text": "2026 年 10 月 1 日到 2027 年 4 月 30 日，市中心小環內禁止超過 34 年的汽油車與超過 24 年的柴油車，2028 年範圍再擴大，租車不受影響。老城保護區早年就設了柵欄，只放行有感應卡的居民與飯店，請停在外面走進去，住客先問飯店。",
+   "quiet": true,
+   "url": "https://bntnews.bg/news/plovdiv-closes-downtown-for-old-car-traffic-1356400news.html",
+   "title": "保加利亞國家電視台：普羅夫迪夫市中心禁行老車",
+   "page_date": "2026",
+   "note": "Ring streets: Ruski, Tsar Boris III Obedinitel, Hristo Botev, Shesti Septemvri. Vintage cars exempt. BTA describes the ban as Euro 1 and 2, residents of the zone can get a permit. Barrier: older BNT report, not checked for 2027.",
+   "checked": "2026-12-28"
+  },
+  "tallinn": {
+   "text": "老城的行人區每天只有 6 至 10 時准許開車進入，其他時間要先上網申請通行證，有正當理由的 5 個工作天內核發。住老城的客人請先問飯店。最省事的是把車停在老城外，再走進去。",
+   "days": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "hours": [
+    [
+     "00:00",
+     "06:00"
+    ],
+    [
+     "10:00",
+     "24:00"
+    ]
+   ],
+   "url": "https://www.tallinn.ee/en/services/temporary-entry-permit-old-town",
+   "title": "塔林市政府：老城臨時通行證",
+   "quote": "enter the pedestrian area of the Old Town by motor vehicle after 10am must apply for an entry permit. Opening hours are 6am to 10am every day of the week.",
+   "note": "Applications at parkimine.tallinn.ee. Permit types include access to a parking space and stops of up to 15 minutes near a residence. Fines and the way of control were not found, the parking pages of tallinn.ee refused our request (403).",
+   "checked": "2026-12-28"
+  },
+  "riga": {
+   "text": "開車去海濱城市 Jūrmala，每天要付 5 歐元進城費，全年都收，當天 23:59 前上網或在機台刷卡買，隔天還能補買前一天的，電動車免費。里加老城沒有通行證制度，但大半是行人街，跨年等活動會封路，車請停老城外。低排放區最快 2027 年底才有。",
+   "url": "https://www.visitjurmala.lv/en/buy-an-entry-pass",
+   "title": "Visit Jūrmala：進城通行證",
+   "note": "Passes: 7 days €20, 30 days €60. A car that stays in Jūrmala overnight without driving again needs no second pass. Low-emission zone: TV3 (in search) says it must run by the end of 2027, another source says second half of 2028, no council decision found. No price change for 2027 and no amount of the fine found.",
+   "checked": "2026-12-28"
+  },
+  "vilnius": {
+   "text": "老城從 2020 年 7 月起分成 4 個單行環區，入口是 Trakų、Islandijos、Subačiaus 與 Latako 街，從哪一環進去就得從同一環出來，不能穿越。導航可能帶錯，請先選好停車場。老城一小部分名義上是低排放區，2026 年 9 月時還沒有管制。",
+   "url": "https://www.lrt.lt/en/news-in-english/19/1195213/vilnius-cuts-car-traffic-in-old-town",
+   "title": "LRT：維爾紐斯老城減少汽車穿越",
+   "page_date": "2020-07-07",
+   "quote": "Vilnius Old Town has been divided into four one-way loops, with main entrances on Trakų, Islandijos, Subačiaus, and Latako streets.",
+   "note": "Low-emission zone since 2025-01-01 around Islandijos, parts of Vilniaus and Liejyklos, Klaipėdos and Benediktinių streets (esmyn.lt, September 2026). Another site speaks of a formal ban below Euro 3. New fines from the law of 2025-12-15 are €40-80. P+R: Ukmergės 246, Savanorių 124, V. Pociūno 8. Kaunas: €2 a pass, €10-40 if unpaid.",
+   "checked": "2026-12-28"
+  },
+  "dubrovnik": {
+   "text": "3 月 1 日至 11 月 30 日，老城外圍 Pile 至 Viktorija 一帶全天限車。訂好區內停車位、或住宿業者已登記車牌才能進，每次進入都罰，自然人 260 歐元，公司名下的租車可達 1,650 歐元。改停區外再搭公車。",
+   "days": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "hours": [
+    [
+     "00:00",
+     "24:00"
+    ]
+   ],
+   "season": [
+    [
+     "03-01",
+     "11-30"
+    ]
+   ],
+   "url": "https://www.dubrovnik.hr/uploads/pages/351/1-DECISION-on-the-conditions-for-vehicle-access-to-circulation-within-and-exit-from-the-traffic.pdf",
+   "title": "Dubrovnik 市政府：車輛進出管制區決定",
+   "quote": "The Traffic System shall be applied during the period from 1 March to 30 November.",
+   "note": "Quote: city decision Art. 4 (dubrovnik.hr, 1-DECISION PDF). Zone from Pile to Viktorija: tourist board description, the decision itself lists the streets in Grad, Pile-Kono and Ploce. Fines Art. 19: €260 natural person, €1,320 legal person plus €260 responsible person. In 2026 the city ran it from April 1 to October 31 plus busy days (experiencedubrovnik.com, 2026-03-30, HRT 2026-04-01). ECC Germany (2026-11-23) gives March 1 to November 30, so the longer period is used. Rental fines: €1,650 HRT 2026-05-06, up to €1,580 ÖAMTC 2026-10-23.",
+   "checked": "2026-12-28"
+  },
+  "zagreb": {
+   "text": "Trg bana Jelačića、Tkalčićeva、Radićeva 和 Ilica 到 Gundulićeva 的一段是行人區，一般車不能開。車停外圍車庫，再走路或搭電車進市中心。",
+   "url": "https://zagreb.hr/UserDocsImages/promet/Naredba%20o%20uvjetima%20prometovanja%20vozila%20u%20središnjem%20dijelu%20Grada%20Zagreba%20i%20pješačkim%20zonama.pdf",
+   "title": "Zagreb 市政府：市中心車輛與行人區命令",
+   "page_date": "2024-08-20",
+   "quote": "U pješačkoj zoni zabranjen je promet motornih vozila osim vozila s dozvolom za prometovanje motornih vozila u pješačkoj zoni",
+   "note": "City order of 20 August 2024, no later version seen. No low-emission zone found.",
+   "checked": "2026-12-28"
+  },
+  "rovinj": {
+   "text": "老城內和緊鄰老城的住宿，車輛進出受限。出發前先問房東能在哪裡短暫停車卸行李，再把車停到城外停車場。",
+   "url": "https://www.absolute-croatia.com/rovinj/parking",
+   "title": "Absolute Croatia：Rovinj 停車指南",
+   "note": "Travel guide. No official city rule on hours or permits was found.",
+   "checked": "2026-12-28"
+  },
+  "hvar": {
+   "text": "Hvar 鎮的雙體船不載車，開車要搭 Split 至 Stari Grad 的汽車渡輪，再開約 20 公里到 Hvar 鎮。",
+   "quiet": true,
+   "url": "https://www.jadrolinija.hr/en/news/informacije-za-linije-s-rezervacijom",
+   "title": "Jadrolinija：訂位制航線說明",
+   "unread": true,
+   "note": "Distance and catamaran fact from search results, ticket rule from the Jadrolinija page.",
+   "checked": "2026-12-28"
+  },
+  "ljubljana": {
+   "text": "老城與河岸行人區一般車全天不能開，送貨車只能在每天 6 至 10 時進出。住老城的人先問旅館車停哪裡、怎麼卸行李。其他人把車停在 P+R 再搭公車，違停會被拖吊。",
+   "url": "https://www.ljubljana.si/assets/mestna-obcina/Katalog-informacij-javnega-znacaja/register-neuradno-preciscenih-besedil-predpisov/Neuradno-precisceno-besedilo-st.-8-Odloka-o-urejanju-prometa-v-Mestni-obcini-Ljubljana.pdf",
+   "title": "Ljubljana 市政府：交通管理條例（整理版第 8 版）",
+   "quote": "Dostavni čas na območjih za pešce s popolno prepovedjo motornega prometa in območjih za pešce z omejenim lokalnim prometom je vse dni v tednu med 6.00 in 10.00 uro",
+   "note": "No days and hours field because the zone is shut to visitors at all times. The ordinance gives no entry right to hotel guests, only parking spaces that the city may set aside for them. Towing: visitljubljana.com parking page.",
+   "checked": "2026-12-28"
+  },
+  "bled": {
+   "text": "Vršič 山口冬天有雪或雪崩危險時全線封閉。通行免費，兩側有柵欄，右線進山頂停車場，約 80 格，滿了不放行，左線直接過山。2026 年底前停車免費，2027 年收費未公布。夏天可搭 Kranjska Gora 至 Bovec 的公車。",
+   "url": "https://www.gov.si/en/news/2026-08-10-new-parking-spaces-at-the-top-of-the-vrsic-pass-to-be-available-from-1-september-2026/",
+   "title": "斯洛維尼亞政府：Vršič 山口新停車制度",
+   "page_date": "2026-08-10",
+   "quote": "The right lane is intended for visitors who wish to park at the top of the pass. At the barrier, they will take a parking ticket and will be allowed access only if parking spaces are available.",
+   "note": "Winter closure: erjavcevakoca.com (updated 2026-04-26). The free bus ran June 1 to September 30, 2026. Around the lake itself there is no ban, only paid and time-limited parking, steering of traffic in summer and a trial closure at Pod Jelovico (slovenia.info 2026-06-12).",
+   "checked": "2026-12-28"
+  },
+  "piran": {
+   "text": "歷史中心用柵欄管制。外來車只能免費進入 15 分鐘上下客，超過後 3 至 10 月每小時 6 歐元、11 至 2 月 4 歐元，每日上限 60 或 40 歐元。車停 Fornače 或 Arze 車庫，再搭 1 歐元小巴。",
+   "url": "https://www.portoroz.si/en/general-information/parking-lots-and-prices/",
+   "title": "Portorož 與 Piran 旅遊局：停車場與價格",
+   "quote": "Visitors may enter the town free of charge for up to 15 minutes to drop off passengers and luggage; longer stays are charged according to the current tariff: EUR 6.00 per commenced hour from 1 March to 31 October and EUR 4.00 per hour from 1 November to 28 February.",
+   "checked": "2026-12-28"
+  },
+  "mostar": {
+   "text": "古橋兩側的老城是行人區，車開不進去，導航帶到巷口就該停。市府 2026 年 7 月起在 Kneza Višeslava、Splitska 等街加裝護柱，公告警告違停會被警方處罰。車停老城外的公有停車場，走路進去。",
+   "url": "https://moparking.ba/obavijest-gradanima-o-pocetku-radova-na-postavljanju-zastitnih-fleksibilnih-stupica/",
+   "title": "Mostar Parking：護柱安裝公告",
+   "page_date": "2026-07-13",
+   "quote": "započeti radovi na postavljanju zaštitnih fleksibilnih stupića na lokacijama obuhvaćenim pilot projektom zaštite pješačkih površina, i to u dijelovima Ulice kneza Višeslava, Ulice Stjepana Radića, Splitske ulice i Ulice kralja Tvrtka",
+   "note": "The pedestrian old town is from guides (itimaker.com 2026-11-06, expmo.pages.dev 2026-05-02). No official text on hours or guest access was found.",
+   "checked": "2026-12-28"
+  },
+  "sarajevo": {
+   "text": "冬天空氣汙染達 Upozorenje 等級時，市中心 A 區禁止歐盟 2 期以下的舊車，3.5 噸以上貨車不能走 Baščaršija 至 Nedžarići 的主幹道。2026 年 12 月就曾發布。舊車當天停在外圍，改搭電車。",
+   "quiet": true,
+   "url": "https://www.klix.ba/vijesti/bih/proglasena-epizoda-upozorenje-u-sarajevu-prognoza-ne-najavljuje-poboljsanje/261204112",
+   "title": "Klix：Sarajevo 空汙警報",
+   "page_date": "2026-12-04",
+   "quote": "zabranjeno je kretanje automobila i teretnih vozila s motorima norme EURO 2 ili nižom",
+   "note": "Confirmed for trucks by the cantonal government (vlada.ks.gov.ba). Baščaršija and Ferhadija are pedestrian streets with retractable bollards, but the only rule text found is a municipal paper from 2016. No permanent low-emission zone found.",
+   "checked": "2026-12-28"
+  },
+  "kotor": {
+   "text": "往 Lovćen 的髮夾彎山路夏季分時單向。2026 年 5 月 25 日至 10 月 15 日，每天 8 至 15 時不准下山到 Kotor，14 至 19 時不准從 Kotor 上山，露營車與大車全天禁行。2027 年命令未公布，請上午上山、15 時後下山。",
+   "season": [
+    [
+     "05-25",
+     "10-15"
+    ]
+   ],
+   "url": "https://radiotivat.com/2026/05/25/naredba-o-zabrani-saobracaja/",
+   "title": "Radio Tivat：警方禁行命令",
+   "page_date": "2026-05-25",
+   "quote": "iz smjera Njeguša ka Kotoru, u vremenu od 08.00 do 15.00 časova; … iz smjera Kotora ka Njegušima, u vremenu od 14.00 do 19.00 časova",
+   "note": "R-1 Kotor (Trojica) to Krstac. No days and hours field because each ban covers one direction only. The road from the last car park to the Lovćen mausoleum was closed in both directions. Campers: Boka News 2026-07-31. A new regime was under discussion for next season. The walled old town admits no motor vehicles without a permit, and the Perast waterfront is closed to cars from May 15 to September 30 (kotor.me traffic decision, undated text, hours differ between versions).",
+   "checked": "2026-12-28"
+  },
+  "durmitor": {
+   "text": "P14 從 Plužine 經 Sedlo 山口到 Žabljak 的路冬天封閉，導航常照樣帶路，沿途也沒有封路告示。冬天要從其他公路進 Žabljak，黑湖和塔拉河大橋的路則有維護。",
+   "url": "https://www.skiresort.info/ski-resort/savin-kuk-zabljak/arrival-car",
+   "title": "Skiresort.info：Savin Kuk 滑雪場交通",
+   "quote": "The mountain road P14 from Plužine via Pišče and Prevoj Sedlo to Pošćenski Kraj is closed in winter (Attention: Navigation devices often suggest this route and there are no signs indicating the closure.",
+   "note": "No season field because the page gives no dates. Search results name November to May. Winter roads kept open: stupiddope.com 2026-12-24. The Tara Bridge was closed from August 10 to October 26, 2026 for repairs and was resurfaced on October 18, ahead of plan (Boka News).",
+   "checked": "2026-12-28"
+  },
+  "berat": {
+   "text": "城堡牆內的巷子只能走路，車最多開到城門口，門口車位很少，博物館也沒有停車場。把車停在山下，從 Mangalem 沿 Rruga Mihal Komneno 走上去約 1 公里、15 至 20 分鐘，或搭計程車。",
+   "url": "https://himara.net/blog/berat-castle",
+   "title": "Himara.net：Berat 城堡指南",
+   "page_date": "2026-10-14",
+   "quote": "You can drive or take a taxi as far as the main gate, but parking at the top is limited and the lanes inside the walls are pedestrian.",
+   "note": "Guide that quotes the museums centre. No municipal rule found.",
+   "checked": "2026-12-28"
+  },
+  "gjirokaster": {
+   "text": "老市集一帶已改成以行人為主，石板巷又陡又窄，車不要開進去。把車停在山下的公共停車場，再走上市集，從市集到城堡步行約 20 分鐘。",
+   "url": "https://ryo.co/en/articles/albania/gjirokaster/visit-gjirokaster-2-days/",
+   "title": "Ryo：Gjirokastër 兩日遊",
+   "unread": true,
+   "note": "Pedestrian plan from Albanian government pages seen only in search results (kryeministria.al blocks automated reading). No official hours or permits found.",
+   "checked": "2026-12-28"
+  },
+  "belgrade": {
+   "text": "Knez Mihailova、Obilićev venac 和共和廣場一帶是行人區，入口有自動護柱，只放行有市府許可的住戶與送貨車。遊客把車停在外圍車庫。Bulevar despota Stefana 因挖隧道縮減車道到 2027 年 2 月。",
+   "url": "https://www.novosti.rs/vesti/beograd.74.html:814578-Vozaci-od-subote-velika-promena-na-gradskim-ulicama",
+   "title": "Večernje novosti：Beograd 行人區車輛管制",
+   "page_date": "2019-08-27",
+   "quote": "Kroz centar grada će se moći samo uz rešenje za kretanje vozila u pešačkoj zoni, koje donosi Sekretarijat za saobraćaj",
+   "note": "The bollard system dates from 2019, RTS 2019-09-24 confirms it, no newer text was found. Works: N1 2026-04-14. A charge for entering the center is only a proposal by traffic experts (Mondo 2025-11-24). No low-emission zone found.",
+   "checked": "2026-12-28"
+  },
+  "ohrid": {
+   "text": "老城自 2026 年 5 月 28 日起限車，憑通行卡才能開進去，時段與遊客規定沒有公布，住老城的人請房東先辦好。Ilindenska、Kosta Abraš 和 Car Samoil 街的車位只給居民，違停會上輪胎鎖。其他人停 B 區再走路。",
+   "url": "https://www.ohridnews.com/od-utre-ogranicheno-dvizhe%D1%9Ae-na-motorni-vozila-niz-stariot-del",
+   "title": "OhridNews：老城車輛限行",
+   "page_date": "2026-05-27",
+   "quote": "ограничениот режим на движење на моторните возила … е регулиран и утврден со Правилник за издавање на картички за движење во стариот дел од градот",
+   "note": "The operator JP Biljanini Izvori calls the regime temporary and names no end date. Resident bays since July 13, 2026: macedoniaguidebook.com 2026-10-16 and gogo.mk 2026-08-11. Deliveries must be done by 10:00.",
+   "checked": "2026-12-28"
+  },
+  "lviv": {
+   "text": "全州每天 0 至 5 時宵禁，沒有通行證不能上路，也不能走在街上。晚上 11 點前就要到住處。空襲警報時把車停好，進防空洞。檢查哨可能要看護照與車輛文件，請減速並照指示做。",
+   "days": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "hours": [
+    [
+     "00:00",
+     "05:00"
+    ]
+   ],
+   "url": "https://fakty.com.ua/ua/ukraine/20261221-komendantska-godyna-na-novyj-rik-2027-chy-zminyat-grafik-na-period-svyat/",
+   "title": "Fakty：2027 年新年宵禁時間",
+   "page_date": "2026-12-21",
+   "note": "Curfew hours can change overnight, the regional military administration decides. The page says \"mostly\" 0:00-5:00 for the Lviv region. One other source gave 23:00-5:00, not confirmed.",
+   "checked": "2026-12-28"
+  },
+  "yaremche": {
+   "text": "伊萬諾弗蘭基夫斯克州每天 0 至 5 時宵禁，沒有通行證不能開車。山路夜間沒有路燈，冬天積雪深，請在天黑前到達。空襲警報時照當地指示避難。",
+   "days": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "hours": [
+    [
+     "00:00",
+     "05:00"
+    ]
+   ],
+   "url": "https://fakty.com.ua/ua/ukraine/suspilstvo/20250629-v-ukrayini-pochaly-vvodyty-komendantsku-godynu-v-yakyh-mistah-diyut-obmezhennya/",
+   "title": "Fakty：烏克蘭各地宵禁時間",
+   "unread": true,
+   "page_date": "2026",
+   "note": "Curfew hours can change overnight, the regional military administration decides. No change for New Year was announced.",
+   "checked": "2026-12-28"
+  },
+  "chernivtsi": {
+   "text": "市區每天 0 至 4 時宵禁，市區外從 23 時就開始，沒有通行證不能開車。從羅馬尼亞的 Porubne 口岸過來，要把排隊時間算進去，免得卡在半路。",
+   "days": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "hours": [
+    [
+     "00:00",
+     "04:00"
+    ],
+    [
+     "23:00",
+     "24:00"
+    ]
+   ],
+   "url": "https://fakty.com.ua/ua/ukraine/20261221-komendantska-godyna-na-novyj-rik-2027-chy-zminyat-grafik-na-period-svyat/",
+   "title": "Fakty：2027 年新年宵禁時間",
+   "page_date": "2026-12-21",
+   "note": "Curfew hours can change overnight, the regional military administration decides. The page of 2026-12-21 gives 1:00-4:00 for the region, our earlier sources give 0:00-4:00 in the city and 23:00-4:00 outside. The stricter hours are used.",
+   "checked": "2026-12-28"
+  },
+  "ternopil": {
+   "text": "全州每天 0 至 5 時宵禁，沒有通行證不能開車。東邊的赫梅利尼茨基州不要去。空襲警報時把車停好，進防空洞。",
+   "days": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "hours": [
+    [
+     "00:00",
+     "05:00"
+    ]
+   ],
+   "url": "https://fakty.com.ua/ua/ukraine/suspilstvo/20250629-v-ukrayini-pochaly-vvodyty-komendantsku-godynu-v-yakyh-mistah-diyut-obmezhennya/",
+   "title": "Fakty：烏克蘭各地宵禁時間",
+   "unread": true,
+   "page_date": "2026",
+   "note": "Curfew hours can change overnight, the regional military administration decides. ",
+   "checked": "2026-12-28"
   }
  }
 }

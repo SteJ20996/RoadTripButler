@@ -1896,9 +1896,8 @@
     },
     {
      "name": "全市低排放區",
-     "note": "2026/4/7 起，沒有環保標章的 A 級車，只在空氣品質達標期間暫時可以行駛",
-     "url": "https://www.madrid.es/portales/munimadrid/es/Inicio/Movilidad-y-transportes/Zonas-de-Bajas-Emisiones/Madrid-Zona-de-Bajas-Emisiones/Madrid-Zona-de-Bajas-Emisiones-ZBE-/?vgnextfmt=default&vgnextoid=93e63877029eb710VgnVCM1000001d4a900aRCRD&vgnextchannel=d2d2edf0f70ab710VgnVCM2000001f4a900aRCRD",
-     "unread": true
+     "note": "沒有環保標章的 A 級車全市都不能開。2026/4/7 起的暫時例外，只給 2022 年起一直在馬德里登記並繳稅的車",
+     "url": "https://madridurbana.net/blog/matricula-extranjera-zbe-madrid"
     },
     {
      "name": "街邊過夜",
@@ -1939,6 +1938,10 @@
     {
      "title": "DGT 露營車準則 PROT 2026/04",
      "url": "https://www.dgt.es/export/sites/web-DGT/.galleries/downloads/muevete-con-seguridad/normas-de-trafico/NOR-normativa-general/report_Instruccion-PROT-2026_04-Autocaravanas.pdf"
+    },
+    {
+     "title": "Madrid Urbana：外國車牌與馬德里低排放區",
+     "url": "https://madridurbana.net/blog/matricula-extranjera-zbe-madrid"
     }
    ]
   },
@@ -2105,8 +2108,8 @@
    "rules": [
     {
      "name": "Area B 低排放區",
-     "note": "週一至五 7:00 至 19:30，禁柴油 Euro 5、汽油 Euro 3 以下客車，也禁 12 公尺以上貨車",
-     "url": "https://www.comune.milano.it/en/argomenti/mobilita/area-b"
+     "note": "週一至五 7:30 至 19:30，禁柴油 Euro 5、汽油 Euro 3 以下客車，也禁 12 公尺以上貨車",
+     "url": "https://www.sicurauto.it/news/traffico-e-viabilita/ztl-a-milano-mappa-regole-e-orari/"
     },
     {
      "name": "Area C 市中心",
@@ -2147,6 +2150,10 @@
     {
      "title": "米蘭市 Area C 超長車",
      "url": "https://servizicrm.comune.milano.it/centro-supporto/KA-00950/Accesso-Area-C-veicoli-oltre-metri"
+    },
+    {
+     "title": "SicurAUTO：米蘭 ZTL 地圖、規則與時段",
+     "url": "https://www.sicurauto.it/news/traffico-e-viabilita/ztl-a-milano-mappa-regole-e-orari/"
     }
    ]
   },

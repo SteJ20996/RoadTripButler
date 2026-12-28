@@ -98,7 +98,7 @@
      "booths",
      "some"
     ],
-    "text": "不用買通行證。三處在收費站付現或刷卡（2026 年價格）：A1 的 Kalimash 隧道 5.00、Kashar 至 Thumanë 段 2.50、Llogara 隧道 2.50 歐元，露營車較貴。",
+    "text": "不用買通行證。兩處在收費站付現或刷卡（2026 年價格）：A1 的 Kalimash 隧道 5.00、Kashar 至 Thumanë 段 2.50 歐元，露營車較貴。Llogara 隧道 2026 年 10 月時還沒開始收，預定約 2.50 歐元。",
     "url": "https://www.adac.de/reise-freizeit/maut-vignette/albanien/",
     "site": "ADAC"
    },
@@ -136,6 +136,10 @@
     {
      "title": "ADAC: Verkehrsvorschriften Albanien",
      "url": "https://www.adac.de/reise-freizeit/reiseplanung/reiseziele/albanien/fahrzeug/"
+    },
+    {
+     "title": "Himara.net：Llogara 隧道收費現況（2026/10/16）",
+     "url": "https://himara.net/blog/llogara-tunnel-price-guide"
     }
    ],
    "why": "Emergency: GOV.UK gives police 112. Changed to 129: the Transport Community roadmap of June 2026 says 112 works only in Tirana and Durres and that people elsewhere must use 126 to 129; ARBÖ (March 2026) and the US and Australian advisories also give 129 for police. \"all\" is therefore null. Alcohol: the Road Code forbids driving after drinking and fines start at any detected level, higher from 0.3 and 0.5 g/L; ADAC, ARBÖ and the US advisory give 0.1 g/L, hence 0.01. WHO 2017 (0.05) is wrong. Law 58/2026, in force since 7 August 2026: zero and at most 90 km/h for drivers with under 24 months of licence, harsher phone and alcohol penalties. Speed 40/80/110 (ADAC, ARBÖ). Tolls from ADAC, which says more toll roads are planned.",
@@ -451,7 +455,7 @@
      "some",
      "city"
     ],
-    "text": "預定 2027 年 5 月 1 日起，走高速公路與區域公路須先上網買電子通行證，外國車也要；議會還沒通過，價格也未定案，出發前先查。外國車進安特衛普等城市須先登記。",
+    "text": "預定 2027 年 5 月 1 日起，走高速公路與區域公路須先上網買電子通行證，外國車也要；議會還沒通過，暫定價 1 天 9、10 天 12、1 個月 19 歐元（Euro 4 以上），出發前先查。外國車進安特衛普等城市須先登記。",
     "url": "https://be.brussels/nl/belastingen-financien/belastingen/belastingen-op-mobiliteit/belgisch-wegenvignet",
     "site": "be.brussels",
     "planned": {
@@ -1663,7 +1667,7 @@
      "some",
      "city"
     ],
-    "text": "倫敦市中心塞車費每天 18 英鎊，舊車在倫敦另付 ULEZ 12.50 英鎊（2026 年價），上網付，外國車須先登記。Dartford 過河費 3.50 英鎊，隔天午夜前上網付。逾期罰款；租車另加手續費。",
+    "text": "倫敦市中心塞車費每天 18 英鎊，舊車在倫敦另付 ULEZ 12.50 英鎊（2026 年價），上網付，外國車須先登記。Dartford 過河費 3.50 英鎊，Blackwall 與 Silvertown 隧道 1.55 或 4.20 英鎊（尖峰），過後上網付。逾期罰款；租車另加手續費。",
     "url": "https://tfl.gov.uk/modes/driving/compliance-registration/Non-UK-vehicles-driving-in-London",
     "site": "Transport for London"
    },
@@ -1701,6 +1705,10 @@
     {
      "title": "GOV.UK: Dartford Crossing charge",
      "url": "https://www.gov.uk/pay-dartford-crossing-charge"
+    },
+    {
+     "title": "carwow：Blackwall 與 Silvertown 隧道漲價（2026 年 9 月）",
+     "url": "https://www.carwow.co.uk/news/11105/blackwall-silvertown-tunnel-charge-increase"
     }
    ],
    "why": "Emergency: GOV.UK, 999 and 112 both reach all services. Alcohol: 80 mg per 100 ml in England, Wales and Northern Ireland, 50 mg in Scotland. A consultation on a lower limit in England and Wales closed on 11 May 2026; the page still says the answers are being analysed, so nothing is decided. Speed: GOV.UK; campervans above 3.05 t unladen are limited to 50/60/70. Congestion Charge since 2 Jan 2026: 18 pounds, 21 if paid within 3 days after, electric cars 13.50 only with Auto Pay. ULEZ 12.50 pounds, all day, not on Christmas Day; TfL penalty 180 pounds, 90 if paid in 14 days. Other tolls exist (M6 Toll, Tyne, Mersey: GOV.UK toll road list). tfl.gov.uk refuses automated access, its pages were only seen in search results.",
@@ -1863,7 +1871,7 @@
    "alcohol": {
     "limit": 0.05,
     "novice": 0,
-    "note": "24 歲以下駕駛為 0"
+    "note": "年輕駕駛為 0，法律寫未滿 24 歲整，德國汽車協會寫 25 歲以下"
    },
    "speed": {
     "unit": "km/h",
@@ -1876,7 +1884,7 @@
     "kinds": [
      "booths"
     ],
-    "text": "2027 年 2 月底前仍在收費站取票，刷卡或付現。依法 3 月 1 日起改用 Crolibertas，不設收費站，須先登錄車牌和付款卡，未登錄加收 120 歐元並可能受罰。啟用日以官網為準。",
+    "text": "2027 年 2 月底前仍在收費站取票，刷卡或付現。依法 3 月 1 日起改用 Crolibertas，不設收費站，須先登錄車牌和付款卡，未登錄加收 120 歐元並可能受罰。招標重來，奧地利汽車協會說會延後，啟用日以官網為準。",
     "url": "https://crolibertas.hr/",
     "site": "Crolibertas",
     "planned": {
@@ -1894,7 +1902,7 @@
      "url": "https://www.adac.de/reise-freizeit/reiseplanung/reiseziele/kroatien/fahrzeug/"
     },
     {
-     "text": "4 至 10 月開車進 Dubrovnik 老城區須先登記，否則罰 260 歐元。",
+     "text": "3 至 11 月開車進 Dubrovnik 老城外圍，須有區內車位或住宿登記，否則罰 260 歐元，公司名下的車更多。",
      "url": "https://www.evz.de/en/topics/transport/car/fines-abroad/dubrovnik-restricted-zone/"
     }
    ],
@@ -1918,6 +1926,10 @@
     {
      "title": "ADAC: Verkehrsvorschriften Kroatien",
      "url": "https://www.adac.de/reise-freizeit/reiseplanung/reiseziele/kroatien/fahrzeug/"
+    },
+    {
+     "title": "ÖAMTC：克羅埃西亞電子收費延後",
+     "url": "https://www.oeamtc.at/laenderinfo/kroatien/kroatien-umstellung-auf-digitale-maut-84319698"
     }
    ],
    "why": "Emergency from GOV.UK: one number, 112, for all three. Alcohol 0.5 g/L, zero for young drivers: ADAC says under 25, GOV.UK under 24. Booth-free tolling has NOT started: the toll act (NN 156/2025) puts it in force on 1 March 2027; in October 2026 HAC was still installing and testing gantries. After that: distance toll by ENC device or registered plate plus payment card (web, app, sales points, or marked yellow lanes for unregistered cars); no vignette. Unregistered: toll plus 120 EUR by law, and a fine of 300 to 600 EUR according to the press. The Istrian motorway and the Ucka tunnel are run by another operator (Bina-Istra). The Dubrovnik zone ran from 1 April to 31 October 2026; the fine for private cars is 260 EUR, for hire cars it can exceed 1,600 EUR (European Consumer Centre Germany).",
@@ -2086,7 +2098,7 @@
     "town": 50,
     "road": 80,
     "motorway": 120,
-    "note": "國道多為 100，鄉間小路 60。"
+    "note": "國道多為 100，鄉間小路 60；市區正陸續改成 30，期限是 2027 年 3 月 31 日，看標誌。"
    },
    "toll": {
     "kinds": [
@@ -2131,6 +2143,10 @@
     {
      "title": "RTÉ: speed limits explained",
      "url": "https://www.rte.ie/news/ireland/2025/0207/1495220-speed-limits-explainer"
+    },
+    {
+     "title": "Tourism Ireland: driving in Ireland",
+     "url": "https://www.ireland.com/en-us/plan-your-trip/travel/driving-in-ireland/"
     }
    ],
    "why": "Emergency: gov.json, 112 or 999. Alcohol: Your Europe. Speed: 80 on regional roads, 100 on national roads, 60 on local rural roads since 7 Feb 2025, 120 on motorways. M50 toll 2027: 4.00 euro without registration, 2.70 with a tag (3.80 and 2.60 in 2026). The 20:00 deadline is confirmed on eflow.ie. Dublin Port Tunnel costs 15 euro southbound on weekday mornings.",
@@ -2241,7 +2257,7 @@
      "some",
      "electronic"
     ],
-    "text": "租車另收公里稅，2027 年約每天 1,770 冰島克朗；外國車入境前繳，10 天 13,900 克朗。Vaðlaheiðar 隧道 2,216、Hornafjörður 橋 1,500 克朗，過後 24 小時內上網付。",
+    "text": "租車另收公里稅，例如 Blue Car 2027 年含手續費每天 1,770 冰島克朗（國家費率 2026 年每公里 6.95）；外國車入境前繳，10 天 13,900 克朗。Vaðlaheiðar 隧道 2,216、Hornafjörður 橋 1,500 克朗，過後 24 小時內上網付。",
     "url": "https://island.is/en/kilometer-fee-on-vehicles-temporarily-imported-to-iceland",
     "site": "Ísland.is"
    },
@@ -2314,7 +2330,7 @@
      "electronic",
      "city"
     ],
-    "text": "高速公路多為取票，出口刷卡或付現，勿走黃色 Telepass 車道。A33、A36、A59、A60 無收費站，15 天內憑車牌上網付。米蘭 Area C 平日 7.50 歐元（2026 年），隔天午夜前付。",
+    "text": "高速公路多為取票，出口刷卡或付現，勿走黃色 Telepass 車道。A21racc、A33、A36、A59、A60 無收費站，15 天內憑車牌上網付。米蘭 Area C 平日 7.50 歐元（2026 年），隔天午夜前付。",
     "url": "https://www.autostrade.it/en/web/autostrade/servizi-al-cliente/pedaggio/mancato-pagamento/paga-online",
     "site": "Autostrade per l'Italia"
    },
@@ -2910,7 +2926,7 @@
      "url": "https://europa.eu/youreurope/citizens/travel/driving-abroad/road-rules-and-safety/lithuania/index_en.htm"
     },
     {
-     "text": "駕照未滿 2 年者限速較低：鄉間 80，高速公路 100。",
+     "text": "駕照未滿 2 年者限速較低：鄉間 80（德國汽車協會寫 70），快速道路 90，高速公路 100。",
      "url": "https://europa.eu/youreurope/citizens/travel/driving-abroad/road-rules-and-safety/lithuania/index_en.htm"
     }
    ],

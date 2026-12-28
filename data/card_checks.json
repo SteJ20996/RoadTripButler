@@ -3230,9 +3230,9 @@
   "bergen": {
    "fix": {
     "hours": "布呂根木屋區全天候；弗洛伊恩山纜車（Fløibanen）平日 07:30–24:00、週末 08:00–24:00（2027/2/15–2/18 檢修停駛）",
-    "cutoff": "精靈之路 Trollstigen 冬季封閉，通常 5 月中開、10–11 月關，落石或施工會臨時封路；卑爾根年雨日超 200 天，務必帶防水外套"
+    "cutoff": "精靈之路 Trollstigen 冬季封閉，2027 年預定 5/1 開（2026 年是 4/27），約 11 月初關，落石或施工會臨時封路；卑爾根年雨日超 200 天，務必帶防水外套"
    },
-   "why": "hours: closes 24:00, not 23:00, weekends from 08:00 (operator); February 2027 stop added. cutoff: Trollstigen season June-October -> mid-May to October/November, with short-notice closures",
+   "why": "hours: closes 24:00, not 23:00, weekends from 08:00 (operator); February 2027 stop added. cutoff: Trollstigen season June-October -> mid-May to October/November, with short-notice closures cutoff (2026-12-28): Trollstigen opens earlier than mid-May, dates announced by the road authority as listed by erstengt.no",
    "sources": [
     {
      "title": "Fløibanen opening hours",
@@ -3245,6 +3245,10 @@
     {
      "title": "Fløibanen timetable and FAQ",
      "url": "https://www.floyen.no/en/floibanen/opening-hours"
+    },
+    {
+     "title": "Er stengt：山路開放日曆（2027 年預定）",
+     "url": "https://erstengt.no/apning"
     }
    ]
   },
@@ -4244,9 +4248,10 @@
   "lisbon": {
    "fix": {
     "hours": "辛特拉佩納宮 09:30–18:30（18:00 停止入場，分時段）；貝倫塔 2026 年 5 月重開，約 10:00–17:30（來源不一），週一休",
-    "reserve": "佩納宮、貝倫塔與熱羅尼莫斯修道院須預約"
+    "reserve": "佩納宮、貝倫塔與熱羅尼莫斯修道院須預約",
+    "cutoff": "28 號電車扒手極多務必護好隨身包；辛特拉佩納宮與摩爾城堡禁私家車上山，老城只准居民開車，佩納宮須提前預約 30 分鐘進場窗口"
    },
-   "why": "hours/reserve: Belem Tower reopened 2026-05-27 with 30-minute slots and about 900 visitors a day; its hours differ between sources (09:30 or 10:00 opening). Pena last admission 18:00 (operator).",
+   "why": "hours/reserve: Belem Tower reopened 2026-05-27 with 30-minute slots and about 900 visitors a day; its hours differ between sources (09:30 or 10:00 opening). Pena last admission 18:00 (operator). cutoff (2026-12-28): the Moorish Castle road and the old town are closed to visitors as well (operator)",
    "sources": [
     {
      "title": "Parques de Sintra: Pena",
@@ -4259,6 +4264,10 @@
     {
      "title": "The Better Vacation: Torre de Belem",
      "url": "https://thebettervacation.com/pt/Lisboa/torre-de-belem/"
+    },
+    {
+     "title": "Parques de Sintra: FAQ",
+     "url": "https://www.parquesdesintra.pt/en/plan-your-visit/faqs"
     }
    ]
   },
@@ -4277,10 +4286,10 @@
   "dubrovnik": {
    "fix": {
     "hours": "古城牆夏季 08:00–19:30，11–3 月 09:00–15:00；Srđ 山纜車 09:00 起，依月份收班，冬季有停駛期",
-    "cutoff": "建議買 Dubrovnik Pass（2026 年 €40，旺季與城牆門票同價，另含公車）；老城周邊有車輛管制區，停車位少，每小時 €1.3–20，依區域與季節",
+    "cutoff": "建議買 Dubrovnik Pass（2026 年 €40，旺季與城牆門票同價，另含公車）；老城周邊有車輛管制區，停車位少，每小時 €1.3–20；市長宣布 2027/6/1 起街邊車位只給居民，遊客改停車庫或轉乘停車場",
     "resUrl": "https://experiencedubrovnik.com/"
    },
-   "why": "hours: walls close 15:00 November-March; cable car closing time varies by month. cutoff: pass price named (EUR 40 in 2026); parking EUR 5-10 -> EUR 1.3-20/h by zone and season (In Your Pocket); traffic zone since June 2025. resUrl: tzdubrovnik.hr redirects (301) to the new tourist-board site.",
+   "why": "hours: walls close 15:00 November-March; cable car closing time varies by month. cutoff: pass price named (EUR 40 in 2026); parking EUR 5-10 -> EUR 1.3-20/h by zone and season (In Your Pocket); traffic zone since June 2025. resUrl: tzdubrovnik.hr redirects (301) to the new tourist-board site. cutoff (2026-12-28): street parking for residents only from June 2027, announced by the mayor, no council decision seen",
    "sources": [
     {
      "title": "Absolute Croatia: City Walls 2026",
@@ -4293,6 +4302,10 @@
     {
      "title": "Dubrovnik Cable Car: timetable",
      "url": "https://dubrovnikcablecar.com/timetable-and-prices"
+    },
+    {
+     "title": "Dubrovniknet：2027 年 6 月起街邊停車只給居民",
+     "url": "https://www.dubrovniknet.hr/video-frankovic-obisao-radove-na-pobrezju-od-lipnja-2027-ulicni-parking-samo-za-vozila-s-ppk/"
     }
    ]
   },
