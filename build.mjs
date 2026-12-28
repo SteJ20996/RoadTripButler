@@ -118,6 +118,17 @@ data.COSTS.tickets = readTickets(read('data/tickets.txt'));
 for (const id of Object.keys(data.COSTS.tickets)) if (!data.POIS[id]) throw new Error(`tickets.txt: unknown stop ${id}`);
 data.DRIVING = JSON.parse(read('data/driving.json'));
 for (const c of Object.values(data.DRIVING.countries)) { delete c.why; delete c.unsure; } // for whoever checks the data, not for the page
+// What helps on the road there, by country: renting, fuel, parking and so on. The kinds are named in src/app.js.
+{
+  const { countries } = JSON.parse(read('data/drive_tips.json'));
+  for (const [code, kinds] of Object.entries(countries)) data.DRIVING.countries[code].tips = Object.fromEntries(Object.entries(kinds).map(([k, list]) => [k, list.map(({ text, url, seen }) => ({ text, url, ...(seen && { unread: true }) }))]));
+}
+// Where cars are limited by hour, by permit or altogether. The quotes and doubts stay in the file.
+{
+  const { checked, stops } = JSON.parse(read('data/city_limits.json'));
+  for (const id of Object.keys(stops)) if (!data.POIS[id]) throw new Error(`city_limits.json: unknown stop ${id}`);
+  data.LIMITS = { checked, stops: Object.fromEntries(Object.entries(stops).map(([id, { page_date, until, quote, note, ...x }]) => [id, x])) };
+}
 data.TRANSIT = JSON.parse(read('data/transit.json'));
 for (const id of Object.keys(data.TRANSIT.cities)) if (data.POIS[id]?.type !== 'city') throw new Error(`transit.json: ${id} is not a city`);
 
@@ -192,7 +203,7 @@ const json = v => JSON.stringify(v).replace(/</g, '\\u003c');
 const script = code => `<script>\n${code.replace(/<\/script/gi, '<\\/script')}\n</script>`;
 // The data in the order they are needed, see src/load.js. What comes last leaves empty lists behind, for the app to begin with.
 const CARD_ONLY = ['sources', 'truth', 'cutoff', 'summary', 'why', 'reserve', 'resUrl', 'hours', 'tour', 'url'];
-const EMPTY = { CITY_ATTRACTIONS: {}, GUIDES: {}, PARK_ROADS: { parks: {} }, AIR: { rides: {}, places: {}, operators: {} }, US_CAMPS: { parks: {} }, DRIVING: { countries: {} }, TRANSIT: { cities: {} },
+const EMPTY = { CITY_ATTRACTIONS: {}, GUIDES: {}, PARK_ROADS: { parks: {} }, AIR: { rides: {}, places: {}, operators: {} }, US_CAMPS: { parks: {} }, DRIVING: { countries: {} }, TRANSIT: { cities: {} }, LIMITS: { stops: {} },
   CLIMATE: {}, UNI_LISTS: {}, SOS: { countries: {}, regions: {}, cities: {}, consular: [], at: {} }, CHECKS: { stops: {} }, NOTICES: {} };
 const ROUTING = { ROAD_LINES: null, ROAD_COUNTRIES: null, PORT_ROADS: null, WINTER: null, LODGING: null, VISIT_HOURS: {}, STAYS: { stops: {}, sights: {} }, HOPS: { airports: {}, airlines: {}, routes: {}, eu: {} }, FERRIES: { ports: {}, firms: {}, lines: [] }, FERRY_WAYS: {},
   PASSES: { atb: {}, passes: {}, stops: {} }, COSTS: { fuel: {}, tolls: {}, tickets: {}, areas: {}, crossings: [] }, CRUISE: { lines: {}, ports: {} } };

@@ -381,9 +381,9 @@ test('emergency numbers: every country, the states, provinces and cities whose m
 });
 
 test('the note on foreign licences covers East Asia in every language', () => {
-  assert.deepEqual(Object.keys(text.LICENCE_NOTES).sort(), ['CN', 'JP', 'KR', 'TW']);
+  assert.deepEqual(Object.keys(text.LICENCE_NOTES).sort(), ['CN', 'HK', 'JP', 'KR', 'MO', 'TW']);
   for (const [iso, n] of Object.entries(text.LICENCE_NOTES)) {
-    assert.ok(P.some(p => core.countryOf(p) === iso), iso);
+    assert.ok(P.some(p => core.countryAt(p) === iso), iso);
     assert.ok(n.text.length === 8 && new Set(n.text).size === 8 && n.text.every(s => s.length > 30), iso);
     assert.match(n.url, /^https:/);
   }
@@ -544,6 +544,38 @@ test('visitors never see the internal project code', () => {
   assert.match(page, /<title>RoadTrip Butler/);
 });
 
+test('practical tips cover all of East Asia, each with its source', () => {
+  const { countries, checked } = JSON.parse(read('data/drive_tips.json')), KINDS = read('src/app.js').match(/const TIP_KINDS = \[(.*?)\]/)[1].match(/\w+/g);
+  assert.match(checked, /^\d{4}-\d\d-\d\d$/);
+  for (const c of ['CN', 'JP', 'KR', 'TW', 'HK', 'MO']) {
+    assert.ok(countries[c], c);
+    for (const k of ['rent', 'fuel', 'park', ...(c === 'MO' ? [] : ['nav'])]) assert.ok(countries[c][k]?.length, `${c} ${k}`);
+  }
+  for (const [c, kinds] of Object.entries(countries)) for (const [k, list] of Object.entries(kinds)) {
+    assert.ok(DRIVING.countries[c] && KINDS.includes(k), `${c} ${k}`);
+    for (const x of list) {
+      assert.match(x.url, /^https?:\/\//);
+      assert.ok(x.title && x.text.endsWith('。') && x.text.length <= 130, `${c} ${k}: ${x.text}`);
+    }
+  }
+});
+
+test('limits for cars name the place, the hours and the source', () => {
+  const { stops, checked } = JSON.parse(read('data/city_limits.json')), hour = h => /^([01]\d|2[0-4]):[0-5]\d$/.test(h);
+  assert.match(checked, /^\d{4}-\d\d-\d\d$/);
+  for (const id of ['beijing', 'shanghai', 'chengdu']) assert.ok(stops[id].hours, id);
+  for (const [id, x] of Object.entries(stops)) {
+    assert.ok(D.POIS[id], id);
+    assert.ok(x.text.endsWith('。') && x.text.length <= 160 && x.title, id);
+    assert.match(x.url, /^https?:\/\//);
+    assert.equal(!!x.days, !!x.hours, id);
+    if (x.days) assert.ok(x.days.length && x.days.every(d => d >= 0 && d <= 6), id);
+    for (const [a, b] of x.season || []) assert.ok(/^\d\d-\d\d$/.test(a) && /^\d\d-\d\d$/.test(b) && a <= b, id);
+    assert.ok(!(x.quiet && (x.hours || x.season)), id);
+    for (const [a, b] of x.hours || []) assert.ok(hour(a) && hour(b) && a < b, `${id} ${a}`);
+  }
+});
+
 test('park guides are complete, sourced and safe to act on', () => {
   const { parks } = JSON.parse(read('data/parks.json')), { cities: rv } = JSON.parse(read('data/rv_cities.json')), us = JSON.parse(read('data/campgrounds_us.json')).parks;
   const near = (o, p) => Math.hypot(o.lat - p.lat, (o.lon - p.lon) * Math.cos(p.lat * Math.PI / 180)) < 1.4; // about 150 km
@@ -574,14 +606,16 @@ test('park guides are complete, sourced and safe to act on', () => {
     assert.match(c.checked, /^\d{4}-\d\d-\d\d$/);
     assert.ok(c.sources.length && c.camps.length + c.rules.length, id);
     for (const r of c.rules) { assert.ok(r.name && r.note, id); https(r.url); }
-    for (const x of c.camps) assert.ok(x.rv, `${x.name} is listed for RVs`);
+    for (const x of c.camps) assert.ok(x.rv || x.tent, `${x.name} takes an RV, or a car with a tent`);
   }
   for (const [id, camps] of [...Object.entries(us), ...Object.entries({ ...parks, ...rv }).map(([id, g]) => [id, g.camps || []])]) {
     for (const c of camps) {
-      assert.ok(c.name && near(c, D.POIS[id]), `${id}: ${c.name}`);
+      if (c.find) assert.ok(c.lat === undefined && c.lon === undefined && (!c.km || c.km <= 150), `${c.name} has no position`); // told by name only
+      else assert.ok(near(c, D.POIS[id]), `${id}: ${c.name}`);
+      assert.ok(c.name, id);
       const feet = c.rvMaxFt || c.rvMaxM / 0.3048;
       if (feet) assert.ok(c.rv && feet >= 12 && feet <= 100, `${c.name}: ${feet} ft`);
-      for (const u of [c.bookUrl, c.url]) if (u) https(u);
+      for (const u of [c.bookUrl, c.url]) if (u) id in rv ? assert.match(u, /^https?:\/\//) : https(u); // a few sites in China and Japan have no https
       for (const [a, b] of c.closed || []) assert.ok(a < b, c.name);
     }
   }
@@ -2361,7 +2395,7 @@ test('the page carries its data in the order they are needed, and says which ver
   for (const id of ['la', 'zion']) assert.ok(places.POIS[id].name && !places.POIS[id].summary && cards.POIS[id].summary && cards.POIS[id].truth.fact, id);
   // Whatever comes last leaves an empty place for the app to begin with, or it would stop at the start.
   for (const key of [...Object.keys(routes), ...Object.keys(cards)]) assert.ok(key in places || ['ROAD_LINES', 'ROAD_COUNTRIES', 'PORT_ROADS', 'SIGHT_COUNTS', 'WINTER', 'LODGING'].includes(key), key);
-  assert.ok(Buffer.byteLength(page.slice(0, at('routes'))) < 2.25e6, 'what a first visit waits for stays small');
+  assert.ok(Buffer.byteLength(page.slice(0, at('routes'))) < 2.3e6, 'what a first visit waits for stays small');
   assert.equal(page.match(/<meta name="version" content="(\w+)">/)[1], read('version.txt').trim());
   assert.ok(page.slice(0, 5000).includes('<meta name="version"') && page.trimEnd().endsWith('</html>'), 'as sw.js looks for it');
   const { icons } = JSON.parse(read('manifest.webmanifest'));

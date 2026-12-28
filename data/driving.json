@@ -1000,9 +1000,8 @@
    ],
    "why": "Mainland only. Alcohol: 20 mg/100 ml = drink driving, 80 mg/100 ml = drunk driving (crime), GB 19522-2024, seen in a Beijing traffic police document. Speed: Implementation Regulations art. 45 (one lane per direction: 50 city, 70 highway; no centre line: 30 / 40), art. 78 (expressway max 120, min 60), art. 81 (fog). Roads with several lanes per direction have no default, only signs. Emergency: gov.json; traffic police is 122. Free motorway days: only the four holidays; 2027 holiday dates are Spring Festival 5-13 Feb, Qingming 3-5 Apr, Labour Day 1-5 May, National Day 1-7 Oct (State Council notice of Nov 2026). ETC and staffed lanes run side by side; phone-based ETC pilots (Jiangsu, Chongqing) only supplement them.",
    "unsure": [
-    "The exact free window for Spring Festival 2027 was not published by 24 Dec 2026 (in 2026 it was 15-23 Feb, the whole holiday).",
-    "No source found that says in words that staffed lanes take cash or foreign cards.",
-    "The alcohol source was seen quoted in search results, not opened in full."
+    "The exact free window for Spring Festival 2027 was not published by 27 Dec 2026 (in 2026 it was 15-23 Feb, the whole holiday).",
+    "No source found that says in words that staffed lanes take cash or foreign cards."
    ]
   },
   "CZ": {
@@ -1808,7 +1807,7 @@
      "electronic",
      "some"
     ],
-    "text": "部分隧道收費，沒有收費亭，由易通行自動記帳。獅子山等隧道 8 港幣，過海隧道與大欖隧道依時段收費。車主 14 個工作天內沒付，每次加收 175 港幣。租車前問清楚怎麼付。",
+    "text": "部分隧道收費，沒有收費亭，由易通行自動記帳。獅子山等隧道 8 港幣，過海隧道依時段 20 到 60 港幣，大欖隧道也依時段收費。車主 14 個工作天內沒付，每次加收 175 港幣。租車前問清楚怎麼付。",
     "url": "https://www.td.gov.hk/tc/transport_in_hong_kong/tunnels_and_bridges_n/toll_matters/toll_rates_of_road_tunnels_and_lantau_link/index.html",
     "site": "香港運輸署"
    },
@@ -1844,13 +1843,12 @@
      "url": "https://www.td.gov.hk/filemanager/tc/content_5285/Detailed%20Toll%20Table%20Chinese%20r1.pdf"
     },
     {
-     "title": "香港運輸署：三隧分時段收費簡介（2023 年）",
-     "url": "https://www.td.gov.hk/filemanager/en/content_414/20231213CHI3.pdf"
+     "title": "香港運輸署：過海隧道分時段收費表",
+     "url": "https://www.td.gov.hk/filemanager/tc/content_5169/Toll%20Schedule%20for%20Time-varying%20Toll_ch.pdf"
     }
    ],
    "why": "Alcohol: 50 mg/100 ml blood = 22 ug/100 ml breath, Transport Department penalties page. Speed: 50 is the general limit, everything else is signed, so motorway is null. Tolls: 8 HKD flat for Aberdeen, Shing Mun, Lion Rock, Sha Tin Heights/Eagle's Nest/Tai Wai and, since it opened on 6 Dec 2026, the Central Kowloon Bypass; Tate's Cairn 20 HKD for private cars; Tai Lam 18-45 HKD by time of day since 31 May 2025; harbour crossings since 17 Dec 2023, private cars up to 60 HKD (Western) and 40 HKD (the other two) at peak. Unpaid: 175 HKD after 14 business days, then 350 HKD more, fine up to 5,000 HKD per trip. Autotoll tags ended on 16 Mar 2026. Several other tunnels are free.",
    "unsure": [
-    "Harbour crossing prices come from the department's 2023 leaflet; a commercial site repeats them for 2026, but the department's current table could not be opened.",
     "No source found on how rental firms bill HKeToll tolls to visitors."
    ]
   },
@@ -2460,7 +2458,7 @@
      "booths",
      "electronic"
     ],
-    "text": "高速公路依里程收費。越來越多出入口只收 ETC，不收現金，租車時最好加租 ETC 卡，還車時結帳。其他收費站的「一般」車道可付現金或刷卡。九州通行券只能用到 2027 年 3 月 31 日。",
+    "text": "高速公路依里程收費。越來越多出入口只收 ETC，不收現金，租車時最好加租 ETC 卡，還車時結帳。其他收費站的「一般」車道可付現金或刷卡。九州通行券只能用到 2027 年 3 月 31 日，3 月 22 日起各方案陸續截止申請。",
     "url": "https://www.japan.travel/en/ca/expressway-passes/",
     "site": "日本國家旅遊局"
    },
@@ -2500,11 +2498,11 @@
      "url": "https://global.w-nexco.co.jp/en/kep/"
     }
    ],
-   "why": "Alcohol: National Police Agency, punished from breath 0.15 mg/L, which equals 0.3 mg/ml blood = 0.03; a 2026 revision adds breath 0.5 mg/L as drunk driving. Speed: JAF, 60 and 100; no separate town default, towns are signed. New since 1 Sep 2026: 30 on roads without centre line or lane markings. ETC-only gates: NEXCO Central 35 gates Mar-May 2026 (for example Tomei-Kawasaki, Ebina, Kikugawa, Kofu-Minami) and five in Hokuriku Nov-Dec 2026 (Kanazawa-Morimoto, Kaga, Kanazawa-Higashi, Kosugi, Hakusan); NEXCO West about 30 in spring 2026; Shutoko 90 entrances by Mar 2026 and 134 by Mar 2027, cash then left at 1-4 entrances per line; all operators aim for ETC-only around 2030. Passes for foreign passports (rental car plus rented ETC card): Hokkaido 7 days 13,500 yen, Tohoku 7 days 14,900 (trips starting by 31 Mar 2027), San'in-Setouchi-Shikoku 7 days 14,700, Kyushu 2-10 days 6,200-23,800 (ends 31 Mar 2027). The nationwide pass and the Central Nippon pass are no longer sold.",
+   "why": "Alcohol: National Police Agency, punished from breath 0.15 mg/L, which equals 0.3 mg/ml blood = 0.03; a 2026 revision adds breath 0.5 mg/L as drunk driving. Speed: JAF, 60 and 100; no separate town default, towns are signed. New since 1 Sep 2026: 30 on roads without centre line or lane markings. ETC-only gates: NEXCO Central 35 gates Mar-May 2026 (for example Tomei-Kawasaki, Ebina, Kikugawa, Kofu-Minami) and five in Hokuriku Nov-Dec 2026 (Kanazawa-Morimoto, Kaga, Kanazawa-Higashi, Kosugi, Hakusan); NEXCO West about 30 in spring 2026; Shutoko 90 entrances by Mar 2026 and 134 by Mar 2027, cash then left at 1-4 entrances per line; Shutoko aims for nearly all entrances by spring 2028, the other operators around 2030. Passes for foreign passports (rental car plus rented ETC card): Hokkaido 7 days 13,500 yen, Tohoku 7 days 14,900 (trips starting by 31 Mar 2027), San'in-Setouchi-Shikoku 7 days 14,700, Kyushu 2-10 days 6,200-23,800 (ends 31 Mar 2027). The nationwide pass and the Central Nippon pass are no longer sold.",
    "unsure": [
     "Prices of the Hokkaido, Tohoku and San'in-Setouchi-Shikoku passes after 31 Mar 2027 are not published.",
-    "The Hokkaido pass page says new applications from rental companies are suspended; which firms still sell it was not checked.",
-    "Shutoko's own list of ETC-only entrances could not be opened; the numbers come from a trade news site."
+    "Shutoko's own list of ETC-only entrances refuses automated reading; its notices, seen in search results, confirm 90 and 134.",
+    "Whether a rented ETC card gets the new night discount from 4 Feb 2027, which is refunded later to a registered account."
    ]
   },
   "KH": {
@@ -2609,7 +2607,7 @@
     "kinds": [
      "booths"
     ],
-    "text": "高速公路入口取票，出口在收費站付現金。車上有 Hi-pass 機器才可以走藍色車道自動扣款。租車沒有機器時不要走藍色車道，走錯了請問租車公司怎麼補繳。",
+    "text": "高速公路入口取票，出口付現金。韓國的後付交通信用卡也能付，外國卡不保證能用。不少收費站沒有人員，租車時先問有沒有 Hi-pass 卡。車上沒有 Hi-pass 就不要走藍色車道，走錯了請租車公司幫忙補繳。",
     "url": "https://english.visitkorea.or.kr/svc/contents/infoBscView.do?vcontsId=140664",
     "site": "韓國觀光公社"
    },
@@ -2651,9 +2649,8 @@
    ],
    "why": "Alcohol: 0.03 since June 2019 (licence suspended 0.03 to under 0.08, revoked from 0.08), Ministry of Government Legislation; a cut to 0.02 is only a proposal. Speed: same ministry, Enforcement Rule art. 19: residential, commercial and industrial areas 50 (60 where designated), other ordinary roads 60 or 80 with two or more lanes per direction, car-only roads 90, expressway 100 (80 with one lane, 120 on designated sections). Tolls: Korea Tourism Organization: ticket and cash, or Hi-pass. Right turn on red: full stop first; police ran a campaign Apr-Jun 2026 and Korean press reports a new one from 21 Dec 2026 to 20 Mar 2027. Emergency: gov.json; 1330 is the tourist helpline.",
    "unsure": [
-    "Cards at staffed toll lanes are mentioned only by secondary sources, so the text says cash.",
-    "No official page found on whether rental firms lend a Hi-pass card to foreigners.",
-    "The dates of the newest right-turn campaign and the school-zone rule were seen quoted in search results; the YTN page itself did not load as text."
+    "No source shows a foreign card working at a staffed toll lane, so the text says cash. Korean cards with post-paid transit work since 30 December 2014 (https://www.korea.kr/news/interviewView.do?newsId=148789128).",
+    "The dates of the newest right-turn campaign were seen quoted in search results only."
    ]
   },
   "KZ": {
@@ -3312,9 +3309,9 @@
      "booths",
      "some"
     ],
-    "text": "港珠澳大橋在收費站付過橋費，可用人民幣現金、支付寶、微信支付或澳門通；車子要先辦好跨境許可。澳門市內的橋和道路沒有查到收費規定。",
-    "url": "https://www.dsat.gov.mo/hzmb/safety.aspx?lang=tw",
-    "site": "澳門交通事務局"
+    "text": "港珠澳大橋私家車每程 150 元人民幣，在收費站付，可用人民幣現金、Visa、Mastercard、支付寶、微信支付或澳門錢包。車子要先辦好跨境許可。澳門市內的橋和道路沒有查到收費規定。",
+    "url": "https://www.hzmb.gov.hk/tc/notes.html",
+    "site": "港珠澳大橋香港段"
    },
    "rules": [
     {
@@ -3326,8 +3323,8 @@
      "url": "https://www.dsat.gov.mo/hzmb/safety.aspx?lang=tw"
     },
     {
-     "text": "用外國駕照在澳門開車超過 14 天，要先辦登記。",
-     "url": "https://www.gov.uk/foreign-travel-advice/macao/safety-and-security"
+     "text": "用外地駕照在澳門開車超過 14 天，要先到治安警察局免費登記，沒登記罰 300 澳門元。",
+     "url": "https://www.gov.mo/zh-hant/services/ps-1488/"
     }
    ],
    "sources": [
@@ -3344,20 +3341,19 @@
      "url": "https://www.dsat.gov.mo/hzmb/safety.aspx?lang=tw"
     },
     {
-     "title": "unwire.hk：港珠澳大橋收費站的付款方式",
-     "url": "https://unwire.hk/2026/01/02/autotoll-shutdown-hketoll-2026/life-tech/"
+     "title": "港珠澳大橋香港段：駕駛人士指南",
+     "url": "https://www.hzmb.gov.hk/tc/notes.html"
     },
     {
-     "title": "英國外交部旅遊建議：澳門",
-     "url": "https://www.gov.uk/foreign-travel-advice/macao/safety-and-security"
+     "title": "澳門政府入口網站：登記外地駕駛執照",
+     "url": "https://www.gov.mo/zh-hant/services/ps-1488/"
     }
    ],
    "why": "Alcohol: Law 3/2007, 0.5 g/L forbidden, fines from 0.5 and from 0.8, crime from 1.2 g/L (up to 1 year). Speed: Road Traffic Regulation art. 20, 60 for light cars everywhere, 50 with a trailer; no separate figure for motorways. Bridges are signed: Macau Bridge 80/60/40, Friendship Bridge 80 with 60 on the ramps. Tolls: only the Hong Kong-Zhuhai-Macao Bridge was found to charge; it stopped taking Autotoll on 16 Mar 2026 and takes mainland ETC, RMB cash, Alipay, WeChat Pay, MPay and UnionPay. Emergency: gov.json.",
    "unsure": [
-    "Price of the Hong Kong-Zhuhai-Macao Bridge for a private car was not found in a reliable source.",
     "That the bridges and roads inside Macau are free is not stated by any source found; it is only the absence of a toll rule.",
-    "The need for a cross-border permit rests on Hong Kong government pages about cross-boundary driving seen in search results.",
-    "Whether the Governor Nobre de Carvalho Bridge is still closed to private cars was not confirmed and is left out."
+    "Whether a Taiwan licence without an International Driving Permit is accepted, and whether rental cars may leave Macau.",
+    "The Governor Nobre de Carvalho Bridge is for buses and taxis only according to a newspaper of 25 Dec 2026 seen in search results."
    ]
   },
   "MX": {
@@ -4744,7 +4740,7 @@
     "kinds": [
      "electronic"
     ],
-    "text": "國道依里程電子收費，沒有收費站。每車每天前 20 公里免費，之後每公里 1.2 元，超過 200 公里的部分 0.9 元。租車的通行費通常在還車後由租車公司結算。逾期不繳罰 300 元。",
+    "text": "國道依里程電子收費，沒有收費站。每車每天前 20 公里免費，之後每公里 1.2 元，超過 200 公里的部分 0.9 元。租車的通行費通常在還車時由租車公司計算收取，有時幾天後才入帳。逾期不繳罰 300 元。",
     "url": "https://www.freeway.gov.tw/UserFiles/File/ETC/%E5%9C%8B%E9%81%93%E9%AB%98%E9%80%9F%E5%85%AC%E8%B7%AF%E9%80%9A%E8%A1%8C%E8%B2%BB%E5%BE%B5%E6%94%B6%E8%A8%88%E7%95%AB_1080329.pdf",
     "site": "交通部高速公路局"
    },
@@ -4782,8 +4778,8 @@
    ],
    "why": "Alcohol: Road Traffic Safety Rules art. 114, breath 0.15 mg/L or blood 0.03 %; no lower limit for new drivers in that article. Speed: art. 93, 50 where there is no sign or marking, on any road; so town and road are the same. Freeways have no single default, limits are signed (up to 110, for example on Freeway 3). Tolls: Freeway Bureau plan of 2019 (rate still in use), 10 percent off with a prepaid eTag; unpaid tolls after two notices cost 300 TWD plus 50 TWD (UDN 2026). Right turn on red has its own fine (600-1,800 TWD), lower than running a red light (1,800-5,400 TWD). Emergency: gov.json.",
    "unsure": [
-    "That rental firms pay the toll first and bill it after the return comes from one rental guide seen in search results, not from an official page; nothing found that is special to foreign visitors.",
-    "No official page read that names 110 as the highest freeway limit; seen in a UDN article."
+    "The freeway regulation leaves limits to the signs, its distance table in art. 6 ends at 110 (https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0040019&flno=6). No official sentence names 110 as the highest.",
+    "That a toll may be charged some days after the return comes from a private guide."
    ]
   },
   "TZ": {

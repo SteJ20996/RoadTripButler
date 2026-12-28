@@ -1,0 +1,988 @@
+{
+ "checked": "2026-12-27",
+ "countries": {
+  "CN": {
+   "rent": [
+    {
+     "text": "短期入境的人可在部分機場辦臨時駕駛許可。杭州蕭山機場 T4 要護照、駕照、中文譯本和 2 張照片，有旅客約 30 分鐘辦好。",
+     "url": "https://news.qq.com/rain/a/20260917A0CF6E00",
+     "title": "潮新聞：機場能辦臨時駕照",
+     "page_date": "2026-09-17"
+    },
+    {
+     "text": "香港、澳門和台灣旅客也可用通行證件辦臨時許可。租車只能開 C1 或 C2 小型車，要滿 18 歲，滿 70 歲要先測能力。",
+     "url": "https://www.shanghai.gov.cn/xbhygq/20241212/cfeef35d70144d78b0051309196145d5.html",
+     "title": "上海市政府：境外人員如何申領臨時駕駛許可",
+     "page_date": "2024-12-11"
+    },
+    {
+     "text": "除了車輛押金，還會先凍結一筆違規押金。一嗨的說明是還車後沒有違規，也要 30 到 60 天才解凍，請留足信用卡額度。",
+     "url": "https://www.1hai.cn/help/",
+     "title": "一嗨租車：幫助中心"
+    },
+    {
+     "text": "外地車的限制看車牌，不看人。在當地租當地車牌的車，就不受外地車限制，但按尾號輪流停駛的日子一樣不能開。",
+     "url": "https://jtgl.beijing.gov.cn/jgj/lszt/659722/659725/index.html",
+     "title": "北京市公安局交通管理局：進京通行證辦理說明"
+    }
+   ],
+   "laws": [
+    {
+     "text": "小客車超速 10% 以上罰 200 元。高速公路超速 20% 以上再記 6 分，超速 50% 以上罰 2,000 元、記 12 分。",
+     "url": "https://jtgl.beijing.gov.cn/jgj/qaknowledge/325750944/325731391/325731496/744062731/index.html",
+     "title": "北京市公安局交通管理局：小客車超速處罰標準",
+     "page_date": "2026-07-09"
+    },
+    {
+     "text": "開車打手持電話、斑馬線不讓行人，都記 3 分。行人正在過馬路時一定要停下來。",
+     "url": "https://www.gov.cn/gongbao/content/2022/content_5679697.htm",
+     "title": "公安部令第 163 號：道路交通安全違法行為記分管理辦法",
+     "page_date": "2022"
+    },
+    {
+     "text": "禁鳴路段不可以按喇叭，跟在別的車後面不可以開遠光燈。連續開車 4 小時要休息至少 20 分鐘。",
+     "url": "https://www.gov.cn/zhengce/zhengceku/2008-03/28/content_3745.htm",
+     "title": "道路交通安全法實施條例（中國政府網）"
+    }
+   ],
+   "nav": [
+    {
+     "text": "Google 地圖在中國大陸常打不開，資料舊，位置也會偏移，不要靠它開車。",
+     "url": "https://www.trip.com/guide/info/google-map-in-china.html",
+     "title": "Trip.com：Google 地圖在中國能用嗎"
+    },
+    {
+     "text": "高德地圖有英文等多種語言，主要功能不必登入。先裝「AMap Global」，去訊號差的地方前先試下載離線地圖。",
+     "url": "https://english.shanghai.gov.cn/en-EasyShanghai/20260713/379bcea6e1bd4defaa7db2451d68d3dd.html",
+     "title": "上海市政府英文網：數位地圖服務擴大支援國際旅客",
+     "page_date": "2026-07-13"
+    },
+    {
+     "text": "高速公路多用 ETC。租來的車大多已裝好，過路費還車時和租車公司結算，取車時先問清楚。",
+     "url": "https://www.cathaypacific.com/cx/en_SG/inspiration/travel/guide-driving-china.html",
+     "title": "國泰航空：在中國內地駕車指南"
+    }
+   ],
+   "fuel": [
+    {
+     "text": "有文章寫到，新疆的加油站進站和加油要刷身分證，護照刷不過。外國人和香港、澳門、台灣旅客要請站方人工登記，多留時間。",
+     "url": "https://www.163.com/dy/article/KNU8QNR20556G388.html",
+     "title": "網易：油槍只認中國人（評論文章）",
+     "page_date": "2026-03"
+    },
+    {
+     "text": "柴油車要照氣溫加油：0 號用在 4 度以上，-10 號 -5 度以上，-20 號 -14 度以上，-35 號 -29 度以上。",
+     "url": "https://sthjj.beijing.gov.cn/bjhrb/index/xxgk69/zfxxgk43/fdzdgknr2/ywdt28/xwfb/11024970/2021070816422688916.pdf",
+     "title": "北京市地方標準：車用柴油環保技術要求",
+     "page_date": "2021"
+    }
+   ],
+   "ev": [
+    {
+     "text": "高速公路服務區 98.8% 有充電設施（2026 年 3 月）。往西部偏遠路段，出發前要逐站查好。",
+     "url": "https://m.gmw.cn/2026-03/09/content_1304369666.htm",
+     "title": "央視新聞：全國高速服務區充電設施覆蓋 98.8%",
+     "page_date": "2026-03-09"
+    },
+    {
+     "text": "國慶假期高速充電要排隊，白天到晚上都是尖峰。盡量清晨或深夜充，充到 80% 就讓出車位。",
+     "url": "https://m.gmw.cn/2026-10/04/content_1304571862.htm",
+     "title": "澎湃新聞：國慶假期電網迎考充電高峰",
+     "page_date": "2026-10-04"
+    },
+    {
+     "text": "川藏線 318 國道從 2024 年 9 月起全線有 23 座超充站，四川段平均 60 公里一座。西藏段出發前要查好每一站。",
+     "url": "https://jtt.sc.gov.cn/jtt/c101585/2024/9/26/1969267984d44a1e9e63ae9d10869c50.shtml",
+     "title": "四川省交通運輸廳：國道 318 綠色超級充電走廊全線貫通",
+     "page_date": "2024-09-26",
+     "seen": "search"
+    }
+   ],
+   "park": [
+    {
+     "text": "北京路邊停車從 2026 年 6 月 30 日起，可在微信或支付寶搜尋「北京道路停车缴费」直接付，不必下載 App。",
+     "url": "https://english.beijing.gov.cn/latest/news/202607/t20260702_4743625.html",
+     "title": "北京市政府英文網：路邊停車新增付款方式",
+     "page_date": "2026-07-02"
+    },
+    {
+     "text": "車被擋住時，用「交管12123」App 的「一键挪车」，輸入車牌、上傳照片，系統會通知車主。",
+     "url": "https://tech.ifeng.com/c/8xVqxfkqpgu",
+     "title": "鳳凰網科技：用 12123 一鍵挪車",
+     "page_date": "2026-10-25"
+    },
+    {
+     "text": "違規可在「交管12123」App 查詢。外國人註冊時證件類型選「F」開頭的外國人身分證件，租來的車先請租車公司協助處理。",
+     "url": "https://english.beijing.gov.cn/quickguideservices/guideondriving/tips/202401/t20240130_3548508.html",
+     "title": "北京市政府英文網：下載並註冊交管 12123",
+     "page_date": "2024-01-30"
+    }
+   ],
+   "sleep": [
+    {
+     "text": "想睡就開進服務區。在應急車道停車睡覺，2026 年 11 月有人被罰 200 元、記 9 分。",
+     "url": "https://m.gmw.cn/2026-11/30/content_1304590630.htm",
+     "title": "光明網：在應急車道停車睡覺",
+     "page_date": "2026-11-30"
+    },
+    {
+     "text": "服務區可以停車過夜休息，但各站能停多久說法不一，先看現場公告或問服務台。",
+     "url": "https://www.maxlaw.cn/top/20260227/11648197087661.shtml",
+     "title": "大律師網：晚上在服務區睡覺可以嗎",
+     "page_date": "2026-02-27",
+     "seen": "search"
+    },
+    {
+     "text": "自然保護區的核心保護區禁止進入，露營也不行，最高可罰 10 萬元。2026 年有遊客被罰 1 萬元。",
+     "url": "https://m.gmw.cn/2026-10/01/content_1304570675.htm",
+     "title": "光明網：不要擅自闖入保護區",
+     "page_date": "2026-10-01"
+    }
+   ],
+   "rv": [
+    {
+     "text": "C1、C2 駕照要先加考 C6，才能開車拖露營拖車。",
+     "url": "https://www.nbd.com.cn/articles/2022-03-29/2192714.html",
+     "title": "每日經濟新聞：C6 駕照來了",
+     "page_date": "2022-03-29"
+    },
+    {
+     "text": "獨庫公路（G217）只讓 7 座以下客車走，2026 年每日 8 到 19 時開放，北段要預約。10 月 8 日起封閉，2027 年開放日未定。",
+     "url": "https://www.thepaper.cn/newsDetail_forward_33409528",
+     "title": "澎湃新聞：獨庫公路北段實行預約制通行",
+     "page_date": "2026-06-18"
+    },
+    {
+     "text": "2026 年 9 月國務院文件要高速服務區和景區設房車停車位、補水、充電和排污，但屬於鼓勵性質，出發前先打電話問。",
+     "url": "https://www.mee.gov.cn/zcwj/gwywj/202609/t20260920_1166834.shtml",
+     "title": "國務院辦公廳：關於促進房車消費的若干措施",
+     "page_date": "2026-09-20"
+    }
+   ],
+   "snow": [
+    {
+     "text": "冬天在黑龍江租車，取車時先確認有換雪地胎，優先選四驅車。交管部門要求冰雪路面不超過 30 公里。",
+     "url": "https://www.hljnews.cn/ljxw/content/2026-12/18/content_921599.html",
+     "title": "黑龍江日報：外省遊客租車先查雪地胎",
+     "page_date": "2026-12-18"
+    },
+    {
+     "text": "法規規定，在冰雪或泥濘的路上，時速最高 30 公里。",
+     "url": "https://www.gov.cn/zhengce/zhengceku/2008-03/28/content_3745.htm",
+     "title": "道路交通安全法實施條例（中國政府網）"
+    }
+   ],
+   "altitude": [
+    {
+     "text": "上 2,500 公尺以上要一段一段升高，頭 2 到 3 天不要劇烈活動。血氧持續低於 85% 要馬上吸氧，沒好轉就下山。",
+     "url": "https://m.gmw.cn/2026-09/04/content_1304558928.htm",
+     "title": "中國疾控中心：高原病的預防與處置",
+     "page_date": "2026-09-04"
+    },
+    {
+     "text": "有嚴重心臟或腦血管病、慢性肺病、嚴重貧血，或最近感冒、支氣管炎的人，專家不建議上高原。",
+     "url": "https://m.gmw.cn/2026-07/31/content_1304540672.htm",
+     "title": "央視網：暑期高原遊，這類人群需謹慎",
+     "page_date": "2026-07-31"
+    }
+   ],
+   "border": [
+    {
+     "text": "進邊境管理區要邊防證，2026 年 4 月 15 日起改成電子版。16 歲以上內地居民可上網辦，其他旅客要親自到公安機關辦。",
+     "url": "https://m.gmw.cn/2026-04/07/content_1304408586.htm",
+     "title": "國家移民管理局 2026 年第 2 號公告",
+     "page_date": "2026-04-07"
+    },
+    {
+     "text": "新疆的塔什庫爾干和白哈巴都要邊防證，填目的地時寫縣的全名，並隨身帶證件，檢查站會看。",
+     "url": "https://www.163.com/dy/article/KVNH7HCJ0556LTAY.html",
+     "title": "網易：去新疆白哈巴和塔縣需要邊防證嗎",
+     "page_date": "2026-06-18"
+    },
+    {
+     "text": "外國人不能自己開車進西藏。要經由旅行社申請入藏許可並參加團體行程，許可有時會突然停發。",
+     "url": "https://www.gov.uk/foreign-travel-advice/china/regional-risks",
+     "title": "英國外交部旅遊建議：中國的地區風險"
+    }
+   ],
+   "busy": [
+    {
+     "text": "2027 年春節放 2 月 5 日到 13 日，國慶放 10 月 1 日到 7 日，這兩段高速公路最塞。春節免費時段到 12 月 27 日還沒公布。",
+     "url": "https://www.gov.cn/zhengce/content/202611/content_7085101.htm",
+     "title": "國務院辦公廳：2027 年部分節假日安排",
+     "page_date": "2026-11-05"
+    },
+    {
+     "text": "四大假期的高速公路免費，只限 7 座以下小客車，8 座以上照常收費。",
+     "url": "https://m.gmw.cn/2026-09/24/content_1304567752.htm",
+     "title": "新華社：2026 年國慶假期小客車免收通行費",
+     "page_date": "2026-09-24"
+    },
+    {
+     "text": "塞車時不要走應急車道，一般罰 200 元、記 6 分，深圳一次罰 3,000 元。",
+     "url": "https://m.gmw.cn/2026-10/03/content_1304571473.htm",
+     "title": "光明網：深圳車主兩次占用應急車道",
+     "page_date": "2026-10-03"
+    }
+   ]
+  },
+  "JP": {
+   "rent": [
+    {
+     "text": "台灣駕照要附日文譯本和護照，入境 1 年內有效。走自動通關要另請人員蓋入境章，否則租不到車。",
+     "url": "https://rent.toyota.co.jp/global_eng/drive/",
+     "title": "豐田租車：駕照資格（英文）"
+    },
+    {
+     "text": "香港和澳門發的 1949 年日內瓦公約國際駕照可以用。中國大陸不在公約名單上，駕照不能用。",
+     "url": "https://www.keishicho.metro.tokyo.lg.jp/menkyo/menkyo/kokugai/kokugai04.html",
+     "title": "東京警視廳：日內瓦公約締約國資料",
+     "page_date": "2026-12-21"
+    },
+    {
+     "text": "出事一定要打 110 報警，沒有事故證明就不理賠。另付停業費 NOC：能開回 2 萬日圓，不能 5 萬。",
+     "url": "https://rent.toyota.co.jp/static/service/insurance/index.html",
+     "title": "豐田租車：保險與補償制度"
+    },
+    {
+     "text": "未滿 6 歲必須坐兒童安全座椅，這是法律規定，要先預約。豐田每次收 1,100 到 1,650 日圓。",
+     "url": "https://www.npa.go.jp/bureau/traffic/anzen/childseat.html",
+     "title": "日本警察廳：兒童安全座椅"
+    },
+    {
+     "text": "甲地租乙地還通常要加錢，也要先申請。北海道和本州之間、沖繩和其他縣之間不能異地還車。",
+     "url": "https://rent.toyota.co.jp/static/service/oneway/index.html",
+     "title": "豐田租車：異地還車"
+    },
+    {
+     "text": "持外國護照租車，可以加買北海道、東北、山陰瀨戶內四國或九州的高速公路定額通行券，要連 ETC 卡一起租。",
+     "url": "https://en.driveplaza.com/drawari/hokkaido_expass/",
+     "title": "NEXCO 東日本：北海道高速公路通行券（英文）"
+    }
+   ],
+   "laws": [
+    {
+     "text": "看到「止まれ」要完全停住，違者罰 7,000 日圓。過平交道前也要先停，違者罰 9,000 日圓。",
+     "url": "https://www.keishicho.metro.tokyo.lg.jp/menkyo/torishimari/tetsuzuki/hansoku.html",
+     "title": "東京警視廳：罰鍰一覽表",
+     "page_date": "2026-04-01"
+    },
+    {
+     "text": "開車時手拿手機通話或看螢幕，普通車罰 18,000 日圓。",
+     "url": "https://www.keishicho.metro.tokyo.lg.jp/menkyo/torishimari/tetsuzuki/hansoku.html",
+     "title": "東京警視廳：罰鍰一覽表"
+    },
+    {
+     "text": "2026 年 4 月起，超過自行車要留足夠距離，不夠就慢行，違者罰 7,000 日圓。建議留 1.5 公尺。",
+     "url": "https://jafmate.jp/car/sp_20260327_1198851.html",
+     "title": "JAF Mate：超越自行車新規定",
+     "page_date": "2026-03-27"
+    }
+   ],
+   "nav": [
+    {
+     "text": "車上導航可輸入目的地的電話號碼或 6 到 10 位數的 MAPCODE。電話號碼有時只帶到附近，要再核對。",
+     "url": "https://hokkaido-safe-travel.mlit.go.jp/images/pdf/drive_book_trad.pdf",
+     "title": "北海道開發局：北海道開車自由行手冊（繁體中文）",
+     "page_date": "2017-06-02"
+    },
+    {
+     "text": "Google 地圖冬天可能帶你走封閉的山路，例如國道 299 號十石峠。走山路前先查 JARTIC。",
+     "url": "https://trafficnews.jp/post/650117",
+     "title": "乘物新聞：Google 地圖帶到冬季封閉國道",
+     "page_date": "2026-04-01"
+    },
+    {
+     "text": "要中文或英文介面的車上導航，訂車時就要先向租車公司提出，不是每輛車都有。",
+     "url": "https://rent.toyota.co.jp/global_eng/guide/",
+     "title": "豐田租車：首次使用說明（英文）"
+    }
+   ],
+   "fuel": [
+    {
+     "text": "油槍顏色：紅是一般汽油，黃是高辛烷，綠是柴油（軽油）。輕型車也加汽油，不加「軽油」。",
+     "url": "https://english.jaf.or.jp/driving-in-japan/driving-tips",
+     "title": "日本汽車聯盟 JAF：自助加油（英文）"
+    },
+    {
+     "text": "北海道鄉下的加油站常在傍晚 6 點左右關門，有些週末也休息。白天看到就先加油。",
+     "url": "https://www.sapporo.travel/en/info/useful_information/how-to-use-a-gas-station/",
+     "title": "札幌觀光官網：加油站使用方法（英文）"
+    }
+   ],
+   "ev": [
+    {
+     "text": "沒有充電卡也能用 e-Mobility Power 快充，高速公路每分鐘 77 到 121 日圓，每次最多 30 分鐘。",
+     "url": "https://www.e-mobipower.co.jp/visitor-fee/",
+     "title": "e-Mobility Power：訪客充電費",
+     "page_date": "2026"
+    },
+    {
+     "text": "Nippon 租車的電動車附免費充電卡，還車不必充滿，但不能異地還車。佐渡和宮古機場店沒有附卡。",
+     "url": "https://www.nipponrentacar.co.jp/service/ev/",
+     "title": "Nippon 租車：電動車",
+     "page_date": "2026-07"
+    }
+   ],
+   "park": [
+    {
+     "text": "路上不能停車過夜。即使沒有禁停標誌，夜間連續停 8 小時以上就違法。",
+     "url": "https://jafmate.jp/safety/traffic_rules_quiz_20250224.html",
+     "title": "JAF Mate：夜間路邊停車測驗",
+     "page_date": "2025-02-24"
+    },
+    {
+     "text": "車上被貼違停標籤，還車前先去警察局繳罰單。沒有收據，Nippon 租車先收 25,000 日圓，補繳後退還。",
+     "url": "https://www.nipponrentacar.co.jp/guide/parking.html",
+     "title": "Nippon 租車：違停處理"
+    },
+    {
+     "text": "機械式停車塔多半限高 1.55 公尺，較高的休旅車和露營車進不去。入口先看高度標示。",
+     "url": "https://kuruma-news.jp/post/515583",
+     "title": "汽車新聞：立體停車場限高 1550mm",
+     "page_date": "2022-06-04"
+    }
+   ],
+   "sleep": [
+    {
+     "text": "道の駅可以在車上小睡消除疲勞，但不能當成過夜地點。少數站另設付費過夜車位。",
+     "url": "https://www.mlit.go.jp/road/soudan/soudan_03_04.html",
+     "title": "國土交通省：道の駅可以車中泊嗎"
+    },
+    {
+     "text": "高速公路休息站禁止生火、露營、烤肉，也禁止超出休息目的的長時間停車。",
+     "url": "https://www.driveplaza.com/sapa/",
+     "title": "NEXCO 東日本：休息站使用注意事項"
+    },
+    {
+     "text": "RV Park 是付費車中泊場，全國 769 處，有 24 小時廁所和電源，一晚多為 2,500 到 4,000 日圓。",
+     "url": "https://travel.watch.impress.co.jp/docs/news/2162022.html",
+     "title": "旅遊 Watch：RV Park 增至 769 處",
+     "page_date": "2026-12-04"
+    }
+   ],
+   "rv": [
+    {
+     "text": "北海道 Nomad 露營車 12 月 1 日到 3 月 20 日原則上不租給台灣、香港等少雪地區的旅客。",
+     "url": "https://nomad-r.jp/winter-rental-restrictions/",
+     "title": "北海道 Nomad 租車：冬季租借限制",
+     "page_date": "2026-08-15"
+    },
+    {
+     "text": "El Monte 露營車長 4.99 公尺、高 2.91 公尺，一般駕照就能開，但要滿 22 歲。進停車場先看限高。",
+     "url": "https://elmonterv-japan.com/faq",
+     "title": "El Monte RV Japan：常見問題"
+    },
+    {
+     "text": "露營車的停業費 NOC 比一般車高很多，Japan C.R.C. 收 15 萬到 20 萬日圓，簽約前先看清楚。",
+     "url": "https://japan-crc.com/en/insurance/",
+     "title": "Japan C.R.C.：保險說明（英文）"
+    },
+    {
+     "text": "渡輪按車長收費。函館到青森 6 公尺內 21,260 到 28,600 日圓，2027 年 4 月起 27,000 到 32,000 日圓。",
+     "url": "https://www.tsugarukaikyo.co.jp/service/fare/hakodate-aomori/",
+     "title": "津輕海峽渡輪：函館青森票價"
+    }
+   ],
+   "snow": [
+    {
+     "text": "沖繩以外都規定積雪或結冰路面要用雪胎或雪鏈，普通車違者罰 6,000 日圓。",
+     "url": "https://jafmate.jp/car/traffic_topics_20241118_1196665.html",
+     "title": "JAF Mate：夏季胎開雪路罰款",
+     "page_date": "2024-11-18"
+    },
+    {
+     "text": "大雪時 13 個路段會實施雪鏈管制，只有裝了雪鏈的車能過，雪胎和四輪驅動也不行。",
+     "url": "https://www.mlit.go.jp/road/bosai/fuyumichi/tirechains.html",
+     "title": "國土交通省：雪鏈管制"
+    },
+    {
+     "text": "豐田租車北海道 11 月 1 日到 5 月 5 日標配雪胎，東北、新潟、長野為 12 月到 3 月，其他地區要加訂。",
+     "url": "https://rent.toyota.co.jp/static/service/option/studless.html",
+     "title": "豐田租車：雪胎標準配備期間",
+     "page_date": "2026-04"
+    }
+   ],
+   "animals": [
+    {
+     "text": "北海道撞鹿事故約 4 成在 10 月和 11 月，7 成以上在 16 點到 24 點，這段時間要放慢。",
+     "url": "https://www.pref.hokkaido.lg.jp/ks/skn/est/ht/traffic_accident.html",
+     "title": "北海道廳：防止撞鹿事故",
+     "page_date": "2026-03-25"
+    },
+    {
+     "text": "撞到鹿也算交通事故，要報警，否則修車沒辦法申請保險理賠。鹿成群走，第一隻後面常有第二隻。",
+     "url": "https://hokkaido-safe-travel.mlit.go.jp/images/pdf/drive_book_trad.pdf",
+     "title": "北海道開發局：北海道開車自由行手冊（繁體中文）",
+     "page_date": "2017-06-02"
+    },
+    {
+     "text": "在知床開車看到熊要留在車內，不要靠近、餵食或停在彎道，不妨礙通行並儘快離開。",
+     "url": "https://brownbear.shiretoko.or.jp/visit/",
+     "title": "知床的棕熊：給遊客的說明"
+    }
+   ],
+   "busy": [
+    {
+     "text": "2027 年黃金週是 4 月 29 日到 5 月 5 日，秋天三連假是 9 月 18 日到 20 日，高速公路容易塞。",
+     "url": "https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html",
+     "title": "內閣府：2027 年國定假日",
+     "page_date": "2026"
+    },
+    {
+     "text": "假日 ETC 七折在黃金週、盂蘭盆節、新年和所有三連假都不適用，過路費要照原價算。",
+     "url": "https://jafmate.jp/car/traffic_topics_20260419_1198935.html",
+     "title": "JAF Mate：2026 年度假日折扣除外日",
+     "page_date": "2026-04-19"
+    },
+    {
+     "text": "2027 年 2 月 4 日起深夜七折改為 22 點到 5 點，只算這段時間開的路，事後退到要先登錄的 ETC 帳戶。",
+     "url": "https://www.c-nexco.co.jp/corporate/pressroom/news_release/6729.html",
+     "title": "NEXCO 中日本：深夜折扣 2027 年 2 月 4 日變更",
+     "page_date": "2026-12-04"
+    }
+   ]
+  },
+  "KR": {
+   "rent": [
+    {
+     "text": "帶護照和國際駕照紙本正本，入境起 1 年內可開。多數公司要滿 21 歲、領照滿 1 年。台灣的國際駕照可用，中國大陸駕照無效。",
+     "url": "https://english.visitkorea.or.kr/svc/contents/infoBscView.do?vcontsId=140664",
+     "title": "韓國觀光公社：在韓國開車",
+     "page_date": "2026-10-08"
+    },
+    {
+     "text": "樂天的車損免責（CDW）不含輪胎、換車費用和車內損壞。出事要馬上通知租車公司，SOCAR 規定沒通報就不理賠。",
+     "url": "https://prnewswire.com/apac/news-releases/lotte-rent-a-car-guides-foreign-tourists-on-how-to-use-korean-rental-cars-smartly-301955025.html",
+     "title": "樂天租車：外國旅客租車須知",
+     "page_date": "2023-10-16"
+    },
+    {
+     "text": "樂天門市可買 Hi-pass 卡，35,000 韓元，含 30,000 韓元餘額，不退費。SOCAR 的租金已含通行費，可直接走藍線車道。",
+     "url": "https://prnewswire.com/apac/news-releases/lotte-rent-a-car-guides-foreign-tourists-on-how-to-use-korean-rental-cars-smartly-301955025.html",
+     "title": "樂天租車：外國旅客租車須知",
+     "page_date": "2023-10-16"
+    }
+   ],
+   "laws": [
+    {
+     "text": "高速公路最內側是超車道，超完要回到右邊。守速限但一直佔用也會罰，轎車 40,000 或 50,000 韓元。塞車低於時速 80 公里時除外。",
+     "url": "https://www.imaeil.com/page/view/2026092219062937811",
+     "title": "每日新聞：高速公路超車道取締",
+     "page_date": "2026-09-23"
+    },
+    {
+     "text": "全車每個座位都要繫安全帶，未滿 6 歲要坐兒童座椅。乘客沒繫，罰駕駛 30,000 韓元，乘客未滿 13 歲罰 60,000。",
+     "url": "https://www.easylaw.go.kr/CSA/template/hwp/csm/684/1-2-2-13/parsed/content.view.html",
+     "title": "韓國法制處：安全帶與兒童座椅"
+    },
+    {
+     "text": "開車拿手機罰 60,000 韓元。兒童保護區原則上限速 30，少數路段深夜 0 點到 6 點放寬到 40 或 50，照現場標誌開。",
+     "url": "https://www.segye.com/newsView/20260827510872",
+     "title": "世界日報：兒童保護區深夜速限擴大放寬",
+     "page_date": "2026-08-27"
+    },
+    {
+     "text": "12 月到 3 月平日 6 點到 21 點，首爾、仁川、京畿和釜山等大城市不准沒改裝的排放 5 級舊車上路。一般租車不受影響，自己開老車來要先查等級。",
+     "url": "https://www.metroseoul.co.kr/article/20261119500014",
+     "title": "Metro 首爾：第 8 次細懸浮微粒季節管理制",
+     "page_date": "2026-11-19"
+    }
+   ],
+   "nav": [
+    {
+     "text": "Google 地圖在韓國還不能開車導航。政府 2026 年 11 月確認圖資條件已符合，最快 2027 年初升級，Google 還沒公布日期。",
+     "url": "https://www.fnnews.com/news/202611131518317831",
+     "title": "Financial News：Google 地圖進軍韓國市場",
+     "page_date": "2026-11-13"
+    },
+    {
+     "text": "開車導航用 Naver Map（有中文、英文、日文）或 KakaoMap（有英文），出發前先裝好。",
+     "url": "https://english.visitkorea.or.kr/svc/contents/infoBscView.do?vcontsId=140664",
+     "title": "韓國觀光公社：在韓國開車",
+     "page_date": "2026-10-08"
+    }
+   ],
+   "fuel": [
+    {
+     "text": "「휘발유」是汽油，「경유」是柴油。各加油站的油槍顏色不同，要看字，不要看顏色，也要先告訴店員加哪一種。",
+     "url": "https://www.newswire.co.kr/newsRead.php?no=265450",
+     "title": "韓國消費者院：加錯油事故調查"
+    },
+    {
+     "text": "自助加油選加滿時，卡片會先凍結約 150,000 韓元，加完才改成實際金額。請先確認卡片額度夠用。",
+     "url": "https://socar-docs.zendesk.com/hc/ko/articles/39686582337689-Fuel-Level-Management-Policy-How-to-Refuel",
+     "title": "SOCAR：油量規定與加油方法",
+     "page_date": "2024-11-06"
+    },
+    {
+     "text": "自助機不收外國卡時，找畫面上另外的外國卡（Foreign Card）按鈕。沒有的話請到櫃台付款。",
+     "url": "https://www.haniseoul.com/travels/korea/paying-in-korea-cash-vs-credit-card",
+     "title": "Hani Seoul：在韓國付款的方法"
+    }
+   ],
+   "ev": [
+    {
+     "text": "快充插頭多是 DC 콤보，慢充多是 AC 단상。租電動車時請對方指給你看車上的插孔和轉接頭。",
+     "url": "https://www.kia.com/kr/vehicles/kia-ev/ev-driving-guide/charging",
+     "title": "起亞：電動車充電說明",
+     "seen": "search"
+    },
+    {
+     "text": "向樂天租電動車的外國旅客會拿到充電卡，濟州、仁川機場、首爾站和釜山等門市有這項服務。取車時再確認一次。",
+     "url": "https://prnewswire.com/apac/news-releases/lotte-rent-a-car-guides-foreign-tourists-on-how-to-use-korean-rental-cars-smartly-301955025.html",
+     "title": "樂天租車：外國旅客租車須知",
+     "page_date": "2023-10-16"
+    }
+   ],
+   "park": [
+    {
+     "text": "消防栓和轉角 5 公尺內、公車站 10 公尺內、斑馬線和人行道，停 1 分鐘就可能被民眾拍照檢舉，轎車罰 40,000 到 80,000 韓元。",
+     "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148918697",
+     "title": "韓國政府政策簡報：違規停車檢舉的六種區域",
+     "page_date": "2023-08-10"
+    },
+    {
+     "text": "巷子裡標「거주자우선주차」的停車格只給登記的居民用，外來車可能被拖走。",
+     "url": "https://mediahub.seoul.go.kr/archives/2001241",
+     "title": "首爾市：居民優先停車"
+    },
+    {
+     "text": "在首爾可用「서울주차정보」App 查公有停車場的位置、收費和剩餘車位。",
+     "url": "https://news.seoul.go.kr/traffic/archives/514606",
+     "title": "首爾市：即時停車資訊擴大到所有公有停車場",
+     "page_date": "2026-03-11"
+    }
+   ],
+   "sleep": [
+    {
+     "text": "公有停車場禁止搭帳篷過夜、煮食和生火，第一次罰 300,000 韓元，第三次起 500,000。免費停車場連停 1 個月以上也會罰。",
+     "url": "https://www.ytn.co.kr/_ln/0103_202608281310247677",
+     "title": "YTN：停車場法修正，2026 年 8 月 28 日上路",
+     "page_date": "2026-08-28"
+    },
+    {
+     "text": "國家公園內只能在指定營地過夜，在車上睡覺也算違規，第一次罰 200,000 韓元，第三次起 500,000 韓元。",
+     "url": "https://www.imaeil.com/page/view/2026091908204811177",
+     "title": "每日新聞：國家公園秋季取締",
+     "page_date": "2026-09-19"
+    },
+    {
+     "text": "濟州 516 道路和 1100 道路旁的停車場會取締車上過夜和煮食，江原道大關嶺一帶也擋住久停的車，不要選這兩處過夜。",
+     "url": "https://m.seoul.co.kr/news/2026/07/23/20260723500146",
+     "title": "首爾新聞：漢拏山取締",
+     "page_date": "2026-07-23"
+    }
+   ],
+   "rv": [
+    {
+     "text": "樂天規定國際駕照 B 類可開到 9 人座。拖總重超過 750 公斤的露營拖車，韓國另外要求小型拖車駕照。",
+     "url": "https://www.easylaw.go.kr/CSA/template/hwp/csm/668/1-1-1-14/parsed/content.view.html",
+     "title": "韓國法制處：駕照種類與可開的車"
+    },
+    {
+     "text": "開露營車搭船去濟州，要先打電話問船公司能不能上船和運費。電動車上船前，電量要降到 50% 以下。",
+     "url": "https://www.jeju.com/blog/jeju-car-ferry-guide",
+     "title": "jeju.com：開車搭船去濟州",
+     "page_date": "2026-11"
+    },
+    {
+     "text": "營地要有登記才合法。訂之前先到韓國觀光公社的 GoCamping（고캠핑）網站查有沒有列出來。",
+     "url": "https://www.mcst.go.kr/site/s_notice/press/pressView.jsp?pSeq=15285",
+     "title": "韓國文化體育觀光部：確認營地是否登記",
+     "page_date": "2016",
+     "seen": "search"
+    }
+   ],
+   "snow": [
+    {
+     "text": "大雪時濟州 1100 道路和 516 道路會全面封閉，例如 2026 年 12 月 27 日。其他山路可能只准有雪鏈等冬季裝備的小型車通過。",
+     "url": "https://www.khan.co.kr/article/202612270920001/",
+     "title": "京鄉新聞：濟州山區大雪",
+     "page_date": "2026-12-27"
+    }
+   ],
+   "busy": [
+    {
+     "text": "2027 年春節連假是 2 月 6 日到 9 日，中秋連假是 9 月 14 日到 16 日。其他三天連假有 10 月 2 日到 4 日、9 日到 11 日。",
+     "url": "https://www.segye.com/newsView/20260629506183",
+     "title": "世界日報：2027 年官方月曆",
+     "page_date": "2026-06-29"
+    },
+    {
+     "text": "2026 年春節和中秋連假，全國高速公路都免費 4 天。2027 年的免費日期還沒公布，通常連假前才決定。",
+     "url": "https://kbmaeil.com/article/20260922500222",
+     "title": "慶北每日新聞：中秋連假高速公路免費",
+     "page_date": "2026-09-22"
+    },
+    {
+     "text": "京釜高速公路的公車專用道從 7 點管到 21 點，平日到安城，週末到新灘津。9 到 12 人座的車要坐 6 人以上才能走。",
+     "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166744045",
+     "title": "韓國警察廳公告：高速公路公車專用道",
+     "seen": "search"
+    }
+   ]
+  },
+  "TW": {
+   "rent": [
+    {
+     "text": "帶護照和互惠國家發的國際駕照，30 天內可直接開，超過 30 天要到監理機關辦簽證。iRent 另要信用卡，有時也要原國駕照。",
+     "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0040013&flno=55",
+     "title": "道路交通安全規則第 55 條",
+     "page_date": "2026-11-06"
+    },
+    {
+     "text": "香港正式駕照可直接用，離島租車另要國際駕照。日本駕照要附譯本。中國大陸駕照要有 6 個月以上停留證明才能申請換照。",
+     "url": "https://gogoout.com/blog/international-driverlicense-policy-zh/",
+     "title": "gogoout：國際旅客來台租車的駕照須知",
+     "page_date": "2024-11-25"
+    },
+    {
+     "text": "iRent 的國道通行費在還車時計算收取，停車費和罰單由租車人付。撞壞車自付上限 20,000 元，電動車和進口車 50,000 元。",
+     "url": "https://www.irentcar.com.tw/en/rental-notice.html",
+     "title": "iRent：租車須知（英文）"
+    }
+   ],
+   "laws": [
+    {
+     "text": "手持手機罰 3,000 元。全車都要繫安全帶，沒繫罰 1,500 元，國道上罰 3,000 到 6,000 元。幼童沒坐安全座椅最高罰 3,000 元。",
+     "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0040012&flno=31",
+     "title": "道路交通管理處罰條例第 31 條",
+     "page_date": "2026-08-17"
+    },
+    {
+     "text": "國道內側是超車道。超車後不回原車道而堵住後車，罰 6,000 到 12,000 元。進隧道一定要開頭燈。",
+     "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0040012&flno=33",
+     "title": "道路交通管理處罰條例第 33 條",
+     "page_date": "2026-08-17"
+    },
+    {
+     "text": "機車在很多路口要分兩段左轉，會先直行到前方的待轉區等。起步和右轉前，先看右側和前方的機車。",
+     "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0040014&flno=65",
+     "title": "道路交通標誌標線號誌設置規則第 65 條",
+     "page_date": "2026-03-11"
+    }
+   ],
+   "nav": [
+    {
+     "text": "省道和山路路況查 168.thb.gov.tw 或「幸福公路」App，也可打 0800-231-035。進山前當天再查一次。",
+     "url": "https://n.yam.com/Article/20261222781023",
+     "title": "互傳媒：合歡山雪季交通管制",
+     "page_date": "2026-12-22"
+    }
+   ],
+   "fuel": [
+    {
+     "text": "加油站賣 92、95、98 無鉛汽油和超級柴油。取車時先問清楚這台車加哪一種。",
+     "url": "https://www.cpc.com.tw/",
+     "title": "台灣中油：油價公告",
+     "page_date": "2026-12-26"
+    },
+    {
+     "text": "中橫從大禹嶺往花蓮下山只有關原一個加油站，離最近的站三十多公里。上山前先加滿。",
+     "url": "https://news.pts.org.tw/article/440184",
+     "title": "公視：全台最高的關原加油站",
+     "page_date": "2019-07-31"
+    }
+   ],
+   "ev": [
+    {
+     "text": "慢充多是 J1772。快充有兩種：Tesla 以外的車多用 CCS1，2021 年 7 月起賣的 Tesla 用 CCS2。取車時先看插孔。",
+     "url": "https://cars.tvbs.com.tw/ecarnews/214847",
+     "title": "TVBS：電動車充電規格",
+     "page_date": "2024-09-20"
+    },
+    {
+     "text": "2026 年 3 月起，11 家充電業者打通系統，用一個 App 就能跨品牌充電。旅客能否用外國卡註冊，請先問租車公司。",
+     "url": "https://www.bnext.com.tw/article/90444/2026-evoasis-star-charger",
+     "title": "數位時代：11 家充電業者互通",
+     "page_date": "2026-03",
+     "seen": "search"
+    }
+   ],
+   "park": [
+    {
+     "text": "路邊紅線全天禁停，連暫停也不行。黃線 7 點到 20 點禁止停車，只能暫停不到 3 分鐘。白線可以停車。",
+     "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0040014&flno=169",
+     "title": "道路交通標誌標線號誌設置規則第 169 條（紅線）",
+     "page_date": "2026-03-11"
+    },
+    {
+     "text": "路邊收費格會開繳費單，期限內可到超商付。忘了繳，收到通知後 7 天內要補，再不繳罰 300 元。",
+     "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0040012&flno=56",
+     "title": "道路交通管理處罰條例第 56 條",
+     "page_date": "2026-08-17"
+    },
+    {
+     "text": "違規停車罰 600 到 1,200 元，併排停車罰 1,800 到 3,000 元。駕駛不在車上時，車可能被拖走。",
+     "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0040012&flno=56",
+     "title": "道路交通管理處罰條例第 56 條",
+     "page_date": "2026-08-17"
+    }
+   ],
+   "sleep": [
+    {
+     "text": "國道服務區最多停 4 小時，超過罰 600 到 1,200 元，停車場也不能搭帳篷。可以休息，但不要當過夜的地方。",
+     "url": "https://www.ettoday.net/news/20260926/3244391.htm",
+     "title": "ETtoday：國道服務區限停 4 小時",
+     "page_date": "2026-09-26"
+    },
+    {
+     "text": "國家公園內只能在指定地點露營、搭棚和煮食，違者第一次罰 1,500 元，再犯罰 3,000 元。",
+     "url": "https://www.nps.gov.tw/uploads/files/15827097731798b20426eee1aa5487e2.pdf",
+     "title": "國家公園署：國家公園禁止事項罰鍰表"
+    }
+   ],
+   "rv": [
+    {
+     "text": "一般小型車駕照只能拖輕型拖車。總重超過 750 公斤到 3,000 公斤的拖車，要另外考過才能開。",
+     "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0040013&flno=61",
+     "title": "道路交通安全規則第 61 條",
+     "page_date": "2026-11-06"
+    },
+    {
+     "text": "訂營地前先查觀光署的「全台露營場資料」，上面會標明合法或違規。2025 年 6 月全台合法的只有 161 家。",
+     "url": "https://data.gov.tw/dataset/132066",
+     "title": "政府資料開放平臺：全台露營場資料",
+     "page_date": "2026-09-15"
+    }
+   ],
+   "snow": [
+    {
+     "text": "合歡山雪季管制是 2027 年 1 月 1 日到 3 月 1 日。結冰或積雪時 17 點封到隔天 7 點，原則上當天 15 點前公布。",
+     "url": "https://n.yam.com/Article/20261222781023",
+     "title": "互傳媒：116 年合歡山雪季交通管制",
+     "page_date": "2026-12-22"
+    },
+    {
+     "text": "台14甲線結冰時，只有裝上雪鏈的車能過，例如 2026 年 12 月 27 日的昆陽到小風口。租車時先問有沒有雪鏈。",
+     "url": "https://www.ksnews.com.tw/e/171658",
+     "title": "更生新聞網：台14甲線 12 月 27 日路況",
+     "page_date": "2026-12-27"
+    },
+    {
+     "text": "往武陵的台7甲線南山到勝光路段，寒流時會在晚上先封閉，例如 2026 年 12 月 26 日 19 點封到隔天 7 點。",
+     "url": "https://more-news.tw/802848/",
+     "title": "墨新聞：台7甲線預警性封閉",
+     "page_date": "2026-12-26"
+    }
+   ],
+   "mountain": [
+    {
+     "text": "台8線關原到太魯閣口每晚 18:30 到 6:30 封閉。天祥以下白天只在 6:30、10、12、15、17 點放行，10 點和 15 點只有 5 分鐘。",
+     "url": "https://www.ksnews.com.tw/e/163989",
+     "title": "更生新聞網：台8線中橫東段 12 月交通管制",
+     "page_date": "2026-11-27"
+    },
+    {
+     "text": "南橫台20線梅山口到向陽只在週五到週一開放，7 點到 14 點進入，17 點前要離開，限 9 人座以下的車。",
+     "url": "https://www.ysnp.gov.tw/Highway/C001300",
+     "title": "玉山國家公園：公路路況",
+     "page_date": "2026-12-24"
+    },
+    {
+     "text": "台21線草坪頭到塔塔加每天 17:30 到隔天 7:00 封閉。2027 年 2 月 16 日前白天有施工，8 點到 17 點每小時整點放行一次。",
+     "url": "https://www.ysnp.gov.tw/Highway/C001300",
+     "title": "玉山國家公園：公路路況",
+     "page_date": "2026-12-24"
+    }
+   ],
+   "busy": [
+    {
+     "text": "2027 年春節連假是 2 月 4 日到 10 日，2 月 27 日到 3 月 1 日又有三天。清明連假四天，到 4 月 6 日為止。",
+     "url": "https://www.bnext.com.tw/article/91006/2027-taiwan-public-holidays-121-days-9-long-weekends-zero-make-up-work-days",
+     "title": "數位時代：2027 年行事曆",
+     "page_date": "2026-05"
+    },
+    {
+     "text": "春節收假時，國道北上入口會要求小型車坐 3 人以上，不到 3 人硬上罰 600 到 1,200 元。2027 年時段還沒公布。",
+     "url": "https://news.tvbs.com.tw/life/3119740",
+     "title": "TVBS：2026 年春節高乘載與匝道封閉",
+     "page_date": "2026"
+    },
+    {
+     "text": "2026 年春節期間每天 0 點到 5 點國道免費，部分匝道白天不准任何車進入。2027 年的辦法在連假前公布。",
+     "url": "https://news.tvbs.com.tw/life/3119740",
+     "title": "TVBS：2026 年春節高乘載與匝道封閉",
+     "page_date": "2026"
+    }
+   ]
+  },
+  "HK": {
+   "rent": [
+    {
+     "text": "租車公司的門檻比法規高。Avis 九龍市區店要求滿 25 歲，本地租車公司也常要求駕照滿 2 年。",
+     "url": "https://avis.com/amp/en/locations/hk/hong-kong/hk1",
+     "title": "Avis：九龍市區租車站",
+     "seen": "search"
+    }
+   ],
+   "laws": [
+    {
+     "text": "駕駛座前最多放 2 部手機或平板，螢幕對角線不能超過 19 公分，開車時不能拿在手上。",
+     "url": "https://www.td.gov.hk/tc/public_services/licences_and_permits/southboundtravel/stfgveiua/rsi/index.html",
+     "title": "香港運輸署：在香港駕駛重點注意事項",
+     "page_date": "2026"
+    },
+    {
+     "text": "快速公路要靠最左線開，只能從右邊超車。圓環要順時針方向走。",
+     "url": "https://www.td.gov.hk/tc/public_services/licences_and_permits/southboundtravel/stfgveiua/rsi/index.html",
+     "title": "香港運輸署：在香港駕駛重點注意事項",
+     "page_date": "2026"
+    }
+   ],
+   "nav": [
+    {
+     "text": "運輸署的「香港出行易」App 可查即時路況、停車位和充電站，出發前先裝好。",
+     "url": "https://www.td.gov.hk/tc/public_services/licences_and_permits/southboundtravel/stfgveiua/di/index.html",
+     "title": "香港運輸署：駕駛資訊"
+    }
+   ],
+   "fuel": [
+    {
+     "text": "無鉛汽油牌價每公升 34.72 港幣，用油公司的折扣卡可減 6 到 7 港幣（2026 年 12 月 27 日）。加油前先查當日折扣。",
+     "url": "https://oil-price.consumer.org.hk/tc/price",
+     "title": "香港消費者委員會：油價資訊通",
+     "page_date": "2026-12-27"
+    }
+   ],
+   "ev": [
+    {
+     "text": "全港約有 18,090 個公共充電樁，其中 3,291 個快速、299 個高速（2026 年 9 月底）。國標插頭只有 83 支，內地電動車要先查好。",
+     "url": "https://www.epd.gov.hk/epd/tc_chi/environmentinhk/air/promotion_ev/promotion_ev.html",
+     "title": "香港環境保護署：推廣使用電動車輛",
+     "page_date": "2026"
+    }
+   ],
+   "park": [
+    {
+     "text": "路邊咪錶每 15 分鐘最高 4 港幣，多半在週一到週六 8 到 24 時、週日和假日 10 到 22 時收費，可用微信支付或銀聯。",
+     "url": "https://www.td.gov.hk/tc/transport_in_hong_kong/parking/parking_meters/index.html",
+     "title": "香港運輸署：停車收費錶"
+    },
+    {
+     "text": "違規停車從 2026 年 1 月 1 日起罰 400 港幣。雙黃線全天不能停，單黃線看牌子上的時段。",
+     "url": "https://www.info.gov.hk/gia/general/202512/29/P2025122900290.htm",
+     "title": "香港政府新聞公報：定額罰款調整",
+     "page_date": "2025-12-29"
+    }
+   ],
+   "sleep": [
+    {
+     "text": "郊野公園只能在指定地點露營，而且沒有許可證不能開車進去，觀光用途不發證。不要打算開車到營地旁過夜。",
+     "url": "https://www.afcd.gov.hk/tc_chi/application_form/permit/permit_cou/files/1c_Guidelines_Vehicle_Chi_202412.pdf",
+     "title": "香港漁護署：郊野公園車輛許可證申請指引",
+     "page_date": "2024-12",
+     "seen": "search"
+    }
+   ],
+   "border": [
+    {
+     "text": "「港車北上」：香港居民要有香港和內地駕照，車子要獲批並預約。每次最多停 30 天，全年 180 天，只能在廣東省內開。",
+     "url": "https://www.hzmbqfs.gov.hk/tc/about/",
+     "title": "港車北上：申請詳情",
+     "page_date": "2026"
+    },
+    {
+     "text": "「粵車南下」：2026 年 7 月 25 日起開放大灣區 9 市，每天 200 個名額，每次最多 3 天，司機要有香港正式駕照。",
+     "url": "https://www.td.gov.hk/tc/public_services/licences_and_permits/southboundtravel/stfgveiua/ag/index.html",
+     "title": "香港運輸署：粵車南下申請指引",
+     "page_date": "2026"
+    },
+    {
+     "text": "港珠澳大橋私家車每程 150 元人民幣，收費站收人民幣現金、Visa、Mastercard、支付寶和微信支付。車子要先有跨境許可。",
+     "url": "https://www.hzmb.gov.hk/tc/notes.html",
+     "title": "港珠澳大橋香港段：駕駛人士指南",
+     "page_date": "2026"
+    }
+   ],
+   "busy": [
+    {
+     "text": "過海隧道週一到週六約 8 到 10 時、17 到 19 時最貴，週日和公眾假期最高 25 港幣。2027 年 2 月 6 日到 9 日是農曆年假。",
+     "url": "https://www.td.gov.hk/filemanager/tc/content_5169/Toll%20Schedule%20for%20Time-varying%20Toll_ch.pdf",
+     "title": "香港運輸署：過海隧道分時段收費表",
+     "page_date": "2026-07-14"
+    }
+   ]
+  },
+  "MO": {
+   "rent": [
+    {
+     "text": "機場的租車公司多半要求滿 21 歲，並備好護照、有效駕照和付押金的信用卡。",
+     "url": "https://www.macau-airport.com/en/transportation/car-rental",
+     "title": "澳門國際機場：租車",
+     "seen": "search"
+    }
+   ],
+   "laws": [
+    {
+     "text": "舊大橋（嘉樂庇總督大橋）只給巴士和計程車走，私家車請走友誼大橋、西灣大橋或澳門大橋。",
+     "url": "https://www.plataformamedia.com/en/2026/12/25/improving-bridge-safety-management/",
+     "title": "澳門平台：改善橋樑安全管理",
+     "page_date": "2026-12-25",
+     "seen": "search"
+    }
+   ],
+   "fuel": [
+    {
+     "text": "汽油每公升 17.72 澳門元，柴油 20.60 澳門元（加德士，2026 年 12 月 4 日），約是香港牌價的一半，適合在這裡加滿。",
+     "url": "https://www.caltex.com.mo/RetailPriceOfFuel/index.aspx",
+     "title": "澳門加德士：燃油零售價",
+     "page_date": "2026-12-04"
+    }
+   ],
+   "ev": [
+    {
+     "text": "政府已設約 2,000 個輕型汽車充電車位，多在公共停車場。充電費和停車費要分開付。",
+     "url": "https://al.gov.mo/uploads/attachment/2026-05/c4c1b06bb2013f5e429d8206f6eac70a.pdf",
+     "title": "澳門立法會：政府書面答覆（2026 年 5 月）",
+     "page_date": "2026-05",
+     "seen": "search"
+    }
+   ],
+   "park": [
+    {
+     "text": "多數公共停車場的輕型汽車白天每半小時 3 澳門元，晚上 8 點到早上 8 點每半小時 1.5 澳門元。",
+     "url": "https://www.dsat.gov.mo/dsat/carpark_price.aspx",
+     "title": "澳門交通事務局：停車場收費"
+    },
+    {
+     "text": "路邊咪錶看柱子顏色：紅柱最多停 1 小時，每小時 10 澳門元。黃柱 2 小時，6 元。綠柱 4 小時，3 元。可刷澳門通或銀聯閃付。",
+     "url": "https://www.dsat.gov.mo/dsat/subpage.aspx?a_id=1653013894",
+     "title": "澳門交通事務局：咪錶泊車位資訊"
+    }
+   ],
+   "sleep": [
+    {
+     "text": "沒有查到可以開車進去過夜的營地。黑沙海灘營地在 2026 年 1 月仍暫停開放，海灘範圍也禁止露營。",
+     "url": "https://www.al.gov.mo/uploads/attachment/2026-02/ec69376e9dbae48642200a755204d1db.pdf",
+     "title": "澳門立法會：書面質詢（2026 年 1 月）",
+     "page_date": "2026-01",
+     "seen": "search"
+    }
+   ],
+   "border": [
+    {
+     "text": "港珠澳大橋私家車每程 150 元人民幣，可付人民幣現金、Visa、Mastercard、支付寶、微信支付或澳門錢包。車子要先辦好跨境許可。",
+     "url": "https://www.hzmb.gov.hk/tc/notes.html",
+     "title": "港珠澳大橋香港段：駕駛人士指南",
+     "page_date": "2026"
+    },
+    {
+     "text": "「澳車北上」給滿 18 歲、有回鄉證的澳門居民申請。車長要短於 6 公尺、最多 9 座，司機要有內地駕照。",
+     "url": "https://www.customs.gov.mo/cn/vehicle_clearance_item2.html",
+     "title": "澳門海關：澳車北上",
+     "seen": "search"
+    }
+   ],
+   "busy": [
+    {
+     "text": "內地大假期間港珠澳大橋對 7 座以下小客車免費，車會特別多。2026 年春節是 2 月 15 日到 23 日，2027 年日期未公布。",
+     "url": "https://www.td.gov.hk/tc/traffic_notices/index_id_85155.html",
+     "title": "香港運輸署：港珠澳大橋農曆新年免費通行",
+     "page_date": "2026-02"
+    }
+   ]
+  }
+ }
+}

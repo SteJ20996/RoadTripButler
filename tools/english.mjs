@@ -20,7 +20,7 @@ export function cardTexts(d) {
     ...(g.viewpoints || []).flatMap(x => [['viewpoint', only(x.name)], ['viewpoint note', x.note], ['walk', x.walk]]),
     ...(g.wildlife || []).flatMap(x => [['animal', x.name], ['animal warning', x.note]]),
     ...(g.hazards || []).flatMap(x => [['hazard', x.name], ['hazard warning', x.note]]),
-    ...(g.camps || []).flatMap(x => [['campground', only(x.name)], ['campground season', x.season], ['campground booking', x.reserve]])];
+    ...(g.camps || []).flatMap(x => [['campground', only(x.name)], ['campground season', x.season], ['campground price', x.price], ['campground booking', x.reserve]])];
   const ride = r => !r ? [] : [['park and ride', r.verdict], ...r.park.flatMap(x => [['parking lot', x.name], ['ride into town', x.ride], ['parking cost', x.cost], ['height limit', x.tall]]), ['transit ticket', r.ticket], ['last train', r.last],
     ...(r.trips || []).flatMap(x => [['day trip', only(x.to)], ['day trip by', x.by]])];
   const road = h => h ? [['breakdown', h.how], ['towing cost', h.cost]] : [];
@@ -33,12 +33,12 @@ export function cardTexts(d) {
       ...(micro?.viral || []).map(v => ['photo spot', noEmoji(v.name)]),
       ...(roads?.roads || []).flatMap(r => [['road', only(r.name)], ['stretch', r.stretch], ['closure', r.how], ['closure note', r.note]]),
       ...(roads?.gate ? [['entrance', only(roads.gate.name)], ['entrance why', roads.gate.why], ['entrance avoid', roads.gate.avoid]] : []),
-      ...(roads?.drive ? [['drive', only(roads.drive.name)], ['drive note', roads.drive.note], ...(roads.drive.stops || []).map(x => ['drive stop', only(typeof x === 'string' ? x : x.name)])] : []), ...guide(d.GUIDES[id]), ...ride(d.TRANSIT.cities[id]),
+      ...(roads?.drive ? [['drive', only(roads.drive.name)], ['drive note', roads.drive.note], ...(roads.drive.stops || []).map(x => ['drive stop', only(typeof x === 'string' ? x : x.name)])] : []), ...guide(d.GUIDES[id]), ['limits for cars', d.LIMITS.stops[id]?.text], ...ride(d.TRANSIT.cities[id]),
       ...(d.AIR.places[id] ? [[d.AIR.rides[id] ? 'sightseeing flights' : 'no sightseeing flights', d.AIR.places[id].note], ...d.AIR.places[id].rules.map(x => ['flight rule', x.what])] : [])]);
   }
   for (const [code, c] of Object.entries(d.DRIVING.countries)) {
     const s = d.SOS.countries[code];
-    add(`country ${code}`, [['alcohol', c.alcohol.note], ['speed', c.speed.note], ['tolls', c.toll.text], ['toll page', c.toll.site], ...c.rules.map(x => ['rule', x.text]), ...road(s?.highway), ...lines(s?.lines), ...(s?.tips || []).map(x => ['tip', x])]);
+    add(`country ${code}`, [['alcohol', c.alcohol.note], ['speed', c.speed.note], ['tolls', c.toll.text], ['toll page', c.toll.site], ...c.rules.map(x => ['rule', x.text]), ...Object.values(c.tips || {}).flatMap(list => list.map(x => ['driving tip', x.text])), ...road(s?.highway), ...lines(s?.lines), ...(s?.tips || []).map(x => ['tip', x])]);
   }
   for (const [code, r] of Object.entries(d.SOS.regions)) add(`region ${code}`, [['region', r.name?.zh], ...road(r.highway), ...lines(r.lines)]);
   for (const [id, r] of Object.entries(d.SOS.cities)) add(`city ${id}`, [...road(r.highway), ...lines(r.lines)]);
