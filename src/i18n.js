@@ -130,7 +130,7 @@ const STRINGS = {
   airNews: ['（依新聞，沒讀到官方報告）', '(from the news; official report not read)', '(언론 보도 기준, 공식 보고서 미확인)', '（報道による。公式報告書は未確認）', '(d’après la presse ; rapport officiel non lu)', '(según la prensa; informe oficial no leído)', '(segundo a imprensa; relatório oficial não lido)', '(نقلًا عن الأخبار؛ لم نطّلع على التقرير الرسمي)'],
   airOperator: ['業者', 'Operator', '업체', '運航会社', 'Opérateur', 'Operador', 'Operador', 'الشركة'],
   airLicenceOwn: ['（業者自己寫的，沒找到主管機關的名單）', '(the operator’s own claim; no official list found)', '(업체 자체 표기이며 공식 명단은 찾지 못함)', '（会社自身の記載。公的な名簿は未確認）', '(selon l’opérateur ; aucune liste officielle trouvée)', '(según el operador; sin lista oficial)', '(declaração do próprio operador; nenhuma lista oficial encontrada)', '(بحسب الشركة نفسها؛ لم نجد قائمة رسمية)'],
-  airLicenceNone: ['沒找到公開的執照資料，訂位前請向業者確認。', 'No public licence record found. Ask the operator before booking.', '공개된 면허 자료를 찾지 못했습니다. 예약 전에 업체에 확인하세요.', '公開された許可情報は見つかりませんでした。予約前に会社へ確認してください。', 'Aucune licence publiée trouvée. Demandez à l’opérateur avant de réserver.', 'No se encontró licencia pública. Pregunta al operador antes de reservar.', 'Nenhum registro público de licença encontrado. Pergunte ao operador antes de reservar.', 'لم نجد سجلًا عامًا للترخيص. اسأل الشركة قبل الحجز.'],
+  airLicenceNone: ['沒找到公開的執照資料，訂位前請向業者確認。', 'No public license record found. Ask the operator before booking.', '공개된 면허 자료를 찾지 못했습니다. 예약 전에 업체에 확인하세요.', '公開された許可情報は見つかりませんでした。予約前に会社へ確認してください。', 'Aucune licence publiée trouvée. Demandez à l’opérateur avant de réserver.', 'No se encontró licencia pública. Pregunta al operador antes de reservar.', 'Nenhum registro público de licença encontrado. Pergunte ao operador antes de reservar.', 'لم نجد سجلًا عامًا للترخيص. اسأل الشركة قبل الحجز.'],
   airSafetyNote: ['列出近 20 年查得到的死亡或重大事故。大公司飛得多，件數不能直接拿來比較。', 'Fatal and serious accidents found from the past 20 years. Large operators fly more, so the counts can’t be compared directly.', '최근 20년간 확인된 사망·중대 사고입니다. 큰 업체는 운항이 많아 건수를 그대로 비교할 수 없습니다.', '過去 20 年に確認できた死亡・重大事故です。大きな会社ほど飛行が多いため、件数の単純比較はできません。', 'Accidents mortels ou graves recensés depuis 20 ans. Les grands opérateurs volent plus : les chiffres ne se comparent pas directement.', 'Accidentes mortales o graves hallados en los últimos 20 años. Los grandes operadores vuelan más, así que las cifras no se comparan directamente.', 'Acidentes fatais e graves encontrados nos últimos 20 anos. Operadores grandes voam mais, então os números não podem ser comparados diretamente.', 'الحوادث المميتة والخطيرة التي عثرنا عليها في آخر 20 عامًا. الشركات الكبرى تطير أكثر، لذا لا تصح مقارنة الأعداد مباشرة.'],
   airAccidentsNone: ['沒有找到死亡或重大事故，不代表沒有發生過。', 'No fatal or serious accident found, which doesn’t mean there was none.', '사망·중대 사고를 찾지 못했습니다. 없었다는 뜻은 아닙니다.', '死亡・重大事故は見つかりませんでした。なかったという意味ではありません。', 'Aucun accident mortel ou grave trouvé, ce qui ne prouve pas qu’il n’y en ait pas eu.', 'No se halló ningún accidente mortal o grave; no significa que no haya habido.', 'Nenhum acidente fatal ou grave encontrado, o que não quer dizer que não houve.', 'لم نجد حوادث مميتة أو خطيرة، وهذا لا يعني أنها لم تقع.'],
   airHurt: ['{n} 人受傷', '{n} injured', '부상 {n}명', '負傷者 {n} 人', '{n} blessés', '{n} heridos', '{n} feridos', 'المصابون: {n}'],
@@ -788,6 +788,9 @@ const STRINGS = {
   tip_park: ['停車', 'Parking', '주차', '駐車', 'Stationnement', 'Aparcamiento', 'Estacionamento', 'الوقوف'],
   tip_sleep: ['在車上過夜', 'Sleeping in the car', '차박', '車中泊', 'Dormir dans la voiture', 'Dormir en el coche', 'Dormir no carro', 'النوم في السيارة'],
   tip_rv: ['露營車', 'Campers', '캠핑카', 'キャンピングカー', 'Camping-car', 'Autocaravana', 'Motorhome', 'عربة التخييم'],
+  tip_scooter: ['租機車', 'Renting a scooter', '스쿠터 대여', 'バイクを借りる', 'Louer un scooter', 'Alquilar una moto', 'Alugar uma moto', 'استئجار دراجة نارية'],
+  tip_night: ['晚上開車', 'Driving at night', '야간 운전', '夜の運転', 'Conduire la nuit', 'Conducir de noche', 'Dirigir à noite', 'القيادة ليلًا'],
+  tip_rain: ['雨季、淹水和霾害', 'Rainy season, floods and smoke', '우기, 침수, 연무', '雨季・冠水・煙害', 'Mousson, inondations et fumées', 'Lluvias, inundaciones y humo', 'Chuvas, enchentes e fumaça', 'موسم الأمطار والفيضانات والدخان'],
   tip_snow: ['雪胎和雪鏈', 'Winter tyres and chains', '겨울용 타이어와 체인', '冬用タイヤとチェーン', 'Pneus neige et chaînes', 'Neumáticos de invierno y cadenas', 'Pneus de inverno e correntes', 'إطارات الشتاء والسلاسل'],
   tip_mountain: ['山路管制', 'Mountain road controls', '산길 통제', '山道の規制', 'Routes de montagne', 'Carreteras de montaña', 'Estradas de montanha', 'طرق الجبال'],
   tip_altitude: ['高海拔', 'High altitude', '고산 지대', '高地', 'Haute altitude', 'Gran altitud', 'Grande altitude', 'المرتفعات العالية'],
@@ -797,7 +800,7 @@ const STRINGS = {
   limits: ['車輛限制', 'Limits for cars', '차량 제한', '車の規制', 'Restrictions pour les voitures', 'Restricciones a los coches', 'Restrições a carros', 'قيود على السيارات'],
   limitsTip: ['{name}限制車輛，點這裡看時段和範圍', '{name} limits cars. See when and where', '{name}: 차량 제한 있음. 시간과 구역 보기', '{name}は車の規制あり。時間と範囲を見る', '{name} : voitures limitées. Voir quand et où', '{name} limita los coches. Ver cuándo y dónde', '{name} restringe carros. Veja quando e onde', '{name}: قيود على السيارات. اعرف المواعيد والمناطق'],
   limitsNow: ['到{name}時正是限行時段（{h}），先看你的車能不能開', 'You reach {name} during its limited hours ({h}). Check that your car may drive', '{name} 도착이 제한 시간({h})입니다. 운행 가능한지 확인하세요', '{name}に着くのは規制時間（{h}）です。走れる車か確認を', 'Arrivée à {name} pendant les heures limitées ({h}). Vérifiez que votre voiture peut rouler', 'Llegas a {name} en horas restringidas ({h}). Comprueba si tu coche puede circular', 'Você chega a {name} no horário restrito ({h}). Veja se seu carro pode circular', 'ستصل إلى {name} في ساعات التقييد ({h}). تأكد أن سيارتك مسموح لها'],
-  licence: ['外國駕照', 'Foreign licences', '해외 면허', '外国の運転免許', 'Permis étrangers', 'Licencias extranjeras', 'Carteiras de motorista estrangeiras', 'رخص القيادة الأجنبية'],
+  licence: ['外國駕照', 'Foreign licenses', '해외 면허', '外国の運転免許', 'Permis étrangers', 'Licencias extranjeras', 'Carteiras de motorista estrangeiras', 'رخص القيادة الأجنبية'],
   cutoff: ['最後入場與截停', 'Last entry and cut-offs', '입장 마감', '最終入場・締切', 'Dernière entrée', 'Última entrada y cierres', 'Última entrada e horários-limite', 'آخر دخول ومواعيد الإيقاف'],
   booking: ['預約', 'Booking', '예약', '予約', 'Réservation', 'Reservación', 'Reserva', 'الحجز'],
   mediaSite: ['參考網頁（非官方）', 'More information (not an official site)', '참고 페이지(비공식)', '参考ページ（公式ではありません）', 'Plus d’informations (site non officiel)', 'Más información (sitio no oficial)', 'Mais informações (site não oficial)', 'معلومات إضافية (موقع غير رسمي)'],
@@ -1068,7 +1071,7 @@ const STRINGS = {
 const LICENCE_NOTES = {
   CN: { url: 'https://english.shanghai.gov.cn/en-Transportation/20241212/bd0bcbb71e234bf1807d808490a5fa4a.html', site: 'english.shanghai.gov.cn', text: [
     '中國大陸不能直接用境外駕照開車。要先帶護照、駕照和中文譯本，親自向當地交警申請臨時駕駛許可，停留三個月以內適用。',
-    'A licence from elsewhere is not enough in mainland China. Apply in person to the local traffic police for a temporary driving permit first, with your passport, licence and its Chinese translation. It covers stays of up to three months.',
+    'A license from elsewhere is not enough in mainland China. Apply in person to the local traffic police for a temporary driving permit first, with your passport, license and its Chinese translation. It covers stays of up to three months.',
     '중국 본토에서는 해외 면허만으로 운전할 수 없습니다. 여권, 면허증, 중국어 번역본을 가지고 현지 교통경찰에 직접 가서 임시 운전 허가를 먼저 받아야 하며, 3개월 이내 체류에 적용됩니다.',
     '中国本土では国外の免許だけでは運転できません。パスポート、免許証、中国語訳を持って現地の交通警察へ行き、先に臨時運転許可を受けます。3か月以内の滞在が対象です。',
     'En Chine continentale, un permis étranger ne suffit pas. Il faut d’abord demander en personne à la police de la route locale un permis temporaire, avec passeport, permis et traduction en chinois. Il vaut pour un séjour de trois mois au plus.',
@@ -1086,7 +1089,7 @@ const LICENCE_NOTES = {
     'لا تقبل اليابان إلا رخص القيادة الدولية الصادرة وفق اتفاقية جنيف لعام 1949. أما رخص تايوان وألمانيا وفرنسا وسويسرا وبلجيكا وموناكو فتحتاج إلى ترجمة يابانية. وفي الحالتين تسري حتى سنة واحدة من تاريخ الدخول.'] },
   KR: { url: 'https://english.visitkorea.or.kr/svc/contents/infoBscView.do?vcontsId=140664', site: 'VISITKOREA', text: [
     '在韓國，持有效國際駕照或韓國互相承認的外國駕照，入境後最長可開一年。租車公司條件不一，常要求滿21歲、駕齡一年以上。',
-    'In Korea an international permit, or a foreign licence that Korea recognises, is good for up to one year after entry. Rental firms set their own terms, often a minimum age of 21 and a year of driving.',
+    'In Korea an international permit, or a foreign license that Korea recognises, is good for up to one year after entry. Rental firms set their own terms, often a minimum age of 21 and a year of driving.',
     '한국에서는 유효한 국제운전면허증이나 상호 인정 외국 면허로 입국 후 최장 1년간 운전할 수 있습니다. 렌터카 회사마다 조건이 다르며 만 21세 이상, 운전 경력 1년 이상을 요구하는 곳이 많습니다.',
     '韓国では、有効な国際運転免許証か韓国が相互に認める外国免許で、入国から最長1年運転できます。レンタカー会社の条件はまちまちで、21歳以上、運転歴1年以上を求めることが多いです。',
     'En Corée, un permis international, ou un permis étranger reconnu, permet de conduire un an au plus après l’entrée. Les loueurs fixent leurs conditions, souvent 21 ans et un an de permis au minimum.',
@@ -1104,7 +1107,7 @@ const LICENCE_NOTES = {
     'في تايوان تسري رخصة القيادة الدولية الصادرة من دولة بينها وبين تايوان اتفاق معاملة بالمثل لمدة 30 يومًا. وللمدة الأطول يجب تسجيلها أولًا لدى إدارة المركبات.'] },
   HK: { url: 'https://www.td.gov.hk/en/public_services/licences_and_permits/driving_licences/how_to_apply_for_a_driving_licence/driving_in_hong_kong_for_overseas_driving_licence_/index_t.html', site: 'td.gov.hk', text: [
     '在香港，旅客可以用香港以外核發的有效駕照或國際駕照開車，從最近一次入境起最長12個月。開私家車要滿18歲。',
-    'In Hong Kong visitors may drive on a valid licence or an international permit issued elsewhere, for up to 12 months from their latest entry. The minimum age for a private car is 18.',
+    'In Hong Kong visitors may drive on a valid license or an international permit issued elsewhere, for up to 12 months from their latest entry. The minimum age for a private car is 18.',
     '홍콩에서는 여행자가 홍콩 밖에서 발급된 유효한 면허나 국제운전면허증으로 마지막 입국일부터 최장 12개월간 운전할 수 있습니다. 승용차는 만 18세 이상이어야 합니다.',
     '香港では、旅行者は香港以外で発行された有効な免許か国際運転免許証で、直近の入境から最長12か月運転できます。自家用車は18歳以上です。',
     'À Hong Kong, les visiteurs peuvent conduire avec un permis valide ou un permis international délivré ailleurs, pendant 12 mois au plus après leur dernière entrée. Il faut avoir 18 ans pour une voiture.',
@@ -1113,7 +1116,7 @@ const LICENCE_NOTES = {
     'في هونغ كونغ يمكن للزوار القيادة برخصة سارية أو رخصة دولية صادرة من خارجها، حتى 12 شهرًا من آخر دخول. والحد الأدنى للسن لقيادة سيارة خاصة هو 18 عامًا.'] },
   MO: { url: 'https://www.gov.mo/zh-hant/services/ps-1488/ps-1488a/', site: 'www.gov.mo', text: [
     '在澳門可以用中國內地或香港的駕照、國際駕照，或依國際公約有同等效力的外國駕照。其他地方的駕照要看有沒有互惠，沒有的要先通過特別考試。停留超過14天還要開車，得先到治安警察局登記。',
-    'Macau accepts licences from mainland China and Hong Kong, international permits, and foreign licences that a treaty puts on the same footing. Other licences count only where there is a reciprocal agreement, or after a special test. To drive after more than 14 days, register with the police first.',
+    'Macau accepts licenses from mainland China and Hong Kong, international permits, and foreign licenses that a treaty puts on the same footing. Other licenses count only where there is a reciprocal agreement, or after a special test. To drive after more than 14 days, register with the police first.',
     '마카오에서는 중국 본토나 홍콩 면허, 국제운전면허증, 또는 조약에 따라 같은 효력이 있는 외국 면허로 운전할 수 있습니다. 그 밖의 면허는 상호 인정이 있어야 하며, 없으면 특별 시험을 통과해야 합니다. 14일을 넘겨 운전하려면 먼저 치안경찰국에 등록해야 합니다.',
     'マカオでは中国本土か香港の免許証、国際運転免許証、または条約で同じ効力を持つ外国免許で運転できます。それ以外の免許は相互承認があるものに限られ、ない場合は特別試験が必要です。14日を超えて運転するなら、先に治安警察局で登録します。',
     'Macao accepte les permis de Chine continentale et de Hong Kong, les permis internationaux et les permis étrangers qu’un traité leur assimile. Les autres ne valent qu’en cas de réciprocité, ou après un examen spécial. Pour conduire au-delà de 14 jours, il faut d’abord s’enregistrer auprès de la police.',

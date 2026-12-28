@@ -217,6 +217,6 @@ export function addSights(data, more) {
     data.CITY_ATTRACTIONS[id] = [...old, ...list.map((s, i) => ({ id: `see_${id}_${from + i + 1}`, brief: true, ...s, checked: s.checked || more.checked })).filter(s => !s.gone)]; // one that has shut stays in the file, or the numbers after it would move
   }
   // news about places the original data already lists
-  for (const [id, n] of Object.entries(more.notices || {})) (data.NOTICES ||= {})[id] ||= { ...n, checked: more.checked };
+  for (const [id, n] of Object.entries(more.notices || {})) (data.NOTICES ||= {})[id] ||= { checked: more.checked, ...n };
   return data;
 }

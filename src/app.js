@@ -1719,12 +1719,14 @@ function factsHtml(x) {
     <h3>${esc(t('booking'))}</h3><p>${esc(content(x.reserve))}</p>
     <p><a href="${esc(x.resUrl)}" target="_blank" rel="noopener">${esc(t(x.media ? 'mediaSite' : 'officialSite'))}</a></p>`;
 }
-// A foreign licence is worth something different in every country of East Asia.
+// What a foreign licence is worth differs from country to country. East Asia's notes stand in every language in i18n.js, the others with the driving rules.
+function licenceOf(code) {
+  const n = LICENCE_NOTES[code], own = RULES[code]?.licence;
+  return n ? { text: content(n.text[LANG_COL[state.lang]]), link: outLink(n.url, content(n.site)) } : own && { text: content(own.text), link: outLink(own.url, t('details')) + unreadNote(own) };
+}
 function licenceHtml(p) {
-  const n = LICENCE_NOTES[core.countryAt(p)];
-  if (!n) return '';
-  const s = n.text[LANG_COL[state.lang]];
-  return `<h3>${esc(t('licence'))}</h3><p>${esc(content(s))}</p><p>${outLink(n.url, content(n.site))}</p>`;
+  const n = licenceOf(core.countryAt(p));
+  return n ? `<h3>${esc(t('licence'))}</h3><p>${esc(n.text)}</p><p>${n.link}</p>` : '';
 }
 // ===================================================================== emergency numbers
 // The country's numbers, then whatever the stop's state, province or city adds, and the lines travellers' own countries keep open.
@@ -2008,12 +2010,12 @@ function limitNote(id, at, day) {
 }
 function limitHtml(id) {
   const x = LIMITS.stops[id];
-  return x ? `<h3>${esc(t('limits'))}</h3><p>${esc(content(x.text))}</p>${x.unread ? `<p class="hint">${esc(t('unread'))}</p>` : ''}${sourceHtml({ checked: LIMITS.checked, sources: [{ title: x.title, url: x.url }] })}` : '';
+  return x ? `<h3>${esc(t('limits'))}</h3><p>${esc(content(x.text))}</p>${x.unread ? `<p class="hint">${esc(t('unread'))}</p>` : ''}${sourceHtml({ checked: x.checked || LIMITS.checked, sources: [{ title: x.title, url: x.url }] })}` : '';
 }
 // Where to leave the car. Half of China's answers come from drivers and travel sites, which the card says.
 function parkingHtml(id) {
   const { checked, stops } = DATA.PARKING, x = stops[id];
-  return x ? `<h3>${esc(t('parkCar'))}</h3><p>${esc(content(x.text))}</p>${x.hearsay || x.unread ? `<p class="hint">${esc(t(x.hearsay ? 'parkHearsay' : 'unread'))}</p>` : ''}${sourceHtml({ checked, sources: [{ title: x.title, url: x.url }] })}` : '';
+  return x ? `<h3>${esc(t('parkCar'))}</h3><p>${esc(content(x.text))}</p>${x.hearsay || x.unread ? `<p class="hint">${esc(t(x.hearsay ? 'parkHearsay' : 'unread'))}</p>` : ''}${sourceHtml({ checked: x.checked || checked, sources: [{ title: x.title, url: x.url }] })}` : '';
 }
 function transitHtml(id) {
   const p = POIS[id], r = TRANSIT.cities[id];
@@ -2177,17 +2179,17 @@ function ruleRows(code) {
   ].filter(([, text]) => text);
 }
 // What helps on the road there: renting, fuel, parking and so on, folded away under one line.
-const TIP_KINDS = ['rent', 'laws', 'nav', 'fuel', 'ev', 'park', 'sleep', 'rv', 'snow', 'mountain', 'altitude', 'animals', 'border', 'busy'];
+const TIP_KINDS = ['rent', 'laws', 'nav', 'fuel', 'ev', 'park', 'sleep', 'rv', 'scooter', 'night', 'rain', 'snow', 'mountain', 'altitude', 'animals', 'border', 'busy'];
 const tipsOf = code => TIP_KINDS.filter(k => RULES[code].tips?.[k]).map(k => [k, RULES[code].tips[k]]);
 function tipsHtml(code) {
   const list = tipsOf(code);
   return list.length ? `<details class="tips"><summary>${esc(t('tips'))}</summary>${list.map(([k, rows]) => `<p><b>${esc(t(`tip_${k}`))}</b></p><ul class="lines">${rows.map(x => `<li>${esc(content(x.text))} ${outLink(x.url, t('details'))}${unreadNote(x)}</li>`).join('')}</ul>`).join('')}</details>` : '';
 }
 function rulesHtml(code) {
-  const rows = ruleRows(code), one = ([, text, link]) => `${esc(text)}${link ? ` ${outLink(link[0], link[1])}` : ''}`, fines = rows.filter(([k]) => k === 'drvFine'), n = LICENCE_NOTES[code];
+  const rows = ruleRows(code), one = ([, text, link]) => `${esc(text)}${link ? ` ${outLink(link[0], link[1])}` : ''}`, fines = rows.filter(([k]) => k === 'drvFine'), n = licenceOf(code);
   return rows.filter(([k]) => k !== 'drvFine').map(x => `<p><b>${esc(t(x[0]))}</b><br>${one(x)}</p>`).join('') +
     (fines.length ? `<p><b>${esc(t('drvFine'))}</b></p><ul class="lines">${fines.map(x => `<li>${one(x)}</li>`).join('')}</ul>` : '') +
-    (n ? `<p><b>${esc(t('licence'))}</b><br>${esc(content(n.text[LANG_COL[state.lang]]))} ${outLink(n.url, content(n.site))}</p>` : '') + tipsHtml(code) +
+    (n ? `<p><b>${esc(t('licence'))}</b><br>${esc(n.text)} ${n.link}</p>` : '') + tipsHtml(code) +
     sourceHtml({ checked: DATA.DRIVING.checked, sources: RULES[code].sources });
 }
 // The countries of this trip in driving order, and what changes at every border. A country without a stop is only passed.
@@ -2586,7 +2588,7 @@ function tripText(full = true, part = null) {
     const rows = ruleRows(code), fines = rows.filter(([k]) => k === 'drvFine').map(([, text]) => inMoney(text.replace(/。$/, ''), landMoney(code)));
     for (const [k, text, link] of rows) if (k !== 'drvFine' && (full || k !== 'spd')) put(`  - ${pair(t(k), inMoney(text, landMoney(code)))}${link && ['toll', 'warn'].includes(k) ? ` ${link[0]}` : ''}`);
     if (full && fines.length) put(`  - ${pair(t('drvFine'), fines.join(semi()))}`);
-    if (full && LICENCE_NOTES[code]) put(`  - ${pair(t('licence'), content(LICENCE_NOTES[code].text[LANG_COL[state.lang]]))}`);
+    if (full && licenceOf(code)) put(`  - ${pair(t('licence'), inMoney(licenceOf(code).text, landMoney(code)))}`);
     if (full && stopsIn.has(code)) for (const [k, rows] of tipsOf(code)) put(`  - ${pair(t(`tip_${k}`), inMoney(rows.map(x => content(x.text).trim()).join(/^(zh|ja)/.test(state.lang) ? '' : ' '), landMoney(code)))}`);
     const h = SOS.countries[code]?.highway;
     if (h) put(`  - ${pair(t('sosRoad'), inMoney(`${content(h.how)} ${content(h.cost)}`, landMoney(code)))}`);

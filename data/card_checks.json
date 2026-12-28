@@ -5151,13 +5151,18 @@
   },
   "siemreap": {
    "fix": {
-    "hours": "吳哥窟 05:00–18:30；2026 官方門票：1 日 US$37、3 日 US$62（10 天內任選 3 天）、7 日 US$72"
+    "hours": "吳哥窟 05:00–18:30；2026 官方門票：1 日 US$37、3 日 US$62（10 天內任選 3 天）、7 日 US$72",
+    "cutoff": "可提前於官方 App / 官網線上購票免排隊；景區內外國人不可自駕，標準玩法為包嘟嘟車（約 US$20–$35/天）或冷氣車附司機（約 US$40–$70/天）"
    },
-   "why": "hours: closing 18:00 -> 18:30; official ticket page (prices and validity confirmed).",
+   "why": "hours: closing 18:00 -> 18:30; official ticket page (prices and validity confirmed). cutoff: price of a car with driver US$25-45 -> tuk-tuk 20-35, car 40-70 (Angkor Wat Guide, undated, read 2026-12-28).",
    "sources": [
     {
      "title": "Angkor Enterprise - Available tickets",
      "url": "https://www.angkorenterprise.gov.kh/en/available-tickets"
+    },
+    {
+     "title": "Angkor Wat Guide：園內交通（年份不明）",
+     "url": "https://angkorwat-guide.com/plan-your-visit/transport-inside-the-park/"
     }
    ]
   },

@@ -120,7 +120,8 @@ data.DRIVING = JSON.parse(read('data/driving.json'));
 for (const c of Object.values(data.DRIVING.countries)) { delete c.why; delete c.unsure; } // for whoever checks the data, not for the page
 // What helps on the road there, by country: renting, fuel, parking and so on. The kinds are named in src/app.js.
 {
-  const { countries } = JSON.parse(read('data/drive_tips.json'));
+  const { countries, licences } = JSON.parse(read('data/drive_tips.json'));
+  for (const [code, { text, url, seen }] of Object.entries(licences)) data.DRIVING.countries[code].licence = { text, url, ...(seen && { unread: true }) };
   for (const [code, kinds] of Object.entries(countries)) data.DRIVING.countries[code].tips = Object.fromEntries(Object.entries(kinds).map(([k, list]) => [k, list.map(({ text, url, seen }) => ({ text, url, ...(seen && { unread: true }) }))]));
 }
 // Where cars are limited by hour, by permit or altogether. The quotes and doubts stay in the file.

@@ -544,13 +544,23 @@ test('visitors never see the internal project code', () => {
   assert.match(page, /<title>RoadTrip Butler/);
 });
 
-test('practical tips cover all of East Asia, each with its source', () => {
-  const { countries, checked } = JSON.parse(read('data/drive_tips.json')), KINDS = read('src/app.js').match(/const TIP_KINDS = \[(.*?)\]/)[1].match(/\w+/g);
+test('practical tips cover East, South and Southeast Asia, each with its source', () => {
+  const { countries, licences, checked } = JSON.parse(read('data/drive_tips.json')), page = pageData(read('index.html')).DRIVING.countries, KINDS = read('src/app.js').match(/const TIP_KINDS = \[(.*?)\]/)[1].match(/\w+/g);
   assert.match(checked, /^\d{4}-\d\d-\d\d$/);
   for (const c of ['CN', 'JP', 'KR', 'TW', 'HK', 'MO']) {
     assert.ok(countries[c], c);
     for (const k of ['rent', 'fuel', 'park', ...(c === 'MO' ? [] : ['nav'])]) assert.ok(countries[c][k]?.length, `${c} ${k}`);
   }
+  // Every country of a finished region says whose licence is good there and what renting is like, in one of the two ways.
+  for (const c of new Set(P.filter(p => p.state.startsWith('SEA-') && !['campus', 'port'].includes(p.type)).map(p => core.countryAt(p)))) {
+    if (c === 'KZ') continue; // a single university
+    assert.ok(countries[c]?.rent?.length && licences[c], c);
+    const x = licences[c];
+    assert.ok(x.title && x.text.endsWith('。') && x.text.length <= 160, `${c}: ${x.text}`);
+    assert.match(x.url, /^https?:\/\//);
+    assert.equal(page[c].licence.text, x.text);
+  }
+  for (const c of Object.keys(licences)) assert.ok(!text.LICENCE_NOTES[c], c);
   for (const [c, kinds] of Object.entries(countries)) for (const [k, list] of Object.entries(kinds)) {
     assert.ok(DRIVING.countries[c] && KINDS.includes(k), `${c} ${k}`);
     for (const x of list) {

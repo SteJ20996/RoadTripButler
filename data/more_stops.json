@@ -5426,7 +5426,7 @@
    "lon": 77.58472,
    "summary": "拉達克首府，海拔約3,500公尺：舊王宮與香提佛塔俯瞰城鎮，周邊有提克西、赫米斯等寺院；往北越卡東拉山口到努布拉谷。",
    "hours": "馬納利–列城公路通常5月中至11月下旬通車（2026年5月16日開通）；冬季只能搭機。",
-   "cutoff": "抵達後先在列城適應48小時再上高山口；外國人去努布拉、班公湖須保護區許可；據報外地租車不得在當地載客觀光；經斯利那加的路穿越FCDO勸阻區。",
+   "cutoff": "抵達後先在列城適應48小時再上高山口；外國人去努布拉、班公湖須保護區許可；外地租來的車可開到列城，但當地計程車工會不准開去努布拉和班公湖；經斯利那加的路穿越FCDO勸阻區。",
    "reserve": "外國人保護區許可須事先經列城旅行社或縣府辦理",
    "resUrl": "https://tourism.ladakh.gov.in/advisory",
    "truth": {
@@ -5471,6 +5471,10 @@
     {
      "title": "India travel advice - GOV.UK",
      "url": "https://www.gov.uk/foreign-travel-advice/india"
+    },
+    {
+     "title": "Discover With Dheeraj：拉達克禁止外地自駕租車",
+     "url": "https://discoverwithdheeraj.com/rented-self-drive-cars-in-leh-ladakh-banned-other-updates/"
     }
    ]
   },
@@ -5482,7 +5486,7 @@
    "lat": 32.24496,
    "lon": 77.1882,
    "summary": "比亞斯河谷的山城：舊馬納利與雪松林中的希丁巴女神廟，北邊有瓦希斯特溫泉與索朗谷，夏季可上羅唐山口，經阿塔爾隧道通往拉胡爾。",
-   "hours": "羅唐山口冬季封閉，2026年5月17日開放；Wikivoyage稱每週二09:00–18:00封路施工。",
+   "hours": "羅唐山口冬季封閉，2026年5月17日開放；週二常封路維修，有時放寬，以許可網站的日期為準。",
    "cutoff": "多數遊客包車，Wikivoyage列一日約₹1,800；外州車在入境關卡可能被收入境稅與綠色稅；上羅唐山口須線上許可（₹550），走阿塔爾隧道免許可。",
    "reserve": "羅唐山口許可須提前在官方網站申請，每日限量",
    "resUrl": "https://rohtangpermits.hp.gov.in/Home/InformatoryScreen",
@@ -5528,7 +5532,7 @@
    "lon": 85.32,
    "summary": "尼泊爾首都與加德滿都谷地中心：舊王宮所在的杜巴廣場、帕斯帕提那寺、博達哈佛塔與山丘上的斯瓦揚布納特，東邊12公里有巴克塔布古城。",
    "hours": "帕斯帕提那寺外國人門票為當日單次入場；加德滿都杜巴廣場門票含特里布萬博物館。",
-   "cutoff": "尼泊爾靠左行駛，無法租車自駕，多數人包車；印度車入境須先線上登記、海關費每天NPR 600（2026年）；須持1968年公約國際駕照；避免夜間開車。",
+   "cutoff": "尼泊爾靠左行駛，自駕租車很少見，多數人包車附司機；印度車入境須先線上登記、海關費每天NPR 600（2026年）；須持1968年公約國際駕照；避免夜間開車。",
    "reserve": "無需預約",
    "resUrl": "https://ntb.gov.np/plan-your-trip/before-you-come/heritage-site-entry-fees",
    "truth": {
@@ -5565,6 +5569,10 @@
     {
      "title": "Bhaktapur - Wikivoyage",
      "url": "https://en.wikivoyage.org/wiki/Bhaktapur"
+    },
+    {
+     "title": "DiscoverCars：尼泊爾租車",
+     "url": "https://www.discovercars.com/nepal"
     }
    ]
   },
@@ -5577,12 +5585,12 @@
    "lon": 83.98528,
    "summary": "費瓦湖畔的城市，可遠眺安納布爾納群峰：湖上划船、山頂世界和平塔、薩朗科特觀景台，也是山區健行的出發地。",
    "hours": "世界和平塔每日05:00–18:00、免費；薩朗科特纜車05:00–17:30（2023年資料）。",
-   "cutoff": "加德滿都來的普里特維公路拓寬未完，Ghoptebhir等處每天11:00–16:00封路（2026年11月報導）；6至10月雨季常坍方；避免夜間開車。",
+   "cutoff": "加德滿都來的普里特維公路拓寬未完，常每天固定封路幾小時，時段每幾週就改，出發前先查；6至10月雨季常坍方；避免夜間開車。",
    "reserve": "無需預約",
    "resUrl": "https://www.gov.uk/foreign-travel-advice/nepal/safety-and-security",
    "truth": {
     "badge": "公路施工封路",
-    "fact": "加德滿都往博卡拉的普里特維公路拓寬五年仍未完工，路況差、常延誤，部分路段每天11:00至16:00封閉施工。"
+    "fact": "加德滿都往博卡拉的普里特維公路拓寬五年仍未完工，路況差、常延誤，部分路段每天封閉幾小時施工。"
    },
    "i18n": {
     "ko": "포카라",
@@ -5606,6 +5614,10 @@
     {
      "title": "Nepal - Wikivoyage",
      "url": "https://en.wikivoyage.org/wiki/Nepal"
+    },
+    {
+     "title": "MeroAuto：Mugling 至 Nagdhunga 公路每日封閉（2026 年 12 月）",
+     "url": "https://www.en.meroauto.com/mugling-nagdhunga-road-to-remain-closed-for-4-hours-daily-for-five-days-from-today/"
     }
    ]
   },
@@ -6739,7 +6751,7 @@
    "lon": 99.93598,
    "summary": "泰國第二大島，開車環島約兩小時；查汶、拉邁海灘最熱鬧，北岸較安靜，也是去安通群島海洋公園的出發點。",
    "hours": "Raja汽車渡輪敦沙⇄利帕諾伊04:00–19:00每小時一班，航程約1.5小時",
-   "cutoff": "開車上島須搭Raja汽車渡輪（小客車含駕駛640銖）；10–12月是島上雨季；需國際駕照，沒有時出事故會有麻煩。",
+   "cutoff": "開車上島搭Raja或Seatran汽車渡輪（2026年4月小客車約700銖，票價常變）；10–12月是島上雨季；需國際駕照，沒有時出事故會有麻煩。",
    "reserve": "渡輪可上官網訂；12/30–4/30車多時加開",
    "resUrl": "https://www.rajaferryport.com/sailing-schedule",
    "truth": {
@@ -6772,6 +6784,10 @@
     {
      "title": "Mu Ko Ang Thong Marine National Park (Thai Holiday Guide)",
      "url": "https://www.thaiholidayguide.com/attraction/muko-ang-thong-marine-national-park/"
+    },
+    {
+     "title": "Matichon（LINE TODAY）：蘇美島渡輪調價（2026 年 4 月）",
+     "url": "https://today.line.me/th/v3/article/LXv2WWr"
     }
    ]
   },
@@ -6927,7 +6943,7 @@
    "lon": 102.44944,
    "summary": "南松河畔的小鎮，四周是石灰岩峰林；可泛舟、探洞、到藍色潟湖游泳，也有熱氣球與動力傘行程。",
    "hours": "藍色潟湖08:00–18:00；河上泛舟的輪胎須在18:00前歸還",
-   "cutoff": "從永珍走高速公路約1.5小時，2026年起按里程收費；往龍坡邦的13號公路是山路、路況差；需1949年版國際駕照，夜間勿開車。",
+   "cutoff": "從永珍走高速公路約1.5小時，2026年起按里程收費；往龍坡邦的13號公路是山路、路況差，2026年12月簽約重建，工期3年；需1949年版國際駕照，夜間勿開車。",
    "reserve": "火車票開車前7天開賣，常提早售完",
    "resUrl": "https://apps.apple.com/us/app/lcr-ticket/id6444795307",
    "truth": {
@@ -6974,6 +6990,10 @@
     {
      "title": "OpenStreetMap: ໄຊສົມບູນ province boundary (relation 5831668)",
      "url": "https://www.openstreetmap.org/relation/5831668"
+    },
+    {
+     "title": "寮國青年廣播電台：13 號公路北段改善工程簽約（2026 年 12 月）",
+     "url": "https://laoyouth-radio.com/flash-news/2026/12/15/10237/contract-signed-for-the-upgrade-of-national-road-13-north-phonhongkasi-under-a-hybrid-contract-model-with-a-10-year-term-including-the-collection-of-tolls-for-vehicles-weighing-12-tons-or-more/"
     }
    ]
   },
@@ -7167,7 +7187,7 @@
    "lon": 108.32863,
    "summary": "16–17世紀的國際貿易港，秋盆河畔保留木造老屋、華人會館與日本橋，夜晚河岸點起絲綢燈籠。",
    "hours": "古城步行與自行車區：夏季09:00–21:30、冬季09:00–21:00；各古蹟約08:30–18:00。",
-   "cutoff": "古城上述時段只限步行與自行車，車須停在外圍；須1968年公約國際駕照；中部10–11月常淹水。",
+   "cutoff": "古城上述時段只限步行與自行車，車須停在外圍，多數旅客包車附司機；須1968年公約國際駕照；中部10–11月常淹水。",
    "reserve": "無需預約；進古城前先在官方售票亭購票",
    "resUrl": "https://hoianheritage.danang.gov.vn/en/news/news-events/announcement-of-the-visiting-in-hoi-an-ancient-town-125.html",
    "truth": {
@@ -7336,7 +7356,7 @@
    "lon": 100.3292,
    "summary": "2008年列入世界遺產的海峽殖民港市：店屋老街、宗祠、廟宇、清真寺與教堂並列，郊外有升旗山與極樂寺。",
    "hours": "升旗山纜車06:30–23:00，下站末班上山21:45；2027年1月4–10日停駛保養。",
-   "cutoff": "靠左行駛，須1949年公約國際駕照加本國駕照；兩座跨海大橋往島方向收費，只收Touch 'n Go或SmartTAG，不收現金；島上尖峰時段塞車。",
+   "cutoff": "靠左行駛，要帶國際駕照和本國駕照；兩座跨海大橋往島方向收費，只收Touch 'n Go或SmartTAG，不收現金；島上尖峰時段塞車。",
    "reserve": "無需預約",
    "resUrl": "https://penanghill.gov.my/index.php/en/facilities-services",
    "truth": {
@@ -7373,6 +7393,10 @@
     {
      "title": "Malaysia travel advice: safety and security – GOV.UK",
      "url": "https://www.gov.uk/foreign-travel-advice/malaysia/safety-and-security"
+    },
+    {
+     "title": "Lowyat.NET：馬來西亞陸路交通局的外國駕照說明（2025 年）",
+     "url": "https://www.lowyat.net/2025/352118/jpj-halts-conversion-of-foreign-driving-licence/"
     }
    ]
   },
@@ -7385,7 +7409,7 @@
    "lon": 102.25111,
    "summary": "葡萄牙、荷蘭、英國先後統治的海峽港城：荷蘭紅屋廣場、聖保羅山教堂遺址、雞場街老街與峇峇娘惹古宅。",
    "hours": "州立博物館（紅屋等）週二至週日09:00–17:30，16:30停止入場，週一休館。",
-   "cutoff": "靠左行駛，須1949年公約國際駕照；老城街道窄、多單行道，尖峰與週末塞車，週末極難找車位。",
+   "cutoff": "靠左行駛，要帶國際駕照和本國駕照；老城街道窄、多單行道，紅屋一帶週末封街，尖峰與週末塞車，週末極難找車位。",
    "reserve": "無需預約",
    "resUrl": "https://perzim.gov.my/harga-tiket",
    "truth": {
@@ -7410,6 +7434,10 @@
     {
      "title": "Malaysia travel advice: safety and security – GOV.UK",
      "url": "https://www.gov.uk/foreign-travel-advice/malaysia/safety-and-security"
+    },
+    {
+     "title": "Lowyat.NET：馬來西亞陸路交通局的外國駕照說明（2025 年）",
+     "url": "https://www.lowyat.net/2025/352118/jpj-halts-conversion-of-foreign-driving-licence/"
     }
    ]
   },
@@ -7475,7 +7503,7 @@
    "lon": 99.8475,
    "summary": "99座島嶼組成、2007年列為聯合國地質公園的免稅島：纜車登馬欽昌山與天空之橋、珍南海灘、紅樹林河道。",
    "hours": "天空纜車遇天候不佳與定期保養日停駛，出發前查官網營運日曆。",
-   "cutoff": "靠左行駛，須1949年公約國際駕照；車輛渡輪只有瓜拉玻璃市往丹絨稜邦港，須提前訂位；島上加油站少且相距遠。",
+   "cutoff": "靠左行駛，要帶國際駕照和本國駕照；車輛渡輪只有瓜拉玻璃市往丹絨稜邦港，須提前訂位；島上加油站少且相距遠。",
    "reserve": "車輛渡輪須提前訂位；纜車旺季排隊可達2小時",
    "resUrl": "https://panoramalangkawi.com/operation-calendar/",
    "truth": {
@@ -7508,6 +7536,10 @@
     {
      "title": "Kuah – OpenStreetMap",
      "url": "https://www.openstreetmap.org/node/585121072"
+    },
+    {
+     "title": "Lowyat.NET：馬來西亞陸路交通局的外國駕照說明（2025 年）",
+     "url": "https://www.lowyat.net/2025/352118/jpj-halts-conversion-of-foreign-driving-licence/"
     }
    ]
   },
@@ -7521,7 +7553,7 @@
    "lon": 116.0725,
    "summary": "沙巴首府亞庇有加雅街市集、外海國家公園五島與海濱夕陽；東北方約100公里是京那巴魯公園與4,095公尺的京那巴魯山。",
    "hours": "加雅街週日市集06:30–13:00，晚到就錯過；週五、週六晚上另有夜市。",
-   "cutoff": "靠左行駛，須1949年公約國際駕照；往京那巴魯公園最後約40公里是人煙稀少的山路、路標少，先加滿油；部分租車公司禁止開進汶萊。",
+   "cutoff": "靠左行駛，要帶國際駕照和本國駕照；往京那巴魯公園最後約40公里是人煙稀少的山路、路標少，先加滿油；部分租車公司禁止開進汶萊。",
    "reserve": "登京那巴魯山須預訂3天2夜套裝，2026年12月15日開放訂位",
    "resUrl": "https://sabahparks.org.my/services/mount-kinabalu-climbing",
    "truth": {
@@ -7554,6 +7586,10 @@
     {
      "title": "Malaysia travel advice: safety and security – GOV.UK",
      "url": "https://www.gov.uk/foreign-travel-advice/malaysia/safety-and-security"
+    },
+    {
+     "title": "Lowyat.NET：馬來西亞陸路交通局的外國駕照說明（2025 年）",
+     "url": "https://www.lowyat.net/2025/352118/jpj-halts-conversion-of-foreign-driving-licence/"
     }
    ]
   },
@@ -7566,7 +7602,7 @@
    "lon": 110.34389,
    "summary": "砂拉越首府：河濱步道與對岸瑪格烈達堡、婆羅洲文化博物館，郊外有實蒙谷紅毛猩猩中心與峇哥國家公園。",
    "hours": "實蒙谷紅毛猩猩餵食時間09:00與15:00；峇哥國家公園只能搭船進入。",
-   "cutoff": "靠左行駛，須1949年公約國際駕照；砂拉越自行管理入境，從半島或沙巴來都要過關蓋章；開車往沙巴須經汶萊。",
+   "cutoff": "靠左行駛，要帶國際駕照和本國駕照；砂拉越自行管理入境，從半島或沙巴來都要過關蓋章；開車往沙巴須經汶萊。",
    "reserve": "峇哥國家公園園內住宿須及早預訂",
    "resUrl": "https://selfregister.sarawakforestry.com",
    "truth": {
@@ -7595,6 +7631,10 @@
     {
      "title": "Malaysia travel advice: safety and security – GOV.UK",
      "url": "https://www.gov.uk/foreign-travel-advice/malaysia/safety-and-security"
+    },
+    {
+     "title": "Lowyat.NET：馬來西亞陸路交通局的外國駕照說明（2025 年）",
+     "url": "https://www.lowyat.net/2025/352118/jpj-halts-conversion-of-foreign-driving-licence/"
     }
    ]
   },
@@ -7607,7 +7647,7 @@
    "lon": 114.93914,
    "summary": "汶萊首都：金頂的奧瑪阿里賽夫丁清真寺、河上高腳屋聚落水村、皇室禮儀博物館與蘇丹王宮。",
    "hours": "奧瑪阿里清真寺週六至週四08:30–17:30間分三段開放，週五只開16:30–17:30。",
-   "cutoff": "外國車牌只能在14個指定加油站加V-Power高級油，多收現金；陸路關口週末大排長龍；部分馬來西亞租車禁止開進汶萊。",
+   "cutoff": "外國車牌只能在指定加油站（全國約14至16個）加V-Power高級油，多收現金；陸路關口週末大排長龍；部分馬來西亞租車禁止開進汶萊。",
    "reserve": "無需預約",
    "resUrl": "https://www.bruneitourism.com/",
    "truth": {
@@ -7640,6 +7680,10 @@
     {
      "title": "Can I drive the car across borders? – WAHDAH Knowledge Base",
      "url": "https://www.wahdah.my/help/bookings/can-i-drive-the-car-across-borders"
+    },
+    {
+     "title": "The Scoop：外國車入境汶萊的加油規定（2026 年 3 月）",
+     "url": "https://thescoop.co/2026/03/31/foreign-vehicles-must-have-3-4-tank-to-enter-brunei-from-april-1-doe/"
     }
    ]
   },
@@ -7652,7 +7696,7 @@
    "lon": 120.97722,
    "summary": "菲律賓首都：西班牙時期的王城區有聖地牙哥堡、聖奧古斯丁教堂與主教座堂，南邊緊鄰黎剎公園與國家博物館。",
    "hours": "聖地牙哥堡平日08:00–22:00、週末06:00–22:00，最後入場平日20:00、週末20:30。",
-   "cutoff": "平日07:00–10:00與17:00–20:00依車牌尾數限行（週一1、2，週二3、4…週五9、0），假日暫停；避免夜間行車。",
+   "cutoff": "平日07:00–10:00與17:00–20:00依車牌尾數限行（週一1、2，週二3、4…週五9、0），馬卡蒂市07:00–19:00都限行，假日暫停；避免夜間行車。",
    "reserve": "無需預約",
    "resUrl": "https://intramuros.gov.ph/hours/",
    "truth": {
@@ -7685,6 +7729,10 @@
     {
      "title": "Manila/Intramuros – Wikivoyage",
      "url": "https://en.wikivoyage.org/wiki/Manila/Intramuros"
+    },
+    {
+     "title": "Expressway.PH：馬尼拉大都會車牌限行",
+     "url": "https://www.expressway.ph/violations/number-coding"
     }
    ]
   },
