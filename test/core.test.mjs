@@ -1100,6 +1100,13 @@ test('the page of a suggested route has the days that the map shows', () => {
   assert.ok(still && onTheWay, 'some days have no drive, and some nights are between two stops');
 });
 
+test('Sydney has one name in Traditional Chinese', () => {
+  const { POIS, CITY_MICRO, CITY_ATTRACTIONS, TOURS } = pageData(read('index.html')), said = JSON.stringify([POIS, CITY_MICRO, CITY_ATTRACTIONS, TOURS]).replaceAll('悉尼蓝山实拍', '').replace(/"cn":"[^"]*"/g, '');
+  assert.ok(!said.includes('悉尼') && POIS.sydney.name.startsWith('雪梨與藍山') && toSimplified(POIS.sydney.name).startsWith('悉尼与蓝山'));
+  for (const f of ['zh-hant.html', 'zh-hant/au-coast.html', 'zh-hant/au-pacific.html']) assert.ok(read(f).includes('雪梨與藍山') && !read(f).includes('悉尼'), f);
+  assert.ok(read('zh-hans/au-coast.html').includes('悉尼与蓝山'));
+});
+
 test('Simplified Chinese says what the mainland says', () => {
   const says = { 紐西蘭: '新西兰', 克羅埃西亞海岸: '克罗地亚海岸', '寮國：永珍到龍坡邦': '老挝：万象到琅勃拉邦', '高 68 公尺，寬 12 呎 6 吋': '高 68 米，宽 12 英尺 6 英寸', 義大利麵: '意大利面', 新南威爾斯州: '新南威尔士州',
     露營車和機車: '房车和摩托车', 沒有網路也能打開: '没有网络也能打开', 請先在網路上買票: '请先在网上买票', 可以搭機場巴士: '可以搭机场巴士', 計畫: '计划', 著名: '著名', 看著: '看着', 乾隆: '乾隆' };
