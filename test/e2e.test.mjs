@@ -512,6 +512,18 @@ test('browser', opts, async s => {
       await p.click('#tripTools [data-tool=export]');
       assert.ok((await p.inputValue('#exportText')).includes(camp.find), 'the name to search for goes along');
     }),
+    s.test('where to leave the car: on the card, with a word when only travellers say so, and in the text to take along', async t => {
+      const { stops } = JSON.parse(readFileSync(new URL('../data/parking.json', import.meta.url), 'utf8'));
+      const p = await open(t, { state: { origin: 'zigong', selected: ['zigong', 'jianmenguan', 'zhangjiajie'], states: [], group: 'EA' } });
+      const card = async id => { await p.locator(`#dayList [data-open=${id}]`).first().click(); const s = await text(p, '#card .body'); await p.click('[data-card=close]'); return s; };
+      const official = await card('jianmenguan'), told = await card('zhangjiajie');
+      assert.ok(!stops.jianmenguan.hearsay && official.includes('車停哪裡') && official.includes(stops.jianmenguan.text));
+      assert.doesNotMatch(official, /不是官方公布的/);
+      assert.ok(stops.zhangjiajie.hearsay && told.includes(stops.zhangjiajie.text));
+      assert.match(told, /不是官方公布的/);
+      await p.click('#tripTools [data-tool=export]');
+      assert.ok((await p.inputValue('#exportText')).includes(`車停哪裡：${stops.jianmenguan.text.slice(0, 12)}`));
+    }),
     s.test('a night in a camper is never put across the water', async t => {
       const p = await open(t, { state: { origin: 'okayama', selected: ['okayama', 'takamatsu', 'tokushima'], states: [], group: 'EA', travel: 'rv' } });
       const nights = await p.locator('#dayList .sleep').allTextContents();
