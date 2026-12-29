@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="version" content="0fc87d1f7be9">
+<meta name="version" content="86adc710d8f9">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>RoadTrip Butler: Free Road Trip Planner and Map</title>
 <meta name="description" content="Free road trip planner: choose a start, an end, and the number of days to get each day’s route, driving time, and overnight stop. 176 suggested trips worldwide, RV campgrounds, park entrances, and city safety zones.">
@@ -783,10 +783,19 @@ a { color: var(--act); text-underline-offset: 3px; }
 :where(.brand, .hello-sign h2, #intro h1)::before { content: ""; flex: none; width: 26px; height: 34px; background: var(--logo) center / contain no-repeat; }
 .brand::before { position: absolute; inset-block: 0; inset-inline-start: 0; margin-block: auto; }
 .hello-sign h2, #intro h1 { display: flex; align-items: center; gap: 10px; }
-.sign select, #helloLang { --arrow: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none' stroke='%23fff' stroke-width='2'%3E%3Cpath d='m1.5 1.5 4.5 4.5 4.5-4.5'/%3E%3C/svg%3E"); --in: 4px; --up: 6px; color: #fff; }
-.sign select option { color: #15181d; background: #fff; }
-.lang { flex: none; }
-.lang select { font-size: 13px; }
+.sign .tongue, .hello-sign .tongue { --arrow: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none' stroke='%23fff' stroke-width='2'%3E%3Cpath d='m1.5 1.5 4.5 4.5 4.5-4.5'/%3E%3C/svg%3E"); --in: 4px; --up: 6px; color: #fff; }
+.lang { flex: none; font-size: 13px; }
+/* The menu that changes the language. For whoever's browser does not say what it speaks (.turns), the names of all nine take turns on it: it is
+   as wide as the longest and nothing moves, and the menu itself lies over the names, its own text unseen. */
+.tongue { --in: 10px; --up: 8px; position: relative; flex: none; display: inline-grid; }
+.tongue[hidden], .names { display: none; }
+.tongue select { --in: inherit; --up: inherit; }
+.tongue option { color: var(--ink); background: var(--bg); }
+.turns .names { display: grid; padding-block: var(--up); padding-inline: var(--in) calc(var(--in) + 20px); white-space: nowrap; }
+.names span { grid-area: 1 / 1; text-align: end; opacity: 0; transition: opacity .2s; }
+.names .on { opacity: 1; transition-delay: .2s; }
+.turns .tongue select { position: absolute; inset: 0; width: 100%; color: transparent; }
+@media (forced-colors: active) { .names { visibility: hidden; } } /* there the menu shows its text whatever we say */
 .ends { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 4px; }
 .origin { display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: 6px; padding: 1px 0; text-align: start; border-radius: 6px; }
 .origin b, .origin small { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
@@ -1313,7 +1322,7 @@ summary { cursor: pointer; padding: 6px 0; font-weight: 600; }
   .brand b { font-size: 14px; }
   .brand::before { width: 17px; height: 22px; }
   .brand span { display: none; }
-  .lang select { --up: 3px; }
+  .lang .tongue { --up: 3px; }
   .ends { margin-top: 0; }
   .origin small { font-size: 12px; line-height: 1.25; }
   .origin b { font-size: 17px; }
@@ -1507,7 +1516,8 @@ dl.ride .link { padding: 0; min-height: 0; text-align: start; }
 #legend .ln.drive { background: #4f46e5; }
 #legend .ln.shut { background: repeating-linear-gradient(90deg, #15181d 0 6px, #fff 6px 9px); }
 #planRadiusOut { grid-column: 1 / -1; text-align: start; }
-#planLang { --in: 9px; --up: 6px; flex: none; margin-inline-start: auto; border: 1px solid var(--line); font-size: 14px; }
+#planTongue { --in: 9px; --up: 6px; margin-inline-start: auto; font-size: 14px; }
+#planLang { border: 1px solid var(--line); }
 #planHello { margin: 0 0 12px; font-size: 14px; }
 #planMoreBtn { display: grid; grid-template-columns: 1fr auto; gap: 2px 10px; align-items: center; margin-top: 16px; text-align: start; }
 #planMoreBtn small { grid-column: 1; color: var(--muted); font-size: 13px; font-weight: 400; }
@@ -1552,8 +1562,7 @@ dl.ride .link { padding: 0; min-height: 0; text-align: start; }
 .hello-sign header { gap: 2px; margin: -6px 0 6px; }
 .hello-sign p { font-size: 14px; }
 .hello-sign h2 { flex: 1; font-size: 22px; font-weight: 800; outline: 0; }
-#helloLang { flex: none; max-width: 9em; font-size: 13px; }
-#helloLang option { color: #15181d; background: #fff; }
+.hello-sign .tongue { font-size: 13px; }
 .hello-sign .x, .hello-sign .x:hover { color: #fff; }
 .hello-sign .x:hover { background: none; opacity: .75; }
 .hello-list { list-style: none; display: grid; gap: 14px; padding-block: 8px 0; padding-inline: 26px calc(26px - var(--sb)); }
@@ -1591,7 +1600,7 @@ dl.ride .link { padding: 0; min-height: 0; text-align: start; }
 <script>
 // Runs before the app, which is large: settles the language and says what is on its way. The first that applies is the language a page of the
 // site leads here with (#go?lang=ja), the one used last time, or the browser's when it is one of the nine; English when it is
-// another one, and Simplified Chinese when the browser does not say (some in-app browsers name none, or only 'und' or 'C').
+// another one or the browser does not say (some in-app browsers name none, or only 'und' or 'C').
 (() => {
   // The address without https is another place to the browser, and nothing can be kept there for use without a signal. Whoever comes by it
   // is sent on, with the trips and settings saved there; a saved Google key stays behind. They are taken in only where there are none yet, and
@@ -1616,7 +1625,7 @@ dl.ride .link { padding: 0; min-height: 0; text-align: start; }
   try { saved = JSON.parse(localStorage.getItem(KEY)).lang; } catch { /* a first visit */ }
   const browser = () => {
     const said = [...(navigator.languages || []), navigator.language].filter(l => /^(?!und|mul|zxx|mis)[a-z]{2,3}([-_]|$)/i.test(l || ''));
-    if (!said.length) return 'zh-CN';
+    if (!said.length) root.dataset.unsaid = 1; // the app then lets the names of the languages take turns on the menu
     for (const l of said) {
       if (/^zh/i.test(l)) return /hant|-(tw|hk|mo)\b/i.test(l) ? 'zh-TW' : 'zh-CN';
       const id = ids.find(x => x.slice(0, 2) === l.slice(0, 2).toLowerCase());
@@ -1639,7 +1648,7 @@ dl.ride .link { padding: 0; min-height: 0; text-align: start; }
     <header class="sign">
       <div class="sign-top">
         <strong class="brand"><b>RoadTrip Butler</b> <span data-t="appName"></span></strong>
-        <label class="lang"><span class="sr" data-t="langLabel"></span><select id="langSelect"></select></label>
+        <label class="lang"><span class="sr" data-t="langLabel"></span><span class="tongue"><span class="names" aria-hidden="true"></span><select id="langSelect"></select></span></label>
         <button type="button" class="help" id="helloBtn" data-aria="helloOpen" aria-haspopup="dialog"><span aria-hidden="true">?</span></button>
       </div>
       <div class="ends">
@@ -1854,7 +1863,7 @@ dl.ride .link { padding: 0; min-height: 0; text-align: start; }
 <!-- what the site is: once for a first visitor, then behind the question mark -->
 <dialog id="helloDialog" aria-labelledby="helloTitle" aria-describedby="helloLead"><div class="hello">
   <div class="hello-sign">
-    <header><h2 id="helloTitle" tabindex="-1">RoadTrip Butler</h2><select id="helloLang" data-aria="langLabel"></select><button type="button" class="x" data-close data-aria="close">×</button></header>
+    <header><h2 id="helloTitle" tabindex="-1">RoadTrip Butler</h2><span class="tongue"><span class="names" aria-hidden="true"></span><select id="helloLang" data-aria="langLabel"></select></span><button type="button" class="x" data-close data-aria="close">×</button></header>
     <p id="helloLead" data-t="helloLead"></p>
   </div>
   <ul class="hello-list">
@@ -1869,7 +1878,7 @@ dl.ride .link { padding: 0; min-height: 0; text-align: start; }
 </dialog>
 
 <dialog id="planDialog" class="picker rows" aria-labelledby="planTitle">
-  <header><h2 id="planTitle" tabindex="-1"></h2><select id="planLang" data-aria="langLabel" hidden></select><button type="button" class="x" data-close data-aria="close">×</button></header>
+  <header><h2 id="planTitle" tabindex="-1"></h2><span class="tongue" id="planTongue" hidden><span class="names" aria-hidden="true"></span><select id="planLang" data-aria="langLabel"></select></span><button type="button" class="x" data-close data-aria="close">×</button></header>
   <div class="scroll">
     <p id="planHello" class="hint" data-t="planWelcomeHint" hidden></p>
     <div id="planTour"></div>
@@ -5177,6 +5186,7 @@ const store = {
 };
 const DEFAULTS = {
   lang: '', labelMode: 'sys', base: 'roadmap',
+  langAsk: false, // true while the browser has not said what it speaks and nobody has been to the language menu
   origin: '', selected: [], // nobody has a start until they choose one
   restDays: -1, // days without driving: -1 for our advice, or the traveller's own number
   originPlay: false, keepCar: false, // keepCar: bring the car across by ferry where one could also fly
@@ -5267,6 +5277,7 @@ state.costs = cleanCosts(state.costs);
 if (!['km', 'mi'].includes(state.distUnit)) state.distUnit = '';
 if (!['kml', 'l100', 'mpg'].includes(state.useUnit)) state.useUnit = '';
 state.lang = startLang;
+if (document.documentElement.dataset.unsaid) state.langAsk = true;
 state.selected = state.selected.filter(id => POIS[id]);
 if (!POIS[state.end] || state.end === state.origin) state.end = '';
 if (!core.tour(state.tour)) state.tour = '';
@@ -5393,6 +5404,25 @@ const dots = (...parts) => parts.filter(Boolean).map(esc).join('<i class="sep"><
 const mark = p => isCampus(p) ? `<span class="rank">${esc(p.qs ? `QS ${p.qs}` : `${t('uniUsShort')} ${p.us}`)}</span>` : isPort(p) ? `<span class="rank">${esc(t('typePort'))}</span>` : score(p.safety);
 function score(n, tier = core.scoreTier(n)) { return `<span class="score t-${tier}">${n}</span>`; }
 
+// Whoever's browser does not say what it speaks is given English and may not read it: the names of the nine languages take turns on the buttons
+// that change it, three seconds each, from the one in use. Only the names; the page stays as it is. Once they get to the menu it is over for good.
+let tongue = 0, tongueTimer;
+const sayTongue = n => { tongue = n % LANGS.length; for (const el of document.querySelectorAll('.names')) [...el.children].forEach((x, i) => x.classList.toggle('on', i === tongue)); };
+const ownTongue = () => sayTongue(LANGS.findIndex(([id]) => id === state.lang));
+function turnTongues() {
+  for (const el of document.querySelectorAll('.names')) el.innerHTML = LANGS.map(([v, n]) => `<span lang="${{ 'zh-TW': 'zh-Hant', 'zh-CN': 'zh-Hans' }[v] || v}">${n}</span>`).join('');
+  document.documentElement.classList.add('turns');
+  ownTongue();
+  tongueTimer = setInterval(() => { if (!document.hidden) sayTongue(tongue + 1); }, 3000);
+}
+function stopTongues() {
+  if (!state.langAsk) return;
+  state.langAsk = false;
+  save();
+  clearInterval(tongueTimer);
+  ownTongue();
+}
+
 function applyLanguage() {
   document.documentElement.lang = { 'zh-TW': 'zh-Hant', 'zh-CN': 'zh-Hans' }[state.lang] || state.lang;
   document.documentElement.dir = rtl() ? 'rtl' : 'ltr';
@@ -5416,6 +5446,7 @@ function applyLanguage() {
   }).join('');
   $('flySelect').innerHTML = `<option value="">${esc(t('flyTo'))}${isPhone() ? '' : ` (${Object.keys(CITY_MICRO).length})`}</option>` + options(p => CITY_MICRO[p.id]);
   $('langSelect').value = state.lang;
+  ownTongue();
   $('helloBtn').title = t('helloOpen');
   renderHello();
   renderNews();
@@ -6659,7 +6690,7 @@ function renderPlan() {
   $('planPlaces').innerHTML = row('planOrigin', 'originLabel', origin, 'planPick') + row('planEnd', 'endLabel', loop ? '' : end, loop ? 'endLoop' : 'planPick');
   $('planMust').innerHTML = row('planVia', 'planVia', via, 'planAny');
   $('planTitle').textContent = t(first ? 'planWelcome' : draft.again ? 'planAgain' : 'planOpen');
-  $('planHello').hidden = $('planLook').hidden = $('planLang').hidden = !first;
+  $('planHello').hidden = $('planLook').hidden = $('planTongue').hidden = !first;
   $('planLang').value = state.lang;
 
   const start = loop ? draft.radius : draft.detour, ready = origin && (loop || end);
@@ -9896,6 +9927,8 @@ on('helloDialog', 'close', () => { state.hello = true; if (!$('planDialog').open
 
 // ===================================================================== start
 $('langSelect').innerHTML = $('planLang').innerHTML = $('helloLang').innerHTML = LANGS.map(([v, n]) => `<option value="${v}">${n}</option>`).join('');
+for (const el of document.querySelectorAll('.tongue select')) for (const type of ['mousedown', 'focus', 'change']) el.addEventListener(type, stopTongues);
+if (state.langAsk) turnTongues();
 applyLanguage();
 showTab('trip');
 leafletEngine.show(true);

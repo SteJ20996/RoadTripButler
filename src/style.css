@@ -84,10 +84,19 @@ a { color: var(--act); text-underline-offset: 3px; }
 :where(.brand, .hello-sign h2, #intro h1)::before { content: ""; flex: none; width: 26px; height: 34px; background: var(--logo) center / contain no-repeat; }
 .brand::before { position: absolute; inset-block: 0; inset-inline-start: 0; margin-block: auto; }
 .hello-sign h2, #intro h1 { display: flex; align-items: center; gap: 10px; }
-.sign select, #helloLang { --arrow: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none' stroke='%23fff' stroke-width='2'%3E%3Cpath d='m1.5 1.5 4.5 4.5 4.5-4.5'/%3E%3C/svg%3E"); --in: 4px; --up: 6px; color: #fff; }
-.sign select option { color: #15181d; background: #fff; }
-.lang { flex: none; }
-.lang select { font-size: 13px; }
+.sign .tongue, .hello-sign .tongue { --arrow: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none' stroke='%23fff' stroke-width='2'%3E%3Cpath d='m1.5 1.5 4.5 4.5 4.5-4.5'/%3E%3C/svg%3E"); --in: 4px; --up: 6px; color: #fff; }
+.lang { flex: none; font-size: 13px; }
+/* The menu that changes the language. For whoever's browser does not say what it speaks (.turns), the names of all nine take turns on it: it is
+   as wide as the longest and nothing moves, and the menu itself lies over the names, its own text unseen. */
+.tongue { --in: 10px; --up: 8px; position: relative; flex: none; display: inline-grid; }
+.tongue[hidden], .names { display: none; }
+.tongue select { --in: inherit; --up: inherit; }
+.tongue option { color: var(--ink); background: var(--bg); }
+.turns .names { display: grid; padding-block: var(--up); padding-inline: var(--in) calc(var(--in) + 20px); white-space: nowrap; }
+.names span { grid-area: 1 / 1; text-align: end; opacity: 0; transition: opacity .2s; }
+.names .on { opacity: 1; transition-delay: .2s; }
+.turns .tongue select { position: absolute; inset: 0; width: 100%; color: transparent; }
+@media (forced-colors: active) { .names { visibility: hidden; } } /* there the menu shows its text whatever we say */
 .ends { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 4px; }
 .origin { display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: 6px; padding: 1px 0; text-align: start; border-radius: 6px; }
 .origin b, .origin small { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
@@ -614,7 +623,7 @@ summary { cursor: pointer; padding: 6px 0; font-weight: 600; }
   .brand b { font-size: 14px; }
   .brand::before { width: 17px; height: 22px; }
   .brand span { display: none; }
-  .lang select { --up: 3px; }
+  .lang .tongue { --up: 3px; }
   .ends { margin-top: 0; }
   .origin small { font-size: 12px; line-height: 1.25; }
   .origin b { font-size: 17px; }
@@ -808,7 +817,8 @@ dl.ride .link { padding: 0; min-height: 0; text-align: start; }
 #legend .ln.drive { background: #4f46e5; }
 #legend .ln.shut { background: repeating-linear-gradient(90deg, #15181d 0 6px, #fff 6px 9px); }
 #planRadiusOut { grid-column: 1 / -1; text-align: start; }
-#planLang { --in: 9px; --up: 6px; flex: none; margin-inline-start: auto; border: 1px solid var(--line); font-size: 14px; }
+#planTongue { --in: 9px; --up: 6px; margin-inline-start: auto; font-size: 14px; }
+#planLang { border: 1px solid var(--line); }
 #planHello { margin: 0 0 12px; font-size: 14px; }
 #planMoreBtn { display: grid; grid-template-columns: 1fr auto; gap: 2px 10px; align-items: center; margin-top: 16px; text-align: start; }
 #planMoreBtn small { grid-column: 1; color: var(--muted); font-size: 13px; font-weight: 400; }
@@ -853,8 +863,7 @@ dl.ride .link { padding: 0; min-height: 0; text-align: start; }
 .hello-sign header { gap: 2px; margin: -6px 0 6px; }
 .hello-sign p { font-size: 14px; }
 .hello-sign h2 { flex: 1; font-size: 22px; font-weight: 800; outline: 0; }
-#helloLang { flex: none; max-width: 9em; font-size: 13px; }
-#helloLang option { color: #15181d; background: #fff; }
+.hello-sign .tongue { font-size: 13px; }
 .hello-sign .x, .hello-sign .x:hover { color: #fff; }
 .hello-sign .x:hover { background: none; opacity: .75; }
 .hello-list { list-style: none; display: grid; gap: 14px; padding-block: 8px 0; padding-inline: 26px calc(26px - var(--sb)); }

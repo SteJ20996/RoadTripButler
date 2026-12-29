@@ -19,6 +19,7 @@ const store = {
 };
 const DEFAULTS = {
   lang: '', labelMode: 'sys', base: 'roadmap',
+  langAsk: false, // true while the browser has not said what it speaks and nobody has been to the language menu
   origin: '', selected: [], // nobody has a start until they choose one
   restDays: -1, // days without driving: -1 for our advice, or the traveller's own number
   originPlay: false, keepCar: false, // keepCar: bring the car across by ferry where one could also fly
@@ -109,6 +110,7 @@ state.costs = cleanCosts(state.costs);
 if (!['km', 'mi'].includes(state.distUnit)) state.distUnit = '';
 if (!['kml', 'l100', 'mpg'].includes(state.useUnit)) state.useUnit = '';
 state.lang = startLang;
+if (document.documentElement.dataset.unsaid) state.langAsk = true;
 state.selected = state.selected.filter(id => POIS[id]);
 if (!POIS[state.end] || state.end === state.origin) state.end = '';
 if (!core.tour(state.tour)) state.tour = '';
@@ -235,6 +237,25 @@ const dots = (...parts) => parts.filter(Boolean).map(esc).join('<i class="sep"><
 const mark = p => isCampus(p) ? `<span class="rank">${esc(p.qs ? `QS ${p.qs}` : `${t('uniUsShort')} ${p.us}`)}</span>` : isPort(p) ? `<span class="rank">${esc(t('typePort'))}</span>` : score(p.safety);
 function score(n, tier = core.scoreTier(n)) { return `<span class="score t-${tier}">${n}</span>`; }
 
+// Whoever's browser does not say what it speaks is given English and may not read it: the names of the nine languages take turns on the buttons
+// that change it, three seconds each, from the one in use. Only the names; the page stays as it is. Once they get to the menu it is over for good.
+let tongue = 0, tongueTimer;
+const sayTongue = n => { tongue = n % LANGS.length; for (const el of document.querySelectorAll('.names')) [...el.children].forEach((x, i) => x.classList.toggle('on', i === tongue)); };
+const ownTongue = () => sayTongue(LANGS.findIndex(([id]) => id === state.lang));
+function turnTongues() {
+  for (const el of document.querySelectorAll('.names')) el.innerHTML = LANGS.map(([v, n]) => `<span lang="${{ 'zh-TW': 'zh-Hant', 'zh-CN': 'zh-Hans' }[v] || v}">${n}</span>`).join('');
+  document.documentElement.classList.add('turns');
+  ownTongue();
+  tongueTimer = setInterval(() => { if (!document.hidden) sayTongue(tongue + 1); }, 3000);
+}
+function stopTongues() {
+  if (!state.langAsk) return;
+  state.langAsk = false;
+  save();
+  clearInterval(tongueTimer);
+  ownTongue();
+}
+
 function applyLanguage() {
   document.documentElement.lang = { 'zh-TW': 'zh-Hant', 'zh-CN': 'zh-Hans' }[state.lang] || state.lang;
   document.documentElement.dir = rtl() ? 'rtl' : 'ltr';
@@ -258,6 +279,7 @@ function applyLanguage() {
   }).join('');
   $('flySelect').innerHTML = `<option value="">${esc(t('flyTo'))}${isPhone() ? '' : ` (${Object.keys(CITY_MICRO).length})`}</option>` + options(p => CITY_MICRO[p.id]);
   $('langSelect').value = state.lang;
+  ownTongue();
   $('helloBtn').title = t('helloOpen');
   renderHello();
   renderNews();
@@ -1501,7 +1523,7 @@ function renderPlan() {
   $('planPlaces').innerHTML = row('planOrigin', 'originLabel', origin, 'planPick') + row('planEnd', 'endLabel', loop ? '' : end, loop ? 'endLoop' : 'planPick');
   $('planMust').innerHTML = row('planVia', 'planVia', via, 'planAny');
   $('planTitle').textContent = t(first ? 'planWelcome' : draft.again ? 'planAgain' : 'planOpen');
-  $('planHello').hidden = $('planLook').hidden = $('planLang').hidden = !first;
+  $('planHello').hidden = $('planLook').hidden = $('planTongue').hidden = !first;
   $('planLang').value = state.lang;
 
   const start = loop ? draft.radius : draft.detour, ready = origin && (loop || end);
@@ -4738,6 +4760,8 @@ on('helloDialog', 'close', () => { state.hello = true; if (!$('planDialog').open
 
 // ===================================================================== start
 $('langSelect').innerHTML = $('planLang').innerHTML = $('helloLang').innerHTML = LANGS.map(([v, n]) => `<option value="${v}">${n}</option>`).join('');
+for (const el of document.querySelectorAll('.tongue select')) for (const type of ['mousedown', 'focus', 'change']) el.addEventListener(type, stopTongues);
+if (state.langAsk) turnTongues();
 applyLanguage();
 showTab('trip');
 leafletEngine.show(true);
