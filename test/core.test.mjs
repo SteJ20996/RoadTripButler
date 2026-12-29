@@ -1136,6 +1136,15 @@ test('a place has one name in Traditional Chinese', () => {
   for (const [from, to] of rows) assert.ok(names(to) === to && said.includes(to), `${from} ${to}`);
 });
 
+test('the other names for the search are written as the list says, each once', () => {
+  const rows = read('data/find_words.txt').split('\n').filter(l => l && l[0] !== '#').map(l => l.split(' = ')), typed = rows.flatMap(r => r[0].split(', '));
+  assert.ok(rows.every(r => r.length === 2 && r.every(x => x && x === x.trim())) && typed.length > 90);
+  assert.deepEqual(typed.filter((x, i) => typed.indexOf(x) !== i), []);
+  const taken = new Set(read('data/tw_names.txt').split('\n').filter(l => l && l[0] !== '#').map(l => l.split(' ')[0]));
+  assert.deepEqual(typed.filter(x => taken.has(x)), [], 'already found through data/tw_names.txt');
+  for (const [from, to] of rows) assert.ok(!from.split(', ').includes(to) && toChars(from) !== toChars(to), `${from} leads to itself`);
+});
+
 test('Simplified Chinese says what the mainland says', () => {
   const says = { 紐西蘭: '新西兰', 東格里羅國家公園: '汤加里罗国家公园', 艾菲爾鐵塔: '埃菲尔铁塔', 南韓駕照: '韩国驾照', 阿聯民航局: '阿联酋民航局', 阿聯酋航空: '阿联酋航空', 不收帳篷: '不收帐篷', 平日尖峰: '平日高峰', 尖峰石陣: '尖峰石阵', 三尖峰: '三尖峰', 克羅埃西亞海岸: '克罗地亚海岸', '寮國：永珍到龍坡邦': '老挝：万象到琅勃拉邦', '高 68 公尺，寬 12 呎 6 吋': '高 68 米，宽 12 英尺 6 英寸', 義大利麵: '意大利面', 新南威爾斯州: '新南威尔士州',
     露營車和機車: '房车和摩托车', 沒有網路也能打開: '没有网络也能打开', 請先在網路上買票: '请先在网上买票', 可以搭機場巴士: '可以搭机场巴士', 計畫: '计划', 著名: '著名', 看著: '看着', 乾隆: '乾隆' };
@@ -2543,7 +2552,7 @@ test('the page carries its data in the order they are needed, and says which ver
   for (const { index, 1: id } of ids) assert.ok(id === 'english' || page.indexOf('</script>', index) - index < 2.2e6, `${id} is short enough to read in one go`);
   // Whatever comes last leaves an empty place for the app to begin with, or it would stop at the start.
   for (const key of [...Object.keys(routes), ...Object.keys(cards)]) assert.ok(key in places || ['ROAD_LINES', 'ROAD_COUNTRIES', 'PORT_ROADS', 'SIGHT_COUNTS', 'WINTER', 'LODGING'].includes(key), key);
-  assert.ok(Buffer.byteLength(page.slice(0, at('routes'))) < 2.3e6, 'what a first visit waits for stays small');
+  assert.ok(Buffer.byteLength(page.slice(0, at('routes'))) < 2.35e6, 'what a first visit waits for stays small');
   assert.equal(page.match(/<meta name="version" content="(\w+)">/)[1], read('version.txt').trim());
   assert.ok(page.slice(0, 5000).includes('<meta name="version"') && page.trimEnd().endsWith('</html>'), 'as sw.js looks for it');
   const { icons } = JSON.parse(read('manifest.webmanifest'));

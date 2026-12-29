@@ -288,7 +288,8 @@ const later = part => {
   return all.map((x, i) => i < all.length - 1 ? `${store(`${part}-${i + 1}`, x)}\n${say('piece', `${part}-${i + 1}`)}` : `${store(part, x)}\n${say('data', part)}`).join('\n');
 };
 const cnWords = readWords(read('data/cn_words.txt'));
-const app = `(() => {\n'use strict';\nfunction startApp() {\nconst EXTRA_NAMES = ${json(names)};\nconst STATES = ${json(states)};\nconst T2S = ${read('data/t2s_chars.json').trim()};\nconst CN_WORDS = ${json(cnWords)};\nconst SPELLINGS = ${json(lines(read('data/tw_names.txt')).map(l => l.slice(0, 2)))};\n${read('src/simplified.js')}\n${read('src/core.js')}\n${read('src/i18n.js')}\n${read('src/app.js')}\n}\n${read('src/load.js')}\n})();`;
+const findWords = read('data/find_words.txt').split('\n').filter(l => l && l[0] !== '#').flatMap(l => { const [typed, used] = l.split(' = '); return typed.split(', ').map(x => [x, used]); });
+const app = `(() => {\n'use strict';\nfunction startApp() {\nconst EXTRA_NAMES = ${json(names)};\nconst STATES = ${json(states)};\nconst T2S = ${read('data/t2s_chars.json').trim()};\nconst CN_WORDS = ${json(cnWords)};\nconst SPELLINGS = ${json(lines(read('data/tw_names.txt')).map(l => l.slice(0, 2)))};\nconst FIND_WORDS = ${json(findWords)};\n${read('src/simplified.js')}\n${read('src/core.js')}\n${read('src/i18n.js')}\n${read('src/app.js')}\n}\n${read('src/load.js')}\n})();`;
 
 const routes = Object.keys(trips).length;
 const page = read('src/index.html')

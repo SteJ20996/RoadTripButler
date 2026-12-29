@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="version" content="86adc710d8f9">
+<meta name="version" content="94c01037c1e3">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>RoadTrip Butler: Free Road Trip Planner and Map</title>
 <meta name="description" content="Free road trip planner: choose a start, an end, and the number of days to get each day’s route, driving time, and overnight stop. 176 suggested trips worldwide, RV campgrounds, park entrances, and city safety zones.">
@@ -755,7 +755,7 @@ a { color: var(--act); text-underline-offset: 3px; }
 /* Left and right are the same width everywhere. What scrolls keeps its scrollbar inside the right margin: --pad on the left,
    --pad less the scrollbar on the right. An arrow, a cross or a circle that ends a row touches the same line as the text
    that starts it, so its margin takes back the empty part of its own box. */
-.probe, .panes, #card .body, #pickPlace .body, .hello, #originBody, #planDialog .scroll, #exportDialog .scroll { overflow: hidden auto; overscroll-behavior: contain; scrollbar-width: thin; scrollbar-gutter: stable; }
+.probe, .panes, #card .body, #pickPlace .body, .hello, #originBody, #findBody, #planDialog .scroll, #exportDialog .scroll { overflow: hidden auto; overscroll-behavior: contain; scrollbar-width: thin; scrollbar-gutter: stable; }
 #card .body, #pickPlace .body, #originBody, #planDialog .scroll, #exportDialog .scroll { --pad: 18px; padding-block: 0 20px; padding-inline: var(--pad) max(0px, calc(var(--pad) - var(--sb))); }
 /* Paragraphs in Chinese and Japanese fill the line to both edges. Not other scripts, which would show holes between the
    words, nor lists full of names in English, where the few characters between them would be pulled apart. */
@@ -952,16 +952,51 @@ legend { font-weight: 700; font-size: 16px; padding: 0; margin-bottom: 8px; }
 .float { background: var(--bg); border-radius: 10px; box-shadow: var(--shadow); z-index: 1; }
 .map-top { position: absolute; top: 12px; inset-inline-start: 12px; inset-inline-end: 170px; display: flex; flex-wrap: wrap; gap: 8px; pointer-events: none; }
 .map-top > div { display: flex; gap: 8px; } /* the two menus, then the two buttons */
-.map-top label, .map-top button { pointer-events: auto; }
+.map-top :is(label, button) { pointer-events: auto; }
 .map-top button, .map-top select { --in: 14px; height: 44px; padding-block: 0; font-weight: 600; border-radius: 10px; }
 .map-top button { padding-inline: var(--in); background: var(--bg); flex: none; }
 .map-top button:hover { background: var(--sunk); }
-.map-top svg, #layersBtn, .leg-more { display: none; } /* a phone has signs in place of words, and folds the rest away */
+.map-top button:not(.find) svg, .find .short, #layersBtn, .leg-more { display: none; } /* a phone has signs in place of words, and folds the rest away */
 .map-top label { display: flex; }
 .map-top label:hover { background: var(--sunk); }
 .map-top select { flex: 1; }
 @supports not (field-sizing: content) { .recent { width: 164px; } } /* or it is as wide as the longest trip in it */
 .map-top option, .map-top optgroup { background: var(--bg); color: var(--ink); }
+/* The search: its button looks like the box that opens in its place, with what it finds below. */
+.find { display: flex; align-items: center; gap: 9px; }
+:is(.find, .find-bar) svg { flex: none; width: 19px; height: 19px; fill: none; stroke: var(--act); stroke-width: 2.4; stroke-linecap: round; }
+.map-top .find .long { color: var(--muted); font-weight: 500; }
+#findDialog { width: min(440px, calc(100% - var(--x, 10px) - 10px)); max-width: none; max-height: var(--room, 80%); margin-block: var(--y, 10px) auto; margin-inline: var(--x, 10px) auto; padding: 0; border-radius: 0; background: none; box-shadow: none; overflow: visible; }
+#findDialog[open] { display: flex; flex-direction: column; gap: 8px; }
+#findDialog::backdrop { background: rgb(10 14 20 / .22); }
+.find-bar { flex: none; display: flex; align-items: center; gap: 9px; height: 44px; padding-inline: 14px; border-radius: 10px; background: var(--bg); box-shadow: var(--shadow); }
+.find-bar input { flex: 1; height: 100%; padding: 0; border: 0; border-radius: 0; background: none; outline: 0; font-weight: 600; appearance: none; }
+.find-bar input::placeholder { color: var(--muted); opacity: 1; font-weight: 500; }
+.find-bar input::-webkit-search-cancel-button { display: none; }
+.find-bar:has(input:focus-visible) { outline: 2px solid var(--act); outline-offset: -2px; }
+.find-bar .x { margin-inline-end: -11.5px; }
+#findBody { --pad: 16px; flex: 0 1 auto; padding-block: 4px 12px; padding-inline: var(--pad) max(0px, calc(var(--pad) - var(--sb))); border-radius: 14px; background: var(--bg); box-shadow: var(--shadow); }
+#findBody h3 { margin: 14px 0 2px; font-size: 13px; font-weight: 600; color: var(--muted); }
+#findBody h3 small { margin-inline-start: 6px; }
+#findBody h4 { margin: 12px 0 6px; font-size: 14px; font-weight: 650; }
+#findBody .chips { max-height: none; }
+#findBody ul { list-style: none; }
+#findBody li button { width: 100%; min-height: 52px; padding: 8px 0; display: grid; grid-template-columns: 26px minmax(0, 1fr) 9px; align-items: center; gap: 0 12px; border-bottom: 1px solid var(--line); text-align: start; line-height: 1.3; }
+#findBody section:last-child li:last-child button { border: 0; }
+#findBody li b { font-size: 15.5px; font-weight: 650; }
+#findBody li small { grid-column: 2; color: var(--muted); font-size: 13px; }
+#findBody li small:empty { display: none; }
+#findBody li i:first-child { grid-row: 1 / 3; justify-self: center; }
+#findBody li button:not(:has(small:not(:empty))) i:first-child { grid-row: 1; }
+#findBody li button::after { content: ""; grid-area: 1 / 3 / 3; width: 7px; height: 7px; border: solid var(--muted); border-width: 2px 2px 0 0; rotate: 45deg; justify-self: center; }
+#findBody li button:not(:has(small:not(:empty)))::after { grid-row: 1; }
+:root:lang(ar) #findBody li button::after { rotate: -135deg; }
+#findBody li button:hover b { text-decoration: underline; text-underline-offset: 3px; }
+#findBody .more { padding: 10px 0; color: var(--act); font-weight: 600; font-size: 14px; }
+#findBody .empty { padding: 14px 0 6px; }
+:is(.hit-route, .hit-area) { width: 24px; height: 24px; border-radius: 7px; background: var(--sign); display: grid; place-items: center; }
+.hit-route::before { content: ""; width: 13px; height: 8px; border: solid #fff; border-width: 0 0 2.4px 2.4px; border-radius: 0 0 0 8px; rotate: -18deg; translate: 0 -1px; }
+.hit-area::before { content: ""; width: 12px; height: 12px; border: 2.2px solid #fff; border-radius: 3px; }
 #labelDock { position: absolute; top: 12px; inset-inline-end: 12px; display: flex; flex-direction: column; padding: 8px 6px 6px; max-width: 150px; }
 #labelDock strong { font-size: 13px; padding: 0 8px 4px; }
 #labelDock button { padding: 8px; border-radius: 7px; text-align: start; font-size: 14px; line-height: 1.25; }
@@ -1338,14 +1373,18 @@ summary { cursor: pointer; padding: 6px 0; font-weight: 600; }
   .map-top > div { gap: 6px; }
   .map-top > div:first-child { flex: 1; min-width: 0; }
   .map-top label { min-width: 0; }
-  .fly { flex: 1 1 auto; }
   .recent { flex: 0 1 auto; }
   .map-top button, .map-top select { --in: 9px; height: 36px; font-size: 13px; text-overflow: ellipsis; }
+  .find-bar { height: 40px; }
   .map-top select { background-size: 10px; padding-inline-end: calc(var(--in) + 16px); }
-  .map-top button, #layersBtn { position: relative; display: grid; place-items: center; width: 36px; height: 36px; padding: 0; }
+  .map-top button:not(.find), #layersBtn { position: relative; display: grid; place-items: center; width: 36px; height: 36px; padding: 0; }
+  .map-top .find { position: relative; flex: 1 1 auto; font-size: 14px; }
+  .map-top .find .short { display: block; }
+  .map-top .find .long { display: none; }
+  .find svg { width: 17px; height: 17px; }
   :is(.map-top button, #layersBtn, #locateBtn)::after { content: ""; position: absolute; inset: -4px -3px; } /* a finger needs more room than the eye */
-  :is(.map-top button, #layersBtn) svg { display: block; width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
-  .map-top button span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  :is(.map-top button:not(.find), #layersBtn) svg { display: block; width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+  .map-top button:not(.find) span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
   #layersBtn { position: absolute; top: calc(var(--edge) + 44px); inset-inline-end: 10px; }
   #layersBtn[aria-expanded=true] { background: var(--act); color: var(--act-ink); }
   body:has(#panel.open) :is(#layersBtn, #locateBtn) { visibility: hidden; } /* or the sheet cuts it in half */
@@ -1793,7 +1832,7 @@ dl.ride .link { padding: 0; min-height: 0; text-align: start; }
 
     <div class="map-top">
       <div>
-        <label class="float fly"><span class="sr" data-t="flyTo"></span><select id="flySelect"></select></label>
+        <button type="button" class="float find" id="findBtn" aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg><span class="short" data-t="find"></span><span class="long" data-t="findWhat"></span></button>
         <label class="float recent"><span class="sr" data-t="recentRoutes"></span><select id="recentSelect"></select></label>
       </div>
       <div>
@@ -1843,6 +1882,11 @@ dl.ride .link { padding: 0; min-height: 0; text-align: start; }
   <input id="originSearch" type="search" autocomplete="off" enterkeyhint="search" data-ph="originSearch" data-aria="originSearch">
   <div id="originRegions" class="regions"></div>
   <div id="originBody"></div>
+</dialog>
+
+<dialog id="findDialog" data-aria="find">
+  <div class="find-bar"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg><input id="findBox" type="search" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" data-ph="findWhat" data-aria="findWhat"><button type="button" class="x" id="findClear">×</button></div>
+  <div id="findBody"></div>
 </dialog>
 
 <dialog id="exportDialog" class="picker rows" aria-labelledby="exportTitle">
@@ -1962,6 +2006,7 @@ const STATES = {"CA":{"area":"W","names":["加州","加利福尼亚州","Califor
 const T2S = {"from": "丟並乾亂亞佇佔併來侖侶係俠倉個們倖倫偉側偵偽傑傘備傭傳債傷傾僅僑僕僱價儀儂億儉儘償優儲兇兌兒內兩冊冑凍凱別則剎剛剝創剷劃劇劉劍劑勁動務勝勞勢勳勸勻匯區協卻參叢吳吶呂員問啟喪喫喬單嗎嘆嘗嘩嘯噴噸噹嚐嚮嚴囂囪國圍園圓圖團埡執堅堊堯報場塊塗塚塢塵塹墊墜墳墻墾壇壓壘壞壩壯壺壽夠夢夥夾奧奪奮妝姍娛婁婦婭媽嫗嬰孃孫學宮寢實寧審寫寬寵寶將專尋對導屆屍屢層屬岡峯峴島峽崑崗崙嵐嶇嶗嶢嶺嶼嶽巒巔巖師帳帶幣幫幹幾庫廁廂廄廈廚廝廟廠廢廣廬廳張強彈彌彎彥彫後徑從復徵徹恆悅悶惡愛愜慄態慘慣慮慶憂憑憲憶應懲懶懷懸懼戀戰戲戶拋挾捲掃掛採揚換揮損搖搶摺撈撐撣撥撫撲撻撿擁擇擊擋擔據擠擬擱擲擴擺擾攔攜攝攤攪攬敗敘敵數斃斷於昇時晉晝暈暢暫曆曇曉曠曬書會朧東柵査桿條棄棗棟棧棲楊楓業極榮構槍槓槤槳樁樂樑樓標樞樣樸樹樺橋機橢橫檔檜檢檯檳檸檻櫃櫓櫚櫛櫥櫨櫸櫻欄欅權欒欖欽歐歡歲歷歸殘殤殯殺殼毀毆氈氣氫氾汙決沒沖況洩洶涇涼淚淨淪淵淺減渦測渾湊湧湯準溝溫溮溼滄滅滬滯滲滸滾滿漁漢漬漲漸漿潑潔潛潤潯潰潿澀澗澤濁濃濕濘濟濤濫濰濱濺濾瀉瀋瀏瀕瀘瀟瀧瀨瀾灑灕灘灣災為烏無煉煙煥煩熱燁燈燉燒燙營燭燻爐爛爭爺爾牆牘牽犛犢犧狀狹猶猻獁獄獅獎獨獲獵獷獸獺獻獼現琺瑤瑪璣環瓊瓏瓔瓚甌甕產産畝畢畫異當疊瘋瘡瘧療癒癡癮發皚皺盃盜盞盡監盤盧盪眾睜瞞矯碩確碼磚磧磯礎礙礦礫礮祕祿禍禦禪禮禱禿稅稜種稱穀穌積穎穩穫窩窪窮窯窺竄竅竇竈竊競筆筍箇箏節範築篤篩簡簽簾籃籌籠籤籬籲粵糞糧糰糾紀約紅紋納紐純紗紙級紛紡紮細紳紹紺終組絆結絕絞絡給絨統絲絳絶綁綏經綜綠綢綫維綱網綻綽綾綿緊緑緒線緝締緣編緩緬緯練緻縉縞縣縫縮縱總績繆織繕繚繞繡繩繪繫繭繰繳繼繽續纏纓纖纜缽罌罰罷羅義習翹聖聞聯聲聳聶職聽聾肅脅脈脫腎腦腳腸膚膠膩膽膾臉臘臟臥臨臺與興舉舊舘艙艦艱艷茲荊莊莖華菸萊萬葉著葦蒐蒼蓆蓋蓮蔣蔥蔦蔭蕎蕩蕪蕭薊薑薦薩藍藝藥藪蘆蘇蘊蘋蘚蘭蘿處虛號蝕蝦蝨蝸螄螞螢蟲蟻蠅蠍蠑蠔蠟蠣蠶蠻衆術衕衚衛衝裏補裝裡製複褲襪襯襲見規覓視親覲覺覽觀觸訂計訊討訓訕訖託記訟訥訪設許訴訶診註証詐詔評詞詠詢詣試詩話該詳誇誌認誕誘語誠誤誦說説誰課誼調談請諏論諦諧諭諮諸諾謀謁謊謐謙講謝謠謹證識譚譜譯議護譽讀變讓讚豎豐豔豬貓貝貞負財貢貧貨販貪貫責貯貴貶買貸費貼貽貿賀賃資賈賓賜賞賠賢賣質賭賴購賽贈贊贏贔贖贛趕趙跡蹟蹤躍軀車軌軍軒軛軟軸較載輒輓輔輕輛輝輩輪輸輾輿轂轄轅轉轎轟辦辭辮辯農迴這連週進遊運過達違遙遜遞遠適遲遷選遺遼邁還邊邏郵鄉鄒鄧鄭鄰鄲醃醞醫醬釀釋釐釘針釣釧釵鈉鈔鈕鈣鈦鈴鈷鈾鉑鉗鉛鉤銀銅銖銘銚銜銳銷鋁鋒鋪鋰鋸鋼錄錐錘錢錦錨錫錯録錶鍊鍋鍍鍛鍵鍾鎊鎌鎖鎧鎬鎮鎳鏈鏐鏑鏟鏡鏢鏤鏽鐘鐙鐮鐵鐸鑄鑑鑰鑲鑷鑼鑽鑾鑿長門閃閉開閑閒間閔閘閣閥閩閬閭閱閶閻闆闊闍闕闖關闢陝陣陰陳陸陽隊階隕際隨險隱隴隸隻雖雙雛雜雞離難雲電霧靈靚靜鞏鞦韃韆韋韓韜韻響頁頂頃項順須頌預頒頓頗領頤頭頸頻顆題額顏願顛類顧顫顯風颱颳颶飄飛飢飫飯飲飼飽飾餃餅養餓餘餞餡館餵餾饃饒饢馬馮馱馳馴駁駐駒駕駙駛駝駱駿騎騙騫騰騷騾驅驗驚驛驟驢驪髏髒體髮鬆鬍鬚鬥鬧鬱魚魯魷鮑鮪鮭鮮鯉鯊鯖鯛鯡鯢鯨鯰鯷鰐鰩鰭鰲鰹鰻鱈鱒鱖鱗鱷鳥鳩鳳鳴鴉鴕鴛鴦鴨鴯鴴鴻鴿鵑鵜鵝鵡鵬鵰鵲鶓鶘鶯鶲鶴鶿鷂鷗鷲鷸鷹鷺鸕鸚鹵鹹鹼鹽麗麥麵麼黃黌點黨黿鼴齊齋齒齡龍龐龕龜嗆虧遶簷舖", "to": "丢并干乱亚伫占并来仑侣系侠仓个们幸伦伟侧侦伪杰伞备佣传债伤倾仅侨仆雇价仪侬亿俭尽偿优储凶兑儿内两册胄冻凯别则刹刚剥创铲划剧刘剑剂劲动务胜劳势勋劝匀汇区协却参丛吴呐吕员问启丧吃乔单吗叹尝哗啸喷吨当尝向严嚣囱国围园圆图团垭执坚垩尧报场块涂冢坞尘堑垫坠坟墙垦坛压垒坏坝壮壶寿够梦伙夹奥夺奋妆姗娱娄妇娅妈妪婴娘孙学宫寝实宁审写宽宠宝将专寻对导届尸屡层属冈峰岘岛峡昆岗仑岚岖崂峣岭屿岳峦巅岩师帐带币帮干几库厕厢厩厦厨厮庙厂废广庐厅张强弹弥弯彦雕后径从复征彻恒悦闷恶爱惬栗态惨惯虑庆忧凭宪忆应惩懒怀悬惧恋战戏户抛挟卷扫挂采扬换挥损摇抢折捞撑掸拨抚扑挞捡拥择击挡担据挤拟搁掷扩摆扰拦携摄摊搅揽败叙敌数毙断于升时晋昼晕畅暂历昙晓旷晒书会胧东栅查杆条弃枣栋栈栖杨枫业极荣构枪杠梿桨桩乐梁楼标枢样朴树桦桥机椭横档桧检台槟柠槛柜橹榈栉橱栌榉樱栏榉权栾榄钦欧欢岁历归残殇殡杀壳毁殴毡气氢泛污决没冲况泄汹泾凉泪净沦渊浅减涡测浑凑涌汤准沟温浉湿沧灭沪滞渗浒滚满渔汉渍涨渐浆泼洁潜润浔溃涠涩涧泽浊浓湿泞济涛滥潍滨溅滤泻沈浏濒泸潇泷濑澜洒漓滩湾灾为乌无炼烟焕烦热烨灯炖烧烫营烛熏炉烂争爷尔墙牍牵牦犊牺状狭犹狲犸狱狮奖独获猎犷兽獭献猕现珐瑶玛玑环琼珑璎瓒瓯瓮产产亩毕画异当叠疯疮疟疗愈痴瘾发皑皱杯盗盏尽监盘卢荡众睁瞒矫硕确码砖碛矶础碍矿砾炮秘禄祸御禅礼祷秃税棱种称谷稣积颖稳获窝洼穷窑窥窜窍窦灶窃竞笔笋个筝节范筑笃筛简签帘篮筹笼签篱吁粤粪粮团纠纪约红纹纳纽纯纱纸级纷纺扎细绅绍绀终组绊结绝绞络给绒统丝绛绝绑绥经综绿绸线维纲网绽绰绫绵紧绿绪线缉缔缘编缓缅纬练致缙缟县缝缩纵总绩缪织缮缭绕绣绳绘系茧缲缴继缤续缠缨纤缆钵罂罚罢罗义习翘圣闻联声耸聂职听聋肃胁脉脱肾脑脚肠肤胶腻胆脍脸腊脏卧临台与兴举旧馆舱舰艰艳兹荆庄茎华烟莱万叶着苇搜苍席盖莲蒋葱茑荫荞荡芜萧蓟姜荐萨蓝艺药薮芦苏蕴苹藓兰萝处虚号蚀虾虱蜗蛳蚂萤虫蚁蝇蝎蝾蚝蜡蛎蚕蛮众术同胡卫冲里补装里制复裤袜衬袭见规觅视亲觐觉览观触订计讯讨训讪讫托记讼讷访设许诉诃诊注证诈诏评词咏询诣试诗话该详夸志认诞诱语诚误诵说说谁课谊调谈请诹论谛谐谕咨诸诺谋谒谎谧谦讲谢谣谨证识谭谱译议护誉读变让赞竖丰艳猪猫贝贞负财贡贫货贩贪贯责贮贵贬买贷费贴贻贸贺赁资贾宾赐赏赔贤卖质赌赖购赛赠赞赢赑赎赣赶赵迹迹踪跃躯车轨军轩轭软轴较载辄挽辅轻辆辉辈轮输辗舆毂辖辕转轿轰办辞辫辩农回这连周进游运过达违遥逊递远适迟迁选遗辽迈还边逻邮乡邹邓郑邻郸腌酝医酱酿释厘钉针钓钏钗钠钞钮钙钛铃钴铀铂钳铅钩银铜铢铭铫衔锐销铝锋铺锂锯钢录锥锤钱锦锚锡错录表链锅镀锻键钟镑镰锁铠镐镇镍链镠镝铲镜镖镂锈钟镫镰铁铎铸鉴钥镶镊锣钻銮凿长门闪闭开闲闲间闵闸阁阀闽阆闾阅阊阎板阔阇阙闯关辟陕阵阴陈陆阳队阶陨际随险隐陇隶只虽双雏杂鸡离难云电雾灵靓静巩秋鞑千韦韩韬韵响页顶顷项顺须颂预颁顿颇领颐头颈频颗题额颜愿颠类顾颤显风台刮飓飘飞饥饫饭饮饲饱饰饺饼养饿余饯馅馆喂馏馍饶馕马冯驮驰驯驳驻驹驾驸驶驼骆骏骑骗骞腾骚骡驱验惊驿骤驴骊髅脏体发松胡须斗闹郁鱼鲁鱿鲍鲔鲑鲜鲤鲨鲭鲷鲱鲵鲸鲶鳀鳄鳐鳍鳌鲣鳗鳕鳟鳜鳞鳄鸟鸠凤鸣鸦鸵鸳鸯鸭鸸鸻鸿鸽鹃鹈鹅鹉鹏雕鹊鹋鹕莺鹟鹤鹚鹞鸥鹫鹬鹰鹭鸬鹦卤咸碱盐丽麦面么黄黉点党鼋鼹齐斋齿龄龙庞龛龟呛亏绕檐铺"};
 const CN_WORDS = {"纽西兰":"新西兰","义大利":"意大利","北义湖区":"北意湖区","南义：拿坡里":"南意：那不勒斯","义式":"意式","克罗埃西亚":"克罗地亚","斯洛维尼亚":"斯洛文尼亚","波士尼亚与赫塞哥维纳":"波斯尼亚和黑塞哥维那","波士尼亚":"波斯尼亚","蒙特内哥罗":"黑山","列支敦斯登":"列支敦士登","圣马利诺":"圣马力诺","马尔他":"马耳他","赛普勒斯":"塞浦路斯","沙乌地阿拉伯":"沙特阿拉伯","沙乌地":"沙特","卡达瓦尔":"卡达瓦尔","卡达":"卡塔尔","阿拉伯联合大公国":"阿拉伯联合酋长国","寮国":"老挝","汶莱":"文莱","北韩":"朝鲜","肯亚":"肯尼亚","坦尚尼亚":"坦桑尼亚","尚吉巴":"桑给巴尔","尚比亚":"赞比亚","辛巴威":"津巴布韦","波札那":"博茨瓦纳","赖索托":"莱索托","史瓦帝尼":"斯威士兰","衣索比亚":"埃塞俄比亚","莫三比克":"莫桑比克","模里西斯":"毛里求斯","塞席尔":"塞舌尔","厄瓜多尔":"厄瓜多尔","厄瓜多":"厄瓜多尔","贝里斯":"伯利兹","巴贝多":"巴巴多斯","圣露西亚":"圣卢西亚","万那杜":"瓦努阿图","索罗门":"所罗门","威尔斯纪念":"威尔斯纪念","威尔斯王子":"威尔士亲王","威尔斯":"威尔士","法兰德斯":"佛兰德斯","诺曼第":"诺曼底","外西凡尼亚":"特兰西瓦尼亚","安达鲁西亚":"安达卢西亚","萨丁尼亚岛":"撒丁岛","萨丁尼亚":"撒丁岛","犹加敦":"尤卡坦","安地斯":"安第斯","洛矶山":"落基山","加泰隆尼亚":"加泰罗尼亚","法属玻里尼西亚":"法属波利尼西亚","玻里尼西亚":"波利尼西亚","圣文森":"圣文森特","百慕达":"百慕大","罗德岛":"罗得岛","巴哈半岛":"下加利福尼亚半岛","巴哈/":"下加州/","澳纽":"澳新","纽澳":"澳新","南韩":"韩国","阿联":"阿联酋","阿联酋":"阿联酋","赖比瑞亚":"利比里亚","大英国协":"英联邦","东协":"东盟","韩战":"朝鲜战争","罗亚尔河":"卢瓦尔河","佛罗伦斯":"佛罗伦萨","拿坡里":"那不勒斯","西恩纳":"锡耶纳","维洛纳":"维罗纳","波隆那":"博洛尼亚","巴勒摩":"巴勒莫","罗浮敦":"罗弗敦","罗浮宫":"卢浮宫","史特拉斯堡":"斯特拉斯堡","亚维侬":"阿维尼翁","白朗峰":"勃朗峰","安锡":"阿讷西","汉斯":"兰斯","蒙地卡罗":"蒙特卡洛","佛瑞蒙街":"弗里蒙特街","巴塞隆纳":"巴塞罗那","巴塞隆内塔":"巴塞罗内塔","托斯卡尼":"托斯卡纳","亚尔萨斯":"阿尔萨斯","塞维亚":"塞维利亚","毕尔包":"毕尔巴鄂","圣塞巴斯提安":"圣塞巴斯蒂安","哥多华":"科尔多瓦","托雷多":"托莱多","马约卡":"马略卡","圣地牙哥":"圣地亚哥","斗罗":"杜罗","波多":"波尔图","波多黎各":"波多黎各","波多马克":"波多马克","波多塔诺":"波多塔诺","阿尔波多":"阿尔波多","陶波":"陶波","琉森":"卢塞恩","伯连纳":"伯尔尼纳","萨尔斯堡":"萨尔茨堡","德勒斯登":"德累斯顿","卢布亚纳":"卢布尔雅那","札格瑞布":"萨格勒布","塞拉耶佛":"萨拉热窝","贝尔格勒":"贝尔格莱德","布朗城堡":"布兰城堡","米克诺斯":"米科诺斯","伊斯坦堡":"伊斯坦布尔","卡帕多奇亚":"卡帕多西亚","瓦勒他":"瓦莱塔","利维夫":"利沃夫","科兹窝":"科茨沃尔德","康瓦尔":"康沃尔","印威内斯":"因弗内斯","高威":"戈尔韦","夏农":"香农","伯明罕":"伯明翰","布里斯托":"布里斯托尔","史塔万格":"斯塔万格","卡地夫":"加的夫","里兹大学":"利兹大学","罗腾堡":"罗滕堡","布拉提斯拉瓦":"布拉迪斯拉发","土鲁斯":"图卢兹","索菲亚与里拉":"索非亚与里拉","距索菲亚":"距索非亚","索菲亚历史":"索非亚历史","川斯发格拉":"特兰斯法格拉","利佛诺":"里窝那","波札洛":"波扎洛","康城":"卡昂","大巴札":"大巴扎","圣史蒂芬":"圣斯蒂芬","札科帕内":"扎科帕内","札达尔":"扎达尔","札戈里":"扎戈里","雷克雅维克":"雷克雅未克","坎城":"戛纳","布兰登堡":"勃兰登堡","什列斯威-霍尔斯坦":"石勒苏益格-荷尔斯泰因","安哈特":"安哈尔特","庇里牛斯":"比利牛斯","斯堪地那维亚":"斯堪的纳维亚","柏林围墙":"柏林墙","艾菲尔":"埃菲尔","奥塞美术馆":"奥赛博物馆","史卡拉歌剧院":"斯卡拉歌剧院","史特灵":"斯特灵","阿玛菲":"阿马尔菲","拉维洛":"拉韦洛","皮恩札":"皮恩扎","巴利亚利":"巴利阿里","弗兰基夫斯克":"弗兰科夫斯克","黛安娜神殿":"狄安娜神庙","温荷克":"温得和克","李文斯顿":"利文斯顿","路克索":"卢克索","亚斯文":"阿斯旺","费兹罗":"费兹罗","费兹":"非斯","瓦尔札札特":"瓦尔扎扎特","杜拜":"迪拜","阿布达比":"阿布扎比","泰姬玛哈陵":"泰姬陵","伦腾波尔":"伦滕波尔","果亚":"果阿","永珍":"万象","峇里岛":"巴厘岛","苏美岛":"苏梅岛","喀比":"甲米","麻六甲":"马六甲","雪梨":"悉尼","布里斯本":"布里斯班","坎培拉":"堪培拉","荷巴特":"霍巴特","阿得雷德":"阿德莱德","格兰屏":"格兰扁","康伯斯":"康伯斯","罗伯斯":"罗伯斯","李伯斯":"李伯斯","腾伯斯":"腾伯斯","钱伯斯":"钱伯斯","伯斯":"珀斯","威灵顿":"惠灵顿","亚伯塔斯曼":"阿贝尔塔斯曼","特卡波":"蒂卡波","法兰士约瑟夫":"弗朗兹约瑟夫","米佛":"米尔福德","但尼丁":"达尼丁","龙坡邦":"琅勃拉邦","宿雾":"宿务","乌代浦":"乌代布尔","约翰尼斯堡":"约翰内斯堡","奈洛比":"内罗毕","吉力马札罗":"乞力马扎罗","塞伦盖提":"塞伦盖蒂","亚特拉斯":"阿特拉斯","坦米尔":"泰米尔","利雅德":"利雅得","梅如卡":"梅尔祖卡","安娜普纳":"安纳普尔纳","芬瑟岛":"弗雷泽岛","纽卡索":"纽卡斯尔","史蒂芬斯港":"斯蒂芬斯港","哈比村":"霍比屯","哈比屋":"霍比特屋","科瓦东加":"科瓦东加","东格里罗":"汤加里罗","东加努瓜娄发":"汤加努库阿洛法","努瓜娄发":"努库阿洛法","东加":"汤加","三兰港":"达累斯萨拉姆","普利托利亚":"比勒陀利亚","留尼旺":"留尼汪","峇里":"巴厘","可伦坡":"科伦坡","波卡拉":"博卡拉","瓦迪伦":"瓦迪拉姆","史瓦济":"斯威士","史蒂芬斯":"斯蒂芬斯","尼加拉":"尼亚加拉","尼加拉瓜":"尼加拉瓜","茂纳凯亚":"莫纳克亚","莫哈维":"莫哈韦","明尼亚波利斯":"明尼阿波利斯","新布蓝兹维":"新不伦瑞克","茂纳罗亚":"莫纳罗亚","休士顿":"休斯顿","土桑":"图森","狄蒙":"得梅因","圣荷西":"圣何塞","沙加缅度":"萨克拉门托","纽奥良":"新奥尔良","纳许维尔":"纳什维尔","路易维尔":"路易斯维尔","杰克森维尔":"杰克逊维尔","密尔瓦基":"密尔沃基","克里夫兰":"克利夫兰","罗德岱堡":"劳德代尔堡","盖茨堡":"葛底斯堡","哈特福德":"哈特福德","哈特福":"哈特福德","仙纳度":"谢南多厄","阿第伦达克":"阿迪朗达克","安克拉治":"安克雷奇","丹奈利":"德纳里","欧胡岛":"瓦胡岛","茂宜岛":"毛伊岛","可爱岛":"考爱岛","维吉尼亚":"弗吉尼亚","德拉瓦":"特拉华","纽泽西":"新泽西","康乃狄克":"康涅狄格","新罕布夏":"新罕布什尔","麻萨诸塞":"马萨诸塞","伊利诺伊":"伊利诺伊","伊利诺":"伊利诺伊","密西根":"密歇根","威斯康辛":"威斯康星","奥克拉荷马":"俄克拉荷马","奥勒冈":"俄勒冈","苏必略湖":"苏必利尔湖","乔治亚州":"佐治亚州","乔治亚大":"佐治亚大","乔治亚理工":"佐治亚理工","乔治亚水族馆":"佐治亚水族馆","乔治亚美术馆":"佐治亚美术馆","乔治亚海岸":"佐治亚海岸","蒙特娄":"蒙特利尔","卡加利":"卡尔加里","基隆拿":"基洛纳","欧肯纳根":"奥卡纳根","阿冈昆":"阿尔冈金","亚伯达":"阿尔伯塔","曼尼托巴":"马尼托巴","新斯科细亚":"新斯科舍","卑诗省":"不列颠哥伦比亚省","卑诗":"不列颠哥伦比亚","加拉巴哥":"加拉帕戈斯","拿索":"拿骚","圣汤玛斯":"圣托马斯","史瓦兹湾":"斯瓦茨湾","蒙特维多":"蒙得维的亚","史丹利":"斯坦利","史坦利":"斯坦利","德兰赫勒":"德拉姆黑勒","杰士伯":"贾斯珀","波兹曼":"博兹曼","凯契根":"凯奇坎","圣罗伦斯":"圣劳伦斯","提华纳":"蒂华纳","摩洛凯":"莫洛凯","罗威尔天文台":"洛厄尔天文台","甘迺迪":"肯尼迪","老布希":"老布什","小布希":"小布什","詹森":"约翰逊","史达林":"斯大林","邱吉尔":"丘吉尔","杰克森":"杰克逊","杰佛逊":"杰斐逊","强森":"约翰逊","费雪":"费舍尔","伊莉莎白":"伊丽莎白","葛理翰":"葛培理","卡崔娜":"卡特里娜","马谛斯":"马蒂斯","庞毕度":"蓬皮杜","古根汉":"古根海姆","夏卡尔":"夏加尔","李奇登斯坦":"利希滕斯坦","委拉斯奎兹":"委拉斯开兹","哥雅":"戈雅","杜勒故居":"丢勒故居","秀拉":"修拉","康丁斯基":"康定斯基","史考特":"斯科特","史丹佛":"斯坦福","柏克莱":"伯克利","阿姆斯壮":"阿姆斯特朗","路德·金恩":"路德·金","金恩博士":"马丁·路德·金博士","华兹渥斯":"华兹华斯","铁达尼号":"泰坦尼克号","神鬼战士":"角斗士","纳瓦荷":"纳瓦霍","安迪沃荷":"安迪·沃霍尔","沃荷":"沃霍尔","葛雷柯":"格列柯","雷诺瓦":"雷诺阿","克林姆":"克里姆特","孟克":"蒙克","法兰克·盖瑞":"弗兰克·盖里","法兰克盖瑞":"弗兰克·盖里","盖瑞设计":"盖里设计","札哈·哈蒂":"扎哈·哈迪德","柯比意":"柯布西耶","宾士、赫兹":"本茨、赫兹","马凯萨克":"马凯萨克","凯萨涅米":"凯萨涅米","凯萨":"凯撒","蒙兀儿":"莫卧儿","鄂图曼":"奥斯曼","马雅":"玛雅","梵谷":"梵高","毕卡索":"毕加索","达文西":"达芬奇","林布兰":"伦勃朗","维梅尔":"维米尔","蒂莫内":"蒂莫内","莫内达":"莫内达","莫内":"莫奈","窦加":"德加","最高第":"最高第","高第":"高迪","莫札特":"莫扎特","萧邦":"肖邦","佛洛伊德":"弗洛伊德","圣地牙哥德孔波斯特拉":"圣地亚哥德孔波斯特拉","圣地亚哥德":"圣地亚哥德","哥德堡":"哥德堡","哥德":"哥特","佛朗明哥":"弗拉明戈","帕德嫩神殿":"帕特农神庙","帕德嫩":"帕特农","亚特兰提斯":"亚特兰蒂斯","李奥纳多":"列奥纳多","披头四":"披头士","马拉度纳":"马拉多纳","班杰明":"本杰明","白朗宁":"勃朗宁","狄托":"铁托","义裔":"意大利裔","演化论":"进化论","台湾外交部":"台湾","当地的中华民国国民；外国旅客":"当地的台湾居民；其他旅客","旅外国人急难救助":"旅外急难救助","旅外国人急难救助服务专线":"旅外国人急难救助服务专线","公尺":"米","办公分":"办公分","公分":"厘米","公厘":"毫米","公升":"升","公克":"克","公吨":"吨","英呎":"英尺","呎":"英尺","英吋":"英寸","吋":"英寸","咖哩":"咖喱","哩":"英里","西元":"公元","日圆":"日元","纽元":"新西兰元","纽币":"新西兰元","澳币":"澳元","加币":"加元","披索":"比索","蒸汽机车":"蒸汽机车","历史机车":"历史机车","机车头":"机车头","司机车":"司机车","汽机车":"汽车和摩托车","机车":"摩托车","速克达":"踏板车","脚踏车":"自行车","计程车":"出租车","公车":"公交车","地下铁":"地铁","大众运输":"公共交通","转乘":"换乘","休旅车":"SUV","自走式露营车":"自行式房车","厢型露营车":"厢式房车","露营车":"房车","厢型车":"厢式车","煞车":"刹车","停车格":"停车位","交流道出口":"出口","交流道":"互通","塞车税":"拥堵税","塞车费":"拥堵费","塞车":"堵车","号志贺":"号志贺","号志":"信号灯","速限":"限速","方向灯":"转向灯","圆环顺时针":"环岛顺时针","行人穿越道":"人行横道","雪链":"防滑链","雪胎":"雪地胎","行照":"行驶证","土石流":"泥石流","戴安全帽":"戴头盔","保险杆":"保险杠","连假":"长假","营运":"运营","尖峰":"高峰","离峰":"非高峰","三尖峰":"三尖峰","尖峰石":"尖峰石","尖峰观景台":"尖峰观景台","尖峰步道":"尖峰步道","尖峰山群":"尖峰山群","尖峰入口":"尖峰入口","尖峰路":"尖峰路","到尖峰；":"到尖峰；","的尖峰立":"的尖峰立","搭机场":"搭机场","搭机动":"搭机动","搭机":"乘机","航厦":"航站楼","司机师":"司机师","机师":"飞行员","飞安":"飞行安全","太空人":"宇航员","太空梭":"航天飞机","太空中心":"航天中心","太空总署":"航空航天局","航空太空":"航空航天","飞行伞":"滑翔伞","高空弹跳":"蹦极","空中巴士":"空客","官网路线":"官网路线","网路票":"网络票","没有网路":"没有网络","需要网路":"需要网络","检查网路":"检查网络","网路电话":"网络电话","网路摄影机":"网络摄像头","网路聊天":"在线聊天","行动网路":"移动网络","行动讯号":"手机信号","行动支付":"移动支付","行动电源":"移动电源","网路上":"网上","报导":"报道","网路":"网上","要等连线":"要等联网","无法连线":"无法连接","连线被重设":"连接被重置","连线":"联网","连结波特兰":"连接波特兰","连结生口岛":"连接生口岛","连结车":"拖挂车","连结依据":"关联依据","连结":"链接","讯号":"信号","图书资讯":"图书资讯","学术资讯":"学术资讯","资讯":"信息","讯息":"信息","简讯":"短信","视讯":"视频","影片能传达":"视频能传达","录影":"录像","软体动物":"软体动物","软体":"软件","方程式":"方程式","小程式":"小程序","应用程式":"应用程序","程式":"程序","触控萤幕":"触摸屏","萤幕":"屏幕","萤光":"荧光","数位":"数字","搜寻":"搜索","部落格":"博客","存取":"访问","列印":"打印","影印":"复印","介面":"界面","帐号":"账号","未设定":"未设定","设定":"设置","笔记型电脑":"笔记本电脑","外国门号":"外国手机号","门号":"手机号","市话":"固话","不支援":"不支持","资料载入中":"数据加载中","载入":"加载","贴上":"粘贴","语音选单":"语音菜单","邮递区号":"邮政编码","汇出":"导出","晶片":"芯片","阿霞饭店":"阿霞饭店","大饭店":"大饭店","饭店":"酒店","便利商店":"便利店","豆浆店或超商":"豆浆店或便利店","泡面":"方便面","起司":"芝士","莫札瑞拉":"马苏里拉","乳酪":"奶酪","优格":"酸奶","鲔鱼":"金枪鱼","酪梨":"牛油果","榴梿":"榴莲","健行步道":"徒步路线","健行":"徒步","营火":"篝火","观光客":"游客","无尾熊":"考拉","奇异鸟":"几维鸟","猫熊":"熊猫","冰河时期":"冰河时期","冰河时代":"冰河时代","冰河":"冰川","绿蠵龟":"绿海龟","矽谷":"硅谷","矽":"硅","雷射":"激光","机率":"几率","想像":"想象","身分":"身份","帐单":"账单","结帐":"结账","签帐金融卡":"借记卡","签帐卡":"签账卡","释出":"放出","提领行李区":"行李提取区","提领":"提取","反覆":"反复","回覆":"回复","电玩":"电子游戏","沈下桥":"沉下桥","国中小":"中小学生","国中生":"初中生","国中以":"初中以","药局":"药店","飞弹":"导弹","执行长":"首席执行官","建立专案":"创建项目","桌布":"壁纸","空气品质":"空气质量","柳橙":"橙子","凤梨造型":"菠萝造型","红鹤":"火烈鸟","才入帐":"才入账","帐户":"账户","帐房":"账房","记帐":"记账","塑胶袋":"塑料袋","姊姊":"姐姐","撞球":"台球","西洋棋":"国际象棋","乌龙面":"乌冬面","笨猪跳":"蹦极","水气":"水汽","金氏世界纪录":"吉尼斯世界纪录"};
 const SPELLINGS = [["悉尼","雪梨"],["珀斯","伯斯"],["阿德萊德","阿得雷德"],["惠靈頓","威靈頓"],["米爾福德峽灣","米佛峽灣"],["蒂卡波","特卡波"],["霍比屯","哈比村"],["弗雷澤島","芬瑟島"],["澳新軍團","澳紐軍團"],["湯加","東加"],["旺吉瀑布","萬吉瀑布"],["阿德雷德","阿得雷德"],["東加里羅","東格里羅"],["史特拉恩","斯特拉恩"],["努里奧特帕","努里烏特帕"],["希拉利斯","希拉里斯"],["麥克唐納山脈","麥克唐奈山脈"],["西麥克山脈","西麥克唐奈山脈"],["萊納克爾","萊納凱爾"],["瑪瑪努卡","馬馬努卡"],["馬納普利","馬納波里"],["拉彼魯茲","拉佩魯茲"],["斯蒂芬斯角","史蒂芬斯角"],["安加羅阿","漢加羅阿"],["塞維利亞","塞維亞"],["安達盧西亞","安達魯西亞"],["杜羅","斗羅"],["波爾圖","波多"],["皮尼揚","皮尼昂"],["博良市場","波良市場"],["馬略卡","馬約卡"],["錫耶納","西恩納"],["巴勒莫","巴勒摩"],["波扎洛","波札洛"],["西爾苗內","錫爾苗內"],["莫納斯泰羅","莫納斯特羅"],["阿爾伯特・凱普市集","艾伯特蓋普市場"],["貝殼灣海灘","貝殼海灘"],["松恩山道","松恩山路"],["托斯卡納","托斯卡尼"],["阿爾薩斯","亞爾薩斯"],["巴塞羅內塔","巴塞隆內塔"],["蒙特惠奇","蒙特惠克"],["蒙特塞拉特山","蒙塞拉特山"],["吉拉達塔","希拉達塔"],["勞特布倫嫩","勞特布魯嫩"],["斯特爾布斯凱","什特爾布斯凱"],["札格雷布","札格瑞布"],["圖萊達","圖雷達"],["帕爾姆塞","帕爾姆斯"],["吉羅卡斯特","吉諾卡斯特"],["霍利希德","霍利黑德"],["阿馬爾菲","阿瑪菲"],["拉韋洛","拉維洛"],["皮恩扎","皮恩札"],["馬爾切辛內","馬爾切西內"],["雷西姆農","雷西姆諾"],["巴利阿里","巴利亞利"],["福門托","福爾門托"],["德溫特湖","德文特湖"],["貝拉特","培拉特"],["雅列姆切","亞雷姆切"],["伊萬諾-法蘭科夫斯克","伊萬諾-弗蘭基夫斯克"],["伊萬諾弗蘭基夫斯克","伊萬諾-弗蘭基夫斯克"],["奧賽美術館","奧塞美術館"],["科摩多","科莫多"],["瓦萊塔","瓦勒他"],["薩爾茨堡","薩爾斯堡"],["羅滕堡","羅騰堡"],["埃爾茨堡","艾爾茨城堡"],["利沃夫","利維夫"],["科茨沃爾德","科茲窩"],["因弗內斯","印威內斯"],["紐卡斯爾","紐卡索"],["斯塔萬格","史塔萬格"],["高威城市博物館","高威市立博物館"],["奧斯曼","鄂圖曼"],["凱撒","凱薩"],["泰姬陵","泰姬瑪哈陵"],["蘇梅島","蘇美島"],["甲米","喀比"],["利巴諾伊","利帕諾伊"],["泰米爾","坦米爾"],["賈沙梅爾","齋沙默爾"],["瑪尼卡尼卡","馬尼卡尼卡"],["博卡拉","波卡拉"],["安納布爾納","安娜普納"],["科倫坡","可倫坡"],["瓦迪拉姆","瓦迪倫"],["阿聯酋","阿聯"],["海雲臺","海雲台"],["大巴扎","大巴札"],["非斯","費茲"],["梅爾祖卡","梅如卡"],["塞倫蓋蒂","塞倫蓋提"],["內羅畢","奈洛比"],["阿特拉斯","亞特拉斯"],["納米比沙漠","納米布沙漠"],["索蘇斯維利","索蘇斯維雷"],["恩格羅恩格羅","恩戈羅恩戈羅"],["落基山","洛磯山"],["納瓦霍","納瓦荷"],["莫哈韋","莫哈維"],["明尼阿波利斯","明尼亞波利斯"],["普洛維登斯","普羅維登斯"],["阿薩提格","阿薩蒂格"],["蘇華德","蘇厄德"],["新伯倫瑞克","新布藍茲維"],["新布倫瑞克","新布藍茲維"],["新不倫瑞克","新布藍茲維"],["庫希布格瓦克","庫奇布格瓦克"],["尤克盧利特","烏克盧利特"],["依帕內瑪","伊帕內瑪"],["普爾馬馬卡","普爾馬馬爾卡"],["博茲曼","波茲曼"],["賈斯珀","傑士伯"],["德納利","丹奈利"],["迪納利","丹奈利"],["凱奇坎","凱契根"],["香普蘭","尚普蘭"],["聖勞倫斯市場","聖羅倫斯市場"],["瓦努斯克溫","萬努斯克溫"],["瓜達露佩","瓜達盧佩"],["蒂華納","提華納"],["莫洛凱","摩洛凱"],["凱魯瓦科納","凱盧阿科納"],["洛厄爾天文台","羅威爾天文台"],["梅茲卡爾","梅斯卡爾"],["塞斯納","賽斯納"],["傑克遜","傑克森"],["尼亞加拉","尼加拉"],["猛瑪","猛獁"],["猛獁熱泉","猛獁溫泉"],["冰川灣","冰河灣"],["紐芬蘭隘口","紐方隘口"],["莫納克亞","茂納凱亞"],["納什維爾","納許維爾"],["丘吉爾","邱吉爾"],["西礁島","基韋斯特"],["基洛納","基隆拿"],["魁北克市","魁北克城"],["尤卡坦","猶加敦"],["瑪雅","馬雅"],["恩森納達","恩塞納達"],["拿騷","拿索"],["安第斯","安地斯"],["聖塞巴斯蒂安","聖塞巴斯提安"],["聖盧西亞","聖露西亞"],["托萊多","托雷多"],["科爾多瓦","哥多華"],["利文斯頓","李文斯頓"]];
+const FIND_WORDS = [["turkey","türkiye"],["土耳其","türkiye"],["usa","united states"],["america","united states"],["uk","united kingdom"],["great britain","united kingdom"],["uae","united arab emirates"],["holland","netherlands"],["czech republic","czechia"],["mount","mt"],["mt","mount"],["saint","st"],["st","saint"],["華爾街","new york city"],["wall street","new york city"],["世貿中心","new york city"],["world trade center","new york city"],["metropolitan museum","the met"],["大都會博物館","the met"],["大都會藝術博物館","the met"],["比佛利山莊","los angeles"],["比弗利山莊","los angeles"],["beverly hills","los angeles"],["好萊塢標誌","los angeles"],["hollywood sign","los angeles"],["格里斐斯天文台","griffith observatory"],["蓋提中心","getty center"],["拉什莫爾山","總統山"],["總統雕像山","總統山"],["總統雕像","總統山"],["總統巨石","總統山"],["mount rushmore","總統山"],["mt rushmore","總統山"],["天使降臨","angels landing"],["羚羊峽谷","羚羊谷"],["羚羊彩穴","羚羊谷"],["優勝美地瀑布","yosemite"],["yosemite falls","yosemite"],["冰河點","glacier point"],["大索爾","big sur"],["比克斯比橋","big sur"],["比斯比橋","big sur"],["加州一號公路","big sur"],["加州1號公路","big sur"],["pacific coast highway","big sur"],["十七哩路","17-mile drive"],["十七英里","17-mile drive"],["科羅拉多大峽谷","大峽谷"],["波旁街","波本街"],["哈納公路","哈納之路"],["路易絲湖","lake louise"],["路易斯湖","lake louise"],["chateau lake louise","lake louise"],["老魁北克","quebec city"],["old quebec","quebec city"],["倫敦眼","london"],["london eye","london"],["白金漢宮","london"],["buckingham palace","london"],["西班牙階梯","rome"],["spanish steps","rome"],["聖馬可廣場","basilica di san marco"],["st marks square","basilica di san marco"],["piazza san marco","basilica di san marco"],["巴特羅之家","casa batlló"],["瑪利亞廣場","marienplatz"],["熊布朗宮","schönbrunn"],["梵谷美術館","van gogh museum"],["柏林圍牆","berlin"],["berlin wall","berlin"],["小美人魚","copenhagen"],["little mermaid","copenhagen"],["布道石","preikestolen"],["pulpit rock","preikestolen"],["gullfoss","reykjavik"],["古佛斯瀑布","reykjavik"],["匈牙利國會","budapest"],["hungarian parliament","budapest"],["紫禁城","故宮博物院"],["forbidden city","故宮博物院"],["河口湖","lake kawaguchi"],["kawaguchiko","lake kawaguchi"],["迪士尼海洋","tokyo"],["disneysea","tokyo"],["明治神宮","meiji shrine"],["meiji jingu","meiji shrine"],["atomic bomb dome","a-bomb dome"],["南山塔","n 首爾塔"],["namsan tower","n seoul tower"],["victoria peak","the peak tower"],["金沙酒店","singapore"],["marina bay sands","singapore"],["petronas towers","petronas"],["雙峰塔","petronas"],["迪拜塔","burj khalifa"],["人面獅身","giza"],["pyramids of giza","giza"],["邦代海灘","邦迪海灘"],["十二使徒岩","great ocean road"],["twelve apostles","great ocean road"],["12 apostles","great ocean road"],["艾爾斯岩","uluru"],["ayers rock","uluru"],["哈比屯","哈比村"],["easter island","rapa nui"]];
 // Simplified Chinese out of the texts, which are in Traditional Chinese as written in Taiwan. First the characters, then the
 // words: 紐西蘭 is 新西兰 on the mainland, not 纽西兰. chars: data/t2s_chars.json; words: data/cn_words.txt, see readWords.
 // The app and the pages for search engines both use this.
@@ -4593,7 +4638,15 @@ const STRINGS = {
   toastReopened: ['已換回 {route}', 'Back to {route}', '{route} 경로로 돌아왔습니다', '{route} に戻しました', 'Retour à {route}', 'De vuelta a {route}', 'De volta a {route}', 'عدت إلى {route}'],
   toastReset: ['地圖已重置', 'Map reset', '지도를 초기화했습니다', '地図をリセットしました', 'Carte réinitialisée', 'Mapa restablecido', 'Mapa redefinido', 'أُعيد ضبط الخريطة'],
   toastResetKept: ['地圖已重置。剛才的路線留在「最近路線」裡。', 'Map reset. Your last route is under Recent routes.', '지도를 초기화했습니다. 방금 경로는 ‘최근 경로’에 있습니다.', '地図をリセットしました。直前のルートは「最近のルート」にあります。', 'Carte réinitialisée. Votre dernier trajet est dans « Trajets récents ».', 'Mapa restablecido. Tu última ruta está en «Rutas recientes».', 'Mapa redefinido. Seu último trajeto está em “Rotas recentes”.', 'أُعيد ضبط الخريطة. مسارك الأخير موجود في «المسارات الأخيرة».'],
-  flyTo: ['飛入安全城', 'Go to a city', '도시로 이동', '都市へ移動', 'Aller à une ville', 'Ir a una ciudad', 'Ir a uma cidade', 'انتقل إلى مدينة'],
+  find: ['搜尋', 'Search', '검색', '検索', 'Rechercher', 'Buscar', 'Buscar', 'بحث'],
+  findWhat: ['找路線、地區、站點、景點、營地', 'Routes, regions, places, sights, camps', '코스, 지역, 장소, 명소, 캠핑장', 'ルート・地域・場所・キャンプ場', 'Itinéraires, régions, lieux, campings', 'Rutas, regiones, lugares, campings', 'Roteiros, regiões, lugares, campings', 'مسارات ومناطق وأماكن ومخيمات'],
+  findClear: ['清除', 'Clear', '지우기', '消去', 'Effacer', 'Borrar', 'Limpar', 'مسح'],
+  findAreas: ['地區', 'Regions', '지역', '地域', 'Régions', 'Regiones', 'Regiões', 'المناطق'],
+  findStops: ['站點', 'Places', '장소', '場所', 'Lieux', 'Lugares', 'Lugares', 'الأماكن'],
+  findVia: ['經過{name}', 'via {name}', '{name} 경유', '{name}経由', 'par {name}', 'por {name}', 'por {name}', 'عبر {name}'],
+  findMore: ['再看 {n} 個', '{n} more', '{n}개 더 보기', 'ほか {n} 件', '{n} de plus', '{n} más', 'mais {n}', 'عرض {n} أخرى'],
+  findTexts: ['卡片內容提到「{q}」', 'Cards that mention “{q}”', '카드에 ‘{q}’이(가) 나오는 곳', 'カードに「{q}」とある場所', 'Fiches qui mentionnent « {q} »', 'Fichas que mencionan “{q}”', 'Fichas que mencionam “{q}”', 'بطاقات تذكر «{q}»'],
+  findCities: ['有安全分區的城市', 'Cities with safety zones', '안전 구역이 표시된 도시', '安全エリアがわかる都市', 'Villes avec zones de sécurité', 'Ciudades con zonas de seguridad', 'Cidades com zonas de segurança', 'مدن فيها مناطق أمان محددة'],
   zoomIn: ['放大', 'Zoom in', '확대', '拡大', 'Zoom avant', 'Acercar', 'Aproximar', 'تكبير'],
   zoomOut: ['縮小', 'Zoom out', '축소', '縮小', 'Zoom arrière', 'Alejar', 'Afastar', 'تصغير'],
   mapSettings: ['地圖引擎', 'Map engine', '지도 엔진', '地図エンジン', 'Moteur de carte', 'Motor del mapa', 'Mapa usado', 'محرك الخريطة'],
@@ -5295,7 +5348,7 @@ let order = new Map(); // station id -> position in the route
 // ===================================================================== language
 const { toChars, toSimplified } = makeSimplified(T2S, CN_WORDS);
 // For the searches: 纽西兰 finds what is shown as 新西兰.
-const bothSimplified = s => `${toSimplified(s)} ${toChars(s)}`;
+const bothSimplified = s => `${toSimplified(s)}\n${toChars(s)}`;
 // The texts of the data are in Traditional Chinese. Other languages get the English one where there is one, see data/english.txt.
 const inChinese = () => state.lang.startsWith('zh');
 let chineseLeft = false; // set when a reader of another language gets Chinese, so that a text can say so
@@ -5339,7 +5392,8 @@ const isCampus = p => p.type === 'campus', isPort = p => p.type === 'port';
 const CAMPUSES = Object.values(POIS).filter(isCampus), PORTS = Object.values(POIS).filter(isPort);
 const STOPS = Object.values(POIS).filter(p => !isCampus(p) && !isPort(p));
 const showsCampuses = () => state.uniQs || state.uniUs;
-const isShown = p => isCampus(p) ? state.uniQs && p.qs || state.uniUs && p.us || order.has(p.id) : !isPort(p) || state.cruise || order.has(p.id);
+let lookedFor = ''; // a university or a cruise port found by name shows on the map while its kind does not
+const isShown = p => p.id === lookedFor || (isCampus(p) ? state.uniQs && p.qs || state.uniUs && p.us || order.has(p.id) : !isPort(p) || state.cruise || order.has(p.id));
 const shownCampuses = () => CAMPUSES.filter(isShown);
 const byRank = (a, b) => (a.qs || 1000 + a.us) - (b.qs || 1000 + b.us);
 const I18N_FIELD = { ko: 'ko', ja: 'ja', 'fr-FR': 'fr', 'es-MX': 'es', 'pt-BR': 'pt', ar: 'ar' };
@@ -5438,13 +5492,7 @@ function applyLanguage() {
   $('currency').value = state.currency;
   $('currencyNote').innerHTML = rateNote();
 
-  const groupOf = {};
-  STOPS.forEach(p => (groupOf[core.continentOf(p)] ||= []).push(p));
-  const options = (keep) => GROUPS.filter(g => groupOf[g]).map(g => {
-    const list = groupOf[g].filter(keep);
-    return list.length ? `<optgroup label="${esc(t('reg' + g))}">${list.map(p => `<option value="${p.id}">${esc(nameOf(p))}</option>`).join('')}</optgroup>` : '';
-  }).join('');
-  $('flySelect').innerHTML = `<option value="">${esc(t('flyTo'))}${isPhone() ? '' : ` (${Object.keys(CITY_MICRO).length})`}</option>` + options(p => CITY_MICRO[p.id]);
+  spots = texts = null;
   $('langSelect').value = state.lang;
   ownTongue();
   $('helloBtn').title = t('helloOpen');
@@ -5978,28 +6026,35 @@ function portsNear() {
 }
 
 // ===================================================================== panel: places
-const fold = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
-// What is typed may be the mainland's name in Traditional characters, or a spelling the texts do not use (data/tw_names.txt).
+const plain = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+// Names are compared without their spaces and hyphens: Senso-ji is also typed sensoji, and 台北 101 as 台北101. Several names stand on a line each.
+const BREAKS = /[ \t\u00a0\u3000\-‐-―'’‘.,·・()（）]+/, EVERY_BREAK = new RegExp(BREAKS.source, 'g'), fold = s => plain(s).replace(EVERY_BREAK, '');
+// What is typed may be the mainland's name in Traditional characters, a spelling the texts do not use (data/tw_names.txt), or a sight known by another name (data/find_words.txt).
 // The words hold the names in Simplified characters too, so those are compared.
-const spellings = SPELLINGS.map(l => l.map(toChars));
-let asked = [''];
-const has = (words, q) => {
-  if (asked[0] !== q) { const c = toChars(q); asked = [q, c, ...spellings.filter(([other]) => c.includes(other)).map(([other, used]) => c.replace(other, used))]; }
-  return asked.some(a => words.includes(a));
+const waysToSay = norm => {
+  const pairs = [...SPELLINGS, ...FIND_WORDS].map(l => l.map(s => norm(toChars(s))));
+  let last = null, ways = [];
+  return q => {
+    if (last !== q) { const c = toChars(q); last = q; ways = [q, c, ...pairs.filter(([other]) => c.includes(other)).map(([other, used]) => c.replace(other, used))]; }
+    return ways;
+  };
 };
+const ways = waysToSay(fold), has = (words, q) => ways(q).some(a => words.includes(a));
 const once = make => { let made; return () => made ||= make(); }; // made at the first search, not while the page opens
 const haystack = once(() => new Map(Object.values(POIS).map(p => [p.id,
-  fold([p.name, p.cn || '', p.town || '', bothSimplified(`${p.zh} ${p.town || ''}`), p.latinName, p.localName, ...Object.values(p.i18n || {})].join(' '))])));
+  fold([p.name, p.cn || '', p.town || '', bothSimplified(`${p.zh} ${p.town || ''}`), p.latinName, p.localName, ...Object.values(p.i18n || {})].join('\n'))])));
 
 // Places whose own name matches come before those that only share a state or country.
-const inAll = iso => LANG_IDS.map(l => { try { return new Intl.DisplayNames([l], { type: 'region' }).of(iso); } catch { return iso; } });
+const landWriters = once(() => LANG_IDS.map(l => { try { return new Intl.DisplayNames([l], { type: 'region' }); } catch { return null; } })), landNames = new Map();
+const inAll = iso => { if (!landNames.has(iso)) landNames.set(iso, landWriters().map(w => { try { return w.of(iso); } catch { return iso; } })); return landNames.get(iso); };
 const areaWords = once(() => new Map([...new Set(Object.values(POIS).map(areaOf))].map(code =>
-  [code, fold([...(STATES[code]?.names || []), ...inAll(core.countryOf(firstIn.get(code)))].join(' '))])));
-const chinaWords = once(() => fold(inAll('CN').join(' '))); // also finds what is only listed under China
+  [code, fold([...(STATES[code]?.names || []), ...inAll(core.countryOf(firstIn.get(code)))].join('\n'))])));
+const chinaWords = once(() => fold(inAll('CN').join('\n'))); // also finds what is only listed under China
 const inArea = (p, q) => { const iso = core.countryOf(p); return has(areaWords().get(areaOf(p)), q) || listLand(iso) !== iso && has(chinaWords(), q); };
-function findPlaces(q) {
-  const all = Object.values(POIS).filter(isShown), named = all.filter(p => has(haystack().get(p.id), q));
-  return [...named, ...all.filter(p => inArea(p, q) && !has(haystack().get(p.id), q))];
+function findPlaces(q, hidden = false) {
+  const all = Object.values(POIS), shown = all.filter(isShown), named = (hidden ? all : shown).filter(p => has(haystack().get(p.id), q));
+  const near = shown.filter(p => inArea(p, q) && !has(haystack().get(p.id), q)), other = p => { const iso = core.countryOf(p); return listLand(iso) !== iso ? chinaRank(iso) : 0; };
+  return [...named, ...near.sort((a, b) => other(a) - other(b))]; // what is listed under China follows its provinces, as in the other lists
 }
 function listedPlaces() {
   const q = fold(state.query.trim());
@@ -6050,13 +6105,202 @@ function renderPlaces() {
   }).join('') + iceHits(fold(state.query.trim())) + sightHits(fold(state.query.trim())) || `<li class="empty">${esc(t('noResults', { q: state.query.trim() }))}</li>`;
 }
 
-// Sights inside cities, found by name. They are seen from their city, so they cannot be added on their own.
-let sightIndex = null;
+// ===================================================================== search: everything in one box
+// Sights, and the viewpoints, entrances and campgrounds of the guides, gathered at the first search and again when more of the data has come.
+let spots = null;
+const spotIndex = () => spots ||= [
+  ...Object.entries(CITY_ATTRACTIONS).flatMap(([id, list]) => list.map(a => ({ kind: 'sight', id, a }))),
+  ...Object.entries(CITY_MICRO).flatMap(([id, m]) => [...(m.viral || []).map(a => ({ kind: 'view', id, a })), ...(m.foods || []).map(a => ({ kind: 'food', id, a }))]),
+  ...Object.entries(GUIDES).flatMap(([id, g]) => [...(g.viewpoints || []).map(a => ({ kind: 'scenic', id, a })), ...(g.entrances || []).map(a => ({ kind: 'gate', id, a }))]),
+  ...parkIds.flatMap(id => campsOf(id).map(a => ({ kind: 'camp', id, a })))
+];
+const spotWords = x => x.words ??= fold([x.a.name, bothSimplified(x.a.name), DATA.ENGLISH[textKey(noEmoji(x.a.name))] || '', DATA.ENGLISH[textKey(x.a.name)] || '', ...Object.values(x.a.i18n || {})].join('\n'));
+const spotsNamed = q => spotIndex().filter(x => has(spotWords(x), q));
+// Long lists are read a slice at a time, so that a phone answers its owner between two of them.
+async function inSlices(list, fn) {
+  let from = performance.now();
+  for (const x of list) {
+    fn(x);
+    if (performance.now() - from < 12) continue;
+    await new Promise(ok => setTimeout(ok));
+    from = performance.now();
+  }
+}
+const spotName = ({ kind, a }) => kind === 'sight' ? sightName(a) : kind === 'view' || kind === 'food' ? content(noEmoji(a.name)) : guideName(a.name);
+// Sights inside cities. They are seen from their city, so they cannot be added on their own.
 function sightHits(q) {
   if (q.length < 2) return '';
-  sightIndex ||= Object.entries(CITY_ATTRACTIONS).flatMap(([city, list]) => list.map(a => ({ city, a, words: fold([a.name, bothSimplified(a.name), ...Object.values(a.i18n || {})].join(' ')) })));
-  return sightIndex.filter(x => has(x.words, q)).slice(0, 12).map(({ city, a }) =>
-    `<li><button type="button" class="open" data-see="${city}/${a.id}"><b>${esc(sightName(a))}</b><small>${esc(t('attractionIn', { city: nameOf(POIS[city]) }))}</small></button></li>`).join('');
+  return spotsNamed(q).filter(x => x.kind === 'sight').slice(0, 12).map(({ id, a }) =>
+    `<li><button type="button" class="open" data-see="${id}/${a.id}"><b>${esc(sightName(a))}</b><small>${esc(t('attractionIn', { city: nameOf(POIS[id]) }))}</small></button></li>`).join('');
+}
+function openSight(id, sight) {
+  const a = CITY_ATTRACTIONS[id].find(x => x.id === sight);
+  engine().setView({ lat: a.lat, lon: a.lon, zoom: 14 }, true);
+  if (isPhone()) openSheet(false);
+  openCard(id, sight);
+}
+
+// How near a name comes to what was typed: the very name, its beginning, the beginning of a word in it, or somewhere inside.
+function nameRank(names, q) {
+  const all = names.filter(Boolean).flatMap(n => [n, ...(n.match(NAME_SPLIT)?.slice(1) || [])]).flatMap(n => [n, toChars(n), toSimplified(n)]).map(n => plain(n).split(BREAKS));
+  return Math.min(...ways(q).map(a => Math.min(...all.map(n => { const whole = n.join(''); return whole === a ? 0 : whole.startsWith(a) ? 1 : n.some((_, i) => i && n.slice(i).join('').startsWith(a)) ? 2 : 3; }))));
+}
+const ranked = (list, names, q) => list.map(x => [nameRank(names(x), q), x]).sort((a, b) => a[0] - b[0]).map(([, x]) => x);
+
+// Continents, countries, and the states and provinces of the large ones. Each shows all its stops on the map.
+const regionIndex = once(() => {
+  const all = STOPS.map(p => ({ p, iso: core.countryOf(p), area: areaOf(p) })), areas = {}, lands = {}, groups = {};
+  for (const x of all) { (areas[x.area] ||= []).push(x); (lands[x.iso] ||= []).push(x); (groups[core.continentOf(x.p)] ||= []).push(x); }
+  const many = iso => new Set(lands[iso].map(x => x.area)).size > 1;
+  return [
+    ...Object.keys(groups).filter(g => OPEN_ON[g]).map(g => ({ group: g, list: groups[g], names: [...STRINGS['reg' + g]] })),
+    ...Object.keys(lands).filter(many).map(iso => ({ iso, list: lands[iso], names: inAll(iso) })),
+    ...Object.keys(areas).map(area => { const { iso } = areas[area][0]; return { area, iso, list: areas[area], names: [...(STATES[area]?.names || []), ...(many(iso) ? [] : inAll(iso))] }; })
+  ].map(x => ({ ...x, words: fold(x.names.flatMap(n => [n, bothSimplified(n)]).join('\n')) }));
+});
+const underOther = iso => iso && listLand(iso) !== iso; // Taiwan in the lists of the mainland
+const regionTitle = r => r.group ? t('reg' + r.group) : r.area ? areaName(r.area) : countryName(r.iso);
+// A country's stops as the reader's lists count them.
+const regionStops = r => r.iso && !r.area ? STOPS.filter(p => listLand(core.countryOf(p)) === r.iso || core.countryOf(p) === r.iso) : r.list.map(x => x.p);
+function seeRegion(r) {
+  const [lat, lon, zoom] = OPEN_ON[r.group] || [];
+  if (state.card) closeCard();
+  if (isPhone()) openSheet(false);
+  if (r.group) engine().setView({ lat, lon, zoom: isPhone() ? zoom - 1 : zoom }); else engine().fit(regionStops(r).map(p => [p.lat, p.lon]));
+}
+
+// What is only spoken of on the cards: the Tiananmen gate has no pin of its own, and Beijing's card tells about it.
+const CARD_TEXTS = p => [p.summary, p.hours, p.cutoff, p.reserve, p.truth?.fact, CITY_ATTRACTIONS[p.id], CITY_MICRO[p.id], GUIDES[p.id], ROADS.parks[p.id]?.drive?.note];
+const wordsIn = o => typeof o === 'string' ? [o] : !o || typeof o !== 'object' ? [] : Object.entries(o).flatMap(([k, v]) => /^(i18n|id|kind|url|sources|checked|find)$/.test(k) ? [] : wordsIn(v));
+// Whole texts keep their spaces, or the end of one word and the beginning of the next would make a third.
+const HAN = /[\u3400-\u9fff]/, GAP = new RegExp(`([${CJK}])\\s+|\\s+(?=[${CJK}])`, 'g'), snug = s => plain(s).replace(GAP, '$1');
+const waysInText = waysToSay(snug), speaksOf = (text, q) => waysInText(q).some(a => text.includes(a));
+let texts = null;
+const textIndex = () => texts ||= STOPS.map(p => ({ p }));
+function readCard(x) {
+  x.lines ||= CARD_TEXTS(x.p).flatMap(wordsIn).filter(s => HAN.test(s)).flatMap(s => { const own = content(s); return inChinese() || !HAN.test(own) ? own : s.match(/[^。]+。?/g).map(content).filter(l => !HAN.test(l)); });
+  return x.words ??= snug(toChars(x.lines.join('\n')));
+}
+function lineWith(lines, q) {
+  const line = lines.find(l => speaksOf(snug(toChars(l)), q)) || '', at = Math.max(0, ...waysInText(q).map(a => plain(toChars(line)).indexOf(a)));
+  const wide = inChinese() ? 26 : 60, from = at + q.length <= wide ? 0 : at - (wide >> 1);
+  return `${from ? '…' : ''}${line.slice(from, from + wide)}${from + wide < line.length ? '…' : ''}`;
+}
+
+// A pin without a card of its own says what it knows in a small window, which opens once the map is there.
+let lookedAt = null;
+const looking = () => lookedAt && performance.now() < lookedAt.until ? lookedAt : null; // a flight that was broken off opens nothing later
+function askedPin(items) {
+  const { lat, lon } = engine().view(), at = looking();
+  if (!at || !isMicro() || Math.abs(lat - at.lat) > .01 || Math.abs((lon - at.lon + 540) % 360 - 180) > .01) return null;
+  lookedAt = null;
+  return items.find(it => it?.popup && it.lat === at.lat && it.lon === at.lon && it.title.endsWith(at.name));
+}
+function openSpot(x) {
+  const { kind, id, a } = x;
+  if (kind === 'sight') return openSight(id, a.id);
+  if (!placed(a)) { // nobody gives its position: the card of its stop tells the rest
+    openSections.add('camps');
+    openStopCard(POIS[id]);
+    return $('card').querySelector('[data-section=camps]')?.scrollIntoView();
+  }
+  if (kind === 'camp' && !state.camps) { state.camps = true; save(); engine().drawMicro(); }
+  if (state.card) closeCard();
+  lookedAt = { lat: a.lat, lon: a.lon, name: spotName(x), until: performance.now() + 6000 };
+  goToPoint(a.lat, a.lon, kind === 'sight' || kind === 'food' || kind === 'view' ? 15 : 14);
+}
+function openStopCard(p) {
+  const seen = isShown(p);
+  if (!seen || lookedFor) { lookedFor = seen && p.id !== lookedFor ? '' : p.id; drawMap(); }
+  if (isPhone()) openSheet(false);
+  openCard(p.id);
+  engine().setView(frame([[p.lat, p.lon]], CITY_MICRO[p.id] || isCampus(p) ? 11 : Math.max(9, p.zoom || 0)), true);
+}
+function openTourPlan(x) {
+  if (state.card) closeCard();
+  openPlan({ origin: x.origin, end: '', loop: true, tour: '' });
+  chooseTour(x.id);
+}
+
+const found = { hits: [], all: new Set() }; // what the rows on the screen lead to, and the groups shown in full
+const tourLength = (x, after) => `${after ? '<i class="sep"></i>' : ''}${esc(t('tourAbout', { days: daysText(tourTrip(x).days.length) }))}`;
+const FIND_MOST = { tour: 3, region: 3, stop: 5, sight: 6, gate: 3, camp: 3, ice: 4, text: 5 };
+let findTimer = 0;
+function renderFind() {
+  const typed = $('findBox').value.trim(), q = fold(typed), said = snug(typed), rows = [], body = $('findBody'), held = document.activeElement?.dataset.hit;
+  let reading = false;
+  clearTimeout(findTimer);
+  $('findClear').setAttribute('aria-label', t(typed ? 'findClear' : 'close'));
+  found.hits = [];
+  if (found.q !== q) body.scrollTop = 0;
+  found.q = q;
+  if (!q) { body.innerHTML = cityList(); return; }
+  const group = (key, title, list, row) => {
+    if (!list.length) return;
+    const most = found.all.has(key) ? 60 : FIND_MOST[key], some = list.length > most + 1 ? list.slice(0, most) : list, rest = list.length - some.length;
+    rows.push(`<section data-group="${key}"><h3>${esc(title)}</h3><ul>${some.map(x => {
+      const { icon, name, sub, go } = row(x);
+      return `<li><button type="button" data-hit="${found.hits.push({ go }) - 1}"><i class="${icon}" aria-hidden="true"></i><b>${esc(name)}</b><small>${sub}</small></button></li>`;
+    }).join('')}</ul>${rest && !found.all.has(key) ? `<button type="button" class="more" data-more="${key}">${esc(t('findMore', { n: rest }))}</button>` : ''}</section>`);
+  };
+  const stopRow = (p, sub = dots(placeLine(p), isCampus(p) ? t('typeCampus') : isPort(p) && t('typePort'))) =>
+    ({ icon: `dot ${p.type}`, name: nameOf(p), sub, go: () => openStopCard(p) });
+  const short = !new RegExp(`[${CJK}\\uac00-\\ud7af]`).test(typed) && q.length < 2; // one Latin letter is in nearly every name
+  if (!short) {
+    if (here('routes')) group('tour', t('tour'), tourHits(q), ({ x, via }) => ({ icon: 'hit-route', name: tourName(x), sub: `${dots(via && t('findVia', { name: nameOf(POIS[via]) }))}${tourTrips.has(tourKey(x)) ? tourLength(x, via) : `<span data-days="${x.id}"${via ? ' data-after' : ''}>&nbsp;</span>`}`, go: () => openTourPlan(x) }));
+    const regions = ranked(regionIndex().filter(r => has(r.words, q)), r => r.names, q);
+    group('region', t('findAreas'), regions, r => ({ icon: 'hit-area', name: regionTitle(r), sub: dots(r.area && STATES[r.area] && regionTitle(r) !== countryName(listLand(r.iso)) ? countryName(listLand(r.iso)) : underOther(r.iso) && countryName(listLand(r.iso)), t('placesN', { n: regionStops(r).length })), go: () => seeRegion(r) }));
+    const stops = findPlaces(q, true), named = stops.filter(p => has(haystack().get(p.id), q));
+    group('stop', t('findStops'), [...ranked(named, p => [p.name, nameOf(p), p.localName, p.latinName, ...Object.values(p.i18n || {})], q), ...stops.slice(named.length)], p => stopRow(p));
+    const twice = new Set(), all = spotsNamed(q).filter(x => { const key = `${x.kind === 'camp' || x.kind === 'gate' ? x.kind : ''} ${x.a.lat},${x.a.lon} ${spotName(x)}`, first = !twice.has(key); twice.add(key); return first; });
+    const spotRow = icon => x => ({ icon: `spot ${icon || x.kind}`, name: spotName(x), sub: dots(nameOf(POIS[x.id])), go: () => openSpot(x) }), names = x => [x.a.name, ...Object.values(x.a.i18n || {})].map(noEmoji);
+    const sights = ranked(all.filter(x => !['gate', 'camp'].includes(x.kind)), names, q);
+    group('sight', t('legSights'), sights, spotRow());
+    group('gate', t('entrances'), ranked(all.filter(x => x.kind === 'gate'), names, q), spotRow());
+    group('camp', t('camps'), ranked(all.filter(x => x.kind === 'camp'), names, q), spotRow());
+    const ice = iceFound(q);
+    group('ice', t('regAN'), ice, key => ({ icon: 'dot ice', name: key === 'guide' ? t('iceGuide') : iceName(ICE.sites[key.slice(5)]), sub: key === 'guide' ? '' : esc(iceArea(ICE.sites[key.slice(5)])), go: () => showIce(key) }));
+    if (q.length > 1 && here('cards') && !regions.length && named.length + sights.length + ice.length < 3) {
+      const known = new Set([...named.map(p => p.id), ...sights.map(x => x.id)]);
+      if (textIndex().read) group('text', t('findTexts', { q: typed }), texts.filter(x => !known.has(x.p.id) && speaksOf(readCard(x), said)), x => stopRow(x.p, esc(lineWith(x.lines, said))));
+      else reading = true;
+    }
+  }
+  body.innerHTML = rows.join('') + (waiting('cards') || (rows.length ? '' : `<p class="empty" role="status">${esc(reading ? t('loading') : t('noResults', { q: typed }))}</p>`));
+  if (held) body.querySelector(`[data-hit="${held}"]`)?.focus();
+  findTimer = setTimeout(() => findRest(reading), 250);
+}
+// What takes a phone a moment waits until the typing rests: how long the routes take, and the texts of all the cards.
+async function findRest(reading) {
+  await inSlices($('findBody').querySelectorAll('[data-days]'), el => { el.outerHTML = tourLength(core.tour(el.dataset.days), 'after' in el.dataset); });
+  const list = textIndex();
+  if (!reading || list.read) return;
+  await inSlices(list, readCard);
+  list.read = true;
+  if (list === texts && $('findDialog').open) renderFind();
+}
+// Before anything is typed: the cities with safety zones, as the menu here used to list them.
+function cityList() {
+  const by = {};
+  for (const id of Object.keys(CITY_MICRO)) (by[core.continentOf(POIS[id])] ||= []).push(id);
+  return waiting('cards') || `<h3>${esc(t('findCities'))}<small>${Object.keys(CITY_MICRO).length}</small></h3>` + GROUPS.filter(g => by[g]).map(g =>
+    `<h4>${esc(t('reg' + g))}</h4><div class="chips small">${by[g].map(id => `<button type="button" data-city="${id}">${esc(nameOf(POIS[id]))}</button>`).join('')}</div>`).join('');
+}
+function openFind() {
+  openPlan({}, false); // the days of a route are counted as the planner will count them
+  $('findDialog').showModal();
+  fitFind();
+  renderFind();
+  $('findBox').focus();
+  $('findBox').select();
+  inSlices([haystack, areaWords, regionIndex, spotIndex], make => make()).then(() => inSlices(spotIndex(), spotWords)); // ready by the time something is typed
+}
+// The box opens where its button is.
+function fitFind() {
+  const at = $('findBtn').getBoundingClientRect(), box = $('findDialog').style, view = window.visualViewport;
+  box.setProperty('--x', `${Math.round(rtl() ? innerWidth - at.right : at.left)}px`);
+  box.setProperty('--y', `${Math.round(at.top)}px`);
+  box.setProperty('--room', `${Math.round((view ? view.offsetTop + view.height : innerHeight) - at.top - 10)}px`);
 }
 
 function applyPreset(id) {
@@ -6155,8 +6399,9 @@ function originRows(list, line) {
 // ===================================================================== ready-made trips: near the start, the best, then by continent, country and state
 const tourTrips = new Map();
 // The trip as it comes out at the hours a day the traveller drives, from where it begins by itself.
+const tourKey = ({ id }, p = draft.prefs) => [id, p.idealHours, p.limitHours, p.restDays, p.departHour, p.startDate, p.originPlay, p.keepCar].join();
 function tourTrip(x) {
-  const p = draft.prefs, key = [x.id, p.idealHours, p.limitHours, p.restDays, p.departHour, p.startDate, p.originPlay, p.keepCar].join();
+  const key = tourKey(x);
   if (!tourTrips.has(key)) tourTrips.set(key, easyTour(x, x.origin, x.end));
   return tourTrips.get(key);
 }
@@ -6192,11 +6437,21 @@ function tourNote(x) {
     ${x.note ? `<p>${esc(state.lang.startsWith('zh') ? content(x.note[0]) : x.note[1])} ${outLink(x.note[3], pageName({ url: x.note[3], title: x.note[2] }))}</p>` : ''}
     <p class="hint">${esc(t('tourFrom'))} ${x.sources.map(([title, url]) => `<a href="${esc(url)}" target="_blank" rel="noopener">${esc(pageName({ url, title }))}</a>`).join(listSep())}</p></div>`;
 }
+// The routes with this name, then those through a stop of this name, then those in this state or country; the ones that keep most to it first.
+function tourHits(q) {
+  const named = [], through = [], near = [];
+  for (const x of core.TOURS) {
+    const at = x.stops.filter(id => has(haystack().get(id), q));
+    if (has(fold([tourName(x), bothSimplified(tourName(x)), x.names?.join('\n') || x.preset.label].join('\n')), q)) named.push({ x, share: 1 });
+    else if (at.length) through.push({ x, via: x.see.find(id => at.includes(id)) || at[0], share: at.length / x.stops.length });
+    else { const n = x.stops.filter(id => inArea(POIS[id], q)).length; if (n) near.push({ x, share: n / x.stops.length }); }
+  }
+  return [named, through, near].flatMap(l => l.sort((a, b) => b.share - a.share));
+}
 function renderTours(q) {
   const { group, land, area } = picker, rows = list => `<ul class="tours">${list.map(tourRow).join('')}</ul>`, part = (title, list) => list.length ? `<h3>${esc(title)}</h3>${rows(list)}` : '';
   if (q) {
-    const words = x => fold([tourName(x), bothSimplified(tourName(x)), x.names?.join(' ') || x.preset.label].join(' '));
-    const found = core.TOURS.filter(x => has(words(x), q) || x.stops.some(id => has(haystack().get(id), q) || inArea(POIS[id], q)));
+    const found = tourHits(q).map(h => h.x);
     $('originBody').innerHTML = found.length ? rows(found) : `<p class="empty">${esc(t('noResults', { q: picker.q.trim() }))}</p>`;
     return;
   }
@@ -6853,7 +7108,7 @@ function resetMap() {
   dropPast(state);
   Object.assign(state, FRESH, { selected: at ? [state.origin] : [], end: '', preset: '', group: at ? core.continentOf(at) : state.group, states: [], type: 'all', query: '',
     labelMode: DEFAULTS.labelMode, base: DEFAULTS.base, camps: isRv() });
-  $('placeSearch').value = $('flySelect').value = '';
+  $('placeSearch').value = $('findBox').value = '';
   if (state.card) closeCard();
   showTab('trip');
   engine().setBase();
@@ -8218,7 +8473,7 @@ function renderAir(q) {
       .map(([name, rs]) => `<h3>${esc(name)}</h3><ul class="tours">${rs.sort((a, b) => byName(nameOf(POIS[a.stop]), nameOf(POIS[b.stop]))).map(row).join('')}</ul>`).join('');
   };
   if (q) {
-    const found = all.filter(r => has(fold([rideName(r), bothSimplified(r.name), r.name, r.latin, flyer(r).name, flyer(r).latin].join(' ')), q) || has(haystack().get(r.stop), q) || inArea(POIS[r.stop], q));
+    const found = all.filter(r => has(fold([rideName(r), bothSimplified(r.name), r.name, r.latin, flyer(r).name, flyer(r).latin].join('\n')), q) || has(haystack().get(r.stop), q) || inArea(POIS[r.stop], q));
     $('originBody').innerHTML = kinds + (found.length ? list(found) : `<p class="empty">${esc(t('noResults', { q: picker.q.trim() }))}</p>`);
     return;
   }
@@ -8370,7 +8625,7 @@ function renderHops(q) {
     return Object.entries(by).map(([c, ks]) => [countryName(c), ks]).sort((a, b) => b[1].length - a[1].length || byName(a[0], b[0])).map(([name, ks]) => `<h3>${esc(name)}</h3><ul class="tours">${ks.map(row).join('')}</ul>`).join('');
   };
   if (q) {
-    const words = key => fold([...key.split('-').flatMap(c => { const a = HOPS.airports[c]; return [c, a.city[0], bothSimplified(a.city[0]), a.city[1], a.name || '', a.latin || '', nameOf(POIS[a.near])]; }), ...HOPS.routes[key].airlines.flatMap(x => [firm(x.code).name, bothSimplified(firm(x.code).name), firm(x.code).latin]), countryName(hopIso(key)), countryName(hopLand(key))].join(' '));
+    const words = key => fold([...key.split('-').flatMap(c => { const a = HOPS.airports[c]; return [c, a.city[0], bothSimplified(a.city[0]), a.city[1], a.name || '', a.latin || '', nameOf(POIS[a.near])]; }), ...HOPS.routes[key].airlines.flatMap(x => [firm(x.code).name, bothSimplified(firm(x.code).name), firm(x.code).latin]), countryName(hopIso(key)), countryName(hopLand(key))].join('\n'));
     const found = HOP_KEYS.filter(k => has(words(k), q));
     $('originBody').innerHTML = found.length ? list(found) : `<p class="empty">${esc(t('noResults', { q: picker.q.trim() }))}</p>`;
     return;
@@ -8397,7 +8652,7 @@ function renderFerries(q) {
     return Object.entries(by).sort((a, b) => b[1].length - a[1].length || byName(a[0], b[0])).map(([name, some]) => `<h3>${esc(name)}</h3><ul class="tours">${some.map(row).join('')}</ul>`).join('');
   };
   if (q) {
-    const words = l => fold([l.a, l.b].flatMap(k => { const p = FERRIES.ports[k]; return [p.name, p.zh || '', bothSimplified(p.zh || ''), p.ja || '', nameOf(POIS[p.near])]; }).concat(l.firms.flatMap(f => { const c = FERRIES.firms[f.code]; return [c.name, c.zh || '', bothSimplified(c.zh || '')]; })).join(' '));
+    const words = l => fold([l.a, l.b].flatMap(k => { const p = FERRIES.ports[k]; return [p.name, p.zh || '', bothSimplified(p.zh || ''), p.ja || '', nameOf(POIS[p.near])]; }).concat(l.firms.flatMap(f => { const c = FERRIES.firms[f.code]; return [c.name, c.zh || '', bothSimplified(c.zh || '')]; })).join('\n'));
     const found = all.filter(x => has(words(x.l), q));
     $('originBody').innerHTML = found.length ? list(found) : `<p class="empty">${esc(t('noResults', { q: picker.q.trim() }))}</p>`;
     return;
@@ -8509,12 +8764,14 @@ function iceList() {
   return `<li><button type="button" class="open" data-ice="guide"><b>${esc(t('iceGuide'))}</b></button></li>` +
     Object.keys(ICE.ways).map(id => { const w = ICE.ways[id]; return `<li><button type="button" class="open" data-ice="way:${id}"><b>${esc(iceWayName(w))}</b><small>${dots(w.from.map(iceName).join(listSep()), iceStay(w))}</small></button></li>`; }).join('') + iceIds().map(iceSiteRow).join('');
 }
-function iceHits(q) {
-  if (q.length < 2) return '';
-  const all = has(fold(['南極洲 南极洲 antarctica', t('regAN')].join(' ')), q);
-  const found = iceIds().filter(id => { const s = ICE.sites[id]; return has(fold([s.zh, s.alias || '', bothSimplified(`${s.zh} ${s.alias || ''}`), s.en, ...Object.values(s.i18n || {})].join(' ')), q); });
-  return (all || found.length ? `<li><button type="button" class="open" data-ice="guide"><b>${esc(t('iceGuide'))}</b><small>${esc(t('regAN'))}</small></button></li>` : '') + found.slice(0, 12).map(iceSiteRow).join('');
+// The guide to Antarctica when its name is asked for, or a place there, and the places with this name.
+function iceFound(q) {
+  if (q.length < 2) return [];
+  const all = has(fold(['南極洲\n南极洲\nantarctica', t('regAN')].join('\n')), q);
+  const found = iceIds().filter(id => { const s = ICE.sites[id]; return has(fold([s.zh, s.alias || '', bothSimplified(`${s.zh} ${s.alias || ''}`), s.en, ...Object.values(s.i18n || {})].join('\n')), q); });
+  return [...(all || found.length ? ['guide'] : []), ...found.slice(0, 12).map(iceMark)];
 }
+const iceHits = q => iceFound(q).map(key => key === 'guide' ? `<li><button type="button" class="open" data-ice="guide"><b>${esc(t('iceGuide'))}</b><small>${esc(t('regAN'))}</small></button></li>` : iceSiteRow(key.slice(5))).join('');
 const openIce = key => openCard(Object.keys(CRUISE.ports).find(id => CRUISE.ports[id].trips.some(x => x.region === 'antarctica')) || PORTS[0].id, null, null, null, null, key);
 // The place or the whole way in view, and its card.
 function showIce(key, map) {
@@ -9046,7 +9303,7 @@ const leafletEngine = {
     map.on('zoomend', () => zoomChanged(map.getZoom()));
     map.on('move', mapMoved);
     map.on('move', () => { if (Math.abs(map.getCenter().lng - this.placedAt) > 30) this.place(); });
-    map.on('moveend', () => { this.pinStops(); this.place(); this.seeIce(); this.drawMicro(); this.tidy(); renderHint(); });
+    map.on('moveend', () => { this.pinStops(); this.place(); this.seeIce(); this.drawMicro(); this.tidy(); renderHint(); this.answer(); });
   },
   sees() { const b = this.map.getBounds(); return p => b.contains([p.lat, this.near(p.lon)]); },
   // The map repeats sideways without end: going west from America reaches a second Asia. So everything
@@ -9102,11 +9359,16 @@ const leafletEngine = {
     const at = pts.map((p, i) => [p[0], use[i] + by, p[2]]), m = margins(at, 9);
     this.map.fitBounds(L.latLngBounds(at.map(p => [p[0], p[1]])), { paddingTopLeft: [m.left, m.top], paddingBottomRight: [m.right, m.bottom], maxZoom: 9 });
   },
+  answer() {
+    const it = askedPin(this.micro.getLayers().map(m => m.it));
+    if (it) this.micro.getLayers().find(m => m.it === it).openPopup();
+  },
   marker(it, lon = this.near(it.lon)) {
     const m = L.marker([it.lat, lon], { icon: L.divIcon({ className: '', html: it.html, iconSize: [0, 0] }), keyboard: false, interactive: !!(it.open || it.popup), zIndexOffset: it.z });
     if (it.title && !it.html.includes('"lbl poi')) m.bindTooltip(esc(it.title), { className: 'tip', direction: 'top', offset: [0, -8] });
     if (it.open) m.on('click', it.open);
     if (it.popup) m.bindPopup(() => pricedPopup(it.popup, it.lat, it.lon), { maxWidth: 290 });
+    m.it = it;
     return m;
   },
   // A small stop gets its pin once the map is near enough to show it and close by, or its card is open. There are more of them than of all others.
@@ -9157,11 +9419,13 @@ const leafletEngine = {
     if (key === this.cityKey) return;
     this.cityKey = key;
     const moved = pts => pts.map(p => Array.isArray(p[0]) ? moved(p) : [p[0], p[1] + by]);
+    const told = this.micro.getLayers().find(m => m.it && m.isPopupOpen())?.it; // the closures of a park arrive a moment after its pins
     this.micro.clearLayers();
     microZones(cities).forEach(z => L.polygon(moved(z.coords), { pane: 'zones', color: TIER_COLOR[z.tier], weight: 2, fillOpacity: 0.28 }).bindPopup(zonePopup(z), { maxWidth: 290 }).addTo(this.micro));
     parkLines(parks).forEach(l => PARK_LINE[l.kind].forEach(({ dash, ...s }, i) =>
       L.polyline(moved(l.pts), { ...s, dashArray: dash?.join(' '), lineCap: dash ? 'butt' : 'round', interactive: !i }).bindPopup(() => pricedPopup(l.popup, ...l.pts[0]), { maxWidth: 290 }).addTo(this.micro)));
     [...microItems(around), ...parkItems(parks)].forEach(it => this.marker(it).addTo(this.micro));
+    if (told && !looking()) this.micro.getLayers().find(m => m.it?.popup && m.it.lat === told.lat && m.it.lon === told.lon && m.it.title === told.title)?.openPopup();
     renderLegend(around);
   },
   refreshMicro() { if (this.map) { this.drawMicro(); this.tidy(); } },
@@ -9207,7 +9471,7 @@ const googleEngine = {
             g.OverlayView.preventMapHitsFrom(hit);
             hit.addEventListener('click', () => it.open ? it.open() : engine.popup(it.popup, engine.pos(it.lat, it.lon)));
           }
-          return { el, at: new g.LatLng(engine.pos(it.lat, it.lon)) };
+          return { it, el, at: new g.LatLng(engine.pos(it.lat, it.lon)) };
         });
         this.el.replaceChildren(...this.items.map(i => i.el));
         this.draw();
@@ -9233,9 +9497,10 @@ const googleEngine = {
     this.spots.setMap(map);
     map.addListener('zoom_changed', () => zoomChanged(map.getZoom()));
     map.addListener('bounds_changed', mapMoved);
-    map.addListener('idle', () => { this.seeIce(); this.drawMicro(); this.tidy(); renderHint(); });
+    map.addListener('idle', () => { this.seeIce(); this.drawMicro(); this.tidy(); renderHint(); this.answer(); });
   },
   sees() { const b = this.map.getBounds(); return p => !!b && b.contains(this.pos(p.lat, p.lon)); },
+  answer() { const it = askedPin(this.micro.items.map(x => x.it)); if (it) this.popup(it.popup, this.pos(it.lat, it.lon)); },
   popup(html, at) { // a plain place or one of Google's own
     const n = v => typeof v === 'function' ? v.call(at) : v;
     this.info.setContent(pricedPopup(html, n(at.lat), n(at.lng))); this.info.setPosition(at); this.info.open(this.map); },
@@ -9478,7 +9743,6 @@ function renderMapUi() {
   for (let z = 3; z <= 9; z++) stage.classList.toggle(`below${z}`, Math.round(state.zoom) < z);
   stage.classList.toggle('near', micro);
   $('zoomLevel').textContent = Math.round(state.zoom);
-  if (!micro) $('flySelect').value = '';
   const { lat, lon } = engine().view();
   renderLegend(nearby([lat, lon]));
   press('#labelDock button', 'label', state.labelMode);
@@ -9788,10 +10052,7 @@ on('cruise', 'change', e => {
 on('placeList', 'click', e => {
   const b = e.target.closest('[data-see]');
   if (!b) return;
-  const [city, sight] = b.dataset.see.split('/'), a = CITY_ATTRACTIONS[city].find(x => x.id === sight);
-  engine().setView({ lat: a.lat, lon: a.lon, zoom: 14 }, true);
-  if (isPhone()) openSheet(false);
-  openCard(city, sight);
+  openSight(...b.dataset.see.split('/'));
 });
 on('card', 'click', e => {
   const b = e.target.closest('[data-card], [data-sight], [data-go], [data-open], [data-line], [data-ride], [data-hop], [data-ice], [data-ice-map]');
@@ -9832,7 +10093,32 @@ on('legend', 'change', e => {
   engine().tidy();
   $('campToggle')?.focus();
 });
-on('flySelect', 'change', e => { if (e.target.value) flyToCity(e.target.value); });
+on('findBtn', 'click', openFind);
+on('findBox', 'input', () => { found.all.clear(); renderFind(); });
+on('findClear', 'click', () => {
+  if (!$('findBox').value) return $('findDialog').close();
+  $('findBox').value = '';
+  found.all.clear();
+  renderFind();
+  $('findBox').focus();
+});
+on('findDialog', 'click', e => {
+  if (e.target === e.currentTarget) return $('findDialog').close();
+  const { hit, more, city } = e.target.closest('button')?.dataset || {};
+  if (more) { found.all.add(more); const n = $('findBody').querySelectorAll(`[data-group="${more}"] li`).length; renderFind(); $('findBody').querySelectorAll(`[data-group="${more}"] li button`)[n]?.focus(); }
+  else if (city) { $('findDialog').close(); flyToCity(city); }
+  else if (hit) { $('findDialog').close(); found.hits[+hit].go(); }
+});
+// Enter leaves the box for the first find, so that on a phone the keyboard makes room; the arrow keys go through the list.
+on('findDialog', 'keydown', e => {
+  const down = e.key === 'ArrowDown' || e.key === 'Enter' && e.target.id === 'findBox';
+  if (e.isComposing || !down && e.key !== 'ArrowUp') return;
+  e.preventDefault();
+  const list = [$('findBox'), ...$('findBody').querySelectorAll('button')], at = list.indexOf(document.activeElement);
+  (list[at + (down ? 1 : -1)] || (down ? list.at(-1) : list[0])).focus();
+});
+// The keyboard of a phone lies over the page: the list ends above it.
+if (window.visualViewport) for (const type of ['resize', 'scroll']) visualViewport.addEventListener(type, () => { if ($('findDialog').open) fitFind(); });
 on('overviewBtn', 'click', fitRoute);
 on('recentSelect', 'change', e => { if (e.target.value) reopenRoute(+e.target.value); });
 on('resetBtn', 'click', resetMap);
@@ -9957,9 +10243,9 @@ function listData() {
 }
 // More data has come: what is on the screen is drawn again with it.
 function arrived(part) {
-  if (part === 'english' && inChinese()) return renderNews();
+  if (part === 'english' && inChinese()) { spots = null; return renderNews(); }
   listData();
-  sightIndex = landsFor = null;
+  spots = texts = landsFor = null;
   if (part === 'routes') {
     Object.assign(core, createCore(DATA));
     tourTrips.clear();
@@ -9971,6 +10257,7 @@ function arrived(part) {
     redraw();
   }
   if ($('originDialog').open) renderOrigin();
+  if ($('findDialog').open) renderFind();
   if ($('exportDialog').open) renderExport();
   renderNews();
 }

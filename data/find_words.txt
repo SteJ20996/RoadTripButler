@@ -1,0 +1,69 @@
+# What people type into the search, and what the data call it. Each line: the words typed, then what is looked for as well.
+# Some lead to another spelling of the same name. Others are sights without an entry of their own, and lead to the stop they
+# are seen from. A test makes sure that whatever stands on the right is found. Capitals, accents, spaces and hyphens do not matter.
+
+# Countries
+turkey, 土耳其 = türkiye
+usa, america = united states
+uk, great britain = united kingdom
+uae = united arab emirates
+holland = netherlands
+czech republic = czechia
+
+# Short and long forms
+mount = mt
+mt = mount
+saint = st
+st = saint
+
+# North America
+華爾街, wall street, 世貿中心, world trade center = new york city
+metropolitan museum, 大都會博物館, 大都會藝術博物館 = the met
+比佛利山莊, 比弗利山莊, beverly hills, 好萊塢標誌, hollywood sign = los angeles
+格里斐斯天文台 = griffith observatory
+蓋提中心 = getty center
+拉什莫爾山, 總統雕像山, 總統雕像, 總統巨石, mount rushmore, mt rushmore = 總統山
+天使降臨 = angels landing
+羚羊峽谷, 羚羊彩穴 = 羚羊谷
+優勝美地瀑布, yosemite falls = yosemite
+冰河點 = glacier point
+大索爾, 比克斯比橋, 比斯比橋, 加州一號公路, 加州1號公路, pacific coast highway = big sur
+十七哩路, 十七英里 = 17-mile drive
+科羅拉多大峽谷 = 大峽谷
+波旁街 = 波本街
+哈納公路 = 哈納之路
+路易絲湖, 路易斯湖, chateau lake louise = lake louise
+老魁北克, old quebec = quebec city
+
+# Europe
+倫敦眼, london eye, 白金漢宮, buckingham palace = london
+西班牙階梯, spanish steps = rome
+聖馬可廣場, st marks square, piazza san marco = basilica di san marco
+巴特羅之家 = casa batlló
+瑪利亞廣場 = marienplatz
+熊布朗宮 = schönbrunn
+梵谷美術館 = van gogh museum
+柏林圍牆, berlin wall = berlin
+小美人魚, little mermaid = copenhagen
+布道石, pulpit rock = preikestolen
+gullfoss, 古佛斯瀑布 = reykjavik
+匈牙利國會, hungarian parliament = budapest
+
+# Asia, Africa and Oceania
+紫禁城, forbidden city = 故宮博物院
+河口湖, kawaguchiko = lake kawaguchi
+迪士尼海洋, disneysea = tokyo
+明治神宮, meiji jingu = meiji shrine
+atomic bomb dome = a-bomb dome
+南山塔 = n 首爾塔
+namsan tower = n seoul tower
+victoria peak = the peak tower
+金沙酒店, marina bay sands = singapore
+petronas towers, 雙峰塔 = petronas
+迪拜塔 = burj khalifa
+人面獅身, pyramids of giza = giza
+邦代海灘 = 邦迪海灘
+十二使徒岩, twelve apostles, 12 apostles = great ocean road
+艾爾斯岩, ayers rock = uluru
+哈比屯 = 哈比村
+easter island = rapa nui
