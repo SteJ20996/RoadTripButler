@@ -28,7 +28,7 @@ export function cardTexts(d) {
     const micro = d.CITY_MICRO[id], roads = d.PARK_ROADS.parks[id], fee = d.PASSES.stops[id];
     add(id, [['summary', p.summary], ['hours', p.hours], ['before you go', p.cutoff], ['booking', p.reserve], ['reality headline', p.truth && noEmoji(p.truth.badge)], ['reality', p.truth?.fact],
       ['why visit', p.why], ['access', p.tour], ['town', p.town], ['advisory', p.advisory?.text], ['notice', d.NOTICES?.[id]?.text], ['time to allow', d.STAYS.stops[id]?.note], ['fees', fee?.note],
-      ['ticket', d.COSTS.tickets[id]?.label], ['weather station', d.CLIMATE[id]?.place], ['photo', d.PHOTOS[id]?.caption],
+      ['ticket', d.COSTS.tickets[id]?.label], ['weather station', d.CLIMATE[id]?.place], ['photo', d.PHOTOS[id]?.caption], ['photo by', d.PHOTOS[id]?.by],
       ...(micro?.zones || []).flatMap(z => [['zone', z.name], ['zone note', z.note], ['zone hotels', z.hotels], ['zone advice', z.advice]]), ...(micro?.foods || []).flatMap(f => [['food', noEmoji(f.name)], ['food why', f.why]]),
       ...(micro?.viral || []).map(v => ['photo spot', noEmoji(v.name)]),
       ...(roads?.roads || []).flatMap(r => [['road', only(r.name)], ['stretch', r.stretch], ['closure', r.how], ['closure note', r.note]]),

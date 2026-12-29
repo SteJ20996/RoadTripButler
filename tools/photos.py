@@ -17,9 +17,11 @@ photos = json.loads(text)['photos']
 
 
 def original(stop):
-    path = os.path.join(kept, stop + '.jpg')
+    path, image = os.path.join(kept, stop + '.jpg'), photos[stop]['image']
+    if image.startswith('https://www.nps.gov/'):  # asked for smaller: some originals there are huge
+        image += '?maxWidth=2400&maxHeight=2400&quality=92'
     if not os.path.exists(path):
-        subprocess.run(['curl', '-sSfL', '-m', '60', '-A', 'road-map-builder/1.0', '-o', path, photos[stop]['image'] + '?maxWidth=2400&maxHeight=2400&quality=92'], check=True)
+        subprocess.run(['curl', '-sSfL', '-m', '60', '-A', 'road-map-builder/1.0', '-o', path, image], check=True)
     im = ImageOps.exif_transpose(Image.open(path))
     if im.info.get('icc_profile'):  # the colours of the camera's own profile would come out dull without it
         im = ImageCms.profileToProfile(im, ImageCms.ImageCmsProfile(io.BytesIO(im.info['icc_profile'])), ImageCms.createProfile('sRGB'), outputMode='RGB')
@@ -32,7 +34,7 @@ def make(stop):
     if im.width < LEAST:
         raise SystemExit(f'{stop}: only {im.width} pixels wide')
     w, h = min(im.width, im.height * STRIP[0] / STRIP[1]), min(im.height, im.width * STRIP[1] / STRIP[0])
-    x, y = (im.width - w) / 2, (im.height - h) * p.get('from', .5)
+    x, y = (im.width - w) * p.get('across', .5), (im.height - h) * p.get('from', .5)
     im.resize(STRIP, Image.LANCZOS, box=(x, y, x + w, y + h)).save(os.path.join(OUT, stop + '.webp'), quality=80, method=6)
     im.thumbnail((LARGE, LARGE), Image.LANCZOS)
     im.save(os.path.join(OUT, stop + '-l.webp'), quality=80, method=6)

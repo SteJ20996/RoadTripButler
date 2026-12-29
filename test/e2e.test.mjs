@@ -3505,7 +3505,10 @@ test('browser', opts, async s => {
       await loaded(p, `${box} img`);
       assert.deepEqual(seen(p), ['arches.webp']);
       assert.ok(await p.evaluate(() => document.querySelector('#card .body').firstElementChild.matches('.photo')));
-      assert.match((await text(p, `${box} figcaption`)).replace(/\s+/g, ' '), /^精緻拱門 照片：NPS$/);
+      assert.match((await text(p, `${box} figcaption`)).replace(/\s+/g, ' '), /^精緻拱門 照片：NPS ?來源：nps\.gov$/);
+      const source = p.locator(`${box} figcaption a`);
+      assert.deepEqual([await source.getAttribute('href'), await source.getAttribute('target'), await source.getAttribute('rel')], [photos.arches.page, '_blank', 'noopener']);
+      assert.ok((await source.boundingBox()).height >= 24, 'easy to hit');
       // The rates arrive a moment after a currency is chosen and draw the card again: the picture stays the same one, and keeps the focus.
       await p.evaluate(() => {
         const s = document.querySelector('#card [data-currency]'), b = document.querySelector('#card .photo button');
@@ -3523,7 +3526,7 @@ test('browser', opts, async s => {
       assert.ok(Math.abs(r.width / r.height - w / h) < 0.01 && r.height > view.height * 0.7, 'the whole photo, as large as fits');
       const d = await p.locator('#photoDialog').boundingBox();
       assert.ok(d.y >= 0 && d.y + d.height <= view.height, 'nothing to scroll');
-      assert.match(await text(p, '#photoDialog .told'), /精緻拱門\s+照片：NPS.*美國國家公園管理局（NPS）作品，公有領域/s);
+      assert.match(await text(p, '#photoDialog .told'), /精緻拱門\s+照片：NPS.*來源：National Park Service.*美國政府作品，公有領域/s);
       assert.equal(await p.getAttribute('#photoDialog a', 'href'), photos.arches.page);
       await p.keyboard.press('Escape');
       assert.ok(await p.isHidden('#photoDialog') && await p.isVisible('#card'), 'only the photo closes');
@@ -3531,13 +3534,28 @@ test('browser', opts, async s => {
       await p.click(`${box} button`);
       await p.click('#photoDialog [data-close]');
       assert.ok(await p.isHidden('#photoDialog'));
-      for (const [lang, by, close] of [['en', 'Photo: NPS', 'Close'], ['zh-CN', '照片：NPS', '关闭'], ['ar', 'الصورة: NPS', 'إغلاق'], ['fr-FR', 'Photo : NPS', 'Fermer']]) {
+      for (const [lang, by, close, from] of [['en', 'Photo: NPS', 'Close', 'Source: nps.gov'], ['zh-CN', '照片：NPS', '关闭', '来源：nps.gov'], ['ar', 'الصورة: NPS', 'إغلاق', 'المصدر: nps.gov'], ['fr-FR', 'Photo : NPS', 'Fermer', 'Source : nps.gov']]) {
         await p.selectOption('#langSelect', lang);
         await loaded(p, `${box} img`);
         const says = (await text(p, `${box} figcaption`)).replace(/[\u2068\u2069]/g, '');
-        assert.ok(says.includes(by) && says.includes(lang === 'zh-CN' ? '精致拱门' : 'Delicate Arch'), `${lang}: ${says}`);
+        assert.ok(says.includes(by) && says.includes(from) && says.includes(lang === 'zh-CN' ? '精致拱门' : 'Delicate Arch'), `${lang}: ${says}`);
         await p.click(`${box} button`);
         assert.equal(await p.getAttribute('#photoDialog [data-close]', 'aria-label'), close);
+        await p.keyboard.press('Escape');
+      }
+      // With a licence: the photographer, the source and the terms can all be opened, and it says that the photo was cut.
+      await p.selectOption('#langSelect', 'ja');
+      for (const [id, typed, by, links] of [
+        ['rotorua', 'Rotorua', '写真：Brian Taylor', [photos.rotorua.author, photos.rotorua.page, 'https://creativecommons.org/licenses/by/2.0/']],
+        ['yakushima', '屋久島', '写真：環境省', [photos.yakushima.page, 'https://www.digital.go.jp/resources/open_data/public_data_license_v1.0']],
+      ]) {
+        await show(p, id, typed);
+        await loaded(p, `${box} img`);
+        assert.ok((await text(p, `${box} figcaption`)).includes(by), id);
+        await p.click(`${box} button`);
+        await loaded(p, big);
+        assert.deepEqual(await p.$$eval('#photoDialog a', l => l.map(a => a.href)), links);
+        assert.match(await text(p, '#photoDialog .told'), /RoadTrip Butlerが縮小・トリミング/);
         await p.keyboard.press('Escape');
       }
       // A phone: as far from the left edge as from the right, a quarter of the screen at most, and the large one from edge to edge.

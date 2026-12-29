@@ -2841,19 +2841,24 @@ async function loadTripWeather() {
 }
 
 // One photo on top of a card, fetched when the card opens: a strip of it, and the whole of it on a tap (tools/photos.py).
+// Where it comes from is said on the card; what allows its use, and that it was cut, under the large one.
+const photoBy = p => t('photoBy', { by: state.lang === 'ja' && p.by === '日本環境省' ? '環境省' : content(p.by) });
+const photoFrom = (p, site) => outLink(p.page, t('photoFrom', { site }));
 function photoHtml(id) {
   const p = DATA.PHOTOS[id];
   if (!p) return '';
   const what = content(p.caption);
   return `<figure class="photo" data-key="${state.lang} ${id}"><button type="button" data-card="photo" aria-label="${esc(t('photoOpen', { what }))}"><img src="photos/${id}.webp" width="1280" height="533" alt=""></button>
-    <figcaption><span>${esc(what)}</span> <span>${esc(t('photoBy', { by: p.by }))}</span></figcaption></figure>`;
+    <figcaption><span>${esc(what)}</span> <span>${esc(photoBy(p))}<i class="sep"></i>${photoFrom(p, new URL(p.page).host.replace(/^www\./, ''))}</span></figcaption></figure>`;
 }
 function openPhoto(id) {
-  const p = DATA.PHOTOS[id], [w, h] = p.size, box = $('photoDialog');
+  const p = DATA.PHOTOS[id], [w, h] = p.size, box = $('photoDialog'), terms = DATA.PHOTO_TERMS[p.terms];
+  const told = [p.author ? outLink(p.author, photoBy(p)) : esc(photoBy(p)), photoFrom(p, DATA.PHOTO_SITES[new URL(p.page).host]),
+    ...(terms.url ? [outLink(terms.url, t('photoTerms', { name: terms.name })), esc(t('photoCut'))] : [esc(t('photoFree'))])];
   box.style.setProperty('--w', w);
   box.style.setProperty('--h', h);
   box.innerHTML = `<div class="shown"><p role="status">${esc(t('loading'))}</p><img src="photos/${id}-l.webp" width="${w}" height="${h}" alt=""></div><button type="button" class="x" data-close aria-label="${esc(t('close'))}">×</button>
-    <div class="told"><h2 id="photoTitle">${esc(content(p.caption))}</h2><p>${esc(t('photoBy', { by: p.by }))}<i class="sep"></i>${esc(t('photoFree'))}<i class="sep"></i><a href="${esc(p.page)}" target="_blank" rel="noopener">nps.gov</a></p></div>`;
+    <div class="told"><h2 id="photoTitle">${esc(content(p.caption))}</h2><p>${told.join('<i class="sep"></i>')}</p></div>`;
   box.showModal();
 }
 
