@@ -2599,7 +2599,7 @@ test('outside Asia every stop names a campsite, and the few without one are know
 test('every photo is sharp, free to use and says where it comes from', () => {
   const { photos, none, checked, terms, sites } = JSON.parse(read('data/photos.json')), page = pageData(read('index.html')), english = readEnglish(read('data/english.txt'));
   assert.match(checked, /^20\d\d-\d\d-\d\d$/);
-  assert.ok(Object.keys(photos).length >= 894);
+  assert.ok(Object.keys(photos).length >= 1048);
   // By the site it stands on: the credit, the address of the page and of the original, and what may allow its use.
   // Of the U.S. agencies only what they or their staff took. Visitors, friends' groups and contest entries keep their rights.
   const FROM = {

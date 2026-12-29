@@ -537,7 +537,7 @@ npm run test:e2e
 
 ## 卡片上的照片
 
-894 站的卡片最上面有一張照片，點一下看整張：國家公園和景點 507 站，城市 387 站。依地區算，歐洲 174 站、美國 164 站、中國 122 站、日本 109 站、南亞和東南亞 62 站、澳洲 49 站、中東和非洲 43 站、南美洲 40 站、加拿大 38 站、韓國 26 站、台灣 23 站、紐西蘭 20 站、墨西哥 12 站、太平洋島嶼 10 站、香港 2 站，共 89 個國家和地區。
+1048 站的卡片最上面有一張照片，點一下看整張：國家公園和景點 574 站，城市 474 站。依地區算，中國 195 站、歐洲 189 站、美國 173 站、日本 125 站、南亞和東南亞 69 站、澳洲 56 站、中東和非洲 45 站、南美洲 44 站、加拿大 42 站、韓國 33 站、台灣 29 站、紐西蘭 20 站、墨西哥 15 站、太平洋島嶼 11 站、香港 2 站，共 89 個國家和地區。
 
 **來源寫在哪裡：** 卡片上，照片下面是作者和「來源」連結，點了就到照片所在的那一頁。點開的整張下面再寫來源網站的全名；有授權條款的附上條款連結，並註明 RoadTrip Butler 縮小並裁切過。維基共享資源的照片還會寫原題：[CC BY 4.0 以前的版本要求標出作品名稱](https://creativecommons.org/licenses/by/3.0/deed.en)。
 
@@ -550,7 +550,7 @@ npm run test:e2e
 | [日本環境省](https://www.env.go.jp/mail.html) | 33 | [公共データ利用規約（第1.0版）](https://www.digital.go.jp/resources/open_data/public_data_license_v1.0)：可以商用，要寫出處；改過的要另外寫明改過和由誰改 |
 | [紐西蘭保育部（DOC）](https://www.doc.govt.nz/footer-links/copyright/) | 11 | 標示 DOC 的是 CC BY 4.0；其他人拍的照頁面上寫的授權，只用 CC BY |
 | [阿根廷國家公園](https://www.argentina.gob.ar/parquesnacionales) | 4 | 網站內容是 CC BY 4.0 |
-| [維基共享資源](https://commons.wikimedia.org/wiki/Commons:Reusing_content_outside_Wikimedia) | 764 | 每張照片在自己的頁面上寫授權，只用 CC BY、CC BY-SA（2.0 到 4.0）和 CC0。朱諾那張是美國林務局人員拍的，[屬於公有領域](https://www.usa.gov/government-copyright) |
+| [維基共享資源](https://commons.wikimedia.org/wiki/Commons:Reusing_content_outside_Wikimedia) | 918 | 每張照片在自己的頁面上寫授權，只用 CC BY、CC BY-SA（2.0 到 4.0）和 CC0。朱諾那張是美國林務局人員拍的，[屬於公有領域](https://www.usa.gov/government-copyright) |
 
 **怎麼選：**
 
@@ -561,17 +561,18 @@ npm run test:e2e
 - 維基共享資源的作者名稱照本人寫的顯示，不翻譯，也不轉成簡體。作者註明的「©」省略，來源連結的頁面上有原文。
 - 圖說只寫來源頁面上有的事、卡片裡已經查證過的事，或和官方照片比對過的地點。
 
-**CC BY-SA 的 332 張：** [條款第 3(b) 條](https://creativecommons.org/licenses/by-sa/4.0/legalcode.en)要求，改過的照片要用同一個授權分享，並附上授權連結；[3.0](https://creativecommons.org/licenses/by-sa/3.0/legalcode.en) 以前的版本也有類似要求。所以點開的整張下面寫著「裁好的圖也採用這個授權」，任何人都可以照同樣的條件拿去用。條款有兩件事沒寫明：只裁切和縮小算不算「改作」，還有 3.0 以前的版本裡，裁過的照片放進較大的作品時怎麼算。這裡一律當作改作處理。網站的程式、文字和資料不跟著改授權：CC 的[解釋頁](https://wiki.creativecommons.org/wiki/ShareAlike_interpretation)認為，可以分開的照片不會讓作品的其他部分也變成 BY-SA。那一頁是 2014 年寫的，也聲明不是法律意見，法院沒有判過的部分還是有風險。
+**CC BY-SA 的 445 張：** [條款第 3(b) 條](https://creativecommons.org/licenses/by-sa/4.0/legalcode.en)要求，改過的照片要用同一個授權分享，並附上授權連結；[3.0](https://creativecommons.org/licenses/by-sa/3.0/legalcode.en) 以前的版本也有類似要求。所以點開的整張下面寫著「裁好的圖也採用這個授權」，任何人都可以照同樣的條件拿去用。條款有兩件事沒寫明：只裁切和縮小算不算「改作」，還有 3.0 以前的版本裡，裁過的照片放進較大的作品時怎麼算。這裡一律當作改作處理。網站的程式、文字和資料不跟著改授權：CC 的[解釋頁](https://wiki.creativecommons.org/wiki/ShareAlike_interpretation)認為，可以分開的照片不會讓作品的其他部分也變成 BY-SA。那一頁是 2014 年寫的，也聲明不是法律意見，法院沒有判過的部分還是有風險。
 
 **城市照片：** 各國對建築物照片的規定不同（[維基共享資源的整理](https://commons.wikimedia.org/wiki/Commons:Freedom_of_panorama)）。法國、義大利、希臘、韓國、冰島、阿聯、南非、越南、菲律賓等地，現代建築的照片要商用，可能得先取得建築師同意。所以各地都優先用全景、老街、港口和自然風景；在這些國家，單棟現代建築、雕像和壁畫不當主角。古老的建築沒有這個問題，但古蹟可能有另外的規定：
 
 - 義大利的[文化資產法第 108 條](https://www.brocardi.it/codice-dei-beni-culturali-e-del-paesaggio/parte-seconda/titolo-ii/capo-i/sezione-ii/art108.html)規定，國家管理的文化資產，影像要商用得付費。希臘的 [4858/2021 號法第 46 條](https://www.ilnipinsider.com/2025/02/greek-monuments-in-advertising/)要先取得許可，墨西哥的 [INAH](https://www.inah.gob.mx/images/boletines/2024/345/Boletin%20345.pdf) 對商業用途的影像收費。這三國和埃及只用城市全景、街道和風景，國家管理的古蹟不當主角。奇琴伊察、圖盧姆和特奧蒂瓦坎因此沒有照片。
+- 法國有 21 處[「國家領地」（domaines nationaux）](https://www.culture.gouv.fr/thematiques/monuments-sites/monuments-historiques-sites-patrimoniaux/les-monuments-historiques/les-domaines-nationaux)，例如香波堡、羅浮宮與杜樂麗、凡爾賽、楓丹白露和巴黎的西堤島宮。影像要商用得先取得管理單位許可，所以這些地方不當主角。聖米歇爾山和卡爾卡松不在名單上，有照片。這條規定有兩個缺口：文化部說還有 29 處已經過審議，頁面沒有列出是哪些；文化、教育用途可以免許可，但頁面沒有說旅遊網站算不算。法條原文的網站拒絕自動讀取，這裡只根據文化部的頁面。
 - 新天鵝堡用的是從外面田野拍的照片，不用城堡管理處土地上拍的近照：[德國聯邦最高法院 2010 年的判決](https://lorenz.userweb.mwn.de/urteile/vzr45_10.htm)認為，地主可以管自己土地上拍的照片怎麼商用，但管不到從外面拍的。
 - **沒有查清楚的：** 上面這些規定，都沒有說一般的城市全景裡拍到古蹟算不算。維基共享資源的整理也承認天際線沒有確定的規則，照片放上網以後該用哪一國的法律也沒有定論。希臘的依據是律師事務所的文章，不是法條原文。秘魯和柬埔寨找不到談照片商用的條文，不代表沒有。所以這裡的做法只是降低風險，有人提出異議時，先把那張拿掉。
 
 **解析度：** 卡片上的橫條是 1280×533，一般手機和高解析度螢幕都清楚，多半約 130 KB，最大約 330 KB。點開的整張最長邊 1920 到 2048 像素，多半約 400 KB，最大約 1.2 MB；原圖不夠大的照原圖，最小的是 1600×1200。
 
-**不拖慢首頁：** 照片是分開的檔案，打開卡片才下載橫條，點了才下載整張。首頁只多了作者、出處和圖說的文字。沒有網路時卡片就不放照片，其他內容不變。`photos/` 現在有 1,788 個檔案，約 480 MB。離上限還很遠：Cloudflare 免費方案[一個版本最多 20,000 個檔案、每個最大 25 MiB](https://developers.cloudflare.com/workers/platform/limits/)，GitHub [建議儲存庫不超過 10 GB](https://docs.github.com/en/repositories/creating-and-managing-repositories/repository-limits)。但下載整個儲存庫會變慢，換掉的舊照片也會留在 git 的歷史裡，所以同一站不要反覆換。
+**不拖慢首頁：** 照片是分開的檔案，打開卡片才下載橫條，點了才下載整張。首頁只多了作者、出處和圖說的文字。沒有網路時卡片就不放照片，其他內容不變。`photos/` 現在有 2,096 個檔案，約 590 MB。離上限還很遠：Cloudflare 免費方案[一個版本最多 20,000 個檔案、每個最大 25 MiB](https://developers.cloudflare.com/workers/platform/limits/)，GitHub [建議儲存庫不超過 10 GB](https://docs.github.com/en/repositories/creating-and-managing-repositories/repository-limits)。但下載整個儲存庫會變慢，換掉的舊照片也會留在 git 的歷史裡，所以同一站不要反覆換。
 
 **限制：**
 
@@ -587,8 +588,8 @@ npm run test:e2e
 - 卡卡杜沒有照片：[園方](https://kakadu.gov.au/plan/passes/permits/)要求商業攝影先申請許可，頁面沒有寫轉用別人的照片算不算。
 - 烏魯魯沒有照片：找得到公有領域的照片，但[園方](https://uluru.gov.au/things-do/activities/photography/)要求，照片用在商業或公開展示前要先申請許可。
 - **查過、不能用的來源：** 台灣的澎湖和東海岸只開放個人非商業使用；[南澳州公園](https://www.environment.sa.gov.au/copyright)的圖片除非另外註明，著作權屬於第三方；西澳州公園只准私人非商業使用；美國土地管理局（BLM）網頁上的照片只有 1200 像素寬。玉山的照片可以用，但相簿一直連不上。
-- **公園與景點類還有 92 站沒有照片，** 其中中國 51 站、日本 10 站。一部分在維基共享資源找過，沒有合用的：太小、太模糊、拍的是招牌或人，或查不到作者；其餘還沒找完。
-- **城市還有 107 站沒有照片。** 有些還沒找，有些找到的不合用：太暗、有認得出的人臉，或主角是一棟現代建築。沒有合用的就先空著，不拿勉強的來補。
+- **公園與景點類還有 25 站沒有照片，** 其中中國 13 站。除了上面說明不放照片的地方，其餘都在維基共享資源找過，沒有合用的：太小、太模糊、拍的是招牌或人，或查不到作者。
+- **城市還有 20 站沒有照片。** 找到的都不合用：太暗、有認得出的人臉，或主角是一棟現代建築。沒有合用的就先空著，不拿勉強的來補。
 - **紀念碑谷和四角紀念碑沒有照片：** 找得到授權可用的，但兩處都在納瓦荷族的土地上，還沒查清楚部落對商業使用照片的規定。
 
 **加一張照片：** 在 `data/photos.json` 寫好作者、頁面、原圖、授權（`terms`）和圖說，圖說的英文加進 `data/english.txt`。維基共享資源的還要寫原題（`title`），`image` 用查詢介面給的 1920 像素網址。然後：
