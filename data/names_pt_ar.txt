@@ -1145,6 +1145,10 @@ stop|port_yokohama|Porto de Yokohama|ميناء يوكوهاما
 stop|port_tokyo|Terminal internacional de cruzeiros de Tóquio|محطة طوكيو الدولية للرحلات البحرية
 stop|port_kobe|Porto de Kobe|ميناء كوبه
 stop|port_ushuaia|Porto de Ushuaia|ميناء أوشوايا
+stop|stonehenge||ستونهنج
+stop|ephesus|Éfeso|أفسس
+stop|pamukkale||باموق قلعة
+stop|boracay||بوراكاي
 uni|u_49108|Instituto de Tecnologia de Massachusetts|معهد ماساتشوستس للتقانة
 uni|u_189022||كلية لندن الإمبراطورية
 uni|u_41506|Universidade Stanford|جامعة ستانفورد
@@ -1561,7 +1565,7 @@ tour|fr_southwest|Bordeaux e o sudoeste|بوردو والجنوب الغربي
 tour|es_andalusia|Andaluzia e as aldeias brancas|الأندلس والقرى البيضاء
 tour|es_north|Costa verde do norte da Espanha|الساحل الأخضر في شمال إسبانيا
 tour|gb_highlands|Terras Altas da Escócia e Skye|مرتفعات اسكتلندا وجزيرة سكاي
-tour|gb_southwest|Cotswolds, Bath e Cornualha|كوتسوولدز وباث وكورنوال
+tour|gb_southwest|Stonehenge, Cotswolds, Bath e Cornualha|ستونهنج وكوتسوولدز وباث وكورنوال
 tour|gb_parks|Parques nacionais da Inglaterra e do País de Gales|المتنزهات الوطنية في إنجلترا وويلز
 tour|de_romantic|Rota Romântica e Baviera|الطريق الرومانسي وبافاريا
 tour|de_rhine|Reno, Mosela e Floresta Negra|الراين وموزيل والغابة السوداء
@@ -1594,6 +1598,7 @@ tour|za_kruger|Kruger e Drakensberg|كروغر ودراكنزبرغ
 tour|ma_loop|Volta pelo Marrocos|جولة في المغرب
 tour|tz_north|Safári no norte da Tanzânia|سفاري شمال تنزانيا
 tour|na_loop|Volta pela Namíbia|جولة في ناميبيا
+tour|tr_loop|Turquia: Éfeso, Pamukkale e Capadócia|تركيا: أفسس وباموق قلعة وكابادوكيا
 tour|jo_south|Jordânia: do Mar Morto a Petra|الأردن: من البحر الميت إلى البتراء
 tour|eg_nile|Egito: do Cairo a Assuã|مصر: من القاهرة إلى أسوان
 tour|pe_south|Sul do Peru: de Lima a Cusco|جنوب بيرو: من ليما إلى كوسكو

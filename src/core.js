@@ -114,7 +114,7 @@ function createCore(DATA) {
     oneOf('maui', 'haleakala'),                                 // the only two stops sharing a Hawaiian island
     oneOf('okinawa'), oneOf('yakushima'), oneOf('ishigaki'), oneOf('sapporo'), oneOf('jeju'), oneOf('penghu'), oneOf('kinmen'),
     oneOf('amami'), oneOf('miyakojima'), oneOf('matsu'), oneOf('santorini'), oneOf('crete'), oneOf('sanya'), oneOf('glacierbay'), oneOf('juneau'),
-    oneOf('komodo'), oneOf('palawan'), oneOf('galapagos'), oneOf('laketoba'), oneOf('bohol'), oneOf('kotakinabalu'), oneOf('kuching'), oneOf('brunei'), // Sumatra, Borneo: Malaysian rental cars may not enter Brunei, which lies between Sabah and Sarawak
+    oneOf('komodo'), oneOf('palawan'), oneOf('galapagos'), oneOf('laketoba'), oneOf('bohol'), oneOf('boracay'), oneOf('kotakinabalu'), oneOf('kuching'), oneOf('brunei'), // Sumatra, Borneo: Malaysian rental cars may not enter Brunei, which lies between Sabah and Sarawak
     oneOf('madeira'), oneOf('tenerife'), oneOf('rhodes'), oneOf('zanzibar'), oneOf('tanna'), oneOf('borabora'), oneOf('rapanui'),
     oneOf('honolulu'), oneOf('kauai'), oneOf('hawaiivolcanoes')
   ];

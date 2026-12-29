@@ -31786,6 +31786,110 @@
      "url": "https://tpwd.texas.gov/state-parks/hueco-tanks/fees-facilities/campsites"
     }
    ]
+  },
+  "stonehenge": {
+   "checked": "2026-12-29",
+   "camps": [
+    {
+     "name": "Stonehenge Campsite",
+     "lat": 51.16416,
+     "lon": -1.89529,
+     "rv": true,
+     "hookups": true,
+     "dump": true,
+     "water": true,
+     "showers": true,
+     "season": "全年開放",
+     "reserve": "官網預訂。離巨石陣約 3 英里，在 Winterbourne Stoke 附近，有硬地車位和電",
+     "bookUrl": "https://stonehengecampsite.uk/",
+     "url": "https://www.visitwiltshire.co.uk/salisbury/accommodation/stonehenge-campsite-p887453"
+    },
+    {
+     "name": "Stonehenge Touring Park",
+     "find": "Stonehenge Touring Park, Orcheston SP3 4SH",
+     "rv": true,
+     "hookups": true,
+     "season": "全年開放",
+     "reserve": "官網預訂。在 Orcheston，30 個車位，13 個是硬地，三分之二有電",
+     "bookUrl": "https://stonehengetouringpark.com/",
+     "url": "https://stonehengetouringpark.com/"
+    }
+   ],
+   "rules": [
+    {"name": "遊客中心不能倒便盆", "note": "巨石陣遊客中心的廁所不能倒露營車便盆，先在營地倒好。", "url": "https://www.english-heritage.org.uk/visit/places/stonehenge/plan-your-visit/facilities/"}
+   ],
+   "sources": [
+    {
+     "title": "Visit Wiltshire: Stonehenge Campsite",
+     "url": "https://www.visitwiltshire.co.uk/salisbury/accommodation/stonehenge-campsite-p887453"
+    },
+    {
+     "title": "Stonehenge Touring Park",
+     "url": "https://stonehengetouringpark.com/"
+    },
+    {
+     "title": "English Heritage: Stonehenge, Facilities",
+     "url": "https://www.english-heritage.org.uk/visit/places/stonehenge/plan-your-visit/facilities/"
+    }
+   ]
+  },
+  "ephesus": {
+   "checked": "2026-12-29",
+   "camps": [
+    {
+     "name": "Dereli Camping",
+     "find": "Dereli Camping Pamucak Selçuk",
+     "rv": true,
+     "showers": true,
+     "reserve": "在帕穆賈克海邊，離古城幾公里，網站寫有露營車位和共用淋浴。沒有官網可查，出發前先打電話",
+     "hearsay": true,
+     "url": "https://geziyoo.co/listing/dereli-camping/"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Geziyoo: Dereli Camping",
+     "url": "https://geziyoo.co/listing/dereli-camping/"
+    }
+   ]
+  },
+  "pamukkale": {
+   "checked": "2026-12-29",
+   "camps": [
+    {
+     "name": "Ceylanpınarı Restoran",
+     "lat": 37.9335,
+     "lon": 29.1049,
+     "rv": true,
+     "hookups": true,
+     "showers": true,
+     "season": "全年開放（旅人網站資料）",
+     "price": "有人 2026 年 7 月付 2,000 里拉一晚，含泳池",
+     "reserve": "離棉堡約 2 公里，是附露營地的餐廳，有泳池。地面不平，旅人對衛浴的評價好壞都有",
+     "hearsay": true,
+     "url": "https://park4night.com/en/place/81372"
+    },
+    {
+     "name": "Tepe Camping",
+     "find": "Tepe Camping Pamukkale",
+     "rv": true,
+     "reserve": "在高處，看得到棉堡，開車約 10 分鐘。評論說衛浴清潔和露營車設施時好時壞，先問過再去",
+     "hearsay": true,
+     "url": "https://kasifiz.com/denizli-kamp-alanlari-ucretsiz-ve-ucretli-en-iyi-17-yer-2026-guncel-rehber/"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "park4night: Ceylanpınarı Restoran",
+     "url": "https://park4night.com/en/place/81372"
+    },
+    {
+     "title": "Kaşifiz：代尼茲利 17 個露營地（2026）",
+     "url": "https://kasifiz.com/denizli-kamp-alanlari-ucretsiz-ve-ucretli-en-iyi-17-yer-2026-guncel-rehber/"
+    }
+   ]
   }
  }
 }

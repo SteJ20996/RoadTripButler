@@ -120,8 +120,8 @@ test('the stops added one by one are complete, sourced and joined to the roads',
   assert.match(EXTRA.checked, /^\d{4}-\d\d-\d\d$/);
   const all = pageData(read('index.html')), app = createCore(all), ids = Object.keys(EXTRA.stops);
   const island = ['huntington', 'stonybrook', 'riverhead', 'montauk'], north = ['dawsoncreek', 'princegeorge', 'liardhotsprings', 'watsonlake', 'whitehorse', 'dawsoncity', 'kluane', 'tok', 'fairbanks', 'wrangellstelias', 'haines', 'skagway', 'juneau'];
-  const g318 = ['litang', 'markam', 'baxoi', 'ranwu', 'bomi'];
-  assert.deepEqual(ids, [...island, ...north, 'elpaso', 'ciudadjuarez', 'thunderbay', ...g318]);
+  const g318 = ['litang', 'markam', 'baxoi', 'ranwu', 'bomi'], famous = { stonehenge: 'eu_all', ephesus: 'mea_all', pamukkale: 'mea_all', boracay: 'sea_all' };
+  assert.deepEqual(ids, [...island, ...north, 'elpaso', 'ciudadjuarez', 'thunderbay', ...g318, ...Object.keys(famous)]);
   for (const id of ids) {
     const p = all.POIS[id];
     for (const k of ['name', 'summary', 'hours', 'cutoff', 'reserve']) assert.ok(p[k]?.length > 1, `${id} ${k}`);
@@ -136,7 +136,8 @@ test('the stops added one by one are complete, sourced and joined to the roads',
     const of = r => app.presetStops(all.REGION_PRESETS.find(x => x.id === r)).includes(id), red = id === 'ciudadjuarez';
     assert.equal(p.safety < 45, red, `${id} ${p.safety}`);
     const china = g318.includes(id);
-    assert.deepEqual([of('all50'), of('all_na'), of('ea_all')], [app.countryOf(p) === 'US', !red && !china, china], id);
+    assert.deepEqual([of('all50'), of('all_na'), of('ea_all')], [app.countryOf(p) === 'US', !red && !china && !famous[id], china], id);
+    if (famous[id]) assert.ok(of(famous[id]) && p.safety <= Math.min(...P.filter(q => !q.estimated && q.type === p.type && q.state === p.state).map(q => q.safety)), id);
   }
   assert.equal(app.presetStops(all.REGION_PRESETS.find(x => x.id === 'northeast')).length, 23); // the classic loop stays as it was
   // Real roads, with the hours of the traced way: no straight lines. Rhode Island and Boston are reached by the ferry from Orient Point.
@@ -145,6 +146,23 @@ test('the stops added one by one are complete, sourced and joined to the roads',
     assert.ok(!leg.sea && Math.abs(leg.miles - miles) < miles * 0.06 && Math.abs(leg.hours - hours) < hours * 0.12, `${a} ${b}: ${leg.miles} miles, ${leg.hours} h`);
     assert.ok(app.roadBetween(a, b).pts().length > 10, `${a} ${b}`);
   }
+});
+
+test('Stonehenge, Ephesus, Pamukkale and Boracay: by the road that is there, with fees, camps and what may not be driven', () => {
+  const all = pageData(read('index.html')), app = createCore(all), rv = JSON.parse(read('data/rv_cities.json')).cities;
+  for (const [a, b, miles, hours] of [['london', 'stonehenge', 88, 1.75], ['bath', 'stonehenge', 34, 0.8], ['ephesus', 'istanbul', 321, 4.9], ['ephesus', 'pamukkale', 119, 1.9], ['cappadocia', 'pamukkale', 381, 7.9]]) {
+    const leg = app.legInfo(a, b);
+    assert.ok(!leg.sea && Math.abs(leg.miles - miles) < miles * 0.06 && Math.abs(leg.hours - hours) < hours * 0.12, `${a} ${b}: ${leg.miles} miles, ${leg.hours} h`);
+    assert.ok(app.roadBetween(a, b).pts().length > 10, `${a} ${b}`);
+  }
+  // Boracay lets no visitor's car on: the nearest airport is on the next island, and the card says where the car stays.
+  for (const id of ['manila', 'palawan', 'bohol']) assert.equal(app.legInfo(id, 'boracay').sea, 'flight', id);
+  assert.ok(all.PARKING.stops.boracay && /不能上/.test(all.LIMITS.stops.boracay.text) && !rv.boracay);
+  for (const id of ['stonehenge', 'ephesus', 'pamukkale']) assert.ok(rv[id].camps.length && all.PARKING.stops[id], id);
+  for (const id of ['stonehenge', 'ephesus', 'pamukkale', 'boracay']) assert.ok(all.PASSES.stops[id], id);
+  const loop = app.tour('tr_loop'), trip = app.wholeTrip({ origin: 'istanbul', idealHours: 6.5, limitHours: 9, departHour: 9, today: '2027-05-10', tour: 'tr_loop' }, loop.stops, 1);
+  assert.deepEqual(trip.route, ['istanbul', 'ephesus', 'pamukkale', 'cappadocia', 'istanbul']);
+  assert.ok(app.tour('gb_southwest').stops.includes('stonehenge'));
 });
 
 test('the third batch is complete and sourced, its safety no higher than its country and the UK Foreign Office allow', () => {
