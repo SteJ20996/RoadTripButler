@@ -5,7 +5,7 @@ import { addStops, addAreas, addCampuses, addNames, addPorts, addRoads, addSight
 import { readTickets } from './tools/costs.mjs';
 import { ferriesFor, shortFerries } from './tools/ferries.mjs';
 import { lodgingFor } from './tools/lodging.mjs';
-import { cardTexts, readEnglish } from './tools/english.mjs';
+import { noEmoji, cardTexts, readEnglish } from './tools/english.mjs';
 import { readWords } from './tools/cn_words.mjs';
 import { LOGO_CSS } from './tools/logo.mjs';
 import { headOf, introOf, makePages, SITE_NAME } from './tools/pages.mjs';
@@ -265,6 +265,11 @@ if (bare.length) throw new Error(`data/english.txt: ${bare.length} texts have no
 const ENGLISH = Object.fromEntries(texts.map(zh => [text.textKey(zh), english.get(zh)]));
 if (Object.keys(ENGLISH).length !== texts.length) throw new Error('two texts share a key: change textKey in src/i18n.js');
 parts.places.ENGLISH = {};
+// A sight whose name has no Latin letters keeps its English name with it: a search in Chinese must not have to read all the English first.
+for (const a of [...Object.values(data.CITY_ATTRACTIONS).flat(), ...Object.values(data.CITY_MICRO).flatMap(m => [...(m.viral || []), ...(m.foods || [])])]) {
+  const en = english.get(noEmoji(a.name));
+  if (en && !a.i18n?.en && !/[a-z]{3}/i.test(a.name)) a.i18n = { ...a.i18n, en };
+}
 parts.english = { ENGLISH };
 const store = (id, value) => `<script type="application/json" id="data-${id}">${json(value)}</script>`;
 const say = (event, id) => `<script>dispatchEvent(new CustomEvent('${event}', { detail: '${id}' }))</script>`;
@@ -288,7 +293,8 @@ const later = part => {
   return all.map((x, i) => i < all.length - 1 ? `${store(`${part}-${i + 1}`, x)}\n${say('piece', `${part}-${i + 1}`)}` : `${store(part, x)}\n${say('data', part)}`).join('\n');
 };
 const cnWords = readWords(read('data/cn_words.txt'));
-const app = `(() => {\n'use strict';\nfunction startApp() {\nconst EXTRA_NAMES = ${json(names)};\nconst STATES = ${json(states)};\nconst T2S = ${read('data/t2s_chars.json').trim()};\nconst CN_WORDS = ${json(cnWords)};\nconst SPELLINGS = ${json(lines(read('data/tw_names.txt')).map(l => l.slice(0, 2)))};\n${read('src/simplified.js')}\n${read('src/core.js')}\n${read('src/i18n.js')}\n${read('src/app.js')}\n}\n${read('src/load.js')}\n})();`;
+const findWords = read('data/find_words.txt').split('\n').filter(l => l && l[0] !== '#').flatMap(l => { const [typed, used] = l.split(' = '); return typed.split(', ').map(x => [x, used]); });
+const app = `(() => {\n'use strict';\nfunction startApp() {\nconst EXTRA_NAMES = ${json(names)};\nconst STATES = ${json(states)};\nconst T2S = ${read('data/t2s_chars.json').trim()};\nconst CN_WORDS = ${json(cnWords)};\nconst SPELLINGS = ${json(lines(read('data/tw_names.txt')).map(l => l.slice(0, 2)))};\nconst FIND_WORDS = ${json(findWords)};\n${read('src/simplified.js')}\n${read('src/core.js')}\n${read('src/i18n.js')}\n${read('src/app.js')}\n}\n${read('src/load.js')}\n})();`;
 
 const routes = Object.keys(trips).length;
 const page = read('src/index.html')

@@ -161,7 +161,7 @@
 
     <div class="map-top">
       <div>
-        <label class="float fly"><span class="sr" data-t="flyTo"></span><select id="flySelect"></select></label>
+        <button type="button" class="float find" id="findBtn" aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg><span class="short" data-t="find"></span><span class="long" data-t="findWhat"></span></button>
         <label class="float recent"><span class="sr" data-t="recentRoutes"></span><select id="recentSelect"></select></label>
       </div>
       <div>
@@ -211,6 +211,11 @@
   <input id="originSearch" type="search" autocomplete="off" enterkeyhint="search" data-ph="originSearch" data-aria="originSearch">
   <div id="originRegions" class="regions"></div>
   <div id="originBody"></div>
+</dialog>
+
+<dialog id="findDialog" data-aria="find">
+  <div class="find-bar"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg><input id="findBox" type="search" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" data-ph="findWhat" data-aria="findWhat"><button type="button" class="x" id="findClear">×</button></div>
+  <div id="findBody"></div>
 </dialog>
 
 <dialog id="exportDialog" class="picker rows" aria-labelledby="exportTitle">

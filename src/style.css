@@ -56,7 +56,7 @@ a { color: var(--act); text-underline-offset: 3px; }
 /* Left and right are the same width everywhere. What scrolls keeps its scrollbar inside the right margin: --pad on the left,
    --pad less the scrollbar on the right. An arrow, a cross or a circle that ends a row touches the same line as the text
    that starts it, so its margin takes back the empty part of its own box. */
-.probe, .panes, #card .body, #pickPlace .body, .hello, #originBody, #planDialog .scroll, #exportDialog .scroll { overflow: hidden auto; overscroll-behavior: contain; scrollbar-width: thin; scrollbar-gutter: stable; }
+.probe, .panes, #card .body, #pickPlace .body, .hello, #originBody, #findBody, #planDialog .scroll, #exportDialog .scroll { overflow: hidden auto; overscroll-behavior: contain; scrollbar-width: thin; scrollbar-gutter: stable; }
 #card .body, #pickPlace .body, #originBody, #planDialog .scroll, #exportDialog .scroll { --pad: 18px; padding-block: 0 20px; padding-inline: var(--pad) max(0px, calc(var(--pad) - var(--sb))); }
 /* Paragraphs in Chinese and Japanese fill the line to both edges. Not other scripts, which would show holes between the
    words, nor lists full of names in English, where the few characters between them would be pulled apart. */
@@ -253,16 +253,51 @@ legend { font-weight: 700; font-size: 16px; padding: 0; margin-bottom: 8px; }
 .float { background: var(--bg); border-radius: 10px; box-shadow: var(--shadow); z-index: 1; }
 .map-top { position: absolute; top: 12px; inset-inline-start: 12px; inset-inline-end: 170px; display: flex; flex-wrap: wrap; gap: 8px; pointer-events: none; }
 .map-top > div { display: flex; gap: 8px; } /* the two menus, then the two buttons */
-.map-top label, .map-top button { pointer-events: auto; }
+.map-top :is(label, button) { pointer-events: auto; }
 .map-top button, .map-top select { --in: 14px; height: 44px; padding-block: 0; font-weight: 600; border-radius: 10px; }
 .map-top button { padding-inline: var(--in); background: var(--bg); flex: none; }
 .map-top button:hover { background: var(--sunk); }
-.map-top svg, #layersBtn, .leg-more { display: none; } /* a phone has signs in place of words, and folds the rest away */
+.map-top button:not(.find) svg, .find .short, #layersBtn, .leg-more { display: none; } /* a phone has signs in place of words, and folds the rest away */
 .map-top label { display: flex; }
 .map-top label:hover { background: var(--sunk); }
 .map-top select { flex: 1; }
 @supports not (field-sizing: content) { .recent { width: 164px; } } /* or it is as wide as the longest trip in it */
 .map-top option, .map-top optgroup { background: var(--bg); color: var(--ink); }
+/* The search: its button looks like the box that opens in its place, with what it finds below. */
+.find { display: flex; align-items: center; gap: 9px; }
+:is(.find, .find-bar) svg { flex: none; width: 19px; height: 19px; fill: none; stroke: var(--act); stroke-width: 2.4; stroke-linecap: round; }
+.map-top .find .long { color: var(--muted); font-weight: 500; }
+#findDialog { width: min(440px, calc(100% - var(--x, 10px) - 10px)); max-width: none; max-height: var(--room, 80%); margin-block: var(--y, 10px) auto; margin-inline: var(--x, 10px) auto; padding: 0; border-radius: 0; background: none; box-shadow: none; overflow: visible; }
+#findDialog[open] { display: flex; flex-direction: column; gap: 8px; }
+#findDialog::backdrop { background: rgb(10 14 20 / .22); }
+.find-bar { flex: none; display: flex; align-items: center; gap: 9px; height: 44px; padding-inline: 14px; border-radius: 10px; background: var(--bg); box-shadow: var(--shadow); }
+.find-bar input { flex: 1; height: 100%; padding: 0; border: 0; border-radius: 0; background: none; outline: 0; font-weight: 600; appearance: none; }
+.find-bar input::placeholder { color: var(--muted); opacity: 1; font-weight: 500; }
+.find-bar input::-webkit-search-cancel-button { display: none; }
+.find-bar:has(input:focus-visible) { outline: 2px solid var(--act); outline-offset: -2px; }
+.find-bar .x { margin-inline-end: -11.5px; }
+#findBody { --pad: 16px; flex: 0 1 auto; padding-block: 4px 12px; padding-inline: var(--pad) max(0px, calc(var(--pad) - var(--sb))); border-radius: 14px; background: var(--bg); box-shadow: var(--shadow); }
+#findBody h3 { margin: 14px 0 2px; font-size: 13px; font-weight: 600; color: var(--muted); }
+#findBody h3 small { margin-inline-start: 6px; }
+#findBody h4 { margin: 12px 0 6px; font-size: 14px; font-weight: 650; }
+#findBody .chips { max-height: none; }
+#findBody ul { list-style: none; }
+#findBody li button { width: 100%; min-height: 52px; padding: 8px 0; display: grid; grid-template-columns: 26px minmax(0, 1fr) 9px; align-items: center; gap: 0 12px; border-bottom: 1px solid var(--line); text-align: start; line-height: 1.3; }
+#findBody section:last-child li:last-child button { border: 0; }
+#findBody li b { font-size: 15.5px; font-weight: 650; }
+#findBody li small { grid-column: 2; color: var(--muted); font-size: 13px; }
+#findBody li small:empty { display: none; }
+#findBody li i:first-child { grid-row: 1 / 3; justify-self: center; }
+#findBody li button:not(:has(small:not(:empty))) i:first-child { grid-row: 1; }
+#findBody li button::after { content: ""; grid-area: 1 / 3 / 3; width: 7px; height: 7px; border: solid var(--muted); border-width: 2px 2px 0 0; rotate: 45deg; justify-self: center; }
+#findBody li button:not(:has(small:not(:empty)))::after { grid-row: 1; }
+:root:lang(ar) #findBody li button::after { rotate: -135deg; }
+#findBody li button:hover b { text-decoration: underline; text-underline-offset: 3px; }
+#findBody .more { padding: 10px 0; color: var(--act); font-weight: 600; font-size: 14px; }
+#findBody .empty { padding: 14px 0 6px; }
+:is(.hit-route, .hit-area) { width: 24px; height: 24px; border-radius: 7px; background: var(--sign); display: grid; place-items: center; }
+.hit-route::before { content: ""; width: 13px; height: 8px; border: solid #fff; border-width: 0 0 2.4px 2.4px; border-radius: 0 0 0 8px; rotate: -18deg; translate: 0 -1px; }
+.hit-area::before { content: ""; width: 12px; height: 12px; border: 2.2px solid #fff; border-radius: 3px; }
 #labelDock { position: absolute; top: 12px; inset-inline-end: 12px; display: flex; flex-direction: column; padding: 8px 6px 6px; max-width: 150px; }
 #labelDock strong { font-size: 13px; padding: 0 8px 4px; }
 #labelDock button { padding: 8px; border-radius: 7px; text-align: start; font-size: 14px; line-height: 1.25; }
@@ -639,14 +674,18 @@ summary { cursor: pointer; padding: 6px 0; font-weight: 600; }
   .map-top > div { gap: 6px; }
   .map-top > div:first-child { flex: 1; min-width: 0; }
   .map-top label { min-width: 0; }
-  .fly { flex: 1 1 auto; }
   .recent { flex: 0 1 auto; }
   .map-top button, .map-top select { --in: 9px; height: 36px; font-size: 13px; text-overflow: ellipsis; }
+  .find-bar { height: 40px; }
   .map-top select { background-size: 10px; padding-inline-end: calc(var(--in) + 16px); }
-  .map-top button, #layersBtn { position: relative; display: grid; place-items: center; width: 36px; height: 36px; padding: 0; }
+  .map-top button:not(.find), #layersBtn { position: relative; display: grid; place-items: center; width: 36px; height: 36px; padding: 0; }
+  .map-top .find { position: relative; flex: 1 1 auto; font-size: 14px; }
+  .map-top .find .short { display: block; }
+  .map-top .find .long { display: none; }
+  .find svg { width: 17px; height: 17px; }
   :is(.map-top button, #layersBtn, #locateBtn)::after { content: ""; position: absolute; inset: -4px -3px; } /* a finger needs more room than the eye */
-  :is(.map-top button, #layersBtn) svg { display: block; width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
-  .map-top button span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  :is(.map-top button:not(.find), #layersBtn) svg { display: block; width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+  .map-top button:not(.find) span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
   #layersBtn { position: absolute; top: calc(var(--edge) + 44px); inset-inline-end: 10px; }
   #layersBtn[aria-expanded=true] { background: var(--act); color: var(--act-ink); }
   body:has(#panel.open) :is(#layersBtn, #locateBtn) { visibility: hidden; } /* or the sheet cuts it in half */
