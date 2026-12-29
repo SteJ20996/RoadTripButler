@@ -2503,6 +2503,56 @@ test('browser', opts, async s => {
       await p.locator('#card [data-section=sights] [data-sight]').first().click();
       assert.match(await text(p, '#card'), /City sight in Monterey/);
     }),
+    s.test('light or dark and the colour of the sign: chosen in the preferences, kept, and never on the map', async t => {
+      const p = await open(t, { state: { lang: 'zh-TW' } }), root = () => p.evaluate(() => { const s = getComputedStyle(document.documentElement); return { look: s.colorScheme, bg: getComputedStyle(document.body).backgroundColor, arrow: getComputedStyle(document.querySelector('#currency')).backgroundImage, sign: getComputedStyle(document.querySelector('.sign')).backgroundColor, logo: s.getPropertyValue('--logo') }; });
+      const map = () => p.evaluate(() => ['.pin.start', '.pin:not(.start)', '.spot.sight'].map(q => { const e = document.querySelector(`#leafletMap ${q}`); return e && getComputedStyle(e, q.startsWith('.spot') ? '::before' : null).backgroundColor; }));
+      const LIGHT = 'rgb(255, 255, 255)', DARK = 'rgb(20, 23, 28)', BLUE = 'rgb(23, 63, 138)';
+      await p.click('#tab-prefs');
+      const first = await root(), marks = await map();
+      assert.equal(first.bg, LIGHT);
+      assert.equal(first.sign, BLUE);
+      assert.ok(marks[0] === BLUE && marks[1] === BLUE);
+      assert.equal(await p.getAttribute('#look [data-look=""]', 'aria-pressed'), 'true');
+      // as the device says, until one is chosen
+      await p.emulateMedia({ colorScheme: 'dark' });
+      const night = await root();
+      assert.ok(night.bg === DARK && night.arrow !== first.arrow);
+      await p.click('#look [data-look=light]');
+      assert.deepEqual(await root(), { ...first, look: 'light' }, 'light on a dark device, with the arrows that go with it');
+      await p.emulateMedia({ colorScheme: 'light' });
+      await p.click('#look [data-look=dark]');
+      assert.deepEqual(await root(), { ...night, look: 'dark' });
+      for (const [hue, sign] of [['park', 'rgb(106, 61, 27)'], ['stone', 'rgb(44, 51, 61)']]) {
+        await p.click(`#hue [data-hue=${hue}]`);
+        assert.equal(await p.getAttribute(`#hue [data-hue=${hue}]`, 'aria-pressed'), 'true');
+        const now = await root();
+        assert.equal(now.sign, sign);
+        assert.ok(now.logo !== first.logo && now.logo.includes(hue === 'park' ? '%236a3d1b' : '%232c333d'), 'the bow tie goes with the sign');
+        assert.deepEqual(await map(), marks, 'what is on the map keeps its colour');
+        // what is written on a colour can be read, light and dark
+        for (const look of ['light', 'dark']) {
+          await p.click(`#look [data-look=${look}]`);
+          const low = await p.evaluate(() => {
+            const probe = document.body.appendChild(document.createElement('i')), rgb = c => { probe.style.color = `var(${c})`; return getComputedStyle(probe).color.match(/[\d.]+/g).slice(0, 3).map(x => { x /= 255; return x <= .03928 ? x / 12.92 : ((x + .055) / 1.055) ** 2.4; }); };
+            const light = c => { const [r, g, b] = rgb(c); return .2126 * r + .7152 * g + .0722 * b; }, all = [['--act', '--bg'], ['--act', '--sunk'], ['--act', '--tint'], ['--act-ink', '--act'], ['--sign-soft', '--sign']];
+            const out = all.map(([a, b]) => { const [x, y] = [light(a), light(b)].sort((m, n) => n - m); return [a, b, (x + .05) / (y + .05)]; }).filter(x => x[2] < 4.5);
+            probe.remove();
+            return out;
+          });
+          assert.deepEqual(low, [], `${hue} ${look}`);
+        }
+      }
+      // the next visit begins with them, before the app has come; a new trip and a reset leave them
+      await p.click('#resetBtn');
+      await p.reload();
+      assert.deepEqual(await p.evaluate(() => ({ ...document.documentElement.dataset })).then(d => [d.look, d.hue]), ['dark', 'stone']);
+      await p.waitForSelector('#dayList > *', { state: 'attached' });
+      assert.equal((await root()).bg, DARK);
+      await p.click('#tab-prefs');
+      await p.click('#look [data-look=""]');
+      await p.click('#hue [data-hue=""]');
+      assert.deepEqual(await root(), first);
+    }),
     s.test('search: one box finds routes, regions, places, sights, entrances and campgrounds, each in its group', async t => {
       const p = await open(t, { state: { selected: [], origin: '' } });
       const find = async q => { await p.fill('#findBox', q); await p.waitForFunction(() => !document.querySelector('#findBody [data-days]') && !/載入中/.test(document.querySelector('#findBody').innerText)); return p.$$eval('#findBody section', all => Object.fromEntries(all.map(g => [g.dataset.group, [...g.querySelectorAll('li button')].map(b => b.innerText.replace(/\n+/g, '｜'))]))); };

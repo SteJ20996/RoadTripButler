@@ -1,4 +1,4 @@
-// Runs before the app, which is large: settles the language and says what is on its way. The first that applies is the language a page of the
+// Runs before the app, which is large: settles the language and the colours, and says what is on its way. The first that applies is the language a page of the
 // site leads here with (#go?lang=ja), the one used last time, or the browser's when it is one of the nine; English when it is
 // another one or the browser does not say (some in-app browsers name none, or only 'und' or 'C').
 (() => {
@@ -22,7 +22,12 @@
 
   const root = document.documentElement, lines = [...document.querySelectorAll('#intro p')], ids = lines.map(p => p.dataset.lang);
   let saved;
-  try { saved = JSON.parse(localStorage.getItem(KEY)).lang; } catch { /* a first visit */ }
+  try {
+    const { lang, look, hue } = JSON.parse(localStorage.getItem(KEY));
+    saved = lang;
+    if (/^(light|dark)$/.test(look)) root.dataset.look = look;
+    if (/^(park|stone)$/.test(hue)) root.dataset.hue = hue;
+  } catch { /* a first visit */ }
   const browser = () => {
     const said = [...(navigator.languages || []), navigator.language].filter(l => /^(?!und|mul|zxx|mis)[a-z]{2,3}([-_]|$)/i.test(l || ''));
     if (!said.length) root.dataset.unsaid = 1; // the app then lets the names of the languages take turns on the menu

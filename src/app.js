@@ -38,6 +38,7 @@ const DEFAULTS = {
   planned: false, via: '', // whether the planner picked the stops, and the place it had to include
   tour: '', // the ready-made trip it picked them from
   way: 0, // which side it had to look on, see waysFor in core.js; 0 for the first trip it finds
+  look: '', hue: '', // 'light' or 'dark', empty for what the device says; 'park' or 'stone', empty for the blue of road signs
   distUnit: '', useUnit: '', // 'km' or 'mi', and 'kml', 'l100' or 'mpg'; empty for what is usual at the start and in the language
   costs: {}, // what the cost estimate reckons with, see cleanCosts
   trips: [], // earlier routes, newest first
@@ -107,6 +108,8 @@ try {
 if (!POIS[state.origin]) state.origin = '';
 if (state.currency && !CURRENCIES.includes(state.currency)) state.currency = '';
 state.costs = cleanCosts(state.costs);
+if (!['light', 'dark'].includes(state.look)) state.look = '';
+if (!['park', 'stone'].includes(state.hue)) state.hue = '';
 if (!['km', 'mi'].includes(state.distUnit)) state.distUnit = '';
 if (!['kml', 'l100', 'mpg'].includes(state.useUnit)) state.useUnit = '';
 state.lang = startLang;
@@ -1920,6 +1923,8 @@ function renderPrefs() {
   $('uniUs').checked = state.uniUs;
   $('cruise').checked = state.cruise;
   $('currency').value = state.currency;
+  press('#look button', 'look', state.look);
+  press('#hue button', 'hue', state.hue);
   press('#distUnit button', 'dist', usesMiles() ? 'mi' : 'km');
   press('#useUnit button', 'use', useUnit());
 }
@@ -4783,6 +4788,13 @@ pickFrom('colorMode', 'color', v => { state.colorMode = v; tripChanged(); });
 on('currency', 'change', e => chooseCurrency(e.target.value));
 on('card', 'change', e => { if (e.target.matches('[data-currency]')) chooseCurrency(e.target.value); });
 on('dayList', 'change', e => { if (e.target.matches('[data-voyage-nights]')) setNights(+e.target.value); else if (e.target.matches('[data-currency]')) chooseCurrency(e.target.value); else if (e.target.dataset.unit) chooseUnit(e.target.dataset.unit, e.target.value); else if (e.target.closest('#costs')) costInput(e.target); });
+// intro.js sets both before anything is drawn, the next time the page opens.
+for (const key of ['look', 'hue']) pickFrom(key, key, v => {
+  state[key] = v;
+  if (v) document.documentElement.dataset[key] = v; else delete document.documentElement.dataset[key];
+  renderPrefs();
+  save();
+});
 pickFrom('distUnit', 'dist', v => chooseUnit('distUnit', v));
 pickFrom('useUnit', 'use', v => chooseUnit('useUnit', v));
 on('dayList', 'change', e => { if (e.target.closest('#dayJump')) jumpTo(+e.target.value); });

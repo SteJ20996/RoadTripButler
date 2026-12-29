@@ -7,7 +7,7 @@ import { ferriesFor, shortFerries } from './tools/ferries.mjs';
 import { lodgingFor } from './tools/lodging.mjs';
 import { noEmoji, cardTexts, readEnglish } from './tools/english.mjs';
 import { readWords } from './tools/cn_words.mjs';
-import { LOGO_CSS } from './tools/logo.mjs';
+import { LOGO_CSS, logoCss } from './tools/logo.mjs';
 import { headOf, introOf, makePages, SITE_NAME } from './tools/pages.mjs';
 import { lines, makeNames, nameAll } from './tools/tw_names.mjs';
 import { addWinter } from './tools/winter.mjs';
@@ -297,10 +297,12 @@ const findWords = read('data/find_words.txt').split('\n').filter(l => l && l[0] 
 const app = `(() => {\n'use strict';\nfunction startApp() {\nconst EXTRA_NAMES = ${json(names)};\nconst STATES = ${json(states)};\nconst T2S = ${read('data/t2s_chars.json').trim()};\nconst CN_WORDS = ${json(cnWords)};\nconst SPELLINGS = ${json(lines(read('data/tw_names.txt')).map(l => l.slice(0, 2)))};\nconst FIND_WORDS = ${json(findWords)};\n${read('src/simplified.js')}\n${read('src/core.js')}\n${read('src/i18n.js')}\n${read('src/app.js')}\n}\n${read('src/load.js')}\n})();`;
 
 const routes = Object.keys(trips).length;
+// The bow tie has the colour of the sign it stands on, also in the other colours to choose from.
+const style = read('src/style.css'), logos = [...style.matchAll(/^(:root\[data-hue=\w+\]) \{ --sign: (#\w{6});/gm)].map(m => `${m[1]} { --logo: ${logoCss(m[2])}; }`).join('\n');
 const page = read('src/index.html')
   .replace('<!-- build:head -->', () => `${headOf({ lang: 'en', tag: 'en', title: 'RoadTrip Butler: Free Road Trip Planner and Map' }, routes)}\n<link rel="manifest" href="manifest.webmanifest">\n${SITE_NAME}`)
   .replace('<!-- build:intro -->', () => `${introOf(routes)}\n${script(read('src/intro.js'))}`)
-  .replace('<!-- build:styles -->', () => `<style>\n${leafletCss}\n${fonts}\n:root { --logo: ${LOGO_CSS}; }\n${read('src/style.css')}</style>`)
+  .replace('<!-- build:styles -->', () => `<style>\n${leafletCss}\n${fonts}\n:root { --logo: ${LOGO_CSS}; }\n${logos}\n${style}</style>`)
   .replace('<!-- build:scripts -->', () => `${script(read('vendor/leaflet/leaflet.js').replace(/\/\/# sourceMappingURL.*/, ''))}\n${store('places', parts.places)}\n${script(app)}\n${later('routes')}\n${later('cards')}\n${later('english')}`);
 // Which version this is, for sw.js to see that there is a new one without fetching it.
 const version = createHash('sha256').update(page).digest('hex').slice(0, 12), html = page.replace('<meta charset="UTF-8">\n', m => `${m}<meta name="version" content="${version}">\n`);

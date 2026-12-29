@@ -1,5 +1,6 @@
 /* Colour carries meaning here. Green, yellow and red belong to safety; blue, indigo and
-   violet belong to the route. Everything else is neutral, plus the blue road sign. */
+   violet belong to the route, blue also to its pins and to sights. Everything else is neutral, plus the road sign, whose
+   colour is the visitor's choice. */
 /* How much of the sheet shows on a phone; app.js measures it. It is not handed down, or a change would be worked out again for each pin on the map. */
 @property --peek { syntax: "<length>"; inherits: false; initial-value: 160px; }
 :root {
@@ -13,14 +14,24 @@
   --sign-soft: #c9d8f5;
   --act: light-dark(#173f8a, #9dbcff);
   --act-ink: light-dark(#ffffff, #0e1a33);
+  --tint: light-dark(#e6edfb, #1c2a48);
+  --mark: #173f8a; /* on the map: the same in every colour, brown is taken by parks and grey by what is not on the trip */
   --safe: #10b981; --warn: #eab308; --danger: #f43f5e;
-  --arrow: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none' stroke='%235a616b' stroke-width='2'%3E%3Cpath d='m1.5 1.5 4.5 4.5 4.5-4.5'/%3E%3C/svg%3E");
+  --arrow-light: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none' stroke='%235a616b' stroke-width='2'%3E%3Cpath d='m1.5 1.5 4.5 4.5 4.5-4.5'/%3E%3C/svg%3E");
+  --arrow-dark: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none' stroke='%23a3abb6' stroke-width='2'%3E%3Cpath d='m1.5 1.5 4.5 4.5 4.5-4.5'/%3E%3C/svg%3E");
+  --arrow: var(--arrow-light);
   --shadow: 0 1px 2px rgb(0 0 0 / .18), 0 6px 20px rgb(0 0 0 / .14);
   --panel: 400px;
   --sb: 0px; /* how wide a scrollbar is here: app.js measures it, 0 where it floats over the page */
   --cjk: "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", "Hiragino Sans", "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans CJK TC", system-ui, sans-serif;
 }
-@media (prefers-color-scheme: dark) { :root { --arrow: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none' stroke='%23a3abb6' stroke-width='2'%3E%3Cpath d='m1.5 1.5 4.5 4.5 4.5-4.5'/%3E%3C/svg%3E"); } }
+/* Light or dark goes by the device until one of them is chosen. A picture cannot be given in both, so the arrow is. */
+:root[data-look=light] { color-scheme: light; }
+:root[data-look=dark] { color-scheme: dark; --arrow: var(--arrow-dark); }
+@media (prefers-color-scheme: dark) { :root:not([data-look=light]) { --arrow: var(--arrow-dark); } }
+/* The other colours of the sign. build.mjs draws the bow tie of the logo in each. None is red, yellow or green: those say how safe a place is. */
+:root[data-hue=park] { --sign: #6a3d1b; --sign-soft: #ecd9c6; --act: light-dark(#6a3d1b, #e3bd9b); --act-ink: light-dark(#ffffff, #2b1809); --tint: light-dark(#f6ece2, #35261a); }
+:root[data-hue=stone] { --sign: #2c333d; --sign-soft: #cfd6de; --act: light-dark(#2c333d, #d3dae3); --act-ink: light-dark(#ffffff, #171b21); --tint: light-dark(#e9ecf0, #2a3038); }
 :root:lang(zh-Hans) { --cjk: "PingFang SC", "Noto Sans SC", "Microsoft YaHei", "Noto Sans CJK SC", system-ui, sans-serif; }
 :root:lang(ja) { --cjk: "Hiragino Sans", "Noto Sans JP", "Yu Gothic", Meiryo, "Noto Sans CJK JP", system-ui, sans-serif; }
 :root:lang(ko) { --cjk: "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", "Noto Sans CJK KR", system-ui, sans-serif; }
@@ -196,6 +207,8 @@ input[type=search], #keyInput { width: 100%; padding: 11px 14px; font-size: 16px
 .segmented { display: flex; background: var(--sunk); border-radius: 9px; padding: 3px; }
 .segmented button { flex: 1 1 auto; padding: 7px 9px; border-radius: 7px; font-size: 14px; line-height: 1.25; color: var(--muted); }
 .segmented:not(:has(> :nth-child(4)), .base *) button { flex-basis: 0; } /* two or three to choose from are equally wide */
+#hue + .hint { margin-top: 8px; }
+#hue i { display: block; width: 18px; height: 18px; margin: 1px auto 4px; border-radius: 50%; background: var(--of); box-shadow: 0 0 0 1px rgb(255 255 255 / .55); }
 .segmented [aria-pressed=true] { background: var(--bg); color: var(--ink); font-weight: 650; box-shadow: 0 1px 3px rgb(0 0 0 / .2); }
 #typeFilter { margin: 18px 0 10px; }
 #typeFilter:has(> :nth-child(5)) { flex-wrap: wrap; }
@@ -456,18 +469,18 @@ legend { font-weight: 700; font-size: 16px; padding: 0; margin-bottom: 8px; }
 .dot { width: 22px; height: 22px; display: grid; place-items: center; }
 .dot::before { content: ""; width: 10px; height: 10px; border-radius: 50%; background: #6b7480; border: 2px solid #fff; box-shadow: 0 0 2px rgb(0 0 0 / .5); }
 .dot.park::before { border-radius: 3px; }
-.dot:hover::before { background: var(--sign); }
+.dot:hover::before { background: var(--mark); }
 .below3 .from3, .below4 .from4, .below5 .from5, .below6 .from6, .below7 .from7, .below8 .from8, .below9 .from9 { display: none; }
 #stage .dot.here { display: grid; }
-.dot.here::before { width: 12px; height: 12px; background: var(--sign); }
+.dot.here::before { width: 12px; height: 12px; background: var(--mark); }
 .dot.campus::before { width: 18px; height: 18px; border-radius: 5px; background: #15181d center / 13px no-repeat var(--cap); }
-.dot.campus:hover::before { background-color: var(--sign); }
+.dot.campus:hover::before { background-color: var(--mark); }
 .pin.campus { border-radius: 7px 7px 50% 50%; }
 .dot.port::before { width: 18px; height: 18px; border-radius: 50%; background: #15181d center / 13px no-repeat var(--anchor); }
-.dot.port:hover::before { background-color: var(--sign); }
+.dot.port:hover::before { background-color: var(--mark); }
 .pin.port { border-radius: 50% 50% 7px 7px; }
 .dot.ice::before { width: 11px; height: 11px; border-radius: 2px; rotate: 45deg; background: #2f5fb3; }
-.dot.ice:is(:hover, .here)::before { background: var(--sign); }
+.dot.ice:is(:hover, .here)::before { background: var(--mark); }
 .no-ice { display: none !important; }
 #card .hint + p > .wide { margin-top: 6px; }
 .cruises { list-style: none; margin: 6px 0 0; padding: 0; display: grid; gap: 10px; }
@@ -488,15 +501,15 @@ table.vsp em { font-style: normal; font-weight: 650; }
 .spot { width: 22px; height: 22px; display: grid; place-items: center; }
 .spot::before { content: ""; width: 10px; height: 10px; rotate: 45deg; background: #fff; border: 3px solid #15181d; box-shadow: 0 0 3px rgb(0 0 0 / .5); }
 .spot.food::before { rotate: 0deg; border-radius: 50%; }
-.spot.sight::before { background: var(--sign); border-color: #fff; border-width: 2px; }
+.spot.sight::before { background: var(--mark); border-color: #fff; border-width: 2px; }
 .spot.clear::before { width: 9px; height: 9px; border-width: 1.5px; }
 .leaflet-container { font: inherit; background: light-dark(#dfe6ea, #20262c); }
 .leaflet-container .leaflet-control-attribution { font-size: 11px; background: rgb(255 255 255 / .8); color: #333; }
 .leaflet-container .leaflet-control-attribution a { color: #1c4fa8; }
-.pin { display: grid; place-items: center; width: 24px; height: 24px; border-radius: 50%; background: var(--sign); color: #fff; border: 2px solid #fff; font: 700 12px/1 Overpass, sans-serif; box-shadow: 0 1px 4px rgb(0 0 0 / .45); }
+.pin { display: grid; place-items: center; width: 24px; height: 24px; border-radius: 50%; background: var(--mark); color: #fff; border: 2px solid #fff; font: 700 12px/1 Overpass, sans-serif; box-shadow: 0 1px 4px rgb(0 0 0 / .45); }
 .pin.park { border-radius: 7px; }
 .pin.long { letter-spacing: -.06em; font-size: 10px; } /* a hundred stops and more */
-.pin:is(.start, .end) { width: 32px; height: 32px; font-size: 16px; outline: 2px solid var(--sign); }
+.pin:is(.start, .end) { width: 32px; height: 32px; font-size: 16px; outline: 2px solid var(--mark); }
 .lbl { position: absolute; left: 0; top: 0; translate: -50% -50%; white-space: nowrap; background: rgb(255 255 255 / .94); color: #15181d; font-size: 13px; font-weight: 650; line-height: 1.25; padding: 2px 7px; border-radius: 5px; box-shadow: 0 1px 3px rgb(0 0 0 / .35); pointer-events: none; }
 .lbl.poi { translate: -50% calc(-100% - 15px); }
 .lbl.zone { translate: -50% calc(-100% - 2px); border-inline-start: 5px solid var(--k); }
@@ -514,6 +527,7 @@ table.vsp em { font-style: normal; font-weight: 650; }
 .leaflet-popup-content-wrapper { background: var(--bg); color: var(--ink); border-radius: 10px; }
 .leaflet-popup-tip { background: var(--bg); }
 .leaflet-container .leaflet-popup-content { margin: 13px 18px; }
+.leaflet-container .leaflet-popup-content a { color: var(--act); }
 .leaflet-container a.leaflet-popup-close-button { width: 32px; height: 32px; line-height: 30px; font-size: 20px; }
 .zone-pop { font: 14px/1.5 Overpass, var(--cjk); max-width: 270px; }
 .zone-pop b { display: block; padding-inline-end: 18px; }
@@ -907,7 +921,7 @@ dl.ride .link { padding: 0; min-height: 0; text-align: start; }
 .hello-sign .x:hover { background: none; opacity: .75; }
 .hello-list { list-style: none; display: grid; gap: 14px; padding-block: 8px 0; padding-inline: 26px calc(26px - var(--sb)); }
 .hello-list li { display: grid; grid-template-columns: 40px minmax(0, 1fr); column-gap: 12px; }
-.hello-list svg { grid-row: span 2; width: 40px; height: 40px; padding: 9px; border-radius: 11px; background: light-dark(#e6edfb, #1c2a48); fill: none; stroke: var(--act); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.hello-list svg { grid-row: span 2; width: 40px; height: 40px; padding: 9px; border-radius: 11px; background: var(--tint); fill: none; stroke: var(--act); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
 .hello-list b { font-weight: 700; line-height: 1.4; }
 .hello-list span { color: var(--muted); font-size: 14px; }
 .hello-free { margin-block: 16px 0; margin-inline: 26px calc(26px - var(--sb)); color: var(--muted); font-size: 13px; }
