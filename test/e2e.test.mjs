@@ -162,6 +162,29 @@ test('browser', opts, async s => {
       assert.equal(res.all_na, 181 + 39 + BATCHES[3].filter(p => p.state !== 'EA-CN').length - 1); // and the stops added one by one, without those in China and Ciudad Juárez
       assert.equal(res.sa_patagonia, 5);
     }),
+    s.test('for a browser that does not say its language, the names take turns on the language menu until it is opened', async t => {
+      const p = await open(t, { phone: true, state: null, says: [] }), on = () => p.locator('.names .on').allTextContents(), turned = name => p.waitForFunction(x => document.querySelector('.names .on').textContent === x, name, { timeout: 9000 });
+      const says = () => p.evaluate(() => [document.documentElement.lang, document.querySelector('#helloStart').textContent, ...[...document.querySelectorAll('.tongue')].map(x => x.getBoundingClientRect().width)].join());
+      const before = await says();
+      assert.match(before, /^en,/);
+      await turned('한국어'); await turned('日本語');
+      assert.equal(await says(), before, 'only the name changes, and nothing moves');
+      assert.equal(await p.inputValue('#helloLang'), 'en');
+      await p.reload(); // not chosen yet
+      await turned('한국어');
+      await p.click('#helloDialog [data-close]');
+      await turned('日本語'); // closing the card is not a visit to the menu
+      await p.locator('#langSelect').focus();
+      assert.deepEqual(new Set(await on()), new Set(['English']), 'at the menu, it says what is chosen');
+      await p.selectOption('#langSelect', 'fr-FR');
+      assert.deepEqual(new Set(await on()), new Set(['Français']));
+      await p.waitForTimeout(3600);
+      assert.deepEqual(new Set(await on()), new Set(['Français']), 'and it stays so');
+      const still = async q => assert.deepEqual(await q.evaluate(() => [document.documentElement.classList.contains('turns'), document.querySelectorAll('.names span').length]), [false, 0]);
+      await p.reload(); await still(p); // for good
+      await still(await open(t, { state: null, locale: 'de-DE' })); // it says what it speaks
+      await still(await open(t, { state: null, says: [], hash: '#go?lang=ja' })); // led here in a language
+    }),
     s.test('all nine languages, and label modes leave the interface alone', async t => {
       const p = await open(t, { state: { origin: 'tokyo', selected: ['tokyo', 'kyoto', 'nikko'], states: [], group: 'EA' } });
       const seen = new Set();
@@ -1263,10 +1286,10 @@ test('browser', opts, async s => {
       assert.ok(await p.isDisabled('#planApply'));
       assert.equal(await p.locator('#leafletMap .pin').count() + await p.locator('.day').count(), 0, 'and no route is shown behind the questions');
       for (const [locale, lang] of [['zh-CN', 'zh-CN'], ['zh-HK', 'zh-TW'], ['es-ES', 'es-MX'], ['de-DE', 'en']]) assert.equal(await (await open(t, { state: null, locale })).inputValue('#helloLang'), lang);
-      // a browser that does not say what it speaks gets Simplified Chinese, and so does one whose saved settings cannot be read
+      // a browser that does not say what it speaks gets English, and so does one whose saved settings cannot be read
       for (const [says, saved] of [[[]], [undefined], [['und']], [['C']], [[], '{broken'], [[], '{"lang":"xx"}']]) {
         const q = await open(t, { state: null, says, saved });
-        assert.equal(await q.evaluate(() => document.documentElement.lang), 'zh-Hans', `${says} ${saved}`);
+        assert.equal(await q.evaluate(() => document.documentElement.lang), 'en', `${says} ${saved}`);
       }
       assert.equal(await text(p, '#planTitle'), 'Set up your trip');
       await p.reload();

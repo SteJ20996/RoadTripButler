@@ -16,7 +16,7 @@
     <header class="sign">
       <div class="sign-top">
         <strong class="brand"><b>RoadTrip Butler</b> <span data-t="appName"></span></strong>
-        <label class="lang"><span class="sr" data-t="langLabel"></span><select id="langSelect"></select></label>
+        <label class="lang"><span class="sr" data-t="langLabel"></span><span class="tongue"><span class="names" aria-hidden="true"></span><select id="langSelect"></select></span></label>
         <button type="button" class="help" id="helloBtn" data-aria="helloOpen" aria-haspopup="dialog"><span aria-hidden="true">?</span></button>
       </div>
       <div class="ends">
@@ -231,7 +231,7 @@
 <!-- what the site is: once for a first visitor, then behind the question mark -->
 <dialog id="helloDialog" aria-labelledby="helloTitle" aria-describedby="helloLead"><div class="hello">
   <div class="hello-sign">
-    <header><h2 id="helloTitle" tabindex="-1">RoadTrip Butler</h2><select id="helloLang" data-aria="langLabel"></select><button type="button" class="x" data-close data-aria="close">×</button></header>
+    <header><h2 id="helloTitle" tabindex="-1">RoadTrip Butler</h2><span class="tongue"><span class="names" aria-hidden="true"></span><select id="helloLang" data-aria="langLabel"></select></span><button type="button" class="x" data-close data-aria="close">×</button></header>
     <p id="helloLead" data-t="helloLead"></p>
   </div>
   <ul class="hello-list">
@@ -246,7 +246,7 @@
 </dialog>
 
 <dialog id="planDialog" class="picker rows" aria-labelledby="planTitle">
-  <header><h2 id="planTitle" tabindex="-1"></h2><select id="planLang" data-aria="langLabel" hidden></select><button type="button" class="x" data-close data-aria="close">×</button></header>
+  <header><h2 id="planTitle" tabindex="-1"></h2><span class="tongue" id="planTongue" hidden><span class="names" aria-hidden="true"></span><select id="planLang" data-aria="langLabel"></select></span><button type="button" class="x" data-close data-aria="close">×</button></header>
   <div class="scroll">
     <p id="planHello" class="hint" data-t="planWelcomeHint" hidden></p>
     <div id="planTour"></div>
