@@ -38,7 +38,7 @@ const DEFAULTS = {
   planned: false, via: '', // whether the planner picked the stops, and the place it had to include
   tour: '', // the ready-made trip it picked them from
   way: 0, // which side it had to look on, see waysFor in core.js; 0 for the first trip it finds
-  look: '', hue: '', // 'light' or 'dark', empty for what the device says; 'park' or 'stone', empty for the blue of road signs
+  look: '', hue: '', // 'light' or 'dark', empty for what the device says; 'lake' or 'stone', empty for the blue of road signs
   distUnit: '', useUnit: '', // 'km' or 'mi', and 'kml', 'l100' or 'mpg'; empty for what is usual at the start and in the language
   costs: {}, // what the cost estimate reckons with, see cleanCosts
   trips: [], // earlier routes, newest first
@@ -109,7 +109,7 @@ if (!POIS[state.origin]) state.origin = '';
 if (state.currency && !CURRENCIES.includes(state.currency)) state.currency = '';
 state.costs = cleanCosts(state.costs);
 if (!['light', 'dark'].includes(state.look)) state.look = '';
-if (!['park', 'stone'].includes(state.hue)) state.hue = '';
+if (!['lake', 'stone'].includes(state.hue)) state.hue = '';
 if (!['km', 'mi'].includes(state.distUnit)) state.distUnit = '';
 if (!['kml', 'l100', 'mpg'].includes(state.useUnit)) state.useUnit = '';
 state.lang = startLang;

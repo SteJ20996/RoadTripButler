@@ -26,7 +26,7 @@
     const { lang, look, hue } = JSON.parse(localStorage.getItem(KEY));
     saved = lang;
     if (/^(light|dark)$/.test(look)) root.dataset.look = look;
-    if (/^(park|stone)$/.test(hue)) root.dataset.hue = hue;
+    if (/^(lake|stone)$/.test(hue)) root.dataset.hue = hue;
   } catch { /* a first visit */ }
   const browser = () => {
     const said = [...(navigator.languages || []), navigator.language].filter(l => /^(?!und|mul|zxx|mis)[a-z]{2,3}([-_]|$)/i.test(l || ''));
