@@ -43,6 +43,7 @@ export function cardTexts(d) {
   for (const [code, r] of Object.entries(d.SOS.regions)) add(`region ${code}`, [['region', r.name?.zh], ...road(r.highway), ...lines(r.lines)]);
   for (const [id, r] of Object.entries(d.SOS.cities)) add(`city ${id}`, [...road(r.highway), ...lines(r.lines)]);
   add('offices abroad', d.SOS.consular.flatMap(x => [['office', x.name], ['number', x.show], ['office note', x.note]]));
+  for (const [id, camps] of Object.entries(d.US_CAMPS.parks)) add(`NPS campgrounds ${id}`, camps.map(c => ['campground season', c.season]));
   for (const x of Object.values(d.PASSES.passes)) add(`pass ${x.name}`, [['pass name', x.name], ['price', x.price], ['covers', x.covers]]);
   add('roads shut in winter', d.WINTER.roads.map(r => ['road', only(r.name)]));
   add('ferry companies', Object.values(d.FERRIES.firms).flatMap(c => [['vehicle rules', c.limits], ['safety record', c.safety]]));

@@ -661,9 +661,28 @@ test('park guides are complete, sourced and safe to act on', () => {
       const feet = c.rvMaxFt || c.rvMaxM / 0.3048;
       if (feet) assert.ok(c.rv && feet >= 12 && feet <= 121, `${c.name}: ${feet} ft`);
       for (const u of [c.bookUrl, c.url]) if (u) id in rv ? assert.match(u, /^https?:\/\//) : https(u); // a few sites in China and Japan have no https
-      for (const [a, b] of c.closed || []) assert.ok(a < b, c.name);
+      for (const [a, b] of c.closed || []) assert.ok(a <= b, c.name);
     }
   }
+});
+
+test('a campground shut with no date to reopen says so after the year ends', () => {
+  const { camps } = JSON.parse(read('data/campgrounds_us_notes.json')), { parks } = pageData(read('index.html')).US_CAMPS;
+  assert.ok(camps.filter(c => c.shut).length >= 14);
+  for (const c of camps) {
+    assert.match(c.url, /^https:\/\/www\.nps\.gov\//); assert.match(c.checked, /^\d{4}-\d\d-\d\d$/); assert.ok(c.quote && (c.text || c.closed), c.name);
+    if (c.off) assert.ok(c.off.length === 2 && c.off.every(m => m >= 1 && m <= 12) && !c.shut, c.name);
+    for (const id of c.stops) {
+      const camp = parks[id].find(x => x.name === c.name);
+      assert.equal(camp.season, c.text); assert.equal(!!camp.shut, !!c.shut, c.name); assert.deepEqual(camp.off, c.off);
+      if (c.shut) { assert.match(c.text, /^關閉/); assert.ok(!camp.closed, c.name); } // dates of its own would look like the day it opens
+      for (const x of c.closed || []) assert.ok(x[0] <= x[1] && camp.closed.some(y => `${y}` === `${x}`), c.name);
+    }
+  }
+  // A park may call its closed months anything: "Off Season" and "Winter Season" have to be read as well as "Winter Closure".
+  const shutOn = (id, name, day) => parks[id].find(c => c.name === name).closed.some(([a, b]) => a <= day && day <= b);
+  for (const [id, name] of [['acadia', 'Blackwoods Campground'], ['grandteton', 'Lizard Creek Campground'], ['rmnp', 'Timber Creek Campground'], ['bryce', 'Sunset Campground']]) assert.ok(shutOn(id, name, '2027-01-15'), name);
+  assert.ok(!parks.sleepingbear.find(c => c.name === 'Platte River Campground').closed, 'only its office closes');
 });
 
 test('a leg across the Pacific is drawn as two short lines', () => {

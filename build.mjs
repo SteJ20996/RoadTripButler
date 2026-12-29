@@ -113,6 +113,14 @@ for (const [id, city] of Object.entries(JSON.parse(read('data/rv_cities.json')).
   data.GUIDES[id] = city;
 }
 data.US_CAMPS = JSON.parse(read('data/campgrounds_us.json'));
+// What the park pages say and the NPS list does not: a campground shut with no date to reopen, or a warning. Such a notice replaces the
+// list's own dates, which end with the year and would make the campground look open again.
+for (const { stops, name, shut, off, closed, text, url } of JSON.parse(read('data/campgrounds_us_notes.json')).camps) for (const id of stops) {
+  const camp = data.US_CAMPS.parks[id]?.find(c => c.name === name);
+  if (!camp) throw new Error(`campgrounds_us_notes.json: no campground ${id} ${name}`);
+  Object.assign(camp, { url }, text && { season: text }, shut && { shut }, off && { off }, closed && { closed: [...camp.closed || [], ...closed].sort() });
+  if (shut) delete camp.closed;
+}
 // Only what the estimate reads goes into the page; how each figure was found stays in the file.
 data.COSTS = JSON.parse(read('data/costs.json'));
 for (const list of [data.COSTS.fuel, data.COSTS.tolls]) for (const c of Object.values(list)) for (const k of ['basis', 'weak', 'unsure', 'raw', 'grade', 'car', 'year']) delete c[k];
