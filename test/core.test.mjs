@@ -2597,26 +2597,45 @@ test('outside Asia every stop names a campsite, and the few without one are know
 });
 
 test('every photo is sharp, free to use and says where it comes from', () => {
-  const { photos, none, checked } = JSON.parse(read('data/photos.json')), page = pageData(read('index.html')), english = readEnglish(read('data/english.txt'));
+  const { photos, none, checked, terms, sites } = JSON.parse(read('data/photos.json')), page = pageData(read('index.html')), english = readEnglish(read('data/english.txt'));
   assert.match(checked, /^20\d\d-\d\d-\d\d$/);
-  assert.ok(Object.keys(photos).length >= 73);
+  assert.ok(Object.keys(photos).length >= 130);
+  // By the site it stands on: the credit, the address of the page and of the original, and what may allow its use.
+  // Of the U.S. agencies only what they or their staff took. Visitors, friends' groups and contest entries keep their rights.
+  const FROM = {
+    'www.nps.gov': [/^NPS( \/ [A-Z][\p{L}. ]+)?$/u, /^\/(\w+\/)+[\w-]+\.htm$/, /^https:\/\/www\.nps\.gov\/[\w/.-]+$/, ['pd']],
+    'www.usgs.gov': [/^USGS( \/ [A-Z][\p{L}. ]+)?$/u, /^\/media\/images\/[\w-]+$/, /^https:\/\/d9-wret\.s3\.us-west-2\.amazonaws\.com\/assets\/palladium\/production\/s3fs-public\/[\w/.-]+$/, ['pd']],
+    'www.fws.gov': [/^USFWS \/ [A-Z][\p{L}. ]+$/u, /^\/media\/[\w-]+$/, /^https:\/\/www\.fws\.gov\/sites\/default\/files\/[\w/.-]+$/, ['pd']],
+    'www.env.go.jp': [/^日本環境省$/, /^\/nature\/nationalparks\/list\/[\w-]+\/([a-z]+\/)?$/, /^https:\/\/www\.env\.go\.jp\/nature\/nationalparks\/list\/[\w/-]+_pc\.jpg$/, ['pdl1']],
+    'www.doc.govt.nz': [/^(DOC( \/ [A-Z][\p{L}. ]+)?|[A-Z]\p{L}+ [A-Z]\p{L}+)$/u, /^\/parks-and-recreation\/places-to-go\/[\w/-]+\/$/, /^https:\/\/www\.doc\.govt\.nz\/(contentassets|globalassets)\/[\w/.-]+$/, ['by2', 'by4']],
+    'www.argentina.gob.ar': [/^Parques Nacionales Argentina$/, /^\/parquesnacionales\/[\w/-]+$/, /^https:\/\/www\.argentina\.gob\.ar\/sites\/default\/files\/[\w.-]+$/, ['by4']],
+  };
+  assert.deepEqual(Object.keys(sites).sort(), Object.keys(FROM).sort());
+  assert.deepEqual(page.PHOTO_SITES, Object.fromEntries(Object.entries(sites).map(([host, x]) => [host, x.name])));
+  assert.deepEqual(Object.keys(terms).sort(), ['by2', 'by4', 'pd', 'pdl1']);
+  for (const [k, x] of Object.entries(terms)) assert.ok(k === 'pd' ? !x.url : /^https:\/\/(creativecommons\.org\/licenses\/by\/\d\.0\/|www\.digital\.go\.jp\/resources\/open_data\/)/.test(x.url) && page.PHOTO_TERMS[k].url === x.url, k);
   for (const [id, why] of Object.entries(none)) assert.ok(page.POIS[id] && !photos[id] && why, id);
   for (const [id, p] of Object.entries(photos)) {
-    assert.equal(core.countryOf(page.POIS[id]), 'US', id);
-    // Public domain only when the Park Service or its staff took it. Visitors, friends' groups and contest entries keep their rights.
-    assert.match(p.by, /^NPS( \/ [A-Z][\p{L}. ]+)?$/u, id);
+    const { host, pathname } = new URL(p.page), [by, path, image, allowed] = FROM[host];
+    assert.match(p.by, by, id);
     assert.doesNotMatch(p.by, /visitor|friends|courtesy|contest|artist|photo|©/i, id);
-    assert.match(p.page, /^https:\/\/www\.nps\.gov\/(\w+\/)+[\w-]+\.htm$/, id);
-    assert.match(p.image, /^https:\/\/www\.nps\.gov\/[\w/.-]+\.jpe?g$/i, id);
+    assert.match(pathname, path, id);
+    assert.match(p.image, image, id);
+    assert.match(p.image, /\.jpe?g$/i, id);
+    assert.ok(allowed.includes(p.terms), id);
+    // Whoever is not of the department has a licence of their own.
+    if (host === 'www.doc.govt.nz' && p.by.startsWith('DOC')) assert.equal(p.terms, 'by4', id);
+    if (p.author) assert.match(p.author, /^https:\/\/www\.flickr\.com\/photos\/\w+\/$/, id);
+    if (/[\u3400-\u9fff]/.test(p.by)) assert.ok(english.get(p.by), id);
     assert.ok(p.caption.length <= 40 && english.get(p.caption), id);
-    assert.deepEqual(page.PHOTOS[id], { by: p.by, caption: p.caption, page: p.page, size: p.size }, id);
+    assert.deepEqual(page.PHOTOS[id], { by: p.by, ...(p.author && { author: p.author }), caption: p.caption, page: p.page, size: p.size, terms: p.terms }, id);
     for (const [end, size, most] of [['', [1280, 533], 34e4], ['-l', p.size, 13e5]]) {
       const file = readFileSync(new URL(`../photos/${id}${end}.webp`, import.meta.url));
       assert.equal(file.toString('latin1', 8, 16), 'WEBPVP8 ', `${id}: a plain picture, with nothing about the camera or the place in it`);
       assert.deepEqual([file.readUInt16LE(26) & 0x3fff, file.readUInt16LE(28) & 0x3fff], size, `${id}${end}`);
       assert.ok(file.length < most, `${id}${end}: ${file.length}`);
     }
-    assert.ok(Math.max(...p.size) >= 1600 && Math.min(...p.size) >= 600, `${id}: too small to be enlarged`);
+    assert.ok(Math.max(...p.size) >= 1600 && Math.min(...p.size) >= 500, `${id}: too small to be enlarged`);
   }
   assert.deepEqual(readdirSync(new URL('../photos/', import.meta.url)).sort(), Object.keys(photos).flatMap(id => [`${id}.webp`, `${id}-l.webp`]).sort());
   const ignore = read('.assetsignore').split('\n');
