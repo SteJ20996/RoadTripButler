@@ -121,7 +121,7 @@ for (const id of Object.keys(data.COSTS.tickets)) if (!data.POIS[id]) throw new 
 // A photo for a stop, and what allows its use. Where the original lies and how it was cut stays in the file.
 {
   const { photos, terms, sites } = JSON.parse(read('data/photos.json'));
-  data.PHOTOS = Object.fromEntries(Object.entries(photos).map(([id, { by, author, caption, page, size, terms }]) => [id, { by, ...(author && { author }), caption, page, size, terms }]));
+  data.PHOTOS = Object.fromEntries(Object.entries(photos).map(([id, { by, author, title, caption, page, size, terms }]) => [id, { by, ...(author && { author }), ...(title && { title }), caption, page, size, terms }]));
   data.PHOTO_TERMS = Object.fromEntries(Object.entries(terms).map(([k, { name, url }]) => [k, { name, url }]));
   data.PHOTO_SITES = Object.fromEntries(Object.entries(sites).map(([host, { name }]) => [host, name]));
 }

@@ -4,7 +4,7 @@
 
 KEPT is a folder for the originals; what is not there yet is downloaded. Writes the size of each large picture back into data/photos.json.
 """
-import io, json, os, subprocess, sys
+import io, json, os, subprocess, sys, threading, time
 from concurrent.futures import ThreadPoolExecutor
 from PIL import Image, ImageCms, ImageOps
 
@@ -14,6 +14,23 @@ STRIP, LARGE, LEAST = (1280, 533), 2048, 1600  # pixels: sharp on a phone that p
 kept, only = sys.argv[1], sys.argv[2:]
 text = open(FILE, encoding='utf8').read()
 photos = json.loads(text)['photos']
+wikimedia, refused = threading.Lock(), threading.Event()
+
+
+def download(image, path):
+    def get(agent):
+        subprocess.run(['curl', '-sSfL', '-m', '60', '-A', agent, '-o', path, image], check=True)
+    if '.wikimedia.org/' not in image:
+        return get('road-map-builder/1.0')
+    with wikimedia:  # its robot policy: say who asks, one at a time, and no more once it refuses. After a 429, wait as long as it says and run this again
+        if refused.is_set():
+            raise SystemExit('Wikimedia refused; nothing more was asked')
+        try:
+            get('RoadTripButlerBot/1.0 (https://roadtripbutler.com)')
+        except subprocess.CalledProcessError:
+            refused.set()
+            raise
+        time.sleep(3)
 
 
 def original(stop):
@@ -21,7 +38,7 @@ def original(stop):
     if image.startswith('https://www.nps.gov/'):  # asked for smaller: some originals there are huge
         image += '?maxWidth=2400&maxHeight=2400&quality=92'
     if not os.path.exists(path):
-        subprocess.run(['curl', '-sSfL', '-m', '60', '-A', 'road-map-builder/1.0', '-o', path, image], check=True)
+        download(image, path)
     im = ImageOps.exif_transpose(Image.open(path))
     if im.info.get('icc_profile'):  # the colours of the camera's own profile would come out dull without it
         im = ImageCms.profileToProfile(im, ImageCms.ImageCmsProfile(io.BytesIO(im.info['icc_profile'])), ImageCms.createProfile('sRGB'), outputMode='RGB')
