@@ -2842,7 +2842,7 @@ async function loadTripWeather() {
 
 // One photo on top of a card, fetched when the card opens: a strip of it, and the whole of it on a tap (tools/photos.py).
 // Where it comes from is said on the card; what allows its use, and that it was cut, under the large one.
-const photoBy = p => t('photoBy', { by: state.lang === 'ja' && p.by === '日本環境省' ? '環境省' : content(p.by) });
+const photoBy = p => t('photoBy', { by: state.lang === 'ja' && p.by === '日本環境省' ? '環境省' : p.title ? p.by : content(p.by) });
 const photoFrom = (p, site) => outLink(p.page, t('photoFrom', { site }));
 function photoHtml(id) {
   const p = DATA.PHOTOS[id];
@@ -2853,7 +2853,7 @@ function photoHtml(id) {
 }
 function openPhoto(id) {
   const p = DATA.PHOTOS[id], [w, h] = p.size, box = $('photoDialog'), terms = DATA.PHOTO_TERMS[p.terms];
-  const told = [p.author ? outLink(p.author, photoBy(p)) : esc(photoBy(p)), photoFrom(p, DATA.PHOTO_SITES[new URL(p.page).host]),
+  const told = [...(p.title ? [esc(t('photoName', { name: p.title }))] : []), p.author ? outLink(p.author, photoBy(p)) : esc(photoBy(p)), photoFrom(p, DATA.PHOTO_SITES[new URL(p.page).host]),
     ...(terms.url ? [outLink(terms.url, t('photoTerms', { name: terms.name })), esc(t('photoCut'))] : [esc(t('photoFree'))])];
   box.style.setProperty('--w', w);
   box.style.setProperty('--h', h);

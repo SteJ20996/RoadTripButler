@@ -2698,7 +2698,8 @@ test('browser', opts, async s => {
       assert.equal(await use.inputValue(), '29.4');
       assert.equal(await q.locator('#costSum').innerText(), before, 'another unit is not another price');
       await q.selectOption('[data-unit=distUnit]', 'mi');
-      assert.match(await q.locator('#dayList .day-head').first().innerText(), /英里|mi/);
+      // the text itself: a day below the fold is not drawn yet, and innerText would come back empty
+      assert.match(await q.locator('#dayList .day-head').first().textContent(), /英里|mi/);
       await q.click('#tab-prefs');
       assert.deepEqual(await q.locator('#pane-prefs [aria-pressed=true][data-dist], #pane-prefs [aria-pressed=true][data-use]').evaluateAll(l => l.map(b => b.dataset.dist || b.dataset.use)), ['mi', 'mpg']);
       await q.click('[data-dist=km]');
@@ -3548,6 +3549,7 @@ test('browser', opts, async s => {
       for (const [id, typed, by, links] of [
         ['rotorua', 'Rotorua', '写真：Brian Taylor', [photos.rotorua.author, photos.rotorua.page, 'https://creativecommons.org/licenses/by/2.0/']],
         ['yakushima', '屋久島', '写真：環境省', [photos.yakushima.page, 'https://www.digital.go.jp/resources/open_data/public_data_license_v1.0']],
+        ['kalbarri', 'Kalbarri', '写真：robertpaulyoung', [photos.kalbarri.page, 'https://creativecommons.org/licenses/by/2.0/']],
       ]) {
         await show(p, id, typed);
         await loaded(p, `${box} img`);
@@ -3556,6 +3558,8 @@ test('browser', opts, async s => {
         await loaded(p, big);
         assert.deepEqual(await p.$$eval('#photoDialog a', l => l.map(a => a.href)), links);
         assert.match(await text(p, '#photoDialog .told'), /RoadTrip Butlerが縮小・トリミング/);
+        // These licences also ask for the title that the photographer gave.
+        assert.equal((await text(p, '#photoDialog .told')).includes(`原題：${photos[id].title}`), id === 'kalbarri');
         await p.keyboard.press('Escape');
       }
       // A phone: as far from the left edge as from the right, a quarter of the screen at most, and the large one from edge to edge.
