@@ -894,7 +894,7 @@ const spotIndex = () => spots ||= [
   ...Object.entries(GUIDES).flatMap(([id, g]) => [...(g.viewpoints || []).map(a => ({ kind: 'scenic', id, a })), ...(g.entrances || []).map(a => ({ kind: 'gate', id, a }))]),
   ...parkIds.flatMap(id => campsOf(id).map(a => ({ kind: 'camp', id, a })))
 ];
-const spotWords = x => x.words ??= fold([x.a.name, bothSimplified(x.a.name), DATA.ENGLISH[textKey(noEmoji(x.a.name))] || '', DATA.ENGLISH[textKey(x.a.name)] || '', ...Object.values(x.a.i18n || {})].join('\n'));
+const spotWords = x => x.words ??= fold([x.a.name, bothSimplified(x.a.name), spotName(x), ...Object.values(x.a.i18n || {})].join('\n'));
 const spotsNamed = q => spotIndex().filter(x => has(spotWords(x), q));
 // Long lists are read a slice at a time, so that a phone answers its owner between two of them.
 async function inSlices(list, fn) {
@@ -5023,7 +5023,7 @@ function listData() {
 }
 // More data has come: what is on the screen is drawn again with it.
 function arrived(part) {
-  if (part === 'english' && inChinese()) { spots = null; return renderNews(); }
+  if (part === 'english' && inChinese()) return renderNews();
   listData();
   spots = texts = landsFor = null;
   if (part === 'routes') {

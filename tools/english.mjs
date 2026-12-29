@@ -5,7 +5,7 @@
 import { readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 export const HAN = /[\u3400-\u9fff]/;
-const noEmoji = s => s.replace(/^[\p{Extended_Pictographic}\p{Regional_Indicator}\uFE0F\u200D\s★]+/u, ''); // as in src/app.js
+export const noEmoji = s => s.replace(/^[\p{Extended_Pictographic}\p{Regional_Indicator}\uFE0F\u200D\s★]+/u, ''); // as in src/app.js
 const LATIN_TAIL = /[A-Za-zÀ-ž][^\u2e80-\u9fff\uff00-\uffef]*$/; // a name that ends in Latin letters is shown by those, see guideName
 const only = s => LATIN_TAIL.test(s || '') ? '' : s;
 const own = x => /[\u3040-\u9fff]/.test(x.latin) ? x.name : ''; // shown when a name of their own is in Chinese or Japanese script, see ownName

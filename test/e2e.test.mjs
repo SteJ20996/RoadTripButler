@@ -2524,6 +2524,7 @@ test('browser', opts, async s => {
       // a sight without a pin is found on the card that tells about it
       const gate = await find('天安門');
       assert.match(gate.text[0], /^北京｜.*天安門/);
+      assert.equal(await p.locator('#data-english').count(), 1, 'none of this reads the English texts, which takes a phone a moment');
       // too much is cut short, and shown when asked for
       const japan = await find('日本'), more = p.locator('#findBody [data-more=stop]');
       assert.equal(japan.stop.length, 5);

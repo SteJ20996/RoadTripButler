@@ -5,7 +5,7 @@ import { addStops, addAreas, addCampuses, addNames, addPorts, addRoads, addSight
 import { readTickets } from './tools/costs.mjs';
 import { ferriesFor, shortFerries } from './tools/ferries.mjs';
 import { lodgingFor } from './tools/lodging.mjs';
-import { cardTexts, readEnglish } from './tools/english.mjs';
+import { noEmoji, cardTexts, readEnglish } from './tools/english.mjs';
 import { readWords } from './tools/cn_words.mjs';
 import { LOGO_CSS } from './tools/logo.mjs';
 import { headOf, introOf, makePages, SITE_NAME } from './tools/pages.mjs';
@@ -265,6 +265,11 @@ if (bare.length) throw new Error(`data/english.txt: ${bare.length} texts have no
 const ENGLISH = Object.fromEntries(texts.map(zh => [text.textKey(zh), english.get(zh)]));
 if (Object.keys(ENGLISH).length !== texts.length) throw new Error('two texts share a key: change textKey in src/i18n.js');
 parts.places.ENGLISH = {};
+// A sight whose name has no Latin letters keeps its English name with it: a search in Chinese must not have to read all the English first.
+for (const a of [...Object.values(data.CITY_ATTRACTIONS).flat(), ...Object.values(data.CITY_MICRO).flatMap(m => [...(m.viral || []), ...(m.foods || [])])]) {
+  const en = english.get(noEmoji(a.name));
+  if (en && !a.i18n?.en && !/[a-z]{3}/i.test(a.name)) a.i18n = { ...a.i18n, en };
+}
 parts.english = { ENGLISH };
 const store = (id, value) => `<script type="application/json" id="data-${id}">${json(value)}</script>`;
 const say = (event, id) => `<script>dispatchEvent(new CustomEvent('${event}', { detail: '${id}' }))</script>`;
