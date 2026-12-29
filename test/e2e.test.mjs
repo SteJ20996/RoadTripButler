@@ -2522,12 +2522,12 @@ test('browser', opts, async s => {
       await p.emulateMedia({ colorScheme: 'light' });
       await p.click('#look [data-look=dark]');
       assert.deepEqual(await root(), { ...night, look: 'dark' });
-      for (const [hue, sign] of [['park', 'rgb(106, 61, 27)'], ['stone', 'rgb(44, 51, 61)']]) {
+      for (const [hue, sign] of [['lake', 'rgb(12, 86, 99)'], ['stone', 'rgb(44, 51, 61)']]) {
         await p.click(`#hue [data-hue=${hue}]`);
         assert.equal(await p.getAttribute(`#hue [data-hue=${hue}]`, 'aria-pressed'), 'true');
         const now = await root();
         assert.equal(now.sign, sign);
-        assert.ok(now.logo !== first.logo && now.logo.includes(hue === 'park' ? '%236a3d1b' : '%232c333d'), 'the bow tie goes with the sign');
+        assert.ok(now.logo !== first.logo && now.logo.includes(hue === 'lake' ? '%230c5663' : '%232c333d'), 'the bow tie goes with the sign');
         assert.deepEqual(await map(), marks, 'what is on the map keeps its colour');
         // what is written on a colour can be read, light and dark
         for (const look of ['light', 'dark']) {

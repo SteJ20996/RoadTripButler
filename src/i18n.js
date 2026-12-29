@@ -591,7 +591,7 @@ const STRINGS = {
   lookDark: ['深色', 'Dark', '어둡게', 'ダーク', 'Sombre', 'Oscuro', 'Escuro', 'داكن'],
   hueTitle: ['顏色', 'Colour', '색상', 'カラー', 'Couleur', 'Color', 'Cor', 'اللون'],
   hueRoad: ['路牌藍', 'Road blue', '표지판 파랑', '道路標識の青', 'Bleu route', 'Azul carretera', 'Azul estrada', 'أزرق الطرق'],
-  huePark: ['公園棕', 'Park brown', '공원 갈색', '公園の茶', 'Brun parc', 'Marrón parque', 'Marrom parque', 'بني المتنزهات'],
+  hueLake: ['湖水青', 'Lake teal', '호수 청록', '湖の青緑', 'Bleu canard', 'Azul petróleo', 'Azul-petróleo', 'أزرق مخضر'],
   hueStone: ['石墨灰', 'Graphite', '흑연색', 'グラファイト', 'Graphite', 'Grafito', 'Grafite', 'رمادي داكن'],
   hueHint: ['地圖上的圖釘、路線和安全顏色不變。', 'Pins, routes and safety colours on the map stay the same.', '지도의 핀, 경로, 안전 색상은 바뀌지 않습니다.', '地図のピン、ルート、安全の色は変わりません。', 'Sur la carte, les repères, les trajets et les couleurs de sécurité ne changent pas.', 'En el mapa no cambian los pines, las rutas ni los colores de seguridad.', 'No mapa, os pinos, as rotas e as cores de segurança não mudam.', 'لا تتغير على الخريطة الدبابيس والمسارات وألوان الأمان.'],
   colorBy: ['路線顏色', 'Route colours', '경로 색상', 'ルートの色', 'Couleurs du trajet', 'Colores de la ruta', 'Cores do trajeto', 'ألوان المسار'],
