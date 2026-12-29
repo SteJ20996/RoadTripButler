@@ -145,6 +145,21 @@
           <p class="hint" data-t="crHint"></p>
         </fieldset>
         <fieldset>
+          <legend data-t="lookTitle"></legend>
+          <div id="look" class="segmented" role="group" data-aria="lookTitle">
+            <button type="button" data-look="" data-t="lookAuto"></button>
+            <button type="button" data-look="light" data-t="lookLight"></button>
+            <button type="button" data-look="dark" data-t="lookDark"></button>
+          </div>
+          <p class="unit-name" id="hueName" data-t="hueTitle"></p>
+          <div id="hue" class="segmented" role="group" aria-labelledby="hueName">
+            <button type="button" data-hue=""><i style="--of: #173f8a" aria-hidden="true"></i><span data-t="hueRoad"></span></button>
+            <button type="button" data-hue="park"><i style="--of: #6a3d1b" aria-hidden="true"></i><span data-t="huePark"></span></button>
+            <button type="button" data-hue="stone"><i style="--of: #2c333d" aria-hidden="true"></i><span data-t="hueStone"></span></button>
+          </div>
+          <p class="hint" data-t="hueHint"></p>
+        </fieldset>
+        <fieldset>
           <legend data-t="colorBy"></legend>
           <div id="colorMode" class="segmented">
             <button type="button" data-color="day" data-t="colorDay"></button>
