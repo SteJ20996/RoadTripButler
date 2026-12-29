@@ -380,6 +380,12 @@ test('browser', opts, async s => {
       await p.click('[data-card=toggle]');
       assert.match(await p.locator('#dayList').textContent(), /Letchworth/);
     }),
+    s.test('a campground that is closed that night is not offered to sleep at', async t => {
+      const nights = async startDate => { const p = await open(t, { now: new Date('2027-01-05T12:00:00Z'), state: { origin: 'slc', selected: ['slc', 'yellowstone'], states: [], group: 'NA', travel: 'rv', startDate } }); return (await p.locator('#dayList .sleep').allTextContents()).join('|'); };
+      const [winter, summer] = await Promise.all(['2027-01-12', '2027-07-12'].map(nights));
+      assert.match(winter, /Mammoth Campground/); assert.match(summer, /Madison Campground/);
+      assert.doesNotMatch(winter, /Madison|Lizard Creek|Norris/); assert.doesNotMatch(summer, /Norris|Pebble Creek|Indian Creek/);
+    }),
     s.test('hotel or RV changes the overnight advice and checks the vehicle length', async t => {
       const p = await open(t);
       const days = () => p.locator('#dayList .sleep').allTextContents(); // off-screen days have no innerText

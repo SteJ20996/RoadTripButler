@@ -42,16 +42,26 @@ def shorter(field, text, kind):
     return min(known, default=0), bool(num(field) and said and min(said) != num(field))
 
 def closures(c):
-    spans = {(e['startDate'], e['endDate']) for h in c['operatingHours'] for e in h['exceptions'] if e.get('startDate') and e.get('endDate')
-             and re.search('clos', e.get('name', ''), re.I)}
-    return sorted(list(x) for x in spans if x[1] > x[0] and int(x[1][:4]) - int(x[0][:4]) < 2)
+    """The nights nobody can camp there. A park may call them anything ("Off Season", "Winter Hours"), so the hours decide;
+    the name only does where it says closed and not that part stays open."""
+    def shut(e):
+        hours, name = set((e.get('exceptionHours') or {}).values()), e.get('name', '')
+        return hours == {'Closed'} or bool(re.search('clos', name, re.I) and not re.search(r'partial|\bopen\b', name, re.I))
+    spans = {(e['startDate'], e['endDate']) for h in c['operatingHours'] for e in h['exceptions'] if e.get('startDate') and e.get('endDate') and shut(e)}
+    return sorted(list(x) for x in spans if x[1] >= x[0] and int(x[1][:4]) - int(x[0][:4]) < 2)
+
+def undated(c):
+    """Closed every day and no dates: it may be shut for good or only for the winter. Someone has to read the park's page
+    and write a line in data/campgrounds_us_notes.json."""
+    return bool(c['operatingHours']) and not closures(c) and all(set(h['standardHours'].values()) == {'Closed'} for h in c['operatingHours'])
 
 def main(path, checked):
     pois = {**json.load(open(f'{ROOT}/data/sjrt01_full_geo_data.json'))['POIS'], **json.load(open(f'{ROOT}/data/east_parks.json'))['stops']}
     by_park = collections.defaultdict(list)
     for c in json.load(open(path))['data']:
         by_park[c['parkCode']].append(c)
-    out, skipped, clash = {}, [], []
+    out, skipped, clash, unsaid = {}, [], [], set()
+    noted = {(i, n['name']) for n in json.load(open(f'{ROOT}/data/campgrounds_us_notes.json'))['camps'] for i in n['stops']}
     for poi, code in PARKS.items():
         p, rows = pois[poi], []
         for c in by_park[code]:
@@ -61,6 +71,8 @@ def main(path, checked):
             lat, lon = round(float(c['latitude']), 5), round(float(c['longitude']), 5)
             if km(p['lat'], p['lon'], lat, lon) > MAX_KM.get(poi, 200):
                 continue
+            if undated(c) and (poi, c['name']) not in noted:
+                unsaid.add(f"{poi}: {c['name']}")
             s, a, am = c['campsites'], c['accessibility'], c['amenities']
             total, walk = num(s['totalSites']), num(s['walkBoatTo'])
             rv_max, conflict = shorter(a['rvMaxLength'], a.get('rvInfo'), 'RV')
@@ -85,6 +97,7 @@ def main(path, checked):
     allrows = [r for v in out.values() for r in v]
     print(len(out), 'stations', len(allrows), 'rows', sum(bool(r.get('rv')) for r in allrows), 'take RVs', 'skipped', skipped)
     print('length field and text disagree:', len(set(clash)), sorted(set(clash))[:10])
+    print('closed every day without dates, needs a line in campgrounds_us_notes.json:', sorted(unsaid))
     print('with closure dates:', sum('closed' in r for r in allrows))
     print('RV allowed, no length given:', sum(bool(r.get('rv')) and not r.get('rvMaxFt') for r in allrows))
     print('RV length odd:', [(r['name'], r['rvMaxFt']) for r in allrows if r.get('rvMaxFt') and not 12 <= r['rvMaxFt'] <= 100])

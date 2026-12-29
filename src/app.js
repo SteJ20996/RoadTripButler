@@ -554,12 +554,15 @@ const campsAround = id => {
   return [...found.values()];
 };
 // Where to sleep after a day's last stop: campgrounds for an RV, green zones for everyone else.
-function nightPicks(d) {
+// A campground shut for good, on that night or in that month of every year is no place to sleep. Without a start date only the first can be told.
+const inMonths = (m, [a, b]) => a <= b ? a <= m && m <= b : a <= m || m <= b;
+const campOpen = (c, day) => !c.shut && !(day && (c.closed?.some(([a, b]) => a <= day && day <= b) || c.off && inMonths(+day.slice(5, 7), c.off)));
+function nightPicks(d, i) {
   const last = d.legs.at(-1), id = d.stay || last && last.part === last.parts && last.to;
   if (!id) return null;
   if (!isRv()) return { id, remote: remoteNight(id), zones: (CITY_MICRO[id]?.zones || []).filter(z => z.tier === 'safe').sort((a, b) => b.score - a.score).slice(0, 2) };
-  const all = campsAround(id);
-  return { id, any: all.length > 0, camps: all.filter(x => campFit(x.c) < 2).sort((a, b) => campFit(a.c) - campFit(b.c) || a.d - b.d).slice(0, 3) };
+  const all = campsAround(id), day = state.startDate && new Date(plan.clock.days[i].day).toISOString().slice(0, 10), fits = all.filter(x => campFit(x.c) < 2), open = fits.filter(x => campOpen(x.c, day));
+  return { id, any: all.length > 0, shut: fits.length > open.length, camps: open.sort((a, b) => campFit(a.c) - campFit(b.c) || a.d - b.d).slice(0, 3) };
 }
 // A park may have no room at all, so its nights say so and name the closest city stop, if one is within an hour or so.
 function remoteNight(id) {
@@ -574,7 +577,7 @@ function roomNear(id, i) {
   return price ? t('nightCost', { n: costText(state.costs.beds[land] || price[1] * DATA.LODGING.levels[state.costs.level], price[0]) }) : '';
 }
 function nightHtml(d, i) {
-  const n = nightPicks(d), within = { d: distText(NIGHT_MILES) };
+  const n = nightPicks(d, i), within = { d: distText(NIGHT_MILES) };
   if (!n) return '';
   if (!isRv()) {
     const room = roomNear(n.id, i), where = n.remote ? `<span>${esc(n.remote)}</span>` : n.zones.length ? `<button type="button" class="link" data-open="${n.id}">${dots(...n.zones.map(z => content(z.name)))}</button>` : '';
@@ -582,7 +585,7 @@ function nightHtml(d, i) {
   }
   const own = campsOf(n.id).length;
   const body = !n.any ? own ? `<button type="button" class="link" data-open="${n.id}">${esc(t('noCampAsk', { n: own }))}</button>` : `<span>${esc(t('noCampData', within))}</span>`
-    : (n.camps.length ? `<ul>${n.camps.map(x => `<li>${placed(x.c) ? goTo(x.c, guideName(x.c.name)) : `<button type="button" class="link" data-open="${n.id}">${esc(guideName(x.c.name))}</button>`}<small>${dots(...campLine(x))}</small></li>`).join('')}</ul>` : `<span>${esc(t('noCampFit', within))}</span>`) +
+    : (n.camps.length ? `<ul>${n.camps.map(x => `<li>${placed(x.c) ? goTo(x.c, guideName(x.c.name)) : `<button type="button" class="link" data-open="${n.id}">${esc(guideName(x.c.name))}</button>`}<small>${dots(...campLine(x))}</small></li>`).join('')}</ul>` : `<span>${esc(t(n.shut ? 'noCampOpen' : 'noCampFit', within))}</span>`) +
       (own > 3 ? `<button type="button" class="link" data-open="${n.id}">${esc(t('seeAll', { n: own }))}</button>` : '');
   return `<div class="sleep"><b>${esc(t('nightCamp'))}</b>${body}</div>`;
 }
@@ -1874,11 +1877,11 @@ function campHtml(c, id) {
   const amenity = k => c[k] && (c[k] === 'seasonal' ? `${t(k)} (${t('seasonal')})` : t(k));
   const trailer = !(isRv() && state.rvType === 'trailer') && c.trailerMaxFt && c.trailerMaxFt !== c.rvMaxFt;
   const shut = c.closed?.find(([, end]) => end >= today);
-  return `${campHeadline(c)}
+  return `${c.shut ? `<b>${esc(content(c.season))}</b>` : campHeadline(c)}
     <span>${dots(trailer && t('trailerMax', { n: lengthText(c.trailerMaxFt) }), c.sites && t('sites', { n: c.sites }), amenity('hookups') && t('hookups'), amenity('dump'), amenity('water'), amenity('showers'))}</span>
-    ${c.price ? `<span>${esc(content(c.price))}</span>` : ''}${c.season ? `<span>${esc(content(c.season))}</span>` : ''}${shut ? `<span>${esc(t('closedSpan', { a: dayText(shut[0]), b: dayText(shut[1]) }))}</span>` : ''}
+    ${c.price ? `<span>${esc(content(c.price))}</span>` : ''}${c.season && !c.shut ? `<span>${esc(content(c.season))}</span>` : ''}${shut ? `<span>${esc(t(shut[0] === shut[1] ? 'closedDay' : 'closedSpan', { a: dayText(shut[0]), b: dayText(shut[1]) }))}</span>` : ''}
     ${c.reserve ? `<span>${esc(content(c.reserve))}</span>` : !c.bookUrl && (c.reservable || c.firstCome) ? `<span>${esc(t(c.reservable ? 'reservableNoLink' : 'firstCome'))}</span>` : ''}
-    ${unreadNote(c)}${approxNote(c)}${placed(c) ? '' : `<span class="dim">${esc(t('noPin'))}</span>`}${c.hearsay ? `<span class="dim">${esc(t('hearsay'))}</span>` : ''}<span class="acts">${[c.bookUrl && outLink(c.bookUrl, t('bookCamp')), c.url && outLink(c.url, t('moreInfo')), placed(c) ? directions(c) : findLink(c, id)].filter(Boolean).join('')}</span>`;
+    ${unreadNote(c)}${approxNote(c)}${placed(c) ? '' : `<span class="dim">${esc(t('noPin'))}</span>`}${c.hearsay ? `<span class="dim">${esc(t('hearsay'))}</span>` : ''}<span class="acts">${[c.bookUrl && !c.shut && outLink(c.bookUrl, t('bookCamp')), c.url && outLink(c.url, t('moreInfo')), placed(c) ? directions(c) : findLink(c, id)].filter(Boolean).join('')}</span>`;
 }
 const viewFacts = v => `<span>${dots(t('reach_' + v.reach) + (v.walk ? ` ${content(v.walk)}` : ''), t('rv_' + v.rv), v.light && t(v.light))}</span>${approxNote(v)}`;
 const entranceFacts = e => `<span>${dots(content(e.road), content(e.season))}</span>${e.note ? `<span>${esc(content(e.note))}</span>` : ''}${approxNote(e)}`;
@@ -2670,10 +2673,10 @@ function tripText(full = true, part = null) {
     else if (d.cruise?.night && i === first) put(t('crAboardNight', { n: d.cruise.night }), ...voyageLines(plan.days[plan.voyage.firstNight], plan.voyage.firstNight), title(plan.voyage.to || plan.voyage.port), ...facts(plan.voyage.to || plan.voyage.port, i));
     else if (d.cruise?.night) put(t('crAboardNight', { n: d.cruise.night }));
     else if (d.cruise?.ashore) put(`${title(d.cruise.to)} | ${t('crAshoreEnd')}`, ...facts(d.cruise.to, i));
-    const n = i < plan.days.length - 1 && !d.cruise && nightPicks(d);
+    const n = i < plan.days.length - 1 && !d.cruise && nightPicks(d, i);
     if (n && !isRv()) { const where = and(n.remote || n.zones.map(z => content(z.name)).join(zh ? '、' : semi()), roomNear(n.id, i)); if (where) put(pair(t('nightArea'), where)); }
     const own = n?.camps ? campsOf(n.id) : [];
-    if (n?.camps) put(pair(t('nightCamp'), n.camps.map(x => `${guideName(x.c.name)} (${placed(x.c) ? `${place(x.c)}; ` : x.c.find !== guideName(x.c.name) ? `${x.c.find}; ` : ''}${campLine(x).filter(Boolean).join(semi())})`).join(semi()) || (n.any || !own.length ? t(n.any ? 'noCampFit' : 'noCampData', { d: distText(NIGHT_MILES) }) : [t('noCampAsk', { n: own.length }), ...own.map(c => `${guideName(c.name)}${c.reserve ? ` (${content(c.reserve)})` : ''}`)].join(semi()))));
+    if (n?.camps) put(pair(t('nightCamp'), n.camps.map(x => `${guideName(x.c.name)} (${placed(x.c) ? `${place(x.c)}; ` : x.c.find !== guideName(x.c.name) ? `${x.c.find}; ` : ''}${campLine(x).filter(Boolean).join(semi())})`).join(semi()) || (n.any || !own.length ? t(n.shut ? 'noCampOpen' : n.any ? 'noCampFit' : 'noCampData', { d: distText(NIGHT_MILES) }) : [t('noCampAsk', { n: own.length }), ...own.map(c => `${guideName(c.name)}${c.reserve ? ` (${content(c.reserve)})` : ''}`)].join(semi()))));
     dayLinks(d).forEach(x => put(`${pair(t('directions'), x.name)} ${x.url}`));
   });
   if (plan.days.some(d => d.legs.length)) {
