@@ -3499,8 +3499,8 @@ test('browser', opts, async s => {
       const loaded = (p, sel) => p.waitForFunction(x => document.querySelector(x)?.naturalWidth, sel);
       const { photos } = JSON.parse(readFileSync(new URL('../data/photos.json', import.meta.url), 'utf8'));
       const p = await open(t);
-      await show(p, 'sf', '舊金山');
-      assert.equal(await p.locator(box).count(), 0, 'a city has none');
+      await show(p, 'fourcorners', '四角紀念碑');
+      assert.equal(await p.locator(box).count(), 0, 'no photo, no empty space');
       assert.deepEqual(seen(p), [], 'nothing is fetched before a card with a photo opens');
       await show(p, 'arches', '拱門國家公園');
       await loaded(p, `${box} img`);
@@ -3550,6 +3550,7 @@ test('browser', opts, async s => {
         ['rotorua', 'Rotorua', '写真：Brian Taylor', [photos.rotorua.author, photos.rotorua.page, 'https://creativecommons.org/licenses/by/2.0/']],
         ['yakushima', '屋久島', '写真：環境省', [photos.yakushima.page, 'https://www.digital.go.jp/resources/open_data/public_data_license_v1.0']],
         ['kalbarri', 'Kalbarri', '写真：robertpaulyoung', [photos.kalbarri.page, 'https://creativecommons.org/licenses/by/2.0/']],
+        ['dubrovnik', 'Dubrovnik', '写真：Diego Delso', [photos.dubrovnik.page, 'https://creativecommons.org/licenses/by-sa/3.0/']],
       ]) {
         await show(p, id, typed);
         await loaded(p, `${box} img`);
@@ -3559,7 +3560,9 @@ test('browser', opts, async s => {
         assert.deepEqual(await p.$$eval('#photoDialog a', l => l.map(a => a.href)), links);
         assert.match(await text(p, '#photoDialog .told'), /RoadTrip Butlerが縮小・トリミング/);
         // These licences also ask for the title that the photographer gave.
-        assert.equal((await text(p, '#photoDialog .told')).includes(`原題：${photos[id].title}`), id === 'kalbarri');
+        assert.equal((await text(p, '#photoDialog .told')).includes(`原題：${photos[id].title}`), !!photos[id].title);
+        // ShareAlike: the cut photo stays under the same licence, and the page says so.
+        assert.equal((await text(p, '#photoDialog .told')).includes('切り抜いた写真にも同じライセンスが適用されます'), id === 'dubrovnik');
         await p.keyboard.press('Escape');
       }
       // A phone: as far from the left edge as from the right, a quarter of the screen at most, and the large one from edge to edge.

@@ -122,7 +122,7 @@ for (const id of Object.keys(data.COSTS.tickets)) if (!data.POIS[id]) throw new 
 {
   const { photos, terms, sites } = JSON.parse(read('data/photos.json'));
   data.PHOTOS = Object.fromEntries(Object.entries(photos).map(([id, { by, author, title, caption, page, size, terms }]) => [id, { by, ...(author && { author }), ...(title && { title }), caption, page, size, terms }]));
-  data.PHOTO_TERMS = Object.fromEntries(Object.entries(terms).map(([k, { name, url }]) => [k, { name, url }]));
+  data.PHOTO_TERMS = Object.fromEntries(Object.entries(terms).map(([k, { name, url, alike }]) => [k, { name, url, ...(alike && { alike }) }]));
   data.PHOTO_SITES = Object.fromEntries(Object.entries(sites).map(([host, { name }]) => [host, name]));
 }
 for (const id of Object.keys(data.PHOTOS)) if (!data.POIS[id]) throw new Error(`photos.json: unknown stop ${id}`);

@@ -2599,7 +2599,7 @@ test('outside Asia every stop names a campsite, and the few without one are know
 test('every photo is sharp, free to use and says where it comes from', () => {
   const { photos, none, checked, terms, sites } = JSON.parse(read('data/photos.json')), page = pageData(read('index.html')), english = readEnglish(read('data/english.txt'));
   assert.match(checked, /^20\d\d-\d\d-\d\d$/);
-  assert.ok(Object.keys(photos).length >= 412);
+  assert.ok(Object.keys(photos).length >= 894);
   // By the site it stands on: the credit, the address of the page and of the original, and what may allow its use.
   // Of the U.S. agencies only what they or their staff took. Visitors, friends' groups and contest entries keep their rights.
   const FROM = {
@@ -2609,13 +2609,15 @@ test('every photo is sharp, free to use and says where it comes from', () => {
     'www.env.go.jp': [/^日本環境省$/, /^\/nature\/nationalparks\/list\/[\w-]+\/([a-z]+\/)?$/, /^https:\/\/www\.env\.go\.jp\/nature\/nationalparks\/list\/[\w/-]+_pc\.jpg$/, ['pdl1']],
     'www.doc.govt.nz': [/^(DOC( \/ [A-Z][\p{L}. ]+)?|[A-Z]\p{L}+ [A-Z]\p{L}+)$/u, /^\/parks-and-recreation\/places-to-go\/[\w/-]+\/$/, /^https:\/\/www\.doc\.govt\.nz\/(contentassets|globalassets)\/[\w/.-]+$/, ['by2', 'by4']],
     'www.argentina.gob.ar': [/^Parques Nacionales Argentina$/, /^\/parquesnacionales\/[\w/-]+$/, /^https:\/\/www\.argentina\.gob\.ar\/sites\/default\/files\/[\w.-]+$/, ['by4']],
-    // Each has a licence of its own there; share-alike is not among those we take.
-    'commons.wikimedia.org': [/^[^<>\n]{2,60}$/, /^\/wiki\/File:[^ ]+\.jpe?g$/i, /^https:\/\/(upload\.wikimedia\.org\/wikipedia\/commons\/[0-9a-f]\/[0-9a-f]{2}\/[^/ ]+|thumb\.wikimedia\.org\/wikipedia\/commons\/thumb\/[0-9a-f]\/[0-9a-f]{2}\/[^/ ]+\/1920px-[^/ ]+)$/, ['by2', 'by25', 'by3', 'by4', 'cc0']],
+    // Each has a licence of its own there.
+    'commons.wikimedia.org': [/^[^<>\n]{2,70}$/, /^\/wiki\/File:[^ ]+\.jpe?g$/i, /^https:\/\/(upload\.wikimedia\.org\/wikipedia\/commons\/[0-9a-f]\/[0-9a-f]{2}\/[^/ ]+|thumb\.wikimedia\.org\/wikipedia\/commons\/thumb\/[0-9a-f]\/[0-9a-f]{2}\/[^/ ]+\/1920px-[^/ ]+)$/, ['by2', 'by25', 'by3', 'by4', 'sa2', 'sa25', 'sa3', 'sa4', 'pd', 'cc0']],
   };
   assert.deepEqual(Object.keys(sites).sort(), Object.keys(FROM).sort());
   assert.deepEqual(page.PHOTO_SITES, Object.fromEntries(Object.entries(sites).map(([host, x]) => [host, x.name])));
-  assert.deepEqual(Object.keys(terms).sort(), ['by2', 'by25', 'by3', 'by4', 'cc0', 'pd', 'pdl1']);
-  for (const [k, x] of Object.entries(terms)) assert.ok(k === 'pd' ? !x.url : /^https:\/\/(creativecommons\.org\/(licenses\/by\/\d\.\d|publicdomain\/zero\/1\.0)\/|www\.digital\.go\.jp\/resources\/open_data\/)/.test(x.url) && page.PHOTO_TERMS[k].url === x.url, k);
+  assert.deepEqual(Object.keys(terms).sort(), ['by2', 'by25', 'by3', 'by4', 'cc0', 'pd', 'pdl1', 'sa2', 'sa25', 'sa3', 'sa4']);
+  // What is cut from a share-alike picture stays under that licence, and the page has to say so.
+  for (const [k, x] of Object.entries(terms)) { assert.equal(Boolean(x.alike), /\/by-sa\//.test(x.url), k); assert.equal(page.PHOTO_TERMS[k].alike, x.alike, k); }
+  for (const [k, x] of Object.entries(terms)) assert.ok(k === 'pd' ? !x.url : /^https:\/\/(creativecommons\.org\/(licenses\/by(-sa)?\/\d\.\d|publicdomain\/zero\/1\.0)\/|www\.digital\.go\.jp\/resources\/open_data\/)/.test(x.url) && page.PHOTO_TERMS[k].url === x.url, k);
   for (const [id, why] of Object.entries(none)) assert.ok(page.POIS[id] && !photos[id] && why, id);
   for (const [id, p] of Object.entries(photos)) {
     const { host, pathname } = new URL(p.page), [by, path, image, allowed] = FROM[host];
@@ -2625,6 +2627,8 @@ test('every photo is sharp, free to use and says where it comes from', () => {
     assert.match(p.image, image, id);
     assert.match(p.image, /\.jpe?g$/i, id);
     assert.ok(allowed.includes(p.terms), id);
+    // On Commons, too, only the work of a U.S. agency's staff counts as public domain.
+    if (host === 'commons.wikimedia.org' && p.terms === 'pd') assert.match(p.by, /, USDA Forest Service$/, id);
     // Whoever is not of the department has a licence of their own.
     if (host === 'www.doc.govt.nz' && p.by.startsWith('DOC')) assert.equal(p.terms, 'by4', id);
     // Licences before 4.0 ask for the title where there is one, and there each picture has one.
