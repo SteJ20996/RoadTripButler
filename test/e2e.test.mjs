@@ -160,7 +160,7 @@ test('browser', opts, async s => {
       assert.equal(Object.keys(res).length, 52);
       assert.equal(res.all_global, 317 + 39 + ADDED - ADVISED);
       assert.equal(res.ea_jp, 13, 'a classic loop stays one that can be driven');
-      assert.equal(res.all_na, 181 + 39 + BATCHES[3].filter(p => p.state !== 'EA-CN').length - 1); // and the stops added one by one, without those in China and Ciudad Juárez
+      assert.equal(res.all_na, 181 + 39 + BATCHES[3].filter(p => !/^(EA|EU|MEA|SEA)-/.test(p.state)).length - 1); // and the stops added one by one there, without Ciudad Juárez
       assert.equal(res.sa_patagonia, 5);
     }),
     s.test('for a browser that does not say its language, the names take turns on the language menu until it is opened', async t => {
@@ -2559,10 +2559,12 @@ test('browser', opts, async s => {
       await p.click('#findBtn');
       assert.equal(await p.evaluate(() => document.activeElement.id), 'findBox', 'ready to type');
       const arch = await find('拱門');
-      assert.deepEqual(Object.keys(arch).slice(0, 4), ['tour', 'stop', 'sight', 'gate']);
+      assert.deepEqual(Object.keys(arch).slice(0, 4), ['stop', 'tour', 'sight', 'gate']);
       assert.match(arch.tour[0], /五大國家公園｜經過拱門國家公園.*約 \d+ 天/);
       assert.match(arch.stop[0], /^拱門國家公園｜美國 猶他州/);
       assert.ok(arch.sight.some(x => /^精緻拱門.*｜拱門國家公園$/.test(x)) && /^拱門入口/.test(arch.gate[0]), 'the sights and entrances say where they are');
+      // what bears the name stands before the routes that pass it, and a route before what is only like it
+      for (const [typed, first] of [['巨石陣', 'stop'], ['以弗所', 'stop'], ['京都', 'stop'], ['冰島', 'region'], ['五大國家公園', 'tour']]) assert.equal(Object.keys(await find(typed))[0], first, typed);
       const iceland = await find('冰島');
       assert.match(iceland.region[0], /^冰島｜\d+ 站$/);
       assert.ok(!iceland.text, 'a country found by name needs no search of the cards');
@@ -2659,8 +2661,9 @@ test('browser', opts, async s => {
       assert.equal(await p.evaluate(() => document.activeElement.dataset.hit), '0', 'Enter goes to the first find, so that a phone puts its keyboard away');
       const first = (await text(p, '#findBody li b')).trim();
       await p.keyboard.press('Enter');
-      await p.waitForSelector('#planDialog[open]');
-      assert.ok((await text(p, '#planDialog')).includes(first));
+      await p.waitForSelector('#card:not([hidden])');
+      assert.match(first, /^拱門國家公園/, 'what bears the very name comes first');
+      assert.ok((await text(p, '#cardTitle')).includes(first));
 
       const m = await open(t, { phone: true });
       await m.setViewportSize({ width: 360, height: 640 });

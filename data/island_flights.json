@@ -2498,6 +2498,27 @@
     "url": "https://www.queenstownairport.co.nz/parking-transport/transport-options/"
    },
    "checked": "2026-12-25"
+  },
+  "MPH": {
+   "city": [
+    "長灘島卡蒂克蘭",
+    "Caticlan, Boracay"
+   ],
+   "lat": 11.9247,
+   "lon": 121.955,
+   "near": "boracay",
+   "isle": true,
+   "name": "卡蒂克蘭機場（戈多夫雷多·拉莫斯）",
+   "latin": "Godofredo P. Ramos Airport",
+   "rental": {
+    "what": "長灘島不能開自己的車或租來的車，島上搭電動三輪車。要在班乃島開車，才需要在卡蒂克蘭租。",
+    "url": "https://en.wikivoyage.org/wiki/Boracay"
+   },
+   "town": {
+    "what": "到卡蒂克蘭碼頭約 2 公里，電動三輪車整輛約 300 披索、共乘每人 100 披索，再搭船上島。",
+    "url": "https://myboracayguide.com/info/caticlan"
+   },
+   "checked": "2026-12-29"
   }
  },
  "airlines": {
@@ -11840,6 +11861,53 @@
     "https://aviability.com/en/route/crk-angeles-city-diosdado-macapagal/eni-el-nido"
    ],
    "checked": "2026-12-25"
+  },
+  "MNL-MPH": {
+   "airlines": [
+    {
+     "code": "5J",
+     "flights": "每天約 10 班（2026 年冬季）",
+     "days": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "min": 72,
+     "url": "https://aviability.com/en/route/mnl-manila-ninoy-aquino/mph-malay-boracay-godofredo-ramos"
+    },
+    {
+     "code": "PR",
+     "flights": "每天約 7 班",
+     "days": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "min": 62,
+     "url": "https://aviability.com/en/route/mnl-manila-ninoy-aquino/mph-malay-boracay-godofredo-ramos"
+    }
+   ],
+   "stops": "直飛",
+   "alt": {
+    "kind": "car_ferry",
+    "what": "車可以搭滾裝船到班乃島的卡蒂克蘭：從八打雁市直達，或先開到民都洛的羅哈斯再上船。車只能停在卡蒂克蘭，人另外搭小船上長灘島。",
+    "url": "https://marina.gov.ph/wp-content/uploads/2026/04/Philippine-Nautical-Highway-Matrix-MAR-2026.pdf",
+    "rental": "多數租車合約不准把車開上船去別的島，要先拿到租車公司書面同意；一般車險在跨島船上也不賠。到另一座島再租比較簡單。"
+   },
+   "note": "菲律賓亞洲航空也飛，每天約 9 班。也可以飛卡利博（KLO），不過到長灘島還要坐 1.5 到 2 小時的車和船。班次是時刻表網站整理的，訂前請看官網。",
+   "note_urls": [
+    "https://aviability.com/en/route/mnl-manila-ninoy-aquino/mph-malay-boracay-godofredo-ramos",
+    "https://en.wikivoyage.org/wiki/Boracay"
+   ],
+   "checked": "2026-12-29"
   }
  },
  "gone": [

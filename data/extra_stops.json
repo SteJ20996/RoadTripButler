@@ -1,14 +1,23 @@
 {
- "note": "Stops asked for one at a time after the four batches: Long Island, New York; and the Alaska Highway, the Yukon, the Lynn Canal, El Paso, Ciudad Juárez and Thunder Bay, for the year-long loop of North America; and five stops on the G318, for the road from Chengdu to Lhasa. Positions come from Wikidata (CC0); the safety score is worked out in tools/add_stops.mjs. See README.",
- "checked": "2026-12-27",
+ "note": "Stops asked for one at a time after the four batches: Long Island, New York; and the Alaska Highway, the Yukon, the Lynn Canal, El Paso, Ciudad Juárez and Thunder Bay, for the year-long loop of North America; five stops on the G318, for the road from Chengdu to Lhasa; and four sights people looked for in vain: Stonehenge, Ephesus, Pamukkale and Boracay. The pins of those four stand where the car or the boat stops, from Wikivoyage and English Heritage. Positions come from Wikidata (CC0); the safety score is worked out in tools/add_stops.mjs. See README.",
+ "checked": "2026-12-29",
  "overviews": {
   "all50": [],
   "all_na": [
    "CA-YT"
   ],
   "alaska": [],
-  "ea_all": []
+  "ea_all": [],
+  "eu_all": [],
+  "mea_all": [],
+  "sea_all": []
  },
+ "capByCountry": [
+  "stonehenge",
+  "ephesus",
+  "pamukkale",
+  "boracay"
+ ],
  "stops": {
   "huntington": {
    "name": "亨廷頓 Huntington",
@@ -1384,6 +1393,195 @@
     {
      "title": "北京市台辦：台胞去西藏旅遊需要辦哪些證件",
      "url": "https://www.bjstb.gov.cn/bjtb/zmhd/wwtbbss/1320178/1328039/1319295/index.html"
+    }
+   ]
+  },
+  "stonehenge": {
+   "name": "巨石陣 Stonehenge",
+   "state": "EU-UK",
+   "type": "park",
+   "lat": 51.18316,
+   "lon": -1.85887,
+   "summary": "索爾茲伯里平原上的史前石圈，最重的石頭超過 40 噸，和埃夫伯里一起列入世界遺產。車停遊客中心，再搭接駁車 5–10 分鐘到石圈",
+   "hours": "2027 年 3 月 16 日前每日 9:30–17:00，12/25 休。之後的時間官網還沒公布，夏天通常開得比較晚；夏至和冬至前後另有安排",
+   "cutoff": "關門前 2 小時停止入場；當天的票賣到 14:30，6–8 月到 16:30。從遊客中心走到石圈要 25–40 分鐘",
+   "reserve": "先在官網訂時段票，最晚前一天半夜前訂，比現場便宜。想走進石圈裡面，要另外訂清晨或傍晚的 Stone Circle Experience",
+   "resUrl": "https://www.english-heritage.org.uk/visit/places/stonehenge/prices-and-opening-times/",
+   "truth": {
+    "badge": "一般票進不了石圈",
+    "fact": "一般票只能沿著步道繞石圈看。走進石頭中間的場次一次 1 小時、最多 52 人，10 月和 11 月沒有，現在可以訂到 2028 年 3 月。導航請設遊客中心 SP4 7DE，石圈旁邊不能停車。"
+   },
+   "i18n": {
+    "ko": "스톤헨지",
+    "ja": "ストーンヘンジ",
+    "fr": "Stonehenge",
+    "es": "Stonehenge"
+   },
+   "sources": [
+    {
+     "title": "English Heritage: Stonehenge, Prices and Opening Times",
+     "url": "https://www.english-heritage.org.uk/visit/places/stonehenge/prices-and-opening-times/"
+    },
+    {
+     "title": "English Heritage: Stonehenge, Directions",
+     "url": "https://www.english-heritage.org.uk/visit/places/stonehenge/plan-your-visit/directions/"
+    },
+    {
+     "title": "English Heritage: Stonehenge, Frequently Asked Questions",
+     "url": "https://www.english-heritage.org.uk/visit/places/stonehenge/plan-your-visit/questions-and-answers/"
+    },
+    {
+     "title": "English Heritage: Stone Circle Experience",
+     "url": "https://www.english-heritage.org.uk/visit/places/stonehenge/things-to-do/stone-circle-access-visits/"
+    },
+    {
+     "title": "UNESCO: Stonehenge, Avebury and Associated Sites",
+     "url": "https://whc.unesco.org/en/list/373/"
+    },
+    {
+     "title": "National Trust: Avebury",
+     "url": "https://www.nationaltrust.org.uk/visit/wiltshire/avebury"
+    }
+   ]
+  },
+  "ephesus": {
+   "name": "以弗所古城 Ephesus",
+   "state": "MEA-TR",
+   "type": "park",
+   "lat": 37.9435,
+   "lon": 27.3414,
+   "summary": "愛琴海邊的希臘羅馬古城，看塞爾蘇斯圖書館和大劇場；旁邊的塞爾丘克鎮有阿耳忒彌斯神廟遺址、博物館和聖約翰教堂",
+   "hours": "目前每日 8:00–18:00。夏天開得比較晚，2027 年的夏季時間官方還沒公布",
+   "cutoff": "售票到 17:30。梯田屋另外收票，9:00–17:00，售票到 16:30",
+   "reserve": "可在官網先買電子票。成人 40 歐元，含以弗所體驗博物館；梯田屋另加 15 歐元。2027 年 4 月 1 日起古城改成 45 歐元",
+   "resUrl": "https://muze.gov.tr/muze-detay?SectionId=EFS01&DistId=EFS",
+   "truth": {
+    "badge": "上門進、下門出最省力",
+    "fact": "古城從上門一路往下坡到下門，走完要 1.5–2.5 小時，幾乎沒有遮蔭。兩個門都有停車場，常見做法是車停下門，搭計程車到上門再走下來。"
+   },
+   "i18n": {
+    "ko": "에페소스",
+    "ja": "エフェソス",
+    "fr": "Éphèse",
+    "es": "Éfeso"
+   },
+   "sources": [
+    {
+     "title": "muze.gov.tr：以弗所古城",
+     "url": "https://muze.gov.tr/muze-detay?SectionId=EFS01&DistId=EFS"
+    },
+    {
+     "title": "muze.gov.tr：以弗所梯田屋",
+     "url": "https://muze.gov.tr/muze-detay?SectionId=EFS02&DistId=EFS"
+    },
+    {
+     "title": "UNESCO: Ephesus",
+     "url": "https://whc.unesco.org/en/list/1018/"
+    },
+    {
+     "title": "Ephesus – Wikivoyage",
+     "url": "https://en.wikivoyage.org/wiki/Ephesus"
+    },
+    {
+     "title": "Selçuk – Wikivoyage",
+     "url": "https://en.wikivoyage.org/wiki/Sel%C3%A7uk"
+    },
+    {
+     "title": "Turizm Aktüel, September 2026: 2027 museum prices",
+     "url": "https://www.turizmaktuel.com/haber/kultur-ve-turizm-bakanligi-2027-muze-giris-ucretlerini-acikladi"
+    }
+   ]
+  },
+  "pamukkale": {
+   "name": "棉堡 Pamukkale",
+   "state": "MEA-TR",
+   "type": "park",
+   "lat": 37.9219,
+   "lon": 29.1294,
+   "summary": "溫泉水從近 200 公尺高的崖上流下來，留下一層層雪白的石灰華水池；崖頂是羅馬溫泉古城希拉波利斯，同一張票",
+   "hours": "目前每日 8:00–18:00。夏天開得比較晚，2027 年的夏季時間官方還沒公布",
+   "cutoff": "售票到 17:00",
+   "reserve": "可在官網先買電子票。成人 30 歐元，2027 年 4 月 1 日起 35 歐元。古池游泳另外收費，各家寫的價錢不一",
+   "resUrl": "https://muze.gov.tr/muze-detay?SectionId=PMK01&DistId=PMK",
+   "truth": {
+    "badge": "水池要脫鞋走，不是每池都有水",
+    "fact": "石灰華只有一段能走，要赤腳、自己提鞋。大部分水池禁止進入，夏末和冬天有些池子是乾的。開車從南門進最近，走進去就是古城。"
+   },
+   "i18n": {
+    "ko": "파묵칼레",
+    "ja": "パムッカレ",
+    "fr": "Pamukkale",
+    "es": "Pamukkale"
+   },
+   "sources": [
+    {
+     "title": "muze.gov.tr：棉堡與希拉波利斯",
+     "url": "https://muze.gov.tr/muze-detay?SectionId=PMK01&DistId=PMK"
+    },
+    {
+     "title": "UNESCO: Hierapolis-Pamukkale",
+     "url": "https://whc.unesco.org/en/list/485/"
+    },
+    {
+     "title": "Denizli Haber, September 2026: museum prices from April 1, 2027",
+     "url": "https://www.denizlihaber.com/guncel/denizlide-muze-ve-oren-yeri-ucretleri-degisiyor-zam-tarihi-belli-oldu/"
+    },
+    {
+     "title": "Pamukkale – Wikivoyage",
+     "url": "https://en.wikivoyage.org/wiki/Pamukkale"
+    },
+    {
+     "title": "muze.gov.tr：勞迪西亞古城",
+     "url": "https://muze.gov.tr/muze-detay?SectionId=DLO01&DistId=DLO"
+    }
+   ]
+  },
+  "boracay": {
+   "name": "長灘島 Boracay",
+   "state": "SEA-PH",
+   "type": "park",
+   "isle": "boracay",
+   "lat": 11.9594,
+   "lon": 121.9251,
+   "summary": "班乃島外的小島，西岸是長達數公里的白沙灘，東岸的布拉波海灘是風箏衝浪勝地",
+   "hours": "海灘全天可去。11 月到 4 月是乾季，白沙灘風平浪靜；6–10 月吹西南季風，浪大，也可能遇到颱風",
+   "cutoff": "從卡蒂克蘭碼頭搭船，風浪大時改從塔邦（Tabon）碼頭開。外國旅客到碼頭約付 500 披索：環境費 300、碼頭費 150、船票約 50",
+   "reserve": "先訂好島上的旅館，上船前可能要看訂房證明。可在 Boracay iPass 先登記付費",
+   "resUrl": "https://www.boracayipass.ph/",
+   "truth": {
+    "badge": "車不能上島",
+    "fact": "旅客的車要停在卡蒂克蘭，島上搭電動三輪車、步行。沙灘上不准吃喝、抽菸，也不准放椅子和陽傘。"
+   },
+   "i18n": {
+    "ko": "보라카이섬",
+    "ja": "ボラカイ島",
+    "fr": "Boracay",
+    "es": "Borácay"
+   },
+   "sources": [
+    {
+     "title": "Boracay iPass",
+     "url": "https://www.boracayipass.ph/"
+    },
+    {
+     "title": "Layod's Travel and Tours: Boracay Fees 2026",
+     "url": "https://layodstravelandtours.com/guides/boracay-fees"
+    },
+    {
+     "title": "MyBoracayGuide: Caticlan",
+     "url": "https://myboracayguide.com/info/caticlan"
+    },
+    {
+     "title": "Philstar, August 2025: Boracay unified ticketing system",
+     "url": "https://www.philstar.com/lifestyle/travel-and-tourism/2025/08/06/2463530/boracay-launches-p150-m-unified-ticketing-system-streamline-travel"
+    },
+    {
+     "title": "Boracay – Wikivoyage",
+     "url": "https://en.wikivoyage.org/wiki/Boracay"
+    },
+    {
+     "title": "MARINA: Philippine Nautical Highway Matrix, March 2026",
+     "url": "https://marina.gov.ph/wp-content/uploads/2026/04/Philippine-Nautical-Highway-Matrix-MAR-2026.pdf"
     }
    ]
   }

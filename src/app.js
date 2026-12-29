@@ -1018,23 +1018,24 @@ function renderFind() {
   if (found.q !== q) body.scrollTop = 0;
   found.q = q;
   if (!q) { body.innerHTML = cityList(); return; }
-  const group = (key, title, list, row) => {
+  // names: how the best of the group is called. What bears the very name comes first: Stonehenge before the routes that pass it.
+  const group = (key, title, list, row, names) => {
     if (!list.length) return;
     const most = found.all.has(key) ? 60 : FIND_MOST[key], some = list.length > most + 1 ? list.slice(0, most) : list, rest = list.length - some.length;
-    rows.push(`<section data-group="${key}"><h3>${esc(title)}</h3><ul>${some.map(x => {
+    rows.push({ near: names ? Math.min(2, ...list.slice(0, 20).map(x => nameRank(names(x), q))) : 3, html: () => `<section data-group="${key}"><h3>${esc(title)}</h3><ul>${some.map(x => {
       const { icon, name, sub, go } = row(x);
       return `<li><button type="button" data-hit="${found.hits.push({ go }) - 1}"><i class="${icon}" aria-hidden="true"></i><b>${esc(name)}</b><small>${sub}</small></button></li>`;
-    }).join('')}</ul>${rest && !found.all.has(key) ? `<button type="button" class="more" data-more="${key}">${esc(t('findMore', { n: rest }))}</button>` : ''}</section>`);
+    }).join('')}</ul>${rest && !found.all.has(key) ? `<button type="button" class="more" data-more="${key}">${esc(t('findMore', { n: rest }))}</button>` : ''}</section>` });
   };
   const stopRow = (p, sub = dots(placeLine(p), isCampus(p) ? t('typeCampus') : isPort(p) && t('typePort'))) =>
     ({ icon: `dot ${p.type}`, name: nameOf(p), sub, go: () => openStopCard(p) });
   const short = !new RegExp(`[${CJK}\\uac00-\\ud7af]`).test(typed) && q.length < 2; // one Latin letter is in nearly every name
   if (!short) {
-    if (here('routes')) group('tour', t('tour'), tourHits(q), ({ x, via }) => ({ icon: 'hit-route', name: tourName(x), sub: `${dots(via && t('findVia', { name: nameOf(POIS[via]) }))}${tourTrips.has(tourKey(x)) ? tourLength(x, via) : `<span data-days="${x.id}"${via ? ' data-after' : ''}>&nbsp;</span>`}`, go: () => openTourPlan(x) }));
+    if (here('routes')) group('tour', t('tour'), tourHits(q), ({ x, via }) => ({ icon: 'hit-route', name: tourName(x), sub: `${dots(via && t('findVia', { name: nameOf(POIS[via]) }))}${tourTrips.has(tourKey(x)) ? tourLength(x, via) : `<span data-days="${x.id}"${via ? ' data-after' : ''}>&nbsp;</span>`}`, go: () => openTourPlan(x) }), ({ x }) => [tourName(x), ...(x.names || [])]);
     const regions = ranked(regionIndex().filter(r => has(r.words, q)), r => r.names, q);
-    group('region', t('findAreas'), regions, r => ({ icon: 'hit-area', name: regionTitle(r), sub: dots(r.area && STATES[r.area] && regionTitle(r) !== countryName(listLand(r.iso)) ? countryName(listLand(r.iso)) : underOther(r.iso) && countryName(listLand(r.iso)), t('placesN', { n: regionStops(r).length })), go: () => seeRegion(r) }));
-    const stops = findPlaces(q, true), named = stops.filter(p => has(haystack().get(p.id), q));
-    group('stop', t('findStops'), [...ranked(named, p => [p.name, nameOf(p), p.localName, p.latinName, ...Object.values(p.i18n || {})], q), ...stops.slice(named.length)], p => stopRow(p));
+    group('region', t('findAreas'), regions, r => ({ icon: 'hit-area', name: regionTitle(r), sub: dots(r.area && STATES[r.area] && regionTitle(r) !== countryName(listLand(r.iso)) ? countryName(listLand(r.iso)) : underOther(r.iso) && countryName(listLand(r.iso)), t('placesN', { n: regionStops(r).length })), go: () => seeRegion(r) }), r => r.names);
+    const stopNames = p => [p.name, nameOf(p), p.localName, p.latinName, ...Object.values(p.i18n || {})], stops = findPlaces(q, true), named = stops.filter(p => has(haystack().get(p.id), q));
+    group('stop', t('findStops'), [...ranked(named, stopNames, q), ...stops.slice(named.length)], p => stopRow(p), stopNames);
     const twice = new Set(), all = spotsNamed(q).filter(x => { const key = `${x.kind === 'camp' || x.kind === 'gate' ? x.kind : ''} ${x.a.lat},${x.a.lon} ${spotName(x)}`, first = !twice.has(key); twice.add(key); return first; });
     const spotRow = icon => x => ({ icon: `spot ${icon || x.kind}`, name: spotName(x), sub: dots(nameOf(POIS[x.id])), go: () => openSpot(x) }), names = x => [x.a.name, ...Object.values(x.a.i18n || {})].map(noEmoji);
     const sights = ranked(all.filter(x => !['gate', 'camp'].includes(x.kind)), names, q);
@@ -1049,7 +1050,7 @@ function renderFind() {
       else reading = true;
     }
   }
-  body.innerHTML = rows.join('') + (waiting('cards') || (rows.length ? '' : `<p class="empty" role="status">${esc(reading ? t('loading') : t('noResults', { q: typed }))}</p>`));
+  body.innerHTML = rows.sort((a, b) => a.near - b.near).map(x => x.html()).join('') + (waiting('cards') || (rows.length ? '' : `<p class="empty" role="status">${esc(reading ? t('loading') : t('noResults', { q: typed }))}</p>`));
   if (held) body.querySelector(`[data-hit="${held}"]`)?.focus();
   findTimer = setTimeout(() => findRest(reading), 250);
 }

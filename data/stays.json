@@ -7972,6 +7972,30 @@
    "max": 14,
    "basis": "estimate",
    "note": "依列出的 7 個景點估算"
+  },
+  "stonehenge": {
+   "min": 3,
+   "max": 7,
+   "basis": "estimate",
+   "note": "依列出的 7 個景點估算"
+  },
+  "ephesus": {
+   "min": 5,
+   "max": 9,
+   "basis": "estimate",
+   "note": "依列出的 9 個景點估算"
+  },
+  "pamukkale": {
+   "min": 4,
+   "max": 8,
+   "basis": "estimate",
+   "note": "依列出的 8 個景點估算"
+  },
+  "boracay": {
+   "min": 12,
+   "max": 20,
+   "basis": "estimate",
+   "note": "搭船來回就要半天，抓一到兩天玩沙灘和出海"
   }
  },
  "sights": {

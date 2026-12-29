@@ -34,10 +34,10 @@ export function addStops(data, more) {
     const type = s.type || 'park';
     const near = scored.filter(p => p.type === type).sort((a, b) => apart(a, s) - apart(b, s)).slice(0, NEIGHBOURS);
     let safety = near.map(p => p.safety).sort((a, b) => a - b)[NEIGHBOURS >> 1];
-    // From the third batch on, no higher than the lowest original score of its kind in the same country,
+    // From the third batch on (all of it, or the stops named), no higher than the lowest original score of its kind in the same country,
     // and never above what a UK Foreign Office warning for its own area allows.
     let safetyCap;
-    if (more.capByCountry) {
+    if (more.capByCountry === true || more.capByCountry?.includes(id)) {
       const same = scored.filter(p => p.type === type && landOf(p.state) === landOf(s.state)), low = Math.min(...same.map(p => p.safety));
       if (low < safety) [safety, safetyCap] = [low, 'country'];
     }
