@@ -45,6 +45,13 @@ def original(stop):
     return im.convert('RGB')
 
 
+def save(im, name, most):
+    for quality in 80, 70, 60:  # leaves and reeds take many more bytes than a sky
+        im.save(os.path.join(OUT, name), quality=quality, method=6)
+        if os.path.getsize(os.path.join(OUT, name)) < most:
+            return
+
+
 def make(stop):
     p, im = photos[stop], original(stop)
     im = im.crop((0, 0, im.width, round(im.height * p.get('keep', 1))))
@@ -52,9 +59,9 @@ def make(stop):
         raise SystemExit(f'{stop}: only {im.width} pixels wide')
     w, h = min(im.width, im.height * STRIP[0] / STRIP[1]), min(im.height, im.width * STRIP[1] / STRIP[0])
     x, y = (im.width - w) * p.get('across', .5), (im.height - h) * p.get('from', .5)
-    im.resize(STRIP, Image.LANCZOS, box=(x, y, x + w, y + h)).save(os.path.join(OUT, stop + '.webp'), quality=80, method=6)
+    save(im.resize(STRIP, Image.LANCZOS, box=(x, y, x + w, y + h)), stop + '.webp', 33e4)
     im.thumbnail((LARGE, LARGE), Image.LANCZOS)
-    im.save(os.path.join(OUT, stop + '-l.webp'), quality=80, method=6)
+    save(im, stop + '-l.webp', 125e4)
     p['size'] = im.size
 
 

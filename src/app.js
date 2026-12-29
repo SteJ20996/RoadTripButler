@@ -2854,7 +2854,7 @@ function photoHtml(id) {
 function openPhoto(id) {
   const p = DATA.PHOTOS[id], [w, h] = p.size, box = $('photoDialog'), terms = DATA.PHOTO_TERMS[p.terms];
   const told = [...(p.title ? [esc(t('photoName', { name: p.title }))] : []), p.author ? outLink(p.author, photoBy(p)) : esc(photoBy(p)), photoFrom(p, DATA.PHOTO_SITES[new URL(p.page).host]),
-    ...(terms.url ? [outLink(terms.url, t('photoTerms', { name: terms.name })), esc(t('photoCut'))] : [esc(t('photoFree'))])];
+    ...(terms.url ? [outLink(terms.url, t('photoTerms', { name: terms.name })), esc(t('photoCut')), ...(terms.alike ? [esc(t('photoAlike'))] : [])] : [esc(t('photoFree'))])];
   box.style.setProperty('--w', w);
   box.style.setProperty('--h', h);
   box.innerHTML = `<div class="shown"><p role="status">${esc(t('loading'))}</p><img src="photos/${id}-l.webp" width="${w}" height="${h}" alt=""></div><button type="button" class="x" data-close aria-label="${esc(t('close'))}">×</button>
