@@ -2730,6 +2730,61 @@ test('browser', opts, async s => {
       const y = await g.evaluate(() => { const map = __g.maps.at(-1), c = map.getCenter(), flat = lat => 128 - 128 * Math.atanh(Math.sin(lat * Math.PI / 180)) / Math.PI, box = q => document.querySelector(q).getBoundingClientRect(); return [box('.map-top').bottom, box('#stage').height / 2 + (flat(51.18316) - flat(c.lat())) * 2 ** map.getZoom(), box('#card').top]; });
       assert.ok(y[0] + 11 <= y[1] && y[1] + 11 <= y[2], `Google ${y.map(Math.round)}`);
     }),
+    s.test('the ferry or flight of an open card is drawn from end to end, clear of the card, on both maps', async t => {
+      const PURPLE = '#7c3aed', empty = { origin: '', selected: [], started: true };
+      const pick = async (p, list, q) => {
+        await p.evaluate(id => document.getElementById(id).click(), list);
+        await p.fill('#originSearch', q);
+        const row = p.locator('#originBody :is([data-ferry], [data-flight])').first();
+        await p.waitForFunction(() => document.querySelectorAll('#originBody :is([data-ferry], [data-flight])').length < 40);
+        await row.click();
+        await p.waitForSelector('#card:not([hidden])');
+      };
+      // Both ends are where nothing covers them, with their names, and the dashes between.
+      const drawn = (p, why, phone, count = 1) => p.waitForFunction(([color, phone, count]) => {
+        const box = e => e.getBoundingClientRect(), card = box(document.querySelector('#card')), bar = box(document.querySelector('.map-top')).bottom, stage = box(document.querySelector('#stage'));
+        const free = r => r.top >= bar && (phone ? r.bottom <= card.top && r.left >= 0 && r.right <= innerWidth : r.left >= card.right && r.right <= stage.right && r.bottom <= stage.bottom);
+        const dots = [...document.querySelectorAll('#leafletMap .dot.quay')], lines = [...document.querySelectorAll('#leafletMap .leaflet-overlay-pane path')].filter(e => e.getAttribute('stroke') === color && e.getAttribute('stroke-dasharray'));
+        return dots.length === 2 && lines.length === count && dots.every(e => free(box(e)) && e.nextSibling.textContent && !e.nextSibling.classList.contains('off') && free(box(e.nextSibling)));
+      }, [PURPLE, phone, count]).catch(() => assert.fail(why));
+      const gone = async p => {
+        await p.locator('#card .x').click();
+        assert.equal(await p.locator('#leafletMap .dot.quay').count(), 0);
+        assert.equal(await p.locator(`#leafletMap path[stroke="${PURPLE}"]`).count(), 0);
+      };
+      for (const [width, height] of [[390, 760], [360, 640]]) {
+        const p = await open(t, { phone: true, state: empty });
+        await p.setViewportSize({ width, height });
+        await pick(p, 'ferryBtn', 'Lewes');
+        await drawn(p, `a ferry on ${width} x ${height}`, true);
+        await gone(p);
+        await pick(p, 'hopBtn', 'HNL');
+        await drawn(p, `a flight on ${width} x ${height}`, true);
+        // back on the card of the stop its pin is in sight
+        const stop = await p.evaluate(() => document.querySelector('#card').dataset.key.split('/')[0]);
+        await p.locator('#card [data-card=back]').tap();
+        assert.equal(await p.locator('#leafletMap .dot.quay').count(), 0);
+        await p.waitForFunction(id => { const r = document.querySelector(`#leafletMap .dot[data-stop=${id}]`)?.getBoundingClientRect(); return r && r.top >= document.querySelector('.map-top').getBoundingClientRect().bottom - 1 && r.bottom <= document.querySelector('#card').getBoundingClientRect().top; }, stop);
+      }
+      const w = await open(t, { state: empty });
+      await pick(w, 'ferryBtn', 'Bellagio');
+      await drawn(w, 'a short ferry beside the card', false);
+      assert.ok(await w.evaluate(() => { const [a, b] = [...document.querySelectorAll('.dot.quay')].map(e => e.getBoundingClientRect()); return Math.hypot(a.x - b.x, a.y - b.y) > 80; }), 'near enough to see a crossing of two miles');
+      await gone(w);
+      // a trip that takes the ferry has its line there already
+      const trip = await open(t, { state: { origin: 'valletta', end: 'athens', selected: ['valletta', 'athens'], states: [] } });
+      const before = await trip.locator('#leafletMap .leaflet-overlay-pane path').count();
+      await trip.locator('#dayList .leg.way [data-hop]').first().click();
+      await trip.waitForFunction(() => document.querySelectorAll('#leafletMap .dot.quay').length === 2);
+      assert.equal(await trip.locator('#leafletMap .leaflet-overlay-pane path').count(), before);
+      const g = await open(t, { google: true, state: empty });
+      await useGoogle(g);
+      const dashes = () => g.evaluate(color => [...__g.lines].filter(l => l.o.icons?.[0].icon.strokeColor === color).length, PURPLE), others = await dashes(); // the voyages to Antarctica, not on the map now
+      await pick(g, 'ferryBtn', 'Lewes');
+      assert.deepEqual([await dashes(), await g.locator('#googleMap .dot.quay').count()], [others + 1, 2]);
+      await g.locator('#card .x').click();
+      assert.deepEqual([await dashes(), await g.locator('#googleMap .dot.quay').count()], [others, 0]);
+    }),
     s.test('search: on Google a sight is flown to and tells what it knows', async t => {
       const p = await open(t, { google: true, state: { selected: [], origin: '' } });
       await useGoogle(p);

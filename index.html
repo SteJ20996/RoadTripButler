@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="version" content="2effce5deae4">
+<meta name="version" content="9975954ba9fe">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>RoadTrip Butler: Free Road Trip Planner and Map</title>
 <meta name="description" content="Free road trip planner: choose a start, an end, and the number of days to get each day’s route, driving time, and overnight stop. 177 suggested trips worldwide, RV campgrounds, park entrances, and city safety zones.">
@@ -1180,6 +1180,7 @@ legend { font-weight: 700; font-size: 16px; padding: 0; margin-bottom: 8px; }
 .dot.port::before { width: 18px; height: 18px; border-radius: 50%; background: #15181d center / 13px no-repeat var(--anchor); }
 .dot.port:hover::before { background-color: var(--mark); }
 .pin.port { border-radius: 50% 50% 7px 7px; }
+.dot.quay::before { width: 14px; height: 14px; background: #7c3aed; }
 .dot.ice::before { width: 11px; height: 11px; border-radius: 2px; rotate: 45deg; background: #2f5fb3; }
 .dot.ice:is(:hover, .here)::before { background: var(--mark); }
 .no-ice { display: none !important; }
@@ -1215,6 +1216,7 @@ table.vsp em { font-style: normal; font-weight: 650; }
 .lbl.poi { translate: -50% calc(-100% - 15px); }
 .lbl.zone { translate: -50% calc(-100% - 2px); border-inline-start: 5px solid var(--k); }
 .lbl.near { translate: -50% calc(-100% - 8px); font-weight: 500; }
+.lbl.near.under { translate: -50% 10px; }
 #hoursSee { display: none; }
 .lbl.day { pointer-events: auto; font-size: 12px; background: #fff; border: 2px solid var(--day); padding: 1px 6px; }
 .lbl.off { visibility: hidden; }
@@ -1433,6 +1435,7 @@ summary { cursor: pointer; padding: 6px 0; font-weight: 600; }
   #tripTools > .wide { padding: 8px 10px; font-size: 14px; }
   .segmented.dir button { padding-block: 5px; font-size: 13.5px; }
   :is(#card, #pickPlace) { position: fixed; inset: auto 0 0; width: auto; max-width: none; max-height: 82%; border-radius: 18px 18px 0 0; z-index: 6; }
+  #card.low { max-height: 60%; } /* leaves room for the line of a ferry or flight */
   #card footer { padding-bottom: max(12px, env(safe-area-inset-bottom)); }
   #card footer button { padding: 8px 6px; font-size: 14px; }
   body:has(:is(#card, #pickPlace):not([hidden])) #panel { z-index: 1; }
@@ -4045,7 +4048,7 @@ function createCore(DATA) {
 
   return {
     REGION_PRESETS, continentOf, countryOf, countryAt, listedUnder, CHINA, landsBetween, isInMainlandChina, wgs84ToGcj02, straightMiles, seaLegType,
-    legInfo, crossingPaths, drivePaths, shipsOn, byFerry, deckHours, partyFare, keepCar: on => { onDeck = !!on; }, crowMph, corridor, roadBetween, roadPath, slicePath, seaPaths, cruisePaths, optimizeRoute, stopOrder, buildItinerary: inSeason(buildItinerary), planTrip: inSeason(planTrip), waysFor, otherWays, heading, bearing, wholeTrip: inSeason(wholeTrip), TOURS, tour, plainTour, clock, retime: inSeason(retime), season, WINTER, reverseHwy, visitHours, sunTime, zoneOffset, planStay, roadSpan, decodeLine, sharesRoad, followsRoad, poisInStates,
+    legInfo, crossingPaths, drivePaths, shipsOn, byFerry, deckHours, partyFare, keepCar: on => { onDeck = !!on; }, crowMph, corridor, roadBetween, roadPath, slicePath, seaArcs, seaPaths, cruisePaths, optimizeRoute, stopOrder, buildItinerary: inSeason(buildItinerary), planTrip: inSeason(planTrip), waysFor, otherWays, heading, bearing, wholeTrip: inSeason(wholeTrip), TOURS, tour, plainTour, clock, retime: inSeason(retime), season, WINTER, reverseHwy, visitHours, sunTime, zoneOffset, planStay, roadSpan, decodeLine, sharesRoad, followsRoad, poisInStates,
     presetStops, nearbyIds, autoSelect, scoreTier, currencyOf, findPrices, tripCosts, nightsOf, nightPrice, priceOn, cheapestPasses, milesByLand, airportsOf, hopBetween
   };
 }
@@ -8720,17 +8723,51 @@ function openFerries(id = '') {
   showOrigin({ group: has(group) ? group : GROUPS.find(has) });
 }
 function chooseFerry(i) {
-  const l = FERRIES.lines[i], [a, b] = [l.a, l.b].map(k => FERRIES.ports[k]);
+  const l = FERRIES.lines[i];
   $('originDialog').close();
-  engine().fit([[a.lat, a.lon], [b.lat, b.lon]]);
-  openCard(b.near, null, null, null, `ferry:${i}:${l.a}`);
+  openCrossing(FERRIES.ports[l.b].near, `ferry:${i}:${l.a}`);
 }
-// Both airports in view, and the card.
 function chooseFlight(key) {
   const [a, b] = key.split('-').map(c => HOPS.airports[c]), isle = b.isle || !a.isle ? b : a;
   $('originDialog').close();
-  engine().fit([[a.lat, a.lon], [b.lat, b.lon]]);
-  openCard(isle.near, null, null, null, key);
+  openCrossing(isle.near, key);
+}
+// The ferry or flight whose card is open is on the map: a dashed line, and its two ends with their names. One that the trip
+// takes has its line there already.
+const CROSSING = '#7c3aed';
+function cardCrossing() {
+  const at = state.card?.hop;
+  if (!at) return null;
+  const [, i, from] = at.split(':'), l = FERRIES.lines[i], keys = !l ? at.split('-') : from === l.b ? [l.b, l.a] : [l.a, l.b];
+  const ends = keys.map(k => l ? { ...FERRIES.ports[k], name: portName(k) } : { ...HOPS.airports[k], name: airportText(k) });
+  const ours = (a, b) => keys.includes(a) && keys.includes(b);
+  const own = plan.days.some(d => d.legs.some(x => l ? x.way?.some(w => !w.road && ours(w.from.port, w.to.port)) : x.sea && !x.way && (([hop, more]) => hop && !more && ours(hop.from, hop.to))(crossing(x.from, x.to))));
+  return { ends, own, lines: core.seaArcs(...ends).map((pts, n) => ({ pts, color: CROSSING, sea: true, again: n > 0 })) };
+}
+// The name of the southern end stands below it, so that the two do not cover each other.
+const crossingItems = x => x.ends.map((e, i) => ({ lat: e.lat, lon: e.lon, z: 9000, title: state.labelMode === 'none' ? '' : e.name, open: fitCrossing, html: `<div class="item dot quay"></div>${label(e.lat < x.ends[1 - i].lat ? 'near under' : 'near', e.name, 3)}` }));
+function fitCrossing() {
+  const { ends, lines } = cardCrossing(), name = e => state.labelMode !== 'none' && e.name;
+  engine().fit([...ends.map(e => [e.lat, e.lon, name(e)]), ...lines[0].pts], 14);
+}
+function openCrossing(id, at) {
+  openCard(id, null, null, null, at);
+  fitCrossing();
+}
+let crossShown = '';
+function showCrossing() {
+  const at = state.card?.hop || '';
+  if (at === crossShown) return;
+  crossShown = at;
+  if (!engine().map) return;
+  engine().drawCrossing();
+  engine().tidy();
+}
+// Back from there to the card of a stop, whose pin may be out of sight now.
+function backToStop(id) {
+  const far = state.card.hop && !engine().sees()(POIS[id]);
+  openCard(id);
+  far ? engine().setView(besideCard(POIS[id], Math.min(engine().view().zoom, 9)), true) : uncover(POIS[id]);
 }
 
 // ===================================================================== a cruise in the trip
@@ -8985,6 +9022,7 @@ function renderCard() {
   const c = state.card, el = $('card');
   markOpenStop();
   el.hidden = !c;
+  el.classList.toggle('low', !!c?.hop);
   if (!c) return;
   const top = el.querySelector('.body')?.scrollTop || 0, asked = el.querySelector('.report'), typing = asked?.contains(document.activeElement) ? document.activeElement : null,
     photo = el.querySelector('.photo'), held = ['[data-currency]', '.photo button'].find(x => document.activeElement?.matches(`#card ${x}`));
@@ -9013,6 +9051,7 @@ function openCard(id, sight = null, line = null, ride = null, hop = null, ice = 
   $('card').querySelector('.photo[hidden]')?.remove(); // did not load the last time: try again
   renderCard();
   onlyWays(...waysOfCard());
+  showCrossing();
   $('card').querySelector('.body').scrollTop = 0;
   $('card').focus({ preventScroll: true });
 }
@@ -9020,6 +9059,7 @@ function closeCard() {
   state.card = null;
   renderCard();
   onlyWays();
+  showCrossing();
   if (cardOpener?.isConnected) cardOpener.focus({ preventScroll: true });
 }
 
@@ -9044,8 +9084,9 @@ function routeLines() {
 }
 // Spec: routes stay at full strength when planning, and fade to 0.34 inside a city.
 function lineStyle() {
-  return isMicro() ? { casing: { weight: 4.5, opacity: 0.22 }, colour: { weight: 2.5, opacity: 0.34 }, iceCasing: { weight: 4.5, opacity: 0.22 }, ice: { weight: 2.5, opacity: 0.34 } }
-    : { casing: { weight: 7.2, opacity: 0.92 }, colour: { weight: 4.2, opacity: 0.94 }, iceCasing: { weight: 5, opacity: 0.85 }, ice: { weight: 2.6, opacity: 0.9 } };
+  const cross = { crossCasing: { weight: 7.2, opacity: 0.92 }, cross: { weight: 4.2, opacity: 0.94 } }; // asked for, so never faded
+  return isMicro() ? { ...cross, casing: { weight: 4.5, opacity: 0.22 }, colour: { weight: 2.5, opacity: 0.34 }, iceCasing: { weight: 4.5, opacity: 0.22 }, ice: { weight: 2.5, opacity: 0.34 } }
+    : { ...cross, casing: { weight: 7.2, opacity: 0.92 }, colour: { weight: 4.2, opacity: 0.94 }, iceCasing: { weight: 5, opacity: 0.85 }, ice: { weight: 2.6, opacity: 0.9 } };
 }
 const label = (cls, text, prio, tier = '') => state.labelMode === 'none' ? '' : `<span class="lbl ${cls}${tier && ' t-' + tier}" data-p="${prio}">${esc(text)}</span>`;
 
@@ -9345,6 +9386,7 @@ const leafletEngine = {
     map.createPane('zones').style.zIndex = 390; // below the faded route line
     this.ice = L.layerGroup();
     this.routes = L.layerGroup().addTo(map);
+    this.cross = L.layerGroup().addTo(map);
     this.stations = L.layerGroup().addTo(map);
     this.copies = L.layerGroup().addTo(map);
     this.micro = L.layerGroup();
@@ -9402,13 +9444,13 @@ const leafletEngine = {
     this.tidy();
   },
   zoomBy(d) { this.map.setZoom(this.map.getZoom() + d); },
-  fit(pts) {
+  fit(pts, most = 9) {
     if (pts.length === 1) return this.setView({ lat: pts[0][0], lon: pts[0][1], zoom: 8 });
     // Los Angeles and Tokyo belong on one screen across the Pacific, not the long way round.
     const span = list => Math.max(...list) - Math.min(...list), lons = pts.map(p => p[1]), east = lons.map(x => x < 0 ? x + 360 : x);
     const use = span(east) < span(lons) ? east : lons, mid = (Math.max(...use) + Math.min(...use)) / 2, by = this.near(mid) - mid;
-    const at = pts.map((p, i) => [p[0], use[i] + by, p[2]]), m = margins(at, 9);
-    this.map.fitBounds(L.latLngBounds(at.map(p => [p[0], p[1]])), { paddingTopLeft: [m.left, m.top], paddingBottomRight: [m.right, m.bottom], maxZoom: 9 });
+    const at = pts.map((p, i) => [p[0], use[i] + by, p[2]]), m = margins(at, most);
+    this.map.fitBounds(L.latLngBounds(at.map(p => [p[0], p[1]])), { paddingTopLeft: [m.left, m.top], paddingBottomRight: [m.right, m.bottom], maxZoom: most });
   },
   answer() {
     const it = askedPin(this.micro.getLayers().map(m => m.it));
@@ -9432,25 +9474,36 @@ const leafletEngine = {
     }
     this.marks = [...this.pins.values(), ...this.others];
   },
+  make(kind, list, group) {
+    return list.filter(l => !l.again).map(l => ({
+      kind, way: l.way, pts: l.pts, mid: (l.pts[0][1] + l.pts.at(-1)[1]) / 2, by: 0, layer: L.polyline(l.pts, { color: /casing/i.test(kind) ? '#ffffff' : l.color, dashArray: l.sea ? '10 9' : null, lineCap: l.sea ? 'butt' : 'round', lineJoin: 'round', interactive: false }).addTo(group)
+    }));
+  },
+  mark(it, group) { return { it, group, lon: this.near(it.lon), layer: this.marker(it).addTo(group) }; },
+  drawCrossing() {
+    const x = cardCrossing(), line = x && !x.own ? x.lines : [];
+    this.cross.clearLayers();
+    this.lines = [...this.lines.filter(l => !/^cross/.test(l.kind)), ...this.make('crossCasing', line, this.cross), ...this.make('cross', line, this.cross)];
+    this.others = [...this.others.filter(m => m.group !== this.cross), ...(x ? crossingItems(x).map(it => this.mark(it, this.cross)) : [])];
+    this.styleLines();
+    this.pinStops();
+    this.place();
+  },
   draw() {
     this.routes.clearLayers();
     // a flight over the date line comes twice, once for each side; one is enough here, as place() moves it
     this.ice.clearLayers();
-    const make = (kind, list, group) => list.filter(l => !l.again).map(l => ({
-      kind, way: l.way, pts: l.pts, mid: (l.pts[0][1] + l.pts.at(-1)[1]) / 2, by: 0, layer: L.polyline(l.pts, { color: /casing/i.test(kind) ? '#ffffff' : l.color, dashArray: l.sea ? '10 9' : null, lineCap: l.sea ? 'butt' : 'round', lineJoin: 'round', interactive: false }).addTo(group)
-    }));
-    const route = routeLines(), ice = iceRoutes(), mark = group => it => ({ it, lon: this.near(it.lon), layer: this.marker(it).addTo(group) });
-    this.lines = [...make('iceCasing', ice, this.ice), ...make('ice', ice, this.ice), ...make('casing', route, this.routes), ...make('colour', route, this.routes)];
+    const route = routeLines(), ice = iceRoutes();
+    this.lines = [...this.make('iceCasing', ice, this.ice), ...this.make('ice', ice, this.ice), ...this.make('casing', route, this.routes), ...this.make('colour', route, this.routes)];
     this.styleLines();
     // Most stops look the same as before: their pins stay, since hundreds of new ones take a phone a good while.
     this.stops = stationItems().map(it => ({ ...it, key: [it.lat, it.lon, it.z, it.title, it.html].join('|') }));
     const keys = new Set(this.stops.map(it => it.key));
     for (const m of this.others) this.stations.removeLayer(m.layer);
     for (const [key, m] of this.pins) if (!keys.has(key)) { this.stations.removeLayer(m.layer); this.pins.delete(key); }
-    this.others = [...dayItems().map(mark(this.stations)), ...iceWayItems().map(mark(this.ice))];
-    this.pinStops();
+    this.others = [...dayItems().map(it => this.mark(it, this.stations)), ...iceWayItems().map(it => this.mark(it, this.ice))];
     this.seeIce();
-    this.place();
+    this.drawCrossing();
     this.drawSpots();
     this.cityKey = '';
     this.drawMicro();
@@ -9542,10 +9595,12 @@ const googleEngine = {
     this.micro = new Items();
     this.spots = new Items();
     this.ice = new Items();
+    this.cross = new Items();
     this.ice.setMap(map);
     this.stations.setMap(map);
     this.micro.setMap(map);
     this.spots.setMap(map);
+    this.cross.setMap(map);
     map.addListener('zoom_changed', () => zoomChanged(map.getZoom()));
     map.addListener('bounds_changed', mapMoved);
     map.addListener('idle', () => { this.seeIce(); this.drawMicro(); this.tidy(); renderHint(); this.answer(); });
@@ -9587,21 +9642,30 @@ const googleEngine = {
     pts.forEach(([lat, lon]) => b.extend(this.pos(lat, lon)));
     this.map.fitBounds(b, margins(pts, 21));
   },
-  draw() {
-    this.lines.forEach(l => l.layer.setMap(null));
-    const make = (kind, list = routeLines(), map = this.map) => list.map(l => {
+  make(kind, list = routeLines(), map = this.map) {
+    return list.map(l => {
       const color = /casing/i.test(kind) ? '#ffffff' : l.color;
       if (l.sea) {
         const pts = l.pts.map(c => this.pos(c[0], c[1]));
-        return { kind, way: l.way, sea: true, color, layer: new google.maps.Polyline({ path: pts, strokeOpacity: 0, clickable: false, zIndex: kind === 'casing' ? 1 : kind === 'colour' ? 2 : 0, map }) };
+        return { kind, way: l.way, sea: true, color, layer: new google.maps.Polyline({ path: pts, strokeOpacity: 0, clickable: false, zIndex: { casing: 1, colour: 2, crossCasing: 3, cross: 4 }[kind] || 0, map }) };
       }
       return { kind, color, layer: new google.maps.Polyline({ path: l.pts.map(c => this.pos(c[0], c[1])), strokeColor: color, clickable: false, zIndex: kind === 'casing' ? 1 : 2, map: this.map }) };
     });
-    this.lines = [...make('iceCasing', iceRoutes(), null), ...make('ice', iceRoutes(), null), ...make('casing'), ...make('colour')];
+  },
+  drawCrossing() {
+    const x = cardCrossing(), line = x && !x.own ? x.lines : [], old = this.lines.filter(l => /^cross/.test(l.kind));
+    old.forEach(l => l.layer.setMap(null));
+    this.lines = [...this.lines.filter(l => !old.includes(l)), ...this.make('crossCasing', line), ...this.make('cross', line)];
+    this.styleLines();
+    this.cross.set(x ? crossingItems(x) : []);
+  },
+  draw() {
+    this.lines.forEach(l => l.layer.setMap(null));
+    this.lines = [...this.make('iceCasing', iceRoutes(), null), ...this.make('ice', iceRoutes(), null), ...this.make('casing'), ...this.make('colour')];
     this.iceSeen = false;
     this.ice.set([]);
     this.seeIce();
-    this.styleLines();
+    this.drawCrossing();
     this.stations.set([...stationItems(), ...dayItems()]);
     this.drawSpots();
     this.cityKey = '';
@@ -9669,19 +9733,19 @@ const underTop = () => document.querySelector('.map-top').getBoundingClientRect(
 const ruler = document.createElement('canvas').getContext('2d');
 const flatX = lon => (lon + 180) / 360 * 256, flatY = lat => 128 - 128 * Math.atanh(Math.sin(lat * Math.PI / 180)) / Math.PI, latAt = y => Math.atan(Math.sinh(Math.PI * (1 - y / 128))) * 180 / Math.PI;
 function margins(pts, maxZoom) {
-  const { width: whole, height, left: edge } = $('stage').getBoundingClientRect(), card = $('card').getBoundingClientRect(), aside = state.card?.ice && !isPhone() ? rtl() ? edge + whole - card.left : card.right - edge : 0;
-  const width = whole - aside, top = underTop(), xs = pts.map(p => flatX(p[1])), ys = pts.map(p => flatY(p[0]));
+  const { width: whole, height, left: edge } = $('stage').getBoundingClientRect(), card = $('card').getBoundingClientRect(), hop = !!state.card?.hop, aside = (state.card?.ice || hop) && !isPhone() ? rtl() ? edge + whole - card.left : card.right - edge : 0;
+  const width = whole - aside, top = underTop(), foot = !hop ? 44 : 58 + (isPhone() ? height - cardTop() : 0), edges = hop && isPhone() ? 62 : 44, xs = pts.map(p => flatX(p[1])), ys = pts.map(p => flatY(p[0]));
   const [x0, x1, y0, y1] = [Math.min(...xs), Math.max(...xs), Math.min(...ys), Math.max(...ys)];
-  const scale = 2 ** Math.min(maxZoom, Math.floor(Math.log2(Math.min((width - 88) / (x1 - x0), (height - top - 44) / (y1 - y0)))));
+  const scale = 2 ** Math.min(maxZoom, Math.floor(Math.log2(Math.min((width - 2 * edges) / (x1 - x0), (height - top - foot) / (y1 - y0)))));
   ruler.font = `650 13px ${getComputedStyle(document.body).fontFamily}`;
   let left = -40, right = -40, up = 0; // what is missing at each edge, or below zero what there is to spare
   pts.forEach(([, , name], i) => {
     if (!name) return;
-    const x = width / 2 + (xs[i] - (x0 + x1) / 2) * scale, y = (top + height - 44) / 2 + (ys[i] - (y0 + y1) / 2) * scale, half = ruler.measureText(name).width / 2 + 12;
+    const x = width / 2 + (xs[i] - (x0 + x1) / 2) * scale, y = (top + height - foot) / 2 + (ys[i] - (y0 + y1) / 2) * scale, half = ruler.measureText(name).width / 2 + 12;
     left = Math.max(left, half - x), right = Math.max(right, x + half - width), up = Math.max(up, top - 12 - (y - 38));
   });
   const side = left > 0 ? Math.max(0, Math.min(left, -right)) : right > 0 ? -Math.min(right, -left) : 0, down = Math.min(28, up);
-  return { top: top + down, right: 44 - side + (rtl() ? aside : 0), bottom: 44 - down, left: 44 + side + (rtl() ? 0 : aside) };
+  return { top: top + down, right: edges - side + (rtl() ? aside : 0), bottom: foot - down, left: edges + side + (rtl() ? 0 : aside) };
 }
 const OPEN_ON = { NA: [40, -98, 4], EU: [50, 10, 4], EA: [35, 118, 4], OC: [-29, 148, 4], SEA: [10, 108, 4], MEA: [18, 30, 3], SA: [-22, -62, 3] };
 const named = id => [POIS[id].lat, POIS[id].lon, state.labelMode !== 'none' && mapName(POIS[id])];
@@ -10093,7 +10157,7 @@ let followTimer = 0;
 document.querySelector('.panes').addEventListener('scroll', () => { followTimer ||= requestAnimationFrame(() => { followTimer = 0; followJump(); }); }, { passive: true });
 on('dayList', 'click', e => { if (!e.target.closest('[data-keepcar]')) return; state.keepCar = true; tripChanged(); toast(t('toastKeepCar')); });
 on('dayList', 'click', e => { const b = e.target.closest('[data-stay]'); if (b) stepStay(b, e.timeStamp); });
-on('dayList', 'click', e => { const b = e.target.closest('[data-hop]'); if (b) openCard(b.dataset.to, null, null, null, b.dataset.hop); });
+on('dayList', 'click', e => { const b = e.target.closest('[data-hop]'); if (b) openCrossing(b.dataset.to, b.dataset.hop); });
 on('dayList', 'click', e => {
   const kind = e.target.closest('[data-kind]')?.dataset.kind;
   if (kind) { state.costs.diesel[vehicle()] = kind === 'diesel'; costsChanged(); }
@@ -10135,14 +10199,14 @@ on('card', 'click', e => {
   if (b.dataset.open) return openCard(b.dataset.open);
   if (b.dataset.line) return openCard(id, null, b.dataset.line);
   if (b.dataset.ride) return openCard(id, null, null, +b.dataset.ride);
-  if (b.dataset.hop) return openCard(id, null, null, null, b.dataset.hop);
+  if (b.dataset.hop) return openCrossing(id, b.dataset.hop);
   if (b.dataset.card === 'photo') return openPhoto(id);
   if (b.dataset.card === 'air') return openAir(id);
   if (b.dataset.card === 'hops') return openHops(id);
   if (b.dataset.card === 'ferries') return openFerries(id);
   if (b.dataset.sight) return openCard(id, b.dataset.sight);
   if (b.dataset.go) return goToPoint(...b.dataset.go.split(',').map(Number));
-  ({ close: closeCard, back: () => openCard(id), toggle: () => toggleStop(id), voyage: () => addVoyage(b.dataset.port || id, +b.dataset.trip), unvoyage: removeVoyage, origin: () => chooseOrigin(id), end: () => chooseEnd(id), loop: () => setEnd(''), fly: () => flyToCity(id), lots: () => flyToLots(id), park: () => flyToPark(id), drive: () => flyToDrive(id), date: showDate, sights: () => showSights(id),
+  ({ close: closeCard, back: () => backToStop(id), toggle: () => toggleStop(id), voyage: () => addVoyage(b.dataset.port || id, +b.dataset.trip), unvoyage: removeVoyage, origin: () => chooseOrigin(id), end: () => chooseEnd(id), loop: () => setEnd(''), fly: () => flyToCity(id), lots: () => flyToLots(id), park: () => flyToPark(id), drive: () => flyToDrive(id), date: showDate, sights: () => showSights(id),
     show: () => { const at = state.card.sight ? CITY_ATTRACTIONS[id].find(x => x.id === state.card.sight) : POIS[id]; goToPoint(at.lat, at.lon); } })[b.dataset.card]();
 });
 // Without a signal there is no photo: the card does without, the large one says so. Neither event bubbles, so listen on the way down.
