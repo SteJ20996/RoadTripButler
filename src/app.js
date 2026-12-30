@@ -1974,12 +1974,14 @@ function socialHtml(tags) {
     <div class="tags">${rest.map(x => `<a href="${esc(href(x))}" target="_blank" rel="noopener">#${esc(x)}</a>`).join('')}</div>`;
 }
 // Many sources are named in Chinese. Who does not read it gets the site's address instead, except Japanese titles in Japanese.
-const pageName = ({ url, title }) => inChinese() || !/[\u3400-\u9fff]/.test(title) || state.lang === 'ja' && /[\u3040-\u30ff]/.test(title) ? content(title) : new URL(url).host.replace(/^www\./, '');
+// Some sites open a page only to members; the link says so.
+const gate = url => /(^|\.)ioverlander\.com$/.test(new URL(url).hostname) ? ` (${t('needLogin')})` : '';
+const pageName = ({ url, title }) => (inChinese() || !/[\u3400-\u9fff]/.test(title) || state.lang === 'ja' && /[\u3040-\u30ff]/.test(title) ? content(title) : new URL(url).host.replace(/^www\./, '')) + gate(url);
 // Entries added after the original catalogue carry their sources and the day they were checked.
 function sourceHtml(x) {
   if (!x.sources?.length) return '';
   const day = intl('DateTimeFormat', { dateStyle: 'medium', timeZone: 'UTC' }).format(new Date(x.checked));
-  const links = x.sources.map(s => `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(pageName(s))}</a>`).join('<i class="sep"></i>');
+  const links = x.sources.map(s => s.url ? `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(pageName(s))}</a>` : esc(content(s.title))).join('<i class="sep"></i>');
   return `<small class="src">${esc(t('sources'))}: ${links} (${esc(t('checkedOn', { d: day }))})</small>`;
 }
 const zoneTip = z => `${esc(t(z.advice ? 'advice' : 'hotels'))}: ${esc(content(z.advice || z.hotels))}`;
@@ -2111,7 +2113,7 @@ function campHtml(c, id) {
     <span>${dots(trailer && t('trailerMax', { n: lengthText(c.trailerMaxFt) }), c.sites && t('sites', { n: c.sites }), amenity('hookups') && t('hookups'), amenity('dump'), amenity('water'), amenity('showers'))}</span>
     ${c.price ? `<span>${esc(content(c.price))}</span>` : ''}${c.season && !c.shut ? `<span>${esc(content(c.season))}</span>` : ''}${shut ? `<span>${esc(t(shut[0] === shut[1] ? 'closedDay' : 'closedSpan', { a: dayText(shut[0]), b: dayText(shut[1]) }))}</span>` : ''}
     ${c.reserve ? `<span>${esc(content(c.reserve))}</span>` : !c.bookUrl && (c.reservable || c.firstCome) ? `<span>${esc(t(c.reservable ? 'reservableNoLink' : 'firstCome'))}</span>` : ''}
-    ${unreadNote(c)}${approxNote(c)}${placed(c) ? '' : `<span class="dim">${esc(t('noPin'))}</span>`}${c.hearsay ? `<span class="dim">${esc(t('hearsay'))}</span>` : ''}<span class="acts">${[c.bookUrl && !c.shut && outLink(c.bookUrl, t('bookCamp')), c.url && outLink(c.url, t('moreInfo')), placed(c) ? directions(c) : findLink(c, id)].filter(Boolean).join('')}</span>`;
+    ${unreadNote(c)}${approxNote(c)}${placed(c) ? '' : `<span class="dim">${esc(t('noPin'))}</span>`}${c.hearsay ? `<span class="dim">${esc(t('hearsay'))}</span>` : ''}<span class="acts">${[c.bookUrl && !c.shut && outLink(c.bookUrl, t('bookCamp')), c.url && outLink(c.url, t('moreInfo') + gate(c.url)), placed(c) ? directions(c) : findLink(c, id)].filter(Boolean).join('')}</span>`;
 }
 const viewFacts = v => `<span>${dots(t('reach_' + v.reach) + (v.walk ? ` ${content(v.walk)}` : ''), t('rv_' + v.rv), v.light && t(v.light))}</span>${approxNote(v)}`;
 const entranceFacts = e => `<span>${dots(content(e.road), content(e.season))}</span>${e.note ? `<span>${esc(content(e.note))}</span>` : ''}${approxNote(e)}`;
@@ -2293,9 +2295,10 @@ function limitHtml(id) {
   return x ? `<h3>${esc(t('limits'))}</h3><p>${esc(content(x.text))}</p>${x.unread ? `<p class="hint">${esc(t('unread'))}</p>` : ''}${sourceHtml({ checked: x.checked || LIMITS.checked, sources: [{ title: x.title, url: x.url }] })}` : '';
 }
 // Where to leave the car. Half of China's answers come from drivers and travel sites, which the card says.
+// `gone`: the page behind the answer was taken down and no other was found, so its source is a name without a link.
 function parkingHtml(id) {
   const { checked, stops } = DATA.PARKING, x = stops[id];
-  return x ? `<h3>${esc(t('parkCar'))}</h3><p>${esc(content(x.text))}</p>${x.hearsay || x.unread ? `<p class="hint">${esc(t(x.hearsay ? 'parkHearsay' : 'unread'))}</p>` : ''}${sourceHtml({ checked: x.checked || checked, sources: [{ title: x.title, url: x.url }] })}` : '';
+  return x ? `<h3>${esc(t('parkCar'))}</h3><p>${esc(content(x.text))}</p>${x.gone || x.hearsay || x.unread ? `<p class="hint">${esc(t(x.gone ? 'pageGone' : x.hearsay ? 'parkHearsay' : 'unread'))}</p>` : ''}${sourceHtml({ checked: x.checked || checked, sources: [{ title: x.title, url: x.url }] })}` : '';
 }
 function transitHtml(id) {
   const p = POIS[id], r = TRANSIT.cities[id];

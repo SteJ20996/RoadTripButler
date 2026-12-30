@@ -566,11 +566,7 @@
   "jiufen": {
    "min": 4.5,
    "max": 7.5,
-   "basis": "official",
-   "note": "各站停留加總，不含車程、野柳與平溪",
-   "url": "https://www.necoast-nsa.gov.tw/User/Article.aspx?Lang=1&SNo=04000439",
-   "title": "東北角金九懷舊之旅（東北角暨宜蘭海岸國家風景區）",
-   "unread": true
+   "basis": "estimate"
   },
   "jt": {
    "min": 2,
@@ -2801,10 +2797,7 @@
   "lushan": {
    "min": 16,
    "max": 24,
-   "basis": "guide",
-   "note": "2至3天，住牯嶺鎮，分西線、東線走",
-   "url": "https://www.sina.cn/news/article/nikmcpt0140915.html",
-   "title": "廬山玩幾天（新浪，2026年）"
+   "basis": "estimate"
   },
   "sanqingshan": {
    "min": 16,
@@ -8041,10 +8034,8 @@
   "att_ath_kerameikos": {
    "min": 1,
    "basis": "guide",
-   "note": "米其林綠色指南建議時間",
-   "url": "https://voyages.michelin.fr/europe/grece/attique/athina/athenes/musee-dart-islamique-dathenes",
-   "title": "Athènes - Le Guide Vert Michelin（鄰近景點欄）",
-   "unread": true
+   "url": "https://www.davestravelpages.com/archaeological-museum-of-kerameikos/",
+   "title": "Dave's Travel Pages: Kerameikos"
   },
   "att_ath_nam": {
    "min": 3,
@@ -8102,12 +8093,11 @@
    "title": "FAQ - Gedenkstätte Berlin-Hohenschönhausen"
   },
   "att_ber_neues": {
-   "min": 3,
+   "min": 1,
+   "max": 2,
    "basis": "guide",
-   "note": "米其林綠色指南建議時間",
-   "url": "https://voyages.michelin.fr/europe/allemagne/berlin/musee-de-la-marche-de-brandebourg",
-   "title": "Berlin - Le Guide Vert Michelin（鄰近景點欄）",
-   "unread": true
+   "url": "https://www.european-traveler.com/germany/visit-the-neues-museum-with-bust-of-nefertiti-in-berlin/",
+   "title": "European Traveler: Neues Museum, Berlin"
   },
   "att_ber_reichstag": {
    "min": 0.35,
@@ -8328,11 +8318,11 @@
   },
   "att_lis_jeronimos": {
    "min": 1,
+   "max": 2,
    "basis": "guide",
-   "note": "米其林綠色指南：迴廊 1 小時，不含排隊",
-   "url": "https://voyages.michelin.fr/europe/portugal/lisbonne/lisbonne/jardin-des-dames",
-   "title": "Lisbonne - Le Guide Vert Michelin（鄰近景點欄）",
-   "unread": true
+   "url": "https://www.headout.com/blog/jeronimos-monastery/",
+   "title": "Headout: Jerónimos Monastery",
+   "note": "不含排隊"
   },
   "att_lon_highgate": {
    "min": 1.2,
@@ -8398,8 +8388,8 @@
    "min": 0.35,
    "basis": "guide",
    "note": "只算團體免費導覽，約 20 分鐘",
-   "url": "https://www.esmadrid.com/en/tourist-information/ermita-de-san-antonio-de-la-florida",
-   "title": "San Antonio de la Florida Chapel - esMadrid"
+   "url": "https://www.madridcitytourism.com/en/points-of-interest/ermita-de-san-antonio-de-la-florida",
+   "title": "San Antonio de la Florida Chapel - Madrid City Tourism"
   },
   "att_mad_prado": {
    "min": 1,
@@ -8573,17 +8563,16 @@
   "att_par_moreau": {
    "min": 1,
    "basis": "guide",
-   "url": "https://voyages.michelin.fr/europe/france/ile-de-france/paris/musee-gustave-moreau",
-   "title": "Musée Gustave-Moreau - Le Guide Vert Michelin",
+   "url": "https://parisjetaime.com/eng/culture/musee-national-gustave-moreau-p1087",
+   "title": "Paris je t’aime: Musée national Gustave Moreau",
    "unread": true
   },
   "att_par_saintechapelle": {
-   "min": 1,
-   "basis": "guide",
-   "note": "米其林綠色指南建議時間，不含安檢排隊",
-   "url": "https://voyages.michelin.fr/europe/france/ile-de-france/paris/palais-de-justice-de-paris",
-   "title": "Paris - Le Guide Vert Michelin（鄰近景點欄）",
-   "unread": true
+   "min": 0.75,
+   "basis": "official",
+   "url": "https://www.sainte-chapelle.fr/en/groups-tourism-professionals/associations-clubs-and-independent-groups/self-guided-tour",
+   "title": "Sainte-Chapelle: Self-guided tour",
+   "note": "官方建議 45 分鐘，不含安檢排隊"
   },
   "att_pdx_powell": {
    "min": 1,
@@ -8611,10 +8600,9 @@
    "min": 2,
    "max": 3,
    "basis": "guide",
-   "note": "城堡 2 小時（米其林）；官方語音導覽全長約 3 小時",
-   "url": "https://voyages.michelin.fr/europe/republique-tcheque/prague/troisieme-cour-du-chateau-de-prague",
-   "title": "Prague - Le Guide Vert Michelin（鄰近景點欄）",
-   "unread": true
+   "url": "https://www.tiqets.com/blog/your-guide-to-visiting-prague-castle-in-2024/",
+   "title": "Tiqets: Your guide to visiting Prague Castle",
+   "note": "只看重點約 2 小時；完整一圈約 3 小時"
   },
   "att_prg_muller": {
    "min": 1.25,
@@ -8838,11 +8826,10 @@
   },
   "att_vce_sanrocco": {
    "min": 1,
+   "max": 1.5,
    "basis": "guide",
-   "note": "米其林綠色指南建議時間",
-   "url": "https://voyages.michelin.fr/europe/italie/venetie/venise/venise/palazzo-bernardo",
-   "title": "Venise - Le Guide Vert Michelin",
-   "unread": true
+   "url": "https://www.nomads-travel-guide.com/places/scuola-grande-di-san-rocco/",
+   "title": "Nomads Travel Guide: Scuola Grande di San Rocco"
   },
   "att_vie_drittemann": {
    "min": 0.75,
@@ -8899,11 +8886,11 @@
    "title": "Ma Promenade - Pavillon Le Corbusier"
   },
   "att_zur_fraumuenster": {
-   "min": 0.25,
+   "min": 0.5,
+   "max": 0.75,
    "basis": "guide",
-   "note": "米其林綠色指南建議時間",
-   "url": "https://voyages.michelin.fr/europe/suisse/zurich/zurich/musee-rietberg",
-   "title": "Zurich - Le Guide Vert Michelin",
+   "url": "https://www.myswitzerland.com/en/experiences/fraumuenster-church/",
+   "title": "Switzerland Tourism: Fraumünster church",
    "unread": true
   },
   "att_zur_kunsthaus": {

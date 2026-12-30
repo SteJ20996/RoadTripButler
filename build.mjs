@@ -36,7 +36,6 @@ addStops(data, JSON.parse(read('data/asia_stops.json')));
 addStops(data, JSON.parse(read('data/extra_stops.json')));
 addSights(data, JSON.parse(read('data/city_sights.json')));
 addSights(data, JSON.parse(read('data/asia_sights.json')));
-markMedia(data);
 // Which stops the map leaves out when it is zoomed out, and from which zoom each comes in.
 setZooms(data, Object.fromEntries(read('data/fame.txt').split('\n').filter(l => l && l[0] !== '#').map(l => [l.split('|')[0], +l.split('|')[2]])));
 // Food beyond the Asian places the catalogue lists, for its cities elsewhere: what to eat, and the page that says so.
@@ -47,9 +46,10 @@ for (const [id, list] of Object.entries(foods.cities)) {
   micro.foods = [...(micro.foods || []), ...list.map(({ name, why, lat, lon, url, title }) => ({ name, why, lat, lon, url, title, checked: foods.checked }))];
 }
 
-// Two original texts name the project's internal code or a map standard; visitors get plain words.
+// Two original texts name the project's internal code or a map standard; visitors get plain words. Temple Square has a new address.
 for (const [o, key, from, to] of [
   [data.CITY_MICRO.shanghai.zones[0], 'note', 'Google 路圖有 GCJ-02 偏移，SJRT01 已自動校正', 'Google 路圖在中國大陸會偏移，本站已自動校正'],
+  [data.CITY_ATTRACTIONS.slc[0], 'resUrl', 'https://www.templesquare.com/', 'https://www.templesquare.org/eng/home'],
   [data.POIS.beijing, 'summary', 'Google 地圖中國大陸路網採用 GCJ-02 偏移且更新滯後', 'Google 地圖在中國大陸的道路位置會偏移，更新也較慢'],
 ]) {
   if (!o[key].includes(from)) throw new Error(`text to reword not found: ${from}`);
@@ -69,6 +69,7 @@ for (const [id, c] of Object.entries(checks.stops)) {
   if (c.notice) (data.NOTICES ||= {})[id] = { ...c.notice, checked: checks.checked };
   data.CHECKS.stops[id] = { ...(c.sources && { sources: c.sources }), ...(c.open && { open: true }) };
 }
+markMedia(data);
 movePins(data, checks); // and the corridors that end at a corrected pin
 
 // Park guides and campgrounds. Stations with neither simply show no park section.

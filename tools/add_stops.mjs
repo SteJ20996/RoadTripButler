@@ -160,9 +160,9 @@ export function addPorts(data, cruise, roads = null, calls = null, times = null)
 
 // Where no official page was found, the card links to a news report, a ticket seller or a travel guide, and must not call it official.
 const MEDIA = new RegExp(`(^|\\.)(${[
-  'ctrip|trip|qunar|sina|sohu|ifeng|qq|163|mafengwo|dahepiao|koreacharts|telltrip|ktriptips|l-tike|at-s|walkerplus|jalan|chinahighlights|travelchinaguide|thechinajourney|csair|scol'.replace(/[^|]+/g, '$&.com'),
+  'ctrip|trip|qunar|sina|sohu|ifeng|qq|163|mafengwo|dahepiao|koreacharts|telltrip|ktriptips|l-tike|at-s|walkerplus|jalan|chinahighlights|travelchinaguide|thechinajourney|csair|scol|nationalgeographic'.replace(/[^|]+/g, '$&.com'),
   '(sina|gmw|news|thepaper|chinabound|people|cnr|cctv).c(n|om|om.cn)|(chinadaily|chinanews|scol|voc).com.cn',
-  'tuoitre.vn|goasia.cc|chido.jp|rurubu.jp|ana.co.jp|wikivoyage.org|wikipedia.org'].join('|').replace(/\./g, '\\.')})$`);
+  'tournews.tw|tuoitre.vn|goasia.cc|chido.jp|rurubu.jp|ana.co.jp|wikivoyage.org|wikipedia.org'].join('|').replace(/\./g, '\\.')})$`);
 export function markMedia(data) {
   for (const p of Object.values(data.POIS)) if (p.resUrl && MEDIA.test(new URL(p.resUrl).hostname)) p.media = true;
   return data;
