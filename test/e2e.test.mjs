@@ -2684,6 +2684,52 @@ test('browser', opts, async s => {
         await m.tap('#findClear');
       }
     }),
+    s.test('on a phone the pin of an open card stands between the buttons and the card, on both maps', async t => {
+      for (const [width, height] of [[390, 760], [360, 640], [760, 390]]) {
+        const p = await open(t, { phone: true, state: { origin: '', selected: [], started: true } });
+        await p.setViewportSize({ width, height });
+        const stands = async (sel, why) => {
+          const at = () => p.evaluate(q => { const box = x => document.querySelector(x)?.getBoundingClientRect(), r = box(q); return [box('.map-top').bottom, r?.top, r?.bottom, box('#card').top, r && (r.left + r.right) / 2].map(Math.round); }, sel);
+          await p.waitForFunction(([q, w]) => { const r = document.querySelector(q)?.getBoundingClientRect(), c = document.querySelector('#card').getBoundingClientRect(); return r && c.height && r.top >= document.querySelector('.map-top').getBoundingClientRect().bottom - 1 && r.bottom <= c.top && Math.abs((r.left + r.right) / 2 - w / 2) < 3; }, [sel, width])
+            .catch(async () => assert.fail(`${why} ${width} x ${height}: ${await at()}`));
+        };
+        const find = async (q, group, name) => {
+          await p.tap('#findBtn');
+          await p.fill('#findBox', q);
+          await p.locator(`#findBody [data-group=${group}] li button`, { hasText: name }).first().tap();
+        };
+        await find('巨石陣', 'stop', '巨石陣');
+        await stands('#leafletMap .dot[data-stop=stonehenge]', 'a stop that was looked for');
+        const rest = () => p.evaluate(async () => { const y = () => document.querySelector('#leafletMap .dot[data-stop=stonehenge]').getBoundingClientRect().top; for (let was = NaN; was !== y();) { was = y(); await new Promise(ok => setTimeout(ok, 250)); } return y(); }), seen = await rest(); // the flight is over
+        await p.tap('#card .x');
+        await p.locator('#leafletMap .dot[data-stop=stonehenge]').tap();
+        await p.waitForSelector('#card:not([hidden])');
+        assert.equal(await rest(), seen, 'the map stays when the card leaves the pin free');
+        await find('倫敦塔', 'sight', '倫敦塔 ');
+        await p.waitForFunction(() => {
+          const bar = document.querySelector('.map-top').getBoundingClientRect().bottom, card = document.querySelector('#card').getBoundingClientRect();
+          return card.height && [...document.querySelectorAll('#leafletMap .spot.sight')].some(e => { const r = e.getBoundingClientRect(); return e.nextSibling?.textContent.includes('倫敦塔') && r.top >= bar - 1 && r.bottom <= card.top && Math.abs((r.left + r.right) / 2 - innerWidth / 2) < 3; });
+        }).catch(() => assert.fail(`a sight ${width} x ${height}`));
+        if (height < 600) continue;
+        // a pin far down on the map: its own card would lie on it
+        await p.tap('#card .x');
+        await p.tap('#resetBtn');
+        await p.waitForTimeout(600);
+        const low = await p.evaluate(() => { const end = document.querySelector('#stage').getBoundingClientRect().bottom - 90, top = innerHeight * .4; return [...document.querySelectorAll('#leafletMap .dot[data-stop]')].find(e => { const r = e.getBoundingClientRect(), x = (r.left + r.right) / 2, y = (r.top + r.bottom) / 2; return r.width && x > 40 && x < innerWidth - 60 && y > top && y < end && document.elementFromPoint(x, y) === e; })?.dataset.stop; });
+        assert.ok(low, 'a dot in the lower half');
+        await p.locator(`#leafletMap .dot[data-stop=${low}]`).tap();
+        await stands(`#leafletMap .dot[data-stop=${low}]`, `a pin that was pressed (${low})`);
+      }
+      const g = await open(t, { google: true, phone: true, state: { origin: '', selected: [] } });
+      await g.tap('#layersBtn');
+      await useGoogle(g);
+      await g.tap('#findBtn');
+      await g.fill('#findBox', '巨石陣');
+      await g.locator('#findBody [data-group=stop] li button').first().tap();
+      await g.waitForSelector('#card:not([hidden])');
+      const y = await g.evaluate(() => { const map = __g.maps.at(-1), c = map.getCenter(), flat = lat => 128 - 128 * Math.atanh(Math.sin(lat * Math.PI / 180)) / Math.PI, box = q => document.querySelector(q).getBoundingClientRect(); return [box('.map-top').bottom, box('#stage').height / 2 + (flat(51.18316) - flat(c.lat())) * 2 ** map.getZoom(), box('#card').top]; });
+      assert.ok(y[0] + 11 <= y[1] && y[1] + 11 <= y[2], `Google ${y.map(Math.round)}`);
+    }),
     s.test('search: on Google a sight is flown to and tells what it knows', async t => {
       const p = await open(t, { google: true, state: { selected: [], origin: '' } });
       await useGoogle(p);
@@ -3673,11 +3719,15 @@ test('browser', opts, async s => {
       await rest();
       assert.equal(await zoom(), z + 1);
       // Slow taps are two taps, and a finger that only moves the map does not zoom it.
-      await p.touchscreen.tap(60, 420);
+      const free = await p.evaluate(() => { // where no pin is near: its card would move the map
+        const pins = [...document.querySelectorAll('#leafletMap .item')].map(e => e.getBoundingClientRect()).filter(r => r.width);
+        for (let y = 480; y > 180; y -= 10) for (let x = 40; x < 330; x += 10) if (pins.every(r => Math.hypot((r.left + r.right) / 2 - x, (r.top + r.bottom) / 2 - y) > 45)) return [x, y];
+      });
+      await p.touchscreen.tap(...free);
       await p.waitForTimeout(500);
-      await p.touchscreen.tap(60, 420);
+      await p.touchscreen.tap(...free);
       await rest();
-      if (await p.isVisible('#card')) await p.click('#card .x');
+      assert.equal(await p.isHidden('#card'), true);
       await touch('touchStart', 150, 300);
       for (let i = 1; i <= 6; i++) await touch('touchMove', 150 + 15 * i, 300);
       await touch('touchEnd');
