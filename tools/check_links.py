@@ -3,18 +3,22 @@
   python3 -m venv SOMEWHERE && SOMEWHERE/bin/pip install aiohttp protego
   SOMEWHERE/bin/python tools/check_links.py OUT.jsonl          about 25 minutes; run it again to go on where it stopped
   SOMEWHERE/bin/python tools/check_links.py OUT.jsonl --again  asks once more for all that did not answer with a page
-  SOMEWHERE/bin/python tools/check_links.py OUT.jsonl --show   what to look at, with the data file each link comes from
+  SOMEWHERE/bin/python tools/check_links.py OUT.jsonl --show   what has changed since the last time, with the data file each link comes from
+  SOMEWHERE/bin/python tools/check_links.py OUT.jsonl --keep   once a person has looked at all of that: writes tools/links_seen.txt
   SOMEWHERE/bin/python tools/check_links.py OUT.jsonl --read URL ...   only these, for a new address before it goes into the data
 
 Changes nothing in data/. A program sees less than a visitor does: what it cannot open is not thereby dead. So a person looks at the
 list, opens the page, finds where it went, and only then changes the data. Before a "not found" is believed, ask for the home page of that
 site: where even that answers 404 (all of ohio.gov, comunidad.madrid), programs are turned away and visitors are not.
 
+tools/links_seen.txt holds the links that look wrong and were found right, or could not be judged, each with the day it first looked so.
+What cannot be reached is shown again after six weeks: by then it is more than a bad day.
+
 robots.txt is read before the first page of a site and kept to. One page at a time from each site, a second or more apart. No language is
 asked for: some sites send a visitor who wants English to a page that does not exist. Wikipedia and its sisters are asked through their
 API, fifty titles at a time, under the name of this site, as their robot policy wants.
 """
-import asyncio, collections, glob, html, json, os, re, sys, time
+import asyncio, collections, datetime, glob, html, json, os, re, sys, time
 from urllib.parse import unquote, urlencode, urljoin, urlsplit
 
 import aiohttp
@@ -257,6 +261,25 @@ def state(x):
 
 # Nothing to look at: the site turns programs away, or cuts them off, whatever the page.
 QUIET = 'may not read', 'refused', 'cut off'
+# These may pass by themselves, so they are not taken for good.
+PASSING, PATIENCE = ('down', 'error', 'no address?', 'certificate'), 42
+SEEN = ROOT + '/tools/links_seen.txt'
+
+
+def seen():
+    """What the last person who looked has settled: link -> (state, day it began)."""
+    rows = [l.rstrip('\n').split('\t') for l in open(SEEN, encoding='utf8') if l[0] != '#'] if os.path.exists(SEEN) else []
+    return {u: (what, day) for what, day, u in rows}
+
+
+def flagged(last):
+    """The published links that do not simply stand: link -> state. One that leads elsewhere is a new case when it leads somewhere new."""
+    out = {}
+    for u in shown():
+        what = state(last[u]) if u in last else None
+        if what and what not in QUIET:
+            out[u] = f'{what}: {urlsplit(last[u]["end"]).hostname}' if what == 'another site' else what
+    return out
 
 
 def uses():
@@ -274,7 +297,7 @@ def uses():
 
 
 def main():
-    if len(sys.argv) < 2 or sys.argv[1].startswith('-') or not set(sys.argv[2:3]) <= {'--again', '--show', '--read'}:
+    if len(sys.argv) < 2 or sys.argv[1].startswith('-') or not set(sys.argv[2:3]) <= {'--again', '--show', '--keep', '--read'}:
         sys.exit(__doc__)
     path, args = sys.argv[1], sys.argv[2:]
     last = {}  # the last answer counts
@@ -282,15 +305,30 @@ def main():
         for line in open(path, encoding='utf8'):
             x = json.loads(line)
             last[x['u']] = x
+    today = datetime.date.today()
+    if '--show' in args or '--keep' in args:
+        now, before, at = flagged(last), seen(), uses()
+        since = {u: before[u][1] if before.get(u, ('',))[0] == what else str(today) for u, what in now.items()}
+    if '--keep' in args:
+        with open(SEEN, 'w', encoding='utf8') as out:
+            out.write('# Looked at by a person. Written by tools/check_links.py --keep: state, first day, link\n')
+            out.writelines(f'{what}\t{since[u]}\t{u}\n' for u, what in sorted(now.items(), key=lambda x: (x[1], x[0])))
+        return print(len(now), 'links kept in', os.path.relpath(SEEN, ROOT))
     if '--show' in args:
-        at, of = uses(), collections.defaultdict(list)
-        for x in last.values():
-            of[state(x) or 'stands'].append(x)
+        of = collections.defaultdict(list)
+        for u, what in now.items():
+            days = (today - datetime.date.fromisoformat(since[u])).days
+            if before.get(u, ('',))[0] != what:
+                of[what].append(u)
+            elif what in PASSING and days > PATIENCE:
+                of[f'{what} for {days} days'].append(u)
         for what, list_ in sorted(of.items(), key=lambda x: len(x[1])):
             print(f'\n{what}: {len(list_)}')
-            for x in list_ if what not in ('stands', *QUIET) else ():
-                print(' ', x['u'], *([] if x['end'] == x['u'] else ['->', x['end']]), '|', x.get('t') or x.get('e', ''), '|', ' '.join(at[x['u']][:3]))
-        return
+            for u in list_:
+                x = last[u]
+                print(' ', u, *([] if x['end'] == u else ['->', x['end']]), '|', x.get('t') or x.get('e', ''), '|', ' '.join(at[u][:3]))
+        quiet = sum(state(x) in QUIET for x in last.values())
+        return print(f'\n{len(last)} links asked. {quiet} sites\' pages may not be read by a program. {len(now) - sum(map(len, of.values()))} others are as they were.')
     links = args[1:] if args[:1] == ['--read'] else [u for u in shown() if (u in last and state(last[u]) not in (None, *QUIET, 'words')) == ('--again' in args) and ('--again' in args or u not in last)]
     print(len(links), 'links')
     with open(path, 'a', encoding='utf8') as out:
