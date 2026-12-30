@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="version" content="c1f091f66351">
+<meta name="version" content="f308c6fa7ac0">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>RoadTrip Butler: Free Road Trip Planner and Map</title>
 <meta name="description" content="Free road trip planner: choose a start, an end, and the number of days to get each day’s route, driving time, and overnight stop. 180 suggested trips worldwide, RV campgrounds, park entrances, and city safety zones.">
@@ -1188,14 +1188,14 @@ legend { font-weight: 700; font-size: 16px; padding: 0; margin-bottom: 8px; }
 .report summary { display: inline-flex; align-items: center; padding: 8px 12px; border: 1px solid var(--line); border-radius: 9px; font-size: 14px; font-weight: 600; cursor: pointer; }
 .report summary::after { margin-inline: 10px 2px; translate: 0 -2px; }
 .report[open] summary::after { translate: 0 2px; }
-.report form { display: grid; gap: 12px; margin-top: 12px; }
-.report label { display: grid; gap: 4px; font-weight: 650; font-size: 14px; }
+.report form, .ask { display: grid; gap: 12px; margin-top: 12px; }
+:is(.report, .ask) label { display: grid; gap: 4px; font-weight: 650; font-size: 14px; }
 /* 16 pixels: below that an iPhone zooms the whole page in when the box is tapped */
-.report :is(select, textarea, input) { width: 100%; padding-block: 10px; border: 1px solid var(--line); border-radius: 9px; background-color: var(--bg); color: var(--ink); font: 16px/1.4 inherit; font-family: inherit; font-weight: 400; }
-.report :is(textarea, input) { padding-inline: 10px; }
-.report textarea { resize: vertical; }
-.report input.sr { width: 1px; padding: 0; border: 0; }
-.report small { color: var(--muted); font-size: 13px; }
+:is(.report, .ask) :is(select, textarea, input) { width: 100%; padding-block: 10px; border: 1px solid var(--line); border-radius: 9px; background-color: var(--bg); color: var(--ink); font-size: 16px; line-height: 1.4; font-family: inherit; font-weight: 400; }
+:is(.report, .ask) :is(textarea, input) { padding-inline: 10px; }
+:is(.report, .ask) textarea { resize: vertical; }
+:is(.report, .ask) input.sr { width: 1px; padding: 0; border: 0; }
+:is(.report, .ask) small { color: var(--muted); font-size: 13px; }
 .report [role=status] { font-weight: 600; }
 .report [role=status]:empty { display: none; }
 .body.hop > p + p { margin-top: 10px; }
@@ -1321,12 +1321,16 @@ dialog ol { padding-inline-start: 20px; margin: 8px 0; }
 #shareDialog .scroll { display: flex; flex-direction: column; gap: 12px; padding-bottom: 16px; }
 #shareDialog .scroll > * { flex: none; }
 #shareDialog [hidden] { display: none; }
-#shareLink, #shareText { width: 100%; border: 1px solid var(--line); border-radius: 10px; padding: 12px; background: var(--sunk); color: var(--ink); font: 14px/1.55 inherit; font-family: inherit; }
+#shareLink, #shareText { width: 100%; border: 1px solid var(--line); border-radius: 10px; padding: 12px; background: var(--sunk); color: var(--ink); font-size: 14px; line-height: 1.55; font-family: inherit; }
 #shareLinkRow:not(.view) > :not(input) { display: none; }
 #shareLinkRow.view { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 8px; }
 #shareLinkRow.view input { text-overflow: ellipsis; }
 #shareLinkRow.view p { grid-column: 1 / -1; margin: 0; }
 #shareShortBox p { margin: 2px 0 0; }
+#offerForm { margin: 0; }
+[dir=rtl] #offerForm :placeholder-shown { direction: rtl; } /* an empty box with dir=auto would begin on the left */
+#offerSays { margin: 0; font-weight: 600; }
+#offerSays:empty { display: none; }
 #shareDialog .field-row input[type=checkbox] { margin-inline-end: 0; }
 #shareLinkRow .wide { width: auto; padding: 10px 14px; }
 #readDialog { width: min(920px, calc(100% - 24px)); height: calc(100% - 24px); padding: 0; }
@@ -1348,7 +1352,7 @@ dialog ol { padding-inline-start: 20px; margin: 8px 0; }
 #exportDialog .scroll { display: flex; flex-direction: column; gap: 12px; padding-bottom: 10px; }
 #exportDays[hidden] { display: none; }
 #exportPart { min-height: 40px; max-width: 76%; border: 1px solid var(--line); background-color: var(--bg); color: var(--ink); font-weight: 600; text-overflow: ellipsis; font-variant-numeric: tabular-nums; }
-#exportText { flex: 1; min-height: 220px; width: 100%; resize: none; border: 1px solid var(--line); border-radius: 10px; padding: 12px; background: var(--sunk); color: var(--ink); font: 13px/1.55 inherit; font-family: inherit; }
+#exportText { flex: 1; min-height: 220px; width: 100%; resize: none; border: 1px solid var(--line); border-radius: 10px; padding: 12px; background: var(--sunk); color: var(--ink); font-size: 13px; line-height: 1.55; font-family: inherit; }
 #exportText[hidden], #exportMap[hidden], #exportCopy[hidden] { display: none; }
 #exportMap li { display: flex; align-items: center; gap: 10px; min-height: 40px; border-bottom: 1px solid var(--line); }
 #exportMap b { margin-inline-start: auto; font-variant-numeric: tabular-nums; }
@@ -1434,6 +1438,12 @@ ul.ways li small { display: flex; flex-wrap: wrap; gap: 0 12px; color: var(--mut
 #card .tours li small { color: var(--muted); }
 .picker .tours li small { grid-column: 1 / -1; }
 .picker .tours li .rank { grid-row: 1; color: var(--muted); }
+.offered li { padding-bottom: 8px; border-bottom: 1px solid var(--line); }
+.picker .offered li > button { padding-bottom: 6px; border: 0; }
+.offered p { margin: 0; white-space: pre-line; overflow-wrap: anywhere; }
+.offered .by { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0 12px; color: var(--muted); font-size: 14px; }
+.picker .offered .by button { display: inline-block; width: auto; min-height: 0; padding: 6px 0; border: 0; font-size: inherit; }
+.offered .report { margin: 6px 0; }
 .tour-by { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: 6px; margin-top: 12px; }
 .tour-by select { --in: 12px; min-height: 44px; width: 100%; border: 1px solid var(--line); border-radius: 10px; background-color: var(--bg); text-overflow: ellipsis; }
 #planTour + .segmented { margin-top: 12px; }
@@ -2028,6 +2038,7 @@ dl.ride .link { padding: 0; min-height: 0; text-align: start; }
       <button type="button" data-as="link" data-t="shLink"></button>
       <button type="button" data-as="picture" data-t="shPicture"></button>
       <button type="button" data-as="pdf">PDF</button>
+      <button type="button" data-as="offer" data-t="ofTab"></button>
     </div>
     <p class="hint" id="shareHint"></p>
     <div id="shareLinkRow"><input id="shareLink" readonly dir="ltr" data-aria="shLink" spellcheck="false"><button type="button" class="wide" id="shareCopyLink" data-t="shCopyLink"></button><p class="hint" data-t="shViewHint"></p></div>
@@ -2036,6 +2047,15 @@ dl.ride .link { padding: 0; min-height: 0; text-align: start; }
     <label id="shareCodeRow" class="field-row"><span data-t="shCode"></span><input type="checkbox" id="shareCode" checked></label>
     <div id="shareWords"><div class="row-between"><h3 id="shareWordsTitle" data-t="shWords"></h3><button type="button" class="link" id="shareCopy" data-t="shCopyWords"></button></div>
       <textarea id="shareText" rows="8" aria-labelledby="shareWordsTitle" spellcheck="false"></textarea></div>
+    <p id="offerSays" role="status"></p>
+    <form id="offerForm" class="ask" novalidate>
+      <label><span data-t="ofTitle"></span><input name="title" type="text" maxlength="60" dir="auto"></label>
+      <label><span data-t="ofNote"></span><textarea name="note" rows="5" maxlength="500" dir="auto" data-ph="ofNoteHint"></textarea></label>
+      <label><span data-t="ofMonth"></span><select name="month" id="offerMonth"></select></label>
+      <label><span data-t="ofNick"></span><input name="nick" type="text" maxlength="30" dir="auto" autocomplete="off" placeholder=" "></label>
+      <input name="website" type="text" class="sr" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <small id="offerTerms"></small>
+    </form>
   </div>
   <footer><button type="button" class="wide primary" id="shareDo"></button><button type="button" class="wide" id="shareSend" data-t="xpShare" hidden></button></footer>
 </dialog>
@@ -4272,7 +4292,7 @@ function createCore(DATA) {
     stop, homeOf, inside, insideId, placesIn, settle, stayOf,
     REGION_PRESETS, continentOf, countryOf, countryAt, listedUnder, CHINA, landsBetween, isInMainlandChina, wgs84ToGcj02, straightMiles, seaLegType,
     legInfo, crossingPaths, drivePaths, shipsOn, byFerry, deckHours, partyFare, keepCar: on => { onDeck = !!on; }, crowMph, corridor, roadBetween, roadPath, slicePath, seaArcs, seaPaths, cruisePaths, optimizeRoute, stopOrder, buildItinerary: inSeason(buildItinerary), planTrip: inSeason(planTrip), waysFor, otherWays, heading, bearing, wholeTrip: inSeason(wholeTrip), TOURS, tour, plainTour, clock, retime: inSeason(retime), season, WINTER, reverseHwy, visitHours, sunTime, zoneOffset, planStay, roadSpan, decodeLine, sharesRoad, followsRoad, poisInStates,
-    presetStops, nearbyIds, autoSelect, scoreTier, currencyOf, findPrices, tripCosts, nightsOf, nightPrice, priceOn, cheapestPasses, milesByLand, airportsOf, hopBetween
+    presetStops, advisedAgainst, nearbyIds, autoSelect, scoreTier, currencyOf, findPrices, tripCosts, nightsOf, nightPrice, priceOn, cheapestPasses, milesByLand, airportsOf, hopBetween
   };
 }
 
@@ -4889,6 +4909,28 @@ const STRINGS = {
   shShort: ['短網址', 'Short link', '짧은 링크', '短い URL', 'Lien court', 'Enlace corto', 'Link curto', 'رابط قصير'],
   shShortHint: ['聊天室會顯示這趟行程的名稱和路線圖。打開這個視窗時，站點、天數、日期和偏好就存到我們的網站上，沒有姓名，也不記是誰存的。關掉後用長連結，不再存任何東西。', 'Chats show the name and a sketch of the route. Opening this window keeps the stops, days, dates and preferences on our site, without a name or who sent them. Turn it off for a long link, and nothing more is kept.', '채팅방에 일정 이름과 경로 그림이 보입니다. 이 창을 열면 경유지, 일수, 날짜, 선호 설정이 우리 사이트에 저장되며 이름이나 누가 저장했는지는 남지 않습니다. 끄면 긴 링크를 쓰고 더는 저장하지 않습니다.', 'チャットに旅程の名前とルート図が表示されます。この画面を開くと、立ち寄り先、日数、日付、設定を当サイトに保存しますが、名前や誰が保存したかは残しません。オフにすると長いリンクになり、以後は保存しません。', 'Les messageries montrent le nom et un croquis du trajet. En ouvrant cette fenêtre, les étapes, les jours, les dates et les préférences sont gardés sur notre site, sans nom ni trace de l’expéditeur. Désactivé, le lien est long et plus rien n’est gardé.', 'Los chats muestran el nombre y un croquis de la ruta. Al abrir esta ventana, las paradas, los días, las fechas y las preferencias se guardan en nuestro sitio, sin nombre ni quién los envió. Si lo desactivas, el enlace es largo y no se guarda nada más.', 'Os chats mostram o nome e um esboço da rota. Ao abrir esta janela, as paradas, os dias, as datas e as preferências ficam guardados no nosso site, sem nome nem quem enviou. Desative para usar um link longo e não guardar mais nada.', 'تعرض المحادثات اسم الرحلة ورسمًا للمسار. عند فتح هذه النافذة تُحفظ المحطات والأيام والتواريخ والتفضيلات على موقعنا دون اسم أو معرفة المرسل. أوقفه لاستخدام رابط طويل دون حفظ أي شيء آخر.'],
   shShortNot: ['短網址現在做不出來，先給你長連結。', 'The short link cannot be made right now, so here is the long one.', '지금은 짧은 링크를 만들 수 없어 긴 링크를 드립니다.', '短い URL を今は作れないため、長いリンクを表示しています。', 'Le lien court ne peut pas être créé pour l’instant ; voici le lien long.', 'Ahora no se puede crear el enlace corto; aquí tienes el largo.', 'Não foi possível criar o link curto agora; use o longo.', 'تعذّر إنشاء الرابط القصير الآن، وهذا هو الرابط الطويل.'],
+  ofTab: ['投稿', 'Publish', '투고', '投稿', 'Publier', 'Publicar', 'Publicar', 'نشر'],
+  ofHint: ['把這條路線放上網站的「旅人投稿」，讓所有人都看得到。我們看過才公開，不一定採用。出發日期不會送出。', 'Put this route on the site’s list “From travelers”, where everyone can see it. We read it first and may not take every route. Your departure date is not sent.', '이 경로를 모두가 볼 수 있는 ‘여행자 투고’ 목록에 올립니다. 먼저 저희가 읽어 보며, 모두 채택하지는 않습니다. 출발 날짜는 보내지 않습니다.', 'このルートをサイトの「旅人の投稿」に載せて、誰でも見られるようにします。先に私たちが読み、採用しないこともあります。出発日は送りません。', 'Mettez ce trajet dans la liste « Trajets de voyageurs », visible par tous. Nous le lisons d’abord et ne retenons pas tout. Votre date de départ n’est pas envoyée.', 'Pon esta ruta en la lista «De viajeros», visible para todos. Primero la leemos y no aceptamos todas. Tu fecha de salida no se envía.', 'Coloque esta rota na lista “De viajantes”, visível para todos. Primeiro nós a lemos e nem todas são aceitas. Sua data de partida não é enviada.', 'ضع هذا المسار في قائمة «من المسافرين» ليراه الجميع. نقرؤه أولًا وقد لا نقبل كل المسارات. لا يُرسل تاريخ انطلاقك.'],
+  ofTitle: ['路線名稱', 'Name of the route', '경로 이름', 'ルートの名前', 'Nom du trajet', 'Nombre de la ruta', 'Nome da rota', 'اسم المسار'],
+  ofNote: ['為什麼推薦', 'Why you recommend it', '추천하는 이유', 'おすすめする理由', 'Pourquoi vous le recommandez', 'Por qué la recomiendas', 'Por que você recomenda', 'لماذا توصي به'],
+  ofNoteHint: ['哪一段最值得？要注意什麼？', 'Which part is the best? What should people watch out for?', '어디가 가장 좋았나요? 주의할 점은요?', 'どこが一番よかったですか？気をつけることは？', 'Quelle est la plus belle partie ? À quoi faire attention ?', '¿Qué parte vale más la pena? ¿Con qué hay que tener cuidado?', 'Qual é a melhor parte? Com o que tomar cuidado?', 'ما أجمل جزء فيه؟ وما الذي يجب الانتباه إليه؟'],
+  ofMonth: ['建議幾月出發', 'Best month to set off', '추천 출발 월', 'おすすめの出発月', 'Meilleur mois de départ', 'Mejor mes para salir', 'Melhor mês para partir', 'أفضل شهر للانطلاق'],
+  ofAnyMonth: ['不指定', 'No preference', '상관없음', '指定なし', 'Sans préférence', 'Sin preferencia', 'Sem preferência', 'غير محدد'],
+  ofNick: ['暱稱（可不填）', 'Nickname (optional)', '별명 (선택)', 'ニックネーム（任意）', 'Pseudo (facultatif)', 'Apodo (opcional)', 'Apelido (opcional)', 'اسم مستعار (اختياري)'],
+  ofTerms: ['按「{send}」表示文字是你自己寫的，並同意我們公開、翻譯、修改或撤下。請不要寫真名、電話或信箱。公開後想撤下，在那條路線按「{report}」告訴我們。', 'By pressing “{send}” you confirm that you wrote the text yourself and agree that we may publish, translate, edit or remove it. Leave out real names, phone numbers and e-mail addresses. To have it taken down later, press “{report}” on that route.', '‘{send}’ 버튼을 누르면 직접 쓴 글이며, 저희가 공개, 번역, 수정 또는 삭제하는 데 동의하는 것입니다. 실명, 전화번호, 이메일은 쓰지 마세요. 나중에 내리고 싶으면 그 경로에서 ‘{report}’ 버튼을 눌러 알려 주세요.', '「{send}」を押すと、自分で書いた文章であり、当サイトが公開、翻訳、編集、削除することに同意したことになります。本名、電話番号、メールアドレスは書かないでください。後で取り下げたいときは、そのルートの「{report}」から知らせてください。', 'En appuyant sur « {send} », vous confirmez avoir écrit ce texte et acceptez que nous le publiions, traduisions, modifiions ou retirions. N’indiquez ni vrai nom, ni téléphone, ni e-mail. Pour le faire retirer, utilisez « {report} » sur ce trajet.', 'Al pulsar «{send}» confirmas que el texto es tuyo y aceptas que lo publiquemos, traduzcamos, editemos o retiremos. No pongas nombres reales, teléfonos ni correos. Para retirarla más tarde, pulsa «{report}» en esa ruta.', 'Ao tocar em “{send}”, você confirma que escreveu o texto e aceita que possamos publicar, traduzir, editar ou remover. Não coloque nomes reais, telefones nem e-mails. Para retirá-la depois, toque em “{report}” nessa rota.', 'بالضغط على «{send}» تؤكد أن النص من كتابتك وتوافق على أن ننشره أو نترجمه أو نعدّله أو نزيله. لا تكتب أسماء حقيقية أو أرقام هواتف أو بريدًا إلكترونيًا. لإزالته لاحقًا اضغط «{report}» عند ذلك المسار.'],
+  ofDo: ['送出投稿', 'Send route', '투고 보내기', '投稿を送る', 'Envoyer le trajet', 'Enviar ruta', 'Enviar rota', 'إرسال المسار'],
+  ofThanks: ['收到了，謝謝！我們看過以後才會公開。', 'Thank you, it has arrived. It will be public once we have read it.', '잘 받았습니다. 감사합니다! 저희가 읽은 뒤에 공개됩니다.', '受け取りました。ありがとうございます。私たちが読んだ後に公開されます。', 'Merci, c’est bien arrivé. Il sera public une fois que nous l’aurons lu.', '¡Gracias, ya llegó! Será pública cuando la hayamos leído.', 'Obrigado, chegou! Ela ficará pública depois que a lermos.', 'شكرًا، وصلنا. سيُنشر بعد أن نقرأه.'],
+  ofTwice: ['這條路線已經有人投過了，謝謝你。', 'Someone has already sent this route. Thank you all the same.', '이미 누군가 보낸 경로입니다. 감사합니다.', 'このルートはすでに投稿されています。ありがとうございます。', 'Ce trajet nous a déjà été envoyé. Merci quand même.', 'Alguien ya envió esta ruta. Gracias de todos modos.', 'Alguém já enviou esta rota. Obrigado mesmo assim.', 'سبق أن أُرسل هذا المسار. شكرًا لك على أي حال.'],
+  ofMissing: ['請寫路線名稱和推薦的理由。', 'Please give the route a name and say why you recommend it.', '경로 이름과 추천하는 이유를 써 주세요.', 'ルートの名前とおすすめする理由を書いてください。', 'Donnez un nom au trajet et dites pourquoi vous le recommandez.', 'Pon un nombre a la ruta y di por qué la recomiendas.', 'Dê um nome à rota e diga por que a recomenda.', 'يرجى كتابة اسم للمسار وسبب التوصية به.'],
+  ofContact: ['請拿掉網址、信箱和電話號碼。', 'Please take out web addresses, e-mail addresses and phone numbers.', '웹 주소, 이메일, 전화번호는 빼 주세요.', 'URL、メールアドレス、電話番号は消してください。', 'Retirez les adresses web, les e-mails et les numéros de téléphone.', 'Quita las direcciones web, los correos y los números de teléfono.', 'Retire endereços da web, e-mails e números de telefone.', 'يرجى حذف عناوين المواقع والبريد الإلكتروني وأرقام الهواتف.'],
+  ofTour: ['這是網站原本就有的推薦路線。改成你自己的走法再投稿。', 'This is one of the site’s own suggested routes. Make it your own, then send it.', '사이트에 이미 있는 추천 경로입니다. 내 방식으로 바꾼 뒤 보내 주세요.', 'サイトにもともとあるおすすめルートです。自分流に変えてから投稿してください。', 'C’est un trajet déjà proposé par le site. Adaptez-le à votre façon avant de l’envoyer.', 'Es una ruta que el sitio ya sugiere. Hazla tuya y luego envíala.', 'Esta já é uma rota sugerida pelo site. Mude-a do seu jeito e depois envie.', 'هذا من المسارات المقترحة في الموقع أصلًا. عدّله بطريقتك ثم أرسله.'],
+  ofAway: ['這條路線經過官方建議不要前往的地方，不能投稿。', 'This route passes through a place that official advice says not to visit, so it cannot be sent.', '공식적으로 방문을 자제하라는 곳을 지나는 경로라 보낼 수 없습니다.', '渡航を控えるよう公式に勧告されている場所を通るため、投稿できません。', 'Ce trajet passe par un lieu officiellement déconseillé ; il ne peut pas être envoyé.', 'Esta ruta pasa por un lugar que las autoridades desaconsejan visitar, así que no se puede enviar.', 'Esta rota passa por um lugar que as autoridades desaconselham visitar, por isso não pode ser enviada.', 'يمر هذا المسار بمكان تنصح الجهات الرسمية بعدم زيارته، لذا لا يمكن إرساله.'],
+  ofBusy: ['現在投稿太多，暫時收不下。寫的內容還在，請晚點再試。', 'Too many routes right now. What you wrote is still here: please try again later.', '지금은 투고가 너무 많습니다. 쓴 내용은 그대로 있으니 나중에 다시 시도하세요.', '現在、投稿が多すぎて受け付けられません。書いた内容は残っています。後でもう一度お試しください。', 'Trop de trajets pour le moment. Votre texte est toujours là : réessayez plus tard.', 'Hay demasiadas rutas ahora mismo. Lo que escribiste sigue aquí: inténtalo más tarde.', 'Rotas demais no momento. O que você escreveu continua aqui: tente mais tarde.', 'عدد المسارات كبير الآن. ما كتبته ما زال هنا: حاول لاحقًا.'],
+  ofRefused: ['這條路線收不下。寫的內容還在，請重新整理網頁後再試一次。', 'This route could not be taken in. Reload the page and try again.', '이 경로를 받을 수 없습니다. 페이지를 새로 고친 뒤 다시 시도하세요.', 'このルートは受け付けられませんでした。ページを再読み込みして、もう一度お試しください。', 'Ce trajet n’a pas pu être accepté. Rechargez la page et réessayez.', 'No se pudo aceptar esta ruta. Recarga la página e inténtalo de nuevo.', 'Não foi possível aceitar esta rota. Recarregue a página e tente de novo.', 'تعذّر قبول هذا المسار. أعد تحميل الصفحة وحاول مجددًا.'],
+  ofList: ['旅人投稿', 'From travelers', '여행자 투고', '旅人の投稿', 'Trajets de voyageurs', 'De viajeros', 'De viajantes', 'من المسافرين'],
+  ofIntro: ['這些路線由旅人投稿，文字是投稿人自己寫的。我們看過內容才公開，但沒有實地查證。想投稿，在行程頁按「{share}」，再選「{tab}」。', 'Travelers sent in these routes and wrote the words themselves. We read each one before it goes public but have not checked it on the road. To send yours, press “{share}” on the trip page and choose “{tab}”.', '여행자들이 보낸 경로이며 글도 직접 쓴 것입니다. 저희가 읽은 뒤에 공개하지만 현장에서 확인하지는 않았습니다. 내 경로를 보내려면 일정 화면에서 ‘{share}’ 버튼을 누르고 ‘{tab}’ 탭을 고르세요.', '旅人が投稿したルートで、文章も投稿者が書いたものです。読んでから公開していますが、現地では確かめていません。投稿するには、旅程の画面で「{share}」を押し、「{tab}」を選んでください。', 'Ces trajets viennent de voyageurs, qui ont écrit les textes. Nous les lisons avant de les publier, sans les avoir vérifiés sur place. Pour envoyer le vôtre, appuyez sur « {share} », puis « {tab} ».', 'Estas rutas las enviaron viajeros, que escribieron los textos. Las leemos antes de publicarlas, pero no las hemos comprobado en el lugar. Para enviar la tuya, pulsa «{share}» y elige «{tab}».', 'Estas rotas foram enviadas por viajantes, que escreveram os textos. Lemos cada uma antes de publicar, mas não as conferimos no local. Para enviar a sua, toque em “{share}” e escolha “{tab}”.', 'أرسل المسافرون هذه المسارات وكتبوا نصوصها بأنفسهم. نقرأ كل مسار قبل نشره لكننا لم نتحقق منه على الطريق. لإرسال مسارك اضغط «{share}» في صفحة الرحلة ثم اختر «{tab}».'],
+  ofBy: ['{name} 投稿', 'Sent by {name}', '{name} 님 투고', '{name} さんの投稿', 'Envoyé par {name}', 'Enviada por {name}', 'Enviada por {name}', 'أرسله {name}'],
+  ofOpened: ['已打開旅人投稿的路線：{route}', 'Opened the route from a traveler: {route}', '여행자 투고 경로를 열었습니다: {route}', '旅人の投稿ルートを開きました：{route}', 'Trajet de voyageur ouvert : {route}', 'Ruta de un viajero abierta: {route}', 'Rota de um viajante aberta: {route}', 'فُتح مسار أحد المسافرين: {route}'],
   stGone: ['找不到這個行程。連結可能少複製了幾個字。', 'This trip was not found. A few letters of the link may be missing.', '이 일정을 찾을 수 없습니다. 링크의 글자가 몇 개 빠졌을 수 있습니다.', 'この旅程は見つかりませんでした。リンクの文字が一部抜けているかもしれません。', 'Ce trajet est introuvable. Il manque peut-être quelques lettres au lien.', 'No se encontró este viaje. Puede que falten algunas letras del enlace.', 'Esta viagem não foi encontrada. Podem faltar algumas letras no link.', 'لم يُعثر على هذه الرحلة. ربما نقصت بعض أحرف الرابط.'],
   stLater: ['現在打不開這個行程，請過幾分鐘再試。', 'This trip cannot be opened right now. Please try again in a few minutes.', '지금은 이 일정을 열 수 없습니다. 몇 분 뒤에 다시 시도해 주세요.', 'この旅程は今開けません。数分後にもう一度お試しください。', 'Ce trajet ne peut pas être ouvert pour l’instant. Réessayez dans quelques minutes.', 'Este viaje no se puede abrir ahora. Inténtalo de nuevo en unos minutos.', 'Não é possível abrir esta viagem agora. Tente de novo em alguns minutos.', 'لا يمكن فتح هذه الرحلة الآن. حاول مجددًا بعد بضع دقائق.'],
   shViewHint: ['對方打開連結就能直接看和下載。內容由對方的瀏覽器當場畫出來，用對方的語言和最新資料。', 'Whoever opens the link can read it and download it. Their own browser draws it, in their language and with the latest data.', '링크를 열면 바로 보고 내려받을 수 있습니다. 상대의 브라우저가 상대의 언어와 최신 자료로 그립니다.', 'リンクを開くと、そのまま見てダウンロードできます。相手のブラウザが、相手の言語と最新のデータで描きます。', 'Il suffit d’ouvrir le lien pour le lire et le télécharger. Le navigateur de la personne le dessine, dans sa langue et avec les données à jour.', 'Quien abra el enlace puede verlo y descargarlo. Lo dibuja su propio navegador, en su idioma y con los datos más recientes.', 'Quem abrir o link pode ver e baixar. O navegador da pessoa desenha tudo, no idioma dela e com os dados mais recentes.', 'من يفتح الرابط يمكنه القراءة والتنزيل مباشرة. يرسمه متصفحه بلغته وبأحدث البيانات.'],
@@ -7142,6 +7184,37 @@ function tourNote(x) {
     ${x.note ? `<p>${esc(state.lang.startsWith('zh') ? content(x.note[0]) : x.note[1])} ${outLink(x.note[3], pageName({ url: x.note[3], title: x.note[2] }))}</p>` : ''}
     <p class="hint">${esc(t('tourFrom'))} ${x.sources.map(([title, url]) => `<a href="${esc(url)}" target="_blank" rel="noopener">${esc(pageName({ url, title }))}</a>`).join(listSep())}</p></div>`;
 }
+// ---- routes that visitors offered and the owner of the site has read (src/routes.js); they are asked for when the list is opened
+let offered = [], offeredAt = 0;
+async function loadOffered() {
+  if (!/^https?:$/.test(location.protocol) || Date.now() - offeredAt < 3e5) return;
+  offeredAt = Date.now();
+  const had = offered.length;
+  try {
+    const r = await fetch('/api/routes', { signal: AbortSignal.timeout(8000) });
+    if (r.ok) offered = (await r.json()).map(x => ({ ...x, r: readShared(`#trip?${x.trip}`) })).filter(x => x.r?.selected.length);
+  } catch { offeredAt = 0; } // without them the list is as it was
+  if (offered.length !== had && $('originDialog').open && picker.kind === 'planTour') renderOrigin();
+}
+const offerStops = r => [...new Set([r.origin, ...r.selected, r.end].filter(Boolean))];
+// What the visitor wrote stays in the visitor's own language.
+function offerRow(x) {
+  const own = `dir="auto" lang="${esc(x.lang)}"`, names = routeNames(x.r).filter((name, i, all) => name !== all[i - 1]);
+  const facts = [x.month && t('tourSetOff', { m: monthsText([x.month]) }), t('placesN', { n: offerStops(x.r).length }), distText(parseInt(x.dist) / (x.dist.endsWith('km') ? 1.609344 : 1), x.r.origin), x.r.travel === 'rv' && t('travelRv')];
+  return `<li data-n="${x.n}"><button type="button" data-offered="${x.n}"><b ${own}>${esc(x.title)}</b><span class="rank">${esc(daysText(x.days))}</span>
+    <small>${esc(names.join(` ${arrow()} `))}</small><small>${dots(...facts)}</small></button>
+    <p ${own}>${esc(x.note)}</p><p class="by"><span>${x.nick ? t('ofBy', { name: `<bdi>${esc(x.nick)}</bdi>` }) : ''}</span><button type="button" class="link" data-wrong="${x.n}">${esc(t('report'))}</button></p></li>`;
+}
+const offerRows = list => `<ul class="tours offered">${list.map(offerRow).join('')}</ul>`;
+const offerHits = q => offered.filter(x => has(fold([x.title, bothSimplified(x.title), x.note].join('\n')), q) || offerStops(x.r).some(id => has(haystack().get(homeOf(id)) || '', q)));
+function openOffered(n) {
+  const x = offered.find(o => o.n === n);
+  if (!x) return;
+  state.started = true;
+  document.querySelectorAll('dialog[open]').forEach(d => d.close());
+  openRoute(x.r);
+  toast(t('ofOpened', { route: routeTitle(thisRoute()) }));
+}
 // The routes with this name, then those through a stop of this name, then those in this state or country; the ones that keep most to it first.
 function tourHits(q) {
   const named = [], through = [], near = [];
@@ -7154,13 +7227,19 @@ function tourHits(q) {
   return [named, through, near].flatMap(l => l.sort((a, b) => b.share - a.share));
 }
 function renderTours(q) {
+  loadOffered();
+  if (picker.group === 'OFFERED' && !offered.length) picker.group = 'TOP';
   const { group, land, area } = picker, rows = list => `<ul class="tours">${list.map(tourRow).join('')}</ul>`, part = (title, list) => list.length ? `<h3>${esc(title)}</h3>${rows(list)}` : '';
   if (q) {
-    const found = tourHits(q).map(h => h.x);
-    $('originBody').innerHTML = found.length ? rows(found) : `<p class="empty">${esc(t('noResults', { q: picker.q.trim() }))}</p>`;
+    const found = tourHits(q).map(h => h.x), own = offerHits(q);
+    $('originBody').innerHTML = found.length || own.length ? (found.length ? rows(found) : '') + (own.length ? `<h3>${esc(t('ofList'))}</h3>${offerRows(own)}` : '') : `<p class="empty">${esc(t('noResults', { q: picker.q.trim() }))}</p>`;
     return;
   }
-  $('originRegions').innerHTML = ['TOP', ...GROUPS.filter(g => g !== 'ALL'), 'AN'].map(g => `<button type="button" data-region="${g}" aria-pressed="${g === group}">${esc(t(g === 'TOP' ? 'tourTab' : 'reg' + g))}</button>`).join('');
+  $('originRegions').innerHTML = ['TOP', ...GROUPS.filter(g => g !== 'ALL'), 'AN', ...offered.length ? ['OFFERED'] : []].map(g => `<button type="button" data-region="${g}" aria-pressed="${g === group}">${esc(t({ TOP: 'tourTab', OFFERED: 'ofList' }[g] || 'reg' + g))}</button>`).join('');
+  if (group === 'OFFERED') {
+    $('originBody').innerHTML = `<p class="hint">${esc(t('ofIntro', { share: t('shareTrip'), tab: t('ofTab') }))}</p>${GROUPS.map(g => [g, offered.filter(x => core.continentOf(POIS[homeOf(x.r.origin)]) === g)]).filter(([, list]) => list.length).map(([g, list], i, all) => (all.length > 1 ? `<h3>${esc(t('reg' + g))}</h3>` : '') + offerRows(list)).join('')}`;
+    return;
+  }
   if (group === 'AN') {
     $('originBody').innerHTML = `<p class="hint">${esc(t('iceIntro'))}</p><ul class="tours">${Object.keys(ICE.ways).map(iceWayRow).join('')}</ul>`;
     return;
@@ -8653,11 +8732,12 @@ function shorten() {
   if (!shorts.has(key)) shorts.set(key, askShort().then(url => { if (url) shorts.set(key, url); else shorts.delete(key); return url; }));
   return shorts.get(key);
 }
+const tripDist = () => `${Math.round(tourMiles(plan) * (usesMiles() ? 1 : 1.609344))}${usesMiles() ? 'mi' : 'km'}`;
 async function askShort() {
   const legs = plan.days.flatMap(d => d.legs).filter(l => l.part === l.parts);
   let way = plan.route[0], last = way;
   for (const l of legs) { if (l.from !== last) way += `!${l.from}`; way += `${l.sea ? '!' : '.'}${last = l.to}`; }
-  const body = { trip: shareLink().split('#trip?')[1], way, lang: state.lang, days: plan.days.length, dist: `${Math.round(tourMiles(plan) * (usesMiles() ? 1 : 1.609344))}${usesMiles() ? 'mi' : 'km'}`, tour: /\/#/.test(routeLink()) ? '' : state.tour };
+  const body = { trip: shareLink().split('#trip?')[1], way, lang: state.lang, days: plan.days.length, dist: tripDist(), tour: /\/#/.test(routeLink()) ? '' : state.tour };
   try {
     const r = await fetch('/api/trip', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(body), signal: AbortSignal.timeout(4000) }), { id } = r.ok ? await r.json() : {};
     return SHORT_ID.test(id) ? `${location.origin}/t/${id}` : '';
@@ -9078,10 +9158,17 @@ async function makeShare(as, code, still) {
 }
 const pagesDone = (id, n) => { const p = $(id).querySelector('p'); if (n && p) p.textContent = `${t('shDrawing')} ${digits(String(n))}`; };
 async function renderShare() {
-  const { as, code } = sharing, job = ++sharing.job, link = as === 'link', wait = !link && !here('cards'), touch = matchMedia('(pointer: coarse)').matches;
+  const { as, code } = sharing, job = ++sharing.job, link = as === 'link', offer = as === 'offer', wait = !link && !offer && !here('cards'), touch = matchMedia('(pointer: coarse)').matches;
   sharing.file = null;
   press('#shareAs button', 'as', as);
-  $('shareHint').textContent = t({ link: 'shLinkHint', picture: 'shPicHint', pdf: 'shPdfHint' }[as]);
+  $('shareAs').querySelector('[data-as=offer]').hidden = !/^https?:$/.test(location.protocol);
+  $('shareHint').textContent = t({ link: 'shLinkHint', picture: 'shPicHint', pdf: 'shPdfHint', offer: 'ofHint' }[as]);
+  for (const id of ['offerForm', 'offerSays']) $(id).hidden = !offer;
+  if (offer) {
+    for (const id of ['shareLinkRow', 'shareShortBox', 'shareWords', 'shareCodeRow', 'shareView', 'shareSend']) $(id).hidden = true;
+    return renderOffer();
+  }
+  $('shareLinkRow').hidden = false;
   const url = () => { const x = tripUrl(), view = as === 'picture' && !code ? 'plain' : as; $('shareLink').value = link ? x : `${x}${/\/t\/\w+$/.test(x) ? '?' : '&view='}${view}`; };
   const short = shorten(), say = key => { $('shareShortHint').textContent = t(key); };
   url();
@@ -9095,6 +9182,7 @@ async function renderShare() {
   $('shareCode').checked = code;
   $('shareView').hidden = link;
   $('shareView').innerHTML = link ? '' : drawing(wait);
+  $('shareDo').hidden = false;
   const buttons = () => {
     const send = link ? !!navigator.share : !!sharesFiles();
     $('shareDo').textContent = t({ link: 'shCopyLink', picture: 'shSavePic', pdf: 'shSavePdf' }[as]);
@@ -9117,6 +9205,43 @@ async function renderShare() {
   sharing.shown = URL.createObjectURL(made.pages[0]);
   $('shareView').innerHTML = `<img src="${sharing.shown}" alt="${esc(`${shareTitle()} ${shareFacts()}`)}">${note ? `<p>${esc(note)}</p>` : ''}`;
   buttons();
+}
+// To offer the trip to everybody: the owner of the site reads it first (src/routes.js). The day it begins stays here.
+const CONTACT = /https?:|www\.|\b[\w-]+\.(com|net|org|cn|tw|hk|jp|kr|io|me|app|co|shop|top|xyz)\b|\S@\S+\.\w|(\d[\s().-]*){9,}/i; // as in src/routes.js
+function offerTrip() {
+  const q = new URLSearchParams(shareLink().split('#trip?')[1]);
+  q.delete('startDate');
+  return String(q);
+}
+// Why this trip cannot be offered, or that it already was.
+const offerNot = () => sharing.offered === offerTrip() ? sharing.said : !/\/#/.test(routeLink()) ? 'ofTour' : plan.route.some(id => core.advisedAgainst(POIS[homeOf(id)])) ? 'ofAway' : '';
+function renderOffer() {
+  const not = offerNot(), box = $('offerMonth'), kept = box.value || `${state.startDate ? +state.startDate.slice(5, 7) : ''}`, title = $('offerForm').elements.title;
+  $('offerSays').textContent = not ? t(not) : '';
+  $('offerForm').hidden = !!not;
+  $('shareDo').hidden = !!not;
+  $('shareDo').disabled = false;
+  $('shareDo').classList.add('primary');
+  $('shareDo').textContent = t('ofDo');
+  box.innerHTML = `<option value="">${esc(t('ofAnyMonth'))}</option>${Array.from({ length: 12 }, (_, i) => `<option value="${i + 1}">${esc(monthsText([i + 1]))}</option>`).join('')}`;
+  box.value = kept;
+  title.placeholder = shareTitle();
+  $('offerTerms').textContent = t('ofTerms', { send: t('ofDo'), report: t('report') });
+}
+async function sendOffer() {
+  const form = $('offerForm'), x = Object.fromEntries(new FormData(form)), say = key => { $('offerSays').textContent = t(key); $('offerSays').scrollIntoView({ block: 'nearest' }); }, trip = offerTrip();
+  const missing = !x.title.trim() ? 'title' : !x.note.trim() ? 'note' : '';
+  if (missing) { say('ofMissing'); return form.elements[missing].focus(); }
+  if (CONTACT.test([x.title, x.note, x.nick].join('\n'))) return say('ofContact');
+  $('shareDo').disabled = true;
+  say('reportSending');
+  const body = JSON.stringify({ ...x, month: +x.month || 0, trip, lang: state.lang, days: plan.days.length, dist: tripDist() });
+  const status = await fetch('/api/routes', { method: 'POST', headers: { 'content-type': 'application/json' }, body, signal: AbortSignal.timeout(15e3) }).then(r => r.status, () => 0);
+  if (status === 201 || status === 200) {
+    Object.assign(sharing, { offered: trip, said: status === 201 ? 'ofThanks' : 'ofTwice' });
+    if (status === 201) form.reset();
+    if (sharing.as === 'offer') renderOffer();
+  } else { $('shareDo').disabled = false; say(status === 429 ? 'ofBusy' : status === 400 ? 'ofRefused' : 'reportFailed'); }
 }
 // The other end of such a link: whoever opens it sees the picture or the PDF at once, can leaf through it and keep it. Nothing was
 // stored anywhere: the trip stands in the link, and the browser draws it again. Behind it waits the trip on the map.
@@ -9158,6 +9283,7 @@ async function copyText(box, done) {
   toast(t(done));
 }
 function shareDo() {
+  if (sharing.as === 'offer') return sendOffer();
   if (sharing.as === 'link') return copyText($('shareLink'), 'toastLink');
   saveFile(sharing.file);
 }
@@ -10093,7 +10219,8 @@ async function sendReport(form) {
   if (missing) { say('reportMissing'); return form.elements[missing].focus(); }
   button.disabled = true;
   say('reportSending');
-  const body = JSON.stringify({ ...x, card: reportCard(), key: $('card').dataset.key, lang: state.lang, version: document.querySelector('meta[name=version]').content });
+  const about = form.closest('[data-n]')?.dataset.n; // one of the routes visitors offered, else what the card shows
+  const body = JSON.stringify({ ...x, card: about ? `旅人投稿 #${about}：${offered.find(o => o.n === +about)?.title}` : reportCard(), key: about ? `offered/${about}` : $('card').dataset.key, lang: state.lang, version: document.querySelector('meta[name=version]').content });
   const status = await fetch('/api/report', { method: 'POST', headers: { 'content-type': 'application/json' }, body, signal: AbortSignal.timeout(15e3) }).then(r => r.status, () => 0);
   button.disabled = false;
   say(status === 201 ? 'reportThanks' : status === 429 ? 'reportBusy' : 'reportFailed');
@@ -11040,7 +11167,9 @@ on('originDialog', 'click', e => {
   if (e.target === e.currentTarget || e.target.closest('[data-close]')) return $('originDialog').close();
   const b = e.target.closest('button');
   if (!b) return;
-  const { origin, area, region, far, tour, fly, flight, ferry, from, kind: air, ice } = b.dataset;
+  const { origin, area, region, far, tour, fly, flight, ferry, from, kind: air, ice, offered: own, wrong } = b.dataset;
+  if (own) return openOffered(+own);
+  if (wrong) { const box = reportBox(`offered/${wrong}`); box.open = true; b.closest('.by').replaceWith(box); return box.querySelector('select').focus(); }
   if (ice) { $('originDialog').close(); $('planDialog').close(); if (isPhone()) openSheet(false); return showIce(ice); }
   if (from) from === 'me' ? startFromMe() : openTap();
   else if (tour !== undefined) chooseTour(tour);
@@ -11062,6 +11191,7 @@ on('originDialog', 'click', e => {
     else far === 'near' ? startNear(id) : setOrigin(id);
   }
 });
+on('originBody', 'submit', e => { e.preventDefault(); sendReport(e.target); });
 on('originBody', 'change', e => {
   const { id, value } = e.target;
   if (id === 'tourLand') Object.assign(picker, { land: value, area: '' }); else if (id === 'tourArea') picker.area = value; else return;
@@ -11070,8 +11200,11 @@ on('originBody', 'change', e => {
 });
 on('originSearch', 'input', e => { picker.q = e.target.value; renderOrigin(); });
 on('originSearch', 'keydown', e => {
-  const first = e.key === 'Enter' && picker.q.trim() && $('originBody').querySelector('[data-origin], [data-tour], [data-fly], [data-flight], [data-ferry]');
-  if (first) { e.preventDefault(); PICKS[picker.kind].choose(first.dataset.fly || first.dataset.flight || first.dataset.ferry || first.dataset.tour || first.dataset.origin); }
+  const first = e.key === 'Enter' && picker.q.trim() && $('originBody').querySelector('[data-origin], [data-tour], [data-offered], [data-fly], [data-flight], [data-ferry]');
+  if (!first) return;
+  e.preventDefault();
+  if (first.dataset.offered) return openOffered(+first.dataset.offered);
+  PICKS[picker.kind].choose(first.dataset.fly || first.dataset.flight || first.dataset.ferry || first.dataset.tour || first.dataset.origin);
 });
 on('planDialog', 'click', e => {
   if (e.target === e.currentTarget || e.target.closest('[data-close]')) return $('planDialog').close();

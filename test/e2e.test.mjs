@@ -38,7 +38,7 @@ async function open(t, { state = {}, phone, locale = 'en-US', google, roads = CL
   const page = await ctx.newPage(), errors = [], urls = [];
   if (more.now) await page.clock.setFixedTime(more.now);
   page.on('pageerror', e => errors.push(e.message));
-  page.on('console', m => { if (m.type() === 'error' && !((more.report || more.server) && /429|ERR_FAILED/.test(m.text())) && !(tilesUpTo < 99 && /404/.test(m.text())) && !((!rates || more.photos) && /ERR_FAILED/.test(m.text()))) errors.push(m.text()); });
+  page.on('console', m => { if (m.type() === 'error' && !((more.report || more.server) && /400|429|ERR_FAILED/.test(m.text())) && !(tilesUpTo < 99 && /404/.test(m.text())) && !((!rates || more.photos) && /ERR_FAILED/.test(m.text()))) errors.push(m.text()); });
   await ctx.route(/^https?:/, r => {
     const u = r.request().url();
     if (u.split('#')[0] === PAGE) return r.fulfill({ contentType: 'text/html; charset=utf-8', body: HTML });
@@ -51,7 +51,8 @@ async function open(t, { state = {}, phone, locale = 'en-US', google, roads = CL
     if (weather && u.includes('api.met.no')) return r.fulfill({ json: FORECAST, headers: { 'access-control-allow-origin': '*' } });
     if (rates && u.includes('open.er-api.com')) return r.fulfill({ json: RATES, headers: { 'access-control-allow-origin': '*' } });
     if (more.report && u === PAGE + 'api/report') return more.report(r);
-    if (more.server && /^https:\/\/page\.test\/(api|t)\//.test(u)) return more.server(r);
+    if (more.server && /^https:\/\/page\.test\/(api|t|review)\b/.test(u)) return more.server(r);
+    if (u === `${PAGE}api/routes`) return r.fulfill({ json: [] }); // nobody has offered a route
     if (weather && u.includes('api.weather.gov')) return r.fulfill({ json: WARNING, headers: { 'access-control-allow-origin': '*' } });
     return r.abort();
   });
@@ -2246,6 +2247,118 @@ test('browser', opts, async s => {
         assert.ok(title.length > 6 && about.length > 3 && !/undefined|null|>0</.test(title + about), title + about);
         if (x.origin === 'tokyo' && x.stays) assert.match(about, /^[\d,]+ 公里 · /);
       }
+    }),
+    s.test('a route offered to everybody: sent, read by the owner, found in the list, opened by someone else', async t => {
+      const { makeD1 } = await import('./d1.mjs'), { default: worker } = await import('../src/worker.js'), { db, DB } = makeD1(), KEY = 'a key long enough', env = { DB }, sent = [];
+      let down = 0;
+      const server = async r => {
+        const q = r.request();
+        if (q.method() === 'POST') { sent.push([new URL(q.url()).pathname, q.postDataJSON()]); if (down) return down === 1 ? r.abort() : r.fulfill({ status: down }); }
+        const got = await worker.fetch(new Request(q.url(), { method: q.method(), headers: { ...q.headers(), origin: new URL(PAGE).origin }, ...(q.postData() && { body: q.postData() }) }), env, { waitUntil() {} });
+        return r.fulfill({ status: got.status, headers: Object.fromEntries(got.headers), body: Buffer.from(await got.arrayBuffer()) });
+      };
+      const p = await open(t, { phone: true, state: { selected: ['zion', 'bryce', 'arches', 'lv'], states: [], planned: true, startDate: '2099-05-10' }, server });
+      const says = (q, x) => q.waitForFunction(x => document.querySelector('#offerSays').textContent.includes(x), x), field = n => `#offerForm [name=${n}]`;
+      await p.tap('#tab-trip');
+      await p.tap('#tripTools [data-tool=share]');
+      await p.tap('#shareAs [data-as=offer]');
+      assert.deepEqual([await p.isVisible('#shareLink'), await p.isVisible('#shareSend'), await text(p, '#shareDo'), await p.inputValue(field('month'))], [false, false, '送出投稿', '5']);
+      assert.deepEqual(await p.$$eval('#offerForm label > :last-child', l => l.map(x => parseFloat(getComputedStyle(x).fontSize))), [16, 16, 16, 16], 'an iPhone does not zoom in');
+      // not without a name and a reason, and with nobody's address in it
+      await p.tap('#shareDo');
+      await says(p, '請寫路線名稱');
+      await p.fill(field('title'), '慢慢走 <i>');
+      await p.fill(field('note'), '寫信到 me@mail.example');
+      await p.tap('#shareDo');
+      await says(p, '請拿掉網址');
+      assert.equal(sent.length, 0);
+      // whatever goes wrong, the words stay
+      await p.fill(field('note'), '錫安留兩天才夠。\n第二天早點出門 <b>');
+      await p.fill(field('nick'), '小明');
+      for (const [code, word] of [[1, '沒有送出'], [429, '投稿太多'], [400, '收不下']]) { down = code; await p.tap('#shareDo'); await says(p, word); }
+      assert.equal(await p.inputValue(field('nick')), '小明');
+      down = 0;
+      await p.tap('#shareDo');
+      await says(p, '我們看過以後才會公開');
+      assert.ok(!await p.isVisible('#offerForm') && !await p.isVisible('#shareDo'));
+      const [path, body] = sent.at(-1);
+      assert.equal(path, '/api/routes');
+      assert.deepEqual(Object.keys(body).sort(), ['days', 'dist', 'lang', 'month', 'nick', 'note', 'title', 'trip', 'website']);
+      assert.ok(!JSON.stringify(body).includes('2099') && /^o=la&s=/.test(body.trip) && body.month === 5, JSON.stringify(body));
+      await p.tap('#shareAs [data-as=link]');
+      assert.ok(await p.isVisible('#shareLink') && await p.isVisible('#shareDo') && (await text(p, '#shareDo')).startsWith('複製'));
+      // the same again; a route of the site itself; one through a place governments warn of
+      const offer = async (state, word) => { const q = await open(t, { state: { states: [], planned: true, ...state }, server }); await q.click('#tripTools [data-tool=share]'); await q.click('#shareAs [data-as=offer]'); if (word) { await says(q, word); assert.ok(!await q.isVisible('#offerForm') && !await q.isVisible('#shareDo')); } return q; };
+      await offer({ origin: 'elpaso', end: 'ciudadjuarez', selected: ['elpaso', 'ciudadjuarez'] }, '不要前往');
+      const same = await offer({ selected: ['zion', 'bryce', 'arches', 'lv'] });
+      assert.equal(await same.inputValue(field('month')), '');
+      await same.fill(field('title'), 'x');
+      await same.fill(field('note'), 'y');
+      await same.click('#shareDo');
+      await says(same, '已經有人投過');
+      const own = await open(t, { state: null, hash: '#go?lang=zh-TW&tour=is_ring', server });
+      await own.waitForSelector('#dayList .day');
+      await own.click('#tripTools [data-tool=share]');
+      await own.click('#shareAs [data-as=offer]');
+      await says(own, '網站原本就有');
+      // nobody sees it yet
+      const first = { hello: true, started: false, origin: '', selected: [], states: [] }, list = async (q, tap) => { const come = q.waitForResponse(`${PAGE}api/routes`); await q[tap]('[data-field=planTour]'); await come; };
+      const none = await open(t, { state: first, server });
+      await list(none, 'click');
+      assert.equal(await none.locator('[data-region=OFFERED]').count(), 0);
+      // the owner's page: how to set the key, then the key, then the route, corrected and shown
+      const ctx = await browser.newContext({ viewport: { width: 390, height: 844 } }), o = await ctx.newPage(), wrong = [];
+      t.after(async () => { await ctx.close(); assert.deepEqual(wrong, []); });
+      o.on('pageerror', e => wrong.push(e.message));
+      o.on('console', m => { if (m.type() === 'error' && !/status of (401|501)/.test(m.text())) wrong.push(m.text()); }); // whatever its policy blocks would be told here
+      await ctx.route(/^https?:/, server);
+      await o.goto(`${PAGE}review`);
+      await o.waitForSelector('#setup:not([hidden])');
+      env.REVIEW_KEY = KEY;
+      await o.reload();
+      await o.fill('#key', 'something else');
+      await o.click('#enter button');
+      await o.waitForFunction(() => document.querySelector('#news').textContent === '密碼不對。');
+      await o.fill('#key', KEY);
+      await o.click('#enter button');
+      await o.waitForSelector('article');
+      assert.match(await o.innerText('article'), /洛杉磯 → .* → 洛杉磯 \| \d+ 天[\s\S]*英里 · [\s\S]*5 月 · 繁體中文/);
+      assert.deepEqual(await o.$$eval('article :is(input, textarea)', l => l.map(x => x.value)), ['慢慢走 <i>', '錫安留兩天才夠。\n第二天早點出門 <b>', '小明']);
+      assert.ok((await o.getAttribute('article a', 'href')).startsWith('/#trip?o=la&s='));
+      assert.ok(!(await o.evaluate(() => location.href + JSON.stringify({ ...sessionStorage, ...localStorage }))).includes(KEY), 'the key is kept nowhere');
+      await o.fill('article input', '錫安慢慢走 <i>');
+      await o.click('article button.go');
+      await o.waitForFunction(() => document.querySelector('#news').textContent.startsWith('已公開'));
+      // everybody finds it: in the list, by its words and by its stops; what was written is shown as it is, the rest in the reader's language
+      const m = await open(t, { phone: true, state: { ...first, lang: 'en' }, server, report: server });
+      await list(m, 'tap');
+      await m.tap('[data-region=OFFERED]');
+      assert.match(await text(m, '.offered li'), /^錫安慢慢走 <i>[\s\S]*\d+ days[\s\S]*Los Angeles → [\s\S]*set off in May[\s\S]*mi[\s\S]*錫安留兩天才夠。\n第二天早點出門 <b>[\s\S]*Sent by 小明[\s\S]*Report an error$/);
+      const edge = await m.evaluate(() => { const d = document.querySelector('#originDialog').getBoundingClientRect(), r = document.querySelector('.offered li').getBoundingClientRect(); return [r.left - d.left, d.right - r.right]; });
+      assert.ok(Math.abs(edge[0] - edge[1]) <= 1, edge.join());
+      for (const [q, n] of [['慢慢走', 1], ['bryce', 1], ['kyoto', 0]]) { await m.fill('#originSearch', q); assert.equal(await m.locator('.offered li').count(), n, q); }
+      await m.fill('#originSearch', '');
+      // something is wrong with it, or its author wants it gone
+      await m.tap('[data-wrong]');
+      await m.selectOption('.offered .report select', { index: 1 });
+      await m.fill('.offered .report textarea', 'please take it down');
+      await m.tap('.offered .report button');
+      await m.waitForFunction(() => /Thank you/.test(document.querySelector('.offered .report').textContent));
+      assert.deepEqual({ ...db.prepare('SELECT card, key FROM reports').get() }, { card: '旅人投稿 #1：錫安慢慢走 <i>', key: 'offered/1' });
+      await m.tap('[data-offered]');
+      await m.waitForFunction(() => /Opened the route from a traveler/.test(document.querySelector('#toast').textContent));
+      assert.deepEqual(await m.evaluate(() => { const s = JSON.parse(localStorage.sjrt01_state); return [s.origin, [...s.selected].sort(), s.startDate || '', document.querySelectorAll('dialog[open]').length]; }), ['la', ['arches', 'bryce', 'la', 'lv', 'zion'], '', 0]);
+      // taken down again, and deleted only at the second press
+      await o.click('text=撤下');
+      await o.waitForFunction(() => document.querySelector('#news').textContent.startsWith('已撤下'));
+      await o.click('text=不採用並刪除');
+      assert.equal(db.prepare('SELECT COUNT(*) n FROM routes').get().n, 1);
+      await o.click('text=再按一次就刪除');
+      await o.waitForFunction(() => document.querySelector('#news').textContent.startsWith('已刪除'));
+      assert.equal(db.prepare('SELECT COUNT(*) n FROM routes').get().n, 0);
+      await o.click('#out');
+      await o.reload();
+      assert.ok(await o.isVisible('#key') && !await o.locator('article').count());
     }),
     s.test('a suggested route left as it is goes out by its own page, which hands on to the map', async t => {
       const linkOf = async p => { await p.context().grantPermissions(['clipboard-read', 'clipboard-write'], { origin: new URL(PAGE).origin }); await p.evaluate(() => navigator.clipboard.writeText('')); await p.click('#tripTools [data-tool=share]'); await p.uncheck('#shareShort'); await p.click('#shareDo'); await p.waitForFunction(async () => !!await navigator.clipboard.readText()); await p.click('#shareDialog [data-close]'); return p.evaluate(() => navigator.clipboard.readText()); };

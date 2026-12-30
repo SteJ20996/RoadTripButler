@@ -162,7 +162,8 @@ export function serverPlaces({ core, data, names, text, toSimplified }) {
   const { POIS } = data, langs = PAGES.map(p => p.lang), by = langs.map(lang => namesIn(lang, { POIS, names, text, toSimplified })), en = langs.indexOf('en');
   const less = row => { const out = row.map((s, i) => i !== en && i !== 0 && s === row[langs[i] === 'zh-CN' ? 0 : en] ? 0 : s); while (!out.at(-1)) out.pop(); return out; };
   const say = (key, lang) => { const s = text.STRINGS[key][text.LANG_COL[lang]]; return lang === 'zh-CN' ? toSimplified(s) : s; };
-  return { langs, pages: Object.fromEntries(ROUTE_PAGES.map(p => [p.lang, p.path])), words: Object.fromEntries(langs.map(l => [l, { open: say('xpOpen', l), gone: say('stGone', l), later: say('stLater', l) }])),
+  const away = Object.values(POIS).filter(core.advisedAgainst).map(p => p.id); // no route through these is shown to others
+  return { langs, away, pages: Object.fromEntries(ROUTE_PAGES.map(p => [p.lang, p.path])), words: Object.fromEntries(langs.map(l => [l, { open: say('xpOpen', l), gone: say('stGone', l), later: say('stLater', l) }])),
     tours: Object.fromEntries(core.TOURS.map(x => [x.id, by.map(n => n.route(x))])), cruises: Object.fromEntries(Object.entries(data.CRUISE.ports).map(([id, p]) => [id, p.trips.filter(x => !x.ends_at).map(x => x.name)])),
     at: Object.fromEntries(Object.values(POIS).map(p => [p.id, [+p.lat.toFixed(4), +p.lon.toFixed(4), ...less(by.map(n => n.stop(p.id)))]])) };
 }

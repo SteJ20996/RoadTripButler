@@ -1264,6 +1264,37 @@ function tourNote(x) {
     ${x.note ? `<p>${esc(state.lang.startsWith('zh') ? content(x.note[0]) : x.note[1])} ${outLink(x.note[3], pageName({ url: x.note[3], title: x.note[2] }))}</p>` : ''}
     <p class="hint">${esc(t('tourFrom'))} ${x.sources.map(([title, url]) => `<a href="${esc(url)}" target="_blank" rel="noopener">${esc(pageName({ url, title }))}</a>`).join(listSep())}</p></div>`;
 }
+// ---- routes that visitors offered and the owner of the site has read (src/routes.js); they are asked for when the list is opened
+let offered = [], offeredAt = 0;
+async function loadOffered() {
+  if (!/^https?:$/.test(location.protocol) || Date.now() - offeredAt < 3e5) return;
+  offeredAt = Date.now();
+  const had = offered.length;
+  try {
+    const r = await fetch('/api/routes', { signal: AbortSignal.timeout(8000) });
+    if (r.ok) offered = (await r.json()).map(x => ({ ...x, r: readShared(`#trip?${x.trip}`) })).filter(x => x.r?.selected.length);
+  } catch { offeredAt = 0; } // without them the list is as it was
+  if (offered.length !== had && $('originDialog').open && picker.kind === 'planTour') renderOrigin();
+}
+const offerStops = r => [...new Set([r.origin, ...r.selected, r.end].filter(Boolean))];
+// What the visitor wrote stays in the visitor's own language.
+function offerRow(x) {
+  const own = `dir="auto" lang="${esc(x.lang)}"`, names = routeNames(x.r).filter((name, i, all) => name !== all[i - 1]);
+  const facts = [x.month && t('tourSetOff', { m: monthsText([x.month]) }), t('placesN', { n: offerStops(x.r).length }), distText(parseInt(x.dist) / (x.dist.endsWith('km') ? 1.609344 : 1), x.r.origin), x.r.travel === 'rv' && t('travelRv')];
+  return `<li data-n="${x.n}"><button type="button" data-offered="${x.n}"><b ${own}>${esc(x.title)}</b><span class="rank">${esc(daysText(x.days))}</span>
+    <small>${esc(names.join(` ${arrow()} `))}</small><small>${dots(...facts)}</small></button>
+    <p ${own}>${esc(x.note)}</p><p class="by"><span>${x.nick ? t('ofBy', { name: `<bdi>${esc(x.nick)}</bdi>` }) : ''}</span><button type="button" class="link" data-wrong="${x.n}">${esc(t('report'))}</button></p></li>`;
+}
+const offerRows = list => `<ul class="tours offered">${list.map(offerRow).join('')}</ul>`;
+const offerHits = q => offered.filter(x => has(fold([x.title, bothSimplified(x.title), x.note].join('\n')), q) || offerStops(x.r).some(id => has(haystack().get(homeOf(id)) || '', q)));
+function openOffered(n) {
+  const x = offered.find(o => o.n === n);
+  if (!x) return;
+  state.started = true;
+  document.querySelectorAll('dialog[open]').forEach(d => d.close());
+  openRoute(x.r);
+  toast(t('ofOpened', { route: routeTitle(thisRoute()) }));
+}
 // The routes with this name, then those through a stop of this name, then those in this state or country; the ones that keep most to it first.
 function tourHits(q) {
   const named = [], through = [], near = [];
@@ -1276,13 +1307,19 @@ function tourHits(q) {
   return [named, through, near].flatMap(l => l.sort((a, b) => b.share - a.share));
 }
 function renderTours(q) {
+  loadOffered();
+  if (picker.group === 'OFFERED' && !offered.length) picker.group = 'TOP';
   const { group, land, area } = picker, rows = list => `<ul class="tours">${list.map(tourRow).join('')}</ul>`, part = (title, list) => list.length ? `<h3>${esc(title)}</h3>${rows(list)}` : '';
   if (q) {
-    const found = tourHits(q).map(h => h.x);
-    $('originBody').innerHTML = found.length ? rows(found) : `<p class="empty">${esc(t('noResults', { q: picker.q.trim() }))}</p>`;
+    const found = tourHits(q).map(h => h.x), own = offerHits(q);
+    $('originBody').innerHTML = found.length || own.length ? (found.length ? rows(found) : '') + (own.length ? `<h3>${esc(t('ofList'))}</h3>${offerRows(own)}` : '') : `<p class="empty">${esc(t('noResults', { q: picker.q.trim() }))}</p>`;
     return;
   }
-  $('originRegions').innerHTML = ['TOP', ...GROUPS.filter(g => g !== 'ALL'), 'AN'].map(g => `<button type="button" data-region="${g}" aria-pressed="${g === group}">${esc(t(g === 'TOP' ? 'tourTab' : 'reg' + g))}</button>`).join('');
+  $('originRegions').innerHTML = ['TOP', ...GROUPS.filter(g => g !== 'ALL'), 'AN', ...offered.length ? ['OFFERED'] : []].map(g => `<button type="button" data-region="${g}" aria-pressed="${g === group}">${esc(t({ TOP: 'tourTab', OFFERED: 'ofList' }[g] || 'reg' + g))}</button>`).join('');
+  if (group === 'OFFERED') {
+    $('originBody').innerHTML = `<p class="hint">${esc(t('ofIntro', { share: t('shareTrip'), tab: t('ofTab') }))}</p>${GROUPS.map(g => [g, offered.filter(x => core.continentOf(POIS[homeOf(x.r.origin)]) === g)]).filter(([, list]) => list.length).map(([g, list], i, all) => (all.length > 1 ? `<h3>${esc(t('reg' + g))}</h3>` : '') + offerRows(list)).join('')}`;
+    return;
+  }
   if (group === 'AN') {
     $('originBody').innerHTML = `<p class="hint">${esc(t('iceIntro'))}</p><ul class="tours">${Object.keys(ICE.ways).map(iceWayRow).join('')}</ul>`;
     return;
@@ -2775,11 +2812,12 @@ function shorten() {
   if (!shorts.has(key)) shorts.set(key, askShort().then(url => { if (url) shorts.set(key, url); else shorts.delete(key); return url; }));
   return shorts.get(key);
 }
+const tripDist = () => `${Math.round(tourMiles(plan) * (usesMiles() ? 1 : 1.609344))}${usesMiles() ? 'mi' : 'km'}`;
 async function askShort() {
   const legs = plan.days.flatMap(d => d.legs).filter(l => l.part === l.parts);
   let way = plan.route[0], last = way;
   for (const l of legs) { if (l.from !== last) way += `!${l.from}`; way += `${l.sea ? '!' : '.'}${last = l.to}`; }
-  const body = { trip: shareLink().split('#trip?')[1], way, lang: state.lang, days: plan.days.length, dist: `${Math.round(tourMiles(plan) * (usesMiles() ? 1 : 1.609344))}${usesMiles() ? 'mi' : 'km'}`, tour: /\/#/.test(routeLink()) ? '' : state.tour };
+  const body = { trip: shareLink().split('#trip?')[1], way, lang: state.lang, days: plan.days.length, dist: tripDist(), tour: /\/#/.test(routeLink()) ? '' : state.tour };
   try {
     const r = await fetch('/api/trip', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(body), signal: AbortSignal.timeout(4000) }), { id } = r.ok ? await r.json() : {};
     return SHORT_ID.test(id) ? `${location.origin}/t/${id}` : '';
@@ -3200,10 +3238,17 @@ async function makeShare(as, code, still) {
 }
 const pagesDone = (id, n) => { const p = $(id).querySelector('p'); if (n && p) p.textContent = `${t('shDrawing')} ${digits(String(n))}`; };
 async function renderShare() {
-  const { as, code } = sharing, job = ++sharing.job, link = as === 'link', wait = !link && !here('cards'), touch = matchMedia('(pointer: coarse)').matches;
+  const { as, code } = sharing, job = ++sharing.job, link = as === 'link', offer = as === 'offer', wait = !link && !offer && !here('cards'), touch = matchMedia('(pointer: coarse)').matches;
   sharing.file = null;
   press('#shareAs button', 'as', as);
-  $('shareHint').textContent = t({ link: 'shLinkHint', picture: 'shPicHint', pdf: 'shPdfHint' }[as]);
+  $('shareAs').querySelector('[data-as=offer]').hidden = !/^https?:$/.test(location.protocol);
+  $('shareHint').textContent = t({ link: 'shLinkHint', picture: 'shPicHint', pdf: 'shPdfHint', offer: 'ofHint' }[as]);
+  for (const id of ['offerForm', 'offerSays']) $(id).hidden = !offer;
+  if (offer) {
+    for (const id of ['shareLinkRow', 'shareShortBox', 'shareWords', 'shareCodeRow', 'shareView', 'shareSend']) $(id).hidden = true;
+    return renderOffer();
+  }
+  $('shareLinkRow').hidden = false;
   const url = () => { const x = tripUrl(), view = as === 'picture' && !code ? 'plain' : as; $('shareLink').value = link ? x : `${x}${/\/t\/\w+$/.test(x) ? '?' : '&view='}${view}`; };
   const short = shorten(), say = key => { $('shareShortHint').textContent = t(key); };
   url();
@@ -3217,6 +3262,7 @@ async function renderShare() {
   $('shareCode').checked = code;
   $('shareView').hidden = link;
   $('shareView').innerHTML = link ? '' : drawing(wait);
+  $('shareDo').hidden = false;
   const buttons = () => {
     const send = link ? !!navigator.share : !!sharesFiles();
     $('shareDo').textContent = t({ link: 'shCopyLink', picture: 'shSavePic', pdf: 'shSavePdf' }[as]);
@@ -3239,6 +3285,43 @@ async function renderShare() {
   sharing.shown = URL.createObjectURL(made.pages[0]);
   $('shareView').innerHTML = `<img src="${sharing.shown}" alt="${esc(`${shareTitle()} ${shareFacts()}`)}">${note ? `<p>${esc(note)}</p>` : ''}`;
   buttons();
+}
+// To offer the trip to everybody: the owner of the site reads it first (src/routes.js). The day it begins stays here.
+const CONTACT = /https?:|www\.|\b[\w-]+\.(com|net|org|cn|tw|hk|jp|kr|io|me|app|co|shop|top|xyz)\b|\S@\S+\.\w|(\d[\s().-]*){9,}/i; // as in src/routes.js
+function offerTrip() {
+  const q = new URLSearchParams(shareLink().split('#trip?')[1]);
+  q.delete('startDate');
+  return String(q);
+}
+// Why this trip cannot be offered, or that it already was.
+const offerNot = () => sharing.offered === offerTrip() ? sharing.said : !/\/#/.test(routeLink()) ? 'ofTour' : plan.route.some(id => core.advisedAgainst(POIS[homeOf(id)])) ? 'ofAway' : '';
+function renderOffer() {
+  const not = offerNot(), box = $('offerMonth'), kept = box.value || `${state.startDate ? +state.startDate.slice(5, 7) : ''}`, title = $('offerForm').elements.title;
+  $('offerSays').textContent = not ? t(not) : '';
+  $('offerForm').hidden = !!not;
+  $('shareDo').hidden = !!not;
+  $('shareDo').disabled = false;
+  $('shareDo').classList.add('primary');
+  $('shareDo').textContent = t('ofDo');
+  box.innerHTML = `<option value="">${esc(t('ofAnyMonth'))}</option>${Array.from({ length: 12 }, (_, i) => `<option value="${i + 1}">${esc(monthsText([i + 1]))}</option>`).join('')}`;
+  box.value = kept;
+  title.placeholder = shareTitle();
+  $('offerTerms').textContent = t('ofTerms', { send: t('ofDo'), report: t('report') });
+}
+async function sendOffer() {
+  const form = $('offerForm'), x = Object.fromEntries(new FormData(form)), say = key => { $('offerSays').textContent = t(key); $('offerSays').scrollIntoView({ block: 'nearest' }); }, trip = offerTrip();
+  const missing = !x.title.trim() ? 'title' : !x.note.trim() ? 'note' : '';
+  if (missing) { say('ofMissing'); return form.elements[missing].focus(); }
+  if (CONTACT.test([x.title, x.note, x.nick].join('\n'))) return say('ofContact');
+  $('shareDo').disabled = true;
+  say('reportSending');
+  const body = JSON.stringify({ ...x, month: +x.month || 0, trip, lang: state.lang, days: plan.days.length, dist: tripDist() });
+  const status = await fetch('/api/routes', { method: 'POST', headers: { 'content-type': 'application/json' }, body, signal: AbortSignal.timeout(15e3) }).then(r => r.status, () => 0);
+  if (status === 201 || status === 200) {
+    Object.assign(sharing, { offered: trip, said: status === 201 ? 'ofThanks' : 'ofTwice' });
+    if (status === 201) form.reset();
+    if (sharing.as === 'offer') renderOffer();
+  } else { $('shareDo').disabled = false; say(status === 429 ? 'ofBusy' : status === 400 ? 'ofRefused' : 'reportFailed'); }
 }
 // The other end of such a link: whoever opens it sees the picture or the PDF at once, can leaf through it and keep it. Nothing was
 // stored anywhere: the trip stands in the link, and the browser draws it again. Behind it waits the trip on the map.
@@ -3280,6 +3363,7 @@ async function copyText(box, done) {
   toast(t(done));
 }
 function shareDo() {
+  if (sharing.as === 'offer') return sendOffer();
   if (sharing.as === 'link') return copyText($('shareLink'), 'toastLink');
   saveFile(sharing.file);
 }
@@ -4215,7 +4299,8 @@ async function sendReport(form) {
   if (missing) { say('reportMissing'); return form.elements[missing].focus(); }
   button.disabled = true;
   say('reportSending');
-  const body = JSON.stringify({ ...x, card: reportCard(), key: $('card').dataset.key, lang: state.lang, version: document.querySelector('meta[name=version]').content });
+  const about = form.closest('[data-n]')?.dataset.n; // one of the routes visitors offered, else what the card shows
+  const body = JSON.stringify({ ...x, card: about ? `旅人投稿 #${about}：${offered.find(o => o.n === +about)?.title}` : reportCard(), key: about ? `offered/${about}` : $('card').dataset.key, lang: state.lang, version: document.querySelector('meta[name=version]').content });
   const status = await fetch('/api/report', { method: 'POST', headers: { 'content-type': 'application/json' }, body, signal: AbortSignal.timeout(15e3) }).then(r => r.status, () => 0);
   button.disabled = false;
   say(status === 201 ? 'reportThanks' : status === 429 ? 'reportBusy' : 'reportFailed');
@@ -5162,7 +5247,9 @@ on('originDialog', 'click', e => {
   if (e.target === e.currentTarget || e.target.closest('[data-close]')) return $('originDialog').close();
   const b = e.target.closest('button');
   if (!b) return;
-  const { origin, area, region, far, tour, fly, flight, ferry, from, kind: air, ice } = b.dataset;
+  const { origin, area, region, far, tour, fly, flight, ferry, from, kind: air, ice, offered: own, wrong } = b.dataset;
+  if (own) return openOffered(+own);
+  if (wrong) { const box = reportBox(`offered/${wrong}`); box.open = true; b.closest('.by').replaceWith(box); return box.querySelector('select').focus(); }
   if (ice) { $('originDialog').close(); $('planDialog').close(); if (isPhone()) openSheet(false); return showIce(ice); }
   if (from) from === 'me' ? startFromMe() : openTap();
   else if (tour !== undefined) chooseTour(tour);
@@ -5184,6 +5271,7 @@ on('originDialog', 'click', e => {
     else far === 'near' ? startNear(id) : setOrigin(id);
   }
 });
+on('originBody', 'submit', e => { e.preventDefault(); sendReport(e.target); });
 on('originBody', 'change', e => {
   const { id, value } = e.target;
   if (id === 'tourLand') Object.assign(picker, { land: value, area: '' }); else if (id === 'tourArea') picker.area = value; else return;
@@ -5192,8 +5280,11 @@ on('originBody', 'change', e => {
 });
 on('originSearch', 'input', e => { picker.q = e.target.value; renderOrigin(); });
 on('originSearch', 'keydown', e => {
-  const first = e.key === 'Enter' && picker.q.trim() && $('originBody').querySelector('[data-origin], [data-tour], [data-fly], [data-flight], [data-ferry]');
-  if (first) { e.preventDefault(); PICKS[picker.kind].choose(first.dataset.fly || first.dataset.flight || first.dataset.ferry || first.dataset.tour || first.dataset.origin); }
+  const first = e.key === 'Enter' && picker.q.trim() && $('originBody').querySelector('[data-origin], [data-tour], [data-offered], [data-fly], [data-flight], [data-ferry]');
+  if (!first) return;
+  e.preventDefault();
+  if (first.dataset.offered) return openOffered(+first.dataset.offered);
+  PICKS[picker.kind].choose(first.dataset.fly || first.dataset.flight || first.dataset.ferry || first.dataset.tour || first.dataset.origin);
 });
 on('planDialog', 'click', e => {
   if (e.target === e.currentTarget || e.target.closest('[data-close]')) return $('planDialog').close();

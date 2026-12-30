@@ -2710,6 +2710,58 @@ test('a trip is kept under a short address, and nothing else is', async () => {
   for (const lang of PLACES.langs) for (const x of core.TOURS) assert.ok(tellTrip({ trip: `o=${x.origin}&s=${x.stops.join('.')}`, way: x.stops.join('.'), lang, days: 9, dist: '99km', tour: x.id }).title.length > 6, x.id);
 });
 
+test('a route a visitor offers waits until the owner has read it', async () => {
+  const { makeD1 } = await import('./d1.mjs'), { default: worker } = await import('../src/worker.js'), { CONTACT } = await import('../src/routes.js');
+  const { db, DB } = makeD1(), SITE = 'https://roadtripbutler.com', KEY = 'a long enough key 密碼', env = { DB, REVIEW_KEY: KEY };
+  const post = async (path, body, { env: e = env, ...headers } = {}) => { const r = await worker.fetch(new Request(SITE + path, { method: 'POST', headers: { origin: SITE, 'content-type': 'application/json', ...headers }, body: typeof body === 'string' ? body : JSON.stringify(body) }), e, { waitUntil() {} }); return [r.status, r.headers.get('content-type') && await r.json()]; };
+  const seen = async () => { const r = await worker.fetch(new Request(`${SITE}/api/routes`), env, { waitUntil() {} }); return [r.status, await r.json()]; };
+  assert.deepEqual(await seen(), [200, []], 'before there is a table');
+  const good = { trip: 'o=la&s=la.lv.zion&tripDays=5', lang: 'zh-TW', days: 5, dist: '900mi', month: 4, title: '  錫安\n慢慢走 ', note: '第二天走 Narrows。\n記得帶水鞋 <b>', nick: '小明' };
+  assert.deepEqual(await post('/api/routes', good), [201, null]);
+  assert.deepEqual(await post('/api/routes', { ...good, title: 'again' }), [200, null], 'the same trip waits once');
+  assert.deepEqual(await seen(), [200, []], 'nobody sees it yet');
+  // nothing with an address in it, no date, no place governments warn of, and not whatever anybody makes up
+  for (const [status, body, how] of [[400, { ...good, title: '' }], [400, { ...good, note: ' ' }], [400, { ...good, trip: `${good.trip}&startDate=2027-04-01` }], [400, { ...good, trip: 'o=lviv&s=lviv.uzhhorod' }], [400, { ...good, trip: 'o=elpaso&s=elpaso&e=ciudadjuarez' }], [400, { ...good, trip: 'o=x&s=y' }],
+    [400, { ...good, month: 13 }], [400, { ...good, month: 'May' }], [400, { ...good, days: 0 }], [400, { ...good, lang: 'xx' }], [400, { ...good, note: 'see https://spam.example' }], [400, { ...good, nick: 'me@mail.example' }], [400, { ...good, note: 'call 0912-345-678 9' }], [400, { ...good, dist: ['5mi'] }], [400, 'null'], [400, '5'], [400, '['],
+    [413, { ...good, note: 'x'.repeat(13000) }], [403, good, { origin: 'https://other.example' }], [429, { ...good, trip: 'o=la&s=la.lv' }, { env: { ...env, LIMIT: { limit: async () => ({ success: false }) } } }], [503, good, { env: {} }], [201, { ...good, trip: 'o=la&s=la.lv', website: 'x' }]]) assert.equal((await post('/api/routes', body, how))[0], status, JSON.stringify([body, how]).slice(0, 200));
+  assert.equal(db.prepare('SELECT COUNT(*) n FROM routes').get().n, 1);
+  for (const fine of ['2027-07-10 出發，5,000 km', 'US-163 到 I-15，$35/車', '10 天 3,200 公里', 'No. 9 road, 1,200 m', 'Kings Canyon...top!']) assert.ok(!CONTACT.test(fine), fine);
+  for (const bad of ['www.x.y', 'Example.COM', 'a@b.co', '(555) 010-9999 12', '+86 138 0013 8000']) assert.ok(CONTACT.test(bad), bad);
+  // the owner's side: the key is traded for a pass, which is good for half a day and until there is another key
+  const signIn = (key, how) => post('/api/review', { key }, how);
+  for (const [status, key, how] of [[401, 'wrong'], [401, ''], [401, { a: 1 }], [401, null], [501, KEY, { env: { DB } }], [501, 'short', { env: { DB, REVIEW_KEY: 'short' } }], [403, KEY, { origin: 'https://other.example' }]]) assert.equal((await signIn(key, how))[0], status, JSON.stringify(key));
+  const slow = { env: { ...env, LIMIT: { limit: async () => ({ success: false }) } } };
+  assert.deepEqual([(await signIn('wrong', slow))[0], (await signIn(KEY, slow))[0]], [429, 429], 'after a few tries in a minute even the right key is turned away, or guessing would not be slowed at all');
+  const [, { pass }] = await signIn(KEY), until = +pass.split('.')[0];
+  assert.ok(!pass.includes(KEY) && Math.abs(until - Date.now() - 432e5) < 6e4, pass);
+  const review = (x, how) => post('/api/review', { pass, ...x }, how);
+  for (const [status, x, how] of [[401, { pass: undefined }], [401, { pass: 'x' }], [401, { pass: `${until + 1}.${pass.split('.')[1]}` }], [401, { pass: `${until}.${'0'.repeat(64)}` }], [401, {}, { env: { DB, REVIEW_KEY: 'another key, just as long' } }], [501, {}, { env: { DB } }], [200, {}, slow], [403, {}, { origin: 'https://other.example' }],
+    [400, { do: 'other' }], [400, { do: 'toString' }], [400, { do: undefined }], [400, { do: 'show', n: '1' }], [400, { do: 'show', n: 1, title: '', note: 'x' }], [404, { do: 'show', n: 9, title: 'x', note: 'x' }]]) assert.equal((await review({ do: 'list', ...x }, how))[0], status, JSON.stringify([x, how]));
+  const now = Date.now;
+  try { Date.now = () => until + 1; assert.equal((await review({ do: 'list' }))[0], 401, 'it ends'); } finally { Date.now = now; }
+  const [, [one]] = await review({ do: 'list' });
+  assert.deepEqual([one.n, one.said, one.note, one.nick, one.month, one.shown_utc, one.trip], [1, '錫安 慢慢走', good.note, '小明', 4, null, good.trip]);
+  assert.match(one.title, /^洛杉磯 → 錫安國家公園 → 洛杉磯 \| 5 天$/);
+  assert.match(one.about, /900 英里 · 拉斯維加斯、錫安國家公園/);
+  assert.equal((await review({ do: 'show', n: 1, title: '錫安慢走', note: one.note, nick: '' }))[0], 200);
+  assert.deepEqual(await seen(), [200, [{ n: 1, trip: good.trip, lang: 'zh-TW', days: 5, dist: '900mi', month: 4, title: '錫安慢走', note: good.note, nick: '' }]]);
+  assert.equal((await review({ do: 'hide', n: 1 }))[0], 200);
+  assert.deepEqual((await seen())[1], []);
+  assert.equal((await review({ do: 'drop', n: 1 }))[0], 200);
+  assert.deepEqual(await review({ do: 'list' }), [200, []], 'nothing is left of it');
+  // no more than 300 wait at a time
+  db.exec("WITH RECURSIVE c(x) AS (SELECT 1 UNION ALL SELECT x + 1 FROM c WHERE x < 300) INSERT INTO routes (trip) SELECT 'n' || x FROM c");
+  assert.equal((await post('/api/routes', good))[0], 429);
+  db.prepare("UPDATE routes SET shown_utc = '2020-01-01 00:00' WHERE trip = 'n1'").run();
+  assert.equal((await post('/api/routes', good))[0], 201);
+  // the page: its own script and nothing else may run, and what visitors wrote never becomes a part of it
+  const page = await worker.fetch(new Request(`${SITE}/review`), env), html = await page.text(), policy = page.headers.get('content-security-policy'), nonce = policy.match(/script-src 'nonce-([\w-]+)'/)[1];
+  assert.ok(html.includes(`<script nonce="${nonce}">`) && !html.includes('NONCE') && !/innerHTML|insertAdjacentHTML|document\.write/.test(html) && /default-src 'none'/.test(policy));
+  assert.notEqual((await (await worker.fetch(new Request(`${SITE}/review`), env)).text()).match(/nonce="([\w-]+)"/)[1], nonce);
+  // the page of the app turns the same things away before it sends them
+  assert.ok(readFileSync(new URL('../src/app.js', import.meta.url), 'utf8').includes(`const CONTACT = ${CONTACT};`));
+});
+
 test('outside Asia every stop names a campsite, and the few without one are known', () => {
   const { cities } = JSON.parse(read('data/rv_cities.json')), stops = P.filter(p => /^(EU|OC|MEA|SA)-/.test(p.state) && !['campus', 'port', 'cruise'].includes(p.type)).map(p => p.id);
   const camps = id => cities[id]?.camps || [], rad = d => d * Math.PI / 180;

@@ -3,6 +3,7 @@
 // The page behind such a link carries what a chat shows of it, and hands whoever opens it on to the map.
 import PLACES from './places.js';
 import { H, picture, W } from './preview.js';
+import { answer, minute, take, tooMany, withTable } from './server.js';
 
 const PER_DAY = 3000, MOST = 12000; // new trips in 24 hours, so that nobody can fill the table; characters in one request
 const TABLE = 'CREATE TABLE IF NOT EXISTS trips (n INTEGER PRIMARY KEY, id TEXT UNIQUE, made_utc TEXT, trip TEXT, way TEXT, lang TEXT, days INTEGER, dist TEXT, tour TEXT)';
@@ -22,11 +23,13 @@ export const PARTS = {
   cruise: v => { const [port, nights, ...name] = v.split('~'); return Object.hasOwn(PLACES.cruises, port) && /^\d{1,3}$/.test(nights) && PLACES.cruises[port].includes(name.join('~')); }
 };
 export function cleanTrip(text) {
+  if (typeof text !== 'string') return '';
   const q = new URLSearchParams(text), out = new URLSearchParams();
   for (const k of q.keys()) if (!Object.hasOwn(PARTS, k) || q.getAll(k).length > 1 || !PARTS[k](q.get(k))) return '';
   for (const k of Object.keys(PARTS)) if (q.has(k)) out.set(k, q.get(k)); // always in one order, so that one trip has one address
   return q.has('o') && q.has('s') ? String(out).replaceAll('%7E', '~') : '';
 }
+export const cleanFacts = ({ lang, days, dist }) => typeof lang === 'string' && Object.hasOwn(PLACES.words, lang) && Number.isInteger(days) && days > 0 && days <= 400 && typeof dist === 'string' && /^\d{1,6}(mi|km)$/.test(dist);
 // The way as it is driven: codes with a dot before each that is driven to, and an exclamation mark where a ship or a plane goes.
 const cleanWay = v => typeof v === 'string' && /^[^.!]+([.!][^.!]+)*$/.test(v) && v.split(/[.!]/).every(place) && v.split(/[.!]/).length <= 900;
 
@@ -36,32 +39,20 @@ async function names(kept) { // the address comes out of the trip itself: the sa
   while (out.length < 12) { out += LETTERS[Number(n % 57n)]; n /= 57n; }
   return [8, 9, 10, 12].map(k => out.slice(0, k)); // a longer one should another trip have it already
 }
-const answer = (status, body = null, headers = {}) => new Response(body && JSON.stringify(body), { status, headers: { ...(body && { 'content-type': 'application/json' }), ...headers } });
-const minute = ms => new Date(ms).toISOString().slice(0, 16).replace('T', ' ');
 const COLUMNS = ['trip', 'way', 'lang', 'days', 'dist', 'tour'], same = (a, b) => COLUMNS.every(k => a[k] === b[k]);
 
 // POST /api/trip: takes a trip in and says by which letters it is found again.
 export async function keepTrip(request, env, url) {
-  if (request.method !== 'POST') return answer(405, null, { allow: 'POST' });
-  if (request.headers.get('origin') !== url.origin || !/^application\/json\b/.test(request.headers.get('content-type'))) return answer(403);
-  if (+request.headers.get('content-length') > MOST) return answer(413);
-  const body = await request.text();
-  if (body.length > MOST) return answer(413);
-  let r;
-  try { r = JSON.parse(body); } catch { return answer(400); }
-  const trip = typeof r?.trip === 'string' ? cleanTrip(r.trip) : '', { way, lang, days, dist, tour = '' } = r || {};
-  if (!trip || !cleanWay(way) || !Object.hasOwn(PLACES.words, lang) || !Number.isInteger(days) || days < 1 || days > 400 || !/^\d{1,6}(mi|km)$/.test(dist) || tour && !Object.hasOwn(PLACES.tours, tour)) return answer(400);
+  const { r, no } = await take(request, url, MOST);
+  if (no) return no;
+  const trip = cleanTrip(r.trip), { way, lang, days, dist, tour = '' } = r;
+  if (!trip || !cleanWay(way) || !cleanFacts(r) || tour && !Object.hasOwn(PLACES.tours, tour)) return answer(400);
   const kept = { trip, way, lang, days, dist, tour };
   try {
-    // The address of the sender only counts how many came within a minute. It is not kept.
-    if (env.LIMIT && !(await env.LIMIT.limit({ key: `trip ${request.headers.get('cf-connecting-ip') || ''}` })).success) return answer(429);
+    if (await tooMany(request, env, 'trip')) return answer(429);
     for (const id of await names(kept)) {
       const find = () => env.DB.prepare(FIND).bind(id).first();
-      const old = await find().catch(async e => {
-        if (!/no such table/.test(e.message)) throw e;
-        await env.DB.prepare(TABLE).run(); // the first trip ever
-        return null;
-      });
+      const old = await withTable(env, TABLE, find);
       if (old) { if (same(old, kept)) return answer(200, { id }); continue; }
       const now = Date.now(), { meta } = await env.DB.prepare(ADD).bind(id, minute(now), ...COLUMNS.map(k => kept[k]), minute(now - 864e5)).run();
       if (meta.changes) return answer(201, { id });
@@ -76,7 +67,7 @@ export async function keepTrip(request, env, url) {
 }
 
 // ---- the page behind a short link
-const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
+export const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
 const stopOf = id => id.split('~')[0], known = id => Object.hasOwn(PLACES.at, stopOf(id)), VIEWS = ['picture', 'plain', 'pdf'];
 const nameIn = lang => id => { const row = PLACES.at[stopOf(id)], i = PLACES.langs.indexOf(lang); return row[2 + i] || (lang === 'zh-CN' ? row[2] : row[2 + PLACES.langs.indexOf('en')]); };
 const unit = (lang, n, unit, unitDisplay) => new Intl.NumberFormat(lang === 'ar' ? 'ar-u-nu-latn' : lang, { style: 'unit', unit, unitDisplay, maximumFractionDigits: 0 }).format(n);
@@ -106,7 +97,7 @@ ${body}
 </body>
 </html>
 `;
-const HTML = { 'content-type': 'text/html; charset=utf-8', 'x-robots-tag': 'noindex', 'x-content-type-options': 'nosniff', 'referrer-policy': 'strict-origin-when-cross-origin' };
+export const HTML = { 'content-type': 'text/html; charset=utf-8', 'x-robots-tag': 'noindex', 'x-content-type-options': 'nosniff', 'referrer-policy': 'strict-origin-when-cross-origin' };
 // The language of a visitor whose link leads nowhere: the first of the browser's that we speak, else English.
 function spoken(request) {
   for (const x of (request.headers.get('accept-language') || '').split(',')) {

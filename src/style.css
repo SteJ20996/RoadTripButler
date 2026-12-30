@@ -487,14 +487,14 @@ legend { font-weight: 700; font-size: 16px; padding: 0; margin-bottom: 8px; }
 .report summary { display: inline-flex; align-items: center; padding: 8px 12px; border: 1px solid var(--line); border-radius: 9px; font-size: 14px; font-weight: 600; cursor: pointer; }
 .report summary::after { margin-inline: 10px 2px; translate: 0 -2px; }
 .report[open] summary::after { translate: 0 2px; }
-.report form { display: grid; gap: 12px; margin-top: 12px; }
-.report label { display: grid; gap: 4px; font-weight: 650; font-size: 14px; }
+.report form, .ask { display: grid; gap: 12px; margin-top: 12px; }
+:is(.report, .ask) label { display: grid; gap: 4px; font-weight: 650; font-size: 14px; }
 /* 16 pixels: below that an iPhone zooms the whole page in when the box is tapped */
-.report :is(select, textarea, input) { width: 100%; padding-block: 10px; border: 1px solid var(--line); border-radius: 9px; background-color: var(--bg); color: var(--ink); font: 16px/1.4 inherit; font-family: inherit; font-weight: 400; }
-.report :is(textarea, input) { padding-inline: 10px; }
-.report textarea { resize: vertical; }
-.report input.sr { width: 1px; padding: 0; border: 0; }
-.report small { color: var(--muted); font-size: 13px; }
+:is(.report, .ask) :is(select, textarea, input) { width: 100%; padding-block: 10px; border: 1px solid var(--line); border-radius: 9px; background-color: var(--bg); color: var(--ink); font-size: 16px; line-height: 1.4; font-family: inherit; font-weight: 400; }
+:is(.report, .ask) :is(textarea, input) { padding-inline: 10px; }
+:is(.report, .ask) textarea { resize: vertical; }
+:is(.report, .ask) input.sr { width: 1px; padding: 0; border: 0; }
+:is(.report, .ask) small { color: var(--muted); font-size: 13px; }
 .report [role=status] { font-weight: 600; }
 .report [role=status]:empty { display: none; }
 .body.hop > p + p { margin-top: 10px; }
@@ -620,12 +620,16 @@ dialog ol { padding-inline-start: 20px; margin: 8px 0; }
 #shareDialog .scroll { display: flex; flex-direction: column; gap: 12px; padding-bottom: 16px; }
 #shareDialog .scroll > * { flex: none; }
 #shareDialog [hidden] { display: none; }
-#shareLink, #shareText { width: 100%; border: 1px solid var(--line); border-radius: 10px; padding: 12px; background: var(--sunk); color: var(--ink); font: 14px/1.55 inherit; font-family: inherit; }
+#shareLink, #shareText { width: 100%; border: 1px solid var(--line); border-radius: 10px; padding: 12px; background: var(--sunk); color: var(--ink); font-size: 14px; line-height: 1.55; font-family: inherit; }
 #shareLinkRow:not(.view) > :not(input) { display: none; }
 #shareLinkRow.view { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 8px; }
 #shareLinkRow.view input { text-overflow: ellipsis; }
 #shareLinkRow.view p { grid-column: 1 / -1; margin: 0; }
 #shareShortBox p { margin: 2px 0 0; }
+#offerForm { margin: 0; }
+[dir=rtl] #offerForm :placeholder-shown { direction: rtl; } /* an empty box with dir=auto would begin on the left */
+#offerSays { margin: 0; font-weight: 600; }
+#offerSays:empty { display: none; }
 #shareDialog .field-row input[type=checkbox] { margin-inline-end: 0; }
 #shareLinkRow .wide { width: auto; padding: 10px 14px; }
 #readDialog { width: min(920px, calc(100% - 24px)); height: calc(100% - 24px); padding: 0; }
@@ -647,7 +651,7 @@ dialog ol { padding-inline-start: 20px; margin: 8px 0; }
 #exportDialog .scroll { display: flex; flex-direction: column; gap: 12px; padding-bottom: 10px; }
 #exportDays[hidden] { display: none; }
 #exportPart { min-height: 40px; max-width: 76%; border: 1px solid var(--line); background-color: var(--bg); color: var(--ink); font-weight: 600; text-overflow: ellipsis; font-variant-numeric: tabular-nums; }
-#exportText { flex: 1; min-height: 220px; width: 100%; resize: none; border: 1px solid var(--line); border-radius: 10px; padding: 12px; background: var(--sunk); color: var(--ink); font: 13px/1.55 inherit; font-family: inherit; }
+#exportText { flex: 1; min-height: 220px; width: 100%; resize: none; border: 1px solid var(--line); border-radius: 10px; padding: 12px; background: var(--sunk); color: var(--ink); font-size: 13px; line-height: 1.55; font-family: inherit; }
 #exportText[hidden], #exportMap[hidden], #exportCopy[hidden] { display: none; }
 #exportMap li { display: flex; align-items: center; gap: 10px; min-height: 40px; border-bottom: 1px solid var(--line); }
 #exportMap b { margin-inline-start: auto; font-variant-numeric: tabular-nums; }
@@ -733,6 +737,12 @@ ul.ways li small { display: flex; flex-wrap: wrap; gap: 0 12px; color: var(--mut
 #card .tours li small { color: var(--muted); }
 .picker .tours li small { grid-column: 1 / -1; }
 .picker .tours li .rank { grid-row: 1; color: var(--muted); }
+.offered li { padding-bottom: 8px; border-bottom: 1px solid var(--line); }
+.picker .offered li > button { padding-bottom: 6px; border: 0; }
+.offered p { margin: 0; white-space: pre-line; overflow-wrap: anywhere; }
+.offered .by { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0 12px; color: var(--muted); font-size: 14px; }
+.picker .offered .by button { display: inline-block; width: auto; min-height: 0; padding: 6px 0; border: 0; font-size: inherit; }
+.offered .report { margin: 6px 0; }
 .tour-by { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: 6px; margin-top: 12px; }
 .tour-by select { --in: 12px; min-height: 44px; width: 100%; border: 1px solid var(--line); border-radius: 10px; background-color: var(--bg); text-overflow: ellipsis; }
 #planTour + .segmented { margin-top: 12px; }
