@@ -572,8 +572,13 @@ dialog ol { padding-inline-start: 20px; margin: 8px 0; }
 #exportDays[hidden] { display: none; }
 #exportPart { min-height: 40px; max-width: 76%; border: 1px solid var(--line); background-color: var(--bg); color: var(--ink); font-weight: 600; text-overflow: ellipsis; font-variant-numeric: tabular-nums; }
 #exportText { flex: 1; min-height: 220px; width: 100%; resize: none; border: 1px solid var(--line); border-radius: 10px; padding: 12px; background: var(--sunk); color: var(--ink); font: 13px/1.55 inherit; font-family: inherit; }
+#exportText[hidden], #exportMap[hidden], #exportCopy[hidden] { display: none; }
+#exportMap li { display: flex; align-items: center; gap: 10px; min-height: 40px; border-bottom: 1px solid var(--line); }
+#exportMap b { margin-inline-start: auto; font-variant-numeric: tabular-nums; }
+#exportMap i { flex: none; width: 12px; height: 12px; border-radius: 50%; background: var(--dot); }
+#exportMap i.way { height: 4px; border-radius: 2px; background: #4f46e5; }
 #exportDialog footer { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; padding: 12px 18px 14px; border-top: 1px solid var(--line); }
-#exportDialog footer .primary { grid-column: 1 / -1; }
+#exportCopy { grid-column: 1 / -1; }
 #exportShare[hidden] + #exportSave { grid-column: 1 / -1; }
 #planDialog footer .wide:disabled { opacity: .45; cursor: default; }
 #planPlaces { margin-top: 8px; }

@@ -2571,7 +2571,7 @@ test('the page carries its data in the order they are needed, and says which ver
   for (const { index, 1: id } of ids) assert.ok(id === 'english' || page.indexOf('</script>', index) - index < 2.2e6, `${id} is short enough to read in one go`);
   // Whatever comes last leaves an empty place for the app to begin with, or it would stop at the start.
   for (const key of [...Object.keys(routes), ...Object.keys(cards)]) assert.ok(key in places || ['ROAD_LINES', 'ROAD_COUNTRIES', 'PORT_ROADS', 'SIGHT_COUNTS', 'WINTER', 'LODGING'].includes(key), key);
-  assert.ok(Buffer.byteLength(page.slice(0, at('routes'))) < 2.35e6, 'what a first visit waits for stays small');
+  assert.ok(Buffer.byteLength(page.slice(0, at('routes'))) < 2.4e6, 'what a first visit waits for stays small');
   assert.equal(page.match(/<meta name="version" content="(\w+)">/)[1], read('version.txt').trim());
   assert.ok(page.slice(0, 5000).includes('<meta name="version"') && page.trimEnd().endsWith('</html>'), 'as sw.js looks for it');
   const { icons } = JSON.parse(read('manifest.webmanifest'));

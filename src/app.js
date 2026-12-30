@@ -2656,7 +2656,7 @@ function costInput(el) {
 // ===================================================================== the trip as text
 // One text for three uses: to read without a signal, to send to a companion, and to paste into any AI assistant.
 const SITE = 'https://roadtripbutler.com/';
-const exporting = { full: true, from: -1 }; // the day its part begins at, or -1 for the whole trip
+const exporting = { as: 'text', full: true, from: -1 }; // text, gpx or kml; the day its part begins at, or -1 for the whole trip
 const thisRoute = () => ({ ...Object.fromEntries(ROUTE_KEYS.map(k => [k, state[k]])), days: plan.days.length, stops: tripStops().length });
 // A park is driven to by its recommended gate, not by the point in its middle.
 function driveTo(id) {
@@ -2755,12 +2755,9 @@ function openFromPage() {
   return true;
 }
 
-// Of a long trip one part can be taken alone. What to know is then told for that part: where it goes, the countries, and every stop from the beginning.
-function tripText(full = true, part = null) {
-  const first = part ? part.i : 0, end = part ? part.i + part.n : plan.days.length, inPart = plan.days.slice(first, end);
-  const route = part ? [...new Set(inPart.flatMap(d => [d.stay, ...d.legs.flatMap(l => [l.part === 1 && l.from, l.part === l.parts && l.to]), d.cruise?.ashore && d.cruise.to]).filter(Boolean))] : plan.route;
-  const out = [], put = (...lines) => out.push(...lines.filter(x => x || x === '')), zh = /^(zh|ja)/.test(state.lang), told = new Set();
-  chineseLeft = false;
+// What the text and the map file both tell: amounts also in the traveller's own money, places as numbers to type in, and all there is to know about a stop.
+function telling(full) {
+  const zh = /^(zh|ja)/.test(state.lang), told = new Set();
   const pair = (k, v) => v ? `${k}${zh ? '：' : ': '}${v}` : '', and = (...x) => x.filter(Boolean).join(zh ? '，' : listSep());
   const place = o => digits(`${(+o.lat).toFixed(4)}, ${(+o.lon).toFixed(4)}`);
   // Prices also in the traveller's own money, as on the cards.
@@ -2822,6 +2819,16 @@ function tripText(full = true, part = null) {
     return rows;
   };
   const dayName = i => t('dayN', { n: i + 1 }) + (state.startDate ? ` ${dateText(plan.clock.days[i].day)}` : '');
+  return { zh, pair, and, place, inMoney, say, title, facts, dayName };
+}
+
+// Of a long trip one part can be taken alone. What to know is then told for that part: where it goes, the countries, and every stop from the beginning.
+function tripText(full = true, part = null) {
+  const first = part ? part.i : 0, end = part ? part.i + part.n : plan.days.length, inPart = plan.days.slice(first, end);
+  const route = part ? [...new Set(inPart.flatMap(d => [d.stay, ...d.legs.flatMap(l => [l.part === 1 && l.from, l.part === l.parts && l.to]), d.cruise?.ashore && d.cruise.to]).filter(Boolean))] : plan.route;
+  const out = [], put = (...lines) => out.push(...lines.filter(x => x || x === ''));
+  const { zh, pair, and, place, inMoney, say, title, facts, dayName } = telling(full);
+  chineseLeft = false;
   // The cruise, told on the day of boarding.
   const voyageLines = (d, i) => {
     const v = plan.voyage, x = voyageTrip(state.voyage), port = CRUISE.ports[v.port];
@@ -2924,6 +2931,119 @@ function tripText(full = true, part = null) {
   put('', `== ${t('xpAiTitle')} ==`, t('xpAi', { site: SITE }));
   return out.filter(x => x !== '{chinese}' || chineseLeft).join('\n').replace('{chinese}', t('contentNote')).replace(/\n{3,}/g, '\n\n') + '\n';
 }
+// ===================================================================== the trip as a file for map apps
+// Places to steer to and a line for every day, in the positions all of these apps use (WGS 84). What the short file leaves out is what lies round a stop.
+const MAP_KINDS = { // name, colour on the map, and the sign GPS devices know it by
+  stop: ['xpStops', '#2563eb', 'Flag, Blue'], quay: ['xpQuays', '#475569', 'Anchor'], camp: ['camps', '#8a5a2b', 'Campground'], gate: ['entrances', '#8a5a2b', 'Park'],
+  view: ['viewpoints', '#8a5a2b', 'Scenic Area'], lot: ['ride', '#475569', 'Parking Area'], sight: ['attractions', '#0369a1', 'Museum']
+};
+function tripMap(full, part) {
+  const first = part ? part.i : 0, end = part ? part.i + part.n : plan.days.length, { and, say, facts, dayName } = telling(full);
+  const places = [], lines = [], visits = new Map(), known = new Set();
+  chineseLeft = false;
+  const put = (kind, o, name, text, url) => {
+    const key = `${kind} ${(+o.lat).toFixed(4)},${(+o.lon).toFixed(4)}`; // neighbouring stops can list the same campsite
+    if (!known.has(key)) places.push({ kind, lat: +o.lat, lon: onGlobe(+o.lon), name, text: text.filter(Boolean), url });
+    known.add(key);
+  };
+  const line = (name, parts, color, text) => { if (parts.length) lines.push({ name, color, text: text || '', parts: joinWays(parts).flatMap(cutAtDateLine) }); };
+  const visit = (id, i, text) => { if (!visits.has(id)) visits.set(id, { i, when: [] }); visits.get(id).when.push(`${dayName(i)} ${text}`); };
+  const camp = (c, night) => placed(c) && put('camp', c, guideName(c.name), [night, campLine({ c, d: 0 }).filter(Boolean).join(semi()), c.sites && t('sites', { n: c.sites }), c.price && content(c.price), c.season && content(c.season), c.reserve && content(c.reserve)], c.bookUrl || c.url);
+  plan.days.forEach((d, i) => {
+    if (i < first || i >= end) return;
+    const name = dayName(i), whole = `${name} ${dayParts(d).join(` ${arrow()} `)}`, last = d.legs.at(-1), ways = { drive: [], guess: [], ferry: [], flight: [] };
+    if (d.stay) visit(d.stay, i, daysAt(d.stay, 1));
+    if (d.legs.length) {
+      const f = dayFacts(d, i);
+      if (!f.onWay) visit(f.from, i, t('leaveAt', { t: timeText(f.rec.start) }));
+      for (const { l, at, stay } of f.legs) if (l.part === l.parts) visit(l.to, i, and(timeText(at), stay));
+    }
+    for (const l of d.legs) {
+      if (l.way) for (const x of core.crossingPaths(l.way)) x.again || ways[x.sea ? 'ferry' : 'drive'].push(x.pts);
+      else if (l.sea) l.part === 1 && ways[l.sea].push(core.seaPaths(l.from, l.to)[0]);
+      else for (const x of core.drivePaths(l)) ways[x.sea ? 'ferry' : l.estimated ? 'guess' : 'drive'].push(x.pts);
+      const ships = l.way ? l.way.filter(x => !x.road).map(x => [x.line, x.from.port, x.to.port]) : core.shipsOn(l.boats, l.from).map(({ line, from }) => { const { a, b } = FERRIES.lines[line]; return [line, from, from === a ? b : a]; });
+      for (const [id, from, to] of ships) for (const key of [from, to]) put('quay', FERRIES.ports[key], portName(key), [name, `${shipKind(FERRIES.lines[id])} ${ferryName(id, from)}`], shipLink(FERRIES.lines[id].firms[0]));
+      if (l.sea === 'flight' && !l.way && l.part === 1) for (const f of crossing(l.from, l.to)) for (const code of [f.from, f.to]) put('quay', HOPS.airports[code], airportText(code), [name, `${t('flightLeg')} ${flightName(f)}`]);
+    }
+    line(whole, ways.drive, d.color, and(distText(d.miles), hoursText(d.driveHours)));
+    line(`${whole} (${t('estimatedRoad')})`, ways.guess, d.color);
+    line(`${whole} (${t('ferryLeg')})`, ways.ferry, d.color);
+    line(`${whole} (${t('flightLeg')})`, ways.flight, d.color);
+    if (last && last.part < last.parts) {
+      const [lat, lon] = (last.way ? core.crossingPaths(last.way).at(-1).pts : core.slicePath(core.roadPath(last.from, last.to), last.fracFrom, last.fracTo)).at(-1);
+      put('stop', { lat, lon }, `${name} ${t('overnight')}`, []);
+    }
+    if (d.cruise?.ashore) visit(d.cruise.to, i, t('crAshoreEnd'));
+    if (d.cruise?.night === 1 || d.cruise?.night && i === first) {
+      const v = plan.voyage, trip = t('crCruiseOf', { name: content(voyageTrip(state.voyage).name) });
+      line(trip, [core.cruisePaths(v)[0]], plan.days[v.firstNight].color);
+      for (const id of new Set([v.port, v.to || v.port])) for (const x of CRUISE.ports[id].terminals) put('quay', x, guideName(x.name), [trip], CRUISE.ports[id].url);
+    }
+    if (isRv() && i < plan.days.length - 1 && !d.cruise) for (const x of nightPicks(d, i)?.camps || []) camp(x.c, `${name} ${t('nightCamp')}`);
+  });
+  const stops = [...visits].map(([id, { i, when }]) => ({ kind: 'stop', ...driveTo(id), name: `${order.has(id) ? `${String(order.get(id) + 1).padStart(2, 0)} ` : ''}${nameOf(POIS[id])}`, text: [...when, ...facts(id, i).map(x => x.replace(/^ +- /, ''))], url: POIS[id].resUrl || POIS[id].url }));
+  if (full) for (const id of visits.keys()) {
+    GUIDES[id]?.entrances?.forEach(e => put('gate', e, guideName(e.name), [and(content(e.road), content(e.season)), content(e.note || '')]));
+    GUIDES[id]?.viewpoints?.forEach(v => put('view', v, guideName(v.name), [and(t(`reach_${v.reach}`), v.walk && content(v.walk), t(`rv_${v.rv}`), v.light && t(v.light)), content(v.note || '')]));
+    TRANSIT.cities[id]?.park.forEach(x => put('lot', x, content(x.name), [say(x.ride, id), say(x.cost, id), content(x.tall || '')], x.url));
+    if (state.camps || isRv()) campsOf(id).forEach(c => camp(c));
+    (CITY_ATTRACTIONS[id] || []).forEach(a => put('sight', a, sightName(a), [and(a.kind && t(`kind_${a.kind}`), stayText(DATA.STAYS.sights[a.id]), a.book === 'must' && t('bookMust')), say(a.why, id), say(a.note, id)], a.url));
+  }
+  return {
+    lines, places: [...stops, ...places], link: shareLink(), name: ['RoadTrip Butler', routeTitle(thisRoute()), part?.name].filter(Boolean).join(' | '),
+    text: [part && t('xpPart', { part: part.name, days: daysText(plan.days.length) }), t('xpMade', { d: new Intl.DateTimeFormat(locale(), { dateStyle: 'medium' }).format(new Date()) }), t('xpMapLines'), chineseLeft && t('contentNote'),
+      onOsm() && `${t('roadData')} © OpenStreetMap contributors https://www.openstreetmap.org/copyright`].filter(Boolean)
+  };
+}
+const onGlobe = lon => (lon % 360 + 540) % 360 - 180;
+// Drives that go on where the last one ended become one line, so that an app can follow the day in one go.
+function joinWays(parts) {
+  const out = [];
+  for (const pts of parts) {
+    const end = out.at(-1)?.at(-1), start = pts[0];
+    if (end && Math.abs(end[0] - start[0]) < .002 && Math.abs(end[1] - start[1]) < .002) out.at(-1).push(...pts.slice(1)); else out.push([...pts]);
+  }
+  return out;
+}
+// Cut where it crosses 180 degrees: apps would draw it right round the world.
+function cutAtDateLine(pts) {
+  const out = [[]];
+  let was = null;
+  for (const [lat, far] of pts) {
+    const lon = onGlobe(far);
+    if (was && Math.abs(lon - was[1]) > 180) {
+      const side = was[1] > 0 ? 180 : -180, mid = was[0] + (lat - was[0]) * (side - was[1]) / (lon + 2 * side - was[1]);
+      out.at(-1).push([mid, side]);
+      out.push([[mid, -side]]);
+    }
+    out.at(-1).push(was = [lat, lon]);
+  }
+  return out;
+}
+const xml = s => esc(String(s).replace(/[\0-\x08\x0b\x0c\x0e-\x1f]/g, '')), at5 = n => Math.min(179.99999, +n.toFixed(5)); // GPX knows no 180, it is -180 there
+function gpxOf(m) {
+  const tag = (name, text) => text ? `<${name}>${xml(text)}</${name}>` : '', color = c => `<extensions><osmand:color>${c}</osmand:color></extensions>`;
+  return `<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="RoadTrip Butler" xmlns="http://www.topografix.com/GPX/1/1" xmlns:osmand="https://osmand.net/docs/technical/osmand-file-formats/osmand-gpx">
+<metadata>${tag('name', m.name)}${tag('desc', m.text.join('\n'))}<link href="${xml(m.link)}">${tag('text', t('xpOpen'))}</link><time>${new Date().toISOString().slice(0, 19)}Z</time></metadata>
+${m.places.map(p => `<wpt lat="${at5(p.lat)}" lon="${at5(p.lon)}">${tag('name', p.name)}${tag('desc', p.text.join('\n'))}${p.url ? `<link href="${xml(p.url)}"/>` : ''}${tag('sym', MAP_KINDS[p.kind][2])}${tag('type', t(MAP_KINDS[p.kind][0]))}${color(MAP_KINDS[p.kind][1])}</wpt>`).join('\n')}
+${m.lines.map(l => `<trk>${tag('name', l.name)}${tag('desc', l.text)}${color(l.color)}${l.parts.map(pts => `<trkseg>${pts.map(([lat, lon]) => `<trkpt lat="${at5(lat)}" lon="${at5(lon)}"/>`).join('')}</trkseg>`).join('')}</trk>`).join('\n')}
+</gpx>
+`;
+}
+function kmlOf(m) {
+  const kinds = Object.keys(MAP_KINDS).filter(k => m.places.some(p => p.kind === k)), colors = [...new Set(m.lines.map(l => l.color))];
+  const paint = c => `<color>ff${c.slice(5, 7)}${c.slice(3, 5)}${c.slice(1, 3)}</color>`, tag = (name, text) => text ? `<${name}>${xml(text)}</${name}>` : '';
+  const lines = l => l.map(xml).join('<br>'), folder = (name, all) => all.length ? `<Folder>${tag('name', name)}\n${all.join('\n')}\n</Folder>\n` : '';
+  return `<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2"><Document>${tag('name', m.name)}${tag('description', `${lines(m.text)}<br><a href="${xml(m.link)}">${xml(t('xpOpen'))}</a>`)}
+${kinds.map(k => `<Style id="${k}"><IconStyle>${paint(MAP_KINDS[k][1])}</IconStyle></Style>`).join('')}${colors.map(c => `<Style id="day${c.slice(1)}"><LineStyle>${paint(c)}<width>5</width></LineStyle></Style>`).join('')}
+${folder(t('xpLines'), m.lines.flatMap(l => l.parts.map(pts => `<Placemark>${tag('name', l.name)}${tag('description', l.text)}<styleUrl>#day${l.color.slice(1)}</styleUrl><LineString><tessellate>1</tessellate><coordinates>${pts.map(([lat, lon]) => `${at5(lon)},${at5(lat)}`).join(' ')}</coordinates></LineString></Placemark>`)))}${
+    kinds.map(k => folder(t(MAP_KINDS[k][0]), m.places.filter(p => p.kind === k).map(p => `<Placemark>${tag('name', p.name)}${tag('description', lines(p.text) + (p.url ? `<br><a href="${xml(p.url)}">${xml(p.url)}</a>` : ''))}<styleUrl>#${k}</styleUrl><Point><coordinates>${at5(p.lon)},${at5(p.lat)}</coordinates></Point></Placemark>`))).join('')}</Document></kml>
+`;
+}
+
 const exportPart = () => tripParts().find(x => x.i === exporting.from) || null;
 function openExport() {
   exporting.from = -1; // the whole trip, or a part chosen for another one would be taken for all of it
@@ -2931,18 +3051,32 @@ function openExport() {
   renderExport();
   $('exportTitle').focus();
 }
+const EXPORTS = { text: ['txt', 'text/plain;charset=utf-8'], gpx: ['gpx', 'application/gpx+xml'], kml: ['kml', 'application/vnd.google-earth.kml+xml'] };
+const MY_MAPS = { places: 2000, bytes: 5e6 }; // the most Google My Maps takes at once
+let exported = null; // the file as it is saved or shared
 function renderExport() {
-  const wait = !here('cards'), text = wait ? t(HERE.has('end') ? 'loadingCut' : 'loading') : tripText(exporting.full, exportPart());
+  const { as, full } = exporting, wait = !here('cards'), part = exportPart(), asText = as === 'text', m = !wait && !asText && tripMap(full, part);
+  const text = wait ? t(HERE.has('end') ? 'loadingCut' : 'loading') : m ? (as === 'gpx' ? gpxOf : kmlOf)(m) : tripText(full, part), [end, type] = EXPORTS[as];
+  exported = new File([text], `roadtrip-${state.origin}-${plan.days.length}d${part ? `-day${part.i + 1}-${part.i + part.n}` : ''}.${end}`, { type });
   for (const id of ['exportCopy', 'exportShare', 'exportSave']) $(id).disabled = wait;
   const parts = tripParts();
   $('exportDays').hidden = !parts.length;
   $('exportPart').innerHTML = `<option value="-1">${esc(t('xpAll', { days: daysText(plan.days.length) }))}</option>${partOptions(parts)}`;
-  $('exportPart').value = exportPart()?.i ?? -1;
-  press('#exportSize button', 'size', exporting.full ? 'full' : 'short');
-  $('exportText').value = text;
+  $('exportPart').value = part?.i ?? -1;
+  press('#exportAs button', 'as', as);
+  press('#exportSize button', 'size', full ? 'full' : 'short');
+  $('exportHint').textContent = t({ text: 'xpHint', gpx: 'xpGpxHint', kml: 'xpKmlHint' }[as]);
+  $('exportText').hidden = $('exportCopy').hidden = !asText;
+  $('exportText').value = asText ? text : '';
   $('exportText').scrollTop = 0;
-  $('exportCount').textContent = t('xpCount', { n: intl('NumberFormat').format([...text].length) });
-  $('exportShare').hidden = !navigator.share;
+  const number = n => intl('NumberFormat', { maximumFractionDigits: 1 }).format(n), all = m && m.places.length + m.lines.length;
+  $('exportMap').hidden = asText;
+  $('exportMap').innerHTML = !m ? asText ? '' : `<li>${esc(text)}</li>` : [['xpLines', m.lines.length], ...Object.entries(MAP_KINDS).map(([k, [name, color]]) => [name, m.places.filter(p => p.kind === k).length, color])].filter(x => x[1])
+    .map(([name, n, color]) => `<li><i${color ? ` style="--dot:${color}"` : ' class="way"'}></i>${esc(t(name))}<b>${number(n)}</b></li>`).join('');
+  $('exportCount').textContent = asText ? t('xpCount', { n: number([...text].length) }) : as === 'kml' && (all > MY_MAPS.places || exported.size > MY_MAPS.bytes) ? t('xpTooBig', { n: number(all), mb: number(exported.size / 1e6) }) : t('xpMapLines');
+  $('exportSave').textContent = asText ? t('xpSave') : t('xpSaveAs', { type: as.toUpperCase() });
+  $('exportSave').classList.toggle('primary', !asText);
+  $('exportShare').hidden = !navigator.share || !asText && !navigator.canShare?.({ files: [exported] });
 }
 async function copyExport() {
   const box = $('exportText');
@@ -2963,11 +3097,15 @@ async function shareTrip() {
 }
 function saveExport() {
   const a = document.createElement('a');
-  a.href = URL.createObjectURL(new Blob([$('exportText').value], { type: 'text/plain;charset=utf-8' }));
-  const part = exportPart();
-  a.download = `roadtrip-${state.origin}-${plan.days.length}d${part ? `-day${part.i + 1}-${part.i + part.n}` : ''}.txt`;
+  a.href = URL.createObjectURL(exported);
+  a.download = exported.name;
   a.click();
   setTimeout(() => URL.revokeObjectURL(a.href), 1e4);
+}
+// Some browsers offer to share any file and then refuse this kind; it is saved there instead.
+function shareExport() {
+  const title = ['RoadTrip Butler', routeTitle(thisRoute()), exportPart()?.name].filter(Boolean).join(' | '), asText = exporting.as === 'text';
+  navigator.share(asText ? { title, text: $('exportText').value } : { files: [exported] }).catch(e => { if (!asText && e.name !== 'AbortError') saveExport(); }); // closing the share sheet is no error
 }
 
 // ===================================================================== how long to stay
@@ -4778,7 +4916,8 @@ pickFrom('exportSize', 'size', v => { exporting.full = v === 'full'; renderExpor
 on('exportPart', 'change', e => { exporting.from = +e.target.value; renderExport(); });
 on('exportCopy', 'click', copyExport);
 on('exportSave', 'click', saveExport);
-on('exportShare', 'click', () => navigator.share({ title: ['RoadTrip Butler', routeTitle(thisRoute()), exportPart()?.name].filter(Boolean).join(' | '), text: $('exportText').value }).catch(() => {})); // closing the share sheet is no error
+on('exportShare', 'click', shareExport);
+pickFrom('exportAs', 'as', v => { exporting.as = v; renderExport(); });
 on('exportDialog', 'click', e => { if (e.target === e.currentTarget || e.target.closest('[data-close]')) $('exportDialog').close(); });
 addEventListener('hashchange', () => { openShared() || openFromPage(); });
 on('startDate', 'blur', () => showDay($('startDate'), state.startDate, tripFirst()));
