@@ -466,7 +466,7 @@ test('browser', opts, async s => {
       await p.fill('#originSearch', '德國');
       // every stop in Germany, and the odd one that names Germany in its own text
       const ports = Object.values(JSON.parse(readFileSync(new URL('../data/cruise.json', import.meta.url), 'utf8')).ports).filter(x => x.country === 'DE').length;
-      const germany = [...Object.values(D.POIS), ...BATCHES.flat()].filter(x => x.state === 'EU-DE').length + ports, found = await p.locator('#originBody [data-origin]').count();
+      const germany = [...Object.values(D.POIS), ...BATCHES.flat()].filter(x => x.state === 'EU-DE').length + ports, found = await p.locator('#originBody [data-origin]:not([data-origin*="~"])').count(); // the sights named for Germany follow them
       assert.ok(found >= germany && found <= germany + 3, `${found} for ${germany} in Germany`);
       await p.click('#originDialog [data-close]');
       assert.ok(await p.locator('#originDialog').isHidden());
@@ -512,8 +512,12 @@ test('browser', opts, async s => {
       const p = await open(t, { state: { origin: 'shanghai', selected: ['shanghai', 'hangzhou'], states: ['EA-JP'], group: 'EA' } });
       await p.click('#originBtn');
       assert.match(await text(p, '#originBody'), /中國\s*北京[\s\S]*上海[\s\S]*雲南[\s\S]*日本\s*北海道[\s\S]*關西/);
-      // a province with one stop leads straight to it, the others open their list
-      assert.match(await text(p, '#originBody [data-origin=shanghai][aria-current=true]'), /上海/);
+      // a province with one stop opens too, where its city has places to start from
+      assert.match(await text(p, '#originBody [data-area=EA-CN-SH][aria-current=true]'), /上海/);
+      await p.click('#originBody [data-area=EA-CN-SH]');
+      assert.ok(await p.locator('#originBody [data-origin=shanghai][aria-current=true]').isVisible());
+      assert.match(await text(p, '#originBody [data-into=shanghai]'), /裡面 \d+ 處/);
+      await p.click('#originBack');
       await p.click('#originBody [data-area=EA-CN-YN]');
       assert.equal(await text(p, '#originTitle'), '雲南');
       assert.ok(await p.locator('#originBody [data-origin=kunming]').isVisible());
@@ -2521,6 +2525,81 @@ test('browser', opts, async s => {
       await p.locator('#card [data-section=sights] [data-sight]').first().click();
       assert.match(await text(p, '#card'), /City sight in Monterey/);
     }),
+    s.test('a sight or a quarter of a city can be the start, a stop or the end, from every place where stops are chosen', async t => {
+      const p = await open(t, { state: { lang: 'zh-TW', origin: '', selected: [] } }), kept = () => p.evaluate(() => { const x = JSON.parse(localStorage.sjrt01_state); return [x.origin, x.selected, x.end]; });
+      // choosing a start: region, prefecture, city, and the places inside it
+      await p.click('#originBtn');
+      await p.click('[data-region=EA]');
+      await p.locator('#originBody [data-area]', { hasText: '關東' }).click();
+      assert.match(await text(p, '#originBody [data-into=tokyo]'), /^裡面 \d+ 處$/);
+      await p.click('#originBody [data-into=tokyo]');
+      assert.equal(await text(p, '#originTitle'), '東京');
+      assert.equal(await p.locator('#originBody [data-origin=tokyo]').count(), 1, 'the city as a whole');
+      assert.ok(await p.locator('#originBody [data-origin^="tokyo~z"]').count() >= 3 && await p.locator('#originBody [data-origin^="tokyo~"]').count() >= 25);
+      const [left, right] = await p.evaluate(() => { const box = document.getElementById('originDialog').getBoundingClientRect(), r = document.querySelector('#originBody [data-origin^="tokyo~z"]').getBoundingClientRect(); return [r.left - box.left, box.right - r.right]; });
+      assert.ok(Math.abs(left - right) < 1.5 || right - left < 16, `margins ${left} ${right}`);
+      await p.click('#originBack');
+      assert.equal(await p.locator('#originBody [data-into=tokyo]').count(), 1);
+      await p.fill('#originSearch', '淺草');
+      await p.locator('#originBody [data-origin^="tokyo~z"]', { hasText: '淺草' }).click();
+      const [start] = await kept();
+      assert.match(start, /^tokyo~z\w+$/);
+      assert.match(await text(p, '#originName'), /淺草.*（東京）/);
+      // a stop from the list of places, an end from a quarter on the card of the city
+      await p.click('#tab-places');
+      await p.fill('#placeSearch', '東京國立博物館');
+      await p.locator('#placeList [data-pick^="tokyo~"]').first().click();
+      assert.deepEqual((await kept())[1], [start, 'tokyo~att_tyo_tnm']);
+      await p.locator('#placeList [data-see^="tokyo~"]').first().click();
+      assert.equal(await text(p, '#card [data-card=toggle]'), '從行程移除');
+      await p.click('#card [data-card=back]');
+      assert.match(await text(p, '#cardTitle'), /^東京/);
+      await p.locator('#card .zones button', { hasText: '銀座' }).click();
+      assert.match(await text(p, '#card'), /東京的區域[\s\S]*97[\s\S]*這一區裡的景點/);
+      await p.click('#card [data-card=end]');
+      await p.waitForFunction(() => /^tokyo~z/.test(JSON.parse(localStorage.sjrt01_state).end));
+      await p.click('#tab-trip');
+      const days = await text(p, '#dayList');
+      assert.match(days, /淺草[\s\S]*市區內開車（估算）[\s\S]*\d(\.\d)? 公里[\s\S]*\d+ 分鐘[\s\S]*東京國立博物館[\s\S]*銀座/);
+      assert.equal(await p.locator('#leafletMap .pin.inner').count(), 3);
+      await p.click('#overviewBtn');
+      await p.waitForFunction(() => +document.getElementById('zoomLevel').textContent >= 11); // a trip inside a city is looked at from close by
+      // the small window of a quarter on the map leads to its card
+      await p.click('#card .close, #card [data-card=close]').catch(() => {});
+      await p.locator('#leafletMap .leaflet-zones-pane path').first().click({ position: { x: 15, y: 15 } });
+      await p.locator('.leaflet-popup [data-inside]').click();
+      await p.waitForFunction(() => !document.querySelector('.leaflet-popup'));
+      assert.match(await text(p, '#card'), /的區域/);
+      // a point on the map: the stops close to it, and the places inside the city
+      await p.click('[data-card=close]');
+      await p.click('#originBtn');
+      await p.click('#originBody [data-from=map]');
+      const pin = await p.locator('#leafletMap .pin.inner').first().boundingBox();
+      await p.mouse.click(pin.x + 60, pin.y + 50);
+      await p.waitForSelector('#pickPlace [data-origin^="tokyo~"]');
+      assert.ok(await p.locator('#pickPlace [data-origin^="tokyo~"]').count() <= 3);
+      assert.match(await text(p, '#pickPlace'), /這附近的景點與區域[\s\S]*直線/);
+      await p.keyboard.press('Escape');
+      await p.waitForSelector('#pickPlace', { state: 'hidden' });
+      await p.locator('#dayList [data-open^="tokyo~"]').first().click();
+      // the whole city instead of the place in it
+      await p.click('#card [data-card=back]');
+      await p.click('#card [data-card=origin]');
+      const [origin, selected] = await kept();
+      assert.equal(origin, 'tokyo');
+      assert.ok(!selected.includes(start), 'the start before it does not stay as a stop');
+    }),
+    s.test('a link to a trip with places inside cities: opened as it was, and what is no longer known gives way to its city', async t => {
+      const p = await open(t, { state: null, phone: true, hash: '#trip?o=tokyo~att_tyo_tnm&s=tokyo~att_tyo_tnm.nikko.kyoto~gone&e=yokohama&planned=true&stays=tokyo~att_tyo_tnm-1' });
+      await p.waitForFunction(() => { const x = JSON.parse(localStorage.sjrt01_state || '{}'); return x.selected?.includes('kyoto'); });
+      const x = await p.evaluate(() => JSON.parse(localStorage.sjrt01_state));
+      assert.deepEqual([x.origin, x.end, x.selected.toSorted(), x.stays], ['tokyo~att_tyo_tnm', 'yokohama', ['kyoto', 'nikko', 'tokyo~att_tyo_tnm'], { 'tokyo~att_tyo_tnm': 1 }]);
+      assert.match(await text(p, '#originName'), /Tokyo National Museum/);
+      // and still there after the page is opened again
+      await p.reload();
+      await p.waitForFunction(() => /National Museum/.test(document.getElementById('originName').textContent));
+      assert.deepEqual(await p.evaluate(() => JSON.parse(localStorage.sjrt01_state).selected.toSorted()), ['kyoto', 'nikko', 'tokyo~att_tyo_tnm']);
+    }),
     s.test('light or dark and the colour of the sign: chosen in the preferences, kept, and never on the map', async t => {
       const p = await open(t, { state: { lang: 'zh-TW' } }), root = () => p.evaluate(() => { const s = getComputedStyle(document.documentElement); return { look: s.colorScheme, bg: getComputedStyle(document.body).backgroundColor, arrow: getComputedStyle(document.querySelector('#currency')).backgroundImage, sign: getComputedStyle(document.querySelector('.sign')).backgroundColor, logo: s.getPropertyValue('--logo') }; });
       const map = () => p.evaluate(() => ['.pin.start', '.pin:not(.start)', '.spot.sight'].map(q => { const e = document.querySelector(`#leafletMap ${q}`); return e && getComputedStyle(e, q.startsWith('.spot') ? '::before' : null).backgroundColor; }));
@@ -2592,8 +2671,8 @@ test('browser', opts, async s => {
       // names with or without a space, a hyphen or an accent, and the mainland's
       for (const [typed, name] of [['台北101', /台北 ?101/], ['sensoji', /淺草寺/], ['mont saint michel', /聖米歇爾山/], ['sagrada familia', /聖家/], ['佛罗伦萨', /佛羅倫斯/]]) assert.match(JSON.stringify(await find(typed)), name, typed);
       // a sight without a pin is found on the card that tells about it
-      const gate = await find('天安門');
-      assert.match(gate.text[0], /^北京｜.*天安門/);
+      assert.match((await find('達文西')).text[0], /^米蘭.*｜.*達文西/);
+      assert.match((await find('天安門')).sight[0], /天安門廣場.*北京/, 'a quarter by its name');
       assert.equal(await p.locator('#data-english').count(), 1, 'none of this reads the English texts, which takes a phone a moment');
       // too much is cut short, and shown when asked for
       const japan = await find('日本'), more = p.locator('#findBody [data-more=stop]');
@@ -2625,8 +2704,8 @@ test('browser', opts, async s => {
       await go('Boulder Beach', 'camp');
       await popup('Boulder Beach');
       assert.ok(await p.locator('#leafletMap .spot.camp').count() > 0, 'a campground switches the campgrounds on');
-      await go('天安門', 'text');
-      assert.match(await text(p, '#cardTitle'), /^北京/);
+      await go('達文西', 'text');
+      assert.match(await text(p, '#cardTitle'), /^米蘭/);
       await go('倫敦塔', 'sight', '倫敦塔 ');
       assert.match(await text(p, '#cardTitle'), /倫敦塔/);
       // a university is off the map until it is looked for, and off it again after the next search
@@ -2656,7 +2735,7 @@ test('browser', opts, async s => {
       for (const lang of ['zh-TW', 'en']) {
         const p = await open(t, { state: { lang, selected: [], origin: '' } });
         await p.click('#findBtn');
-        await p.fill('#findBox', lang === 'en' ? 'tiananmen' : '天安門');
+        await p.fill('#findBox', lang === 'en' ? 'chopin' : '達文西');
         await p.waitForSelector('#findBody [data-group=text]'); // the cards have been read
         const lost = await p.evaluate(all => all.filter(q => { const box = document.querySelector('#findBox'); box.value = q; box.dispatchEvent(new Event('input')); return !document.querySelector('#findBody li'); }), typed.filter(q => lang !== 'en' || !/[\u3400-\u9fff]/.test(q)));
         assert.deepEqual(lost, [], lang);
