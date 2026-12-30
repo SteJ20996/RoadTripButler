@@ -17,7 +17,7 @@ from rasterio.windows import Window
 
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'data')
 OUT = sys.argv[2] if len(sys.argv) > 2 else os.path.join(ROOT, 'climate.txt')
-URL = '/vsicurl/https://os.zhdk.cloud.switch.ch/chelsav2/GLOBAL/climatologies/1981-2010/{0}/CHELSA_{0}_{1:02d}_1981-2010_V.2.1.tif'
+URL = '/vsicurl/https://zhc-c.s3.cloud.switch.ch/chelsa02/chelsa/global/climatologies/{0}/1981-2010/CHELSA_{0}_{1:02d}_1981-2010_V.2.1.tif'
 stops = {**json.load(open(os.path.join(ROOT, 'sjrt01_full_geo_data.json')))['POIS'], **json.load(open(os.path.join(ROOT, 'east_parks.json')))['stops'],
          **json.load(open(os.path.join(ROOT, 'world_stops.json')))['stops'], **json.load(open(os.path.join(ROOT, 'more_stops.json')))['stops'], **json.load(open(os.path.join(ROOT, 'asia_stops.json')))['stops'],
          **json.load(open(os.path.join(ROOT, 'extra_stops.json')))['stops'],

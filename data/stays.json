@@ -7989,6 +7989,132 @@
    "max": 20,
    "basis": "estimate",
    "note": "搭船來回就要半天，抓一到兩天玩沙灘和出海"
+  },
+  "antalya": {
+   "min": 16,
+   "max": 24,
+   "basis": "guide",
+   "note": "指南說三天：老城、海灘和兩座古城",
+   "url": "https://www.inyourpocket.com/turkey/articles/antalya-the-turkish-riviera-a-travel-guide",
+   "title": "Antalya & the Turkish Riviera: A Full Travel Guide - In Your Pocket",
+   "checked": "2026-12-30"
+  },
+  "bangalore": {
+   "min": 16,
+   "max": 24,
+   "basis": "guide",
+   "note": "Rough Guides 排三天，第三天去南迪山",
+   "url": "https://www.roughguides.com/india/karnataka/bengaluru-bangalore-around/",
+   "title": "Bangalore (Bengaluru) (Rough Guides)",
+   "checked": "2026-12-30"
+  },
+  "bodrum": {
+   "min": 16,
+   "max": 24,
+   "basis": "guide",
+   "note": "指南說兩到三天，市區古蹟加半島海灣",
+   "url": "https://www.theworldwasherefirst.com/bodrum-itinerary/",
+   "title": "The Ultimate 2 to 3 Days in Bodrum Itinerary - The World Was Here First",
+   "checked": "2026-12-30"
+  },
+  "bratislava": {
+   "min": 8,
+   "max": 14,
+   "basis": "estimate",
+   "note": "一天看老城、城堡和飛碟觀景台，德文城堡或城外宮殿另加半天。"
+  },
+  "casablanca": {
+   "min": 10,
+   "max": 20,
+   "basis": "guide",
+   "note": "旅遊局建議兩天；拉巴特、El Jadida 各再加一天",
+   "url": "https://www.visitmorocco.com/en/travel/casablanca",
+   "title": "Casablanca holidays - Visit Morocco",
+   "checked": "2026-12-30"
+  },
+  "chennai": {
+   "min": 16,
+   "max": 24,
+   "basis": "guide",
+   "note": "Rough Guides 說兩到三天看完主要景點",
+   "url": "https://www.roughguides.com/india/tamil-nadu/chennai/",
+   "title": "Chennai (Rough Guides)",
+   "checked": "2026-12-30"
+  },
+  "doha": {
+   "min": 10,
+   "max": 20,
+   "basis": "estimate",
+   "note": "市區兩天；祖巴拉或內陸海各再加半天到一天"
+  },
+  "dusseldorf": {
+   "min": 10,
+   "max": 16,
+   "basis": "estimate",
+   "note": "一天半看完市區，尼安德塔人和埃森礦場另加一天。"
+  },
+  "frankfurt": {
+   "min": 12,
+   "max": 18,
+   "basis": "estimate",
+   "note": "一天半到兩天看完市區，達姆施塔特另加半天。"
+  },
+  "hyderabad": {
+   "min": 20,
+   "max": 32,
+   "basis": "guide",
+   "note": "Rough Guides 建議玩三到四天",
+   "url": "https://www.roughguides.com/india/andhra-pradesh/hyderabadsecunderabad/",
+   "title": "Hyderabad/Secunderabad (Rough Guides)",
+   "checked": "2026-12-30"
+  },
+  "izmir": {
+   "min": 16,
+   "max": 24,
+   "basis": "guide",
+   "note": "Hostelworld 指南建議市區兩天",
+   "url": "https://www.hostelworld.com/blog/europe/turkey/izmir/",
+   "title": "Izmir Travel Guide: The Kordon, Kemeraltı and Ephesus - Hostelworld",
+   "checked": "2026-12-30"
+  },
+  "jakarta": {
+   "min": 24,
+   "max": 32,
+   "basis": "guide",
+   "note": "Rough Guides 說看完精華要四天",
+   "url": "https://www.roughguides.com/indonesia/java/jakarta/",
+   "title": "Jakarta (Rough Guides)",
+   "checked": "2026-12-30"
+  },
+  "manchester": {
+   "min": 16,
+   "max": 24,
+   "basis": "guide",
+   "note": "Lonely Planet 的行程排三天",
+   "url": "https://www.lonelyplanet.com/articles/weekend-itinerary-manchester",
+   "title": "The ultimate weekend in Manchester - Lonely Planet",
+   "checked": "2026-12-30"
+  },
+  "nairobi": {
+   "min": 14,
+   "max": 24,
+   "basis": "estimate",
+   "note": "市區兩天，奈瓦夏湖與地獄門再加一天"
+  },
+  "saopaulo": {
+   "min": 18,
+   "max": 30,
+   "basis": "guide",
+   "note": "米其林指南排三天；去 Santos 或 Embu 再加一天",
+   "url": "https://guide.michelin.com/br/pt_BR/article/travel/3-dias-em-sao-paulo",
+   "title": "3 dias em São Paulo - Guia MICHELIN",
+   "checked": "2026-12-30"
+  },
+  "stuttgart": {
+   "min": 14,
+   "max": 22,
+   "basis": "estimate",
+   "note": "兩天看市區和兩座汽車博物館，城外宮殿、城堡另加一天。"
   }
  },
  "sights": {

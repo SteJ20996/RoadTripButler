@@ -107,7 +107,8 @@ function createCore(DATA) {
     oneOf('cartagena'),
     among('SEA-IN', 'SEA-NP'), inState('SEA-LK'), inState('SEA-PH'), // Myanmar shuts the way from India to Southeast Asia
     inState('OC-FJ'), inState('OC-WS'), inState('OC-TO'), inState('OC-VU'), inState('OC-NC'), inState('OC-PF'), inState('OC-CK'),
-    // countries with universities but no stops: by air, as nobody has checked a way there by road
+    // by air, as nobody has checked a way there by road; Kazakhstan and Saudi Arabia have universities but no stops,
+    // and the only road out of Qatar runs through Saudi Arabia
     inState('SEA-KZ'), inState('SEA-ID'), inState('MEA-SA'), inState('MEA-QA'),
     oneOf('hobart', 'cradlemountain'),                          // Bass Strait
     oneOf('auckland', 'rotorua', 'tongariro', 'wellington'),    // Cook Strait
@@ -1738,12 +1739,12 @@ function createCore(DATA) {
     [/^(肯[亞尼]亞?|肯尼亚)先令/, 'KES'], [/^(坦尚尼亞|坦桑尼亚)先令/, 'TZS'], [/^[蘭兰]特/, 'ZAR'], [/^[納纳]米比[亞亚]元/, 'NAD'], [/^普拉/, 'BWP'], [/^克瓦查/, 'ZMW'], [/^里[蘭兰]吉尼/, 'SZL'], [/^洛蒂/, 'LSL'],
     [/^基普/, 'LAK'], [/^(汶[萊莱]|文莱)元/, 'BND'], [/^斐[濟济]元/, 'FJD'], [/^塔拉/, 'WST'], [/^潘加/, 'TOP'], [/^瓦[圖图]/, 'VUV'], [/^太平洋法郎/, 'XPF'], [/^列克/, 'ALL'], [/^代[納纳][爾尔]/, 'MKD']];
   // Names shared by several countries mean the money of the country the card is about.
-  const LOCAL = [[/^克朗|^kr/, /SEK|NOK|DKK|CZK|ISK/], [/^[披比]索/, /MXN|PHP|ARS|CLP|COP|UYU/], [/^[盧卢]比|^Rs/, /INR|NPR|LKR|MUR/], [/^先令/, /KES|TZS/], [/^第[納纳][爾尔]/, /JOD|RSD|MKD/], [/^迪拉姆/, /AED|MAD/], [/^元/, /CNY|TWD|HKD|MOP/], [/^[圓圆]/, /JPY/], [/^¥/, /JPY|CNY/], [/^R$/, /ZAR/]];
+  const LOCAL = [[/^克朗|^kr/, /SEK|NOK|DKK|CZK|ISK/], [/^[披比]索/, /MXN|PHP|ARS|CLP|COP|UYU/], [/^[盧卢]比|^Rs/, /INR|NPR|LKR|MUR/], [/^先令/, /KES|TZS/], [/^里[亞亚][爾尔]/, /SAR|QAR/], [/^第[納纳][爾尔]/, /JOD|RSD|MKD/], [/^迪拉姆/, /AED|MAD/], [/^元/, /CNY|TWD|HKD|MOP/], [/^[圓圆]/, /JPY/], [/^¥/, /JPY|CNY/], [/^R$/, /ZAR/]];
   const DOLLARS = /USD|CAD|AUD|NZD|HKD|SGD|TWD|NAD|BND|FJD|WST|TOP/;
   const PRICE = (() => {
     const n = String.raw`(\d{1,3}(?:,\d{3})+(?:\.\d+)?|\d+(?:\.\d+)?)\s?([萬万億亿])?`, to = String.raw`\s?(?:[–~～-]|至|到)\s?`;
     const before = String.raw`(?:${CODES})\s?\$?|(?:US|CA|C|AU|A|NZ|HK|NT|S|R|MOP|N|FJ|WS|T|B)\$|S\/|RM|KSh|TSh|Rs\.?|R(?=\s?\d)|[$€£¥₩₱฿₺₫₹₪₴]`;
-    const after = String.raw`美[元金]|[歐欧日韓韩澳紐纽加港]元|新西兰元|[日][圓圆]|[韓韩]圜|英[鎊镑]|[澳紐纽加港][幣币]|澳[門门][元幣币]|新?[台臺][幣币]|人民[幣币]|(?:瑞士)?法郎|瑞郎|(?:瑞典|挪威|丹[麥麦]|捷克|冰[島岛])?克朗|[茲兹][羅罗]提|列伊|福林|[披比]索|泰[銖铢]|里拉|迪拉姆|(?:印度|尼泊[爾尔]|斯里[蘭兰]卡|模里西斯|毛里求斯)?[盧卢]比|新?[謝谢]克[爾尔]|格里夫[納纳]|(?:肯亞|肯尼亚|坦尚尼亞|坦桑尼亚)?先令|[蘭兰]特|[納纳]米比[亞亚]元|普拉|克瓦查|里[蘭兰]吉尼|洛蒂|基普|(?:汶[萊莱]|文莱)元|斐[濟济]元|塔拉|潘加|瓦[圖图]|太平洋法郎|列克|[代第][納纳][爾尔]|元(?![旦宵月素件])|[圓圆](?![形頂顶環环柱弧窗拱丘山])|(?:${CODES})(?![A-Za-z])|US\$|\$US|[€£]|\$(?!\d)|zł|Kč|Ft(?![A-Za-z])|kr(?![A-Za-z])`;
+    const after = String.raw`美[元金]|[歐欧日韓韩澳紐纽加港]元|新西兰元|[日][圓圆]|[韓韩]圜|英[鎊镑]|[澳紐纽加港][幣币]|澳[門门][元幣币]|新?[台臺][幣币]|人民[幣币]|(?:瑞士)?法郎|瑞郎|(?:瑞典|挪威|丹[麥麦]|捷克|冰[島岛])?克朗|[茲兹][羅罗]提|列伊|福林|[披比]索|泰[銖铢]|里拉|迪拉姆|(?:印度|尼泊[爾尔]|斯里[蘭兰]卡|模里西斯|毛里求斯)?[盧卢]比|新?[謝谢]克[爾尔]|格里夫[納纳]|(?:肯亞|肯尼亚|坦尚尼亞|坦桑尼亚)?先令|[蘭兰]特|[納纳]米比[亞亚]元|普拉|克瓦查|里[蘭兰]吉尼|洛蒂|基普|(?:汶[萊莱]|文莱)元|斐[濟济]元|塔拉|潘加|瓦[圖图]|太平洋法郎|列克|[代第][納纳][爾尔]|里[亞亚][爾尔]|元(?![旦宵月素件])|[圓圆](?![形頂顶環环柱弧窗拱丘山])|(?:${CODES})(?![A-Za-z])|US\$|\$US|[€£]|\$(?!\d)|zł|Kč|Ft(?![A-Za-z])|kr(?![A-Za-z])`;
     return new RegExp(String.raw`(?<![A-Za-z$])(${before})\s?${n}(?:${to}(?:${before})?\s?${n}(?![\d:：月年日時时點点]|\/\d))?\+?|(?<![\d.,/:$€£¥A-Za-z])${n}(?:${to}${n})?\s?(${after})`, 'g');
   })();
   const amount = (n, unit) => +n.replace(/,/g, '') * (!unit ? 1 : /[萬万]/.test(unit) ? 1e4 : 1e8);

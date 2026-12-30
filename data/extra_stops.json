@@ -1,6 +1,6 @@
 {
- "note": "Stops asked for one at a time after the four batches: Long Island, New York; and the Alaska Highway, the Yukon, the Lynn Canal, El Paso, Ciudad Juárez and Thunder Bay, for the year-long loop of North America; five stops on the G318, for the road from Chengdu to Lhasa; and four sights people looked for in vain: Stonehenge, Ephesus, Pamukkale and Boracay. The pins of those four stand where the car or the boat stops, from Wikivoyage and English Heritage. Positions come from Wikidata (CC0); the safety score is worked out in tools/add_stops.mjs. See README.",
- "checked": "2026-12-29",
+ "note": "Stops asked for one at a time after the four batches: Long Island, New York; and the Alaska Highway, the Yukon, the Lynn Canal, El Paso, Ciudad Juárez and Thunder Bay, for the year-long loop of North America; five stops on the G318, for the road from Chengdu to Lhasa; four sights people looked for in vain: Stonehenge, Ephesus, Pamukkale and Boracay. The pins of those four stand where the car or the boat stops, from Wikivoyage and English Heritage; and sixteen large cities, from Frankfurt to São Paulo, whose pins stand in the old or central quarter. Positions come from Wikidata (CC0); the safety score is worked out in tools/add_stops.mjs. See README.",
+ "checked": "2026-12-30",
  "overviews": {
   "all50": [],
   "all_na": [
@@ -9,14 +9,34 @@
   "alaska": [],
   "ea_all": [],
   "eu_all": [],
-  "mea_all": [],
-  "sea_all": []
+  "mea_all": [
+   "MEA-QA"
+  ],
+  "sea_all": [],
+  "sas_all": [],
+  "sa_all": []
  },
  "capByCountry": [
   "stonehenge",
   "ephesus",
   "pamukkale",
-  "boracay"
+  "boracay",
+  "frankfurt",
+  "dusseldorf",
+  "stuttgart",
+  "manchester",
+  "bratislava",
+  "jakarta",
+  "bangalore",
+  "chennai",
+  "hyderabad",
+  "doha",
+  "antalya",
+  "izmir",
+  "bodrum",
+  "nairobi",
+  "casablanca",
+  "saopaulo"
  ],
  "stops": {
   "huntington": {
@@ -1582,6 +1602,863 @@
     {
      "title": "MARINA: Philippine Nautical Highway Matrix, March 2026",
      "url": "https://marina.gov.ph/wp-content/uploads/2026/04/Philippine-Nautical-Highway-Matrix-MAR-2026.pdf"
+    }
+   ]
+  },
+  "frankfurt": {
+   "name": "法蘭克福 Frankfurt",
+   "state": "EU-DE",
+   "type": "city",
+   "lat": 50.1109,
+   "lon": 8.6821,
+   "summary": "羅馬人之丘和 2018 年完工的新老城、皇帝大教堂、施泰德美術館，再上美茵塔看銀行區高樓和美茵河。",
+   "hours": "施泰德美術館週一休館，週四開到 21:00；美茵塔每天 10:00 開門（2026/12）。",
+   "cutoff": "靠右行駛。市區要貼綠色環保貼紙才能進，老城是行人區，車停地下停車場再步行。路邊停車每小時 2 到 4 歐元（2026/12），有些車庫反而便宜。",
+   "reserve": "無需預約；大教堂塔樓導覽只在部分日期，先查官網。",
+   "resUrl": "https://www.visitfrankfurt.travel/en/",
+   "truth": {
+    "badge": "新老城 2018 年完工",
+    "fact": "大教堂旁的新老城 2018 年才完工：35 棟房子裡 15 棟照原樣重建，20 棟是新設計。羅馬人之丘的老屋大多也是戰後重建。"
+   },
+   "i18n": {
+    "ko": "프랑크푸르트암마인",
+    "ja": "フランクフルト・アム・マイン",
+    "fr": "Francfort-sur-le-Main",
+    "es": "Fráncfort del Meno"
+   },
+   "sources": [
+    {
+     "title": "The New Old Town (Visit Frankfurt)",
+     "url": "https://www.visitfrankfurt.travel/en/experience/attractions/new-old-town"
+    },
+    {
+     "title": "Römerberg with Ostzeile (Visit Frankfurt)",
+     "url": "https://www.visitfrankfurt.travel/en/poi/roemerberg-with-ostzeile"
+    },
+    {
+     "title": "Your visit (Städel Museum)",
+     "url": "https://www.staedelmuseum.de/en/visit"
+    },
+    {
+     "title": "Entrance fees and opening hours (Main Tower)",
+     "url": "https://www.maintower.de/en/eintrittspreise-oeffnungszeiten/"
+    },
+    {
+     "title": "Parkgebühren in 104 deutschen Städten, Stand 12/2026 (Deutsche Umwelthilfe)",
+     "url": "https://www.duh.de/fileadmin/user_upload/download/Projektinformation/Verkehr/Grafik_Kurzzeitparkgeb%C3%BChren_2026.pdf"
+    },
+    {
+     "title": "Öffentliche Turmführung (Dommuseum Frankfurt)",
+     "url": "https://dommuseum-frankfurt.de/fuehrungen/oeffentliche-turmfuehrung"
+    }
+   ]
+  },
+  "dusseldorf": {
+   "name": "杜塞道夫 Düsseldorf",
+   "state": "EU-DE",
+   "type": "city",
+   "lat": 51.2254,
+   "lon": 6.7763,
+   "summary": "老城的 Altbier 酒館和萊茵河畔步道、蓋瑞的歪斜大樓、K20 美術館、國王大道的林蔭水道，再上萊茵塔看河灣。",
+   "hours": "K20、K21 和藝術宮美術館週一休館，藝術宮週四開到 21:00；萊茵塔每天 10:00 開門（2026/12）。",
+   "cutoff": "靠右行駛。市區要貼綠色環保貼紙，老城是行人區，河邊車庫一天要 46.50 歐元，停遠一點便宜很多。展覽會和嘉年華期間車多房價高。",
+   "reserve": "K20 的 Franz Marc 特展要預約時段（到 2027/1/24）；其他無需預約。",
+   "resUrl": "https://www.kunstsammlung.de/en/visit",
+   "truth": {
+    "badge": "K21 大網已拆除",
+    "fact": "很多攻略還寫 K21 屋頂下可以走的鋼網「in orbit」：美術館已經拆除，別為它跑一趟。K20 和 K21 的聯票 21 歐元，一年內有效。"
+   },
+   "i18n": {
+    "ko": "뒤셀도르프",
+    "ja": "デュッセルドルフ",
+    "fr": "Düsseldorf",
+    "es": "Düsseldorf"
+   },
+   "sources": [
+    {
+     "title": "Your visit (Kunstsammlung Nordrhein-Westfalen)",
+     "url": "https://www.kunstsammlung.de/en/visit"
+    },
+    {
+     "title": "Tomás Saraceno, in orbit (Kunstsammlung Nordrhein-Westfalen)",
+     "url": "https://www.kunstsammlung.de/en/exhibitions/tomas-saraceno-in-orbit-en"
+    },
+    {
+     "title": "Visit (Kunstpalast)",
+     "url": "https://www.kunstpalast.de/en/visit/"
+    },
+    {
+     "title": "Tickets and opening hours (Rheinturm)",
+     "url": "https://www.rheinturm.de/en/tickets"
+    },
+    {
+     "title": "Tiefgarage Altstadt Rheinufer (Contipark)",
+     "url": "https://www.contipark.de/de/parken/duesseldorf/tiefgarage-altstadt-rheinufer/"
+    },
+    {
+     "title": "Umweltzone in Düsseldorf (Stadt Düsseldorf)",
+     "url": "https://www.duesseldorf.de/kfz/feinstaub"
+    }
+   ]
+  },
+  "stuttgart": {
+   "name": "斯圖加特 Stuttgart",
+   "state": "EU-DE",
+   "type": "city",
+   "lat": 48.7784,
+   "lon": 9.1806,
+   "summary": "賓士和保時捷博物館、宮殿廣場、威廉瑪動植物園、柯比意的白色住宅、1956 年的電視塔，城外是路德維希堡宮。",
+   "hours": "賓士、保時捷博物館都是週一休館；保時捷博物館 2027/1/18 到 1/29 整修關閉。",
+   "cutoff": "靠右行駛。舊柴油車禁入，還要綠色環保貼紙。總站是大工地，新車站預計 2031/12 才啟用；市中心在盆地裡，車停車庫再走路。",
+   "reserve": "無需預約；路德維希堡宮只能跟導覽，英語場次先查官網。",
+   "resUrl": "https://www.stuttgart-tourist.de/en",
+   "truth": {
+    "badge": "市立美術館關到六月",
+    "fact": "宮殿廣場旁的玻璃方塊 Kunstmuseum 整修關閉，預計 2027 年六月才先開一部分。國立美術館的現代名作 2027/2/20 起改到廣場上的 Kunstgebäude 展出。"
+   },
+   "i18n": {
+    "ko": "슈투트가르트",
+    "ja": "シュトゥットガルト",
+    "fr": "Stuttgart",
+    "es": "Stuttgart"
+   },
+   "sources": [
+    {
+     "title": "Kunstmuseum Stuttgart",
+     "url": "https://www.kunstmuseum-stuttgart.de/en"
+    },
+    {
+     "title": "Renovation (Staatsgalerie Stuttgart)",
+     "url": "https://www.staatsgalerie.de/en/visit/renovation"
+    },
+    {
+     "title": "Dieselverkehrsverbot (Stadt Stuttgart, 24.02.2026)",
+     "url": "https://www.stuttgart.de/leben/mobilitaet/dieselverkehrsverbot/dieselverkehrsverbot"
+    },
+    {
+     "title": "Revised Phased Plan for Commissioning, Stuttgart 21 (City of Stuttgart, 26.06.2026)",
+     "url": "https://www.stuttgart.de/en/service/aktuelle-meldungen/2026/juni/geaenderter-stufenplan-fuer-inbetriebnahme-ab-dezember-2027"
+    },
+    {
+     "title": "Mercedes-Benz Museum, permanent exhibition (City of Stuttgart)",
+     "url": "https://www.stuttgart.de/en/veranstaltungskalender/veranstaltungen/mercedes-benz-museum-dauerausstellung-47845"
+    },
+    {
+     "title": "Porsche Museum (Stuttgart-Marketing)",
+     "url": "https://www.stuttgart-tourist.de/en/a-porsche-museum"
+    }
+   ]
+  },
+  "manchester": {
+   "name": "曼徹斯特 Manchester",
+   "state": "EU-UK",
+   "type": "city",
+   "lat": 53.4794,
+   "lon": -2.2453,
+   "summary": "約翰萊蘭茲圖書館的新哥德式閱覽室、科學與工業博物館的老蒸汽機、卡斯菲爾德運河，還有北區的街頭壁畫",
+   "hours": "曼徹斯特博物館週一休；約翰萊蘭茲圖書館只開週三到週六 10:00–17:00（2026/12）",
+   "cutoff": "靠左行駛。市區沒有進城費，但公車道和公車閘門有攝影機，誤闖會收到罰單。車停外圍電車站的免費停車場，再搭電車進城最省事。",
+   "reserve": "科學與工業博物館先上網訂免費票，圖書館免預約",
+   "resUrl": "https://www.scienceandindustrymuseum.org.uk/visit",
+   "truth": {
+    "badge": "萊蘭茲圖書館週日至週二休",
+    "fact": "最有名的約翰萊蘭茲圖書館一週只開四天，16:40 停止入館，免費但人多時要在門外排隊；週末來要排在週六。"
+   },
+   "i18n": {
+    "ko": "맨체스터",
+    "ja": "マンチェスター",
+    "fr": "Manchester",
+    "es": "Mánchester"
+   },
+   "sources": [
+    {
+     "title": "Visit - The John Rylands Library",
+     "url": "https://www.library.manchester.ac.uk/rylands/visit/"
+    },
+    {
+     "title": "Plan your visit - Manchester Museum",
+     "url": "https://www.museum.manchester.ac.uk/plan-your-visit"
+    },
+    {
+     "title": "Plan your visit | Science and Industry Museum",
+     "url": "https://www.scienceandindustrymuseum.org.uk/visit"
+    },
+    {
+     "title": "Clean Air Plan: Frequently Asked Questions | Clean Air Greater Manchester",
+     "url": "https://cleanairgm.com/faqs"
+    },
+    {
+     "title": "Manchester council cameras rake in £7m from drivers caught in bus lanes - Mancunian Matters",
+     "url": "https://www.mancunianmatters.co.uk/news/02102024-council-cameras-rake-in-funds-as-drivers-caught-in-bus-lanes/"
+    },
+    {
+     "title": "East Didsbury Metrolink park and ride | Transport for Greater Manchester",
+     "url": "https://tfgm.com/ways-to-travel/park-and-ride/east-didsbury-tram"
+    }
+   ]
+  },
+  "bratislava": {
+   "name": "布拉提斯拉瓦 Bratislava",
+   "state": "EU-SK",
+   "type": "city",
+   "lat": 48.1435,
+   "lon": 17.1083,
+   "summary": "多瑙河邊的斯洛伐克首都：四座塔樓的白色城堡、匈牙利國王加冕的教堂、藍色教堂、橋上的飛碟觀景台，城外有德文城堡。",
+   "hours": "城堡博物館和米迦勒塔週二休館；德文城堡、多瑙河美術館週一休館。藍教堂只在彌撒前後開門。",
+   "cutoff": "靠右行駛，酒後一滴都不能開車。老城是行人區，車停外圍再走進去。路邊是 PAAS 收費區：綠牌可停、輸入車牌付費，藍牌只給居民。",
+   "reserve": "多半不用預約；紅石城堡只能跟導覽，外語團先電話訂。",
+   "resUrl": "https://www.visitbratislava.com/",
+   "truth": {
+    "badge": "老城街頭禁酒",
+    "fact": "在老城街上喝酒違法，罰 33 歐元。出門要帶護照，警察查證件時拿不出來，最高可罰 1,600 歐元（英國外交部，2026/12）。"
+   },
+   "i18n": {
+    "ko": "브라티슬라바",
+    "ja": "ブラチスラヴァ",
+    "fr": "Bratislava",
+    "es": "Bratislava"
+   },
+   "sources": [
+    {
+     "title": "Safety and security, Slovakia (GOV.UK)",
+     "url": "https://www.gov.uk/foreign-travel-advice/slovakia/safety-and-security"
+    },
+    {
+     "title": "Opening Hours (Slovak National Museum)",
+     "url": "https://www.snm.sk/en/visit/opening-hours"
+    },
+    {
+     "title": "Parking (Visit Bratislava)",
+     "url": "https://www.visitbratislava.com/parking/"
+    },
+    {
+     "title": "Michael's Tower (Visit Bratislava)",
+     "url": "https://www.visitbratislava.com/sights-attractions/michaels-tower/"
+    },
+    {
+     "title": "Devín Castle (Visit Bratislava)",
+     "url": "https://www.visitbratislava.com/sights-attractions/devin-castle/"
+    },
+    {
+     "title": "Blue Church (Visit Bratislava)",
+     "url": "https://www.visitbratislava.com/sights-attractions/blue-church/"
+    }
+   ]
+  },
+  "jakarta": {
+   "name": "雅加達 Jakarta",
+   "state": "SEA-ID",
+   "type": "city",
+   "lat": -6.1754,
+   "lon": 106.8272,
+   "summary": "132 公尺高的國家紀念碑、國家博物館、伊斯蒂克拉爾清真寺、荷蘭時期老城廣場、草埔中國城；往南可到茂物植物園。",
+   "hours": "國家博物館週一和國定假日休館，其他日子 8:00 開門；國家紀念碑週一不開放（2026 年底）。",
+   "cutoff": "靠左行駛。平日 7 至 9 點和 16 至 18 點塞車最嚴重，很多外國人請司機或叫車。十月到隔年四月是雨季，大雨會淹水，往機場的收費公路也可能受影響。",
+   "reserve": "MACAN 美術館建議先訂票；國家紀念碑只在現場賣票，要用 JakCard 儲值卡。",
+   "resUrl": "https://www.museummacan.org/visit?lang=en",
+   "truth": {
+    "badge": "避開週一",
+    "fact": "國家紀念碑、國家博物館、拉古南動物園和 MACAN 美術館都在週一關門，把這天留給中國城、購物或去茂物。"
+   },
+   "i18n": {
+    "ko": "자카르타",
+    "ja": "ジャカルタ",
+    "fr": "Jakarta",
+    "es": "Yakarta"
+   },
+   "sources": [
+    {
+     "title": "A Guide to Jakarta, Indonesia (Lonely Planet, March 2026)",
+     "url": "https://www.lonelyplanet.com/articles/first-time-guide-to-jakarta"
+    },
+    {
+     "title": "Tugu Monas Kembali Dibuka dan Gratis Saat Libur Akhir Tahun (Kompas, December 2026)",
+     "url": "https://megapolitan.kompas.com/read/2026/12/23/16190001/tugu-monas-kembali-dibuka-dan-gratis-saat-libur-akhir-tahun-cek-jam"
+    },
+    {
+     "title": "Harga Tiket Masuk Monas Desember 2026 (Metro TV News)",
+     "url": "https://www.metrotvnews.com/read/kELCyYd1-harga-tiket-masuk-monas-desember-2026-cek-jam-operasional-dan-cara-belinya"
+    },
+    {
+     "title": "Harga Tiket Masuk Museum Nasional Indonesia Terbaru 2025 (Metro TV News, October 2025)",
+     "url": "https://www.metrotvnews.com/read/bw6CgMZr-harga-tiket-masuk-museum-nasional-indonesia-terbaru-2025"
+    },
+    {
+     "title": "Visit (Museum MACAN)",
+     "url": "https://www.museummacan.org/visit?lang=en"
+    },
+    {
+     "title": "Taman Margasatwa Ragunan (Good News From Indonesia, April 2026)",
+     "url": "https://www.goodnewsfromindonesia.id/2026/04/23/taman-margasatwa-ragunan-wisata-alam-edukatif-yang-strategis-dan-terjangkau"
+    },
+    {
+     "title": "Driving in Indonesia (Expat.com)",
+     "url": "https://www.expat.com/en/guide/asia/indonesia/11631-driving-in-indonesia.html"
+    },
+    {
+     "title": "Indonesia travel advice: safety and security (GOV.UK, December 2026)",
+     "url": "https://www.gov.uk/foreign-travel-advice/indonesia/safety-and-security"
+    }
+   ]
+  },
+  "bangalore": {
+   "name": "邦加羅爾 Bengaluru",
+   "state": "SEA-IN",
+   "type": "city",
+   "lat": 12.9763,
+   "lon": 77.5929,
+   "summary": "都鐸式的邦加羅爾宮、拉爾巴格植物園玻璃屋、蒂普蘇丹夏宮、克里希納拉賈花市；北邊約 60 公里的南迪山可看日出雲海。",
+   "hours": "邦加羅爾宮每天 10:00 至 17:30；南迪山 6:00 至 18:00；美術館多半週一休。",
+   "cutoff": "靠左行駛，旅客多半租車附司機。市區塞車嚴重，一天只排同一區。六月到九月是雨季。南迪山遇活動或節日會封山，跨年前後出發前先查公告。",
+   "reserve": "班納加塔動物園的野生動物巴士名額有限，建議先上官網訂票。",
+   "resUrl": "https://bannerughattabiopark.org/",
+   "truth": {
+    "badge": "塞車嚴重",
+    "fact": "官方名稱 2014 年起改成 Bengaluru，舊名 Bangalore 到現在還是隨處可見，地圖和路標上兩種寫法都有。"
+   },
+   "i18n": {
+    "ko": "벵갈루루",
+    "ja": "ベンガルール",
+    "fr": "Bangalore",
+    "es": "Bangalore"
+   },
+   "sources": [
+    {
+     "title": "Bangalore (Bengaluru) (Rough Guides)",
+     "url": "https://www.roughguides.com/india/karnataka/bengaluru-bangalore-around/"
+    },
+    {
+     "title": "The Best Things to Do in Bengaluru in 2026 (Time Out, September 2026)",
+     "url": "https://www.timeout.com/bengaluru/things-to-do/best-things-to-do"
+    },
+    {
+     "title": "Bangalore Palace (Karnataka Tourism)",
+     "url": "https://karnatakatourism.org/en/attractions/bangalore-palace/"
+    },
+    {
+     "title": "Nandi Hills (Karnataka Tourism)",
+     "url": "https://karnatakatourism.org/en/attractions/nandi-hills/"
+    },
+    {
+     "title": "Visit Us (Museum of Art & Photography)",
+     "url": "https://map-india.org/visit-us/"
+    },
+    {
+     "title": "Bannerughatta Biological Park (official site)",
+     "url": "https://bannerughattabiopark.org/"
+    },
+    {
+     "title": "Getting around India: by car (Rough Guides)",
+     "url": "https://www.roughguides.com/india/getting-around/"
+    },
+    {
+     "title": "Nandi Hills Entry Fee 2026: Timings, Parking, Closures (GoPlanReady, October 2026)",
+     "url": "https://goplanready.com/nandi-hills-entry-fee/"
+    },
+    {
+     "title": "Bangalore is officially Bengaluru from today (The News Minute, November 2014)",
+     "url": "https://www.thenewsminute.com/karnataka/bangalore-officially-bengaluru-today-16473"
+    }
+   ]
+  },
+  "chennai": {
+   "name": "清奈 Chennai",
+   "state": "SEA-IN",
+   "type": "city",
+   "lat": 13.0827,
+   "lon": 80.2757,
+   "summary": "市中心有彩色神廟卡帕利錫瓦拉、聖喬治堡和政府博物館的朱羅銅像；往南約 55 公里是世界遺產馬哈巴利普拉姆海岸神廟。",
+   "hours": "馬哈巴利普拉姆古蹟群每天 6:00 至 18:00；印度教寺廟中午關門，下午四點左右再開。",
+   "cutoff": "靠左行駛，在印度旅客多半租車附司機。十月到十二月東北季風常下暴雨，地下道會淹水封閉。沿海公路旁的海灘暗流強，不要下水游泳。",
+   "reserve": "DakshinaChitra 民居博物館可在官網訂票；城裡多數景點不必預約。",
+   "resUrl": "https://dakshinachitra.net/tickets/",
+   "truth": {
+    "badge": "避開週五",
+    "fact": "政府博物館和聖喬治堡博物館都在週五休館，DakshinaChitra 民居博物館則是週二休館。"
+   },
+   "i18n": {
+    "ko": "첸나이",
+    "ja": "チェンナイ",
+    "fr": "Chennai",
+    "es": "Chennai"
+   },
+   "sources": [
+    {
+     "title": "Chennai (Rough Guides)",
+     "url": "https://www.roughguides.com/india/tamil-nadu/chennai/"
+    },
+    {
+     "title": "Group of Monuments Mahabalipuram (Archaeological Survey of India)",
+     "url": "https://asi.nic.in/pages/WorldHeritageMahabalipuram"
+    },
+    {
+     "title": "Government Museum, Chennai (official site)",
+     "url": "https://govtmuseumchennai.org/"
+    },
+    {
+     "title": "Fort Museum (Incredible India, ministry of tourism)",
+     "url": "https://www.incredibleindia.gov.in/en/tamil-nadu/chennai/fort-museum"
+    },
+    {
+     "title": "Tickets (DakshinaChitra Heritage Museum)",
+     "url": "https://dakshinachitra.net/tickets/"
+    },
+    {
+     "title": "Rising death toll on ECR beaches sparks safety crackdown (DT Next, February 2026)",
+     "url": "https://www.dtnext.in/news/chennai/chennai-rising-death-toll-on-ecr-beaches-sparks-safety-crackdown-by-tambaram-police"
+    },
+    {
+     "title": "Getting around India: by car (Rough Guides)",
+     "url": "https://www.roughguides.com/india/getting-around/"
+    },
+    {
+     "title": "Chennai Rains: Schools Closed Amid Flood Alerts (Bombay Samachar, October 2026)",
+     "url": "https://english.bombaysamachar.com/india-news/chennai-rains-school-closures-flood-alert-2026/"
+    }
+   ]
+  },
+  "hyderabad": {
+   "name": "海德拉巴 Hyderabad",
+   "state": "SEA-IN",
+   "type": "city",
+   "lat": 17.3616,
+   "lon": 78.4747,
+   "summary": "老城的查米納塔和手鐲市集、喬馬哈拉宮、收藏四萬多件的沙拉爾·瓊博物館；西邊有戈爾康達堡和庫特布沙希王陵。",
+   "hours": "沙拉爾·瓊博物館 10:00 至 18:00、喬馬哈拉宮 10:00 至 17:00，兩處都是週五休館。",
+   "cutoff": "靠左行駛，旅客多半租車附司機。市區塞車嚴重，一天只排同一區。六月到九月是雨季。南帕利的 Numaish 展覽會從 2027 年元旦起辦 46 天，每天下午四點開場。",
+   "reserve": "拉莫吉影城的一日導覽套票可先在官網訂；其他景點多半現場買票。",
+   "resUrl": "https://www.ramojifilmcity.com/studio-tour/",
+   "truth": {
+    "badge": "週五多休館",
+    "fact": "查米納塔建於 1591 年，紀念一場瘟疫結束，當年就立在新城的正中心，四座尖塔裡藏著螺旋樓梯。"
+   },
+   "i18n": {
+    "ko": "하이데라바드",
+    "ja": "ハイデラバード",
+    "fr": "Hyderabad",
+    "es": "Hyderabad"
+   },
+   "sources": [
+    {
+     "title": "Hyderabad/Secunderabad (Rough Guides)",
+     "url": "https://www.roughguides.com/india/andhra-pradesh/hyderabadsecunderabad/"
+    },
+    {
+     "title": "The best things to do in Hyderabad (Time Out, July 2026)",
+     "url": "https://www.timeout.com/india/things-to-do/best-things-to-do-hyderabad"
+    },
+    {
+     "title": "Hours and Admission (Salar Jung Museum)",
+     "url": "https://salarjungmuseum.in/hours-and-admission/"
+    },
+    {
+     "title": "Charminar (Incredible India)",
+     "url": "https://www.incredibleindia.gov.in/en/telangana/hyderabad/charminar"
+    },
+    {
+     "title": "Golconda Fort (Incredible India)",
+     "url": "https://www.incredibleindia.gov.in/en/telangana/hyderabad/golconda-fort"
+    },
+    {
+     "title": "Chowmahalla Palace 2026: Timings, Entry Fee (NativePlanet)",
+     "url": "https://www.nativeplanet.com/entry-details/chowmahalla-palace-entry-fee-timings-7.html"
+    },
+    {
+     "title": "Getting around India: by car (Rough Guides)",
+     "url": "https://www.roughguides.com/india/getting-around/"
+    },
+    {
+     "title": "Hyderabad's Numaish exhibition to run from January 1 to February 15 (Matrix News, December 2026)",
+     "url": "https://web.matrixnews.in/news/qu2xlb6dsjdwm/hyderabads-numaish-exhibition-to-run-from-january-1-to-february-15"
+    }
+   ]
+  },
+  "doha": {
+   "name": "杜哈 Doha",
+   "state": "MEA-QA",
+   "type": "city",
+   "lat": 25.2867,
+   "lon": 51.5333,
+   "summary": "伊斯蘭藝術博物館、沙漠玫瑰造型的國家博物館、瓦其夫市集與 7 公里濱海大道，外加北邊的祖巴拉世界遺產",
+   "hours": "國家博物館週二休、伊斯蘭藝術博物館週三休；9:00-19:00，週四到 21:00，週五 13:30 才開",
+   "cutoff": "靠右行駛，車速快、事故多；夏天常熱到 40 度以上，戶外行程排在冬季。沙漠沒有鋪面路，要四輪傳動。租車通常不能開出國，Enterprise 就明文禁止",
+   "reserve": "博物館票先上網買並選時段；沙漠行程先訂車隊或導遊",
+   "resUrl": "https://qm.org.qa/en/tickets/",
+   "truth": {
+    "badge": "酒只在持牌店",
+    "fact": "只有持牌的飯店、餐廳和酒吧賣酒，要滿 21 歲並帶證件正本；在公共場所喝酒最重關 6 個月或罰 3,000 里亞爾，酒駕零容忍"
+   },
+   "i18n": {
+    "ko": "도하",
+    "ja": "ドーハ",
+    "fr": "Doha",
+    "es": "Doha"
+   },
+   "sources": [
+    {
+     "title": "Plan Your Visit - Museum of Islamic Art",
+     "url": "https://mia.org.qa/en/visit/"
+    },
+    {
+     "title": "Plan Your Visit - National Museum of Qatar",
+     "url": "https://nmoq.org.qa/en/visit/"
+    },
+    {
+     "title": "Plan Your Visit - Qatar Museums",
+     "url": "https://qm.org.qa/en/visit/"
+    },
+    {
+     "title": "Safety and security - Qatar travel advice - GOV.UK",
+     "url": "https://www.gov.uk/foreign-travel-advice/qatar/safety-and-security"
+    },
+    {
+     "title": "Warnings and insurance - Qatar travel advice - GOV.UK",
+     "url": "https://www.gov.uk/foreign-travel-advice/qatar"
+    },
+    {
+     "title": "Qatar Travel Tips: Dress Code, Currency & Safety | Visit Qatar",
+     "url": "https://visitqatar.com/intl-en/plan-your-trip/travel-tips"
+    },
+    {
+     "title": "Getting around in Qatar | Visit Qatar",
+     "url": "https://visitqatar.com/intl-en/plan-your-trip/getting-around"
+    },
+    {
+     "title": "Car hire Doha Al Saad, cross border policy - Enterprise",
+     "url": "https://www.enterprise.ba/car-hire/locations/qa/doha-al-saad-dohc65"
+    },
+    {
+     "title": "Visitor Guidelines - Qatar Museums",
+     "url": "https://qm.org.qa/en/visit/visitor-guidelines/"
+    }
+   ]
+  },
+  "antalya": {
+   "name": "安塔利亞 Antalya",
+   "state": "MEA-TR",
+   "type": "city",
+   "lat": 36.8841,
+   "lon": 30.7056,
+   "summary": "哈德良門後的老城巷弄與懸崖下的舊港、直接落海的杜登瀑布、孔亞阿爾特礫石長灘，再往外開到佩爾蓋和阿斯潘多斯",
+   "hours": "佩爾蓋和阿斯潘多斯冬季每天 8:00–17:00，16:30 停止售票（2026/12）",
+   "cutoff": "老城巷子窄又陡，很多旅館車開不到門口，訂房先問哪裡能停。古城遺址幾乎沒有樹蔭，七、八月常超過 35 度，一開門就去。",
+   "reserve": "古蹟現場買票，不用預約；7 Mehmet 餐廳的日落露台桌要先訂",
+   "resUrl": "https://muze.gov.tr/",
+   "truth": {
+    "badge": "考古博物館已拆除",
+    "fact": "有名的安塔利亞考古博物館因耐震不足在 2025/9 拆掉重建，官網標示關閉；報導說新館 2026/9 還沒動工，別專程去。"
+   },
+   "i18n": {
+    "ko": "안탈리아",
+    "ja": "アンタルヤ",
+    "fr": "Antalya",
+    "es": "Antalya"
+   },
+   "sources": [
+    {
+     "title": "Antalya & the Turkish Riviera: A Full Travel Guide - In Your Pocket",
+     "url": "https://www.inyourpocket.com/turkey/articles/antalya-the-turkish-riviera-a-travel-guide"
+    },
+    {
+     "title": "Getting Around Antalya - In Your Pocket",
+     "url": "https://www.inyourpocket.com/turkey/antalya/articles/getting-around-antalya"
+    },
+    {
+     "title": "Antalya Neighbourhoods: Where to Stay in the City and Beyond - In Your Pocket",
+     "url": "https://www.inyourpocket.com/turkey/antalya/articles/antalya-neighbourhood-guide"
+    },
+    {
+     "title": "Perge Archaeological Site - muze.gov.tr",
+     "url": "https://muze.gov.tr/muze-detay?SectionId=PRG01&DistId=PRG"
+    },
+    {
+     "title": "Aspendos Archaeological Site - muze.gov.tr",
+     "url": "https://muze.gov.tr/muze-detay?SectionId=ASP01&DistId=ASP"
+    },
+    {
+     "title": "Antalya Museum - muze.gov.tr",
+     "url": "https://muze.gov.tr/muze-detay?SectionId=ANT01&DistId=ANT"
+    },
+    {
+     "title": "Antalya'da ücret tarifesi var kendisi yok! - Gazete Vatan",
+     "url": "https://www.gazetevatan.com/galeri/antalyada-ucret-tarifesi-var-kendisi-yok-sehirde-sasirmayan-yok-1-yil-once-yikildigi-unutuldu-2406007"
+    },
+    {
+     "title": "2027 Yılı Müze ve Örenyeri Giriş Ücretleri - Alomaliye",
+     "url": "https://www.alomaliye.com/2026/09/08/2027-yili-muze-ve-orenyeri-giris-ucretleri-aciklandi/"
+    }
+   ]
+  },
+  "izmir": {
+   "name": "伊茲密爾 Izmir",
+   "state": "MEA-TR",
+   "type": "city",
+   "lat": 38.4189,
+   "lon": 27.1287,
+   "summary": "凱末拉爾特老市集和驛站裡的土耳其咖啡、士麥那的羅馬拱廊、科爾東海濱步道，再往外開到貝加蒙衛城和阿拉恰特石屋小鎮",
+   "hours": "阿哥拉和貝加蒙衛城冬季每天 8:30–17:30，17:00 停止售票（2026/12）",
+   "cutoff": "市區看景點靠走路、電車和渡輪就夠，車停市營停車場。凱末拉爾特旁的 Çankaya 立體停車場因耐震不足已在 2026/1 關閉，別照舊地圖開過去。",
+   "reserve": "古蹟現場買票，不用預約；跑好幾處可買愛琴海博物館卡",
+   "resUrl": "https://muze.gov.tr/",
+   "truth": {
+    "badge": "城北有大群紅鶴",
+    "fact": "城北的葛地茲河三角洲住著全世界約 10% 的紅鶴，離市中心只有幾公里，可搭導覽小船或巴士去看。"
+   },
+   "i18n": {
+    "ko": "이즈미르",
+    "ja": "イズミル",
+    "fr": "Izmir",
+    "es": "Esmirna"
+   },
+   "sources": [
+    {
+     "title": "16 top things to do in and around İzmir, Türkiye - Lonely Planet",
+     "url": "https://www.lonelyplanet.com/articles/things-to-do-in-izmir"
+    },
+    {
+     "title": "Izmir - Wikivoyage",
+     "url": "https://en.wikivoyage.org/wiki/Izmir"
+    },
+    {
+     "title": "Smyrna Agora Archaeological Site - muze.gov.tr",
+     "url": "https://muze.gov.tr/muze-detay?SectionId=AGR01&DistId=MRK"
+    },
+    {
+     "title": "Bergama Acropolis Archaeological Site - muze.gov.tr",
+     "url": "https://muze.gov.tr/muze-detay?SectionId=AKR01&DistId=AKR"
+    },
+    {
+     "title": "Kemeraltı kilitlendi! Çankaya Katlı Otoparkı'nın kapatılmasına tepki - Milliyet",
+     "url": "https://www.milliyet.com.tr/gundem/kemeralti-kilitlendi-izmir-esnafindan-cankaya-katli-otoparkinin-kapatilmasina-tepki-7514405"
+    },
+    {
+     "title": "2027 Yılı Müze ve Örenyeri Giriş Ücretleri - Alomaliye",
+     "url": "https://www.alomaliye.com/2026/09/08/2027-yili-muze-ve-orenyeri-giris-ucretleri-aciklandi/"
+    }
+   ]
+  },
+  "bodrum": {
+   "name": "博德魯姆 Bodrum",
+   "state": "MEA-TR",
+   "type": "city",
+   "lat": 37.0344,
+   "lon": 27.4305,
+   "summary": "騎士團城堡裡的水下考古博物館、摩索拉斯陵墓遺址、山坡上的古劇場和七座風車，再開車繞半島看漁村、海灣和市集",
+   "hours": "城堡與水下考古博物館冬季每天 8:30–17:30，17:00 停止售票（2026/12）；夏季開到 22:00",
+   "cutoff": "半島只有幾條主要道路，七、八月和連假會大塞車，海邊那條最嚴重。市中心巷子窄、車位少，早上到，停好車再走路逛。",
+   "reserve": "博物館現場買票，不用預約；夏天水邊的日落餐桌要先訂",
+   "resUrl": "https://muze.gov.tr/",
+   "truth": {
+    "badge": "七大奇蹟只剩地基",
+    "fact": "古代世界七大奇蹟之一的摩索拉斯陵墓在 1304 年震倒，石塊被騎士團拿去蓋城堡，原址只剩地基和小展館，半小時就看完。"
+   },
+   "i18n": {
+    "ko": "보드룸",
+    "ja": "ボドルム",
+    "fr": "Bodrum",
+    "es": "Bodrum"
+   },
+   "sources": [
+    {
+     "title": "Bodrum Underwater Archaeology Museum - muze.gov.tr",
+     "url": "https://muze.gov.tr/muze-detay?SectionId=BSA01&DistId=MRK"
+    },
+    {
+     "title": "Bodrum Castle - Advantour",
+     "url": "https://www.advantour.com/turkey/bodrum/bodrum-castle.htm"
+    },
+    {
+     "title": "Mugla Bodrum Mausoleum Memorial Museum - Turkish Museums",
+     "url": "https://www.turkishmuseums.com/museum/detail/2172-mugla-bodrum-mausoleum-memorial-museum/2172/4"
+    },
+    {
+     "title": "Mausoleum at Halicarnassus - Advantour",
+     "url": "https://www.advantour.com/turkey/bodrum/mausoleum-halicarnassus.htm"
+    },
+    {
+     "title": "Where to stay in Bodrum - easyJet Traveller",
+     "url": "https://www.easyjet.com/en/traveller/where-to-stay/bodrum/"
+    },
+    {
+     "title": "Aegean tourism hub grapples with mounting traffic congestion - Hürriyet Daily News",
+     "url": "https://www.hurriyetdailynews.com/aegean-tourism-hub-grapples-with-mounting-traffic-congestion-219398"
+    },
+    {
+     "title": "2027 Yılı Müze ve Örenyeri Giriş Ücretleri - Alomaliye",
+     "url": "https://www.alomaliye.com/2026/09/08/2027-yili-muze-ve-orenyeri-giris-ucretleri-aciklandi/"
+    }
+   ],
+   "weather": {
+    "lat": 37.25,
+    "lon": 27.665,
+    "name": "Milas–Bodrum"
+   }
+  },
+  "nairobi": {
+   "name": "奈洛比 Nairobi",
+   "state": "MEA-KE",
+   "type": "city",
+   "lat": -1.2864,
+   "lon": 36.8172,
+   "summary": "能在市區邊看獅子和黑犀牛的國家公園、大象孤兒院、長頸鹿中心、凱倫白烈森故居，外加北邊的地獄門峽谷",
+   "hours": "國家公園 6:00-18:00；大象孤兒院只開 11:00-12:00，聖誕節休；國家博物館每天 8:30-17:30",
+   "cutoff": "靠左行駛，盡量別夜間開車，車窗關好、車門上鎖。機場進城走 Mombasa Road 或收費的 Nairobi Expressway，別走舊機場路；長雨季會淹水",
+   "reserve": "大象孤兒院要提早寫信預約，不收當天預約；國家公園票上網買",
+   "resUrl": "https://www.sheldrickwildlifetrust.org/nursery-visit",
+   "truth": {
+    "badge": "看小象付兩筆錢",
+    "fact": "大象孤兒院在國家公園裡：除了現場付現金 20 美元，每人還要先上網付公園門票 80 美元；代訂平台的預約不算數"
+   },
+   "i18n": {
+    "ko": "나이로비",
+    "ja": "ナイロビ",
+    "fr": "Nairobi",
+    "es": "Nairobi"
+   },
+   "sources": [
+    {
+     "title": "Nairobi National Park - Kenya Wildlife Service",
+     "url": "https://kws.go.ke/parks/nairobi-national-park/"
+    },
+    {
+     "title": "KWS Conservation Fees 2025 (PDF)",
+     "url": "https://kws.go.ke/wp-content/uploads/2026/05/KWS-Conservation-Fee-October-2025.pdf"
+    },
+    {
+     "title": "Visiting the Nairobi Nursery | Sheldrick Wildlife Trust",
+     "url": "https://www.sheldrickwildlifetrust.org/nursery-visit"
+    },
+    {
+     "title": "Nairobi National Museum - National Museums of Kenya",
+     "url": "https://museums.or.ke/nairobi-national-museum/"
+    },
+    {
+     "title": "Safety and security - Kenya travel advice - GOV.UK",
+     "url": "https://www.gov.uk/foreign-travel-advice/kenya/safety-and-security"
+    },
+    {
+     "title": "Nairobi Expressway",
+     "url": "https://nairobiexpressway.ke/"
+    },
+    {
+     "title": "23 dead, flights disrupted and military deployed after heavy rains pound Kenya's capital - CP24/AP",
+     "url": "https://www.cp24.com/news/world/2026/03/07/23-dead-flights-disrupted-and-military-deployed-after-heavy-rains-pound-kenyas-capital-overnight/"
+    }
+   ]
+  },
+  "casablanca": {
+   "name": "卡薩布蘭加 Casablanca",
+   "state": "MEA-MA",
+   "type": "city",
+   "lat": 33.595,
+   "lon": -7.6187,
+   "summary": "蓋在海上的哈桑二世清真寺、哈布斯區拱廊市集、市中心裝飾藝術街屋，一小時車程可到拉巴特與葡萄牙古城 El Jadida",
+   "hours": "清真寺導覽 9:00、10:00、11:00、12:00、15:00；週五只有 9:00、10:00、15:00。齋戒月另排",
+   "cutoff": "靠右行駛，市區塞車又難停，把車停進地下停車場再走路或搭電車。高速公路收費；酒駕零容忍，只要驗出酒精就罰。海濱 Aïn Diab 在拆除改建",
+   "reserve": "清真寺票當天到現場買，提早到",
+   "resUrl": "https://www.fmh2.ma/en/mosque/visits/paid-guided-tour",
+   "truth": {
+    "badge": "清真寺只能跟導覽",
+    "fact": "非穆斯林也能進哈桑二世清真寺，但一定要跟導覽，外國成人 140 迪拉姆；衣服要遮住肩膀和膝蓋，短褲不能進，進殿要脫鞋"
+   },
+   "i18n": {
+    "ko": "카사블랑카",
+    "ja": "カサブランカ",
+    "fr": "Casablanca",
+    "es": "Casablanca"
+   },
+   "sources": [
+    {
+     "title": "Mosque visits, opening hours, tariffs, rules - Fondation de la Mosquée Hassan II",
+     "url": "https://www.fmh2.ma/en/mosque/visits/paid-guided-tour"
+    },
+    {
+     "title": "Fondation de la Mosquée Hassan II de Casablanca",
+     "url": "https://www.fmh2.ma/en/node"
+    },
+    {
+     "title": "Hours of visits during the Holy Month of Ramadan 2026 - Mosquée Hassan II",
+     "url": "https://www.fmh2.ma/en/actualites/hassan-ii-mosque-hours-visits-during-holy-month-ramadan-2026"
+    },
+    {
+     "title": "Hassan II Mosque - Visit Casablanca",
+     "url": "https://visitcasablanca.ma/en/pois/mosquee-hassan-2/"
+    },
+    {
+     "title": "Safety and security - Morocco travel advice - GOV.UK",
+     "url": "https://www.gov.uk/foreign-travel-advice/morocco/safety-and-security"
+    },
+    {
+     "title": "Six choses à savoir sur Aïn Diab, la corniche sous les bulldozers - TelQuel",
+     "url": "https://telquel.ma/2026/04/22/six-choses-a-savoir-sur-ain-diab-la-corniche-sous-le-bulldozer_1985714"
+    },
+    {
+     "title": "Autoroutes du Maroc: trafic, péage et Pass Jawaz",
+     "url": "https://www.adm.co.ma/fr"
+    },
+    {
+     "title": "Casablanca holidays - Visit Morocco",
+     "url": "https://www.visitmorocco.com/en/travel/casablanca"
+    }
+   ]
+  },
+  "saopaulo": {
+   "name": "聖保羅 São Paulo",
+   "state": "SA-BR",
+   "type": "city",
+   "lat": -23.5505,
+   "lon": -46.6333,
+   "summary": "MASP 與保利斯塔大道、Pinacoteca 巴西藝術、伊比拉普埃拉公園、Beco do Batman 塗鴉巷和 Mercadão 市場",
+   "hours": "MASP 週一休，10:00 開門；Pinacoteca 週二休，10:00-18:00；Ipiranga 博物館週一休",
+   "cutoff": "靠右行駛。市區塞車嚴重又有車牌限行，把車停好改搭地鐵。往 Santos 的公路沒有收費亭，拍車牌後 30 天內上網繳。夏季午後暴雨常淹水",
+   "reserve": "MASP 要先上網預約，免費日也一樣",
+   "resUrl": "https://masp.org.br/visite",
+   "truth": {
+    "badge": "平日看車牌限行",
+    "fact": "MASP 每週二整天免費，週五 18:00 後也免費，但免費票一樣要先上網預約；Pinacoteca 三棟館每週六免費，休館日是週二"
+   },
+   "i18n": {
+    "ko": "상파울루",
+    "ja": "サンパウロ",
+    "fr": "São Paulo",
+    "es": "São Paulo"
+   },
+   "sources": [
+    {
+     "title": "Rodízio Municipal, como funciona - CET São Paulo",
+     "url": "https://www.cetsp.com.br/consultas/rodizio-municipal/como-funciona.aspx"
+    },
+    {
+     "title": "Perguntas frequentes, Rodízio - CET São Paulo",
+     "url": "https://www.cetsp.com.br/perguntas-frequentes.aspx"
+    },
+    {
+     "title": "Visite - MASP",
+     "url": "https://masp.org.br/visite"
+    },
+    {
+     "title": "Ingresso - Pinacoteca de São Paulo",
+     "url": "https://pinacoteca.org.br/visita/ingresso/"
+    },
+    {
+     "title": "Planeje sua visita - Pinacoteca de São Paulo",
+     "url": "https://pinacoteca.org.br/visita/planeje-sua-visita/"
+    },
+    {
+     "title": "Visit - Museu do Ipiranga",
+     "url": "https://museudoipiranga.org.br/en/visit/"
+    },
+    {
+     "title": "Ecovias starts free-flow toll on Anchieta-Imigrantes - Archyde",
+     "url": "https://www.archyde.com/ecovias-starts-free-flow-toll-on-anchieta-imigrantes-tuesday/"
+    },
+    {
+     "title": "Chuva em SP deixa mais de 2 mil desalojados - ISTOÉ",
+     "url": "https://istoe.com.br/chuva-sp-desalojados-alagamentos-transbordamentos-dezembro-2026"
+    },
+    {
+     "title": "Safety and security - Brazil travel advice - GOV.UK",
+     "url": "https://www.gov.uk/foreign-travel-advice/brazil/safety-and-security"
     }
    ]
   }

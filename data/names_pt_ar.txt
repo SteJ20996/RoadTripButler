@@ -1149,6 +1149,22 @@ stop|stonehenge||ستونهنج
 stop|ephesus|Éfeso|أفسس
 stop|pamukkale||باموق قلعة
 stop|boracay||بوراكاي
+stop|frankfurt|Frankfurt|فرانكفورت
+stop|dusseldorf|Düsseldorf|دوسلدورف
+stop|stuttgart|Stuttgart|شتوتغارت
+stop|manchester||مانشستر
+stop|bratislava|Bratislava|براتيسلافا
+stop|jakarta|Jacarta|جاكرتا
+stop|bangalore|Bangalore|بنغالور
+stop|chennai|Chennai|تشيناي
+stop|hyderabad|Hyderabad|حيدر آباد
+stop|doha|Doha|الدوحة
+stop|antalya|Antália|أنطاليا
+stop|izmir|Esmirna|إزمير
+stop|bodrum|Bodrum|بودروم
+stop|nairobi|Nairóbi|نيروبي
+stop|casablanca|Casablanca|الدار البيضاء
+stop|saopaulo|São Paulo|ساو باولو
 uni|u_49108|Instituto de Tecnologia de Massachusetts|معهد ماساتشوستس للتقانة
 uni|u_189022||كلية لندن الإمبراطورية
 uni|u_41506|Universidade Stanford|جامعة ستانفورد
@@ -1593,12 +1609,14 @@ tour|kh_south|Camboja: de Angkor a Kampot|كمبوديا: من أنغكور إل
 tour|np_loop|Triângulo do Nepal|مثلث نيبال
 tour|la_north|Laos: de Vienciana a Luang Prabang|لاوس: من فيينتيان إلى لوانغ برابانغ
 tour|in_rajasthan|Triângulo Dourado e Rajastão|المثلث الذهبي وراجستان
+tour|in_south|Sul da Índia: Chennai, Hampi e Hyderabad|جنوب الهند: تشيناي وهامبي وحيدر أباد
 tour|za_garden|Garden Route da África do Sul|طريق الحدائق في جنوب أفريقيا
 tour|za_kruger|Kruger e Drakensberg|كروغر ودراكنزبرغ
 tour|ma_loop|Volta pelo Marrocos|جولة في المغرب
 tour|tz_north|Safári no norte da Tanzânia|سفاري شمال تنزانيا
 tour|na_loop|Volta pela Namíbia|جولة في ناميبيا
 tour|tr_loop|Turquia: Éfeso, Pamukkale e Capadócia|تركيا: أفسس وباموق قلعة وكابادوكيا
+tour|tr_coast|Sudoeste da Turquia: de Izmir a Antália|جنوب غرب تركيا: من إزمير إلى أنطاليا
 tour|jo_south|Jordânia: do Mar Morto a Petra|الأردن: من البحر الميت إلى البتراء
 tour|eg_nile|Egito: do Cairo a Assuã|مصر: من القاهرة إلى أسوان
 tour|pe_south|Sul do Peru: de Lima a Cusco|جنوب بيرو: من ليما إلى كوسكو
@@ -1606,6 +1624,7 @@ tour|cl_austral|Lagos do Chile e Carretera Austral|بحيرات تشيلي وك�
 tour|cl_elqui|Valparaíso e Vale do Elqui|فالبارايسو ووادي إلكي
 tour|ar_ruta40|Ruta 40 da Argentina|الطريق 40 في الأرجنتين
 tour|br_gold|Rio, Paraty e Ouro Preto|ريو وباراتي وأورو بريتو
+tour|br_coast|São Paulo, Paraty e Rio: a Costa Verde|ساو باولو وباراتي وريو: الساحل الأخضر في البرازيل
 tour|ec_andes|Avenida dos Vulcões no Equador|شارع البراكين في الإكوادور
 tour|co_coffee|Região cafeeira da Colômbia|منطقة البن في كولومبيا
 tour|au_ocean|Great Ocean Road até Adelaide|طريق المحيط العظيم إلى أديلايد

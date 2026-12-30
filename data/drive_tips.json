@@ -833,6 +833,15 @@
    "quote": "y ser titulares de la respectiva licencia de manejo que les haya otorgado la autoridad competente de su domicilio",
    "note": "Sources disagree. Federal regulation Art. 89 (amended 2026-08-13, license part unchanged). GOV.UK (2026-11-24): UK photocard license is enough, paper license may need the 1926 IDP, https://www.gov.uk/foreign-travel-advice/mexico/safety-and-security . Japan MOFA (2026-02-09): Japanese IDP not valid, Mexican license needed, only given to long-term residents, https://www.anzen.mofa.go.jp/info/pcsafetymeasure_264.html . Korean embassy (2018-09): Korean IDP not recognised, Korean license accepted in most states, https://overseas.mofa.go.kr/mx-ko/brd/m_5936/view.do?seq=1346524 . Chinese embassy (2020-01-10): license with double certification, https://mx.china-embassy.gov.cn/lmbf/lsfw1/202001/t20200110_10247476.htm . Taiwan BOCA (2022-06-21): apply for an international permit, show documents but do not hand them over, https://www.boca.gov.tw/sp-foof-countrycp-01-98-dc6ec-05-1.html . Hertz Mexico guide 2026: home license is good for the whole tourist stay, IDP advised when the license is not in the Latin alphabet. Nothing found for Hong Kong.",
    "checked": "2026-12-28"
+  },
+  "QA": {
+   "text": "英國外交部說車上要同時有 1968 年版國際駕照和本國駕照，最多開 6 個月。德國外交部說觀光客只憑德國駕照可開 7 天。台灣官方的對照表寫國際駕照可用 6 個月，限小型車。中國大陸不發國際駕照，日本和香港的是 1949 年版，查無官方說法，請先問租車公司。",
+   "url": "https://www.gov.uk/foreign-travel-advice/qatar/safety-and-security",
+   "title": "英國外交部：卡達安全須知",
+   "page_date": "2026-11-18",
+   "quote": "you'll need to have both the 1968 version of the international driving permit (IDP) and your UK driving licence with you in the car",
+   "note": "Germany: opendata/travelwarning/202280, 2026-10-29: German license up to seven days on a visit or tourist visa, International Driving Permit at most six months, a rental car needs the national license as well. Taiwan row read in the official table for the Middle East and Africa: permit usable for rental or private cars, not longer than 6 months, small cars. Enterprise Doha (2026-12-30) writes that customers may drive on the license of their home country for up to 6 months, which disagrees with the UK page. qatarliving.com refuses automated reading.",
+   "checked": "2026-12-30"
   }
  },
  "countries": {
@@ -8497,6 +8506,52 @@
      "url": "https://www.tvazteca.com/aztecanoticias/calendario-de-dias-festivos-2027-en-mexico-lista-completa-de-puentes-descansos-obligatorios-semana-santa-y-dia-de-muertos/",
      "title": "TV Azteca：2027 年墨西哥假日表",
      "page_date": "2026-12"
+    }
+   ]
+  },
+  "QA": {
+   "rent": [
+    {
+     "text": "Enterprise 杜哈店：滿 21 歲、駕照滿 1 年才能租，不收電子駕照。駕照不是當地文字的，另要國際駕照；發不出國際駕照的，帶認證譯本。車不能開出國，也不能上渡輪。",
+     "url": "https://www.enterprise.ba/car-hire/locations/qa/doha-al-saad-dohc65",
+     "title": "Enterprise：杜哈 Al Saad 租車規定",
+     "page_date": "2026-12-30"
+    }
+   ],
+   "laws": [
+    {
+     "text": "出車禍後，警察到場並同意之前不可離開現場。車還能開就先移離車道，理賠一定要有警方報告。",
+     "url": "https://www.auswaertiges-amt.de/opendata/travelwarning/202280",
+     "title": "德國外交部：卡達旅遊與安全資訊",
+     "page_date": "2026-10-29"
+    },
+    {
+     "text": "進沙漠要用裝備齊全的四輪傳動車，和其他車結伴，帶夠水和手機，並把路線告訴別人。",
+     "url": "https://www.gov.uk/foreign-travel-advice/qatar/safety-and-security",
+     "title": "英國外交部：卡達安全須知",
+     "page_date": "2026-11-18"
+    },
+    {
+     "text": "路怒的手勢也會罰，可能被拘留或限制出境。離境前先用 Metrash2 app 查有沒有未繳的違規罰單，沒繳清可能在機場被攔下。",
+     "url": "https://www.gov.uk/foreign-travel-advice/qatar/safety-and-security",
+     "title": "英國外交部：卡達安全須知",
+     "page_date": "2026-11-18"
+    }
+   ],
+   "sleep": [
+    {
+     "text": "2026/27 年冬季露營季是 10 月 25 日到 4 月 20 日，營位要先登記。登記時要填卡達身分證，另付 10,000 里亞爾保證金，觀光客多半辦不了；想在沙漠過夜請找有執照的沙漠營地或旅行社。",
+     "url": "https://marhaba.qa/qatar-announces-registration-and-safety-requirements-for-winter-camping-season/",
+     "title": "Marhaba：2026/27 年冬季露營登記與安全規定",
+     "page_date": "2026-10-06"
+    }
+   ],
+   "busy": [
+    {
+     "text": "齋戒月（2027 年約 2 月 8 日到 3 月 9 日）白天在車上也不可以吃喝或抽菸。傍晚大家趕回家吃飯，開車會比平常亂，盡量避開。",
+     "url": "https://www.gov.uk/foreign-travel-advice/qatar/safety-and-security",
+     "title": "英國外交部：卡達安全須知",
+     "page_date": "2026-11-18"
     }
    ]
   }

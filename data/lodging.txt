@@ -351,6 +351,8 @@ MT | mhra | 115.2 | 全國
 UA | ey_ua | 75 | 利維夫
 @det | AED | 1 | 2025-12-31 | Dubai tourism 2025 (Department of Economy and Tourism) | https://www.mediaoffice.ae/en/news/2026/february/09-02/dubais-tourism-industry-achieves-third-successive-record-breaking-year | 杜拜旅遊局：2025 年所有旅館的平均房價；夏天便宜很多，冬天更貴
 AE | det | 579 | 杜拜；阿布達比沒有單獨數字，用同一個
+@qatar | QAR | 1 | 2025-12-31 | Achievements Report 2025 (Qatar Tourism) | https://www.qatartourism.com/content/dam/qatar-tourism/press-releases/2026/jan/2025-rapport/ACHIEVEMENTS-REPORT-2025.pdf | 卡達旅遊局：2025 年所有旅館的平均房價
+QA | qatar | 457 | 全國
 @inextenso_ma | MAD | 1 | 2025-12-31 | Hôtellerie au Maroc en 2025 (In Extenso, Le360) | https://fr.le360.ma/economie/recettes-une-annee-2025-record-pour-lhotellerie_NF6TVEFX7JARTCFHZ5XK6AS6SE/ | 2025 年摩洛哥三、四星旅館的平均房價
 MA | inextenso_ma | 919 | 全國
 @cbre_za | ZAR | 1 | 2025-12-31 | South Africa Investment Review 2023-2025 (CBRE Excellerate) | https://cbreexcellerate.com/wp-content/themes/excellerate-cbre/assets/img/articles/sa-investment-review/sa-investment-review-2023-2025.pdf | 2025 年旅館抽樣的平均房價
@@ -459,6 +461,7 @@ LT | jpeu | 20000 | 日本財務省的標準（日圓）
 SI | jpeu | 23000 | 日本財務省的標準（日圓）
 ljubljana | jpeu | 25000 | 日本財務省的標準（日圓）
 SK | jpeu | 19000 | 日本財務省的標準（日圓）
+bratislava | jpeu | 22000 | 日本財務省的標準（日圓）
 BG | jpeu | 19000 | 日本財務省的標準（日圓）
 sofia | jpeu | 20000 | 日本財務省的標準（日圓）
 AL | jpeu | 19000 | 日本財務省的標準（日圓）
@@ -497,6 +500,7 @@ NA | jpus | 22000 | 日本財務省的標準（日圓）
 windhoek | jpus | 19000 | 日本財務省的標準（日圓）
 BW | jpus | 21000 | 日本財務省的標準（日圓）
 KE | jpus | 31000 | 日本財務省的標準（日圓）
+nairobi | jpus | 26000 | 日本財務省的標準（日圓）
 ZM | jpus | 32000 | 日本財務省的標準（日圓）
 SZ | jpus | 25000 | 日本財務省的標準（日圓）
 LK | jpus | 22000 | 日本財務省的標準（日圓）
@@ -519,6 +523,7 @@ hanoi,hcmc | jpus | 15000 | 日本財務省的標準（日圓）
 PH | jpus | 22000 | 日本財務省的標準（日圓）
 manila | jpus | 23000 | 日本財務省的標準（日圓）
 ID | jpus | 13000 | 日本財務省的標準（日圓）
+jakarta | jpus | 17000 | 日本財務省的標準（日圓）
 bali | jpus | 12000 | 日本財務省的標準（日圓）
 TH | jpth | 19000 | 日本財務省的標準（日圓）
 PL | jppl | 15000 | 日本財務省的標準（日圓）
