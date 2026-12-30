@@ -3,7 +3,6 @@
 "checked": "2026-12-30",
 "none": {"bigsouthfork": "nothing credited wider than 1020 pixels", "ac": "on Navajo Nation land, where photos for commercial use need a permit (https://navajonationparks.org/rules-regulations/), no National Park Service photo", "uluru": "the park asks for a media permit before photos of it are shown in public (https://uluru.gov.au/things-do/activities/photography/)", "kakadu": "commercial photography there needs a permit, and the page does not say whether that covers photos others took (https://kakadu.gov.au/plan/passes/permits/)", "teotihuacan": "run by the state (INAH), which charges for pictures used commercially (https://www.inah.gob.mx/images/boletines/2024/345/Boletin%20345.pdf)", "chichenitza": "run by the state (INAH), which charges for pictures used commercially (https://www.inah.gob.mx/images/boletines/2024/345/Boletin%20345.pdf)", "tulum": "run by the state (INAH), which charges for pictures used commercially (https://www.inah.gob.mx/images/boletines/2024/345/Boletin%20345.pdf)", "fourcorners": "on Navajo Nation land, where photos for commercial use need a permit (https://navajonationparks.org/rules-regulations/)"},
 "elsewhere": {
-"mv": [{"title": "Monument Valley – Navajo Nation Parks & Recreation", "url": "https://navajonationparks.org/navajo-tribal-parks/monument-valley/"}, {"title": "Selfie at Forrest Gump Point – Visit Utah", "url": "https://www.visitutah.com/articles/selfie-at-forrest-gump-point"}],
 "ac": [{"title": "Lake Powell Navajo Tribal Park – Navajo Nation Parks & Recreation", "url": "https://navajonationparks.org/navajo-tribal-parks/lake-powell/"}],
 "fourcorners": [{"title": "Four Corners Monument – Navajo Nation Parks & Recreation", "url": "https://navajonationparks.org/navajo-tribal-parks/four-corners-monument/"}],
 "uluru": [{"title": "Highlights – Uluṟu-Kata Tjuṯa National Park", "url": "https://uluru.gov.au/discover/highlights/"}],
@@ -23,7 +22,8 @@
 "sa3": {"name": "CC BY-SA 3.0", "url": "https://creativecommons.org/licenses/by-sa/3.0/", "alike": true},
 "sa4": {"name": "CC BY-SA 4.0", "url": "https://creativecommons.org/licenses/by-sa/4.0/", "alike": true},
 "cc0": {"name": "CC0 1.0", "url": "https://creativecommons.org/publicdomain/zero/1.0/"},
-"pdl1": {"name": "公共データ利用規約（第1.0版）", "url": "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0"}
+"pdl1": {"name": "公共データ利用規約（第1.0版）", "url": "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0"},
+"own": {}
 },
 "sites": {
 "www.nps.gov": {"name": "National Park Service", "says": "https://www.nps.gov/aboutus/disclaimer.htm"},
@@ -1087,6 +1087,6 @@
 "ephesus": {"by": "Jocelyn Erskine-Kellie", "title": "A Charming Village", "caption": "以弗所附近的席林傑村", "page": "https://commons.wikimedia.org/wiki/File:A_Charming_Village.jpg", "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/A_Charming_Village.jpg/1920px-A_Charming_Village.jpg", "terms": "sa2", "from": 0.6, "size": [1920, 1280]},
 "pamukkale": {"by": "HALUK COMERTEL", "title": "Pamukkale - Denizli - panoramio", "caption": "從山腳的湖邊看棉堡的白坡", "page": "https://commons.wikimedia.org/wiki/File:Pamukkale_-_Denizli_-_panoramio.jpg", "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Pamukkale_-_Denizli_-_panoramio.jpg/1920px-Pamukkale_-_Denizli_-_panoramio.jpg", "terms": "by3", "from": 0.7, "size": [1920, 1285]},
 "boracay": {"by": "Alexey Komarov", "title": "Boracay Island, Philippines - panoramio", "caption": "從高處看長灘島的海灣", "page": "https://commons.wikimedia.org/wiki/File:Boracay_Island,_Philippines_-_panoramio.jpg", "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Boracay_Island%2C_Philippines_-_panoramio.jpg/1920px-Boracay_Island%2C_Philippines_-_panoramio.jpg", "terms": "by3", "from": 0.7, "size": [1920, 1280]},
-"mv": {"by": "NPS", "caption": "從保留地外的穆利角遠望，地平線上是紀念碑谷", "page": "https://www.nps.gov/places/muley-point.htm", "image": "https://www.nps.gov/common/uploads/cropped_image/primary/A407FF6F-D5AC-69A7-250641BEA26D6C1F.jpg", "terms": "pd", "from": 0.09, "part": 0.62, "across": 0.84, "size": [2048, 1152]}
+"mv": {"by": "RoadTrip Butler", "caption": "從 US-163 的阿甘拍照點望向紀念碑谷", "terms": "own", "cut": [0, 0, 0.855, 1], "from": 0.525, "size": [1293, 2016]}
 }
 }

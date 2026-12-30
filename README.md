@@ -627,18 +627,19 @@ npm run test:e2e
 
 | 來源 | 站數 | 依據 |
 | --- | --- | --- |
-| [美國國家公園管理局（NPS）](https://www.nps.gov/aboutus/disclaimer.htm) | 74 | 自己製作的內容一般屬於公有領域。只用署名為 NPS 或其人員的；遊客、友好團體、駐村藝術家和攝影比賽的不用 |
+| [美國國家公園管理局（NPS）](https://www.nps.gov/aboutus/disclaimer.htm) | 73 | 自己製作的內容一般屬於公有領域。只用署名為 NPS 或其人員的；遊客、友好團體、駐村藝術家和攝影比賽的不用 |
 | [美國地質調查局（USGS）](https://www.usgs.gov/information-policies-and-instructions/copyrights-and-credits)、[魚類及野生動物管理局（USFWS）](https://www.fws.gov/notices) | 9 | 每張照片的頁面都標了「Public Domain」，並署名為該機構或其人員 |
 | [日本環境省](https://www.env.go.jp/mail.html) | 33 | [公共データ利用規約（第1.0版）](https://www.digital.go.jp/resources/open_data/public_data_license_v1.0)：可以商用，要寫出處；改過的要另外寫明改過和由誰改 |
 | [紐西蘭保育部（DOC）](https://www.doc.govt.nz/footer-links/copyright/) | 11 | 標示 DOC 的是 CC BY 4.0；其他人拍的照頁面上寫的授權，只用 CC BY |
 | [阿根廷國家公園](https://www.argentina.gob.ar/parquesnacionales) | 4 | 網站內容是 CC BY 4.0 |
 | [維基共享資源](https://commons.wikimedia.org/wiki/Commons:Reusing_content_outside_Wikimedia) | 922 | 每張照片在自己的頁面上寫授權，只用 CC BY、CC BY-SA（2.0 到 4.0）和 CC0。朱諾那張是美國林務局人員拍的，[屬於公有領域](https://www.usa.gov/government-copyright) |
+| 本站自己拍的 | 1 | 紀念碑谷。沒有來源頁面可連，只寫「照片：RoadTrip Butler」 |
 
 **怎麼選：**
 
 - 只用可以商用、可以裁切的。非商業（NC）、禁止改作（ND）的都不用。相同方式分享（CC BY-SA）的可以用，條件寫在下面。
 - 看得出長相的人、NPS 的箭頭標誌都不用。箭頭標誌要另外申請許可。
-- 原圖至少 1600 像素寬。
+- 原圖至少 1600 像素寬；自己拍的可以小一點，裁好後至少要 1280。
 - 維基共享資源上，說明寫了由別人拍的、查不出作者的、作者名稱是商業網址的、簽名或標誌裁不掉的都不用。
 - 維基共享資源的作者名稱照本人寫的顯示，不翻譯，也不轉成簡體。作者註明的「©」省略，來源連結的頁面上有原文。
 - 圖說只寫來源頁面上有的事、卡片裡已經查證過的事，或和官方照片比對過的地點。
@@ -674,8 +675,8 @@ npm run test:e2e
 - **查過、不能用的來源：** 台灣的澎湖和東海岸只開放個人非商業使用；[南澳州公園](https://www.environment.sa.gov.au/copyright)的圖片除非另外註明，著作權屬於第三方；西澳州公園只准私人非商業使用；美國土地管理局（BLM）網頁上的照片只有 1200 像素寬。玉山的照片可以用，但相簿一直連不上。
 - **公園與景點類還有 24 站沒有照片，** 其中中國 13 站。除了上面說明不放照片的地方，其餘都在維基共享資源找過，沒有合用的：太小、太模糊、拍的是招牌或人，或查不到作者。
 - **城市還有 20 站沒有照片。** 華雷斯城還沒找，其餘找到的都不合用：太暗、有認得出的人臉，或主角是一棟現代建築。沒有合用的就先空著，不拿勉強的來補。
-- **紀念碑谷的照片是從保留地外拍的：** 納瓦荷部落公園[規定商業用途的照片要先有許可](https://navajonationparks.org/rules-regulations/)，部落的影視辦公室也說[在納瓦荷領地上攝影，連業餘和學生作品都要向它申請](https://www.navajonationtvandfilm.com/faq)。兩邊都沒寫清楚「別人私下拍、授權別人用」的照片算不算，也沒寫公路旁拍的算不算（「阿甘拍照點」就在 US-163 上），所以保留地裡拍的一律不放。卡片上這張是國家公園局從[穆利角](https://www.nps.gov/places/muley-point.htm)拍的，那裡屬於格倫峽谷國家休閒區，岩柱就在地平線上。
-- **規定不能放照片的八站，卡片上連到官方照片**（`data/photos.json` 的 `elsewhere`）：紀念碑谷、羚羊谷、四角紀念碑、烏魯魯、卡卡杜、特奧蒂瓦坎、奇琴伊察和圖盧姆。
+- **紀念碑谷的照片是本站自己拍的：** 在 US-163 公路上的「阿甘拍照點」拍的，右側有路人的部分裁掉，沒有修圖，原圖不放進儲存庫。納瓦荷部落公園[規定商業用途的照片要先有許可](https://navajonationparks.org/rules-regulations/)，部落的影視辦公室也說[在納瓦荷領地上攝影，連業餘和學生作品都要向它申請](https://www.navajonationtvandfilm.com/faq)；兩邊都沒寫公路旁拍的算不算。對方有不同意見時，換回國家公園局從[穆利角](https://www.nps.gov/places/muley-point.htm)拍的那張。別人在保留地裡拍的照片仍然不放。
+- **規定不能放照片的七站，卡片上連到官方照片**（`data/photos.json` 的 `elsewhere`）：羚羊谷、四角紀念碑、烏魯魯、卡卡杜、特奧蒂瓦坎、奇琴伊察和圖盧姆。
 
 **加一張照片：** 在 `data/photos.json` 寫好作者、頁面、原圖、授權（`terms`）和圖說，圖說的英文加進 `data/english.txt`。維基共享資源的還要寫原題（`title`），`image` 用查詢介面給的 1920 像素網址。然後：
 
