@@ -2198,8 +2198,13 @@ test('browser', opts, async s => {
       // the buttons of the trip stand two by two, the first alone when their number is odd
       await p.tap('#tab-trip');
       await p.waitForTimeout(350);
-      const [plan, share, text] = await p.$$eval('#tripTools > .wide', all => all.map(e => { const r = e.getBoundingClientRect(); return { y: r.top, h: r.height, w: r.width }; }));
-      assert.ok(share.y === text.y && share.h === text.h && Math.abs(share.w - text.w) < 1 && share.h < 50 && plan.y < share.y && plan.w > share.w * 2, JSON.stringify([plan, share, text]));
+      const rows = async page => { const all = await page.$$eval('#tripTools > .wide', l => l.map(e => { const r = e.getBoundingClientRect(); return [Math.round(r.top), Math.round(r.height), Math.round(r.width)]; })); return [...new Set(all.map(r => r[0]))].map(y => all.filter(r => r[0] === y)); };
+      for (const [page, shape, high] of [[p, [2, 2], 50], [await open(t, { phone: true, state: { tripDays: 9, planned: true } }), [2, 3], 60]]) {
+        if (page !== p) await page.tap('#tab-trip');
+        const all = await rows(page);
+        assert.deepEqual(all.map(r => r.length), shape);
+        for (const row of all) assert.ok(row.every(([, h, w]) => h === row[0][1] && h < high && Math.abs(w - row[0][2]) < 2), JSON.stringify(row));
+      }
       // a wide screen has everything in sight again
       await p.setViewportSize({ width: 1200, height: 800 });
       assert.ok(await dock.isVisible() && await p.locator('.map-bottom .base').isVisible());
@@ -3897,6 +3902,87 @@ test('browser', opts, async s => {
         assert.equal(JSON.parse(await state()).origin, '');
         assert.equal(p.url(), now);
       }
+    }),
+    s.test('the trip before the trip: every stop once in the order of the drive, no photo twice, each with whose it is', async t => {
+      const { photos, more } = JSON.parse(readFileSync(new URL('../data/photos.json', import.meta.url), 'utf8')), box = '#journalBody';
+      const p = await open(t, { locale: 'zh-TW', state: { origin: 'lv', selected: ['lv', 'zion', 'bryce', 'ac', 'mv', 'gc'], states: [], tripDays: 9, planned: true, startDate: '2027-05-04' } });
+      const fetched = () => p.urls.filter(u => u.includes('/photos/')).length;
+      await p.waitForSelector('#tripTools [data-tool=journal]');
+      assert.equal(fetched(), 0, 'nothing is fetched for it before it opens');
+      await p.click('#tripTools [data-tool=journal]');
+      const seen = await p.$$eval(`${box} .shot`, l => l.map(f => ({ src: f.querySelector('img').getAttribute('src'), lazy: f.querySelector('img').loading === 'lazy', told: f.querySelector('small:last-child').innerText, from: f.querySelector('small a')?.href, cover: !!f.closest('.cover') })));
+      assert.ok(seen.length > 9 && new Set(seen.map(x => x.src)).size === seen.length, 'no photo twice');
+      assert.deepEqual(seen.map(x => x.cover), seen.map((_, i) => !i), 'one on the cover, before all others');
+      assert.deepEqual(seen.map(x => x.lazy), seen.map((_, i) => !!i), 'only that one is fetched at once');
+      for (const x of seen) {
+        const [, id, n] = x.src.match(/^photos\/(\w+?)-(l|\d)\.webp$/), from = n === 'l' ? photos[id] : more[id][n - 2];
+        assert.ok(x.told.includes(`照片：${from.by}`) && x.from === from.page, x.src);
+      }
+      assert.match(await text(p, `${box} .cover`), new RegExp(`照片 ${seen.length} 張`));
+      const stops = await p.$$eval(`${box} h4`, l => l.map(e => e.innerText));
+      assert.deepEqual([...stops].sort(), [...new Set(stops)].sort());
+      assert.equal(stops.length, 6);
+      assert.equal(stops[0], '拉斯維加斯');
+      assert.match(await text(p, `${box} .leaf`), /5月往年平均/);
+      // What the drive needs to know, parking and the size of a van, is for the cards.
+      assert.doesNotMatch(await text(p, box), /露營車|停車場|接駁車/);
+      // Where the rules keep our photos off, the official pages. Our own photo names us and links to no page.
+      const canyon = p.locator(`${box} article`, { has: p.locator('[data-stop=ac]') });
+      assert.deepEqual(await canyon.locator('.official a').evaluateAll(l => l.map(a => a.href)), JSON.parse(readFileSync(new URL('../data/photos.json', import.meta.url), 'utf8')).elsewhere.ac.map(x => x.url));
+      assert.equal(await p.locator(`${box} .official`).count(), 1);
+      assert.equal(photos.mv.terms, 'own');
+      assert.deepEqual(seen.filter(x => x.src === 'photos/mv-l.webp').map(x => [x.told, x.from ?? null]), [['照片：RoadTrip Butler', null]]);
+      // The menu leads to a day and names the one in view; a photo opens large over the journal and says its terms.
+      const days = await p.$$eval('#journalJump option', l => l.map(o => o.value)), last = days.at(-1);
+      assert.equal(days.length, await p.locator(`${box} .leaf`).count());
+      await p.selectOption('#journalJump', last);
+      assert.ok(await p.evaluate(i => { const r = document.querySelector(`#journalBody [data-leaf="${i}"]`).getBoundingClientRect(), b = document.querySelector('#journalBody').getBoundingClientRect(); return r.top >= b.top && r.bottom <= b.bottom + 1 || r.top - b.top < 40; }, last));
+      const one = p.locator(`${box} .shots [data-shot=zion]`).first(), [id, n, at] = await one.evaluate(b => [b.dataset.shot, +b.dataset.n, b.closest('.leaf').dataset.leaf]);
+      await one.scrollIntoViewIfNeeded();
+      await p.waitForFunction(x => document.querySelector('#journalJump').value === x, at);
+      await one.click();
+      await p.waitForFunction(() => document.querySelector('#photoDialog img')?.naturalWidth);
+      assert.equal(await p.getAttribute('#photoDialog img', 'src'), `photos/${id}-${n + 1}.webp`);
+      assert.match(await text(p, '#photoDialog .told'), /照片：NPS.*美國政府作品，公有領域/s);
+      await p.keyboard.press('Escape');
+      assert.ok(await p.isHidden('#photoDialog') && await p.isVisible('#journalDialog'), 'only the photo closes');
+      assert.equal(await p.evaluate(() => document.activeElement.dataset.shot), id);
+      // Closed and opened again it goes on where it was left; the link of a stop leads to its card.
+      await p.click('#journalDialog [data-close]');
+      await p.click('#tripTools [data-tool=journal]');
+      assert.equal(await p.inputValue('#journalJump'), at);
+      await p.locator(`${box} [data-stop=bryce]`).click();
+      assert.ok(await p.isHidden('#journalDialog'));
+      assert.match(await text(p, '#card h2'), /布萊斯/);
+    }),
+    s.test('the journal on a phone fills the screen, with equal margins; a saver gets one small photo a stop, and without a network the words stay', async t => {
+      const state = { lang: 'en', origin: 'lv', selected: ['lv', 'zion', 'bryce', 'gc'], states: [], tripDays: 7, planned: true }, box = '#journalBody';
+      const opened = async more => { const p = await open(t, { phone: true, state, ...more }); await p.evaluate(() => document.querySelector('[data-tool=journal]').click()); await p.waitForSelector(`${box} .leaf`); return p; };
+      for (const lang of ['zh-TW', 'ar']) {
+        const p = await opened({ state: { ...state, lang } });
+        assert.deepEqual(await p.locator('#journalDialog').boundingBox(), { x: 0, y: 0, width: 390, height: 844 });
+        const sides = await p.$$eval(`${box} .cover, ${box} .shot, ${box} .leaf`, l => l.map(e => { const r = e.getBoundingClientRect(); return [Math.round(r.left), Math.round(innerWidth - r.right)]; }));
+        assert.ok(sides.every(([a, b]) => Math.abs(a - b) <= 1 && a === sides[0][0]), JSON.stringify(sides));
+        assert.ok(await p.evaluate(() => { const b = document.querySelector('#journalBody'); return b.scrollWidth <= b.clientWidth; }), lang);
+      }
+      const saver = await open(t, { phone: true, state });
+      await saver.evaluate(() => Object.defineProperty(navigator, 'connection', { value: { saveData: true } }));
+      await saver.evaluate(() => document.querySelector('[data-tool=journal]').click());
+      assert.deepEqual((await saver.$$eval(`${box} .shot img`, l => l.map(e => e.getAttribute('src')))).sort(), ['bryce', 'gc', 'lv', 'zion'].map(x => `photos/${x}.webp`));
+      assert.match(await text(saver, `${box} .cover`), /data saver is on/);
+      const p = await opened({ photos: { off: true } });
+      await p.waitForSelector(`${box} .cover .shot.lost`, { state: 'attached' });
+      assert.match(await text(p, `${box} .cover`), /Some photos did not load/);
+      assert.ok(await p.isHidden(`${box} .cover .shot`), 'no empty frame, and no credit for what is not there');
+      assert.match(await text(p, `${box} .leaf`), /Las Vegas/);
+    }),
+    s.test('the journal of a trip with a cruise names the calls, and tells the days on board as one', async t => {
+      const p = await open(t, { state: { lang: 'en', origin: 'portland', selected: ['portland', 'seattle'], states: [], tripDays: 12, planned: true, startDate: '2027-06-10', voyage: { port: 'port_seattle', trip: '阿拉斯加內灣航線（來回）', nights: 7 } } });
+      await p.click('#tripTools [data-tool=journal]');
+      const sea = p.locator('#journalBody .leaf', { hasText: 'Ports of call' });
+      assert.equal(await sea.count(), 1);
+      assert.match(await sea.innerText(), /Days? \d+[–-]\d+[\s\S]*Juneau → Skagway → Sitka/);
+      assert.equal(await p.locator('#journalBody h4').count(), 2, 'the pier is no stop of its own');
     }),
     s.test('a photo comes with the card and opens large', async t => {
       const seen = p => p.urls.filter(u => u.includes('/photos/')).map(u => u.split('/').pop()), box = '#card .photo', big = '#photoDialog img';

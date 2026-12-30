@@ -2666,7 +2666,7 @@ test('outside Asia every stop names a campsite, and the few without one are know
 });
 
 test('every photo is sharp, free to use and says where it comes from', () => {
-  const { photos, none, elsewhere, checked, terms, sites } = JSON.parse(read('data/photos.json')), page = pageData(read('index.html')), english = readEnglish(read('data/english.txt'));
+  const { photos, more, none, elsewhere, checked, terms, sites } = JSON.parse(read('data/photos.json')), page = pageData(read('index.html')), english = readEnglish(read('data/english.txt'));
   assert.match(checked, /^20\d\d-\d\d-\d\d$/);
   assert.ok(Object.keys(photos).length >= 1048);
   // By the site it stands on: the credit, the address of the page and of the original, and what may allow its use.
@@ -2676,10 +2676,10 @@ test('every photo is sharp, free to use and says where it comes from', () => {
     'www.usgs.gov': [/^USGS( \/ [A-Z][\p{L}. ]+)?$/u, /^\/media\/images\/[\w-]+$/, /^https:\/\/d9-wret\.s3\.us-west-2\.amazonaws\.com\/assets\/palladium\/production\/s3fs-public\/[\w/.-]+$/, ['pd']],
     'www.fws.gov': [/^USFWS \/ [A-Z][\p{L}. ]+$/u, /^\/media\/[\w-]+$/, /^https:\/\/www\.fws\.gov\/sites\/default\/files\/[\w/.-]+$/, ['pd']],
     'www.env.go.jp': [/^日本環境省$/, /^\/nature\/nationalparks\/list\/[\w-]+\/([a-z]+\/)?$/, /^https:\/\/www\.env\.go\.jp\/nature\/nationalparks\/list\/[\w/-]+_pc\.jpg$/, ['pdl1']],
-    'www.doc.govt.nz': [/^(DOC( \/ [A-Z][\p{L}. ]+)?|[A-Z]\p{L}+ [A-Z]\p{L}+)$/u, /^\/parks-and-recreation\/places-to-go\/[\w/-]+\/$/, /^https:\/\/www\.doc\.govt\.nz\/(contentassets|globalassets)\/[\w/.-]+$/, ['by2', 'by4']],
+    'www.doc.govt.nz': [/^(DOC( \/ [A-Z][\p{L}. ]+)?|[A-Z]\p{L}+( [A-Z]\p{L}+){1,2})$/u, /^\/parks-and-recreation\/places-to-go\/[\w/-]+\/$/, /^https:\/\/www\.doc\.govt\.nz\/(contentassets|globalassets)\/[\w/.-]+$/, ['by2', 'by4']],
     'www.argentina.gob.ar': [/^Parques Nacionales Argentina$/, /^\/parquesnacionales\/[\w/-]+$/, /^https:\/\/www\.argentina\.gob\.ar\/sites\/default\/files\/[\w.-]+$/, ['by4']],
     // Each has a licence of its own there.
-    'commons.wikimedia.org': [/^[^<>\n]{2,70}$/, /^\/wiki\/File:[^ ]+\.jpe?g$/i, /^https:\/\/(upload\.wikimedia\.org\/wikipedia\/commons\/[0-9a-f]\/[0-9a-f]{2}\/[^/ ]+|thumb\.wikimedia\.org\/wikipedia\/commons\/thumb\/[0-9a-f]\/[0-9a-f]{2}\/[^/ ]+\/1920px-[^/ ]+)$/, ['by2', 'by25', 'by3', 'by4', 'sa2', 'sa25', 'sa3', 'sa4', 'pd', 'cc0']],
+    'commons.wikimedia.org': [/^[^<>\n]{2,70}$/, /^\/wiki\/File:[^ ]+\.jpe?g$/i, /^https:\/\/(upload\.wikimedia\.org\/wikipedia\/commons\/[0-9a-f]\/[0-9a-f]{2}\/[^/ ]+|thumb\.wikimedia\.org\/wikipedia\/commons\/thumb\/[0-9a-f]\/[0-9a-f]{2}\/[^/ ]+\/(1920|1280)px-[^/ ]+)$/, ['by2', 'by25', 'by3', 'by4', 'sa2', 'sa25', 'sa3', 'sa4', 'pd', 'cc0']],
   };
   assert.deepEqual(Object.keys(sites).sort(), Object.keys(FROM).sort());
   assert.deepEqual(page.PHOTO_SITES, Object.fromEntries(Object.entries(sites).map(([host, x]) => [host, x.name])));
@@ -2692,13 +2692,15 @@ test('every photo is sharp, free to use and says where it comes from', () => {
   assert.deepEqual(page.OFFICIAL_PHOTOS, elsewhere);
   for (const [id, why] of Object.entries(none)) assert.equal(Boolean(elsewhere[id]), /permit|charges/.test(why), id);
   for (const [id, list] of Object.entries(elsewhere)) assert.ok(page.POIS[id] && list.length && list.every(x => x.title && /^https:\/\/(navajonationparks\.org|www\.visitutah\.com|(uluru|kakadu)\.gov\.au|www\.inah\.gob\.mx)\/./.test(x.url)), id);
-  for (const [id, p] of Object.entries(photos)) {
+  // The one on the card and the further ones, which only the journal shows.
+  const all = [...Object.entries(photos).map(([id, p]) => [id, p, page.PHOTOS[id]]), ...Object.entries(more).flatMap(([id, list]) => list.map((p, i) => [`${id}-${i + 2}`, p, page.MORE_PHOTOS[id][i]]))];
+  for (const [id, p, shown] of all) {
     // Our own has no page and no address: the original stays with us.
     if (p.terms === 'own') assert.ok(p.by === 'RoadTrip Butler' && !p.page && !p.image && !p.author && !p.title, id);
     else {
       const { host, pathname } = new URL(p.page), [by, path, image, allowed] = FROM[host];
       assert.match(p.by, by, id);
-      assert.doesNotMatch(p.by, /visitor|friends|courtesy|contest|artist|\bphoto\b|©/i, id);
+      assert.doesNotMatch(p.by, /\bvisitors?\b|friends|courtesy|contest|artist|\bphoto\b|©/i, id);
       assert.match(pathname, path, id);
       assert.match(p.image, image, id);
       assert.match(p.image, /\.jpe?g$/i, id);
@@ -2714,18 +2716,25 @@ test('every photo is sharp, free to use and says where it comes from', () => {
     // A department has an English name; a person's stays as they write it.
     if (!p.title && /[\u3400-\u9fff]/.test(p.by)) assert.ok(english.get(p.by), id);
     assert.ok(p.caption.length <= 40 && english.get(p.caption), id);
-    assert.deepEqual(page.PHOTOS[id], { by: p.by, ...(p.author && { author: p.author }), ...(p.title && { title: p.title }), caption: p.caption, ...(p.page && { page: p.page }), size: p.size, terms: p.terms }, id);
-    for (const [end, size, most] of [['', [1280, 533], 34e4], ['-l', p.size, 13e5]]) {
+    assert.deepEqual(shown, { ...(p.sight && { sight: p.sight }), ...(p.cover && { cover: 1 }), by: p.by, ...(p.author && { author: p.author }), ...(p.title && { title: p.title }), caption: p.caption, ...(p.page && { page: p.page }), size: p.size, terms: p.terms }, id);
+    for (const [end, size, most] of photos[id] ? [['', [1280, 533], 34e4], ['-l', p.size, 13e5]] : [['', p.size, 3e5]]) {
       const file = readFileSync(new URL(`../photos/${id}${end}.webp`, import.meta.url));
       assert.equal(file.toString('latin1', 8, 16), 'WEBPVP8 ', `${id}: a plain picture, with nothing about the camera or the place in it`);
       assert.deepEqual([file.readUInt16LE(26) & 0x3fff, file.readUInt16LE(28) & 0x3fff], size, `${id}${end}`);
       assert.ok(file.length < most, `${id}${end}: ${file.length}`);
     }
-    assert.ok(Math.max(...p.size) >= 1600 && Math.min(...p.size) >= 500, `${id}: too small to be enlarged`);
+    assert.ok(Math.max(...p.size) >= (photos[id] ? 1600 : 1200) && Math.min(...p.size) >= 500, `${id}: too small to be enlarged`);
   }
-  assert.deepEqual(readdirSync(new URL('../photos/', import.meta.url)).sort(), Object.keys(photos).flatMap(id => [`${id}.webp`, `${id}-l.webp`]).sort());
+  assert.equal(new Set(all.map(([, p]) => p.image)).size, all.length, 'no picture twice');
+  for (const [id, list] of Object.entries(more)) {
+    assert.ok(photos[id] && list.length >= 1 && list.length <= 3, id);
+    assert.ok(list.filter(p => p.cover).length <= 1 && list.every(p => !p.cover || p.size[0] > p.size[1] * 1.25), `${id}: one wide picture for the cover`);
+    const sights = [...(page.CITY_ATTRACTIONS[id] || []).map(a => a.id), ...(page.GUIDES[id]?.viewpoints || []).map(v => v.name)];
+    for (const p of list) assert.ok(!p.sight || sights.includes(p.sight), `${id}: ${p.sight}`);
+  }
+  assert.deepEqual(readdirSync(new URL('../photos/', import.meta.url)).sort(), all.flatMap(([id]) => [`${id}.webp`, ...(photos[id] ? [`${id}-l.webp`] : [])]).sort());
   const ignore = read('.assetsignore').split('\n');
   assert.ok(ignore.includes('!photos/') && ignore.includes('!photos/*.webp'), 'published');
   // Fetched when a card opens, never with the page.
-  assert.ok(!/photos\/[a-z]+(-l)?\.webp/.test(read('index.html')));
+  assert.ok(!/photos\/[a-z_]+(-[l\d])?\.webp/.test(read('index.html')));
 });
