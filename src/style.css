@@ -438,6 +438,49 @@ legend { font-weight: 700; font-size: 16px; padding: 0; margin-bottom: 8px; }
 #photoDialog .told p { margin-top: 2px; font-size: 13px; color: #aab2bd; }
 #photoDialog a { color: #9cc2ff; }
 @media (max-width: 860px) { #photoDialog { --out: 0px; border-radius: 0; } }
+/* the journal of the trip: a page to read, so wider than the other windows and with larger photos */
+#journalDialog { width: min(880px, calc(100% - 24px)); height: calc(100% - 24px); padding: 14px 0 0; overflow: hidden; }
+#journalDialog[open] { display: flex; flex-direction: column; }
+#journalDialog > header { flex: none; gap: 10px; margin: 0; padding: 0 24px 10px; border-bottom: 1px solid var(--line); }
+#journalDialog > header h2 { flex: 1; outline: 0; }
+#journalBody { --pad: 24px; flex: 1; position: relative; overflow: hidden auto; overscroll-behavior: contain; scrollbar-width: thin; scrollbar-gutter: stable; padding-block: 0 28px; padding-inline: var(--pad) max(0px, calc(var(--pad) - var(--sb))); font-size: 16px; line-height: 1.65; }
+#journalBody .cover .shot { margin-top: 16px; }
+#journalBody .cover img { aspect-ratio: 12 / 5; }
+#journalBody .cover > div { display: grid; grid-template-columns: 1fr minmax(0, 300px); gap: 24px; align-items: center; margin-top: 16px; }
+#journalBody .cover h3 { font-size: 22px; line-height: 1.35; }
+.sketch { width: 100%; height: auto; max-height: 260px; }
+.sketch polyline { fill: none; stroke-width: 3.5; stroke-linejoin: round; stroke-linecap: round; }
+.sketch circle { fill: var(--bg); stroke: var(--ink); stroke-width: 2; }
+.leaf { margin-top: 36px; scroll-margin-top: 14px; }
+.leaf > header { display: block; margin: 0; padding-inline-start: 14px; border-inline-start: 5px solid var(--c); }
+.leaf > header h3 { font-size: 20px; line-height: 1.35; }
+.leaf > header p, .leaf .where { color: var(--muted); font-size: 14px; }
+.leaf article { margin-top: 18px; }
+.leaf article > p { margin-top: 8px; }
+.leaf h4 { margin: 0; font-size: 18px; font-weight: 700; }
+.leaf h5 { margin: 16px 0 4px; font-size: 14px; font-weight: 700; }
+.leaf ul { padding-inline-start: 20px; }
+.leaf li { margin-top: 4px; }
+.leaf .truth, .leaf .cut { padding: 10px 14px; border-radius: 10px; background: var(--sunk); }
+.shot { margin: 0 0 12px; }
+.shot button { display: block; width: 100%; padding: 0; border-radius: 12px; overflow: hidden; background: var(--sunk); }
+.shot img { display: block; width: 100%; height: auto; max-height: 72vh; object-fit: cover; }
+.shot figcaption { margin-top: 5px; font-size: 14px; line-height: 1.5; }
+.shot figcaption small { display: block; }
+.shot figcaption a { padding-block: 5px; color: inherit; }
+.shot.lost:not(.told), .shot.lost :is(button, small) { display: none; }
+.shots { display: grid; grid-template-columns: 1fr 1fr; gap: 6px 16px; margin-top: 16px; }
+.shots img { aspect-ratio: 3 / 2; }
+.shots > :first-child:nth-last-child(odd) { grid-column: 1 / -1; }
+.leaf .src { margin-top: 8px; }
+#journalBody > .hint { margin-top: 28px; }
+@media (max-width: 860px) {
+  #journalDialog { width: 100%; max-width: none; height: 100%; max-height: none; border-radius: 0; }
+  #journalDialog > header { padding-inline: 18px; }
+  #journalBody { --pad: 18px; }
+  #journalBody .cover > div, .shots { grid-template-columns: 1fr; }
+  #journalBody .cover img { aspect-ratio: 3 / 2; }
+}
 .report { margin-top: 16px; }
 .report summary { display: inline-flex; align-items: center; padding: 8px 12px; border: 1px solid var(--line); border-radius: 9px; font-size: 14px; font-weight: 600; cursor: pointer; }
 .report summary::after { margin-inline: 10px 2px; translate: 0 -2px; }
@@ -614,9 +657,12 @@ ul.ways li small { display: flex; flex-wrap: wrap; gap: 0 12px; color: var(--mut
 #planWays, #tripWays { transition: opacity .15s; }
 #planWays[aria-busy=true], #tripWays[aria-busy=true] { opacity: .5; }
 /* the first button full width when their number is odd, the others two by two; what each is for is in its title */
-#tripTools { display: grid; grid-template-columns: 1fr 1fr; grid-auto-flow: row dense; gap: 8px; padding-bottom: 14px; margin-bottom: 14px; border-bottom: 1px solid var(--line); }
-#tripTools > :not(.wide), #tripTools > .wide:first-of-type:nth-last-of-type(odd) { grid-column: 1 / -1; }
-#tripTools > .wide { padding: 10px; line-height: 1.3; }
+/* two buttons to a row; five of them stand as two and three, so the days below start no lower */
+#tripTools { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); grid-auto-flow: row dense; gap: 8px; padding-bottom: 14px; margin-bottom: 14px; border-bottom: 1px solid var(--line); }
+#tripTools > * { grid-column: 1 / -1; }
+#tripTools > .wide { padding: 10px 8px; line-height: 1.3; }
+#tripTools > .wide:not(:only-of-type) { grid-column: span 3; }
+#tripTools > .wide:first-of-type:nth-last-of-type(5) ~ .wide:nth-of-type(n+3) { grid-column: span 2; }
 #tripTools p { font-size: 14px; }
 #tripNotes { display: grid; gap: 8px; margin-bottom: 8px; }
 #tripNotes .link { padding: 0; font-size: 14px; }
@@ -737,7 +783,7 @@ summary { cursor: pointer; padding: 6px 0; font-weight: 600; }
   .base { grid-area: auto; padding: 0; box-shadow: none; background: none; }
   .base .segmented { flex: 1; }
   .base .segmented button, #engineBtn { padding: 9px 8px; font-size: 13px; }
-  #tripTools > .wide { padding: 8px 10px; font-size: 14px; }
+  #tripTools > .wide { padding: 8px; font-size: 14px; }
   .segmented.dir button { padding-block: 5px; font-size: 13.5px; }
   :is(#card, #pickPlace) { position: fixed; inset: auto 0 0; width: auto; max-width: none; max-height: 82%; border-radius: 18px 18px 0 0; z-index: 6; }
   #card.low { max-height: 60%; } /* leaves room for the line of a ferry or flight */

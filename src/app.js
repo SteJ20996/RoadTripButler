@@ -469,7 +469,7 @@ const waysBox = Object.assign(document.createElement('div'), { id: 'tripWays' })
 function renderTools() {
   const loop = !state.end, n = plan.clock.issues.length;
   const tool = (key, name, note = '', more = '') => `<button type="button" class="wide" data-tool="${key}"${note && ` title="${esc(t(note))}"`}${more}>${esc(name)}</button>`;
-  let html = tool('plan', t('planOpen')) + (plan.route.length > 1 ? tool('share', t('shareTrip'), 'shareNote') + tool('export', t('xpButton'), 'xpButtonNote') : '');
+  let html = tool('plan', t('planOpen')) + (plan.route.length > 1 ? tool('journal', t('journal'), 'journalNote') + tool('share', t('shareTrip'), 'shareNote') + tool('export', t('xpButton'), 'xpButtonNote') : '');
   const ways = state.planned && state.tripDays && !state.tour && !state.voyage && plan.route.length > 1;
   if (ways) html += tool('ways', t('waysOpen', { days: daysText(state.tripDays) }), 'waysOpenNote', ` aria-controls="tripWays" aria-expanded="${waysOpen}"`);
   if (loop && plan.route.length > 3 && !plan.voyage && !core.tour(state.tour)?.inOrder) { // a route that follows the seasons has one way round
@@ -3218,23 +3218,131 @@ async function loadTripWeather() {
 // Where it comes from is said on the card; what allows its use, and that it was cut, under the large one. One of our own has no page to link.
 const photoBy = p => t('photoBy', { by: state.lang === 'ja' && p.by === '日本環境省' ? '環境省' : p.title ? p.by : content(p.by) });
 const photoFrom = (p, site) => p.page ? [outLink(p.page, t('photoFrom', { site: site(new URL(p.page).host) }))] : [];
+// Where the rules keep our photos off: the official pages that show the place.
+const officialHtml = id => DATA.OFFICIAL_PHOTOS[id] ? `<p class="official">${esc(t('photoOfficial'))} ${DATA.OFFICIAL_PHOTOS[id].map(x => outLink(x.url, x.title)).join('<i class="sep"></i>')}</p>` : '';
 function photoHtml(id) {
-  const p = DATA.PHOTOS[id], official = DATA.OFFICIAL_PHOTOS[id];
-  const links = official ? `<p class="official">${esc(t('photoOfficial'))} ${official.map(x => outLink(x.url, x.title)).join('<i class="sep"></i>')}</p>` : '';
+  const p = DATA.PHOTOS[id], links = officialHtml(id);
   if (!p) return links;
   const what = content(p.caption);
   return `<figure class="photo" data-key="${state.lang} ${id}"><button type="button" data-card="photo" aria-label="${esc(t('photoOpen', { what }))}"><img src="photos/${id}.webp" width="1280" height="533" alt=""></button>
     <figcaption><span>${esc(what)}</span> <span>${[esc(photoBy(p)), ...photoFrom(p, host => host.replace(/^www\./, ''))].join('<i class="sep"></i>')}</span></figcaption></figure>${links}`;
 }
-function openPhoto(id) {
-  const p = DATA.PHOTOS[id], [w, h] = p.size, box = $('photoDialog'), terms = DATA.PHOTO_TERMS[p.terms];
+// `n` is one of the further photos of the stop, which only the journal shows; without it, the one on its card.
+const photoOf = (id, n) => n ? DATA.MORE_PHOTOS[id][n - 1] : DATA.PHOTOS[id];
+function openPhoto(id, n) {
+  const p = photoOf(id, n), [w, h] = p.size, box = $('photoDialog'), terms = DATA.PHOTO_TERMS[p.terms];
   const told = [...(p.title ? [esc(t('photoName', { name: p.title }))] : []), p.author ? outLink(p.author, photoBy(p)) : esc(photoBy(p)), ...photoFrom(p, host => DATA.PHOTO_SITES[host]),
     ...(terms.url ? [outLink(terms.url, t('photoTerms', { name: terms.name })), esc(t('photoCut')), ...(terms.alike ? [esc(t('photoAlike'))] : [])] : [esc(t(p.page ? 'photoFree' : 'photoOwn'))])];
   box.style.setProperty('--w', w);
   box.style.setProperty('--h', h);
-  box.innerHTML = `<div class="shown"><p role="status">${esc(t('loading'))}</p><img src="photos/${id}-l.webp" width="${w}" height="${h}" alt=""></div><button type="button" class="x" data-close aria-label="${esc(t('close'))}">×</button>
+  box.innerHTML = `<div class="shown"><p role="status">${esc(t('loading'))}</p><img src="photos/${id}-${n ? n + 1 : 'l'}.webp" width="${w}" height="${h}" alt=""></div><button type="button" class="x" data-close aria-label="${esc(t('close'))}">×</button>
     <div class="told"><h2 id="photoTitle">${esc(content(p.caption))}</h2><p>${told.join('<i class="sep"></i>')}</p></div>`;
   box.showModal();
+}
+
+// ===================================================================== the trip before the trip
+// The chosen route as a journal to read before leaving: day by day in the order of the drive, each stop once, with its photos, what it looks
+// like and what to see there. The words for it are its own (data/intros.json); those on the cards, on parking and closed roads, are for the drive.
+// Who saves data gets the small photo of each stop and no further ones.
+const JOURNAL_SIGHTS = 5, JOURNAL_LINE = 90; // so many sights to a stop, so many points to a line on the small map
+let journalAt = null; // the route last read and the chapter it was left at
+const sparing = () => !!navigator.connection?.saveData;
+const morePhotos = id => !sparing() && DATA.MORE_PHOTOS[id] || [];
+function shotHtml(id, n, told = '', cover) {
+  const p = photoOf(id, n), [w, h] = p.size, what = content(p.caption), strip = !n && sparing();
+  return `<figure class="shot${told ? ' told' : ''}"><button type="button" data-shot="${id}"${n ? ` data-n="${n}"` : ''} aria-label="${esc(t('photoOpen', { what }))}"><img src="photos/${id}${n ? `-${n + 1}` : strip ? '' : '-l'}.webp" width="${strip ? 1280 : w}" height="${strip ? 533 : h}"${cover ? '' : ' loading="lazy"'} decoding="async" alt=""></button>
+    <figcaption>${told || `<span>${esc(what)}</span>`}<small>${[esc(photoBy(p)), ...photoFrom(p, host => host.replace(/^www\./, ''))].join('<i class="sep"></i>')}</small></figcaption></figure>`;
+}
+// What there is to see at a stop, the sights of a city before the viewpoints of a park: key, name and what the eye meets there.
+function sightsOf(id) {
+  const views = DATA.INTROS[id]?.views || {};
+  return [...(CITY_ATTRACTIONS[id] || []).map(a => [a.id, sightName(a), content(a.why || a.review.replace(/^客觀真實評價：/, ''))]),
+    ...(GUIDES[id]?.viewpoints || []).map(v => [v.name, guideName(v.name), content(views[v.name] || ''), v.light])];
+}
+const sightTold = ([, name, text, light], what) => `<b>${esc(name)}</b> ${text || what ? `<span>${esc(text || what)}</span>` : ''}${light ? ` <small>${esc(t(light))}</small>` : ''}`;
+// The photos first, each beside the words on what it shows, then some more sights in words.
+function seeHtml(id, cover) {
+  const all = sightsOf(id), more = morePhotos(id).map((p, i) => [p, i + 1]).filter(([, n]) => cover?.id !== id || cover.n !== n), shown = new Set(more.map(([p]) => p.sight));
+  const words = all.filter(x => !shown.has(x[0])).slice(0, JOURNAL_SIGHTS);
+  return (more.length ? `<div class="shots">${more.map(([p, n]) => { const x = p.sight && all.find(y => y[0] === p.sight); return shotHtml(id, n, x && sightTold(x, content(p.caption))); }).join('')}</div>` : '') +
+    (words.length ? `<h5>${esc(t('journalSee'))}</h5><ul>${words.map(x => `<li>${sightTold(x)}</li>`).join('')}</ul>` : '');
+}
+function leafStop(id, day, see, cover) {
+  const p = POIS[id], c = state.startDate && CLIMATE[id], m = new Date(day).getUTCMonth(), notice = DATA.NOTICES?.[id], intro = DATA.INTROS[id];
+  return `<article>${DATA.PHOTOS[id] && !(cover?.id === id && !cover.n) ? shotHtml(id) : ''}<h4>${esc(nameOf(p))}</h4><p class="where">${dots(placeLine(p), c && t('wxUsual', { m: intl('DateTimeFormat', { month: 'long', timeZone: 'UTC' }).format(day), hi: degrees(c.hi[m], id), lo: degrees(c.lo[m], id), mm: rainText(c.rain[m], id) }))}</p>
+    ${p.advisory ? `<p class="cut"><b>${esc(t(`warn_${p.advisory.level}`))}</b> ${esc(content(p.advisory.text))}</p>` : ''}${notice ? `<p class="cut"><b>${esc(t('notice'))}</b> ${esc(content(notice.text))}</p>` : ''}
+    ${intro?.text ? `<p>${esc(content(intro.text))}</p>` : `${p.summary ? `<p>${esc(content(p.summary))}</p>` : ''}${p.why ? `<p>${esc(content(p.why))}</p>` : ''}`}${see ? seeHtml(id, cover) : ''}${officialHtml(id)}
+    ${p.truth?.fact ? `<p class="truth"><b>${esc(t('truth'))}</b> ${esc(content(p.truth.fact))}</p>` : ''}${intro ? sourceHtml(intro) : ''}<button type="button" class="link" data-stop="${id}">${esc(t('journalCard'))}</button></article>`;
+}
+// One leaf for each block of the day list. A stop is told where the trip first comes to it; where whole days follow, what to see there stands with them.
+function journalLeaves(cover) {
+  const told = new Set(), leaves = [];
+  plan.days.forEach((d, i) => {
+    const run = d.cruise ? +(d.cruise.night === 1) && plan.voyage.nights : runAt(plan.days, i);
+    if (!run && !d.cruise?.ashore) return;
+    const ids = d.stay ? [d.stay] : d.legs.length ? [...(d.legs[0].part > 1 ? [] : [d.legs[0].from]), ...d.legs.filter(l => l.part === l.parts).map(l => l.to)] : [];
+    const day = plan.clock.days[i].day, later = plan.days[i + 1]?.stay, fresh = [...new Set(ids)].filter(id => !told.has(id) && !isPort(POIS[id]));
+    fresh.forEach(id => told.add(id));
+    const roads = [...new Set(d.legs.map(legRoad))], drive = d.legs.length && dots(roads.length < 4 && roads.join(' / '), distText(d.miles), hoursText(d.driveHours + d.seaHours));
+    leaves.push({ i, run: run || 1, ids: fresh, html: `<section class="leaf" data-leaf="${i}" style="--c:${d.color}"><header><p>${dots(runName(i, run || 1), state.startDate && runDates(i, run || 1))}</p><h3>${esc(d.cruise?.night ? [...dayParts(d, run), t('crCruiseOf', { name: cruiseName(voyageTrip(state.voyage)) })].filter((_, k, l) => k !== l.length - 2).join(` ${arrow()} `) : dayParts(d, run || 1).join(` ${arrow()} `))}</h3>${drive ? `<p>${drive}</p>` : ''}</header>${
+      fresh.map(id => leafStop(id, day, id !== later, cover)).join('')}${d.stay && !fresh.length ? `<article>${seeHtml(d.stay, cover)}</article>` : ''}${d.cruise?.night ? `<article>${callsHtml(voyageTrip(state.voyage))}</article>` : ''}</section>` });
+  });
+  return leaves;
+}
+// The line of the route without a map under it: north is up, and a line across the Pacific stays in one piece.
+function sketchHtml(names) {
+  const rad = Math.PI / 180, y = lat => -Math.log(Math.tan((45 + lat / 2) * rad)) / rad, start = POIS[plan.route[0]];
+  const near = lon => lon + 360 * Math.round((start.lon - lon) / 360);
+  const lines = routeLines().map(({ pts, color, sea }) => {
+    const step = Math.max(1, Math.ceil(pts.length / JOURNAL_LINE)), out = [];
+    pts.forEach(([lat, lon], i) => { if (i % step && i < pts.length - 1) return; const last = out.at(-1)?.[0] ?? near(lon); out.push([lon + 360 * Math.round((last - lon) / 360), y(lat)]); });
+    return { out, color, sea };
+  });
+  const dot = id => [near(POIS[id].lon), y(POIS[id].lat)], all = [...lines.flatMap(l => l.out), ...plan.route.map(dot)];
+  const [x0, x1, y0, y1] = [0, 1].flatMap(k => { const v = all.map(p => p[k]); return [v.reduce((a, b) => Math.min(a, b)), v.reduce((a, b) => Math.max(a, b))]; });
+  const W = 400, H = Math.max(110, Math.min(300, W * (y1 - y0) / (x1 - x0 || 1))), k = Math.min(W / (x1 - x0 || 1), H / (y1 - y0 || 1));
+  const at = ([a, b]) => [(a - x0) * k + (W - (x1 - x0) * k) / 2, (b - y0) * k + (H - (y1 - y0) * k) / 2].map(n => Math.round(n * 10) / 10);
+  const pin = (id, r) => { const [a, b] = at(dot(id)); return `<circle cx="${a}" cy="${b}" r="${r}"/>`; };
+  return `<svg class="sketch" viewBox="-12 -12 ${W + 24} ${Math.round(H) + 24}" role="img" aria-label="${esc(names)}">${lines.map(l => `<polyline points="${l.out.map(at).join(' ')}" stroke="${l.color}"${l.sea ? ' stroke-dasharray="5 5"' : ''}/>`).join('')}${plan.route.length <= 80 ? plan.route.map(id => pin(id, 4)).join('') : ''}${pin(plan.route[0], 7)}</svg>`;
+}
+// The photo on the cover stands nowhere else in the journal: one of the further photos marked for it, else a wide one, from as far out as there is one.
+// A route without any takes the photo of its far end.
+function coverOf() {
+  const away = id => core.straightMiles(POIS[plan.route[0]], POIS[id]), ids = [...new Set(plan.route)].filter(id => !isPort(POIS[id])).toSorted((a, b) => (b === state.end) - (a === state.end) || away(b) - away(a));
+  for (const fit of [p => p.cover, p => p.size[0] > p.size[1] * 1.4]) for (const id of ids) {
+    const n = morePhotos(id).findIndex(fit) + 1;
+    if (n) return { id, n };
+  }
+  const id = ids.find(id => DATA.PHOTOS[id]);
+  return id && { id, n: 0 };
+}
+const journalKey = () => `${state.lang} ${state.startDate} ${plan.route} ${plan.days.length}`;
+function openJournal() {
+  $('journalDialog').showModal();
+  renderJournal();
+  $('journalTitle').focus();
+}
+function renderJournal() {
+  const box = $('journalBody'), jump = $('journalJump'), key = journalKey(), place = journalAt?.key === key ? journalAt.i : 0;
+  jump.hidden = !here('cards');
+  if (!here('cards')) return void (box.innerHTML = waiting('cards'));
+  const cover = coverOf(), leaves = journalLeaves(cover), ids = leaves.flatMap(l => l.ids), title = routeTitle(thisRoute());
+  const n = ids.reduce((s, id) => s + !!DATA.PHOTOS[id] + morePhotos(id).length, 0), lent = ids.some(id => (CITY_ATTRACTIONS[id] || []).some(a => a.why && !a.sources));
+  box.innerHTML = `<div class="cover">${cover ? shotHtml(cover.id, cover.n, '', true) : ''}<div><div><h3>${esc(title)}</h3><p>${dots(distText(tourMiles(plan)), t('journalPhotos', { n: intl('NumberFormat').format(n) }))}</p><p class="hint">${esc(t('journalSeason'))}${sparing() ? ` ${esc(t('journalLite'))}` : ''}</p><p class="hint" id="journalLost" hidden>${esc(t('journalLost'))}</p></div>${sketchHtml(title)}</div></div>` +
+    leaves.map(l => l.html).join('') + `<p class="hint">${esc(`${t('englishNote')} ${t('refNote')}`.trim())}${lent ? `<br>${esc(t('sources'))}: <a href="https://en.wikivoyage.org/" target="_blank" rel="noopener">Wikivoyage</a> (CC BY-SA)` : ''}</p>`;
+  jump.innerHTML = leaves.map(l => `<option value="${l.i}">${esc(runName(l.i, l.run))}</option>`).join('');
+  journalAt = { key, i: 0 };
+  box.scrollTop = 0;
+  if (place) toLeaf(place);
+}
+const leafEl = i => $('journalBody').querySelector(`[data-leaf="${i}"]`);
+function toLeaf(i) { leafEl(i)?.scrollIntoView({ block: 'start' }); followJournal(); }
+// The menu names the leaf in view, and a journal opened again goes on from there.
+function followJournal() {
+  const box = $('journalBody'), line = box.getBoundingClientRect().top + 80, leaf = [...box.querySelectorAll('.leaf')].findLast(e => e.getBoundingClientRect().top <= line);
+  if (!journalAt) return;
+  journalAt.i = +(leaf?.dataset.leaf || 0);
+  $('journalJump').value = journalAt.i;
 }
 
 function poiCard(id) {
@@ -3342,6 +3450,7 @@ function fareHtml(f) {
   const p = intl('NumberFormat', { style: 'currency', currency: f.cur, maximumFractionDigits: 0 }).format(f.from);
   return `<p class="fare">${esc(t('crPrice', { s: content(f.sailing), cabin: t(`cabin_${f.cabin}`), p, d: day }))} ${outLink(f.url, t('officialSite'))}</p>`;
 }
+const callsHtml = x => `<p>${esc(t('crCalls') + colon())}${esc(x.calls.map(guideName).join(` ${arrow()} `))}</p>${x.scenic?.length ? `<p>${esc(t('crScenic') + colon())}${esc(x.scenic.map(guideName).join(listSep()))}</p>` : ''}`;
 function cruiseHtml(x, i, id) {
   const lines = [...(x.lines || []).map(k => `<button type="button" class="link" data-line="${k}">${esc(lineName(k))}</button>`), ...(x.others || []).map(y => esc(content(y)))];
   const mine = state.voyage?.port === id && state.voyage.trip === x.name;
@@ -3350,7 +3459,7 @@ function cruiseHtml(x, i, id) {
     : `<button type="button" class="add" data-card="voyage" data-trip="${i}">${esc(t('crPlan'))}</button>`;
   return `<li${mine ? ' class="mine"' : ''}><div class="row-between"><b>${esc(content(x.name))}</b><small>${dots(nightsText(x.nights), monthsText(x.months))}</small></div>
     ${content(x.name).includes(regionName(x.region)) ? '' : `<small>${esc(regionName(x.region))}</small>`}
-    <p>${esc(t('crCalls') + colon())}${esc(x.calls.map(guideName).join(` ${arrow()} `))}</p>${x.scenic?.length ? `<p>${esc(t('crScenic') + colon())}${esc(x.scenic.map(guideName).join(listSep()))}</p>` : ''}
+    ${callsHtml(x)}
     ${x.to ? `<p>${esc(t('crOneWay', { name: nameOf(POIS[x.to]) }))}${x.to_note ? ` ${esc(content(x.to_note))}` : ''}</p>` : ''}${x.plan_note ? `<p class="hint">${esc(content(x.plan_note))}</p>` : ''}
     <p>${esc(t('crLines') + colon())}${lines.join(listSep())}</p>${x.price ? fareHtml(x.price) : ''}<p>${outLink(x.url, pageName(x))}</p>${act}</li>`;
 }
@@ -4911,7 +5020,7 @@ pickFrom('tripTools', 'dir', v => { state.reverse = v === '1'; tripChanged(); $(
 for (const id of ['tripTools', 'tripNotes']) pickFrom(id, 'tool', v => ({
   plan: () => newPlan(), swap: swapEnds, timed: () => { state.timed = !state.timed; tripChanged(); },
   stays: () => { state.stays = {}; tripChanged(); toast(t('toastStaysBack', { all: daysText(plan.days.length) })); },
-  clock: showDate, share: shareTrip, export: openExport, ways: () => { waysOpen = !waysOpen; renderTools(); $('tripTools').querySelector('[data-tool=ways]')?.focus(); }
+  clock: showDate, journal: openJournal, share: shareTrip, export: openExport, ways: () => { waysOpen = !waysOpen; renderTools(); $('tripTools').querySelector('[data-tool=ways]')?.focus(); }
 })[v]());
 waysBox.addEventListener('click', e => { const b = e.target.closest('[data-way]'); if (b) chooseWay(+b.dataset.way); });
 pickFrom('exportSize', 'size', v => { exporting.full = v === 'full'; renderExport(); });
@@ -5089,7 +5198,18 @@ on('card', 'click', e => {
 $('card').addEventListener('error', e => { if (e.target.closest?.('.photo')) e.target.closest('.photo').hidden = true; }, true);
 $('photoDialog').addEventListener('error', e => { if (e.target.matches?.('img')) { e.target.hidden = true; $('photoDialog').querySelector('[role=status]').textContent = t('photoFailed'); } }, true);
 on('photoDialog', 'click', e => { if (e.target === e.currentTarget || e.target.closest('[data-close]')) $('photoDialog').close(); });
-on('photoDialog', 'close', () => { $('photoDialog').textContent = ''; $('card').querySelector('.photo button')?.focus({ preventScroll: true }); });
+on('photoDialog', 'close', () => { $('photoDialog').textContent = ''; if (!$('journalDialog').open) $('card').querySelector('.photo button')?.focus({ preventScroll: true }); });
+// Focus goes back to the photo in the journal by itself.
+on('journalDialog', 'click', e => {
+  if (e.target === e.currentTarget || e.target.closest('[data-close]')) return $('journalDialog').close();
+  const b = e.target.closest('button');
+  if (b?.dataset.shot) openPhoto(b.dataset.shot, +b.dataset.n || 0);
+  else if (b?.dataset.stop) { $('journalDialog').close(); openCard(b.dataset.stop); }
+});
+// Without a signal the words still read; the photos that could not come leave no empty frames.
+$('journalDialog').addEventListener('error', e => { const x = e.target.closest?.('.shot button'); if (x) { x.closest('.shot').classList.add('lost'); $('journalLost').hidden = false; } }, true);
+on('journalJump', 'change', e => toLeaf(e.target.value));
+$('journalBody').addEventListener('scroll', followJournal, { passive: true });
 on('card', 'submit', e => { e.preventDefault(); sendReport(e.target); });
 document.addEventListener('keydown', e => { if (e.key === 'Escape' && state.card && !document.querySelector('dialog[open]') && !e.target.closest?.('.report form')) closeCard(); });
 
@@ -5271,6 +5391,7 @@ function arrived(part) {
   if ($('originDialog').open) renderOrigin();
   if ($('findDialog').open) renderFind();
   if ($('exportDialog').open) renderExport();
+  if ($('journalDialog').open) renderJournal();
   renderNews();
 }
 on('news', 'click', e => { if (e.target.closest('button')) location.reload(); });
