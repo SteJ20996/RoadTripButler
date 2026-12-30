@@ -2213,6 +2213,742 @@
     "note": "Food hall since 2016. Closing times differ between pages (23:00 to 01:00).",
     "checked": "2026-12-30"
    }
+  ],
+  "naples": [
+   {
+    "name": "🍕 Starita a Materdei 1901 年披薩老店",
+    "cuisine": "italian",
+    "kind": "restaurant",
+    "why": "1901 年起在馬特戴區營業的家族披薩店，吃傳統拿坡里披薩。",
+    "lat": 40.85594,
+    "lon": 14.24648,
+    "url": "https://pizzeriestarita.it/",
+    "title": "Pizzerie Starita (official site)",
+    "note": "Original shop at Via Materdei 27/28. The family now has branches in Milan, Turin and Bangkok. Listed as a top address in a 2026 restaurant guide. Position is that of the house next door.",
+    "checked": "2026-12-30"
+   },
+   {
+    "name": "🍝 Umberto 基亞亞區老餐館",
+    "cuisine": "italian",
+    "kind": "restaurant",
+    "why": "1916 年開業的家族餐館，招牌有洋蔥慢燉肉醬的熱那亞麵，也有海鮮麵和披薩。",
+    "lat": 40.83482,
+    "lon": 14.24119,
+    "url": "https://www.umberto.it/",
+    "title": "Umberto (official site)",
+    "note": "In Lonely Planet's 14 best places to eat in Naples (updated 7/2026).",
+    "checked": "2026-12-30"
+   },
+   {
+    "name": "🍤 Friggitoria Vomero 綜合炸物紙筒",
+    "cuisine": "italian",
+    "kind": "restaurant",
+    "why": "1938 年開的外帶炸物店，點一筒綜合炸物：馬鈴薯可樂餅、飯糰、櫛瓜花。",
+    "lat": 40.8428,
+    "lon": 14.23287,
+    "url": "https://www.lonelyplanet.com/articles/best-places-to-eat-in-naples",
+    "title": "The 14 best places to eat in Naples (Lonely Planet)",
+    "note": "Next to the Cimarosa funicular. Its own site forbids robots, so not read.",
+    "checked": "2026-12-30"
+   },
+   {
+    "name": "🥐 Pintauro 千層貝殼酥創始店",
+    "cuisine": "italian",
+    "kind": "restaurant",
+    "why": "1785 年的老店，1818 年前後讓千層貝殼酥在城裡流行，內餡是瑞可塔乳酪。",
+    "lat": 40.8393,
+    "lon": 14.24829,
+    "url": "https://www.napolike.it/dove-mangiare-sfogliatella-napoli",
+    "title": "Dove mangiare la sfogliatella perfetta a Napoli (Napolike)",
+    "note": "Closed for a change of owner, reopened 27 Mar 2026 (press reports), active in 9/2026. Sources give 1818, 1819 or 1820 for the first sfogliatella.",
+    "checked": "2026-12-30"
+   },
+   {
+    "name": "🐙 Mercato della Pignasecca 海鮮與內臟小吃街",
+    "cuisine": "market",
+    "kind": "market",
+    "why": "邊走邊吃的市集：炸魚炸花枝、檸檬牛肚、馬鈴薯可樂餅，都現做現賣。",
+    "lat": 40.84665,
+    "lon": 14.24711,
+    "url": "https://doeatbetterexperience.com/blog/pignasecca-market-naples-food-guide/",
+    "title": "Pignasecca Market Naples (Do Eat Better)",
+    "note": "Same market as the sight. Go in the morning. Pickpockets are a known problem. A shooting after a brawl was reported on Piazza Montesanto on 30 Jun 2026.",
+    "checked": "2026-12-30"
+   }
+  ],
+  "guangzhou": [
+   {
+    "name": "🥟 Nan Yuan 南園酒家園林飲茶",
+    "cuisine": "cantonese",
+    "kind": "restaurant",
+    "why": "老字號園林酒家，在亭子、小橋和水池旁邊吃港式點心，午餐時段最適合。",
+    "lat": 23.10265,
+    "lon": 113.27523,
+    "url": "https://guide.michelin.com/us/en/guangdong-province/guangzhou/restaurant/nan-yuan",
+    "title": "Nan Yuan (MICHELIN Guide, Bib Gourmand 2026)",
+    "checked": "2026-12-30"
+   },
+   {
+    "name": "🍜 Zhou Men 竹昇雲吞麵",
+    "cuisine": "cantonese",
+    "kind": "restaurant",
+    "why": "師傅在玻璃房裡用竹竿壓鴨蛋麵，看得到過程；麵條很彈牙。",
+    "lat": 23.13329,
+    "lon": 113.23432,
+    "url": "https://guide.michelin.com/us/en/guangdong-province/guangzhou/restaurant/zhou-men",
+    "title": "Zhou Men (MICHELIN Guide, Bib Gourmand 2026)",
+    "checked": "2026-12-30"
+   },
+   {
+    "name": "🍮 Nanxin 南信雙皮奶老店",
+    "cuisine": "cantonese",
+    "kind": "restaurant",
+    "why": "1934 年開的甜品店，雙皮奶用每天送來的鮮水牛奶做，奶味很濃。",
+    "lat": 23.11615,
+    "lon": 113.23757,
+    "url": "https://huacheng.gz-cmc.com/pages/2021/12/27/05510b0721404d0dbdeb46ff6acadb8d.html",
+    "title": "Traditional double-layer steamed milk (Guangzhou Daily, 2021)",
+    "note": "Open status in 2026 rests on OpenStreetMap and listings only, no dated 2026 press page found.",
+    "checked": "2026-12-30"
+   },
+   {
+    "name": "🍢 Xihua Road 西華路街坊小吃街",
+    "cuisine": "market",
+    "kind": "area",
+    "why": "老街上一家家小店，吃腸粉、砂鍋粥、湯麵和石磨芝麻糊，常要排隊。",
+    "lat": 23.13609,
+    "lon": 113.23917,
+    "url": "https://info.newsgd.com/node_8ac5858e3d/073d7f20a3.shtml",
+    "title": "Where to eat like a local in Guangzhou (INFO Guangdong, April 2026)",
+    "checked": "2026-12-30"
+   },
+   {
+    "name": "🐑 Sa Er Ta 東鄉手抓羊肉",
+    "cuisine": "halal",
+    "kind": "restaurant",
+    "why": "清真餐廳聚集的小巷裡，兩層樓的店；吃帶皮的水煮手抓羊肉，肉多汁。",
+    "lat": 23.14534,
+    "lon": 113.26892,
+    "url": "https://guide.michelin.com/us/en/guangdong-province/guangzhou/restaurant/sa-er-ta-dongxiang-shou-zhua",
+    "title": "Sa Er Ta Dongxiang Shou Zhua (MICHELIN Guide, Bib Gourmand 2026)",
+    "note": "Northwest Chinese (Dongxiang) cooking. I found no opening year, so 10+ years is not confirmed.",
+    "checked": "2026-12-30"
+   }
+  ],
+  "abudhabi": [
+   {
+    "name": "🍛 Al Mrzab 阿聯與科威特家常菜",
+    "cuisine": "middle_eastern",
+    "kind": "restaurant",
+    "why": "香料飯配魚或肉的 majbous，最後吃淋蜂蜜的炸糕。",
+    "lat": 24.45419,
+    "lon": 54.38659,
+    "url": "https://guide.michelin.com/ae-az/en/abu-dhabi-emirate/abu-dhabi/restaurant/al-mrzab",
+    "title": "Al Mrzab – Abu Dhabi - a MICHELIN Guide Restaurant",
+    "note": "Bib Gourmand in the Abu Dhabi guide. AFAR says it has been open for more than 20 years. No bookings, expect to wait.",
+    "checked": "2026-12-30"
+   },
+   {
+    "name": "🥞 Meylas 阿聯早餐與家常菜",
+    "cuisine": "middle_eastern",
+    "kind": "restaurant",
+    "why": "從餐車起家的阿聯菜館，早餐有番紅花甜麵和 chebab 薄餅。",
+    "lat": 24.45243,
+    "lon": 54.60481,
+    "url": "https://guide.michelin.com/ae-az/en/abu-dhabi-emirate/abu-dhabi/restaurant/meylas",
+    "title": "Meylas – Abu Dhabi - a MICHELIN Guide Restaurant",
+    "note": "On Al Muneera Island near Yas. Position from the Michelin Guide page, the tourist board page gives a point about 500 m further north. Opening year not found on a page I read.",
+    "checked": "2026-12-30"
+   },
+   {
+    "name": "🦐 Bu Tafish 碼頭邊炭烤海鮮",
+    "cuisine": "seafood",
+    "kind": "restaurant",
+    "why": "1968 年創業的海鮮老店，在巴廷碼頭邊吃烤魚和香料烤蝦。",
+    "lat": 24.45353,
+    "lon": 54.34013,
+    "url": "https://afar.com/magazine/best-foods-to-eat-in-abu-dhabi",
+    "title": "7 Must-Try Restaurants for Travelers in Abu Dhabi, UAE - AFAR",
+    "note": "Has branches in Dubai and Al Ain, but it is the Abu Dhabi original. The point is Marsa Al Bateen marina, not the door. Own website last updated on February 27, 2026.",
+    "checked": "2026-12-30"
+   },
+   {
+    "name": "🐟 Mina Zayed Fish Market 魚市現挑現煮",
+    "cuisine": "market",
+    "kind": "market",
+    "why": "在鮮魚攤挑魚，拿到市場裡的餐館現場烤或炸。",
+    "lat": 24.51342,
+    "lon": 54.37488,
+    "url": "https://www.thenationalnews.com/uae/2022/07/25/abu-dhabi-opens-new-fish-market-in-mina-zayed",
+    "title": "Abu Dhabi opens new fish market in Mina Zayed | The National",
+    "note": "Same place as the sight Mina Markets. New building opened in July 2022, the market itself is older.",
+    "checked": "2026-12-30"
+   },
+   {
+    "name": "🍢 Al Zahiyah 南亞與黎凡特小館街區",
+    "cuisine": "indian",
+    "kind": "area",
+    "why": "老城區街上全是平價小館，印度咖哩、烤肉拼盤和沙威瑪都有。",
+    "lat": 24.49327,
+    "lon": 54.37657,
+    "url": "https://gulfnews.com/lifestyle/abu-dhabi-residents-reveal-the-best-food-spots-for-a-proper-feast-under-dh500-and-how-to-find-them-1.500702738",
+    "title": "Abu Dhabi residents reveal the best food spots for a proper feast under Dh500 – and how to find them",
+    "note": "Gulf News, October 2026: residents name this quarter and Hamdan Street as the best value. The point is a restaurant in the middle of the quarter.",
+    "checked": "2026-12-30"
+   }
+  ],
+  "hcmc": [
+   {
+    "name": "🍚 Com Tam Ba Ghien 炭烤豬排碎米飯",
+    "cuisine": "vietnamese",
+    "kind": "restaurant",
+    "why": "從 1990 年代賣到現在的碎米飯，配醃過再用炭火烤的大塊豬排。",
+    "lat": 10.79444,
+    "lon": 106.66935,
+    "url": "https://guide.michelin.com/us/en/ho-chi-minh/ho-chi-minh_2978179/restaurant/com-tam-ba-ghien",
+    "title": "Cơm Tấm Ba Ghiền (MICHELIN Guide, Bib Gourmand 2026)",
+    "checked": "2026-12-30"
+   },
+   {
+    "name": "🥞 Banh Xeo 46A 越式煎餅",
+    "cuisine": "vietnamese",
+    "kind": "restaurant",
+    "why": "開了 70 多年，坐在露天廚房旁，吃包著豬肉、蝦和豆芽的大煎餅。",
+    "lat": 10.78959,
+    "lon": 106.69136,
+    "url": "https://guide.michelin.com/us/en/ho-chi-minh/ho-chi-minh_2978179/restaurant/banh-xeo-46a",
+    "title": "Bánh Xèo 46A (MICHELIN Guide, Bib Gourmand 2026)",
+    "checked": "2026-12-30"
+   },
+   {
+    "name": "🐌 Vinh Khanh 海螺海鮮夜街",
+    "cuisine": "seafood",
+    "kind": "area",
+    "why": "近 1 公里的夜街，坐塑膠矮凳吃海螺、烤蝦和蟹，熱鬧到半夜。",
+    "lat": 10.76142,
+    "lon": 106.70283,
+    "url": "https://e.vnexpress.net/photo/food-recipes/ho-chi-minh-city-snail-street-one-of-worlds-coolest-draws-crowds-after-dark-5014613.html",
+    "title": "Ho Chi Minh City snail street draws crowds after dark (VnExpress, February 2026)",
+    "checked": "2026-12-30"
+   },
+   {
+    "name": "🍜 Pho Le 南部牛肉河粉",
+    "cuisine": "vietnamese",
+    "kind": "restaurant",
+    "why": "賣了 70 多年的南部河粉，一碗裡有生牛肉、牛腩、牛筋和牛肉丸。",
+    "lat": 10.75529,
+    "lon": 106.67351,
+    "url": "https://guide.michelin.com/us/en/ho-chi-minh/ho-chi-minh_2978179/restaurant/pho-le-district-5",
+    "title": "Phở Lệ An Đông (MICHELIN Guide, Bib Gourmand 2026)",
+    "checked": "2026-12-30"
+   },
+   {
+    "name": "🥣 Chuyen Ky 廣東燉湯小盅飯",
+    "cuisine": "cantonese",
+    "kind": "restaurant",
+    "why": "1948 年開的廣東小店，傳到第三代，招牌是藥材燉烏骨雞湯和盅飯。",
+    "lat": 10.7716,
+    "lon": 106.70302,
+    "url": "https://guide.michelin.com/us/en/ho-chi-minh/ho-chi-minh_2978179/restaurant/tiem-com-tho-chuyen-ky",
+    "title": "Tiệm Cơm Thố Chuyên Ký (MICHELIN Guide, Bib Gourmand 2026)",
+    "checked": "2026-12-30"
+   }
+  ],
+  "manila": [
+   {
+    "name": "🍧 Milky Way Cafe 老牌綜合刨冰",
+    "cuisine": "filipino",
+    "kind": "restaurant",
+    "why": "1962 年開業的家族餐廳，招牌刨冰配甜豆、紫薯和焦糖布丁。",
+    "lat": 14.55078,
+    "lon": 121.01934,
+    "url": "https://www.tatlerasia.com/dining/milky-way-cafe",
+    "title": "Milky Way Café (Tatler Best)",
+    "note": "Address 900 A. Arnaiz Avenue. Also listed as open in The Nightly, March 2026. It has a second branch in Rockwell.",
+    "checked": "2026-12-30"
+   },
+   {
+    "name": "🍲 Morning Sun Eatery 伊洛卡諾家常菜",
+    "cuisine": "filipino",
+    "kind": "restaurant",
+    "why": "路邊的家常菜小店，在櫃台指菜就上桌，有烤肉串和涼拌烤豬肉。",
+    "lat": 14.61762,
+    "lon": 121.07029,
+    "url": "https://guide.michelin.com/us/en/metro-manila/quenzon-city_2323700/restaurant/morning-sun-eatery",
+    "title": "Morning Sun Eatery (MICHELIN Guide, Bib Gourmand 2027)",
+    "note": "Run by the family for about thirty years. GMA News says to come early, since it serves from 8:00 and queues form. Position from OpenStreetMap; the MICHELIN page puts it about 350 m farther north.",
+    "checked": "2026-12-30"
+   },
+   {
+    "name": "🍢 Quiapo Muslim Town 清真小吃街",
+    "cuisine": "halal",
+    "kind": "area",
+    "why": "金色清真寺旁的小吃街，賣大鍋辣椰奶雞、鮪魚串和蕉葉雞肉飯。",
+    "lat": 14.59578,
+    "lon": 120.98513,
+    "url": "https://www.lonelyplanet.com/articles/top-things-to-do-in-manila",
+    "title": "12 Best Things to Do in Manila (Lonely Planet, November 2026)",
+    "note": "Second source: Philstar.com, January 2024, on the Maranao dishes sold here.",
+    "checked": "2026-12-30"
+   },
+   {
+    "name": "🥟 Dong Bei Dumplings 韭菜豬肉水餃",
+    "cuisine": "chinese",
+    "kind": "restaurant",
+    "why": "岷倫洛的小店，門口現包韭菜豬肉水餃，也賣煎餃和餡餅。",
+    "lat": 14.60119,
+    "lon": 120.9751,
+    "url": "https://www.rappler.com/culture-desk/food-drinks/59901-delicious-binondo-food-discoveries-chinatown-manila/",
+    "title": "7 delicious Binondo food discoveries (Rappler, June 2014)",
+    "note": "642 Yuchengco Street. Still recommended by DZRH in February 2026 and Lonely Planet in November 2026.",
+    "checked": "2026-12-30"
+   },
+   {
+    "name": "🍶 Little Tokyo 日式居酒屋區",
+    "cuisine": "japanese",
+    "kind": "area",
+    "why": "馬卡蒂的日本料理小區，有 1995 年開到現在的居酒屋和串燒店。",
+    "lat": 14.55368,
+    "lon": 121.01422,
+    "url": "https://www.timeout.com/manila/restaurants/best-japanese-restaurants-manila",
+    "title": "The best Japanese restaurants in Manila (Time Out, October 2025)",
+    "note": "The izakaya is Kikufuji, 2277 Chino Roces Avenue. The Philippine Star described the area as busy in July 2026.",
+    "checked": "2026-12-30"
+   }
+  ],
+  "marrakech": [
+   {
+    "name": "🍖 Chez Lamine Hadj Mustapha 窯烤羊肉與甕燉肉",
+    "cuisine": "moroccan",
+    "kind": "restaurant",
+    "why": "論重量賣的慢烤羊肉 mechoui 和甕燉肉 tangia，附近工匠也來吃。",
+    "lat": 31.62709,
+    "lon": -7.98758,
+    "url": "https://www.lonelyplanet.com/articles/where-to-eat-and-drink-in-marrakesh",
+    "title": "Where to eat and drink in Marrakesh - Lonely Planet",
+    "note": "In the mechoui alley behind Jemaa el-Fnaa, inside the theft warning box. Lonely Planet gives noon to 22:00. A second branch is in Guéliz. One guide says 1965, not confirmed. Point from Wanderlog.",
+    "checked": "2026-12-30"
+   },
+   {
+    "name": "🍢 Jemaa el-Fna 廣場夜市小吃攤",
+    "cuisine": "market",
+    "kind": "market",
+    "why": "天黑後擺出一長排攤子，有烤羊肉腸 merguez、harira 湯和炸魚。",
+    "lat": 31.6258,
+    "lon": -7.9892,
+    "url": "https://www.roughguides.com/morocco/marrakesh/",
+    "title": "Marrakesh Travel Guide | What to do in Marrakesh | Rough Guides",
+    "note": "Same square as the sight in the card, but named here for its food stalls. Touts are pushy, ask prices first. Inside the theft warning box.",
+    "checked": "2026-12-30"
+   },
+   {
+    "name": "🥘 Amal 蓋利茲女子廚藝學堂餐廳",
+    "cuisine": "moroccan",
+    "kind": "restaurant",
+    "why": "2013 年開業，受訓女子掌廚；週五才有七蔬庫斯庫斯，要早到。",
+    "lat": 31.63901,
+    "lon": -8.0138,
+    "url": "https://amalnonprofit.org/gueliz.html",
+    "title": "Gueliz Center, The Amal Restaurant · Marrakech",
+    "note": "Closed Sundays. Lunch 12:00 to 15:00, dinner 18:00 to 21:30 on the official page. Point from Wanderlog.",
+    "checked": "2026-12-30"
+   },
+   {
+    "name": "🍽️ Dar Yacout 老宅裡的摩洛哥宴席",
+    "cuisine": "moroccan",
+    "kind": "restaurant",
+    "why": "開業 20 多年，吃多道菜的固定套餐 diffa，飯前可上屋頂看老城。",
+    "lat": 31.63657,
+    "lon": -7.99349,
+    "url": "https://visitmarrakech.com/en/restaurants/dar-yacout",
+    "title": "Dar Yacout · Visit Marrakech",
+    "note": "Expensive set menu, book ahead. Named by Lonely Planet and Time Out. The tourist board only says \"more than twenty years\", one listing says 1990 (seen in search results only).",
+    "checked": "2026-12-30"
+   },
+   {
+    "name": "🍔 Café Clock 卡斯巴駱駝肉漢堡",
+    "cuisine": "moroccan",
+    "kind": "restaurant",
+    "why": "老校舍改成的咖啡館，招牌駱駝肉漢堡，晚上有現場音樂和說書。",
+    "lat": 31.6129,
+    "lon": -7.98725,
+    "url": "https://www.afar.com/places/cafe-clock-marrakesh",
+    "title": "Review of Cafe Clock | Marrakech, Morocco, Africa - AFAR",
+    "note": "10+ years rests on a Morocco World News piece of June 2014 about its storytelling program, seen in search results only. The official site (cafeclock.com) lists the Marrakesh branch and live music. Point from Wanderlog.",
+    "checked": "2026-12-30"
+   }
+  ],
+  "johannesburg": [
+   {
+    "name": "🍲 Sakhumzi 索韋托家常菜自助吧",
+    "cuisine": "african",
+    "kind": "restaurant",
+    "why": "自助吧有燉牛肚 mogodu、辣味蔬菜 chakalaka、燉菜與沙拉。",
+    "lat": -26.23905,
+    "lon": 27.90957,
+    "url": "https://www.inyourpocket.com/southafrica/johannesburg/venues/sakhumzi",
+    "title": "Sakhumzi | Johannesburg Travel Guide",
+    "note": "On Vilakazi Street near Mandela House. Opening year not on the page. A Time Out local tip also names it.",
+    "checked": "2026-12-30"
+   },
+   {
+    "name": "🦐 Restaurante Parreirinha 葡式辣味大蝦",
+    "cuisine": "portuguese",
+    "kind": "restaurant",
+    "why": "1975 年創業的葡萄牙家庭餐館，招牌是蒜辣大蝦、peri-peri 雞和蝦餅。",
+    "lat": -26.13156,
+    "lon": 28.06893,
+    "url": "https://www.inyourpocket.com/southafrica/johannesburg/articles/restaurante-parreirinha-moves-to-melrose",
+    "title": "Restaurante Parreirinha moves to Melrose",
+    "note": "Moved from La Rochelle to Melrose Arch in November 2023, many guides still give the old address. The point is Melrose Arch, not the door.",
+    "checked": "2026-12-30"
+   },
+   {
+    "name": "🍛 Fordsburg Square 印度與巴基斯坦小吃市場",
+    "cuisine": "indian",
+    "kind": "market",
+    "why": "拱廊下的小攤賣炸 vada、biryani 和坦都里烤雞，週末最熱鬧。",
+    "lat": -26.20531,
+    "lon": 28.02126,
+    "url": "https://www.inyourpocket.com/southafrica/johannesburg/articles/a-guide-to-joburgs-best-markets",
+    "title": "A guide to Joburg's best markets",
+    "note": "One page gives Saturday and Sunday 10:00 to 22:30 and weekdays 12:00 to 17:30, another says there are no set hours. It lies about 700 m west of the city center warning box, go by car.",
+    "checked": "2026-12-30"
+   },
+   {
+    "name": "🥟 Cyrildene Chinatown 德瑞克大道中國菜",
+    "cuisine": "chinese",
+    "kind": "area",
+    "why": "兩座牌樓之間的整條街，有港式飲茶、四川火鍋和中國超市。",
+    "lat": -26.17804,
+    "lon": 28.09978,
+    "url": "https://www.inyourpocket.com/southafrica/johannesburg/articles/chinese-joburg-exploring-the-citys-chinatowns-and",
+    "title": "Chinese Joburg: Exploring the city's Chinatowns and best restaurants",
+    "note": "Go by car and in daytime or early evening.",
+    "checked": "2026-12-30"
+   },
+   {
+    "name": "🍺 The Radium Beerhall 老酒館與現場爵士",
+    "cuisine": "south_african",
+    "kind": "restaurant",
+    "why": "1929 年開業的老酒館，吃葡式口味的豐盛菜色，聽現場爵士。",
+    "lat": -26.1627,
+    "lon": 28.08428,
+    "url": "https://www.getaway.co.za/food/eating-through-time-the-legacy-restaurants-of-cape-town-and-johannesburg/",
+    "title": "Eating through time: The legacy restaurants of Cape Town and Johannesburg",
+    "note": "Listed by Time Out (January 2026) and Getaway (February 2026). On Louis Botha Avenue in Orange Grove, In Your Pocket calls the surroundings gritty: arrive by car.",
+    "checked": "2026-12-30"
+   }
+  ],
+  "lima": [
+   {
+    "name": "🍺 Antigua Taberna Queirolo 百年酒館",
+    "cuisine": "peruvian",
+    "kind": "restaurant",
+    "why": "1880 年開的老酒館，點檸汁醃魚、釀馬鈴薯，配皮斯可調酒 chilcano。",
+    "lat": -12.07768,
+    "lon": -77.06303,
+    "url": "https://diariocorreo.pe/gastronomia/antigua-taberna-queirolo-entranable-lugar-de-platos-tipicos-y-clasicas-bebidas-823809/",
+    "title": "Antigua Taberna Queirolo - Diario Correo",
+    "note": "Av. San Martín 1090, Pueblo Libre, close to Museo Larco. Reviews dated October 2026 show it open.",
+    "checked": "2026-12-30"
+   },
+   {
+    "name": "🥘 Isolina 巴蘭科家常菜",
+    "cuisine": "peruvian",
+    "kind": "restaurant",
+    "why": "2015 年開在老宅裡，大盤分食：炒牛肉 lomo saltado 和燉牛小排。",
+    "lat": -12.14763,
+    "lon": -77.02232,
+    "url": "https://www.tasteatlas.com/isolina-taberna-peruana",
+    "title": "Isolina Taberna Peruana - TasteAtlas",
+    "note": "In Barranco (warn zone), take a car to the door at night.",
+    "checked": "2026-12-30"
+   },
+   {
+    "name": "🐟 Canta Rana 老牌檸汁醃魚店",
+    "cuisine": "seafood",
+    "kind": "restaurant",
+    "why": "阿根廷老闆開了三十多年的醃魚小館，牆上掛滿足球衣，招牌是酪梨醃魚。",
+    "lat": -12.14679,
+    "lon": -77.02225,
+    "url": "https://elcomercio.pe/somos/gastronomia/canta-rana-se-convierte-en-el-mejor-huarique-de-los-premios-somos-2026-noticia/",
+    "title": "Canta Rana, el Mejor Huarique de los Premios Somos 2026 - El Comercio",
+    "note": "Génova 101, Barranco. Lunch place, arrive early.",
+    "checked": "2026-12-30"
+   },
+   {
+    "name": "🥟 Calle Capón 唐人街中餐街",
+    "cuisine": "chinese",
+    "kind": "area",
+    "why": "祕魯中餐 chifa 的大本營，紅磚步行街兩旁是老餐館，牌樓在街口。",
+    "lat": -12.05096,
+    "lon": -77.02577,
+    "url": "https://en.wikipedia.org/wiki/Barrio_Chino_(Lima)",
+    "title": "Barrio Chino (Lima) - Wikipedia",
+    "note": "San Joy Lao, first established before 1920, is still open. In the warn zone, go for lunch.",
+    "checked": "2026-12-30"
+   },
+   {
+    "name": "🍣 Maido 日裔祕魯料理",
+    "cuisine": "japanese",
+    "kind": "restaurant",
+    "why": "2009 年開業，用日本技法做祕魯食材，2025 年獲選世界最佳餐廳。",
+    "lat": -12.12542,
+    "lon": -77.03057,
+    "url": "https://www.the50.com/restaurants/best-in-the-world/the-list/maido.html",
+    "title": "Maido | The World's 50 Best Restaurants 2025",
+    "note": "San Martín 399, Miraflores (warn zone), take a car to the door at night. Tasting menu or à la carte.",
+    "checked": "2026-12-30"
+   }
+  ],
+  "bogota": [
+   {
+    "name": "🫔 La Puerta Falsa 1816 年老食堂",
+    "cuisine": "colombian",
+    "kind": "restaurant",
+    "why": "1816 年開業，吃玉米粽、馬鈴薯雞湯 ajiaco 和配起司的熱巧克力。",
+    "lat": 4.59801,
+    "lon": -74.07481,
+    "url": "https://larepublica.pe/mundo/2026/06/08/el-antiguo-restaurante-de-america-latina-deleita-con-tamales-y-chocolate-con-queso-desde-1816-y-habria-encantado-a-simon-bolivar-569064",
+    "title": "La Puerta Falsa, abierta desde 1816 | La República",
+    "note": "In La Candelaria (warn zone), go by day. Queues are common. Has a branch in Zipaquirá.",
+    "checked": "2026-12-30"
+   },
+   {
+    "name": "🧺 Plaza de La Perseverancia 小吃市場",
+    "cuisine": "market",
+    "kind": "market",
+    "why": "1940 年開的社區市場，吃 ajiaco 湯和填料烤豬 lechona。",
+    "lat": 4.61664,
+    "lon": -74.06628,
+    "url": "https://visitbogota.co/en/what-to-do-in-bogota/gastronomy/la-perseverancia-district-market",
+    "title": "La Perseverancia District Market | Visit Bogotá",
+    "note": "Visit Bogotá lists Mon-Fri 8:00-16:00, Sat-Sun 6:00-17:00. Go by day and by car.",
+    "checked": "2026-12-30"
+   },
+   {
+    "name": "🐟 Mini-Mal 太平洋岸與亞馬遜食材",
+    "cuisine": "colombian",
+    "kind": "restaurant",
+    "why": "2001 年開業，用亞馬遜、太平洋岸和安地斯食材做菜，試試椰奶海鮮。",
+    "lat": 4.64248,
+    "lon": -74.06034,
+    "url": "https://restaurantsforkings.com/city/bogota/mini-mal",
+    "title": "Mini-Mal, Bogotá, Colombian Biodiversity Pioneer",
+    "note": "Reviews dated up to June 2026 show it open. Street numbers differ between sources (Transversal 4 Bis 56A-52 on Visit Bogotá).",
+    "checked": "2026-12-30"
+   },
+   {
+    "name": "🍫 Pastelería Florida 熱巧克力老鋪",
+    "cuisine": "cafe",
+    "kind": "restaurant",
+    "why": "1936 年由西班牙流亡者開的糕餅店，點熱巧克力配起司和千層酥。",
+    "lat": 4.60736,
+    "lon": -74.07081,
+    "url": "https://www.las2orillas.co/el-espanol-detras-de-una-de-las-pastelerias-mas-famosas-de-bogota-icono-del-chocolate-santafereno/",
+    "title": "El español detrás de la pastelería más famosa de Bogotá | Las2orillas",
+    "note": "Carrera 7 #21-46. Reviews dated up to November 2026 show it open.",
+    "checked": "2026-12-30"
+   },
+   {
+    "name": "🥘 Pajares Salinas 西班牙菜老店",
+    "cuisine": "spanish",
+    "kind": "restaurant",
+    "why": "西班牙兄弟開的老餐廳，菜單幾乎沒變，吃馬鈴薯烘蛋、牛肚煲和米飯。",
+    "lat": 4.67885,
+    "lon": -74.04419,
+    "url": "https://www.semana.com/cultura/articulo/mi-papa-estaria-orgulloso-la-historia-de-los-70-anos-de-pajares-salinas/202601/",
+    "title": "La historia de los 70 años de Pajares Salinas - Semana",
+    "note": "Semana (May 2026) says 70 years, Foods and Wines from Spain says founded in 1953. In Chicó.",
+    "checked": "2026-12-30"
+   }
+  ],
+  "santiago": [
+   {
+    "name": "🍖 El Hoyo 百年老館子",
+    "cuisine": "chilean",
+    "kind": "restaurant",
+    "why": "1912 年創立、2025 年遷址，吃牛舌、豬腳，配葡萄酒加鳳梨冰的「地震」。",
+    "lat": -33.44241,
+    "lon": -70.62696,
+    "url": "https://www.theclinic.cl/2025/07/29/el-regreso-del-restaurante-el-hoyo-en-barrio-italia-el-clasico-reabre-este-miercoles-con-mas-mesas-y-horario-extendido/",
+    "title": "El regreso del restaurante El Hoyo en Barrio Italia - The Clinic",
+    "note": "Condell 818, Barrio Italia. Underground parking at Factoría Italia.",
+    "checked": "2026-12-30"
+   },
+   {
+    "name": "🦀 Mercado Central 海鮮市場",
+    "cuisine": "seafood",
+    "kind": "market",
+    "why": "150 多年的鑄鐵市場，冰上堆著康吉鰻、智利鮑和海膽，場內有餐館。",
+    "lat": -33.43345,
+    "lon": -70.65104,
+    "url": "https://www.lonelyplanet.com/articles/guide-to-santiago-chile",
+    "title": "A guide to Santiago, Chile - Lonely Planet",
+    "note": "In the warn zone, go for lunch. Chilean press finds some of its restaurants poor, so choose with care.",
+    "checked": "2026-12-30"
+   },
+   {
+    "name": "🥪 Lomit's 吧台三明治老店",
+    "cuisine": "chilean",
+    "kind": "restaurant",
+    "why": "1976 年開業，坐吧台點牛肉起司或酪梨牛肉三明治。",
+    "lat": -33.42372,
+    "lon": -70.61292,
+    "url": "https://www.ex-ante.cl/nacional/cronica-los-secretos-del-lomits-la-clasica-sangucheria-que-cumple-50-anos/",
+    "title": "Los secretos del Lomit's, la clásica sanguchería que cumple 50 años - Ex-Ante",
+    "note": "Av. Providencia 1980. The beef and cheese sandwich is listed as Barros Luco, the avocado one as churrasco palta.",
+    "checked": "2026-12-30"
+   },
+   {
+    "name": "🌽 Peumayén 原住民料理",
+    "cuisine": "chilean",
+    "kind": "restaurant",
+    "why": "用克丘亞、馬普切等原住民食材做的套餐，先上按產地排列的 8 種小麵包。",
+    "lat": -33.43281,
+    "lon": -70.63494,
+    "url": "https://thecitylane.com/peumayen-ancestral-food-bellavista/",
+    "title": "Peumayen Ancestral Food, Bellavista - The City Lane",
+    "note": "Constitución 136, Bellavista (warn zone), take a car to the door at night.",
+    "checked": "2026-12-30"
+   },
+   {
+    "name": "🍲 Divertimento Chileno 山腳露台",
+    "cuisine": "chilean",
+    "kind": "restaurant",
+    "why": "聖克里斯托瓦爾山腳開了 35 年的家族餐館，坐露台看纜車、吃智利菜。",
+    "lat": -33.41459,
+    "lon": -70.6168,
+    "url": "https://www.theclinic.cl/2026/06/14/divertimento-chileno-la-historia-del-restaurante-de-cocina-chilena-que-colonizo-hace-35-anos-el-cerro-san-cristobal/",
+    "title": "Divertimento Chileno: 35 años en el cerro San Cristóbal - The Clinic",
+    "note": "Avenida El Cerro, on the Pedro de Valdivia Norte side of the hill.",
+    "checked": "2026-12-30"
+   }
+  ],
+  "hamburg": [
+   {
+    "name": "🐟 Brücke 10 棧橋上的魚堡",
+    "cuisine": "german",
+    "kind": "restaurant",
+    "why": "棧橋盡頭的魚堡小店，脆麵包夾醃鯡魚或小蝦，邊吃邊看船。",
+    "lat": 53.54549,
+    "lon": 9.96379,
+    "url": "https://bruecke10.com/",
+    "title": "Brücke 10",
+    "note": "Current owners since July 2012 according to its own site, news post dated June 2026. May close early in bad weather.",
+    "checked": "2026-12-30"
+   },
+   {
+    "name": "🍳 Old Commercial Room 水手雜燴老餐館",
+    "cuisine": "german",
+    "kind": "restaurant",
+    "why": "1795 年的老餐館，招牌是配荷包蛋的水手醃肉薯泥「拉布斯考斯」。",
+    "lat": 53.54828,
+    "lon": 9.97793,
+    "url": "https://www.oldcommercialroom.de/",
+    "title": "Old Commercial Room",
+    "note": "Founding year 1795 from its own site.",
+    "checked": "2026-12-30"
+   },
+   {
+    "name": "🥐 Die Kleine Konditorei 肉桂奶油捲",
+    "cuisine": "german",
+    "kind": "restaurant",
+    "why": "家庭烘焙坊，肉桂奶油酥捲「法式小麵包」得過獎，本地人的最愛。",
+    "lat": 53.57917,
+    "lon": 9.95592,
+    "url": "https://kleine-konditorei.com/",
+    "title": "die kleine konditorei",
+    "note": "Four branches, all in and around Eimsbüttel. Founding year not found.",
+    "checked": "2026-12-30"
+   },
+   {
+    "name": "🐟 Portugiesenviertel 葡萄牙餐館街",
+    "cuisine": "portuguese",
+    "kind": "area",
+    "why": "港邊約 40 家餐館和咖啡店，吃烤魚、鱈魚和葡式蛋塔。",
+    "lat": 53.54586,
+    "lon": 9.97515,
+    "url": "https://www.hamburg-tourism.de/sehen-erleben/sehenswuerdigkeiten/portugiesenviertel/",
+    "title": "Portugiesenviertel (Hamburg Tourismus)",
+    "note": "Centered on Ditmar-Koel-Straße. Coordinate is the middle of the street.",
+    "checked": "2026-12-30"
+   },
+   {
+    "name": "🍢 Pamukkale 1988 年土耳其炭烤",
+    "cuisine": "turkish",
+    "kind": "restaurant",
+    "why": "1988 年開的炭火烤肉店，吃阿達納烤肉串，早上有土耳其早餐。",
+    "lat": 53.56236,
+    "lon": 9.96339,
+    "url": "https://www.pamukkalerestaurant.de/",
+    "title": "Pamukkale Restaurant",
+    "note": "Founding year from its own site. Open status from Overture listing.",
+    "checked": "2026-12-30"
+   }
+  ],
+  "lyon": [
+   {
+    "name": "🍽️ Daniel et Denise Saint-Jean 里昂傳統小館",
+    "cuisine": "french",
+    "kind": "restaurant",
+    "why": "舊城的里昂小館「布雄」，吃淋小龍蝦醬的梭子魚丸和酥皮肉派。",
+    "lat": 45.76033,
+    "lon": 4.82552,
+    "url": "https://danieletdenise.fr/",
+    "title": "Daniel & Denise",
+    "note": "One of three bouchons run by chef Joseph Viola. Opening year of this address not found on the pages read.",
+    "checked": "2026-12-30"
+   },
+   {
+    "name": "🍺 Brasserie Georges 1836 年啤酒大餐館",
+    "cuisine": "french",
+    "kind": "restaurant",
+    "why": "亞爾薩斯人 1836 年開的裝飾藝術大廳，吃酸菜配肉腸，喝店裡自釀的啤酒。",
+    "lat": 45.74841,
+    "lon": 4.82839,
+    "url": "https://www.brasseriegeorges.com/",
+    "title": "Brasserie Georges",
+    "note": "Its site says open 7 days a week. Gault&Millau review dated January 2026.",
+    "checked": "2026-12-30"
+   },
+   {
+    "name": "🥧 Boulangerie Jocteur 粉紅糖衣杏仁塔",
+    "cuisine": "french",
+    "kind": "restaurant",
+    "why": "1992 年起在芭布島對岸，是最早在店裡賣粉紅糖衣杏仁塔的麵包店之一。",
+    "lat": 45.79832,
+    "lon": 4.8303,
+    "url": "https://fr.gaultmillau.com/fr/news/ou-manger-une-bonne-tarte-a-la-praline",
+    "title": "Où manger une bonne tarte à la praline (Gault&Millau, 12/2026)",
+    "note": "Address 5 place Henri-Barbusse. Listed by Gault&Millau on 12 December 2026.",
+    "checked": "2026-12-30"
+   },
+   {
+    "name": "🧀 Marché Saint-Antoine 索恩河岸早市",
+    "cuisine": "market",
+    "kind": "market",
+    "why": "河邊早市，週五到週日多達 121 攤，買起司、肉腸、烤雞和水果當野餐。",
+    "lat": 45.76021,
+    "lon": 4.83062,
+    "url": "https://www.lyon.fr/lieu/marches-alimentaires/marche-alimentaire-saint-antoine-celestins",
+    "title": "Marché alimentaire Saint-Antoine / Célestins (Ville de Lyon)",
+    "note": "No market on Mondays.",
+    "checked": "2026-12-30"
+   },
+   {
+    "name": "🍫 Bernachon 1953 年巧克力老店",
+    "cuisine": "french",
+    "kind": "restaurant",
+    "why": "1953 年起從挑可可豆開始自己做巧克力，店裡有茶館，中午也供餐。",
+    "lat": 45.76902,
+    "lon": 4.84788,
+    "url": "https://www.bernachon.com/",
+    "title": "Bernachon Chocolatier",
+    "note": "Tearoom Tuesday to Saturday, 9:00 to 18:30, restaurant 12:00 to 14:00 according to its site.",
+    "checked": "2026-12-30"
+   }
   ]
  }
 }

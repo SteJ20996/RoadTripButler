@@ -2,7 +2,8 @@
 
   python3 -I tools/photos.py KEPT [stop ...]
 
-KEPT is a folder for the originals; what is not there yet is downloaded. Writes the size of each large picture back into data/photos.json.
+KEPT is a folder for the originals; what is not there yet is downloaded. Our own photos have no address: put them there as <stop>.jpg.
+Writes the size of each large picture back into data/photos.json.
 """
 import io, json, os, subprocess, sys, threading, time
 from concurrent.futures import ThreadPoolExecutor
@@ -34,8 +35,10 @@ def download(image, path):
 
 
 def original(stop):
-    path, image = os.path.join(kept, stop + '.jpg'), photos[stop]['image']
-    if image.startswith('https://www.nps.gov/'):  # asked for smaller: some originals there are huge
+    path, image = os.path.join(kept, stop + '.jpg'), photos[stop].get('image')
+    if not image and not os.path.exists(path):
+        raise SystemExit(f'{stop}: our own photo; put the original there as {path}')
+    if image and image.startswith('https://www.nps.gov/'):  # asked for smaller: some originals there are huge
         image += '?maxWidth=2400&maxHeight=2400&quality=92'
     if not os.path.exists(path):
         download(image, path)
@@ -54,8 +57,9 @@ def save(im, name, most):
 
 def make(stop):
     p, im = photos[stop], original(stop)
-    im = im.crop((0, 0, im.width, round(im.height * p.get('keep', 1))))
-    if im.width < LEAST:
+    x0, y0, x1, y1 = p.get('cut', (0, 0, 1, p.get('keep', 1)))
+    im = im.crop((round(im.width * x0), round(im.height * y0), round(im.width * x1), round(im.height * y1)))
+    if im.width < (LEAST if p.get('image') else STRIP[0]):  # ours come as a phone sends them
         raise SystemExit(f'{stop}: only {im.width} pixels wide')
     wide = im.width * p.get('part', 1)
     w, h = min(wide, im.height * STRIP[0] / STRIP[1]), min(im.height, wide * STRIP[1] / STRIP[0])

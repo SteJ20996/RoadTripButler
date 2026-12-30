@@ -3215,21 +3215,21 @@ async function loadTripWeather() {
 }
 
 // One photo on top of a card, fetched when the card opens: a strip of it, and the whole of it on a tap (tools/photos.py).
-// Where it comes from is said on the card; what allows its use, and that it was cut, under the large one.
+// Where it comes from is said on the card; what allows its use, and that it was cut, under the large one. One of our own has no page to link.
 const photoBy = p => t('photoBy', { by: state.lang === 'ja' && p.by === '日本環境省' ? '環境省' : p.title ? p.by : content(p.by) });
-const photoFrom = (p, site) => outLink(p.page, t('photoFrom', { site }));
+const photoFrom = (p, site) => p.page ? [outLink(p.page, t('photoFrom', { site: site(new URL(p.page).host) }))] : [];
 function photoHtml(id) {
   const p = DATA.PHOTOS[id], official = DATA.OFFICIAL_PHOTOS[id];
   const links = official ? `<p class="official">${esc(t('photoOfficial'))} ${official.map(x => outLink(x.url, x.title)).join('<i class="sep"></i>')}</p>` : '';
   if (!p) return links;
   const what = content(p.caption);
   return `<figure class="photo" data-key="${state.lang} ${id}"><button type="button" data-card="photo" aria-label="${esc(t('photoOpen', { what }))}"><img src="photos/${id}.webp" width="1280" height="533" alt=""></button>
-    <figcaption><span>${esc(what)}</span> <span>${esc(photoBy(p))}<i class="sep"></i>${photoFrom(p, new URL(p.page).host.replace(/^www\./, ''))}</span></figcaption></figure>${links}`;
+    <figcaption><span>${esc(what)}</span> <span>${[esc(photoBy(p)), ...photoFrom(p, host => host.replace(/^www\./, ''))].join('<i class="sep"></i>')}</span></figcaption></figure>${links}`;
 }
 function openPhoto(id) {
   const p = DATA.PHOTOS[id], [w, h] = p.size, box = $('photoDialog'), terms = DATA.PHOTO_TERMS[p.terms];
-  const told = [...(p.title ? [esc(t('photoName', { name: p.title }))] : []), p.author ? outLink(p.author, photoBy(p)) : esc(photoBy(p)), photoFrom(p, DATA.PHOTO_SITES[new URL(p.page).host]),
-    ...(terms.url ? [outLink(terms.url, t('photoTerms', { name: terms.name })), esc(t('photoCut')), ...(terms.alike ? [esc(t('photoAlike'))] : [])] : [esc(t('photoFree'))])];
+  const told = [...(p.title ? [esc(t('photoName', { name: p.title }))] : []), p.author ? outLink(p.author, photoBy(p)) : esc(photoBy(p)), ...photoFrom(p, host => DATA.PHOTO_SITES[host]),
+    ...(terms.url ? [outLink(terms.url, t('photoTerms', { name: terms.name })), esc(t('photoCut')), ...(terms.alike ? [esc(t('photoAlike'))] : [])] : [esc(t(p.page ? 'photoFree' : 'photoOwn'))])];
   box.style.setProperty('--w', w);
   box.style.setProperty('--h', h);
   box.innerHTML = `<div class="shown"><p role="status">${esc(t('loading'))}</p><img src="photos/${id}-l.webp" width="${w}" height="${h}" alt=""></div><button type="button" class="x" data-close aria-label="${esc(t('close'))}">×</button>

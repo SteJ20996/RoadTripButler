@@ -2683,34 +2683,38 @@ test('every photo is sharp, free to use and says where it comes from', () => {
   };
   assert.deepEqual(Object.keys(sites).sort(), Object.keys(FROM).sort());
   assert.deepEqual(page.PHOTO_SITES, Object.fromEntries(Object.entries(sites).map(([host, x]) => [host, x.name])));
-  assert.deepEqual(Object.keys(terms).sort(), ['by2', 'by25', 'by3', 'by4', 'cc0', 'pd', 'pdl1', 'sa2', 'sa25', 'sa3', 'sa4']);
+  assert.deepEqual(Object.keys(terms).sort(), ['by2', 'by25', 'by3', 'by4', 'cc0', 'own', 'pd', 'pdl1', 'sa2', 'sa25', 'sa3', 'sa4']);
   // What is cut from a share-alike picture stays under that licence, and the page has to say so.
   for (const [k, x] of Object.entries(terms)) { assert.equal(Boolean(x.alike), /\/by-sa\//.test(x.url), k); assert.equal(page.PHOTO_TERMS[k].alike, x.alike, k); }
-  for (const [k, x] of Object.entries(terms)) assert.ok(k === 'pd' ? !x.url : /^https:\/\/(creativecommons\.org\/(licenses\/by(-sa)?\/\d\.\d|publicdomain\/zero\/1\.0)\/|www\.digital\.go\.jp\/resources\/open_data\/)/.test(x.url) && page.PHOTO_TERMS[k].url === x.url, k);
+  for (const [k, x] of Object.entries(terms)) assert.ok(k === 'pd' || k === 'own' ? !x.url : /^https:\/\/(creativecommons\.org\/(licenses\/by(-sa)?\/\d\.\d|publicdomain\/zero\/1\.0)\/|www\.digital\.go\.jp\/resources\/open_data\/)/.test(x.url) && page.PHOTO_TERMS[k].url === x.url, k);
   for (const [id, why] of Object.entries(none)) assert.ok(page.POIS[id] && !photos[id] && why, id);
   // Places whose rules keep our photos off: the card links official pages that show them.
   assert.deepEqual(page.OFFICIAL_PHOTOS, elsewhere);
   for (const [id, why] of Object.entries(none)) assert.equal(Boolean(elsewhere[id]), /permit|charges/.test(why), id);
   for (const [id, list] of Object.entries(elsewhere)) assert.ok(page.POIS[id] && list.length && list.every(x => x.title && /^https:\/\/(navajonationparks\.org|www\.visitutah\.com|(uluru|kakadu)\.gov\.au|www\.inah\.gob\.mx)\/./.test(x.url)), id);
   for (const [id, p] of Object.entries(photos)) {
-    const { host, pathname } = new URL(p.page), [by, path, image, allowed] = FROM[host];
-    assert.match(p.by, by, id);
-    assert.doesNotMatch(p.by, /visitor|friends|courtesy|contest|artist|\bphoto\b|©/i, id);
-    assert.match(pathname, path, id);
-    assert.match(p.image, image, id);
-    assert.match(p.image, /\.jpe?g$/i, id);
-    assert.ok(allowed.includes(p.terms), id);
-    // On Commons, too, only the work of a U.S. agency's staff counts as public domain.
-    if (host === 'commons.wikimedia.org' && p.terms === 'pd') assert.match(p.by, /, USDA Forest Service$/, id);
-    // Whoever is not of the department has a licence of their own.
-    if (host === 'www.doc.govt.nz' && p.by.startsWith('DOC')) assert.equal(p.terms, 'by4', id);
-    // Licences before 4.0 ask for the title where there is one, and there each picture has one.
-    assert.equal(Boolean(p.title), host === 'commons.wikimedia.org', id);
-    if (p.author) assert.match(p.author, /^https:\/\/www\.flickr\.com\/photos\/\w+\/$/, id);
+    // Our own has no page and no address: the original stays with us.
+    if (p.terms === 'own') assert.ok(p.by === 'RoadTrip Butler' && !p.page && !p.image && !p.author && !p.title, id);
+    else {
+      const { host, pathname } = new URL(p.page), [by, path, image, allowed] = FROM[host];
+      assert.match(p.by, by, id);
+      assert.doesNotMatch(p.by, /visitor|friends|courtesy|contest|artist|\bphoto\b|©/i, id);
+      assert.match(pathname, path, id);
+      assert.match(p.image, image, id);
+      assert.match(p.image, /\.jpe?g$/i, id);
+      assert.ok(allowed.includes(p.terms), id);
+      // On Commons, too, only the work of a U.S. agency's staff counts as public domain.
+      if (host === 'commons.wikimedia.org' && p.terms === 'pd') assert.match(p.by, /, USDA Forest Service$/, id);
+      // Whoever is not of the department has a licence of their own.
+      if (host === 'www.doc.govt.nz' && p.by.startsWith('DOC')) assert.equal(p.terms, 'by4', id);
+      // Licences before 4.0 ask for the title where there is one, and there each picture has one.
+      assert.equal(Boolean(p.title), host === 'commons.wikimedia.org', id);
+      if (p.author) assert.match(p.author, /^https:\/\/www\.flickr\.com\/photos\/\w+\/$/, id);
+    }
     // A department has an English name; a person's stays as they write it.
     if (!p.title && /[\u3400-\u9fff]/.test(p.by)) assert.ok(english.get(p.by), id);
     assert.ok(p.caption.length <= 40 && english.get(p.caption), id);
-    assert.deepEqual(page.PHOTOS[id], { by: p.by, ...(p.author && { author: p.author }), ...(p.title && { title: p.title }), caption: p.caption, page: p.page, size: p.size, terms: p.terms }, id);
+    assert.deepEqual(page.PHOTOS[id], { by: p.by, ...(p.author && { author: p.author }), ...(p.title && { title: p.title }), caption: p.caption, ...(p.page && { page: p.page }), size: p.size, terms: p.terms }, id);
     for (const [end, size, most] of [['', [1280, 533], 34e4], ['-l', p.size, 13e5]]) {
       const file = readFileSync(new URL(`../photos/${id}${end}.webp`, import.meta.url));
       assert.equal(file.toString('latin1', 8, 16), 'WEBPVP8 ', `${id}: a plain picture, with nothing about the camera or the place in it`);
