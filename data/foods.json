@@ -1,6 +1,6 @@
 {
  "checked": "2026-12-24",
- "note": "Food beyond the Asian places the original catalogue lists, for its 39 cities outside Asia: local dishes and the cuisines of the people who settled there. Chosen from tourism boards, food guides and newspapers, and open when checked. Chains, places inside the catalogue's red zones and places that have closed are left out. `note` is the checker's record and is not put on the page.",
+ "note": "Food beyond what the original catalogue lists, for its 39 cities outside Asia and for the large cities in data/big_cities.json: local dishes and the cuisines of the people who settled there. Chosen from tourism boards, food guides and newspapers, and open when checked. Chains, places inside the catalogue's red zones and places that have closed are left out. `note` is the checker's record and is not put on the page.",
  "cities": {
   "abq": [
    {
@@ -1530,6 +1530,688 @@
     "url": "https://turismo.buenosaires.gob.ar/es/gastronomico/cafe-tortoni",
     "title": "Café Tortoni | Sitio oficial de turismo de la Ciudad de Buenos Aires",
     "note": "Av. de Mayo 825, three blocks from Plaza de Mayo. Founded by a French immigrant and named after the Paris café. City tourism site: daily 8am-9pm; tango shows in the basement. Reason (Nov 2026) describes daily queues."
+   }
+  ],
+  "istanbul": [
+   {
+    "name": "🍬 Karaköy Güllüoğlu 開心果果仁蜜餅老店",
+    "cuisine": "turkish",
+    "kind": "restaurant",
+    "why": "1949年開業的果仁蜜餅店，薄如紙的酥皮夾一層厚厚的開心果，坐下配紅茶吃。",
+    "lat": 41.02475,
+    "lon": 28.98096,
+    "url": "https://www.inyourpocket.com/turkey/istanbul/venues/karakoy-gulluoglu",
+    "title": "Karaköy Güllüoğlu: Baklava Shop in Karaköy, Istanbul - In Your Pocket",
+    "note": "Official site gives Kemankeş Cad. No:67 and says it has no other branch. An October 2022 report (Ekonomist) announced a move within Karaköy, the 2026 guide and the shop's site both still give No:67.",
+    "checked": "2026-12-30"
+   },
+   {
+    "name": "🍲 Çiya Sofrası 安納托利亞鄉土菜",
+    "cuisine": "turkish",
+    "kind": "restaurant",
+    "why": "主廚四處蒐集快失傳的安納托利亞菜，菜色幾乎天天換，在櫃檯前看著點燉菜與冷盤。",
+    "lat": 40.98921,
+    "lon": 29.02441,
+    "url": "https://www.inyourpocket.com/turkey/istanbul/venues/ciya-sofrasi",
+    "title": "Çiya Sofrası: Anatolian Restaurant in Kadıköy, Istanbul - In Your Pocket",
+    "note": "Opened 1998. In Kadıköy market, on the same street as the market pin.",
+    "checked": "2026-12-30"
+   },
+   {
+    "name": "🥛 Vefa Bozacısı 百年發酵飲料老店",
+    "cuisine": "turkish",
+    "kind": "restaurant",
+    "why": "1876年開業，賣微酸的發酵飲料「博薩」，撒肉桂喝；牆邊有據說凱末爾用過的杯子。",
+    "lat": 41.01527,
+    "lon": 28.95842,
+    "url": "https://lepetitjournal.com/istanbul/comprendre-turquie/vefa-bozacisi-istanbul-adresse-historique",
+    "title": "Vefa Bozacısı, l'adresse historique de la boza à Istanbul - Le Petit Journal",
+    "note": "Article of December 2025, visitor report on HappyCow dated 24 December 2026. The Atatürk glass is 'said to be' his. Position from HappyCow.",
+    "checked": "2026-12-30"
+   },
+   {
+    "name": "🐟 Balıkçı Sabahattin 舊城木樓鮮魚館",
+    "cuisine": "seafood",
+    "kind": "restaurant",
+    "why": "1927年的木造老宅裡吃魚，先從托盤挑冷盤，再依當天漁獲選烤、煎或爐烤。",
+    "lat": 41.00451,
+    "lon": 28.98053,
+    "url": "https://www.inyourpocket.com/turkey/istanbul/venues/balikci-sabahattin",
+    "title": "Balıkçı Sabahattin: Fish Restaurant in Sultanahmet, Istanbul - In Your Pocket",
+    "note": "House date from the restaurant's own site. Fish is priced by size, ask first. Also recommended by Lonely Planet, December 2026.",
+    "checked": "2026-12-30"
+   },
+   {
+    "name": "🍳 Kahvaltıcılar Sokağı 貝西克塔什早餐街",
+    "cuisine": "turkish",
+    "kind": "area",
+    "why": "整條街都是早餐店，起司、橄欖、蜂蜜配濃奶油擺滿一桌，再加番茄炒蛋和喝不完的茶。",
+    "lat": 41.04351,
+    "lon": 29.00326,
+    "url": "https://www.inyourpocket.com/turkey/istanbul/articles/turkish-breakfast-in-istanbul-where-to-go",
+    "title": "Turkish Breakfast in Istanbul: Where and How to Eat - In Your Pocket",
+    "note": "Official street name Çelebioğlu Sokak. Position is Çakmak Kahvaltı Salonu, from the map link in Lonely Planet's food guide. Queues on weekends.",
+    "checked": "2026-12-30"
+   }
+  ],
+  "cairo": [
+   {
+    "name": "🍚 Koshary Abou Tarek 埃及國民飯麵老店",
+    "cuisine": "egyptian",
+    "kind": "restaurant",
+    "why": "1950 年起賣米飯、扁豆、通心粉配辣茄汁的庫莎麗。",
+    "lat": 30.05019,
+    "lon": 31.23784,
+    "url": "https://journeys.breadfast.com/blog/top-5-cuisines-in-cairo",
+    "title": "Top 5 Cuisines in Cairo You Have to Try",
+    "note": "Founding year disputed: 1950 (Breadfast, TasteAtlas) or 1963 (Egyptian Streets). The original building downtown, there are branches abroad.",
+    "checked": "2026-12-30"
+   },
+   {
+    "name": "🍖 Sobhy Kaber 炭烤肉串與麻薏湯",
+    "cuisine": "egyptian",
+    "kind": "restaurant",
+    "why": "1996 年開業的北區烤肉館，炭烤肉串配陶鍋麻薏湯。",
+    "lat": 30.08403,
+    "lon": 31.23456,
+    "url": "https://www.tasteatlas.com/sobhy-kaber",
+    "title": "Sobhy Kaber - Recommended Authentic Restaurants - TasteAtlas",
+    "note": "Sources disagree on whether it has branches, the point is the main house in Shubra.",
+    "checked": "2026-12-30"
+   },
+   {
+    "name": "🍗 Andrea El Mariouteya 新吉薩山丘上的炭烤雞",
+    "cuisine": "egyptian",
+    "kind": "restaurant",
+    "why": "同一家族經營 60 多年，招牌是奧勒岡香草炭烤雞。",
+    "lat": 30.02279,
+    "lon": 31.05298,
+    "url": "https://www.the50.com/discovery/Establishments/Egypt/Cairo/Andrea-El-Mariouteya.html",
+    "title": "Andrea El Mariouteya - Cairo - Restaurant - The 50 Discovery",
+    "note": "Moved from the Mariouteya canal to a hill in New Giza, go by car. Guides disagree on reservations.",
+    "checked": "2026-12-30"
+   },
+   {
+    "name": "🧺 Souk El Tawfikia 市中心街頭小吃市集",
+    "cuisine": "market",
+    "kind": "market",
+    "why": "行人徒步的市集街，有麵包店、小吃攤與玫瑰水蛋糕。",
+    "lat": 30.0536,
+    "lon": 31.2426,
+    "url": "https://www.nationalgeographic.com/travel/article/where-and-what-to-eat-on-the-streets-of-cairo",
+    "title": "Where and What to Eat on the Streets of Cairo | National Geographic",
+    "note": "National Geographic Traveller (UK), October 2026. The market also sells fruit and vegetables.",
+    "checked": "2026-12-30"
+   },
+   {
+    "name": "🍵 El Fishawy 汗哈利利市集老茶館",
+    "cuisine": "cafe",
+    "kind": "restaurant",
+    "why": "1797 年開業，在老鏡子與銅桌間喝薄荷茶。",
+    "lat": 30.0475,
+    "lon": 31.2623,
+    "url": "https://www.middleeasteye.net/discover/egypt-el-fishawy-cafe-cairo",
+    "title": "The Cairo cafe serving tea since Napoleon invaded Egypt | Middle East Eye",
+    "note": "The city portal says 1771 instead of 1797. Drinks only, touristy.",
+    "checked": "2026-12-30"
+   }
+  ],
+  "delhi": [
+   {
+    "name": "🍖 Karim's 蒙兀兒烤肉與燉肉老店",
+    "cuisine": "indian",
+    "kind": "restaurant",
+    "why": "1913年開在賈瑪清真寺旁的巷裡，點香料烤肉串、燉羊肉，配發酵烤餅。",
+    "lat": 28.6495,
+    "lon": 77.2338,
+    "url": "https://delhitourism.gov.in/dt/food_tour/karim_hotels.html",
+    "title": "Karim Hotels - Delhi Tourism",
+    "note": "The original at 16 Gali Kababian. It has other outlets, but this is the 1913 house. In Esquire India's food trail of August 2026. Map pin on the tourism page is wrong, position from District.",
+    "checked": "2026-12-30"
+   },
+   {
+    "name": "🫓 Gali Paranthe Wali 炸帕拉塔餅小巷",
+    "cuisine": "indian",
+    "kind": "area",
+    "why": "月光集市裡的窄巷，老店賣現炸夾餡薄餅，其中一家從1889年開到現在。",
+    "lat": 28.6559,
+    "lon": 77.22826,
+    "url": "https://delhitourism.gov.in/dt/food_tour/pt._babu_ram_devi_dayal_parathe_wale.html",
+    "title": "Pt. Babu Ram Devi Dayal Parathe Wale - Delhi Tourism",
+    "note": "Esquire India (August 2026) and Time Out Delhi (July 2026) both list shops in the lane. The pin is the shop of 1889.",
+    "checked": "2026-12-30"
+   },
+   {
+    "name": "🥟 Majnu ka Tilla 藏式麵點街區",
+    "cuisine": "tibetan",
+    "kind": "area",
+    "why": "經幡下的藏人聚居巷弄，吃辣涼粉捲、藏式湯麵與湯汁餃子。",
+    "lat": 28.70266,
+    "lon": 77.22838,
+    "url": "https://www.newsgram.com/delhi/2026/06/28/majnu-ka-tila-top-5-iconic-dishes-at-delhis-mini-tibet",
+    "title": "Majnu Ka Tila: Top 5 Iconic Dishes At Delhi's Mini Tibet - NewsGram",
+    "note": "Pin is AMA Cafe, from District. Also described by Outlook Traveller.",
+    "checked": "2026-12-30"
+   },
+   {
+    "name": "🧺 Dilli Haat INA 印度各邦小吃市集",
+    "cuisine": "indian",
+    "kind": "market",
+    "why": "德里旅遊局經營的露天市集，後段一排攤位賣印度各邦家鄉菜，前段看工藝。",
+    "lat": 28.57337,
+    "lon": 77.20842,
+    "url": "https://www.delhitourism.gov.in/tourist_place/dilli_haat_INA.html",
+    "title": "Dilli Haat INA - Delhi Tourism",
+    "note": "Entry 100 rupees for foreigners. Part of the craft stalls burned in April 2025, open again since May 2025, festivals held there in November and December 2026. Hours differ: 11 to 20 (official) or later.",
+    "checked": "2026-12-30"
+   },
+   {
+    "name": "☕ Indian Coffee House 工人合作社老咖啡館",
+    "cuisine": "indian",
+    "kind": "restaurant",
+    "why": "咖啡工人合作社1957年開業，喝便宜濃咖啡配瓦達，老客人坐著談政治。",
+    "lat": 28.63061,
+    "lon": 77.21617,
+    "url": "https://thepatriot.in/culture/history/the-coffee-house-delhi-refuses-to-forget-80882",
+    "title": "The coffee house Delhi refuses to forget - The Patriot",
+    "note": "Moved to Mohan Singh Place after the first house was torn down in 1976. Other cooperatives in India use the same name. Food gets mixed reviews, people go for the place.",
+    "checked": "2026-12-30"
+   }
+  ],
+  "mumbai": [
+   {
+    "name": "🥔 Ashok Vada Pav 炸薯球夾麵包老攤",
+    "cuisine": "indian",
+    "kind": "restaurant",
+    "why": "1978年從推車賣起，熱薯球夾進軟麵包，加三種醬和一大把炸麵屑。",
+    "lat": 19.02051,
+    "lon": 72.83144,
+    "url": "https://www.timeout.com/mumbai/restaurants/ashok-vada-pav",
+    "title": "Ashok Vada Pav - Time Out Mumbai",
+    "note": "Takeaway stall by Kirti College, Dadar West. First in Time Out's vada pav list of December 2026. Daily 11:00 to 21:30, expect a queue. Position from Time Out.",
+    "checked": "2026-12-30"
+   },
+   {
+    "name": "🍚 Britannia & Co. 伊朗帕西老餐館",
+    "cuisine": "indian",
+    "kind": "restaurant",
+    "why": "1923年開在巴拉德莊園，點拌了伊朗酸莓的羊肉香飯，飯後吃焦糖布丁。",
+    "lat": 18.93468,
+    "lon": 72.84011,
+    "url": "https://www.freepressjournal.in/lifestyle/leopold-cafe-to-bagdadi-iconic-mumbai-restaurants-that-opened-before-independence",
+    "title": "Leopold Cafe To Bagdadi: Iconic Mumbai Restaurants That Opened Before Independence - The Free Press Journal",
+    "note": "Free Press Journal of August 2026 lists it as open. Lunch only, 11:00 to 16:00 on District.",
+    "checked": "2026-12-30"
+   },
+   {
+    "name": "🦀 Trishna 西岸海鮮老店",
+    "cuisine": "seafood",
+    "kind": "restaurant",
+    "why": "店員把活蟹端到桌邊讓你挑，招牌是奶油胡椒蒜味蟹，先來盤炸龍頭魚。",
+    "lat": 18.92861,
+    "lon": 72.83234,
+    "url": "https://www.timeout.com/mumbai/restaurants/trishna",
+    "title": "Trishna - Time Out Mumbai",
+    "note": "In Kala Ghoda under this name since 1991. Top of Time Out's seafood list (2026). About 3500 rupees for two, seafood is priced by the catch, book for weekends.",
+    "checked": "2026-12-30"
+   },
+   {
+    "name": "🍢 Mohammed Ali Road 烤肉與甜點老街",
+    "cuisine": "indian",
+    "kind": "area",
+    "why": "入夜後攤子烤肉串、端出慢燉羊肉和泡糖漿的炸煎餅，齋戒月的晚上最熱鬧。",
+    "lat": 18.95776,
+    "lon": 72.83214,
+    "url": "https://www.siasat.com/exclusive-where-to-eat-at-mohammed-ali-road-before-ramzan-ends-3434328/",
+    "title": "Where to eat at Mohammed Ali Road before Ramzan ends - The Siasat Daily",
+    "note": "Pin is the corner with Noor Mohammadi and Shalimar, both open on District. Article from Ramadan 2026. Busy most evenings, but some stalls only appear in Ramadan.",
+    "checked": "2026-12-30"
+   },
+   {
+    "name": "🥞 Cafe Madras 南印米餅與濾泡咖啡",
+    "cuisine": "indian",
+    "kind": "restaurant",
+    "why": "1940年開在馬圖加的小館，早餐吃香料粉米糕、酥油薄餅，配濾泡咖啡。",
+    "lat": 19.02785,
+    "lon": 72.85503,
+    "url": "https://www.freepressjournal.in/lifestyle/leopold-cafe-to-bagdadi-iconic-mumbai-restaurants-that-opened-before-independence",
+    "title": "Leopold Cafe To Bagdadi: Iconic Mumbai Restaurants That Opened Before Independence - The Free Press Journal",
+    "note": "Free Press Journal of August 2026. Open on District. Closing day not confirmed.",
+    "checked": "2026-12-30"
+   }
+  ],
+  "rio": [
+   {
+    "name": "☕ Confeitaria Colombo 1894 年老咖啡廳",
+    "cuisine": "cafe",
+    "kind": "restaurant",
+    "why": "在比利時水晶鏡與彩繪玻璃下，喝咖啡配葡式甜點。",
+    "lat": -22.90517,
+    "lon": -43.17874,
+    "url": "https://www.riotur.rio/onde-comer/confeitaria-colombo",
+    "title": "Confeitaria Colombo | Riotur",
+    "note": "Riotur lists Mon-Sat 11:00-18:00, closed Sun. Has smaller branches, this is the original of 1894.",
+    "checked": "2026-12-30"
+   },
+   {
+    "name": "🥟 Bar do Mineiro 黑豆燉肉炸餃小酒館",
+    "cuisine": "brazilian",
+    "kind": "restaurant",
+    "why": "聖特蕾莎的傳統酒館，招牌是包著黑豆燉肉的炸餃。",
+    "lat": -22.9209,
+    "lon": -43.18765,
+    "url": "https://www.riotur.rio/onde-comer/bar-do-mineiro",
+    "title": "Bar do Mineiro | Riotur",
+    "note": "Santa Teresa is on the New Zealand list of robbery hotspots, go by car at night.",
+    "checked": "2026-12-30"
+   },
+   {
+    "name": "🐟 Bar Urca 海堤旁炸沙丁魚酒吧",
+    "cuisine": "seafood",
+    "kind": "restaurant",
+    "why": "1939 年開業，買炸沙丁魚與冰啤酒，坐海堤上看海灣。",
+    "lat": -22.94351,
+    "lon": -43.1602,
+    "url": "https://www.riotur.rio/onde-comer/bar-urca",
+    "title": "Bar Urca | Riotur",
+    "note": "Bar downstairs, restaurant upstairs. Weekends are crowded.",
+    "checked": "2026-12-30"
+   },
+   {
+    "name": "🥩 Churrascaria Majórica 1961 年老牌烤肉館",
+    "cuisine": "brazilian",
+    "kind": "restaurant",
+    "why": "西班牙移民兄弟創立的老派烤肉館，招牌是各式烤肉。",
+    "lat": -22.93369,
+    "lon": -43.17632,
+    "url": "https://www.riotur.rio/onde-comer/churrascaria-majorica",
+    "title": "Churrascaria Majórica | Riotur",
+    "note": "Riotur praises the meats in general. Daily from 12:00.",
+    "checked": "2026-12-30"
+   },
+   {
+    "name": "🧺 CADEG 批發市場裡的鱈魚攤",
+    "cuisine": "market",
+    "kind": "market",
+    "why": "市立批發市場，706 間店鋪中以葡式鹽漬鱈魚最有名。",
+    "lat": -22.89504,
+    "lon": -43.23542,
+    "url": "https://www.riotur.rio/onde-comer/cadeg",
+    "title": "CADEG | Riotur",
+    "note": "Go in the morning, Riotur lists Mon-Sat until 12:00, closed Sun. Individual restaurants stay open longer (not checked).",
+    "checked": "2026-12-30"
+   }
+  ],
+  "kualalumpur": [
+   {
+    "name": "🍚 Kampung Baru 馬來椰漿飯與夜晚小吃",
+    "cuisine": "malay",
+    "kind": "area",
+    "why": "1900年前後就有的馬來村落，拉惹慕達慕沙路一整排馬來飯館和攤子，椰漿飯最有名。",
+    "lat": 3.16408,
+    "lon": 101.70832,
+    "url": "https://www.inyourpocket.com/malaysia/kuala-lumpur/venues/kampung-baru",
+    "title": "Kampung Baru (In Your Pocket Kuala Lumpur)",
+    "note": "Busiest in the evening and during Ramadan.",
+    "checked": "2026-12-30"
+   },
+   {
+    "name": "🍜 Kim Lian Kee 金蓮記黑醬油福建麵",
+    "cuisine": "chinese",
+    "kind": "restaurant",
+    "why": "1927年開在茨廠街，粗黃麵加黑醬油、豬油、蝦和高麗菜大火炒到油亮。",
+    "lat": 3.14427,
+    "lon": 101.697,
+    "url": "https://where2go.com.my/kuala-lumpur/hawker-food/kim-lian-kee-hokkien-mee/",
+    "title": "Kim Lian Kee Hokkien Mee (Where2Go, checked Oct 2026)",
+    "note": "Cash only and cooked with pork lard. It stands inside the Petaling Street pickpocket box.",
+    "checked": "2026-12-30"
+   },
+   {
+    "name": "☕ Yut Kee 鎰記海南茶室",
+    "cuisine": "hainanese",
+    "kind": "restaurant",
+    "why": "1928年開業的海南咖啡店，點豬肉餡煎吐司、海南雞扒和咖椰吐司，只賣早餐和午餐。",
+    "lat": 3.15648,
+    "lon": 101.7003,
+    "url": "https://www.inyourpocket.com/malaysia/kuala-lumpur/venues/yut-kee",
+    "title": "Yut Kee (In Your Pocket Kuala Lumpur)",
+    "note": "Closed on Mondays, no reservations.",
+    "checked": "2026-12-30"
+   },
+   {
+    "name": "🍛 Sri Nirwana Maju 印度香蕉葉飯",
+    "cuisine": "indian",
+    "kind": "restaurant",
+    "why": "孟沙的南印度餐館，白飯和蔬菜咖哩鋪在香蕉葉上，再加炸苦瓜、魚或雞肉。",
+    "lat": 3.13113,
+    "lon": 101.67094,
+    "url": "https://guide.michelin.com/en/kuala-lumpur-region/kuala-lumpur/restaurant/nirwana",
+    "title": "Nirwana (MICHELIN Guide Malaysia 2027, Bib Gourmand)",
+    "note": "Listed as Nirwana in the Michelin Guide.",
+    "checked": "2026-12-30"
+   },
+   {
+    "name": "🍢 Jalan Alor 亞羅街夜間小吃街",
+    "cuisine": "street food",
+    "kind": "area",
+    "why": "傍晚擺出塑膠桌椅的小吃街，賣沙嗲、烤雞翅、烤魟魚和榴槤，海鮮先問價錢。",
+    "lat": 3.14555,
+    "lon": 101.70849,
+    "url": "https://www.inyourpocket.com/malaysia/kuala-lumpur/venues/jalan-alor",
+    "title": "Jalan Alor (In Your Pocket Kuala Lumpur)",
+    "note": "Touristy. It stands inside the Bukit Bintang pickpocket box.",
+    "checked": "2026-12-30"
+   }
+  ],
+  "brussels": [
+   {
+    "name": "🍟 Maison Antoine 牛油雙炸薯條",
+    "cuisine": "belgian",
+    "kind": "restaurant",
+    "why": "1948年開業的薯條攤，用牛油炸兩次，醬料有30種，可端到周圍酒吧配飲料吃。",
+    "lat": 50.8371,
+    "lon": 4.38159,
+    "url": "https://www.inyourpocket.com/belgium/brussels/venues/maison-antoine",
+    "title": "Maison Antoine (In Your Pocket Brussels)",
+    "note": "Family details checked in L'Avenir (2 Nov 2024). The official site did not load, so 2026 opening rests on listings and reviews.",
+    "checked": "2026-12-30"
+   },
+   {
+    "name": "🦪 Aux Armes de Bruxelles 淡菜與啤酒燉牛肉",
+    "cuisine": "belgian",
+    "kind": "restaurant",
+    "why": "1921年起開在屠夫街的老餐館，吃得到淡菜、啤酒燉牛肉等布魯塞爾家常菜。",
+    "lat": 50.8481096,
+    "lon": 4.3539882,
+    "url": "https://auxarmesdebruxelles.com/",
+    "title": "Aux Armes de Bruxelles (official site)",
+    "note": "In the 2026 Michelin Guide Belgium. It stands inside the pickpocket box.",
+    "checked": "2026-12-30"
+   },
+   {
+    "name": "🦐 Noordzee – Mer du Nord 灰蝦可樂餅與魚湯",
+    "cuisine": "seafood",
+    "kind": "restaurant",
+    "why": "聖凱薩琳廣場的魚店，門口吧台現做灰蝦可樂餅、魚湯和生蠔，不收訂位。",
+    "lat": 50.8503415,
+    "lon": 4.3475812,
+    "url": "https://www.visit.brussels/en/visitors/where-to-eat/our-selection-of-seafood-restaurants",
+    "title": "Our selection of seafood restaurants in Brussels (Visit Brussels)",
+    "note": "A blog post of 12 Oct 2026 shows it open. Mostly standing tables outside.",
+    "checked": "2026-12-30"
+   },
+   {
+    "name": "🧀 Marché du Châtelain 週三下午市集",
+    "cuisine": "market",
+    "kind": "market",
+    "why": "每週三下午擺起乳酪、肉腸、蔬果和熟食攤，當地人下班後來喝一杯。",
+    "lat": 50.824656,
+    "lon": 4.360438,
+    "url": "https://www.visit.brussels/en/visitors/what-to-do/shopping-in-brussels/markets-and-car-boot-sales",
+    "title": "Markets and car boot sales (Visit Brussels)",
+    "note": "La Libre (25 Dec 2026) reports it running. It moves to side streets while the Christmas market is on the square.",
+    "checked": "2026-12-30"
+   },
+   {
+    "name": "🍲 Matongé 剛果棕櫚醬燉雞",
+    "cuisine": "african",
+    "kind": "area",
+    "why": "以金夏沙街區命名的非洲街區，小館賣棕櫚果醬燉雞，配飯和炸大蕉。",
+    "lat": 50.83826,
+    "lon": 4.36244,
+    "url": "https://candaceabroad.com/matonge-brussels/",
+    "title": "Exploring Matongé Brussels (Candace Abroad, 31 Jul 2026)",
+    "note": "No single restaurant named because opening in 2026 could not be confirmed officially.",
+    "checked": "2026-12-30"
+   }
+  ],
+  "dublin": [
+   {
+    "name": "🍲 John Kavanagh The Gravediggers 墓園旁老酒館都柏林燉鍋",
+    "cuisine": "irish",
+    "kind": "restaurant",
+    "why": "1833年開到現在的家族酒館，來一鍋都柏林家常燉菜 coddle，配健力士。",
+    "lat": 53.36964,
+    "lon": -6.27199,
+    "url": "https://www.irishtimes.com/life-and-style/travel/ireland/anthony-bourdain-s-dublin-1.3529146",
+    "title": "Anthony Bourdain's Dublin (The Irish Times)",
+    "note": "Coddle backed by the Irish Times piece and a Go Loud podcast with co-owner Ciaran Kavanagh. Visit Dublin still lists the pub. Food hours not confirmed, call first.",
+    "checked": "2026-12-30"
+   },
+   {
+    "name": "🥔 Gallagher's Boxty House 愛爾蘭馬鈴薯煎餅",
+    "cuisine": "irish",
+    "kind": "restaurant",
+    "why": "1980年代開業的家族餐館，專做磨碎馬鈴薯煎的 boxty，有三個郡的做法。",
+    "lat": 53.34572,
+    "lon": -6.26222,
+    "url": "https://www.boxtyhouse.ie/the-family",
+    "title": "The Family (Gallagher's Boxty House)",
+    "note": "Inside the Temple Bar warn box (theft).",
+    "checked": "2026-12-30"
+   },
+   {
+    "name": "🦞 King Sitric 霍斯漁港海鮮",
+    "cuisine": "seafood",
+    "kind": "restaurant",
+    "why": "霍斯東碼頭邊的家族海鮮吧，傳到第二代，吃生蠔、螃蟹和當地龍蝦。",
+    "lat": 53.38826,
+    "lon": -6.0636,
+    "url": "https://www.visitdublin.com/guides/seafood-restaurants-dublin",
+    "title": "Dublin's Best Seafood Restaurants (Visit Dublin)",
+    "note": "Now a seafood bar, the upstairs restaurant closed (Irish Times review). Own site kingsitric.ie live in Dec 2026.",
+    "checked": "2026-12-30"
+   },
+   {
+    "name": "🧀 Temple Bar Food Market 週六農產市集",
+    "cuisine": "market",
+    "kind": "market",
+    "why": "1997年由農家辦起的露天市集，買愛爾蘭手工乳酪、現烤麵包和蜂蜜。",
+    "lat": 53.34488,
+    "lon": -6.26517,
+    "url": "https://www.visitdublin.com/temple-bar-food-market",
+    "title": "Temple Bar Food Market (Visit Dublin)",
+    "note": "Saturday only, 9.30am to 3.30pm per Visit Dublin's market guide (other sites say until 4 or 4.30pm). Inside the Temple Bar warn box (theft).",
+    "checked": "2026-12-30"
+   },
+   {
+    "name": "🍜 Capel Street 亞洲小館街",
+    "cuisine": "asian",
+    "kind": "area",
+    "why": "汽車不能進的老街，兩旁是越南、韓國、馬來西亞和日本小館，也有亞洲超市。",
+    "lat": 53.34843,
+    "lon": -6.26874,
+    "url": "https://www.dublintown.ie/stories-guides/the-ultimate-list-of-asian-restaurants-in-capel-street/",
+    "title": "The Ultimate List of Asian Restaurants on Capel Street (Dublin Town)",
+    "note": "List is from 2019, so single restaurants may have changed. Traffic-free since May 2022 (Irish Times).",
+    "checked": "2026-12-30"
+   }
+  ],
+  "stockholm": [
+   {
+    "name": "🍽️ Pelikan 老啤酒廳的瑞典肉丸",
+    "cuisine": "nordic",
+    "kind": "restaurant",
+    "why": "1904年的大廳餐館，吃手揉肉丸、鯡魚和瑞典家常菜。",
+    "lat": 59.31073,
+    "lon": 18.07619,
+    "url": "https://www.visitstockholm.com/o/pelikan/",
+    "title": "Pelikan (Visit Stockholm)",
+    "note": "Visit Stockholm: opened here in 1904 as Port Arthur, renamed Pelikan in the late 1960s. Swedish Wikipedia: Pelikan has been at this address since 1969, the building is from 1904. So only the hall is dated 1904. Also in Time Out's meatball list.",
+    "checked": "2026-12-30"
+   },
+   {
+    "name": "🐟 Sturehof 斯圖雷廣場海鮮老店",
+    "cuisine": "seafood",
+    "kind": "restaurant",
+    "why": "19世紀末開業的海鮮館，招牌有炸鯡魚，全年無休。",
+    "lat": 59.33587,
+    "lon": 18.07291,
+    "url": "https://www.sturehof.com/",
+    "title": "Sturehof (official site)",
+    "note": "Opening year disagrees: own site 1887, Visit Stockholm's list of classics 1897, so the text says late 19th century.",
+    "checked": "2026-12-30"
+   },
+   {
+    "name": "🥐 Vete-Katten 國王街老糕點鋪",
+    "cuisine": "nordic",
+    "kind": "restaurant",
+    "why": "1928年開業的咖啡糕點鋪，點塊糕點配咖啡，就是瑞典的 fika。",
+    "lat": 59.33411,
+    "lon": 18.05833,
+    "url": "https://www.timeout.com/stockholm/restaurants/vete-katten",
+    "title": "Vete-Katten (Time Out)",
+    "note": "The original on Kungsgatan 55. It now also has several small outlets in the city, so it is close to a local chain. Own site could not be opened.",
+    "checked": "2026-12-30"
+   },
+   {
+    "name": "🧺 Hötorgshallen 乾草廣場地下市場",
+    "cuisine": "market",
+    "kind": "market",
+    "why": "兩層樓約30個攤位，吃魚湯、旋轉烤肉和芬蘭麵包。",
+    "lat": 59.33408,
+    "lon": 18.06275,
+    "url": "https://hotorgshallen.se/",
+    "title": "Hötorgshallen (official site)",
+    "note": "Market hall below ground, present building from 1958 (Swedish Wikipedia). Outdoor fruit and flower stalls on the square above by day, flea market on Sundays.",
+    "checked": "2026-12-30"
+   },
+   {
+    "name": "🥙 M.O.A.S. Nytorget 現切烤肉口袋餅",
+    "cuisine": "middle_eastern",
+    "kind": "restaurant",
+    "why": "2016年起自己烤肉現切，試試酸種麵包夾雞肉和醃紅洋蔥。",
+    "lat": 59.31259,
+    "lon": 18.0815,
+    "url": "https://www.timeout.com/stockholm/restaurants/best-street-food-in-stockholm",
+    "title": "The 15 best street food spots in Stockholm in 2026 (Time Out)",
+    "note": "Two shops: Roslagsgatan 6 (the first, 2016) and Skånegatan 88, which is the one placed here. Position from a listing site, address confirmed by Time Out.",
+    "checked": "2026-12-30"
+   }
+  ],
+  "copenhagen": [
+   {
+    "name": "🥪 Schønnemann 百年丹麥開放三明治",
+    "cuisine": "nordic",
+    "kind": "restaurant",
+    "why": "1877年開業的午餐館，黑麥麵包鋪鯡魚或肉，配一小杯烈酒。",
+    "lat": 55.68264,
+    "lon": 12.576,
+    "url": "https://www.visitcopenhagen.com/copenhagen/planning/schonnemann-gdk412669",
+    "title": "Schønnemann (Visit Copenhagen)",
+    "note": "Lunch only. Closed until 5 January 2027. Inside the theft warn box.",
+    "checked": "2026-12-30"
+   },
+   {
+    "name": "🌭 DØP 圓塔旁有機熱狗攤",
+    "cuisine": "nordic",
+    "kind": "restaurant",
+    "why": "丹麥街頭的熱狗吃法，換成有機香腸和全麥麵包，就在圓塔旁。",
+    "lat": 55.68129,
+    "lon": 12.5759,
+    "url": "https://www.visitcopenhagen.com/copenhagen/planning/dop-gdk412735",
+    "title": "DØP (Visit Copenhagen)",
+    "note": "Street stand, awards listed from 2010 on, so open more than 10 years. Inside the theft warn box.",
+    "checked": "2026-12-30"
+   },
+   {
+    "name": "🦪 Kødbyens Fiskebar 肉品市場裡的海鮮館",
+    "cuisine": "seafood",
+    "kind": "restaurant",
+    "why": "舊肉舖改成的海鮮餐廳，用當天的在地漁獲做菜。",
+    "lat": 55.66796,
+    "lon": 12.55946,
+    "url": "https://guide.michelin.com/en/capital-region/copenhagen/restaurant/kodbyens-fiskebar",
+    "title": "Kødbyens Fiskebar (Michelin Guide)",
+    "note": "Book ahead for dinner. Opening year not on the pages I read, so the 10-year rule is unconfirmed.",
+    "checked": "2026-12-30"
+   },
+   {
+    "name": "🌯 Kebabistan 諾雷布羅旋轉烤肉捲餅",
+    "cuisine": "middle_eastern",
+    "kind": "restaurant",
+    "why": "dürüm 捲餅包現削旋轉烤肉，也有現炸現壓的鷹嘴豆餅。",
+    "lat": 55.69575,
+    "lon": 12.54672,
+    "url": "https://www.theinfatuation.com/copenhagen/reviews/kebabistan",
+    "title": "Kebabistan (The Infatuation)",
+    "note": "A few branches in the city. Opening year not verified. In Nørrebro, which GOV.UK names for extra care late at night, so better for lunch.",
+    "checked": "2026-12-30"
+   },
+   {
+    "name": "🍜 Reffen 港邊貨櫃街頭小吃市集",
+    "cuisine": "market",
+    "kind": "market",
+    "why": "港邊約35個小吃攤，吃各國街頭料理，邊吃邊看水景。",
+    "lat": 55.69312,
+    "lon": 12.6097,
+    "url": "https://www.visitcopenhagen.com/copenhagen/planning/reffen-copenhagen-street-food-gdk1101719",
+    "title": "Reffen (Visit Copenhagen)",
+    "note": "Closed in winter, reopens in March 2027 for its 10th season (reffen.dk). Since 2018, so just under 10 years but a market.",
+    "checked": "2026-12-30"
+   }
+  ],
+  "warsaw": [
+   {
+    "name": "🥟 Bar Bambino 老式牛奶吧波蘭餃子",
+    "cuisine": "polish",
+    "kind": "restaurant",
+    "why": "共產時代留下的平價食堂，點波蘭餃子和湯，裝潢還是1970年代的樣子。",
+    "lat": 52.22677,
+    "lon": 21.01812,
+    "url": "https://www.inyourpocket.com/poland/warsaw/venues/bar-bambino",
+    "title": "Bar Bambino (In Your Pocket)",
+    "note": "Pay first, then collect your food, and expect brisk service. Open 8:00 to 20:00, weekends 9:00 to 18:00 (In Your Pocket). The founding year 1950 appears only in a weak source.",
+    "checked": "2026-12-30"
+   },
+   {
+    "name": "🫙 Pyzy, Flaki Gorące! 罐裝馬鈴薯糰子",
+    "cuisine": "polish",
+    "kind": "restaurant",
+    "why": "布拉加區的華沙老味道：玻璃罐裝的馬鈴薯糰子 pyzy 和熱牛肚湯。",
+    "lat": 52.2529,
+    "lon": 21.04126,
+    "url": "https://tablejourney.com/poland/warsaw/street-food/pyzy-flaki-gorace-street/",
+    "title": "Pyzy, Flaki Gorące! (TableJourney, checked November 2026)",
+    "note": "At Brzeska 29/31, closed Sundays per TableJourney. National Geographic (Nov 2023) praises its tripe soup. A 2018 blog says it had turned three, so open since about 2015. Second branch at Podwale 5.",
+    "checked": "2026-12-30"
+   },
+   {
+    "name": "🍩 Pracownia Cukiernicza Zagoździński 甜甜圈老店",
+    "cuisine": "polish",
+    "kind": "restaurant",
+    "why": "1925年創立的家族小店，賣手工炸的玫瑰餡甜甜圈 pączki。",
+    "lat": 52.23662,
+    "lon": 20.96771,
+    "url": "https://dzieje.pl/wiadomosci/tu-paczki-kupowal-adiutant-pilsudskiego-cukiernia-zagozdzinski-konczy-100-lat",
+    "title": "Zagoździński bakery turns 100 (Dzieje.pl, 2025, in Polish)",
+    "note": "Takeaway counter at Górczewska 15, long lines on Fat Thursday. Confirmed open in 2025, no dated 2026 page found. Position from a listing site. Doughnuts are fried in lard.",
+    "checked": "2026-12-30"
+   },
+   {
+    "name": "🧆 Rusiko 喬治亞起司麵包與湯餃",
+    "cuisine": "georgian",
+    "kind": "restaurant",
+    "why": "喬治亞主廚開的餐館，點起司麵包 khachapuri 和湯餃 khinkali。",
+    "lat": 52.24366,
+    "lon": 21.00766,
+    "url": "https://guide.michelin.com/en/masovia/warsaw/restaurant/rusiko",
+    "title": "Rusiko (Michelin Guide)",
+    "note": "Now at Wierzbowa 11 (Michelin). In Your Pocket still shows the old address on Al. Ujazdowskie. Open since April 2015 per a map listing and a 2015 review.",
+    "checked": "2026-12-30"
+   },
+   {
+    "name": "🧺 Hala Koszyki 新藝術風格市場美食街",
+    "cuisine": "market",
+    "kind": "market",
+    "why": "1909年落成的市場改成美食大廳，波蘭、泰國、印度和墨西哥菜都有。",
+    "lat": 52.22222,
+    "lon": 21.01083,
+    "url": "https://go2warsaw.pl/en/where-to-eat-in-warsaw/",
+    "title": "Where to eat in Warsaw (Warsaw Tourism Office)",
+    "note": "Food hall since 2016. Closing times differ between pages (23:00 to 01:00).",
+    "checked": "2026-12-30"
    }
   ]
  }

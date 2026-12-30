@@ -338,12 +338,12 @@ test('park and ride: a place to leave the car near each city, with its sources',
   }
 });
 
-test('food beyond Asia: local and world cuisines for the cities outside Asia, each with what to eat and a page', () => {
-  const { cities, checked } = JSON.parse(read('data/foods.json'));
+test('food: local and world cuisines for cities the catalogue left without them, each with what to eat and a page', () => {
+  const { cities, checked } = JSON.parse(read('data/foods.json')), big = JSON.parse(read('data/big_cities.json')).cities;
   assert.match(checked, /^20\d\d-\d\d-\d\d$/);
   assert.ok(Object.keys(cities).length >= 39, `only ${Object.keys(cities).length} cities`);
   for (const [id, list] of Object.entries(cities)) {
-    const m = D.CITY_MICRO[id], [lat, lon] = m?.center || [];
+    const m = D.CITY_MICRO[id] || big[id]?.micro, [lat, lon] = m?.center || [];
     assert.ok(m && list.length >= 1 && list.length <= 5, id);
     const red = m.zones.filter(z => z.tier === 'danger').map(z => [Math.min(...z.coords.map(c => c[0])), Math.max(...z.coords.map(c => c[0])), Math.min(...z.coords.map(c => c[1])), Math.max(...z.coords.map(c => c[1]))]);
     const names = new Set((m.foods || []).map(f => f.name));
@@ -513,18 +513,18 @@ test('legs over water are never drawn as roads', () => {
 });
 
 test('later research only adds to the catalogue, and every entry has a source', () => {
-  const { cities } = JSON.parse(read('data/expansion_eu_ea.json'));
+  const big = JSON.parse(read('data/big_cities.json')).cities, cities = { ...JSON.parse(read('data/expansion_eu_ea.json')).cities, ...big };
   const inBox = ([lat, lon], z) => lat <= z.coords[0][0] && lat >= z.coords[2][0] && lon >= z.coords[0][1] && lon <= z.coords[1][1];
   const ids = new Set(Object.values(D.CITY_ATTRACTIONS).flat().map(a => a.id));
   for (const [id, c] of Object.entries(cities)) {
-    assert.ok(/^(EU|EA)-/.test(D.POIS[id].state), id);
+    assert.ok(big[id] ? !c.attractions : /^(EU|EA)-/.test(D.POIS[id].state), id);
     assert.ok(!D.CITY_ATTRACTIONS[id] && !(c.micro && D.CITY_MICRO[id]), `${id} would replace original data`);
     const near = o => Math.abs(o.lat - D.POIS[id].lat) < 1.2 && Math.abs(o.lon - D.POIS[id].lon) < 1.2;
-    for (const o of [...c.attractions, ...(c.micro?.zones || [])]) {
+    for (const o of [...(c.attractions || []), ...(c.micro?.zones || [])]) {
       assert.ok(o.sources.length && o.sources.every(s => /^https?:\/\//.test(s.url) && s.title), o.name);
       assert.match(o.checked, /^\d{4}-\d\d-\d\d$/);
     }
-    for (const a of c.attractions) {
+    for (const a of c.attractions || []) {
       assert.ok(!ids.has(a.id), a.id);
       ids.add(a.id);
       for (const k of ['hours', 'cutoff', 'reserve', 'resUrl', 'review']) assert.ok(a[k], `${a.name}: ${k}`);
@@ -542,7 +542,24 @@ test('later research only adds to the catalogue, and every entry has a source', 
       if (z.tier === 'safe') for (const w of zones) if (w.tier !== 'safe') assert.ok(!w.coords.some(p => inBox(p, z)) && !z.coords.some(p => inBox(p, w)), `${z.name} overlaps ${w.name}`);
     }
     const china = D.POIS[id].state === 'EA-CN';
-    for (const p of [...zones.flatMap(z => z.coords), ...[...viral, ...foods, ...c.attractions].map(s => [s.lat, s.lon])]) assert.equal(core.isInMainlandChina(...p), china, `${id} ${p}`);
+    for (const p of [...zones.flatMap(z => z.coords), ...[...viral, ...foods, ...(c.attractions || [])].map(s => [s.lat, s.lon])]) assert.equal(core.isInMainlandChina(...p), china, `${id} ${p}`);
+  }
+  assert.ok(Object.keys(big).length >= 11);
+});
+
+test('what a stop looks like is told from pages that were read, and nothing in it is about prices or bookings', () => {
+  const { checked, stops } = JSON.parse(read('data/intros.json')), seen = new Set();
+  assert.match(checked, /^20\d\d-\d\d-\d\d$/);
+  assert.ok(Object.keys(stops).length >= 12);
+  for (const [id, { text, sources, views }] of Object.entries(stops)) {
+    for (const [where, x] of [[id, { text, sources }], ...Object.entries(views || {}).map(([k, v]) => [`${id} ${k}`, v])]) {
+      assert.ok(/\p{Script=Han}/u.test(x.text) && x.text.endsWith('。') && x.text.length <= 180, `${where}: ${x.text}`);
+      assert.ok(x.sources.length && x.sources.every(s => /^https?:\/\//.test(s.url) && s.title), where);
+      assert.doesNotMatch(x.text, /門票|預約|停車|[$€£]/, where);
+      assert.ok(!seen.has(x.text), where);
+      seen.add(x.text);
+    }
+    assert.ok(D.POIS[id], id);
   }
 });
 
@@ -2565,6 +2582,8 @@ test('the page carries its data in the order they are needed, and says which ver
   assert.ok(Object.keys(D.POIS).every(id => id in places.POIS));
   assert.ok(routes.ROAD_LINES.roads.length > 900 && !places.ROAD_LINES, 'no figures without the roads');
   for (const id of ['la', 'zion']) assert.ok(places.POIS[id].name && !places.POIS[id].summary && cards.POIS[id].summary && cards.POIS[id].truth.fact, id);
+  assert.deepEqual(Object.keys(places.CITY_MICRO), Object.keys(cards.CITY_MICRO));
+  assert.ok(places.CITY_MICRO.la.center && !places.CITY_MICRO.la.zones && cards.CITY_MICRO.la.zones.length, 'the zones come with the cards');
   // A large part comes in pieces, each told of as it arrives, and only the last one says that the part is here.
   for (const [, id] of ids.slice(1)) assert.ok(page.includes(`</script>\n<script>dispatchEvent(new CustomEvent('${/-\d+$/.test(id) ? 'piece' : 'data'}', { detail: '${id}' }))</script>`), id);
   assert.deepEqual(ids.map(m => m[1]).filter(id => !/-\d+$/.test(id)), ['places', 'routes', 'cards', 'english']);

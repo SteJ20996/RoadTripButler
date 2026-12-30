@@ -29,6 +29,11 @@ for (const [id, city] of Object.entries(more.cities)) {
   }
   if (city.notice) (data.NOTICES ||= {})[id] = city.notice;
 }
+// Safety zones and photo spots for large cities whose original cards had none.
+for (const [id, { micro }] of Object.entries(JSON.parse(read('data/big_cities.json')).cities)) {
+  if (data.CITY_MICRO[id]) throw new Error(`big_cities.json: ${id} already has a city map`);
+  data.CITY_MICRO[id] = micro;
+}
 addStops(data, JSON.parse(read('data/east_parks.json')));
 addStops(data, JSON.parse(read('data/world_stops.json')));
 addStops(data, JSON.parse(read('data/more_stops.json')));
@@ -43,7 +48,7 @@ const foods = JSON.parse(read('data/foods.json'));
 for (const [id, list] of Object.entries(foods.cities)) {
   const micro = data.CITY_MICRO[id];
   if (!micro) throw new Error(`foods.json: ${id} has no city map`);
-  micro.foods = [...(micro.foods || []), ...list.map(({ name, why, lat, lon, url, title }) => ({ name, why, lat, lon, url, title, checked: foods.checked }))];
+  micro.foods = [...(micro.foods || []), ...list.map(({ name, why, lat, lon, url, title, checked = foods.checked }) => ({ name, why, lat, lon, url, title, checked }))];
 }
 
 // Two original texts name the project's internal code or a map standard; visitors get plain words. Temple Square has a new address.
@@ -135,6 +140,17 @@ for (const id of Object.keys(data.COSTS.tickets)) if (!data.POIS[id]) throw new 
   data.PHOTO_SITES = Object.fromEntries(Object.entries(sites).map(([host, { name }]) => [host, name]));
 }
 for (const id of Object.keys(data.PHOTOS)) if (!data.POIS[id]) throw new Error(`photos.json: unknown stop ${id}`);
+// What a stop looks like, in words of its own: on its card, and what one sees from its viewpoints. One line of sources for all of it.
+{
+  const { checked, stops } = JSON.parse(read('data/intros.json'));
+  data.INTROS = {};
+  for (const [id, { text, sources = [], views = {} }] of Object.entries(stops)) {
+    if (!data.POIS[id]) throw new Error(`intros.json: unknown stop ${id}`);
+    for (const name of Object.keys(views)) if (!data.GUIDES[id]?.viewpoints.some(v => v.name === name)) throw new Error(`intros.json: no viewpoint ${id} ${name}`);
+    const all = [...sources, ...Object.values(views).flatMap(v => v.sources)];
+    data.INTROS[id] = { ...(text && { text }), ...(Object.keys(views).length && { views: Object.fromEntries(Object.entries(views).map(([k, v]) => [k, v.text])) }), checked, sources: all.filter((x, i) => all.findIndex(y => y.url === x.url) === i) };
+  }
+}
 data.DRIVING = JSON.parse(read('data/driving.json'));
 for (const c of Object.values(data.DRIVING.countries)) { delete c.why; delete c.unsure; } // for whoever checks the data, not for the page
 // What helps on the road there, by country: renting, fuel, parking and so on. The kinds are named in src/app.js.
@@ -230,7 +246,7 @@ const json = v => JSON.stringify(v).replace(/</g, '\\u003c');
 const script = code => `<script>\n${code.replace(/<\/script/gi, '<\\/script')}\n</script>`;
 // The data in the order they are needed, see src/load.js. What comes last leaves empty lists behind, for the app to begin with.
 const CARD_ONLY = ['sources', 'truth', 'cutoff', 'summary', 'why', 'reserve', 'resUrl', 'hours', 'tour', 'url'];
-const EMPTY = { CITY_ATTRACTIONS: {}, GUIDES: {}, PARK_ROADS: { parks: {} }, AIR: { rides: {}, places: {}, operators: {} }, US_CAMPS: { parks: {} }, DRIVING: { countries: {} }, TRANSIT: { cities: {} }, LIMITS: { stops: {} }, PARKING: { stops: {} },
+const EMPTY = { INTROS: {}, CITY_ATTRACTIONS: {}, GUIDES: {}, PARK_ROADS: { parks: {} }, AIR: { rides: {}, places: {}, operators: {} }, US_CAMPS: { parks: {} }, DRIVING: { countries: {} }, TRANSIT: { cities: {} }, LIMITS: { stops: {} }, PARKING: { stops: {} },
   CLIMATE: {}, UNI_LISTS: {}, SOS: { countries: {}, regions: {}, cities: {}, consular: [], at: {} }, CHECKS: { stops: {} }, NOTICES: {}, PHOTOS: {}, PHOTO_TERMS: {}, PHOTO_SITES: {} };
 const ROUTING = { ROAD_LINES: null, ROAD_COUNTRIES: null, PORT_ROADS: null, WINTER: null, LODGING: null, VISIT_HOURS: {}, STAYS: { stops: {}, sights: {} }, HOPS: { airports: {}, airlines: {}, routes: {}, eu: {} }, FERRIES: { ports: {}, firms: {}, lines: [] }, FERRY_WAYS: {},
   PASSES: { atb: {}, passes: {}, stops: {} }, COSTS: { fuel: {}, tolls: {}, tickets: {}, areas: {}, crossings: [] }, CRUISE: { lines: {}, ports: {} } };
@@ -240,6 +256,10 @@ for (const [key, value] of Object.entries(data)) {
     const pick = keep => Object.fromEntries(Object.entries(value).map(([id, p]) => [id, Object.fromEntries(Object.entries(p).filter(([k]) => CARD_ONLY.includes(k) !== keep))]));
     parts.places.POIS = pick(true);
     parts.cards.POIS = pick(false);
+  } else if (key === 'CITY_MICRO') {
+    // where a city stands comes first; its zones, foods and photo spots are only drawn close by
+    parts.places.CITY_MICRO = Object.fromEntries(Object.entries(value).map(([id, { center, zoom }]) => [id, { center, zoom }]));
+    parts.cards.CITY_MICRO = Object.fromEntries(Object.entries(value).map(([id, { center, zoom, ...rest }]) => [id, rest]));
   } else if (key === 'ICE') {
     // what the map and the lists need comes first, what only the cards say comes later
     const LATER = ['what', 'rule', 'sources', 'firms', 'prices'], pick = later => Object.fromEntries(['sites', 'ways'].map(kind => [kind,
