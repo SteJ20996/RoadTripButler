@@ -1927,6 +1927,2141 @@
     ],
     "foods": []
    }
+  },
+  "naples": {
+   "micro": {
+    "center": [
+     40.83583,
+     14.24861
+    ],
+    "zoom": 12,
+    "zones": [
+     {
+      "name": "聖塔露琪亞與王宮周邊 Santa Lucia and the Royal Palace area",
+      "tier": "safe",
+      "score": 90,
+      "grade": "A+",
+      "note": "三家指南推薦住的老海濱區，走路就到王宮、歌劇院和海邊。",
+      "hotels": "Chiaja Hotel de Charme / MH Design Hotel",
+      "coords": [
+       [
+        40.8372,
+        14.2436
+       ],
+       [
+        40.8372,
+        14.25
+       ],
+       [
+        40.8323,
+        14.25
+       ],
+       [
+        40.8323,
+        14.2436
+       ]
+      ],
+      "sources": [
+       {
+        "title": "The best areas to stay in Naples (Time Out)",
+        "url": "https://www.timeout.com/naples/travel/where-to-stay-in-naples"
+       },
+       {
+        "title": "What is the best area to stay in Naples? (Rough Guides)",
+        "url": "https://www.roughguides.com/articles/best-area-to-stay-in-naples/"
+       },
+       {
+        "title": "Naples' best neighborhoods (Lonely Planet)",
+        "url": "https://www.lonelyplanet.com/articles/best-neighborhoods-in-naples"
+       }
+      ],
+      "checked": "2026-12-30"
+     },
+     {
+      "name": "波西利波 Posillipo",
+      "tier": "safe",
+      "score": 88,
+      "grade": "A",
+      "note": "指南推薦給情侶的山坡住宅區，安靜、看得到海灣，但離市中心遠、大眾運輸少。",
+      "hotels": "Hotel Paradiso / B&B La Bouganville",
+      "coords": [
+       [
+        40.827,
+        14.1935
+       ],
+       [
+        40.827,
+        14.2176
+       ],
+       [
+        40.803,
+        14.2176
+       ],
+       [
+        40.803,
+        14.1935
+       ]
+      ],
+      "sources": [
+       {
+        "title": "What is the best area to stay in Naples? (Rough Guides)",
+        "url": "https://www.roughguides.com/articles/best-area-to-stay-in-naples/"
+       }
+      ],
+      "checked": "2026-12-30"
+     },
+     {
+      "name": "貝里尼廣場到但丁廣場、主教座堂街 Piazza Bellini, Piazza Dante and Via Duomo",
+      "tier": "warn",
+      "score": 54,
+      "grade": "C",
+      "note": "省督 2025 年 10 月起把這一帶列為「紅區」，2026 年 1 月續 3 個月，夜生活是重點。",
+      "advice": "晚上走人多的大街，看到爭吵就離開，手機收進包裡。",
+      "coords": [
+       [
+        40.856,
+        14.249
+       ],
+       [
+        40.856,
+        14.2628
+       ],
+       [
+        40.847,
+        14.2628
+       ],
+       [
+        40.847,
+        14.249
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Zone rosse a Napoli, sì della Prefettura (Il Mattino, 1/2026)",
+        "url": "https://www.ilmattino.it/napoli/cronaca/zone_rosse_si_prefettura_riflettori_puntati_sulla_movida_piu_controlli_cinque_aree-9303972.html"
+       },
+       {
+        "title": "Il Prefetto definisce le nuove Zone Rosse (I Fatti di Napoli, 10/2025)",
+        "url": "https://www.ifattidinapoli.it/art_napoli_prefetto_definisce_le_nuove_zone_rosse.html"
+       }
+      ],
+      "checked": "2026-12-30"
+     },
+     {
+      "name": "梅爾傑利納到帕特諾佩濱海路 Seafront from Mergellina to Via Partenope",
+      "tier": "warn",
+      "score": 60,
+      "grade": "C+",
+      "note": "省督 2026 年 1 月再列為「紅區」3 個月，理由是輕型犯罪容易發生。",
+      "advice": "散步時包包斜背在內側，手機和相機別放在矮牆或桌上。",
+      "coords": [
+       [
+        40.832,
+        14.218
+       ],
+       [
+        40.832,
+        14.2497
+       ],
+       [
+        40.823,
+        14.2497
+       ],
+       [
+        40.823,
+        14.218
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Prefettura istituisce cinque zone rosse (Napolitan.it, 17 Jan 2026)",
+        "url": "https://napolitan.it/2026/01/17/158208/napoli-prefettura-istituisce-cinque-zone-rosse-per-tre-mesi-potenziati-controlli-in-aree-sensibili/"
+       },
+       {
+        "title": "Il Prefetto definisce le nuove Zone Rosse (I Fatti di Napoli, 10/2025)",
+        "url": "https://www.ifattidinapoli.it/art_napoli_prefetto_definisce_le_nuove_zone_rosse.html"
+       }
+      ],
+      "checked": "2026-12-30"
+     },
+     {
+      "name": "加里波底廣場到卡普阿納門 Piazza Garibaldi to Porta Capuana",
+      "tier": "danger",
+      "score": 34,
+      "grade": "D-",
+      "note": "省督列為「紅區」；2025 年到 2026 年初，車站一帶是警方驅離最多的地方。",
+      "advice": "轉車就待在站內，晚上搭計程車進出，別走站後和城門邊的巷子。",
+      "coords": [
+       [
+        40.858,
+        14.2635
+       ],
+       [
+        40.858,
+        14.2735
+       ],
+       [
+        40.8495,
+        14.2735
+       ],
+       [
+        40.8495,
+        14.2635
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Zone rosse a Napoli, sì della Prefettura (Il Mattino, 1/2026)",
+        "url": "https://www.ilmattino.it/napoli/cronaca/zone_rosse_si_prefettura_riflettori_puntati_sulla_movida_piu_controlli_cinque_aree-9303972.html"
+       },
+       {
+        "title": "Il Prefetto definisce le nuove Zone Rosse (I Fatti di Napoli, 10/2025)",
+        "url": "https://www.ifattidinapoli.it/art_napoli_prefetto_definisce_le_nuove_zone_rosse.html"
+       }
+      ],
+      "checked": "2026-12-30"
+     }
+    ],
+    "viral": [
+     {
+      "name": "聖馬蒂諾觀景台 Belvedere San Martino",
+      "lat": 40.84411,
+      "lon": 14.24086
+     },
+     {
+      "name": "聖安東尼教堂露台 Terrazza di Sant'Antonio a Posillipo",
+      "lat": 40.82807,
+      "lon": 14.21819
+     }
+    ],
+    "foods": []
+   }
+  },
+  "guangzhou": {
+   "micro": {
+    "center": [
+     23.13,
+     113.26
+    ],
+    "zoom": 12,
+    "zones": [
+     {
+      "name": "珠江新城 Zhujiang New Town",
+      "tier": "safe",
+      "score": 96,
+      "grade": "A+",
+      "note": "新市中心，走路到花城廣場和省博物館，看得到廣州塔夜景；離老城要搭地鐵。",
+      "hotels": "Four Seasons Hotel Guangzhou / W Guangzhou",
+      "coords": [
+       [
+        23.129,
+        113.312
+       ],
+       [
+        23.129,
+        113.332
+       ],
+       [
+        23.1155,
+        113.332
+       ],
+       [
+        23.1155,
+        113.312
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Where to Stay in Guangzhou (China Highlights)",
+        "url": "https://www.chinahighlights.com/guangzhou/hotel.htm"
+       },
+       {
+        "title": "The ultimate guide to Guangzhou (Cathay, June 2026)",
+        "url": "https://www.cathaypacific.com/cx/en_BE/inspiration/travel/what-to-see-eat-do-guangzhou.html"
+       }
+      ],
+      "checked": "2026-12-30"
+     },
+     {
+      "name": "沙面 Shamian Island",
+      "tier": "safe",
+      "score": 94,
+      "grade": "A+",
+      "note": "綠樹和歐式洋樓的小島，安靜，走橋就到老西關；多是老飯店。",
+      "hotels": "White Swan Hotel / Guangdong Victory Hotel",
+      "coords": [
+       [
+        23.1122,
+        113.2345
+       ],
+       [
+        23.1122,
+        113.2445
+       ],
+       [
+        23.1068,
+        113.2445
+       ],
+       [
+        23.1068,
+        113.2345
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Where to Stay in Guangzhou (China Highlights)",
+        "url": "https://www.chinahighlights.com/guangzhou/hotel.htm"
+       },
+       {
+        "title": "The ultimate guide to Guangzhou (Cathay, June 2026)",
+        "url": "https://www.cathaypacific.com/cx/en_BE/inspiration/travel/what-to-see-eat-do-guangzhou.html"
+       }
+      ],
+      "checked": "2026-12-30"
+     },
+     {
+      "name": "白雲機場航站區 Baiyun Airport terminals",
+      "tier": "warn",
+      "score": 60,
+      "grade": "C+",
+      "note": "有計程車議價、拒載、超收；2026 年到夏天為止，機場已查處 696 宗客運違規。",
+      "advice": "只在排班站上車、要求跳錶，先掃現場的車資預估碼；有糾紛打 12345。",
+      "coords": [
+       [
+        23.405,
+        113.291
+       ],
+       [
+        23.405,
+        113.321
+       ],
+       [
+        23.378,
+        113.321
+       ],
+       [
+        23.378,
+        113.291
+       ]
+      ],
+      "sources": [
+       {
+        "title": "广州严厉打击的哥违规收费等行为 (廣州日報, 2026-09-17)",
+        "url": "https://news.dayoo.com/guangzhou/202609/17/139995_55004537.htm"
+       },
+       {
+        "title": "广州整治白云机场出租车营运乱象 (廣州日報, 2026-07-28)",
+        "url": "https://news.dayoo.com/guangzhou/202607/28/139995_54984765.htm"
+       }
+      ],
+      "checked": "2026-12-30"
+     },
+     {
+      "name": "廣州南站 Guangzhou South Railway Station",
+      "tier": "warn",
+      "score": 60,
+      "grade": "C+",
+      "note": "高鐵站；2026 年秋季廣交會前，交通執法在這裡重點查處非法載客和計程車議價。",
+      "advice": "別跟上前攬客的司機走，搭地鐵或到計程車上客區排隊。",
+      "coords": [
+       [
+        22.998,
+        113.257
+       ],
+       [
+        22.998,
+        113.274
+       ],
+       [
+        22.985,
+        113.274
+       ],
+       [
+        22.985,
+        113.257
+       ]
+      ],
+      "sources": [
+       {
+        "title": "广交会首日广州严查客运违章 (廣州日報, 2026-10-15)",
+        "url": "https://news.dayoo.com/gzrbrmt/202610/15/170645_55013363.htm"
+       }
+      ],
+      "checked": "2026-12-30"
+     }
+    ],
+    "viral": [
+     {
+      "name": "海心橋 Haixin Bridge",
+      "lat": 23.1111,
+      "lon": 113.31355
+     },
+     {
+      "name": "花城廣場南端 Huacheng Square (south end)",
+      "lat": 23.1184,
+      "lon": 113.31906
+     }
+    ],
+    "foods": []
+   }
+  },
+  "abudhabi": {
+   "micro": {
+    "center": [
+     24.4539,
+     54.3773
+    ],
+    "zoom": 12,
+    "zones": [
+     {
+      "name": "薩迪亞特島 Saadiyat Island",
+      "tier": "safe",
+      "score": 93,
+      "grade": "A+",
+      "note": "博物館區與白沙灘所在的島，飯店多在北岸海邊",
+      "hotels": "The St. Regis Saadiyat Island Resort / Park Hyatt Abu Dhabi",
+      "coords": [
+       [
+        24.556,
+        54.405
+       ],
+       [
+        24.556,
+        54.439
+       ],
+       [
+        24.527,
+        54.439
+       ],
+       [
+        24.527,
+        54.405
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Where to go in Abu Dhabi: the 6 must-visit neighborhoods - Lonely Planet",
+        "url": "https://www.lonelyplanet.com/articles/best-neighborhoods-in-abu-dhabi"
+       },
+       {
+        "title": "A guide to Abu Dhabi's Saadiyat Island: Where to eat, shop, visit and stay | The National",
+        "url": "https://www.thenationalnews.com/lifestyle/a-guide-to-abu-dhabi-s-saadiyat-island-where-to-eat-shop-visit-and-stay-1.985325"
+       }
+      ],
+      "checked": "2026-12-30"
+     },
+     {
+      "name": "亞斯島 Yas Island",
+      "tier": "safe",
+      "score": 91,
+      "grade": "A+",
+      "note": "主題樂園、賽車場與商場集中的島，適合帶孩子住",
+      "hotels": "W Abu Dhabi – Yas Island / Hilton Abu Dhabi Yas Island",
+      "coords": [
+       [
+        24.489,
+        54.589
+       ],
+       [
+        24.489,
+        54.622
+       ],
+       [
+        24.459,
+        54.622
+       ],
+       [
+        24.459,
+        54.589
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Where to go in Abu Dhabi: the 6 must-visit neighborhoods - Lonely Planet",
+        "url": "https://www.lonelyplanet.com/articles/best-neighborhoods-in-abu-dhabi"
+       },
+       {
+        "title": "Yas Island Hotels Abu Dhabi - From 3-star Comfort to 5-star Luxury",
+        "url": "https://www.yasisland.com/en/hotels"
+       }
+      ],
+      "checked": "2026-12-30"
+     },
+     {
+      "name": "穆薩法與 ICAD 工業區 Musaffah and the ICAD industrial zone",
+      "tier": "warn",
+      "score": 48,
+      "grade": "C-",
+      "note": "2026/3 和 2026/4，被攔截的無人機等碎片 3 次掉在這一帶，7 人受傷",
+      "advice": "沒事不必進去；警報響起就進室內，不碰也不拍碎片",
+      "coords": [
+       [
+        24.3465,
+        54.47
+       ],
+       [
+        24.3465,
+        54.5045
+       ],
+       [
+        24.315,
+        54.5045
+       ],
+       [
+        24.315,
+        54.47
+       ]
+      ],
+      "sources": [
+       {
+        "title": "UAE: Debris falls on Abu Dhabi warehouse, Mussafah facility after drone interception",
+        "url": "https://gulfnews.com/uae/uae-debris-falls-on-abu-dhabi-warehouse-mussafah-facility-after-drone-interception-1.500460650"
+       },
+       {
+        "title": "Six injured in Abu Dhabi by debris from intercepted drone: Media office - L'Orient Today",
+        "url": "https://today.lorientlejour.com/article/1497559/six-injured-in-abu-dhabi-by-debris-from-intercepted-drone-media-office.html"
+       },
+       {
+        "title": "Debris from Intercepted Threat Falls in Abu Dhabi Industrial Area, One Injured | arabtimes",
+        "url": "https://www.arabtimesonline.com/news/debris-from-intercepted-threat-falls-in-abu-dhabi-industrial-area-one-injured"
+       },
+       {
+        "title": "Safety and security - United Arab Emirates travel advice - GOV.UK",
+        "url": "https://www.gov.uk/foreign-travel-advice/united-arab-emirates/safety-and-security"
+       }
+      ],
+      "checked": "2026-12-30"
+     }
+    ],
+    "viral": [
+     {
+      "name": "尊嚴綠洲倒影池（望大清真寺） Wahat Al Karama",
+      "lat": 24.41347,
+      "lon": 54.47876
+     },
+     {
+      "name": "濱海大道防波堤（望天際線） Corniche Breakwater",
+      "lat": 24.47668,
+      "lon": 54.33103
+     }
+    ],
+    "foods": []
+   }
+  },
+  "hcmc": {
+   "micro": {
+    "center": [
+     10.8231,
+     106.6297
+    ],
+    "zoom": 12,
+    "zones": [
+     {
+      "name": "舊第三郡 Former District 3 (Xuan Hoa, Ban Co)",
+      "tier": "safe",
+      "score": 92,
+      "grade": "A+",
+      "note": "林蔭路和老別墅的住宅區，比濱城一帶安靜；走路可到戰爭遺跡博物館。",
+      "hotels": "Hôtel des Arts Saigon / Wink Hotel Saigon Centre",
+      "coords": [
+       [
+        10.7925,
+        106.681
+       ],
+       [
+        10.7925,
+        106.7015
+       ],
+       [
+        10.775,
+        106.7015
+       ],
+       [
+        10.775,
+        106.681
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Where to Stay in Ho Chi Minh City (Lonely Planet, November 2026)",
+        "url": "https://www.lonelyplanet.com/articles/best-neighborhoods-ho-chi-minh-city-saigon"
+       }
+      ],
+      "checked": "2026-12-30"
+     },
+     {
+      "name": "草田 Thao Dien",
+      "tier": "safe",
+      "score": 90,
+      "grade": "A+",
+      "note": "河灣裡的外國人社區，咖啡館、畫廊和餐廳走路可到；進市中心要搭車。",
+      "hotels": "Nexus House / Villa Song Saigon",
+      "coords": [
+       [
+        10.8175,
+        106.7255
+       ],
+       [
+        10.8175,
+        106.745
+       ],
+       [
+        10.8005,
+        106.745
+       ],
+       [
+        10.8005,
+        106.7255
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Where to Stay in Ho Chi Minh City (Lonely Planet, November 2026)",
+        "url": "https://www.lonelyplanet.com/articles/best-neighborhoods-ho-chi-minh-city-saigon"
+       }
+      ],
+      "checked": "2026-12-30"
+     },
+     {
+      "name": "碧文街背包客區 Bui Vien backpacker area",
+      "tier": "warn",
+      "score": 54,
+      "grade": "C",
+      "note": "夜店街，2026 年初警方破獲按摩店賣淫集團；2025 年有遊客被打，扒竊也常見。",
+      "advice": "酒吧和按摩先問清價格，飲料不離手；手機別拿在路邊，小心飛車搶。",
+      "coords": [
+       [
+        10.7705,
+        106.689
+       ],
+       [
+        10.7705,
+        106.6975
+       ],
+       [
+        10.7645,
+        106.6975
+       ],
+       [
+        10.7645,
+        106.689
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Spa raids on Bui Vien expose organized prostitution network (VnExpress, January 2026)",
+        "url": "https://e.vnexpress.net/news/news/spa-raids-on-vietnam-s-backpacker-street-bui-vien-expose-organized-prostitution-network-5004709.html"
+       },
+       {
+        "title": "Vietnamese men summoned for attacking foreigner (Tuoi Tre News, May 2025)",
+        "url": "https://news.tuoitre.vn/3-vietnamese-men-summoned-for-attacking-foreigner-in-ho-chi-minh-city-103250518155435455.htm"
+       },
+       {
+        "title": "Theft and pickpockets in Vietnam (vietnamtourism.com)",
+        "url": "https://www.vietnamtourism.com/en/theft-and-pickpockets-in-vietnam-common-scams-and-how-to-stay-safe"
+       }
+      ],
+      "checked": "2026-12-30"
+     }
+    ],
+    "viral": [
+     {
+      "name": "守添河濱公園 Saigon Riverside Park",
+      "lat": 10.77167,
+      "lon": 106.70974
+     },
+     {
+      "name": "星光橋 Starlight Bridge",
+      "lat": 10.72479,
+      "lon": 106.71857
+     }
+    ],
+    "foods": []
+   }
+  },
+  "manila": {
+   "micro": {
+    "center": [
+     14.59583,
+     120.97722
+    ],
+    "zoom": 12,
+    "zones": [
+     {
+      "name": "奧蒂加斯中心 Ortigas Center",
+      "tier": "safe",
+      "score": 91,
+      "grade": "A+",
+      "note": "和馬卡蒂並列的商業區，購物中心和餐廳集中，往帕西格、奎松市都方便。",
+      "hotels": "Marco Polo Ortigas Manila / Discovery Suites",
+      "coords": [
+       [
+        14.5925,
+        121.0545
+       ],
+       [
+        14.5925,
+        121.066
+       ],
+       [
+        14.579,
+        121.066
+       ],
+       [
+        14.579,
+        121.0545
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Manila (Rough Guides)",
+        "url": "https://www.roughguides.com/philippines/manila/"
+       },
+       {
+        "title": "A holiday stay in the heart of Ortigas (Daily Tribune, December 2026)",
+        "url": "https://tribune.net.ph/2026/12/21/a-holiday-stay-in-the-heart-of-ortigas"
+       },
+       {
+        "title": "Marco Polo Ortigas Manila",
+        "url": "https://www.marcopolohotels.com/en/marco-polo-ortigas-manila"
+       }
+      ],
+      "checked": "2026-12-30"
+     },
+     {
+      "name": "奎松市提莫大道與托馬斯莫拉托大道 Timog and Tomas Morato, Quezon City",
+      "tier": "safe",
+      "score": 89,
+      "grade": "A",
+      "note": "奎松市的旅館幾乎都在這兩條大道周圍，餐廳和夜生活走路可到。",
+      "hotels": "Luxent Hotel / Citadines Roces Quezon City",
+      "coords": [
+       [
+        14.6385,
+        121.0265
+       ],
+       [
+        14.6385,
+        121.0385
+       ],
+       [
+        14.6275,
+        121.0385
+       ],
+       [
+        14.6275,
+        121.0265
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Manila (Rough Guides)",
+        "url": "https://www.roughguides.com/philippines/manila/"
+       },
+       {
+        "title": "Citadines Roces Quezon City",
+        "url": "https://www.discoverasr.com/en/citadines/philippines/citadines-roces-quezon-city"
+       },
+       {
+        "title": "Luxent Hotel",
+        "url": "https://www.luxenthotel.com/"
+       }
+      ],
+      "checked": "2026-12-30"
+     },
+     {
+      "name": "馬拉提與埃爾米塔 Malate and Ermita",
+      "tier": "warn",
+      "score": 48,
+      "grade": "C-",
+      "note": "2025 年兩名日本人下計程車時遭槍殺；2026 年夏天一名韓國人白天被持槍搶劫。",
+      "advice": "叫車直接到門口，手機和包包別露在外面；遇到持槍的人不要反抗。",
+      "coords": [
+       [
+        14.58,
+        120.979
+       ],
+       [
+        14.58,
+        120.9925
+       ],
+       [
+        14.563,
+        120.9925
+       ],
+       [
+        14.563,
+        120.979
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Malate shooting victims Japanese nationals (Daily Tribune, August 2025)",
+        "url": "https://tribune.net.ph/2025/08/18/malate-shooting-victims-japanese-nationals-mpd"
+       },
+       {
+        "title": "Armed robbers fall (Daily Tribune, July 2026)",
+        "url": "https://tribune.net.ph/2026/07/14/armed-robbers-fall"
+       }
+      ],
+      "checked": "2026-12-30"
+     },
+     {
+      "name": "馬卡蒂市中心夜間 Central Makati at night",
+      "tier": "warn",
+      "score": 60,
+      "grade": "C+",
+      "note": "日本外務省 2025 年就馬卡蒂等地的持槍搶劫示警；2026 年夏天有餐廳客人被搶。",
+      "advice": "晚上叫車到門口，不走沒人的地下道；手機別拿在手上，遇搶不要反抗。",
+      "coords": [
+       [
+        14.5675,
+        121.013
+       ],
+       [
+        14.5675,
+        121.0335
+       ],
+       [
+        14.549,
+        121.0335
+       ],
+       [
+        14.549,
+        121.013
+       ]
+      ],
+      "sources": [
+       {
+        "title": "マニラ首都圏における強盗事件の連続発生に伴う注意喚起 (Ministry of Foreign Affairs of Japan, May 2025)",
+        "url": "https://www.anzen.mofa.go.jp/info/pcspotinfo_2025C019.html"
+       },
+       {
+        "title": "Makati security concerns rise following reports of alleged crimes (Interaksyon, July 2026)",
+        "url": "https://interaksyon.philstar.com/trends-spotlights/2026/07/30/317108/makati-security-concerns-rise-reports-alleged-crimes/"
+       },
+       {
+        "title": "There goes dinner (The Philippine Star, July 2026)",
+        "url": "https://www.philstar.com/business/2026/07/31/2545859/there-goes-dinner"
+       }
+      ],
+      "checked": "2026-12-30"
+     }
+    ],
+    "viral": [
+     {
+      "name": "瓊斯橋 Jones Bridge",
+      "lat": 14.59582,
+      "lon": 120.97731
+     },
+     {
+      "name": "馬尼拉灣濱海步道 Baywalk",
+      "lat": 14.56854,
+      "lon": 120.98277
+     }
+    ],
+    "foods": []
+   }
+  },
+  "marrakech": {
+   "micro": {
+    "center": [
+     31.6295,
+     -7.9811
+    ],
+    "zoom": 12,
+    "zones": [
+     {
+      "name": "蓋利茲新城 Guéliz",
+      "tier": "safe",
+      "score": 91,
+      "grade": "A+",
+      "note": "法國人開闢的新城，大道寬、餐館和藝廊多；人多處仍要顧好隨身物品",
+      "hotels": "Radisson Blu Hotel Marrakech Carré Eden / 2Ciels Boutique Hôtel",
+      "coords": [
+       [
+        31.6415,
+        -8.02
+       ],
+       [
+        31.6415,
+        -8.0035
+       ],
+       [
+        31.6265,
+        -8.0035
+       ],
+       [
+        31.6265,
+        -8.02
+       ]
+      ],
+      "sources": [
+       {
+        "title": "The best neighborhoods to base yourself in Marrakesh - Lonely Planet",
+        "url": "https://www.lonelyplanet.com/articles/best-neighborhoods-in-marrakesh"
+       },
+       {
+        "title": "Where to Stay in Marrakech: Best Neighborhoods & Hotels (+Map) - Touropia",
+        "url": "https://www.touropia.com/where-to-stay-in-marrakech/"
+       },
+       {
+        "title": "Radisson Blu Marrakech · Visit Marrakech",
+        "url": "https://visitmarrakech.com/en/stays/radisson-blu-marrakech"
+       }
+      ],
+      "checked": "2026-12-30"
+     },
+     {
+      "name": "棕櫚林 Palmeraie",
+      "tier": "safe",
+      "score": 89,
+      "grade": "A",
+      "note": "城北棕櫚林裡的度假飯店區，安靜；離老城約 20 分鐘車程，進出搭車",
+      "hotels": "Hôtel du Golf Rotana / Tigmiza Suites & Pavillons",
+      "coords": [
+       [
+        31.688,
+        -7.985
+       ],
+       [
+        31.688,
+        -7.956
+       ],
+       [
+        31.6565,
+        -7.956
+       ],
+       [
+        31.6565,
+        -7.985
+       ]
+      ],
+      "sources": [
+       {
+        "title": "10 best things to do in Marrakesh | Rough Guides",
+        "url": "https://www.roughguides.com/morocco/things-to-do-in-marrakesh/"
+       },
+       {
+        "title": "Where to Stay in Marrakech: Best Neighborhoods & Hotels (+Map) - Touropia",
+        "url": "https://www.touropia.com/where-to-stay-in-marrakech/"
+       },
+       {
+        "title": "Hôtel du Golf Rotana · Visit Marrakech",
+        "url": "https://visitmarrakech.com/en/stays/hotel-du-golf-rotana"
+       },
+       {
+        "title": "Tigmiza Suites & Pavillons · Visit Marrakech",
+        "url": "https://visitmarrakech.com/en/stays/tigmiza-suites-pavillons"
+       }
+      ],
+      "checked": "2026-12-30"
+     },
+     {
+      "name": "德吉瑪廣場與市集一帶 Jemaa el-Fnaa and the souks",
+      "tier": "warn",
+      "score": 60,
+      "grade": "C+",
+      "note": "英國外交部提醒老城有扒手、機車搶包和假導遊；2026/8 有假導遊因勒索遊客被捕",
+      "advice": "包包背在靠牆側，不跟主動帶路的人走，只找有證件的官方導遊",
+      "coords": [
+       [
+        31.6335,
+        -7.9935
+       ],
+       [
+        31.6335,
+        -7.981
+       ],
+       [
+        31.6225,
+        -7.981
+       ],
+       [
+        31.6225,
+        -7.9935
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Safety and security - Morocco travel advice - GOV.UK",
+        "url": "https://www.gov.uk/foreign-travel-advice/morocco/safety-and-security"
+       },
+       {
+        "title": "Morocco travel advice",
+        "url": "https://travel.gc.ca/destinations/morocco"
+       },
+       {
+        "title": "Fake tour guide arrested in Marrakesh after allegedly extorting tourists | le360.ma",
+        "url": "https://en.le360.ma/society/fake-tour-guide-arrested-in-marrakesh-after-allegedly-extorting-tourists_MQXAJT7YQBFXFEZKKK65SNGYSA/"
+       }
+      ],
+      "checked": "2026-12-30"
+     }
+    ],
+    "viral": [
+     {
+      "name": "梅納拉花園水池 Bassin de la Ménara",
+      "lat": 31.61418,
+      "lon": -8.0216
+     },
+     {
+      "name": "法蘭西咖啡館露台 Café de France",
+      "lat": 31.62644,
+      "lon": -7.98732
+     }
+    ],
+    "foods": []
+   }
+  },
+  "johannesburg": {
+   "micro": {
+    "center": [
+     -26.20436,
+     28.04164
+    ],
+    "zoom": 12,
+    "zones": [
+     {
+      "name": "梅洛斯拱門 Melrose Arch",
+      "tier": "safe",
+      "score": 88,
+      "grade": "A",
+      "note": "商店、餐廳與飯店圍著廣場的步行街區；離開街區就搭車",
+      "hotels": "Johannesburg Marriott Hotel Melrose Arch / African Pride Melrose Arch",
+      "coords": [
+       [
+        -26.1285,
+        28.064
+       ],
+       [
+        -26.1285,
+        28.0725
+       ],
+       [
+        -26.1365,
+        28.0725
+       ],
+       [
+        -26.1365,
+        28.064
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Where to Stay in Johannesburg: The city’s best neighbourhoods",
+        "url": "https://www.timeout.com/johannesburg/travel/where-to-stay-in-johannesburg"
+       },
+       {
+        "title": "Johannesburg city guide - Marriott Bonvoy Traveler EMEA",
+        "url": "https://www.emea.marriott.com/en/travel-tips/a-guide-to-johannesburg-what-to-do-and-where-to-stay"
+       },
+       {
+        "title": "Melrose Arch | Johannesburg Travel Guide",
+        "url": "https://www.inyourpocket.com/southafrica/johannesburg/venues/melrose-arch"
+       }
+      ],
+      "checked": "2026-12-30"
+     },
+     {
+      "name": "霍頓 Houghton",
+      "tier": "safe",
+      "score": 86,
+      "grade": "A",
+      "note": "綠樹成蔭的別墅區，曼德拉曾住在這裡；進出都搭車，天黑後不步行",
+      "hotels": "Sanctuary Mandela / The Houghton Hotel",
+      "coords": [
+       [
+        -26.147,
+        28.05
+       ],
+       [
+        -26.147,
+        28.0765
+       ],
+       [
+        -26.1685,
+        28.0765
+       ],
+       [
+        -26.1685,
+        28.05
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Varnost potovanj: Južna Afrika | GOV.SI",
+        "url": "https://www.gov.si/teme/varnost-potovanj/seznam-drzav/juzna-afrika/"
+       },
+       {
+        "title": "Where to Stay in Johannesburg: The city’s best neighbourhoods",
+        "url": "https://www.timeout.com/johannesburg/travel/where-to-stay-in-johannesburg"
+       },
+       {
+        "title": "Sanctuary Mandela | Johannesburg Travel Guide",
+        "url": "https://www.inyourpocket.com/southafrica/johannesburg/venues/sanctuary-mandela"
+       },
+       {
+        "title": "The Houghton Hotel | Johannesburg Travel Guide",
+        "url": "https://www.inyourpocket.com/southafrica/johannesburg/venues/the-houghton-hotel"
+       }
+      ],
+      "checked": "2026-12-30"
+     },
+     {
+      "name": "市中心與公園車站 City centre and Park Station",
+      "tier": "warn",
+      "score": 48,
+      "grade": "C-",
+      "note": "德國外交部勸人任何時段都別去市中心，加拿大也點名火車站與周邊危險（2026/12）",
+      "advice": "想看就跟導覽、車門到車門，不在車站轉車",
+      "coords": [
+       [
+        -26.1955,
+        28.028
+       ],
+       [
+        -26.1955,
+        28.054
+       ],
+       [
+        -26.212,
+        28.054
+       ],
+       [
+        -26.212,
+        28.028
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Südafrika: Reise- und Sicherheitshinweise - Auswärtiges Amt",
+        "url": "https://www.auswaertiges-amt.de/de/service/laender/suedafrika-node/suedafrikasicherheit-208400"
+       },
+       {
+        "title": "South Africa travel advice",
+        "url": "https://travel.gc.ca/destinations/south-africa"
+       },
+       {
+        "title": "海外安全ホームページ: 危険情報詳細",
+        "url": "https://www.anzen.mofa.go.jp/info/pchazardspecificinfo_2025T042.html"
+       }
+      ],
+      "checked": "2026-12-30"
+     },
+     {
+      "name": "希爾布羅、貝里亞與約維爾 Hillbrow, Berea and Yeoville",
+      "tier": "danger",
+      "score": 34,
+      "grade": "D-",
+      "note": "日本外務省記錄到這一帶日夜都有搶劫與殺人，斯洛維尼亞外交部要旅客避開",
+      "advice": "不要進入，開車也繞開；車窗關好、車門上鎖",
+      "coords": [
+       [
+        -26.178,
+        28.0437
+       ],
+       [
+        -26.178,
+        28.066
+       ],
+       [
+        -26.195,
+        28.066
+       ],
+       [
+        -26.195,
+        28.0437
+       ]
+      ],
+      "sources": [
+       {
+        "title": "海外安全ホームページ: 危険情報詳細",
+        "url": "https://www.anzen.mofa.go.jp/info/pchazardspecificinfo_2025T042.html"
+       },
+       {
+        "title": "Varnost potovanj: Južna Afrika | GOV.SI",
+        "url": "https://www.gov.si/teme/varnost-potovanj/seznam-drzav/juzna-afrika/"
+       },
+       {
+        "title": "Johannesburg | South Africa Travel Guide | Rough Guides",
+        "url": "https://www.roughguides.com/south-africa/gauteng/johannesburg/"
+       }
+      ],
+      "checked": "2026-12-30"
+     }
+    ],
+    "viral": [
+     {
+      "name": "曼德拉廣場的曼德拉銅像 Nelson Mandela Square",
+      "lat": -26.10688,
+      "lon": 28.05537
+     },
+     {
+      "name": "芒羅路觀景台 Munro Drive Viewpoint",
+      "lat": -26.17212,
+      "lon": 28.05891
+     }
+    ],
+    "foods": []
+   }
+  },
+  "lima": {
+   "micro": {
+    "center": [
+     -12.0464,
+     -77.0428
+    ],
+    "zoom": 12,
+    "zones": [
+     {
+      "name": "聖伊西德羅橄欖林一帶 San Isidro, El Olivar",
+      "tier": "safe",
+      "score": 90,
+      "grade": "A+",
+      "note": "橄欖林旁的住宅區，適合家庭；2026 年頭兩個月全區仍有 230 件搶案",
+      "hotels": "Country Club Lima Hotel / Swissôtel Lima",
+      "coords": [
+       [
+        -12.0935,
+        -77.052
+       ],
+       [
+        -12.0935,
+        -77.0325
+       ],
+       [
+        -12.104,
+        -77.0325
+       ],
+       [
+        -12.104,
+        -77.052
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Lima's best neighborhoods - Lonely Planet",
+        "url": "https://www.lonelyplanet.com/articles/best-neighborhoods-in-lima"
+       },
+       {
+        "title": "The 49 best hotels in Lima - Wanderlog",
+        "url": "https://wanderlog.com/list/geoCategory/138341/best-hotels-in-lima"
+       },
+       {
+        "title": "San Isidro: ladrón toma de rehén a una mujer para no ser detenido - Caretas",
+        "url": "https://caretas.pe/nacional/san-isidro-ladron-toma-de-rehen-a-una-mujer-para-no-ser-detenido/"
+       }
+      ],
+      "checked": "2026-12-30"
+     },
+     {
+      "name": "聖伊西德羅商務區 San Isidro, business district",
+      "tier": "safe",
+      "score": 88,
+      "grade": "A",
+      "note": "高樓商務區，人行道和單車道多；街上仍有搶手機的案件",
+      "hotels": "The Westin Lima Hotel & Convention Center / Casa Andina Premium San Isidro",
+      "coords": [
+       [
+        -12.0875,
+        -77.03
+       ],
+       [
+        -12.0875,
+        -77.018
+       ],
+       [
+        -12.0985,
+        -77.018
+       ],
+       [
+        -12.0985,
+        -77.03
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Lima's best neighborhoods - Lonely Planet",
+        "url": "https://www.lonelyplanet.com/articles/best-neighborhoods-in-lima"
+       },
+       {
+        "title": "The 49 best hotels in Lima - Wanderlog",
+        "url": "https://wanderlog.com/list/geoCategory/138341/best-hotels-in-lima"
+       },
+       {
+        "title": "San Isidro: ladrón toma de rehén a una mujer para no ser detenido - Caretas",
+        "url": "https://caretas.pe/nacional/san-isidro-ladron-toma-de-rehen-a-una-mujer-para-no-ser-detenido/"
+       }
+      ],
+      "checked": "2026-12-30"
+     },
+     {
+      "name": "米拉弗洛雷斯到巴蘭科 Miraflores to Barranco",
+      "tier": "warn",
+      "score": 48,
+      "grade": "C-",
+      "note": "英國外交部點名這兩區發生過持槍搶劫，機車騎士也會搶路邊手機",
+      "advice": "可以玩也可以吃，手機、手錶收好；遇搶別反抗，用 App 叫車",
+      "coords": [
+       [
+        -12.1185,
+        -77.04
+       ],
+       [
+        -12.1185,
+        -77.017
+       ],
+       [
+        -12.1505,
+        -77.017
+       ],
+       [
+        -12.1505,
+        -77.04
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Safety and security - Peru travel advice - GOV.UK",
+        "url": "https://www.gov.uk/foreign-travel-advice/peru/safety-and-security"
+       },
+       {
+        "title": "Embajada de Estados Unidos emite alerta por aumento de robos en Lima - Gestión",
+        "url": "https://gestion.pe/peru/embajada-de-estados-unidos-en-peru-emite-alerta-de-seguridad-por-aumento-de-robos-en-lima-usa-eeuu-noticia/"
+       }
+      ],
+      "checked": "2026-12-30"
+     },
+     {
+      "name": "歷史中心 Historic centre",
+      "tier": "warn",
+      "score": 60,
+      "grade": "C+",
+      "note": "手機竊案報案數全市最多；2026 年初有遊客在總統府附近被搶手機",
+      "advice": "白天去，拍照前先看四周，貴重物品留旅館；遇抗議就離開",
+      "coords": [
+       [
+        -12.0415,
+        -77.04
+       ],
+       [
+        -12.0415,
+        -77.023
+       ],
+       [
+        -12.06,
+        -77.023
+       ],
+       [
+        -12.06,
+        -77.04
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Turista extranjero sufre robo de celular a metros de Palacio de Gobierno - Panamericana",
+        "url": "https://panamericana.pe/24horas/locales/465362-turista-extranjero-sufre-robo-celular-metros-palacio-gobierno"
+       },
+       {
+        "title": "Mininter alerta por alza de hurto de celulares en Lima - Canal N",
+        "url": "https://canaln.pe/amp/actualidad/robos-celulares-aumentan-lima-segun-mininter-n483771"
+       },
+       {
+        "title": "Safety and security - Peru travel advice - GOV.UK",
+        "url": "https://www.gov.uk/foreign-travel-advice/peru/safety-and-security"
+       }
+      ],
+      "checked": "2026-12-30"
+     }
+    ],
+    "viral": [
+     {
+      "name": "愛之公園 Parque del Amor",
+      "lat": -12.12698,
+      "lon": -77.03665
+     },
+     {
+      "name": "主廣場 Plaza Mayor",
+      "lat": -12.04597,
+      "lon": -77.03058
+     }
+    ],
+    "foods": []
+   }
+  },
+  "bogota": {
+   "micro": {
+    "center": [
+     4.60971,
+     -74.08175
+    ],
+    "zoom": 12,
+    "zones": [
+     {
+      "name": "奇科與九三公園 Chicó and Parque 93",
+      "tier": "safe",
+      "score": 90,
+      "grade": "A+",
+      "note": "林蔭街道、安靜公園和旅館多；T 區夜店街在南邊",
+      "hotels": "The Click Clack Hotel Bogotá / Casa Dann Carlton Hotel & Spa",
+      "coords": [
+       [
+        4.684,
+        -74.057
+       ],
+       [
+        4.684,
+        -74.041
+       ],
+       [
+        4.6725,
+        -74.041
+       ],
+       [
+        4.6725,
+        -74.057
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Bogotá's 6 most exciting neighborhoods - Lonely Planet",
+        "url": "https://www.lonelyplanet.com/articles/best-neighborhoods-in-bogota"
+       },
+       {
+        "title": "The 50 best hotels in Bogota - Wanderlog",
+        "url": "https://wanderlog.com/list/geoCategory/138342/best-hotels-in-bogota"
+       }
+      ],
+      "checked": "2026-12-30"
+     },
+     {
+      "name": "烏薩肯老鎮 Usaquén",
+      "tier": "safe",
+      "score": 88,
+      "grade": "A",
+      "note": "老鎮廣場與餐廳街，往北出城方便；2026 年初有餐廳遭持槍搶錶",
+      "hotels": "W Bogotá / NH Collection Bogotá Hacienda Royal",
+      "coords": [
+       [
+        4.703,
+        -74.037
+       ],
+       [
+        4.703,
+        -74.026
+       ],
+       [
+        4.69,
+        -74.026
+       ],
+       [
+        4.69,
+        -74.037
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Bogotá's 6 most exciting neighborhoods - Lonely Planet",
+        "url": "https://www.lonelyplanet.com/articles/best-neighborhoods-in-bogota"
+       },
+       {
+        "title": "Visita Usaquén en Bogotá y recorre sus calles históricas | Bogota.gov.co",
+        "url": "https://bogota.gov.co/internacional/2026-12/visita-usaquen-en-bogota-y-recorre-sus-calles-y-sitios-historicos"
+       },
+       {
+        "title": "Periodista denunció que lo encañonaron en restaurante de Usaquén - Infobae",
+        "url": "https://www.infobae.com/colombia/2026/02/28/periodista-denuncio-que-fue-victima-de-la-delincuencia-lo-encanonaron-en-restaurante-de-exclusivo-sector-del-norte-de-bogota/"
+       }
+      ],
+      "checked": "2026-12-30"
+     },
+     {
+      "name": "拉坎德拉里亞老城 La Candelaria",
+      "tier": "warn",
+      "score": 48,
+      "grade": "C-",
+      "note": "英國外交部指出有英國人在此遭持槍搶劫；平日晚上街上很空",
+      "advice": "白天逛，天黑前搭預先叫好的車離開，手機別拿在手上",
+      "coords": [
+       [
+        4.6025,
+        -74.0785
+       ],
+       [
+        4.6025,
+        -74.067
+       ],
+       [
+        4.592,
+        -74.067
+       ],
+       [
+        4.592,
+        -74.0785
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Safety and security - Colombia travel advice - GOV.UK",
+        "url": "https://www.gov.uk/foreign-travel-advice/colombia/safety-and-security"
+       },
+       {
+        "title": "Bogotá registra capturas de tres presuntos integrantes de Los Bolívar | Bogota.gov.co",
+        "url": "https://bogota.gov.co/mi-ciudad/seguridad/2026-12/bogota-registra-capturas-de-tres-presuntos-integrantes-de-los-bolivar"
+       },
+       {
+        "title": "Bogotá's 6 most exciting neighborhoods - Lonely Planet",
+        "url": "https://www.lonelyplanet.com/articles/best-neighborhoods-in-bogota"
+       }
+      ],
+      "checked": "2026-12-30"
+     },
+     {
+      "name": "聖貝納多 San Bernardo",
+      "tier": "danger",
+      "score": 34,
+      "grade": "D-",
+      "note": "2025 年一起手榴彈攻擊造成 3 死；2026 年市府與警方多次掃毒",
+      "advice": "不要進入，開車走大路繞過，也別在附近停車",
+      "coords": [
+       [
+        4.5965,
+        -74.0865
+       ],
+       [
+        4.5965,
+        -74.08
+       ],
+       [
+        4.5905,
+        -74.08
+       ],
+       [
+        4.5905,
+        -74.0865
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Operativo en San Bernardo de Bogotá deja 12 cambuches desmontados 2026 | Bogota.gov.co",
+        "url": "https://bogota.gov.co/mi-ciudad/seguridad/2026-11/operativo-en-san-bernardo-de-bogota-deja-12-cambuches-desmontados-2026"
+       },
+       {
+        "title": "Detonan artefacto explosivo en San Bernardo, Bogotá: es el cuarto en 2 meses - El Universal",
+        "url": "https://www.eluniversal.com.co/colombia/2025/03/25/detonan-artefacto-explosivo-en-san-bernardo-bogota-es-el-cuarto-en-2-meses/"
+       },
+       {
+        "title": "Megaoperativo Bosur-Kratos en San Bernardo y Santa Fe, Bogotá | Cambio",
+        "url": "https://cambiocolombia.com/pais/articulo/2026/10/bosur-kratos-lo-que-se-sabe-del-megaoperativo-en-el-centro-de-bogota-en-el-que-se-reportan-mas-de-170-capturas"
+       }
+      ],
+      "checked": "2026-12-30"
+     }
+    ],
+    "viral": [
+     {
+      "name": "蒙塞拉特山頂觀景台 Mirador de Monserrate",
+      "lat": 4.60567,
+      "lon": -74.05553
+     },
+     {
+      "name": "玻利瓦爾廣場 Plaza de Bolívar",
+      "lat": 4.59819,
+      "lon": -74.07605
+     }
+    ],
+    "foods": []
+   }
+  },
+  "santiago": {
+   "micro": {
+    "center": [
+     -33.4489,
+     -70.6693
+    ],
+    "zoom": 12,
+    "zones": [
+     {
+      "name": "紐尼奧阿區 Ñuñoa",
+      "tier": "safe",
+      "score": 92,
+      "grade": "A+",
+      "note": "安靜的中產住宅區，廣場邊餐館多；人多時防扒手，晚上搭車回旅館",
+      "hotels": "Hotel Plaza Ñuñoa / Italia Suite",
+      "coords": [
+       [
+        -33.4495,
+        -70.624
+       ],
+       [
+        -33.4495,
+        -70.5905
+       ],
+       [
+        -33.461,
+        -70.5905
+       ],
+       [
+        -33.461,
+        -70.624
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Where to live in Santiago: Ñuñoa - Expat.cl",
+        "url": "https://www.expat.cl/santiago/nunoa/"
+       },
+       {
+        "title": "Is Santiago Safe? A Neighborhood-by-Neighborhood Answer - Expat.cl",
+        "url": "https://www.expat.cl/santiago/is-santiago-safe/"
+       },
+       {
+        "title": "Santiago nightlife and bars - World Travel Guide",
+        "url": "https://www.worldtravelguide.net/guides/south-america/chile/santiago/nightlife/"
+       },
+       {
+        "title": "Los mejores 6 barrios de Santiago de Chile - Matador",
+        "url": "https://matadornetwork.com/es/los-mejores-6-barrios-de-santiago-de-chile/"
+       }
+      ],
+      "checked": "2026-12-30"
+     },
+     {
+      "name": "皮爾克酒鄉 Pirque wine country",
+      "tier": "safe",
+      "score": 90,
+      "grade": "A+",
+      "note": "城南的葡萄園鄉間，適合開車的人；晚上路暗，車上別留行李",
+      "hotels": "Hotel Las Majadas / La Calma de Rita",
+      "coords": [
+       [
+        -33.629,
+        -70.568
+       ],
+       [
+        -33.629,
+        -70.531
+       ],
+       [
+        -33.649,
+        -70.531
+       ],
+       [
+        -33.649,
+        -70.568
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Pirque - Santiago Turismo",
+        "url": "https://www.santiagoturismo.cl/en/pirque-2/"
+       },
+       {
+        "title": "Hotel Las Majadas",
+        "url": "https://www.lasmajadas.cl/"
+       },
+       {
+        "title": "La Calma de Rita",
+        "url": "https://lacalmaderita.cl/"
+       },
+       {
+        "title": "Safety and security - Chile travel advice - GOV.UK",
+        "url": "https://www.gov.uk/foreign-travel-advice/chile/safety-and-security"
+       }
+      ],
+      "checked": "2026-12-30"
+     },
+     {
+      "name": "貝拉維斯塔與拉斯塔里亞 Bellavista and Lastarria",
+      "tier": "warn",
+      "score": 54,
+      "grade": "C",
+      "note": "英國外交部點名貝拉維斯塔有人在飲料下藥；加拿大提醒天黑後別步行",
+      "advice": "白天逛沒問題；晚上飲料不離手，用 App 叫車到門口",
+      "coords": [
+       [
+        -33.428,
+        -70.6445
+       ],
+       [
+        -33.428,
+        -70.629
+       ],
+       [
+        -33.442,
+        -70.629
+       ],
+       [
+        -33.442,
+        -70.6445
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Safety and security - Chile travel advice - GOV.UK",
+        "url": "https://www.gov.uk/foreign-travel-advice/chile/safety-and-security"
+       },
+       {
+        "title": "Chile travel advice - Government of Canada",
+        "url": "https://travel.gc.ca/destinations/chile"
+       }
+      ],
+      "checked": "2026-12-30"
+     },
+     {
+      "name": "武器廣場到中央市場 Plaza de Armas to Mercado Central",
+      "tier": "warn",
+      "score": 60,
+      "grade": "C+",
+      "note": "加拿大與美國都點名要小心；2026 年初仍有遊客在廣場被搶",
+      "advice": "白天去，錢包手機放前面口袋；天黑後改搭車，別走路",
+      "coords": [
+       [
+        -33.4285,
+        -70.6565
+       ],
+       [
+        -33.4285,
+        -70.646
+       ],
+       [
+        -33.44,
+        -70.646
+       ],
+       [
+        -33.44,
+        -70.6565
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Chile travel advice - Government of Canada",
+        "url": "https://travel.gc.ca/destinations/chile"
+       },
+       {
+        "title": "Informe de turismo del Gobierno de EE.UU. lista los sectores más peligrosos - CNN Chile",
+        "url": "https://www.cnnchile.com/pais/informe-turismo-gobierno-de-eeuu-sectores-mas-peligrosos-de-chile/"
+       },
+       {
+        "title": "Persisten robos a turistas en Plaza de Armas - Emol",
+        "url": "https://www.emol.com/noticias/Nacional/2026/01/08/1187908/plaza-armas-persisten-robos-comercio.html"
+       }
+      ],
+      "checked": "2026-12-30"
+     }
+    ],
+    "viral": [
+     {
+      "name": "兩百週年公園 Parque Bicentenario",
+      "lat": -33.39863,
+      "lon": -70.60248
+     },
+     {
+      "name": "聖克里斯托瓦爾山頂 Cerro San Cristóbal",
+      "lat": -33.42443,
+      "lon": -70.63316
+     }
+    ],
+    "foods": []
+   }
+  },
+  "hamburg": {
+   "micro": {
+    "center": [
+     53.55,
+     10
+    ],
+    "zoom": 12,
+    "zones": [
+     {
+      "name": "港口新城與倉庫城 HafenCity and Speicherstadt",
+      "tier": "safe",
+      "score": 93,
+      "grade": "A+",
+      "note": "兩家指南推薦短住選這裡：新建的水邊街區，走路到易北愛樂廳和博物館。",
+      "hotels": "25hours Hotel HafenCity / AMERON Hamburg Hotel Speicherstadt",
+      "coords": [
+       [
+        53.5462,
+        9.983
+       ],
+       [
+        53.5462,
+        10.0035
+       ],
+       [
+        53.5388,
+        10.0035
+       ],
+       [
+        53.5388,
+        9.983
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Where to stay in Hamburg (Time Out)",
+        "url": "https://www.timeout.com/hamburg/hotels/where-to-stay-in-hamburg"
+       },
+       {
+        "title": "Where to stay in Hamburg (The Hotel Guru)",
+        "url": "https://www.thehotelguru.com/en-us/where-to-stay/hamburg"
+       }
+      ],
+      "checked": "2026-12-30"
+     },
+     {
+      "name": "羅滕鮑姆 Rotherbaum",
+      "tier": "safe",
+      "score": 91,
+      "grade": "A+",
+      "note": "指南推薦給家庭和想住好一點的人：阿爾斯特湖西岸的老別墅區，安靜，走路到湖邊。",
+      "hotels": "The Fontenay / Grand Elysée Hamburg",
+      "coords": [
+       [
+        53.578,
+        9.982
+       ],
+       [
+        53.578,
+        9.9995
+       ],
+       [
+        53.5625,
+        9.9995
+       ],
+       [
+        53.5625,
+        9.982
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Where to stay in Hamburg (The Hotel Guru)",
+        "url": "https://www.thehotelguru.com/en-us/where-to-stay/hamburg"
+       },
+       {
+        "title": "Hamburg (Rough Guides)",
+        "url": "https://www.roughguides.com/germany/hamburg-and-schleswig-holstein/hamburg/"
+       }
+      ],
+      "checked": "2026-12-30"
+     },
+     {
+      "name": "中央車站、石堤街與漢薩廣場 Main station, Steindamm and Hansaplatz",
+      "tier": "warn",
+      "score": 48,
+      "grade": "C-",
+      "note": "漢薩廣場是法定禁帶武器區；2026 年 8 月起這一帶禁止在街上喝酒，為期一年。",
+      "advice": "別在站前和廣場逗留，晚上轉車走大廳，行李不離手。",
+      "coords": [
+       [
+        53.5556,
+        10.0035
+       ],
+       [
+        53.5556,
+        10.0165
+       ],
+       [
+        53.5505,
+        10.0165
+       ],
+       [
+        53.5505,
+        10.0035
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Hamburg weitet Alkoholverbot am Hauptbahnhof auf St. Georg aus (Entwicklungsstadt, 8/2026)",
+        "url": "https://www.entwicklungsstadt.de/hamburg-weitet-alkoholverbot-am-hauptbahnhof-auf-st-georg-aus/"
+       },
+       {
+        "title": "Verordnung über das Verbot des Führens von Waffen (Hamburg, Gesetze.co)",
+        "url": "https://gesetze.co/HH/WaffFVerbotV_HA"
+       },
+       {
+        "title": "Where to stay in Hamburg (Time Out)",
+        "url": "https://www.timeout.com/hamburg/hotels/where-to-stay-in-hamburg"
+       }
+      ],
+      "checked": "2026-12-30"
+     },
+     {
+      "name": "繩索街 Reeperbahn",
+      "tier": "warn",
+      "score": 54,
+      "grade": "C",
+      "note": "紅燈區兼夜店街，長年是法定的禁帶武器區，街上立著黃色告示牌。",
+      "advice": "深夜待在主街和人群裡，看到爭吵就走開，別帶刀具。",
+      "coords": [
+       [
+        53.5525,
+        9.955
+       ],
+       [
+        53.5525,
+        9.9705
+       ],
+       [
+        53.5478,
+        9.9705
+       ],
+       [
+        53.5478,
+        9.955
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Waffenverbot im ÖPNV: Wie Hamburg vorgeht (ZDF)",
+        "url": "https://www.zdfheute.de/politik/deutschland/waffenverbot-zone-hamburg-polizei-kontrolle-102.html"
+       },
+       {
+        "title": "Verordnung über das Verbot des Führens von Waffen (Hamburg, Gesetze.co)",
+        "url": "https://gesetze.co/HH/WaffFVerbotV_HA"
+       }
+      ],
+      "checked": "2026-12-30"
+     }
+    ],
+    "viral": [
+     {
+      "name": "倫巴底橋看內阿爾斯特湖 Lombardsbrücke",
+      "lat": 53.55686,
+      "lon": 9.99729
+     },
+     {
+      "name": "倉庫城水上城堡 Wasserschloss Speicherstadt",
+      "lat": 53.54556,
+      "lon": 10.00021
+     }
+    ],
+    "foods": []
+   }
+  },
+  "lyon": {
+   "micro": {
+    "center": [
+     45.7675,
+     4.835
+    ],
+    "zoom": 12,
+    "zones": [
+     {
+      "name": "紅十字高地 Croix-Rousse plateau",
+      "tier": "safe",
+      "score": 89,
+      "grade": "A",
+      "note": "指南推薦的在地街區，像城裡的村子；2024 年全市暴力搶奪案最少的一區。",
+      "hotels": "Hôtel de la Croix-Rousse / ibis Styles Lyon Croix-Rousse",
+      "coords": [
+       [
+        45.781,
+        4.82
+       ],
+       [
+        45.781,
+        4.834
+       ],
+       [
+        45.7744,
+        4.834
+       ],
+       [
+        45.7744,
+        4.82
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Where to stay in Lyon (The Hotel Guru)",
+        "url": "https://www.thehotelguru.com/where-to-stay/lyon"
+       },
+       {
+        "title": "Where to stay in Lyon (Travel Lemming)",
+        "url": "https://travellemming.com/where-to-stay-in-lyon-b/"
+       },
+       {
+        "title": "Croix-Rousse, quartier le plus sûr sans caméra (Le Bonbon Lyon, 2026)",
+        "url": "https://lebonbon.fr/lyon/societe/croix-rousse-quartier-plus-lyon-aucune-camera-videosurveillance/"
+       }
+      ],
+      "checked": "2026-12-30"
+     },
+     {
+      "name": "第六區布羅托 Brotteaux, 6th arrondissement",
+      "tier": "safe",
+      "score": 87,
+      "grade": "A",
+      "note": "兩家指南推薦，特別適合帶孩子的家庭：安靜的住宅區，走路到金頭公園。",
+      "hotels": "Hôtel Le Roosevelt / Hôtel du Parc",
+      "coords": [
+       [
+        45.7735,
+        4.8415
+       ],
+       [
+        45.7735,
+        4.8585
+       ],
+       [
+        45.7655,
+        4.8585
+       ],
+       [
+        45.7655,
+        4.8415
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Where to stay in Lyon (Travel Lemming)",
+        "url": "https://travellemming.com/where-to-stay-in-lyon-b/"
+       },
+       {
+        "title": "Quartiers de Lyon à éviter (Sac à Voyage)",
+        "url": "https://sacavoyage.fr/en/quartiers-de-lyon-a-eviter/"
+       }
+      ],
+      "checked": "2026-12-30"
+     },
+     {
+      "name": "帕迪厄車站與購物中心 Part-Dieu station and mall",
+      "tier": "warn",
+      "score": 60,
+      "grade": "C+",
+      "note": "2025 年警方說這裡是全大區街頭犯罪最密集的地方，偷竊和扒手居多。",
+      "advice": "轉車時行李夾在腳邊，手機別拿在手上，上地鐵前把包包拉到身前。",
+      "coords": [
+       [
+        45.7643,
+        4.8525
+       ],
+       [
+        45.7643,
+        4.8635
+       ],
+       [
+        45.7565,
+        4.8635
+       ],
+       [
+        45.7565,
+        4.8525
+       ]
+      ],
+      "sources": [
+       {
+        "title": "La Part-Dieu, quartier le plus touché par la délinquance (Le Bonbon Lyon, 2025)",
+        "url": "https://www.lebonbon.fr/lyon/news/quartier-part-dieu-lyon-plus-touche-delinquance-region/"
+       },
+       {
+        "title": "Quartiers de Lyon à éviter (Sac à Voyage)",
+        "url": "https://sacavoyage.fr/en/quartiers-de-lyon-a-eviter/"
+       }
+      ],
+      "checked": "2026-12-30"
+     },
+     {
+      "name": "泰羅廣場一帶 Around Place des Terreaux",
+      "tier": "warn",
+      "score": 54,
+      "grade": "C",
+      "note": "夜店區，2026 年 8 月清晨有人在鬥毆中重傷；指南說深夜有些巷子很冷清。",
+      "advice": "白天放心逛；夜店散場時別逗留，看到爭吵就走大路離開。",
+      "coords": [
+       [
+        45.7705,
+        4.8285
+       ],
+       [
+        45.7705,
+        4.8375
+       ],
+       [
+        45.7655,
+        4.8375
+       ],
+       [
+        45.7655,
+        4.8285
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Un jeune entre la vie et la mort après une rixe près des Terreaux (LyonMag, 8/2026)",
+        "url": "https://www.lyonmag.com/article/153770/lyon-un-jeune-entre-la-vie-et-la-mort-apres-une-violente-rixe-pres-des-terreaux"
+       },
+       {
+        "title": "Quartiers de Lyon à éviter (Sac à Voyage)",
+        "url": "https://sacavoyage.fr/en/quartiers-de-lyon-a-eviter/"
+       }
+      ],
+      "checked": "2026-12-30"
+     },
+     {
+      "name": "紀堯蒂耶與加布里埃爾佩里廣場 La Guillotière and Place Gabriel-Péri",
+      "tier": "danger",
+      "score": 34,
+      "grade": "D-",
+      "note": "2026 年兩家媒體報導公開販毒、持刀傷人和偷搶，居民到年底仍向官方求助。",
+      "advice": "別在廣場和地鐵口停留，有人兜售香菸就直接走開，晚上改搭計程車經過。",
+      "coords": [
+       [
+        45.7583,
+        4.8405
+       ],
+       [
+        45.7583,
+        4.85
+       ],
+       [
+        45.7505,
+        4.85
+       ],
+       [
+        45.7505,
+        4.8405
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Redorons la Guillotière livre les résultats de son enquête (Lyon Capitale, 6/2026)",
+        "url": "https://www.lyoncapitale.fr/?p=505718"
+       },
+       {
+        "title": "Un sentiment d'abandon à la Guillotière (LyonMag, 2026)",
+        "url": "https://www.lyonmag.com/article/151343/un-sentiment-d-abandon-riverains-et-commercants-denoncent-une-situation-qui-continue-de-se-degrader-a-la-guillotiere"
+       },
+       {
+        "title": "Nouvelle agression violente à la Guillotière (LyonMag, 3/2026)",
+        "url": "https://www.lyonmag.com/article/151114/lyon-nouvelle-agression-violente-a-la-guillotiere-un-homme-poignarde-au-niveau-du-cou-et-du-visage"
+       },
+       {
+        "title": "Les habitants de la Guillotière réclament des mesures (LyonMag, 12/2026)",
+        "url": "https://www.lyonmag.com/article/155614/lyon-securite-trafics-commerces-habitants-guillotiere-reclament-mesures-concretes"
+       }
+      ],
+      "checked": "2026-12-30"
+     }
+    ],
+    "viral": [
+     {
+      "name": "法院步行橋看富維耶山 Passerelle du Palais de Justice",
+      "lat": 45.76149,
+      "lon": 4.83014
+     },
+     {
+      "name": "大石頭觀景平台 Esplanade du Gros Caillou",
+      "lat": 45.77482,
+      "lon": 4.83444
+     }
+    ],
+    "foods": []
+   }
   }
  }
 }
