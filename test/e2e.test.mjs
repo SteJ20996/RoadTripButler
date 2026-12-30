@@ -2051,9 +2051,12 @@ test('browser', opts, async s => {
       const p = await open(t, { state });
       await p.context().grantPermissions(['clipboard-read', 'clipboard-write'], { origin: new URL(PAGE).origin });
       await p.click('#tripTools [data-tool=share]');
-      await p.waitForFunction(() => document.getElementById('toast').textContent.startsWith('連結已複製'));
-      const url = await p.evaluate(() => navigator.clipboard.readText());
+      const url = await p.inputValue('#shareLink');
       assert.ok(url.startsWith(`${PAGE}#trip?`), url);
+      await p.click('#shareDo');
+      await p.waitForFunction(() => document.getElementById('toast').textContent.startsWith('連結已複製'));
+      assert.equal(await p.evaluate(() => navigator.clipboard.readText()), url);
+      assert.ok(await p.locator('#shareSend').isHidden(), 'nothing to hand it to on a computer');
       const q = await open(t, { state: { lang: 'en' }, hash: new URL(url).hash }), got = await q.evaluate(() => JSON.parse(localStorage.sjrt01_state));
       assert.deepEqual([got.origin, got.selected, got.startDate], [state.origin, state.selected, state.startDate]);
       // a phone: what it hands over, and closing its sheet without choosing
@@ -2061,21 +2064,115 @@ test('browser', opts, async s => {
       await m.evaluate(() => { window.sent = []; navigator.share = async x => { sent.push(x); if (sent.length > 1) throw new DOMException('closed', 'AbortError'); }; });
       await m.tap('#tab-trip');
       await m.tap('#tripTools [data-tool=share]');
-      await m.tap('#tripTools [data-tool=share]');
+      assert.ok(await m.locator('#shareSend.primary').isVisible());
+      await m.tap('#shareSend');
+      await m.tap('#shareSend');
       const sent = await m.evaluate(() => window.sent);
       assert.equal(sent.length, 2);
       assert.equal(sent[0].url, url);
       assert.match(sent[0].text, /^鹽湖城 → .+ → 鹽湖城.*3 站/);
       assert.doesNotMatch(await m.locator('#toast').textContent(), /已複製/);
-      // no clipboard: the link is shown
-      const asked = [];
-      m.on('dialog', d => { asked.push(d.defaultValue()); d.dismiss(); });
+      // no clipboard: the link stands in its field, chosen and ready to be copied by hand
+      await m.tap('#shareDialog [data-close]');
       await m.evaluate(() => { navigator.share = undefined; Object.defineProperty(navigator, 'clipboard', { value: undefined }); });
       await m.tap('#tripTools [data-tool=share]');
-      assert.deepEqual(asked, [url]);
+      await m.tap('#shareDo');
+      assert.equal(await m.evaluate(() => { const box = document.querySelector('#shareLink'); return box.value.slice(box.selectionStart, box.selectionEnd); }), url);
+    }),
+    s.test('a trip goes out as a picture with words to it and as a PDF, both made in the browser', async t => {
+      const state = { origin: 'la', selected: ['zion', 'bryce', 'arches', 'lv'], states: [], planned: true, startDate: '2099-05-10' };
+      const p = await open(t, { state }), asked = [];
+      p.on('request', r => { if (r.method() !== 'GET') asked.push(r.url()); });
+      const saved = async () => { const [d] = await Promise.all([p.waitForEvent('download'), p.click('#shareDo')]); return [d.suggestedFilename(), readFileSync(await d.path())]; };
+      const drawn = () => p.waitForSelector('#shareView img');
+      const size = () => p.$eval('#shareView img', async i => { await i.decode(); return [i.naturalWidth, i.naturalHeight]; });
+      await p.click('#tripTools [data-tool=share]');
+      const url = await p.inputValue('#shareLink');
+      await p.click('#shareAs [data-as=picture]');
+      await drawn();
+      assert.deepEqual(await size(), [1080, 1440]);
+      const words = await p.inputValue('#shareText');
+      assert.match(words, /^洛杉磯 → 拱門國家公園 → 洛杉磯\n\d+ 天 · 5 站[\s\S]*第 1 天：洛杉磯 → 拉斯維加斯/);
+      assert.ok(words.endsWith(url), words);
+      const [name, jpg] = await saved();
+      assert.match(name, /^roadtrip-la-\d+d\.jpg$/);
+      assert.deepEqual([...jpg.subarray(0, 2)], [255, 216]);
+      // without the code the picture is another one
+      const before = await p.getAttribute('#shareView img', 'src');
+      await p.uncheck('#shareCode');
+      await p.waitForFunction(old => { const i = document.querySelector('#shareView img'); return i && i.src !== old; }, before);
+      assert.notDeepEqual((await saved())[1], jpg);
+      await p.click('#shareAs [data-as=pdf]');
+      await drawn();
+      assert.match(await text(p, '#shareView'), /\d+ 頁，[\d.]+ MB/);
+      const [file, pdf] = await saved(), inside = pdf.toString('latin1'), pages = +inside.match(/\/Count (\d+)/)[1];
+      assert.match(file, /^roadtrip-la-\d+d\.pdf$/);
+      assert.ok(inside.startsWith('%PDF-1.4') && inside.trimEnd().endsWith('%%EOF') && pages >= 1);
+      assert.equal((inside.match(/\/DCTDecode/g) || []).length, pages);
+      assert.ok(inside.includes(`/URI (${url})`), 'the way back to the map');
+      assert.ok(await p.locator('#shareText').isHidden());
+      assert.deepEqual(asked, [], 'nothing of it is sent anywhere');
+      // photos whose license would hold for the whole picture, and our own, are left to the cards
+      const used = await p.evaluate(() => performance.getEntriesByType('resource').map(r => r.name.match(/photos\/(.+)-l\.webp/)?.[1]).filter(Boolean)), photos = JSON.parse(readFileSync(new URL('../data/photos.json', import.meta.url), 'utf8'));
+      assert.ok(used.length && used.every(id => { const x = Object.values(photos).map(g => g[id]).find(x => x?.terms); return x && x.terms !== 'own' && !photos.terms[x.terms].alike; }), used.join());
+      // every language, on a phone too: the window as wide as the screen, with the same margin on both sides
+      for (const lang of ['zh-CN', 'en', 'ko', 'ja', 'fr-FR', 'es-MX', 'pt-BR', 'ar']) {
+        const m = await open(t, { phone: true, state: { ...state, lang } });
+        await m.tap('#tab-trip');
+        await m.tap('#tripTools [data-tool=share]');
+        await m.tap('#shareAs [data-as=picture]');
+        await m.waitForSelector('#shareView img');
+        const at = await m.evaluate(() => { const d = document.querySelector('#shareDialog').getBoundingClientRect(), b = s => { const r = document.querySelector(s).getBoundingClientRect(); return [r.left - d.left, d.right - r.right].map(Math.round); }; return { as: b('#shareAs'), words: b('#shareText'), foot: b('#shareDialog footer .wide'), over: document.querySelector('#shareDialog .scroll').scrollWidth - document.querySelector('#shareDialog .scroll').clientWidth }; });
+        for (const k of ['as', 'words', 'foot']) assert.ok(Math.abs(at[k][0] - at[k][1]) <= 1, `${lang} ${k} ${at[k]}`);
+        assert.ok(at.over <= 0, lang);
+        assert.doesNotMatch(await m.locator('#shareDialog').innerText(), /\{\w+\}|undefined/, lang);
+      }
+    }),
+    s.test('the link to a picture or a PDF shows it to whoever opens it, in their language, to read and to keep', async t => {
+      const state = { origin: 'la', selected: ['zion', 'bryce', 'arches', 'lv'], states: [], planned: true, startDate: '2099-05-10' };
+      const p = await open(t, { state });
+      await p.context().grantPermissions(['clipboard-read', 'clipboard-write'], { origin: new URL(PAGE).origin });
+      await p.click('#tripTools [data-tool=share]');
+      const trip = await p.inputValue('#shareLink'), linkTo = async as => { await p.click(`#shareAs [data-as=${as}]`); await p.waitForSelector('#shareView img'); return p.inputValue('#shareLink'); };
+      assert.equal(await linkTo('picture'), `${trip}&view=picture`);
+      await p.uncheck('#shareCode');
+      assert.equal(await p.inputValue('#shareLink'), `${trip}&view=plain`);
+      const url = await linkTo('pdf');
+      assert.equal(url, `${trip}&view=pdf`);
+      await p.click('#shareCopyLink');
+      await p.waitForFunction(() => document.getElementById('toast').textContent.startsWith('連結已複製'));
+      assert.equal(await p.evaluate(() => navigator.clipboard.readText()), url);
+      // the other end, on a phone that reads English and has a route of its own
+      const m = await open(t, { phone: true, state: { lang: 'en', origin: 'slc', selected: ['slc', 'yellowstone'] }, hash: new URL(url).hash });
+      await m.waitForSelector('#readView img');
+      const pages = await m.locator('#readView img').count();
+      assert.match(await text(m, '#readTitle'), /^Los Angeles → Arches → Los Angeles$/);
+      assert.match(await text(m, '#readFacts'), /^\d+ days/);
+      const [d] = await Promise.all([m.waitForEvent('download'), m.tap('#readSave')]), pdf = readFileSync(await d.path()).toString('latin1');
+      assert.match(d.suggestedFilename(), /^roadtrip-la-\d+d\.pdf$/);
+      assert.equal(+pdf.match(/\/Count (\d+)/)[1], pages, 'every page can be leafed through');
+      const at = await m.evaluate(() => { const v = document.querySelector('#readView'), a = v.getBoundingClientRect(), i = v.querySelector('img').getBoundingClientRect(); return [i.left - a.left, a.right - i.right, v.scrollWidth - v.clientWidth]; });
+      assert.ok(Math.abs(at[0] - at[1]) <= 1 && at[2] <= 0, at.join());
+      // loaded again it is still there; once closed there is the trip, and the reader's own one is among the recent routes
+      await m.reload();
+      await m.waitForSelector('#readView img');
+      await m.tap('#readDialog footer [data-close]');
+      await m.waitForFunction(() => !location.hash);
+      assert.equal(await m.locator('#readView img').count(), 0);
+      const saved = await m.evaluate(() => JSON.parse(localStorage.sjrt01_state));
+      assert.deepEqual([saved.origin, saved.startDate, saved.lang], ['la', state.startDate, 'en']);
+      assert.ok(saved.trips.some(x => x.origin === 'slc'), 'kept');
+      // a picture without the code, and a word that means nothing
+      const q = await open(t, { state: { lang: 'ar' }, hash: `${new URL(trip).hash}&view=plain` });
+      await q.waitForSelector('#readView img');
+      assert.deepEqual(await q.$eval('#readView img', async i => { await i.decode(); return [i.naturalWidth, i.naturalHeight]; }), [1080, 1440]);
+      const n = await open(t, { state: { lang: 'en' }, hash: `${new URL(trip).hash}&view=<b>` });
+      await n.waitForSelector('#dayList .day');
+      assert.ok(await n.locator('#readDialog').isHidden());
+      assert.equal(new URL(n.url()).hash, '');
     }),
     s.test('a suggested route left as it is goes out by its own page, which hands on to the map', async t => {
-      const linkOf = async p => { await p.context().grantPermissions(['clipboard-read', 'clipboard-write'], { origin: new URL(PAGE).origin }); await p.evaluate(() => navigator.clipboard.writeText('')); await p.click('#tripTools [data-tool=share]'); await p.waitForFunction(async () => !!await navigator.clipboard.readText()); return p.evaluate(() => navigator.clipboard.readText()); };
+      const linkOf = async p => { await p.context().grantPermissions(['clipboard-read', 'clipboard-write'], { origin: new URL(PAGE).origin }); await p.evaluate(() => navigator.clipboard.writeText('')); await p.click('#tripTools [data-tool=share]'); await p.click('#shareDo'); await p.waitForFunction(async () => !!await navigator.clipboard.readText()); await p.click('#shareDialog [data-close]'); return p.evaluate(() => navigator.clipboard.readText()); };
       const p = await open(t, { state: null, hash: '#go?lang=zh-TW&tour=is_ring' });
       await p.waitForSelector('#dayList .day');
       const url = await linkOf(p);

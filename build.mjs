@@ -319,7 +319,7 @@ const later = part => {
 };
 const cnWords = readWords(read('data/cn_words.txt'));
 const findWords = read('data/find_words.txt').split('\n').filter(l => l && l[0] !== '#').flatMap(l => { const [typed, used] = l.split(' = '); return typed.split(', ').map(x => [x, used]); });
-const app = `(() => {\n'use strict';\nfunction startApp() {\nconst EXTRA_NAMES = ${json(names)};\nconst STATES = ${json(states)};\nconst T2S = ${read('data/t2s_chars.json').trim()};\nconst CN_WORDS = ${json(cnWords)};\nconst SPELLINGS = ${json(lines(read('data/tw_names.txt')).map(l => l.slice(0, 2)))};\nconst FIND_WORDS = ${json(findWords)};\n${read('src/simplified.js')}\n${read('src/core.js')}\n${read('src/i18n.js')}\n${read('src/app.js')}\n}\n${read('src/load.js')}\n})();`;
+const app = `(() => {\n'use strict';\nfunction startApp() {\nconst EXTRA_NAMES = ${json(names)};\nconst STATES = ${json(states)};\nconst T2S = ${read('data/t2s_chars.json').trim()};\nconst CN_WORDS = ${json(cnWords)};\nconst SPELLINGS = ${json(lines(read('data/tw_names.txt')).map(l => l.slice(0, 2)))};\nconst FIND_WORDS = ${json(findWords)};\n${read('src/simplified.js')}\n${read('src/core.js')}\n${read('src/i18n.js')}\n${read('src/share.js')}\n${read('src/app.js')}\n}\n${read('src/load.js')}\n})();`;
 
 const routes = Object.keys(trips).length;
 // The bow tie has the colour of the sign it stands on, also in the other colours to choose from.

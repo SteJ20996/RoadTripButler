@@ -483,10 +483,11 @@ const issueCount = n => n ? n === 1 ? t('dirIssue') : t('dirIssues', { n }) : t(
 // Trip-wide tools: plan by days, which way round, and whether another order fits the clock better.
 let waysOpen = false;
 const waysBox = Object.assign(document.createElement('div'), { id: 'tripWays' }); // kept while the tools around it are written anew
+const SHARE_ICON = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V3.5M7.5 8 12 3.5 16.5 8M6 12H5v8.5h14V12h-1"/></svg>';
 function renderTools() {
   const loop = !state.end, n = plan.clock.issues.length;
-  const tool = (key, name, note = '', more = '') => `<button type="button" class="wide" data-tool="${key}"${note && ` title="${esc(t(note))}"`}${more}>${esc(name)}</button>`;
-  let html = tool('plan', t('planOpen')) + (plan.route.length > 1 ? tool('journal', t('journal'), 'journalNote') + tool('share', t('shareTrip'), 'shareNote') + tool('export', t('xpButton'), 'xpButtonNote') : '');
+  const tool = (key, name, note = '', more = '', sub = '', icon = '') => `<button type="button" class="wide" data-tool="${key}"${note && ` title="${esc(t(note))}"`}${more}>${icon}<span>${esc(name)}</span>${sub && `<small>${esc(t(sub))}</small>`}</button>`;
+  let html = tool('plan', t('planOpen')) + (plan.route.length > 1 ? tool('journal', t('journal'), 'journalNote') + tool('share', t('shareTrip'), 'shareNote', '', 'shareKinds', SHARE_ICON) + tool('export', t('xpButton'), 'xpButtonNote', '', 'xpKinds') : '');
   const ways = state.planned && state.tripDays && !state.tour && !state.voyage && plan.route.length > 1;
   if (ways) html += tool('ways', t('waysOpen', { days: daysText(state.tripDays) }), 'waysOpenNote', ` aria-controls="tripWays" aria-expanded="${waysOpen}"`);
   if (loop && plan.route.length > 3 && !plan.voyage && !core.tour(state.tour)?.inOrder) { // a route that follows the seasons has one way round
@@ -1910,11 +1911,13 @@ function keepRoute() {
   // one more than is shown, because the route on the map may be among them
   state.trips = [now, ...state.trips.filter(r => routeKey(r) !== routeKey(now))].slice(0, KEPT_ROUTES + 1);
 }
-function routeTitle(r) {
+function routeNames(r) {
   const away = id => core.straightMiles(POIS[r.origin], POIS[id]);
   const turn = POIS[r.via] ? r.via : r.end ? '' : [...r.selected].sort((a, b) => away(b) - away(a))[0]; // a loop is known by its farthest stop
-  const names = [r.origin, turn, r.end || r.origin].filter(Boolean).map(id => nameOf(POIS[id]));
-  return t('recentRow', { route: names.join(` ${arrow()} `), days: daysText(r.days), n: r.stops }) + (r.voyage ? ` · ${t('crMapLabel', { n: r.voyage.nights })}` : '');
+  return [r.origin, turn, r.end || r.origin].filter(Boolean).map(id => nameOf(POIS[id]));
+}
+function routeTitle(r) {
+  return t('recentRow', { route: routeNames(r).join(` ${arrow()} `), days: daysText(r.days), n: r.stops }) + (r.voyage ? ` · ${t('crMapLabel', { n: r.voyage.nights })}` : '');
 }
 function renderRecent() {
   const list = recentRoutes(), titles = list.map(routeTitle);
@@ -2749,7 +2752,7 @@ function shareLink() {
   for (const k of ROUTE_KEYS) if (!['origin', 'end', 'selected', 'voyage', 'stays'].includes(k) && state[k] !== DEFAULTS[k]) q.set(k, state[k]);
   if (ownStays().length) q.set('stays', ownStays().map(id => `${id}-${state.stays[id]}`).join('.'));
   if (state.voyage) q.set('cruise', [state.voyage.port, state.voyage.nights, state.voyage.trip].join('~'));
-  return `${/^https?:$/.test(location.protocol) ? location.origin + location.pathname : SITE}#trip?${q}`;
+  return `${/^https?:$/.test(location.protocol) ? location.origin + location.pathname : SITE}#trip?${String(q).replaceAll('%7E', '~')}`;
 }
 // A chat shows a link with the picture of the page it leads to. A suggested route that was left as it is goes by its own page, which
 // has a picture of its own and hands whoever opens it on to the map, see tools/route_pages.mjs.
@@ -2784,13 +2787,13 @@ function readShared(hash) {
   return r;
 }
 function openShared() {
-  const r = readShared(location.hash);
+  const r = readShared(location.hash), view = new URLSearchParams(location.hash.split('?')[1]).get('view'), read = VIEWS.includes(view);
   if (!r) return false;
-  history.replaceState(null, '', location.pathname + location.search);
+  if (!read) history.replaceState(null, '', location.pathname + location.search); // else it stays while it is read, so that loading the page again shows it again
   state.started = true;
   document.querySelectorAll('dialog[open]').forEach(x => x.close());
   openRoute(r);
-  toast(t('toastShared', { route: routeTitle(thisRoute()) }));
+  if (read) openRead(view); else toast(t('toastShared', { route: routeTitle(thisRoute()) }));
   return true;
 }
 
@@ -3151,30 +3154,115 @@ function renderExport() {
   $('exportSave').classList.toggle('primary', !asText);
   $('exportShare').hidden = !navigator.share || !asText && !navigator.canShare?.({ files: [exported] });
 }
-async function copyExport() {
-  const box = $('exportText');
+const copyExport = () => copyText($('exportText'), 'toastCopied');
+// ===================================================================== sending the trip to others
+// As a link that opens it here, as a picture with words to go with it, or as a PDF (src/share.js).
+const sharing = { as: 'link', code: true, job: 0, file: null, shown: '' };
+function openShare() {
+  sharing.as = 'link';
+  $('shareDialog').showModal();
+  renderShare();
+  $('shareTitle').focus();
+}
+const sharesFiles = () => sharing.file && navigator.canShare?.({ files: [sharing.file] });
+const drawing = wait => `<p role="status">${esc(t(!wait ? 'shDrawing' : HERE.has('end') ? 'loadingCut' : 'loading'))}</p>`;
+// The picture or the PDF as a file, and how its pages look. `still` tells whether it is wanted: `n` pages are done.
+async function makeShare(as, code, still) {
+  await Promise.all([document.fonts.load('400 24px Overpass'), document.fonts.load('700 24px Overpass'), new Promise(ok => setTimeout(ok, 30))]).catch(() => {}); // the window is seen first
+  if (!still(0)) return null;
+  const file = (part, end, type) => new File([part], `roadtrip-${homeOf(state.origin)}-${plan.days.length}d.${end}`, { type });
+  if (as === 'picture') { const jpg = await tripPicture(code).then(canvas => new Promise(ok => canvas.toBlob(ok, 'image/jpeg', .92))); return { file: file(jpg, 'jpg', 'image/jpeg'), pages: [jpg] }; }
+  const made = await tripPdf(still);
+  return { file: file(made.blob, 'pdf', 'application/pdf'), pages: made.jpgs.map(x => new Blob([x], { type: 'image/jpeg' })) };
+}
+const pagesDone = (id, n) => { const p = $(id).querySelector('p'); if (n && p) p.textContent = `${t('shDrawing')} ${digits(String(n))}`; };
+async function renderShare() {
+  const { as, code } = sharing, job = ++sharing.job, link = as === 'link', wait = !link && !here('cards'), touch = matchMedia('(pointer: coarse)').matches;
+  sharing.file = null;
+  press('#shareAs button', 'as', as);
+  $('shareHint').textContent = t({ link: 'shLinkHint', picture: 'shPicHint', pdf: 'shPdfHint' }[as]);
+  $('shareLink').value = link ? routeLink() : `${routeLink()}&view=${as === 'picture' && !code ? 'plain' : as}`;
+  $('shareLinkRow').classList.toggle('view', !link);
+  for (const id of ['shareWords', 'shareCodeRow']) $(id).hidden = as !== 'picture';
+  $('shareText').value = as === 'picture' ? shareWords() : '';
+  $('shareCode').checked = code;
+  $('shareView').hidden = link;
+  $('shareView').innerHTML = link ? '' : drawing(wait);
+  const buttons = () => {
+    const send = link ? !!navigator.share : !!sharesFiles();
+    $('shareDo').textContent = t({ link: 'shCopyLink', picture: 'shSavePic', pdf: 'shSavePdf' }[as]);
+    $('shareSend').hidden = !send;
+    $('shareDo').disabled = !link && !sharing.file;
+    $('shareDo').classList.toggle('primary', !(send && touch));
+    $('shareSend').classList.toggle('primary', send && touch);
+  };
+  buttons();
+  if (link || wait) return;
+  const still = n => { if (job !== sharing.job) return false; pagesDone('shareView', n); return true; };
+  const made = await makeShare(as, code, still);
+  if (!made || job !== sharing.job) return; // something else was asked for meanwhile
+  sharing.file = made.file;
+  const note = as === 'pdf' ? t('shPages', { n: made.pages.length, mb: intl('NumberFormat', { maximumFractionDigits: 1 }).format(Math.max(.1, made.file.size / 1e6)) }) : code && !qrCode(routeLink()) ? t('shCodeLong') : '';
+  URL.revokeObjectURL(sharing.shown);
+  sharing.shown = URL.createObjectURL(made.pages[0]);
+  $('shareView').innerHTML = `<img src="${sharing.shown}" alt="${esc(`${shareTitle()} ${shareFacts()}`)}">${note ? `<p>${esc(note)}</p>` : ''}`;
+  buttons();
+}
+// The other end of such a link: whoever opens it sees the picture or the PDF at once, can leaf through it and keep it. Nothing was
+// stored anywhere: the trip stands in the link, and the browser draws it again. Behind it waits the trip on the map.
+const VIEWS = ['picture', 'plain', 'pdf'], reading = { as: '', job: 0, file: null, urls: [] };
+function openRead(as) {
+  reading.as = as;
+  $('readDialog').showModal();
+  $('readTitle').focus();
+  renderRead();
+}
+async function renderRead() {
+  const job = ++reading.job, wait = !here('cards'), pdf = reading.as === 'pdf', still = n => { if (job !== reading.job) return false; pagesDone('readView', n); return true; };
+  $('readTitle').textContent = shareTitle();
+  $('readFacts').textContent = shareFacts();
+  $('readSave').textContent = t(pdf ? 'shSavePdf' : 'shSavePic');
+  $('readSave').disabled = true;
+  $('readView').innerHTML = drawing(wait);
+  if (wait) return;
+  const made = await makeShare(pdf ? 'pdf' : 'picture', reading.as !== 'plain', still);
+  if (!made || job !== reading.job) return;
+  dropRead();
+  reading.file = made.file;
+  reading.urls = made.pages.map(x => URL.createObjectURL(x));
+  $('readView').innerHTML = reading.urls.map((url, i) => `<img src="${url}" alt="${esc(i ? digits(`${i + 1} / ${reading.urls.length}`) : `${shareTitle()} ${shareFacts()}`)}" decoding="async">`).join('');
+  $('readSave').disabled = false;
+}
+const dropRead = () => { reading.urls.splice(0).forEach(url => URL.revokeObjectURL(url)); reading.file = null; };
+function closedRead() {
+  reading.job++;
+  dropRead();
+  $('readView').innerHTML = '';
+  history.replaceState(null, '', location.pathname + location.search);
+}
+async function copyText(box, done) {
   try { await navigator.clipboard.writeText(box.value); } catch {
     box.select(); // pages without a secure address have no clipboard
     if (!document.execCommand('copy')) return;
   }
-  toast(t('toastCopied'));
+  toast(t(done));
 }
-// The link alone: on a phone to the app of choice, elsewhere copied. Where neither works it is shown, to be copied by hand.
-async function shareTrip() {
-  const url = routeLink(), route = routeTitle(thisRoute());
-  if (navigator.share && matchMedia('(pointer: coarse)').matches) {
-    try { return await navigator.share({ title: `RoadTrip Butler | ${route}`, text: route, url }); } catch (e) { if (e.name === 'AbortError') return; }
-  }
-  try { await navigator.clipboard.writeText(url); } catch { return void prompt(t('shareTrip'), url); }
-  toast(t('toastLink'));
+function shareDo() {
+  if (sharing.as === 'link') return copyText($('shareLink'), 'toastLink');
+  saveFile(sharing.file);
 }
-function saveExport() {
+async function shareSend() {
+  const title = `RoadTrip Butler | ${routeTitle(thisRoute())}`, what = { link: { title, text: routeTitle(thisRoute()), url: routeLink() }, picture: { files: [sharing.file], text: $('shareText').value }, pdf: { files: [sharing.file], title } }[sharing.as];
+  try { await navigator.share(what); } catch (e) { if (e.name !== 'AbortError') shareDo(); } // some browsers offer to and then refuse
+}
+function saveFile(file) {
   const a = document.createElement('a');
-  a.href = URL.createObjectURL(exported);
-  a.download = exported.name;
+  a.href = URL.createObjectURL(file);
+  a.download = file.name;
   a.click();
   setTimeout(() => URL.revokeObjectURL(a.href), 1e4);
 }
+const saveExport = () => saveFile(exported);
 // Some browsers offer to share any file and then refuse this kind; it is saved there instead.
 function shareExport() {
   const title = ['RoadTrip Butler', routeTitle(thisRoute()), exportPart()?.name].filter(Boolean).join(' | '), asText = exporting.as === 'text';
@@ -3369,8 +3457,9 @@ function journalLeaves(cover) {
   });
   return leaves;
 }
-// The line of the route without a map under it: north is up, and a line across the Pacific stays in one piece.
-function sketchHtml(names) {
+// The line of the route without a map under it: north is up, and a line across the Pacific stays in one piece. As wide as asked, and as high as
+// asked or as the route is, within reason.
+function sketchShape(W, high) {
   const rad = Math.PI / 180, y = lat => -Math.log(Math.tan((45 + lat / 2) * rad)) / rad, start = POIS[plan.route[0]];
   const near = lon => lon + 360 * Math.round((start.lon - lon) / 360);
   const lines = routeLines().map(({ pts, color, sea }) => {
@@ -3380,10 +3469,13 @@ function sketchHtml(names) {
   });
   const dot = id => [near(POIS[id].lon), y(POIS[id].lat)], all = [...lines.flatMap(l => l.out), ...plan.route.map(dot)];
   const [x0, x1, y0, y1] = [0, 1].flatMap(k => { const v = all.map(p => p[k]); return [v.reduce((a, b) => Math.min(a, b)), v.reduce((a, b) => Math.max(a, b))]; });
-  const W = 400, H = Math.max(110, Math.min(300, W * (y1 - y0) / (x1 - x0 || 1))), k = Math.min(W / (x1 - x0 || 1), H / (y1 - y0 || 1));
+  const H = high || Math.max(110, Math.min(300, W * (y1 - y0) / (x1 - x0 || 1))), k = Math.min(W / (x1 - x0 || 1), H / (y1 - y0 || 1));
   const at = ([a, b]) => [(a - x0) * k + (W - (x1 - x0) * k) / 2, (b - y0) * k + (H - (y1 - y0) * k) / 2].map(n => Math.round(n * 10) / 10);
-  const pin = (id, r) => { const [a, b] = at(dot(id)); return `<circle cx="${a}" cy="${b}" r="${r}"/>`; };
-  return `<svg class="sketch" viewBox="-12 -12 ${W + 24} ${Math.round(H) + 24}" role="img" aria-label="${esc(names)}">${lines.map(l => `<polyline points="${l.out.map(at).join(' ')}" stroke="${l.color}"${l.sea ? ' stroke-dasharray="5 5"' : ''}/>`).join('')}${plan.route.length <= 80 ? plan.route.map(id => pin(id, 4)).join('') : ''}${pin(plan.route[0], 7)}</svg>`;
+  return { H, lines: lines.map(({ out, color, sea }) => ({ pts: out.map(at), color, sea })), at: id => at(dot(id)) };
+}
+function sketchHtml(names) {
+  const W = 400, { H, lines, at } = sketchShape(W), pin = (id, r) => { const [a, b] = at(id); return `<circle cx="${a}" cy="${b}" r="${r}"/>`; };
+  return `<svg class="sketch" viewBox="-12 -12 ${W + 24} ${Math.round(H) + 24}" role="img" aria-label="${esc(names)}">${lines.map(l => `<polyline points="${l.pts.join(' ')}" stroke="${l.color}"${l.sea ? ' stroke-dasharray="5 5"' : ''}/>`).join('')}${plan.route.length <= 80 ? plan.route.map(id => pin(id, 4)).join('') : ''}${pin(plan.route[0], 7)}</svg>`;
 }
 // The photo on the cover stands nowhere else in the journal: one of the further photos marked for it, else a wide one, from as far out as there is one.
 // A route without any takes the photo of its far end.
@@ -5129,11 +5221,23 @@ pickFrom('tripTools', 'dir', v => { state.reverse = v === '1'; tripChanged(); $(
 for (const id of ['tripTools', 'tripNotes']) pickFrom(id, 'tool', v => ({
   plan: () => newPlan(), swap: swapEnds, timed: () => { state.timed = !state.timed; tripChanged(); },
   stays: () => { state.stays = {}; tripChanged(); toast(t('toastStaysBack', { all: daysText(plan.days.length) })); },
-  clock: showDate, journal: openJournal, share: shareTrip, export: openExport, ways: () => { waysOpen = !waysOpen; renderTools(); $('tripTools').querySelector('[data-tool=ways]')?.focus(); }
+  clock: showDate, journal: openJournal, share: openShare, export: openExport, ways: () => { waysOpen = !waysOpen; renderTools(); $('tripTools').querySelector('[data-tool=ways]')?.focus(); }
 })[v]());
 waysBox.addEventListener('click', e => { const b = e.target.closest('[data-way]'); if (b) chooseWay(+b.dataset.way); });
 pickFrom('exportSize', 'size', v => { exporting.full = v === 'full'; renderExport(); });
 on('exportPart', 'change', e => { exporting.from = +e.target.value; renderExport(); });
+on('shareAs', 'click', e => { const as = e.target.closest('[data-as]')?.dataset.as; if (as && as !== sharing.as) { sharing.as = as; renderShare(); } });
+on('shareCode', 'change', e => { sharing.code = e.target.checked; renderShare(); });
+on('shareLink', 'focus', e => e.target.select());
+on('shareDo', 'click', shareDo);
+on('shareSend', 'click', shareSend);
+on('shareCopy', 'click', () => copyText($('shareText'), 'toastCopied'));
+on('shareDialog', 'click', e => { if (e.target === e.currentTarget || e.target.closest('[data-close]')) $('shareDialog').close(); });
+on('shareDialog', 'close', () => { sharing.job++; });
+on('shareCopyLink', 'click', () => copyText($('shareLink'), 'toastLink'));
+on('readSave', 'click', () => saveFile(reading.file));
+on('readDialog', 'click', e => { if (e.target === e.currentTarget || e.target.closest('[data-close]')) $('readDialog').close(); });
+on('readDialog', 'close', closedRead);
 on('exportCopy', 'click', copyExport);
 on('exportSave', 'click', saveExport);
 on('exportShare', 'click', shareExport);
@@ -5526,6 +5630,8 @@ function arrived(part) {
   if ($('originDialog').open) renderOrigin();
   if ($('findDialog').open) renderFind();
   if ($('exportDialog').open) renderExport();
+  if ($('shareDialog').open) renderShare();
+  if ($('readDialog').open && !reading.file) renderRead();
   if ($('journalDialog').open) renderJournal();
   renderNews();
 }

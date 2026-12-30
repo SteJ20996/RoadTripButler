@@ -2829,3 +2829,23 @@ test('places that were waited for are put where they are', () => {
   assert.ok(!data.POIS[id].waits && !Object.hasOwn(data.POIS, 'tokyo~gone'));
   assert.deepEqual(c.settle(), { waited: 0, lost: [] });
 });
+
+test('the QR code and the PDF of a shared trip are made to their standards', async () => {
+  const { qrCode, pdfOf } = new Function(`${read('src/share.js')};return { qrCode, pdfOf }`)();
+  // Read back with ZXing when they were drawn, at all 15 sizes; these stand for a small one, one with a trip, and the largest.
+  const { createHash } = await import('node:crypto'), print = s => { const q = qrCode(s); return [q.length, createHash('sha256').update(q.map(r => r.map(Number).join('')).join('')).digest('hex').slice(0, 16)]; };
+  assert.deepEqual(print('https://roadtripbutler.com/'), [25, 'd1549025702a635c']);
+  assert.deepEqual(print('https://roadtripbutler.com/#trip?o=la&s=zion.bryce.arches.mv.lv&planned=true&startDate=2027-04-10'), [37, 'a4fe2fe10eeb3d74']);
+  assert.deepEqual(print('x'.repeat(520)), [77, '63725e263142d758']);
+  assert.equal(qrCode('x'.repeat(521)), null, 'too long for a phone to read off a picture');
+  const page = { jpg: new Uint8Array([255, 216, 255, 217]), w: 2, h: 2, wide: 1240, links: [{ x: 0, y: 0, w: 100, h: 20, url: 'https://roadtripbutler.com/#trip?o=a(b)' }] };
+  const bytes = Buffer.from(await pdfOf([page, page], '東京 → é').arrayBuffer()), file = bytes.toString('latin1');
+  assert.ok(file.startsWith('%PDF-1.4\n') && file.endsWith('%%EOF\n'));
+  // the table at the end tells where each object begins
+  const start = +file.match(/startxref\n(\d+)/)[1], rows = [...file.slice(start).matchAll(/^(\d{10}) 00000 n $/gm)].map(m => +m[1]);
+  assert.ok(file.startsWith('xref\n0 10\n', start));
+  assert.equal(rows.length, 9);
+  rows.forEach((at, i) => assert.ok(file.startsWith(`${i + 1} 0 obj\n`, at), `object ${i + 1}`));
+  assert.match(file, /\/Title <FEFF6771 ?4eac/i);
+  assert.ok(file.includes('/URI (https://roadtripbutler.com/#trip?o=a\\(b\\))'));
+});
