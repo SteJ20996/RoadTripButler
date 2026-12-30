@@ -32,7 +32,46 @@ function createCore(DATA) {
   // of the road, the emergency numbers and the money keep to countryOf and countryAt.
   const CHINA = ['CN', 'HK', 'MO', 'TW'];
   const listedUnder = (country, lang) => lang === 'zh-CN' && CHINA.includes(country) ? 'CN' : country;
-  const countryAt = p => p.id === 'macau' ? 'MO' : countryOf(p); // Macau shares Hong Kong's region but not its rules
+  const countryAt = p => (p.stop || p.id) === 'macau' ? 'MO' : countryOf(p); // Macau shares Hong Kong's region but not its rules
+
+  // ---------------------------------------------------------------- places inside a stop
+  // A sight, a quarter or a photo spot can be the start, a stop or the end of a trip like any stop. Its id is that of its stop and its own,
+  // `tokyo~att_tyo_tnm`; quarters and photo spots are only named in the data, so theirs is made from the name: `tokyo~z1bcd`, `tokyo~v1bcd`.
+  // Such a place joins POIS when it is first asked for, but is passed over when all stops are gone through: nothing chooses it by itself.
+  // What is known by stop, the roads, the sea, the clock and the prices of a night, is that of its stop.
+  const nameKey = s => { let h = 2166136261; for (let i = 0; i < s.length; i++) h = Math.imul(h ^ s.charCodeAt(i), 16777619); return (h >>> 0).toString(36); };
+  const homeOf = id => POIS[id]?.stop || id;
+  // { kind: 'sight' | 'zone' | 'view', of: the entry in the data } for the part of the id after its stop, or undefined.
+  function inside(at, key) {
+    const micro = CITY_MICRO[at], named = (kind, list) => { const of = list?.find(x => kind[0] + nameKey(x.name) === key); return of && { kind, of }; };
+    const sight = DATA.CITY_ATTRACTIONS?.[at]?.find(a => a.id === key);
+    return sight ? { kind: 'sight', of: sight } : named('zone', micro?.zones) || named('view', micro?.viral);
+  }
+  const insideId = (at, kind, of) => `${at}~${kind === 'sight' ? of.id : kind[0] + nameKey(of.name)}`;
+  // Every place inside a stop: the quarters, the photo spots and the sights, as ids.
+  const placesIn = at => [...(CITY_MICRO[at]?.zones || []).map(z => insideId(at, 'zone', z)), ...(CITY_MICRO[at]?.viral || []).map(v => insideId(at, 'view', v)), ...(DATA.CITY_ATTRACTIONS?.[at] || []).map(a => insideId(at, 'sight', a))];
+  // The stop or the place inside one that an id stands for, or undefined. `coming`: the sights are still on their way, so a place
+  // that is not known yet stands at its stop until settle() is called.
+  function stop(id, coming = false) {
+    const known = typeof id === 'string' && Object.hasOwn(POIS, id) ? POIS[id] : undefined;
+    if (known && !known.waits || typeof id !== 'string') return known;
+    const cut = id.indexOf('~'), at = id.slice(0, cut), key = id.slice(cut + 1), p = cut > 0 && Object.hasOwn(POIS, at) ? POIS[at] : null;
+    if (!p || p.stop || isExtra(p)) return undefined;
+    const found = inside(at, key);
+    if (!found && !(coming && /^\w+$/.test(key))) return undefined;
+    const { state, area, isle, through } = p, { kind, of } = found || {}, mid = i => { const v = of.coords.map(c => c[i]); return (Math.min(...v) + Math.max(...v)) / 2; };
+    const [lat, lon] = !found ? [p.lat, p.lon] : kind === 'zone' ? [mid(0), mid(1)] : [of.lat, of.lon];
+    const value = { id, stop: at, type: 'inner', kind, of, name: of ? of.name : p.name, lat, lon, state, ...(area && { area }), ...(isle && { isle }), ...(through && { through }), ...(kind === 'zone' && { safety: of.score }), ...(!found && { waits: true }) };
+    Object.defineProperty(POIS, id, { value, enumerable: false, configurable: true, writable: true });
+    return value;
+  }
+  // Once the sights are here: puts the places that were waited for where they are, and tells which of them the data do not have.
+  function settle() {
+    const waited = Object.getOwnPropertyNames(POIS).filter(id => POIS[id].waits), lost = waited.filter(id => !stop(id));
+    for (const id of lost) delete POIS[id];
+    for (const kept of [waysKnown, townRoads]) kept.clear();
+    return { waited: waited.length, lost };
+  }
 
   // ---------------------------------------------------------------- WGS-84 -> GCJ-02
   // Mainland China from Natural Earth's borders, true to about 2 km on land and wider over the sea; made by tools/china_outline.py.
@@ -159,7 +198,7 @@ function createCore(DATA) {
     let row = seaKnown.get(aId);
     if (!row) seaKnown.set(aId, row = new Map());
     let type = row.get(bId);
-    if (type === undefined) row.set(bId, type = seaRule(aId, bId));
+    if (type === undefined) row.set(bId, type = seaRule(homeOf(aId), homeOf(bId)));
     return type;
   }
   function seaRule(aId, bId) {
@@ -219,6 +258,7 @@ function createCore(DATA) {
   // Non-stop where there is one; otherwise one change, between two flights we know.
   const hopsKnown = new Map();
   function hopBetween(aId, bId) {
+    [aId, bId] = [homeOf(aId), homeOf(bId)];
     let row = hopsKnown.get(aId);
     if (!row) hopsKnown.set(aId, row = new Map());
     if (row.has(bId)) return row.get(bId);
@@ -305,9 +345,9 @@ function createCore(DATA) {
   // miles, hours and its two ends, { id } a stop or { port }.
   const waysKnown = new Map();
   function crossingWay(aId, bId, deck = onDeck) {
-    const sails = sailings(aId, bId, deck), key = `${aId}|${bId}|${deck ? 1 : 0}|${shutKey}`; // the drives go round a road that is shut
+    const sails = sailings(homeOf(aId), homeOf(bId), deck), key = `${aId}|${bId}|${deck ? 1 : 0}|${shutKey}`; // the drives go round a road that is shut
     if (!sails || waysKnown.has(key)) return waysKnown.get(key) || null;
-    const place = x => x.port ? FERRIES.ports[x.port] : POIS[x.id], stopOf = x => x.port ? FERRIES.ports[x.port].near : x.id;
+    const place = x => x.port ? FERRIES.ports[x.port] : POIS[x.id], stopOf = x => x.port ? FERRIES.ports[x.port].near : homeOf(x.id);
     const drive = (from, to) => {
       const straight = straightMiles(place(from), place(to)), a = stopOf(from), b = stopOf(to), stops = [a, b];
       if (straight <= 40 || a === b) return { road: true, from, to, stops, miles: straight * ROAD_FACTOR, hours: straight / landMph(POIS[a]) };
@@ -352,8 +392,18 @@ function createCore(DATA) {
     return hours && hours < DECK_MOST ? hours : null;
   }
   const legSea = (aId, bId) => onDeck && deckHours(aId, bId) ? 'ferry' : seaLegType(aId, bId);
+  // Inside one city no road of the road map helps: a guess from the straight line, at the pace of streets first and of faster roads beyond.
+  const TOWN_FACTOR = 1.35, TOWN_PACE = [[6, 15], [20, 28], [Infinity, 45]]; // miles up to which, miles an hour
+  function townDrive(a, b) {
+    const miles = Math.max(0.2, straightMiles(a, b) * TOWN_FACTOR);
+    let hours = 0, from = 0;
+    for (const [to, mph] of TOWN_PACE) { hours += Math.max(0, Math.min(miles, to) - from) / mph; from = to; }
+    return { miles, hours };
+  }
+  const inTown = (aId, bId) => aId !== bId && homeOf(aId) === homeOf(bId);
   function legInfo(aId, bId) {
     const a = POIS[aId], b = POIS[bId];
+    if ((a.stop || b.stop) && inTown(aId, bId)) { const { miles, hours } = townDrive(a, b); return { sea: null, town: true, miles: Math.round(miles * 10) / 10, hours }; }
     const sea = legSea(aId, bId), way = sea === 'ferry' && crossingWay(aId, bId);
     if (way) return { sea, way, miles: Math.round(way.reduce((s, x) => s + x.miles, 0)), hours: way.reduce((s, x) => s + x.hours, 0) };
     const straight = straightMiles(a, b), hop = sea === 'flight' && hopBetween(aId, bId);
@@ -361,7 +411,7 @@ function createCore(DATA) {
     if (sea === 'flight') return { sea, miles: Math.round(straight), hours: straight / FLIGHT_MPH + FLIGHT_OVERHEAD_H };
     if (sea === 'ferry') return { sea, miles: Math.round(straight), hours: straight / FERRY_MPH + FERRY_OVERHEAD_H };
     const road = roadBetween(aId, bId);
-    const set = !road && (DATA.ROAD_LINES?.set?.[`${aId}|${bId}`] || DATA.ROAD_LINES?.set?.[`${bId}|${aId}`])?.split(' '); // by a ferry or a car train on the way
+    const [aHome, bHome] = [homeOf(aId), homeOf(bId)], set = !road && (DATA.ROAD_LINES?.set?.[`${aHome}|${bHome}`] || DATA.ROAD_LINES?.set?.[`${bHome}|${aHome}`])?.split(' '); // by a ferry or a car train on the way
     if (set) return { sea: null, miles: +set[0], hours: set[1] / 60 };
     // Without a road, a guess; a preset corridor has at least the length of the line it draws.
     const line = !road && corridor(aId, bId)?.pts.map(([lat, lon]) => ({ lat, lon }));
@@ -372,6 +422,7 @@ function createCore(DATA) {
   // How many miles, as the crow flies, an hour's drive gets away from a stop: the middle one of the drives to the stops 60 to 350 miles off.
   const crow = new Map();
   function crowMph(id) {
+    id = homeOf(id);
     if (!POIS[id]) return 40;
     if (!crow.has(id)) {
       const all = Object.values(POIS).filter(p => !isExtra(p)).map(p => [straightMiles(POIS[id], p), p.id]).filter(([d, to]) => d > 60 && d < 350 && !seaLegType(id, to))
@@ -383,6 +434,8 @@ function createCore(DATA) {
 
   // ---------------------------------------------------------------- geometry
   function corridor(aId, bId) {
+    const [a, b] = [homeOf(aId), homeOf(bId)];
+    if (a !== aId || b !== bId) { const c = a !== b && corridor(a, b); return c ? { hwy: c.hwy, pts: turnOff(c.pts, a !== aId && POIS[aId], b !== bId && POIS[bId]).pts } : null; }
     const fwd = HWY_CORRIDORS[`${aId}|${bId}`];
     if (fwd) return { hwy: fwd.hwy, pts: fwd.pts };
     const rev = HWY_CORRIDORS[`${bId}|${aId}`];
@@ -571,6 +624,7 @@ function createCore(DATA) {
   // { miles, hours, names, lands, pts() } along real roads, or null when the road map has no sensible way. The hours come from OpenStreetMap, which asks for a credit.
   const roadsKnown = new Map();
   function roadBetween(aId, bId) {
+    if (homeOf(aId) !== aId || homeOf(bId) !== bId) return townRoad(aId, bId);
     if (aId > bId) {
       const r = roadBetween(bId, aId);
       if (!r) return r;
@@ -585,6 +639,35 @@ function createCore(DATA) {
     const now = `${key} ${shutKey}`;
     if (!roadsKnown.has(now)) roadsKnown.set(now, wayRound(usual, findRoad(aId, bId)));
     return roadsKnown.get(now);
+  }
+  // The road between two stops for places inside them: it is left, or joined, where it comes closest to the place, and the rest is a guess through town.
+  // turnOff(): the line of it, `part` of the whole that is still driven, and the drives between the road and the two places.
+  function turnOff(pts, a, b) {
+    const len = [0], k = Math.cos(pts[0][0] * Math.PI / 180), gap = (p, q) => Math.hypot(p[0] - q[0], (p[1] - q[1]) * k);
+    for (let i = 1; i < pts.length; i++) len.push(len[i - 1] + gap(pts[i], pts[i - 1]));
+    const all = len.at(-1) || 1, closest = p => pts.slice(1).reduce((best, q, i) => {
+      const o = pts[i], n = gap(q, o) ** 2, f = n ? Math.max(0, Math.min(1, ((q[0] - o[0]) * (p.lat - o[0]) + (q[1] - o[1]) * (p.lon - o[1]) * k * k) / n)) : 0, at = [o[0] + (q[0] - o[0]) * f, o[1] + (q[1] - o[1]) * f], d = gap(at, [p.lat, p.lon]);
+      return d < best.d ? { d, at, f: (len[i] + (len[i + 1] - len[i]) * f) / all } : best;
+    }, { d: Infinity });
+    const from = a ? closest(a) : { f: 0 }, till = b ? closest(b) : { f: 1 }, spur = (p, x) => p ? townDrive(p, { lat: x.at[0], lon: x.at[1] }) : { miles: 0, hours: 0 };
+    const ends = [a ? [[a.lat, a.lon]] : [], b ? [[b.lat, b.lon]] : []];
+    if (from.f >= till.f) return { pts: [a ? ends[0][0] : pts[0], b ? ends[1][0] : pts.at(-1)], part: 0 };
+    return { pts: [...ends[0], ...slicePath(pts, from.f, till.f), ...ends[1]], part: till.f - from.f, first: spur(a, from), last: spur(b, till) };
+  }
+  const townRoads = new Map();
+  function townRoad(aId, bId) {
+    const [aHome, bHome] = [homeOf(aId), homeOf(bId)], road = aHome === bHome ? null : roadBetween(aHome, bHome);
+    if (!road) return null;
+    const key = `${aId}|${bId}|${shutKey}`;
+    if (townRoads.has(key)) return townRoads.get(key);
+    const a = POIS[aId], b = POIS[bId], { pts, part, first, last } = turnOff(road.pts(), a.stop && a, b.stop && b), straight = townDrive(a, b);
+    let miles = part && road.miles * part + first.miles + last.miles, hours = part && road.hours * part + first.hours + last.hours, line = pts;
+    // two places that face each other over the border of their cities need not go by the road between the centres
+    if (!part || straight.miles < 30 && straight.miles < miles) [miles, hours, line] = [straight.miles, straight.hours, [[a.lat, a.lon], [b.lat, b.lon]]];
+    const { boats, over, at, round, blocked } = road, out = { miles, hours, boats, over, at, ...(round && { round }), ...(blocked && { blocked }), pts: () => line };
+    later(out, 'names', () => road.names);
+    townRoads.set(key, later(out, 'lands', () => road.lands));
+    return out;
   }
   // What is taken instead of a road that is shut, and how much further it is; or, when nothing else leads there, the usual road, said to be blocked.
   function wayRound(usual, other) {
@@ -717,6 +800,7 @@ function createCore(DATA) {
   }
   // Beside a drive: { line, from, hours by that ferry with the wait, road: hours without it }, or null where none is about as quick.
   function byFerry(aId, bId) {
+    [aId, bId] = [homeOf(aId), homeOf(bId)];
     const x = DATA.FERRY_WAYS?.[aId < bId ? `${aId} ${bId}` : `${bId} ${aId}`];
     if (!x) return null;
     const { a, b } = FERRIES.lines[x.line];
@@ -743,7 +827,8 @@ function createCore(DATA) {
       let pts = from === to || x.miles < 40 * ROAD_FACTOR ? [] : roadPath(from, to);
       // a quay lies before the stop it is named after, or beyond it: leave the road where it comes closest
       const nearest = p => pts.reduce((best, q, i) => { const d = (q[0] - p.lat) ** 2 + ((q[1] - p.lon) * Math.cos(p.lat * Math.PI / 180)) ** 2; return d < best.d ? { d, i } : best; }, { d: Infinity, i: 0 }).i;
-      if (pts.length) pts = pts.slice(x.from.port ? nearest(a) : 0, x.to.port ? nearest(b) + 1 : undefined);
+      const off = e => e.port || POIS[e.id].stop;
+      if (pts.length) pts = pts.slice(off(x.from) ? nearest(a) : 0, off(x.to) ? nearest(b) + 1 : undefined);
       return { pts: slicePath([start, ...pts, end], x.f0 ?? 0, x.f1 ?? 1), sea: false };
     });
   }
@@ -833,10 +918,11 @@ function createCore(DATA) {
       }
       route.splice(at, 0, id);
     };
-    const ring = [...list, list[0]];
-    if (!list.includes(origin)) put(ring, origin);
+    // a start inside a city of the route takes that city's place in the ring
+    const want = new Set(ids), own = list.map(id => id === homeOf(origin) && !want.has(id) ? origin : id), ring = [...own, own[0]];
+    if (!own.includes(origin)) put(ring, origin);
     ring.pop();
-    const at = ring.indexOf(origin), want = new Set(ids);
+    const at = ring.indexOf(origin);
     const route = [origin, ...[...ring.slice(at + 1), ...ring.slice(0, at)].filter(id => want.has(id) && id !== end), end], has = new Set(route);
     for (const id of want) if (!has.has(id) && POIS[id]) put(route, id);
     return route.length === 2 && end === origin ? [origin] : route;
@@ -920,7 +1006,7 @@ function createCore(DATA) {
       const road = info.sea ? null : roadBetween(from, to), c = info.sea || road?.round ? null : corridor(from, to);
       const parts = !info.sea && info.hours > limit ? Math.max(Math.ceil(info.hours / limit), Math.round(info.hours / ideal)) : 1;
       for (let p = 0; p < parts; p++) {
-        legs.push({ from, to, sea: info.sea, hwy: c ? c.hwy : road ? road.names.join(' ➔ ') : '', estimated: !info.sea && !c && !road, boats: road?.boats || '', over: road?.over || [], ...(road?.round && { round: road.round, at: road.at }), ...(road?.blocked && { blocked: road.blocked }),
+        legs.push({ from, to, sea: info.sea, ...(info.town && { town: true }), hwy: c ? c.hwy : road ? road.names.join(' ➔ ') : '', estimated: !info.sea && !c && !road, boats: road?.boats || '', over: road?.over || [], ...(road?.round && { round: road.round, at: road.at }), ...(road?.blocked && { blocked: road.blocked }),
           miles: parts > 1 ? Math.round(info.miles / parts) : info.miles, hours: info.hours / parts,
           part: p + 1, parts, fracFrom: p / parts, fracTo: (p + 1) / parts });
       }
@@ -1191,7 +1277,9 @@ function createCore(DATA) {
   const STOP_HOURS = 1.5, STAY_MOST = 4; // unknown stays, and the most one stop may take out of a driving day
   // Hours a plan keeps for a stop: the middle of what its sources suggest.
   const STAYS = DATA.STAYS?.stops || {};
-  const planStay = id => STAYS[id] ? Math.min(STAY_MOST, Math.max(0.5, (STAYS[id].min + (STAYS[id].max || STAYS[id].min)) / 2)) : STOP_HOURS;
+  const INSIDE_HOURS = { zone: 2, view: 0.75 }; // our own guess: the data give no time for a quarter or a photo spot
+  const stayOf = id => { const p = POIS[id]; return !p?.stop ? STAYS[id] : p.kind === 'sight' ? DATA.STAYS?.sights?.[p.of.id] : p.kind && { min: INSIDE_HOURS[p.kind] }; };
+  const planStay = id => { const s = stayOf(id); return s ? Math.min(STAY_MOST, Math.max(0.5, (s.min + (s.max || s.min)) / 2)) : STOP_HOURS; };
   const stayAfter = l => l.part < l.parts ? 0 : planStay(l.to);
   function spreadDays(legs, count, rules) {
     const { ideal, limit, room, most } = rules, n = legs.length;
@@ -1244,7 +1332,7 @@ function createCore(DATA) {
   const zoneParts = new Map(), zoneCache = new Map();
   // Hours ahead of UTC at midday, so daylight saving is right for the date.
   function zoneOffset(id, day) {
-    const zone = ZONES[id];
+    const zone = ZONES[homeOf(id)];
     if (!zone) return Math.round(POIS[id].lon / 15);
     const key = zone + day;
     if (!zoneCache.has(key)) {
@@ -1278,7 +1366,7 @@ function createCore(DATA) {
   // Morning and evening peaks. INRIX counts 3-6 PM; TomTom's 2026 index sees the evening build from 3-4 PM until 6 PM
   // and a morning peak spread around 7-9 AM.
   const PEAKS = [[7, 9], [15, 18]];
-  const isBigCity = id => POIS[id].type === 'city' && !!CITY_MICRO[id];
+  const isBigCity = id => POIS[homeOf(id)].type === 'city' && !!CITY_MICRO[homeOf(id)];
   // Jams that depend on the direction. Las Vegas Sun, 1 Aug 2021: Southern Californians driving home bring I-15 south
   // of Las Vegas to a near standstill on Sundays.
   const JAMS = [{ from: ['lv', 'rrc', 'hoover', 'vof'], to: ['la', 'sd'], weekday: 0, hours: [10, 19], key: 'jamI15' }];
@@ -1306,9 +1394,9 @@ function createCore(DATA) {
         nextMorning = null;
       }
       rec.start = local(d.legs[0].from, t);
-      if (d.legs[0].part === 1 && !d.legs[0].sea && peak(d.legs[0].from, t)) flag('rushOut', d.legs[0].from, { at: rec.start });
+      if (d.legs[0].part === 1 && !d.legs[0].sea && !d.legs[0].town && peak(d.legs[0].from, t)) flag('rushOut', d.legs[0].from, { at: rec.start });
       d.legs.forEach((l, k) => {
-        const jam = !l.sea && weekday !== null && JAMS.find(j => j.weekday === weekday && j.from.includes(l.from) && j.to.includes(l.to) &&
+        const jam = !l.sea && weekday !== null && JAMS.find(j => j.weekday === weekday && j.from.includes(homeOf(l.from)) && j.to.includes(homeOf(l.to)) &&
           local(l.from, t) < j.hours[1] && local(l.from, t + l.hours) > j.hours[0]);
         if (jam) flag('jam', l.to, { key: jam.key });
         t += l.hours;
@@ -1326,11 +1414,11 @@ function createCore(DATA) {
           if (w.opens - at > 0.5) flag('early', id, { at, opens: w.opens, visit: w.kind });
           t += w.opens - at;
         }
-        const rushIn = !l.sea && peak(id, t);
+        const rushIn = !l.sea && !l.town && peak(id, t); // the rush is told where a city is entered or left, not between two places in it
         if (rushIn) flag('rushIn', id, { at });
         if (lastOfDay) return at >= 22 ? flag('night', id, { at }) : undefined;
         t += planStay(id);
-        if (!rushIn && !d.legs[k + 1].sea && peak(id, t)) flag('rushOut', id, { at: local(id, t) });
+        if (!rushIn && !d.legs[k + 1].sea && !d.legs[k + 1].town && peak(id, t)) flag('rushOut', id, { at: local(id, t) });
       });
     });
     const WEIGHT = { late: 3, jam: 2, night: 2, early: 1, rushIn: 1, rushOut: 1 };
@@ -1493,7 +1581,7 @@ function createCore(DATA) {
   // only when too few can be reached by road.
   // The small places added to fill the map are left to whoever looks around; the list keeps to the better-known ones.
   function nearbyIds(originId) {
-    const near = Object.values(POIS).filter(p => p.id !== originId && chosenFor(p) && !p.minor && (!advisedAgainst(p) || countryOf(p) === countryOf(POIS[originId])))
+    const near = Object.values(POIS).filter(p => p.id !== homeOf(originId) && chosenFor(p) && !p.minor && (!advisedAgainst(p) || countryOf(p) === countryOf(POIS[originId])))
       .map(p => ({ id: p.id, d: straightMiles(POIS[originId], p) })).filter(x => x.d < 700).sort((a, b) => a.d - b.d);
     const byRoad = near.filter(x => !seaLegType(originId, x.id));
     return (byRoad.length >= 4 ? byRoad : near).slice(0, 40).map(x => x.id);
@@ -1507,7 +1595,7 @@ function createCore(DATA) {
       - (CITY_MICRO[p.id] ? 180 : 0) + (p.minor ? 150 : 0);
     const pool = (opts.pool ? opts.pool.map(id => POIS[id])
       : poisInStates(opts.activeStates).filter(p => !advisedAgainst(p) || countryOf(p) === countryOf(origin)))
-      .filter(p => p.id !== opts.origin)
+      .filter(p => p.id !== homeOf(opts.origin))
       .map(p => ({ p, r: rank(p) })).sort((x, y) => x.r - y.r).map(x => x.p);
     const cities = pool.filter(p => p.type === 'city'), parks = pool.filter(p => p.type === 'park');
     const total = pool.length;
@@ -1537,14 +1625,16 @@ function createCore(DATA) {
   // With `widest`, the radius grows up to that when the places inside it do not fill the days, but never across water.
   const DAY_STOPS = 4; // most stops in a day
   // The days a set of stops takes at this pace, none of them free but the days off the traveller asked for.
-  const wholeTrip = (opts, ids, dayStops = DAY_STOPS, days = 0) => layOut({ ...opts, end: opts.end || opts.origin, selectedIds: ids, days, rest: !!days, restDays: Math.max(0, opts.restDays || 0), dayStops });
+  const besides = (ids, ...ends) => ids.filter(id => !ends.some(x => x && x !== id && homeOf(x) === id)); // a start inside a city stands for that city
+  const wholeTrip = (opts, ids, dayStops = DAY_STOPS, days = 0) => layOut({ ...opts, end: opts.end || opts.origin, selectedIds: besides(ids, opts.origin, opts.end), days, rest: !!days, restDays: Math.max(0, opts.restDays || 0), dayStops });
   // Days over nine hours come in only where the trip cannot do without them.
   function planTrip(opts) {
     if (opts.way && !opts.avoid) opts = { ...opts, avoid: planTrip({ ...opts, way: 0 }).stops };
     const calm = Math.max(opts.idealHours, LONG_DAY);
     if (opts.limitHours > calm) {
       const plan = pickStops({ ...opts, limitHours: calm });
-      if (plan.minDays <= opts.days && (opts.only || []).every(id => plan.route.includes(id))) return plan;
+      const seen = new Set(plan.route.flatMap(id => [id, homeOf(id)]));
+      if (plan.minDays <= opts.days && (opts.only || []).every(id => seen.has(id))) return plan;
     }
     return pickStops(opts);
   }
@@ -1617,13 +1707,13 @@ function createCore(DATA) {
       if (hours === undefined) row.set(b, hours = legInfo(a, b).hours);
       return hours;
     };
-    const given = [origin, ...fixed, end], countries = new Set(given.map(id => countryOf(POIS[id])));
+    const given = [origin, ...fixed, end], homes = new Set(given.map(homeOf)), countries = new Set(given.map(id => countryOf(POIS[id])));
     const inReach = end === origin ? p => straightMiles(POIS[origin], p) <= opts.radius
       : p => given.slice(1).some((b, i) => nearLine(POIS[given[i]], POIS[b], p, opts.radius));
     // Haines and Skagway are in Alaska, but the road there runs through Canada (`through`).
     const through = p => p.through || '', home = through(POIS[origin]), abroad = p => through(p) !== home && !countries.has(p.through || home);
     // An island that takes the whole day by boat, on the boat's own timetable, is only visited when asked for.
-    const near = opts.only ? opts.only.filter(id => !given.includes(id)).map(id => POIS[id]) : Object.values(POIS).filter(p => !given.includes(p.id) && chosenFor(p) && inReach(p) && !outOfReach(p.id) &&
+    const near = opts.only ? opts.only.filter(id => !homes.has(id)).map(id => POIS[id]) : Object.values(POIS).filter(p => !homes.has(p.id) && chosenFor(p) && inReach(p) && !outOfReach(p.id) &&
       (p.type === 'city' ? opts.mixPct > 0 : opts.mixPct < 100) &&
       // North American borders need papers and often other insurance, so crossing one is the traveller's call
       (continentOf(p) !== 'NA' || countries.has(countryOf(p)) && !abroad(p)) && (!advisedAgainst(p) || countries.has(countryOf(p))));
@@ -1728,7 +1818,7 @@ function createCore(DATA) {
     NA: 'NAD', BW: 'BWP', ZM: 'ZMW', SZ: 'SZL', LS: 'LSL', MU: 'MUR', KE: 'KES', KZ: 'KZT', SA: 'SAR', QA: 'QAR',
     FJ: 'FJD', WS: 'WST', TO: 'TOP', VU: 'VUV', NC: 'XPF', PF: 'XPF', CK: 'NZD', UY: 'UYU', CO: 'COP'
   };
-  const currencyOf = p => p.id === 'macau' ? 'MOP' : MONEY[countryOf(p)] || 'EUR'; // the other countries in the data all use the euro (Bulgaria since 2026, Réunion as part of France)
+  const currencyOf = p => (p.stop || p.id) === 'macau' ? 'MOP' : MONEY[countryOf(p)] || 'EUR'; // the other countries in the data all use the euro (Bulgaria since 2026, Réunion as part of France)
   // TOP, the Tongan pa'anga, is left out: it is also the English word in titles such as "TOP 3". Its prices are read from T$ or 潘加.
   const CODES = [...new Set(Object.values(MONEY)), 'EUR', 'MOP'].filter(code => code !== 'TOP').join('|');
   const SIGNS = { 'US$': 'USD', '$US': 'USD', 'CA$': 'CAD', 'C$': 'CAD', 'A$': 'AUD', 'AU$': 'AUD', 'NZ$': 'NZD', 'HK$': 'HKD', 'NT$': 'TWD', 'S$': 'SGD', 'R$': 'BRL', 'MOP$': 'MOP', 'S/': 'PEN', RM: 'MYR', 'N$': 'NAD', 'FJ$': 'FJD', 'WS$': 'WST', 'T$': 'TOP', 'B$': 'BND', KSh: 'KES', TSh: 'TZS', '₹': 'INR', '₪': 'ILS', '₴': 'UAH', '€': 'EUR', '£': 'GBP', '₩': 'KRW', '₱': 'PHP', '฿': 'THB', '₺': 'TRY', '₫': 'VND', 'zł': 'PLN', 'Kč': 'CZK', Ft: 'HUF' };
@@ -1810,6 +1900,8 @@ function createCore(DATA) {
   // addRoads reads the split from the minutes it was drawn with.
   const EXPRESSWAY = /^(E\d|C\d|CA$|KR:E|TW:F|[GS](\d{1,2}|\d{4})$)/;
   function expressways(aId, bId) {
+    [aId, bId] = [homeOf(aId), homeOf(bId)];
+    if (aId === bId) return () => 0;
     const best = ways(aId, [countryOf(POIS[aId]), countryOf(POIS[bId])], bId), all = {}, fast = {};
     for (let at = bId; at !== aId && best.has(at); at = best.get(at).from) {
       const { miles, minutes, through, land, name, timed, fast: share } = best.get(at).edge;
@@ -1848,7 +1940,7 @@ function createCore(DATA) {
   // What a night costs around a stop, [currency, price, true if no average is published and it is a rough estimate]: a double room, or for `rv` a pitch for a motorhome. `day` picks
   // the month where prices change with the seasons; without it, the mean of the year. Null where nothing is known.
   function nightPrice({ id, land }, rv, day = null) {
-    const [cur, p, rough] = (rv ? LODGING.camps[land] : LODGING.rates[LODGING.stops[id] ?? LODGING.rest[land]]) || [];
+    const [cur, p, rough] = (rv ? LODGING.camps[land] : LODGING.rates[LODGING.stops[homeOf(id)] ?? LODGING.rest[land]]) || [];
     return !cur ? null : [cur, !Array.isArray(p) ? p : day === null ? p.reduce((a, b) => a + b, 0) / 12 : p[new Date(day).getUTCMonth()], !!rough];
   }
   // What a party pays one way for itself and its car or motorhome, or null where a part of the fare is not known.
@@ -1933,11 +2025,13 @@ function createCore(DATA) {
     // Every stop that is visited: the start only counts when a day is kept for it.
     const visits = new Map(), seen = new Set(), scanned = new Set(), tickets = [], us = [], scan = [];
     plan.days.forEach((d, i) => {
-      const at = id => { const v = visits.get(id) || { day: opts.dated ? opts.clock.days[i].day : null, on: [] }; v.on.push(i); visits.set(id, v); };
+      const gate = place => POIS[homeOf(place)].type === 'park' ? homeOf(place) : place; // a park is paid for at its gate, whatever is seen in it
+      const at = place => { const id = gate(place), v = visits.get(id) || { day: opts.dated ? opts.clock.days[i].day : null, on: [] }; v.on.push(i); visits.set(id, v); };
       if (d.stay) at(d.stay);
       for (const l of d.legs) if (l.part === l.parts && l.to !== plan.route[0] && POIS[l.to].type !== 'port') at(l.to);
     });
     for (const [id, { day, on }] of visits) {
+      if (['zone', 'view'].includes(POIS[id].kind)) continue; // nobody charges to walk through a quarter
       const x = COSTS.tickets[id], fee = FEES.stops[id];
       if (fee?.atb === 'yes' && (fee.car || fee.person)) {
         const park = `us ${fee.park || id}`;
@@ -1980,6 +2074,7 @@ function createCore(DATA) {
   }
 
   return {
+    stop, homeOf, inside, insideId, placesIn, settle, stayOf,
     REGION_PRESETS, continentOf, countryOf, countryAt, listedUnder, CHINA, landsBetween, isInMainlandChina, wgs84ToGcj02, straightMiles, seaLegType,
     legInfo, crossingPaths, drivePaths, shipsOn, byFerry, deckHours, partyFare, keepCar: on => { onDeck = !!on; }, crowMph, corridor, roadBetween, roadPath, slicePath, seaArcs, seaPaths, cruisePaths, optimizeRoute, stopOrder, buildItinerary: inSeason(buildItinerary), planTrip: inSeason(planTrip), waysFor, otherWays, heading, bearing, wholeTrip: inSeason(wholeTrip), TOURS, tour, plainTour, clock, retime: inSeason(retime), season, WINTER, reverseHwy, visitHours, sunTime, zoneOffset, planStay, roadSpan, decodeLine, sharesRoad, followsRoad, poisInStates,
     presetStops, nearbyIds, autoSelect, scoreTier, currencyOf, findPrices, tripCosts, nightsOf, nightPrice, priceOn, cheapestPasses, milesByLand, airportsOf, hopBetween

@@ -2763,3 +2763,69 @@ test('every photo is sharp, free to use and says where it comes from', () => {
   // Fetched when a card opens, never with the page.
   assert.ok(!/photos\/[a-z_]+(-[l\d])?\.webp/.test(read('index.html')));
 });
+
+test('a sight, a quarter or a photo spot can be the start, a stop or the end of a trip', () => {
+  const data = pageData(read('index.html')), c = createCore(data), all = Object.keys(data.POIS);
+  const zone = data.CITY_MICRO.tokyo.zones.find(z => z.name.startsWith('淺草')), asakusa = c.insideId('tokyo', 'zone', zone), museum = 'tokyo~att_tyo_tnm', gate = c.insideId('tokyo', 'view', data.CITY_MICRO.tokyo.viral[0]);
+  // every one of them has an id of its own that can stand in a link and leads back to it
+  for (const at of new Set([...Object.keys(data.CITY_MICRO), ...Object.keys(data.CITY_ATTRACTIONS)])) {
+    const ids = c.placesIn(at);
+    assert.equal(new Set(ids).size, ids.length, at);
+    for (const id of ids) assert.match(id, /^\w+~\w+$/);
+  }
+  const p = c.stop(asakusa), m = c.stop(museum), v = c.stop(gate);
+  assert.deepEqual([p.kind, p.of, p.safety, p.stop, p.state], ['zone', zone, zone.score, 'tokyo', data.POIS.tokyo.state]);
+  assert.ok(p.lat > Math.min(...zone.coords.map(x => x[0])) && p.lat < Math.max(...zone.coords.map(x => x[0])), 'in the middle of its box');
+  assert.deepEqual([m.kind, m.of.id, v.kind, c.homeOf(museum), c.homeOf('tokyo')], ['sight', 'att_tyo_tnm', 'view', 'tokyo', 'tokyo']);
+  assert.equal(c.stop('tokyo'), data.POIS.tokyo);
+  for (const no of ['tokyo~nothing', 'nowhere~att_tyo_tnm', '~x', 'tokyo~', `${museum}~x`, '__proto__', '', null, undefined, 5]) assert.equal(c.stop(no), undefined, String(no));
+  assert.deepEqual(Object.keys(data.POIS), all, 'and nothing that goes through all stops meets them');
+
+  // within the city: a short drive that is a guess; to the next stop: the road, joined or left where it is closest
+  const town = c.legInfo(asakusa, museum), out = c.legInfo(asakusa, 'nikko'), whole = c.legInfo('tokyo', 'nikko');
+  assert.ok(town.town && town.sea === null && town.miles >= 0.2 && town.miles < 5 && town.hours > 0 && town.hours < 0.5, JSON.stringify(town));
+  assert.ok(!out.town && Math.abs(out.miles - whole.miles) < 15 && Math.abs(out.hours - whole.hours) < 0.7, `${out.miles} ${whole.miles}`);
+  for (const [from, to] of [['split', 'hvar'], ['tokyo', 'sapporo'], ['naples', 'palermo']]) {
+    const at = c.placesIn(to)[0];
+    assert.ok(c.stop(at), to);
+    assert.deepEqual([c.legInfo(from, at).sea, c.seaLegType(from, at)], [c.legInfo(from, to).sea, c.seaLegType(from, to)], `${from} ${to}: the sea stays the sea`);
+  }
+  const line = c.roadPath(asakusa, 'nikko');
+  assert.deepEqual([line[0], line.at(-1)], [[p.lat, p.lon], c.roadPath('tokyo', 'nikko').at(-1)], 'drawn from door to door');
+  const short = c.roadPath(asakusa, museum);
+  assert.deepEqual([short[0], short.at(-1)], [[p.lat, p.lon], [m.lat, m.lon]]);
+
+  // a trip with them
+  const hours = { idealHours: 6.5, limitHours: 9 }, plan = c.buildItinerary({ ...hours, origin: asakusa, selectedIds: [asakusa, museum, 'nikko'] }), legs = plan.days.flatMap(d => d.legs);
+  assert.deepEqual([...new Set(plan.route)].sort(), [asakusa, museum, 'nikko'].sort());
+  assert.deepEqual(legs.map(l => !!l.town), legs.map(l => c.homeOf(l.from) === c.homeOf(l.to)));
+  assert.ok(legs.some(l => l.town) && legs.every(l => !l.town || !l.hwy && !l.over.length));
+  const auto = c.planTrip({ ...hours, origin: asakusa, days: 7, radius: 300, safetyWeight: 60, mixPct: 50 }).route;
+  assert.ok(auto.length > 4 && auto[0] === asakusa && !auto.includes('tokyo'), `the city of the start is not chosen beside it: ${auto}`);
+  const money = { people: 2, usHome: true, litres: 7, diesel: false, own: {}, tollRoads: true, rv: false, dated: false }, costs = c.tripCosts(plan, { ...money, clock: c.clock(plan, { origin: asakusa }) });
+  assert.equal(c.nightPrice(museum, false)?.join(), c.nightPrice('tokyo', false)?.join());
+  assert.ok(costs.tickets.length && !JSON.stringify(costs.tickets).includes(asakusa), 'nobody is asked for a ticket to a quarter');
+
+  // a park is paid for once at its gate, whatever is seen in it
+  const parks = Object.keys(data.CITY_ATTRACTIONS).filter(id => data.POIS[id].type === 'park' && data.CITY_ATTRACTIONS[id].length), cities = Object.values(data.POIS).filter(x => x.type === 'city'), cost = (at, ids) => { const q = c.buildItinerary({ ...hours, origin: at, selectedIds: ids }); return c.tripCosts(q, { ...money, clock: c.clock(q, { origin: at }) }).tickets; };
+  const from = id => cities.reduce((a, b) => c.straightMiles(a, data.POIS[id]) <= c.straightMiles(b, data.POIS[id]) ? a : b).id, paid = parks.slice(0, 150).filter(id => cost(from(id), [id]).length).slice(0, 12);
+  assert.ok(paid.length > 3, `${paid.length} of ${parks.length}`);
+  for (const id of paid) { const spot = c.placesIn(id)[0]; c.stop(spot); assert.deepEqual(cost(from(id), [spot]), cost(from(id), [id]), spot); }
+
+  // before the sights are here a place waits at its stop; then it is put where it is, or given up
+  const early = createCore({ ...data, POIS: { ...data.POIS }, CITY_ATTRACTIONS: {}, CITY_MICRO: {} });
+  assert.equal(early.stop(museum), undefined);
+  const wait = early.stop(museum, true);
+  assert.deepEqual([wait.waits, wait.lat, wait.name], [true, data.POIS.tokyo.lat, data.POIS.tokyo.name]);
+});
+
+test('places that were waited for are put where they are', () => {
+  const page = pageData(read('index.html')), data = { ...page, CITY_ATTRACTIONS: {} }, c = createCore(data), id = 'tokyo~att_tyo_tnm';
+  c.stop(id, true), c.stop('tokyo~gone', true);
+  assert.ok(c.legInfo(id, 'nikko').miles > 50);
+  Object.assign(data.CITY_ATTRACTIONS, page.CITY_ATTRACTIONS);
+  assert.deepEqual(c.settle(), { waited: 2, lost: ['tokyo~gone'] });
+  assert.equal(data.POIS[id].of.id, 'att_tyo_tnm');
+  assert.ok(!data.POIS[id].waits && !Object.hasOwn(data.POIS, 'tokyo~gone'));
+  assert.deepEqual(c.settle(), { waited: 0, lost: [] });
+});
