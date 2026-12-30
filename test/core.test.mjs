@@ -2666,7 +2666,7 @@ test('outside Asia every stop names a campsite, and the few without one are know
 });
 
 test('every photo is sharp, free to use and says where it comes from', () => {
-  const { photos, none, checked, terms, sites } = JSON.parse(read('data/photos.json')), page = pageData(read('index.html')), english = readEnglish(read('data/english.txt'));
+  const { photos, none, elsewhere, checked, terms, sites } = JSON.parse(read('data/photos.json')), page = pageData(read('index.html')), english = readEnglish(read('data/english.txt'));
   assert.match(checked, /^20\d\d-\d\d-\d\d$/);
   assert.ok(Object.keys(photos).length >= 1048);
   // By the site it stands on: the credit, the address of the page and of the original, and what may allow its use.
@@ -2688,6 +2688,10 @@ test('every photo is sharp, free to use and says where it comes from', () => {
   for (const [k, x] of Object.entries(terms)) { assert.equal(Boolean(x.alike), /\/by-sa\//.test(x.url), k); assert.equal(page.PHOTO_TERMS[k].alike, x.alike, k); }
   for (const [k, x] of Object.entries(terms)) assert.ok(k === 'pd' ? !x.url : /^https:\/\/(creativecommons\.org\/(licenses\/by(-sa)?\/\d\.\d|publicdomain\/zero\/1\.0)\/|www\.digital\.go\.jp\/resources\/open_data\/)/.test(x.url) && page.PHOTO_TERMS[k].url === x.url, k);
   for (const [id, why] of Object.entries(none)) assert.ok(page.POIS[id] && !photos[id] && why, id);
+  // Places whose rules keep our photos off: the card links official pages that show them.
+  assert.deepEqual(page.OFFICIAL_PHOTOS, elsewhere);
+  for (const [id, why] of Object.entries(none)) assert.equal(Boolean(elsewhere[id]), /permit|charges/.test(why), id);
+  for (const [id, list] of Object.entries(elsewhere)) assert.ok(page.POIS[id] && list.length && list.every(x => x.title && /^https:\/\/(navajonationparks\.org|www\.visitutah\.com|(uluru|kakadu)\.gov\.au|www\.inah\.gob\.mx)\/./.test(x.url)), id);
   for (const [id, p] of Object.entries(photos)) {
     const { host, pathname } = new URL(p.page), [by, path, image, allowed] = FROM[host];
     assert.match(p.by, by, id);

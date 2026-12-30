@@ -90303,6 +90303,107 @@
     ],
     "checked": "2026-12-29"
    }
+  ],
+  "mv": [
+   {
+    "name": "遊客中心觀景平台 Monument Valley Visitor Center",
+    "lat": 37.00414,
+    "lon": -110.09889,
+    "kind": "view",
+    "why": "一眼望見兩座手套峰和梅里克孤峰，這片全景世界知名；館內另有博物館。",
+    "url": "https://navajonationparks.org/navajo-tribal-parks/monument-valley/",
+    "note": "冬季觀景平台8:00–17:00，博物館到16:45",
+    "sources": [
+     {
+      "title": "Monument Valley – Navajo Nation Parks & Recreation",
+      "url": "https://navajonationparks.org/navajo-tribal-parks/monument-valley/"
+     }
+    ],
+    "checked": "2026-12-30"
+   },
+   {
+    "name": "阿甘拍照點 Forrest Gump Point",
+    "lat": 37.101445,
+    "lon": -109.990812,
+    "kind": "view",
+    "why": "《阿甘正傳》裡阿甘停下來不跑的地方，在US-163第13英里處；公路從坡頂朝紀念碑谷延伸過去。",
+    "url": "https://www.visitutah.com/articles/selfie-at-forrest-gump-point",
+    "note": "車停路旁停車處，只站在路肩拍，不要走到路中央",
+    "sources": [
+     {
+      "title": "Selfie at Forrest Gump Point – Visit Utah",
+      "url": "https://www.visitutah.com/articles/selfie-at-forrest-gump-point"
+     }
+    ],
+    "checked": "2026-12-30"
+   },
+   {
+    "name": "穆利角 Muley Point",
+    "lat": 37.2325,
+    "lon": -109.9943,
+    "kind": "view",
+    "why": "站在崖邊俯瞰聖胡安河深深切下的峽谷，紀念碑谷和納瓦荷山排在遠方地平線上。",
+    "url": "https://www.nps.gov/places/muley-point.htm",
+    "note": "要開上莫基道（Moki Dugway）的土路急彎，先衡量車況",
+    "sources": [
+     {
+      "title": "Muley Point – National Park Service",
+      "url": "https://www.nps.gov/places/muley-point.htm"
+     },
+     {
+      "title": "Muley Point – Glen Canyon National Recreation Area",
+      "url": "https://www.nps.gov/glca/planyourvisit/muley-point.htm"
+     }
+    ],
+    "checked": "2026-12-30"
+   },
+   {
+    "name": "鵝頸州立公園 Goosenecks State Park",
+    "lat": 37.17518,
+    "lon": -109.92665,
+    "kind": "view",
+    "why": "聖胡安河在崖下1,000英尺處連續迴轉，流了6英里多，向西只前進1.5英里。",
+    "url": "https://stateparks.utah.gov/parks/goosenecks/",
+    "note": "每車5美元，最多8人",
+    "sources": [
+     {
+      "title": "Goosenecks State Park – Utah State Parks",
+      "url": "https://stateparks.utah.gov/parks/goosenecks/"
+     }
+    ],
+    "checked": "2026-12-30"
+   },
+   {
+    "name": "眾神谷 Valley of the Gods",
+    "lat": 37.264526,
+    "lon": -109.931702,
+    "kind": "nature",
+    "why": "17英里的礫石環線穿過一座座砂岩孤峰和尖塔，有「小紀念碑谷」之稱。",
+    "url": "https://www.blm.gov/visit/valley-gods",
+    "note": "免費；路面乾燥時轎車可走，雨後先問路況",
+    "sources": [
+     {
+      "title": "Valley of the Gods – Bureau of Land Management",
+      "url": "https://www.blm.gov/visit/valley-gods"
+     }
+    ],
+    "checked": "2026-12-30"
+   },
+   {
+    "name": "古爾丁交易站博物館 Goulding's Trading Post Museum",
+    "lat": 37.00732,
+    "lon": -110.21519,
+    "kind": "museum",
+    "why": "老交易站裡擺著當年買賣的貨物、歷史照片和陶器，也介紹這裡在西部片歷史裡的角色。",
+    "url": "https://gouldings.com/museum/",
+    "sources": [
+     {
+      "title": "Goulding's Trading Post Museum",
+      "url": "https://gouldings.com/museum/"
+     }
+    ],
+    "checked": "2026-12-30"
+   }
   ]
  }
 }

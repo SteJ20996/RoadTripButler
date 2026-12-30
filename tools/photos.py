@@ -57,7 +57,8 @@ def make(stop):
     im = im.crop((0, 0, im.width, round(im.height * p.get('keep', 1))))
     if im.width < LEAST:
         raise SystemExit(f'{stop}: only {im.width} pixels wide')
-    w, h = min(im.width, im.height * STRIP[0] / STRIP[1]), min(im.height, im.width * STRIP[1] / STRIP[0])
+    wide = im.width * p.get('part', 1)
+    w, h = min(wide, im.height * STRIP[0] / STRIP[1]), min(im.height, wide * STRIP[1] / STRIP[0])
     x, y = (im.width - w) * p.get('across', .5), (im.height - h) * p.get('from', .5)
     save(im.resize(STRIP, Image.LANCZOS, box=(x, y, x + w, y + h)), stop + '.webp', 33e4)
     im.thumbnail((LARGE, LARGE), Image.LANCZOS)
