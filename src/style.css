@@ -437,6 +437,43 @@ legend { font-weight: 700; font-size: 16px; padding: 0; margin-bottom: 8px; }
 #photoDialog .told p { margin-top: 2px; font-size: 13px; color: #aab2bd; }
 #photoDialog a { color: #9cc2ff; }
 @media (max-width: 860px) { #photoDialog { --out: 0px; border-radius: 0; } }
+/* the journal of the trip: a page to read, so wider than the other windows and with larger photos */
+#journalDialog { width: min(880px, calc(100% - 24px)); height: calc(100% - 24px); padding: 14px 0 0; overflow: hidden; }
+#journalDialog[open] { display: flex; flex-direction: column; }
+#journalDialog > header { flex: none; gap: 10px; margin: 0; padding: 0 24px 10px; border-bottom: 1px solid var(--line); }
+#journalDialog > header h2 { flex: 1; outline: 0; }
+#journalBody { --pad: 24px; flex: 1; position: relative; overflow: hidden auto; overscroll-behavior: contain; scrollbar-width: thin; scrollbar-gutter: stable; padding-block: 0 28px; padding-inline: var(--pad) max(0px, calc(var(--pad) - var(--sb))); font-size: 16px; line-height: 1.65; }
+#journalBody .cover > img { display: block; width: 100%; height: auto; margin-top: 16px; border-radius: 12px; }
+#journalBody .cover > div { display: grid; grid-template-columns: 1fr minmax(0, 300px); gap: 24px; align-items: center; margin-top: 16px; }
+#journalBody .cover h3 { font-size: 22px; line-height: 1.35; }
+.sketch { width: 100%; height: auto; max-height: 260px; }
+.sketch polyline { fill: none; stroke-width: 3.5; stroke-linejoin: round; stroke-linecap: round; }
+.sketch circle { fill: var(--bg); stroke: var(--ink); stroke-width: 2; }
+.leaf { margin-top: 36px; scroll-margin-top: 14px; }
+.leaf > header { display: block; margin: 0; padding-inline-start: 14px; border-inline-start: 5px solid var(--c); }
+.leaf > header h3 { font-size: 20px; line-height: 1.35; }
+.leaf > header p, .leaf .where { color: var(--muted); font-size: 14px; }
+.leaf article { margin-top: 18px; }
+.leaf article > p { margin-top: 8px; }
+.leaf h4 { margin: 0; font-size: 18px; font-weight: 700; }
+.leaf h5 { margin: 16px 0 4px; font-size: 14px; font-weight: 700; }
+.leaf ul { padding-inline-start: 20px; }
+.leaf li { margin-top: 4px; }
+.leaf .truth, .leaf .cut { padding: 10px 14px; border-radius: 10px; background: var(--sunk); }
+.shot { margin: 0 0 12px; }
+.shot button { display: block; width: 100%; padding: 0; border-radius: 12px; overflow: hidden; background: var(--sunk); }
+.shot img { display: block; width: 100%; height: auto; max-height: 72vh; object-fit: cover; }
+.shot figcaption { margin-top: 5px; font-size: 14px; line-height: 1.5; }
+.shot figcaption small { display: block; }
+.shot figcaption a { padding-block: 5px; color: inherit; }
+.shots { display: grid; grid-template-columns: 1fr 1fr; gap: 6px 16px; margin-top: 16px; }
+.shots img { aspect-ratio: 3 / 2; }
+@media (max-width: 860px) {
+  #journalDialog { width: 100%; max-width: none; height: 100%; max-height: none; border-radius: 0; }
+  #journalDialog > header { padding-inline: 18px; }
+  #journalBody { --pad: 18px; }
+  #journalBody .cover > div, .shots { grid-template-columns: 1fr; }
+}
 .report { margin-top: 16px; }
 .report summary { display: inline-flex; align-items: center; padding: 8px 12px; border: 1px solid var(--line); border-radius: 9px; font-size: 14px; font-weight: 600; cursor: pointer; }
 .report summary::after { margin-inline: 10px 2px; translate: 0 -2px; }

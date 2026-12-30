@@ -469,7 +469,7 @@ const waysBox = Object.assign(document.createElement('div'), { id: 'tripWays' })
 function renderTools() {
   const loop = !state.end, n = plan.clock.issues.length;
   const tool = (key, name, note = '', more = '') => `<button type="button" class="wide" data-tool="${key}"${note && ` title="${esc(t(note))}"`}${more}>${esc(name)}</button>`;
-  let html = tool('plan', t('planOpen')) + (plan.route.length > 1 ? tool('share', t('shareTrip'), 'shareNote') + tool('export', t('xpButton'), 'xpButtonNote') : '');
+  let html = tool('plan', t('planOpen')) + (plan.route.length > 1 ? tool('journal', t('journal'), 'journalNote') + tool('share', t('shareTrip'), 'shareNote') + tool('export', t('xpButton'), 'xpButtonNote') : '');
   const ways = state.planned && state.tripDays && !state.tour && !state.voyage && plan.route.length > 1;
   if (ways) html += tool('ways', t('waysOpen', { days: daysText(state.tripDays) }), 'waysOpenNote', ` aria-controls="tripWays" aria-expanded="${waysOpen}"`);
   if (loop && plan.route.length > 3 && !plan.voyage && !core.tour(state.tour)?.inOrder) { // a route that follows the seasons has one way round
@@ -3225,15 +3225,105 @@ function photoHtml(id) {
   return `<figure class="photo" data-key="${state.lang} ${id}"><button type="button" data-card="photo" aria-label="${esc(t('photoOpen', { what }))}"><img src="photos/${id}.webp" width="1280" height="533" alt=""></button>
     <figcaption><span>${esc(what)}</span> <span>${esc(photoBy(p))}<i class="sep"></i>${photoFrom(p, new URL(p.page).host.replace(/^www\./, ''))}</span></figcaption></figure>`;
 }
-function openPhoto(id) {
-  const p = DATA.PHOTOS[id], [w, h] = p.size, box = $('photoDialog'), terms = DATA.PHOTO_TERMS[p.terms];
+// `n` is one of the further photos of the stop, which only the journal shows; without it, the one on its card.
+function openPhoto(id, n) {
+  const p = n ? morePhotos(id)[n - 1] : DATA.PHOTOS[id], [w, h] = p.size, box = $('photoDialog'), terms = DATA.PHOTO_TERMS[p.terms];
   const told = [...(p.title ? [esc(t('photoName', { name: p.title }))] : []), p.author ? outLink(p.author, photoBy(p)) : esc(photoBy(p)), photoFrom(p, DATA.PHOTO_SITES[new URL(p.page).host]),
     ...(terms.url ? [outLink(terms.url, t('photoTerms', { name: terms.name })), esc(t('photoCut')), ...(terms.alike ? [esc(t('photoAlike'))] : [])] : [esc(t('photoFree'))])];
   box.style.setProperty('--w', w);
   box.style.setProperty('--h', h);
-  box.innerHTML = `<div class="shown"><p role="status">${esc(t('loading'))}</p><img src="photos/${id}-l.webp" width="${w}" height="${h}" alt=""></div><button type="button" class="x" data-close aria-label="${esc(t('close'))}">×</button>
+  box.innerHTML = `<div class="shown"><p role="status">${esc(t('loading'))}</p><img src="photos/${id}-${n ? n + 1 : 'l'}.webp" width="${w}" height="${h}" alt=""></div><button type="button" class="x" data-close aria-label="${esc(t('close'))}">×</button>
     <div class="told"><h2 id="photoTitle">${esc(content(p.caption))}</h2><p>${told.join('<i class="sep"></i>')}</p></div>`;
   box.showModal();
+}
+
+// ===================================================================== the trip before the trip
+// The chosen route as a journal to read before leaving: day by day in the order of the drive, each stop once, with its photos, what it is,
+// what to see there and what the photos do not tell. Everything in it is on the cards too, but for the further photos.
+const morePhotos = id => DATA.MORE_PHOTOS[id] || [];
+const JOURNAL_SIGHTS = 5, JOURNAL_LINE = 90; // so many sights to a stop, so many points to a line on the small map
+let journalAt = null; // the route last read and the chapter it was left at
+const sparing = () => !!navigator.connection?.saveData;
+function shotHtml(id, n, told = '') {
+  const p = n ? morePhotos(id)[n - 1] : DATA.PHOTOS[id], [w, h] = p.size, what = content(p.caption), strip = !n && sparing();
+  return `<figure class="shot"${n ? '' : ' data-main'}><button type="button" data-shot="${id}"${n ? ` data-n="${n}"` : ''} aria-label="${esc(t('photoOpen', { what }))}"><img src="photos/${id}${n ? `-${n + 1}` : strip ? '' : '-l'}.webp" width="${strip ? 1280 : w}" height="${strip ? 533 : h}" loading="lazy" decoding="async" alt=""></button>
+    <figcaption>${told || `<span>${esc(what)}</span>`}<small>${esc(photoBy(p))}<i class="sep"></i>${photoFrom(p, new URL(p.page).host.replace(/^www\./, ''))}</small></figcaption></figure>`;
+}
+const sightWhy = a => content(a.why || a.review.replace(/^客觀真實評價：/, '')), sightTold = a => `<b>${esc(sightName(a))}</b> <span>${esc(sightWhy(a))}</span>`;
+// What to see at a stop: the photos first, each beside the words on the sight it shows, then some more sights in words, or the viewpoints of a park.
+function seeHtml(id) {
+  const all = CITY_ATTRACTIONS[id] || [], more = morePhotos(id), shown = new Set(more.map(p => p.sight));
+  const words = all.length ? all.filter(a => !shown.has(a.id)).slice(0, JOURNAL_SIGHTS).map(sightTold)
+    : (GUIDES[id]?.viewpoints || []).slice(0, JOURNAL_SIGHTS).map(v => `<b>${esc(guideName(v.name))}</b> <span>${esc(content(v.note))}</span>${v.light ? ` <small>${esc(t(v.light))}</small>` : ''}`);
+  return (more.length ? `<div class="shots">${more.map((p, i) => { const a = p.sight && all.find(x => x.id === p.sight); return shotHtml(id, i + 1, a && sightTold(a)); }).join('')}</div>` : '') +
+    (words.length ? `<h5>${esc(t('journalSee'))}</h5><ul>${words.map(x => `<li>${x}</li>`).join('')}</ul>` : '');
+}
+function leafStop(id, day, see) {
+  const p = POIS[id], c = state.startDate && CLIMATE[id], m = new Date(day).getUTCMonth(), notice = DATA.NOTICES?.[id];
+  return `<article>${DATA.PHOTOS[id] ? shotHtml(id) : ''}<h4>${esc(nameOf(p))}</h4><p class="where">${dots(placeLine(p), c && t('wxUsual', { m: intl('DateTimeFormat', { month: 'long', timeZone: 'UTC' }).format(day), hi: degrees(c.hi[m], id), lo: degrees(c.lo[m], id), mm: rainText(c.rain[m], id) }))}</p>
+    ${p.advisory ? `<p class="cut"><b>${esc(t(`warn_${p.advisory.level}`))}</b> ${esc(content(p.advisory.text))}</p>` : ''}${notice ? `<p class="cut"><b>${esc(t('notice'))}</b> ${esc(content(notice.text))}</p>` : ''}
+    ${p.summary ? `<p>${esc(content(p.summary))}</p>` : ''}${p.why ? `<p>${esc(content(p.why))}</p>` : ''}${see ? seeHtml(id) : ''}
+    ${p.truth?.fact ? `<p class="truth"><b>${esc(t('truth'))}</b> ${esc(content(p.truth.fact))}</p>` : ''}<button type="button" class="link" data-stop="${id}">${esc(t('journalCard'))}</button></article>`;
+}
+// One leaf for each block of the day list. A stop is told where the trip first comes to it; where whole days follow, what to see there stands with them.
+function journalLeaves() {
+  const told = new Set(), leaves = [];
+  plan.days.forEach((d, i) => {
+    const run = d.cruise ? +(d.cruise.night === 1) && plan.voyage.nights : runAt(plan.days, i);
+    if (!run && !d.cruise?.ashore) return;
+    const ids = d.stay ? [d.stay] : d.legs.length ? [...(d.legs[0].part > 1 ? [] : [d.legs[0].from]), ...d.legs.filter(l => l.part === l.parts).map(l => l.to)] : [];
+    const day = plan.clock.days[i].day, later = plan.days[i + 1]?.stay, fresh = [...new Set(ids)].filter(id => !told.has(id) && !isPort(POIS[id]));
+    fresh.forEach(id => told.add(id));
+    const roads = [...new Set(d.legs.map(legRoad))], drive = d.legs.length && dots(roads.length < 4 && roads.join(' / '), distText(d.miles), hoursText(d.driveHours + d.seaHours));
+    leaves.push({ i, run: run || 1, ids: fresh, html: `<section class="leaf" data-leaf="${i}" style="--c:${d.color}"><header><p>${dots(runName(i, run || 1), state.startDate && runDates(i, run || 1))}</p><h3>${esc(d.cruise?.night ? [...dayParts(d, run), t('crCruiseOf', { name: cruiseName(voyageTrip(state.voyage)) })].filter((_, k, l) => k !== l.length - 2).join(` ${arrow()} `) : dayParts(d, run || 1).join(` ${arrow()} `))}</h3>${drive ? `<p>${drive}</p>` : ''}</header>${
+      fresh.map(id => leafStop(id, day, id !== later)).join('')}${d.stay && !fresh.length ? `<article>${seeHtml(d.stay)}</article>` : ''}</section>` });
+  });
+  return leaves;
+}
+// The line of the route without a map under it: north is up, and a line across the Pacific stays in one piece.
+function sketchHtml(names) {
+  const rad = Math.PI / 180, y = lat => -Math.log(Math.tan((45 + lat / 2) * rad)) / rad, start = POIS[plan.route[0]];
+  const near = lon => lon + 360 * Math.round((start.lon - lon) / 360);
+  const lines = routeLines().map(({ pts, color, sea }) => {
+    const step = Math.max(1, Math.ceil(pts.length / JOURNAL_LINE)), out = [];
+    pts.forEach(([lat, lon], i) => { if (i % step && i < pts.length - 1) return; const last = out.at(-1)?.[0] ?? near(lon); out.push([lon + 360 * Math.round((last - lon) / 360), y(lat)]); });
+    return { out, color, sea };
+  });
+  const dot = id => [near(POIS[id].lon), y(POIS[id].lat)], all = [...lines.flatMap(l => l.out), ...plan.route.map(dot)];
+  const [x0, x1, y0, y1] = [0, 1].flatMap(k => { const v = all.map(p => p[k]); return [v.reduce((a, b) => Math.min(a, b)), v.reduce((a, b) => Math.max(a, b))]; });
+  const W = 400, H = Math.max(110, Math.min(300, W * (y1 - y0) / (x1 - x0 || 1))), k = Math.min(W / (x1 - x0 || 1), H / (y1 - y0 || 1));
+  const at = ([a, b]) => [(a - x0) * k + (W - (x1 - x0) * k) / 2, (b - y0) * k + (H - (y1 - y0) * k) / 2].map(n => Math.round(n * 10) / 10);
+  const pin = (id, r) => { const [a, b] = at(dot(id)); return `<circle cx="${a}" cy="${b}" r="${r}"/>`; };
+  return `<svg class="sketch" viewBox="-12 -12 ${W + 24} ${Math.round(H) + 24}" role="img" aria-label="${esc(names)}">${lines.map(l => `<polyline points="${l.out.map(at).join(' ')}" stroke="${l.color}"${l.sea ? ' stroke-dasharray="5 5"' : ''}/>`).join('')}${plan.route.length <= 80 ? plan.route.map(id => pin(id, 4)).join('') : ''}${pin(plan.route[0], 7)}</svg>`;
+}
+const journalKey = () => `${state.lang} ${state.startDate} ${plan.route} ${plan.days.length}`;
+function openJournal() {
+  $('journalDialog').showModal();
+  renderJournal();
+  $('journalTitle').focus();
+}
+function renderJournal() {
+  const box = $('journalBody'), jump = $('journalJump'), key = journalKey(), place = journalAt?.key === key ? journalAt.i : 0;
+  jump.hidden = !here('cards');
+  if (!here('cards')) return void (box.innerHTML = waiting('cards'));
+  const leaves = journalLeaves(), ids = leaves.flatMap(l => l.ids), away = id => core.straightMiles(POIS[plan.route[0]], POIS[id]), title = routeTitle(thisRoute());
+  const cover = [state.end, ...ids.toSorted((a, b) => away(b) - away(a))].find(id => DATA.PHOTOS[id]); // the far end of the trip
+  const n = ids.reduce((s, id) => s + !!DATA.PHOTOS[id] + morePhotos(id).length, 0), lent = ids.some(id => (CITY_ATTRACTIONS[id] || []).some(a => a.why && !a.sources));
+  box.innerHTML = `<div class="cover">${cover ? `<img src="photos/${cover}.webp" width="1280" height="533" alt="">` : ''}<div><div><h3>${esc(title)}</h3><p>${dots(distText(tourMiles(plan)), t('journalPhotos', { n: intl('NumberFormat').format(n) }))}</p><p class="hint">${esc(t('journalSeason'))}</p></div>${sketchHtml(title)}</div></div>` +
+    leaves.map(l => l.html).join('') + `<p class="hint">${esc(`${t('englishNote')} ${t('refNote')}`.trim())}${lent ? `<br>${esc(t('sources'))}: <a href="https://en.wikivoyage.org/" target="_blank" rel="noopener">Wikivoyage</a> (CC BY-SA)` : ''}</p>`;
+  jump.innerHTML = leaves.map(l => `<option value="${l.i}">${esc(runName(l.i, l.run))}</option>`).join('');
+  journalAt = { key, i: 0 };
+  box.scrollTop = 0;
+  if (place) toLeaf(place);
+}
+const leafEl = i => $('journalBody').querySelector(`[data-leaf="${i}"]`);
+function toLeaf(i) { leafEl(i)?.scrollIntoView({ block: 'start' }); followJournal(); }
+// The menu names the leaf in view, and a journal opened again goes on from there.
+function followJournal() {
+  const box = $('journalBody'), line = box.getBoundingClientRect().top + 80, leaf = [...box.querySelectorAll('.leaf')].findLast(e => e.getBoundingClientRect().top <= line);
+  if (!journalAt) return;
+  journalAt.i = +(leaf?.dataset.leaf || 0);
+  $('journalJump').value = journalAt.i;
 }
 
 function poiCard(id) {
@@ -4909,7 +4999,7 @@ pickFrom('tripTools', 'dir', v => { state.reverse = v === '1'; tripChanged(); $(
 for (const id of ['tripTools', 'tripNotes']) pickFrom(id, 'tool', v => ({
   plan: () => newPlan(), swap: swapEnds, timed: () => { state.timed = !state.timed; tripChanged(); },
   stays: () => { state.stays = {}; tripChanged(); toast(t('toastStaysBack', { all: daysText(plan.days.length) })); },
-  clock: showDate, share: shareTrip, export: openExport, ways: () => { waysOpen = !waysOpen; renderTools(); $('tripTools').querySelector('[data-tool=ways]')?.focus(); }
+  clock: showDate, journal: openJournal, share: shareTrip, export: openExport, ways: () => { waysOpen = !waysOpen; renderTools(); $('tripTools').querySelector('[data-tool=ways]')?.focus(); }
 })[v]());
 waysBox.addEventListener('click', e => { const b = e.target.closest('[data-way]'); if (b) chooseWay(+b.dataset.way); });
 pickFrom('exportSize', 'size', v => { exporting.full = v === 'full'; renderExport(); });
@@ -5087,7 +5177,17 @@ on('card', 'click', e => {
 $('card').addEventListener('error', e => { if (e.target.closest?.('.photo')) e.target.closest('.photo').hidden = true; }, true);
 $('photoDialog').addEventListener('error', e => { if (e.target.matches?.('img')) { e.target.hidden = true; $('photoDialog').querySelector('[role=status]').textContent = t('photoFailed'); } }, true);
 on('photoDialog', 'click', e => { if (e.target === e.currentTarget || e.target.closest('[data-close]')) $('photoDialog').close(); });
-on('photoDialog', 'close', () => { $('photoDialog').textContent = ''; $('card').querySelector('.photo button')?.focus({ preventScroll: true }); });
+on('photoDialog', 'close', () => { $('photoDialog').textContent = ''; if (!$('journalDialog').open) $('card').querySelector('.photo button')?.focus({ preventScroll: true }); });
+// Focus goes back to the photo in the journal by itself.
+on('journalDialog', 'click', e => {
+  if (e.target === e.currentTarget || e.target.closest('[data-close]')) return $('journalDialog').close();
+  const b = e.target.closest('button');
+  if (b?.dataset.shot) openPhoto(b.dataset.shot, +b.dataset.n || 0);
+  else if (b?.dataset.stop) { $('journalDialog').close(); openCard(b.dataset.stop); }
+});
+$('journalDialog').addEventListener('error', e => { const x = e.target.closest?.('.shot button, .cover > img'); if (x) x.hidden = true; }, true);
+on('journalJump', 'change', e => toLeaf(e.target.value));
+$('journalBody').addEventListener('scroll', followJournal, { passive: true });
 on('card', 'submit', e => { e.preventDefault(); sendReport(e.target); });
 document.addEventListener('keydown', e => { if (e.key === 'Escape' && state.card && !document.querySelector('dialog[open]') && !e.target.closest?.('.report form')) closeCard(); });
 
@@ -5269,6 +5369,7 @@ function arrived(part) {
   if ($('originDialog').open) renderOrigin();
   if ($('findDialog').open) renderFind();
   if ($('exportDialog').open) renderExport();
+  if ($('journalDialog').open) renderJournal();
   renderNews();
 }
 on('news', 'click', e => { if (e.target.closest('button')) location.reload(); });
