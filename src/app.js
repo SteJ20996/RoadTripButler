@@ -22,6 +22,7 @@ const DEFAULTS = {
   langAsk: false, // true while the browser has not said what it speaks and nobody has been to the language menu
   origin: '', selected: [], // nobody has a start until they choose one
   restDays: -1, // days without driving: -1 for our advice, or the traveller's own number
+  shortLink: true, // links to a trip by an address the site keeps
   originPlay: false, keepCar: false, // keepCar: bring the car across by ferry where one could also fly
   idealHours: 6.5, limitHours: 9, colorMode: 'day',
   safetyWeight: 75, mixPct: 30, flexPct: 150,
@@ -2764,6 +2765,27 @@ function routeLink() {
   if (plain.days.length !== plan.days.length || Math.abs(miles(plain) / miles(plan) - 1) > .05) return link; // the picture would say something else
   return link.replace('#', `${PAGE_OF[state.lang] || 'en'}/${x.id.replaceAll('_', '-')}#`);
 }
+// The same trip under a short address, which the site keeps (src/trips.js). It gets only codes, numbers and the date, and one trip always has the same
+// address. What it cannot take in, or when it does not answer, goes by the long link, which needs nobody.
+const shorts = new Map(), shortKey = () => `${state.lang} ${shareLink()}`; // an address, or the promise of one
+const tripUrl = () => { const short = state.shortLink && shorts.get(shortKey()); return typeof short === 'string' ? short : routeLink(); };
+function shorten() {
+  const key = shortKey();
+  if (!state.shortLink || location.protocol !== 'https:' || !plan.route.length) return null;
+  if (!shorts.has(key)) shorts.set(key, askShort().then(url => { if (url) shorts.set(key, url); else shorts.delete(key); return url; }));
+  return shorts.get(key);
+}
+async function askShort() {
+  const legs = plan.days.flatMap(d => d.legs).filter(l => l.part === l.parts);
+  let way = plan.route[0], last = way;
+  for (const l of legs) { if (l.from !== last) way += `!${l.from}`; way += `${l.sea ? '!' : '.'}${last = l.to}`; }
+  const body = { trip: shareLink().split('#trip?')[1], way, lang: state.lang, days: plan.days.length, dist: `${Math.round(tourMiles(plan) * (usesMiles() ? 1 : 1.609344))}${usesMiles() ? 'mi' : 'km'}`, tour: /\/#/.test(routeLink()) ? '' : state.tour };
+  try {
+    const r = await fetch('/api/trip', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(body), signal: AbortSignal.timeout(4000) }), { id } = r.ok ? await r.json() : {};
+    return SHORT_ID.test(id) ? `${location.origin}/t/${id}` : '';
+  } catch { return ''; }
+}
+const SHORT_ID = /^[2-9A-HJ-NP-Za-km-z]{8,12}$/;
 // Limits of the sliders: a link is written by anyone.
 const SHARED_LIMITS = { tripDays: [0, MOST_DAYS], radius: [50, 3000], detour: [25, 2000], idealHours: [3, 10], limitHours: [4, 14], mixPct: [0, 100], safetyWeight: [0, 100], departHour: [5, 12], way: [0, 360], restDays: [-1, MOST_DAYS] };
 function readShared(hash) {
@@ -2787,12 +2809,13 @@ function readShared(hash) {
   return r;
 }
 function openShared() {
-  const r = readShared(location.hash), view = new URLSearchParams(location.hash.split('?')[1]).get('view'), read = VIEWS.includes(view);
+  const r = readShared(location.hash), q = new URLSearchParams(location.hash.split('?')[1]), view = q.get('view'), read = VIEWS.includes(view);
   if (!r) return false;
   if (!read) history.replaceState(null, '', location.pathname + location.search); // else it stays while it is read, so that loading the page again shows it again
   state.started = true;
   document.querySelectorAll('dialog[open]').forEach(x => x.close());
   openRoute(r);
+  if (SHORT_ID.test(q.get('t'))) shorts.set(shortKey(), `${location.origin}/t/${q.get('t')}`); // it came by one, so it has one
   if (read) openRead(view); else toast(t('toastShared', { route: routeTitle(thisRoute()) }));
   return true;
 }
@@ -3181,10 +3204,16 @@ async function renderShare() {
   sharing.file = null;
   press('#shareAs button', 'as', as);
   $('shareHint').textContent = t({ link: 'shLinkHint', picture: 'shPicHint', pdf: 'shPdfHint' }[as]);
-  $('shareLink').value = link ? routeLink() : `${routeLink()}&view=${as === 'picture' && !code ? 'plain' : as}`;
+  const url = () => { const x = tripUrl(), view = as === 'picture' && !code ? 'plain' : as; $('shareLink').value = link ? x : `${x}${/\/t\/\w+$/.test(x) ? '?' : '&view='}${view}`; };
+  const short = shorten(), say = key => { $('shareShortHint').textContent = t(key); };
+  url();
+  $('shareShortBox').hidden = !link || location.protocol !== 'https:';
+  $('shareShort').checked = state.shortLink;
+  say('shShortHint');
+  const shortened = Promise.resolve(short).then(got => { if (job !== sharing.job) return; url(); if (state.shortLink && !got) say('shShortNot'); });
   $('shareLinkRow').classList.toggle('view', !link);
   for (const id of ['shareWords', 'shareCodeRow']) $(id).hidden = as !== 'picture';
-  $('shareText').value = as === 'picture' ? shareWords() : '';
+  $('shareText').value = '';
   $('shareCode').checked = code;
   $('shareView').hidden = link;
   $('shareView').innerHTML = link ? '' : drawing(wait);
@@ -3199,10 +3228,13 @@ async function renderShare() {
   buttons();
   if (link || wait) return;
   const still = n => { if (job !== sharing.job) return false; pagesDone('shareView', n); return true; };
+  await shortened; // the code on the picture and the words beside it are of that address
+  if (job !== sharing.job) return;
+  if (as === 'picture') $('shareText').value = shareWords();
   const made = await makeShare(as, code, still);
   if (!made || job !== sharing.job) return; // something else was asked for meanwhile
   sharing.file = made.file;
-  const note = as === 'pdf' ? t('shPages', { n: made.pages.length, mb: intl('NumberFormat', { maximumFractionDigits: 1 }).format(Math.max(.1, made.file.size / 1e6)) }) : code && !qrCode(routeLink()) ? t('shCodeLong') : '';
+  const note = as === 'pdf' ? t('shPages', { n: made.pages.length, mb: intl('NumberFormat', { maximumFractionDigits: 1 }).format(Math.max(.1, made.file.size / 1e6)) }) : code && !qrCode(tripUrl()) ? t('shCodeLong') : '';
   URL.revokeObjectURL(sharing.shown);
   sharing.shown = URL.createObjectURL(made.pages[0]);
   $('shareView').innerHTML = `<img src="${sharing.shown}" alt="${esc(`${shareTitle()} ${shareFacts()}`)}">${note ? `<p>${esc(note)}</p>` : ''}`;
@@ -3252,7 +3284,7 @@ function shareDo() {
   saveFile(sharing.file);
 }
 async function shareSend() {
-  const title = `RoadTrip Butler | ${routeTitle(thisRoute())}`, what = { link: { title, text: routeTitle(thisRoute()), url: routeLink() }, picture: { files: [sharing.file], text: $('shareText').value }, pdf: { files: [sharing.file], title } }[sharing.as];
+  const title = `RoadTrip Butler | ${routeTitle(thisRoute())}`, what = { link: { title, text: routeTitle(thisRoute()), url: tripUrl() }, picture: { files: [sharing.file], text: $('shareText').value }, pdf: { files: [sharing.file], title } }[sharing.as];
   try { await navigator.share(what); } catch (e) { if (e.name !== 'AbortError') shareDo(); } // some browsers offer to and then refuse
 }
 function saveFile(file) {
@@ -5229,6 +5261,7 @@ on('exportPart', 'change', e => { exporting.from = +e.target.value; renderExport
 on('shareAs', 'click', e => { const as = e.target.closest('[data-as]')?.dataset.as; if (as && as !== sharing.as) { sharing.as = as; renderShare(); } });
 on('shareCode', 'change', e => { sharing.code = e.target.checked; renderShare(); });
 on('shareLink', 'focus', e => e.target.select());
+on('shareShort', 'change', e => { state.shortLink = e.target.checked; save(); renderShare(); });
 on('shareDo', 'click', shareDo);
 on('shareSend', 'click', shareSend);
 on('shareCopy', 'click', () => copyText($('shareText'), 'toastCopied'));

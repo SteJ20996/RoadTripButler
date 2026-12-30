@@ -8,7 +8,7 @@ import { lodgingFor } from './tools/lodging.mjs';
 import { noEmoji, cardTexts, readEnglish } from './tools/english.mjs';
 import { readWords } from './tools/cn_words.mjs';
 import { LOGO_CSS, logoCss } from './tools/logo.mjs';
-import { headOf, introOf, makePages, SITE_NAME } from './tools/pages.mjs';
+import { headOf, introOf, makePages, serverPlaces, SITE_NAME } from './tools/pages.mjs';
 import { lines, makeNames, nameAll } from './tools/tw_names.mjs';
 import { addWinter } from './tools/winter.mjs';
 import { setIceZooms, setSightZooms, setZooms } from './tools/zoom_from.mjs';
@@ -344,6 +344,10 @@ for (const p of Object.values(data.POIS)) {
   p.zh = m ? m[1] : p.name;
   p.latinName = p.latin || (m ? m[2] : p.name);
 }
+// For src/trips.js, which runs on the server.
+const known = `// Made by build.mjs: what the server knows of the places. See serverPlaces() in tools/pages.mjs.\nexport default ${JSON.stringify(serverPlaces({ core, data, names, text, toSimplified })).replaceAll('],', '],\n')};\n`;
+writeFileSync(new URL('src/places.js', import.meta.url), known);
+console.log(`src/places.js  ${(Buffer.byteLength(known) / 1024).toFixed(0)} KB`);
 for (const [file, body] of Object.entries(makePages({ core, data, names, text, toSimplified, english }))) {
   if (file.includes('/')) mkdirSync(new URL(file.slice(0, file.indexOf('/') + 1), import.meta.url), { recursive: true });
   writeFileSync(new URL(file, import.meta.url), body);

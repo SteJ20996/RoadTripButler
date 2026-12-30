@@ -30,14 +30,15 @@ const BATCHES = ['world_stops', 'more_stops', 'asia_stops', 'extra_stops'].map(f
 const NAMES = Object.fromEntries(['asia_stops', 'world_stops'].flatMap(f => Object.entries(JSON.parse(readFileSync(new URL(`../data/${f}.json`, import.meta.url), 'utf8')).stops)).map(([id, s]) => [id, s.name.split(' ')[0]]));
 const ADDED = BATCHES.flat().length, ADVISED = BATCHES.flat().filter(p => p.advisory?.level === 'essential').length; // in no preset
 // Most tests begin with a trip. `state: null` is a first visit, which has none.
-const TRIP = { hello: true, lang: 'zh-TW', rangeSet: false, origin: 'la', selected: ['la', 'lv', 'vof', 'zion', 'bryce', 'hb', 'ac', 'mv', 'gc', 'sedona', 'phx', 'hoover'], states: ['CA', 'NV', 'UT', 'AZ'] };
+// Without short links, which need the server: a test that is about them brings it.
+const TRIP = { hello: true, shortLink: false, lang: 'zh-TW', rangeSet: false, origin: 'la', selected: ['la', 'lv', 'vof', 'zion', 'bryce', 'hb', 'ac', 'mv', 'gc', 'sedona', 'phx', 'hoover'], states: ['CA', 'NV', 'UT', 'AZ'] };
 async function open(t, { state = {}, phone, locale = 'en-US', google, roads = CLOSED, weather = true, rates = true, tilesUpTo = 99, hash = '', ...more } = {}) {
   const ctx = await browser.newContext({ locale, serviceWorkers: 'block', ...(more.geo && { geolocation: more.geo, permissions: ['geolocation'] }), ...(phone ? { viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true } : { viewport: { width: 1280, height: 800 } }) });
   ctx.setDefaultTimeout(8000);
   const page = await ctx.newPage(), errors = [], urls = [];
   if (more.now) await page.clock.setFixedTime(more.now);
   page.on('pageerror', e => errors.push(e.message));
-  page.on('console', m => { if (m.type() === 'error' && !(more.report && /429|ERR_FAILED/.test(m.text())) && !(tilesUpTo < 99 && /404/.test(m.text())) && !((!rates || more.photos) && /ERR_FAILED/.test(m.text()))) errors.push(m.text()); });
+  page.on('console', m => { if (m.type() === 'error' && !((more.report || more.server) && /429|ERR_FAILED/.test(m.text())) && !(tilesUpTo < 99 && /404/.test(m.text())) && !((!rates || more.photos) && /ERR_FAILED/.test(m.text()))) errors.push(m.text()); });
   await ctx.route(/^https?:/, r => {
     const u = r.request().url();
     if (u.split('#')[0] === PAGE) return r.fulfill({ contentType: 'text/html; charset=utf-8', body: HTML });
@@ -50,6 +51,7 @@ async function open(t, { state = {}, phone, locale = 'en-US', google, roads = CL
     if (weather && u.includes('api.met.no')) return r.fulfill({ json: FORECAST, headers: { 'access-control-allow-origin': '*' } });
     if (rates && u.includes('open.er-api.com')) return r.fulfill({ json: RATES, headers: { 'access-control-allow-origin': '*' } });
     if (more.report && u === PAGE + 'api/report') return more.report(r);
+    if (more.server && /^https:\/\/page\.test\/(api|t)\//.test(u)) return more.server(r);
     if (weather && u.includes('api.weather.gov')) return r.fulfill({ json: WARNING, headers: { 'access-control-allow-origin': '*' } });
     return r.abort();
   });
@@ -2171,9 +2173,83 @@ test('browser', opts, async s => {
       assert.ok(await n.locator('#readDialog').isHidden());
       assert.equal(new URL(n.url()).hash, '');
     }),
+    s.test('a short link: made by the server, shown, on the picture, and opened by someone else', async t => {
+      // the program of the server itself, with SQLite for its database
+      const { makeD1 } = await import('./d1.mjs'), { default: worker } = await import('../src/worker.js'), { db, DB } = makeD1();
+      let sent = [], down = false;
+      const server = async r => {
+        const q = r.request();
+        if (q.method() === 'POST') { sent.push(q.postDataJSON()); if (down) return r.abort(); }
+        const got = await worker.fetch(new Request(q.url(), { method: q.method(), headers: { ...q.headers(), origin: new URL(PAGE).origin }, ...(q.postData() && { body: q.postData() }) }), { DB }, { waitUntil() {} });
+        return r.fulfill({ status: got.status, headers: Object.fromEntries(got.headers), body: Buffer.from(await got.arrayBuffer()) });
+      };
+      const state = { shortLink: true, origin: 'la', selected: ['zion', 'bryce', 'arches', 'lv'], states: [], planned: true, startDate: '2099-05-10' };
+      const p = await open(t, { state, server }), link = () => p.inputValue('#shareLink'), short = q => q.waitForFunction(() => /\/t\/\w{8}(\?\w+)?$/.test(document.querySelector('#shareLink').value));
+      await p.context().grantPermissions(['clipboard-read', 'clipboard-write'], { origin: new URL(PAGE).origin });
+      await p.click('#tripTools [data-tool=share]');
+      await short(p);
+      const url = await link();
+      assert.ok(url.startsWith(`${PAGE}t/`), url);
+      await p.click('#shareDo');
+      await p.waitForFunction(() => document.getElementById('toast').textContent.startsWith('連結已複製'));
+      assert.equal(await p.evaluate(() => navigator.clipboard.readText()), url);
+      await p.click('#shareAs [data-as=picture]');
+      await p.waitForSelector('#shareView img');
+      assert.equal(await link(), `${url}?picture`);
+      assert.ok((await p.inputValue('#shareText')).endsWith(url));
+      await p.click('#shareAs [data-as=pdf]');
+      await p.waitForSelector('#shareView img');
+      assert.equal(await link(), `${url}?pdf`);
+      assert.equal(sent.length, 1, 'asked for once');
+      assert.deepEqual(Object.keys(sent[0]).sort(), ['days', 'dist', 'lang', 'tour', 'trip', 'way']);
+      assert.match(sent[0].way, /^la\.[a-z.]+\.la$/);
+      // turned off: the long link, nothing is sent, and it stays off
+      await p.click('#shareAs [data-as=link]');
+      await p.uncheck('#shareShort');
+      assert.ok((await link()).startsWith(`${PAGE}#trip?`));
+      await p.click('#shareDialog [data-close]');
+      await p.reload();
+      await p.click('#tripTools [data-tool=share]');
+      assert.ok(!await p.isChecked('#shareShort') && (await link()).startsWith(`${PAGE}#trip?`));
+      assert.equal(sent.length, 1);
+      // whoever opens it: the same trip, or the PDF at once; to pass it on, nothing has to be kept again
+      const m = await open(t, { phone: true, state: { shortLink: true, lang: 'en', origin: 'slc', selected: ['slc', 'yellowstone'] }, server });
+      await m.goto(url);
+      await m.waitForFunction(() => location.pathname === '/' && !location.hash && JSON.parse(localStorage.sjrt01_state).startDate === '2099-05-10');
+      assert.deepEqual(await m.evaluate(() => { const s = JSON.parse(localStorage.sjrt01_state); return [s.origin, [...s.selected].sort(), s.lang]; }), ['la', ['arches', 'bryce', 'la', 'lv', 'zion'], 'en']);
+      await m.tap('#tab-trip');
+      await m.tap('#tripTools [data-tool=share]');
+      assert.equal(await m.inputValue('#shareLink'), url);
+      assert.equal(sent.length, 1);
+      const w = await m.evaluate(() => { const d = document.querySelector('#shareDialog').getBoundingClientRect(), r = document.querySelector('#shareShortBox').getBoundingClientRect(); return [r.left - d.left, d.right - r.right]; });
+      assert.ok(Math.abs(w[0] - w[1]) <= 1, w.join());
+      await m.goto(`${url}?pdf`);
+      await m.waitForSelector('#readView img');
+      // the server does not answer: the long link, and a word about it
+      down = true;
+      const n = await open(t, { state: { ...state, selected: ['zion', 'lv'], lang: 'en' }, server });
+      await n.click('#tripTools [data-tool=share]');
+      await n.waitForFunction(() => /cannot be made/.test(document.querySelector('#shareShortHint').textContent));
+      assert.ok((await n.inputValue('#shareLink')).startsWith(`${PAGE}#trip?`));
+      assert.equal(sent.length, 2);
+      // whatever the app can plan the server takes in: ships, a cruise, an island by plane, places within a city, kilometers, own stays, one city
+      down = false;
+      const cities = db.prepare('SELECT COUNT(*) n FROM trips');
+      for (const x of [{ origin: 'tokyo', selected: ['tokyo', 'kyoto', 'hiroshima', 'fukuoka', 'seoul', 'busan'], stays: { kyoto: 3 }, distUnit: 'km' }, { origin: 'hcmc', end: 'hanoi', selected: ['hcmc', 'danang', 'hanoi'], lang: 'fr-FR', reverse: true }, { origin: 'tokyo', selected: ['tokyo', 'tokyo~att_tyo_tnm', 'tokyo~z1fuvk78'], lang: 'ja' },
+        { origin: 'portland', selected: ['portland', 'seattle'], tripDays: 12, startDate: '2027-06-10', voyage: { port: 'port_seattle', trip: '阿拉斯加內灣航線（來回）', nights: 7 }, lang: 'ar' }]) {
+        const had = cities.get().n, c = await open(t, { state: { shortLink: true, states: [], planned: true, ...x }, server });
+        await c.click('#tripTools [data-tool=share]');
+        await short(c);
+        assert.equal(cities.get().n, had + 1, JSON.stringify(x));
+        const page = await (await worker.fetch(new Request(await c.inputValue('#shareLink')), { DB })).text();
+        const [title, about] = ['title', 'description'].map(k => page.match(new RegExp(`og:${k}" content="(.*?)"`))[1]);
+        assert.ok(title.length > 6 && about.length > 3 && !/undefined|null|>0</.test(title + about), title + about);
+        if (x.origin === 'tokyo' && x.stays) assert.match(about, /^[\d,]+ 公里 · /);
+      }
+    }),
     s.test('a suggested route left as it is goes out by its own page, which hands on to the map', async t => {
-      const linkOf = async p => { await p.context().grantPermissions(['clipboard-read', 'clipboard-write'], { origin: new URL(PAGE).origin }); await p.evaluate(() => navigator.clipboard.writeText('')); await p.click('#tripTools [data-tool=share]'); await p.click('#shareDo'); await p.waitForFunction(async () => !!await navigator.clipboard.readText()); await p.click('#shareDialog [data-close]'); return p.evaluate(() => navigator.clipboard.readText()); };
-      const p = await open(t, { state: null, hash: '#go?lang=zh-TW&tour=is_ring' });
+      const linkOf = async p => { await p.context().grantPermissions(['clipboard-read', 'clipboard-write'], { origin: new URL(PAGE).origin }); await p.evaluate(() => navigator.clipboard.writeText('')); await p.click('#tripTools [data-tool=share]'); await p.uncheck('#shareShort'); await p.click('#shareDo'); await p.waitForFunction(async () => !!await navigator.clipboard.readText()); await p.click('#shareDialog [data-close]'); return p.evaluate(() => navigator.clipboard.readText()); };
+      const p = await open(t, { state: null, hash: '#go?lang=zh-TW&tour=is_ring', server: r => r.fulfill({ status: 429 }) }); // a first visit has short links turned on
       await p.waitForSelector('#dayList .day');
       const url = await linkOf(p);
       assert.ok(url.startsWith(`${PAGE}zh-hant/is-ring#trip?o=reykjavik`), url);

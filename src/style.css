@@ -625,6 +625,8 @@ dialog ol { padding-inline-start: 20px; margin: 8px 0; }
 #shareLinkRow.view { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 8px; }
 #shareLinkRow.view input { text-overflow: ellipsis; }
 #shareLinkRow.view p { grid-column: 1 / -1; margin: 0; }
+#shareShortBox p { margin: 2px 0 0; }
+#shareDialog .field-row input[type=checkbox] { margin-inline-end: 0; }
 #shareLinkRow .wide { width: auto; padding: 10px 14px; }
 #readDialog { width: min(920px, calc(100% - 24px)); height: calc(100% - 24px); padding: 0; }
 #readDialog[open] { display: flex; flex-direction: column; }

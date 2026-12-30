@@ -1,5 +1,7 @@
-// The one thing the site takes in: a visitor's note that something on a card is wrong. It goes into a table that only the owner of
-// the Cloudflare account can open. Everything else on the site is a file, which Cloudflare serves without coming here.
+// What the site takes in: a visitor's note that something on a card is wrong, below, and a trip to be found under a short link, in
+// trips.js. Both go into a database that only the owner of the Cloudflare account can open. Everything else on the site is a file,
+// which Cloudflare serves without coming here.
+import { keepTrip, openTrip } from './trips.js';
 export const ABOUT = ['price', 'hours', 'place', 'closed', 'drive', 'text', 'other'];
 const PER_DAY = 300, MOST = 8000; // reports in 24 hours, so that nobody can fill the table; characters in one request
 const TABLE = 'CREATE TABLE IF NOT EXISTS reports (id INTEGER PRIMARY KEY, time_utc TEXT, card TEXT, about TEXT, message TEXT, source TEXT, lang TEXT, version TEXT, key TEXT, site TEXT)';
@@ -12,8 +14,10 @@ const minute = ms => new Date(ms).toISOString().slice(0, 16).replace('T', ' ');
 const line = (x, most) => typeof x === 'string' ? x.replace(/[\u0000-\u0009\u000b-\u001f\u007f]/g, ' ').trim().slice(0, most) : '';
 
 export default {
-  async fetch(request, env) {
+  async fetch(request, env, context) {
     const url = new URL(request.url);
+    if (url.pathname === '/api/trip') return keepTrip(request, env, url);
+    if (url.pathname.startsWith('/t/')) return openTrip(request, env, url, context);
     if (url.pathname !== '/api/report') return answer(404);
     if (request.method !== 'POST') return answer(405, { allow: 'POST' });
     // Only from the site's own pages; another site's page cannot send this in a visitor's name.

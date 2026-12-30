@@ -250,12 +250,12 @@ async function tripPicture(withCode) {
 // What to write beside it.
 function shareWords() {
   const runs = shareRuns(), some = runs.slice(0, 14);
-  return [`${shareTitle()}`, shareFacts(), '', ...some.map(x => `${runName(x.i, x.run)}${colon()}${runTitle(x)}`), runs.length > some.length && t('shMore', { days: daysText(daysLeft(runs, some.length)) }), '', `${t('shPlanned')} ${routeLink()}`].filter(x => x || x === '').join('\n');
+  return [`${shareTitle()}`, shareFacts(), '', ...some.map(x => `${runName(x.i, x.run)}${colon()}${runTitle(x)}`), runs.length > some.length && t('shMore', { days: daysText(daysLeft(runs, some.length)) }), '', `${t('shPlanned')} ${tripUrl()}`].filter(x => x || x === '').join('\n');
 }
 
 // ---- the PDF: the way and what it takes on the first page, then day by day where to be when, and whom to call.
 async function tripPdf(tell) {
-  const W = 1240, H = 1754, pad = 80, inner = W - 2 * pad, scale = plan.days.length > 90 ? 1.25 : 1.5, mark = await markPicture(), pages = [], link = routeLink();
+  const W = 1240, H = 1754, pad = 80, inner = W - 2 * pad, scale = plan.days.length > 90 ? 1.25 : 1.5, mark = await markPicture(), pages = [], link = tripUrl();
   let p, y;
   const next = () => { p = paper(W, H, scale); p.links = []; pages.push(p); y = pad; };
   const linked = (x, at, w, h, url) => p.links.push({ x: rtl() ? W - x - w : x, y: at, w, h, url });

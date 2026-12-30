@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="version" content="54701ae883ce">
+<meta name="version" content="c1f091f66351">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>RoadTrip Butler: Free Road Trip Planner and Map</title>
 <meta name="description" content="Free road trip planner: choose a start, an end, and the number of days to get each day’s route, driving time, and overnight stop. 180 suggested trips worldwide, RV campgrounds, park entrances, and city safety zones.">
@@ -1326,6 +1326,8 @@ dialog ol { padding-inline-start: 20px; margin: 8px 0; }
 #shareLinkRow.view { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 8px; }
 #shareLinkRow.view input { text-overflow: ellipsis; }
 #shareLinkRow.view p { grid-column: 1 / -1; margin: 0; }
+#shareShortBox p { margin: 2px 0 0; }
+#shareDialog .field-row input[type=checkbox] { margin-inline-end: 0; }
 #shareLinkRow .wide { width: auto; padding: 10px 14px; }
 #readDialog { width: min(920px, calc(100% - 24px)); height: calc(100% - 24px); padding: 0; }
 #readDialog[open] { display: flex; flex-direction: column; }
@@ -2029,6 +2031,7 @@ dl.ride .link { padding: 0; min-height: 0; text-align: start; }
     </div>
     <p class="hint" id="shareHint"></p>
     <div id="shareLinkRow"><input id="shareLink" readonly dir="ltr" data-aria="shLink" spellcheck="false"><button type="button" class="wide" id="shareCopyLink" data-t="shCopyLink"></button><p class="hint" data-t="shViewHint"></p></div>
+    <div id="shareShortBox"><label class="field-row"><span data-t="shShort"></span><input type="checkbox" id="shareShort"></label><p class="hint" id="shareShortHint"></p></div>
     <div id="shareView"></div>
     <label id="shareCodeRow" class="field-row"><span data-t="shCode"></span><input type="checkbox" id="shareCode" checked></label>
     <div id="shareWords"><div class="row-between"><h3 id="shareWordsTitle" data-t="shWords"></h3><button type="button" class="link" id="shareCopy" data-t="shCopyWords"></button></div>
@@ -4883,6 +4886,11 @@ const STRINGS = {
   shLink: ['連結', 'Link', '링크', 'リンク', 'Lien', 'Enlace', 'Link', 'رابط'],
   shPicture: ['圖片', 'Picture', '그림', '画像', 'Image', 'Imagen', 'Imagem', 'صورة'],
   shLinkHint: ['打開連結就是同一條路線，日期和偏好也在裡面。對方改了，你的不會跟著變。', 'It opens this same route, with your dates and preferences. If they change theirs, yours stays as it is.', '같은 경로가 날짜와 선호 설정까지 그대로 열립니다. 상대가 바꿔도 내 일정은 바뀌지 않습니다.', '同じルートが日付と設定もそのままで開きます。相手が変更しても、あなたの旅程は変わりません。', 'Il ouvre ce même trajet, avec vos dates et vos préférences. Si la personne change le sien, le vôtre ne bouge pas.', 'Abre esta misma ruta, con tus fechas y preferencias. Si la otra persona cambia la suya, la tuya queda igual.', 'Ele abre esta mesma rota, com suas datas e preferências. Se a outra pessoa mudar a dela, a sua fica como está.', 'يفتح المسار نفسه مع التواريخ والتفضيلات. إذا غيّر الطرف الآخر رحلته فلن تتغير رحلتك.'],
+  shShort: ['短網址', 'Short link', '짧은 링크', '短い URL', 'Lien court', 'Enlace corto', 'Link curto', 'رابط قصير'],
+  shShortHint: ['聊天室會顯示這趟行程的名稱和路線圖。打開這個視窗時，站點、天數、日期和偏好就存到我們的網站上，沒有姓名，也不記是誰存的。關掉後用長連結，不再存任何東西。', 'Chats show the name and a sketch of the route. Opening this window keeps the stops, days, dates and preferences on our site, without a name or who sent them. Turn it off for a long link, and nothing more is kept.', '채팅방에 일정 이름과 경로 그림이 보입니다. 이 창을 열면 경유지, 일수, 날짜, 선호 설정이 우리 사이트에 저장되며 이름이나 누가 저장했는지는 남지 않습니다. 끄면 긴 링크를 쓰고 더는 저장하지 않습니다.', 'チャットに旅程の名前とルート図が表示されます。この画面を開くと、立ち寄り先、日数、日付、設定を当サイトに保存しますが、名前や誰が保存したかは残しません。オフにすると長いリンクになり、以後は保存しません。', 'Les messageries montrent le nom et un croquis du trajet. En ouvrant cette fenêtre, les étapes, les jours, les dates et les préférences sont gardés sur notre site, sans nom ni trace de l’expéditeur. Désactivé, le lien est long et plus rien n’est gardé.', 'Los chats muestran el nombre y un croquis de la ruta. Al abrir esta ventana, las paradas, los días, las fechas y las preferencias se guardan en nuestro sitio, sin nombre ni quién los envió. Si lo desactivas, el enlace es largo y no se guarda nada más.', 'Os chats mostram o nome e um esboço da rota. Ao abrir esta janela, as paradas, os dias, as datas e as preferências ficam guardados no nosso site, sem nome nem quem enviou. Desative para usar um link longo e não guardar mais nada.', 'تعرض المحادثات اسم الرحلة ورسمًا للمسار. عند فتح هذه النافذة تُحفظ المحطات والأيام والتواريخ والتفضيلات على موقعنا دون اسم أو معرفة المرسل. أوقفه لاستخدام رابط طويل دون حفظ أي شيء آخر.'],
+  shShortNot: ['短網址現在做不出來，先給你長連結。', 'The short link cannot be made right now, so here is the long one.', '지금은 짧은 링크를 만들 수 없어 긴 링크를 드립니다.', '短い URL を今は作れないため、長いリンクを表示しています。', 'Le lien court ne peut pas être créé pour l’instant ; voici le lien long.', 'Ahora no se puede crear el enlace corto; aquí tienes el largo.', 'Não foi possível criar o link curto agora; use o longo.', 'تعذّر إنشاء الرابط القصير الآن، وهذا هو الرابط الطويل.'],
+  stGone: ['找不到這個行程。連結可能少複製了幾個字。', 'This trip was not found. A few letters of the link may be missing.', '이 일정을 찾을 수 없습니다. 링크의 글자가 몇 개 빠졌을 수 있습니다.', 'この旅程は見つかりませんでした。リンクの文字が一部抜けているかもしれません。', 'Ce trajet est introuvable. Il manque peut-être quelques lettres au lien.', 'No se encontró este viaje. Puede que falten algunas letras del enlace.', 'Esta viagem não foi encontrada. Podem faltar algumas letras no link.', 'لم يُعثر على هذه الرحلة. ربما نقصت بعض أحرف الرابط.'],
+  stLater: ['現在打不開這個行程，請過幾分鐘再試。', 'This trip cannot be opened right now. Please try again in a few minutes.', '지금은 이 일정을 열 수 없습니다. 몇 분 뒤에 다시 시도해 주세요.', 'この旅程は今開けません。数分後にもう一度お試しください。', 'Ce trajet ne peut pas être ouvert pour l’instant. Réessayez dans quelques minutes.', 'Este viaje no se puede abrir ahora. Inténtalo de nuevo en unos minutos.', 'Não é possível abrir esta viagem agora. Tente de novo em alguns minutos.', 'لا يمكن فتح هذه الرحلة الآن. حاول مجددًا بعد بضع دقائق.'],
   shViewHint: ['對方打開連結就能直接看和下載。內容由對方的瀏覽器當場畫出來，用對方的語言和最新資料。', 'Whoever opens the link can read it and download it. Their own browser draws it, in their language and with the latest data.', '링크를 열면 바로 보고 내려받을 수 있습니다. 상대의 브라우저가 상대의 언어와 최신 자료로 그립니다.', 'リンクを開くと、そのまま見てダウンロードできます。相手のブラウザが、相手の言語と最新のデータで描きます。', 'Il suffit d’ouvrir le lien pour le lire et le télécharger. Le navigateur de la personne le dessine, dans sa langue et avec les données à jour.', 'Quien abra el enlace puede verlo y descargarlo. Lo dibuja su propio navegador, en su idioma y con los datos más recientes.', 'Quem abrir o link pode ver e baixar. O navegador da pessoa desenha tudo, no idioma dela e com os dados mais recentes.', 'من يفتح الرابط يمكنه القراءة والتنزيل مباشرة. يرسمه متصفحه بلغته وبأحدث البيانات.'],
   shPicHint: ['圖片在你的裝置上畫好，不會上傳。照片出處印在圖上，貼出去時請保留。', 'The picture is drawn on your device and not uploaded. It names where the photos come from: please leave that in when you post it.', '그림은 기기에서 만들어지며 업로드되지 않습니다. 사진 출처가 그림에 적혀 있으니 올릴 때 남겨 두세요.', '画像は端末の中で作られ、アップロードされません。写真の出典が画像に入っているので、投稿するときも残してください。', 'L’image est dessinée sur votre appareil et n’est pas envoyée. L’origine des photos y figure : laissez-la quand vous la publiez.', 'La imagen se dibuja en tu dispositivo y no se sube. Indica de dónde son las fotos: déjalo al publicarla.', 'A imagem é desenhada no seu aparelho e não é enviada. Ela diz de onde são as fotos: mantenha isso ao publicar.', 'تُرسم الصورة على جهازك ولا تُرفع. مصدر الصور مكتوب عليها، فاتركه عند النشر.'],
   shPdfHint: ['每天的時間、路段、要先訂的和緊急電話，適合列印或傳給同行的人。每頁是一張圖，文字不能選取；要純文字請用「匯出行程」。', 'Times, drives, what to book and emergency numbers for each day, to print or send to your companions. The pages are pictures, so text cannot be selected; for plain text use Export the trip.', '날짜별 시간, 구간, 예약할 곳, 긴급 전화를 담아 인쇄하거나 일행에게 보내기 좋습니다. 각 쪽은 그림이라 글자를 선택할 수 없습니다. 텍스트는 일정 내보내기를 이용하세요.', '毎日の時刻、区間、予約が必要な場所、緊急電話をまとめました。印刷や同行者への共有に向いています。各ページは画像なので文字は選択できません。テキストは「旅程を書き出す」から。', 'Horaires, trajets, réservations et numéros d’urgence jour par jour, à imprimer ou à envoyer. Les pages sont des images : le texte ne se sélectionne pas ; pour du texte, utilisez Exporter le trajet.', 'Horarios, tramos, reservas y números de emergencia de cada día, para imprimir o enviar. Las páginas son imágenes y el texto no se puede seleccionar; para texto usa Exportar el viaje.', 'Horários, trechos, reservas e números de emergência de cada dia, para imprimir ou enviar. As páginas são imagens e o texto não pode ser selecionado; para texto use Exportar a viagem.', 'أوقات كل يوم ومقاطعه وما يجب حجزه وأرقام الطوارئ، للطباعة أو الإرسال لرفاقك. الصفحات صور فلا يمكن تحديد النص؛ للنص استخدم تصدير الرحلة.'],
@@ -5796,12 +5804,12 @@ async function tripPicture(withCode) {
 // What to write beside it.
 function shareWords() {
   const runs = shareRuns(), some = runs.slice(0, 14);
-  return [`${shareTitle()}`, shareFacts(), '', ...some.map(x => `${runName(x.i, x.run)}${colon()}${runTitle(x)}`), runs.length > some.length && t('shMore', { days: daysText(daysLeft(runs, some.length)) }), '', `${t('shPlanned')} ${routeLink()}`].filter(x => x || x === '').join('\n');
+  return [`${shareTitle()}`, shareFacts(), '', ...some.map(x => `${runName(x.i, x.run)}${colon()}${runTitle(x)}`), runs.length > some.length && t('shMore', { days: daysText(daysLeft(runs, some.length)) }), '', `${t('shPlanned')} ${tripUrl()}`].filter(x => x || x === '').join('\n');
 }
 
 // ---- the PDF: the way and what it takes on the first page, then day by day where to be when, and whom to call.
 async function tripPdf(tell) {
-  const W = 1240, H = 1754, pad = 80, inner = W - 2 * pad, scale = plan.days.length > 90 ? 1.25 : 1.5, mark = await markPicture(), pages = [], link = routeLink();
+  const W = 1240, H = 1754, pad = 80, inner = W - 2 * pad, scale = plan.days.length > 90 ? 1.25 : 1.5, mark = await markPicture(), pages = [], link = tripUrl();
   let p, y;
   const next = () => { p = paper(W, H, scale); p.links = []; pages.push(p); y = pad; };
   const linked = (x, at, w, h, url) => p.links.push({ x: rtl() ? W - x - w : x, y: at, w, h, url });
@@ -5892,6 +5900,7 @@ const DEFAULTS = {
   langAsk: false, // true while the browser has not said what it speaks and nobody has been to the language menu
   origin: '', selected: [], // nobody has a start until they choose one
   restDays: -1, // days without driving: -1 for our advice, or the traveller's own number
+  shortLink: true, // links to a trip by an address the site keeps
   originPlay: false, keepCar: false, // keepCar: bring the car across by ferry where one could also fly
   idealHours: 6.5, limitHours: 9, colorMode: 'day',
   safetyWeight: 75, mixPct: 30, flexPct: 150,
@@ -8634,6 +8643,27 @@ function routeLink() {
   if (plain.days.length !== plan.days.length || Math.abs(miles(plain) / miles(plan) - 1) > .05) return link; // the picture would say something else
   return link.replace('#', `${PAGE_OF[state.lang] || 'en'}/${x.id.replaceAll('_', '-')}#`);
 }
+// The same trip under a short address, which the site keeps (src/trips.js). It gets only codes, numbers and the date, and one trip always has the same
+// address. What it cannot take in, or when it does not answer, goes by the long link, which needs nobody.
+const shorts = new Map(), shortKey = () => `${state.lang} ${shareLink()}`; // an address, or the promise of one
+const tripUrl = () => { const short = state.shortLink && shorts.get(shortKey()); return typeof short === 'string' ? short : routeLink(); };
+function shorten() {
+  const key = shortKey();
+  if (!state.shortLink || location.protocol !== 'https:' || !plan.route.length) return null;
+  if (!shorts.has(key)) shorts.set(key, askShort().then(url => { if (url) shorts.set(key, url); else shorts.delete(key); return url; }));
+  return shorts.get(key);
+}
+async function askShort() {
+  const legs = plan.days.flatMap(d => d.legs).filter(l => l.part === l.parts);
+  let way = plan.route[0], last = way;
+  for (const l of legs) { if (l.from !== last) way += `!${l.from}`; way += `${l.sea ? '!' : '.'}${last = l.to}`; }
+  const body = { trip: shareLink().split('#trip?')[1], way, lang: state.lang, days: plan.days.length, dist: `${Math.round(tourMiles(plan) * (usesMiles() ? 1 : 1.609344))}${usesMiles() ? 'mi' : 'km'}`, tour: /\/#/.test(routeLink()) ? '' : state.tour };
+  try {
+    const r = await fetch('/api/trip', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(body), signal: AbortSignal.timeout(4000) }), { id } = r.ok ? await r.json() : {};
+    return SHORT_ID.test(id) ? `${location.origin}/t/${id}` : '';
+  } catch { return ''; }
+}
+const SHORT_ID = /^[2-9A-HJ-NP-Za-km-z]{8,12}$/;
 // Limits of the sliders: a link is written by anyone.
 const SHARED_LIMITS = { tripDays: [0, MOST_DAYS], radius: [50, 3000], detour: [25, 2000], idealHours: [3, 10], limitHours: [4, 14], mixPct: [0, 100], safetyWeight: [0, 100], departHour: [5, 12], way: [0, 360], restDays: [-1, MOST_DAYS] };
 function readShared(hash) {
@@ -8657,12 +8687,13 @@ function readShared(hash) {
   return r;
 }
 function openShared() {
-  const r = readShared(location.hash), view = new URLSearchParams(location.hash.split('?')[1]).get('view'), read = VIEWS.includes(view);
+  const r = readShared(location.hash), q = new URLSearchParams(location.hash.split('?')[1]), view = q.get('view'), read = VIEWS.includes(view);
   if (!r) return false;
   if (!read) history.replaceState(null, '', location.pathname + location.search); // else it stays while it is read, so that loading the page again shows it again
   state.started = true;
   document.querySelectorAll('dialog[open]').forEach(x => x.close());
   openRoute(r);
+  if (SHORT_ID.test(q.get('t'))) shorts.set(shortKey(), `${location.origin}/t/${q.get('t')}`); // it came by one, so it has one
   if (read) openRead(view); else toast(t('toastShared', { route: routeTitle(thisRoute()) }));
   return true;
 }
@@ -9051,10 +9082,16 @@ async function renderShare() {
   sharing.file = null;
   press('#shareAs button', 'as', as);
   $('shareHint').textContent = t({ link: 'shLinkHint', picture: 'shPicHint', pdf: 'shPdfHint' }[as]);
-  $('shareLink').value = link ? routeLink() : `${routeLink()}&view=${as === 'picture' && !code ? 'plain' : as}`;
+  const url = () => { const x = tripUrl(), view = as === 'picture' && !code ? 'plain' : as; $('shareLink').value = link ? x : `${x}${/\/t\/\w+$/.test(x) ? '?' : '&view='}${view}`; };
+  const short = shorten(), say = key => { $('shareShortHint').textContent = t(key); };
+  url();
+  $('shareShortBox').hidden = !link || location.protocol !== 'https:';
+  $('shareShort').checked = state.shortLink;
+  say('shShortHint');
+  const shortened = Promise.resolve(short).then(got => { if (job !== sharing.job) return; url(); if (state.shortLink && !got) say('shShortNot'); });
   $('shareLinkRow').classList.toggle('view', !link);
   for (const id of ['shareWords', 'shareCodeRow']) $(id).hidden = as !== 'picture';
-  $('shareText').value = as === 'picture' ? shareWords() : '';
+  $('shareText').value = '';
   $('shareCode').checked = code;
   $('shareView').hidden = link;
   $('shareView').innerHTML = link ? '' : drawing(wait);
@@ -9069,10 +9106,13 @@ async function renderShare() {
   buttons();
   if (link || wait) return;
   const still = n => { if (job !== sharing.job) return false; pagesDone('shareView', n); return true; };
+  await shortened; // the code on the picture and the words beside it are of that address
+  if (job !== sharing.job) return;
+  if (as === 'picture') $('shareText').value = shareWords();
   const made = await makeShare(as, code, still);
   if (!made || job !== sharing.job) return; // something else was asked for meanwhile
   sharing.file = made.file;
-  const note = as === 'pdf' ? t('shPages', { n: made.pages.length, mb: intl('NumberFormat', { maximumFractionDigits: 1 }).format(Math.max(.1, made.file.size / 1e6)) }) : code && !qrCode(routeLink()) ? t('shCodeLong') : '';
+  const note = as === 'pdf' ? t('shPages', { n: made.pages.length, mb: intl('NumberFormat', { maximumFractionDigits: 1 }).format(Math.max(.1, made.file.size / 1e6)) }) : code && !qrCode(tripUrl()) ? t('shCodeLong') : '';
   URL.revokeObjectURL(sharing.shown);
   sharing.shown = URL.createObjectURL(made.pages[0]);
   $('shareView').innerHTML = `<img src="${sharing.shown}" alt="${esc(`${shareTitle()} ${shareFacts()}`)}">${note ? `<p>${esc(note)}</p>` : ''}`;
@@ -9122,7 +9162,7 @@ function shareDo() {
   saveFile(sharing.file);
 }
 async function shareSend() {
-  const title = `RoadTrip Butler | ${routeTitle(thisRoute())}`, what = { link: { title, text: routeTitle(thisRoute()), url: routeLink() }, picture: { files: [sharing.file], text: $('shareText').value }, pdf: { files: [sharing.file], title } }[sharing.as];
+  const title = `RoadTrip Butler | ${routeTitle(thisRoute())}`, what = { link: { title, text: routeTitle(thisRoute()), url: tripUrl() }, picture: { files: [sharing.file], text: $('shareText').value }, pdf: { files: [sharing.file], title } }[sharing.as];
   try { await navigator.share(what); } catch (e) { if (e.name !== 'AbortError') shareDo(); } // some browsers offer to and then refuse
 }
 function saveFile(file) {
@@ -11099,6 +11139,7 @@ on('exportPart', 'change', e => { exporting.from = +e.target.value; renderExport
 on('shareAs', 'click', e => { const as = e.target.closest('[data-as]')?.dataset.as; if (as && as !== sharing.as) { sharing.as = as; renderShare(); } });
 on('shareCode', 'change', e => { sharing.code = e.target.checked; renderShare(); });
 on('shareLink', 'focus', e => e.target.select());
+on('shareShort', 'change', e => { state.shortLink = e.target.checked; save(); renderShare(); });
 on('shareDo', 'click', shareDo);
 on('shareSend', 'click', shareSend);
 on('shareCopy', 'click', () => copyText($('shareText'), 'toastCopied'));

@@ -2622,13 +2622,11 @@ test('the page carries its data in the order they are needed, and says which ver
   for (const { src } of icons) assert.ok(existsSync(new URL(`..${src}`, import.meta.url)), src);
 });
 
-// Cloudflare's database is SQLite, so Node's own stands in for it.
 test('a report from a card is kept, and what is not one is turned away', async () => {
-  const { DatabaseSync } = await import('node:sqlite'), { default: worker, ABOUT } = await import('../src/worker.js');
-  const db = new DatabaseSync(':memory:'), SITE = 'https://roadtripbutler.com';
-  const DB = { prepare: sql => { let row = []; return { bind(...x) { row = x; return this; }, async run() { return { meta: db.prepare(sql).run(...row) }; } }; } };
+  const { makeD1 } = await import('./d1.mjs'), { default: worker, ABOUT } = await import('../src/worker.js');
+  const { db, DB } = makeD1(), SITE = 'https://roadtripbutler.com';
   const send = async (body, { env = { DB }, path = '/api/report', method = 'POST', ...headers } = {}) => (await worker.fetch(new Request(SITE + path, { method, headers: { origin: SITE, 'content-type': 'application/json', ...headers }, ...(method === 'POST' && { body: typeof body === 'string' ? body : JSON.stringify(body) }) }),
-    { ...env, DB: env.DB && { prepare: sql => { const q = env.DB.prepare(sql), run = q.run; q.run = async () => { const r = await run.call(q); return { meta: { changes: Number(r.meta.changes) } }; }; return q; } } })).status;
+    env)).status;
   const good = { card: '四角紀念碑 Four Corners Monument', about: 'price', message: "每輛車 $10\n不是每人 '); DROP TABLE reports; --\u0007", source: '上週去過', lang: 'zh-TW', version: 'abc', key: 'fcm/' };
   assert.equal(await send(good), 201); // the table is made by the first one
   const [first] = db.prepare('SELECT * FROM reports').all();
@@ -2651,6 +2649,65 @@ test('a report from a card is kept, and what is not one is turned away', async (
   const offered = JSON.parse(read('src/app.js').match(/const REPORT_ABOUT = (\[.*?\]);/)[1].replaceAll("'", '"'));
   assert.deepEqual(offered, ABOUT);
   assert.ok(ABOUT.every(k => text.STRINGS[`report_${k}`]));
+});
+
+test('a trip is kept under a short address, and nothing else is', async () => {
+  const { makeD1 } = await import('./d1.mjs'), { default: worker } = await import('../src/worker.js'), { PARTS, cleanTrip, tellTrip } = await import('../src/trips.js'), { default: PLACES } = await import('../src/places.js');
+  const { db, DB } = makeD1(), SITE = 'https://roadtripbutler.com';
+  const ask = (path, { body, env = { DB }, method = body === undefined ? 'GET' : 'POST', ...headers } = {}) => worker.fetch(new Request(SITE + path, { method, headers: { ...(method === 'POST' && { origin: SITE, 'content-type': 'application/json' }), ...headers }, ...(method === 'POST' && { body: typeof body === 'string' ? body : JSON.stringify(body) }) }), env, { waitUntil() {} });
+  const send = async (body, how) => { const r = await ask('/api/trip', { body, ...how }); return [r.status, r.headers.get('content-type') && (await r.json()).id]; };
+  assert.equal((await ask('/t/Ab3dE6gH')).status, 404, 'before there is a table');
+  const good = { trip: 'o=la&s=la.lv.zion.arches&tripDays=9&startDate=2027-04-01&stays=zion-2', way: 'la.lv.zion.arches.la', lang: 'zh-TW', days: 9, dist: '1650mi', tour: '' };
+  const [status, id] = await send(good);
+  assert.equal(status, 201);
+  assert.match(id, /^[2-9A-HJ-NP-Za-km-z]{8}$/);
+  assert.deepEqual(await send(good), [200, id], 'the same trip has the same address');
+  assert.deepEqual(await send({ ...good, trip: good.trip.split('&').reverse().join('&') }), [200, id], 'in whatever order it comes');
+  const [, other] = await send({ ...good, lang: 'en' });
+  assert.notEqual(other, id);
+  assert.deepEqual(Object.keys(db.prepare('SELECT * FROM trips').get()), ['n', 'id', 'made_utc', 'trip', 'way', 'lang', 'days', 'dist', 'tour']);
+  // what is no trip, or has words of its own
+  const kept = () => db.prepare('SELECT COUNT(*) n FROM trips').get().n, t = x => ({ ...good, trip: `${good.trip}&${x}` });
+  for (const [status, body, how] of [[400, '{'], [400, 'null'], [400, []], [400, t('name=Ann')], [400, t('x=%3Cscript%3E')], [400, t('o=lv')], [400, t('e=nowhere')], [400, t('via=constructor')], [400, t('tour=toString')], [400, t('radius=1e9')], [400, t('timed=maybe')],
+    [400, t('cruise=miami~7~Call me')], [400, t('e=la~call me now')], [400, { ...good, trip: 's=lv' }], [400, { ...good, trip: 5 }], [400, { ...good, way: 'la.lv.<b>' }], [400, { ...good, way: '' }], [400, { ...good, lang: 'xx' }], [400, { ...good, lang: 'toString' }], [400, { ...good, days: 0 }],
+    [400, { ...good, days: '9' }], [400, { ...good, dist: 'far' }], [400, { ...good, tour: 'Hello' }], [413, { ...good, trip: 'x'.repeat(13000) }], [403, good, { origin: 'https://other.example' }], [403, good, { 'content-type': 'text/plain' }], [405, undefined, {}],
+    [429, { ...good, days: 8 }, { env: { DB, LIMIT: { limit: async () => ({ success: false }) } } }], [503, good, { env: {} }]]) assert.equal((await send(body, how))[0], status, JSON.stringify([body, how]).slice(0, 200));
+  assert.equal(kept(), 2, 'nothing of that was kept');
+  // the page: what a chat shows, and on to the map
+  const read = async (path, how) => { const r = await ask(path, how); return [r.status, await r.text(), r]; }, page = (await read(`/t/${id}`))[1];
+  assert.ok(page.includes('<meta property="og:title" content="洛杉磯 → 拱門國家公園 → 洛杉磯 | 9 天">') && page.includes('content="1,650 英里 · 拉斯維加斯、錫安國家公園、拱門國家公園"'), page);
+  assert.ok(page.includes(`content="${SITE}/t/${id}.png"`) && page.includes('content="noindex"') && !page.includes('2027-04-01"'), 'the date is in the link only');
+  const to = JSON.parse(page.match(/location\.replace\((".*?")\)/)[1]);
+  assert.equal(to, `/#trip?${good.trip}&t=${id}`);
+  const pdf = (await read(`/t/${id}?pdf`))[1];
+  assert.ok(pdf.includes('9 天 (PDF)"') && pdf.includes(`&view=pdf&t=${id}`) && !(await read(`/t/${id}?view=x`))[1].includes('view='));
+  // its picture is a whole PNG of the size the page names
+  const png = Buffer.from(await (await ask(`/t/${id}.png`)).arrayBuffer()), { inflateSync } = await import('node:zlib'), data = png.subarray(png.indexOf('IDAT') + 4, png.indexOf('IEND') - 8);
+  assert.equal(png.toString('latin1', 1, 4), 'PNG');
+  assert.deepEqual([png.readUInt32BE(16), png.readUInt32BE(20)], ['width', 'height'].map(k => +page.match(new RegExp(`og:image:${k}" content="(\\d+)"`))[1]));
+  assert.equal(inflateSync(data).length, (png.readUInt32BE(16) + 1) * png.readUInt32BE(20));
+  // a suggested route has its own picture; a stay in one place has no way to draw
+  const tour = core.tour('is_ring'), [, ring] = await send({ trip: `o=${tour.origin}&s=${tour.stops.join('.')}&tour=is_ring`, way: [...tour.stops, tour.origin].join('.'), lang: 'en', days: 8, dist: '900mi', tour: 'is_ring' }), [, one] = await send({ trip: 'o=tokyo&s=tokyo', way: 'tokyo', lang: 'ja', days: 2, dist: '0km', tour: '' });
+  assert.ok((await read(`/t/${ring}`))[1].includes(`${SITE}/share/en/is-ring.jpg`));
+  assert.ok((await read(`/t/${one}`))[1].includes(`${SITE}/share/ja.jpg`));
+  // links that lead nowhere say so in the visitor's language; a stop that has left the map since does no harm
+  for (const [path, how, status, says] of [['/t/', {}, 404, 'RoadTrip'], ['/t/22222222', { 'accept-language': 'zh-CN,zh' }, 404, '找不到这个行程'], ['/t/22222222', { 'accept-language': 'xx, fr-CA;q=.8' }, 404, 'introuvable'], [`/t/${id}/x`, {}, 404, 'not found'], [`/t/${id}`, { env: {} }, 503, 'try again'], ['/t/22222222.png', {}, 404, '']]) { const [s, body] = await read(path, how); assert.equal(s, status, path); assert.ok(body.includes(says), path + body); }
+  db.prepare("INSERT INTO trips (id, trip, way, lang, days, dist, tour) VALUES ('33333333', 'o=gone&s=gone.lv.zion&tour=gone', 'gone.lv!zion.gone', 'en', 3, '100mi', 'gone')").run();
+  assert.equal((await read('/t/33333333'))[0], 200);
+  assert.equal((await ask('/t/33333333.png')).status, 200);
+  // 3,000 in 24 hours, and then no more; what is there already still has its address
+  db.exec("WITH RECURSIVE c(x) AS (SELECT 1 UNION ALL SELECT x + 1 FROM c WHERE x < 3000) INSERT INTO trips (id, made_utc) SELECT 'n' || x, '2099-01-01 00:00' FROM c");
+  assert.deepEqual(await send({ ...good, days: 7 }), [429, null]);
+  assert.deepEqual(await send(good), [200, id]);
+  db.prepare("UPDATE trips SET made_utc = '2020-01-01 00:00' WHERE id = 'n1'").run();
+  assert.equal((await send({ ...good, days: 7 }))[0], 201);
+  // both ends speak of the same: every part of a link of the app, every place, route and cruise
+  const js = readFileSync(new URL('../src/app.js', import.meta.url), 'utf8'), keys = [...js.match(/const FRESH = \{(.*?)\};/)[1].matchAll(/(\w+):/g)].map(m => m[1]), prefs = JSON.parse(js.match(/const PLAN_PREFS = (\[.*?\]);/)[1].replaceAll("'", '"'));
+  assert.deepEqual(Object.keys(PARTS).sort(), ['o', 's', 'e', 'cruise', ...keys.filter(k => k !== 'voyage'), 'radius', 'detour', 'rangeSet', ...prefs].sort());
+  const here = P.map(p => p.id), there = Object.keys(PLACES.at);
+  assert.deepEqual([here.filter(id => !PLACES.at[id]), there.filter(id => !D.POIS[id] && !/^(u|port)_/.test(id))], [[], []]);
+  for (const [name, x] of Object.entries(CRUISE.ports)) for (const trip of x.trips.filter(y => !y.ends_at)) { const port = `port_${name.replace(/^port_/, '')}`, q = new URLSearchParams({ o: port, s: port }); q.set('cruise', `${port}~7~${trip.name}`); assert.ok(cleanTrip(String(q)), trip.name); }
+  for (const lang of PLACES.langs) for (const x of core.TOURS) assert.ok(tellTrip({ trip: `o=${x.origin}&s=${x.stops.join('.')}`, way: x.stops.join('.'), lang, days: 9, dist: '99km', tour: x.id }).title.length > 6, x.id);
 });
 
 test('outside Asia every stop names a campsite, and the few without one are known', () => {
