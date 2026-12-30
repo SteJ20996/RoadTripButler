@@ -3219,11 +3219,12 @@ async function loadTripWeather() {
 const photoBy = p => t('photoBy', { by: state.lang === 'ja' && p.by === '日本環境省' ? '環境省' : p.title ? p.by : content(p.by) });
 const photoFrom = (p, site) => outLink(p.page, t('photoFrom', { site }));
 function photoHtml(id) {
-  const p = DATA.PHOTOS[id];
-  if (!p) return '';
+  const p = DATA.PHOTOS[id], official = DATA.OFFICIAL_PHOTOS[id];
+  const links = official ? `<p class="official">${esc(t('photoOfficial'))} ${official.map(x => outLink(x.url, x.title)).join('<i class="sep"></i>')}</p>` : '';
+  if (!p) return links;
   const what = content(p.caption);
   return `<figure class="photo" data-key="${state.lang} ${id}"><button type="button" data-card="photo" aria-label="${esc(t('photoOpen', { what }))}"><img src="photos/${id}.webp" width="1280" height="533" alt=""></button>
-    <figcaption><span>${esc(what)}</span> <span>${esc(photoBy(p))}<i class="sep"></i>${photoFrom(p, new URL(p.page).host.replace(/^www\./, ''))}</span></figcaption></figure>`;
+    <figcaption><span>${esc(what)}</span> <span>${esc(photoBy(p))}<i class="sep"></i>${photoFrom(p, new URL(p.page).host.replace(/^www\./, ''))}</span></figcaption></figure>${links}`;
 }
 function openPhoto(id) {
   const p = DATA.PHOTOS[id], [w, h] = p.size, box = $('photoDialog'), terms = DATA.PHOTO_TERMS[p.terms];

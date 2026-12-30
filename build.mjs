@@ -134,12 +134,13 @@ data.COSTS.tickets = readTickets(read('data/tickets.txt'));
 for (const id of Object.keys(data.COSTS.tickets)) if (!data.POIS[id]) throw new Error(`tickets.txt: unknown stop ${id}`);
 // A photo for a stop, and what allows its use. Where the original lies and how it was cut stays in the file.
 {
-  const { photos, terms, sites } = JSON.parse(read('data/photos.json'));
+  const { photos, elsewhere, terms, sites } = JSON.parse(read('data/photos.json'));
   data.PHOTOS = Object.fromEntries(Object.entries(photos).map(([id, { by, author, title, caption, page, size, terms }]) => [id, { by, ...(author && { author }), ...(title && { title }), caption, page, size, terms }]));
   data.PHOTO_TERMS = Object.fromEntries(Object.entries(terms).map(([k, { name, url, alike }]) => [k, { name, url, ...(alike && { alike }) }]));
+  data.OFFICIAL_PHOTOS = elsewhere; // places whose rules keep our photos off: where official ones stand
   data.PHOTO_SITES = Object.fromEntries(Object.entries(sites).map(([host, { name }]) => [host, name]));
 }
-for (const id of Object.keys(data.PHOTOS)) if (!data.POIS[id]) throw new Error(`photos.json: unknown stop ${id}`);
+for (const id of Object.keys({ ...data.PHOTOS, ...data.OFFICIAL_PHOTOS })) if (!data.POIS[id]) throw new Error(`photos.json: unknown stop ${id}`);
 // What a stop looks like, in words of its own: on its card, and what one sees from its viewpoints. One line of sources for all of it.
 {
   const { checked, stops } = JSON.parse(read('data/intros.json'));
@@ -247,7 +248,7 @@ const script = code => `<script>\n${code.replace(/<\/script/gi, '<\\/script')}\n
 // The data in the order they are needed, see src/load.js. What comes last leaves empty lists behind, for the app to begin with.
 const CARD_ONLY = ['sources', 'truth', 'cutoff', 'summary', 'why', 'reserve', 'resUrl', 'hours', 'tour', 'url'];
 const EMPTY = { INTROS: {}, CITY_ATTRACTIONS: {}, GUIDES: {}, PARK_ROADS: { parks: {} }, AIR: { rides: {}, places: {}, operators: {} }, US_CAMPS: { parks: {} }, DRIVING: { countries: {} }, TRANSIT: { cities: {} }, LIMITS: { stops: {} }, PARKING: { stops: {} },
-  CLIMATE: {}, UNI_LISTS: {}, SOS: { countries: {}, regions: {}, cities: {}, consular: [], at: {} }, CHECKS: { stops: {} }, NOTICES: {}, PHOTOS: {}, PHOTO_TERMS: {}, PHOTO_SITES: {} };
+  CLIMATE: {}, UNI_LISTS: {}, SOS: { countries: {}, regions: {}, cities: {}, consular: [], at: {} }, CHECKS: { stops: {} }, NOTICES: {}, PHOTOS: {}, PHOTO_TERMS: {}, PHOTO_SITES: {}, OFFICIAL_PHOTOS: {} };
 const ROUTING = { ROAD_LINES: null, ROAD_COUNTRIES: null, PORT_ROADS: null, WINTER: null, LODGING: null, VISIT_HOURS: {}, STAYS: { stops: {}, sights: {} }, HOPS: { airports: {}, airlines: {}, routes: {}, eu: {} }, FERRIES: { ports: {}, firms: {}, lines: [] }, FERRY_WAYS: {},
   PASSES: { atb: {}, passes: {}, stops: {} }, COSTS: { fuel: {}, tolls: {}, tickets: {}, areas: {}, crossings: [] }, CRUISE: { lines: {}, ports: {} } };
 const parts = { places: {}, routes: { SIGHT_COUNTS: Object.fromEntries(Object.entries(data.CITY_ATTRACTIONS).map(([id, list]) => [id, list.length])) }, cards: {} };

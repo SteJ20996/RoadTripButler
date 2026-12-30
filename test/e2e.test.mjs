@@ -3902,14 +3902,18 @@ test('browser', opts, async s => {
       const seen = p => p.urls.filter(u => u.includes('/photos/')).map(u => u.split('/').pop()), box = '#card .photo', big = '#photoDialog img';
       const show = async (p, id, typed) => { await p.click('#tab-places'); await p.fill('#placeSearch', typed); await p.click(`#placeList [data-open=${id}]`); };
       const loaded = (p, sel) => p.waitForFunction(x => document.querySelector(x)?.naturalWidth, sel);
-      const { photos } = JSON.parse(readFileSync(new URL('../data/photos.json', import.meta.url), 'utf8'));
+      const { photos, elsewhere } = JSON.parse(readFileSync(new URL('../data/photos.json', import.meta.url), 'utf8'));
       const p = await open(t);
       await show(p, 'fourcorners', '四角紀念碑');
       assert.equal(await p.locator(box).count(), 0, 'no photo, no empty space');
+      // A place whose rules keep our photos off: the card says why and links the official ones.
+      assert.match(await text(p, '#card .official'), /^在這裡拍的照片要有當地許可才能公開。官方照片：/);
+      assert.deepEqual(await p.$$eval('#card .official a', l => l.map(a => [a.href, a.target, a.rel])), elsewhere.fourcorners.map(x => [x.url, '_blank', 'noopener']));
       assert.deepEqual(seen(p), [], 'nothing is fetched before a card with a photo opens');
       await show(p, 'arches', '拱門國家公園');
       await loaded(p, `${box} img`);
       assert.deepEqual(seen(p), ['arches.webp']);
+      assert.equal(await p.locator('#card .official').count(), 0);
       assert.ok(await p.evaluate(() => document.querySelector('#card .body').firstElementChild.matches('.photo')));
       assert.match((await text(p, `${box} figcaption`)).replace(/\s+/g, ' '), /^精緻拱門 照片：NPS ?來源：nps\.gov$/);
       const source = p.locator(`${box} figcaption a`);
