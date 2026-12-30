@@ -1,0 +1,1932 @@
+{
+ "checked": "2026-12-30",
+ "note": "Safety zones and photo spots for large cities whose original cards had none. Green: named by at least one guide as a good area to stay. Yellow and red: a warning of a government, the police or the press, with its page. How the scores come about is in the README.",
+ "cities": {
+  "istanbul": {
+   "micro": {
+    "center": [
+     41.0082,
+     28.9784
+    ],
+    "zoom": 12,
+    "zones": [
+     {
+      "name": "尼尚塔什 Nişantaşı",
+      "tier": "safe",
+      "score": 92,
+      "grade": "A+",
+      "note": "林蔭街道、精品店和餐廳，近地鐵；老城景點要搭車。",
+      "hotels": "The Stay Nişantaşı / The Stay Boulevard Nişantaşı",
+      "coords": [
+       [
+        41.0565,
+        28.986
+       ],
+       [
+        41.0565,
+        28.9995
+       ],
+       [
+        41.0445,
+        28.9995
+       ],
+       [
+        41.0445,
+        28.986
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Istanbul Neighbourhoods: Where to Stay, Honestly - In Your Pocket",
+        "url": "https://www.inyourpocket.com/turkey/istanbul/articles/istanbul-neighbourhoods-where-to-stay-and-what"
+       },
+       {
+        "title": "Where to Stay in Istanbul: 7 Best Neighborhoods - Lonely Planet",
+        "url": "https://www.lonelyplanet.com/articles/best-neighborhoods-in-istanbul"
+       },
+       {
+        "title": "What is the best area to stay in Istanbul? - Rough Guides",
+        "url": "https://www.roughguides.com/articles/best-area-to-stay-in-istanbul/"
+       },
+       {
+        "title": "Nişantaşı - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ni%C5%9Fanta%C5%9F%C4%B1"
+       }
+      ],
+      "checked": "2026-12-30"
+     },
+     {
+      "name": "卡德柯伊與莫達 Kadıköy and Moda",
+      "tier": "safe",
+      "score": 90,
+      "grade": "A+",
+      "note": "亞洲岸，市集、咖啡館與海濱步道；渡輪往返舊城。酒吧街週末很吵。",
+      "hotels": "DoubleTree by Hilton Istanbul - Moda / Wyndham Grand Istanbul Kalamış Marina",
+      "coords": [
+       [
+        40.9945,
+        29.018
+       ],
+       [
+        40.9945,
+        29.04
+       ],
+       [
+        40.9755,
+        29.04
+       ],
+       [
+        40.9755,
+        29.018
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Istanbul Neighbourhoods: Where to Stay, Honestly - In Your Pocket",
+        "url": "https://www.inyourpocket.com/turkey/istanbul/articles/istanbul-neighbourhoods-where-to-stay-and-what"
+       },
+       {
+        "title": "Where to Stay in Istanbul: 7 Best Neighborhoods - Lonely Planet",
+        "url": "https://www.lonelyplanet.com/articles/best-neighborhoods-in-istanbul"
+       },
+       {
+        "title": "Kadıköy and Moda: Istanbul's Asian Side Guide - In Your Pocket",
+        "url": "https://www.inyourpocket.com/turkey/istanbul/articles/kadikoy-and-moda-a-guide-to-istanbuls-asian-side"
+       },
+       {
+        "title": "What is the best area to stay in Istanbul? - Rough Guides",
+        "url": "https://www.roughguides.com/articles/best-area-to-stay-in-istanbul/"
+       }
+      ],
+      "checked": "2026-12-30"
+     },
+     {
+      "name": "塔克辛與獨立大街 Taksim and İstiklal",
+      "tier": "warn",
+      "score": 60,
+      "grade": "C+",
+      "note": "德國外交部：這一區常有人邀遊客進酒吧，再逼付天價帳單；塔克辛廣場也有扒手。",
+      "advice": "別跟搭訕的人去酒吧，點餐前先看價目表；包包背在身前。",
+      "coords": [
+       [
+        41.039,
+        28.9715
+       ],
+       [
+        41.039,
+        28.9885
+       ],
+       [
+        41.0275,
+        28.9885
+       ],
+       [
+        41.0275,
+        28.9715
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Türkei: Reise- und Sicherheitshinweise - Auswärtiges Amt",
+        "url": "https://www.auswaertiges-amt.de/de/service/laender/tuerkei-node/tuerkeisicherheit-201962"
+       },
+       {
+        "title": "İstanbul'da yankesicilere operasyon. 32 şüpheli yakalandı - NTV",
+        "url": "https://www.ntv.com.tr/turkiye/istanbulda-yankesicilere-operasyon-20-supheli-yakalandi-1738238"
+       },
+       {
+        "title": "Safety and security - Turkey travel advice - GOV.UK",
+        "url": "https://www.gov.uk/foreign-travel-advice/turkey/safety-and-security"
+       }
+      ],
+      "checked": "2026-12-30"
+     },
+     {
+      "name": "艾米諾努、錫爾凱吉與卡拉寇伊電車站 Eminönü, Sirkeci and Karaköy tram stops",
+      "tier": "warn",
+      "score": 60,
+      "grade": "C+",
+      "note": "2026年夏天警方逮捕32名扒手嫌犯，點名這幾站，手法是圍住外國遊客。",
+      "advice": "上下電車時手機、錢包收進內袋；被人群擠住就先退開。",
+      "coords": [
+       [
+        41.0245,
+        28.969
+       ],
+       [
+        41.0245,
+        28.98
+       ],
+       [
+        41.0125,
+        28.98
+       ],
+       [
+        41.0125,
+        28.969
+       ]
+      ],
+      "sources": [
+       {
+        "title": "İstanbul'da yankesicilere operasyon. 32 şüpheli yakalandı - NTV",
+        "url": "https://www.ntv.com.tr/turkiye/istanbulda-yankesicilere-operasyon-20-supheli-yakalandi-1738238"
+       },
+       {
+        "title": "Safety and security - Turkey travel advice - GOV.UK",
+        "url": "https://www.gov.uk/foreign-travel-advice/turkey/safety-and-security"
+       }
+      ],
+      "checked": "2026-12-30"
+     }
+    ],
+    "viral": [
+     {
+      "name": "加拉達大橋 Galata Köprüsü",
+      "lat": 41.02,
+      "lon": 28.97306
+     },
+     {
+      "name": "歐塔科伊水岸 Ortaköy İskelesi",
+      "lat": 41.04818,
+      "lon": 29.0248
+     }
+    ],
+    "foods": []
+   }
+  },
+  "cairo": {
+   "micro": {
+    "center": [
+     29.9792,
+     31.1342
+    ],
+    "zoom": 12,
+    "zones": [
+     {
+      "name": "札馬雷克 Zamalek",
+      "tier": "safe",
+      "score": 88,
+      "grade": "A",
+      "note": "尼羅河島上的使館與藝廊區，樹多，比市中心安靜",
+      "hotels": "Cairo Marriott Hotel / Hilton Cairo Zamalek Residences",
+      "coords": [
+       [
+        30.0745,
+        31.2135
+       ],
+       [
+        30.0745,
+        31.227
+       ],
+       [
+        30.0555,
+        31.227
+       ],
+       [
+        30.0555,
+        31.2135
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Where to Stay in Cairo: 6 Best Neighborhoods and Areas - Lonely Planet",
+        "url": "https://www.lonelyplanet.com/articles/best-neighborhoods-in-cairo"
+       },
+       {
+        "title": "Best Areas To Stay In Cairo | Rough Guides",
+        "url": "https://www.roughguides.com/articles/best-areas-to-stay-in-cairo"
+       }
+      ],
+      "checked": "2026-12-30"
+     },
+     {
+      "name": "花園城 Garden City",
+      "tier": "safe",
+      "score": 86,
+      "grade": "A",
+      "note": "河邊的彎街別墅區，大使館多；遇到集會就繞開",
+      "hotels": "Four Seasons Hotel Cairo at Nile Plaza / Kempinski Nile Hotel",
+      "coords": [
+       [
+        30.0405,
+        31.2275
+       ],
+       [
+        30.0405,
+        31.2345
+       ],
+       [
+        30.0325,
+        31.2345
+       ],
+       [
+        30.0325,
+        31.2275
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Where to Stay in Cairo: 6 Best Neighborhoods and Areas - Lonely Planet",
+        "url": "https://www.lonelyplanet.com/articles/best-neighborhoods-in-cairo"
+       },
+       {
+        "title": "Cairo/Garden City – Travel guide at Wikivoyage",
+        "url": "https://en.wikivoyage.org/wiki/Cairo/Garden_City"
+       },
+       {
+        "title": "Garden City, Cairo - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Garden_City,_Cairo"
+       }
+      ],
+      "checked": "2026-12-30"
+     },
+     {
+      "name": "吉薩金字塔區 Giza Pyramids",
+      "tier": "warn",
+      "score": 60,
+      "grade": "C+",
+      "note": "遊客長年投訴馬伕與駱駝伕糾纏索錢，2025 年政府要他們遷到指定區",
+      "advice": "只在官方票口買票，不收「禮物」，騎駱駝先講定總價",
+      "coords": [
+       [
+        29.9885,
+        31.1195
+       ],
+       [
+        29.9885,
+        31.148
+       ],
+       [
+        29.964,
+        31.148
+       ],
+       [
+        29.964,
+        31.1195
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Pyramids Scheme: Egypt Tries to End Tourist Chaos - Newsweek",
+        "url": "https://www.newsweek.com/pyramids-egypt-tourism-chaos-camels-costner-2058534"
+       },
+       {
+        "title": "Egypt travel: Pyramids of Giza revamp project hopes to curb congestion and aggressive vendors | Euronews",
+        "url": "https://www.euronews.com/2025/04/24/egypt-travel-pyramids-of-giza-revamp-project-hopes-to-curb-congestion-and-aggressive-vendo"
+       },
+       {
+        "title": "Twelve arrested over harassing tourists at Pyramids - Egypt Independent",
+        "url": "https://www.egyptindependent.com/twelve-arrested-over-harassing-tourists-pyramids/"
+       }
+      ],
+      "checked": "2026-12-30"
+     }
+    ],
+    "viral": [
+     {
+      "name": "吉薩金字塔沙丘觀景點 Giza Pyramids Viewpoint",
+      "lat": 29.96851,
+      "lon": 31.1283
+     },
+     {
+      "name": "尼羅宮橋 Qasr El Nil Bridge",
+      "lat": 30.04375,
+      "lon": 31.22946
+     }
+    ],
+    "foods": []
+   }
+  },
+  "delhi": {
+   "micro": {
+    "center": [
+     28.61389,
+     77.20889
+    ],
+    "zoom": 12,
+    "zones": [
+     {
+      "name": "豪茲哈斯與綠園 Hauz Khas & Green Park",
+      "tier": "safe",
+      "score": 93,
+      "grade": "A+",
+      "note": "南德里的安靜住宅區，民宿多，走路可到湖邊舊村。",
+      "hotels": "Haveli Hauz Khas / Thikana Delhi",
+      "coords": [
+       [
+        28.562,
+        77.188
+       ],
+       [
+        28.562,
+        77.217
+       ],
+       [
+        28.541,
+        77.217
+       ],
+       [
+        28.541,
+        77.188
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Where to stay in Delhi - Rough Guides",
+        "url": "https://www.roughguides.com/articles/where-to-stay-delhi-india/"
+       },
+       {
+        "title": "Delhi's Best Hotels - Time Out Delhi",
+        "url": "https://www.timeout.com/delhi/hotels/best-hotels"
+       }
+      ],
+      "checked": "2026-12-30"
+     },
+     {
+      "name": "洛迪路與汗市場 Lodhi Road & Khan Market",
+      "tier": "safe",
+      "score": 91,
+      "grade": "A+",
+      "note": "新德里的林蔭街區，靠近洛迪花園，步調比康諾特廣場悠閒。",
+      "hotels": "The Lodhi / The Claridges",
+      "coords": [
+       [
+        28.606,
+        77.213
+       ],
+       [
+        28.606,
+        77.241
+       ],
+       [
+        28.586,
+        77.241
+       ],
+       [
+        28.586,
+        77.213
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Where to stay in Delhi - Rough Guides",
+        "url": "https://www.roughguides.com/articles/where-to-stay-delhi-india/"
+       },
+       {
+        "title": "Delhi's Best Hotels - Time Out Delhi",
+        "url": "https://www.timeout.com/delhi/hotels/best-hotels"
+       }
+      ],
+      "checked": "2026-12-30"
+     },
+     {
+      "name": "帕哈甘吉與新德里車站 Paharganj & New Delhi Railway Station",
+      "tier": "warn",
+      "score": 60,
+      "grade": "C+",
+      "note": "2026年警方在此破獲至少兩起偷竊遊客財物的案件。",
+      "advice": "包包斜背在身前，護照分開放；別跟車站旁拉客的人走。",
+      "coords": [
+       [
+        28.6475,
+        77.206
+       ],
+       [
+        28.6475,
+        77.2225
+       ],
+       [
+        28.6365,
+        77.2225
+       ],
+       [
+        28.6365,
+        77.206
+       ]
+      ],
+      "sources": [
+       {
+        "title": "72-year-old woman steals foreigner's bag in Delhi's Paharganj; arrested - Social News XYZ (IANS)",
+        "url": "https://www.socialnews.xyz/2026/10/26/72-year-old-woman-steals-foreigners-bag-in-delhis-paharganj-arrested/"
+       },
+       {
+        "title": "पहाड़गंज में सीसीटीवी जांच के बाद जेबकतरों को निशाना बनाया गया - Walia News Network",
+        "url": "https://walianewsnetwork.com/targeting-pickpockets-held-in-paharganj/"
+       },
+       {
+        "title": "Safety and security - India travel advice - GOV.UK",
+        "url": "https://www.gov.uk/foreign-travel-advice/india/safety-and-security"
+       }
+      ],
+      "checked": "2026-12-30"
+     },
+     {
+      "name": "康諾特廣場 Connaught Place",
+      "tier": "warn",
+      "score": 60,
+      "grade": "C+",
+      "note": "德國外交部點名市中心有自稱官方認可的旅行社強推高價行程。",
+      "advice": "別跟搭訕的人去「旅遊局」，車票與行程自己上網訂。",
+      "coords": [
+       [
+        28.6355,
+        77.2115
+       ],
+       [
+        28.6355,
+        77.2245
+       ],
+       [
+        28.6245,
+        77.2245
+       ],
+       [
+        28.6245,
+        77.2115
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Indien: Reise- und Sicherheitshinweise - Auswärtiges Amt",
+        "url": "https://www.auswaertiges-amt.de/de/service/laender/indien-node/indiensicherheit-205998"
+       },
+       {
+        "title": "Cops crack down on touts troubling foreign tourists in New Delhi - Millennium Post",
+        "url": "https://www.millenniumpost.in/delhi/cops-crack-down-on-touts-troubling-foreign-tourists-in-new-delhi-292974"
+       }
+      ],
+      "checked": "2026-12-30"
+     }
+    ],
+    "viral": [
+     {
+      "name": "印度門 India Gate",
+      "lat": 28.61286,
+      "lon": 77.22931
+     },
+     {
+      "name": "胡馬雍陵花園 Humayun's Tomb",
+      "lat": 28.59302,
+      "lon": 77.24884
+     }
+    ],
+    "foods": []
+   }
+  },
+  "mumbai": {
+   "micro": {
+    "center": [
+     18.93986,
+     72.83552
+    ],
+    "zoom": 12,
+    "zones": [
+     {
+      "name": "科拉巴 Colaba",
+      "tier": "safe",
+      "score": 93,
+      "grade": "A+",
+      "note": "半島南端，景點與餐廳集中，多數外國旅客先住這一帶。",
+      "hotels": "Abode Bombay / The Gordon House Hotel",
+      "coords": [
+       [
+        18.9265,
+        72.8195
+       ],
+       [
+        18.9265,
+        72.8365
+       ],
+       [
+        18.909,
+        72.8365
+       ],
+       [
+        18.909,
+        72.8195
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Mumbai - India Travel Guide - Rough Guides",
+        "url": "https://www.roughguides.com/india/mumbai/"
+       },
+       {
+        "title": "The Best Hotels in Mumbai - Time Out Mumbai",
+        "url": "https://www.timeout.com/mumbai/hotels/best-hotels"
+       },
+       {
+        "title": "10 of the best hotels in Mumbai - National Geographic",
+        "url": "https://www.nationalgeographic.com/travel/article/best-hotels-in-mumbai-india"
+       }
+      ],
+      "checked": "2026-12-30"
+     },
+     {
+      "name": "班德拉西與卡爾 Bandra West & Khar",
+      "tier": "safe",
+      "score": 91,
+      "grade": "A+",
+      "note": "昔日葡萄牙人聚落，如今咖啡館、餐廳與酒吧密集。",
+      "hotels": "Bloom Boutique Bandra / Le Sutra",
+      "coords": [
+       [
+        19.073,
+        72.8165
+       ],
+       [
+        19.073,
+        72.8385
+       ],
+       [
+        19.044,
+        72.8385
+       ],
+       [
+        19.044,
+        72.8165
+       ]
+      ],
+      "sources": [
+       {
+        "title": "The Best Hotels in Mumbai - Time Out Mumbai",
+        "url": "https://www.timeout.com/mumbai/hotels/best-hotels"
+       },
+       {
+        "title": "10 of the best hotels in Mumbai - National Geographic",
+        "url": "https://www.nationalgeographic.com/travel/article/best-hotels-in-mumbai-india"
+       },
+       {
+        "title": "Bandra West guide - Time Out Mumbai",
+        "url": "https://www.timeout.com/mumbai/things-to-do/bandra-west"
+       }
+      ],
+      "checked": "2026-12-30"
+     },
+     {
+      "name": "孟買機場航站與薩哈爾 Mumbai Airport terminals & Sahar",
+      "tier": "warn",
+      "score": 60,
+      "grade": "C+",
+      "note": "2026年初多起計程車向旅客超收車資，警方一個月內查獲4名司機。",
+      "advice": "只到預付櫃檯，或叫車App指定的上車點；別跟主動攬客的司機走。",
+      "coords": [
+       [
+        19.108,
+        72.86
+       ],
+       [
+        19.108,
+        72.8815
+       ],
+       [
+        19.0875,
+        72.8815
+       ],
+       [
+        19.0875,
+        72.86
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Sahar Police Arrest Aggregator Cab Driver For Overcharging Tourist At CSMI Airport - The Free Press Journal",
+        "url": "https://www.freepressjournal.in/amp/mumbai/mumbai-crime-sahar-police-arrest-aggregator-cab-driver-for-overcharging-tourist-at-csmi-airport-threatening-undercover-officer"
+       },
+       {
+        "title": "'Airport Arrival, Instant Overcharge': Mumbai's Taxi Racket Under Scrutiny - The Free Press Journal",
+        "url": "https://www.freepressjournal.in/mumbai/airport-arrival-instant-overcharge-mumbais-taxi-racket-under-scrutiny"
+       },
+       {
+        "title": "Mumbai cab driver held for charging tourist Rs 18k for 400-metre ride - The Siasat Daily (PTI)",
+        "url": "https://www.siasat.com/mumbai-cab-driver-held-for-charging-tourist-rs-18k-for-400-metre-ride-3333745/"
+       }
+      ],
+      "checked": "2026-12-30"
+     },
+     {
+      "name": "拉爾巴格（象神節期間） Lalbaug (during Ganesh Chaturthi)",
+      "tier": "warn",
+      "score": 60,
+      "grade": "C+",
+      "note": "2026年象神送神遊行人潮中，警方登記192支手機失竊，逮捕18人。",
+      "advice": "節慶期間去看神像，手機放內袋，項鍊與貴重物品留在旅館。",
+      "coords": [
+       [
+        18.9985,
+        72.831
+       ],
+       [
+        18.9985,
+        72.843
+       ],
+       [
+        18.984,
+        72.843
+       ],
+       [
+        18.984,
+        72.831
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Lalbaugcha Raja Visarjan 2026: 192 Mobile Phones Stolen Amid Massive Crowd - The Free Press Journal",
+        "url": "https://www.freepressjournal.in/mumbai/lalbaugcha-raja-visarjan-2026-192-mobile-phones-stolen-amid-massive-crowd-18-thieves-held-including-women-minor-mumbai-news"
+       },
+       {
+        "title": "Over 100 Mobile Phones, Several Gold Chains Stolen During Lalbaugcha Raja Visarjan - Lokmat Times",
+        "url": "https://www.lokmattimes.com/mumbai/mumbai-over-100-mobile-phones-several-gold-chains-stolen-during-lalbaugcha-raja-visarjan-a522"
+       }
+      ],
+      "checked": "2026-12-30"
+     }
+    ],
+    "viral": [
+     {
+      "name": "印度門廣場 Gateway of India",
+      "lat": 18.92184,
+      "lon": 72.8347
+     },
+     {
+      "name": "海濱大道 Marine Drive",
+      "lat": 18.944,
+      "lon": 72.823
+     }
+    ],
+    "foods": []
+   }
+  },
+  "rio": {
+   "micro": {
+    "center": [
+     -22.9068,
+     -43.1729
+    ],
+    "zoom": 12,
+    "zones": [
+     {
+      "name": "勒布隆 Leblon",
+      "tier": "safe",
+      "score": 87,
+      "grade": "A",
+      "note": "安靜的海濱住宅區，適合家庭；仍發生過路上搶案",
+      "hotels": "Janeiro Hotel / Ritz Leblon",
+      "coords": [
+       [
+        -22.98,
+        -43.2325
+       ],
+       [
+        -22.98,
+        -43.218
+       ],
+       [
+        -22.9895,
+        -43.218
+       ],
+       [
+        -22.9895,
+        -43.2325
+       ]
+      ],
+      "sources": [
+       {
+        "title": "How Many Days Do You Need in Rio de Janeiro? | Rough Guides",
+        "url": "https://www.roughguides.com/brazil/how-many-days-do-you-need-in-rio-de-janeiro/"
+       },
+       {
+        "title": "Leblon: Rio's Most Expensive and Exclusive Neighborhood",
+        "url": "https://www.riotimesonline.com/leblon-rios-quiet-and-exclusive-beachside-neighborhood/"
+       }
+      ],
+      "checked": "2026-12-30"
+     },
+     {
+      "name": "植物園區與烏邁塔 Jardim Botânico and Humaitá",
+      "tier": "safe",
+      "score": 85,
+      "grade": "A",
+      "note": "山腳與潟湖間的住宅區，沒有地鐵；往基督山的登山步道有搶案",
+      "hotels": "Charlie Flora Jardim Botânico / Lagoa Guest House",
+      "coords": [
+       [
+        -22.958,
+        -43.226
+       ],
+       [
+        -22.958,
+        -43.1985
+       ],
+       [
+        -22.969,
+        -43.1985
+       ],
+       [
+        -22.969,
+        -43.226
+       ]
+      ],
+      "sources": [
+       {
+        "title": "5 best neighborhoods in Rio de Janeiro - Lonely Planet",
+        "url": "https://www.lonelyplanet.com/articles/best-neighborhoods-in-rio-de-janeiro"
+       },
+       {
+        "title": "Brazil | SafeTravel",
+        "url": "https://www.safetravel.govt.nz/destinations/brazil"
+       }
+      ],
+      "checked": "2026-12-30"
+     },
+     {
+      "name": "科帕卡巴納海濱 Copacabana seafront",
+      "tier": "warn",
+      "score": 60,
+      "grade": "C+",
+      "note": "市府統計：2025 年底到 2026 年初約兩個月內有 869 件竊盜與搶案",
+      "advice": "沙灘上別放手機與包包，入夜後別走沙灘，改搭車",
+      "coords": [
+       [
+        -22.962,
+        -43.1955
+       ],
+       [
+        -22.962,
+        -43.1665
+       ],
+       [
+        -22.9905,
+        -43.1665
+       ],
+       [
+        -22.9905,
+        -43.1955
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Copacabana lidera roubos e furtos na orla do Rio - Diário do Rio",
+        "url": "https://diariodorio.com/seguranca/2026/12/12/copacabana-lidera-roubos-e-furtos-na-orla-do-rio.html"
+       },
+       {
+        "title": "Brazil | SafeTravel",
+        "url": "https://www.safetravel.govt.nz/destinations/brazil"
+       },
+       {
+        "title": "Safety and security - Brazil travel advice - GOV.UK",
+        "url": "https://www.gov.uk/foreign-travel-advice/brazil/safety-and-security"
+       }
+      ],
+      "checked": "2026-12-30"
+     },
+     {
+      "name": "拉帕 Lapa",
+      "tier": "warn",
+      "score": 48,
+      "grade": "C-",
+      "note": "2026 年頭兩個月街頭搶案 627 件；同年階梯附近曾有警方行動中的槍戰",
+      "advice": "白天看階梯，晚上結伴只走大街，叫車到店門口",
+      "coords": [
+       [
+        -22.9095,
+        -43.187
+       ],
+       [
+        -22.9095,
+        -43.1765
+       ],
+       [
+        -22.9165,
+        -43.1765
+       ],
+       [
+        -22.9165,
+        -43.187
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Casos de roubo de celular e tráfico de drogas disparam na Lapa; moradores vivem clima de insegurança",
+        "url": "https://diariodorio.com/casos-de-roubo-de-celular-e-trafico-de-drogas-disparam-na-lapa-moradores-vivem-clima-de-inseguranca/"
+       },
+       {
+        "title": "Bala atinge van de turismo durante tiroteio e assusta motorista | Jornal Correio",
+        "url": "https://www.correio24horas.com.br/brasil/bala-atinge-van-de-turismo-durante-tiroteio-e-assusta-motorista-0826"
+       },
+       {
+        "title": "Brazil | SafeTravel",
+        "url": "https://www.safetravel.govt.nz/destinations/brazil"
+       }
+      ],
+      "checked": "2026-12-30"
+     }
+    ],
+    "viral": [
+     {
+      "name": "多娜瑪爾塔觀景台 Mirante Dona Marta",
+      "lat": -22.94505,
+      "lon": -43.19639
+     },
+     {
+      "name": "阿爾波多岩 Pedra do Arpoador",
+      "lat": -22.98983,
+      "lon": -43.19167
+     }
+    ],
+    "foods": []
+   }
+  },
+  "kualalumpur": {
+   "micro": {
+    "center": [
+     3.139,
+     101.6869
+    ],
+    "zoom": 12,
+    "zones": [
+     {
+      "name": "城中城 KLCC",
+      "tier": "safe",
+      "score": 93,
+      "grade": "A+",
+      "note": "雙子星塔周邊，路燈亮、保全多，指南推薦第一次來住這裡；走在路邊仍要顧好包包。",
+      "hotels": "Mandarin Oriental Kuala Lumpur / Traders Hotel Kuala Lumpur",
+      "coords": [
+       [
+        3.164,
+        101.7065
+       ],
+       [
+        3.164,
+        101.7185
+       ],
+       [
+        3.1515,
+        101.7185
+       ],
+       [
+        3.1515,
+        101.7065
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Where to Stay in Kuala Lumpur (The Hotel Guru)",
+        "url": "https://www.thehotelguru.com/where-to-stay/kualalumpur"
+       },
+       {
+        "title": "Is Kuala Lumpur Safe? 2026 Safety Guide for Travelers (ExpatDen)",
+        "url": "https://www.expatden.com/malaysia/is-kuala-lumpur-safe/"
+       },
+       {
+        "title": "Where to Stay in Kuala Lumpur: 6 Best Places & Areas (Travel Lemming)",
+        "url": "https://travellemming.com/where-to-stay-in-kuala-lumpur/"
+       }
+      ],
+      "checked": "2026-12-30"
+     },
+     {
+      "name": "孟沙 Bangsar",
+      "tier": "safe",
+      "score": 91,
+      "grade": "A+",
+      "note": "市中心西南邊的住宅區，餐廳和咖啡館多，指南推薦全家或想住得像當地人的旅客。",
+      "hotels": "Alila Bangsar / Holiday Inn Kuala Lumpur Bangsar",
+      "coords": [
+       [
+        3.137,
+        101.664
+       ],
+       [
+        3.137,
+        101.6815
+       ],
+       [
+        3.123,
+        101.6815
+       ],
+       [
+        3.123,
+        101.664
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Where to Stay in Kuala Lumpur (The Hotel Guru)",
+        "url": "https://www.thehotelguru.com/where-to-stay/kualalumpur"
+       },
+       {
+        "title": "Is Kuala Lumpur Safe? 2026 Safety Guide for Travelers (ExpatDen)",
+        "url": "https://www.expatden.com/malaysia/is-kuala-lumpur-safe/"
+       },
+       {
+        "title": "Where to Stay in Kuala Lumpur: 6 Best Places & Areas (Travel Lemming)",
+        "url": "https://travellemming.com/where-to-stay-in-kuala-lumpur/"
+       }
+      ],
+      "checked": "2026-12-30"
+     },
+     {
+      "name": "武吉免登 Bukit Bintang",
+      "tier": "warn",
+      "score": 60,
+      "grade": "C+",
+      "note": "購物和夜生活區人潮多，扒手、飛車搶包和專找觀光客的換鈔騙術，常在這一帶出現。",
+      "advice": "包包背在靠建築物那側，別掛椅背；不要拿出錢給陌生人看。",
+      "coords": [
+       [
+        3.1505,
+        101.7035
+       ],
+       [
+        3.1505,
+        101.715
+       ],
+       [
+        3.142,
+        101.715
+       ],
+       [
+        3.142,
+        101.7035
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Is Kuala Lumpur Safe? 2026 Safety Guide for Travelers (ExpatDen)",
+        "url": "https://www.expatden.com/malaysia/is-kuala-lumpur-safe/"
+       },
+       {
+        "title": "Cops nab foreign thieves targeting tourists in KL (Free Malaysia Today, 29 Jul 2025)",
+        "url": "https://www.freemalaysiatoday.com/category/nation/2025/07/29/cops-nab-foreign-thieves-targeting-tourists-in-kl"
+       },
+       {
+        "title": "Safety and security, Malaysia travel advice (GOV.UK)",
+        "url": "https://www.gov.uk/foreign-travel-advice/malaysia/safety-and-security"
+       }
+      ],
+      "checked": "2026-12-30"
+     },
+     {
+      "name": "茨廠街與中央藝術坊 Petaling Street and Central Market",
+      "tier": "warn",
+      "score": 60,
+      "grade": "C+",
+      "note": "市場人擠人，扒手和搶包較多，也有陌生人搭訕推銷的騙術；深夜攤子收了就很冷清。",
+      "advice": "包包拉好背前面，晚上走大路，太晚就叫車回去。",
+      "coords": [
+       [
+        3.1485,
+        101.693
+       ],
+       [
+        3.1485,
+        101.7
+       ],
+       [
+        3.14,
+        101.7
+       ],
+       [
+        3.14,
+        101.693
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Is Kuala Lumpur Safe? 2026 Safety Guide for Travelers (ExpatDen)",
+        "url": "https://www.expatden.com/malaysia/is-kuala-lumpur-safe/"
+       },
+       {
+        "title": "Street crime in Kuala Lumpur (Travelfish)",
+        "url": "https://www.travelfish.org/orientation_detail/malaysia/peninsular_malaysia/kuala_lumpur/kuala_lumpur/98"
+       },
+       {
+        "title": "Is Kuala Lumpur safe for tourists in 2027? (Kuala Lumpur Escape)",
+        "url": "https://www.kualalumpur-escape.com/guides/is-kuala-lumpur-safe/"
+       }
+      ],
+      "checked": "2026-12-30"
+     }
+    ],
+    "viral": [
+     {
+      "name": "莎洛瑪行人天橋 Saloma Link",
+      "lat": 3.16104,
+      "lon": 101.70808
+     },
+     {
+      "name": "城中城公園 KLCC Park",
+      "lat": 3.15565,
+      "lon": 101.715
+     }
+    ],
+    "foods": []
+   }
+  },
+  "brussels": {
+   "micro": {
+    "center": [
+     50.84667,
+     4.3525
+    ],
+    "zoom": 12,
+    "zones": [
+     {
+      "name": "薩布隆 Sablon",
+      "tier": "safe",
+      "score": 91,
+      "grade": "A+",
+      "note": "兩家旅遊指南推薦住這裡：比市中心其他地方安靜，走幾分鐘就到大廣場。",
+      "hotels": "9Hotel Sablon / Hotel Chambord",
+      "coords": [
+       [
+        50.8436,
+        4.3515
+       ],
+       [
+        50.8436,
+        4.362
+       ],
+       [
+        50.837,
+        4.362
+       ],
+       [
+        50.837,
+        4.3515
+       ]
+      ],
+      "sources": [
+       {
+        "title": "5 best neighborhoods to get a feel for Brussels (Lonely Planet)",
+        "url": "https://www.lonelyplanet.com/articles/best-neighborhoods-in-brussels"
+       },
+       {
+        "title": "What is the best area to stay in Brussels? (Rough Guides)",
+        "url": "https://www.roughguides.com/articles/best-area-to-stay-in-brussels/"
+       }
+      ],
+      "checked": "2026-12-30"
+     },
+     {
+      "name": "伊克塞爾沙特蘭 Ixelles-Châtelain",
+      "tier": "safe",
+      "score": 89,
+      "grade": "A",
+      "note": "指南推薦的住宅區，有新藝術風格老屋、小館和精品旅館，也適合帶小孩。",
+      "hotels": "Hotel Odette en Ville / Made in Louise",
+      "coords": [
+       [
+        50.829,
+        4.354
+       ],
+       [
+        50.829,
+        4.368
+       ],
+       [
+        50.8175,
+        4.368
+       ],
+       [
+        50.8175,
+        4.354
+       ]
+      ],
+      "sources": [
+       {
+        "title": "5 best neighborhoods to get a feel for Brussels (Lonely Planet)",
+        "url": "https://www.lonelyplanet.com/articles/best-neighborhoods-in-brussels"
+       },
+       {
+        "title": "What is the best area to stay in Brussels? (Rough Guides)",
+        "url": "https://www.roughguides.com/articles/best-area-to-stay-in-brussels/"
+       }
+      ],
+      "checked": "2026-12-30"
+     },
+     {
+      "name": "大廣場到中央車站 Grand-Place to Central Station",
+      "tier": "warn",
+      "score": 60,
+      "grade": "C+",
+      "note": "扒手常在大廣場、中央車站和人多的街上下手，2026年7月警方在這一帶抓到一個扒竊集團。",
+      "advice": "包包拉好背在身前，手機別放桌上，有人搭訕靠近就走開。",
+      "coords": [
+       [
+        50.85,
+        4.3465
+       ],
+       [
+        50.85,
+        4.358
+       ],
+       [
+        50.8445,
+        4.358
+       ],
+       [
+        50.8445,
+        4.3465
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Brussels Local News for Week of 06 July 2026 (AngloINFO)",
+        "url": "https://www.angloinfo.com/brussels/news/regional/brussels-local-news-for-week-of-06-july-2026-6a4da84882604"
+       },
+       {
+        "title": "Under 400 pickpockets caught red-handed in Brussels this year (The Brussels Times, 19 Nov 2024)",
+        "url": "https://www.brusselstimes.com/1318213/under-400-pickpockets-caught-red-handed-in-brussels-this-year"
+       }
+      ],
+      "checked": "2026-12-30"
+     },
+     {
+      "name": "南站周邊 Around Brussels-South Station (Gare du Midi)",
+      "tier": "warn",
+      "score": 48,
+      "grade": "C-",
+      "note": "車站一帶搶劫多，伯利恆廣場附近2026年8月發生過與毒品有關的槍擊。",
+      "advice": "轉車直接走站內，晚上搭計程車進出，行李不離手。",
+      "coords": [
+       [
+        50.8395,
+        4.334
+       ],
+       [
+        50.8395,
+        4.3445
+       ],
+       [
+        50.8315,
+        4.3445
+       ],
+       [
+        50.8315,
+        4.334
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Armed robberies and drug dealers: Gare du Midi criticised for high levels of crime (The Brussels Times, 2 Aug 2023)",
+        "url": "https://www.brusselstimes.com/627814/armed-robberies-and-drug-dealers-gare-du-midi-criticised-for-high-levels-of-crime"
+       },
+       {
+        "title": "Brussels gun violence escalates again: What is the latest? (The Brussels Times, 27 Aug 2026)",
+        "url": "https://www.brusselstimes.com/belgium/2288474/brussels-gun-violence-escalates-again-what-is-the-latest/"
+       }
+      ],
+      "checked": "2026-12-30"
+     },
+     {
+      "name": "克列孟梭地鐵站周邊 Around Clemenceau metro station",
+      "tier": "danger",
+      "score": 34,
+      "grade": "D-",
+      "note": "近年多次發生與販毒有關的槍擊，2025年2月有人在站旁喪命，2026年12月又有人開槍。",
+      "advice": "沒有必要就別在這站下車，晚上改走別的路線。",
+      "coords": [
+       [
+        50.845,
+        4.3205
+       ],
+       [
+        50.845,
+        4.3335
+       ],
+       [
+        50.8375,
+        4.3335
+       ],
+       [
+        50.8375,
+        4.3205
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Nouvelle fusillade à Anderlecht : un pistolet retrouvé sur place (La DH, 21 Dec 2026)",
+        "url": "https://www.dhnet.be/regions/bruxelles/2026/12/21/nouvelle-fusillade-a-anderlecht-un-pistolet-retrouve-sur-place-HRHUBKEN35EYNGHW3W4FRKAZ4E/"
+       },
+       {
+        "title": "Another shooting at Clemenceau station - one dead (The Brussels Times, 15 Feb 2025)",
+        "url": "https://www.brusselstimes.com/brussels/1445952/another-shooting-at-clemenceau-1-dead/"
+       }
+      ],
+      "checked": "2026-12-30"
+     }
+    ],
+    "viral": [
+     {
+      "name": "藝術山階梯花園 Jardin du Mont des Arts",
+      "lat": 50.84389,
+      "lon": 4.35667
+     },
+     {
+      "name": "普拉特廣場觀景台 Place Poelaert",
+      "lat": 50.83778,
+      "lon": 4.35278
+     }
+    ],
+    "foods": []
+   }
+  },
+  "dublin": {
+   "micro": {
+    "center": [
+     53.34972,
+     -6.26028
+    ],
+    "zoom": 12,
+    "zones": [
+     {
+      "name": "梅里恩廣場 Merrion Square",
+      "tier": "safe",
+      "score": 91,
+      "grade": "A+",
+      "note": "Time Out 推薦住宿區，喬治時代街屋和公園圍繞，走路就到國家美術館。",
+      "hotels": "The Merrion / The Mont",
+      "coords": [
+       [
+        53.342,
+        -6.256
+       ],
+       [
+        53.342,
+        -6.242
+       ],
+       [
+        53.3345,
+        -6.242
+       ],
+       [
+        53.3345,
+        -6.256
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Best Areas To Stay In Dublin (Time Out, 2025)",
+        "url": "https://www.timeout.com/dublin/hotels/where-to-stay-in-dublin"
+       },
+       {
+        "title": "Merrion Square (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Merrion_Square"
+       }
+      ],
+      "checked": "2026-12-30"
+     },
+     {
+      "name": "鮑爾斯橋 Ballsbridge",
+      "tier": "safe",
+      "score": 89,
+      "grade": "A",
+      "note": "綠樹多的使館區，The Irish Road Trip 首推住這裡，離市中心稍遠但安靜。",
+      "hotels": "InterContinental Dublin / Herbert Park Hotel",
+      "coords": [
+       [
+        53.3335,
+        -6.24
+       ],
+       [
+        53.3335,
+        -6.223
+       ],
+       [
+        53.323,
+        -6.223
+       ],
+       [
+        53.323,
+        -6.24
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Where to Stay in Dublin (The Irish Road Trip)",
+        "url": "https://www.theirishroadtrip.com/where-to-stay-in-dublin-ireland/"
+       },
+       {
+        "title": "Herbert Park Hotel (Time Out)",
+        "url": "https://www.timeout.com/dublin/hotels/herbert-park-hotel"
+       },
+       {
+        "title": "Ballsbridge (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Ballsbridge"
+       }
+      ],
+      "checked": "2026-12-30"
+     },
+     {
+      "name": "奧康諾街到康諾利車站 O'Connell Street to Connolly Station",
+      "tier": "warn",
+      "score": 54,
+      "grade": "C",
+      "note": "2023年西班牙使館提醒這一帶夜間常有街頭鬥毆，同年有美國遊客在塔伯特街重傷。",
+      "advice": "天黑後別落單走小巷，手機收好，回旅館改搭計程車。",
+      "coords": [
+       [
+        53.3545,
+        -6.2655
+       ],
+       [
+        53.3545,
+        -6.2475
+       ],
+       [
+        53.3475,
+        -6.2475
+       ],
+       [
+        53.3475,
+        -6.2655
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Spanish embassy tells tourists to take 'special precautions' in Dublin (BreakingNews.ie, 2023)",
+        "url": "https://www.breakingnews.ie/ireland/spanish-embassy-tells-tourists-to-take-special-precautions-in-dublin-1509410.html"
+       },
+       {
+        "title": "US Embassy warns tourists to 'keep a low profile' in Dublin (The Journal, 2023)",
+        "url": "https://www.thejournal.ie/us-embassy-warning-tourists-dublin-violence-6128785-Jul2023/"
+       }
+      ],
+      "checked": "2026-12-30"
+     },
+     {
+      "name": "坦普爾酒吧區與都柏林城堡 Temple Bar and Dublin Castle",
+      "tier": "warn",
+      "score": 60,
+      "grade": "C+",
+      "note": "2024年媒體報導扒手集團鎖定這裡；同年年底一名德國遊客被拿走手機、逼去提款。",
+      "advice": "包包拉到身前，手機別放桌上；深夜別跟陌生人去小巷或提款機。",
+      "coords": [
+       [
+        53.3469,
+        -6.27
+       ],
+       [
+        53.3469,
+        -6.2587
+       ],
+       [
+        53.3426,
+        -6.2587
+       ],
+       [
+        53.3426,
+        -6.27
+       ]
+      ],
+      "sources": [
+       {
+        "title": "European pickpocket gang targeting Dublin city centre hotspots (Newstalk, 2024)",
+        "url": "https://www.newstalk.com/news/european-pickpocket-gang-targeting-dublin-city-centre-hotspots-1756659"
+       },
+       {
+        "title": "Gardaí intercepted attempted robbery of German tourist (The Echo, 2026)",
+        "url": "https://www.echolive.ie/nationalnews/arid-41811479.html"
+       },
+       {
+        "title": "Spanish embassy tells tourists to take 'special precautions' in Dublin (BreakingNews.ie, 2023)",
+        "url": "https://www.breakingnews.ie/ireland/spanish-embassy-tells-tourists-to-take-special-precautions-in-dublin-1509410.html"
+       }
+      ],
+      "checked": "2026-12-30"
+     }
+    ],
+    "viral": [
+     {
+      "name": "千禧橋看半便士橋 Millennium Bridge",
+      "lat": 53.346,
+      "lon": -6.265
+     },
+     {
+      "name": "塔伯特紀念橋看豎琴橋 Talbot Memorial Bridge",
+      "lat": 53.3478,
+      "lon": -6.2517
+     }
+    ],
+    "foods": []
+   }
+  },
+  "stockholm": {
+   "micro": {
+    "center": [
+     59.32944,
+     18.06861
+    ],
+    "zoom": 12,
+    "zones": [
+     {
+      "name": "南島西側 Western Södermalm",
+      "tier": "safe",
+      "score": 93,
+      "grade": "A+",
+      "note": "Time Out 推薦住宿區，咖啡館和小店多，走到水岸也近。",
+      "hotels": "Hotel Rival / Hellstens Malmgård",
+      "coords": [
+       [
+        59.3205,
+        18.03
+       ],
+       [
+        59.3205,
+        18.066
+       ],
+       [
+        59.3115,
+        18.066
+       ],
+       [
+        59.3115,
+        18.03
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Where to stay in Stockholm (Time Out)",
+        "url": "https://www.timeout.com/stockholm/hotels/where-to-stay-in-stockholm"
+       },
+       {
+        "title": "Södermalm (Visit Stockholm)",
+        "url": "https://www.visitstockholm.com/stockholms-districts/sodermalm/"
+       }
+      ],
+      "checked": "2026-12-30"
+     },
+     {
+      "name": "瓦薩區 Vasastan",
+      "tier": "safe",
+      "score": 91,
+      "grade": "A+",
+      "note": "Time Out 推薦的住宿區，以歐登廣場為中心，有地鐵、通勤列車和公園。",
+      "hotels": "Hotel Birger Jarl / Ett Hem",
+      "coords": [
+       [
+        59.35,
+        18.035
+       ],
+       [
+        59.35,
+        18.072
+       ],
+       [
+        59.3385,
+        18.072
+       ],
+       [
+        59.3385,
+        18.035
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Where to stay in Stockholm (Time Out)",
+        "url": "https://www.timeout.com/stockholm/hotels/where-to-stay-in-stockholm"
+       },
+       {
+        "title": "Vasastan (Visit Stockholm)",
+        "url": "https://www.visitstockholm.com/stockholms-districts/vasastan/"
+       }
+      ],
+      "checked": "2026-12-30"
+     },
+     {
+      "name": "老城 Gamla stan",
+      "tier": "warn",
+      "score": 60,
+      "grade": "C+",
+      "note": "巷子窄、遊客多，警方2021年12月曾在大廣場設臨時站防扒手。",
+      "advice": "背包拉鍊拉好背前面，手機別放外套口袋或桌上。",
+      "coords": [
+       [
+        59.329,
+        18.062
+       ],
+       [
+        59.329,
+        18.078
+       ],
+       [
+        59.3222,
+        18.078
+       ],
+       [
+        59.3222,
+        18.062
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Police warn of pickpockets in the Christmas shopping season (TV4, 18 Dec 2021, in Swedish)",
+        "url": "https://www.tv4.se/artikel/7gpzjxxHuS6vGNgp6Ouc0S/morgon-polisen-varnar-julhandeln-ficktjuvarnas-hoegtid"
+       },
+       {
+        "title": "Summer pickpocket warning in Swedish capital (The Local, 8 Jul 2015)",
+        "url": "https://www.thelocal.se/20150708/summer-pickpocket-warning-in-swedish-capital"
+       },
+       {
+        "title": "Sweden safety and security (GOV.UK)",
+        "url": "https://www.gov.uk/foreign-travel-advice/sweden/safety-and-security"
+       }
+      ],
+      "checked": "2026-12-30"
+     }
+    ],
+    "viral": [
+     {
+      "name": "辛納維克山看市政廳與老城 Skinnarviksberget",
+      "lat": 59.31933,
+      "lon": 18.04994
+     },
+     {
+      "name": "南島崖邊看水灣全景 Fjällgatan",
+      "lat": 59.31734,
+      "lon": 18.08547
+     }
+    ],
+    "foods": []
+   }
+  },
+  "copenhagen": {
+   "micro": {
+    "center": [
+     55.67611,
+     12.56889
+    ],
+    "zoom": 12,
+    "zones": [
+     {
+      "name": "腓特烈斯貝 Frederiksberg",
+      "tier": "safe",
+      "score": 93,
+      "grade": "A+",
+      "note": "Rough Guides 推薦的住宿區，林蔭大道和花園多，搭地鐵6分鐘到市中心。",
+      "hotels": "Hotel Sct. Thomas / Scandic Falkoner",
+      "coords": [
+       [
+        55.682,
+        12.527
+       ],
+       [
+        55.682,
+        12.554
+       ],
+       [
+        55.6705,
+        12.554
+       ],
+       [
+        55.6705,
+        12.527
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Where to stay in Copenhagen (Rough Guides)",
+        "url": "https://www.roughguides.com/articles/where-to-stay-in-copenhagen/"
+       },
+       {
+        "title": "Scandic Falkoner (Visit Copenhagen)",
+        "url": "https://www.visitcopenhagen.com/copenhagen/planning/scandic-falkoner-gdk885446"
+       },
+       {
+        "title": "The Copenhagen neighbourhood guide (Visit Copenhagen)",
+        "url": "https://www.visitcopenhagen.com/copenhagen/areas/neighborhoods/the-copenhagen-neighbourhood-guide"
+       }
+      ],
+      "checked": "2026-12-30"
+     },
+     {
+      "name": "西橋區南側 Southern Vesterbro",
+      "tier": "safe",
+      "score": 91,
+      "grade": "A+",
+      "note": "Time Out 推薦，肉品市場改成的餐廳街和嘉士伯舊啤酒廠新區都在這裡。",
+      "hotels": "Hotel Ottilia / Scandic Kødbyen",
+      "coords": [
+       [
+        55.6703,
+        12.532
+       ],
+       [
+        55.6703,
+        12.5605
+       ],
+       [
+        55.6625,
+        12.5605
+       ],
+       [
+        55.6625,
+        12.532
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Where to stay in Copenhagen (Time Out)",
+        "url": "https://www.timeout.com/copenhagen/travel/where-to-stay-in-copenhagen"
+       },
+       {
+        "title": "Hotel Ottilia (Brøchner Hotels)",
+        "url": "https://brochner-hotels.com/our-locations/hotel-ottilia"
+       },
+       {
+        "title": "Scandic Kødbyen (Visit Copenhagen)",
+        "url": "https://www.visitcopenhagen.com/copenhagen/planning/scandic-kodbyen-gdk1104015"
+       }
+      ],
+      "checked": "2026-12-30"
+     },
+     {
+      "name": "市中心與中央車站 City center and Central Station",
+      "tier": "warn",
+      "score": 60,
+      "grade": "C+",
+      "note": "英國外交部點名中央車站、斯楚格街、新港等處有扒手。",
+      "advice": "上下車和排隊時護好包包，手機別放桌上，行李不離手。",
+      "coords": [
+       [
+        55.684,
+        12.562
+       ],
+       [
+        55.684,
+        12.592
+       ],
+       [
+        55.6715,
+        12.592
+       ],
+       [
+        55.6715,
+        12.562
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Denmark safety and security (GOV.UK)",
+        "url": "https://www.gov.uk/foreign-travel-advice/denmark/safety-and-security"
+       },
+       {
+        "title": "Three of the pickpockets' best tricks (TV 2 Kosmopol, in Danish)",
+        "url": "https://www.tv2kosmopol.dk/koebenhavn/her-er-tre-af-deres-bedste-tricks-5d32f"
+       },
+       {
+        "title": "Copenhagen Police press release, December 2026 (Ritzau, in Danish)",
+        "url": "https://via.ritzau.dk/pressemeddelelse/15333851"
+       }
+      ],
+      "checked": "2026-12-30"
+     },
+     {
+      "name": "克里斯蒂安尼亞 Freetown Christiania",
+      "tier": "warn",
+      "score": 48,
+      "grade": "C-",
+      "note": "英國外交部要旅客在此多留意，尤其深夜，過去有幫派暴力；2023年8月發生致命槍擊。",
+      "advice": "白天去，不要拍照，避開毒品交易，看到爭執就離開。",
+      "coords": [
+       [
+        55.6785,
+        12.5955
+       ],
+       [
+        55.6785,
+        12.608
+       ],
+       [
+        55.6695,
+        12.608
+       ],
+       [
+        55.6695,
+        12.5955
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Denmark safety and security (GOV.UK)",
+        "url": "https://www.gov.uk/foreign-travel-advice/denmark/safety-and-security"
+       },
+       {
+        "title": "Denmark travel advice (Government of Canada)",
+        "url": "https://travel.gc.ca/destinations/denmark"
+       },
+       {
+        "title": "Freetown Christiania (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Freetown_Christiania"
+       }
+      ],
+      "checked": "2026-12-30"
+     }
+    ],
+    "viral": [
+     {
+      "name": "新港碼頭看彩色屋和木船 Nyhavn",
+      "lat": 55.68086,
+      "lon": 12.58741
+     },
+     {
+      "name": "長堤看小美人魚 Langelinie",
+      "lat": 55.69284,
+      "lon": 12.59896
+     }
+    ],
+    "foods": []
+   }
+  },
+  "warsaw": {
+   "micro": {
+    "center": [
+     52.23,
+     21.01111
+    ],
+    "zoom": 12,
+    "zones": [
+     {
+      "name": "憲法廣場與救世主廣場 Plac Konstytucji and Plac Zbawiciela",
+      "tier": "safe",
+      "score": 93,
+      "grade": "A+",
+      "note": "Rough Guides 推薦的住宿區，1950年代建築群旁就是咖啡館和科希基市場。",
+      "hotels": "Hotel MDM / Nobu Hotel Warsaw",
+      "coords": [
+       [
+        52.225,
+        21.003
+       ],
+       [
+        52.225,
+        21.0235
+       ],
+       [
+        52.2165,
+        21.0235
+       ],
+       [
+        52.2165,
+        21.003
+       ]
+      ],
+      "sources": [
+       {
+        "title": "The best places to stay in Warsaw (Rough Guides)",
+        "url": "https://www.roughguides.com/articles/the-best-places-to-stay-in-warsaw/"
+       },
+       {
+        "title": "Hotel MDM (In Your Pocket)",
+        "url": "https://www.inyourpocket.com/poland/warsaw/venues/hotel-mdm"
+       },
+       {
+        "title": "Nobu Hotel Warsaw (official site)",
+        "url": "https://www.nobuhotels.com/warsaw/"
+       }
+      ],
+      "checked": "2026-12-30"
+     },
+     {
+      "name": "米羅夫西側與達申斯基圓環 Western Mirów and Rondo Daszyńskiego",
+      "tier": "safe",
+      "score": 91,
+      "grade": "A+",
+      "note": "Rough Guides 推薦的新高樓區，走路可到華沙起義博物館，有地鐵。",
+      "hotels": "Hilton Warsaw City / Crowne Plaza Warsaw The HUB",
+      "coords": [
+       [
+        52.2365,
+        20.978
+       ],
+       [
+        52.2365,
+        20.9965
+       ],
+       [
+        52.2265,
+        20.9965
+       ],
+       [
+        52.2265,
+        20.978
+       ]
+      ],
+      "sources": [
+       {
+        "title": "The best places to stay in Warsaw (Rough Guides)",
+        "url": "https://www.roughguides.com/articles/the-best-places-to-stay-in-warsaw/"
+       },
+       {
+        "title": "Crowne Plaza Warsaw - The HUB (In Your Pocket)",
+        "url": "https://www.inyourpocket.com/poland/warsaw/venues/crowne-plaza-warsaw-the-hub"
+       },
+       {
+        "title": "Hilton Warsaw (In Your Pocket)",
+        "url": "https://www.inyourpocket.com/poland/warsaw/venues/hilton-warsaw-hotel-convention-centre"
+       }
+      ],
+      "checked": "2026-12-30"
+     },
+     {
+      "name": "新世界街 Nowy Świat",
+      "tier": "warn",
+      "score": 48,
+      "grade": "C-",
+      "note": "2026年11月警方破獲從夏天起在此搶金鍊的集團，逮捕10人，外國旅客也受害。",
+      "advice": "晚上別露出金飾名錶，酒杯不離手，回程搭有車行名稱的計程車。",
+      "coords": [
+       [
+        52.2385,
+        21.0145
+       ],
+       [
+        52.2385,
+        21.0245
+       ],
+       [
+        52.2285,
+        21.0245
+       ],
+       [
+        52.2285,
+        21.0145
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Gang broken up in Warsaw, 10 detained after attacks on Nowy Świat (Eska, November 2026, in Polish)",
+        "url": "https://www.eska.pl/news/rozbicie-gangu-w-warszawie-10-osob-zatrzymanych-po-napadach-na-nowym-swiecie-aa-Gmc5-L4XA-TvC9.html"
+       },
+       {
+        "title": "Poland safety and security (GOV.UK)",
+        "url": "https://www.gov.uk/foreign-travel-advice/poland/safety-and-security"
+       },
+       {
+        "title": "Poland travel advice (Government of Canada)",
+        "url": "https://travel.gc.ca/destinations/poland"
+       }
+      ],
+      "checked": "2026-12-30"
+     }
+    ],
+    "viral": [
+     {
+      "name": "城堡廣場看王宮與老城 Plac Zamkowy",
+      "lat": 52.24767,
+      "lon": 21.01369
+     },
+     {
+      "name": "人行橋看河景與天際線 Kładka Magdaleny Abakanowicz",
+      "lat": 52.24631,
+      "lon": 21.02561
+     }
+    ],
+    "foods": []
+   }
+  }
+ }
+}

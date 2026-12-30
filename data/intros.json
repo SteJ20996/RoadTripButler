@@ -1,0 +1,202 @@
+{
+ "checked": "2026-12-30",
+ "about": "What a city or a stop looks like and how it came about, in a few sentences for its card. Every text with the pages it was read on.",
+ "stops": {
+  "nyc": {
+   "text": "紐約位在哈德遜河口，面向一座天然海港，市區大多落在曼哈頓、長島與史泰登島三座島上。1811 年的規劃把棋盤格街道鋪滿曼哈頓，20 世紀初的繁榮又讓摩天大樓競相拔高，成為今日的天際線。上千萬移民曾搭船經艾利斯島上岸，五個行政區各有性格：曼哈頓高樓最密，布朗克斯是嘻哈的發源地。",
+   "sources": [
+    {
+     "title": "New York City - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/New_York_City"
+    },
+    {
+     "title": "NYC Tourism + Conventions | Explore the Best Things to Do in NYC",
+     "url": "https://www.nyctourism.com/"
+    }
+   ]
+  },
+  "istanbul": {
+   "text": "伊斯坦堡夾著博斯普魯斯海峽，北接黑海、南臨馬爾馬拉海，一半在歐洲、一半在亞洲。金角灣南岸是舊城半島，圓頂與宣禮塔立在丘陵上，拜占庭與鄂圖曼兩個帝國的都城層層相疊；北岸從熱那亞人的加拉達爬坡到貝伊奧盧，街邊是19世紀的歐式樓房。再往北，列文特的摩天樓排成另一道天際線，亞洲岸的卡德柯伊則以市集和海濱步道見長。",
+   "sources": [
+    {
+     "title": "Istanbul - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Istanbul"
+    },
+    {
+     "title": "Historic Areas of Istanbul - UNESCO World Heritage Centre",
+     "url": "https://whc.unesco.org/en/list/356/"
+    },
+    {
+     "title": "Istanbul Neighbourhoods: Where to Stay, Honestly - In Your Pocket",
+     "url": "https://www.inyourpocket.com/turkey/istanbul/articles/istanbul-neighbourhoods-where-to-stay-and-what"
+    }
+   ]
+  },
+  "cairo": {
+   "text": "開羅沿尼羅河兩岸鋪開，三角洲就在附近，西岸的吉薩連著沙漠與金字塔。法蒂瑪王朝 969 年建城，馬木路克時代又添上一座座清真寺，得名「千塔之城」。19 世紀伊斯梅爾仿照巴黎，在河邊開出市中心的大道與廣場；20 世紀初，河中島上的札馬雷克與岸邊的花園城長成別墅區，與東邊窄巷密布的伊斯蘭老城對望。",
+   "sources": [
+    {
+     "title": "Cairo - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Cairo"
+    },
+    {
+     "title": "Best Areas To Stay In Cairo | Rough Guides",
+     "url": "https://www.roughguides.com/articles/best-areas-to-stay-in-cairo"
+    },
+    {
+     "title": "Where to Stay in Cairo: 6 Best Neighborhoods and Areas - Lonely Planet",
+     "url": "https://www.lonelyplanet.com/articles/best-neighborhoods-in-cairo"
+    }
+   ]
+  },
+  "delhi": {
+   "text": "德里靠著亞穆納河，歷史上先後有八座都城建在這裡，幾度毀去又重建。北邊的舊德里是17世紀蒙兀兒人的城，紅砂岩城堡與大清真寺四周巷弄窄而喧鬧；南邊的新德里由英國人規劃成首都，大道寬闊，行道樹成列。更南的城區一路擴張，把古陵和舊村落包進街廓。整座城多半低矮，綠意比想像中多。",
+   "sources": [
+    {
+     "title": "Delhi - India Travel Guide - Rough Guides",
+     "url": "https://www.roughguides.com/india/delhi/"
+    },
+    {
+     "title": "Delhi - Incredible India",
+     "url": "https://www.incredibleindia.gov.in/en/delhi/delhi"
+    },
+    {
+     "title": "Where to stay in Delhi - Rough Guides",
+     "url": "https://www.roughguides.com/articles/where-to-stay-delhi-india/"
+    }
+   ]
+  },
+  "mumbai": {
+   "text": "孟買伸入阿拉伯海，原是七座小島，填海後連成一條狹長的陸地，沿海岸綿延40多公里。南端的堡壘區留著19世紀下半葉的維多利亞哥德式公共建築，隔著大草坪對望的是20世紀的裝飾藝術公寓。往北走，昔日的棉紡廠區換成了高樓與購物中心；班德拉還看得到葡萄牙式老屋與教堂，朱胡則是電影明星住的海灘區。",
+   "sources": [
+    {
+     "title": "Best neighbourhoods to visit in Mumbai, India - NZ Herald",
+     "url": "https://www.nzherald.co.nz/travel/best-neighbourhoods-to-visit-in-mumbai-india/XRHBRLQDEZACPM6V5HENHLZ27Q/"
+    },
+    {
+     "title": "10 of the best hotels in Mumbai - National Geographic",
+     "url": "https://www.nationalgeographic.com/travel/article/best-hotels-in-mumbai-india"
+    },
+    {
+     "title": "Victorian Gothic and Art Deco Ensembles of Mumbai - UNESCO World Heritage Centre",
+     "url": "https://whc.unesco.org/en/list/1480/"
+    },
+    {
+     "title": "Bandra West guide - Time Out Mumbai",
+     "url": "https://www.timeout.com/mumbai/things-to-do/bandra-west"
+    }
+   ]
+  },
+  "rio": {
+   "text": "里約夾在蒂茹卡山地與瓜納巴拉灣之間，山頭、森林與海灘就在城市裡。葡萄牙人 1565 年在灣口建城，1763 至 1960 年是首都；1902 年上任的市長帕索斯仿照巴黎，在老城開出大道、蓋了市立劇院。20 世紀初第一條隧道打通後，城市才往南區的科帕卡巴納伸展，山坡上的自建社區也在那個年代出現。",
+   "sources": [
+    {
+     "title": "Rio de Janeiro - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Rio_de_Janeiro"
+    },
+    {
+     "title": "Rio de Janeiro: Carioca Landscapes between the Mountain and the Sea - UNESCO World Heritage Centre",
+     "url": "https://whc.unesco.org/en/list/1100/"
+    }
+   ]
+  },
+  "kualalumpur": {
+   "text": "吉隆坡在馬來半島西側的巴生谷，鵝嘜河和巴生河在市中心匯流，名字的意思是「泥濘的匯流處」。1857年前後，這裡因為開採錫礦而興起，老城留下一排排有騎樓的店屋。1990年代起高樓越蓋越密，雙子星塔和默迪卡118現在是天際線的主角。北邊的甘榜峇魯還保留木造馬來老屋，茨廠街是唐人街，孟沙則是綠樹多的住宅區。",
+   "sources": [
+    {
+     "title": "Kuala Lumpur (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Kuala_Lumpur"
+    },
+    {
+     "title": "KL Neighbourhoods: Where to Stay and Explore (In Your Pocket Kuala Lumpur)",
+     "url": "https://www.inyourpocket.com/malaysia/kuala-lumpur/articles/kuala-lumpur-neighbourhood-guide"
+    }
+   ]
+  },
+  "brussels": {
+   "text": "布魯塞爾在比利時中北部，市中心沿著塞納河谷展開，分成河邊的下城和坡上的上城。河道在19世紀加蓋，上面開了巴黎式的林蔭大道。下城有大廣場和窄巷，上城是王宮、法院和博物館，天際線上看得到市政廳尖塔。南邊的伊克塞爾等區在1900年前後長成，留著許多新藝術風格住宅；東邊的歐洲區則是歐盟機構的現代辦公大樓。",
+   "sources": [
+    {
+     "title": "Brussels (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Brussels"
+    },
+    {
+     "title": "The best views in Brussels (Visit Brussels)",
+     "url": "https://www.visit.brussels/en/visitors/what-to-do/the-best-views-in-brussels"
+    },
+    {
+     "title": "Architecture in Ixelles: Ancient history and ponds (Visit Brussels)",
+     "url": "https://www.visit.brussels/en/visitors/plan-your-trip/architecture-walks/architecture-in-ixelles-ancient-history-and-ponds"
+    }
+   ]
+  },
+  "dublin": {
+   "text": "都柏林靠著都柏林灣，利菲河穿城而過出海，把市區分成南北兩岸，南邊是都柏林山脈。9世紀維京人在這裡建了據點，城堡和兩座大教堂一帶是中世紀老城。今天的樣貌多來自18世紀：整齊的紅磚連棟屋圍著一座座花園廣場，花崗岩台階上是各色大門。往河口走是20世紀末起改造的碼頭區，現代大樓之間橫著一座豎琴造型的橋。",
+   "sources": [
+    {
+     "title": "Dublin (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Dublin"
+    },
+    {
+     "title": "The Best Georgian Architecture in Dublin (Visit Dublin)",
+     "url": "https://www.visitdublin.com/guides/georgian-architecture-dublin"
+    },
+    {
+     "title": "Dublin Docklands (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Dublin_Docklands"
+    },
+    {
+     "title": "Samuel Beckett Bridge (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Samuel_Beckett_Bridge"
+    }
+   ]
+  },
+  "stockholm": {
+   "text": "斯德哥爾摩建在14座島上，梅拉倫湖的水在這裡流進波羅的海，市區30%以上是水道，另有30%是公園和綠地，往東就是群島。1252年由比爾耶爾建城，老城島上還留著中世紀的窄巷和石板路。1697年王宮燒毀，重建成巴洛克樣式。南邊的南島臨水是陡崖，東北角還有紅色小木屋；水岸的市政廳則在1923年落成。",
+   "sources": [
+    {
+     "title": "Stockholm (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Stockholm"
+    },
+    {
+     "title": "Gamla stan (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Gamla_stan"
+    },
+    {
+     "title": "Södermalm (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/S%C3%B6dermalm"
+    }
+   ]
+  },
+  "copenhagen": {
+   "text": "哥本哈根位在西蘭島東岸和阿邁厄島之間，隔著松德海峽和瑞典馬爾默相望。10世紀這裡是漁村，15世紀初成為丹麥首都。17世紀克里斯蒂安四世大興土木，仿照荷蘭城鎮開出克里斯蒂安港的運河。市區房子大多不高，天際線由教堂和宮殿的尖塔點綴，所以有「尖塔之城」的稱呼。市內水面和公園多，多數街道都有自行車道。",
+   "sources": [
+    {
+     "title": "Copenhagen (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Copenhagen"
+    },
+    {
+     "title": "Christianshavn (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Christianshavn"
+    },
+    {
+     "title": "The Copenhagen neighbourhood guide (Visit Copenhagen)",
+     "url": "https://www.visitcopenhagen.com/copenhagen/areas/neighborhoods/the-copenhagen-neighbourhood-guide"
+    }
+   ]
+  },
+  "warsaw": {
+   "text": "華沙跨在維斯瓦河兩岸，位在平坦的馬佐夫平原上。1596年後齊格蒙特三世把宮廷從克拉科夫遷來，這裡成為波蘭首都。二次大戰中約85%的市區被毀，包括老城和王宮，戰後按舊貌重建，重建的老城1980年列入世界遺產。今天市中心立著237公尺高的文化科學宮和新的摩天樓，對岸的布拉加則留著磚造老公寓。",
+   "sources": [
+    {
+     "title": "Warsaw (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Warsaw"
+    },
+    {
+     "title": "Walk around the North Praga district (Warsaw Tourism Office)",
+     "url": "https://go2warsaw.pl/en/walk-around-north-praga-district/"
+    }
+   ]
+  }
+ }
+}
