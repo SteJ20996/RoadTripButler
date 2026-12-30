@@ -116,11 +116,16 @@ test('stops added in Europe, East Asia and Oceania are complete, sourced and apa
   for (const r of D.REGION_PRESETS) for (const [, n] of r.label.matchAll(/(\d+) 站/g)) assert.equal(+n, of(r.id), r.label);
 });
 
+const LARGE = {
+  eu_all: ['frankfurt', 'dusseldorf', 'stuttgart', 'manchester', 'bratislava'], sea_all: ['jakarta'], sas_all: ['bangalore', 'chennai', 'hyderabad'],
+  mea_all: ['doha', 'antalya', 'izmir', 'bodrum', 'nairobi', 'casablanca'], sa_all: ['saopaulo']
+};
 test('the stops added one by one are complete, sourced and joined to the roads', () => {
   assert.match(EXTRA.checked, /^\d{4}-\d\d-\d\d$/);
   const all = pageData(read('index.html')), app = createCore(all), ids = Object.keys(EXTRA.stops);
   const island = ['huntington', 'stonybrook', 'riverhead', 'montauk'], north = ['dawsoncreek', 'princegeorge', 'liardhotsprings', 'watsonlake', 'whitehorse', 'dawsoncity', 'kluane', 'tok', 'fairbanks', 'wrangellstelias', 'haines', 'skagway', 'juneau'];
   const g318 = ['litang', 'markam', 'baxoi', 'ranwu', 'bomi'], famous = { stonehenge: 'eu_all', ephesus: 'mea_all', pamukkale: 'mea_all', boracay: 'sea_all' };
+  for (const [r, l] of Object.entries(LARGE)) for (const id of l) famous[id] = r;
   assert.deepEqual(ids, [...island, ...north, 'elpaso', 'ciudadjuarez', 'thunderbay', ...g318, ...Object.keys(famous)]);
   for (const id of ids) {
     const p = all.POIS[id];
@@ -163,6 +168,26 @@ test('Stonehenge, Ephesus, Pamukkale and Boracay: by the road that is there, wit
   const loop = app.tour('tr_loop'), trip = app.wholeTrip({ origin: 'istanbul', idealHours: 6.5, limitHours: 9, departHour: 9, today: '2027-05-10', tour: 'tr_loop' }, loop.stops, 1);
   assert.deepEqual(trip.route, ['istanbul', 'ephesus', 'pamukkale', 'cappadocia', 'istanbul']);
   assert.ok(app.tour('gb_southwest').stops.includes('stonehenge'));
+});
+
+test('sixteen large cities: quarters, food and parking on the card, real roads to their neighbors and three routes of their own', () => {
+  const all = pageData(read('index.html')), app = createCore(all), rv = JSON.parse(read('data/rv_cities.json')).cities, ids = Object.values(LARGE).flat();
+  assert.equal(ids.length, 16);
+  for (const id of ids) {
+    const m = all.CITY_MICRO[id], tiers = m.zones.map(z => z.tier);
+    assert.ok(tiers.filter(t => t === 'safe').length === 2 && tiers.length >= 3 && m.foods.length === 5 && m.viral.length === 2, id);
+    assert.ok(SEE.cities[id].length >= 10 && all.PARKING.stops[id] && all.INTROS[id].text.length > 70, id);
+    if (rv[id]) assert.ok(rv[id].camps.length, id);
+  }
+  assert.match(all.NOTICES.doha.text, /Level 3/);
+  // Doha: Saudi Arabia lies across the only road, so the way in is by air.
+  assert.equal(app.legInfo('dubai', 'doha').sea, 'flight');
+  const last = { tr_coast: 'antalya', in_south: 'hyderabad', br_coast: 'rio' };
+  for (const [id, end] of Object.entries(last)) {
+    const x = app.tour(id); assert.equal(x.stops.at(-1), end);
+    for (let i = 1; i < x.stops.length; i++) { const leg = app.legInfo(x.stops[i - 1], x.stops[i]); assert.ok(!leg.sea && app.roadBetween(x.stops[i - 1], x.stops[i]).pts().length > 10, `${id} ${x.stops[i]}`); }
+  }
+  assert.ok(app.tour('eu_danube').stops.includes('bratislava') && app.tour('ma_loop').stops.includes('casablanca'));
 });
 
 test('the third batch is complete and sourced, its safety no higher than its country and the UK Foreign Office allow', () => {
@@ -594,7 +619,7 @@ test('practical tips cover every region, each with its source, and the rules on 
   const ocean = new Set(P.filter(p => p.state.startsWith('OC-') && !['campus', 'port', 'cruise'].includes(p.type)).map(p => core.countryAt(p)));
   assert.deepEqual([...ocean].sort(), ['AU', 'CK', 'FJ', 'NC', 'NZ', 'PF', 'TO', 'VU', 'WS']);
   const africa = new Set(P.filter(p => p.state.startsWith('MEA-') && !['campus', 'port', 'cruise'].includes(p.type)).map(p => core.countryAt(p)));
-  assert.deepEqual([...africa].sort(), ['AE', 'BW', 'EG', 'IL', 'JO', 'KE', 'MA', 'MU', 'NA', 'RE', 'SZ', 'TR', 'TZ', 'ZA', 'ZM']);
+  assert.deepEqual([...africa].sort(), ['AE', 'BW', 'EG', 'IL', 'JO', 'KE', 'MA', 'MU', 'NA', 'QA', 'RE', 'SZ', 'TR', 'TZ', 'ZA', 'ZM']);
   const south = new Set(P.filter(p => p.state.startsWith('SA-') && !['campus', 'port', 'cruise'].includes(p.type)).map(p => core.countryAt(p)));
   assert.deepEqual([...south].sort(), ['AR', 'BO', 'BR', 'CL', 'CO', 'EC', 'PE', 'UY']);
   const north = new Set(P.filter(p => core.continentOf(p) === 'NA' && !['campus', 'port', 'cruise'].includes(p.type)).map(p => core.countryAt(p)));
@@ -2181,7 +2206,7 @@ test('a night: read by stop, region and country, by month, and only with a sourc
 });
 
 // Rough exchange rates of December 2026, only to see whether a price is plausible.
-const PER_USD = { AED: 3.67, AUD: 1.53, BRL: 5.65, CAD: 1.43, CHF: 0.864, CLP: 1010, CNY: 6.69, EUR: 0.935, GBP: 0.782, HKD: 7.84, INR: 92.9, JPY: 162, KRW: 1340, MAD: 10.3, MOP: 8.07, MYR: 4.16, NOK: 9.95, NZD: 1.86, PLN: 4.13, SGD: 1.3, THB: 33.9, TWD: 33, USD: 1, XPF: 112, ZAR: 17.7 };
+const PER_USD = { AED: 3.67, AUD: 1.53, BRL: 5.65, CAD: 1.43, CHF: 0.864, CLP: 1010, CNY: 6.69, EUR: 0.935, GBP: 0.782, HKD: 7.84, INR: 92.9, JPY: 162, KRW: 1340, MAD: 10.3, MOP: 8.07, MYR: 4.16, NOK: 9.95, NZD: 1.86, PLN: 4.13, QAR: 3.64, SGD: 1.3, THB: 33.9, TWD: 33, USD: 1, XPF: 112, ZAR: 17.7 };
 test('every stop has a price for a night, plausible and sourced', () => {
   const { sources, lines, of } = readLodging(LODGING, REGIONS), inUsd = PER_USD;
   for (const [key, s] of Object.entries(sources)) {
@@ -2632,8 +2657,8 @@ test('outside Asia every stop names a campsite, and the few without one are know
   const { cities } = JSON.parse(read('data/rv_cities.json')), stops = P.filter(p => /^(EU|OC|MEA|SA)-/.test(p.state) && !['campus', 'port', 'cruise'].includes(p.type)).map(p => p.id);
   const camps = id => cities[id]?.camps || [], rad = d => d * Math.PI / 180;
   const km = (a, b) => 12742 * Math.asin(Math.sqrt(Math.sin(rad(b.lat - a.lat) / 2) ** 2 + Math.cos(rad(a.lat)) * Math.cos(rad(b.lat)) * Math.sin(rad(b.lon - a.lon) / 2) ** 2));
-  assert.deepEqual(stops.filter(id => !camps(id).length).sort(), ['amman', 'apia', 'aswan', 'atacama', 'borabora', 'buenosaires', 'cairo', 'cartagena', 'chernivtsi', 'coyhaique', 'deadsea_jo', 'dubai', 'elqui', 'galapagos', 'huaraz', 'humahuaca', 'iguazu', 'luxor', 'lviv', 'mauritius', 'mendoza', 'nadi', 'nukualofa', 'petra', 'portvila', 'rarotonga', 'rhodes', 'suva', 'tanna', 'ternopil', 'uzhhorod', 'yaremche', 'zanzibar']);
-  assert.deepEqual(stops.filter(id => camps(id).length && !camps(id).some(c => c.rv)).sort(), ['arusha', 'eswatini', 'etosha', 'jerusalem', 'livingstone', 'maasaimara', 'madeira', 'mitzperamon', 'moorea', 'noumea', 'okavango', 'rapanui', 'reunion', 'santiago', 'santorini', 'serengeti', 'sossusvlei', 'tarangire', 'valletta', 'valparaiso']); // tents only, or the campsite does not say
+  assert.deepEqual(stops.filter(id => !camps(id).length).sort(), ['amman', 'apia', 'aswan', 'atacama', 'borabora', 'buenosaires', 'cairo', 'cartagena', 'chernivtsi', 'coyhaique', 'deadsea_jo', 'doha', 'dubai', 'elqui', 'galapagos', 'huaraz', 'humahuaca', 'iguazu', 'luxor', 'lviv', 'mauritius', 'mendoza', 'nadi', 'nukualofa', 'petra', 'portvila', 'rarotonga', 'rhodes', 'suva', 'tanna', 'ternopil', 'uzhhorod', 'yaremche', 'zanzibar']);
+  assert.deepEqual(stops.filter(id => camps(id).length && !camps(id).some(c => c.rv)).sort(), ['arusha', 'eswatini', 'etosha', 'jerusalem', 'livingstone', 'maasaimara', 'madeira', 'mitzperamon', 'moorea', 'nairobi', 'noumea', 'okavango', 'rapanui', 'reunion', 'santiago', 'santorini', 'serengeti', 'sossusvlei', 'tarangire', 'valletta', 'valparaiso']); // tents only, or the campsite does not say
   for (const id of stops) for (const c of camps(id)) {
     assert.ok(c.lat ? km(c, D.POIS[id]) < 65 : c.find || c.url, `${id}: ${c.name}`);
     assert.ok(!/[\u3400-\u9fff]/.test(c.name) || !c.find, `${id}: ${c.name}`);

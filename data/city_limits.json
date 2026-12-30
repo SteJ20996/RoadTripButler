@@ -5051,6 +5051,88 @@
    "quote": "Taking your car all the way to Boracay, though, is not possible.",
    "note": "The ferry routes are in the MARINA matrix of March 2026. No page of the municipality of Malay could be read, so the rule itself comes from travel guides.",
    "checked": "2026-12-29"
+  },
+  "dusseldorf": {
+   "text": "環保區（Umweltzone）2026 年底仍有效，沒有廢除日期：要貼綠色貼紙，外國車也一樣，罰 100 歐元。特奧多爾·霍伊斯橋禁 3.5 公噸以上車輛，預計 2026 年底起整修約兩年半，只剩單線、限速 30 公里；重車改走萊茵膝橋。",
+   "url": "https://www.duesseldorf.de/medienportal/pressedienst-einzelansicht/pld/grossraeumiges-umleitungskonzept-waehrend-theodor-heuss-bruecken-sanierung",
+   "title": "Umleitungskonzept Theodor-Heuss-Brücke (Stadt Düsseldorf)",
+   "quote": "Während der voraussichtlich zweieinhalb Jahre dauernden Sanierung kann die Theodor-Heuss-Brücke in beide Richtungen nur einspurig mit einer Geschwindigkeitsbegrenzung von 30 Stundenkilometer befahren werden",
+   "note": "Umweltzone: https://gis.uba.de/website/umweltzonen/ (Düsseldorf aktiv) and https://www.duesseldorf.de/kfz/feinstaub . The city page still says a fine of 80 euros, ADAC (13.10.2026) says 100. Weight limit since 1 February 2026 (city page). Whether the one-lane works have really begun I could not confirm. No diesel ban found.",
+   "checked": "2026-12-30"
+  },
+  "frankfurt": {
+   "text": "環保區（Umweltzone）2026 年底仍有效，沒有廢除日期：要有綠色貼紙，外國車也一樣，沒貼罰 100 歐元。E 字尾電動車牌自 2026/10 免貼。貼紙約 5 到 20 歐元，驗車廠和 TÜV 買得到。",
+   "url": "https://gis.uba.de/website/umweltzonen/",
+   "title": "Umweltzonen in Deutschland (Umweltbundesamt)",
+   "quote": "Hessen Frankfurt a.M. aktiv 01.10.2008",
+   "note": "Fine, sticker price and E plates from ADAC (13.10.2026): https://www.adac.de/verkehr/tanken-kraftstoff-antrieb/fahrverbote-umweltzonen/umweltplaketten/ . The Hessian ministry page still says 80 euros, ADAC and the Frankfurt city page say 100. The city government wants the state to end the zone in the next clean-air plan, but nothing is decided. No diesel ban in Frankfurt. Darmstadt (Mathildenhöhe) has its own zone and a diesel ban up to Euro 5 on Heinrichstraße.",
+   "checked": "2026-12-30"
+  },
+  "jakarta": {
+   "text": "單雙號限行：平日 6:00 至 10:00 和 16:00 至 21:00，車牌末碼奇數的車只能在奇數日走塔姆林大道、蘇迪曼大道、加查馬達路等 25 條左右的幹道，偶數同理。假日和電動車不限，違者最高罰 Rp500,000。",
+   "url": "https://www.fortuneidn.com/news/ganjil-genap-jakarta-jadwal-jalur-peta-2026-april-d7w03-00-fykp7-g52zd0",
+   "title": "Ganjil genap Jakarta: jadwal, jalur, peta 2026 (Fortune Indonesia, April 2026)",
+   "hours": [
+    [
+     "06:00",
+     "10:00"
+    ],
+    [
+     "16:00",
+     "21:00"
+    ]
+   ],
+   "days": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "quote": "Sesi I: 06.00-10.00 WIB. Sesi II: 16.00-21.00 WIB. Pengendara yang melanggar aturan ganjil genap akan dikenakan denda maksimal sebesar Rp500 ribu.",
+   "note": "Rule in force at the end of 2026: the head of the Transportation Agency confirmed it on 2026-12-24 (CNN Indonesia), suspended on 1 and 5 January 2027. Based on governor's regulation 88/2019. Sources say 25 or 26 roads. One site (Disway) writes 22:00 for the evening end, all others 21:00. No page says rental cars are exempt; taxis (public transport plates) are.",
+   "checked": "2026-12-30"
+  },
+  "manchester": {
+   "text": "大曼徹斯特沒有收費的清潔空氣區，任何車都能進市區。公車道和公車閘門則不准一般車輛進入，由攝影機拍照開罰，看到藍底公車標誌就改走別條路。",
+   "url": "https://cleanairgm.com/faqs",
+   "title": "Clean Air Plan: Frequently Asked Questions | Clean Air Greater Manchester",
+   "quote": "Government has approved Greater Manchester’s investment-led Clean Air Plan which does NOT include a charging Clean Air Zone.",
+   "note": "No Clean Air Zone confirmed also by gov.uk press release of 2025-01-23. Bus lanes: Mancunian Matters 2024-10-02 counts 25 cameras and gives a fine of 60 pounds, 30 if paid early. The city council page (seen only as a search excerpt, the site answers 403) now says 70 pounds, 35 within 21 days, so I left the amount out. The council names gates on Deansgate, Oxford Road, Portland Street, Princess Street, Bridge Street and King Street.",
+   "checked": "2026-12-30"
+  },
+  "saopaulo": {
+   "text": "擴大中心區與環線道路平日 7:00-10:00、17:00-20:00 依車牌尾數禁行：週一 1、2，週二 3、4，週三 5、6，週四 7、8，週五 9、0。外地車牌和租來的車同樣受限，電動車、油電車除外，國定假日不限。主要景點幾乎都在區內，那段時間改搭地鐵。",
+   "url": "https://www.cetsp.com.br/perguntas-frequentes.aspx",
+   "title": "Perguntas frequentes, Rodízio - CET São Paulo",
+   "hours": [
+    [
+     "07:00",
+     "10:00"
+    ],
+    [
+     "17:00",
+     "20:00"
+    ]
+   ],
+   "days": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "quote": "de 2ª às 6ª feiras, exceto feriados, nos períodos das 07h00 às 10h00 e das 17h00 às 20h00 ... Carros com placas de outros municípios precisam respeitar o rodízio? Sim. Devem seguir as mesmas regras dos veículos emplacados em São Paulo.",
+   "note": "CET lists the exempt vehicles and rental cars are not among them, so a rental with a Brazilian plate is covered (my reading of the list, no sentence about rentals). CET says nothing about foreign plates, only diplomatic and consular cars are exempt. The fine was only found on commercial sites (R$ 130.16 and 4 points), so it was left out. Zone map on https://www.cetsp.com.br/consultas/rodizio-municipal/como-funciona.aspx",
+   "checked": "2026-12-30"
+  },
+  "stuttgart": {
+   "text": "整個市區禁 Euro 4 以下的柴油車；市中心盆地、巴特坎施塔特、費爾巴赫和祖文豪森連 Euro 5 也禁，罰 100 歐元加手續費（2026/2）。另要貼綠色環保貼紙，外國車也一樣。Euro 4 車可開到指定的 P+R 停車場，再搭電車進城。",
+   "url": "https://www.stuttgart.de/leben/mobilitaet/dieselverkehrsverbot/dieselverkehrsverbot",
+   "title": "Dieselverkehrsverbot (Stadt Stuttgart)",
+   "quote": "Seit dem 1. Januar 2019 gilt in der Umweltzone Stuttgart, also im gesamten Stadtgebiet, ein ganzjähriges Verkehrsverbot für Fahrzeuge mit Dieselmotoren der Emissionsklasse Euro 4/IV und schlechter",
+   "note": "The Mercedes-Benz Museum and Bad Cannstatt lie in or beside the stricter zone, Zuffenhausen has the Porsche Museum. Total cost with fees: 128.50 euros (city), 108.50 (ADAC). Three signed routes are exempt: Hafenbahnstraße, Heerstraße to Neuhauser Straße along the A8, B10/B27a. Federal table https://gis.uba.de/website/umweltzonen/ lists the zone as active with no end date. Blogs that say the diesel ban was lifted are wrong as of 12/2026. The state parliament debated lifting it, new plans are expected 2027/28.",
+   "checked": "2026-12-30"
   }
  }
 }

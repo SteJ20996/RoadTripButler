@@ -30,9 +30,10 @@ for (const [id, city] of Object.entries(more.cities)) {
   if (city.notice) (data.NOTICES ||= {})[id] = city.notice;
 }
 // Safety zones and photo spots for large cities whose original cards had none.
-for (const [id, { micro }] of Object.entries(JSON.parse(read('data/big_cities.json')).cities)) {
+for (const [id, { micro, notice }] of Object.entries(JSON.parse(read('data/big_cities.json')).cities)) {
   if (data.CITY_MICRO[id]) throw new Error(`big_cities.json: ${id} already has a city map`);
   data.CITY_MICRO[id] = micro;
+  if (notice) (data.NOTICES ||= {})[id] = notice;
 }
 addStops(data, JSON.parse(read('data/east_parks.json')));
 addStops(data, JSON.parse(read('data/world_stops.json')));
