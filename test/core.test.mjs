@@ -633,8 +633,8 @@ test('where to leave the car: short, sourced, and honest about who says so', () 
   for (const [id, x] of Object.entries(stops)) {
     assert.ok(D.POIS[id], id);
     assert.ok(x.text.endsWith('。') && x.text.length <= 125 && x.title, id);
-    assert.match(x.url, /^https?:\/\//);
-    assert.ok(!(x.hearsay && x.unread), id); // the card shows one note, the stronger one
+    assert.ok(x.gone ? !x.url : /^https?:\/\//.test(x.url), id); // gone: the page was taken down and nothing else was found
+    assert.ok([x.hearsay, x.unread, x.gone].filter(Boolean).length < 2, id); // the card shows one note, the strongest one
     for (const k of ['note', 'quote', 'page_date']) assert.ok(!(k in page.stops[id]), `${id}: ${k} is for whoever checks the data`);
   }
 });
@@ -1427,7 +1427,8 @@ test('fees and passes name a source for every stop', () => {
   assert.match(S.checked, /^\d{4}-\d\d-\d\d$/);
   for (const [id, p] of Object.entries(S.stops)) {
     assert.ok(D.POIS[id], id);
-    assert.match(p.url, id === 'wulong' ? /^http:\/\/cqwl\.gov\.cn\// : /^https:\/\//, id); // the district government of Wulong has no secure address
+    const open = { wulong: 'http://cqwl.gov.cn/', guiyang: 'http://gz.people.com.cn/' }[id]; // these two have no secure address
+    assert.ok(p.url.startsWith(open || 'https://'), id);
     if (p.atb) assert.ok(['yes', 'no', 'part', 'free', 'unknown'].includes(p.atb), id);
     if (core.countryOf(D.POIS[id]) !== 'US') assert.ok(!p.atb, `${id} is not in the U.S.`);
     for (const k of p.passes || []) assert.ok(S.passes[k], `${id} ${k}`);
@@ -2639,7 +2640,10 @@ test('outside Asia every stop names a campsite, and the few without one are know
   // News of a closed road goes out of date: it has to end by itself.
   for (const id of ['nazca', 'banos', 'colonia']) assert.match(limits[id].ends, /^2027-03-/, id);
   // Two old addresses of campsites now belong to a casino and to an advertiser.
-  for (const f of ['rv_cities', 'parking', 'city_limits', 'drive_tips']) assert.ok(!/camping-absalon\.dk|portonbiondirovinj\.com/.test(read(`data/${f}.json`)), f);
+  const sold = /camping-absalon\.dk|portonbiondirovinj\.com|hoianmemoriesland\.com|hamamatsu-navi\.jp|froggyland\.net|bomjesus\.org|vascoplanet\.com|bozemanmt\.com/;
+  for (const f of ['rv_cities', 'parking', 'city_limits', 'drive_tips', 'city_sights', 'asia_sights', 'world_stops', 'more_stops', 'asia_stops', 'extra_stops', 'card_checks', 'stays', 'universities'])
+    assert.ok(!sold.test(read(`data/${f}.json`)), f);
+  assert.ok(!sold.test(read('index.html')));
 });
 
 test('every photo is sharp, free to use and says where it comes from', () => {

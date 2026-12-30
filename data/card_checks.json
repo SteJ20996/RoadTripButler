@@ -68,9 +68,10 @@
    "fix": {
     "hours": "聖殿廣場遊客中心 09:00-21:00；猶他州議會大廈 週一-四 07:00-20:00、週五-日與假日 07:00-18:00",
     "cutoff": "鹽湖聖殿整修中未開放，2027/4/5-10/1 才開放參觀，須先訂票",
-    "reserve": "聖殿 2027 年開放參觀須先訂票，其餘免預約"
+    "reserve": "聖殿 2027 年開放參觀須先訂票，其餘免預約",
+    "resUrl": "https://www.templesquare.org/eng/home"
    },
-   "why": "hours: Capitol weekend 08:00-18:00 -> Fri-Sun 07:00-18:00. cutoff, reserve: temple closed until its open house 5 Apr-1 Oct 2027, tickets needed, per the Church newsroom.",
+   "why": "hours: Capitol weekend 08:00-18:00 -> Fri-Sun 07:00-18:00. cutoff, reserve: temple closed until its open house 5 Apr-1 Oct 2027, tickets needed, per the Church newsroom. resUrl: old address gone (2026-12-30).",
    "sources": [
     {
      "title": "Church newsroom: visitors' center and temple tickets",
@@ -291,10 +292,6 @@
    "sources": [
     {
      "title": "NPS Bryce Canyon - Hours",
-     "url": "https://www.nps.gov/brca/planyourvisit/hours.htm"
-    },
-    {
-     "title": "NPS Bryce Canyon: operating hours",
      "url": "https://www.nps.gov/brca/planyourvisit/hours.htm"
     }
    ]
@@ -936,7 +933,11 @@
      "title": "Museum of the Rockies: visit",
      "url": "https://museumoftherockies.org/visit"
     }
-   ]
+   ],
+   "fix": {
+    "resUrl": "https://www.visit-bozeman.com/"
+   },
+   "why": "resUrl: old address gone (2026-12-30)."
   },
   "helena": {
    "fix": {
@@ -1098,9 +1099,10 @@
   },
   "santafe": {
    "fix": {
-    "hours": "Canyon Road 藝廊街約 10:00-17:00；Meow Wolf 10:00-20:00、週五六至 22:00（週二休）；歐姬芙美術館 10:00-17:00（週三休）"
+    "hours": "Canyon Road 藝廊街約 10:00-17:00；Meow Wolf 10:00-20:00、週五六至 22:00（週二休）；歐姬芙美術館 10:00-17:00（週三休）",
+    "resUrl": "https://www.visitsantafe.com/"
    },
-   "why": "hours: 'some Tuesdays/Wednesdays closed' -> Meow Wolf closed Tuesday, O'Keeffe Museum closed Wednesday, per each listing.",
+   "why": "hours: 'some Tuesdays/Wednesdays closed' -> Meow Wolf closed Tuesday, O'Keeffe Museum closed Wednesday, per each listing. resUrl: old address gone (2026-12-30).",
    "sources": [
     {
      "title": "Visit Albuquerque: Meow Wolf",
@@ -1166,9 +1168,10 @@
   },
   "austin": {
    "fix": {
-    "hours": "德州議會大廈 平日 07:00-20:00、週末 09:00 起；國會橋蝙蝠 3-10 月日落前後；Franklin BBQ 週二-日 11:00 賣到售完（週一休）"
+    "hours": "德州議會大廈 平日 07:00-20:00、週末 09:00 起；國會橋蝙蝠 3-10 月日落前後；Franklin BBQ 週二-日 11:00 賣到售完（週一休）",
+    "resUrl": "https://www.austintexas.org/"
    },
-   "why": "hours: Capitol 07:00 every day -> weekends from 09:00; bats Mar-Nov -> Mar-Oct; Franklin closed Monday. Per the State Preservation Board, Texas Parks and Wildlife and Franklin.",
+   "why": "hours: Capitol 07:00 every day -> weekends from 09:00; bats Mar-Nov -> Mar-Oct; Franklin closed Monday. Per the State Preservation Board, Texas Parks and Wildlife and Franklin. resUrl: old address gone (2026-12-30).",
    "sources": [
     {
      "title": "State Preservation Board: Capitol hours",
@@ -1278,10 +1281,6 @@
     {
      "title": "NPS Badlands - Hours",
      "url": "https://www.nps.gov/badl/planyourvisit/hours.htm"
-    },
-    {
-     "title": "NPS Badlands: operating hours",
-     "url": "https://www.nps.gov/badl/planyourvisit/hours.htm"
     }
    ]
   },
@@ -1361,8 +1360,8 @@
      "url": "https://www.legis.iowa.gov/resources/tourCapitol"
     },
     {
-     "title": "Des Moines Public Art: Pappajohn Sculpture Park",
-     "url": "https://dsmpublicartfoundation.org/?p=198"
+     "title": "Des Moines Art Center: Pappajohn Sculpture Park",
+     "url": "https://desmoinesartcenter.org/visit/pappajohn-sculpture-park/"
     },
     {
      "title": "Iowa DAS: visitor resources",
@@ -1938,8 +1937,8 @@
    "why": "cutoff: crown tickets 2-3 months -> 3-4 months ahead, per the official ferry operator; congestion charge now named as $9. Met Museum hours confirmed.",
    "sources": [
     {
-     "title": "Statue City Cruises: crown tickets FAQ",
-     "url": "https://www.cityexperiences.com/ms/new-york/city-cruises/statue/faq/purchasing-crown-tickets/"
+     "title": "Statue City Cruises: FAQs",
+     "url": "https://statuecitycruises.com/faq/"
     },
     {
      "title": "The Met: plan your visit",
@@ -2303,7 +2302,7 @@
     },
     {
      "title": "Columbia Icefield Adventure hours",
-     "url": "https://www.banffjaspercollection.com/attractions/columbia-icefield/"
+     "url": "https://www.pursuit.com/experiences/columbia-icefield/"
     },
     {
      "title": "Maligne Lake Cruise hours 2027",
@@ -2772,7 +2771,7 @@
     },
     {
      "title": "INAH Teotihuacan",
-     "url": "https://lugares.inah.gob.mx/en/node/5617"
+     "url": "https://www.inah.gob.mx/zonas/23-zona-arqueologica-de-teotihuacan"
     },
     {
      "title": "Infobae México：INAH 2027 年新票價",
@@ -2788,7 +2787,7 @@
    "sources": [
     {
      "title": "INAH: Monte Alban",
-     "url": "https://lugares.inah.gob.mx/en/node/5803"
+     "url": "https://www.inah.gob.mx/zonas/94-zona-arqueologica-de-monte-alban"
     },
     {
      "title": "Riviera Maya News, 10 Jun 2026: US advisory levels by Mexican state",
@@ -2812,9 +2811,10 @@
     }
    ],
    "fix": {
-    "cutoff": "5-9 月常有馬尾藻（Sargassum）沖上沙灘影響海色，2026 年 6、7 月是有紀錄以來最多的年份之一，2027 年可能 1 月就開始；機場計程車喊價嚴重建議先訂正規接駁或租車"
+    "cutoff": "5-9 月常有馬尾藻（Sargassum）沖上沙灘影響海色，2026 年 6、7 月是有紀錄以來最多的年份之一，2027 年可能 1 月就開始；機場計程車喊價嚴重建議先訂正規接駁或租車",
+    "resUrl": "https://mexicancaribbean.travel/"
    },
-   "why": "cutoff (2026-12-28): 2026 was one of the worst years on record"
+   "why": "cutoff (2026-12-28): 2026 was one of the worst years on record resUrl: old address gone (2026-12-30)."
   },
   "tulum": {
    "fix": {
@@ -2907,9 +2907,10 @@
   },
   "montstmichel": {
    "fix": {
-    "hours": "修道院 5–8 月 09:00–19:00、9–4 月 09:30–18:00（1/1、5/1、12/25 休）；接駁車免費，冬季約 08:30–22:00，其他月份至少到 23:00"
+    "hours": "修道院 5–8 月 09:00–19:00、9–4 月 09:30–18:00（1/1、5/1、12/25 休）；接駁車免費，冬季約 08:30–22:00，其他月份至少到 23:00",
+    "resUrl": "https://www.ot-montsaintmichel.com/en/"
    },
-   "why": "hours: abbey closing days added (official page); shuttle 07:30-24:00 all year -> seasonal hours of the tourist office (low season 08:30-22:00, July-August 07:00-01:00)",
+   "why": "hours: abbey closing days added (official page); shuttle 07:30-24:00 all year -> seasonal hours of the tourist office (low season 08:30-22:00, July-August 07:00-01:00) resUrl: old address gone (2026-12-30).",
    "sources": [
     {
      "title": "Abbaye du Mont-Saint-Michel practical information",
@@ -3038,9 +3039,10 @@
   },
   "zermatt": {
    "fix": {
-    "hours": "Gornergrat 齒輪火車約每 24 分一班，首班冬春 08:24、2027/4/19–11/1 為 07:00；Täsch 接駁火車 05:55–21:55 每 20 分鐘一班"
+    "hours": "Gornergrat 齒輪火車約每 24 分一班，首班冬春 08:24、2027/4/19–11/1 為 07:00；Täsch 接駁火車 05:55–21:55 每 20 分鐘一班",
+    "resUrl": "https://zermatt.swiss/en"
    },
-   "why": "hours: 07:00 first train only applies from 19 Apr to 1 Nov 2027, winter and spring start at 08:24; 19:30 last train not supported and removed; shuttle hours added",
+   "why": "hours: 07:00 first train only applies from 19 Apr to 1 Nov 2027, winter and spring start at 08:24; 19:30 last train not supported and removed; shuttle hours added resUrl: old address gone (2026-12-30).",
    "sources": [
     {
      "title": "Gornergrat Bahn timetable",
@@ -3129,13 +3131,14 @@
   "madrid": {
    "fix": {
     "hours": "普拉多美術館 10:00–20:00（週日至 19:00）；馬德里王宮 10:00–19:00（10–3 月至 18:00，週日至 16:00）",
-    "cutoff": "馬德里中央低排放區（ZBEDEP）外地車不能穿越，只有停進區內已登記的停車場或飯店才可進入；外國車牌規定請先查市府"
+    "cutoff": "馬德里中央低排放區（ZBEDEP）外地車不能穿越，只有停進區內已登記的停車場或飯店才可進入；外國車牌規定請先查市府",
+    "resUrl": "https://www.madridcitytourism.com/en"
    },
-   "why": "hours: palace closes 18:00 October-March and 16:00 on Sundays (2026 guide checked against the operator). cutoff: 'must park outside' -> B/C-label cars may enter to park in a registered garage or hotel (RACE, 2026-03-18).",
+   "why": "hours: palace closes 18:00 October-March and 16:00 on Sundays (2026 guide checked against the operator). cutoff: 'must park outside' -> B/C-label cars may enter to park in a registered garage or hotel (RACE, 2026-03-18). resUrl: old address gone (2026-12-30).",
    "sources": [
     {
-     "title": "esmadrid: Museo del Prado",
-     "url": "https://www.esmadrid.com/informacion-turistica/museo-del-prado"
+     "title": "Madrid City Tourism: Museo del Prado",
+     "url": "https://www.madridcitytourism.com/puntos-de-interes/museo-del-prado"
     },
     {
      "title": "La Maleta Inquieta: Palacio Real 2026",
@@ -3856,9 +3859,10 @@
   },
   "keywest": {
    "fix": {
-    "hours": "海明威故居 09:00–17:00（成人 $19，只在現場售票，刷卡加 3%）；馬洛里廣場每日日落慶典"
+    "hours": "海明威故居 09:00–17:00（成人 $19，只在現場售票，刷卡加 3%）；馬洛里廣場每日日落慶典",
+    "resUrl": "https://visitfloridakeys.com/discover-the-keys/destinations/key-west"
    },
-   "why": "hours: 'cash only' -> cash or card, 3% card fee; adult $19, sold only at the gate (operator's rates page).",
+   "why": "hours: 'cash only' -> cash or card, 3% card fee; adult $19, sold only at the gate (operator's rates page). resUrl: old address gone (2026-12-30).",
    "sources": [
     {
      "title": "Hemingway Home: rates and info",
@@ -4237,7 +4241,7 @@
     },
     {
      "title": "Palais des Papes",
-     "url": "https://palais-des-papes.com/en/"
+     "url": "https://palais-des-papes.com/"
     }
    ]
   },
@@ -4336,13 +4340,13 @@
   },
   "porto": {
    "fix": {
-    "hours": "萊羅書店 09:00 起，19:00 或 19:30 打烊（官網兩頁不一，須預約購票）；酒窖品酒 10:00–18:00"
+    "hours": "萊羅書店 09:00–19:00，3/15–10/31 開到 19:30（須預約購票）；酒窖品酒 10:00–18:00"
    },
-   "why": "hours: two pages of the bookshop itself give 19:00 and 19:30.",
+   "why": "hours: the bookshop's own FAQ gives the closing time by season (2026-12-30).",
    "sources": [
     {
-     "title": "Livraria Lello: schedules and rules",
-     "url": "https://www.livrarialello.pt/en/schedules-and-rules"
+     "title": "Livraria Lello: FAQs",
+     "url": "https://livrarialello.pt/en/faqs/"
     }
    ]
   },
@@ -4635,8 +4639,8 @@
    "why": "hours: summer hours only, \"2,300 a day\" -> winter hours, Monday closure since 21 Sep 2026 and the free winter season; the cap differs by source (5,000 to 8,000), so it is dropped. Permit and guide rule for Taiwan residents confirmed.",
    "sources": [
     {
-     "title": "新浪旅遊：冬季布達拉宮開放時間 2026-11-28",
-     "url": "https://travel.sina.cn/2026-11-28/detail-inkafiiv2975409.d.html"
+     "title": "西藏文旅廳：布達拉宮免票、預約與冬季開放時間（2026-12-11）",
+     "url": "https://wlt.xizang.gov.cn/xccx/lytg/202612/t20261211_572983.html"
     },
     {
      "title": "新浪旅遊：布達拉宮免票與週一閉館 2026-12-20",
@@ -4707,9 +4711,10 @@
   },
   "goldcoast": {
    "fix": {
-    "cutoff": "海灘游泳務必只在紅黃雙旗之間（防離岸流）；拜倫灣燈塔停車每車每小時 AUD $10、每日限 1 小時，建議山下步行上坡看海豚與鯨魚"
+    "cutoff": "海灘游泳務必只在紅黃雙旗之間（防離岸流）；拜倫灣燈塔停車每車每小時 AUD $10、每日限 1 小時，建議山下步行上坡看海豚與鯨魚",
+    "resUrl": "https://experiencegoldcoast.com/"
    },
-   "why": "cutoff: 'very few spaces' -> AUD $10 per vehicle per hour, 1 hour a day at most, per NSW National Parks. Koala holding at Currumbin confirmed.",
+   "why": "cutoff: 'very few spaces' -> AUD $10 per vehicle per hour, 1 hour a day at most, per NSW National Parks. Koala holding at Currumbin confirmed. resUrl: old address gone (2026-12-30).",
    "sources": [
     {
      "title": "NSW National Parks: Cape Byron Lighthouse",
@@ -5249,11 +5254,7 @@
    "why": "cutoff: direct AirSWIFT flights from Manila -> moved from Manila NAIA to Clark on 29 Mar 2026 and flown by Cebgo since 1 Jul 2026; eco fee P400 and lagoon fee P200 added; Cebu Pacific help pages and a guide rechecked Nov 2026.",
    "sources": [
     {
-     "title": "Cebu Pacific - Transfer of flights to Clark",
-     "url": "https://help.cebupacificair.com/article/transfer-of-cebgo-dg-and-air-swift-t-220100"
-    },
-    {
-     "title": "Cebu Pacific - AirSWIFT transition to Cebgo",
+     "title": "Cebu Pacific: AirSWIFT transitions into Cebgo operations",
      "url": "https://help.cebupacificair.com/article/air-swift-transitions-into-cebgo-operations-247334"
     },
     {
@@ -5662,9 +5663,10 @@
   "rio": {
    "fix": {
     "hours": "基督山小火車 08:00–18:00；糖麵包山纜車 08:00–21:00（19:30 最後上山，日落最美）",
-    "fact": "站在基督像腳下看糖麵包山與大海美到窒息；2026/8 至 2027/5 底更換電扶梯，最後 80 階要自己爬、參觀人數減半，務必先訂票。"
+    "fact": "站在基督像腳下看糖麵包山與大海美到窒息；2026/8 至 2027/5 底更換電扶梯，最後 80 階要自己爬、參觀人數減半，務必先訂票。",
+    "resUrl": "https://visitrio.com.br/"
    },
-   "why": "hours: train to 19:00 -> 18:00; Sugarloaf 08:30-20:00 -> 08:00-21:00, last ride up 19:30. fact: escalators out until end of May 2027, 80 steps, half capacity. Per both operators' pages.",
+   "why": "hours: train to 19:00 -> 18:00; Sugarloaf 08:30-20:00 -> 08:00-21:00, last ride up 19:30. fact: escalators out until end of May 2027, 80 steps, half capacity. Per both operators' pages. resUrl: old address gone (2026-12-30).",
    "sources": [
     {
      "title": "Trem do Corcovado: useful information",
@@ -5684,9 +5686,10 @@
    "fix": {
     "lat": -20.4628,
     "lon": -66.8239,
-    "cutoff": "海拔 3,656m 須防高原反應並帶厚防風羽絨（日出／星空常在 0°C 以下）；不建議自駕（鹽沼無路標極易迷路陷車），請報當地專業 4x4 越野團"
+    "cutoff": "海拔 3,656m 須防高原反應並帶厚防風羽絨（日出／星空常在 0°C 以下）；不建議自駕（鹽沼無路標極易迷路陷車），請報當地專業 4x4 越野團",
+    "resUrl": "https://www.nationalgeographic.com/travel/article/how-to-see-salar-de-uyuni-salt-flats-bolivia"
    },
-   "why": "lat, lon: the middle of the salt flat (7.2 miles from a public road) -> the town of Uyuni, where the 4x4 tours the card recommends set out. cutoff: self-driving 'strictly forbidden' -> 'not recommended'; no page read mentions a ban, only the danger and the custom of going with a 4x4 tour.",
+   "why": "lat, lon: the middle of the salt flat (7.2 miles from a public road) -> the town of Uyuni, where the 4x4 tours the card recommends set out. cutoff: self-driving 'strictly forbidden' -> 'not recommended'; no page read mentions a ban, only the danger and the custom of going with a 4x4 tour. resUrl: the tourist board's address is gone and no new one was found (2026-12-30).",
    "sources": [
     {
      "title": "Nomades - Salar de Uyuni 2026 guide",

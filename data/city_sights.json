@@ -392,7 +392,7 @@
     "lon": -122.43468,
     "kind": "view",
     "why": "草坡對面就是明信片上常見的「彩繪女士」維多利亞式排屋，公園四周還有不少漂亮老房子。",
-    "url": "https://sfrecpark.org/Facilities/Facility/Details/Alamo-Square-323",
+    "url": "https://recpark.sf.gov/Facilities/Facility/Details/Alamo-Square-323",
     "i18n": {
      "ja": "スクエア公園",
      "fr": "Alamo Square",
@@ -845,7 +845,7 @@
     "lon": -116.99409,
     "kind": "family",
     "why": "約 730 公頃的大型園區，動物在寬闊的仿自然環境裡活動，可搭遊園車看非洲區；2026 年 3 月新開大象谷。",
-    "url": "https://www.sdzsafaripark.org/",
+    "url": "https://sandiegozoowildlifealliance.org/",
     "sources": [
      {
       "title": "Elephant Valley opening day – San Diego Zoo Wildlife Alliance",
@@ -1868,10 +1868,6 @@
      {
       "title": "Visit Oxbow Public Market",
       "url": "https://oxbowpublicmarket.com/visit/"
-     },
-     {
-      "title": "Oxbow Public Market – Sygic Travel",
-      "url": "https://travel.sygic.com/nl/poi/oxbow-public-market-poi:15188"
      }
     ]
    },
@@ -2808,7 +2804,7 @@
     "sources": [
      {
       "title": "Hours & Admission – Museum of International Folk Art",
-      "url": "https://moifa.org/visit/hours-admission.html"
+      "url": "https://www.moifa.dca.nm.gov/visit/"
      }
     ],
     "i18n": {
@@ -3785,7 +3781,7 @@
     "sources": [
      {
       "title": "Botanica visit",
-      "url": "https://www.botanica.org/visit/"
+      "url": "https://botanica.org/hours-pricing-and-parking/"
      },
      {
       "title": "Botanica, The Wichita Gardens",
@@ -5283,7 +5279,7 @@
      },
      {
       "title": "COSI",
-      "url": "https://EN.wikipedia.com/wiki/COSI"
+      "url": "https://en.wikipedia.org/wiki/COSI"
      }
     ],
     "i18n": {
@@ -6163,7 +6159,7 @@
     "lon": -85.7636,
     "kind": "landmark",
     "why": "一八九五年落成的華麗豪宅，多數房間要跟著導覽才能看，周圍的老路易維爾街區也滿是漂亮老屋。",
-    "url": "https://conrad-caldwell.org/"
+    "url": "https://www.conradcaldwell.org/"
    },
    {
     "name": "埃文威廉斯波本體驗館 Evan Williams Bourbon Experience",
@@ -9157,12 +9153,12 @@
     "lon": -123.36778,
     "kind": "museum",
     "why": "用實景重現卑詩省的故事，可以走進老街、船艙，也看原住民文化與本地自然史，至少留半天。",
-    "url": "https://royalbcmuseum.bc.ca/",
+    "url": "https://rbcm.ca/",
     "note": "12/25、1/1 休館",
     "sources": [
      {
       "title": "Visit – Royal BC Museum",
-      "url": "https://www.royalbcmuseum.bc.ca/visit"
+      "url": "https://rbcm.ca/"
      }
     ],
     "i18n": {
@@ -9479,10 +9475,6 @@
      {
       "title": "General admission – Studio Bell",
       "url": "https://www.studiobell.ca/general-admission"
-     },
-     {
-      "title": "FAQs – National Music Centre",
-      "url": "https://nmc.ca/faqs"
      }
     ],
     "i18n": {
@@ -11667,12 +11659,12 @@
     "lon": -103.83572,
     "kind": "landmark",
     "why": "特烏奇特蘭文化留下的圓形階梯金字塔，1970 年代才由考古學家找到，遺址超過 40 公頃，附解說中心。",
-    "url": "https://lugares.inah.gob.mx/en/node/5450",
+    "url": "https://www.inah.gob.mx/zonas/zona-arqueologica-teuchitlan-o-guachimontones",
     "note": "INAH 載明週四至週日 9–17 時，行前再確認",
     "sources": [
      {
       "title": "Guachimontones (Teuchitlán) – INAH",
-      "url": "https://lugares.inah.gob.mx/en/node/5450"
+      "url": "https://www.inah.gob.mx/zonas/zona-arqueologica-teuchitlan-o-guachimontones"
      },
      {
       "title": "Centro Interpretativo Guachimontones – México Desconocido",
@@ -11801,7 +11793,7 @@
     "lon": -101.25762,
     "kind": "museum",
     "why": "1810 年獨立軍火攻西班牙守軍的穀倉，現在是地方史博物館，館內有查維斯・莫拉多 1966 年的壁畫。",
-    "url": "https://lugares.inah.gob.mx/en/node/5024",
+    "url": "https://www.inah.gob.mx/museos/museo-regional-de-guanajuato-alhondiga-de-granaditas",
     "note": "週二至週六 10–18 時，週日到 15 時，週一休",
     "sources": [
      {
@@ -11810,7 +11802,7 @@
      },
      {
       "title": "Museo Regional de Guanajuato – INAH",
-      "url": "https://lugares.inah.gob.mx/en/node/5024"
+      "url": "https://www.inah.gob.mx/museos/museo-regional-de-guanajuato-alhondiga-de-granaditas"
      }
     ],
     "i18n": {
@@ -11902,12 +11894,12 @@
     "lon": -99.13104,
     "kind": "museum",
     "why": "阿茲特克首都的主神廟遺址，1978 年電工挖到月神石盤才重見天日；步道穿過層層相疊的七代神廟。",
-    "url": "https://www.templomayor.inah.gob.mx/",
+    "url": "https://www.inah.gob.mx/museos/museo-de-sitio-del-templo-mayor",
     "note": "週一休館，9–17 時",
     "sources": [
      {
       "title": "Museo del Templo Mayor – INAH",
-      "url": "https://lugares.inah.gob.mx/en/mundial/6494"
+      "url": "https://www.inah.gob.mx/museos/museo-de-sitio-del-templo-mayor"
      },
      {
       "title": "Boletín 267 – INAH",
@@ -11932,7 +11924,7 @@
     "sources": [
      {
       "title": "Museo Nacional de Historia, Castillo de Chapultepec – INAH",
-      "url": "https://lugares.inah.gob.mx/en/node/4961"
+      "url": "https://www.inah.gob.mx/museos/museo-nacional-de-historia-castillo-de-chapultepec"
      },
      {
       "title": "Castillo de Chapultepec – CityVoyagerHub",
@@ -12093,7 +12085,7 @@
     "lon": -99.15081,
     "kind": "landmark",
     "why": "全國最大的圖書館，書架像從天花板懸吊下來，一層層浮在半空；戶外還有種本土植物的植物園。",
-    "url": "https://www.bibliotecavasconcelos.gob.mx/",
+    "url": "https://mexicocity.cdmx.gob.mx/venues/vasconcelos-library/",
     "i18n": {
      "ja": "バスコンセロス図書館",
      "fr": "bibliothèque Vasconcelos",
@@ -12108,12 +12100,12 @@
     "lon": -96.76778,
     "kind": "landmark",
     "why": "薩波特克人把山頂鏟平後建起的古城，海拔約 1,940 公尺，廣場四周是金字塔與平台，離市區約 9 公里。",
-    "url": "https://lugares.inah.gob.mx/en/node/5803",
+    "url": "https://www.inah.gob.mx/zonas/94-zona-arqueologica-de-monte-alban",
     "note": "每日 8–17 時，最後入場 16 時",
     "sources": [
      {
       "title": "Monte Albán – INAH",
-      "url": "https://lugares.inah.gob.mx/en/node/5803"
+      "url": "https://www.inah.gob.mx/zonas/94-zona-arqueologica-de-monte-alban"
      },
      {
       "title": "Monte Albán – Wikipedia",
@@ -12138,12 +12130,12 @@
     "lon": -96.72303,
     "kind": "museum",
     "why": "設在聖多明各修道院裡，鎮館之寶是阿爾班山七號墓的寶藏，走廊窗邊還能俯瞰植物園，至少留兩三小時。",
-    "url": "https://lugares.inah.gob.mx/en/node/4252",
+    "url": "https://www.inah.gob.mx/museos/museo-de-las-culturas-de-oaxaca-santo-domingo",
     "note": "週一休館，開放時間各公告不一",
     "sources": [
      {
       "title": "Museo de las Culturas de Oaxaca – INAH",
-      "url": "https://lugares.inah.gob.mx/en/node/4252"
+      "url": "https://www.inah.gob.mx/museos/museo-de-las-culturas-de-oaxaca-santo-domingo"
      },
      {
       "title": "Boletín 230 (2025) – INAH",
@@ -12228,7 +12220,7 @@
     "sources": [
      {
       "title": "Oaxaca – Wikivoyage",
-      "url": "https://en.wikivoyage.org/wiki/Oaxaca"
+      "url": "https://en.wikivoyage.org/wiki/Oaxaca_(city)"
      },
      {
       "title": "Sunday Market in Tlacolula – Packing Up the Pieces",
@@ -12286,12 +12278,12 @@
     "lon": -86.77935,
     "kind": "museum",
     "why": "展出猶加敦半島各遺址出土的馬雅文物，同一張票可走進隔壁叢林裡的聖米格利托遺址，看部分修復的建築與小金字塔。",
-    "url": "https://lugares.inah.gob.mx/en/node/4917",
+    "url": "https://www.inah.gob.mx/museos/museo-maya-de-cancun",
     "note": "週一休館，9–17 時，閉館前半小時停止入場",
     "sources": [
      {
       "title": "Museo Maya de Cancún – INAH",
-      "url": "https://lugares.inah.gob.mx/en/node/4917"
+      "url": "https://www.inah.gob.mx/museos/museo-maya-de-cancun"
      },
      {
       "title": "Boletín 146 – INAH",
@@ -12324,12 +12316,12 @@
     "lon": -86.78157,
     "kind": "landmark",
     "why": "飯店區南端的小型馬雅遺址，留有 47 座建築，聚落約在西元 250 到 600 年間最盛，附小型展館；記得帶防蚊液。",
-    "url": "https://lugares.inah.gob.mx/en/node/4404",
+    "url": "https://www.inah.gob.mx/zonas/zona-arqueologica-el-rey",
     "note": "每日 8–17 時，最後入場 16:30",
     "sources": [
      {
       "title": "El Rey – INAH",
-      "url": "https://lugares.inah.gob.mx/en/node/4404"
+      "url": "https://www.inah.gob.mx/zonas/zona-arqueologica-el-rey"
      },
      {
       "title": "Reabre la zona arqueológica El Rey con nueva infraestructura – Ruptura 360",
@@ -12444,7 +12436,7 @@
     "lon": -89.5952,
     "kind": "landmark",
     "why": "離市區約半小時的馬雅遺址，沿白石古道走到七娃娃神廟，春分日出時陽光會穿過神廟窗戶；園內還有天然井。",
-    "url": "https://lugares.inah.gob.mx/en/node/4400",
+    "url": "https://www.inah.gob.mx/zonas/zona-arqueologica-de-dzibilchaltun",
     "note": "週一休，8–17 時；天然井限制下水",
     "sources": [
      {
@@ -12453,7 +12445,7 @@
      },
      {
       "title": "Dzibilchaltún – INAH",
-      "url": "https://lugares.inah.gob.mx/en/node/4400"
+      "url": "https://www.inah.gob.mx/zonas/zona-arqueologica-de-dzibilchaltun"
      },
      {
       "title": "La zona arqueológica a media hora de Mérida – POSTA",
@@ -12489,16 +12481,12 @@
     "lon": -89.61944,
     "kind": "museum",
     "why": "1914 年落成的豪宅，曾是州長官邸，現在是人類學博物館，展出馬雅藝術品與古物，房子本身也很可看。",
-    "url": "https://lugares.inah.gob.mx/en/node/4258",
+    "url": "https://www.inah.gob.mx/museos/museo-regional-de-antropologia-de-yucatan-palacio-canton",
     "note": "週一休館，8–17 時，最後入場約 16:30",
     "sources": [
      {
       "title": "Museo Regional de Antropología de Yucatán, Palacio Cantón – INAH",
-      "url": "https://lugares.inah.gob.mx/en/node/4258"
-     },
-     {
-      "title": "Guía del Museo Regional de Yucatán – INAH",
-      "url": "https://lugares.inah.gob.mx/images/museos/guias/10_MR_YucatanPalacioCanton2022_US.pdf"
+      "url": "https://www.inah.gob.mx/museos/museo-regional-de-antropologia-de-yucatan-palacio-canton"
      }
     ],
     "i18n": {
@@ -13353,8 +13341,8 @@
       "url": "https://www.pilatus.ch/en/discover/cogwheel-railway/"
      },
      {
-      "title": "When does the cogwheel train close?",
-      "url": "https://knowledge.pilatus.ch/en/when-does-the-cogwheel-train-close"
+      "title": "Pilatus: Timetable",
+      "url": "https://pilatus.ch/en/railway-cableways/timetable"
      }
     ],
     "i18n": {
@@ -13921,8 +13909,8 @@
     "note": "遇國家典禮會臨時關閉，出發前查官網公告",
     "sources": [
      {
-      "title": "Palacio Real - esMadrid",
-      "url": "https://www.esmadrid.com/informacion-turistica/palacio-real"
+      "title": "Palacio Real - Madrid City Tourism",
+      "url": "https://www.madridcitytourism.com/puntos-de-interes/palacio-real"
      }
     ],
     "i18n": {
@@ -14776,7 +14764,7 @@
     "lon": 14.41722,
     "kind": "landmark",
     "why": "空間不夠，墳墓一層疊一層，最多約十二層，地面上的墓碑歪斜擠在一起；同一張票可進平卡斯會堂，牆上寫滿77,297位大屠殺死難者的名字。",
-    "url": "https://www.jewishmuseum.cz/en/",
+    "url": "https://www.jewishmuseum.cz/en/info/visit/",
     "book": "advised",
     "note": "週六與猶太節日休館；11至15點人最多",
     "sources": [
@@ -15167,7 +15155,7 @@
     "lon": 139.81083,
     "kind": "view",
     "why": "634 公尺高的電波塔，登上觀景台俯瞰東京，塔身燈光每晚變換配色，樓下連著晴空町商場。",
-    "url": "https://www.tokyo-skytree.jp/en/",
+    "url": "https://en.tokyo-skytree.jp/",
     "note": "10:00–22:00，21:00 最後入場",
     "sources": [
      {
@@ -16540,7 +16528,7 @@
     "q": "Q490387",
     "kind": "area",
     "why": "地下大商場中央的挑高圖書館，頂天立地的書架是拍照熱點；外面K-pop廣場的大螢幕每半小時放一次3D動畫，下雨天來正好。",
-    "url": "https://www.coexcenter.com/"
+    "url": "https://www.coex.co.kr/en/"
    },
    {
     "name": "汝矣島漢江公園 Yeouido Hangang Park",
@@ -17653,7 +17641,7 @@
     "q": "Q16925204",
     "kind": "show",
     "why": "湖上的水舞配著音樂，中午起每半小時一場、入夜後20分鐘一場，還能坐免費纜車從湖面上空繞過去。",
-    "url": "https://www.wynnpalace.com/",
+    "url": "https://www.wynnresortsmacau.com/en/wynn-palace/",
     "note": "表演12:00起，纜車約16:00起",
     "sources": [
      {
@@ -18500,10 +18488,6 @@
       "url": "https://www.openstreetmap.org/relation/18459164"
      },
      {
-      "title": "2026暑期大唐不夜城免費演出",
-      "url": "https://www.sina.cn/news/article/nikwkft5504357.html"
-     },
-     {
       "title": "2026西安中秋節大唐不夜城演出時間表",
       "url": "https://i.ifeng.com/c/8wgfNX0sM60"
      }
@@ -18701,10 +18685,6 @@
     "sources": [
      {
       "title": "Visit – Carmel Mission Basilica",
-      "url": "https://carmelmission.org/visit"
-     },
-     {
-      "title": "Plan Your Visit – Carmel Mission",
       "url": "https://carmelmission.org/plan-your-visit/"
      }
     ],
@@ -19402,7 +19382,7 @@
     "lon": -100.92806,
     "kind": "landmark",
     "why": "奧托米人留下的金字塔遺址，在聖米格爾西南方的山谷裡，由導覽員帶隊進入；2026 年 5 月才重新開放。",
-    "url": "https://lugares.inah.gob.mx/en/node/5568",
+    "url": "https://www.inah.gob.mx/zonas/zona-arqueologica-canada-de-la-virgen",
     "note": "暫定週四至週日，10–16 時分梯帶隊（2026/5 公告）",
     "sources": [
      {
@@ -20176,7 +20156,7 @@
     "sources": [
      {
       "title": "Franciscan Monastery Museum",
-      "url": "https://tzdubrovnik.hr/lang/en/get/muzeji/5598/o_nama.html"
+      "url": "https://experiencedubrovnik.com/en/dubrovnik/muzeji-i-galerije/muzej-franjevackog-samostana"
      }
     ],
     "i18n": {
@@ -22113,7 +22093,7 @@
     "lon": 138.6117,
     "kind": "nature",
     "why": "市中心的安靜花園，有大片草坪，兩百週年紀念溫室模擬熱帶雨林，屋頂還會灑下水霧。",
-    "url": "https://www.botanicgardens.sa.gov.au/home",
+    "url": "https://www.botanicgardens.sa.gov.au/",
     "i18n": {
      "ja": "アデレード植物園",
      "es": "Jardín Botánico de Adelaida"
@@ -23709,7 +23689,7 @@
     "lon": 108.34118,
     "kind": "show",
     "why": "在河中小島演出的大型實景秀，數百名演員重現會安從聚落到貿易港的歷史，開演前園區還有小表演。",
-    "url": "https://hoianmemoriesland.com/en/"
+    "url": "https://danangfantasticity.com/en/enjoy-fun-and-entertainment/the-hoi-an-memories-show"
    }
   ],
   "hcmc": [
@@ -26251,7 +26231,7 @@
     "q": "Q8024129",
     "kind": "family",
     "why": "湖畔船舶館，收藏 13 世紀獨木舟、19 世紀渡輪與多艘蒸汽船。",
-    "url": "https://windermerejetty.org/"
+    "url": "https://lakelandarts.org.uk/windermere-jetty-museum/"
    }
   ],
   "snowdonia": [
@@ -27424,7 +27404,7 @@
     "sources": [
      {
       "title": "Dune du Pilat: Tarifs et abonnements",
-      "url": "https://ladunedupilat.com/en/preparation/tarifs-et-abonnements/"
+      "url": "https://ladunedupilat.com/preparation/tarifs-et-abonnements/"
      },
      {
       "title": "Dune du Pilat: 2026 leaflet (PDF)",
@@ -28093,12 +28073,8 @@
     "note": "週二與 5/1、12/25 休；成人 €11，每月首週日免費",
     "sources": [
      {
-      "title": "Mucem: Website FAQ",
-      "url": "https://www.mucem.org/en/mucem-website-faq"
-     },
-     {
-      "title": "Mucem: Opening hours and prices",
-      "url": "https://mucem.org/en/hours-and-prices"
+      "title": "Mucem: J4, opening hours and rates",
+      "url": "https://mucem.org/en/mucem-can-be-visited-on-three-unique-sites/j4/"
      }
     ]
    },
@@ -28434,7 +28410,7 @@
     "sources": [
      {
       "title": "Horta Museum: your visit",
-      "url": "https://www.hortamuseum.be/en/Welcome/your-visit"
+      "url": "https://hortamuseum.be/"
      }
     ]
    },
@@ -28679,7 +28655,7 @@
     "q": "Q6974489",
     "kind": "family",
     "why": "礦物、動物與演化的展示，在格倫德區，適合帶小孩。",
-    "url": "http://www.mnhn.lu/"
+    "url": "https://mnhn.public.lu/fr.html"
    },
    {
     "name": "維安登城堡 Vianden Castle",
@@ -29024,7 +29000,7 @@
     "q": "Q560033",
     "kind": "museum",
     "why": "原是科隆蓋世太保總部，保留牢房，現為納粹受害者紀念館與展覽。",
-    "url": "http://www.museenkoeln.de/ns-dokumentationszentrum/"
+    "url": "https://nsdok.de/en"
    },
    {
     "name": "布呂爾奧古斯都堡 Schloss Augustusburg",
@@ -29614,7 +29590,7 @@
     "sources": [
      {
       "title": "Berchtesgaden: Salzbergwerk",
-      "url": "https://www.berchtesgaden.de/salzbergwerk"
+      "url": "https://www.alpencongress.de/pois/das-salzbergwerk"
      }
     ]
    },
@@ -29956,7 +29932,7 @@
     "q": "Q1319073",
     "kind": "family",
     "why": "海拔727公尺的山坡動物園，專養阿爾卑斯山區動物，約150種2,000隻。",
-    "url": "http://www.alpenzoo.at/index.php"
+    "url": "https://alpenzoo.at/en/"
    },
    {
     "name": "貝吉瑟爾跳台 Bergisel",
@@ -32592,8 +32568,7 @@
     "lat": 43.51023,
     "lon": 16.43809,
     "kind": "family",
-    "why": "二十世紀初做的青蛙標本，擺成上課、打球等二十多個人類場景。",
-    "url": "https://froggyland.net/"
+    "why": "二十世紀初做的青蛙標本，擺成上課、打球等二十多個人類場景。"
    },
    {
     "name": "特羅吉爾 Trogir",
@@ -34074,8 +34049,8 @@
       "url": "https://www.patris.gr/english-edition/elafonisi-under-pressure-measures-and-actions-for-its-protection/"
      },
      {
-      "title": "Elafonissi beach, CretanBeaches",
-      "url": "https://www.cretanbeaches.com/en/beaches-of-crete/west-crete-beaches/elafonissi-beach"
+      "title": "Elafonissi beach, My Crete Guide",
+      "url": "https://www.mycreteguide.com/en/beaches-of-crete/west-crete-beaches/elafonissi-beach"
      }
     ]
    },
@@ -34961,7 +34936,7 @@
      },
      {
       "title": "Nuuksio National Park Trails",
-      "url": "https://www.nationalparks.fi/nuuksionp/trails"
+      "url": "https://www.luontoon.fi/en/destinations/nuuksio-national-park"
      }
     ]
    },
@@ -35031,7 +35006,7 @@
     "kind": "nature",
     "why": "高16公尺的瀑布與老森林，有3.5公里自然步道，停車場在路旁再往內1公里。",
     "q": "Q789379",
-    "url": "http://www.nationalparks.fi/auttikongas?inheritRedirect=true"
+    "url": "https://www.luontoon.fi/en/destinations/auttikongas"
    },
    {
     "name": "拉努阿野生動物園 Ranua",
@@ -35075,7 +35050,7 @@
     "lon": 26.18348,
     "kind": "nature",
     "why": "有三處附停車場的登山口，沿途有可以休息的斜頂棚屋，短的步道只有200公尺和1.5公里。",
-    "url": "http://www.nationalparks.fi/arcticcircle"
+    "url": "https://www.luontoon.fi/en/destinations/arctic-circle-hiking-area"
    }
   ],
   "tallinn": [
@@ -35202,7 +35177,7 @@
     "kind": "show",
     "why": "1207年始建，內部樸素，重點是6,768支音管的管風琴，可以挑有音樂會的時候去。",
     "q": "Q1133059",
-    "url": "http://www.doms.lv/index/?lang=eng"
+    "url": "https://www.doms.lv/"
    },
    {
     "name": "中央市場 Rīgas Centrāltirgus",
@@ -35340,7 +35315,7 @@
     "kind": "landmark",
     "why": "1500年前後落成的火焰哥德式小教堂，傳說拿破崙想把它捧在手心帶回巴黎。",
     "q": "Q937290",
-    "url": "http://www.onosbaznycia.lt/index.php"
+    "url": "https://www.onosbaznycia.lt/"
    },
    {
     "name": "黎明門 Aušros vartai",
@@ -35399,7 +35374,7 @@
     "lon": 24.9437,
     "kind": "nature",
     "why": "特拉凱城堡對岸的湖畔莊園，1895年完工的新古典主義宅邸，周圍可以沿湖散步。",
-    "url": "https://tinp.lt/u382utrakio-dvaras.html"
+    "url": "https://tinp.lrv.lt/"
    }
   ],
   "vik": [
@@ -35847,7 +35822,6 @@
     "q": "Q936345",
     "kind": "museum",
     "why": "外形像在湖面展翅的天鵝，展廳約 1.1 萬平方公尺，常設展免費。",
-    "url": "http://www.tjbwg.com/",
     "note": "9:00–16:30，週一休館",
     "sources": [
      {
@@ -35922,8 +35896,8 @@
       "url": "https://www.visitbeijing.com.cn/article/4Jl5iDff0IN"
      },
      {
-      "title": "承德避暑山莊門票與預約（新浪，2026）",
-      "url": "https://sina.cn/detail/niizvpc1214659"
+      "title": "避暑山莊及周圍寺廟景區：淡季門票價格通告（2026-11-01 起）",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34374362"
      }
     ]
    },
@@ -35942,8 +35916,8 @@
       "url": "https://www.visitbeijing.com.cn/article/4Jl5iDff0IN"
      },
      {
-      "title": "承德避暑山莊門票與預約（新浪，2026）",
-      "url": "https://sina.cn/detail/niizvpc1214659"
+      "title": "避暑山莊及周圍寺廟景區：淡季門票價格通告（2026-11-01 起）",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34374362"
      }
     ]
    },
@@ -35962,8 +35936,8 @@
       "url": "https://www.visitbeijing.com.cn/article/4Jl5iDff0IN"
      },
      {
-      "title": "承德避暑山莊門票與預約（新浪，2026）",
-      "url": "https://sina.cn/detail/niizvpc1214659"
+      "title": "避暑山莊及周圍寺廟景區：淡季門票價格通告（2026-11-01 起）",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34374362"
      }
     ]
    },
@@ -36262,8 +36236,8 @@
       "url": "https://www.dahepiao.com/lvyounews1/20250320507125.html"
      },
      {
-      "title": "泰山門票與索道票價（新浪，2026-11）",
-      "url": "https://travel.sina.cn/2026-11-15/detail-iniyupui2154078.d.html"
+      "title": "山東省發展改革委：泰山景區門票價格的通知",
+      "url": "http://gb.shandong.gov.cn/art/2022/2/28/art_100623_40192.html"
      }
     ]
    },
@@ -36495,10 +36469,6 @@
     "note": "免費；7 天前 18:00 放票，週一休",
     "sources": [
      {
-      "title": "南京博物院預約說明（新浪，2026）",
-      "url": "https://www.sina.cn/news/article/nikstff0852699.html"
-     },
-     {
       "title": "南京博物院參觀指南（East China Trip）",
       "url": "https://www.eastchinatrip.com/zh-hant/nanjing-museum-travel-guide/"
      }
@@ -36647,10 +36617,6 @@
      {
       "title": "周莊旅遊官方網站：區位交通",
       "url": "https://www.zhouzhuang.net/traffic_2.html"
-     },
-     {
-      "title": "周莊門票與效期（新浪，2026）",
-      "url": "https://sina.cn/detail/nikwcxr0076352"
      },
      {
       "title": "周莊古鎮開放時間（大河票務網）",
@@ -36990,7 +36956,7 @@
   ],
   "changsha": [
    {
-    "name": "湖南博物院 Hunan Museum",
+    "name": "湖南省博物館 Hunan Museum",
     "lat": 28.21534,
     "lon": 112.98859,
     "q": "Q5942029",
@@ -36998,15 +36964,19 @@
     "why": "看馬王堆漢墓出土的辛追夫人遺體，兩千一百多年仍保存完好，以及同墓的陪葬品。",
     "url": "https://www.hnmuseum.com/",
     "book": "must",
-    "note": "免費；7 天前 20:00 放票，週一休",
+    "note": "免費；5 天前開放預約，週一休",
     "sources": [
      {
-      "title": "湖南博物院預約與開放時間（新湖南）",
+      "title": "湖南省博物館預約與開放時間（新湖南）",
       "url": "https://m.voc.com.cn/rmt/article/18092215.html"
      },
      {
-      "title": "湖南博物院預約說明（騰訊新聞，2025-09）",
-      "url": "https://news.qq.com/rain/a/20250925A03HLL00"
+      "title": "湖南省博物館：2027 年元旦延長開放與預約通告（2026-12-27）",
+      "url": "https://m.gmw.cn/2026-12/27/content_1304598825.htm"
+     },
+     {
+      "title": "湖南日報：湖南省博物館 2027 年元旦延長開放的通告",
+      "url": "https://m.voc.com.cn/xhn/news/202612/34622358.html"
      }
     ]
    },
@@ -37331,7 +37301,6 @@
     "lon": 118.10494,
     "kind": "nature",
     "why": "占地兩平方公里多，有竹子、棕櫚、針葉樹等分區，湖、橋和寺廟之間有步道。",
-    "url": "https://www.xiamenbg.com/",
     "note": "約 6:30–17:30；門票約 30 元",
     "sources": [
      {
@@ -37412,12 +37381,12 @@
     "note": "130 元；3–7 天前搶票，暴雨漲水停航",
     "sources": [
      {
-      "title": "武夷山主景區開放與票務（新浪，2026-09）",
-      "url": "https://travel.sina.cn/2026-09-29/detail-initmuyi8012292.d.html"
+      "title": "東南網：武夷山主景區免門票、觀光車與竹筏票價（2024-04）",
+      "url": "https://fjnews.fjsen.com/2024-04/30/content_31633453.htm"
      },
      {
-      "title": "武夷山暑假需要預約嗎？2026 年預約全攻略（新浪）",
-      "url": "https://www.sina.cn/news/article/nikivty8059065.html"
+      "title": "東南網：四省文旅惠民措施，武夷山主景區免門票（2026-11-04）",
+      "url": "http://fjnews.fjsen.com/2026-11/04/content_32277898.htm"
      }
     ]
    },
@@ -38304,12 +38273,12 @@
     "kind": "beach",
     "why": "周圍海水是三亞較清澈的一帶，可浮潛與水肺潛水，要從海棠灣的碼頭搭船。",
     "url": "https://www.wuzhizhou.com/",
-    "book": "must",
-    "note": "每日限 1.5 萬人；16:00 止上島，遇風停航",
+    "book": "advised",
+    "note": "先在官網或公眾號買票；風浪大時停航",
     "sources": [
      {
-      "title": "蜈支洲岛实名预约与限流（新浪 2026）",
-      "url": "https://www.sina.cn/news/article/comos_nkeemcr2613488.html"
+      "title": "蜈支洲島旅遊區官網",
+      "url": "https://www.wuzhizhou.com/"
      },
      {
       "title": "涉客船舶禁航！部分景区暂停营业！（2026-11-09）",
@@ -38634,10 +38603,6 @@
     "book": "must",
     "note": "免費；週一休，18:00 止入館，帶證件正本",
     "sources": [
-     {
-      "title": "取消动态二维码核验流程！8月1日起，新疆博物馆调整参观通行规则（2026）",
-      "url": "https://news.qq.com/rain/a/20260801A0BWVR00?id=20260801A0BWVR00&path=a&app=news&suid=&redirect_pc=1"
-     },
      {
       "title": "2026年新疆博物馆国庆节开馆时间及预约参观指南",
       "url": "http://wlmq.bendibao.com/xiuxian/2026929/68968.shtm"
@@ -39640,7 +39605,7 @@
     "lon": 140.73595,
     "kind": "family",
     "why": "紅色外牆的青森睡魔祭展館，擺著實際的大型燈籠花車，不是祭典期間也看得到。",
-    "url": "http://www.nebuta.or.jp/warasse/"
+    "url": "https://www.nebuta.jp/warasse/"
    }
   ],
   "sendai": [
@@ -40529,7 +40494,7 @@
     "lon": 134.05161,
     "kind": "landmark",
     "why": "高松城的遺址，天守在明治時代拆除，現在是港邊步行可到的公園。",
-    "url": "http://www.tamamokoen.com/"
+    "url": "https://www.city.takamatsu.kagawa.jp/smph/kurashi/kurashi/shisetsu/park/tamamo/bunzai2018060.html"
    },
    {
     "name": "野口勇庭園美術館 Isamu Noguchi Garden Museum",
@@ -40537,7 +40502,7 @@
     "lon": 134.12634,
     "kind": "museum",
     "why": "日裔美籍雕刻家野口勇1969年在此設工作室，美術館就建在原地。",
-    "url": "https://www.isamunoguchi.or.jp/"
+    "url": "http://www.isamunoguchi.or.jp/"
    }
   ],
   "matsuyama": [
@@ -41134,7 +41099,7 @@
     "lon": 129.87017,
     "kind": "landmark",
     "why": "1864年法國傳教士興建，日本現存最早的教堂，就在哥拉巴園入口旁。",
-    "url": "https://nagasaki-oura-church.jp/",
+    "url": "https://www.discover-nagasaki.com/en/sightseeing/102",
     "book": "none",
     "note": "11到2月8:30至17:30；大人1,000日圓",
     "sources": [
@@ -41710,7 +41675,7 @@
     "lon": 127.74726,
     "kind": "view",
     "why": "從突山飛越海面到紫山，全長1.5公里、單程約13分鐘，看麗水港和梧桐島。",
-    "url": "https://yeosucablecar.com/",
+    "url": "http://yeosucablecar.com/",
     "book": "none",
     "note": "9:30起；打烊時間各網站說法不一，強風停駛",
     "sources": [
@@ -42453,7 +42418,7 @@
     "q": "Q509884",
     "kind": "nature",
     "why": "在黑山山腳，只收澳洲原生植物，園內水景附近常見水龍蜥。",
-    "url": "https://parksaustralia.gov.au/botanic-gardens/"
+    "url": "https://visit.anbg.gov.au/"
    },
    {
     "name": "舊巴士站市集 Old Bus Depot Markets",
@@ -42615,7 +42580,7 @@
     "q": "Q1034493",
     "kind": "landmark",
     "why": "19世紀蓋錯位置、後來拆掉一半的燈塔，留有守塔人家的居住遺跡，崖上可看海與鯨魚。",
-    "url": "https://parksaustralia.gov.au/booderee/",
+    "url": "https://booderee.gov.au/",
     "book": "none",
     "note": "在布德里國家公園內，須有通行證",
     "sources": [
@@ -42631,7 +42596,7 @@
     "lon": 150.679,
     "kind": "nature",
     "why": "由原住民社區參與管理、只種原生植物的植物園，環湖步道約1小時。",
-    "url": "https://parksaustralia.gov.au/booderee/"
+    "url": "https://booderee.gov.au/"
    },
    {
     "name": "垂直角燈塔 Point Perpendicular Lighthouse",
@@ -42659,7 +42624,7 @@
     "lon": 150.72785,
     "kind": "nature",
     "why": "從停車場單程約1小時走到沒有車道可達的海灘，沿途視野開闊，附近有海豹棲息。",
-    "url": "https://parksaustralia.gov.au/booderee/"
+    "url": "https://booderee.gov.au/"
    },
    {
     "name": "傑維斯灣海事博物館 Jervis Bay Maritime Museum",
@@ -43086,7 +43051,7 @@
     "q": "Q2132053",
     "kind": "family",
     "why": "有季風林與濕地步道、水族隧道，可隔著玻璃看3.7公尺長的鹹水鱷。",
-    "url": "https://www.territorywildlifepark.com.au/"
+    "url": "https://territorywildlifepark.com.au/"
    }
   ],
   "kakadu": [
@@ -43315,7 +43280,7 @@
     "lon": 133.87791,
     "kind": "family",
     "why": "展出當地蜥蜴與蛇類，還有一隻從北部運來的鱷魚。",
-    "url": "https://www.reptilecentre.com.au/"
+    "url": "https://northernterritory.com/alice-springs-and-surrounds/see-and-do/alice-springs-reptile-centre"
    },
    {
     "name": "阿拉倫藝術中心 Araluen Arts Centre",
@@ -46132,8 +46097,8 @@
     "why": "安平路、昇平路呈扇形展開的騎樓街區，早年是汕頭開埠後的商業中心。",
     "sources": [
      {
-      "title": "汕頭市博物館與開埠文化陳列館2026年5月開放公告（騰訊新聞）",
-      "url": "https://news.qq.com/rain/a/20260517A069QV00"
+      "title": "南方航空：汕頭旅遊指南",
+      "url": "https://www.csair.com/h5/cn/tourism_strategy/guonei_lvyougonglve/Shantou/1bf6mplqbovm8.shtml"
      }
     ]
    },
@@ -46431,12 +46396,12 @@
     "note": "門票與船票實名分時預約；車停朱家尖",
     "sources": [
      {
-      "title": "2026年普陀山預約與登島攻略（新浪）",
-      "url": "https://www.sina.cn/gc/article/nivnent6745247.html"
+      "title": "普陀山景區門票價格調整公告（2018-09）",
+      "url": "https://m.thepaper.cn/newsDetail_forward_2456685"
      },
      {
-      "title": "2026舟山旅遊攻略：停車與船班（新浪）",
-      "url": "https://www.sina.cn/news/article/nikkhkc0361055.html"
+      "title": "嵊泗新聞網：普陀山分時預約與購票方式（2023-03）",
+      "url": "https://ssnews.zjol.com.cn/ssnews/system/2023/03/27/034123460.shtml"
      },
      {
       "title": "普陀山景區分時預約，每日上限7.5萬人（潮新聞，2023年）",
@@ -46668,14 +46633,6 @@
      {
       "title": "揚州個園：開放時間（攜程）",
       "url": "https://gs.ctrip.com/html5/you/sight/12/1896.html"
-     },
-     {
-      "title": "揚州個園：開放時間（攜程）",
-      "url": "https://gs.ctrip.com/html5/you/sight/12/1896.html"
-     },
-     {
-      "title": "揚州個園：開放時間（攜程）",
-      "url": "https://gs.ctrip.com/html5/you/sight/12/1896.html"
      }
     ]
    },
@@ -46695,14 +46652,6 @@
      {
       "title": "Wikidata: 何園",
       "url": "https://www.wikidata.org/wiki/Q10886081"
-     },
-     {
-      "title": "揚州何園：開放時間（攜程）",
-      "url": "https://gs.ctrip.com/html5/you/sight/12/1897.html"
-     },
-     {
-      "title": "揚州何園：開放時間（攜程）",
-      "url": "https://gs.ctrip.com/html5/you/sight/12/1897.html"
      },
      {
       "title": "揚州何園：開放時間（攜程）",
@@ -48814,10 +48763,6 @@
     "why": "縣城樟江邊的仿古街區，免費，晚上吃飯、逛街方便，也是多數人住宿的地方。",
     "sources": [
      {
-      "title": "荔波景區動態與門票整理（新浪，2026 年 7 月）",
-      "url": "https://sina.cn/detail/nikciqm0949671"
-     },
-     {
       "title": "OpenStreetMap：荔波古鎮",
       "url": "https://www.openstreetmap.org/node/14348047802"
      }
@@ -50156,8 +50101,12 @@
     "note": "免費",
     "sources": [
      {
-      "title": "新浪：兰州 3 天 2 夜路线与免费景点",
-      "url": "https://www.sina.cn/news/article/nikxmtf5159942.html"
+      "title": "甘肅省政府：蘭州水車博覽園",
+      "url": "https://www.gansu.gov.cn/gsszf/c100278/201909/162187.shtml"
+     },
+     {
+      "title": "中國甘肅網：蘭州水車園免費參觀（2019-04）",
+      "url": "http://gansu.gscn.com.cn/system/2019/04/17/012143594.shtml"
      }
     ]
    },
@@ -50504,11 +50453,11 @@
     "kind": "nature",
     "why": "大青山北邊的草原，可騎馬、住蒙古包；早晚溫差大，盛夏夜裡也涼。",
     "book": "none",
-    "note": "80 元（2026 年 5 月起）；6 月中至 9 月中較綠",
+    "note": "80 元（2026 年 6 月）；6 月中至 9 月中較綠",
     "sources": [
      {
-      "title": "新浪：希拉穆仁草原 2026 自駕與票價",
-      "url": "https://sina.cn/detail/nikmcpt0126922"
+      "title": "內蒙古新聞網：希拉穆仁草原煥新迎客（2026-06-11）",
+      "url": "https://inews.nmgnews.com.cn/system/2026/06/11/030359084.shtml"
      }
     ]
    }
@@ -51124,7 +51073,6 @@
     "q": "Q10878634",
     "kind": "museum",
     "why": "1931 年 9 月 18 日鐵路爆炸案現場旁的博物館，講日本占領東北的經過；2025 年整修後重開。",
-    "url": "http://www.918museum.org.cn/",
     "book": "must",
     "note": "週一休；到 2027-04-30 為 9:00–16:30",
     "sources": [
@@ -55250,7 +55198,7 @@
     "q": "Q17504030",
     "kind": "area",
     "why": "朝鮮末年到日治時期留下的老建築街區，現在有展館和咖啡館，走路就到中華街。",
-    "url": "https://ijcf.or.kr/load.asp?subPage=522.04"
+    "url": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=69156"
    },
    {
     "name": "松島國際城市 Songdo",
@@ -55358,7 +55306,7 @@
     "q": "Q491279",
     "kind": "museum",
     "why": "三星創辦人李秉喆設立的私人美術館，古美術和現代展都有；館外熙園是賞櫻的傳統庭園。",
-    "url": "https://www.hoammuseum.org"
+    "url": "https://www.leeumhoam.org/hoam"
    },
    {
     "name": "解憂齋廁所博物館 Haewoojae Museum",
@@ -55674,13 +55622,13 @@
     "lon": 128.3371,
     "kind": "view",
     "why": "山頂的螺旋觀景台伸出玻璃步道，俯看南漢江彎道與縣城；同園區有高空滑索與山地滑車。",
-    "url": "https://www.dytc.or.kr/mancheonha/89",
+    "url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=34487",
     "book": "none",
     "note": "大人 4,000 韓元；閉館前 1 小時停售票",
     "sources": [
      {
-      "title": "丹陽觀光公社 – 萬千下天空步道",
-      "url": "https://www.dytc.or.kr/mancheonha/89"
+      "title": "Mancheonha Skywalk – Korea Tourism Organization",
+      "url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=34487"
      },
      {
       "title": "K-Trip Tips（韓國觀光公社資料）– 萬千下天空步道（2026/12/18）",
@@ -56350,7 +56298,7 @@
     "q": "Q7425055",
     "kind": "view",
     "why": "蓋在鰲山上的小庵，藥師殿像嵌在 20 公尺高的岩壁間；山上車位少，可換村巴上去。",
-    "url": "https://www.gurye.go.kr/tour/detail.do?tourId=TOUR_0000000048&menuNo=101001009000",
+    "url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=190806",
     "book": "none",
     "note": "9–18 時，全年開",
     "sources": [
@@ -56494,10 +56442,6 @@
       "url": "https://www.wikidata.org/wiki/Q10959487"
      },
      {
-      "title": "臺北旅遊網 – 七星主峰與小油坑",
-      "url": "https://www.travel.taipei/zh-tw/fun/tour/details/970"
-     },
-     {
       "title": "TVBS – 2027 元旦登七星山與小油坑步道施工",
       "url": "https://health.tvbs.com.tw/life/367854"
      }
@@ -56534,10 +56478,6 @@
      {
       "title": "Wikidata – 竹子湖",
       "url": "https://www.wikidata.org/wiki/Q15903236"
-     },
-     {
-      "title": "臺北旅遊網 – 竹子湖遊溪賞海芋",
-      "url": "https://www.travel.taipei/zh-tw/news/details/17016"
      },
      {
       "title": "聯合新聞網 – 2026 竹子湖海芋季例假日交管",
@@ -56678,7 +56618,7 @@
     "lon": 120.97952,
     "kind": "family",
     "why": "1936 年日治時期開園，台灣最老也最小的動物園，2017–2019 年休園翻修後重開。",
-    "url": "https://zoo-info.hccg.gov.tw/",
+    "url": "https://zoo.hccg.gov.tw/",
     "book": "none",
     "note": "9–17 時，週一休；全票 50 元",
     "sources": [
@@ -57564,7 +57504,7 @@
     "q": "Q16890300",
     "kind": "beach",
     "why": "月牙形海灣，沙灘是一顆顆花色不同的鵝卵石，海水很藍；沿岸有步道、涼亭和觀星廣場。這裡海底陡、海流強，看海就好，不要下水。",
-    "url": "https://tour-hualien.hl.gov.tw/"
+    "url": "https://hualien.travel/zh-tw/"
    },
    {
     "name": "遠雄海洋公園 Farglory Ocean Park",
@@ -57700,7 +57640,7 @@
     "q": "Q4798544",
     "kind": "family",
     "why": "一邊是遊樂園，一邊是九個原住民族的傳統屋舍與表演，還有360度的水上劇場；冬末春初園內櫻花多。",
-    "url": "https://www.nine.com.tw/",
+    "url": "https://www.formosanvillage.com/zh-TW",
     "note": "2026年櫻花祭為1月31日至3月8日",
     "sources": [
      {
@@ -58094,15 +58034,15 @@
     "kind": "nature",
     "why": "灕江最有名的一段，可以搭機動筏在石灰岩山峰之間順流而下，也有一條24公里的步道，走完約五六個小時。",
     "book": "advised",
-    "note": "船票和筏票都是實名分時預約",
+    "note": "船票和筏票都要實名預約，筏票 7 天前開賣",
     "sources": [
      {
-      "title": "2026桂林暑假旅遊攻略",
-      "url": "https://www.sina.cn/news/article/nikqiyi1245456.html"
+      "title": "灕江景區官網：2026 年國慶遊船、排筏票預售公告",
+      "url": "https://www.liriver.com.cn/page/article/zxlj.tzgg/264"
      },
      {
-      "title": "桂林旅遊攻略：提前多久預約",
-      "url": "https://www.sina.cn/news/article/nikmqcr1720700.html"
+      "title": "澎湃新聞：陽朔與興坪古鎮遊玩",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34780713"
      }
     ]
    },
@@ -58117,10 +58057,6 @@
      {
       "title": "龍脊梯田攻略（攜程）",
       "url": "https://gs.ctrip.com/html5/you/sight/970/14892.html"
-     },
-     {
-      "title": "金坑、平安、古壯寨比較（2026）",
-      "url": "https://www.sina.cn/news/article/nikcync0841165.html"
      }
     ]
    },
@@ -58131,11 +58067,11 @@
     "kind": "nature",
     "why": "陽朔的田園河谷，坐人工撐的竹筏慢慢漂，或沿河騎腳踏車穿過村莊，經過遇龍橋、富里橋等老石橋。",
     "book": "advised",
-    "note": "竹筏限量，暑假要早點訂",
+    "note": "竹筏實名分時預約，每晚 20:00 放隔天的票（2025 年公告）",
     "sources": [
      {
-      "title": "桂林旅遊攻略：提前多久預約",
-      "url": "https://www.sina.cn/news/article/nikmqcr1720700.html"
+      "title": "每日桂林：遇龍河景區預約限流公告（2025-07）",
+      "url": "https://c.m.163.com/news/a/K3G9CPIT0514FUT7.html"
      }
     ]
    },
@@ -58231,10 +58167,6 @@
     "why": "世界自然遺產武陵源的一部分，園區遍布砂岩石柱，溪谷和山頂都有步道，門票可以用四天，至少留兩天。",
     "sources": [
      {
-      "title": "張家界攻略（2026）",
-      "url": "https://www.sina.cn/news/article/nikrrtt0998959.html"
-     },
-     {
       "title": "南方航空：張家界旅遊指南",
       "url": "https://csair.com/tw/zh/tourguide/before_ready/destination/domestic/zhangjiajie/"
      }
@@ -58256,10 +58188,6 @@
      {
       "title": "南方航空：張家界旅遊指南",
       "url": "https://csair.com/tw/zh/tourguide/before_ready/destination/domestic/zhangjiajie/"
-     },
-     {
-      "title": "張家界排隊要多久（2026）",
-      "url": "https://www.sina.cn/news/article/nikrrtt0998959.html"
      }
     ]
    },
@@ -58311,19 +58239,15 @@
     "kind": "view",
     "why": "2016年開放的玻璃橋，架在峽谷兩邊的山頂之間，走在上面能直接看到谷底；套票還能走峽谷步道、搭船。",
     "book": "advised",
-    "note": "分A、B、C線賣票，先看哪種含玻璃橋",
+    "note": "買 B 線才能走玻璃橋，A 線只走峽谷；B 線 175 元（2026 年 10 月）",
     "sources": [
      {
       "title": "Wikidata：張家界大峽谷玻璃橋",
       "url": "https://www.wikidata.org/wiki/Q27925184"
      },
      {
-      "title": "張家界玻璃橋門票說明（2026-08）",
-      "url": "https://www.sina.cn/news/article/nikzuyf6159805.html"
-     },
-     {
-      "title": "張家界門票預約攻略（2026-07）",
-      "url": "https://www.sina.cn/news/article/nikevrt0686794.html"
+      "title": "Homeground China：張家界大峽谷玻璃橋門票（2026-10）",
+      "url": "https://homegroundchina.com/zh/guides/zhangjiajie-glass-bridge-tickets/"
      }
     ]
    },
@@ -58585,16 +58509,16 @@
     "lon": 94.67756,
     "q": "Q11174373",
     "kind": "nature",
-    "why": "城南的大沙丘抱著一彎泉水，可以騎駱駝或自己爬上稜線，傍晚來能看夕陽；門票三天內可以多次進出。",
-    "note": "要線上實名預約，大風天可能閉園",
+    "why": "城南的大沙丘抱著一彎泉水，可以騎駱駝或自己爬上稜線，傍晚來能看夕陽。",
+    "note": "要先在線上實名預約購票",
     "sources": [
      {
-      "title": "鳴沙山月牙泉預約攻略（2026）",
-      "url": "https://www.sina.cn/news/article/nikxrzf6711240.html"
+      "title": "敦煌文博會官網：鳴沙山月牙泉開放時間與線上購票（2026-04）",
+      "url": "https://www.gswbj.gov.cn/a/2026/04/16/28007.html"
      },
      {
-      "title": "鳴沙山今天幾點關門（2026）",
-      "url": "https://www.sina.cn/news/article/nikypet4775854.html"
+      "title": "人民網甘肅：鳴沙山月牙泉試行門票預約制（2024-04）",
+      "url": "http://gs.people.com.cn/n2/2024/0425/c183348-40824010.html"
      }
     ]
    },
@@ -58608,10 +58532,6 @@
      {
       "title": "OpenStreetMap：敦煌夜市",
       "url": "https://www.openstreetmap.org/way/1308137781"
-     },
-     {
-      "title": "敦煌七天美食攻略（2026）",
-      "url": "https://www.sina.cn/news/article/nikqcsh9613511.html"
      }
     ]
    },
@@ -59222,10 +59142,6 @@
     "book": "must",
     "note": "前一天在「大昭寺」小程序預約",
     "sources": [
-     {
-      "title": "大昭寺預約說明（2026）",
-      "url": "https://sina.cn/detail/nimcatp4187879"
-     },
      {
       "title": "大昭寺攻略（攜程）",
       "url": "https://gs.ctrip.com/html5/you/sight/36/3119.html"
@@ -59988,7 +59904,7 @@
      },
      {
       "title": "PR TIMES：石屋製菓",
-      "url": "https://prtimes.jp/main/html/rd/p/000000226.000018928.html"
+      "url": "https://prtimes.com/main/html/rd/p/000000226.000018928.html"
      }
     ]
    },
@@ -62978,8 +62894,7 @@
     "lon": 6.12787,
     "q": "Q2887157",
     "kind": "view",
-    "why": "1909年興建，安葬聖方濟各·沙雷氏與聖女尚達爾，聖殿前平台可眺望景色",
-    "url": "https://www.diocese-annecy.fr/haute-savoie/basilique-visitation"
+    "why": "1909年興建，安葬聖方濟各·沙雷氏與聖女尚達爾，聖殿前平台可眺望景色"
    },
    {
     "name": "聖莫里斯教堂 Église Saint-Maurice",
@@ -64230,7 +64145,7 @@
     "lon": 24.84566,
     "kind": "view",
     "why": "拉脫維亞唯一的空中纜車，橫越高亞河谷1.1公里、離地45公尺，可望見錫古爾達與圖雷達城堡",
-    "url": "http://cablecar.lv"
+    "url": "https://siguldaadventures.com/cablecar"
    },
    {
     "name": "克里木爾達宮與廢墟 Krimulda Palace and Ruins",
@@ -64246,7 +64161,7 @@
     "lon": 25.27097,
     "kind": "museum",
     "why": "包含中世紀城堡、新城堡與塞西斯歷史藝術博物館，石造城堡1209年開始興建",
-    "url": "http://cesupils.lv/en/"
+    "url": "https://cesumuzejs.lv/en/homepage/"
    },
    {
     "name": "雪橇滑道 Sigulda Bobsleigh and Luge Track",
@@ -64263,12 +64178,12 @@
     "lon": 25.66253,
     "kind": "nature",
     "why": "木棧道走1.3公里可到11.4公尺高的觀景塔，步道單程3.5公里，也可繞成5.7公里環線",
-    "url": "https://loodusegakoos.ee/where-to-go/national-parks/lahemaa-national-park/viru-bog-study-trail-3-dot-5-km",
+    "url": "https://rmk.ee/en/exploring-nature/where-to-go/viru-bog-nature-trail-3-5-km/",
     "note": "禁止騎單車；沼澤極易起火",
     "sources": [
      {
       "title": "Viru Bog Study Trail (3.5 km) – RMK",
-      "url": "https://loodusegakoos.ee/where-to-go/national-parks/lahemaa-national-park/viru-bog-study-trail-3-dot-5-km"
+      "url": "https://rmk.ee/en/exploring-nature/where-to-go/viru-bog-nature-trail-3-5-km/"
      }
     ]
    },
@@ -64286,7 +64201,7 @@
     "lon": 26.08455,
     "kind": "museum",
     "why": "主屋設有莊園博物館，展出19世紀室內陳設與狩獵室，另有一座森林博物館",
-    "url": "http://www.sagadi.ee/"
+    "url": "https://rmk.ee/en/sagadi-manor/"
    },
    {
     "name": "卡斯穆漂礫 Käsmu boulders",
@@ -65458,7 +65373,7 @@
     "q": "Q2618661",
     "kind": "family",
     "why": "展出各種技術發明與消防車，另有特斯拉展廳、天文館和地下礦坑",
-    "url": "https://tmnt.hr/hr-hr/"
+    "url": "https://tmnt.hr/hr/posjetite-nas/"
    },
    {
     "name": "亞倫湖 Jarun",
@@ -66545,7 +66460,7 @@
     "sources": [
      {
       "title": "Brukenthal National Museum – Sibiu City App (Primăria Sibiu)",
-      "url": "https://sibiucityapp.ro/en/places/brukenthal-national-museum?page=11"
+      "url": "https://sibiucityapp.ro/muzee"
      }
     ]
    },
@@ -68288,7 +68203,7 @@
     "lon": 35.92734,
     "kind": "museum",
     "why": "現代化博物館，城堡山的許多文物已移到這裡，完整介紹約旦歷史",
-    "url": "http://jordanmuseum.jo/en"
+    "url": "https://jordanmuseum.jo/"
    },
    {
     "name": "阿卜杜拉一世國王清真寺 King Abdullah I Mosque",
@@ -68673,7 +68588,7 @@
      },
      {
       "title": "Giant's Castle (Ezemvelo KZN Wildlife)",
-      "url": "https://kznwildlife.com/ecotourism-home/item/giants-castle-resort.html"
+      "url": "https://www.kznwildlife.com/ecotourism-home/item/giants-castle-resort.html"
      },
      {
       "title": "Main Cave Rock Art Site (OpenStreetMap)",
@@ -69347,7 +69262,7 @@
     "lon": 14.5232,
     "kind": "museum",
     "why": "1951年創立的私人博物館，展示動物、地質、技術與殖民時期歷史，還有重建的19世紀藥房。",
-    "url": "https://scientificsocietyswakopmund.com/swakopmund-museum/",
+    "url": "https://sciswk.com/public/",
     "book": "none",
     "note": "每日10:00–17:00，位在燈塔下方",
     "sources": [
@@ -71251,7 +71166,7 @@
     "q": "Q836531",
     "kind": "landmark",
     "why": "1799年建的五層紅砂岩立面，950多扇窗讓宮中女性能不被看見地觀看街景。",
-    "url": "http://museumsrajasthan.gov.in/monument/hawa-mahal"
+    "url": "https://www.incredibleindia.gov.in/en/rajasthan/jaipur/hawa-mahal"
    },
    {
     "name": "簡塔·曼塔天文台 Jantar Mantar",
@@ -71260,7 +71175,7 @@
     "q": "Q508634",
     "kind": "landmark",
     "why": "世界遺產，傑伊·辛格於1727至1734年所建五座天文台中最大，有14件大型儀器。",
-    "url": "http://museumsrajasthan.gov.in/monument/jantar-mantar"
+    "url": "https://www.incredibleindia.gov.in/en/rajasthan/jaipur/jantar-mantar"
    },
    {
     "name": "納哈加爾堡 Nahargarh Fort",
@@ -71277,7 +71192,7 @@
     "q": "Q4710411",
     "kind": "museum",
     "why": "印度撒拉遜式建築，由雅各爵士設計，1887年起作為公共博物館開放。",
-    "url": "http://alberthalljaipur.gov.in/"
+    "url": "https://www.incredibleindia.gov.in/en/rajasthan/jaipur/albert-hall-museum"
    },
    {
     "name": "水之宮殿 Jal Mahal",
@@ -72517,7 +72432,7 @@
     "q": "Q391123",
     "kind": "landmark",
     "why": "1605年完工的巴洛克式教堂，黑色花崗岩立面，安放聖方濟·沙勿略的墓，屬舊果亞世界遺產教堂群。",
-    "url": "http://bomjesus.org",
+    "url": "https://www.incredibleindia.gov.in/en/goa/goa/basilica-of-bom-jesus",
     "book": "none",
     "note": "週一至六09:00–18:30，週日10:30起",
     "sources": [
@@ -86008,7 +85923,7 @@
     "sources": [
      {
       "title": "Museo de la Revolución en la Frontera - Lugares INAH",
-      "url": "https://lugares.inah.gob.mx/en/node/5153"
+      "url": "https://www.inah.gob.mx/museos/museo-de-la-revolucion-en-la-frontera"
      },
      {
       "title": "Museo de la Revolución en la Frontera (MUREF) - Visit El Paso",
@@ -86032,10 +85947,6 @@
     "book": "none",
     "note": "沒查到參觀時間；碰上彌撒就在廣場看外觀。",
     "sources": [
-     {
-      "title": "Misión de Guadalupe - Lugares INAH",
-      "url": "https://lugares.inah.gob.mx/en/node/6207"
-     },
      {
       "title": "Cathedral - Visit El Paso",
       "url": "https://visitelpaso.com/places/cathedral"

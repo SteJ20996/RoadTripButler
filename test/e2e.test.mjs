@@ -700,6 +700,19 @@ test('browser', opts, async s => {
       assert.doesNotMatch(official, /不是官方公布的/);
       assert.ok(stops.zhangjiajie.hearsay && told.includes(stops.zhangjiajie.text));
       assert.match(told, /不是官方公布的/);
+      // the page behind this one was taken down: its name stays, without a link, and the card says so
+      const q = await open(t, { state: { origin: 'baotou', selected: ['baotou', 'hohhot'], states: [], group: 'EA' } });
+      await q.locator('#dayList [data-open=baotou]').first().click();
+      const gone = await text(q, '#card .body');
+      assert.ok(stops.baotou.gone && gone.includes(stops.baotou.text) && gone.includes(stops.baotou.title));
+      assert.match(gone, /原來的網頁已經撤下/);
+      assert.equal(await q.locator('#card a', { hasText: stops.baotou.title }).count(), 0);
+      assert.equal(await q.locator('#card a[href="undefined"], #card a[href=""]').count(), 0);
+      // and a page that opens only to members says that
+      const r = await open(t, { state: { origin: 'uyuni', selected: ['uyuni', 'sucre'], states: [], group: 'SA', travel: 'rv' } });
+      await r.locator('#dayList [data-open=uyuni]').first().click();
+      const locked = await r.locator('#card a[href*="ioverlander.com"]').allTextContents();
+      assert.ok(locked.length && locked.every(x => x.includes('(要登入)')), locked.join(' | '));
       await p.click('#tripTools [data-tool=export]');
       assert.ok((await p.inputValue('#exportText')).includes(`車停哪裡：${stops.jianmenguan.text.slice(0, 12)}`));
     }),
