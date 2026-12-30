@@ -236,13 +236,19 @@
 <dialog id="exportDialog" class="picker rows" aria-labelledby="exportTitle">
   <header><h2 id="exportTitle" tabindex="-1" data-t="xpButton"></h2><button type="button" class="x" data-close data-aria="close">×</button></header>
   <div class="scroll">
-    <p class="hint" data-t="xpHint"></p>
+    <div id="exportAs" class="segmented">
+      <button type="button" data-as="text" data-t="xpAsText"></button>
+      <button type="button" data-as="gpx">GPX</button>
+      <button type="button" data-as="kml">KML</button>
+    </div>
+    <p class="hint" id="exportHint"></p>
     <label id="exportDays" class="field-row" hidden><span data-t="xpDays"></span><select id="exportPart"></select></label>
     <div id="exportSize" class="segmented">
       <button type="button" data-size="full" data-t="xpFull"></button>
       <button type="button" data-size="short" data-t="xpShort"></button>
     </div>
     <textarea id="exportText" readonly data-aria="xpButton" spellcheck="false"></textarea>
+    <ul id="exportMap" hidden></ul>
     <p class="hint" id="exportCount"></p>
   </div>
   <footer><button type="button" class="wide primary" id="exportCopy" data-t="xpCopy"></button><button type="button" class="wide" id="exportShare" data-t="xpShare" hidden></button><button type="button" class="wide" id="exportSave" data-t="xpSave"></button></footer>

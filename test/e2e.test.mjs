@@ -2894,6 +2894,71 @@ test('browser', opts, async s => {
       const s = await q.evaluate(() => JSON.parse(localStorage.sjrt01_state));
       assert.deepEqual([s.selected, s.tripDays, s.idealHours, s.startDate, s.lang], [['la', 'lv'], 0, 6.5, '', 'zh-TW']);
     }),
+    s.test('the trip as a file for map apps: every stop to steer to, every day as a line', async t => {
+      const p = await open(t, { state: { origin: 'phx', selected: ['phx', 'sedona', 'gc', 'mv', 'fourcorners'], states: [], startDate: '2099-01-06' } });
+      await p.click('#tripTools [data-tool=export]');
+      const take = async (as, size) => {
+        await p.click(`#exportAs [data-as=${as}]`);
+        await p.click(`#exportSize [data-size=${size}]`);
+        const [file] = await Promise.all([p.waitForEvent('download'), p.click('#exportSave')]), text = readFileSync(await file.path(), 'utf8');
+        assert.doesNotMatch(text, /undefined|null|NaN|\{\w+\}/);
+        return { name: file.suggestedFilename(), text, ...await p.evaluate(text => {
+          const d = new DOMParser().parseFromString(text, 'text/xml'), all = (e, n) => [...e.getElementsByTagNameNS('*', n)], one = (e, n) => all(e, n)[0]?.textContent;
+          return {
+            broken: all(d, 'parsererror').length, folders: all(d, 'Folder').map(f => one(f, 'name')),
+            places: all(d, 'wpt').map(w => ({ name: one(w, 'name'), at: [+w.getAttribute('lat'), +w.getAttribute('lon')], text: one(w, 'desc'), type: one(w, 'type') }))
+              .concat(all(d, 'Placemark').filter(x => all(x, 'Point').length).map(x => ({ name: one(x, 'name'), at: one(x, 'coordinates').split(',').map(Number).reverse(), text: one(x, 'description'), type: one(x.parentNode, 'name') }))),
+            lines: all(d, 'trk').map(w => ({ name: one(w, 'name'), at: all(w, 'trkseg').map(s => all(s, 'trkpt').map(q => [+q.getAttribute('lat'), +q.getAttribute('lon')])) }))
+              .concat(all(d, 'LineString').map(x => ({ name: one(x.parentNode, 'name'), at: [one(x, 'coordinates').split(' ').map(c => c.split(',').map(Number).reverse())] })))
+          };
+        }, text) };
+      };
+      const days = +await text(p, '#figDays'), gpx = await take('gpx', 'full'), kml = await take('kml', 'full'), short = await take('gpx', 'short');
+      assert.deepEqual([gpx.name, kml.name, gpx.broken, kml.broken], [`roadtrip-phx-${days}d.gpx`, `roadtrip-phx-${days}d.kml`, 0, 0]);
+      const plain = x => [x.places.map(a => `${a.type} ${a.name} ${a.at}`).sort(), x.lines.map(l => [l.name, l.at])];
+      assert.deepEqual(plain(gpx), plain(kml), 'both files hold the same trip');
+      const stops = gpx.places.filter(x => x.type === '站點');
+      assert.deepEqual(stops.map(x => x.name), ['01 鳳凰城', '02 塞多納', '03 大峽谷', '04 紀念碑谷', '05 四角紀念碑'], 'numbered as the pins are');
+      assert.match(stops[2].text, /^第 1 天 1月6日.*[\s\S]*座標：36\.0544, -112\.1401/);
+      const gate = gpx.places.find(x => x.type === '入口' && x.at.every((v, i) => Math.abs(v - stops[2].at[i]) < 1e-4));
+      assert.ok(gate, 'a park is steered to by its entrance, as in the text');
+      assert.equal(gpx.lines.length, days);
+      assert.match(gpx.lines[0].name, /^第 1 天 .*鳳凰城 → 塞多納/);
+      for (const l of gpx.lines) { assert.equal(l.at.length, 1, 'a day of driving is one line'); assert.ok(l.at[0].length > 20, 'along the roads'); }
+      assert.ok(gpx.places.length > stops.length && short.places.length === stops.length, 'the short one holds the stops alone');
+      assert.deepEqual(await p.$$eval('#exportMap b', l => l.map(b => +b.textContent)), [days, 5]);
+      assert.ok(await p.isHidden('#exportText') && await p.isHidden('#exportCopy'));
+
+      // over the date line, and sailing: lines are cut at 180 degrees, and the ferry is no drive
+      const q = await open(t, { state: { lang: 'en', origin: 'auckland', end: 'honolulu', selected: ['auckland', 'honolulu'], states: [] } });
+      await q.click('#tripTools [data-tool=export]');
+      await q.click('#exportAs [data-as=gpx]');
+      const [file] = await Promise.all([q.waitForEvent('download'), q.click('#exportSave')]), far = readFileSync(await file.path(), 'utf8');
+      const cut = [...far.matchAll(/<trkseg>(.*?)<\/trkseg>/g)].map(m => [...m[1].matchAll(/lon="([^"]+)"/g)].map(x => +x[1]));
+      assert.equal(cut.length, 2);
+      for (const lons of cut) assert.ok(lons.every((x, i) => x >= -180 && x < 180 && (!i || Math.abs(x - lons[i - 1]) < 30)), `${lons}`);
+      assert.match(far, /<name>Day 1 Auckland → Honolulu \(Flight\)<\/name>/);
+    }),
+    s.test('a map file too large for Google My Maps says so, and a phone that will not share one saves it', async t => {
+      const p = await open(t, { phone: true, state: { travel: 'rv', camps: true }, hash: '#go?lang=en&tour=na_year' });
+      await p.waitForFunction(() => document.querySelectorAll('#dayJump option').length === 12, null, { timeout: 20000 });
+      await p.evaluate(() => { navigator.canShare = () => true; navigator.share = async x => { window.asked = x.files?.[0].name; throw new DOMException('', 'NotAllowedError'); }; });
+      await p.click('#sheetHandle');
+      await p.click('#tripTools [data-tool=export]');
+      await p.click('#exportAs [data-as=kml]');
+      assert.match(await text(p, '#exportCount'), /at most 2,000 entries and 5 MB at once; this file has \d,\d+ entries/);
+      const [file] = await Promise.all([p.waitForEvent('download'), p.click('#exportShare')]);
+      assert.deepEqual([file.suggestedFilename(), await p.evaluate(() => window.asked)], ['roadtrip-la-365d.kml', 'roadtrip-la-365d.kml']);
+      await p.click('#exportSize [data-size=short]');
+      assert.doesNotMatch(await text(p, '#exportCount'), /2,000/);
+      await p.selectOption('#exportPart', { index: 2 });
+      const [part] = await Promise.all([p.waitForEvent('download'), p.click('#exportSave')]);
+      assert.equal(part.suggestedFilename(), 'roadtrip-la-365d-day32-62.kml');
+      const a = await p.locator('#exportShare').boundingBox(), b = await p.locator('#exportSave').boundingBox();
+      assert.ok(Math.abs(a.width - b.width) < 1 && a.y === b.y, 'side by side');
+      await p.click('#exportAs [data-as=text]');
+      assert.ok((await p.inputValue('#exportText')).includes('RoadTrip Butler') && await p.isVisible('#exportCopy'));
+    }),
     s.test('of a long trip one month can be taken as text, with all that month needs', async t => {
       const p = await open(t, { state: {}, hash: '#go?lang=zh-TW&tour=na_year' });
       await p.waitForFunction(() => document.querySelectorAll('#dayJump option').length === 12, null, { timeout: 20000 });
