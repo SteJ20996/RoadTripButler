@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="version" content="900ddfbb7b47">
+<meta name="version" content="2effce5deae4">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>RoadTrip Butler: Free Road Trip Planner and Map</title>
 <meta name="description" content="Free road trip planner: choose a start, an end, and the number of days to get each day’s route, driving time, and overnight stop. 177 suggested trips worldwide, RV campgrounds, park entrances, and city safety zones.">
@@ -6183,9 +6183,9 @@ function sightHits(q) {
 }
 function openSight(id, sight) {
   const a = CITY_ATTRACTIONS[id].find(x => x.id === sight);
-  engine().setView({ lat: a.lat, lon: a.lon, zoom: 14 }, true);
   if (isPhone()) openSheet(false);
   openCard(id, sight);
+  engine().setView(besideCard(a, 14), true);
 }
 
 // How near a name comes to what was typed: the very name, its beginning, the beginning of a word in it, or somewhere inside.
@@ -6262,7 +6262,7 @@ function openStopCard(p) {
   if (!seen || lookedFor) { lookedFor = seen && p.id !== lookedFor ? '' : p.id; drawMap(); }
   if (isPhone()) openSheet(false);
   openCard(p.id);
-  engine().setView(frame([[p.lat, p.lon]], CITY_MICRO[p.id] || isCampus(p) ? 11 : Math.max(9, p.zoom || 0)), true);
+  engine().setView(besideCard(p, CITY_MICRO[p.id] || isCampus(p) ? 11 : Math.max(9, p.zoom || 0)), true);
 }
 function openTourPlan(x) {
   if (state.card) closeCard();
@@ -8541,8 +8541,8 @@ function openAir(id = '') {
 function chooseRide(key) {
   const [stop, i] = key.split('/'), ride = AIR.rides[stop][i], from = ride.from.lat == null ? POIS[stop] : ride.from;
   $('originDialog').close();
-  engine().setView({ lat: from.lat, lon: from.lon, zoom: 12 }, true);
   openCard(stop, null, null, +i);
+  engine().setView(besideCard(from, 12), true);
 }
 
 // ===================================================================== scheduled flights between islands
@@ -8892,7 +8892,7 @@ const hideWays = root => { for (const l of root.querySelectorAll('.lbl[data-way]
 const iceWayItems = () => Object.entries(ICE.ways).map(([id, w], i) => { const [lat, lon] = w.at || halfWay(w.lines[0]); return { lat, lon: (lon + 540) % 360 - 180, z: 800, open: () => showIce(`way:${id}`), html: `<div class="item lbl day" data-way="${id}" data-p="35" style="--day:${ICE_COLORS[i % ICE_COLORS.length]}">${esc(iceWayName(w))}</div>` }; });
 const iceDots = () => iceIds().filter(id => ICE.sites[id].lat >= -85).map(id => {
   const s = ICE.sites[id], from = s.zoom ? ` from${s.zoom}` : '', name = iceMapName(s);
-  return { of: iceMark(id), from: s.zoom, lat: s.lat, lon: s.lon, z: 100, title: state.labelMode === 'none' ? '' : name, open: () => openIce(iceMark(id)),
+  return { of: iceMark(id), from: s.zoom, lat: s.lat, lon: s.lon, z: 100, title: state.labelMode === 'none' ? '' : name, open: () => { openIce(iceMark(id)); uncover(s); },
     html: `<div class="item dot ice${from}" data-ice="${iceMark(id)}"></div>${label(`near${from}`, name, 40)}` };
 });
 // By whom each number is for; where a line lists one number per ship, the first few show and the rest fold away.
@@ -9053,7 +9053,7 @@ function stationItems() {
   return [...iceDots(), ...Object.values(POIS).filter(isShown).map(p => {
     const on = order.has(p.id), start = p.id === state.origin || p.id === state.end;
     return {
-      of: p.id, from: on ? 0 : p.zoom, lat: p.lat, lon: p.lon, z: start ? 3000 : on ? 2000 : 0, title: state.labelMode === 'none' ? '' : mapName(p), open: () => openCard(p.id),
+      of: p.id, from: on ? 0 : p.zoom, lat: p.lat, lon: p.lon, z: start ? 3000 : on ? 2000 : 0, title: state.labelMode === 'none' ? '' : mapName(p), open: () => { openCard(p.id); uncover(p); },
       html: on ? `<div class="item">${pinHtml(p.id, 'div')}</div>${label('poi', mapName(p), start ? 5 : CITY_MICRO[p.id] ? 20 : 30)}`
         : `<div class="item dot ${p.type}${p.zoom ? ` from${p.zoom}` : ''}" data-stop="${p.id}"></div>`
     };
@@ -9154,11 +9154,11 @@ function zonePopup(z) {
 }
 const shortSight = a => state.lang.startsWith('zh') ? content(a.name.match(NAME_SPLIT)?.[1] || a.name) : sightName(a);
 function microItems({ cities, unis, ports, sights }) {
-  const items = sights.map(({ id, a }) => ({ lat: a.lat, lon: a.lon, z: 0, title: state.labelMode === 'none' ? '' : shortSight(a), open: () => openCard(id, a.id), html: '<div class="item spot sight clear"></div>' }));
-  for (const p of unis) items.push({ lat: p.lat, lon: p.lon, z: 310, title: mapName(p), open: () => openCard(p.id), html: `<div class="item dot campus"></div>${label('near', mapName(p), 9)}` });
+  const items = sights.map(({ id, a }) => ({ lat: a.lat, lon: a.lon, z: 0, title: state.labelMode === 'none' ? '' : shortSight(a), open: () => { openCard(id, a.id); uncover(a); }, html: '<div class="item spot sight clear"></div>' }));
+  for (const p of unis) items.push({ lat: p.lat, lon: p.lon, z: 310, title: mapName(p), open: () => { openCard(p.id); uncover(p); }, html: `<div class="item dot campus"></div>${label('near', mapName(p), 9)}` });
   for (const p of ports) for (const x of CRUISE.ports[p.id].terminals) {
     const name = CRUISE.ports[p.id].terminals.length > 1 ? guideName(x.name) : mapName(p);
-    items.push({ lat: x.lat, lon: x.lon, z: 320, title: name, open: () => openCard(p.id), html: `<div class="item dot port"></div>${label('near', name, 9)}` });
+    items.push({ lat: x.lat, lon: x.lon, z: 320, title: name, open: () => { openCard(p.id); uncover(x); }, html: `<div class="item dot port"></div>${label('near', name, 9)}` });
   }
   for (const id of cities) {
     for (const z of CITY_MICRO[id]?.zones || []) {
@@ -9179,11 +9179,11 @@ function microItems({ cities, unis, ports, sights }) {
     (AIR.rides[id] || []).forEach((r, i) => r.from.lat != null && (fields[`${r.from.lat.toFixed(2)},${r.from.lon.toFixed(2)}`] ||= []).push({ r, i }));
     for (const list of Object.values(fields)) {
       const { r, i } = list[0], title = list.length > 1 ? `${t('air')} ${list.length}` : rideName(r);
-      items.push({ lat: r.from.lat, lon: r.from.lon, z: 280, title, open: () => { openCard(id, null, null, list.length > 1 ? null : i); if (list.length > 1) $('card').querySelector('.links.air').previousElementSibling.scrollIntoView(); }, html: `<div class="item spot air">${WINGS}</div>${label('near', title, 8)}` });
+      items.push({ lat: r.from.lat, lon: r.from.lon, z: 280, title, open: () => { openCard(id, null, null, list.length > 1 ? null : i); uncover(r.from); if (list.length > 1) $('card').querySelector('.links.air').previousElementSibling.scrollIntoView(); }, html: `<div class="item spot air">${WINGS}</div>${label('near', title, 8)}` });
     }
     (CITY_ATTRACTIONS[id] || []).forEach(a => {
       const name = shortSight(a);
-      items.push({ lat: a.lat, lon: a.lon, z: 300, title: name, open: () => openCard(id, a.id), html: `<div class="item spot sight"></div>${label('near', name, a.brief ? 13 : 10)}` });
+      items.push({ lat: a.lat, lon: a.lon, z: 300, title: name, open: () => { openCard(id, a.id); uncover(a); }, html: `<div class="item spot sight"></div>${label('near', name, a.brief ? 13 : 10)}` });
     });
   }
   return items;
@@ -9667,7 +9667,7 @@ const underTop = () => document.querySelector('.map-top').getBoundingClientRect(
 // Names stand above their pins and are wider than them. Where one would be cut off at the edge or by the buttons, what is
 // needed there comes off the margin across from it: the map moves, and the zoom stays as it was.
 const ruler = document.createElement('canvas').getContext('2d');
-const flatX = lon => (lon + 180) / 360 * 256, flatY = lat => 128 - 128 * Math.atanh(Math.sin(lat * Math.PI / 180)) / Math.PI;
+const flatX = lon => (lon + 180) / 360 * 256, flatY = lat => 128 - 128 * Math.atanh(Math.sin(lat * Math.PI / 180)) / Math.PI, latAt = y => Math.atan(Math.sinh(Math.PI * (1 - y / 128))) * 180 / Math.PI;
 function margins(pts, maxZoom) {
   const { width: whole, height, left: edge } = $('stage').getBoundingClientRect(), card = $('card').getBoundingClientRect(), aside = state.card?.ice && !isPhone() ? rtl() ? edge + whole - card.left : card.right - edge : 0;
   const width = whole - aside, top = underTop(), xs = pts.map(p => flatX(p[1])), ys = pts.map(p => flatY(p[0]));
@@ -9733,7 +9733,21 @@ function frame(pts, maxZoom) {
   const fits = (px, size) => size > 0 ? Math.log2(px / size) : maxZoom;
   const zoom = Math.min(maxZoom, Math.floor(Math.min(fits(box.width - left - 110, x1 - x0), fits(box.height - top - bottom - 110, y1 - y0))));
   const px = 2 ** zoom, cx = (x0 + x1) / 2 - side / 2 / px, cy = (y0 + y1) / 2 + (bottom - top) / 2 / px;
-  return { lat: Math.atan(Math.sinh(Math.PI * (1 - cy / 128))) * 180 / Math.PI, lon: cx / 256 * 360 - 180, zoom };
+  return { lat: latAt(cy), lon: cx / 256 * 360 - 180, zoom };
+}
+// The place of the open card: on a wide screen in the middle of what is left beside it, on a phone between the buttons and
+// the card, with room for the name above the pin. The card counts as high as it may still grow.
+const cardTop = () => $('card').getBoundingClientRect().bottom * (1 - parseFloat(getComputedStyle($('card')).maxHeight) / 100);
+function besideCard({ lat, lon }, zoom) {
+  if (!isPhone()) return frame([[lat, lon]], zoom);
+  const y = Math.min((underTop() + 11 + cardTop()) / 2, cardTop() - 13);
+  return { lat: latAt(flatY(lat) + ($('stage').getBoundingClientRect().height / 2 - y) / 2 ** zoom), lon, zoom };
+}
+// A pin was pressed. On a phone its card comes up over the lower part of the map, and must not hide the pin.
+function uncover(at) {
+  if (!isPhone()) return;
+  const v = engine().view(), y = $('stage').getBoundingClientRect().height / 2 + (flatY(at.lat) - flatY(v.lat)) * 2 ** v.zoom;
+  if (y + 13 > cardTop()) engine().setView(besideCard(at, v.zoom), true);
 }
 function flyToDrive(id) {
   const v = frame(ROADS.parks[id].drive.line.flatMap(core.decodeLine), 14);
