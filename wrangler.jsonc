@@ -3,7 +3,8 @@
   "name": "roadtripbutler",
   "compatibility_date": "2026-12-01",
   "assets": { "directory": "./" },
-  // Takes in what visitors report from a card. Requests for files never reach it.
+  // Takes in what visitors report from a card, the trips behind short links and the routes visitors offer. Requests for files never reach it.
+  // Its secret REVIEW_KEY, for /review, is set in the dashboard. Never name it here: a plain variable would replace the secret.
   "main": "src/worker.js",
   // Made by hand in the dashboard. The id is no secret: it opens nothing without the account.
   "d1_databases": [{ "binding": "DB", "database_name": "roadtripbutler-reports", "database_id": "ad6cb851-728d-4ec3-b563-9e8390d768d9" }],

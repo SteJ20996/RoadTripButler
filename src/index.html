@@ -233,6 +233,39 @@
   <div id="findBody"></div>
 </dialog>
 
+<dialog id="shareDialog" class="picker rows" aria-labelledby="shareTitle">
+  <header><h2 id="shareTitle" tabindex="-1" data-t="shareTrip"></h2><button type="button" class="x" data-close data-aria="close">×</button></header>
+  <div class="scroll">
+    <div id="shareAs" class="segmented">
+      <button type="button" data-as="link" data-t="shLink"></button>
+      <button type="button" data-as="picture" data-t="shPicture"></button>
+      <button type="button" data-as="pdf">PDF</button>
+      <button type="button" data-as="offer" data-t="ofTab"></button>
+    </div>
+    <p class="hint" id="shareHint"></p>
+    <div id="shareLinkRow"><input id="shareLink" readonly dir="ltr" data-aria="shLink" spellcheck="false"><button type="button" class="wide" id="shareCopyLink" data-t="shCopyLink"></button><p class="hint" data-t="shViewHint"></p></div>
+    <div id="shareShortBox"><label class="field-row"><span data-t="shShort"></span><input type="checkbox" id="shareShort"></label><p class="hint" id="shareShortHint"></p></div>
+    <div id="shareView"></div>
+    <label id="shareCodeRow" class="field-row"><span data-t="shCode"></span><input type="checkbox" id="shareCode" checked></label>
+    <div id="shareWords"><div class="row-between"><h3 id="shareWordsTitle" data-t="shWords"></h3><button type="button" class="link" id="shareCopy" data-t="shCopyWords"></button></div>
+      <textarea id="shareText" rows="8" aria-labelledby="shareWordsTitle" spellcheck="false"></textarea></div>
+    <p id="offerSays" role="status"></p>
+    <form id="offerForm" class="ask" novalidate>
+      <label><span data-t="ofTitle"></span><input name="title" type="text" maxlength="60" dir="auto"></label>
+      <label><span data-t="ofNote"></span><textarea name="note" rows="5" maxlength="500" dir="auto" data-ph="ofNoteHint"></textarea></label>
+      <label><span data-t="ofMonth"></span><select name="month" id="offerMonth"></select></label>
+      <label><span data-t="ofNick"></span><input name="nick" type="text" maxlength="30" dir="auto" autocomplete="off" placeholder=" "></label>
+      <input name="website" type="text" class="sr" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <small id="offerTerms"></small>
+    </form>
+  </div>
+  <footer><button type="button" class="wide primary" id="shareDo"></button><button type="button" class="wide" id="shareSend" data-t="xpShare" hidden></button></footer>
+</dialog>
+<dialog id="readDialog" aria-labelledby="readTitle">
+  <header><div><h2 id="readTitle" tabindex="-1"></h2><p id="readFacts"></p></div><button type="button" class="x" data-close data-aria="close">×</button></header>
+  <div id="readView" tabindex="0"></div>
+  <footer><button type="button" class="wide primary" id="readSave"></button><button type="button" class="wide" data-close data-t="xpOpen"></button></footer>
+</dialog>
 <dialog id="exportDialog" class="picker rows" aria-labelledby="exportTitle">
   <header><h2 id="exportTitle" tabindex="-1" data-t="xpButton"></h2><button type="button" class="x" data-close data-aria="close">×</button></header>
   <div class="scroll">

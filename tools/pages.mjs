@@ -143,11 +143,35 @@ export const tripsOf = (core, POIS) => core.TOURS.map(x => {
     shown: x.stops.length <= 12 ? [...new Set(trip.route)] : x.see };
 });
 
+// What a stop and a suggested route are called in a language.
+const FIELD = { ko: 'ko', ja: 'ja', 'fr-FR': 'fr', 'es-MX': 'es', 'pt-BR': 'pt', ar: 'ar' };
+export function namesIn(lang, { POIS, names, text: { PRESET_NAMES, LANG_COL }, toSimplified }) {
+  const zh = lang.startsWith('zh'), cn = s => lang === 'zh-CN' ? toSimplified(s) : s;
+  return {
+    stop: id => { const p = POIS[id]; return zh ? (lang === 'zh-CN' && p.cn) || cn(p.zh) : { ...names[id], ...p.i18n }[FIELD[lang]] || p.latinName; },
+    route: x => {
+      if (x.names) return zh ? cn(x.names[0]) : x.names[LANG_COL[lang]];
+      const name = zh ? cn(x.preset.label.replace(/^[\p{Extended_Pictographic}\p{Regional_Indicator}\uFE0F\u200D\s★]+/u, '')) : PRESET_NAMES[x.id][LANG_COL[lang] - 1].replace('{n}', x.preset.states.length);
+      return name.replace(/\s*[（(]\d+ 站[)）]/, '').replace(/ (\d+) 站[)）]/, ')');
+    }
+  };
+}
+// What the server knows of the places, to take in a trip and to say what it is (src/trips.js): each with where it is and its names, Chinese and
+// English always, another only where it differs from those; the routes, the cruises, and the few words of its own pages.
+export function serverPlaces({ core, data, names, text, toSimplified }) {
+  const { POIS } = data, langs = PAGES.map(p => p.lang), by = langs.map(lang => namesIn(lang, { POIS, names, text, toSimplified })), en = langs.indexOf('en');
+  const less = row => { const out = row.map((s, i) => i !== en && i !== 0 && s === row[langs[i] === 'zh-CN' ? 0 : en] ? 0 : s); while (!out.at(-1)) out.pop(); return out; };
+  const say = (key, lang) => { const s = text.STRINGS[key][text.LANG_COL[lang]]; return lang === 'zh-CN' ? toSimplified(s) : s; };
+  const away = Object.values(POIS).filter(core.advisedAgainst).map(p => p.id); // no route through these is shown to others
+  return { langs, away, pages: Object.fromEntries(ROUTE_PAGES.map(p => [p.lang, p.path])), words: Object.fromEntries(langs.map(l => [l, { open: say('xpOpen', l), gone: say('stGone', l), later: say('stLater', l) }])),
+    tours: Object.fromEntries(core.TOURS.map(x => [x.id, by.map(n => n.route(x))])), cruises: Object.fromEntries(Object.entries(data.CRUISE.ports).map(([id, p]) => [id, p.trips.filter(x => !x.ends_at).map(x => x.name)])),
+    at: Object.fromEntries(Object.values(POIS).map(p => [p.id, [+p.lat.toFixed(4), +p.lon.toFixed(4), ...less(by.map(n => n.stop(p.id)))]])) };
+}
+
 // The pages by file name. text: STRINGS, PRESET_NAMES and LANG_COL of src/i18n.js; toSimplified: src/simplified.js.
 // english: Chinese text → English, of data/english.txt.
 export function makePages({ core, data, names, text, toSimplified, english }) {
-  const { POIS } = data, { STRINGS, PRESET_NAMES, LANG_COL } = text;
-  const FIELD = { ko: 'ko', ja: 'ja', 'fr-FR': 'fr', 'es-MX': 'es', 'pt-BR': 'pt', ar: 'ar' };
+  const { POIS } = data, { STRINGS, LANG_COL } = text;
   const trips = tripsOf(core, POIS);
   const files = {}, HAN = /[\u3400-\u9fff]/;
   // The pages of the routes in one language, by file name.
@@ -186,12 +210,7 @@ export function makePages({ core, data, names, text, toSimplified, english }) {
     };
     const listed = x => { const lands = new Set(x.lands.map(iso => core.listedUnder(iso, lang))); return lands.size > 1 ? '' : [...lands][0]; }; // '' through several countries
     const country = iso => new Intl.DisplayNames([loc], { type: 'region' }).of(iso);
-    const stop = id => { const p = POIS[id]; return zh ? (lang === 'zh-CN' && p.cn) || cn(p.zh) : { ...names[id], ...p.i18n }[FIELD[lang]] || p.latinName; };
-    const route = x => {
-      if (x.names) return zh ? cn(x.names[0]) : x.names[LANG_COL[lang]];
-      const name = zh ? cn(x.preset.label.replace(/^[\p{Extended_Pictographic}\p{Regional_Indicator}\uFE0F\u200D\s★]+/u, '')) : PRESET_NAMES[x.id][LANG_COL[lang] - 1].replace('{n}', x.preset.states.length);
-      return name.replace(/\s*[（(]\d+ 站[)）]/, '').replace(/ (\d+) 站[)）]/, ')');
-    };
+    const { stop, route } = namesIn(lang, { POIS, names, text, toSimplified });
     const ownPages = ROUTE_PAGES.includes(page), onMap = x => `/#go?lang=${lang}&amp;tour=${x.id}`;
     const row = x => `<li><a href="${ownPages ? `/${path}/${slugOf(x.id)}` : onMap(x)}">${esc(route(x))}</a> <span>${esc(t('tourAbout', { days: unit(x.days, 'day', { unitDisplay: 'long' }) }))}</span>
 <small>${esc(x.shown.map(stop).map(apart).join(comma))}</small>
