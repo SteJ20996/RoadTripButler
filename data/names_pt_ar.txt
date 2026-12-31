@@ -1165,6 +1165,22 @@ stop|bodrum|Bodrum|بودروم
 stop|nairobi|Nairóbi|نيروبي
 stop|casablanca|Casablanca|الدار البيضاء
 stop|saopaulo|São Paulo|ساو باولو
+stop|sanantonio||سان أنطونيو
+stop|tampa||تامبا
+stop|memphis||ممفيس
+stop|cincinnati||سينسيناتي
+stop|sacramento||ساكرامنتو
+stop|edmonton||إدمونتون
+stop|glasgow||غلاسكو
+stop|birmingham||برمنغهام
+stop|turin|Turim|تورينو
+stop|toulouse||تولوز
+stop|leipzig||لايبزيغ
+stop|ankara|Ancara|أنقرة
+stop|curitiba||كوريتيبا
+stop|colombo||كولومبو
+stop|cebu|Cebu|سيبو
+stop|surabaya|Surabaia|سورابايا
 uni|u_49108|Instituto de Tecnologia de Massachusetts|معهد ماساتشوستس للتقانة
 uni|u_189022||كلية لندن الإمبراطورية
 uni|u_41506|Universidade Stanford|جامعة ستانفورد
@@ -1572,6 +1588,7 @@ area|OC-NZ-S|Ilha Sul|الجزيرة الجنوبية
 tour|ca_yt|Círculo Dourado do Yukon: Kluane, Haines e Skagway|الدائرة الذهبية في يوكون: كلوان وهينز وسكاغواي
 tour|na_year|América do Norte em 365 dias|أمريكا الشمالية في 365 يومًا
 tour|it_lakes|Lagos italianos e Dolomitas|البحيرات الإيطالية والدولوميت
+tour|it_northwest|Noroeste da Itália: Turim, Cinque Terre e Lago de Como|شمال غرب إيطاليا: تورينو وتشينكوي تيري وبحيرة كومو
 tour|it_tuscany|Toscana e Cinque Terre|توسكانا وتشينكوي تيري
 tour|it_south|Sul da Itália: de Nápoles à Puglia|جنوب إيطاليا: من نابولي إلى بوليا
 tour|fr_normandy|Normandia e castelos do Loire|نورماندي وقلاع اللوار
@@ -1582,9 +1599,11 @@ tour|es_andalusia|Andaluzia e as aldeias brancas|الأندلس والقرى ا�
 tour|es_north|Costa verde do norte da Espanha|الساحل الأخضر في شمال إسبانيا
 tour|gb_highlands|Terras Altas da Escócia e Skye|مرتفعات اسكتلندا وجزيرة سكاي
 tour|gb_southwest|Stonehenge, Cotswolds, Bath e Cornualha|ستونهنج وكوتسوولدز وباث وكورنوال
+tour|gb_heart|Coração da Inglaterra: Cotswolds, Birmingham e Peak District|وسط إنجلترا: كوتسوولدز وبرمنغهام وبيك ديستريكت
 tour|gb_parks|Parques nacionais da Inglaterra e do País de Gales|المتنزهات الوطنية في إنجلترا وويلز
 tour|de_romantic|Rota Romântica e Baviera|الطريق الرومانسي وبافاريا
 tour|de_rhine|Reno, Mosela e Floresta Negra|الراين وموزيل والغابة السوداء
+tour|de_saxony|Berlim, Leipzig e Dresden|برلين ولايبزيغ ودريسدن
 tour|ch_grand|Volta pela Suíça|جولة في سويسرا
 tour|at_alps|Áustria: de Viena aos Alpes|النمسا: من فيينا إلى جبال الألب
 tour|pt_all|Portugal de norte a sul|البرتغال من الشمال إلى الجنوب
@@ -1625,6 +1644,7 @@ tour|cl_elqui|Valparaíso e Vale do Elqui|فالبارايسو ووادي إلك
 tour|ar_ruta40|Ruta 40 da Argentina|الطريق 40 في الأرجنتين
 tour|br_gold|Rio, Paraty e Ouro Preto|ريو وباراتي وأورو بريتو
 tour|br_coast|São Paulo, Paraty e Rio: a Costa Verde|ساو باولو وباراتي وريو: الساحل الأخضر في البرازيل
+tour|br_south|Sul do Brasil: São Paulo, Curitiba e Florianópolis|جنوب البرازيل: ساو باولو وكوريتيبا وفلوريانوبوليس
 tour|ec_andes|Avenida dos Vulcões no Equador|شارع البراكين في الإكوادور
 tour|co_coffee|Região cafeeira da Colômbia|منطقة البن في كولومبيا
 tour|au_ocean|Great Ocean Road até Adelaide|طريق المحيط العظيم إلى أديلايد
@@ -1636,12 +1656,14 @@ tour|au_coral|Coral Coast da Austrália|ساحل المرجان في أسترا�
 tour|au_topend|Darwin e Kakadu|داروين وكاكادو
 tour|au_red|Centro Vermelho da Austrália|قلب أستراليا الأحمر
 tour|ca_rockies|Volta pelas Rochosas canadenses|جولة في جبال الروكي الكندية
+tour|ca_alberta|Volta de Alberta: Edmonton, Jasper, Banff e Calgary|جولة في ألبرتا: إدمونتون وجاسبر وبانف وكالغاري
 tour|ca_ontario|Volta por Ontário|جولة في أونتاريو
 tour|ca_quebec|Quebec e Gaspésia|كيبك وغاسبيزي
 tour|ca_maritimes|Províncias Marítimas do Canadá|المقاطعات البحرية الكندية
 tour|mx_yucatan|Península de Yucatán|شبه جزيرة يوكاتان
 tour|mx_bajio|México colonial|قلب المكسيك الاستعماري
 tour|us_ca1|Highway 1 da Califórnia|الطريق السريع 1 في كاليفورنيا
+tour|us_norcal|Norte da Califórnia: Napa, Sacramento, Tahoe e Yosemite|شمال كاليفورنيا: نابا وساكرامنتو وتاهو ويوسمايت
 tour|us_caparks|Sequoia, Kings Canyon e Yosemite|سيكويا وكينغز كانيون ويوسمايت
 tour|us_az|Volta pelo Arizona|جولة في أريزونا
 tour|us_ut5|Os cinco parques nacionais de Utah|متنزهات يوتا الوطنية الخمسة
@@ -1709,6 +1731,7 @@ tour|eu_benelux|Volta pelo Benelux|جولة في بنلوكس
 tour|vn_north|Norte do Vietnã: Ha Long, Ninh Binh e Sapa|شمال فيتنام: ها لونغ ونينه بينه وسا با
 tour|us_nv|Nevada: Great Basin e Lago Tahoe|نيفادا: غريت بيسن وبحيرة تاهو
 tour|us_tn|Tennessee: de Nashville às Smokies|تينيسي: من ناشفيل إلى سموكي ماونتنز
+tour|us_music|Rota da música: Nashville, Memphis e Nova Orleans|رحلة الموسيقى الأمريكية: ناشفيل وممفيس ونيو أورلينز
 tour|us_nc|Carolina do Norte: das montanhas aos Outer Banks|كارولاينا الشمالية: من الجبال إلى أوتر بانكس
 tour|cn_hulun|Hulunbuir, Mohe e Arxan|هولونبوير وموهي وأرشان
 tour|cn_ejina|Choupos de Ejina e Deserto de Badain Jaran|حور إيجينا وصحراء بادين جاران

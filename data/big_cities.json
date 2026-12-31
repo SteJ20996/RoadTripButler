@@ -13903,6 +13903,2503 @@
     ],
     "foods": []
    }
+  },
+  "sanantonio": {
+   "micro": {
+    "center": [
+     29.4252,
+     -98.4946
+    ],
+    "zoom": 12,
+    "zones": [
+     {
+      "name": "珍珠區與博物館河段 Pearl and Museum Reach",
+      "tier": "safe",
+      "score": 88,
+      "grade": "A",
+      "note": "老啤酒廠裡的餐廳和市集，沿河可走到藝術博物館",
+      "hotels": "Hotel Emma / Wyndham Garden San Antonio Riverwalk Museum Reach",
+      "coords": [
+       [
+        29.4495,
+        -98.4885
+       ],
+       [
+        29.4495,
+        -98.474
+       ],
+       [
+        29.4343,
+        -98.474
+       ],
+       [
+        29.4343,
+        -98.4885
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Get to know San Antonio's 6 coolest neighborhoods (Lonely Planet, 3/2023)",
+        "url": "https://www.lonelyplanet.com/articles/best-neighborhoods-san-antonio"
+       },
+       {
+        "title": "Where to Stay in San Antonio (The Broke Backpacker, 8/2026)",
+        "url": "https://www.thebrokebackpacker.com/where-to-stay-in-san-antonio-usa/"
+       },
+       {
+        "title": "Spend a Day at San Antonio's Pearl (Visit San Antonio)",
+        "url": "https://www.visitsanantonio.com/blog/post/spend-a-day-at-pearl-in-san-antonio/"
+       }
+      ],
+      "checked": "2026-12-31"
+     },
+     {
+      "name": "威廉國王與南城 King William and Southtown",
+      "tier": "safe",
+      "score": 86,
+      "grade": "A",
+      "note": "老宅改的民宿區，走路就有餐廳、畫廊和河邊小徑",
+      "hotels": "Noble Inns (The Oge House, Jackson House) / Brackenridge House Bed & Breakfast",
+      "coords": [
+       [
+        29.4182,
+        -98.4995
+       ],
+       [
+        29.4182,
+        -98.4865
+       ],
+       [
+        29.4065,
+        -98.4865
+       ],
+       [
+        29.4065,
+        -98.4995
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Get to know San Antonio's 6 coolest neighborhoods (Lonely Planet, 3/2023)",
+        "url": "https://www.lonelyplanet.com/articles/best-neighborhoods-san-antonio"
+       },
+       {
+        "title": "Where to Stay in San Antonio (Destinationless Travel, 10/2026)",
+        "url": "https://destinationlesstravel.com/where-to-stay-in-san-antonio-texas/"
+       },
+       {
+        "title": "Inns & B&Bs (Visit San Antonio)",
+        "url": "https://www.visitsanantonio.com/places-to-stay/inns-and-bnbs/"
+       }
+      ],
+      "checked": "2026-12-31"
+     },
+     {
+      "name": "拉坎特拉購物區 The Rim and La Cantera parking lots",
+      "tier": "warn",
+      "score": 60,
+      "grade": "C+",
+      "note": "購物區停車場：2025 年到十一月為止，記錄 63 起與 15 起車內竊盜",
+      "advice": "下車前把背包、現金都帶走，車裡什麼都別留",
+      "coords": [
+       [
+        29.6175,
+        -98.622
+       ],
+       [
+        29.6175,
+        -98.592
+       ],
+       [
+        29.588,
+        -98.592
+       ],
+       [
+        29.588,
+        -98.622
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Interactive map shows car burglaries at popular San Antonio shopping centers (KSAT, 11/2025)",
+        "url": "https://www.ksat.com/news/local/2025/11/26/interactive-map-shows-car-burglaries-at-popular-san-antonio-shopping-centers/"
+       },
+       {
+        "title": "In crowded holiday parking lots, SAPD says thieves are hunting for guns, not gifts (San Antonio Report, 12/2025)",
+        "url": "https://sanantonioreport.org/holiday-parking-lots-sapd-says-thieves-are-hunting-for-guns-not-gifts/"
+       },
+       {
+        "title": "SAPD warning of potential summer spike in car burglaries (KSAT, 6/2026)",
+        "url": "https://www.ksat.com/news/local/2026/06/17/sapd-warning-of-potential-summer-spike-in-car-burglaries-gun-thefts/"
+       }
+      ],
+      "checked": "2026-12-31"
+     }
+    ],
+    "viral": [
+     {
+      "name": "商業街橋下的彩色陽傘 Casa Rio, River Walk",
+      "lat": 29.42388,
+      "lon": -98.48873
+     },
+     {
+      "name": "聖荷西教堂 Mission San José",
+      "lat": 29.36222,
+      "lon": -98.47972
+     }
+    ],
+    "foods": []
+   }
+  },
+  "tampa": {
+   "micro": {
+    "center": [
+     27.9475,
+     -82.4584
+    ],
+    "zoom": 12,
+    "zones": [
+     {
+      "name": "河濱步道與水街 Riverwalk and Water Street",
+      "tier": "safe",
+      "score": 91,
+      "grade": "A+",
+      "note": "旅館新，走路就到河邊、博物館和 Sparkman Wharf",
+      "hotels": "Tampa Marriott Water Street / Hyatt Place Tampa Downtown",
+      "coords": [
+       [
+        27.953,
+        -82.4625
+       ],
+       [
+        27.953,
+        -82.4455
+       ],
+       [
+        27.9385,
+        -82.4455
+       ],
+       [
+        27.9385,
+        -82.4625
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Where to Stay in Tampa (Destinationless Travel, 10/2026)",
+        "url": "https://destinationlesstravel.com/where-to-stay-in-tampa-florida/"
+       },
+       {
+        "title": "Where to Stay in Tampa Bay: A Visitors Guide (Tampa International Airport, 8/2026)",
+        "url": "https://www.tampaairport.com/news/where-stay-tampa-bay-a-visitors-guide"
+       }
+      ],
+      "checked": "2026-12-31"
+     },
+     {
+      "name": "聖彼得堡海濱市中心 Downtown St. Petersburg waterfront",
+      "tier": "safe",
+      "score": 89,
+      "grade": "A",
+      "note": "走路就到碼頭和達利美術館，傍晚沿海灣散步",
+      "hotels": "The Birchwood / The Vinoy Resort & Golf Club",
+      "coords": [
+       [
+        27.7805,
+        -82.6425
+       ],
+       [
+        27.7805,
+        -82.624
+       ],
+       [
+        27.764,
+        -82.624
+       ],
+       [
+        27.764,
+        -82.6425
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Where to Stay in Tampa Bay: A Visitors Guide (Tampa International Airport, 8/2026)",
+        "url": "https://www.tampaairport.com/news/where-stay-tampa-bay-a-visitors-guide"
+       },
+       {
+        "title": "Where to Stay in St. Petersburg, Florida (Treksplorer, 7/2025)",
+        "url": "https://www.treksplorer.com/where-to-stay-in-st-petersburg-fl-usa/"
+       }
+      ],
+      "checked": "2026-12-31"
+     },
+     {
+      "name": "伊波市第七大道深夜 7th Avenue in Ybor City, late at night",
+      "tier": "warn",
+      "score": 54,
+      "grade": "C",
+      "note": "2023 年 10 月槍擊 2 死；2025 年 7 月凌晨又有人中槍，十一月飆車撞死 4 人",
+      "advice": "白天和晚餐時間照常去，午夜後酒吧散場前先離開",
+      "coords": [
+       [
+        27.9632,
+        -82.445
+       ],
+       [
+        27.9632,
+        -82.4345
+       ],
+       [
+        27.958,
+        -82.4345
+       ],
+       [
+        27.958,
+        -82.445
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Tampa Police Investigating Shooting on East 7th Avenue (City of Tampa, 7/12/2025)",
+        "url": "https://www.tampa.gov/news/2025-07/tampa-police-investigating-shooting-east-7th-avenue-170596"
+       },
+       {
+        "title": "Late-night shooting in a crowded Tampa street (PBS NewsHour/AP, 10/2023)",
+        "url": "https://www.pbs.org/newshour/nation/late-night-shooting-in-a-crowded-tampa-street-kills-2-people-and-injures-18"
+       },
+       {
+        "title": "Ybor City marks one year since deadly crash as safety changes continue (FOX 13, 11/2026)",
+        "url": "https://www.fox13news.com/news/ybor-city-marks-one-year-since-deadly-crash-safety-changes-continue"
+       }
+      ],
+      "checked": "2026-12-31"
+     }
+    ],
+    "viral": [
+     {
+      "name": "柯蒂斯希克森公園看河對岸 Curtis Hixon Waterfront Park",
+      "lat": 27.94892,
+      "lon": -82.46056
+     },
+     {
+      "name": "60 號碼頭夕陽 Pier 60",
+      "lat": 27.97714,
+      "lon": -82.83007
+     }
+    ],
+    "foods": []
+   }
+  },
+  "memphis": {
+   "micro": {
+    "center": [
+     35.1467,
+     -90.0518
+    ],
+    "zoom": 12,
+    "zones": [
+     {
+      "name": "南大街藝術區 South Main Arts District",
+      "tier": "safe",
+      "score": 84,
+      "grade": "A",
+      "note": "老倉庫改的旅館和餐廳，走路就到民權博物館",
+      "hotels": "The Central Station Hotel / ARRIVE Memphis",
+      "coords": [
+       [
+        35.1372,
+        -90.066
+       ],
+       [
+        35.1372,
+        -90.0555
+       ],
+       [
+        35.1285,
+        -90.0555
+       ],
+       [
+        35.1285,
+        -90.066
+       ]
+      ],
+      "sources": [
+       {
+        "title": "5 of the Best Neighborhoods in Memphis (Lonely Planet, 3/2024)",
+        "url": "https://www.lonelyplanet.com/articles/best-neighborhoods-in-memphis"
+       },
+       {
+        "title": "Where to Stay in Memphis (Treksplorer, 7/2025)",
+        "url": "https://www.treksplorer.com/where-to-stay-in-memphis-usa/"
+       }
+      ],
+      "checked": "2026-12-31"
+     },
+     {
+      "name": "中城與歐弗頓廣場 Midtown and Overton Square",
+      "tier": "safe",
+      "score": 82,
+      "grade": "B",
+      "note": "劇場、音樂餐廳和公園，比市中心安靜",
+      "hotels": "The Memphian / Best Western Plus Gen X Inn",
+      "coords": [
+       [
+        35.1495,
+        -90.0225
+       ],
+       [
+        35.1495,
+        -89.986
+       ],
+       [
+        35.13,
+        -89.986
+       ],
+       [
+        35.13,
+        -90.0225
+       ]
+      ],
+      "sources": [
+       {
+        "title": "5 of the Best Neighborhoods in Memphis (Lonely Planet, 3/2024)",
+        "url": "https://www.lonelyplanet.com/articles/best-neighborhoods-in-memphis"
+       },
+       {
+        "title": "Where to Stay in Memphis (Treksplorer, 7/2025)",
+        "url": "https://www.treksplorer.com/where-to-stay-in-memphis-usa/"
+       },
+       {
+        "title": "Where to Stay in Memphis (The Broke Backpacker, 8/2026)",
+        "url": "https://www.thebrokebackpacker.com/where-to-stay-in-memphis-usa/"
+       }
+      ],
+      "checked": "2026-12-31"
+     },
+     {
+      "name": "畢爾街深夜 Beale Street, late at night",
+      "tier": "warn",
+      "score": 54,
+      "grade": "C",
+      "note": "2025 年 9 月和 2026 年 3 月，深夜都有人在這條街一帶中槍",
+      "advice": "看完表演就走，23:00 後別留在街上",
+      "coords": [
+       [
+        35.1421,
+        -90.0555
+       ],
+       [
+        35.1421,
+        -90.0475
+       ],
+       [
+        35.1378,
+        -90.0475
+       ],
+       [
+        35.1378,
+        -90.0555
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Aggravated Assault: Rufus Thomas and Beale Alley (Memphis Police, 4/2026)",
+        "url": "https://www.memphispolice.org/news/aggravated-assault-rufus-thomas-and-beale-alley/"
+       },
+       {
+        "title": "Aggravated Assault: 100 Block of Beale Street (Memphis Police, 9/2025)",
+        "url": "https://www.memphispolice.org/news/aggravated-assault-100-block-of-beale-street/"
+       },
+       {
+        "title": "Teen shot on Beale amid 901 Day celebrations (Daily Memphian, 9/2025)",
+        "url": "https://dailymemphian.com/article/54697/teen-shot-on-beale-amid-901-day-celebrations"
+       },
+       {
+        "title": "Frequently Asked Questions (Beale Street, Downtown Memphis Commission)",
+        "url": "https://bealestreet.com/visit/faq"
+       }
+      ],
+      "checked": "2026-12-31"
+     }
+    ],
+    "viral": [
+     {
+      "name": "畢爾街霓虹燈 Beale Street",
+      "lat": 35.13959,
+      "lon": -90.05178
+     },
+     {
+      "name": "洛林汽車旅館陽台 Lorraine Motel",
+      "lat": 35.1346,
+      "lon": -90.05788
+     }
+    ],
+    "foods": []
+   }
+  },
+  "cincinnati": {
+   "micro": {
+    "center": [
+     39.1012,
+     -84.512
+    ],
+    "zoom": 12,
+    "zones": [
+     {
+      "name": "科文頓河岸與主街村 Covington riverfront and MainStrasse",
+      "tier": "safe",
+      "score": 89,
+      "grade": "A",
+      "note": "肯塔基州這岸的老屋和德式小街，走吊橋就到市中心",
+      "hotels": "Hotel Covington / Cincinnati Marriott at RiverCenter",
+      "coords": [
+       [
+        39.0915,
+        -84.523
+       ],
+       [
+        39.0915,
+        -84.503
+       ],
+       [
+        39.0765,
+        -84.503
+       ],
+       [
+        39.0765,
+        -84.523
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Where to Stay in Cincinnati (Treksplorer, 7/2025)",
+        "url": "https://www.treksplorer.com/where-to-stay-in-cincinnati-oh-usa/"
+       },
+       {
+        "title": "Covington (meetNKY, tourist board)",
+        "url": "https://www.meetnky.com/cities/covington/"
+       }
+      ],
+      "checked": "2026-12-31"
+     },
+     {
+      "name": "亞當斯山與伊甸公園 Mount Adams and Eden Park",
+      "tier": "safe",
+      "score": 87,
+      "grade": "A",
+      "note": "山坡上的彩色老屋和小餐館，看得到河，旁邊就是藝術博物館",
+      "hotels": "The Lytle Park Hotel / SpringHill Suites Cincinnati Midtown",
+      "coords": [
+       [
+        39.119,
+        -84.5055
+       ],
+       [
+        39.119,
+        -84.488
+       ],
+       [
+        39.1,
+        -84.488
+       ],
+       [
+        39.1,
+        -84.5055
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Best neighborhoods in Cincinnati (Lonely Planet)",
+        "url": "https://www.lonelyplanet.com/articles/best-neighborhoods-in-cincinnati"
+       },
+       {
+        "title": "Where to Stay in Cincinnati (Treksplorer, 7/2025)",
+        "url": "https://www.treksplorer.com/where-to-stay-in-cincinnati-oh-usa/"
+       }
+      ],
+      "checked": "2026-12-31"
+     },
+     {
+      "name": "東麥克米肯大道與葡萄街北段 East McMicken Avenue and upper Vine",
+      "tier": "warn",
+      "score": 48,
+      "grade": "C-",
+      "note": "警方長年列為槍擊熱點，2026 年 3 月附近又有槍擊；市府說致命槍擊已大幅減少",
+      "advice": "芬利市場白天照逛，天黑後別往市場東邊走",
+      "coords": [
+       [
+        39.1185,
+        -84.5172
+       ],
+       [
+        39.1185,
+        -84.5105
+       ],
+       [
+        39.1135,
+        -84.5105
+       ],
+       [
+        39.1135,
+        -84.5172
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Reducing Shootings in North OTR (Cincinnati Police and city manager's office)",
+        "url": "https://www.cincinnati-oh.gov/sites/police/assets/Problem%20Solving/17-Reducing-Shootings-in-North-OTR---OTR-PIVOT.pdf"
+       },
+       {
+        "title": "Police turn to new plan for curbing violence along East McMicken (WCPO, 2/2022)",
+        "url": "https://www.wcpo.com/news/local-news/hamilton-county/cincinnati/over-the-rhine/police-turn-to-new-plan-for-curbing-violence-along-east-mcmicken-in-otr"
+       },
+       {
+        "title": "Over-the-Rhine: 25 years after Cincinnati riots (WCPO, 4/2026)",
+        "url": "https://www.wcpo.com/news/local-news/i-team/over-the-rhine-25-years-after-cincinnati-riots-where-is-it-now-and-what-is-its-future"
+       },
+       {
+        "title": "Cincinnati on Track for 20-Year Low in Homicides (City of Cincinnati, 10/2026)",
+        "url": "https://www.cincinnati-oh.gov/cityofcincinnati/display-objects/banners/cincinnati-on-track-for-20-year-low-in-homicides-as-act-for-cincy-delivers-results/"
+       }
+      ],
+      "checked": "2026-12-31"
+     },
+     {
+      "name": "噴泉廣場與政府廣場夜間 Fountain and Government Squares, night",
+      "tier": "warn",
+      "score": 54,
+      "grade": "C",
+      "note": "2025 年 10 月晚上有 2 人在廣場中槍，市長加派警力",
+      "advice": "白天沒問題；晚上看完表演就回旅館，別久留",
+      "coords": [
+       [
+        39.1042,
+        -84.5158
+       ],
+       [
+        39.1042,
+        -84.51
+       ],
+       [
+        39.0998,
+        -84.51
+       ],
+       [
+        39.0998,
+        -84.5158
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Mayor announces police 'show of force' at Fountain Square (WVXU, 10/2025)",
+        "url": "https://www.wvxu.org/local-news/2025-10-14/mayor-pureval-6-p-m-curfew-fountain-square"
+       },
+       {
+        "title": "Officials announce changes to safety plan after Fountain Square shooting (WCPO, 10/2025)",
+        "url": "https://www.wcpo.com/news/local-news/hamilton-county/cincinnati/police-2-people-shot-including-juvenile-on-fountain-square"
+       },
+       {
+        "title": "New Citywide Curfew and Special Curfew District for Unaccompanied Minors (City of Cincinnati)",
+        "url": "https://www.cincinnati-oh.gov/cityofcincinnati/display-objects/banners/new-citywide-curfew-and-special-curfew-district-for-unaccompanied-minors-goes-into-effect-this-weekend/"
+       }
+      ],
+      "checked": "2026-12-31"
+     }
+    ],
+    "viral": [
+     {
+      "name": "羅布林吊橋與天際線 Roebling Bridge",
+      "lat": 39.09,
+      "lon": -84.5091
+     },
+     {
+      "name": "聯合車站正面 Union Terminal",
+      "lat": 39.1097,
+      "lon": -84.5362
+     }
+    ],
+    "foods": []
+   }
+  },
+  "sacramento": {
+   "micro": {
+    "center": [
+     38.5767,
+     -121.4934
+    ],
+    "zoom": 12,
+    "zones": [
+     {
+      "name": "市中心州議會周邊 Downtown around the Capitol",
+      "tier": "safe",
+      "score": 85,
+      "grade": "A",
+      "note": "走路可到州議會與會議中心，大飯店集中；K 街酒吧夜裡較吵",
+      "hotels": "The Citizen Hotel / Hyatt Regency Sacramento",
+      "coords": [
+       [
+        38.5825,
+        -121.496
+       ],
+       [
+        38.5825,
+        -121.487
+       ],
+       [
+        38.5735,
+        -121.487
+       ],
+       [
+        38.5735,
+        -121.496
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Lonely Planet: Best neighborhoods in Sacramento",
+        "url": "https://www.lonelyplanet.com/articles/best-neighborhoods-in-sacramento"
+       },
+       {
+        "title": "Visit Sacramento: Downtown hotels",
+        "url": "https://www.visitsacramento.com/hotels/downtown/"
+       }
+      ],
+      "checked": "2026-12-31"
+     },
+     {
+      "name": "中城 Midtown",
+      "tier": "safe",
+      "score": 83,
+      "grade": "B",
+      "note": "樹蔭下的老屋街區，咖啡館多，走路可到薩特堡與週六市集",
+      "hotels": "Hyatt House Sacramento Midtown / The Fort Sutter",
+      "coords": [
+       [
+        38.58,
+        -121.4855
+       ],
+       [
+        38.58,
+        -121.4685
+       ],
+       [
+        38.5695,
+        -121.4685
+       ],
+       [
+        38.5695,
+        -121.4855
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Lonely Planet: Best neighborhoods in Sacramento",
+        "url": "https://www.lonelyplanet.com/articles/best-neighborhoods-in-sacramento"
+       },
+       {
+        "title": "Visit Sacramento: Downtown-Midtown",
+        "url": "https://www.visitsacramento.com/plan/neighborhoods/downtown-midtown/"
+       }
+      ],
+      "checked": "2026-12-31"
+     },
+     {
+      "name": "老沙加緬度（深夜） Old Sacramento late at night",
+      "tier": "warn",
+      "score": 54,
+      "grade": "C",
+      "note": "2026 年 7 月底凌晨 5 人在 Front 街與 K 街口被刺傷，警方其後加強夜巡、限制車輛",
+      "advice": "白天放心逛，晚上 10 點以後少逗留，遇到口角就走開",
+      "coords": [
+       [
+        38.5865,
+        -121.509
+       ],
+       [
+        38.5865,
+        -121.5015
+       ],
+       [
+        38.579,
+        -121.5015
+       ],
+       [
+        38.579,
+        -121.509
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Circuit Magazine: Sacramento Adds Police and Private Patrols After Five Stabbings",
+        "url": "https://www.circuit-magazine.com/p/old-sacramento-security-patrols-stabbings"
+       },
+       {
+        "title": "Sacramento City Express: Weekend street closures to enhance safety in Old Sacramento",
+        "url": "https://sacramentocityexpress.com/2026/07/31/weekend-street-closures-to-enhance-safety-in-old-sacramento/"
+       }
+      ],
+      "checked": "2026-12-31"
+     }
+    ],
+    "viral": [
+     {
+      "name": "老城河濱步道看塔橋 Tower Bridge from the Old Sacramento riverfront",
+      "lat": 38.5816,
+      "lon": -121.5062
+     },
+     {
+      "name": "州議會大道看圓頂 State Capitol from 10th Street",
+      "lat": 38.57677,
+      "lon": -121.49492
+     }
+    ],
+    "foods": []
+   }
+  },
+  "edmonton": {
+   "micro": {
+    "center": [
+     53.5444,
+     -113.4909
+    ],
+    "zoom": 12,
+    "zones": [
+     {
+      "name": "市中心西段 Downtown, west of 101 Street",
+      "tier": "safe",
+      "score": 92,
+      "grade": "A+",
+      "note": "飯店多，走路可到省議會、美術館與河谷；夜裡走燈亮的大街",
+      "hotels": "Matrix Hotel / Chateau Lacombe Hotel",
+      "coords": [
+       [
+        53.545,
+        -113.509
+       ],
+       [
+        53.545,
+        -113.4935
+       ],
+       [
+        53.5375,
+        -113.4935
+       ],
+       [
+        53.5375,
+        -113.509
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Treksplorer: Where to Stay in Edmonton",
+        "url": "https://www.treksplorer.com/where-to-stay-in-edmonton-canada/"
+       }
+      ],
+      "checked": "2026-12-31"
+     },
+     {
+      "name": "西艾德蒙頓購物中心周邊 Around West Edmonton Mall",
+      "tier": "safe",
+      "score": 90,
+      "grade": "A+",
+      "note": "帶孩子方便，飯店就在商場裡或對街，停車容易",
+      "hotels": "Fantasyland Hotel / West Edmonton Mall Inn",
+      "coords": [
+       [
+        53.5275,
+        -113.632
+       ],
+       [
+        53.5275,
+        -113.614
+       ],
+       [
+        53.518,
+        -113.614
+       ],
+       [
+        53.518,
+        -113.632
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Treksplorer: Where to Stay in Edmonton",
+        "url": "https://www.treksplorer.com/where-to-stay-in-edmonton-canada/"
+       },
+       {
+        "title": "West Edmonton Mall: About",
+        "url": "https://www.wem.ca/about/"
+       }
+      ],
+      "checked": "2026-12-31"
+     },
+     {
+      "name": "懷特大道（深夜） Whyte Avenue late at night",
+      "tier": "warn",
+      "score": 54,
+      "grade": "C",
+      "note": "酒吧街。2026 年 7 月有人深夜在街上被毆打，2022 年一晚兩起槍擊",
+      "advice": "白天放心逛；酒吧散場前叫車離開，別捲入口角",
+      "coords": [
+       [
+        53.5215,
+        -113.5125
+       ],
+       [
+        53.5215,
+        -113.489
+       ],
+       [
+        53.5155,
+        -113.489
+       ],
+       [
+        53.5155,
+        -113.5125
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Edmonton Police Service: Suspect sought in July assault, Whyte Avenue area",
+        "url": "https://www.edmontonpolice.ca/News/MediaReleases/ATISept3"
+       },
+       {
+        "title": "CTV News Edmonton: 2 overnight Whyte Avenue shootings under investigation",
+        "url": "https://www.ctvnews.ca/edmonton/article/2-overnight-whyte-avenue-shootings-under-investigation/"
+       }
+      ],
+      "checked": "2026-12-31"
+     }
+    ],
+    "viral": [
+     {
+      "name": "玻璃金字塔與天際線 Muttart Conservatory lawn",
+      "lat": 53.5347,
+      "lon": -113.4757
+     },
+     {
+      "name": "河谷崖頂觀景台 The Promontory",
+      "lat": 53.53995,
+      "lon": -113.4889
+     }
+    ],
+    "foods": []
+   }
+  },
+  "glasgow": {
+   "micro": {
+    "center": [
+     55.8609,
+     -4.2514
+    ],
+    "zoom": 12,
+    "zones": [
+     {
+      "name": "西區 West End, Byres Road and Kelvingrove",
+      "tier": "safe",
+      "score": 90,
+      "grade": "A+",
+      "note": "林蔭街、博物館與餐廳多，搭地鐵進市中心，也在低排放區外",
+      "hotels": "The Alamo Guest House / Hotel du Vin One Devonshire Gardens",
+      "coords": [
+       [
+        55.8835,
+        -4.308
+       ],
+       [
+        55.8835,
+        -4.28
+       ],
+       [
+        55.8645,
+        -4.28
+       ],
+       [
+        55.8645,
+        -4.308
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Visit Glasgow: West End",
+        "url": "https://www.visitglasgow.com/neighbourhoods/west-end"
+       },
+       {
+        "title": "The Hotel Guru: Where to Stay in Glasgow",
+        "url": "https://www.thehotelguru.com/where-to-stay/glasgow"
+       },
+       {
+        "title": "Miss Tourist: Where to Stay in Glasgow",
+        "url": "https://misstourist.com/where-to-stay-in-glasgow-scotland/"
+       }
+      ],
+      "checked": "2026-12-31"
+     },
+     {
+      "name": "商人城 Merchant City, east of Queen Street",
+      "tier": "safe",
+      "score": 88,
+      "grade": "A",
+      "note": "老街屋裡的餐廳、酒吧與商店，走路可到主教座堂；週末夜裡吵",
+      "hotels": "AC Hotel by Marriott Glasgow / Fraser Suites Glasgow",
+      "coords": [
+       [
+        55.8618,
+        -4.2496
+       ],
+       [
+        55.8618,
+        -4.241
+       ],
+       [
+        55.8572,
+        -4.241
+       ],
+       [
+        55.8572,
+        -4.2496
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Visit Glasgow: Merchant City",
+        "url": "https://www.visitglasgow.com/neighbourhoods/merchant-city"
+       },
+       {
+        "title": "The Hotel Guru: Where to Stay in Glasgow",
+        "url": "https://www.thehotelguru.com/where-to-stay/glasgow"
+       },
+       {
+        "title": "Miss Tourist: Where to Stay in Glasgow",
+        "url": "https://misstourist.com/where-to-stay-in-glasgow-scotland/"
+       }
+      ],
+      "checked": "2026-12-31"
+     },
+     {
+      "name": "中央車站一帶（夜裡） Central Station to St Enoch at night",
+      "tier": "warn",
+      "score": 54,
+      "grade": "C",
+      "note": "警方 2026 年 3 月起設驅離區，點名車站、聯合街與廣場；女王街四月清晨有人被刺傷",
+      "advice": "白天正常逛；深夜別逗留，直接上車或叫車",
+      "coords": [
+       [
+        55.8612,
+        -4.2605
+       ],
+       [
+        55.8612,
+        -4.2508
+       ],
+       [
+        55.8562,
+        -4.2508
+       ],
+       [
+        55.8562,
+        -4.2605
+       ]
+      ],
+      "sources": [
+       {
+        "title": "STV News: Glasgow dispersal zone to remain in place",
+        "url": "https://news.stv.tv/west-central/glasgow-dispersal-zone-to-remain-in-place-with-powers-used-1300-in-three-months"
+       },
+       {
+        "title": "STV News: Two men in hospital after stabbings on Queen Street",
+        "url": "https://news.stv.tv/west-central/two-men-in-hospital-after-stabbings-on-queen-street-in-glasgow"
+       }
+      ],
+      "checked": "2026-12-31"
+     }
+    ],
+    "viral": [
+     {
+      "name": "墓園山頂 Glasgow Necropolis summit",
+      "lat": 55.8623,
+      "lon": -4.2318
+     },
+     {
+      "name": "聖蒙哥壁畫 St Mungo mural",
+      "lat": 55.86057,
+      "lon": -4.23882
+     }
+    ],
+    "foods": []
+   }
+  },
+  "birmingham": {
+   "micro": {
+    "center": [
+     52.4797,
+     -1.9027
+    ],
+    "zoom": 12,
+    "zones": [
+     {
+      "name": "科爾摩與主教座堂一帶 Colmore Row and the cathedral",
+      "tier": "safe",
+      "score": 90,
+      "grade": "A+",
+      "note": "辦公大樓與老旅館集中，走路到博物館、車站和商店街",
+      "hotels": "The Grand Hotel Birmingham / Hotel du Vin Birmingham",
+      "coords": [
+       [
+        52.4835,
+        -1.904
+       ],
+       [
+        52.4835,
+        -1.8935
+       ],
+       [
+        52.479,
+        -1.8935
+       ],
+       [
+        52.479,
+        -1.904
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Visit Birmingham: Birmingham Colmore",
+        "url": "https://visitbirmingham.com/inspire-me/areas/birmingham-colmore/"
+       },
+       {
+        "title": "The Hotel Guru: Where to Stay in Birmingham",
+        "url": "https://www.thehotelguru.com/where-to-stay/birmingham"
+       },
+       {
+        "title": "Miss Tourist: Where to Stay in Birmingham",
+        "url": "https://misstourist.com/where-to-stay-in-birmingham-england-uk/"
+       }
+      ],
+      "checked": "2026-12-31"
+     },
+     {
+      "name": "珠寶區與聖保羅廣場 Jewellery Quarter, St Paul's Square",
+      "tier": "safe",
+      "score": 88,
+      "grade": "A",
+      "note": "老工坊改的旅館、餐廳與酒館，晚上比市中心安靜",
+      "hotels": "Saint Pauls House / Bloc Hotel Birmingham",
+      "coords": [
+       [
+        52.4925,
+        -1.916
+       ],
+       [
+        52.4925,
+        -1.903
+       ],
+       [
+        52.4838,
+        -1.903
+       ],
+       [
+        52.4838,
+        -1.916
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Visit Birmingham: The Jewellery Quarter",
+        "url": "https://visitbirmingham.com/inspire-me/areas/the-jewellery-quarter/"
+       },
+       {
+        "title": "The Hotel Guru: Where to Stay in Birmingham",
+        "url": "https://www.thehotelguru.com/where-to-stay/birmingham"
+       },
+       {
+        "title": "Miss Tourist: Where to Stay in Birmingham",
+        "url": "https://misstourist.com/where-to-stay-in-birmingham-england-uk/"
+       }
+      ],
+      "checked": "2026-12-31"
+     },
+     {
+      "name": "布羅德街（深夜） Broad Street late at night",
+      "tier": "warn",
+      "score": 54,
+      "grade": "C",
+      "note": "夜店街。2026 年 1 月有人清晨在街上被打傷搶走手錶手機，2025 年元旦酒吧裡也有人被打斷下巴",
+      "advice": "白天與傍晚照常逛；深夜別露財，叫車回飯店",
+      "coords": [
+       [
+        52.4788,
+        -1.918
+       ],
+       [
+        52.4788,
+        -1.9075
+       ],
+       [
+        52.4728,
+        -1.9075
+       ],
+       [
+        52.4728,
+        -1.918
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Hits Radio Birmingham: Man injured after being attacked for valuable possessions",
+        "url": "https://www.hellorayo.co.uk/hits-radio/birmingham/news/man-injured-after-being-attacked-for-valuable-possessions-in-birmingham"
+       },
+       {
+        "title": "Hits Radio Birmingham: Teenager jailed following unprovoked attacks",
+        "url": "https://hellorayo.co.uk/hits-radio/birmingham/news/callum-bennett-birmingham-attacks"
+       }
+      ],
+      "checked": "2026-12-31"
+     }
+    ],
+    "viral": [
+     {
+      "name": "圖書館空中花園 Library of Birmingham terraces",
+      "lat": 52.47972,
+      "lon": -1.90833
+     },
+     {
+      "name": "煤氣街內港的窄船 Gas Street Basin narrowboats",
+      "lat": 52.4775,
+      "lon": -1.90944
+     }
+    ],
+    "foods": []
+   }
+  },
+  "turin": {
+   "micro": {
+    "center": [
+     45.0703,
+     7.6869
+    ],
+    "zoom": 12,
+    "zones": [
+     {
+      "name": "羅馬方格區 Quadrilatero Romano",
+      "tier": "safe",
+      "score": 88,
+      "grade": "A",
+      "note": "兩家指南推薦的最老街區，窄巷裡都是餐館和小店，走到王宮和市集；晚上較熱鬧。",
+      "hotels": "NH Torino Santo Stefano / Le Petit Hotel",
+      "coords": [
+       [
+        45.0772,
+        7.6755
+       ],
+       [
+        45.0772,
+        7.6848
+       ],
+       [
+        45.0715,
+        7.6848
+       ],
+       [
+        45.0715,
+        7.6755
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Turin's best neighborhoods (Lonely Planet)",
+        "url": "https://www.lonelyplanet.com/articles/best-neighborhoods-in-turin"
+       },
+       {
+        "title": "Where to Stay in Turin (The Hotel Guru)",
+        "url": "https://www.thehotelguru.com/where-to-stay/turin"
+       }
+      ],
+      "checked": "2026-12-31"
+     },
+     {
+      "name": "克羅切塔區 Crocetta",
+      "tier": "safe",
+      "score": 86,
+      "grade": "A",
+      "note": "三家指南推薦的安靜住宅區，林蔭大道和新藝術風格老屋，坐車很快到市中心。",
+      "hotels": "Art Hotel Boston / NH Torino Centro",
+      "coords": [
+       [
+        45.0672,
+        7.655
+       ],
+       [
+        45.0672,
+        7.673
+       ],
+       [
+        45.0505,
+        7.673
+       ],
+       [
+        45.0505,
+        7.655
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Turin's best neighborhoods (Lonely Planet)",
+        "url": "https://www.lonelyplanet.com/articles/best-neighborhoods-in-turin"
+       },
+       {
+        "title": "Where to Stay in Turin (The Hotel Guru)",
+        "url": "https://www.thehotelguru.com/where-to-stay/turin"
+       },
+       {
+        "title": "Where to Stay in Turin (Miss Tourist)",
+        "url": "https://misstourist.com/where-to-stay-in-turin-italy/"
+       }
+      ],
+      "checked": "2026-12-31"
+     },
+     {
+      "name": "聖薩爾瓦里奧與新門車站東側 San Salvario, east of Porta Nuova",
+      "tier": "warn",
+      "score": 54,
+      "grade": "C",
+      "note": "省督從 2026 年 3 月 31 日起列為加強巡邏區；指南提醒車站旁的街道深夜不太安心。",
+      "advice": "來酒吧街可以，回程走大路或叫車，別在車站旁小巷逗留。",
+      "coords": [
+       [
+        45.0615,
+        7.675
+       ],
+       [
+        45.0615,
+        7.686
+       ],
+       [
+        45.0525,
+        7.686
+       ],
+       [
+        45.0525,
+        7.675
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Provvedimento Prefetto su zone a vigilanza rafforzata (Prefettura di Torino, 3/2026)",
+        "url": "https://prefettura.interno.gov.it/it/prefetture/torino/notizie/decreto-sicurezza-provvedimento-prefetto-zone-vigilanza-rafforzata"
+       },
+       {
+        "title": "Quali sono le zone rosse di Torino? (deQuo)",
+        "url": "https://www.dequo.it/articoli/torino-zone-rosse"
+       },
+       {
+        "title": "Turin's best neighborhoods (Lonely Planet)",
+        "url": "https://www.lonelyplanet.com/articles/best-neighborhoods-in-turin"
+       }
+      ],
+      "checked": "2026-12-31"
+     },
+     {
+      "name": "朱利歐凱薩大道北段 Corso Giulio Cesare, north of the Dora",
+      "tier": "danger",
+      "score": 34,
+      "grade": "D-",
+      "note": "省督列為加強巡邏區；2026 年春天這條路上兩度有人被刺傷，其中一起和毒品買賣有關。",
+      "advice": "沒有遊客非看不可的景點，天黑後別來走；開車經過就好。",
+      "coords": [
+       [
+        45.099,
+        7.688
+       ],
+       [
+        45.099,
+        7.706
+       ],
+       [
+        45.084,
+        7.706
+       ],
+       [
+        45.084,
+        7.688
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Provvedimento Prefetto su zone a vigilanza rafforzata (Prefettura di Torino, 3/2026)",
+        "url": "https://prefettura.interno.gov.it/it/prefetture/torino/notizie/decreto-sicurezza-provvedimento-prefetto-zone-vigilanza-rafforzata"
+       },
+       {
+        "title": "Quali sono le zone rosse di Torino? (deQuo)",
+        "url": "https://www.dequo.it/articoli/torino-zone-rosse"
+       },
+       {
+        "title": "Lite con tre accoltellati in corso Giulio Cesare (TorinoToday, 4/2026)",
+        "url": "https://www.torinotoday.it/cronaca/lite-accoltellati-ristorante-giulio-cesare-3-aprile-2026.html"
+       },
+       {
+        "title": "Accoltellò un uomo in strada a Torino (ANSA, 6/2026)",
+        "url": "https://www.ansa.it/piemonte/notizie/2026/06/10/accoltello-un-uomo-in-strada-a-torino-dopo-una-lite-fermato-per-tentato_7858292a-3925-4759-96c8-ffd22e1cec04.html"
+       },
+       {
+        "title": "Tre controlli nelle zone rosse di Torino (TorinoToday, 11/2026)",
+        "url": "https://www.torinotoday.it/cronaca/controlli-zone-rosse-novembre-.html"
+       }
+      ],
+      "checked": "2026-12-31"
+     }
+    ],
+    "viral": [
+     {
+      "name": "卡布奇尼山 Monte dei Cappuccini",
+      "lat": 45.05972,
+      "lon": 7.69722
+     },
+     {
+      "name": "聖卡羅廣場 Piazza San Carlo",
+      "lat": 45.0677,
+      "lon": 7.6825
+     }
+    ],
+    "foods": []
+   }
+  },
+  "toulouse": {
+   "micro": {
+    "center": [
+     43.6045,
+     1.444
+    ],
+    "zoom": 12,
+    "zones": [
+     {
+      "name": "卡姆與聖艾蒂安 Carmes and Saint-Étienne",
+      "tier": "safe",
+      "score": 89,
+      "grade": "A",
+      "note": "三家指南推薦的老城南半邊，磚造豪宅、古董店和市場，走 10 分鐘到市政廳廣場。",
+      "hotels": "La Cour des Consuls / Hôtel Croix Baragnon",
+      "coords": [
+       [
+        43.6018,
+        1.4415
+       ],
+       [
+        43.6018,
+        1.454
+       ],
+       [
+        43.5945,
+        1.454
+       ],
+       [
+        43.5945,
+        1.4415
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Where to stay in Toulouse (Avygeo, 11/2026)",
+        "url": "https://www.avygeo.com/en/guide/europe/france/19355-toulouse/where-to-stay"
+       },
+       {
+        "title": "Where to Stay in Toulouse (The Broke Backpacker)",
+        "url": "https://www.thebrokebackpacker.com/where-to-stay-in-toulouse-france/"
+       },
+       {
+        "title": "The best neighborhoods in Toulouse (B&B Hotels)",
+        "url": "https://www.hotel-bb.com/en/guide/neighborhoods-toulouse"
+       }
+      ],
+      "checked": "2026-12-31"
+     },
+     {
+      "name": "聖西普里安 Saint-Cyprien",
+      "tier": "safe",
+      "score": 87,
+      "grade": "A",
+      "note": "三家指南推薦的左岸老街區，比市中心便宜，過新橋就到老城，有現代美術館和河岸草地。",
+      "hotels": "Hôtel Gascogne / Adagio Access Saint-Cyprien",
+      "coords": [
+       [
+        43.6015,
+        1.423
+       ],
+       [
+        43.6015,
+        1.4345
+       ],
+       [
+        43.5935,
+        1.4345
+       ],
+       [
+        43.5935,
+        1.423
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Where to stay in Toulouse (Avygeo, 11/2026)",
+        "url": "https://www.avygeo.com/en/guide/europe/france/19355-toulouse/where-to-stay"
+       },
+       {
+        "title": "Where to Stay in Toulouse (The Broke Backpacker)",
+        "url": "https://www.thebrokebackpacker.com/where-to-stay-in-toulouse-france/"
+       },
+       {
+        "title": "The best neighborhoods in Toulouse (B&B Hotels)",
+        "url": "https://www.hotel-bb.com/en/guide/neighborhoods-toulouse"
+       }
+      ],
+      "checked": "2026-12-31"
+     },
+     {
+      "name": "馬塔比奧車站與巴亞爾街 Matabiau station and Rue Bayard",
+      "tier": "warn",
+      "score": 54,
+      "grade": "C",
+      "note": "在地媒體和指南都提醒夜裡別逗留；2026 年 6 月 8 日警方在附近破獲販毒據點。",
+      "advice": "白天搭車沒問題。深夜走大路或搭地鐵，別坐在運河邊長椅，行李看緊。",
+      "coords": [
+       [
+        43.6165,
+        1.4478
+       ],
+       [
+        43.6165,
+        1.459
+       ],
+       [
+        43.608,
+        1.459
+       ],
+       [
+        43.608,
+        1.4478
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Toulouse : ces lieux qu'il vaut mieux éviter seul(e) ou tard le soir (Le Bonbon)",
+        "url": "https://lebonbon.fr/toulouse/news/toulouse-lieux-rues-eviter-tard-soir/"
+       },
+       {
+        "title": "Where to Stay in Toulouse (The Broke Backpacker)",
+        "url": "https://www.thebrokebackpacker.com/where-to-stay-in-toulouse-france/"
+       },
+       {
+        "title": "Point de deal démantelé rue Arnaud-Vidal (Info.fr, 6/2026)",
+        "url": "https://info.fr/toulouse-point-de-deal-demantele-rue-arnaud-vidal-saint-aubin-2026-06/"
+       }
+      ],
+      "checked": "2026-12-31"
+     },
+     {
+      "name": "雷內里與貝勒方丹 Reynerie and Bellefontaine",
+      "tier": "danger",
+      "score": 34,
+      "grade": "D-",
+      "note": "檢察官說販毒幫派在這裡搶地盤，2026 年 11 月 18 日和 12 月 12 日都有人被槍殺。",
+      "advice": "沒有遊客行程會經過，別把車停在這裡，天黑後不要進去。",
+      "coords": [
+       [
+        43.579,
+        1.39
+       ],
+       [
+        43.579,
+        1.412
+       ],
+       [
+        43.561,
+        1.412
+       ],
+       [
+        43.561,
+        1.39
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Un homme abattu à la Reynerie (ICI, 11/2026)",
+        "url": "https://www.ici.fr/occitanie/haute-garonne-31/toulouse/toulouse-un-homme-abattu-a-la-reynerie-le-sixieme-narchomicide-de-l-annee-8951456"
+       },
+       {
+        "title": "Un homme de 38 ans tué par balles à la Reynerie (franceinfo, 12/2026)",
+        "url": "https://www.franceinfo.fr/faits-divers/a-toulouse-un-homme-de-38-ans-tue-par-balles-dans-le-quartier-de-la-reynerie_8065247.html"
+       },
+       {
+        "title": "Nouvelle fusillade mortelle à la Reynerie (Toulouse FM, 11/2026)",
+        "url": "https://www.toulousefm.fr/nouvelle-fusillade-mortelle-sur-un-point-de-deal-de-la-reynerie"
+       }
+      ],
+      "checked": "2026-12-31"
+     }
+    ],
+    "viral": [
+     {
+      "name": "濾水草地看新橋 Prairie des Filtres",
+      "lat": 43.59521,
+      "lon": 1.436
+     },
+     {
+      "name": "市政廳廣場 Place du Capitole",
+      "lat": 43.6043,
+      "lon": 1.4434
+     }
+    ],
+    "foods": []
+   }
+  },
+  "leipzig": {
+   "micro": {
+    "center": [
+     51.3406,
+     12.3747
+    ],
+    "zoom": 12,
+    "zones": [
+     {
+      "name": "環線內老城 Old town inside the ring",
+      "tier": "safe",
+      "score": 91,
+      "grade": "A+",
+      "note": "三家指南推薦第一次來的人住這裡，教堂、博物館和拱廊都走路到得了。",
+      "hotels": "Hotel Fregehaus / Steigenberger Handelshof",
+      "coords": [
+       [
+        51.3425,
+        12.369
+       ],
+       [
+        51.3425,
+        12.381
+       ],
+       [
+        51.3362,
+        12.381
+       ],
+       [
+        51.3362,
+        12.369
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Where to Stay in Leipzig (22places)",
+        "url": "https://www.22places.com/where-to-stay-in-leipzig/"
+       },
+       {
+        "title": "The best hotels in Leipzig (The Hotel Guru)",
+        "url": "https://www.thehotelguru.com/best-hotels-in/germany/leipzig"
+       },
+       {
+        "title": "Where to Stay in Leipzig (360nations)",
+        "url": "https://360nations.com/europe/germany/cities/leipzig/where-to-stay.html"
+       }
+      ],
+      "checked": "2026-12-31"
+     },
+     {
+      "name": "普拉格維茨 Plagwitz",
+      "tier": "safe",
+      "score": 89,
+      "grade": "A",
+      "note": "觀光局和兩家指南推薦的西區，運河邊的舊工廠改成咖啡館和小店，搭電車進老城。",
+      "hotels": "Philippus Inklusionshotel / Meisterzimmer",
+      "coords": [
+       [
+        51.335,
+        12.3165
+       ],
+       [
+        51.335,
+        12.342
+       ],
+       [
+        51.324,
+        12.342
+       ],
+       [
+        51.324,
+        12.3165
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Leipzig's trendy districts (Leipzig Travel)",
+        "url": "https://www.leipzig.travel/en/experience/leipzigs-trendy-districts"
+       },
+       {
+        "title": "Where to Stay in Leipzig (22places)",
+        "url": "https://www.22places.com/where-to-stay-in-leipzig/"
+       },
+       {
+        "title": "Where to Stay in Leipzig (360nations)",
+        "url": "https://360nations.com/europe/germany/cities/leipzig/where-to-stay.html"
+       }
+      ],
+      "checked": "2026-12-31"
+     },
+     {
+      "name": "中央車站周邊 Around the central station",
+      "tier": "warn",
+      "score": 48,
+      "grade": "C-",
+      "note": "《自由報》報導一年 859 件暴力案，全德車站最多；聯邦警察 2026 年秋天反覆加強臨檢。",
+      "advice": "白天轉車、購物沒問題。深夜別在出入口和月台逗留，行李不離手，別帶刀具。",
+      "coords": [
+       [
+        51.35,
+        12.3755
+       ],
+       [
+        51.35,
+        12.388
+       ],
+       [
+        51.3435,
+        12.388
+       ],
+       [
+        51.3435,
+        12.3755
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Leipzig gefährlichster Bahnhof Deutschlands (Freie Presse)",
+        "url": "https://www.freiepresse.de/nachrichten/sachsen/leipzig-gefaehrlichster-bahnhof-deutschlands-bahn-will-jetzt-aufruesten-artikel14144429"
+       },
+       {
+        "title": "Schwerpunkteinsatz im Hauptbahnhof Leipzig (Bundespolizei, 9/2026)",
+        "url": "https://www.presseportal.de/blaulicht/pm/74165/6357199"
+       },
+       {
+        "title": "Schwerpunkteinsatz zur Gewaltprävention, Bilanz Hauptbahnhof (L-IZ, 11/2026)",
+        "url": "https://www.l-iz.de/melder/polizeimelder/2026/11/schwerpunkteinsatz-zur-gewaltpraevention-bilanz-fuer-den-leipziger-hauptbahnhof-676273"
+       }
+      ],
+      "checked": "2026-12-31"
+     },
+     {
+      "name": "鐵路街 Eisenbahnstraße",
+      "tier": "warn",
+      "score": 48,
+      "grade": "C-",
+      "note": "禁帶武器區 2025 年 8 月 21 日取消，內政部長仍稱犯罪熱點；2026 年 9 月 16 日有人遭多人圍攻重傷。",
+      "advice": "白天逛街吃飯人很多。深夜避開爭吵和小巷，不要接話買賣毒品。",
+      "coords": [
+       [
+        51.349,
+        12.393
+       ],
+       [
+        51.349,
+        12.414
+       ],
+       [
+        51.3425,
+        12.414
+       ],
+       [
+        51.3425,
+        12.393
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Waffenverbotszone an Eisenbahnstraße aufgehoben (Radio Leipzig, 2025)",
+        "url": "https://www.radioleipzig.de/beitrag/jetzt-ist-es-offiziell-waffenverbotszone-an-eisenbahnstrasse-aufgehoben-874851/"
+       },
+       {
+        "title": "Polizeibericht 17. September 2026 (L-IZ)",
+        "url": "https://www.l-iz.de/melder/polizeimelder/2026/09/polizeibericht-17-september-35-jahriger-angegriffen-schwer-verletzt-eisenbahnstrasse-autodieb-fahndungserfolg-untersuchungshaft-670917"
+       },
+       {
+        "title": "Is Leipzig Safe? (Travel Safe Abroad)",
+        "url": "https://www.travelsafe-abroad.com/germany/leipzig/"
+       }
+      ],
+      "checked": "2026-12-31"
+     }
+    ],
+    "viral": [
+     {
+      "name": "淚之湖前的紀念碑 See der Tränen",
+      "lat": 51.3141,
+      "lon": 12.4105
+     },
+     {
+      "name": "市集廣場與老市政廳 Altes Rathaus",
+      "lat": 51.3404,
+      "lon": 12.3751
+     }
+    ],
+    "foods": []
+   }
+  },
+  "ankara": {
+   "micro": {
+    "center": [
+     39.9417,
+     32.8547
+    ],
+    "zoom": 12,
+    "zones": [
+     {
+      "name": "卡瓦克勒代雷 Kavaklıdere and Tunalı Hilmi",
+      "tier": "safe",
+      "score": 92,
+      "grade": "A+",
+      "note": "三家旅遊網站推薦的使館與購物區，餐廳和咖啡館多，晚上也熱鬧。",
+      "hotels": "Warwick Ankara / Ankara HiltonSA",
+      "coords": [
+       [
+        39.9125,
+        32.851
+       ],
+       [
+        39.9125,
+        32.867
+       ],
+       [
+        39.8985,
+        32.867
+       ],
+       [
+        39.8985,
+        32.851
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Where to Stay in Ankara (EuroVistaTrips)",
+        "url": "https://eurovistatrips.com/where-to-stay-in-ankara-first-time-visitors/"
+       },
+       {
+        "title": "Is Ankara Safe for Tourists? (EuroVistaTrips)",
+        "url": "https://eurovistatrips.com/is-ankara-safe-for-tourists/"
+       },
+       {
+        "title": "Ankara: neighborhoods to avoid and the safest (Sac à Voyage)",
+        "url": "https://sacavoyage.fr/en/ankara-quartiers-a-eviter-et-les-plus-surs/"
+       },
+       {
+        "title": "Where to Stay in Ankara (Real Journey Travels)",
+        "url": "https://www.realjourneytravels.com/where-to-stay-in-ankara/"
+       }
+      ],
+      "checked": "2026-12-31"
+     },
+     {
+      "name": "上錢卡亞 Upper Çankaya around Atakule",
+      "tier": "safe",
+      "score": 90,
+      "grade": "A+",
+      "note": "兩家旅遊網站稱錢卡亞最安全，另一家也推薦住這裡；安靜，近 Atakule 塔。",
+      "hotels": "Divan Ankara / Days Hotel by Wyndham Ankara Çankaya",
+      "coords": [
+       [
+        39.896,
+        32.849
+       ],
+       [
+        39.896,
+        32.867
+       ],
+       [
+        39.8745,
+        32.867
+       ],
+       [
+        39.8745,
+        32.849
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Where to Stay in Ankara (EuroVistaTrips)",
+        "url": "https://eurovistatrips.com/where-to-stay-in-ankara-first-time-visitors/"
+       },
+       {
+        "title": "Ankara: neighborhoods to avoid and the safest (Sac à Voyage)",
+        "url": "https://sacavoyage.fr/en/ankara-quartiers-a-eviter-et-les-plus-surs/"
+       },
+       {
+        "title": "Where to Stay in Ankara (Real Journey Travels)",
+        "url": "https://www.realjourneytravels.com/where-to-stay-in-ankara/"
+       }
+      ],
+      "checked": "2026-12-31"
+     },
+     {
+      "name": "錢克勒街一帶 Çankırı Caddesi in Ulus",
+      "tier": "warn",
+      "score": 54,
+      "grade": "C",
+      "note": "警方查封 Ulus 的 20 家夜店，涉毒品與賣淫（2026 年 10 月報導）；天黑後避開小巷。",
+      "advice": "白天看羅馬浴場和神廟沒問題。晚上別進夜店和小巷，回旅館搭計程車。",
+      "coords": [
+       [
+        39.95,
+        32.8525
+       ],
+       [
+        39.95,
+        32.86
+       ],
+       [
+        39.9432,
+        32.86
+       ],
+       [
+        39.9432,
+        32.8525
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Ulus'taki pavyonlara mühür (Yeni Şafak, 10/2026)",
+        "url": "https://www.yenisafak.com/gundem/ulustaki-pavyonlara-muhur-4864106"
+       },
+       {
+        "title": "Is Ankara Safe for Tourists? (EuroVistaTrips)",
+        "url": "https://eurovistatrips.com/is-ankara-safe-for-tourists/"
+       },
+       {
+        "title": "Ankara: neighborhoods to avoid and the safest (Sac à Voyage)",
+        "url": "https://sacavoyage.fr/en/ankara-quartiers-a-eviter-et-les-plus-surs/"
+       }
+      ],
+      "checked": "2026-12-31"
+     }
+    ],
+    "viral": [
+     {
+      "name": "城堡城牆上看老城 Ankara Kalesi",
+      "lat": 39.9417,
+      "lon": 32.865
+     },
+     {
+      "name": "國父陵寢的大廣場 Anıtkabir",
+      "lat": 39.9247,
+      "lon": 32.8364
+     }
+    ],
+    "foods": []
+   }
+  },
+  "curitiba": {
+   "micro": {
+    "center": [
+     -25.4297,
+     -49.2711
+    ],
+    "zoom": 12,
+    "zones": [
+     {
+      "name": "巴特爾區 Batel",
+      "tier": "safe",
+      "score": 89,
+      "grade": "A",
+      "note": "餐廳與新飯店最多，人行道寬，晚上走路去吃飯方便",
+      "hotels": "Radisson Hotel Curitiba / Nomaa Hotel",
+      "coords": [
+       [
+        -25.437,
+        -49.3
+       ],
+       [
+        -25.437,
+        -49.2815
+       ],
+       [
+        -25.4505,
+        -49.2815
+       ],
+       [
+        -25.4505,
+        -49.3
+       ]
+      ],
+      "sources": [
+       {
+        "title": "LorenziGo: Where to stay in Curitiba",
+        "url": "https://lorenzigo.com/where-to-stay-in-curitiba/"
+       },
+       {
+        "title": "Avygeo: Where to stay in Curitiba (2026)",
+        "url": "https://www.avygeo.com/en/guide/americas/brazil/31938-curitiba/where-to-stay"
+       },
+       {
+        "title": "Viaje Paraná (state tourism board): Curitiba",
+        "url": "https://www.viajeparana.com/Curitiba"
+       }
+      ],
+      "checked": "2026-12-31"
+     },
+     {
+      "name": "市政區 Centro Cívico",
+      "tier": "safe",
+      "score": 87,
+      "grade": "A",
+      "note": "州政府與市府所在，晚上安靜，走路就到尼邁耶博物館",
+      "hotels": "Intercity Curitiba Centro Cívico / Bristol Centro Cívico Multy Hotel",
+      "coords": [
+       [
+        -25.406,
+        -49.276
+       ],
+       [
+        -25.406,
+        -49.258
+       ],
+       [
+        -25.4205,
+        -49.258
+       ],
+       [
+        -25.4205,
+        -49.276
+       ]
+      ],
+      "sources": [
+       {
+        "title": "LorenziGo: Where to stay in Curitiba",
+        "url": "https://lorenzigo.com/where-to-stay-in-curitiba/"
+       },
+       {
+        "title": "Hotels.com: Hotels in Centro Cívico, Curitiba",
+        "url": "https://uk.hotels.com/nh1768824/hotels-in-civic-center-curitiba-brazil"
+       }
+      ],
+      "checked": "2026-12-31"
+     },
+     {
+      "name": "市中心廣場與老城 Central squares and Largo da Ordem",
+      "tier": "warn",
+      "score": 60,
+      "grade": "C+",
+      "note": "市警與軍警 2026 年在這幾座廣場常態巡邏，中心區一年約 2,000 件偷竊",
+      "advice": "手機收好，天黑後叫車，別穿過沒人的廣場，被搶別反抗",
+      "coords": [
+       [
+        -25.424,
+        -49.278
+       ],
+       [
+        -25.424,
+        -49.264
+       ],
+       [
+        -25.4385,
+        -49.264
+       ],
+       [
+        -25.4385,
+        -49.278
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Bem Paraná: joint operation in the center, squares named (January 2026)",
+        "url": "https://www.bemparana.com.br/publicacao/blogs/plantaodepolicia/policiamento-no-centro-de-curitiba-se-intensifica-operacao-conta-com-mais-de-100-agentes/"
+       },
+       {
+        "title": "Tribuna do Paraná: one year of the central police battalion (September 2026)",
+        "url": "https://www.tribunapr.com.br/noticias/curitiba-regiao/sensacao-inseguranca-centro-curitiba/"
+       },
+       {
+        "title": "Band Paraná: city guard sets up a tourist patrol (October 2026)",
+        "url": "https://www.band.com.br/nacional/pr/guarda-municipal-reforca-seguranca-no-centro-de-curitiba"
+       }
+      ],
+      "checked": "2026-12-31"
+     }
+    ],
+    "viral": [
+     {
+      "name": "植物園溫室 Jardim Botânico",
+      "lat": -25.44313,
+      "lon": -49.23824
+     },
+     {
+      "name": "坦瓜公園觀景台 Mirante do Parque Tanguá",
+      "lat": -25.37906,
+      "lon": -49.28243
+     }
+    ],
+    "foods": []
+   }
+  },
+  "colombo": {
+   "micro": {
+    "center": [
+     6.9344,
+     79.8428
+    ],
+    "zoom": 12,
+    "zones": [
+     {
+      "name": "肉桂花園 Cinnamon Gardens (Colombo 7)",
+      "tier": "safe",
+      "score": 91,
+      "grade": "A+",
+      "note": "大樹成蔭的使館與別墅區，安靜，走路可到國立博物館",
+      "hotels": "Paradise Road Tintagel / Maniumpathy",
+      "coords": [
+       [
+        6.918,
+        79.859
+       ],
+       [
+        6.918,
+        79.874
+       ],
+       [
+        6.9015,
+        79.874
+       ],
+       [
+        6.9015,
+        79.859
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Miss Tourist: Where to stay in Colombo (2026)",
+        "url": "https://misstourist.com/where-to-stay-in-colombo-sri-lanka/"
+       },
+       {
+        "title": "Breathing Travel: Where to stay in Colombo",
+        "url": "https://www.breathingtravel.com/where-to-stay-in-colombo/"
+       },
+       {
+        "title": "Passaporte no Bolso: Where to stay in Colombo",
+        "url": "https://passaportenobolso.com/en/where-to-stay-in-colombo/"
+       }
+      ],
+      "checked": "2026-12-31"
+     },
+     {
+      "name": "科盧皮蒂亞 Kollupitiya (Colombo 3)",
+      "tier": "safe",
+      "score": 89,
+      "grade": "A",
+      "note": "飯店與餐廳集中，離海邊和市中心都近，適合第一次來",
+      "hotels": "Granbell Hotel Colombo / Hotel Renuka",
+      "coords": [
+       [
+        6.9155,
+        79.8465
+       ],
+       [
+        6.9155,
+        79.8565
+       ],
+       [
+        6.8985,
+        79.8565
+       ],
+       [
+        6.8985,
+        79.8465
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Miss Tourist: Where to stay in Colombo (2026)",
+        "url": "https://misstourist.com/where-to-stay-in-colombo-sri-lanka/"
+       },
+       {
+        "title": "Passaporte no Bolso: Where to stay in Colombo",
+        "url": "https://passaportenobolso.com/en/where-to-stay-in-colombo/"
+       }
+      ],
+      "checked": "2026-12-31"
+     },
+     {
+      "name": "加勒菲斯綠地與堡壘區 Galle Face Green and Fort",
+      "tier": "warn",
+      "score": 60,
+      "grade": "C+",
+      "note": "嘟嘟車常亂收費，2026 年有司機拿郵輪旅客的卡領走 180,000 盧比被捕",
+      "advice": "用 PickMe 或 Uber 叫車，或上車前講好總價，別把提款卡交給司機",
+      "coords": [
+       [
+        6.9375,
+        79.84
+       ],
+       [
+        6.9375,
+        79.8535
+       ],
+       [
+        6.9215,
+        79.8535
+       ],
+       [
+        6.9215,
+        79.84
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Newswire: tuk-tuk driver held for fleecing tourists (May 2026)",
+        "url": "https://www.newswire.lk/2026/05/24/tuk-tuk-driver-held-for-allegedly-fleecing-tourists-of-rs-180000/"
+       },
+       {
+        "title": "Daily FT: crackdown on fraudulent traders and tuk-tuks in tourist hotspots (April 2024)",
+        "url": "https://www.ft.lk/top-story/Crackdown-on-fraudulent-traders-tuk-tuks-in-tourist-hotspots/26-760846"
+       },
+       {
+        "title": "Newswire: 2 three-wheeler drivers arrested for defrauding tourists (October 2025)",
+        "url": "https://www.newswire.lk/2025/10/10/02-three-wheeler-drivers-arrested-for-defrauding-tourists/"
+       }
+      ],
+      "checked": "2026-12-31"
+     }
+    ],
+    "viral": [
+     {
+      "name": "紅色清真寺 Jami Ul-Alfar",
+      "lat": 6.9385,
+      "lon": 79.8518
+     },
+     {
+      "name": "貝拉湖上佛寺 Seema Malaka",
+      "lat": 6.91762,
+      "lon": 79.85326
+     }
+    ],
+    "foods": []
+   }
+  },
+  "cebu": {
+   "micro": {
+    "center": [
+     10.2935,
+     123.9019
+    ],
+    "zoom": 12,
+    "zones": [
+     {
+      "name": "宿霧商業園區 Cebu Business Park (Ayala)",
+      "tier": "safe",
+      "score": 91,
+      "grade": "A+",
+      "note": "圍著 Ayala 商場，飯店與餐廳多，走路方便，適合第一次來",
+      "hotels": "Seda Ayala Center Cebu / Quest Hotel",
+      "coords": [
+       [
+        10.3235,
+        123.899
+       ],
+       [
+        10.3235,
+        123.911
+       ],
+       [
+        10.3115,
+        123.911
+       ],
+       [
+        10.3115,
+        123.899
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Travel Guides Tip: Where to stay in Cebu 2026",
+        "url": "https://travelguidestip.com/where-to-stay-cebu/"
+       },
+       {
+        "title": "3D Universal: Where to stay in Cebu City",
+        "url": "https://3d-universal.com/en/blogs/where-to-stay-in-cebu-city.html"
+       },
+       {
+        "title": "Suroy.ph: Where to stay in Cebu (2026)",
+        "url": "https://suroy.ph/where-to-stay-cebu-mactan-it-park-business-park-downtown/"
+       }
+      ],
+      "checked": "2026-12-31"
+     },
+     {
+      "name": "宿霧科技園區 Cebu IT Park",
+      "tier": "safe",
+      "score": 89,
+      "grade": "A",
+      "note": "新辦公區，燈亮、餐廳開到深夜，去 Tops 的接駁車從這裡出發",
+      "hotels": "Seda Central Bloc Cebu / Avida Towers Riala",
+      "coords": [
+       [
+        10.3345,
+        123.901
+       ],
+       [
+        10.3345,
+        123.912
+       ],
+       [
+        10.325,
+        123.912
+       ],
+       [
+        10.325,
+        123.901
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Travel Guides Tip: Where to stay in Cebu 2026",
+        "url": "https://travelguidestip.com/where-to-stay-cebu/"
+       },
+       {
+        "title": "3D Universal: Where to stay in Cebu City",
+        "url": "https://3d-universal.com/en/blogs/where-to-stay-in-cebu-city.html"
+       },
+       {
+        "title": "Suroy.ph: Where to stay in Cebu (2026)",
+        "url": "https://suroy.ph/where-to-stay-cebu-mactan-it-park-business-park-downtown/"
+       }
+      ],
+      "checked": "2026-12-31"
+     },
+     {
+      "name": "科隆街一帶 Colon Street area",
+      "tier": "warn",
+      "score": 60,
+      "grade": "C+",
+      "note": "市警點名的犯罪巡邏區，2026 年仍有扒手開包包偷手機被捕",
+      "advice": "白天逛，手機和包包收在前面，天黑後叫 Grab 離開",
+      "coords": [
+       [
+        10.301,
+        123.893
+       ],
+       [
+        10.301,
+        123.9025
+       ],
+       [
+        10.2915,
+        123.9025
+       ],
+       [
+        10.2915,
+        123.893
+       ]
+      ],
+      "sources": [
+       {
+        "title": "SunStar: officer nabs pickpocket in downtown Cebu City (November 2026)",
+        "url": "https://www.sunstar.com.ph/cebu/teu-officer-nabs-pickpocket-in-downtown-cebu-city"
+       },
+       {
+        "title": "The Freeman: police beat areas in Cebu City, Colon Street named (February 2024)",
+        "url": "https://www.philstar.com/the-freeman/cebu-news/2024/02/25/2336020/mabolo-cops-lauded-swift-action"
+       },
+       {
+        "title": "SunStar: 4 'NBI agents' rob Colon jewelry store (November 2023)",
+        "url": "https://www.sunstar.com.ph/cebu/4-nbi-agents-rob-colon-jewelry-store"
+       }
+      ],
+      "checked": "2026-12-31"
+     }
+    ],
+    "viral": [
+     {
+      "name": "麥哲倫十字架亭 Magellan's Cross",
+      "lat": 10.2935,
+      "lon": 123.902
+     },
+     {
+      "name": "布賽山觀景台 Tops Lookout",
+      "lat": 10.3707,
+      "lon": 123.8708
+     }
+    ],
+    "foods": []
+   }
+  },
+  "surabaya": {
+   "micro": {
+    "center": [
+     -7.2575,
+     112.7378
+    ],
+    "zoom": 12,
+    "zones": [
+     {
+      "name": "奇普特拉世界商圈 Ciputra World area",
+      "tier": "safe",
+      "score": 91,
+      "grade": "A+",
+      "note": "市區偏西的新商圈，飯店連著商場，離動物園不遠，叫車方便",
+      "hotels": "Shangri-La Surabaya / Ciputra World Hotel",
+      "coords": [
+       [
+        -7.2865,
+        112.713
+       ],
+       [
+        -7.2865,
+        112.727
+       ],
+       [
+        -7.2985,
+        112.727
+       ],
+       [
+        -7.2985,
+        112.713
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Discover ASR: where to stay in Surabaya",
+        "url": "https://www.discoverasr.com/en/destinations/indonesia/surabaya/where-to-stay-in-surabaya-a-refined-guide-to-the-citys-best-accommodations"
+       },
+       {
+        "title": "Wikivoyage: Surabaya",
+        "url": "https://en.wikivoyage.org/wiki/Surabaya"
+       }
+      ],
+      "checked": "2026-12-31"
+     },
+     {
+      "name": "帕庫溫新城 Pakuwon Indah, West Surabaya",
+      "tier": "safe",
+      "score": 89,
+      "grade": "A",
+      "note": "規畫整齊的西區新城，大商場走路就到，離老城車程 20 到 30 分鐘",
+      "hotels": "Ascott Waterplace Surabaya / Four Points Pakuwon Indah",
+      "coords": [
+       [
+        -7.2845,
+        112.667
+       ],
+       [
+        -7.2845,
+        112.681
+       ],
+       [
+        -7.2965,
+        112.681
+       ],
+       [
+        -7.2965,
+        112.667
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Discover ASR: where to stay in Surabaya",
+        "url": "https://www.discoverasr.com/en/destinations/indonesia/surabaya/where-to-stay-in-surabaya-a-refined-guide-to-the-citys-best-accommodations"
+       },
+       {
+        "title": "Expat.com: accommodation in Surabaya",
+        "url": "https://www.expat.com/en/guide/asia/indonesia/surabaya/11633-accommodation-in-surabaya.html"
+       }
+      ],
+      "checked": "2026-12-31"
+     },
+     {
+      "name": "紅橋到安佩爾 Red Bridge to Ampel",
+      "tier": "warn",
+      "score": 60,
+      "grade": "C+",
+      "note": "2026 年有德國遊客在 Jalan Karet 被搶，進香客也被扯走項鍊",
+      "advice": "白天走，別戴項鍊，手機用完收好，走在離車道遠的一側",
+      "coords": [
+       [
+        -7.227,
+        112.735
+       ],
+       [
+        -7.227,
+        112.748
+       ],
+       [
+        -7.24,
+        112.748
+       ],
+       [
+        -7.24,
+        112.735
+       ]
+      ],
+      "sources": [
+       {
+        "title": "detikNews: man held for robbing a German tourist on Jalan Karet (May 2026)",
+        "url": "https://news.detik.com/berita/d-8511998/jambret-wn-jerman-di-surabaya-ditangkap"
+       },
+       {
+        "title": "Suara Surabaya: necklace snatcher on Jalan Pegirian near Ampel caught (November 2023)",
+        "url": "https://www.suarasurabaya.net/kelanakota/2023/polisi-tangkap-jambret-kalung-emas-di-jalan-pegirian-sudah-lima-kali-lebih-beraksi/"
+       }
+      ],
+      "checked": "2026-12-31"
+     },
+     {
+      "name": "州長官邸前 Grahadi, Jalan Gubernur Suryo",
+      "tier": "warn",
+      "score": 48,
+      "grade": "C-",
+      "note": "示威常在這裡集合，2025 年官邸被燒，2026 年又起衝突",
+      "advice": "平常可以走，看到人群聚集就繞開，當天先看新聞",
+      "coords": [
+       [
+        -7.2605,
+        112.7408
+       ],
+       [
+        -7.2605,
+        112.7455
+       ],
+       [
+        -7.2655,
+        112.7455
+       ],
+       [
+        -7.2655,
+        112.7408
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Times Indonesia: protest at Grahadi ends in clashes (June 2026)",
+        "url": "https://timesindonesia.co.id/peristiwa-daerah/596345/demo-di-depan-grahadi-berujung-ricuh-polisi-bubarkan-massa-usai-aksi-perusakan"
+       },
+       {
+        "title": "detikJatim: crowd sets Grahadi on fire (August 2025)",
+        "url": "https://www.detik.com/jatim/berita/d-8088274/massa-bakar-gedung-grahadi-surabaya"
+       },
+       {
+        "title": "GOV.UK: Indonesia travel advice, driving and safety (December 2026)",
+        "url": "https://www.gov.uk/foreign-travel-advice/indonesia/safety-and-security"
+       }
+      ],
+      "checked": "2026-12-31"
+     }
+    ],
+    "viral": [
+     {
+      "name": "泗水橋看海 Jembatan Suroboyo",
+      "lat": -7.23746,
+      "lon": 112.79583
+     },
+     {
+      "name": "英雄紀念塔 Tugu Pahlawan",
+      "lat": -7.2455,
+      "lon": 112.7378
+     }
+    ],
+    "foods": []
+   }
   }
  }
 }

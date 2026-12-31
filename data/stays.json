@@ -8115,6 +8115,117 @@
    "max": 22,
    "basis": "estimate",
    "note": "兩天看市區和兩座汽車博物館，城外宮殿、城堡另加一天。"
+  },
+  "sanantonio": {
+   "min": 16,
+   "max": 24,
+   "basis": "official",
+   "note": "旅遊局給第一次來的人排 3 天行程",
+   "url": "https://www.visitsanantonio.com/plan-your-trip/itineraries/",
+   "title": "Itineraries (Visit San Antonio)",
+   "checked": "2026-12-31"
+  },
+  "tampa": {
+   "min": 16,
+   "max": 24,
+   "basis": "estimate",
+   "note": "坦帕一天，聖彼得堡和海灘再一到兩天"
+  },
+  "memphis": {
+   "min": 12,
+   "max": 20,
+   "basis": "estimate",
+   "note": "雅園半天，市中心和音樂景點一到兩天"
+  },
+  "cincinnati": {
+   "min": 12,
+   "max": 18,
+   "basis": "estimate",
+   "note": "市區兩天；動物園或肯塔基州那岸另加半天"
+  },
+  "sacramento": {
+   "min": 12,
+   "max": 20,
+   "basis": "estimate",
+   "note": "市區一天半；金礦小鎮或洛克再加一天"
+  },
+  "edmonton": {
+   "min": 14,
+   "max": 22,
+   "basis": "estimate",
+   "note": "市區兩天；麋鹿島與烏克蘭村再加一天"
+  },
+  "glasgow": {
+   "min": 14,
+   "max": 24,
+   "basis": "estimate",
+   "note": "市區兩天，羅蒙湖再加半天到一天"
+  },
+  "birmingham": {
+   "min": 12,
+   "max": 24,
+   "basis": "estimate",
+   "note": "市區一天半；華威與史特拉福再加一天"
+  },
+  "turin": {
+   "min": 16,
+   "max": 24,
+   "basis": "official",
+   "note": "觀光局排的是兩到三天；王宮、尖塔、博物館各半天。",
+   "url": "https://turismotorino.org/en/visit/territory/torino-metropoli/torino/what-to-see-in-torino-in-two-and-three-days-ideas-and-routes",
+   "title": "What to see in Torino in two or three days (Turismo Torino)",
+   "checked": "2026-12-31"
+  },
+  "toulouse": {
+   "min": 16,
+   "max": 24,
+   "basis": "official",
+   "note": "觀光局排三天：老城、運河與博物館、航太各一天。",
+   "url": "https://www.toulouse-tourisme.com/combien-de-jours-pour-visiter-toulouse/toulouse-en-3-jours/",
+   "title": "Visiter Toulouse en 3 jours (Toulouse Tourisme)",
+   "checked": "2026-12-31"
+  },
+  "leipzig": {
+   "min": 16,
+   "max": 24,
+   "basis": "official",
+   "note": "觀光局的三日行程：老城、動物園和湖區各一段。",
+   "url": "https://www.leipzig.travel/en/blog/discovered-leipzig-in-72-hours",
+   "title": "Discover Leipzig in 72 hours (Leipzig Travel)",
+   "checked": "2026-12-31"
+  },
+  "ankara": {
+   "min": 8,
+   "max": 16,
+   "basis": "guide",
+   "note": "主要景點一整天看得完，住一晚比較從容。",
+   "url": "https://turkeytravelplanner.com/go/CentralAnatolia/Ankara/sights/index.html",
+   "title": "What to See & Do in Ankara (Turkey Travel Planner)",
+   "checked": "2026-12-31"
+  },
+  "curitiba": {
+   "min": 14,
+   "max": 20,
+   "basis": "estimate",
+   "note": "市區約兩天，火車或舊鎮再加一天"
+  },
+  "colombo": {
+   "min": 10,
+   "max": 16,
+   "basis": "estimate",
+   "note": "市區一天半到兩天，尼甘布可排在去機場前"
+  },
+  "cebu": {
+   "min": 12,
+   "max": 20,
+   "basis": "estimate",
+   "note": "老城一天，山上半天，去莫阿爾博阿爾再加一天"
+  },
+  "surabaya": {
+   "min": 8,
+   "max": 16,
+   "basis": "estimate",
+   "note": "市區一天，去特羅烏蘭看滿者伯夷遺跡再加一天"
   }
  },
  "sights": {

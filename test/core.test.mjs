@@ -120,13 +120,18 @@ const LARGE = {
   eu_all: ['frankfurt', 'dusseldorf', 'stuttgart', 'manchester', 'bratislava'], sea_all: ['jakarta'], sas_all: ['bangalore', 'chennai', 'hyderabad'],
   mea_all: ['doha', 'antalya', 'izmir', 'bodrum', 'nairobi', 'casablanca'], sa_all: ['saopaulo']
 };
+// the next sixteen; those of North America belong to its overviews, as the stops in the north do
+const LARGE_NA = ['sanantonio', 'tampa', 'memphis', 'cincinnati', 'sacramento', 'edmonton'];
+const LARGER = { eu_all: ['glasgow', 'birmingham', 'turin', 'toulouse', 'leipzig'], mea_all: ['ankara'], sa_all: ['curitiba'], sas_all: ['colombo'], sea_all: ['cebu', 'surabaya'] };
 test('the stops added one by one are complete, sourced and joined to the roads', () => {
   assert.match(EXTRA.checked, /^\d{4}-\d\d-\d\d$/);
   const all = pageData(read('index.html')), app = createCore(all), ids = Object.keys(EXTRA.stops);
   const island = ['huntington', 'stonybrook', 'riverhead', 'montauk'], north = ['dawsoncreek', 'princegeorge', 'liardhotsprings', 'watsonlake', 'whitehorse', 'dawsoncity', 'kluane', 'tok', 'fairbanks', 'wrangellstelias', 'haines', 'skagway', 'juneau'];
   const g318 = ['litang', 'markam', 'baxoi', 'ranwu', 'bomi'], famous = { stonehenge: 'eu_all', ephesus: 'mea_all', pamukkale: 'mea_all', boracay: 'sea_all' };
   for (const [r, l] of Object.entries(LARGE)) for (const id of l) famous[id] = r;
-  assert.deepEqual(ids, [...island, ...north, 'elpaso', 'ciudadjuarez', 'thunderbay', ...g318, ...Object.keys(famous)]);
+  const first = Object.keys(famous);
+  for (const [r, l] of Object.entries(LARGER)) for (const id of l) famous[id] = r;
+  assert.deepEqual(ids, [...island, ...north, 'elpaso', 'ciudadjuarez', 'thunderbay', ...g318, ...first, ...LARGE_NA, ...Object.values(LARGER).flat()]);
   for (const id of ids) {
     const p = all.POIS[id];
     for (const k of ['name', 'summary', 'hours', 'cutoff', 'reserve']) assert.ok(p[k]?.length > 1, `${id} ${k}`);
@@ -166,7 +171,7 @@ test('Stonehenge, Ephesus, Pamukkale and Boracay: by the road that is there, wit
   for (const id of ['stonehenge', 'ephesus', 'pamukkale']) assert.ok(rv[id].camps.length && all.PARKING.stops[id], id);
   for (const id of ['stonehenge', 'ephesus', 'pamukkale', 'boracay']) assert.ok(all.PASSES.stops[id], id);
   const loop = app.tour('tr_loop'), trip = app.wholeTrip({ origin: 'istanbul', idealHours: 6.5, limitHours: 9, departHour: 9, today: '2027-05-10', tour: 'tr_loop' }, loop.stops, 1);
-  assert.deepEqual(trip.route, ['istanbul', 'ephesus', 'pamukkale', 'cappadocia', 'istanbul']);
+  assert.deepEqual(trip.route, ['istanbul', 'ephesus', 'pamukkale', 'cappadocia', 'ankara', 'istanbul']);
   assert.ok(app.tour('gb_southwest').stops.includes('stonehenge'));
 });
 
@@ -188,6 +193,27 @@ test('sixteen large cities: quarters, food and parking on the card, real roads t
     for (let i = 1; i < x.stops.length; i++) { const leg = app.legInfo(x.stops[i - 1], x.stops[i]); assert.ok(!leg.sea && app.roadBetween(x.stops[i - 1], x.stops[i]).pts().length > 10, `${id} ${x.stops[i]}`); }
   }
   assert.ok(app.tour('eu_danube').stops.includes('bratislava') && app.tour('ma_loop').stops.includes('casablanca'));
+});
+
+test('sixteen more large cities: quarters, food, parking and toilets, real roads, new routes, and Cebu across the water', () => {
+  const all = pageData(read('index.html')), app = createCore(all), rv = JSON.parse(read('data/rv_cities.json')).cities, ids = [...LARGE_NA, ...Object.values(LARGER).flat()];
+  const wc = JSON.parse(read('data/toilets.json')).cities;
+  assert.equal(ids.length, 16);
+  for (const id of ids) {
+    const m = all.CITY_MICRO[id], tiers = m.zones.map(z => z.tier);
+    assert.ok(tiers.filter(t => t === 'safe').length === 2 && tiers.length >= 3 && m.foods.length === 5 && m.viral.length === 2, id);
+    assert.ok(SEE.cities[id].length >= 10 && all.PARKING.stops[id] && all.INTROS[id].text.length > 70 && wc[id], id);
+    if (rv[id]) assert.ok(rv[id].camps.length, id);
+  }
+  // the new routes follow roads that were traced, from the first stop to the last
+  const routes = { us_music: ['nashville', 'neworleans'], us_norcal: ['sf', 'sf'], ca_alberta: ['edmonton', 'edmonton'], de_saxony: ['berlin', 'berlin'], gb_heart: ['london', 'manchester'], it_northwest: ['turin', 'turin'], br_south: ['saopaulo', 'florianopolis'], lk_south: ['colombo', 'colombo'] };
+  for (const [id, [from, to]] of Object.entries(routes)) {
+    const x = app.tour(id), way = [x.origin, ...x.stops.filter(s => s !== x.origin && s !== x.end), x.end || x.origin]; assert.deepEqual([way[0], way.at(-1)], [from, to], id);
+    for (let i = 1; i < way.length; i++) { const leg = app.legInfo(way[i - 1], way[i]); assert.ok(!leg.sea && app.roadBetween(way[i - 1], way[i]).pts().length > 8, `${id} ${way[i - 1]} ${way[i]}`); }
+  }
+  for (const [id, city] of Object.entries({ us_tx: 'sanantonio', us_oh: 'cincinnati', us_fl: 'tampa', gb_highlands: 'glasgow', fr_southwest: 'toulouse', tr_loop: 'ankara', id_java: 'surabaya' })) assert.ok([app.tour(id).origin, ...app.tour(id).stops].includes(city), id);
+  // Cebu is an island: by air from Manila, by boat from Bohol
+  assert.deepEqual([app.legInfo('manila', 'cebu').sea, app.legInfo('cebu', 'bohol').sea], ['flight', 'ferry']);
 });
 
 test('the third batch is complete and sourced, its safety no higher than its country and the UK Foreign Office allow', () => {

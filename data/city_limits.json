@@ -5133,6 +5133,83 @@
    "quote": "Seit dem 1. Januar 2019 gilt in der Umweltzone Stuttgart, also im gesamten Stadtgebiet, ein ganzjähriges Verkehrsverbot für Fahrzeuge mit Dieselmotoren der Emissionsklasse Euro 4/IV und schlechter",
    "note": "The Mercedes-Benz Museum and Bad Cannstatt lie in or beside the stricter zone, Zuffenhausen has the Porsche Museum. Total cost with fees: 128.50 euros (city), 108.50 (ADAC). Three signed routes are exempt: Hafenbahnstraße, Heerstraße to Neuhauser Straße along the A8, B10/B27a. Federal table https://gis.uba.de/website/umweltzonen/ lists the zone as active with no end date. Blogs that say the diesel ban was lifted are wrong as of 12/2026. The state parliament debated lifting it, new plans are expected 2027/28.",
    "checked": "2026-12-30"
+  },
+  "edmonton": {
+   "text": "大雪後市府會宣布停車禁令，至少提前 8 小時公告：先是主要道路、商圈與公車路線，再來是住宅街。禁令期間停在管制道路上可罰 250 加元，請改停停車樓，並看路邊白色「Seasonal No Parking」牌。",
+   "url": "https://www.edmonton.ca/transportation/on_your_streets/seasonal-parking-ban",
+   "title": "City of Edmonton: Seasonal Parking Ban",
+   "quote": "At least 8 hours' notice is provided before enforcement of a parking ban. Vehicles left on roadways during a parking ban may be subject to a $250 fine.",
+   "note": "No low-emission zone or congestion charge found. The page said on December 31, 2026 that no ban was in effect.",
+   "checked": "2026-12-31"
+  },
+  "glasgow": {
+   "text": "市中心（M8 公路以南、克萊德河以北）全年是低排放區：汽油車須達 Euro 4、柴油車 Euro 6，外國車牌適用同樣標準。違者罰 60 英鎊，14 天內繳減半，90 天內再犯加倍；不能付費進入，請停在區外換地鐵。",
+   "url": "https://www.mygov.scot/low-emission-zones/fines",
+   "title": "mygov.scot: Fines for Low Emission Zones",
+   "quote": "You cannot prepay to avoid a fine. The first charge is £60. This reduces to £30 if you pay within 14 days. The charge is doubled each time you drive the same vehicle in the same LEZ within 90 days.",
+   "note": "Standards: https://www.mygov.scot/low-emission-zones/vehicles (If your vehicle is not registered in the UK, you cannot use this checker. Check your vehicle's emissions standards). Area and all-year operation: https://www.rac.co.uk/drive/advice/emissions/glasgow-low-emission-zone-lez . The council's own LEZ pages refuse programs (403). Press reports of 2023 say the cameras could not read foreign vehicle records; not repeated in the text.",
+   "checked": "2026-12-31"
+  },
+  "birmingham": {
+   "text": "A4540 環城路以內是清潔空氣區，全年每天收費：未達 Euro 4 的汽油車、未達 Euro 6 的柴油車每天 8 英鎊，從午夜算起，最晚第六天在 gov.uk 付清，否則罰 120 英鎊，14 天內繳減半。官網查不到外國車牌，請自行確認標準。",
+   "url": "https://www.gov.uk/guidance/driving-in-a-clean-air-zone",
+   "title": "GOV.UK: Clean Air Zones",
+   "quote": "The zones operate 24 hours a day, 7 days a week, every day of the year. The charge period runs from midnight to midnight. You must pay the charge by 11:59pm on the sixth day after driving into the zone.",
+   "note": "Charge £8 for cars: https://www.brumbreathes.co.uk/info/32/charges-operation/34/paying-drive-clean-air-zone (the Middleway itself is outside). Penalty £120, £60 within 14 days: https://www.rac.co.uk/drive/advice/emissions/the-birmingham-clean-air-zone-what-you-need-to-know . Foreign plates: https://www.gov.uk/clean-air-zones 'This service cannot check vehicles that are registered outside the UK.' No page found that says how a foreign car that does not meet the standard should pay.",
+   "checked": "2026-12-31"
+  },
+  "turin": {
+   "text": "ZTL Centrale 平日 7:30 到 10:30 沒有通行證不能進市中心，27 處攝影機拍車牌。到 2027 年 4 月 15 日為止，歐 3、歐 4 柴油車平日 8:00 到 19:00 禁行，空污警示時歐 5 柴油車也停駛。停 Valdo Fusi 要在 11:00 前向櫃台報車牌才免罰。",
+   "url": "https://www.comune.torino.it/schede-informative/ztl-centrale",
+   "title": "ZTL Centrale (Città di Torino)",
+   "hours": [
+    [
+     "07:30",
+     "10:30"
+    ]
+   ],
+   "days": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "quote": "dalle 7.30 alle 10.30 di tutti i giorni feriali (sabato escluso), sono vietate la circolazione e la sosta",
+   "note": "Diesel rules from the city's page Misure antismog: structural limits 15/09/2026 to 15/04/2027 for diesel Euro 3 and 4, Mon-Fri 8-19, and at level 1 (orange) or 2 (red) diesel Euro 3, 4, 5 every day 8-19. Orange was in force 29-30 December 2026 (TorinoToday). Petrol Euro 0-2 and diesel Euro 0-2 are banned all year, all day. No fine amount on the pages read. Structural Euro 5 ban postponed to 1 October 2027 (press).",
+   "checked": "2026-12-31"
+  },
+  "toulouse": {
+   "text": "環線內是全天候的 ZFE：沒有等級或 Crit'Air 5、4 的車不能進，外國車也一樣，沒貼貼紙罰 68 歐元。3 級以上可以開。貼紙只能在 certificat-air.gouv.fr 事先買，寄送要時間。",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F33371",
+   "title": "Vignette Crit'Air (service-public.gouv.fr)",
+   "quote": "Se déplacer dans une zone à faibles émissions mobilité (ZFE-m) avec un véhicule non autorisé ou sans vignette Crit'Air est sanctionné par une amende pouvant aller jusqu'à 450 €. En général, il s'agit d'une amende forfaitaire de 68 €.",
+   "note": "Classes, area (72 km2 inside the ring road) and 24/7 from Ville Rose Info, which quotes the Métropole's air-quality page updated 12 June 2026. The Métropole page itself answers 403. The law that would end the ZFE was struck down on 21 May 2026 (Conseil constitutionnel 2026-903 DC). A free pass allows 52 days a year for a banned car. Crit'Air 3 ban suspended since 2023.",
+   "checked": "2026-12-31"
+  },
+  "leipzig": {
+   "text": "市中心和約 62% 的市區是全天候的低排放區，只有貼綠色貼紙的車能進，外國車也一樣，違者罰 100 歐元。貼紙可在驗車廠或監理處買。市府說 2027/2028 年更新空氣計畫時才取消。",
+   "url": "https://www.leipzig.de/leben-in-leipzig/natur-und-umwelt/umwelt-und-naturschutz/luftreinhaltung/umweltzone",
+   "title": "Umweltzone (Stadt Leipzig)",
+   "quote": "Auch Fahrzeuge mit ausländischem Kennzeichen benötigen eine Plakette.",
+   "note": "Fine: the city page still says EUR 80, the Umweltbundesamt says EUR 100 (used). Radio Dresden on 16 April 2026 reported the zone as abolished at once, but the city page says it stays in force until the Luftreinhalteplan is updated in 2027/2028. German rental cars carry the green sticker. Sticker EUR 6 at the Leipzig office.",
+   "checked": "2026-12-31"
+  },
+  "ankara": {
+   "text": "高速公路沒有現金收費口，只收電子的 HGS。租來的車多半已貼貼紙，過路費由租車公司向你收。外國車牌要先到 PTT 郵局登記領貼紙，沒貼會罰款。",
+   "url": "https://turkeytravelplanner.com/trans/Car/pay_toll.html",
+   "title": "Turkish Toll Highways & Bridges: HGS (Turkey Travel Planner)",
+   "quote": "you cannot pay highway or bridge tolls with cash or credit card",
+   "note": "No low-emission or permit zone was found for Ankara. Localrent says almost all rental cars have HGS stickers and that the agent deducts the tolls on return. The Ankara-Niğde highway costs TRY 925 for a car end to end (Allianz, 2026).",
+   "checked": "2026-12-31"
+  },
+  "colombo": {
+   "text": "英國政府 2026 年底的旅遊建議仍寫著：斯里蘭卡限制加油，每輛車每週有配額。租車時先問業者車子有沒有加油用的 QR 碼、一週能加多少，長途寧可連司機一起包車。",
+   "url": "https://www.gov.uk/foreign-travel-advice/sri-lanka",
+   "title": "GOV.UK: Sri Lanka travel advice",
+   "quote": "The Government of Sri Lanka is limiting purchases of fuel in response to the situation in the Middle East. All vehicles will be allocated a weekly fuel quota.",
+   "note": "The QR code quota came back on March 15, 2026. In June 2026 the Ceylon Petroleum Corporation was studying whether to end it (Ada Derana). No report of its end found, and the GOV.UK page of December 23, 2026 still describes it.",
+   "checked": "2026-12-31"
   }
  }
 }

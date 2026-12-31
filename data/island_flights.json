@@ -2519,6 +2519,27 @@
     "url": "https://myboracayguide.com/info/caticlan"
    },
    "checked": "2026-12-29"
+  },
+  "CEB": {
+   "city": [
+    "宿霧",
+    "Cebu"
+   ],
+   "lat": 10.3093,
+   "lon": 123.9797,
+   "near": "cebu",
+   "isle": true,
+   "name": "麥克坦—宿霧國際機場",
+   "latin": "Mactan–Cebu International Airport",
+   "rental": {
+    "what": "第 1 航廈（國內線）和第 2 航廈（國際線）的外面都有租車櫃檯，先訂車。外國駕照入境後 90 天內可以開車，不是英文就要附譯本。",
+    "url": "https://www.nationalcar.com/en/car-rental-locations/ph/mactan-cebu-airport-intl-terminal-j8p5.html"
+   },
+   "town": {
+    "what": "機場在麥克坦島上，有橋通往宿霧市。到 Ayala Center Cebu 車程 35 到 45 分鐘，Grab 約 500 披索；MyBus 到 SM City Cebu 為 30 到 50 披索。",
+    "url": "https://suroy.ph/mactan-cebu-international-airport-guide/"
+   },
+   "checked": "2026-12-31"
   }
  },
  "airlines": {
@@ -11908,6 +11929,53 @@
     "https://en.wikivoyage.org/wiki/Boracay"
    ],
    "checked": "2026-12-29"
+  },
+  "MNL-CEB": {
+   "airlines": [
+    {
+     "code": "5J",
+     "flights": "每天約 15 班（2026 年冬季）",
+     "days": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "min": 94,
+     "url": "https://aviability.com/en/route/mnl-manila-ninoy-aquino/ceb-cebu-mactan-cebu"
+    },
+    {
+     "code": "PR",
+     "flights": "每天約 12 班",
+     "days": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "min": 86,
+     "url": "https://aviability.com/en/route/mnl-manila-ninoy-aquino/ceb-cebu-mactan-cebu"
+    }
+   ],
+   "stops": "直飛",
+   "alt": {
+    "kind": "car_ferry",
+    "what": "2GO 的客貨船從馬尼拉北港直達宿霧市，約 22 到 24 小時，不是每天開。車可以上船，但算貨運，要另外向 2GO 貨運櫃檯訂位付費，人再各自買船票。",
+    "url": "https://2go.com.ph/our-services/sea-freight/",
+    "rental": "多數租車合約不准把車開上船去別的島，要先拿到租車公司書面同意；一般車險在跨島船上也不賠。到另一座島再租比較簡單。"
+   },
+   "note": "菲律賓亞洲航空也飛，每天約 5 班。國內線用第 1 航廈，國際線用第 2 航廈，轉機要換航廈。班次是時刻表網站整理的，訂前請看官網。",
+   "note_urls": [
+    "https://aviability.com/en/route/mnl-manila-ninoy-aquino/ceb-cebu-mactan-cebu",
+    "https://suroy.ph/mactan-cebu-international-airport-guide/"
+   ],
+   "checked": "2026-12-31"
   }
  },
  "gone": [
