@@ -154,7 +154,7 @@ function createCore(DATA) {
     oneOf('maui', 'haleakala'),                                 // the only two stops sharing a Hawaiian island
     oneOf('okinawa'), oneOf('yakushima'), oneOf('ishigaki'), oneOf('sapporo'), oneOf('jeju'), oneOf('penghu'), oneOf('kinmen'),
     oneOf('amami'), oneOf('miyakojima'), oneOf('matsu'), oneOf('santorini'), oneOf('crete'), oneOf('sanya'), oneOf('glacierbay'), oneOf('juneau'),
-    oneOf('komodo'), oneOf('palawan'), oneOf('galapagos'), oneOf('laketoba'), oneOf('bohol'), oneOf('boracay'), oneOf('kotakinabalu'), oneOf('kuching'), oneOf('brunei'), // Sumatra, Borneo: Malaysian rental cars may not enter Brunei, which lies between Sabah and Sarawak
+    oneOf('komodo'), oneOf('palawan'), oneOf('galapagos'), oneOf('laketoba'), oneOf('bohol'), oneOf('cebu'), oneOf('boracay'), oneOf('kotakinabalu'), oneOf('kuching'), oneOf('brunei'), // Sumatra, Borneo: Malaysian rental cars may not enter Brunei, which lies between Sabah and Sarawak
     oneOf('madeira'), oneOf('tenerife'), oneOf('rhodes'), oneOf('zanzibar'), oneOf('tanna'), oneOf('borabora'), oneOf('rapanui'),
     oneOf('honolulu'), oneOf('kauai'), oneOf('hawaiivolcanoes')
   ];
@@ -167,7 +167,8 @@ function createCore(DATA) {
     [oneOf('wellington'), oneOf('abeltasman', 'kaikoura')],     // Cook Strait, Wellington to Picton
     [oneOf('aomori', 'osorezan'), oneOf('hakodate')],           // Tsugaru Strait: Aomori or Oma to Hakodate
     [oneOf('haines', 'skagway'), oneOf('juneau')],              // the Alaska Marine Highway up Lynn Canal
-    [oneOf('haines'), oneOf('skagway')]                         // the same, an hour instead of 350 miles by way of the Yukon
+    [oneOf('haines'), oneOf('skagway')],                        // the same, an hour instead of 350 miles by way of the Yukon
+    [oneOf('cebu'), oneOf('bohol')]                             // the Cebu Strait: Cebu City to Tubigon
   ];
   // Boats for people without a car, where nobody flies: the hop between these places alone.
   const FOOT_FERRIES = [

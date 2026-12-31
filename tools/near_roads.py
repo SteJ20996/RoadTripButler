@@ -39,6 +39,8 @@ WANT = rt.WANT + ['routes']
 KEEP_OFF = [((16, -35, 33, -22), {'R335', 'R538'}.__contains__), ((-25, 63, -13, 67), lambda ref: ref[:1] == 'F' and ref[1:2].isdigit())]
 # Bridges the map still has though no car may cross: La Linda on the Rio Grande, shut since 1997.
 GONE = [(-102.86, 29.42, -102.79, 29.47)]
+# No road joins Breuil-Cervinia to Zermatt, on the other side of the Matterhorn: only lifts and pistes cross the Theodul Pass.
+GONE += [(7.55, 45.86, 7.72, 45.96)]
 # Between Isebania and Namanga nobody but the local people may cross from Kenya into Tanzania: the post at Bologonja, on the Sand River
 # between the Maasai Mara and the Serengeti, has been shut to visitors since 1977 (masaimara.co.ke, 2026). The border is a straight line.
 GONE += [(lon, -1.25 - 0.558 * (lon + 0.05 - 34.47) - 0.12, lon + 0.1, -1.25 - 0.558 * (lon + 0.05 - 34.47) + 0.12) for lon in np.arange(34.6, 36.4, 0.1)]

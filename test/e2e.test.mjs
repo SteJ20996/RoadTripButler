@@ -368,8 +368,8 @@ test('browser', opts, async s => {
     s.test('researched cities show zones, sights, sources and the date checked', async t => {
       const p = await open(t);
       await p.click('#findBtn');
-      assert.equal(await p.locator('#findBody [data-city]').count(), 161);
-      assert.match(await text(p, '#findBody h3'), /161/);
+      assert.equal(await p.locator('#findBody [data-city]').count(), 177);
+      assert.match(await text(p, '#findBody h3'), /177/);
       await p.keyboard.press('Escape');
       await fly(p, 'berlin');
       assert.ok(await p.locator('#leafletMap .leaflet-zones-pane path').count() >= 4);
@@ -493,10 +493,10 @@ test('browser', opts, async s => {
       const p = await open(t);
       const go = sel => p.click(`#originBody ${sel}`);
       await p.click('#originBtn');
-      assert.match(await text(p, '#originBody'), /美國西部[\s\S]*加州[\s\S]*16 站[\s\S]*美國東北部[\s\S]*加拿大[\s\S]*墨西哥/);
+      assert.match(await text(p, '#originBody'), /美國西部[\s\S]*加州[\s\S]*17 站[\s\S]*美國東北部[\s\S]*加拿大[\s\S]*墨西哥/);
       await go('[data-area=CA]');
       assert.equal(await text(p, '#originTitle'), '加州');
-      assert.equal(await p.locator('#originBody [data-origin]').count(), 20, 'its 16 stops and 4 cruise ports');
+      assert.equal(await p.locator('#originBody [data-origin]').count(), 21, 'its 17 stops and 4 cruise ports');
       assert.match(await text(p, '#originBody'), /郵輪港口[\s\S]*Port of Los Angeles|郵輪港口[\s\S]*洛杉磯/);
       await p.click('#originBack');
       await p.click('#originRegions [data-region=EA]');
@@ -3013,7 +3013,7 @@ test('browser', opts, async s => {
       // the first press on × empties the box, the second puts it away
       await p.click('#findClear');
       assert.equal(await p.inputValue('#findBox'), '');
-      assert.equal(await p.locator('#findBody [data-city]').count(), 161);
+      assert.equal(await p.locator('#findBody [data-city]').count(), 177);
       await p.click('#findClear');
       assert.equal(await p.locator('#findDialog').isVisible(), false);
     }),

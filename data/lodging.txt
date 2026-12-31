@@ -24,6 +24,7 @@ harpersferry | gsa | 128 | Charles Town
 charleston | gsa | 244;11-2:218;3-5:288 | Charleston
 charlotte | gsa | 143 | Charlotte
 chicago | gsa | 148;4-6:238;7-8:213;9-11:232 | Chicago
+cincinnati | gsa | 170 | Cincinnati
 cleveland | gsa | 167 | Cleveland
 canaveral,port_canaveral | gsa | 166;2-3:212 | Cocoa Beach
 yellowstone | gsa | 128;6-9:213 | Cody
@@ -72,6 +73,7 @@ montpelier | gsa | 167;6-7:209;8-10:227 | Montpelier
 blackcanyon | gsa | 143;6-10:194 | Montrose
 napa | gsa | 266;12-3:194 | Napa
 nashville | gsa | 230 | Nashville
+memphis | gsa | 135 | Memphis
 neworleans,port_neworleans | gsa | 162;2-5:188;6-8:138 | New Orleans
 nyc,port_newyork | gsa | 296;7-8:250;9-12:358;1-2:189 | New York City
 jerseycity,port_capeliberty | gsa | 164;9-12:175 | Newark
@@ -80,6 +82,7 @@ assateague | gsa | 115;6-8:306 | Ocean City
 okc | gsa | 121 | Oklahoma City
 omaha | gsa | 128 | Omaha
 orlando | gsa | 145;1-3:178 | Orlando
+tampa | gsa | 155;2-4:212 | Tampa / St. Petersburg
 palmsprings | gsa | 141;10-1:186;2-4:192 | Palm Springs
 parkcity | gsa | 227;12-3:499 | Park City
 mackinac | gsa | 123;6-8:230;9-10:179 | Petoskey
@@ -92,6 +95,8 @@ providence | gsa | 161 | Providence / Bristol
 slc,bonn | gsa | 152 | Salt Lake City
 sd,port_sandiego | gsa | 208;6-7:249 | San Diego
 sf,port_sanfrancisco | gsa | 232;9-12:279;1-3:325 | San Francisco
+sacramento | gsa | 156 | Sacramento
+sanantonio | gsa | 149 | San Antonio
 sb | gsa | 214;7-8:277 | Santa Barbara
 santafe | gsa | 175;11-12:148;1-2:129 | Santa Fe
 savannah | gsa | 153;3-4:186 | Savannah
@@ -224,6 +229,7 @@ CA | cbre | 213 | 全國
 CA-AB | cbre | 161 | 省平均，不含山區度假村
 banff,jasper,waterton | cbre | 573 | 亞伯達省度假村（班夫、露易絲湖、坎莫爾、傑士伯）；沃特頓沒有單獨數字
 calgary | cbre | 191 | 卡加利
+edmonton | cbre | 152 | 艾德蒙頓
 CA-BC | cbre | 252 | 省平均
 vancouver,port_vancouver | cbre | 287 | 大溫哥華
 whistler | cbre | 434 | 惠斯勒
@@ -319,6 +325,7 @@ IE-D | boi | 174 | 都柏林
 IE-G | boi | 186 | 戈爾韋
 @costar_uk | GBP | 1.2 | 2026-09-30 | UK hotel performance, January to September 2026 (CoStar, Huck) | https://www.huck.agency/journal/uk-hotel-performance-costar-2027-marketing-plan | 2026 年 1–9 月實際平均房價（CoStar 抽樣），未含稅，所以乘兩成加值稅
 GB | costar_uk | 125 | 全國；蘇格蘭高地、湖區等鄉間沒有單獨數字
+glasgow | costar_uk | 107 | 格拉斯哥
 GB-WSM | costar_uk | 191 | 倫敦
 GB-EDH | costar_uk | 177 | 愛丁堡
 @iha | EUR | 1.07 | 2025-12-31 | Branchenreport Hotelmarkt Deutschland 2026 (IHA) | https://gastgewerbe-magazin.de/neuer-iha-branchenreport-hotelmarkt-deutschland-2026-erschienen-zurueck-im-spiel-gefordert-im-ergebnis-72459 | 德國旅館協會：2025 年實際平均房價，未含稅，所以乘 7% 加值稅

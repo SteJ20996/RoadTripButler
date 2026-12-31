@@ -32303,6 +32303,510 @@
      "url": "https://burg-hohenzollern.com/en/tickets"
     }
    ]
+  },
+  "sanantonio": {
+   "checked": "2026-12-31",
+   "camps": [
+    {
+     "name": "San Antonio / Alamo KOA Holiday",
+     "lat": 29.43396,
+     "lon": -98.42274,
+     "rv": true,
+     "tent": true,
+     "reserve": "上網或電話訂位；離市中心約 8 公里，旁邊就是 Salado Creek 綠道",
+     "bookUrl": "https://koa.com/campgrounds/san-antonio/",
+     "url": "https://koa.com/campgrounds/san-antonio/"
+    },
+    {
+     "name": "Guadalupe River State Park",
+     "lat": 29.85308,
+     "lon": -98.50446,
+     "rv": true,
+     "tent": true,
+     "hookups": true,
+     "water": true,
+     "price": "每晚 20 到 24 美元，另加入園費（2026 年）",
+     "reserve": "州立公園官網訂位，常常客滿；在市中心北邊約 48 公里的河邊",
+     "bookUrl": "https://tpwd.texas.gov/state-parks/guadalupe-river",
+     "url": "https://tpwd.texas.gov/state-parks/guadalupe-river/fees-facilities/campsites"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "San Antonio / Alamo KOA Holiday",
+     "url": "https://koa.com/campgrounds/san-antonio/"
+    },
+    {
+     "title": "Guadalupe River State Park Campsites (Texas Parks & Wildlife)",
+     "url": "https://tpwd.texas.gov/state-parks/guadalupe-river/fees-facilities/campsites"
+    }
+   ]
+  },
+  "tampa": {
+   "checked": "2026-12-31",
+   "camps": [
+    {
+     "name": "Fort De Soto Park Campground",
+     "lat": 27.63677,
+     "lon": -82.71733,
+     "rv": true,
+     "tent": true,
+     "hookups": true,
+     "dump": true,
+     "water": true,
+     "showers": true,
+     "price": "每晚 45.77 到 53.68 美元含稅",
+     "reserve": "郡政府網站訂位；在海島上，1 到 85 號營位只收帳篷和小車",
+     "bookUrl": "https://pinellas.gov/services/reserve-a-campsite-or-picnic-shelter/",
+     "url": "https://pinellas.gov/camping-information/"
+    },
+    {
+     "name": "E.G. Simmons Conservation Park Campground",
+     "find": "E.G. Simmons Conservation Park, Ruskin, Florida",
+     "rv": true,
+     "tent": true,
+     "reserve": "郡政府網站訂位；坦帕灣邊紅樹林，在市區南邊約 29 公里",
+     "bookUrl": "https://hcfl.gov/residents/parks-and-leisure/camping/redirect-online-camping-reservations",
+     "url": "https://hcfl.gov/locations/eg-simmons-conservation-park"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Camping Information, Fort De Soto Campground (Pinellas County)",
+     "url": "https://pinellas.gov/camping-information/"
+    },
+    {
+     "title": "E.G. Simmons Conservation Park (Hillsborough County)",
+     "url": "https://hcfl.gov/locations/eg-simmons-conservation-park"
+    }
+   ]
+  },
+  "memphis": {
+   "checked": "2026-12-31",
+   "camps": [
+    {
+     "name": "Memphis KOA Journey (Marion, Arkansas)",
+     "lat": 35.2616,
+     "lon": -90.2289,
+     "rv": true,
+     "tent": true,
+     "reserve": "上網或電話訂位；在河對岸的阿肯色州，離市中心約 20 公里",
+     "bookUrl": "https://koa.com/campgrounds/memphis/",
+     "url": "https://koa.com/campgrounds/memphis/"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Memphis KOA Journey",
+     "url": "https://koa.com/campgrounds/memphis/"
+    }
+   ]
+  },
+  "cincinnati": {
+   "checked": "2026-12-31",
+   "camps": [
+    {
+     "name": "Winton Woods Campground",
+     "lat": 39.2609,
+     "lon": -84.5119,
+     "rv": true,
+     "tent": true,
+     "hookups": true,
+     "price": "冬季每晚 38 美元（2026 年）",
+     "reserve": "要先訂，不收當天或臨時上門；湖邊松林，離市中心約 20 公里",
+     "bookUrl": "https://www.greatparks.org/parks/winton-woods/winton-woods-campground",
+     "url": "https://www.greatparks.org/parks/winton-woods/winton-woods-campground"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Winton Woods Campground (Great Parks of Hamilton County)",
+     "url": "https://www.greatparks.org/parks/winton-woods/winton-woods-campground"
+    }
+   ]
+  },
+  "sacramento": {
+   "checked": "2026-12-31",
+   "camps": [
+    {
+     "name": "SacWest RV Park & Campground",
+     "lat": 38.57404,
+     "lon": -121.57574,
+     "rv": true,
+     "tent": true,
+     "hookups": true,
+     "water": true,
+     "reserve": "網站或電話預訂；河對岸西沙加緬度，直通式車位有 30 安培全套水電",
+     "bookUrl": "https://www.sacwestrvpark.com/",
+     "url": "https://www.sacwestrvpark.com/"
+    },
+    {
+     "name": "Cal Expo RV Park",
+     "find": "Cal Expo RV Park, Sacramento",
+     "rv": true,
+     "hookups": true,
+     "water": true,
+     "showers": true,
+     "price": "每晚 60 美元（2025 年 2 月起）",
+     "reserve": "網站表單或電話預訂；美國河單車道旁，有全套水電、淋浴與洗衣間",
+     "bookUrl": "https://calexpo.com/rv-park-form/",
+     "url": "https://calexpo.com/cal-expo-rv-park/"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "SacWest RV Park & Campground",
+     "url": "https://www.sacwestrvpark.com/"
+    },
+    {
+     "title": "Cal Expo RV Park",
+     "url": "https://calexpo.com/cal-expo-rv-park/"
+    }
+   ]
+  },
+  "edmonton": {
+   "checked": "2026-12-31",
+   "camps": [
+    {
+     "name": "Rainbow Valley Campground",
+     "find": "Rainbow Valley Campground, Edmonton",
+     "rv": true,
+     "tent": true,
+     "hookups": true,
+     "dump": true,
+     "showers": true,
+     "season": "五月中到十月中",
+     "price": "有電營位每晚 49 加元，七、八月 53 加元（2026 年）",
+     "reserve": "網路預訂；就在城裡的白泥溪谷，有免費熱水淋浴與加水排污站",
+     "bookUrl": "https://www.snowvalley.ca/tent-and-rv/",
+     "url": "https://www.snowvalley.ca/tent-and-rv/"
+    },
+    {
+     "name": "Glowing Embers RV Park",
+     "find": "Glowing Embers RV Park, 26821 100 Avenue, Acheson, Alberta",
+     "rv": true,
+     "hookups": true,
+     "water": true,
+     "reserve": "網路預訂；市區西邊的艾奇遜，全套水電營位",
+     "bookUrl": "https://www.glowingembersrvpark.com/",
+     "url": "https://www.glowingembersrvpark.com/"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Snow Valley: Tent and RV Camping at Rainbow Valley",
+     "url": "https://www.snowvalley.ca/tent-and-rv/"
+    },
+    {
+     "title": "Glowing Embers RV Park",
+     "url": "https://www.glowingembersrvpark.com/"
+    }
+   ]
+  },
+  "glasgow": {
+   "checked": "2026-12-31",
+   "camps": [
+    {
+     "name": "Strathclyde Country Park Club Campsite",
+     "find": "Strathclyde Country Park Club Campsite, Bothwell, ML1 3ED",
+     "rv": true,
+     "tent": true,
+     "hookups": true,
+     "dump": true,
+     "water": true,
+     "showers": true,
+     "season": "全年",
+     "reserve": "俱樂部網站或電話預訂；由 M74 公路 5 號出口進入",
+     "bookUrl": "https://www.caravanclub.co.uk/club-sites/scotland/glasgow/strathclyde-country-park-club-campsite/",
+     "url": "https://www.alanrogers.com/campsite/strathclyde-country-park-caravan-and-motorhome-club-site-heart-of-scotland"
+    },
+    {
+     "name": "Lomond Woods Holiday Park",
+     "find": "Lomond Woods Holiday Park, Balloch, G83 8QP",
+     "rv": true,
+     "season": "全年",
+     "reserve": "網路預訂；在羅蒙湖南端巴洛赫，搭火車可進城",
+     "bookUrl": "https://www.woodleisure.co.uk/our-parks/lomond-woods/",
+     "url": "https://www.woodleisure.co.uk/our-parks/lomond-woods/"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Alan Rogers: Strathclyde Country Park Caravan and Motorhome Club Site",
+     "url": "https://www.alanrogers.com/campsite/strathclyde-country-park-caravan-and-motorhome-club-site-heart-of-scotland"
+    },
+    {
+     "title": "Wood Leisure: Lomond Woods Holiday Park",
+     "url": "https://www.woodleisure.co.uk/our-parks/lomond-woods/"
+    }
+   ]
+  },
+  "birmingham": {
+   "checked": "2026-12-31",
+   "camps": [
+    {
+     "name": "Chapel Lane Club Campsite",
+     "find": "Chapel Lane Club Campsite, Wythall, Birmingham",
+     "rv": true,
+     "hookups": true,
+     "reserve": "俱樂部網站預訂；市區南邊威索爾，在清潔空氣區外",
+     "bookUrl": "https://www.caravanclub.co.uk/club-sites/england/west-midlands/west-midlands/chapel-lane-club-campsite/",
+     "url": "https://www.caravanclub.co.uk/club-sites/england/west-midlands/west-midlands/chapel-lane-club-campsite/"
+    },
+    {
+     "name": "Kingsbury Water Park Club Site",
+     "find": "Kingsbury Water Park Camping and Caravanning Club Site, Bodymoor Heath",
+     "rv": true,
+     "tent": true,
+     "hookups": true,
+     "dump": true,
+     "water": true,
+     "showers": true,
+     "season": "全年",
+     "reserve": "網路預訂；湖區公園裡，有暖氣衛浴與房車服務站",
+     "bookUrl": "https://www.campingandcaravanningclub.co.uk/campsites/uk/west-midlands/sutton-coldfield/kingsbury-water-park-camping-and-caravanning-club-site/",
+     "url": "https://www.campingandcaravanningclub.co.uk/campsites/uk/west-midlands/sutton-coldfield/kingsbury-water-park-camping-and-caravanning-club-site/"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Caravan and Motorhome Club: Chapel Lane Club Campsite",
+     "url": "https://www.caravanclub.co.uk/club-sites/england/west-midlands/west-midlands/chapel-lane-club-campsite/"
+    },
+    {
+     "title": "Camping and Caravanning Club: Kingsbury Water Park",
+     "url": "https://www.campingandcaravanningclub.co.uk/campsites/uk/west-midlands/sutton-coldfield/kingsbury-water-park-camping-and-caravanning-club-site/"
+    }
+   ]
+  },
+  "turin": {
+   "checked": "2026-12-31",
+   "camps": [
+    {
+     "name": "Area camper Caio Mario",
+     "lat": 45.02883,
+     "lon": 7.63942,
+     "rv": true,
+     "rvMaxM": 10,
+     "hookups": true,
+     "dump": true,
+     "water": true,
+     "price": "每天 18 歐元（2026），電費另計",
+     "reserve": "57 個車位，不收拖車；門口是 4 號電車，直達市中心。",
+     "url": "https://www.gtt.to.it/cms/parcheggi/31-barriera/rotazione/1630-caio-mario"
+    },
+    {
+     "name": "Camping Bella Torino",
+     "lat": 45.12533,
+     "lon": 7.55717,
+     "rv": true,
+     "tent": true,
+     "rvMaxM": 9,
+     "hookups": true,
+     "dump": true,
+     "water": true,
+     "showers": true,
+     "season": "春天到深秋，冬天關閉",
+     "price": "兩人每晚 30 到 39 歐元",
+     "reserve": "在城西皮亞內札，有泳池和接駁到公車站的車。",
+     "hearsay": true,
+     "url": "https://www.campercontact.com/it/md/40449"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Parcheggio Caio Mario (GTT)",
+     "url": "https://www.gtt.to.it/cms/parcheggi/31-barriera/rotazione/1630-caio-mario"
+    },
+    {
+     "title": "Camping Bella Torino (Campercontact)",
+     "url": "https://www.campercontact.com/it/md/40449"
+    }
+   ]
+  },
+  "toulouse": {
+   "checked": "2026-12-31",
+   "camps": [
+    {
+     "name": "Camping Toulouse Le Rupé",
+     "lat": 43.65599,
+     "lon": 1.41554,
+     "rv": true,
+     "tent": true,
+     "hookups": true,
+     "dump": true,
+     "water": true,
+     "showers": true,
+     "price": "兩人每晚約 23 歐元（2026）",
+     "reserve": "離市中心 7 公里，有公車接地鐵；是城裡唯一的露營場。",
+     "hearsay": true,
+     "url": "https://www.campercontact.com/en/md/26830"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Camping le Rupé (Campercontact)",
+     "url": "https://www.campercontact.com/en/md/26830"
+    }
+   ]
+  },
+  "leipzig": {
+   "checked": "2026-12-31",
+   "camps": [
+    {
+     "name": "KNAUS Campingpark Leipzig",
+     "lat": 51.36993,
+     "lon": 12.31409,
+     "rv": true,
+     "tent": true,
+     "hookups": true,
+     "dump": true,
+     "water": true,
+     "showers": true,
+     "price": "一人含車位 39.30 歐元起（2026）",
+     "reserve": "官網訂位；離市中心 7.5 公里，在低排放區內，要有綠色貼紙。",
+     "url": "https://www.knauscamp.de/leipzig"
+    },
+    {
+     "name": "Camping am Kulkwitzer See",
+     "lat": 51.31707,
+     "lon": 12.25473,
+     "rv": true,
+     "tent": true,
+     "hookups": true,
+     "dump": true,
+     "water": true,
+     "showers": true,
+     "price": "兩人每晚約 40 歐元（2026）",
+     "reserve": "可網路訂位；湖邊草地有沙灘，離市中心 10 公里，要綠色貼紙。",
+     "hearsay": true,
+     "url": "https://www.leipzig.travel/en/poi/camping-site-at-kulkwitzer-see"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "KNAUS Campingpark Leipzig",
+     "url": "https://www.knauscamp.de/leipzig"
+    },
+    {
+     "title": "Camping site at Kulkwitzer See (Leipzig Travel)",
+     "url": "https://www.leipzig.travel/en/poi/camping-site-at-kulkwitzer-see"
+    }
+   ]
+  },
+  "ankara": {
+   "checked": "2026-12-31",
+   "camps": [
+    {
+     "name": "ATA Çiftliği (BAKAP) Karavan ve Çadır Kamp Alanı",
+     "lat": 39.73167,
+     "lon": 32.80102,
+     "rv": true,
+     "tent": true,
+     "hookups": true,
+     "dump": true,
+     "water": true,
+     "showers": true,
+     "reserve": "市府農場裡的 28 個露營車位，有水電和熱水；週末常客滿，先問市府；離市中心約 24 公里。",
+     "hearsay": true,
+     "url": "https://flasgazetesi.com.tr/ankarada-kamp-ve-karavan-tutkunlarina-yeni-alan-11996"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Ankara'da kamp ve karavan alanı (Flaş Gazetesi, 1/2026)",
+     "url": "https://flasgazetesi.com.tr/ankarada-kamp-ve-karavan-tutkunlarina-yeni-alan-11996"
+    }
+   ]
+  },
+  "curitiba": {
+   "checked": "2026-12-31",
+   "camps": [
+    {
+     "name": "Restaurante Família Madalosso",
+     "lat": -25.40537,
+     "lon": -49.33091,
+     "rv": true,
+     "dump": true,
+     "water": true,
+     "price": "免費，最多 3 天",
+     "reserve": "餐廳停車場，離市中心約 7 公里，有充電與水，22:00 後安靜",
+     "hearsay": true,
+     "url": "https://www.bemparana.com.br/publicacao/blogs/simonebello/estacionamento-do-restaurante-familia-madalosso-e-ponto-para-motorhomeiros/"
+    },
+    {
+     "name": "Parque Estadual de Campinhos",
+     "find": "Parque Estadual de Campinhos, Tunas do Paraná, Brazil",
+     "rv": true,
+     "hookups": true,
+     "price": "2026 年約 30 雷亞爾，每車每天",
+     "reserve": "州立公園，8 個車位，先打電話給公園，最多住 6 晚",
+     "url": "https://www.parana.pr.gov.br/aen/Noticia/IAT-amplia-opcoes-de-visitacao-para-camping-e-motorhomes-em-parques-estaduais-do-Parana"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Bem Paraná: Família Madalosso car park welcomes motorhomes (2025)",
+     "url": "https://www.bemparana.com.br/publicacao/blogs/simonebello/estacionamento-do-restaurante-familia-madalosso-e-ponto-para-motorhomeiros/"
+    },
+    {
+     "title": "Agência Estadual de Notícias: camping and motorhomes in state parks (December 2026)",
+     "url": "https://www.parana.pr.gov.br/aen/Noticia/IAT-amplia-opcoes-de-visitacao-para-camping-e-motorhomes-em-parques-estaduais-do-Parana"
+    }
+   ]
+  },
+  "cebu": {
+   "checked": "2026-12-31",
+   "camps": [
+    {
+     "name": "Sirao Pictorial Garden and Camping Site",
+     "find": "Sirao Pictorial Garden and Camping Site, Sirao, Cebu City, Philippines",
+     "tent": true,
+     "reserve": "山上花園旁的帳篷營地，先打電話問當天有沒有開放過夜",
+     "hearsay": true,
+     "url": "https://suroy.ph/sirao-garden-the-little-amsterdam-of-cebu/"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Suroy.ph: Sirao Flower Garden (October 2026)",
+     "url": "https://suroy.ph/sirao-garden-the-little-amsterdam-of-cebu/"
+    }
+   ]
+  },
+  "surabaya": {
+   "checked": "2026-12-31",
+   "camps": [
+    {
+     "name": "Bumi Perkemahan Air Terjun Dlundung",
+     "find": "Air Terjun Dlundung, Ketapanrame, Trawas, Mojokerto, Indonesia",
+     "tent": true,
+     "reserve": "瀑布旁的帳篷營地，可以租帳篷，週六整夜開放，平日先問",
+     "hearsay": true,
+     "url": "https://jawapos.com/travelling/2605220137/15-tempat-camping-paling-recommended-di-mojokerto-liburan-ditemani-hutan-pinus-hingga-aliran-sungai"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "JawaPos: camping places around Mojokerto (May 2026)",
+     "url": "https://jawapos.com/travelling/2605220137/15-tempat-camping-paling-recommended-di-mojokerto-liburan-ditemani-hutan-pinus-hingga-aliran-sungai"
+    }
+   ]
   }
  }
 }

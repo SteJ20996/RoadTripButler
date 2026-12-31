@@ -26,6 +26,7 @@ for item in shapefile.Reader(f'{sys.argv[2]}/admin1/ne_10m_admin_1_states_provin
     info.append((r['iso_3166_2'], r['name_en'] or r['name'], (wide or '').strip()))
 tree = shapely.STRtree(shapes)
 BY_HAND = {'buffalo': 'US-NY|New York|',  # Niagara Falls, where the shapes draw the border on the wrong side of Prospect Point
+           'cincinnati': 'US-OH|Ohio|',  # the shapes draw the Ohio River too far north
            'matsu': 'TW-LIE|Lienchiang|',  # islands the shapes leave out
            'saihanba': 'CN-HE|Hebei|', 'xuexiang': 'CN-HL|Heilongjiang|', 'laoniuwan': 'CN-SX|Shanxi|'}  # on a border the shapes draw a little off
 out, loose = [], []

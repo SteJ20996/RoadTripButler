@@ -30,6 +30,7 @@ amritsar|IN-PB|Punjab|
 amsterdam|NL-NH|North Holland|
 anchorage|US-AK|Alaska|
 andong|KR-47|North Gyeongsang|
+ankara|TR-06|Ankara|
 annecy|FR-74|Haute-Savoie|Auvergne-Rhône-Alpes
 antalya|TR-07|Antalya|
 anyang|CN-HA|Henan|
@@ -93,6 +94,7 @@ bigbend|US-TX|Texas|
 bigsouthfork|US-TN|Tennessee|
 bigsur|US-CA|California|
 bilbao|ES-BI|Biscay|País Vasco
+birmingham|GB-BIR|Birmingham|England
 biscayne|US-FL|Florida|
 blackcanyon|US-CO|Colorado|
 blackforest|DE-BW|Baden-Württemberg|
@@ -157,6 +159,7 @@ cartagena|CO-BOL|Bolívar|
 casablanca|MA-08|Grand Casablanca|
 catlins|NZ-OTA|Otago|
 cdmx|MX-DIF|Mexico|
+cebu|PH-CEB|Cebu|
 ceskykrumlov|CZ-JC|South Bohemian|
 chaka|CN-QH|Qinghai|
 chamonix|FR-74|Haute-Savoie|Auvergne-Rhône-Alpes
@@ -189,6 +192,7 @@ chongqing|CN-CQ|Chongqing|
 choshi|JP-12|Chiba Prefecture|
 christchurch|NZ-CAN|Canterbury|
 chuncheon|KR-42|Gangwon|
+cincinnati|US-OH|Ohio|
 cinqueterre|IT-SP|La Spezia|Liguria
 ciudadjuarez|MX-CHH|Chihuahua|
 cleveland|US-OH|Ohio|
@@ -197,6 +201,7 @@ cochem|DE-RP|Rhineland-Palatinate|
 colca|PE-ARE|Arequipa|
 colmar|FR-68|Haut-Rhin|Grand Est
 cologne|DE-NW|North Rhine-Westphalia|
+colombo|LK-11|Colombo|
 colonia|UY-CO|Colonia|
 columbus|US-OH|Ohio|
 como|IT-CO|Como|Lombardia
@@ -218,6 +223,7 @@ crete|GR-M|Crete|
 cuenca|EC-A|Azuay|
 cumberlandgap|US-KY|Kentucky|
 cumberlandisland|US-GA|Georgia|
+curitiba|BR-PR|Paraná|
 cusco|PE-CUS|Cusco Departament|
 daegu|KR-27|Daegu|
 daejeon|KR-30|Daejeon|
@@ -275,6 +281,7 @@ dv|US-CA|California|
 eastrift|TW-HUA|Hualien|
 echigoyuzawa|JP-15|Niigata Prefecture|
 edinburgh|GB-EDH|Edinburgh|Scotland
+edmonton|CA-AB|Alberta|
 eger|HU-EG|Eger|
 eilat|IL-D|Southern|
 ejina|CN-NM|Inner Mongolia|
@@ -335,6 +342,7 @@ ginzan|JP-06|Yamagata Prefecture|
 gjirokaster|AL-05|Gjirokastër|
 glacierbay|US-AK|Alaska|
 glacier|US-MT|Montana|
+glasgow|GB-GLG|Glasgow|Scotland
 glencoe|GB-HLD|Highland|Scotland
 goa|IN-GA|Goa|
 goldcoast|AU-QLD|Queensland|
@@ -556,6 +564,7 @@ launceston|AU-TAS|Tasmania|
 la|US-CA|California|
 lecce|IT-LE|Lecce|Apulia
 leh|IN-LA|Ladakh|
+leipzig|DE-SN|Saxony|
 leshan|CN-SC|Sichuan|
 letchworth|US-NY|New York|
 lhasa|CN-XZ|Tibet|
@@ -621,6 +630,7 @@ medellin|CO-ANT|Antioquia|
 meili|CN-YN|Yunnan|
 mekong|VN-73|Hậu Giang|
 melbourne|AU-VIC|Victoria|
+memphis|US-TN|Tennessee|
 mendoza|AR-M|Mendoza|
 merida|MX-YUC|Yucatán|
 merzouga|MA-06|Meknès-Tafilalet|
@@ -876,6 +886,7 @@ rovaniemi|FI-10|Lapland|
 rovinj|HR-18|Istria|
 rrc|US-NV|Nevada|
 ruoergai|CN-SC|Sichuan|
+sacramento|US-CA|California|
 sacredvalley|PE-CUS|Cusco Departament|
 sado|JP-15|Niigata Prefecture|
 saguaro|US-AZ|Arizona|
@@ -884,6 +895,7 @@ salento|CO-QUI|Quindío|
 salta|AR-A|Salta|
 salzburg|AT-5|Salzburg|
 samcheok|KR-42|Gangwon|
+sanantonio|US-TX|Texas|
 sanjiang|CN-GX|Guangxi|
 sanmiguel|MX-GUA|Guanajuato|
 sanqingshan|CN-JX|Jiangxi|
@@ -968,6 +980,7 @@ sucre|BO-H|Chuquisaca|
 sukhothai|TH-64|Sukhothai|
 suncheon|KR-46|South Jeolla|
 sunmoonlake|TW-NAN|Nantou|
+surabaya|ID-JI|East Java|
 suva|FJ-C|Central|
 suwa|JP-20|Nagano Prefecture|
 suwon|KR-41|Gyeonggi|
@@ -988,6 +1001,7 @@ takamatsu|JP-37|Kagawa Prefecture|
 takayama|JP-21|Gifu Prefecture|
 tallinn|EE-37|Harju|
 tallulah|US-GA|Georgia|
+tampa|US-FL|Florida|
 tanegashima|JP-46|Kagoshima Prefecture|
 tanna|VU-TAE|Tafea|
 taranaki|NZ-TKI|Taranaki|
@@ -1021,6 +1035,7 @@ tongyeong|KR-48|South Gyeongsang|
 tono|JP-03|Iwate Prefecture|
 toronto|CA-ON|Ontario|
 tottori|JP-31|Tottori Prefecture|
+toulouse|FR-31|Haute-Garonne|Occitanie
 towada|JP-05|Akita Prefecture|
 townsville|AU-QLD|Queensland|
 toyako|JP-01|Hokkaidō|
@@ -1034,6 +1049,7 @@ tsuwano|JP-32|Shimane Prefecture|
 tucson|US-AZ|Arizona|
 tulou|CN-FJ|Fujian|
 tulum|MX-ROO|Quintana Roo|
+turin|IT-TO|Turin|Piemonte
 turpan|CN-XJ|Xinjiang|
 u_1035745|GB-CRF|Cardiff|Wales
 u_1047060|US-OH|Ohio|
