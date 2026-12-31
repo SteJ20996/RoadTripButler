@@ -2872,9 +2872,9 @@ test('outside Asia every stop names a campsite, and the few without one are know
   assert.ok(limits.buenosaires.quiet && !limits.buenosaires.hours && /暫停/.test(limits.buenosaires.text));
   // News of a closed road goes out of date: it has to end by itself.
   for (const id of ['nazca', 'banos', 'colonia']) assert.match(limits[id].ends, /^2027-03-/, id);
-  // Two old addresses of campsites now belong to a casino and to an advertiser.
-  const sold = /camping-absalon\.dk|portonbiondirovinj\.com|hoianmemoriesland\.com|hamamatsu-navi\.jp|froggyland\.net|bomjesus\.org|vascoplanet\.com|campingzaragoza\.com|bozemanmt\.com/;
-  for (const f of ['rv_cities', 'parking', 'city_limits', 'drive_tips', 'city_sights', 'asia_sights', 'world_stops', 'more_stops', 'asia_stops', 'extra_stops', 'card_checks', 'stays', 'universities'])
+  // Two old addresses of campsites now belong to a casino and to an advertiser. The last two sites tell city rules that contradict each other.
+  const sold = /camping-absalon\.dk|portonbiondirovinj\.com|hoianmemoriesland\.com|hamamatsu-navi\.jp|froggyland\.net|bomjesus\.org|vascoplanet\.com|campingzaragoza\.com|bozemanmt\.com|cityrulelookup\.com|parksy\.com/;
+  for (const f of ['rv_cities', 'parking', 'city_limits', 'drive_tips', 'city_sights', 'asia_sights', 'world_stops', 'more_stops', 'asia_stops', 'extra_stops', 'card_checks', 'stays', 'universities', 'night_stops'])
     assert.ok(!sold.test(read(`data/${f}.json`)), f);
   assert.ok(!sold.test(read('index.html')));
 });
@@ -3076,7 +3076,18 @@ test('where a car may stay the night: every rule and place names its page, and t
       known(x.text);
     }
   }
-  for (const [id, x] of Object.entries(file.cities)) { assert.ok(page.POIS[id] && x.text && x.title && /^https?:\/\//.test(x.url), id); known(x.text); }
+  // what a city says itself: about sleeping in the car, and about a car left on the street
+  assert.ok(Object.keys(file.cities).length >= 170);
+  for (const [id, topics] of Object.entries(file.cities)) {
+    assert.ok(page.CITY_MICRO[id] && Object.keys(topics).length, id);
+    for (const [topic, x] of Object.entries(topics)) {
+      const to = `${id} ${topic}`;
+      assert.ok(['sleep', 'park'].includes(topic) && ['yes', 'limited', 'no', 'unclear'].includes(x.can), to);
+      assert.ok(x.part === undefined || x.part === true && topic === 'sleep' && x.can === 'limited', `${to}: a rule for parks or beaches only`);
+      assert.ok(x.text.length <= 90 && x.title && /^https?:\/\//.test(x.url), to);
+      known(x.text);
+    }
+  }
   const seen = new Set(), once = (lat, lon, to) => { const k = `${lat.toFixed(3)} ${lon.toFixed(3)}`; assert.ok(!seen.has(k), `${to}: twice`); seen.add(k); };
   const placed = (a, to) => {
     assert.ok(page.POIS[a.stop] && core.countryAt(page.POIS[a.stop]) === a.region.split('-')[0], `${to}: beside a stop of its own country`);

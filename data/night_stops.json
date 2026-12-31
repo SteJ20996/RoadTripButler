@@ -1,5 +1,5 @@
 {
- "note": "Where a car may stay the night. rules: by country (FR), state or province (US-TX, CA-BC) for rest areas, streets and open land. cities: a rule of one city. places: named by whoever runs them, or by the source given. sleep: whether people may sleep in the car there (yes, no, unstated: only the car is spoken of). lists: long official lists, [north, east, name, state, stop, bits (1: toilet)].",
+ "note": "Where a car may stay the night. rules: by country (FR), state or province (US-TX, CA-BC) for rest areas, streets and open land. cities: what one city says itself, about sleeping in a car (sleep) and about a car left on the street overnight (park). places: named by whoever runs them, or by the source given. sleep: whether people may sleep in the car there (yes, no, unstated: only the car is spoken of). lists: long official lists, [north, east, name, state, stop, bits (1: toilet)].",
  "checked": "2026-12-31",
  "rules": {
   "AE": {
@@ -1543,80 +1543,2066 @@
   }
  },
  "cities": {
+  "aarhus": {
+   "sleep": {
+    "can": "unclear",
+    "text": "不准停放專為過夜改裝的車，任何車種都算，個案判斷。市府舉例：深夜拉上窗簾、關燈、有人睡在裡面。",
+    "title": "Aarhus Kommune, 05k. Parkering med henblik på overnatning",
+    "url": "https://www.aarhus.dk/borger/trafik-og-parkering/parkering/parkeringsforseelser/parkeringsforseelser-for-personbiler/05k-parkering-med-henblik-paa-overnatning"
+   },
+   "park": {
+    "can": "limited",
+    "text": "紅、黃區路邊平日 23:00 至 08:00 免費，週日全天免費，平日晚上到 23:00 每小時 11 丹麥克朗。",
+    "title": "Aarhus Kommune, Priser og betaling",
+    "url": "https://www.aarhus.dk/borger/trafik-og-parkering/parkering/parkering-i-aarhus/priser-og-betaling"
+   }
+  },
+  "abq": {
+   "sleep": {
+    "can": "unclear",
+    "text": "2024 年底起，街道等公有地禁止露營，住下來或占用滿 24 小時才算，只是暫時睡一下不違法。條文沒提到車輛。",
+    "title": "Albuquerque Council Bill O-24-58 (ROA 9-25-3 and 9-25-4)",
+    "url": "https://cabq.legistar.com/LegislationDetail.aspx?From=RSS&ID=7024800&GUID=D02A2635-B0EF-4814-8CC7-19FBB5AB53B5&FullText=1",
+    "date": "2024-12"
+   },
+   "park": {
+    "can": "limited",
+    "text": "無人看管的車在街上同一位置停滿 36 小時，又沒有警方貼紙，就算廢棄車，市府可以處理（市法 8-5-2-3）。",
+    "title": "City of Albuquerque, Abandoned Vehicles FAQs",
+    "url": "https://www.cabq.gov/report-abandoned-vehicles/abandoned-vehicles-faqs"
+   }
+  },
+  "abudhabi": {
+   "park": {
+    "can": "limited",
+    "text": "畫綠松石色線或標示居民專用的車位，21:00 到 08:00 只給有居民證的車停。其他時間訪客付費可停。",
+    "title": "Abu Dhabi Mobility, MAWAQiF public parking types",
+    "url": "https://admobility.gov.ae/en/mawaqif-public-parking-types"
+   }
+  },
+  "adelaide": {
+   "sleep": {
+    "can": "no",
+    "text": "阿得雷德市的道路上，沒有許可不能露營或過夜，睡在車裡也算。",
+    "title": "City of Adelaide Roads By-law 2024, clause 4.15.1",
+    "url": "https://meetings.cityofadelaide.com.au/documents/s21111/Attachment%20G%20for%20Legislated%20By-law%20Review.pdf",
+    "date": "2024"
+   },
+   "park": {
+    "can": "limited",
+    "text": "市區路邊多半有限時，例如平日 08:00 到 18:00 限停 3 小時，各段規定看市府地圖。",
+    "title": "Interactive parking map - City of Adelaide",
+    "url": "https://www.cityofadelaide.com.au/transport-parking/parking/interactive-parking-map/"
+   }
+  },
+  "amsterdam": {
+   "sleep": {
+    "can": "no",
+    "text": "市條例 APV 第 2.20 條：不准把停在路上或路邊的車、船或帳篷當睡覺的地方，也不准在裡面過夜，一般小客車也算。",
+    "title": "Algemene Plaatselijke Verordening 2008, Gemeente Amsterdam, artikel 2.20",
+    "url": "https://lokaleregelgeving.overheid.nl/CVDR72510"
+   }
+  },
+  "anchorage": {
+   "sleep": {
+    "can": "unclear",
+    "text": "市有地禁止露營，以睡覺為目的占用空間就算（市法 25.70.040 和 15.20.010 條），條文沒有點名車輛。",
+    "title": "Anchorage Municipal Code 15.20.010 and 25.70.040 (eLaws copy; penalties: AO 2025-74 of July 2025)",
+    "url": "http://www.anchorage-ak.elaws.us/code/coor_title15_ch15.20_sec15.20.010"
+   },
+   "park": {
+    "can": "limited",
+    "text": "車在街上無人看管超過 72 小時就算棄置車，依法不得棄置（市法 15.20.030 條）。清雪路段看路牌上的禁停時段。",
+    "title": "Anchorage Municipal Code 15.20.010 and 15.20.030, snow: 9.30.130 (eLaws copy)",
+    "url": "http://www.anchorage-ak.elaws.us/code/coor_title15_ch15.20_sec15.20.010"
+   }
+  },
+  "antalya": {
+   "sleep": {
+    "can": "unclear",
+    "text": "Konyaaltı 區的露營車只能停在市府指定的區域，其他地方不准停留（2023 年決議）。沒有提到一般小客車。",
+    "title": "Gazete Birlik (newspaper), UKOME decision on caravans in Antalya",
+    "url": "https://www.gazetebirlik.com/yerel-haberler/antalyada-karavanlara-park-yasagi-geliyor/120174",
+    "date": "2023-05-18"
+   }
+  },
+  "antwerp": {
+   "sleep": {
+    "can": "unclear",
+    "text": "警察法典第 95bis 條：不准在公共空間設置睡覺處而妨害公共秩序，指定地點除外。條文沒點名車輛，不是一律禁止。",
+    "title": "Stad Antwerpen, Politiecodex, artikel 95bis (version of 20 September 2021)",
+    "url": "https://assets.antwerpen.be/srv/assets/api/download/7e9762c6-03f9-4002-b702-c4414757342a/20210920_politiecodex.pdf",
+    "date": "2021-09-20"
+   }
+  },
+  "athens": {
+   "park": {
+    "can": "limited",
+    "text": "訪客車位最多停 3 小時，平日 9:00 到 21:00、週六 9:00 到 16:00 收費。住戶車位全天只給住戶（2021 年新聞）。",
+    "title": "Επανέρχεται από σήμερα το σύστημα της ελεγχόμενης στάθμευσης στην Αθήνα (CNN Greece, news)",
+    "url": "https://www.cnn.gr/ellada/story/261742/epanerxetai-to-systima-tis-elegxomenis-stathmeysis-stin-athina",
+    "date": "2021-04-12"
+   }
+  },
+  "atlanta": {
+   "sleep": {
+    "can": "unclear",
+    "text": "警察局程序 7037：在公園、高架橋下等處露營算違法，警察會先通知。沒提到睡在車裡。",
+    "title": "Atlanta Police Department Standard Operating Procedure APD.SOP.7037, HOPE Unit",
+    "url": "https://public.powerdms.com/APD13/documents/960296",
+    "date": "2024-12-31"
+   },
+   "park": {
+    "can": "limited",
+    "text": "中城、英曼公園等住宅區，有些街道只給有許可證的車停。其他街道看路牌。",
+    "title": "Atlanta Department of Transportation: Parking Services",
+    "url": "https://atldot.atlantaga.gov/services-2/parking-services"
+   }
+  },
+  "auckland": {
+   "sleep": {
+    "can": "limited",
+    "text": "只有認證的自備衛浴車能在路邊過夜，同一處最多 2 晚，09:00 前離開。",
+    "title": "General rules and information for freedom campers in Auckland",
+    "url": "https://www.aucklandcouncil.govt.nz/en/parks-recreation/freedom-camping-auckland/general-rules-information-freedom-campers-auckland.html"
+   },
+   "park": {
+    "can": "yes",
+    "text": "市中心路邊最晚收費到 22:00，之後到 08:00 沒有收費，注意標誌上的時限。",
+    "title": "Open-air car parks and on-street parking - Auckland Transport",
+    "url": "https://at.govt.nz/driving-parking/find-parking/parking-in-central-auckland/open-air-car-parks/"
+   }
+  },
+  "austin": {
+   "sleep": {
+    "can": "unclear",
+    "text": "2021 年公投後，街道、公園和停車場等公共場所禁止露營（市法 9-4-11 條），列舉的行為沒有在車裡睡覺這一項。",
+    "title": "City of Austin document quoting City Code 9-4-11",
+    "url": "https://services.austintexas.gov/edims/document.cfm?id=376276"
+   },
+   "park": {
+    "can": "limited",
+    "text": "有固定睡鋪的露營車或廂型車，在街上最多連續停 72 小時（市法 12-5-11 條）。",
+    "title": "The Austin Chronicle, The Common Law (local paper quoting City Code 12-5-11)",
+    "url": "https://austinchronicle.com/columns/2023-12-08/the-common-law",
+    "date": "2023-12-08"
+   }
+  },
+  "baltimore": {
+   "park": {
+    "can": "limited",
+    "text": "市法規第 31 編 6-22 條：同一個位置最多連停 48 小時。住宅許可區看路牌。",
+    "title": "Baltimore City Code, Article 31 § 6-22",
+    "url": "https://codes.baltimorecity.gov/us/md/cities/baltimore/code/31/6-22"
+   }
+  },
+  "barcelona": {
+   "park": {
+    "can": "limited",
+    "text": "藍區和綠區訪客通常只能停 1 或 2 小時，以牌子為準；多半平日 8 到 20 時管制，其他時段免費，市中心與海灘更長（民間指南）。",
+    "title": "Aparcar al teu barri costa 0,20 € al dia, i el veí de fora en paga 4 (Barcelona Urbana, private guide)",
+    "url": "https://barcelonaurbana.com/ca/blog/area-verda-blava-barcelona-tarifes",
+    "date": "2026-08-29"
+   }
+  },
+  "bari": {
+   "park": {
+    "can": "limited",
+    "text": "訪客停藍線，週一到週六 8:30 到 20:30 收費，A 區每小時 2 歐元，其他區 1 歐元，夜間和週日免費。老城多只給住戶（汽車指南）。",
+    "title": "Strisce blu Bari 2026: orari e costi della sosta (SicurAUTO.it, guide)",
+    "url": "https://www.sicurauto.it/news/attualita-e-curiosita/strisce-blu-bari-2026-orari-e-costi-della-sosta/",
+    "date": "2026-02-03"
+   }
+  },
   "basel": {
-   "can": "no",
-   "text": "巴塞爾城市州不准在停車場或路邊的車上過夜，違停會被拖走；露營車可停市府指定的免費車位，最多 24 小時。",
-   "title": "TCS: Wildcampen in der Schweiz, Kanton Basel-Stadt",
-   "url": "https://www.tcs.ch/de/camping-reisen/camping-insider/ratgeber/reisevorbereitung/wild-campen-in-der-schweiz.php"
+   "sleep": {
+    "can": "no",
+    "text": "巴塞爾城市州不准在停車場或路邊的車上過夜，違停會被拖走；露營車可停市府指定的免費車位，最多 24 小時。",
+    "title": "TCS: Wildcampen in der Schweiz, Kanton Basel-Stadt",
+    "url": "https://www.tcs.ch/de/camping-reisen/camping-insider/ratgeber/reisevorbereitung/wild-campen-in-der-schweiz.php"
+   }
+  },
+  "beijing": {
+   "park": {
+    "can": "yes",
+    "text": "路邊收費車位 19:00 到次日 07:00，小型車每 2 小時 1 元，停不滿 2 小時不收。",
+    "title": "道路停车收费价格是怎么规定的？｜北京市交通委员会",
+    "url": "https://jtw.beijing.gov.cn/bmfw/tcjfcx/tcjfcjwt/201906/t20190630_300207.html",
+    "date": "2019-06-30"
+   }
+  },
+  "belohorizonte": {
+   "park": {
+    "can": "yes",
+    "text": "久停不算棄置，車壞得不能動又有危險才算。車主收到通知後 5 個工作天內沒移走，就拖去保管場。",
+    "title": "Prefeitura de Belo Horizonte, abandoned vehicles removed (search excerpt)",
+    "url": "https://prefeitura.pbh.gov.br/noticias/pbh-da-sequencia-operacao-que-ja-resultou-na-remocao-de-mais-de-17-mil-veiculos"
+   }
+  },
+  "berlin": {
+   "park": {
+    "can": "limited",
+    "text": "Mitte 區 09:00 起收費，多半到 20:00 或 22:00，第 29 區到 24:00，之後到早上不收。",
+    "title": "Bezirksamt Mitte von Berlin, Parkraumbewirtschaftung",
+    "url": "https://www.berlin.de/ba-mitte/politik-und-verwaltung/aemter/ordnungsamt/parkraumbewirtschaftung/"
+   }
+  },
+  "bern": {
+   "sleep": {
+    "can": "unclear",
+    "text": "露營規章：公共用地上不准搭帳篷、放拖車或類似設備並住在裡面，指定地點除外，罰最高 2,000 瑞士法郎。沒點名小客車。",
+    "title": "Stadt Bern, Campingverordnung (732.221), Art. 2 and 5",
+    "url": "https://www.bern.ch/mediencenter/medienmitteilungen/aktuell_ptk/2011-07-illcampier/downloads/campingverordnung-1.pdf/download",
+    "date": "2012-11-01"
+   },
+   "park": {
+    "can": "limited",
+    "text": "藍區 19:00 至 08:00 和週日免費停。Brückfeld 與 Alpenegg 一帶正改成收費白線車位，看路牌。",
+    "title": "Nau.ch (news site, city notice), Stadt bekämpft Suchverkehr im Brückfeld",
+    "url": "https://www.nau.ch/ort/bern/stadt-bekampft-suchverkehr-im-bruckfeld-67003181"
+   }
+  },
+  "birmingham": {
+   "park": {
+    "can": "limited",
+    "text": "市立 Millennium Point 停車樓午夜上鎖、06:00 再開，車可留著過夜，24 小時 13.90 英鎊。",
+    "title": "Birmingham City Council, Millennium Point multi-storey car park",
+    "url": "https://www.birmingham.gov.uk/directory_record/6674/millennium_point_multi-storey_car_park"
+   }
+  },
+  "bogota": {
+   "park": {
+    "can": "yes",
+    "text": "市府的收費路邊格在營運時段以外可以免費停，隔天時段一開始就從那時起計費。",
+    "title": "Alcaldía de Bogotá, Decreto 379 de 2021 (now part of Decreto 652 de 2025)",
+    "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=117679",
+    "date": "2021-10-12"
+   }
+  },
+  "bordeaux": {
+   "park": {
+    "can": "limited",
+    "text": "同一車位最多連停 24 小時。路邊 9 到 19 時收費，夜間、週日和假日免費。",
+    "title": "Le stationnement pour les visiteurs à Bordeaux | Site de la ville de Bordeaux",
+    "url": "https://www.bordeaux.fr/le-stationnement-pour-les-visiteurs-a-bordeaux",
+    "date": "2026-08-19"
+   }
+  },
+  "boston": {
+   "sleep": {
+    "can": "unclear",
+    "text": "市府條例：市有公共空間不能搭帳篷或防水布露營。沒提到睡在車裡。",
+    "title": "City of Boston: Unlawful Camping Ordinance",
+    "url": "https://www.boston.gov/departments/mayors-office/unlawful-camping-ordinance",
+    "date": "2026-12-10"
+   },
+   "park": {
+    "can": "limited",
+    "text": "標示住戶專用的街道，沒有貼紙罰 $60。其他街道同一處最多停 72 小時。",
+    "title": "City of Boston Traffic Rules and Regulations, Article IV",
+    "url": "https://www.boston.gov/sites/default/files/file/2025/01/City%20of%20Boston%20Traffic%20Rules%20and%20Regulations%203.1.2025.pdf",
+    "date": "2025-03-01"
+   }
+  },
+  "brisbane": {
+   "sleep": {
+    "can": "no",
+    "text": "在路上的車裡過夜違法，會罰款。為了疲勞休息、安全或緊急情況除外。",
+    "title": "Camping on a road - Brisbane City Council",
+    "url": "https://www.brisbane.qld.gov.au/laws-and-permits/local-laws/camping-on-a-road"
+   },
+   "park": {
+    "can": "limited",
+    "text": "市中心限停 4 小時以上的計時路段，平日 19:00 後免費，週末全區 19:00 後免費。",
+    "title": "Parking meters and fees - Brisbane City Council",
+    "url": "https://www.brisbane.qld.gov.au/traffic-and-transport/parking-in-brisbane/parking-meters-and-fees"
+   }
   },
   "brno": {
-   "can": "unclear",
-   "text": "沒查到布爾諾的官方規定。捷克媒體說，在合法車位睡一晚沒問題，擺桌椅、搭棚就算露營，會受罰。",
-   "title": "TOP.CZ: Je možné kempovat na parkovišti?",
-   "url": "https://www.top.cz/obytnakem-na-dovolenou-je-mozne-kempovat-na-parkovisti"
+   "sleep": {
+    "can": "unclear",
+    "text": "沒查到布爾諾的官方規定。捷克媒體說，在合法車位睡一晚沒問題，擺桌椅、搭棚就算露營，會受罰。",
+    "title": "TOP.CZ: Je možné kempovat na parkovišti?",
+    "url": "https://www.top.cz/obytnakem-na-dovolenou-je-mozne-kempovat-na-parkovisti"
+   }
+  },
+  "bruges": {
+   "sleep": {
+    "can": "unclear",
+    "text": "根特市府：露營車不准在公共道路上過夜，請改去 Blaarmeersen 等指定地點。這條只點名露營車，沒提小客車。",
+    "title": "Stad Gent, Aanhangwagen, autocar, mobilhome, motor, vrachtwagen parkeren",
+    "url": "https://stad.gent/nl/mobiliteit-openbare-werken/parkeren/parkeren-op-straat/aanhangwagen-autocar-mobilhome-motor-vrachtwagen-parkeren"
+   }
+  },
+  "brussels": {
+   "sleep": {
+    "can": "limited",
+    "text": "全區 19 個市鎮共用的警察規則：在公共空間的車裡住宿、睡覺或露營，不准連續超過 24 小時，小客車也算。",
+    "title": "Règlement général de police commun aux 19 communes bruxelloises, article 34 (copy of Berchem-Sainte-Agathe)",
+    "url": "https://berchem.brussels/wp-content/uploads/2026/08/RGP-2026_FR.pdf",
+    "date": "2026"
+   },
+   "park": {
+    "can": "limited",
+    "text": "時段由各市鎮自訂。例如 Ixelles 藍區、綠區 18:00 後免費，紅區 19:00 後免費，灰區收到 21:00。",
+    "title": "The Brussels Times (newspaper), Ixelles to reduce paid parking hours",
+    "url": "https://www.brusselstimes.com/1894167/ixelles-to-reduce-paid-parking-hours-in-red-zones",
+    "date": "2025-12-25"
+   }
+  },
+  "budapest": {
+   "park": {
+    "can": "limited",
+    "text": "路邊 08:00 起收費，A 區到 22:00、B 區 20:00、C 區 18:00，限停 3 小時。夜間和週末免費。",
+    "title": "Hungary Unlocked (travel guide, not the city), Parking in Budapest: Zones, Prices, Apps and the 3-Hour Rule (2026)",
+    "url": "https://hungaryunlocked.com/budapest-parking-guide/",
+    "date": "2026-12-23"
+   }
+  },
+  "buenosaires": {
+   "park": {
+    "can": "limited",
+    "text": "汽車在路邊連停超過 48 小時就算「寄放」，全市禁止。露營車（casa rodante）任何時間都不准停在路邊。",
+    "title": "Código de Tránsito y Transporte de la Ciudad de Buenos Aires, official digest, 7.1.4 and 7.1.5",
+    "url": "https://boletinoficial.buenosaires.gob.ar/files/digesto/Anexo_I_OTransporteyTransito_2022.pdf",
+    "date": "2022"
+   }
   },
   "buffalony": {
-   "can": "limited",
-   "text": "市法規第 459 章：沒有許可，不得把汽車當住處超過 48 小時；沒找到禁止短暫過夜的條文。",
-   "title": "City of Buffalo Code, Chapter 459: Trailers",
-   "url": "https://ecode360.com/11767374"
+   "sleep": {
+    "can": "limited",
+    "text": "市法規第 459 章：沒有許可，不得把汽車當住處超過 48 小時；沒找到禁止短暫過夜的條文。",
+    "title": "City of Buffalo Code, Chapter 459: Trailers",
+    "url": "https://ecode360.com/11767374"
+   }
+  },
+  "busan": {
+   "sleep": {
+    "can": "limited",
+    "text": "海水浴場內沒開放的地方禁止搭帳篷、車宿和煮飯，夏季集中取締。",
+    "title": "釜山日報 부산일보：해수욕장 알박기 집중 단속",
+    "url": "https://www.busan.com/view/busan/view.php?code=2026061810235597440",
+    "date": "2026-06-18",
+    "part": true
+   }
+  },
+  "calgary": {
+   "park": {
+    "can": "limited",
+    "text": "街上同一位置連續停超過 72 小時就當作棄置車。大雪後雪道禁停，露營車只能停在自家門口。",
+    "title": "City of Calgary, Parking bylaws and fines (motorhomes: calgary.ca recreational vehicles)",
+    "url": "https://parking-prd.calgary.ca/tickets/bylaws-fines.html"
+   }
+  },
+  "capetown": {
+   "sleep": {
+    "can": "no",
+    "text": "市府街道條例禁止在公共場所睡在或住在車裡，緊急狀況和指定休息區除外。罰 300 至 500 蘭特（2022 年）。",
+    "title": "GroundUp / Daily Maverick (newspaper), on the Streets, Public Places and Prevention of Noise Nuisances By-law, section 19",
+    "url": "https://www.dailymaverick.co.za/article/2022-08-12-stuck-in-first-gear-cape-town-bylaws-criminalise-houseless-persons-sleeping-in-cars/",
+    "date": "2022-08-12"
+   },
+   "park": {
+    "can": "limited",
+    "text": "同一個停車格最多連停 7 天，市立停車場也一樣。沒有接在車上的拖車式露營車只能停 2 小時。",
+    "title": "City of Cape Town, Parking By-law 2010, sections 6 and 33",
+    "url": "https://www.capetown.gov.za/_documents/resource.capetown.gov.za/documentcentre/Documents/Bylaws%20and%20policies/Parking%20By-law%202010.pdf",
+    "date": "2011-02-18"
+   }
+  },
+  "cardiff": {
+   "park": {
+    "can": "limited",
+    "text": "路邊管制時段各區不同，Cathays East 每天 08:00 至 18:00，有的區到 22:00，看路牌。",
+    "title": "Cardiff Council, Controlled parking zone locations",
+    "url": "https://www.cardiff.gov.uk/article/2495/Controlled-parking-zone-locations"
+   }
+  },
+  "cartagena": {
+   "sleep": {
+    "can": "limited",
+    "text": "Playa Blanca 海灘不准搭帳篷，也不准放任何過夜或露營用的東西（2017 年規定）。沒有提到睡在車上。",
+    "title": "La FM (radio news), restrictions at Playa Blanca",
+    "url": "https://www.lafm.com.co/colombia/polemica-restriccion-playa-blanca-cartagena",
+    "date": "2017-08-31",
+    "part": true
+   }
+  },
+  "cdmx": {
+   "park": {
+    "can": "limited",
+    "text": "交通規則第 35 條：超過 15 天沒動就算棄車。停車格先看有沒有 ecoParq 收費表。",
+    "title": "Reglamento de Tránsito de la Ciudad de México, artículo 35",
+    "url": "https://paot.org.mx/centro/reglamentos/df/pdf/2025/RGTO_TRANSITO_CDMX_10_10_2025.pdf",
+    "date": "2025-10-10"
+   }
+  },
+  "cebu": {
+   "park": {
+    "can": "no",
+    "text": "市條例第 1664 號也罰夜間路邊違停，劃好的路邊格同樣不能過夜。鎖車後要付 1,500 披索才放（2019 年）。",
+    "title": "The Freeman (newspaper), 200 vehicles clamped, and on marked bays The Freeman of 2014-06-14",
+    "url": "https://www.philstar.com/the-freeman/cebu-news/2019/08/09/1941870/200-vehicles-clamped-4-hours-amid-crackdown",
+    "date": "2019-08-09"
+   }
+  },
+  "charleston": {
+   "park": {
+    "can": "limited",
+    "text": "停車表週一到週六早上 9:00 到晚上 6:00 收費。國王街有一段週四到週六晚上 6:00 到凌晨 3:00 禁停。",
+    "title": "City of Charleston: Where to Park",
+    "url": "https://charleston-sc.gov/1025/Where-to-Park"
+   }
+  },
+  "chicago": {
+   "sleep": {
+    "can": "unclear",
+    "text": "公園區規章第 7 章：沒圍欄的公園晚上 11:00 到早上 6:00 不能留人留車。街上睡車裡沒查到規定。",
+    "title": "Code of the Chicago Park District, Chapter 7",
+    "url": "https://www.chicagoparkdistrict.com/media/50996/download?inline",
+    "date": "2026-11"
+   },
+   "park": {
+    "can": "limited",
+    "text": "車連續 7 天以上沒動、看來沒人要，市府會當成廢棄車。冬季禁停時段看路牌。",
+    "title": "City of Chicago: Abandoned Vehicles",
+    "url": "https://www.chicago.gov/city/en/depts/streets/provdrs/traffic/svcs/abandoned_vehicles.html"
+   }
+  },
+  "chongqing": {
+   "park": {
+    "can": "yes",
+    "text": "路邊車位夜間比白天便宜，2022 年 4 月起中心城區由市發改委統一定價，金額看車位告示。",
+    "title": "重庆市发展和改革委员会关于机动车路内停放服务收费有关问题的通知",
+    "url": "https://fzggw.cq.gov.cn/zwgk/zfxxgkml/zcwj/xzgfxwj/sfzggwxzgfxwj/202203/t20220315_10507183_wap.html",
+    "date": "2022-03-15"
+   }
+  },
+  "cincinnati": {
+   "park": {
+    "can": "limited",
+    "text": "沒有其他告示時，最多停 24 小時。有停車表或限時路牌的路段，最多 14 小時。",
+    "title": "Cincinnati Police Department Procedure 12.215",
+    "url": "https://www.cincinnati-oh.gov/police/department-references/police-department-procedure-manual/12215/"
+   }
+  },
+  "cologne": {
+   "sleep": {
+    "can": "unclear",
+    "text": "城市條例第 11 條：綠地不准過夜，其他公共場所也不准設置或使用睡覺的地方。條文沒說睡在車裡算不算。",
+    "title": "Stadt Köln, Kölner Stadtordnung § 11 (2)",
+    "url": "https://www.stadt-koeln.de/mediaasset/content/satzungen/koelner-stadtordnung_20250909.pdf",
+    "date": "2025-09-09"
+   },
+   "park": {
+    "can": "limited",
+    "text": "市中心等地約 13,300 個路邊車位 24 小時 5 歐元，可先付最多 1 週，認收費機上的藍色帶子。週日與假日多半免費。",
+    "title": "Stadt Köln, Parken rund um die Uhr",
+    "url": "https://www.stadt-koeln.de/leben-in-koeln/verkehr/parken/parken-rund-um-die-uhr"
+   }
+  },
+  "copenhagen": {
+   "sleep": {
+    "can": "unclear",
+    "text": "官方旅遊局寫明：在車裡過夜違法，可能罰款。市府停車令的條文只禁止專為過夜改裝的車，沒點名一般小客車。",
+    "title": "VisitCopenhagen, Camping sites near Copenhagen. Parking order 2024 § 1 at kk.dk",
+    "url": "https://www.visitcopenhagen.com/copenhagen/planning/hotels-accommodations/camping-sites-near-copenhagen"
+   },
+   "park": {
+    "can": "limited",
+    "text": "市區路邊 24 小時收費，夜間 23:00 至 08:00 每小時 6 丹麥克朗（2027 年）。部分分區最多停 3 小時。",
+    "title": "Københavns Kommune, Priser og parkeringszoner",
+    "url": "https://www.kk.dk/borger/parkering-trafik-og-veje/parkering/priser-og-parkeringszoner",
+    "date": "2027"
+   }
   },
   "cordobaar": {
-   "can": "unclear",
-   "text": "沒找到車內過夜的條文；市府規定車停路邊超過 24 小時就視為棄置，會被拖走。",
-   "title": "Municipalidad de Córdoba: Guía básica de circulación, art. 76",
-   "url": "https://turismo.cordoba.gob.ar/wp-content/uploads/2026/08/Estacionamiento-Medido-SEMM.pdf"
+   "sleep": {
+    "can": "unclear",
+    "text": "沒找到車內過夜的條文；市府規定車停路邊超過 24 小時就視為棄置，會被拖走。",
+    "title": "Municipalidad de Córdoba: Guía básica de circulación, art. 76",
+    "url": "https://turismo.cordoba.gob.ar/wp-content/uploads/2026/08/Estacionamiento-Medido-SEMM.pdf"
+   }
+  },
+  "dallas": {
+   "sleep": {
+    "can": "unclear",
+    "text": "市法 31-13 和 31-13.1 條禁止在公共場所睡覺或露營，街道和公園都算，但條文沒提到在車裡。",
+    "title": "Dallas HOPE Task Force report to the City Council",
+    "url": "https://dallascityhall.com/government/Council%20Meeting%20Documents/hopetaskforcereport.pdf"
+   },
+   "park": {
+    "can": "limited",
+    "text": "無人看管的車在街上或其他公共場所不得連續停超過 24 小時（市法 28-84 條）。",
+    "title": "Dallas City Code 28-84",
+    "url": "https://codelibrary.amlegal.com/codes/dallas/latest/dallas_tx/0-0-0-147421"
+   }
+  },
+  "dc": {
+   "sleep": {
+    "can": "unclear",
+    "text": "24 DCMR 121 條：公共空間不能搭帳篷或其他臨時住處。市府公告沒說車算不算。",
+    "title": "DDOT notice of infraction for encampments",
+    "url": "https://dmv.dc.gov/sites/default/files/dc/sites/ddot/service_content/attachments/NOI%20for%20homeless%20encampments%20(131422-4xBAE61)%20(3)_0.pdf"
+   },
+   "park": {
+    "can": "limited",
+    "text": "住宅許可（RPP）街區的管制時段，沒有許可證最多停 2 小時，超過罰 $30。",
+    "title": "DDOT: Parking Services",
+    "url": "https://ddot.dc.gov/page/parking-services"
+   }
+  },
+  "denver": {
+   "sleep": {
+    "can": "unclear",
+    "text": "市法 38-86.2 條禁止未經許可在公有地或私有地露營，在遮蔽物裡睡覺也算，但沒寫明車輛算不算。最高關 60 天。",
+    "title": "Denver City Attorney presentation on Ordinance 38-86.2 (Colorado Municipal League, 2020)",
+    "url": "https://cml.org/docs/default-source/training/2020-virtual-conference-presentations/thursday/regulating-homeless-encampments-denver.pdf",
+    "date": "2020"
+   },
+   "park": {
+    "can": "limited",
+    "text": "路邊同一位置最多連續停 72 小時（市法 54-465 條），長逾 22 英尺的卡車 2 小時。公園閉園時段不得停車。",
+    "title": "City and County of Denver, Parking Ordinances",
+    "url": "https://denvergov.org/Vehicles-Parking/Parking/Tickets-and-Towing/Parking-Ordinances"
+   }
+  },
+  "detroit": {
+   "park": {
+    "can": "limited",
+    "text": "小凱薩體育館附近的卡斯公園、塞爾登和布拉什公園一帶，有些街道只給有許可證的住戶停。",
+    "title": "FOX 2 Detroit (local news quoting the Municipal Parking Department)",
+    "url": "https://fox2detroit.com/news/detroit-residents-voice-issues-with-citys-new-parking-rules-near-little-caesars-arena",
+    "date": "2023-12-22"
+   }
+  },
+  "doha": {
+   "park": {
+    "can": "limited",
+    "text": "清真寺停車場只給禮拜時間用，停過夜算違規，罰 300 里亞爾，再犯會扣車（2017 年報導）。",
+    "title": "The Peninsula (newspaper), General Directorate of Traffic on mosque parking",
+    "url": "https://thepeninsulaqatar.com/article/04/01/2017/Fine-for-parking-vehicles-in-mosques-during-non-prayer-times",
+    "date": "2017-01-04"
+   }
+  },
+  "dresden": {
+   "sleep": {
+    "can": "unclear",
+    "text": "警察條例第 12 條：公共區域不准紮營或過夜。條文沒說睡在車裡算不算。",
+    "title": "Landeshauptstadt Dresden, Polizeiverordnung § 12",
+    "url": "https://www.dresden.de/media/pdf/satzungen/polizeiverordnung.pdf",
+    "date": "2024"
+   },
+   "park": {
+    "can": "limited",
+    "text": "收費時段：老城每天 08:00 至 20:00，外新城 09:00 至 24:00，其他區平日到 19:00。夜裡不收。",
+    "title": "Landeshauptstadt Dresden, Parkgebührenverordnung",
+    "url": "https://www.dresden.de/media/pdf/satzungen/verordnung_parkgebuehren.pdf"
+   }
+  },
+  "dubai": {
+   "sleep": {
+    "can": "unclear",
+    "text": "市府說週末短期在沙漠搭帳篷不用許可，長期或整季露營才要申請並付費。沒有提到睡在一般小客車裡。",
+    "title": "Gulf News (newspaper), UAE camping rules explained, citing Dubai Municipality",
+    "url": "https://gulfnews.com/living-in-uae/ask-us/uae-camping-rules-explained-permits-fines-and-safety-guidelines-1.500328760",
+    "date": "2025-10-31"
+   },
+   "park": {
+    "can": "limited",
+    "text": "路邊和公共停車場裡久停沒人管的車，市府先貼 3 到 15 天的警告，逾期拖走並罰 500 迪拉姆，另收拖吊費。",
+    "title": "Gulf News (newspaper), Dubai warns of Dh500 fine for abandoned vehicles",
+    "url": "https://gulfnews.com/uae/dubai-warns-of-dh500-fine-for-abandoned-vehicles-this-summer-1.500605845",
+    "date": "2026-07-13"
+   }
+  },
+  "dublin": {
+   "park": {
+    "can": "limited",
+    "text": "路邊收費時段寫在路牌上，晚上會結束。結束 1 小時後，機器就能先買隔天早上的票。",
+    "title": "Dublin City Council, Pay and Display Parking",
+    "url": "https://www.dublincity.ie/residential/parking-dublin-city-centre/pay-and-display-parking"
+   }
+  },
+  "dubrovnik": {
+   "sleep": {
+    "can": "unclear",
+    "text": "市容規定第 94 條：公園、廣場、停車場、綠地和其他公共場所不得用來躺臥和睡覺。條文沒有另外寫睡在車裡。",
+    "title": "Grad Dubrovnik, Odluka o komunalnom redu (neslužbeni pročišćeni tekst)",
+    "url": "https://www.dubrovnik.hr/uploads/pages/12/Odluka-o-komunalnom-redu-nesluzbeni-procisceni-tekst1.pdf"
+   }
+  },
+  "dusseldorf": {
+   "sleep": {
+    "can": "unclear",
+    "text": "2027 年起的新街道條例：露營車和拖車不准在沒標明可過夜的停車場過夜。市府新聞稿只提這兩種車，沒提小客車。",
+    "title": "Landeshauptstadt Düsseldorf, Pressedienst: Neue Düsseldorfer Straßen- und Grünflächenordnung beschlossen",
+    "url": "https://www.duesseldorf.de/medienportal/pressedienst-einzelansicht/pld/neue-duesseldorfer-strassen-und-gruenflaechenordnung-beschlossen",
+    "date": "2026-11-12"
+   }
+  },
+  "edinburgh": {
+   "sleep": {
+    "can": "limited",
+    "text": "市府的公園、海灘、綠地和附屬停車場，不准在車輛裡過夜，現場標示准許的地方除外。",
+    "title": "City of Edinburgh Council, Management Rules for Public Parks, Beaches, and Green Space 2027, rule 6.7",
+    "url": "https://www.edinburgh.gov.uk/downloads/file/22552/management-rules-for-parks-and-greenspaces",
+    "date": "2026-10-20",
+    "part": true
+   },
+   "park": {
+    "can": "limited",
+    "text": "市中心旁的 Holyrood Park（亞瑟王座所在）全區不准過夜停車。",
+    "title": "Historic Environment Scotland, Holyrood Park, Roads and car parks",
+    "url": "https://www.historicenvironment.scot/visit/all/holyrood-park/roads-and-car-parks/"
+   }
+  },
+  "edmonton": {
+   "sleep": {
+    "can": "unclear",
+    "text": "街上和公共場所不得住在露營車裡，凡是配備睡鋪的車都算露營車，罰 50 加元。沒提一般小客車。",
+    "title": "City of Edmonton, Recreational Vehicles",
+    "url": "https://www.edmonton.ca/city_government/bylaws/recreational-vehicles"
+   },
+   "park": {
+    "can": "limited",
+    "text": "沒有告示的街道，同一位置最多連續停 72 小時。市立公園裡不准停車過夜，罰 250 加元。",
+    "title": "City of Edmonton, Parking Enforcement (parks: Public Spaces Bylaw 20700)",
+    "url": "https://www.edmonton.ca/city_government/bylaws/parking-enforcement-services"
+   }
+  },
+  "florence": {
+   "sleep": {
+    "can": "no",
+    "text": "市警察規則第 15 條：公私土地上不得露營，也不得住在帳篷或車輛裡，指定地點除外。罰 80 到 500 歐元。",
+    "title": "Comune di Firenze, Regolamento di Polizia Urbana (aggiornato 10.2.2025)",
+    "url": "https://comune.fi.it/system/files/2025-02/2502225_Regolamento%20di%20Polizia%20Urbana_norme%20per%20la%20civile%20convivenza_aggiornato%20DC%20n.%209%20del%2010.2.2025.pdf",
+    "date": "2025-02-10"
+   },
+   "park": {
+    "can": "limited",
+    "text": "白線車位留給住戶。藍線訪客週一到週六 8:00 起收費，收到 20:00 或 24:00，看路牌。週日和假日免費（業者指南）。",
+    "title": "Strisce Blu Firenze: Pagare il Parcheggio è Facile | Telepass (company guide)",
+    "url": "https://www.telepass.com/it/privati/servizi/strisce-blu/firenze"
+   }
+  },
+  "frankfurt": {
+   "sleep": {
+    "can": "limited",
+    "text": "市立公園綠地裡不准過夜或搭帳篷，車也不准開進去停。這份條例只管綠地，不管街道。",
+    "title": "Stadt Frankfurt am Main, Grünanlagensatzung § 3 (copy at FragDenStaat)",
+    "url": "https://media.frag-den-staat.de/files/foi/487672/Gruenanlagensatzung.pdf",
+    "date": "2017",
+    "part": true
+   }
+  },
+  "fukuoka": {
+   "sleep": {
+    "can": "limited",
+    "text": "海之中道海濱公園裡，沒有許可不能過夜或睡覺。",
+    "title": "禁止行為｜海の中道海浜公園",
+    "url": "https://uminaka-park.jp/guide/ban/",
+    "part": true
+   },
+   "park": {
+    "can": "limited",
+    "text": "路邊計時車位一次 300 日圓，限停 60 分鐘，再投錢也不能延長，超時算違規。",
+    "title": "福岡県警察 パーキング・メーター利用案内",
+    "url": "https://www.police.pref.fukuoka.jp/kotsu/kotsukisei/chusya/001/track_tenjin.html",
+    "date": "2026-03-31"
+   }
+  },
+  "genoa": {
+   "sleep": {
+    "can": "no",
+    "text": "市警察規則第 28 條：公共或他人土地上不得露營，也不得住在帳篷或車輛裡，指定地點除外。罰 25 到 500 歐元。",
+    "title": "Comune di Genova, Regolamento di Polizia Urbana (D.C.C. 50/2023)",
+    "url": "https://smart.comune.genova.it/system/files/regolamenti/reg_polizia_urbana_2023_con_link.pdf",
+    "date": "2023-09-19"
+   },
+   "park": {
+    "can": "limited",
+    "text": "藍線多在週一到週六 08:00 到 20:00 收費，夜間和週日免費。海邊的 Isole Azzurre 假日也收（業者指南）。",
+    "title": "Strisce Blu Genova: Pagare il Parcheggio è Facile | Telepass (company guide)",
+    "url": "https://www.telepass.com/it/privati/servizi/strisce-blu/genova"
+   }
+  },
+  "glasgow": {
+   "park": {
+    "can": "limited",
+    "text": "市府說它的停車場多數 24 小時開放，好幾座停車樓 18:00 至 08:00 有過夜統一價。",
+    "title": "Glasgow City Council, Car parks: frequently asked questions",
+    "url": "https://www.glasgow.gov.uk/faqscarparks"
+   }
+  },
+  "gothenburg": {
+   "sleep": {
+    "can": "unclear",
+    "text": "市議會 2024 年通過公共場所不准露營，2025 年被省府撤銷，市府已上訴。條文也沒說睡在車裡算不算。",
+    "title": "Göteborgs Stad, kommunstyrelsen 2025-04-09, överklagande om lokala ordningsföreskrifter",
+    "url": "https://www4.goteborg.se/prod/intraservice/namndhandlingar/samrumportal.nsf/1B534A1D6A165D30C1258C5E003E4314/$File/14_20250409.pdf",
+    "date": "2025-04-09"
+   }
   },
   "graz": {
-   "can": "unclear",
-   "text": "聯邦政府網站說施泰爾馬克州沒有明文准許或禁止在營地外過夜；格拉茲市的規定查不到，先看現場告示。",
-   "title": "oesterreich.gv.at: Campen in der Steiermark",
-   "url": "https://www.oesterreich.gv.at/de/themen/reisen_und_freizeit/freizeit-in-der-natur/campen/Seite.3390002.html"
+   "sleep": {
+    "can": "unclear",
+    "text": "聯邦政府網站說施泰爾馬克州沒有明文准許或禁止在營地外過夜；格拉茲市的規定查不到，先看現場告示。",
+    "title": "oesterreich.gv.at: Campen in der Steiermark",
+    "url": "https://www.oesterreich.gv.at/de/themen/reisen_und_freizeit/freizeit-in-der-natur/campen/Seite.3390002.html"
+   }
+  },
+  "guangzhou": {
+   "sleep": {
+    "can": "limited",
+    "text": "珠江公園停車場不准人在場內過夜，市府說房車能停多久還沒有明文規定。",
+    "title": "广州12345政务服务便民热线 案例公开（广州市林业和园林局答复）",
+    "url": "https://www.gz.gov.cn/gz12345/hdjl/caseDetail.do?instId=0425030118152064901",
+    "date": "2025-03",
+    "part": true
+   },
+   "park": {
+    "can": "yes",
+    "text": "中心六區路邊車位平日 07:30 到 21:30 收費，假日 10:00 到 21:30，其他時段免費。",
+    "title": "广州市中心六区城市道路临时泊位使用费标准的通知",
+    "url": "https://www.gz.gov.cn/gfxwj/sbmgfxwj/gzsfzhggwyh/content/post_10751931.html",
+    "date": "2026-04"
+   }
+  },
+  "hangzhou": {
+   "park": {
+    "can": "yes",
+    "text": "路邊收費車位 20:00 到次日 08:00，一次收 5 元，西湖景區的停車場也一樣。",
+    "title": "杭州市政府定价的经营服务性收费目录清单（2025年版）",
+    "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3158/site/attach/0/13c18b6de77347d38ac6fbab09d6fa6e.doc",
+    "date": "2025"
+   }
+  },
+  "harbin": {
+   "park": {
+    "can": "limited",
+    "text": "70 多條路段 19:00 到次日 07:00 可以停車，禁停標誌下會寫明限制時段。",
+    "title": "哈市今年新增30余个路外停车场 - 哈尔滨市人民政府",
+    "url": "https://www.harbin.gov.cn/haerbin/c104835/202412/c01_1028503.shtml",
+    "date": "2024-12"
+   }
+  },
+  "hcmc": {
+   "park": {
+    "can": "limited",
+    "text": "市府 2018 年的收費路邊格 0 到 6 時不收費，能不能停過夜要看各條路標示的時段。",
+    "title": "VnEconomy (newspaper), street parking fees in Ho Chi Minh City",
+    "url": "https://vneconomy.vn/tphcm-thu-phi-dau-oto-20000-30000-dong-mot-gio.htm",
+    "date": "2018-05-13"
+   }
+  },
+  "helsinki": {
+   "park": {
+    "can": "limited",
+    "text": "內城路邊多半平日 09:00 至 21:00、週六到 18:00 收費，每小時 2 至 4 歐元，其他時段不收。",
+    "title": "City of Helsinki, Parking areas, prices and payment methods",
+    "url": "https://www.hel.fi/en/urban-environment-and-traffic/parking/parking-areas-prices-and-payment-methods",
+    "date": "2026-08-25"
+   }
+  },
+  "hongkong": {
+   "sleep": {
+    "can": "limited",
+    "text": "郊野公園只能在指定營地露營，沒有許可證的車不能開進去，違者會被檢控。",
+    "title": "郊野公園露營人士指引｜漁農自然護理署",
+    "url": "https://www.afcd.gov.hk/tc_chi/country/cou_vis/cou_vis_cam/cou_vis_rec_hin.html",
+    "date": "2026-09-02",
+    "part": true
+   },
+   "park": {
+    "can": "limited",
+    "text": "路邊泊車處同一處最多停 24 小時，咪錶收費時段內要付費，時段看標誌。",
+    "title": "運輸署 - 准許泊車的地點",
+    "url": "https://www.td.gov.hk/tc/road_safety/road_users_code/index/chapter_5_for_all_drivers/where_to_park_/index.html"
+   }
+  },
+  "honolulu": {
+   "sleep": {
+    "can": "limited",
+    "text": "歐胡島的市郡公園只准搭帳篷露營，不准睡在車裡。",
+    "title": "Honolulu Civil Beat (local newspaper, November 2021)",
+    "url": "https://www.civilbeat.org/?p=1465803",
+    "date": "2021-11",
+    "part": true
+   },
+   "park": {
+    "can": "limited",
+    "text": "車在公用道路上無人看管超過 24 小時就算棄置車，警察會在輪胎畫記號，隔 24 小時再開單（市法 15-13.8 條）。",
+    "title": "Honolulu Police Department policy on abandoned vehicles",
+    "url": "https://honolulupd.org/?p=2676"
+   }
+  },
+  "houston": {
+   "sleep": {
+    "can": "unclear",
+    "text": "市法 21-61 和 21-62 條禁止在公共場所紮營，指帳篷、爐具和成堆物品，沒提到車輛。市立公園只有一處准露營。",
+    "title": "Houston Code of Ordinances 21-61 and 21-62 (parks: Houston Parks and Recreation rules)",
+    "url": "https://houstontx.gov/sites/default/files/migrated/legislative-report-2021/documents/COH_Encampment_Ord_Sec_21.61.pdf"
+   },
+   "park": {
+    "can": "limited",
+    "text": "住宅街禁停長逾 22 英尺或高逾 8 英尺的車，罰 150 美元。",
+    "title": "City of Houston ParkHouston, Large Vehicle Enforcement",
+    "url": "https://www.houstontx.gov/parking/Large-Vehicle-Enforcement.pdf",
+    "date": "2022"
+   }
+  },
+  "istanbul": {
+   "sleep": {
+    "can": "unclear",
+    "text": "省長 2025 年通令：露營車只能停在市政府指定的停車區，區外不准停留。通令沒有提到一般小客車。",
+    "title": "Hukuki Haber (legal news), circular of the Istanbul Governorship on caravans",
+    "url": "https://www.hukukihaber.net/istanbul-valiliginden-karavan-genelgesi",
+    "date": "2025-09-05"
+   }
+  },
+  "jakarta": {
+   "park": {
+    "can": "unclear",
+    "text": "地方法規 2014 年第 5 號禁止把車長期存放在道路用地上，車主要有車庫。2020 年的報導說罰則沒有執行。",
+    "title": "Liputan6 (news), quoting Perda DKI Jakarta 5/2014, article 140",
+    "url": "https://www.liputan6.com/news/read/4153965/dprd-dki-jakarta-sudah-lama-punya-aturan-wajib-garasi-tapi-enggak-jalan",
+    "date": "2020-01-12"
+   }
+  },
+  "jeonju": {
+   "park": {
+    "can": "yes",
+    "text": "韓屋村第 1 停車場 24 小時開放，前 30 分鐘 1,200 韓元，一天最多 14,400 韓元。",
+    "title": "주차안내｜전주한옥마을",
+    "url": "https://hanok.jeonju.go.kr/contents/parking"
+   }
+  },
+  "kaohsiung": {
+   "sleep": {
+    "can": "limited",
+    "text": "澄清湖風景區裡，車子不能過夜停放，也禁止車宿。",
+    "title": "高雄市澄清湖風景特定區場地管理辦法 第6條",
+    "url": "https://outlaw.kcg.gov.tw/LawContent.aspx?id=GL002101",
+    "date": "2025-07-01",
+    "part": true
+   },
+   "park": {
+    "can": "yes",
+    "text": "路邊計次車格 20:00 後不收費，計時車格收到 22:00，以各路段公告為準。",
+    "title": "高雄市政府交通局：6月起推出夜間停車優惠",
+    "url": "https://www.tbkc.gov.tw/Message/Bulletin/News?ID=1785c16c-1e79-43d6-88c2-3ac09aa66dba",
+    "date": "2018"
+   }
+  },
+  "kobe": {
+   "park": {
+    "can": "no",
+    "text": "兵庫縣警：夜間（日落到日出）在同一處道路連停 8 小時以上就違規。",
+    "title": "兵庫県警察 保管場所の説明資料",
+    "url": "https://www.police.pref.hyogo.lg.jp/online/data/setsumei3.pdf"
+   }
+  },
+  "krakow": {
+   "park": {
+    "can": "limited",
+    "text": "付費停車區 09:00 至 22:00 收費，最中心的 A 區每天收，B、C 區週日不收。22:00 後到早上不收費。",
+    "title": "RMF24 (news radio), Nowe zasady parkowania dla kierowców w Krakowie",
+    "url": "https://www.rmf24.pl/regiony/krakow/news-nowe-zasady-parkowania-dla-kierowcow-w-krakowie-co-sie-zmien,nId,8062827"
+   }
+  },
+  "kualalumpur": {
+   "park": {
+    "can": "yes",
+    "text": "吉隆坡市府的路邊格週一至六 07:30 到 18:00 收費，晚上、週日和假日免費。晚上來收錢的人是違法的。",
+    "title": "The Star (newspaper), Beefing up enforcement at hotspots",
+    "url": "https://www.thestar.com.my/metro/metro-news/2025/01/14/beefing-up-enforcement-at-hotspots",
+    "date": "2025-01-14"
+   }
+  },
+  "kunming": {
+   "park": {
+    "can": "yes",
+    "text": "主城區路邊車位 20:00 到次日 08:00 按次收費，依區域最多 10 元、8 元或 5 元。",
+    "title": "主城区道路临时停车 15分钟内拟免费_昆明市人民政府门户网站",
+    "url": "https://www.km.gov.cn/c/2021-07-12/4301125.shtml",
+    "date": "2021-07-12"
+   }
+  },
+  "kyoto": {
+   "park": {
+    "can": "no",
+    "text": "京都府警：在道路上長時間停車違反保管場所法，最高罰 200,000 日圓。",
+    "title": "京都府警察／駐車禁止除外標章交付申請手続",
+    "url": "https://www.pref.kyoto.jp/fukei/site/chutai_c/jogai/"
+   }
+  },
+  "la": {
+   "sleep": {
+    "can": "unclear",
+    "text": "禁止夜間在住宅街睡車上的市法 85.02 條訂在 2020 年初失效，查不到恢復的條文。路邊有告示的照告示。",
+    "title": "Los Angeles Ordinance 186,236 (draft text, LAMC 85.02)",
+    "url": "https://cityclerk.lacity.org/onlinedocs/2014/14-1057-S8_ord_draft_07-22-2019.pdf",
+    "date": "2019-07-22"
+   },
+   "park": {
+    "can": "limited",
+    "text": "沒有告示的街道可以過夜，同一位置最多 72 小時。夜間許可區 02:00 至 06:00 只准有許可證的車停，要看路牌。",
+    "title": "LADOT, Parking in LA (72 hours: LAist parking guide)",
+    "url": "https://ladot.lacity.gov/projects/parking-la"
+   }
+  },
+  "leipzig": {
+   "sleep": {
+    "can": "unclear",
+    "text": "警察條例第 10 條：露營車、拖車、帳篷不准停在公共道路上居住或過夜，露營車和拖車只准例外過夜 1 次。沒點名小客車。",
+    "title": "Stadt Leipzig, Polizeiverordnung § 10",
+    "url": "https://leipzig.de/buergerservice-und-verwaltung/aemter-und-behoerdengaenge/satzungen/details/satzung/3-01/download",
+    "date": "2020"
+   }
+  },
+  "lima": {
+   "park": {
+    "can": "limited",
+    "text": "Miraflores 限時路段 20:00–09:00 限停 10 小時，其他時段 2 小時，週一至六。超時拖走。",
+    "title": "El Peruano (official gazette), Ordenanza 514/MM of Miraflores",
+    "url": "https://busquedas.elperuano.pe/dispositivo/NL/1764767-1",
+    "date": "2019"
+   }
+  },
+  "lisbon": {
+   "park": {
+    "can": "limited",
+    "text": "路邊車位有停車上限：紅區和棕區 2 小時，黃區和綠區 4 小時，不適合整天停放（2021 年新聞，以路牌為準）。",
+    "title": "EMEL altera tarifários. Estacionar no centro de Lisboa passa a custar até três euros por hora (Executive Digest, news)",
+    "url": "https://executivedigest.sapo.pt/?p=169854",
+    "date": "2021-04-15"
+   }
+  },
+  "liverpool": {
+   "park": {
+    "can": "limited",
+    "text": "市中心路邊每天 07:00 至 23:00 收費，這段時間最多停 4 小時。久停請用停車樓，夜間較便宜。",
+    "title": "Liverpool Express (Liverpool City Council news), Highways and car parking changes",
+    "url": "https://liverpoolexpress.co.uk/highways-and-car-parking-changes",
+    "date": "2026-05-01"
+   }
+  },
+  "london": {
+   "sleep": {
+    "can": "limited",
+    "text": "里士滿區（Richmond）的區有道路、公園和綠地都不准過夜睡覺，睡在車裡也算，除非區政府事先同意。命令到 2029 年。",
+    "title": "London Borough of Richmond upon Thames, Public Spaces Protection Order 2026 (Anti-Social Behaviour), Article 11",
+    "url": "https://www.richmond.gov.uk/media/qi3dysx1/pspo_anti_social_behaviour_order_2026.pdf",
+    "date": "2026-09",
+    "part": true
+   }
+  },
+  "lv": {
+   "sleep": {
+    "can": "limited",
+    "text": "市立公園、休閒設施和公共廣場禁止露營，在車裡睡覺也算。2020 年的街頭露營禁令沒有提到車輛。",
+    "title": "Las Vegas Sun (local newspaper quoting the municipal code)",
+    "url": "https://lasvegassun.com/news/2020/mar/01/homeless-in-cars-emergency-away-las-vegas-streets/",
+    "date": "2020-03-01",
+    "part": true
+   },
+   "park": {
+    "can": "limited",
+    "text": "路邊最多連續停 72 小時，每 3 天只往前挪幾英尺仍算違規。賭場大道（Strip）屬克拉克郡，不歸市府管。",
+    "title": "City of Las Vegas Code Enforcement, 20 Questions (Municipal Code 11.24)",
+    "url": "https://files.lasvegasnevada.gov/code-enforcement/CE-20-Questions-ENGLISH.pdf"
+   }
+  },
+  "lyon": {
+   "park": {
+    "can": "yes",
+    "text": "路邊工作日 9 到 19 時收費，夜間、週日和假日免費，可以停過夜。早上 9 時前要付費或移車。",
+    "title": "Stationnement sur voirie (infos légales, arrêtés, réglementation...) | Ville de Lyon",
+    "url": "https://www.lyon.fr/mobilites/le-stationnement/stationnement-sur-voirie-infos-legales-arretes-reglementation"
+   }
+  },
+  "macau": {
+   "park": {
+    "can": "yes",
+    "text": "公共停車場 20:00 到次日 08:00 算夜間，多半每小時 3 澳門元，白天 6 澳門元。",
+    "title": "停車場收費｜澳門交通事務局",
+    "url": "https://www.dsat.gov.mo/dsat/carpark_price.aspx"
+   }
+  },
+  "madrid": {
+   "sleep": {
+    "can": "unclear",
+    "text": "交通條例（2018 年版）第 47 條只禁止把露營車、拖車當住處長期停放。普通車裡睡一晚，條文沒寫。",
+    "title": "Ayuntamiento de Madrid, Ordenanza de Movilidad Sostenible (BOCM 23.10.2018, texto original)",
+    "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2018/10/23/BOCM-20181023-36.PDF",
+    "date": "2018-10-23"
+   },
+   "park": {
+    "can": "limited",
+    "text": "路邊同一位置最多連停 5 個工作天。收費區平日 9:00 到 21:00、週六 9:00 到 15:00，夜間、週日和假日不收費。",
+    "title": "Ayuntamiento de Madrid, Ordenanza de Movilidad Sostenible (BOCM 23.10.2018, texto original)",
+    "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2018/10/23/BOCM-20181023-36.PDF",
+    "date": "2018-10-23"
+   }
+  },
+  "malaga": {
+   "sleep": {
+    "can": "unclear",
+    "text": "交通條例第 69 條：露營車停好，裡面有人沒關係，只要活動不影響車外。長期當住處則禁止。普通車沒寫。",
+    "title": "Ayuntamiento de Málaga, Ordenanza de Movilidad (BOP 19.1.2021)",
+    "url": "https://malaga.eu/visorcontenido/NRMDocumentDisplayer/739/DocumentoNormativa739",
+    "date": "2021-01-19"
+   },
+   "park": {
+    "can": "limited",
+    "text": "路邊同一位置最多連停 15 天，超過罰 90 歐元。收費車位另有時間限制，看路牌。",
+    "title": "Ayuntamiento de Málaga, Ordenanza de Movilidad (BOP 19.1.2021)",
+    "url": "https://malaga.eu/visorcontenido/NRMDocumentDisplayer/739/DocumentoNormativa739",
+    "date": "2021-01-19"
+   }
+  },
+  "manchester": {
+   "park": {
+    "can": "limited",
+    "text": "市中心管制區每天 08:00 至 20:00 有路邊停車限制，第 1 區這段時間最多停 2 小時。",
+    "title": "Manchester City Council, Parking restrictions",
+    "url": "https://www.manchester.gov.uk/parking/tickets-and-fines/parking-restrictions/parking-restrictions"
+   }
+  },
+  "manila": {
+   "park": {
+    "can": "limited",
+    "text": "Roxas、Taft 等幹道全天禁停。次要國道只在 07:00–10:00、17:00–20:00 禁停（2025 年）。",
+    "title": "Top Gear Philippines (magazine), Manila City no-parking zones under MMDA Regulation 25-001",
+    "url": "https://www.topgear.com.ph/news/motoring-news/manila-city-no-parking-zones-a2619-20250917",
+    "date": "2025-09-17"
+   }
+  },
+  "marseille": {
+   "park": {
+    "can": "yes",
+    "text": "路邊收費區 19 到 9 時、週日和假日免費，可以停過夜。早上 9 時前要付費或移車（民間指南）。",
+    "title": "Parking gratuit Marseille : bons plans & astuces Zenpark (private guide)",
+    "url": "https://zenpark.com/parking-marseille/stationnement-gratuit/poi208421"
+   }
+  },
+  "medellin": {
+   "park": {
+    "can": "limited",
+    "text": "收費路邊格各區時段不同，Bolivariana 附近到 20:00，週四至六到 24:00（2022 年）。沒付費會扣車。",
+    "title": "Alcaldía de Medellín, new ZER bays in Laureles",
+    "url": "https://www.medellin.gov.co/es/?p=63096",
+    "date": "2022-02-12"
+   }
+  },
+  "melbourne": {
+   "sleep": {
+    "can": "no",
+    "text": "市內沒有許可證就不能露營，睡在帳篷、車子或露營車裡都算露營。",
+    "title": "Camping Permit - City of Melbourne - Victoria",
+    "url": "https://ablis.business.gov.au/service/vic/camping-permit-city-of-melbourne/28856"
+   },
+   "park": {
+    "can": "limited",
+    "text": "市中心路邊 07:00 到 22:00 要付費，限停 2 小時，22:00 後可以停到早上。",
+    "title": "Parking signs and rules - City of Melbourne",
+    "url": "https://www.melbourne.vic.gov.au/parking-signs-and-rules"
+   }
+  },
+  "memphis": {
+   "park": {
+    "can": "limited",
+    "text": "路邊停車表限停 30 分鐘到 6 小時，表上有寫。週日免費。",
+    "title": "City of Memphis Engineering: Parking meters",
+    "url": "https://engineering.memphistn.gov/?p=373"
+   }
+  },
+  "miami": {
+   "sleep": {
+    "can": "no",
+    "text": "市法規 37-4 條：在公共道路、公有地或私人停車場，不能停車在裡面睡覺或居住。",
+    "title": "City of Miami Code § 37-4, reprinted in a University of Miami School of Law course supplement (2026)",
+    "url": "https://osaka.law.miami.edu/~schnably/HomelessnessSemSupp2026.pdf",
+    "date": "2026"
+   },
+   "park": {
+    "can": "limited",
+    "text": "市停車局的停車塔和停車場，只有標明住戶專用的地點能過夜，停別處會被開單或拖走。",
+    "title": "Miami Parking Authority: Frequently Asked Questions",
+    "url": "https://www.miamiparking.com/faq/"
+   }
+  },
+  "milan": {
+   "park": {
+    "can": "limited",
+    "text": "黃線只給住戶，白線免費。藍線平日 8:00 到 19:00 收費，Area C 內每天收到 24:00，半夜到早上免費（汽車指南）。",
+    "title": "Strisce blu Milano 2027: orari, tariffe, tolleranza e multe (SicurAUTO.it, guide)",
+    "url": "https://www.sicurauto.it/news/traffico-e-viabilita/strisce-blu-milano-2026-orari-tariffe-e-norme/",
+    "date": "2026-12-17"
+   }
+  },
+  "montpellier": {
+   "park": {
+    "can": "limited",
+    "text": "路邊黃區最多停 5 小時，橘區 7 小時，綠區 10 小時。週一到週六 9 到 19 時收費，夜間、週日和假日免費。",
+    "title": "Parking on public roads | Montpellier, Métropole et Ville",
+    "url": "https://montpellier.fr/en/daily-life/living-here/placing-my-car/parking-on-the-public-way"
+   }
+  },
+  "montreal": {
+   "park": {
+    "can": "limited",
+    "text": "街上能停多久各區不同：有的不限，有的限 72 或 24 小時。有一區冬季 01:00 至 07:00 禁停。",
+    "title": "Ville de Montréal, Durée maximale pour se stationner dans la rue",
+    "url": "https://montreal.ca/demarches/connaitre-la-duree-maximale-pour-se-stationner-dans-la-rue",
+    "date": "2026-11-17"
+   }
+  },
+  "munich": {
+   "sleep": {
+    "can": "no",
+    "text": "市府寫明：公共場所不准紮營，睡覺、煮食都算，警察查得很嚴。露營車只能在露營場過夜。",
+    "title": "Landeshauptstadt München, Camping und Wohnmobile",
+    "url": "https://stadt.muenchen.de/service/muenchen/1078450/"
+   },
+   "park": {
+    "can": "limited",
+    "text": "居民停車區的混合車位可付費久停，沒有時數上限，但每 24 小時要買一張新票。",
+    "title": "Landeshauptstadt München, Parkraummanagement",
+    "url": "https://stadt.muenchen.de/infos/parkraummanagement.html"
+   }
+  },
+  "nagoya": {
+   "park": {
+    "can": "no",
+    "text": "名古屋市規定，同一處道路不能連停 12 小時以上，夜間不能連停 8 小時以上。",
+    "title": "駐車のルール｜名古屋市",
+    "url": "https://www.city.nagoya.jp/bousai/anzen/1014355/1014415/1014418.html"
+   }
+  },
+  "nanjing": {
+   "sleep": {
+    "can": "unclear",
+    "text": "市府答覆：市內收費帳篷營地都不能過夜，也沒有受保護的過夜地點，沒提到車。",
+    "title": "南京哪里可以搭帐篷露营过夜？｜南京市人民政府",
+    "url": "https://www.nanjing.gov.cn/hdjl/hygq/202409/t20240904_4757439.html",
+    "date": "2024-09-04"
+   }
   },
   "nantes": {
-   "can": "unclear",
-   "text": "街邊同一車位最多停 24 小時；市府要求睡露營車的人去營地。一般轎車沒查到條文。",
-   "title": "Nantes Métropole: Stationner en camping-car ou en caravane",
-   "url": "https://metropole.nantes.fr/services/deplacements-stationnement/stationnement/stationner-camping-car-caravane"
+   "sleep": {
+    "can": "unclear",
+    "text": "街邊同一車位最多停 24 小時；市府要求睡露營車的人去營地。一般轎車沒查到條文。",
+    "title": "Nantes Métropole: Stationner en camping-car ou en caravane",
+    "url": "https://metropole.nantes.fr/services/deplacements-stationnement/stationnement/stationner-camping-car-caravane"
+   }
+  },
+  "naples": {
+   "sleep": {
+    "can": "unclear",
+    "text": "市警察規則禁止在非指定地點露營或住在帳篷裡，條文只提到帳篷，沒有提車輛，睡在車裡不明。",
+    "title": "Comune di Napoli, Delibera di C.C. n. 75 del 5 dicembre 2022 (Regolamento di Polizia Urbana)",
+    "url": "https://www.comune.napoli.it/flex/files/1/9/c/D.1930aa08c9e05a330e23/Delibera_di_C.C._n._75_del_5_dicembre_2022.pdf",
+    "date": "2022-12-05"
+   },
+   "park": {
+    "can": "limited",
+    "text": "藍線週一到週六收費，通常收到半夜，24:00 到 8:00 和週日、假日免費。其他車位先看牌子（汽車指南）。",
+    "title": "Strisce blu Napoli: orari 2026, norme e quanto costano (SicurAUTO.it, guide)",
+    "url": "https://www.sicurauto.it/news/attualita-e-curiosita/strisce-blu-napoli-orari-norme-e-quanto-costano/",
+    "date": "2026-01-28"
+   }
+  },
+  "nashville": {
+   "park": {
+    "can": "limited",
+    "text": "停車表路段最多停 10 小時，市中心全天查，時限看路牌。要停更久得找停車場。",
+    "title": "Metro Nashville: Paid Parking",
+    "url": "https://nashville.gov/departments/transportation/traffic-and-parking/parking/paid-parking"
+   }
   },
   "newcastle": {
-   "can": "unclear",
-   "text": "沒找到紐卡索禁止車內過夜的條文；市立停車場多在半夜關門，城外的服務區可付費停過夜。",
-   "title": "Newcastle City Council: Quayside car park",
-   "url": "https://new.newcastle.gov.uk/parking/car-parks/find/quayside"
+   "sleep": {
+    "can": "unclear",
+    "text": "沒找到紐卡索禁止車內過夜的條文；市立停車場多在半夜關門，城外的服務區可付費停過夜。",
+    "title": "Newcastle City Council: Quayside car park",
+    "url": "https://new.newcastle.gov.uk/parking/car-parks/find/quayside"
+   }
+  },
+  "neworleans": {
+   "sleep": {
+    "can": "unclear",
+    "text": "市立公園（City Park）裡不能露營、過夜停車或睡覺。街上睡車裡沒查到規定。",
+    "title": "New Orleans City Park: Park Rules & Policies",
+    "url": "https://neworleanscitypark.org/park-rules-policies/"
+   },
+   "park": {
+    "can": "limited",
+    "text": "住宅許可區沒有許可證最多停 2 小時，超過罰 $75。遊行前 2 小時，路線上的車會被拖走。",
+    "title": "City of New Orleans: Find Parking Rules",
+    "url": "https://nola.gov/find-parking-rules/"
+   }
   },
   "nhatrang": {
-   "can": "unclear",
-   "text": "沒查到能否在車上過夜的規定；海濱公園裡，沒有市府書面同意不准露營，車只能停在劃定的停車場。",
-   "title": "SGGP: 10 hành vi bị cấm tại công viên bờ biển Nha Trang (March 26, 2025)",
-   "url": "https://www.sggp.org.vn/10-hanh-vi-bi-cam-tai-cong-vien-bo-bien-nha-trang-post787722.html"
+   "sleep": {
+    "can": "unclear",
+    "text": "沒查到能否在車上過夜的規定；海濱公園裡，沒有市府書面同意不准露營，車只能停在劃定的停車場。",
+    "title": "SGGP: 10 hành vi bị cấm tại công viên bờ biển Nha Trang (March 26, 2025)",
+    "url": "https://www.sggp.org.vn/10-hanh-vi-bi-cam-tai-cong-vien-bo-bien-nha-trang-post787722.html"
+   }
+  },
+  "nice": {
+   "park": {
+    "can": "limited",
+    "text": "收費區週一到週六 9 到 19 時最多停 2 小時 15 分，超過要付 25 歐元。19 到 9 時、週日和假日免費。",
+    "title": "Payer son stationnement sur voirie - Ville de Nice",
+    "url": "https://www.nice.fr/demarches/payer-son-stationnement-sur-voirie/"
+   }
+  },
+  "nyc": {
+   "park": {
+    "can": "yes",
+    "text": "路牌沒寫別的，同一個位置最多連停 7 天。掃街時段要移車，看路牌。",
+    "title": "NYC311: Vehicle Parked for More Than Seven Days",
+    "url": "https://portal.311.nyc.gov/article?kanumber=KA-01986"
+   }
+  },
+  "orlando": {
+   "sleep": {
+    "can": "unclear",
+    "text": "市法規 43.52 條禁止在公有地露營。警方規定：只是睡著不算，要有帳篷、睡袋等跡象。",
+    "title": "Orlando Police Department policy: Transient and Homeless Citizens",
+    "url": "https://www.orlando.gov/files/sharedassets/public/v/2/documents/opd/policies-and-procedures/police-operations/1126.1-transient-and-homeless-citizens.pdf",
+    "date": "2024-10-02"
+   },
+   "park": {
+    "can": "limited",
+    "text": "收費路段週一到週六早上 8:00 到晚上 8:00 收費，其他時段免費。停滿路牌時限要換街段。",
+    "title": "City of Orlando: On-Street Parking",
+    "url": "https://www.orlando.gov/Parking-Transportation/Parking/On-Street-Parking"
+   }
+  },
+  "oslo": {
+   "sleep": {
+    "can": "no",
+    "text": "警察規章第 2-1 條：市區的道路、廣場和公園，沒有市府許可不准過夜或紮營。國家人權機構 2025 年質疑這條的合法性。",
+    "title": "Norges institusjon for menneskerettigheter, brev om Oslo kommunes politivedtekter § 2-1 (quotes FOR-2007-06-06-577)",
+    "url": "https://nhri.no/wp-content/uploads/2025/03/Vedrorende-Oslo-kommunes-politivedtekters-forbud-mot-offentlig-overnatting-.pdf",
+    "date": "2025-03-03"
+   },
+   "park": {
+    "can": "limited",
+    "text": "內城居民與訪客車位可停 24 小時，汽柴油車 345 挪威克朗，09:00 至 20:00 計費。其他多限 2 小時。",
+    "title": "City of Oslo, Prices and Payment for Parking",
+    "url": "https://oslo.kommune.no/english/street-transport-and-parking/parking/pay-for-parking",
+    "date": "2026"
+   }
+  },
+  "ottawa": {
+   "sleep": {
+    "can": "limited",
+    "text": "市立公園裡禁止露營，23:00 至 05:00 閉園不得進入（2004-276 號條例）。露營指搭帳篷或棚子，沒提到車輛。",
+    "title": "City of Ottawa Parks and Facilities By-law No. 2004-276",
+    "url": "https://documents.ottawa.ca/sites/documents/files/2004_276_en.pdf",
+    "part": true
+   },
+   "park": {
+    "can": "limited",
+    "text": "街上 07:00 至 19:00 平日限停 3 小時，週六假日 6 小時（2017-301 號條例）。夜裡看路牌和冬季公告。",
+    "title": "City of Ottawa Traffic and Parking By-law No. 2017-301",
+    "url": "https://documents.ottawa.ca/sites/default/files/1.%20Traffic%20and%20Parking%20By-law%202017-%20301%20-%20Consolidation%20%28EN%29.pdf"
+   }
+  },
+  "palermo": {
+   "park": {
+    "can": "yes",
+    "text": "藍線週一到週六 8:00 到 20:00 收費，夜間免費。Mondello 和 Sferracavallo 夏秋兩季收到半夜（當地媒體）。",
+    "title": "Cartelli non aggiornati in centro, proteste a Sferracavallo: strisce blu nel caos a Palermo (Balarm, local news)",
+    "url": "https://www.balarm.it/news/cartelli-non-aggiornati-in-centro-proteste-a-sferracavallo-strisce-blu-nel-caos-a-palermo-169643",
+    "date": "2026-09-16"
+   }
+  },
+  "paris": {
+   "sleep": {
+    "can": "unclear",
+    "text": "條文只管樹林和公園：布洛涅與文森森林禁止露營，夜間也不准停露營車，布洛涅營地除外。街上睡車裡沒寫。",
+    "title": "Ville de Paris, Réglementation générale des jardins et bois (annexe 2)",
+    "url": "https://cdn.paris.fr/paris/2025/03/17/annexe-2-reglementation-generale-jardins-et-bois-rp4G.pdf",
+    "date": "2025-03"
+   },
+   "park": {
+    "can": "limited",
+    "text": "路邊週一到週六白天收費，到 20:00 為止，夜間和週日免費。訪客在同一車位最多停 6 小時，2027 年春天起改為 4 小時。",
+    "title": "Stationnement : ce qui change en 2027 - Ville de Paris",
+    "url": "https://www.paris.fr/pages/stationnement-ce-qui-change-en-2027-37627",
+    "date": "2026-12"
+   }
+  },
+  "perth": {
+   "sleep": {
+    "can": "limited",
+    "text": "市府的公園、停車場等土地上，沒有許可不能露營或過夜，罰 200 澳元。",
+    "title": "City of Perth Local Government Property Local Law 2005, clause 30(3)",
+    "url": "https://perth.wa.gov.au/-/media/Project/COP/COP/COP/Documents-and-Forms/Council/Documents/Reports-and-Important-Documents/Local-Laws/Local-Government-Property-Local-Law-2005---consolidated-2026.pdf",
+    "date": "2026",
+    "part": true
+   },
+   "park": {
+    "can": "limited",
+    "text": "車停在公共場所同一處不超過 24 小時不算占用，還是要遵守標誌的時限。",
+    "title": "City of Perth Thoroughfares and Public Places Local Law 2017, clause 3.1",
+    "url": "https://perth.wa.gov.au/-/media/Project/COP/COP/COP/Documents-and-Forms/Council/Documents/Reports-and-Important-Documents/Local-Laws/Thoroughfares-and-Public-Places-Local-Law-2017---consolidated-2026.pdf",
+    "date": "2026"
+   }
+  },
+  "philadelphia": {
+   "sleep": {
+    "can": "unclear",
+    "text": "市立公園都不能露營，晚上 10:00 後不能逗留。街上睡車裡沒查到規定。",
+    "title": "Philadelphia Parks & Recreation: Rules and regulations",
+    "url": "https://www.phila.gov/departments/philadelphia-parks-recreation/about/rules-and-regulations/"
+   },
+   "park": {
+    "can": "limited",
+    "text": "住宅許可街區，沒有許可證就要照停車表和路牌的時限。沒查到全市的過夜禁停。",
+    "title": "Philadelphia Parking Authority: Residential Parking Permit",
+    "url": "https://philapark.org/residential-parking-permit/"
+   }
+  },
+  "phx": {
+   "sleep": {
+    "can": "no",
+    "text": "市法禁止在街道、步道、公園和其他市有地露營，用車輛當睡覺的地方也算露營（市法 23-30 條）。",
+    "title": "Phoenix City Code 23-30 Camping, current through Ordinance G-7524",
+    "url": "https://www.codepublishing.com/AZ/Phoenix/23-30",
+    "date": "2026-06-17"
+   },
+   "park": {
+    "can": "limited",
+    "text": "車上被貼書面通知後，不得在路邊同一位置連續停超過 48 小時（市法 36-147 條）。部分住宅街只准有許可證的車停。",
+    "title": "Phoenix City Code 36-147",
+    "url": "https://www.codepublishing.com/AZ/Phoenix/36-147",
+    "date": "2026-06-17"
+   }
+  },
+  "pittsburgh": {
+   "park": {
+    "can": "limited",
+    "text": "一般車在住宅許可區沒有許可證，看路牌最多停 1 到 2 小時（2021 年報導）。",
+    "title": "TribLive (local newspaper on the Pittsburgh parking code)",
+    "url": "https://naviga.triblive.com/local/pittsburgh-weighs-amended-parking-code-to-include-non-resident-permits",
+    "date": "2021-10-07"
+   }
+  },
+  "portland": {
+   "sleep": {
+    "can": "limited",
+    "text": "有能力住旅館或其他住處的人，不得在街道等公有地露營，車輛也算露營用品（市法 14A.50.150）。最高罰 100 美元。",
+    "title": "Portland City Code 14A.50.150 (definitions 14A.50.140, penalty 14A.50.170)",
+    "url": "https://www.portland.gov/code/14/a50/150",
+    "date": "2024-05"
+   },
+   "park": {
+    "can": "limited",
+    "text": "街上同一位置最多停 24 小時，要停更久得有許可，否則必須離開該街段（市法 16.20.170）。",
+    "title": "Portland City Code 16.20.170",
+    "url": "https://www.portland.gov/code/16/20/170"
+   }
+  },
+  "porto": {
+   "park": {
+    "can": "limited",
+    "text": "I 區最多停 2 小時，II 區 10 小時。平日 9:00 到 19:00 收費，I 區週六 11:00 到 16:00 也收，其他免費（民間指南）。",
+    "title": "Estacionamento no Porto 2026: preços e onde estacionar (Auto Jardim, private guide citing the city table)",
+    "url": "https://auto-jardim.com/pt/estacionamento-no-porto/",
+    "date": "2026-12-28"
+   }
+  },
+  "prague": {
+   "park": {
+    "can": "limited",
+    "text": "藍區訪客在管制時段內，市中心最多停 1 小時，外圍最多 3 小時。時段外任何車都免費、不限時，時段看路牌。",
+    "title": "City of Prague, Parking in zones: Blue zone",
+    "url": "https://parking.praha.eu/en/parking-options-in-prague/parking-in-zones/blue-zone/"
+   }
+  },
+  "puebla": {
+   "park": {
+    "can": "limited",
+    "text": "老城停車表平日早上 8:00 到晚上 10:00，週末早上 11:00 到晚上 7:00（2025 年）。",
+    "title": "N+ (news report of the city mobility office rules)",
+    "url": "https://www.nmas.com.mx/puebla/cambios-parquimetros-puebla-2025-como-funcionan-nuevas-reglas-operacion",
+    "date": "2025-04-03"
+   }
+  },
+  "qingdao": {
+   "sleep": {
+    "can": "limited",
+    "text": "金沙灘海水浴場禁止帳篷過夜和留宿，帳篷桌椅要在當天關門前收走。",
+    "title": "青岛金沙滩景区发布重要通知：禁止过夜露营（闪电新闻）",
+    "url": "https://news.qq.com/rain/a/20260921A06KP500",
+    "date": "2026-09-21",
+    "part": true
+   },
+   "park": {
+    "can": "yes",
+    "text": "市南、市北、李滄、嶗山區的路邊車位，18:30 到次日 07:30 免費。",
+    "title": "关于进一步深化四区经营性公共停车场收费改革的通知（青发改价格〔2025〕364号）",
+    "url": "http://www.qingdao.gov.cn/zwgk/xxgk/wjw/gkml/czcw/202512/P020251203617463815185.pdf",
+    "date": "2025-12-03"
+   }
+  },
+  "queenstown": {
+   "sleep": {
+    "can": "limited",
+    "text": "市區禁止睡在路邊車位，罰 400 紐元起。認證的自備衛浴車可停 13 處指定地點。",
+    "title": "Responsible camping - QLDC",
+    "url": "https://www.qldc.govt.nz/responsible-camping"
+   },
+   "park": {
+    "can": "yes",
+    "text": "皇后鎮市議會的車位 18:00 到次日 08:00 免費，國定假日全天免費。",
+    "title": "Parking - QLDC",
+    "url": "https://www.qldc.govt.nz/services/transport-and-parking/parking"
+   }
+  },
+  "queretaro": {
+   "park": {
+    "can": "unclear",
+    "text": "市交通規則摘要：路邊停車只能是暫時的，也不能擋到車流。沒寫可以停幾小時。",
+    "title": "Municipio de Querétaro: Reglamento de consulta rápida",
+    "url": "https://municipiodequeretaro.gob.mx/wp-content/uploads/2021/11/Reglamento_de_consulta_rapida.pdf",
+    "date": "2021-11"
+   }
+  },
+  "raleigh": {
+   "park": {
+    "can": "limited",
+    "text": "停在街上超過 7 天，或停在市有地超過 24 小時，市府會當成廢棄車。",
+    "title": "City of Raleigh: Public Nuisances",
+    "url": "https://raleighnc.gov/housing/public-nuisances"
+   }
+  },
+  "richmond": {
+   "sleep": {
+    "can": "unclear",
+    "text": "市法規 8-273 條：市有地和公園不能露營或紮營。沒提到睡在車裡。",
+    "title": "Fan District Association (neighborhood copy of Richmond City Code § 8-273)",
+    "url": "https://fandistrict.org/page-18145"
+   },
+   "park": {
+    "can": "limited",
+    "text": "有限時路牌的路段只能停 15 分鐘到 3 小時，超時罰 $30。換位置要離原處 500 英尺以上。",
+    "title": "City of Richmond: Parking Enterprise",
+    "url": "https://rva.gov/public-works/parking-enterprise"
+   }
+  },
+  "rio": {
+   "park": {
+    "can": "limited",
+    "text": "Rio Rotativo 收費格最多連停 10 小時，每 2 小時 2 雷亞爾（2026 年），用 Jaé 程式付。",
+    "title": "Super Rádio Tupi (news), Rio Rotativo Digital",
+    "url": "https://www.tupi.fm/?p=2490190",
+    "date": "2026-09-16"
+   }
+  },
+  "rome": {
+   "sleep": {
+    "can": "no",
+    "text": "市警察規則第 26 條：公共場所和任何未經指定的地點，都不准露營或住在帳篷、露營車或車輛裡。",
+    "title": "Roma Capitale, Regolamento di Polizia Urbana (D.A.C. 43/2019), testo nella circolare della Polizia Locale",
+    "url": "https://www.alphatango.it/documenti/NRPL.pdf",
+    "date": "2019-07-08"
+   },
+   "park": {
+    "can": "yes",
+    "text": "藍線車位通常週一到週六 8 到 19 時收費，夜間、週日和假日免費，部分區域時段更長，要看牌子（汽車指南資料）。",
+    "title": "Strisce blu Roma 2027: tariffe, orari, ibride e multe (SicurAUTO.it, guide)",
+    "url": "https://www.sicurauto.it/news/traffico-e-viabilita/strisce-blu-roma-costo-e-regolamento/",
+    "date": "2026-12-22"
+   }
+  },
+  "sacramento": {
+   "sleep": {
+    "can": "limited",
+    "text": "公有地禁止露營，但警方 2024 年底的守則說，22:00 至 06:00 除非緊急不執行（市法 12.52.030 條）。",
+    "title": "Sacramento Police Roll Call Training Bulletin 24-11",
+    "url": "https://cityofsacramento.gov/content/dam/portal/police/Transparency/policy/rctbs/Roll%20Call%20Training%20Bulletin%2024-11%20Unlawful%20Camping%20Enforcement.pdf",
+    "date": "2024-12-31"
+   },
+   "park": {
+    "can": "limited",
+    "text": "街上停滿 72 小時的車可能被拖吊。",
+    "title": "Sacramento City Attorney, FAQs: Persons Experiencing Homelessness",
+    "url": "https://www.cityofsacramento.gov/content/dam/portal/attorney/FAQs-Persons-Experiencing-Homelessness.pdf"
+   }
+  },
+  "salzburg": {
+   "sleep": {
+    "can": "unclear",
+    "text": "市府露營規章：公共戶外場所不准在帳篷、拖車或露營車裡停留或過夜，只能去露營場，違者罰款。沒點名小客車。",
+    "title": "Stadt Salzburg, Campierverordnung",
+    "url": "https://stadt-salzburg.at/campierverordnung"
+   },
+   "park": {
+    "can": "limited",
+    "text": "市中心短時停車區平日 09:00 至 19:00、週六到 16:00，最多停 3 小時，夜間和週日不管。",
+    "title": "Tourismus Salzburg, Parken in Salzburg",
+    "url": "https://salzburg.info/de/reiseinfos/anreise-verkehr/auto/parken"
+   }
+  },
+  "sanantonio": {
+   "sleep": {
+    "can": "no",
+    "text": "街道、停車場等公共場所禁止露營，用車輛當住處也算（市法 21-28 條），指定區域除外。最高罰 500 美元。",
+    "title": "San Antonio Ordinance 100379, adding Sec. 21-28 Camping in public",
+    "url": "https://webapp1.sanantonio.gov/archivedagendas/CC02011/63mt01!.PDF",
+    "date": "2005-02-03"
+   }
+  },
+  "santafe": {
+   "sleep": {
+    "can": "limited",
+    "text": "市立公園裡沒有許可不得露營或過夜，22:00 至 06:00 閉園。市有地也禁止露營，但條文沒提到車輛。",
+    "title": "City of Santa Fe, Park Rules (city land: Ordinance 2013-11)",
+    "url": "https://santafenm.gov/media/files/public_works/Park_Rules_3-23-25.pdf",
+    "date": "2025-03-23",
+    "part": true
+   },
+   "park": {
+    "can": "limited",
+    "text": "無人看管的車在街上同一位置停滿 72 小時，警方就當作廢棄車處理。",
+    "title": "Santa Fe Police Department Directive 37.1",
+    "url": "https://santafenm.gov/archive_center/document/20456",
+    "date": "2019-02-12"
+   }
+  },
+  "saopaulo": {
+   "park": {
+    "can": "limited",
+    "text": "同一條路連停 5 天可能被當成棄置車。貼單後 5 個工作天內沒移走就拖，罰 16,003.53 雷亞爾。",
+    "title": "Prefeitura de São Paulo, Subprefeitura Ipiranga, abandoned cars",
+    "url": "https://prefeitura.sp.gov.br/web/ipiranga/w/entenda-quando-um-carro-%C3%A9-considerado-abandonado-e-suas-consequ%C3%AAncias-no-ipiranga",
+    "date": "2026-12-17"
+   }
+  },
+  "sb": {
+   "sleep": {
+    "can": "unclear",
+    "text": "街道、公園、市有停車場和海灘，禁止在露營車裡睡覺或居住（市法 15.16.080 條）。條文只寫露營車，沒提一般小客車。",
+    "title": "Santa Barbara Municipal Code 15.16.080",
+    "url": "https://ecode360.com/44105853"
+   },
+   "park": {
+    "can": "limited",
+    "text": "路邊同一位置連續停超過 72 小時，警方可以移走車輛（市法 10.44.060 條）。",
+    "title": "Santa Barbara Municipal Code 10.44.060",
+    "url": "https://ecode360.com/44104425"
+   }
+  },
+  "sd": {
+   "sleep": {
+    "can": "limited",
+    "text": "市法禁止 21:00 至 06:00 在街上以車為家，離住宅或學校 500 英尺內全天禁止；警方說單純在車裡睡覺不算違規。",
+    "title": "San Diego Police Training Bulletin 23-17, Enforcement of Vehicle Habitation (Municipal Code 86.0137(f))",
+    "url": "https://www.sandiego.gov/sites/default/files/2024-01/TB%2023-17%2C%20Enforcement%20of%20Vehicle%20Habitation.pdf",
+    "date": "2023-12-20"
+   },
+   "park": {
+    "can": "limited",
+    "text": "路邊同一位置最多連續停 72 小時。露營車和長逾 27 英尺且高逾 7 英尺的車，02:00 至 06:00 禁停街上。",
+    "title": "City of San Diego, Parking Enforcement & Rules (oversized vehicles: Municipal Code 86.0139)",
+    "url": "https://www.sandiego.gov/parking/enforcement"
+   }
+  },
+  "seattle": {
+   "sleep": {
+    "can": "limited",
+    "text": "市立公園全部禁止露營，只有 Camp Long 的 10 間小木屋例外（市法 18.12.250 條）。這條沒提街上的車。",
+    "title": "Seattle Parks and Recreation, Rules & Regulations",
+    "url": "https://www.seattle.gov/parks/about-us/rules-and-regulations",
+    "part": true
+   },
+   "park": {
+    "can": "limited",
+    "text": "路邊同一位置最多停 72 小時，之後要離開該街段，罰 65 美元，可能拖吊。寬逾 80 英寸的車夜裡只能停工業區。",
+    "title": "Seattle Department of Transportation, Parking Regulations (fine: 2025 vehicle resident guide, SMC 11.72.440 and 11.72.070)",
+    "url": "https://www.seattle.gov/transportation/projects-and-programs/programs/parking-program/parking-regulations"
+   }
+  },
+  "sedona": {
+   "sleep": {
+    "can": "no",
+    "text": "市區公有地禁止用車輛、帳篷或睡袋露營或睡覺（市法 9.10.010 條）。",
+    "title": "Sedona City Code 9.10.010",
+    "url": "https://sedona.municipal.codes/SCC/9.10.010"
+   },
+   "park": {
+    "can": "limited",
+    "text": "市立公園和休閒設施禁止停車過夜，除非市府特准（市法 12.30.050 條）。上城（Uptown）的公共停車場也不准過夜。",
+    "title": "Sedona City Code 12.30.050 (Uptown lots: city parking guide)",
+    "url": "https://sedona.municipal.codes/SCC/12.30.050"
+   }
+  },
+  "seoul": {
+   "sleep": {
+    "can": "limited",
+    "text": "漢江公園裡，指定地點以外不能露營或煮飯，第一次罰 1,000,000 韓元。",
+    "title": "한강공원 금지행위 및 과태료｜서울특별시 미래한강본부",
+    "url": "https://hangang.seoul.go.kr/www/contents/646.do?mid=427",
+    "part": true
+   },
+   "park": {
+    "can": "yes",
+    "text": "市營停車場進場後 24 小時內，停車費最多收 6 小時的錢，可以停過夜。",
+    "title": "자주하는 질문｜서울시설공단 공영주차장",
+    "url": "https://www.sisul.or.kr/open_content/parking/bbs/bbsMsgDetail.do?msg_seq=193&cate1=parking&bcd=faq"
+   }
+  },
+  "seville": {
+   "sleep": {
+    "can": "unclear",
+    "text": "2014 年條例曾禁止停放看得出有人住的車，高等法院 2015 年撤銷這一款。之後的新條文沒找到，睡車裡沒有明文。",
+    "title": "La Justicia da la razón a los autocaravanistas en Sevilla (On Road Magazine)",
+    "url": "https://www.onroadmagazine.com/la-justicia-da-la-razon-a-los-autocaravanistas-en-sevilla/",
+    "date": "2015"
+   },
+   "park": {
+    "can": "limited",
+    "text": "藍區最多停 120 分鐘、綠區 180 分鐘。平日 9:00 到 14:00、17:00 到 20:00 和週六早上收費，晚上、週日、假日免費。",
+    "title": "Ayuntamiento de Sevilla, estacionamiento regulado en superficie (BOP Sevilla 202, 21.10.2025)",
+    "url": "https://www.femas.es/servicios/movilidad/documentos-pdf-normativa-movilidad/7-anuncio-bop_firmado-1761001274770-final.pdf",
+    "date": "2025-10-21"
+   }
+  },
+  "sf": {
+   "sleep": {
+    "can": "no",
+    "text": "警察法 97 條禁止在街道、公園和海灘以車為住處，22:00 至 06:00 可開單。警方說住宿不只是在車裡睡著而已。",
+    "title": "San Francisco Police Department Notice 24-126 (valid to July 2027)",
+    "url": "https://sanfranciscopolice.org/sites/default/files/2024-10/SFPD_DepartmentNotice_24_126_20241029.pdf",
+    "date": "2024-07-31"
+   },
+   "park": {
+    "can": "limited",
+    "text": "一般小客車在街上同一位置最多停 72 小時。長逾 22 英尺或高逾 7 英尺的車，全市街道限停 2 小時。",
+    "title": "SFMTA, How to avoid parking tickets (large vehicles: sf.gov)",
+    "url": "https://www.sfmta.com/getting-around/drive-park/how-avoid-parking-tickets"
+   }
+  },
+  "shanghai": {
+   "sleep": {
+    "can": "limited",
+    "text": "市立公園裡，規定場所以外不能宿營或搭帳篷，外來車輛未經允許不能入園。",
+    "title": "上海市公园文明游园守则（2018版）",
+    "url": "https://www.shanghai.gov.cn/nw12344/20200813/0001-12344_54837.html",
+    "date": "2020-08-13",
+    "part": true
+   },
+   "park": {
+    "can": "yes",
+    "text": "收費路邊車位 19:30 到次日 07:30 算夜間，市中心重點區一次最多收 10 元。",
+    "title": "上海道路停车收费新标准自11月18日零时起施行",
+    "url": "https://www.shanghai.gov.cn/nw4411/20261112/7262e830924b43e28246d3edddadfcc2.html",
+    "date": "2026-11-12"
+   }
+  },
+  "shenzhen": {
+   "sleep": {
+    "can": "limited",
+    "text": "市立公園停車場會勸阻在車上過夜、煮飯和露營，拖掛式房車不能進場。",
+    "title": "深圳公园停车预约服务指引来了｜深圳市文化广电旅游体育局",
+    "url": "http://wtl.sz.gov.cn/lyfw/lyxw/content/post_11048644.html",
+    "date": "2023-12",
+    "part": true
+   },
+   "park": {
+    "can": "yes",
+    "text": "路邊車位平日 07:30 到 20:00 收費，假日 10:00 到 20:00，其他時段免費。",
+    "title": "深圳市机动车道路临时停放管理办法修改听证报告｜深圳市交通运输局",
+    "url": "https://jtys.sz.gov.cn/ydmh/jtzx/tzgg_1508/content/post_12774825.html",
+    "date": "2026-05-11"
+   }
+  },
+  "singapore": {
+   "park": {
+    "can": "limited",
+    "text": "許多組屋（HDB）停車場 22:00 到 07:00 只給月票車停，進場前看告示牌。有過夜方案的停車場，過夜費有上限。",
+    "title": "Ask Gov, Parking.sg FAQ on overnight parking",
+    "url": "https://ask.gov.sg/parkingsg/questions/cmh9zcjit01n7f9d6g5jscii9"
+   }
+  },
+  "slc": {
+   "sleep": {
+    "can": "unclear",
+    "text": "現行露營條例沒有寫明在車裡睡覺算不算露營。2026 年的修法草案要把車輛納入，還查不到通過的紀錄。",
+    "title": "FOX 13 News Utah (local TV news on the city ordinance)",
+    "url": "https://www.fox13now.com/news/local-news/salt-lake-county/does-salt-lake-city-womans-two-year-rv-complaint-expose-gap-in-law-enforcement",
+    "date": "2026"
+   },
+   "park": {
+    "can": "limited",
+    "text": "路邊同一位置最多停 48 小時，在同一街段同一側挪動不重新計時（市法 12.56.520 和 12.56.525 條）。",
+    "title": "Salt Lake City Transportation, Parking",
+    "url": "https://slc.gov/mystreet/parking/"
+   }
   },
   "spokane": {
-   "can": "no",
-   "text": "市法規把「在車上過夜」算作露營，街道與公共用地都禁止，屬輕罪。",
-   "title": "Spokane Ordinance C36785: Camping and Obstruction",
-   "url": "https://downtownspokane.org/wp-content/uploads/2026/01/ORD-C36785-Camping-and-Obstruction-Council-10-22-25.pdf"
+   "sleep": {
+    "can": "no",
+    "text": "市法規把「在車上過夜」算作露營，街道與公共用地都禁止，屬輕罪。",
+    "title": "Spokane Ordinance C36785: Camping and Obstruction",
+    "url": "https://downtownspokane.org/wp-content/uploads/2026/01/ORD-C36785-Camping-and-Obstruction-Council-10-22-25.pdf"
+   }
+  },
+  "stockholm": {
+   "sleep": {
+    "can": "unclear",
+    "text": "市規章第 17 條：公共場所不准露營，2025 年通過。條文沒說睡在車裡算不算露營。",
+    "title": "Stockholms stad, KFS 2025:11 Allmänna lokala ordningsföreskrifter, 17 §",
+    "url": "https://start.stockholm/globalassets/start/om-stockholms-stad/politik-och-demokrati/styrdokument/kommunal-forfattningssamling/kfs-2025-11-allmanna-lokala-ordningsforeskrifter-for-stockholms-kommun.pdf",
+    "date": "2025-04-07"
+   },
+   "park": {
+    "can": "limited",
+    "text": "第 1 區全天 24 小時收費，每小時 55 瑞典克朗，第 3 至 5 區離峰時段免費。各街有一晚或一天清掃，那時不能停。",
+    "title": "Stockholms stad, Tariff zones and fees",
+    "url": "https://parkering.stockholm/en/paying-to-park/tariff-zones-and-fees/"
+   }
+  },
+  "stuttgart": {
+   "park": {
+    "can": "limited",
+    "text": "Ost、Vaihingen 等停車管理區週一至週六 08:00 至 22:00 收費，夜間不收，時數可帶到隔天。",
+    "title": "Landeshauptstadt Stuttgart, Pressemitteilung: Neue Parkregelung in Teilen der Stadtbezirke Ost, Bad Cannstatt und Vaihingen",
+    "url": "https://www.stuttgart.de/pressemitteilungen/2025/januar/neue-parkregelung-in-teilen-der-stadtbezirke-ost-bad-cannstatt-und-vaihingen-ab-1.mai.php",
+    "date": "2025-01"
+   }
+  },
+  "suzhou": {
+   "park": {
+    "can": "yes",
+    "text": "姑蘇區古城路邊車位 19:00 到次日 07:00 免費，不能預留。",
+    "title": "区城管委分类实施停车惠民政策缓解古城“停车难”",
+    "url": "https://www.gusu.gov.cn/gsq/c100261/202304/e418b82275fd494ca10f6829be9dcc8b.shtml",
+    "date": "2023-04"
+   }
+  },
+  "sydney": {
+   "sleep": {
+    "can": "limited",
+    "text": "東區 Randwick 市（Coogee 一帶）要旅客別在停車場、海岸保留區等地睡車過夜。",
+    "title": "Parking rules - Randwick City Council",
+    "url": "https://www.randwick.nsw.gov.au/services/parking/parking-rules",
+    "part": true
+   }
+  },
+  "taichung": {
+   "sleep": {
+    "can": "limited",
+    "text": "市立公園裡不能夜宿或搭帳篷，車也不能開進去停，罰 1,200 到 6,000 元。",
+    "title": "臺中市公園及行道樹管理自治條例 第13、44條",
+    "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001700",
+    "date": "2021-07-21",
+    "part": true
+   },
+   "park": {
+    "can": "yes",
+    "text": "路邊同一格最多停 7 天。公有路外停車場 15 天，付清停車費的不限。",
+    "title": "臺中市公有停車場管理自治條例 第5條",
+    "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000915",
+    "date": "2025-02-03"
+   }
+  },
+  "tainan": {
+   "sleep": {
+    "can": "limited",
+    "text": "市立公園和綠地裡不能夜宿，違規停車也禁止，罰 1,200 到 6,000 元。",
+    "title": "臺南市公園綠地管理自治條例 第9、14條",
+    "url": "https://law01.tainan.gov.tw/GLRSNEWSOUT/LawContent.aspx?id=GL000342",
+    "date": "2012-12-21",
+    "part": true
+   },
+   "park": {
+    "can": "yes",
+    "text": "路邊停車格可以停過夜，停超過 3 天會收到通知，第 4 天起加倍收費。",
+    "title": "臺南市公有停車場收費及管理自治條例 第11條",
+    "url": "https://law01.tainan.gov.tw/glrsnewsout/LawContent.aspx?id=GL000186",
+    "date": "2022-01-05"
+   }
+  },
+  "taipei": {
+   "sleep": {
+    "can": "limited",
+    "text": "市立公園和河濱公園裡不能擅自夜宿或搭帳篷，罰 1,200 到 6,000 元。",
+    "title": "臺北市公園管理自治條例 第13、17條｜臺北市大安區公所",
+    "url": "https://dado.gov.taipei/News_Content.aspx?n=C32953E0EED9A871&sms=5A6D91B1B37F8B38&s=DC5535418F5F64AF",
+    "date": "2015-07-01",
+    "part": true
+   },
+   "park": {
+    "can": "yes",
+    "text": "路邊同一格停超過 10 天算久停，貼通知後 5 天內要開走，否則拖吊。",
+    "title": "臺北市處理妨礙道路交通及久停公有停車場車輛自治條例",
+    "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL004757",
+    "date": "2025-12-30"
+   }
+  },
+  "tampa": {
+   "park": {
+    "can": "limited",
+    "text": "2025-43 號條例：有停車表或繳費機的街道和市營停車場最多停 24 小時，更久要先找市府。",
+    "title": "City of Tampa Ordinance No. 2025-43, Chapter 15",
+    "url": "https://www.tampa.gov/sites/default/files/document/2025/ordinance-no-2025-43.pdf",
+    "date": "2025"
+   }
   },
   "tangier": {
-   "can": "unclear",
-   "text": "沒查到官方明文；法國外交部勸告車別停在偏僻處、路邊或海灘，常有竊盜與搶劫。",
-   "title": "France Diplomatie: Conseils aux voyageurs, Maroc",
-   "url": "https://www.diplomatie.gouv.fr/files/files/pdf/cav/Maroc%20-%20Minist%C3%A8re%20de%20l%27Europe%20et%20des%20Affaires%20%C3%A9trang%C3%A8res.pdf"
+   "sleep": {
+    "can": "unclear",
+    "text": "沒查到官方明文；法國外交部勸告車別停在偏僻處、路邊或海灘，常有竊盜與搶劫。",
+    "title": "France Diplomatie: Conseils aux voyageurs, Maroc",
+    "url": "https://www.diplomatie.gouv.fr/files/files/pdf/cav/Maroc%20-%20Minist%C3%A8re%20de%20l%27Europe%20et%20des%20Affaires%20%C3%A9trang%C3%A8res.pdf"
+   }
   },
   "thehague": {
-   "can": "no",
-   "text": "市法規禁止在路上的汽車、帳篷或露營車裡過夜，日落到日出也不能在路邊睡，沙灘 19:00 到 10:00 禁睡。",
-   "title": "Algemene plaatselijke verordening Den Haag, art. 2:38B en 5:42",
-   "url": "https://lokaleregelgeving.overheid.nl/CVDR11313"
+   "sleep": {
+    "can": "no",
+    "text": "市法規禁止在路上的汽車、帳篷或露營車裡過夜，日落到日出也不能在路邊睡，沙灘 19:00 到 10:00 禁睡。",
+    "title": "Algemene plaatselijke verordening Den Haag, art. 2:38B en 5:42",
+    "url": "https://lokaleregelgeving.overheid.nl/CVDR11313"
+   }
+  },
+  "tianjin": {
+   "park": {
+    "can": "yes",
+    "text": "路邊車位夜間按次收費，小型車一次 4 元，一類區 21:00 到次日 08:00 算夜間。",
+    "title": "天津市机动车停车管理有关工作配套文件（津城管公用〔2020〕81号）",
+    "url": "https://csgl.tj.gov.cn/zwgk_57/xzcwj/scsglw/CGWWJ/202011/t20201111_4053048.html",
+    "date": "2020-11-11"
+   }
+  },
+  "tirana": {
+   "park": {
+    "can": "limited",
+    "text": "收費車位週一到週五 7:30 到 20:00 收費，其他時段免費。標示住戶區的車位沒有許可不能停，夜間也要看牌子（新聞調查）。",
+    "title": "Parking in Tirana: a fine every two minutes - ACQJ (Albanian Center for Quality Journalism)",
+    "url": "https://acqj.al/en/parkimi-ne-tirane-cdo-minute-dy-gjoba/"
+   }
+  },
+  "tokyo": {
+   "park": {
+    "can": "no",
+    "text": "警視廳提醒：路上連停 12 小時以上，或夜間 8 小時以上，可能被追訴。",
+    "title": "駐車禁止除外指定車（障害をお持ちの方） 警視庁",
+    "url": "https://www.keishicho.metro.tokyo.lg.jp/tetsuzuki/kotsu/seido/jogai.html"
+   }
+  },
+  "toronto": {
+   "sleep": {
+    "can": "limited",
+    "text": "市立公園裡沒有許可不得露營或過夜，00:01 至 05:30 也不能停車，指定區域除外（市法 608 章）。",
+    "title": "Toronto Municipal Code Chapter 608, Parks (608-13 and 608-27)",
+    "url": "https://www.toronto.ca/legdocs/municode/1184_608.pdf",
+    "date": "2024-06-03",
+    "part": true
+   },
+   "park": {
+    "can": "limited",
+    "text": "沒有告示的街道一律最多停 3 小時，夜裡也算。許可證街道可買 24 小時、48 小時或 7 天的臨時許可。",
+    "title": "City of Toronto, Parking Regulations (permits: Municipal Code Chapter 925)",
+    "url": "https://www.toronto.ca/services-payments/streets-parking-transportation/parking/parking-regulations/"
+   }
+  },
+  "toulouse": {
+   "park": {
+    "can": "yes",
+    "text": "路邊週一到週六 9 到 19 時收費，部分區域到 20 時。夜間、週日和假日免費（民間指南，以路牌為準）。",
+    "title": "Stationnement Toulouse : règlements, tarifs et informations utiles (Zenpark, private guide)",
+    "url": "https://zenpark.com/parking-toulouse/regles-de-stationnement/poi208434"
+   }
+  },
+  "turin": {
+   "park": {
+    "can": "yes",
+    "text": "藍線週一到週六 8:00 到 19:30 收費，夜間、週日和假日免費。白天久停要付費，看路牌（汽車指南）。",
+    "title": "Strisce blu Torino: costo 2026, orari e permessi (SicurAUTO.it, guide)",
+    "url": "https://www.sicurauto.it/news/attualita-e-curiosita/strisce-blu-torino-costo-orari-e-permessi/",
+    "date": "2026-01-30"
+   }
+  },
+  "valencia": {
+   "sleep": {
+    "can": "unclear",
+    "text": "交通條例第 77 條只禁止把露營車、拖車當住處長期停放，例如拉出遮陽棚。普通車裡睡一晚，條文沒寫。",
+    "title": "Ajuntament de València, Ordenanza de Movilidad (BOP 13.2.2024)",
+    "url": "https://sede.valencia.es/sede/descarga/doc/DOCUMENT_1_20240007363291",
+    "date": "2024-02-13"
+   },
+   "park": {
+    "can": "limited",
+    "text": "綠區只給住戶，訪客不能停。藍區和橘區週一到週六 9:00 到 14:00、16:00 到 20:00 收費，夜間和週日不收費。",
+    "title": "Parking València | Viajar a València por Carretera (Visit València)",
+    "url": "https://www.visitvalencia.com/planifica-tu-viaje-a-valencia/como-llegar/por-carretera"
+   }
+  },
+  "vancouver": {
+   "sleep": {
+    "can": "unclear",
+    "text": "市府 2020 年的備忘錄說，不會只因為有人住在車上就執法，但停車規定照樣適用。查不到更新的說法。",
+    "title": "City of Vancouver staff memo to Mayor and Council, RVs parked on city streets (2020)",
+    "url": "https://vancouver.ca/files/cov/08-06-2020-rvs-parked-on-city-streets.pdf",
+    "date": "2020-08-06"
+   },
+   "park": {
+    "can": "limited",
+    "text": "沒告示的街道，非住戶白天限停 3 小時，夜裡不限。長逾 6.4 或高逾 2.2 公尺的車 22:00 至 06:00 禁停。",
+    "title": "City of Vancouver, Large vehicles (3 hours: Unsigned streets and lanes)",
+    "url": "https://vancouver.ca/streets-transportation/large-vehicles.aspx"
+   }
+  },
+  "vienna": {
+   "sleep": {
+    "can": "limited",
+    "text": "露營場以外的公共場所，不准把小客車停著居住或在裡面睡。憲法法院 2019 年說明：睡覺要帶有居住目的才算違規。",
+    "title": "Verwaltungsgericht Wien, 2025 decision quoting Kampierverordnung 1985 § 1 Z 3. Constitutional Court ruling V11/2019 at jusline.at/entscheidung/613026",
+    "url": "https://www.verwaltungsgericht.wien.gv.at/Content.Node/rechtsprechung/102-076-2093-2025.pdf",
+    "date": "2025"
+   },
+   "park": {
+    "can": "limited",
+    "text": "全市短時停車區平日 09:00 至 22:00 最多停 2 小時，其餘的夜裡和週末沒有時數上限。",
+    "title": "Stadt Wien, Kurzparkzonen",
+    "url": "https://www.wien.gv.at/verkehr/kurzparkzonen"
+   }
   },
   "virginiabeach": {
-   "can": "limited",
-   "text": "市府收過夜停車的停車場，人不得睡在車裡，晚上 8 點後也不能睡海灘。街邊過夜沒查到規定。",
-   "title": "City of Virginia Beach: Oversized Vehicle Parking",
-   "url": "https://pw.virginiabeach.gov/parking/resort-area-parking/oversized-vehicle-parking"
+   "sleep": {
+    "can": "limited",
+    "text": "市府收過夜停車的停車場，人不得睡在車裡，晚上 8 點後也不能睡海灘。街邊過夜沒查到規定。",
+    "title": "City of Virginia Beach: Oversized Vehicle Parking",
+    "url": "https://pw.virginiabeach.gov/parking/resort-area-parking/oversized-vehicle-parking",
+    "part": true
+   }
+  },
+  "warsaw": {
+   "park": {
+    "can": "limited",
+    "text": "市中心付費停車區只在平日 08:00 至 20:00 收費，第一小時 4.50 茲羅提。夜間和週末不收。",
+    "title": "Miasto Stołeczne Warszawa, Warszawa 19115, Parkowanie w SPPN",
+    "url": "https://warszawa19115.pl/en/-/parkowanie-w-sppn-informacja-zarzadu-drog-miejskich-w-warszawie-"
+   }
+  },
+  "wuhan": {
+   "park": {
+    "can": "yes",
+    "text": "路邊車位 07:00 到 21:00 收費，二環內一次最多 25 元，二環外 8 元，夜間不在收費時間。",
+    "title": "春节9天，武汉中心城区1.9万个道路停车泊位免费开放",
+    "url": "https://www.wuhan.gov.cn/sy/whyw/202602/t20260212_2729474.shtml",
+    "date": "2026-02-12"
+   }
+  },
+  "xian": {
+   "park": {
+    "can": "yes",
+    "text": "路邊車位每天 08:00 到 21:00 收費，其他時段不在收費時間（2019 年標準）。",
+    "title": "西安市城市道路和停车场机动车停车服务收费标准",
+    "url": "http://www.xa.gov.cn/gk/zcfg/zfgb/2019ndsqa/gzgs/5dde3b1f2c2ad46009fe94fd.html",
+    "date": "2019"
+   }
+  },
+  "yokohama": {
+   "park": {
+    "can": "no",
+    "text": "神奈川縣警：夜間（日落到日出）在同一處道路連停 8 小時以上就違規。",
+    "title": "神奈川県警察 駐車禁止除外標章の案内",
+    "url": "https://www.police.pref.kanagawa.jp/assets/entry/pdf/f4051_01.pdf"
+   }
+  },
+  "zaragoza": {
+   "sleep": {
+    "can": "unclear",
+    "text": "交通條例第 30 條只管露營車等住宿車輛：不准停在街上長住或露營。普通車裡睡一晚，條文沒寫。",
+    "title": "Ordenanza de Movilidad Urbana de Zaragoza. Normativa. Ayuntamiento de Zaragoza",
+    "url": "https://zaragoza.es/sede/servicio/normativa/13296",
+    "date": "2024-08-21"
+   },
+   "park": {
+    "can": "limited",
+    "text": "車子可以停在街上，但車主最多每 15 天要回來查看標誌有沒有變。收費區另有時間限制，看路牌。",
+    "title": "Ordenanza de Movilidad Urbana de Zaragoza. Normativa. Ayuntamiento de Zaragoza",
+    "url": "https://zaragoza.es/sede/servicio/normativa/13296",
+    "date": "2024-08-21"
+   }
+  },
+  "zurich": {
+   "park": {
+    "can": "limited",
+    "text": "外來車可買日票，當天在全市藍區不限時停放，每停一天要一張。第 1 區（郵遞區號 8001）沒有藍區車位。",
+    "title": "Stadt Zürich, Tagesbewilligungen",
+    "url": "https://www.stadt-zuerich.ch/de/mobilitaet/parkieren/parkbewilligungen/tagesbewilligungen.html"
+   }
   }
  },
  "places": [
+  {
+   "name": "札耶德機場長期停車場 Zayed Airport Long Stay Car Park",
+   "lat": 24.4511,
+   "lon": 54.6429,
+   "region": "AE",
+   "stop": "abudhabi",
+   "kind": "lot",
+   "sleep": "unstated",
+   "price": "2 至 3 天 225 迪拉姆，4 至 7 天 325 迪拉姆",
+   "book": true,
+   "note": "要先上機場網站訂位，最長 30 天。座標是 A 航廈。",
+   "title": "Gulf News (newspaper), long-term parking at Zayed International Airport",
+   "url": "https://gulfnews.com/living-in-uae/transport/save-on-airport-parking-how-to-pre-book-affordable-long-term-parking-at-zayed-international-airport-1.1726835165487",
+   "hearsay": true
+  },
+  {
+   "name": "杜拜機場第1航廈B停車場 DXB Terminal 1 Car Park B",
+   "lat": 25.2479,
+   "lon": 55.3536,
+   "region": "AE",
+   "stop": "dubai",
+   "kind": "lot",
+   "sleep": "unstated",
+   "price": "第一天 85 迪拉姆，之後每天 75 迪拉姆（2023 年）",
+   "note": "經濟停車場，走到航廈 7 至 9 分鐘。座標是航廈。",
+   "title": "Gulf News (newspaper), airport parking prices, citing Dubai Airports",
+   "url": "https://gulfnews.com/living-in-uae/transport/uae-going-on-a-short-vacation-heres-how-much-parking-at-the-airport-will-cost-1.1684332676296",
+   "hearsay": true
+  },
+  {
+   "name": "地拉那機場P2與P3停車場 Tirana Airport P2 & P3",
+   "lat": 41.41654,
+   "lon": 19.71349,
+   "region": "AL",
+   "stop": "tirana",
+   "kind": "lot",
+   "sleep": "unstated",
+   "price": "每天 500 列克",
+   "note": "在市區西北的機場，第 1 天後每多一天 500 列克。",
+   "title": "Parking - Tirana International Airport",
+   "url": "https://www.tirana-airport.com/en/transport-and-directions/11/Parking"
+  },
+  {
+   "name": "埃塞薩機場E1停車場 Ezeiza Airport E1 Media Estadía",
+   "lat": -34.81,
+   "lon": -58.5493,
+   "region": "AR",
+   "stop": "buenosaires",
+   "kind": "lot",
+   "sleep": "unstated",
+   "price": "2 天 58,000 披索",
+   "book": true,
+   "note": "停 2 至 6 天用，至少 24 小時前上網訂位付款，1,660 個車位。座標是機場。",
+   "title": "Canal 26 (TV news), long-stay parking at Ezeiza and Aeroparque",
+   "url": "https://www.canal26.com/general/2026/01/10/cuanto-sale-el-estacionamiento-de-larga-estadia-en-el-aeropuerto-de-ezeiza-o-aeroparque-y-como-conseguir-un-40-de-descuento/",
+   "hearsay": true
+  },
   {
    "name": "維亞里諾湖免費營區 Área de acampe libre Villarino",
    "lat": -40.4471,
@@ -1655,6 +3641,20 @@
    "note": "車可停過夜，一張票 24 小時；睡車上沒寫可不可以",
    "title": "Graz Tourism: P+R Murpark",
    "url": "https://graztourismus.at/en/getting-there-and-public-transport/parking-in-graz/parking-garages/p-r-murpark_pd_4275"
+  },
+  {
+   "name": "克洛斯特新堡多瑙河公園露營場 Donaupark-Camping Klosterneuburg",
+   "lat": 48.31084,
+   "lon": 16.32824,
+   "region": "AT",
+   "stop": "vienna",
+   "kind": "camp",
+   "sleep": "unstated",
+   "price": "帳篷加車 10 歐元，大人 11，住宿稅 2.50（2024 年）",
+   "open": "約 3 月中到 11 月初（2024 年）",
+   "note": "有帳篷專用草地，車可停旁邊。離 S-Bahn 車站約 200 公尺，直達維也納。",
+   "title": "Donau Niederösterreich Tourismus, Donaupark-Camping",
+   "url": "https://www.donau.com/en/kamptal-wagram-tullner-donauraum/camping/donaupark-camping"
   },
   {
    "name": "哈爾施塔特 P1 停車場 Parking lot P1 Hallstatt",
@@ -1955,6 +3955,18 @@
    "url": "https://northernterritory.com/alice-springs-and-surrounds/see-and-do/outdoor-activities/camping"
   },
   {
+   "name": "紐馬克花園露營地 Newmarket Gardens Caravan Park",
+   "lat": -27.43814,
+   "lon": 153.00572,
+   "region": "AU-QLD",
+   "stop": "brisbane",
+   "kind": "camp",
+   "sleep": "unstated",
+   "note": "離市中心 4 公里，有帳篷位和有電、無電的營位。",
+   "title": "Newmarket Gardens Caravan Park | Visit Brisbane",
+   "url": "https://visit.brisbane.qld.au/accommodation/northern-suburbs/camping-and-caravan-parks/newmarket-gardens-caravan-park-30d5"
+  },
+  {
    "name": "阿徹溪休息區 Archers Creek Rest Area",
    "lat": -17.64639,
    "lon": 145.34719,
@@ -1980,6 +3992,19 @@
    "note": "沒有廁所與公共設施，須自備一切並先預訂。",
    "title": "Coober Pedy Views",
    "url": "https://southaustralia.com/products/flinders-ranges-and-outback/accommodation/coober-pedy-views"
+  },
+  {
+   "name": "貝萊爾國家公園營地 Belair National Park Holiday Park",
+   "lat": -35.01124,
+   "lon": 138.63492,
+   "region": "AU-SA",
+   "stop": "adelaide",
+   "kind": "camp",
+   "sleep": "unstated",
+   "toilet": true,
+   "note": "有電營位可搭帳篷並停 1 輛車，無電帳篷區不能停車。",
+   "title": "Belair National Park Holiday Park, Powered Caravan Sites | South Australia",
+   "url": "https://southaustralia.com/products/adelaide/accommodation/belair-national-park-holiday-park/powered-caravan-sites"
   },
   {
    "name": "布蘭克斯霍姆公園營地 Branxholm Park",
@@ -2076,6 +4101,21 @@
    "note": "斯特拉恩外約 30 分鐘，碎石路，按日收費。",
    "title": "Macquarie Heads Camping Ground",
    "url": "https://www.discovertasmania.com.au/accommodation/macquarieheadscampingground/"
+  },
+  {
+   "name": "南威勒比海邊營地 Werribee South Tourist Park",
+   "lat": -37.97326,
+   "lon": 144.69032,
+   "region": "AU-VIC",
+   "stop": "melbourne",
+   "kind": "camp",
+   "sleep": "unstated",
+   "price": "有電營位 42 到 55 澳元",
+   "toilet": true,
+   "book": true,
+   "note": "Wyndham 市經營，離墨爾本市中心 35 公里，在海邊。",
+   "title": "Powered Sites | Wyndham City",
+   "url": "https://www.wyndham.vic.gov.au/node/21517"
   },
   {
    "name": "克利夫角海岸營地 Cliff Head",
@@ -2245,6 +4285,19 @@
    "url": "https://www.interparking.be/en/parkings/ghent/gent-zuid/"
   },
   {
+   "name": "孔芬斯機場經濟停車場 BH Airport Econômico 3",
+   "lat": -19.63002,
+   "lon": -43.96334,
+   "region": "BR",
+   "stop": "belohorizonte",
+   "kind": "lot",
+   "sleep": "unstated",
+   "price": "一天 60 雷亞爾，網路預訂 7 天 189 雷亞爾起",
+   "note": "露天，走 280 公尺到航廈，24 小時有人巡邏。預訂要 72 小時前。",
+   "title": "BH Airport, Estacionamento",
+   "url": "https://www.bh-airport.com.br/pt-BR/parking"
+  },
+  {
    "name": "森雅蒂營地 Senyati Safari Camp",
    "lat": -17.87218,
    "lon": 25.23612,
@@ -2257,6 +4310,34 @@
    "note": "營位有獨立衛浴和電，一般轎車走萊索馬村那條路就能到。",
    "title": "Senyati for Dummies Q&A",
    "url": "https://senyati.com/wp-content/uploads/2026/08/info-senyati-for-dummies-qa-2024-1.pdf"
+  },
+  {
+   "name": "克萊爾維尤輕軌站停車場 Clareview LRT Park & Ride",
+   "lat": 53.60181,
+   "lon": -113.41144,
+   "region": "CA-AB",
+   "stop": "edmonton",
+   "kind": "lot",
+   "sleep": "unstated",
+   "hours": 24,
+   "price": "有免費和付費車位",
+   "note": "輕軌轉乘停車場，1393 格，最多停 24 小時。",
+   "title": "City of Edmonton, Park & Ride",
+   "url": "https://edmonton.ca/parkandride"
+  },
+  {
+   "name": "卡加利機場經濟停車場 YYC Economy Lot",
+   "lat": 51.1352,
+   "lon": -114.00959,
+   "region": "CA-AB",
+   "stop": "calgary",
+   "kind": "lot",
+   "sleep": "unstated",
+   "price": "每天 16 加元，第一週 80 加元（2026 年）",
+   "note": "機場網頁摘要說 2027 年起每天 18 加元。整修中，車位較少。",
+   "title": "Parking Guide Hub (third-party guide quoting yyc.com)",
+   "url": "https://parkingguidehub.com/calgary-airport-parking-guide-yyc-rates-lots-map-tips/",
+   "hearsay": true
   },
   {
    "name": "卡爾奇克遊憩營地 Cal-Cheak Recreation Site",
@@ -2343,6 +4424,19 @@
    "url": "https://www.sitesandtrailsbc.ca/resource/REC1148"
   },
   {
+   "name": "波托灣省立公園營地 Porteau Cove Provincial Park Campground",
+   "lat": 49.55632,
+   "lon": -123.2382,
+   "region": "CA-BC",
+   "stop": "vancouver",
+   "kind": "camp",
+   "sleep": "unstated",
+   "price": "2026 年起非省民每次另收 20 加元",
+   "note": "全年開放，冬季設施少，下雪時部分營位車子開不到。在 99 號公路旁。",
+   "title": "BC Parks, Porteau Cove Park (open all year: Sea to Sky Parks)",
+   "url": "https://bcparks.ca/porteau-cove-park/"
+  },
+  {
    "name": "藍水橋遊憩營地 Bluewater Bridge Recreation Site",
    "lat": 51.52925,
    "lon": -117.25445,
@@ -2369,6 +4463,33 @@
    "url": "https://www.sitesandtrailsbc.ca/resource/REC5775"
   },
   {
+   "name": "布拉馬利車站停車場 Bramalea GO Station",
+   "lat": 43.70194,
+   "lon": -79.69111,
+   "region": "CA-ON",
+   "stop": "toronto",
+   "kind": "lot",
+   "sleep": "unstated",
+   "hours": 48,
+   "price": "免費",
+   "note": "給搭 GO 火車的旅客，最多連停 48 小時，別停預留車位。",
+   "title": "GO Transit, Free Parking at GO Stations",
+   "url": "https://www.gotransit.com/en/free-parking-at-go-stations"
+  },
+  {
+   "name": "渥太華機場長期停車場 P4",
+   "lat": 45.32251,
+   "lon": -75.66256,
+   "region": "CA-ON",
+   "stop": "ottawa",
+   "kind": "lot",
+   "sleep": "unstated",
+   "price": "24 小時 22 加元，7 天 110 加元",
+   "note": "露天，走路就到航廈，高的車也能停。沒有充電樁。市區的轉乘停車場都不准過夜。",
+   "title": "Ottawa International Airport: Parking Lots and Rates",
+   "url": "https://www.yow.ca/parking-transportation/parking"
+  },
+  {
    "name": "代熱利阿卡迪公園 Parc de l’Acadie",
    "lat": 47.54391,
    "lon": -68.64442,
@@ -2393,6 +4514,19 @@
    "note": "官方村莊驛站停車場，限一晚。",
    "title": "Overnight parking lot | Villages-relais",
    "url": "https://www.villages-relais.qc.ca/en/lists/parking_night/"
+  },
+  {
+   "name": "布羅薩爾輕軌站停車場 Brossard REM Station",
+   "lat": 45.438,
+   "lon": -73.4307,
+   "region": "CA-QC",
+   "stop": "montreal",
+   "kind": "lot",
+   "sleep": "unstated",
+   "hours": 24,
+   "note": "給搭 REM 的旅客，最多停 24 小時，超過會受罰。",
+   "title": "REM, Est-ce que je peux me stationner la nuit ou pendant plus qu'une journée?",
+   "url": "https://rem.info/fr/se-deplacer/faq-sur-les-deplacements/est-ce-que-je-peux-me-stationner-la-nuit-ou-pendant-deux-journees-consecutives-ou-plus"
   },
   {
    "name": "帕斯佩比亞克加拿大輪胎停車場 Canadian Tire Paspébiac",
@@ -2625,6 +4759,35 @@
    "url": "https://www.matterhorngotthardbahn.ch/en/stories/parking-matterhorn-terminal-taesch"
   },
   {
+   "name": "艾希霍爾茨露營場 Camping Eichholz",
+   "lat": 46.93287,
+   "lon": 7.45467,
+   "region": "CH",
+   "stop": "bern",
+   "kind": "camp",
+   "sleep": "unstated",
+   "price": "小帳篷 10 瑞士法郎起，大人 14，另加稅",
+   "note": "在 Wabern 的阿勒河邊，電車幾分鐘到老城。有 50 個遊客營位，開放月份請先問。",
+   "title": "search.ch (leisure directory, not the operator), Camping Eichholz",
+   "url": "https://search.ch/leisure/attraction/e357c2bd69f5b8b0daad6b35f04f6e17/camping-eichholz",
+   "hearsay": true
+  },
+  {
+   "name": "蒂勒湖露營場 Camping Türlersee",
+   "lat": 47.26768,
+   "lon": 8.51174,
+   "region": "CH",
+   "stop": "zurich",
+   "kind": "camp",
+   "sleep": "unstated",
+   "price": "大人 12 至 16 瑞士法郎，小帳 10 至 14，停車 12",
+   "open": "2027 年 4 月 1 日到 10 月 3 日",
+   "book": true,
+   "note": "在湖邊，帳篷草地必須先訂並付款，車停在停車位。小巴和露營車另有營位。",
+   "title": "Camping Türlersee, Preise. Position from promobil.de",
+   "url": "https://www.camping-tuerlersee.ch/de/camping"
+  },
+  {
    "name": "佩歐埃湖營地 Camping Pehoé",
    "lat": -51.10732,
    "lon": -72.9881,
@@ -2654,6 +4817,19 @@
    "url": "https://cbgc.scol.com.cn/news/7959690"
   },
   {
+   "name": "索科爾布拉格露營場 Camping Sokol Praha",
+   "lat": 50.08855,
+   "lon": 14.58316,
+   "region": "CZ",
+   "stop": "prague",
+   "kind": "camp",
+   "sleep": "unstated",
+   "open": "約 3 月初到次年 1 月初",
+   "note": "在東邊的 Dolní Počernice，草地營位收拖車和帳篷。價目表沒寫金額，請先問。",
+   "title": "Camping Sokol Praha, Price list",
+   "url": "https://www.campingsokol.cz/en/cenik/"
+  },
+  {
    "name": "阿爾帕露營地 Camp Alpa",
    "lat": 49.20652,
    "lon": 16.41556,
@@ -2666,6 +4842,19 @@
    "note": "約 100 個帳篷位，汽車帶帳篷可住，不用預約；有淋浴",
    "title": "Camp Alpa",
    "url": "https://www.campalpa.cz/"
+  },
+  {
+   "name": "黑橋站轉乘停車樓 P+R Garáže Černý Most",
+   "lat": 50.1102,
+   "lon": 14.57941,
+   "region": "CZ",
+   "stop": "prague",
+   "kind": "lot",
+   "sleep": "unstated",
+   "price": "前 24 小時 50 捷克克朗，之後每小時 10",
+   "note": "有 886 個車位，全天開放，限高 2 公尺，有監視器，旁邊就是地鐵 B 線。不能預訂。",
+   "title": "City of Prague, P+R Garáže Černý Most",
+   "url": "https://parking.praha.eu/?p=4722"
   },
   {
    "name": "內卡堡東休息站 Neckarburg Ost",
@@ -3146,6 +5335,102 @@
    "url": "https://www.contipark.de/de/parken/berchtesgaden/tiefgarage-maximilianstrasse/"
   },
   {
+   "name": "德拉厄露營場 Copenhagen Camping",
+   "lat": 55.58028,
+   "lon": 12.62917,
+   "region": "DK",
+   "stop": "copenhagen",
+   "kind": "camp",
+   "sleep": "unstated",
+   "price": "每晚大人 80 丹麥克朗，環保費 10，營位 35 至 100",
+   "open": "全年，冬季只收預訂",
+   "note": "在機場南邊的 Dragør，不必經過環保區。閘門 23:00 至 07:00 關。",
+   "title": "Copenhagen Camping, Info (prices on the site's price page)",
+   "url": "https://copenhagencamping.dk/info/"
+  },
+  {
+   "name": "納維塔斯停車樓 Navitas Parkering",
+   "lat": 56.15902,
+   "lon": 10.2152,
+   "region": "DK",
+   "stop": "aarhus",
+   "kind": "lot",
+   "sleep": "unstated",
+   "price": "白天每小時 16 丹麥克朗，平日 19:00 至 08:00 免費",
+   "note": "港邊市立地下停車場，450 個車位，24 小時開放，限高 2 公尺。",
+   "title": "Aarhus Kommune, Priser og betaling. Position and size from VisitAarhus",
+   "url": "https://www.aarhus.dk/borger/trafik-og-parkering/parkering/parkering-i-aarhus/priser-og-betaling"
+  },
+  {
+   "name": "塞維亞洛斯雷梅迪奧斯停車場 Los Remedios (Telpark)",
+   "lat": 37.37981,
+   "lon": -6.00057,
+   "region": "ES",
+   "stop": "seville",
+   "kind": "lot",
+   "sleep": "unstated",
+   "price": "每天最高 30 歐元",
+   "open": "24 小時",
+   "note": "在河西岸住宅區，不在老城內，24 小時開放，限高 210 公分。",
+   "title": "Park at Los Remedios parking Telpark - Sevilla Car Park",
+   "url": "https://www.telpark.com/en/cities/seville/los-remedios-car-park/"
+  },
+  {
+   "name": "尼薩谷海灘露營地 Camping Valle Niza Playa",
+   "lat": 36.71976,
+   "lon": -4.16455,
+   "region": "ES",
+   "stop": "malaga",
+   "kind": "camp",
+   "sleep": "unstated",
+   "open": "全年",
+   "note": "在馬拉加東邊海邊，250 個營位，也有小帳篷區，全年開放。",
+   "title": "Camping Valle Niza Playa (Andalucía tourism)",
+   "url": "https://www.andalucia.org/en/benajarafe-acommodation-camping-valle-niza-playa"
+  },
+  {
+   "name": "德維薩花園露營地 Samay Devesa Gardens",
+   "lat": 39.32284,
+   "lon": -0.3103,
+   "region": "ES",
+   "stop": "valencia",
+   "kind": "camp",
+   "sleep": "unstated",
+   "open": "全年",
+   "note": "在城南 Albufera 湖邊，全年開放，有露營營位。",
+   "title": "Samay Devesa Gardens | Campsite & Resort in València - Comunitat Valenciana",
+   "url": "https://www.comunitatvalenciana.com/en/valencia/valencia/accommodation/campsites/devesa-gardens-2"
+  },
+  {
+   "name": "瓦倫西亞港停車場 Puerto de Valencia (Telpark)",
+   "lat": 39.46029,
+   "lon": -0.333,
+   "region": "ES",
+   "stop": "valencia",
+   "kind": "lot",
+   "sleep": "unstated",
+   "price": "每天最高 29.9 歐元",
+   "toilet": true,
+   "open": "24 小時",
+   "note": "在港區，24 小時開放，有廁所，限高 220 公分。",
+   "title": "Park at Puerto de Valencia parking Telpark - Valencia Car Park",
+   "url": "https://www.telpark.com/en/cities/valencia/puerto-de-valencia-car-park/"
+  },
+  {
+   "name": "薩拉戈薩羅馬雷達停車場 Romareda (Telpark)",
+   "lat": 41.63941,
+   "lon": -0.9021,
+   "region": "ES",
+   "stop": "zaragoza",
+   "kind": "lot",
+   "sleep": "unstated",
+   "price": "每天最高 24.99 歐元",
+   "open": "24 小時",
+   "note": "在球場和醫院區，不在老城內，24 小時開放，限高 220 公分。",
+   "title": "Park at Romareda parking Telpark - Zaragoza Car Park",
+   "url": "https://www.telpark.com/en/cities/zaragoza/romareda-car-park/"
+  },
+  {
    "name": "蘭布拉大道利塞奧停車場 Les Rambles Teatre Liceu",
    "lat": 41.38091,
    "lon": 2.1723,
@@ -3303,6 +5588,19 @@
    "url": "https://voyage.aprr.fr/aide-contact/mon-voyage-sur-autoroute/aires-et-services/je-voyage-en-camping-car-ou-avec-une"
   },
   {
+   "name": "利穆爾-讓夫里服務區（A10） Aire de Limours-Janvry",
+   "lat": 48.63666,
+   "lon": 2.14709,
+   "region": "FR",
+   "stop": "paris",
+   "kind": "service",
+   "sleep": "unstated",
+   "toilet": true,
+   "note": "A10 離開巴黎方向，有餐廳、淋浴。業者說露營車可停一晚，沒寫一般車。",
+   "title": "Camping-cars : votre pause sur autoroute | VINCI Autoroutes",
+   "url": "https://www.vinci-autoroutes.com/fr/conseils/securite/camping-cars-reussir-votre-pause-sur-autoroute/"
+  },
+  {
    "name": "南特營地 Nantes Camping",
    "lat": 47.24267,
    "lon": -1.55666,
@@ -3355,6 +5653,19 @@
    "url": "https://www.strasbourg.eu/lieu/-/entity/sig/2582_DEP_90/parking-kibitzenau"
   },
   {
+   "name": "土魯斯南站北側服務區（A61） Aire de Toulouse Sud Nord",
+   "lat": 43.48603,
+   "lon": 1.54944,
+   "region": "FR",
+   "stop": "toulouse",
+   "kind": "service",
+   "sleep": "unstated",
+   "toilet": true,
+   "note": "A61 在土魯斯南邊，有淋浴和餐廳。業者說露營車可停一晚，沒寫一般車。",
+   "title": "Camping-cars : votre pause sur autoroute | VINCI Autoroutes",
+   "url": "https://www.vinci-autoroutes.com/fr/conseils/securite/camping-cars-reussir-votre-pause-sur-autoroute/"
+  },
+  {
    "name": "埃斯塔洛服務區 Aire de l’Estalot",
    "lat": 44.97946,
    "lon": -0.43067,
@@ -3379,6 +5690,20 @@
    "note": "A8 出口旁，搭電車進城，預購 3 天 29 歐元。",
    "title": "Parking Nouvel'r - Quartier d’affaires Nice | Interparking",
    "url": "https://www.interparking.fr/fr/parkings/nice/nouvelr-quartier-daffaires/"
+  },
+  {
+   "name": "巴黎公園露營地 Camping Le Parc de Paris",
+   "lat": 48.9125,
+   "lon": 2.6706,
+   "region": "FR",
+   "stop": "paris",
+   "kind": "camp",
+   "sleep": "unstated",
+   "open": "全年",
+   "note": "在巴黎東邊的 Villevaudé，營位全年開放。",
+   "title": "Camping LE PARC DE PARIS *** à Villevaudé Seine-et-Marne - CampingFrance.com",
+   "url": "https://www.campingfrance.com/recherchez-votre-camping/ile-de-france/seine-et-marne/villevaude/camping-club-le-parc-de-paris",
+   "hearsay": true
   },
   {
    "name": "布里夫服務區 Aire du Pays de Brive",
@@ -3445,6 +5770,19 @@
    "url": "https://naolib.fr/fr/tarifs/parkings-relais-pr"
   },
   {
+   "name": "朗松-普羅旺斯東服務區（A7） Aire de Lançon-de-Provence Est",
+   "lat": 43.59,
+   "lon": 5.19194,
+   "region": "FR",
+   "stop": "marseille",
+   "kind": "service",
+   "sleep": "unstated",
+   "toilet": true,
+   "note": "馬賽西北的 A7 上，有加油站和餐廳。業者說露營車可停一晚，沒寫一般車。",
+   "title": "Camping-cars : votre pause sur autoroute | VINCI Autoroutes",
+   "url": "https://www.vinci-autoroutes.com/fr/conseils/securite/camping-cars-reussir-votre-pause-sur-autoroute/"
+  },
+  {
    "name": "波爾多葡萄酒城停車場 La Cité du Vin",
    "lat": 44.86401,
    "lon": -0.55036,
@@ -3459,6 +5797,19 @@
    "url": "https://www.interparking.fr/fr/parkings/bordeaux/la-cite-du-vin/"
   },
   {
+   "name": "紫羅蘭露營地 Camping Les Violettes",
+   "lat": 43.48663,
+   "lon": 1.53244,
+   "region": "FR",
+   "stop": "toulouse",
+   "kind": "camp",
+   "sleep": "unstated",
+   "open": "全年",
+   "note": "在土魯斯東南，靠近南運河，有露營位，全年開放。",
+   "title": "CAMPING LES VIOLETTES | Tourisme Occitanie",
+   "url": "https://www.tourisme-occitanie.com/camping-les-violettes/deyme"
+  },
+  {
    "name": "羅莫朗坦服務區 Aire de Romorantin",
    "lat": 47.33922,
    "lon": 1.66584,
@@ -3469,6 +5820,19 @@
    "note": "A85 往維耶宗。業者說露營車可停一晚，沒寫一般車。",
    "title": "Camping-cars : votre pause sur autoroute | VINCI Autoroutes",
    "url": "https://www.vinci-autoroutes.com/fr/conseils/securite/camping-cars-reussir-votre-pause-sur-autoroute/"
+  },
+  {
+   "name": "馬勒山丘露營地 Les Collines de la Malle",
+   "lat": 43.444,
+   "lon": 5.41182,
+   "region": "FR",
+   "stop": "marseille",
+   "kind": "camp",
+   "sleep": "unstated",
+   "open": "全年",
+   "note": "在馬賽與艾克斯之間，有帳篷位，每個營位可停車，全年開放。",
+   "title": "Les Collines de la Malle (Bouc-Bel-Air) | Office de Tourisme de Marseille",
+   "url": "https://www.marseille-tourisme.com/organisez-votre-sejour/hebergements/campings-a-marseille/les-collines-de-la-malle-bouc-bel-air-fr-2844617/"
   },
   {
    "name": "克萊克特巷服務區 Clacket Lane Services",
@@ -3742,6 +6106,19 @@
    "url": "https://www.thpa.gr/parking-areas/"
   },
   {
+   "name": "新馬克里露營地 Camping Nea Makri",
+   "lat": 38.09219,
+   "lon": 23.97429,
+   "region": "GR",
+   "stop": "athens",
+   "kind": "camp",
+   "sleep": "unstated",
+   "note": "雅典東北海邊的小營地。冬天是否開放說法不一，先打電話問。",
+   "title": "Camping Nea Makri | ANWB Camping",
+   "url": "https://www.anwbcamping.nl/campings/camping-nea-makri",
+   "hearsay": true
+  },
+  {
    "name": "天星停車場 中環",
    "lat": 22.28275,
    "lon": 114.16044,
@@ -3796,6 +6173,113 @@
    "url": "https://www.bestinparking.com/en/hr/garage/garage-ilijina-glavica"
   },
   {
+   "name": "東區阿雷納露營場 Arena Camping",
+   "lat": 47.50427,
+   "lon": 19.15822,
+   "region": "HU",
+   "stop": "budapest",
+   "kind": "camp",
+   "sleep": "unstated",
+   "note": "有 232 個營位，搭公車轉地鐵可進城。靠近鐵路，較吵，開放月份請先問。",
+   "title": "PiNCAMP by ADAC, Arena Camping - Budapest",
+   "url": "https://pincamp.com/campings/arena-camping-budapest",
+   "hearsay": true
+  },
+  {
+   "name": "泗水朱安達機場停車場 Juanda Airport Parkir Inap",
+   "lat": -7.3798,
+   "lon": 112.787,
+   "region": "ID",
+   "stop": "surabaya",
+   "kind": "lot",
+   "sleep": "unstated",
+   "price": "過夜 125,000 印尼盾",
+   "note": "機場官網列出小客車的過夜價，丟票罰 150,000 印尼盾。座標是機場。",
+   "title": "Juanda Airport, Parkir Bandara",
+   "url": "https://www.juanda-airport.com/id/parkir-bandara/index"
+  },
+  {
+   "name": "雅加達機場航廈外過夜停車場 Soekarno-Hatta Parkir Inap",
+   "lat": -6.12619,
+   "lon": 106.65741,
+   "region": "ID",
+   "stop": "jakarta",
+   "kind": "lot",
+   "sleep": "unstated",
+   "price": "第一天 80,000 印尼盾，之後每天 60,000 印尼盾",
+   "note": "用電子錢包卡（e-money）刷卡進出，遠的停車區有接駁車。",
+   "title": "Bloomberg Technoz (news), overnight parking at Soekarno-Hatta",
+   "url": "https://www.bloombergtechnoz.com/detail-news/131842/tarif-dan-lokasi-parkir-inap-bandara-soekarno-hatta-terbaru-2026/2",
+   "hearsay": true
+  },
+  {
+   "name": "紅牛站轉乘停車場 Red Cow Luas Park + Ride",
+   "lat": 53.31683,
+   "lon": -6.36987,
+   "region": "IE",
+   "stop": "dublin",
+   "kind": "lot",
+   "sleep": "unstated",
+   "price": "4 小時 2 歐元，24 小時 4 歐元",
+   "note": "598 個車位，不限高，隨時可進出。要有當天的 Luas 車票，沒有加收 45 歐元。",
+   "title": "Luas, Red Cow Park & Ride. Position from the Luas stop data",
+   "url": "https://www.luas.ie/red-cow-park-and-ride/"
+  },
+  {
+   "name": "孟買機場停車場 Mumbai Airport (CSMIA) General Parking",
+   "lat": 19.0952,
+   "lon": 72.8648,
+   "region": "IN",
+   "stop": "mumbai",
+   "kind": "lot",
+   "sleep": "unstated",
+   "price": "4 至 24 小時 600 盧比",
+   "note": "第 1 和第 2 航廈的一般停車場同價，可上網先訂。座標是機場。",
+   "title": "Mumbai Airport (CSMIA), Parking",
+   "url": "https://csmia-mumbai.adaniairports.com/en/airport-services/parking"
+  },
+  {
+   "name": "海德拉巴機場停車場 Hyderabad Airport Car Park",
+   "lat": 17.2313,
+   "lon": 78.4299,
+   "region": "IN",
+   "stop": "hyderabad",
+   "kind": "lot",
+   "sleep": "unstated",
+   "price": "24 小時 750 盧比",
+   "note": "自用小客車的價錢，可用 FASTag 付。座標是機場。",
+   "title": "Hyderabad Airport (RGIA), Parking Information",
+   "url": "https://www.hyderabad.aero/rgia/airport-facilities/parking-information"
+  },
+  {
+   "name": "清奈機場停車場 Chennai Airport Car Park",
+   "lat": 12.99,
+   "lon": 80.1693,
+   "region": "IN",
+   "stop": "chennai",
+   "kind": "lot",
+   "sleep": "unstated",
+   "price": "10 至 24 小時 580 盧比",
+   "note": "2026 年秋天剛調漲。座標是機場。",
+   "title": "Deccan Chronicle (newspaper), Chennai airport parking fees",
+   "url": "https://www.deccanchronicle.com/amp/southern-states/tamil-nadu/chennai-airport-parking-fees-hiked-new-rates-kick-in-sunday-1994842",
+   "hearsay": true
+  },
+  {
+   "name": "齋浦爾機場停車場 Jaipur Airport Car Park",
+   "lat": 26.8242,
+   "lon": 75.8122,
+   "region": "IN",
+   "stop": "jaipur",
+   "kind": "lot",
+   "sleep": "unstated",
+   "price": "7 至 24 小時 225 盧比（2024 年）",
+   "note": "離航廈走路很近。價錢是 2024 年的，不是機場官網。座標是機場。",
+   "title": "IndiaAirport.com (guide), Jaipur Airport parking",
+   "url": "https://indiaairport.com/airports/jaipur/parking.htm",
+   "hearsay": true
+  },
+  {
    "name": "哈姆拉爾營地 Hamrar",
    "lat": 65.6478,
    "lon": -18.103,
@@ -3823,6 +6307,34 @@
    "url": "https://www.interparking.it/it/parcheggi/venezia/venezia-tronchetto-parking/"
   },
   {
+   "name": "宙斯露營地 Camping Zeus",
+   "lat": 40.7492,
+   "lon": 14.4811,
+   "region": "IT",
+   "stop": "naples",
+   "kind": "camp",
+   "sleep": "unstated",
+   "open": "全年",
+   "note": "離龐貝遺址入口 50 公尺，100 個營位，全年開放。",
+   "title": "Camping Zeus | Alan Rogers",
+   "url": "https://alanrogers.com/campsite/camping-zeus-campania",
+   "hearsay": true
+  },
+  {
+   "name": "巴勒摩聖羅倫佐科利站停車場 FS Park Palermo San Lorenzo Colli",
+   "lat": 38.16206,
+   "lon": 13.31722,
+   "region": "IT",
+   "stop": "palermo",
+   "kind": "lot",
+   "sleep": "unstated",
+   "price": "每天 8 歐元，每小時 1 歐元",
+   "open": "24 小時",
+   "note": "在城北火車站旁，24 小時開放，140 個車位，可搭火車進城。",
+   "title": "Palermo San Lorenzo Colli | FS Park",
+   "url": "https://www.fspark.it/it/parcheggi/sud-italia/palermo-san-lorenzo-colli.html"
+  },
+  {
    "name": "巴里巴蒂斯蒂廣場停車場 Park Battisti",
    "lat": 41.11994,
    "lon": 16.86783,
@@ -3834,6 +6346,32 @@
    "note": "巴里市中心，10 小時起到 24 小時同價。",
    "title": "Park Battisti | Interparking",
    "url": "https://www.interparking.it/it/parcheggi/bari/park-battisti/"
+  },
+  {
+   "name": "弗拉米尼奧村露營地 Flaminio Village",
+   "lat": 41.95632,
+   "lon": 12.48237,
+   "region": "IT",
+   "stop": "rome",
+   "kind": "camp",
+   "sleep": "unstated",
+   "price": "淡季 31 歐元（2 人含車，要有 ACSI 卡）",
+   "note": "在羅馬城北，收帳篷加汽車，櫃台 24 小時。沒有 ACSI 卡的價格先問。",
+   "title": "Camping - Flaminio Village",
+   "url": "https://www.villageflaminio.com/en/camping/"
+  },
+  {
+   "name": "拿坡里阿夫拉戈拉高鐵站停車場 FS Park Napoli Afragola AV",
+   "lat": 40.93057,
+   "lon": 14.32863,
+   "region": "IT",
+   "stop": "naples",
+   "kind": "lot",
+   "sleep": "unstated",
+   "price": "每天 7 歐元，每小時 1.5 歐元",
+   "note": "高鐵站旁，1295 個車位。1:00 到 3:45 關閉，不能進出取車。",
+   "title": "Napoli Afragola AV P1 - P2 | FS Park",
+   "url": "https://www.fspark.it/it/parcheggi/sud-italia/napoli-afragola.html"
   },
   {
    "name": "梅斯特雷車站停車場 Park Mestre Stazione",
@@ -3850,6 +6388,33 @@
    "url": "https://www.interparking.it/it/parcheggi/mestre/park-mestre-stazione/"
   },
   {
+   "name": "橄欖樹露營地 Camping degli Ulivi",
+   "lat": 38.19808,
+   "lon": 13.28067,
+   "region": "IT",
+   "stop": "palermo",
+   "kind": "camp",
+   "sleep": "unstated",
+   "note": "在城西北海邊的 Sferracavallo，31 個營位。開放季節沒寫，先問。",
+   "title": "Camping degli Ulivi | ANWB Camping",
+   "url": "https://www.anwbcamping.nl/campings/camping-degli-ulivi-sferracavallo",
+   "hearsay": true
+  },
+  {
+   "name": "熱那亞內爾維站停車場 FS Park Genova Nervi",
+   "lat": 44.38139,
+   "lon": 9.0402,
+   "region": "IT",
+   "stop": "genoa",
+   "kind": "lot",
+   "sleep": "unstated",
+   "price": "平日每天 12 歐元，週末和假日每小時 3.5 歐元",
+   "open": "24 小時",
+   "note": "在城東火車站旁，24 小時開放，99 個車位，可搭火車進城。",
+   "title": "Genova Nervi | FS Park",
+   "url": "https://www.fspark.it/it/parcheggi/nord-ovest-italia/genova-nervi.html"
+  },
+  {
    "name": "科斯坦扎別墅停車場 Villa Costanza",
    "lat": 43.75479,
    "lon": 11.17233,
@@ -3864,6 +6429,60 @@
    "url": "https://parcheggiovillacostanza.it/it/"
   },
   {
+   "name": "米蘭羅戈雷多站停車場 FS Park Milano Rogoredo",
+   "lat": 45.4341,
+   "lon": 9.23808,
+   "region": "IT",
+   "stop": "milan",
+   "kind": "lot",
+   "sleep": "unstated",
+   "price": "每天 14 歐元，每小時 2 歐元",
+   "open": "24 小時",
+   "note": "在城東南火車站旁，24 小時開放，189 個車位，可搭地鐵進城。",
+   "title": "Milano Rogoredo | FS Park",
+   "url": "https://www.fspark.it/it/parcheggi/nord-ovest-italia/milano-rogoredo.html"
+  },
+  {
+   "name": "維西馬露營地 Caravan Park La Vesima",
+   "lat": 44.41421,
+   "lon": 8.70456,
+   "region": "IT",
+   "stop": "genoa",
+   "kind": "camp",
+   "sleep": "unstated",
+   "note": "在熱那亞西邊海岸，收帳篷和拖車。開放季節沒寫，先問。",
+   "title": "Camping Liguria: scegli La Vesima tra i campeggi Liguria sul mare | Caravan Park La Vesima",
+   "url": "https://www.caravanparklavesima.it/it/camping-caravan-park-genova.php"
+  },
+  {
+   "name": "羅鎮火車站停車場 FS Park Rho",
+   "lat": 45.52415,
+   "lon": 9.04283,
+   "region": "IT",
+   "stop": "milan",
+   "kind": "lot",
+   "sleep": "unstated",
+   "price": "每天 8 歐元，每小時 1 歐元",
+   "open": "24 小時",
+   "note": "在米蘭西北郊火車站旁，24 小時開放，110 個車位。",
+   "title": "Rho | FS Park",
+   "url": "https://www.fspark.it/it/parcheggi/nord-ovest-italia/rho.html"
+  },
+  {
+   "name": "羅馬維尼亞克拉拉站停車場 FS Park Roma Vigna Clara",
+   "lat": 41.94932,
+   "lon": 12.4718,
+   "region": "IT",
+   "stop": "rome",
+   "kind": "lot",
+   "sleep": "unstated",
+   "price": "每天 15 歐元，每小時 1.5 歐元",
+   "open": "24 小時",
+   "note": "在城北火車站旁，24 小時開放，97 個車位。",
+   "title": "Roma Vigna Clara | FS Park",
+   "url": "https://www.fspark.it/it/parcheggi/centro-italia/roma-vigna-clara.html"
+  },
+  {
    "name": "聖馬可停車樓 Garage San Marco",
    "lat": 45.43785,
    "lon": 12.31723,
@@ -3875,6 +6494,36 @@
    "note": "威尼斯本島羅馬廣場，走路或搭船進城，可先訂位。",
    "title": "Rates Garage San Marco Venezia",
    "url": "https://www.garagesanmarco.it/en/rates"
+  },
+  {
+   "name": "蒙卡列里老城停車場 Parcheggio Centro Storico Moncalieri",
+   "lat": 45.00177,
+   "lon": 7.68395,
+   "region": "IT",
+   "stop": "turin",
+   "kind": "lot",
+   "sleep": "unstated",
+   "price": "每天最高 14 歐元，一週 25 歐元",
+   "open": "全天",
+   "note": "在杜林南邊的 Moncalieri，全天開放，限高 2.00 公尺。",
+   "title": "Parcheggio Centro Storico | Best in Parking",
+   "url": "https://www.bestinparking.com/en/node/2712"
+  },
+  {
+   "name": "三浦車泊公園 RVパークみうら",
+   "lat": 35.1963,
+   "lon": 139.6289,
+   "region": "JP",
+   "stop": "yokohama",
+   "kind": "lot",
+   "sleep": "yes",
+   "price": "一晚 3,000 日圓",
+   "toilet": true,
+   "open": "全年，13:00 到 21:00 入場",
+   "book": true,
+   "note": "可以睡車上，只有 3 個車位，車長限 7 公尺以內。",
+   "title": "RVパークみうら（神奈川県）の情報｜くるま旅公式WEBサイト",
+   "url": "https://www.kurumatabi.com/park/rvpark/708.html"
   },
   {
    "name": "京都伏見力之湯 天然温泉 伏見 力の湯",
@@ -4428,6 +7077,22 @@
    "url": "https://www.gokurakuyu.ne.jp/tempo/tsu/"
   },
   {
+   "name": "海老名車泊場 RVパーク WEINS PARK U-BASE CAMP",
+   "lat": 35.43603,
+   "lon": 139.37768,
+   "region": "JP",
+   "stop": "yokohama",
+   "kind": "lot",
+   "sleep": "yes",
+   "price": "一晚 6,500 日圓",
+   "toilet": true,
+   "open": "全年，部分週二不能過夜，22:00 到 07:00 不能進出",
+   "book": true,
+   "note": "可以睡車上，有電源、炊事場和浴池，靠近海老名交流道。",
+   "title": "RVパーク WEINS PARK U-BASE CAMP（神奈川県）の情報｜くるま旅公式WEBサイト",
+   "url": "https://www.kurumatabi.com/park/rvpark/1386.html"
+  },
+  {
    "name": "濱松溫浴館 RAKU SPA Cafe 浜松",
    "lat": 34.69343,
    "lon": 137.69781,
@@ -4585,6 +7250,22 @@
    "url": "https://carstay.jp/ja/stations/tohoku/station/6a548e48af883f8ad0ef6e51/"
   },
   {
+   "name": "糸島農舍車泊場 RVパークsmart 糸島ファームハウスUOVO",
+   "lat": 33.62749,
+   "lon": 130.18448,
+   "region": "JP",
+   "stop": "fukuoka",
+   "kind": "lot",
+   "sleep": "yes",
+   "price": "一晚 3,000 日圓",
+   "toilet": true,
+   "open": "全年",
+   "book": true,
+   "note": "可以睡車上，含電源。前一天 23:00 前上網預約。",
+   "title": "RVパークsmart糸島ファームハウスUOVO（福岡県）の情報｜くるま旅公式WEBサイト",
+   "url": "https://www.kurumatabi.com/park/rvpark/888.html"
+  },
+  {
    "name": "美之原高原道之驛 道の駅 美ヶ原高原",
    "lat": 36.23077,
    "lon": 138.14009,
@@ -4739,6 +7420,20 @@
    "url": "https://carstay.jp/ja/stations/kanto/station/635fc80879a2b9fc6298ddb0/"
   },
   {
+   "name": "奈洛比機場長期停車區 JKIA Long-Term Parking",
+   "lat": -1.3189,
+   "lon": 36.9282,
+   "region": "KE",
+   "stop": "nairobi",
+   "kind": "lot",
+   "sleep": "unstated",
+   "price": "24 小時 1,000 先令",
+   "note": "停車樓 2 樓，之後每 12 小時加 500 先令，用 M-Pesa 付。漲價審議中。座標是機場。",
+   "title": "PayBill KE (guide), JKIA parking, quoting the Kenya Airports Authority tariff",
+   "url": "https://paybillke.com/parking/jkia",
+   "hearsay": true
+  },
+  {
    "name": "古沙浦露營場 고사포야영장",
    "lat": 35.66272,
    "lon": 126.51091,
@@ -4821,6 +7516,20 @@
    "url": "https://reservation.knps.or.kr/contents/usagePolicy.do"
   },
   {
+   "name": "開花站轉乘停車場 개화역 공영주차장",
+   "lat": 37.5784,
+   "lon": 126.797,
+   "region": "KR",
+   "stop": "seoul",
+   "kind": "lot",
+   "sleep": "unstated",
+   "price": "24 小時最多 20,800 韓元",
+   "open": "24 小時",
+   "note": "9 號線終點站旁的市營停車場，483 格，靠近金浦機場。",
+   "title": "이용요금｜서울시설공단 공영주차장",
+   "url": "https://www.sisul.or.kr/open_content/parking/guidance/fee_dust2.jsp"
+  },
+  {
    "name": "鶴岩浦汽車露營場 학암포자동차야영장",
    "lat": 36.89799,
    "lon": 126.20726,
@@ -4849,6 +7558,21 @@
    "url": "https://reservation.knps.or.kr/contents/usagePolicy.do"
   },
   {
+   "name": "墨西哥城機場第一航廈停車場 AICM Terminal 1 Parking",
+   "lat": 19.43582,
+   "lon": -99.07033,
+   "region": "MX",
+   "stop": "cdmx",
+   "kind": "lot",
+   "sleep": "unstated",
+   "price": "停 7 到 24 小時 MXN 391",
+   "open": "24 小時",
+   "note": "價格來自新聞，機場自己的價目表沒查到。座標是機場。",
+   "title": "Expansión Política: AIFA o AICM, dónde es más barato dejar el auto",
+   "url": "https://politica.expansion.mx/mexico/2026/07/13/aifa-aicm-donde-mas-barato-dejar-auto-si-viajas-varios-dias",
+   "hearsay": true
+  },
+  {
    "name": "拉巴雷塔森林公園 Joya La Barreta",
    "lat": 20.80898,
    "lon": -100.52865,
@@ -4860,6 +7584,18 @@
    "note": "汽車可開進園區，過夜以帳篷計費；睡車上請先問",
    "title": "Turismo Querétaro: Joya La Barreta",
    "url": "https://queretaro.travel/lugares/joya-la-barreta-el-lugar-para-un-dia-de-campo/"
+  },
+  {
+   "name": "馬林切火山度假中心露營區 Centro Vacacional IMSS Malintzi",
+   "lat": 19.28054,
+   "lon": -98.04281,
+   "region": "MX",
+   "stop": "puebla",
+   "kind": "camp",
+   "sleep": "unstated",
+   "note": "露營費含停車和烤肉亭，整天有警衛。上山柵門 19:00 關。",
+   "title": "Centro Vacacional IMSS Malintzi",
+   "url": "http://www.centrovacacionalmalintzi.com.mx/"
   },
   {
    "name": "哈拉利營地 Halali",
@@ -5026,6 +7762,21 @@
    "note": "非自給車可住，共 6 輛車，最多 3 晚。",
    "title": "Ōpunakē Lake Carpark: freedom camping",
    "url": "https://kiwicampsites.co.nz/campsites/freedom-southtaranakidc-opunake-lake",
+   "hearsay": true
+  },
+  {
+   "name": "奧雷瓦海灘營地 Orewa Beach Holiday Park",
+   "lat": -36.59645,
+   "lon": 174.69918,
+   "region": "NZ",
+   "stop": "auckland",
+   "kind": "camp",
+   "sleep": "yes",
+   "toilet": true,
+   "book": true,
+   "note": "奧克蘭市議會經營，在海邊，帳篷和各種車都能過夜。",
+   "title": "Orewa Beach Holiday Park | Rankers",
+   "url": "https://www.rankers.co.nz/experiences/2117-Orewa_Beach_Holiday_Park",
    "hearsay": true
   },
   {
@@ -5340,6 +8091,20 @@
    "hearsay": true
   },
   {
+   "name": "馬尼拉機場停車場 NAIA Overnight Parking",
+   "lat": 14.52146,
+   "lon": 121.01399,
+   "region": "PH",
+   "stop": "manila",
+   "kind": "lot",
+   "sleep": "unstated",
+   "price": "過夜 1,200 披索，搭機旅客 600 披索",
+   "note": "600 披索的價錢要在出口出示登機證和停車票。座標是第 3 航廈停車場。",
+   "title": "GMA News, NAIA overnight parking fees",
+   "url": "https://www.gmanetwork.com/news/topstories/metro/955456/naia-slashes-overnight-parking-fees-to-p600/story",
+   "hearsay": true
+  },
+  {
    "name": "克拉科夫音樂中心停車場 Centrum Muzyki w Krakowie",
    "lat": 50.06264,
    "lon": 19.9022,
@@ -5438,6 +8203,20 @@
    "url": "https://www.telpark.com/en/cities/lisbon/doca-alcantara-rocha-car-park/"
   },
   {
+   "name": "哈馬德機場長期停車場 Hamad Airport Long-Term Parking",
+   "lat": 25.2731,
+   "lon": 51.6081,
+   "region": "QA",
+   "stop": "doha",
+   "kind": "lot",
+   "sleep": "unstated",
+   "price": "1 至 3 天 250 里亞爾，4 至 7 天 350 里亞爾",
+   "note": "有接駁車到航廈。價錢出自保險公司的指南，機場網站打不開。座標是機場。",
+   "title": "QIC (insurer's guide), Hamad Airport parking zones and fees",
+   "url": "https://qic.online/en/blog/exploring-qatar/hamad-airport-parking",
+   "hearsay": true
+  },
+  {
    "name": "奧博爾地下停車場 Parcare Subterana Bucur Obor",
    "lat": 44.44938,
    "lon": 26.12457,
@@ -5463,6 +8242,31 @@
    "note": "每 24 小時計，掃描車牌，現場機器可付，離場後 72 小時內也能付。",
    "title": "Göteborg Centralstation (Park & Go) - APCOA",
    "url": "https://www.apcoa.se/en/find-a-car-park/car-parking/goeteborg/goeteborg-centralstation-park-go"
+  },
+  {
+   "name": "安格比露營場 Ängby Camping",
+   "lat": 59.33742,
+   "lon": 17.89893,
+   "region": "SE",
+   "stop": "stockholm",
+   "kind": "camp",
+   "sleep": "unstated",
+   "price": "單人帳篷加車 275 瑞典克朗，家庭帳篷 325",
+   "note": "西邊湖畔，不收預訂，限住 7 晚。閘門 22:00 至 05:00 關，晚到停訪客車場。",
+   "title": "Ängby Camping, Information (prices on the site's price page)",
+   "url": "https://angbycamping.se/en/information-2/"
+  },
+  {
+   "name": "樟宜村組屋停車場 HDB Car Park CV3, Changi Village",
+   "lat": 1.38998,
+   "lon": 103.98649,
+   "region": "SG",
+   "stop": "singapore",
+   "kind": "lot",
+   "sleep": "unstated",
+   "note": "樟宜村路 5 號旁的露天停車場，政府資料標示全天可短期停車，也可以過夜。",
+   "title": "data.gov.sg, HDB Carpark Information",
+   "url": "https://data.gov.sg/datasets/d_23f946fa557947f93a8043bbef41dd09/view"
   },
   {
    "name": "布雷德湖停車場 Lake Bled Parking",
@@ -5547,6 +8351,74 @@
    "url": "https://biggameparks.org/properties/hlane-royal-national-park"
   },
   {
+   "name": "蘇凡納布機場長期停車場 Suvarnabhumi Airport Long-Term Parking",
+   "lat": 13.70653,
+   "lon": 100.7678,
+   "region": "TH",
+   "stop": "bangkok",
+   "kind": "lot",
+   "sleep": "unstated",
+   "price": "7 至 24 小時 140 泰銖",
+   "note": "在大眾運輸中心旁，1,341 個車位，超過一天重新起算。座標是航廈。",
+   "title": "Suvarnabhumi Airport (AOT), car park information and fees",
+   "url": "https://suvarnabhumi.airportthai.co.th/service/way-to-airport/detail/753"
+  },
+  {
+   "name": "伊斯坦堡機場停車場 İstanbul Havalimanı Otoparkı",
+   "lat": 41.25766,
+   "lon": 28.74256,
+   "region": "TR",
+   "stop": "istanbul",
+   "kind": "lot",
+   "sleep": "unstated",
+   "price": "12 至 24 小時 540 里拉（2025 年）",
+   "note": "室內多層停車場，全天有監視器。2026 年的價目沒有讀到。",
+   "title": "Mynet Finans (news), Istanbul airport parking prices",
+   "url": "https://finans.mynet.com/haber/detay/ekonomi/istanbul-havalimani-ve-sabiha-gokcen-havalimani-nda-otopark-fiyatlari-aciklandi-zam-orani-100-aciklandi/495125/",
+   "hearsay": true
+  },
+  {
+   "name": "安卡拉埃森博阿機場停車場 Esenboğa Havalimanı Otoparkı",
+   "lat": 40.1281,
+   "lon": 32.995,
+   "region": "TR",
+   "stop": "ankara",
+   "kind": "lot",
+   "sleep": "unstated",
+   "price": "12 至 24 小時 450 里拉（2025 年）",
+   "note": "多層停車場，超過一天按天計費。價錢出自求職網站的指南，不是機場。座標是機場。",
+   "title": "Eleman.net (guide), Esenboğa airport parking prices",
+   "url": "https://www.eleman.net/is-rehberi/pratik-bilgiler/ankara-esenboga-havalimani-otopark-ucretleri-h16500",
+   "hearsay": true
+  },
+  {
+   "name": "安塔利亞機場露天停車場 Antalya Havalimanı Açık Otopark",
+   "lat": 36.91495,
+   "lon": 30.80499,
+   "region": "TR",
+   "stop": "antalya",
+   "kind": "lot",
+   "sleep": "unstated",
+   "price": "12 至 24 小時 360 里拉（2025 年）",
+   "note": "露天比室內便宜，室內要 500 里拉。2026 年的價目沒有讀到。座標是國際航廈旁的停車場。",
+   "title": "Antalya Airport, 2025 Car Park Tariff",
+   "url": "https://www.antalya-airport.aero/files/otopark-ucret-tarifesi-2025-eng.pdf"
+  },
+  {
+   "name": "米拉斯博德魯姆機場停車場 Milas-Bodrum Havalimanı Otoparkı",
+   "lat": 37.2506,
+   "lon": 27.6642,
+   "region": "TR",
+   "stop": "bodrum",
+   "kind": "lot",
+   "sleep": "unstated",
+   "price": "12 至 24 小時 175 里拉（2025 年初）",
+   "note": "離博德魯姆市區直線約 31 公里。機場網站沒有讀到現在的價目。座標是機場。",
+   "title": "BirGün (newspaper), Milas-Bodrum airport parking prices",
+   "url": "https://www.birgun.net/haber/milas-bodrum-havalimani-otopark-ucretleri-2024-milas-bodrum-havalimani-saatlik-gunluk-haftalik-otopark-ucreti-532396",
+   "hearsay": true
+  },
+  {
    "name": "合歡山鳶峰停車場 鳶峰遊客中心",
    "lat": 24.11813,
    "lon": 121.23709,
@@ -5613,6 +8485,19 @@
    "url": "https://camping.wuling-farm.com.tw/camp/"
   },
   {
+   "name": "虎頭埤露營區 Hutoupi Campground",
+   "lat": 23.02712,
+   "lon": 120.33603,
+   "region": "TW",
+   "stop": "tainan",
+   "kind": "camp",
+   "sleep": "unstated",
+   "price": "車位 1,200 元，草地營位 800 元，門票另計",
+   "note": "有可以停車的營位，10 頂帳篷以下不用預約，現場選位。",
+   "title": "設施收費 | 虎頭埤風景區",
+   "url": "https://htp.tainan.gov.tw/zh-tw/fee/index"
+  },
+  {
    "name": "蟬說溪頭生態露營區 溪頭",
    "lat": 23.6776,
    "lon": 120.79722,
@@ -5625,6 +8510,19 @@
    "note": "B 區是碎石車泊區，共 10 帳，車長 6 公尺內，禁止生火。",
    "title": "蟬說：溪頭生態露營區 - 深入原始森林景觀，享受避暑露營勝地",
    "url": "https://www.chanshuo.tw/xitouecocamping/"
+  },
+  {
+   "name": "安克拉治機場長期停車場 Ted Stevens Airport Long Term Parking",
+   "lat": 61.17549,
+   "lon": -149.97627,
+   "region": "US-AK",
+   "stop": "anchorage",
+   "kind": "lot",
+   "sleep": "unstated",
+   "price": "停 4 至 24 小時 13 美元，每週最高 78 美元",
+   "note": "最多停 90 天。長逾 25 英尺的車和拖車不能進。",
+   "title": "Ted Stevens Anchorage International Airport, Parking",
+   "url": "https://dot.alaska.gov/anc/passengers-parking.shtml"
   },
   {
    "name": "布魯什卡納溪營地 Brushkana Creek Campground",
@@ -5720,6 +8618,35 @@
    "url": "https://www.blm.gov/visit/las-cienegas-national-conservation-area"
   },
   {
+   "name": "西塞多納指定野營區 West Sedona Designated Dispersed Camping",
+   "lat": 34.85862,
+   "lon": -111.91352,
+   "region": "US-AZ",
+   "stop": "sedona",
+   "kind": "land",
+   "sleep": "unstated",
+   "price": "免費",
+   "note": "國家森林 8 個指定野營區，先到先停。土路顛簸，小車慢行。別處禁止野營。",
+   "title": "Sedona.biz (local news site) on the Coconino National Forest camping areas",
+   "url": "https://sedona.biz/new-designated-dispersed-camping-sites-west-of-sedona/",
+   "hearsay": true
+  },
+  {
+   "name": "麥克道爾山公園營地 McDowell Mountain Regional Park Campground",
+   "lat": 33.67149,
+   "lon": -111.70332,
+   "region": "US-AZ",
+   "stop": "phx",
+   "kind": "camp",
+   "sleep": "unstated",
+   "price": "2027 年起有水電 50 美元，沒水電 35 美元，另收訂位費 10 美元",
+   "toilet": true,
+   "book": true,
+   "note": "縣立公園，在市區東北約 42 公里。76 個水電營位收帳篷和露營車，網上訂。",
+   "title": "Maricopa County Parks, McDowell Mountain Regional Park: Camping",
+   "url": "https://www.maricopacountyparks.net/park-locator/mcdowell-mountain-regional-park/park-activities/camping/"
+  },
+  {
    "name": "上松營地 Upper Pines Campground",
    "lat": 37.73843,
    "lon": -119.56441,
@@ -5802,6 +8729,19 @@
    "note": "共 124 個營位，全年都要預訂，付費營位上可睡車內，沒有水。",
    "title": "Campgrounds - Joshua Tree National Park (U.S. National Park Service)",
    "url": "https://www.nps.gov/jotr/planyourvisit/campgrounds.htm"
+  },
+  {
+   "name": "斯威特沃特峰公園營地 Sweetwater Summit Regional Park Campground",
+   "lat": 32.68348,
+   "lon": -117.00141,
+   "region": "US-CA",
+   "stop": "sd",
+   "kind": "camp",
+   "sleep": "unstated",
+   "toilet": true,
+   "note": "聖地牙哥郡立公園，全年開放。112 個營位收帳篷和露營車，有投幣淋浴。",
+   "title": "San Diego County Parks, Sweetwater Summit Regional Park",
+   "url": "https://www.sdparks.org/content/sdparks/en/park-pages/SweetwaterSummit.html"
   },
   {
    "name": "曼薩尼塔湖營地 Manzanita Lake Campground",
@@ -5954,6 +8894,34 @@
    "url": "https://www.blm.gov/visit/zapata-falls-campground"
   },
   {
+   "name": "厄靈頓高地捷運站停車塔 Earlington Heights Metrorail Garage",
+   "lat": 25.81246,
+   "lon": -80.22995,
+   "region": "US-FL",
+   "stop": "miami",
+   "kind": "lot",
+   "sleep": "unstated",
+   "price": "長期停車每晚 $4.50",
+   "open": "24 小時",
+   "note": "只給搭捷運或公車的人停，要先付費。",
+   "title": "Miami-Dade County: Metrorail Parking",
+   "url": "https://www.miamidade.gov/transit/metrorail-parking.asp"
+  },
+  {
+   "name": "坦帕機場經濟停車塔 TPA Economy Garage",
+   "lat": 27.96691,
+   "lon": -82.53411,
+   "region": "US-FL",
+   "stop": "tampa",
+   "kind": "lot",
+   "sleep": "unstated",
+   "hours": 1080,
+   "price": "每 24 小時最多 $22",
+   "note": "最多停 45 天，搭 SkyConnect 到航廈。",
+   "title": "Tampa International Airport: Parking",
+   "url": "https://www.tampaairport.com/parking"
+  },
+  {
    "name": "基韋斯特轉乘停車場 Key West Park N Ride Garage",
    "lat": 24.56102,
    "lon": -81.79823,
@@ -5967,6 +8935,19 @@
    "url": "https://cityofkeywest-fl.gov/381/Parking-Garage"
   },
   {
+   "name": "莫斯公園露營地 Moss Park Campground",
+   "lat": 28.3814,
+   "lon": -81.18954,
+   "region": "US-FL",
+   "stop": "orlando",
+   "kind": "camp",
+   "sleep": "unstated",
+   "price": "每晚 $23，郡民 $18（2026 年度郡費率表）",
+   "note": "郡立公園，帳篷和露營車都收，營位有水電。入園每車 $5。",
+   "title": "Orange County Parks and Recreation: Moss Park",
+   "url": "https://www.ocfl.net/CultureParks/Parks.aspx?m=dtlvw&d=29"
+  },
+  {
    "name": "惠特克街停車場 Whitaker Street Parking Garage",
    "lat": 32.08109,
    "lon": -81.09243,
@@ -5978,6 +8959,33 @@
    "note": "薩凡納老城河邊的地下停車場，全天 24 小時開放，只收卡。",
    "title": "Facilities • Whitaker Street Parking Garage • Savannah, GA",
    "url": "https://www.savannahga.gov/facilities/facility/details/whitaker-street-parking-garage-152"
+  },
+  {
+   "name": "肯辛頓捷運站停車場 Kensington MARTA Station",
+   "lat": 33.77347,
+   "lon": -84.25148,
+   "region": "US-GA",
+   "stop": "atlanta",
+   "kind": "lot",
+   "sleep": "unstated",
+   "price": "14 小時內免費，超過收 $7",
+   "open": "24 小時",
+   "note": "在東側環城公路旁，停車後搭藍線進城。",
+   "title": "MARTA: Parking Fees",
+   "url": "https://itsmarta.com/parking-fees.aspx"
+  },
+  {
+   "name": "檀香山機場第二航廈停車樓 Honolulu Airport Terminal 2 Garage",
+   "lat": 21.33312,
+   "lon": -157.91962,
+   "region": "US-HI",
+   "stop": "honolulu",
+   "kind": "lot",
+   "sleep": "unstated",
+   "price": "停 8 小時以上（含過夜）29 美元，2027 年中起 30 美元",
+   "note": "限高 7 英尺，最多停 30 天，有天橋接輕軌站。",
+   "title": "Hawaii Department of Transportation, airport parking rates (height and 30 days: airports.hawaii.gov)",
+   "url": "https://hidot.hawaii.gov/?p=18554"
   },
   {
    "name": "灣岸休憩營地 Cove Recreation Site",
@@ -6034,6 +9042,46 @@
    "url": "https://www.transitchicago.com/parking/"
   },
   {
+   "name": "辛辛那提機場經濟停車場 CVG Economy Lot",
+   "lat": 39.0488,
+   "lon": -84.6678,
+   "region": "US-KY",
+   "stop": "cincinnati",
+   "kind": "lot",
+   "sleep": "unstated",
+   "price": "每天 $10，2027 年 1 月 4 日起 $11",
+   "open": "24 小時",
+   "note": "接駁車 15 分鐘一班，只收卡。座標是機場。",
+   "title": "CVG Airport: Parking at CVG",
+   "url": "https://www.cvgairport.com/parking"
+  },
+  {
+   "name": "紐奧良機場經濟停車塔 MSY Economy Garage",
+   "lat": 29.98356,
+   "lon": -90.25805,
+   "region": "US-LA",
+   "stop": "neworleans",
+   "kind": "lot",
+   "sleep": "unstated",
+   "price": "每天最多 $12",
+   "note": "停車塔在 900 Airline Drive。接駁車整天有，只收卡。",
+   "title": "Louis Armstrong New Orleans International Airport: Economy Parking",
+   "url": "https://flymsy.com/economy-parking"
+  },
+  {
+   "name": "昆西亞當斯地鐵站停車塔 Quincy Adams Garage",
+   "lat": 42.23289,
+   "lon": -71.00808,
+   "region": "US-MA",
+   "stop": "boston",
+   "kind": "lot",
+   "sleep": "unstated",
+   "price": "平日每天 $9，週末每天 $3",
+   "note": "車站網頁寫明停車塔可以過夜，旁邊的平面停車場不行。",
+   "title": "MBTA: Quincy Adams station",
+   "url": "https://www.mbta.com/stops/place-qamnl"
+  },
+  {
    "name": "格林貝爾特地鐵站停車場 Greenbelt Metro Station",
    "lat": 39.01107,
    "lon": -76.91101,
@@ -6045,6 +9093,19 @@
    "note": "指定長時停車格最多停 10 天，先到先占，搭地鐵進華盛頓市區。",
    "title": "Parking | WMATA",
    "url": "https://www.wmata.com/ride/guides/parking.html"
+  },
+  {
+   "name": "底特律機場綠區停車場 DTW Green Lot",
+   "lat": 42.22597,
+   "lon": -83.34132,
+   "region": "US-MI",
+   "stop": "detroit",
+   "kind": "lot",
+   "sleep": "unstated",
+   "price": "每 24 小時 $20，另加刷卡費 2.65%",
+   "note": "機場最便宜的長期停車場，高車也能停，只收卡。",
+   "title": "Detroit Metro Airport: Long-Term Parking",
+   "url": "https://metroairport.com/parking/long-term-parking"
   },
   {
    "name": "霍頓渡輪碼頭停車場 Houghton Visitor Center Ferry Terminal",
@@ -6084,6 +9145,19 @@
    "note": "海倫娜北邊的豪瑟湖畔，營位要預訂，有飲用水。",
    "title": "White Sandy Campground - Montana | Bureau of Land Management",
    "url": "https://www.blm.gov/visit/white-sandy-campground"
+  },
+  {
+   "name": "羅里德罕機場經濟停車場 ParkRDU Economy",
+   "lat": 35.88799,
+   "lon": -78.77412,
+   "region": "US-NC",
+   "stop": "raleigh",
+   "kind": "lot",
+   "sleep": "unstated",
+   "price": "每天最多 $14.50",
+   "note": "免費接駁車整天有，20 分鐘一班。",
+   "title": "Raleigh-Durham International Airport: ParkRDU Economy",
+   "url": "https://www.rdu.com/parking/economy"
   },
   {
    "name": "自由州立公園輕軌站停車場 Liberty State Park Light Rail Station",
@@ -6218,6 +9292,19 @@
    "url": "https://koa.com/campgrounds/niagara-falls-new-york/"
   },
   {
+   "name": "邁阿密白水森林露營地 Miami Whitewater Forest Campground",
+   "lat": 39.25691,
+   "lon": -84.74814,
+   "region": "US-OH",
+   "stop": "cincinnati",
+   "kind": "camp",
+   "sleep": "no",
+   "price": "每晚 $38 到 $47.75",
+   "note": "不准只睡車裡，營位上要有帳篷或露營車。露營費含入園停車證。",
+   "title": "Great Parks of Hamilton County: Miami Whitewater Forest Campground Policies",
+   "url": "https://greatparks.org/about/miami-whitewater-forest-campground-rules"
+  },
+  {
    "name": "克拉克馬斯轉乘停車場 Clackamas Town Center Park & Ride",
    "lat": 45.43337,
    "lon": -122.56864,
@@ -6260,6 +9347,87 @@
    "url": "https://www.blm.gov/visit/topsy-campground"
   },
   {
+   "name": "匹茲堡機場接駁停車場 PIT Shuttle Lot",
+   "lat": 40.49515,
+   "lon": -80.26237,
+   "region": "US-PA",
+   "stop": "pittsburgh",
+   "kind": "lot",
+   "sleep": "unstated",
+   "price": "超過 3 小時，每天 $12",
+   "note": "機場最便宜的停車場，走不到航廈，要搭接駁車。",
+   "title": "Pittsburgh International Airport: Parking",
+   "url": "https://flypittsburgh.com/pittsburgh-international-airport/parking"
+  },
+  {
+   "name": "費城機場經濟停車場 PHL Economy Lot",
+   "lat": 39.88606,
+   "lon": -75.2396,
+   "region": "US-PA",
+   "stop": "philadelphia",
+   "kind": "lot",
+   "sleep": "unstated",
+   "price": "每 24 小時 $18",
+   "note": "市停車管理局經營，機場警察巡邏，接駁車免費、整天有。",
+   "title": "Philadelphia Parking Authority: Airport Parking",
+   "url": "https://philapark.org/airport-parking/"
+  },
+  {
+   "name": "查爾斯頓機場經濟停車場 CHS Economy Lot",
+   "lat": 32.88026,
+   "lon": -80.03857,
+   "region": "US-SC",
+   "stop": "charleston",
+   "kind": "lot",
+   "sleep": "unstated",
+   "hours": 720,
+   "price": "每天最多 $15（2027 年起）",
+   "open": "24 小時",
+   "note": "最多停 30 天，接駁車 5 分鐘一班。",
+   "title": "Charleston International Airport: Parking",
+   "url": "https://www.iflychs.com/Parking"
+  },
+  {
+   "name": "納許維爾機場經濟停車場 BNA Economy Lots B and C",
+   "lat": 36.13921,
+   "lon": -86.6694,
+   "region": "US-TN",
+   "stop": "nashville",
+   "kind": "lot",
+   "sleep": "unstated",
+   "price": "每天最多 $24",
+   "note": "免費接駁車每 10 分鐘一班。",
+   "title": "Nashville International Airport: Parking",
+   "url": "https://flynashville.com/parking"
+  },
+  {
+   "name": "佩斯灣公園營地 Pace Bend Park",
+   "lat": 30.45505,
+   "lon": -98.02216,
+   "region": "US-TX",
+   "stop": "austin",
+   "kind": "camp",
+   "sleep": "unstated",
+   "price": "簡易營位每晚 15 美元，水電營位 30 美元，另收入園費",
+   "toilet": true,
+   "note": "特拉維斯郡公園，只收現金。簡易營位不收露營車。2027 年起費用調整。",
+   "title": "Travis County Parks, Pace Bend",
+   "url": "https://parks.traviscountytx.gov/parks/pace-bend"
+  },
+  {
+   "name": "春溪公園營地 Spring Creek Park Campground",
+   "lat": 30.11441,
+   "lon": -95.66091,
+   "region": "US-TX",
+   "stop": "houston",
+   "kind": "camp",
+   "sleep": "unstated",
+   "price": "帳篷營位每天 10 美元，露營車 25 美元",
+   "note": "哈里斯郡公園，離市中心約 46 公里，要先申請。帳篷營位只有 4 個。",
+   "title": "Harris County Precinct 4, Parks FAQ (fees: Park Reservation Policies)",
+   "url": "https://cp4.harriscountytx.gov/Explore/Parks/Parks-FAQ"
+  },
+  {
    "name": "松泉營地 Pine Springs Campground",
    "lat": 31.89855,
    "lon": -104.82202,
@@ -6273,6 +9441,19 @@
    "note": "瓜達洛普山國家公園，帳篷或車上過夜都可以，全年開放，須預訂。",
    "title": "Camping - Guadalupe Mountains National Park (U.S. National Park Service)",
    "url": "https://www.nps.gov/gumo/planyourvisit/camping.htm"
+  },
+  {
+   "name": "林登詹森中央站停車場 LBJ/Central Station",
+   "lat": 32.91825,
+   "lon": -96.75224,
+   "region": "US-TX",
+   "stop": "dallas",
+   "kind": "lot",
+   "sleep": "unstated",
+   "price": "免費",
+   "note": "DART 輕軌站，553 格，可以過夜或長停，風險自負。",
+   "title": "DART, Parking (station list)",
+   "url": "https://www.dart.org/parking"
   },
   {
    "name": "孤岩沙灘 Lone Rock Beach",
@@ -6479,6 +9660,33 @@
    "url": "https://koa.com/campgrounds/virginia-beach/"
   },
   {
+   "name": "里奇蒙機場經濟停車場 RIC Economy Parking",
+   "lat": 37.50872,
+   "lon": -77.33876,
+   "region": "US-VA",
+   "stop": "richmond",
+   "kind": "lot",
+   "sleep": "unstated",
+   "price": "每天 $10",
+   "note": "在 Ferncroft Road，免費接駁車整天有。",
+   "title": "Richmond International Airport: Airport Parking",
+   "url": "https://flyrichmond.com/airport-parking/"
+  },
+  {
+   "name": "伊斯特蓋特轉乘停車場 Eastgate Park & Ride",
+   "lat": 47.58056,
+   "lon": -122.15266,
+   "region": "US-WA",
+   "stop": "seattle",
+   "kind": "lot",
+   "sleep": "no",
+   "hours": 72,
+   "price": "免費",
+   "note": "公車轉乘停車場，1614 格。最多停 72 小時，禁止在車裡露營。",
+   "title": "King County Metro, Park-and-Ride regulations (position: Metro parking locations page)",
+   "url": "https://kingcounty.gov/en/dept/metro/rider-tools/parking-locations/regulations"
+  },
+  {
    "name": "美洲獅岩營地 Cougar Rock Campground",
    "lat": 46.76559,
    "lon": -121.80264,
@@ -6604,6 +9812,20 @@
    "note": "省立保護區營地，兩人一晚的價格，最後一段是泥土路。",
    "title": "Accommodation | Grootvadersbosch Campsites",
    "url": "https://www.capenature.co.za/accommodation/grootvadersbosch-campsites"
+  },
+  {
+   "name": "開普敦機場P5長期停車場 Cape Town Airport P5 Long Stay",
+   "lat": -33.9696,
+   "lon": 18.5948,
+   "region": "ZA",
+   "stop": "capetown",
+   "kind": "lot",
+   "sleep": "unstated",
+   "price": "6 天 432 蘭特，7 天 504 蘭特",
+   "note": "189 個車位，不能預訂。停不滿 6 天反而更貴，5 天要 1,040 蘭特。座標是機場。",
+   "title": "Time Out Cape Town (magazine), airport parking cost",
+   "url": "https://www.timeout.com/cape-town/opinion-airport-parking-cost-cape-town",
+   "hearsay": true
   }
  ],
  "lists": [

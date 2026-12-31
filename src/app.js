@@ -2552,7 +2552,7 @@ const NIGHT_ZOOM = 7, NIGHT_MOST = 120, NIGHT_NEAR = 50, NIGHT_FAR = 150, NIGHT_
 const NIGHT_TOPICS = ['rest', 'street', 'land'], NIGHT_CAN = { yes: 'nsYes', limited: 'nsLimited', no: 'nsNo', unclear: 'nsUnclear' }, NIGHT_SLEEP = { yes: 'nsSleep', no: 'nsCarOnly', unstated: 'nsUnsaid' };
 let nightRead = null;
 const nightList = () => nightRead ||= [...NIGHTS.places, ...NIGHTS.lists.flatMap(({ rows, at, ...shared }) => rows.map(([lat, lon, name, region, stop, bits = 0]) => ({ ...shared, lat, lon, name, region, stop, ...(bits & 1 && { toilet: true }), ...(at?.[region] || {}) })))].map((x, i) => ({ ...x, key: i }));
-const nightRules = id => { const at = homeOf(id), of = { ...NIGHTS.rules[core.countryAt(POIS[at])], ...NIGHTS.rules[NIGHTS.at[at]] }; return NIGHTS.cities[at] ? { ...of, city: NIGHTS.cities[at] } : of; };
+const nightRules = id => { const at = homeOf(id), of = { ...NIGHTS.rules[core.countryAt(POIS[at])], ...NIGHTS.rules[NIGHTS.at[at]] }; const { sleep, park } = NIGHTS.cities[at] || {}; return { ...of, ...(sleep && { citySleep: sleep }), ...(park && { cityPark: park }), ...(sleep && sleep.can !== 'unclear' && !sleep.part && { street: undefined }) }; }; // what the city itself says takes the place of what holds for streets in general
 // Those around a stop that are reached without a ferry, the closest first.
 const nightsNear = id => id ? nightList().map(a => ({ a, d: core.straightMiles(POIS[homeOf(id)], a) })).filter(x => x.d <= NIGHT_NEAR && (x.a.stop === homeOf(id) || !core.seaLegType(homeOf(id), x.a.stop))).sort((a, b) => a.d - b.d) : [];
 const nightSays = a => [a.hours && t('nsHours', { n: a.hours }), a.price && content(a.price), a.toilet && t('nsToilet'), a.open && content(a.open), a.book && t('bookMust')].filter(Boolean);
@@ -2563,7 +2563,7 @@ const shortPlace = s => state.lang.startsWith('zh') ? content(s.match(NAME_SPLIT
 const careAt = a => Object.values(CITY_MICRO).flatMap(c => c.zones).find(z => z.tier !== 'safe' && [a.lat, a.lon].every((x, i) => { const side = z.coords.map(c => c[i]); return x >= Math.min(...side) && x <= Math.max(...side); }));
 const nightPopup = a => { const z = careAt(a); return `<div class="zone-pop"><b>${esc(guideName(a.name))}</b>${nightFacts(a)}${z ? `<span>${score(`${z.score} ${z.grade}`, z.tier)} ${esc(content(z.name))}${/^zh|^ja/.test(state.lang) ? '：' : ': '}${esc(content(z.note))}</span>` : ''}</div>`; };
 function nightStopsHtml(id) {
-  const rules = nightRules(id), topics = ['city', ...NIGHT_TOPICS].filter(k => rules[k]), near = nightsNear(id), row = ({ a, d }) => `<li><button type="button" class="link" data-night-at="${a.key}">${esc(guideName(a.name))}</button>${nightFacts(a, d)}</li>`;
+  const rules = nightRules(id), topics = ['citySleep', 'cityPark', ...NIGHT_TOPICS].filter(k => rules[k]), near = nightsNear(id), row = ({ a, d }) => `<li><button type="button" class="link" data-night-at="${a.key}">${esc(guideName(a.name))}</button>${nightFacts(a, d)}</li>`;
   if (!topics.length && !near.length) return '';
   return `<div class="row-between" data-section="nights"><h3>${esc(t('ns'))}</h3>${near.length ? `<button type="button" class="link" data-card="nights">${esc(t('showPlace'))}</button>` : ''}</div>
     ${topics.map(k => `<p class="gap"><b>${esc(t(`ns_on_${k}`))}${/^zh|^ja/.test(state.lang) ? '：' : ': '}${esc(t(NIGHT_CAN[rules[k].can]))}</b><br>${esc(content(rules[k].text))}</p>`).join('')}
