@@ -53,7 +53,7 @@ def shown():
     found = re.compile(r'(.?)(https?:(?:/|\\/)(?:/|\\/)[^\s"<>`]+)')
     whole = re.compile(r'https?://[\w.-]+(:\d+)?(/|$|\?|#)')
     out = set()
-    for f in [os.path.join(ROOT, 'index.html'), *glob.glob(ROOT + '/*/*.html'), *glob.glob(ROOT + '/*.html')]:
+    for f in [*glob.glob(ROOT + '/*.html'), *glob.glob(ROOT + '/*/*.html'), *glob.glob(ROOT + '/parts/*/*.json')]:
         for before, u in found.findall(open(f, encoding='utf8').read()):
             u = html.unescape(u.replace('\\/', '/')).split('\\')[0]
             if before not in '"=':  # an address within a sentence ends where the sentence goes on

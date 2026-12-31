@@ -1,5 +1,5 @@
 // UI and map engines. Runs inside startApp(), with EXTRA_NAMES and T2S from the build, core.js and i18n.js before it, and DATA from load.js,
-// which may still be filling up: HERE says what has come, and arrived() at the end takes in the rest.
+// which is still filling up: see "what has come" below, and arrived() at the end, which takes in what comes later.
 const core = createCore(DATA);
 const { POIS, CITY_MICRO, CITY_ATTRACTIONS } = DATA;
 const $ = id => document.getElementById(id);
@@ -62,8 +62,12 @@ function homeGroup() {
   return 'NA';
 }
 // A sight, a quarter or a photo spot is a place of a trip like any stop, by an id of its own (src/core.js). What a card says about roads, weather,
-// parking and prices is that of its stop, homeOf(). Until the cards have come its name and position are not known: see settlePlaces().
-const placeAt = id => core.stop(id, !HERE.has('cards')), homeOf = id => core.homeOf(id);
+// parking and prices is that of its stop, homeOf(). Until what is known of that stop has come, its name and position are not: see settlePlaces().
+const placeAt = id => core.stop(id, !shelfCame(id)), homeOf = id => core.homeOf(id);
+// Which part of the data what is known of a stop comes with, see src/load.js.
+const SHELF = Object.fromEntries(Object.entries(DATA.SHELVES).flatMap(([name, codes]) => codes.map(code => [code, name])));
+const shelfOf = id => { const p = POIS[homeOf(id)]; return SHELF[p.area || p.state]; };
+const shelfCame = id => { const at = typeof id === 'string' ? id.split('~')[0] : ''; return !Object.hasOwn(POIS, at) || HERE.has(shelfOf(at)); };
 // The cruise of a trip, when it is one we know and can plan; one that ends where there is no road map cannot be.
 function voyageTrip(v) {
   const x = v && typeof v === 'object' && DATA.CRUISE.ports[v.port]?.trips.find(y => y.name === v.trip);
@@ -130,7 +134,8 @@ state.voyage = cleanVoyage(state.voyage);
 state.stays = cleanStays(state.stays);
 const save = () => store.set(STORE, JSON.stringify(Object.fromEntries(Object.keys(DEFAULTS).map(k => [k, state[k]]))));
 
-let kept = false; // whether this page is stored on the device, see keepPage
+let stocking = false, everything = false; // whether the rest of the world is being fetched, and whether that was asked for
+let kept = null; // the parts of the data that are stored on the device with this page, see keepPage
 let plan = null;
 let order = new Map(); // station id -> position in the route
 
@@ -141,16 +146,30 @@ const bothSimplified = s => `${toSimplified(s)}\n${toChars(s)}`;
 // The texts of the data are in Traditional Chinese. Other languages get the English one where there is one, see data/english.txt.
 const inChinese = () => state.lang.startsWith('zh');
 let chineseLeft = false; // set when a reader of another language gets Chinese, so that a text can say so
-// Whether the reader can read the texts yet: Chinese, or the English that comes last.
-const readable = () => inChinese() || HERE.has('english');
+// Whether the reader can read what is not said of one stop alone: Chinese, or the English that comes for those who read it.
+const readable = () => inChinese() || HERE.has('common-en');
 const content = s => {
   if (inChinese()) return state.lang === 'zh-CN' ? toSimplified(s) : apart(s);
   const english = s && DATA.ENGLISH[textKey(s)];
   if (!english && /[\u3400-\u9fff]/.test(s) && !/[\u3040-\u30ff]/.test(s)) chineseLeft = true;
   return apart(english || s);
 };
-// Whether a part of the data has come; whoever does not read Chinese waits for the English of the cards.
-const here = part => HERE.has(part) && (part !== 'cards' || inChinese() || HERE.has('english'));
+
+// ===================================================================== what has come
+// Over a mobile network, or for those who save data, only what is looked at is fetched.
+const thrifty = () => sparing() || navigator.connection?.type === 'cellular';
+// The parts of the data that the cards of these stops are made of, and those of all stops.
+const cards = (...ids) => ['routes', 'common', ...new Set(ids.map(shelfOf))], ROADS_TOO = ['roads', 'routes'], EVERY = [...ROADS_TOO, 'common', ...Object.keys(DATA.SHELVES)];
+// Whoever does not read Chinese needs the English of a part as well.
+const english = part => inChinese() || !(`${part}-en` in FILES) ? '' : `${part}-en`;
+const inFull = parts => [...new Set(parts.flatMap(x => [x, english(x)]).filter(Boolean))];
+const here = parts => inFull(parts).every(x => HERE.has(x));
+const want = (parts, quiet) => Promise.all(inFull(parts).filter(x => !HERE.has(x) && !LOST.has(x)).map(x => load(x, { beside: english(x), quiet })));
+// Why some of them will not come: the text that says so, or nothing.
+function lostText(parts) {
+  const why = inFull(parts).map(x => LOST.get(x)).filter(Boolean);
+  return !why.length ? '' : why.includes('gone') ? 'loadingOld' : navigator.onLine === false ? 'notKept' : 'loadingCut';
+}
 const noEmoji = s => s.replace(/^[\p{Extended_Pictographic}\p{Regional_Indicator}\uFE0F\u200D\s★]+/u, '');
 
 // Arabic runs from right to left. Figures stay as on the road signs and in the map apps: 120, not ١٢٠.
@@ -290,6 +309,7 @@ function applyLanguage() {
   $('currencyNote').innerHTML = rateNote();
 
   spots = texts = null;
+  wordsOf = new WeakMap();
   $('langSelect').value = state.lang;
   ownTongue();
   $('helloBtn').title = t('helloOpen');
@@ -328,7 +348,7 @@ let opened = true;
 function replan() {
   if (state.voyage && state.origin && !voyageFits(state.origin)) state.voyage = null; // the start moved to another part of the world
   plan = solve(tripOpts(), state.timed);
-  if (opened && here('routes')) {
+  if (opened && here(ROADS_TOO)) {
     opened = false;
     if (state.startDate && state.startDate < today() && !(plan.clock.days.at(-1)?.day >= Date.parse(today()))) {
       state.startDate = '';
@@ -356,13 +376,41 @@ function redraw() {
   renderCard();
   renderRecent();
   drawMap();
+  seeTo();
 }
-// What is still on its way, did not come, or needs a signal. A part of the page that waits for its data says so by itself.
-const waiting = part => here(part) ? '' : `<p class="empty">${esc(t(HERE.has('end') ? 'loadingCut' : 'loading'))}</p>`;
+// What the trip is made of, and the page just now: with it the open card and what the map shows from near by. An RV may sleep at a campground beyond the border.
+let nearFor = null, nearKnown = [], inSight = [];
+function nightShelves() {
+  if (nearFor === plan) return nearKnown;
+  nearFor = plan;
+  const by = {};
+  for (const p of STOPS) (by[shelfOf(p.id)] ||= []).push(p);
+  const on = [...new Set(plan.route.map(id => homeOf(id)))], mine = new Set(on.map(shelfOf));
+  return nearKnown = Object.keys(by).filter(name => !mine.has(name) && by[name].some(p => on.some(id => Math.abs(p.lat - POIS[id].lat) < 2 && core.straightMiles(p, POIS[id]) < 120)));
+}
+const ofTrip = () => [...cards(...plan.route), ...(isRv() ? nightShelves() : [])];
+const inUse = () => ['roads', ...ofTrip(), ...(state.card?.id && !state.card.ice ? [shelfOf(state.card.id)] : []), ...(tap?.near || []), ...inSight];
+// What a part of the page waits for is asked for by the same call, and it says why it is still empty.
+function waiting(parts) {
+  if (here(parts)) return '';
+  want(parts);
+  return `<p class="empty" data-waits="${parts.join(' ')}">${esc(t(lostText(parts) || 'loading'))}</p>`;
+}
+// Asks for all that is in use. What did not come is asked for again only when the visitor does something, or when there is a signal again.
+function seeTo(again) {
+  if (!plan) return; // the map is drawn for the first time
+  const parts = inFull(inUse());
+  if (again) for (const x of parts) if (LOST.get(x) === 'cut') LOST.delete(x);
+  want(parts);
+  renderNews();
+}
+// What is still on its way, did not come, or needs a signal.
 function renderNews() {
-  const cut = HERE.has('end') && !here('cards'), text = cut ? 'loadingCut' : !here('cards') ? 'loadingMore' : navigator.onLine === false ? 'offline' : '';
+  document.documentElement.toggleAttribute('data-full', here(EVERY)); // for the tests
+  if (!plan) return; // the page is only being set up
+  const parts = inUse(), lost = lostText(parts), text = lost || (!here(parts) ? 'loadingMore' : navigator.onLine !== false ? '' : inFull(EVERY).every(x => HERE.has(x) || kept?.has(x)) ? 'offline' : 'offlinePart');
   $('news').hidden = !text;
-  $('news').innerHTML = text && `${esc(t(text))}${cut ? ` <button type="button" class="link">${esc(t('reload'))}</button>` : ''}`;
+  $('news').innerHTML = text && `${esc(t(text))}${lost ? ` <button type="button" class="link">${esc(t('reload'))}</button>` : ''}`;
 }
 // The route stays the same; only what is shown about nights and campgrounds changes.
 function travelChanged() {
@@ -525,7 +573,7 @@ const branchOf = n => state.lang.startsWith('zh') || state.lang === 'ja' ? n : n
 // A road driven the other way has its name turned round, so its English is turned the same way.
 let turned;
 const roadName = s => {
-  if (inChinese() || !HERE.has('english') || DATA.ENGLISH[textKey(s)]) return content(s);
+  if (inChinese() || !HERE.has('common-en') || DATA.ENGLISH[textKey(s)]) return content(s);
   turned ||= new Map(Object.values(DATA.HWY_CORRIDORS).map(c => [core.reverseHwy(c.hwy), c.hwy]));
   const way = turned.get(s), english = way && DATA.ENGLISH[textKey(way)];
   return english ? apart(core.reverseHwy(way, english)) : content(s);
@@ -791,7 +839,7 @@ function voyageHtml(d, i) {
   return `<section class="day" data-first="${i}" data-run="${last - i + 1}" style="--c:${d.color}">
       <button type="button" class="day-head" data-ship title="${esc(t('showDay', { n: i + 1 }))}"><b>${esc(last > i ? t('crSpan', { a: i + 1, b: last + 1 }) : t('dayN', { n: i + 1 }))}</b>${nowMark(i, last - i + 1)}${dates ? `<span>${esc(dates)}</span>` : ''}<span>${esc(t('crAboard', { n: v.nights }))}</span></button>
       <ol class="strip" style="--c:${d.color}">${rows}</ol>
-      <div class="cruise-box">${nights}<p>${esc(t('crLines') + colon())}${lines.join(listSep())}</p>${readable() ? `${car}${x.to_note ? `<p>${esc(content(x.to_note))}</p>` : ''}${x.plan_note ? `<p>${esc(content(x.plan_note))}</p>` : ''}` : waiting('cards')}
+      <div class="cruise-box">${nights}<p>${esc(t('crLines') + colon())}${lines.join(listSep())}</p>${readable() ? `${car}${x.to_note ? `<p>${esc(content(x.to_note))}</p>` : ''}${x.plan_note ? `<p>${esc(content(x.plan_note))}</p>` : ''}` : waiting(['common'])}
         ${x.price ? fareHtml(x.price) : ''}<p>${outLink(x.url, pageName(x))}</p><p class="hint">${esc(t('crSketch'))} ${outLink('https://www.geonames.org/', 'GeoNames')} · ${outLink('https://www.wikidata.org/', 'Wikidata')}</p><button type="button" class="link" data-voyage="remove">${esc(t('crRemove'))}</button></div>${navHtml(d)}
     </section>`;
 }
@@ -915,13 +963,16 @@ function renderPlaces() {
 // ===================================================================== search: everything in one box
 // Sights, and the viewpoints, entrances and campgrounds of the guides, gathered at the first search and again when more of the data has come.
 let spots = null;
+// Always in the order of the stops, whichever part of the world came first.
+const RANK = new Map(Object.keys(POIS).map((id, i) => [id, i])), byStop = x => Object.entries(x).sort(([a], [b]) => RANK.get(a) - RANK.get(b));
 const spotIndex = () => spots ||= [
-  ...Object.entries(CITY_ATTRACTIONS).flatMap(([id, list]) => list.map(a => ({ kind: 'sight', id, a }))),
-  ...Object.entries(CITY_MICRO).flatMap(([id, m]) => [...m.zones.map(a => ({ kind: 'zone', id, a })), ...(m.viral || []).map(a => ({ kind: 'view', id, a })), ...(m.foods || []).map(a => ({ kind: 'food', id, a }))]),
-  ...Object.entries(GUIDES).flatMap(([id, g]) => [...(g.viewpoints || []).map(a => ({ kind: 'scenic', id, a })), ...(g.entrances || []).map(a => ({ kind: 'gate', id, a }))]),
+  ...byStop(CITY_ATTRACTIONS).flatMap(([id, list]) => list.map(a => ({ kind: 'sight', id, a }))),
+  ...byStop(CITY_MICRO).filter(([, m]) => m.zones).flatMap(([id, m]) => [...m.zones.map(a => ({ kind: 'zone', id, a })), ...(m.viral || []).map(a => ({ kind: 'view', id, a })), ...(m.foods || []).map(a => ({ kind: 'food', id, a }))]),
+  ...byStop(GUIDES).flatMap(([id, g]) => [...(g.viewpoints || []).map(a => ({ kind: 'scenic', id, a })), ...(g.entrances || []).map(a => ({ kind: 'gate', id, a }))]),
   ...parkIds.flatMap(id => campsOf(id).map(a => ({ kind: 'camp', id, a })))
 ];
-const spotWords = x => x.words ??= fold([x.a.name, bothSimplified(x.a.name), spotName(x), ...Object.values(x.a.i18n || {})].join('\n'));
+let wordsOf = new WeakMap(); // kept while more spots come in, and until the language changes
+const spotWords = x => { if (!wordsOf.has(x.a)) wordsOf.set(x.a, fold([x.a.name, bothSimplified(x.a.name), spotName(x), ...Object.values(x.a.i18n || {})].join('\n'))); return wordsOf.get(x.a); };
 const spotsNamed = q => spotIndex().filter(x => has(spotWords(x), q));
 // Long lists are read a slice at a time, so that a phone answers its owner between two of them.
 async function inSlices(list, fn) {
@@ -1063,7 +1114,7 @@ function renderFind() {
     ({ icon: `dot ${p.type}`, name: nameOf(p), sub, go: () => openStopCard(p) });
   const short = !new RegExp(`[${CJK}\\uac00-\\ud7af]`).test(typed) && q.length < 2; // one Latin letter is in nearly every name
   if (!short) {
-    if (here('routes')) group('tour', t('tour'), tourHits(q), ({ x, via }) => ({ icon: 'hit-route', name: tourName(x), sub: `${dots(via && t('findVia', { name: nameOf(POIS[via]) }))}${tourTrips.has(tourKey(x)) ? tourLength(x, via) : `<span data-days="${x.id}"${via ? ' data-after' : ''}>&nbsp;</span>`}`, go: () => openTourPlan(x) }), ({ x }) => [tourName(x), ...(x.names || [])]);
+    if (here(ROADS_TOO)) group('tour', t('tour'), tourHits(q), ({ x, via }) => ({ icon: 'hit-route', name: tourName(x), sub: `${dots(via && t('findVia', { name: nameOf(POIS[via]) }))}${tourTrips.has(tourKey(x)) ? tourLength(x, via) : `<span data-days="${x.id}"${via ? ' data-after' : ''}>&nbsp;</span>`}`, go: () => openTourPlan(x) }), ({ x }) => [tourName(x), ...(x.names || [])]);
     const regions = ranked(regionIndex().filter(r => has(r.words, q)), r => r.names, q);
     group('region', t('findAreas'), regions, r => ({ icon: 'hit-area', name: regionTitle(r), sub: dots(r.area && STATES[r.area] && regionTitle(r) !== countryName(listLand(r.iso)) ? countryName(listLand(r.iso)) : underOther(r.iso) && countryName(listLand(r.iso)), t('placesN', { n: regionStops(r).length })), go: () => seeRegion(r) }), r => r.names);
     const stopNames = p => [p.name, nameOf(p), p.localName, p.latinName, ...Object.values(p.i18n || {})], stops = findPlaces(q, true), named = stops.filter(p => has(haystack().get(p.id), q));
@@ -1082,13 +1133,13 @@ function renderFind() {
     }
     const ice = iceFound(q);
     group('ice', t('regAN'), ice, key => ({ icon: 'dot ice', name: key === 'guide' ? t('iceGuide') : iceName(ICE.sites[key.slice(5)]), sub: key === 'guide' ? '' : esc(iceArea(ICE.sites[key.slice(5)])), go: () => showIce(key) }));
-    if (q.length > 1 && here('cards') && !regions.length && named.length + sights.length + ice.length < 3) {
+    if (q.length > 1 && here(EVERY) && !regions.length && named.length + sights.length + ice.length < 3) {
       const known = new Set([...named.map(p => p.id), ...sights.map(x => x.id)]);
       if (textIndex().read) group('text', t('findTexts', { q: typed }), texts.filter(x => !known.has(x.p.id) && speaksOf(readCard(x), said)), x => stopRow(x.p, esc(lineWith(x.lines, said))));
       else reading = true;
     }
   }
-  body.innerHTML = rows.sort((a, b) => a.near - b.near).map(x => x.html()).join('') + (waiting('cards') || (rows.length ? '' : `<p class="empty" role="status">${esc(reading ? t('loading') : t('noResults', { q: typed }))}</p>`));
+  body.innerHTML = rows.sort((a, b) => a.near - b.near).map(x => x.html()).join('') + (waiting(EVERY) || (rows.length ? '' : `<p class="empty" role="status">${esc(reading ? t('loading') : t('noResults', { q: typed }))}</p>`));
   if (held) body.querySelector(`[data-hit="${held}"]`)?.focus();
   findTimer = setTimeout(() => findRest(reading), 250);
 }
@@ -1105,7 +1156,7 @@ async function findRest(reading) {
 function cityList() {
   const by = {};
   for (const id of Object.keys(CITY_MICRO)) (by[core.continentOf(POIS[id])] ||= []).push(id);
-  return waiting('cards') || `<h3>${esc(t('findCities'))}<small>${Object.keys(CITY_MICRO).length}</small></h3>` + GROUPS.filter(g => by[g]).map(g =>
+  return `<h3>${esc(t('findCities'))}<small>${Object.keys(CITY_MICRO).length}</small></h3>` + GROUPS.filter(g => by[g]).map(g =>
     `<h4>${esc(t('reg' + g))}</h4><div class="chips small">${by[g].map(id => `<button type="button" data-city="${id}">${esc(nameOf(POIS[id]))}</button>`).join('')}</div>`).join('');
 }
 function openFind() {
@@ -1176,7 +1227,7 @@ function openPicker(kind, far = '') {
   renderOrigin();
   $('originDialog').showModal();
   $(far || matchMedia('(pointer: coarse)').matches ? 'originTitle' : 'originSearch').focus();
-  if (here('cards')) inSlices([haystack, spotIndex], make => make()).then(() => inSlices(spotIndex(), spotWords)); // ready by the time something is typed
+  if (here(EVERY)) inSlices([haystack, spotIndex], make => make()).then(() => inSlices(spotIndex(), spotWords)); // ready by the time something is typed
 }
 function showOrigin(change) {
   Object.assign(picker, change);
@@ -1221,7 +1272,7 @@ function startNear(id) {
 function originRows(list, line, into = true) {
   const now = PICKS[picker.kind].value();
   const more = p => {
-    const n = into && !p.stop && here('cards') ? core.placesIn(p.id).length : 0;
+    const n = into && !p.stop ? DATA.INSIDE[p.id] : 0;
     return n ? `<button type="button" class="into" data-into="${p.id}" aria-label="${esc(t('insideNamed', { name: nameOf(p) }))}">${esc(t('insideN', { n }))}</button>` : '';
   };
   return `<ul>${list.map(p => `<li><button type="button" data-origin="${p.id}"${p.id === now ? ' aria-current="true"' : ''}><b>${esc(p.stop ? innerName(p) : nameOf(p))}</b><small>${esc([p.id === now && t(PICKS[picker.kind].now), line(p)].filter(Boolean).join(' / '))}</small>${mark(p)}</button>${more(p)}</li>`).join('')}</ul>`;
@@ -1393,7 +1444,7 @@ function renderOrigin() {
   $('originRegions').hidden = !!(far || q || (area || into) && !tours);
   $('originBack').hidden = !far && (!area && !into || !!q) || tours;
   $('originTitle').textContent = tours ? t(pick.title) : far ? t('farTitle', { name: nameOf(POIS[far]) }) : into && !q ? nameOf(POIS[into]) : area && !q ? areaName(area) : t(pick.title);
-  const wait = air ? waiting('cards') : tours || hops || ferries ? waiting('routes') : '';
+  const wait = air ? waiting(EVERY) : tours || hops || ferries ? waiting([...ROADS_TOO, 'common']) : into && !q ? waiting(cards(into)) : '';
   if (wait) { $('originBody').innerHTML = wait; return; }
   if (tours) return renderTours(q);
   if (air) return renderAir(q);
@@ -1409,10 +1460,10 @@ function renderOrigin() {
     return;
   }
   if (q) {
-    const found = findPlaces(q), named = found.filter(p => has(haystack().get(p.id), q)), inner = here('cards') ? insideNamed(q, 20) : [];
+    const found = findPlaces(q), named = found.filter(p => has(haystack().get(p.id), q)), inner = insideNamed(q, 20);
     const stops = found.length ? originRows(found, placeLine) : '', places = inner.length ? `<h3>${esc(t('insideStops'))}</h3>${originRows(inner, kindLine)}` : '';
     // a city that bears the name goes first, but not one that only lies in a state called so
-    $('originBody').innerHTML = (named.length ? stops + places : places + (places && stops ? `<h3>${esc(t('findStops'))}</h3>` : '') + stops) + (waiting('cards') || (stops || places ? '' : `<p class="empty">${esc(t('noResults', { q: picker.q.trim() }))}</p>`));
+    $('originBody').innerHTML = (named.length ? stops + places : places + (places && stops ? `<h3>${esc(t('findStops'))}</h3>` : '') + stops) + ((stops && thrifty() ? '' : waiting(EVERY)) || (stops || places ? '' : `<p class="empty">${esc(t('noResults', { q: picker.q.trim() }))}</p>`));
     return;
   }
   if (into) { $('originBody').innerHTML = insideRows(into); return; }
@@ -1439,7 +1490,7 @@ function renderOrigin() {
   const iso = s => core.countryOf(inGroup[s][0]);
   const tile = s => {
     const list = inGroup[s], only = list.length === 1 && list[0], current = now && s === areaOf(POIS[now]);
-    return `<button type="button" ${only && !(here('cards') && core.placesIn(only.id).length) ? `data-origin="${only.id}"` : `data-area="${s}"`}${current ? ' aria-current="true"' : ''}><b>${esc(areaName(s))}</b><small>${esc(only ? nameOf(only) : t('placesN', { n: list.length }))}</small></button>`;
+    return `<button type="button" ${only && !DATA.INSIDE[only.id] ? `data-origin="${only.id}"` : `data-area="${s}"`}${current ? ' aria-current="true"' : ''}><b>${esc(areaName(s))}</b><small>${esc(only ? nameOf(only) : t('placesN', { n: list.length }))}</small></button>`;
   };
   const isStart = pick.title === 'originTitle';
   const again = kind === 'planOrigin' && !now && state.origin, trip = plan.route.length > 1; // what is on the map can be taken up from here
@@ -1461,8 +1512,9 @@ function nearestPlaces(at) {
 // Up to three places inside a city that lie close to the point.
 const TAP_NEAR = 4;
 function insideNear(at) {
-  if (!here('cards')) return [];
-  const id = PICKS[tap.kind].title === 'originTitle' ? '' : pickerStart(), close = sightCities.filter(c => core.straightMiles(at, POIS[c]) < 75);
+  const id = PICKS[tap.kind].title === 'originTitle' ? '' : pickerStart(), close = Object.keys(DATA.INSIDE).filter(c => core.straightMiles(at, POIS[c]) < 75);
+  tap.near = cards(...close);
+  if (!here(tap.near)) { want(tap.near); return []; }
   return close.flatMap(c => core.placesIn(c)).filter(x => x !== id).map(x => [core.straightMiles(at, placeAt(x)), POIS[x]]).filter(([d]) => d <= TAP_NEAR).sort((a, b) => a[0] - b[0]).slice(0, 3);
 }
 function openTap(at = null) {
@@ -1838,7 +1890,7 @@ function renderPlan() {
   const restDays = draft.restDays = tour ? prefs.restDays : Math.min(prefs.restDays, restMost(prefs, days));
   const wishes = { ...tripOpts(), ...prefs, restDays, today: seasonDay(draft.tour), origin, end: loop ? '' : end, via, days, radius: start, widest: draft.rangeSet ? 0 : loop ? WIDEST_LOOP : WIDEST_LINE,
     only: tour?.stops, voyage: !tour && voyageFits(origin) ? voyageOf() : null, way: draft.way, tour: draft.tour };
-  const r = draft.result = !ready || !HERE.has('routes') ? null : core.planTrip(wishes);
+  const r = draft.result = !ready || !here(ROADS_TOO) ? null : core.planTrip(wishes);
   if (draft.way && r && (r.route.length < 2 || tour || wishes.voyage)) { draft.way = 0; return renderPlan(); } // nothing on that side any more
   // More than a month only once the drive is long enough. A change that shortens it brings the days down with it.
   const total = r ? r.days.reduce((s, x) => s + x.miles, 0) : 0, fitted = !!r && r.route.length > 1 && r.minDays <= days;
@@ -1879,7 +1931,7 @@ function renderPlan() {
   $('planPreview').innerHTML = '';
   $('planLimitNote').hidden = prefs.limitHours <= Math.max(9, prefs.idealHours);
   if (use) showWays($('planWays'), wishes, draft.way ? null : r); else { $('planWays').job = 0; $('planWays').innerHTML = ''; }
-  if (!r) return say(ready ? waiting('routes') : esc(t(origin ? 'planPickEnd' : 'planPickStart')));
+  if (!r) return say(ready ? waiting(ROADS_TOO) : esc(t(origin ? 'planPickEnd' : 'planPickStart')));
   if (r.minDays > days) {
     return say(`${esc(t('planLong', { days: daysText(r.minDays) }))} ${r.minDays <= MOST_DAYS ? `<button type="button" class="link" data-days="${r.minDays}">${esc(t('planUseDays', { days: daysText(r.minDays) }))}</button>` : ''}`);
   }
@@ -2668,7 +2720,7 @@ function tripLands() {
 }
 function landsHtml() {
   const { order, stops } = tripLands();
-  if (!order.length || !here('cards')) return '';
+  if (!order.length || !here(['common'])) return '';
   const abroad = order.some(code => !stops.has(code));
   // Closed at first, or it would push the first day off the screen. A travel warning is told all the same.
   return `<details id="lands"${landsOpen ? ' open' : ''}><summary>${esc(t('drv'))}<small>${dots(intl('NumberFormat').format(order.length), order.some(code => RULES[code].warn) && t('warn'))}</small></summary><div class="guide">${order.map(code => {
@@ -3262,8 +3314,8 @@ const EXPORTS = { text: ['txt', 'text/plain;charset=utf-8'], gpx: ['gpx', 'appli
 const MY_MAPS = { places: 2000, bytes: 5e6 }; // the most Google My Maps takes at once
 let exported = null; // the file as it is saved or shared
 function renderExport() {
-  const { as, full } = exporting, wait = !here('cards'), part = exportPart(), asText = as === 'text', m = !wait && !asText && tripMap(full, part);
-  const text = wait ? t(HERE.has('end') ? 'loadingCut' : 'loading') : m ? (as === 'gpx' ? gpxOf : kmlOf)(m) : tripText(full, part), [end, type] = EXPORTS[as];
+  const { as, full } = exporting, need = ofTrip(), wait = !here(need), part = exportPart(), asText = as === 'text', m = !wait && !asText && tripMap(full, part);
+  const text = wait ? t(lostText(need) || 'loading') : m ? (as === 'gpx' ? gpxOf : kmlOf)(m) : tripText(full, part), [end, type] = EXPORTS[as];
   exported = new File([text], `roadtrip-${homeOf(state.origin)}-${plan.days.length}d${part ? `-day${part.i + 1}-${part.i + part.n}` : ''}.${end}`, { type });
   for (const id of ['exportCopy', 'exportShare', 'exportSave']) $(id).disabled = wait;
   const parts = tripParts();
@@ -3296,7 +3348,7 @@ function openShare() {
   $('shareTitle').focus();
 }
 const sharesFiles = () => sharing.file && navigator.canShare?.({ files: [sharing.file] });
-const drawing = wait => `<p role="status">${esc(t(!wait ? 'shDrawing' : HERE.has('end') ? 'loadingCut' : 'loading'))}</p>`;
+const drawing = wait => `<p role="status">${esc(t(!wait ? 'shDrawing' : lostText(ofTrip()) || 'loading'))}</p>`;
 // The picture or the PDF as a file, and how its pages look. `still` tells whether it is wanted: `n` pages are done.
 async function makeShare(as, code, still) {
   await Promise.all([document.fonts.load('400 24px Overpass'), document.fonts.load('700 24px Overpass'), new Promise(ok => setTimeout(ok, 30))]).catch(() => {}); // the window is seen first
@@ -3308,7 +3360,7 @@ async function makeShare(as, code, still) {
 }
 const pagesDone = (id, n) => { const p = $(id).querySelector('p'); if (n && p) p.textContent = `${t('shDrawing')} ${digits(String(n))}`; };
 async function renderShare() {
-  const { as, code } = sharing, job = ++sharing.job, link = as === 'link', offer = as === 'offer', wait = !link && !offer && !here('cards'), touch = matchMedia('(pointer: coarse)').matches;
+  const { as, code } = sharing, job = ++sharing.job, link = as === 'link', offer = as === 'offer', wait = !link && !offer && !here(ofTrip()), touch = matchMedia('(pointer: coarse)').matches;
   sharing.file = null;
   press('#shareAs button', 'as', as);
   $('shareAs').querySelector('[data-as=offer]').hidden = !/^https?:$/.test(location.protocol);
@@ -3403,7 +3455,7 @@ function openRead(as) {
   renderRead();
 }
 async function renderRead() {
-  const job = ++reading.job, wait = !here('cards'), pdf = reading.as === 'pdf', still = n => { if (job !== reading.job) return false; pagesDone('readView', n); return true; };
+  const job = ++reading.job, wait = !here(ofTrip()), pdf = reading.as === 'pdf', still = n => { if (job !== reading.job) return false; pagesDone('readView', n); return true; };
   $('readTitle').textContent = shareTitle();
   $('readFacts').textContent = shareFacts();
   $('readSave').textContent = t(pdf ? 'shSavePdf' : 'shSavePic');
@@ -3571,18 +3623,19 @@ function photoHtml(id) {
   const p = DATA.PHOTOS[id], links = officialHtml(id);
   if (!p) return links;
   const what = content(p.caption);
-  return `<figure class="photo" data-key="${state.lang} ${id}"><button type="button" data-card="photo" aria-label="${esc(t('photoOpen', { what }))}"><img src="photos/${id}.webp" width="1280" height="533" alt=""></button>
+  return `<figure class="photo" data-key="${state.lang} ${id}"><button type="button" data-card="photo" aria-label="${esc(t('photoOpen', { what }))}"><img src="${photoSrc(id)}" width="1280" height="533" alt=""></button>
     <figcaption><span>${esc(what)}</span> <span>${[esc(photoBy(p)), ...photoFrom(p, host => host.replace(/^www\./, ''))].join('<i class="sep"></i>')}</span></figcaption></figure>${links}`;
 }
 // `n` is one of the further photos of the stop, which only the journal shows; without it, the one on its card.
 const photoOf = (id, n) => n ? DATA.MORE_PHOTOS[id][n - 1] : DATA.PHOTOS[id];
+const photoSrc = (id, n, large) => `photos/${id}${n ? `-${n + 1}` : large ? '-l' : ''}.webp?v=${photoOf(id, n).v}`;
 function openPhoto(id, n) {
   const p = photoOf(id, n), [w, h] = p.size, box = $('photoDialog'), terms = DATA.PHOTO_TERMS[p.terms];
   const told = [...(p.title ? [esc(t('photoName', { name: p.title }))] : []), p.author ? outLink(p.author, photoBy(p)) : esc(photoBy(p)), ...photoFrom(p, host => DATA.PHOTO_SITES[host]),
     ...(terms.url ? [outLink(terms.url, t('photoTerms', { name: terms.name })), esc(t('photoCut')), ...(terms.alike ? [esc(t('photoAlike'))] : [])] : [esc(t(p.page ? 'photoFree' : 'photoOwn'))])];
   box.style.setProperty('--w', w);
   box.style.setProperty('--h', h);
-  box.innerHTML = `<div class="shown"><p role="status">${esc(t('loading'))}</p><img src="photos/${id}-${n ? n + 1 : 'l'}.webp" width="${w}" height="${h}" alt=""></div><button type="button" class="x" data-close aria-label="${esc(t('close'))}">×</button>
+  box.innerHTML = `<div class="shown"><p role="status">${esc(t('loading'))}</p><img src="${photoSrc(id, n, true)}" width="${w}" height="${h}" alt=""></div><button type="button" class="x" data-close aria-label="${esc(t('close'))}">×</button>
     <div class="told"><h2 id="photoTitle">${esc(content(p.caption))}</h2><p>${told.join('<i class="sep"></i>')}</p></div>`;
   box.showModal();
 }
@@ -3597,7 +3650,7 @@ const sparing = () => !!navigator.connection?.saveData;
 const morePhotos = id => !sparing() && DATA.MORE_PHOTOS[id] || [];
 function shotHtml(id, n, told = '', cover) {
   const p = photoOf(id, n), [w, h] = p.size, what = content(p.caption), strip = !n && sparing();
-  return `<figure class="shot${told ? ' told' : ''}"><button type="button" data-shot="${id}"${n ? ` data-n="${n}"` : ''} aria-label="${esc(t('photoOpen', { what }))}"><img src="photos/${id}${n ? `-${n + 1}` : strip ? '' : '-l'}.webp" width="${strip ? 1280 : w}" height="${strip ? 533 : h}"${cover ? '' : ' loading="lazy"'} decoding="async" alt=""></button>
+  return `<figure class="shot${told ? ' told' : ''}"><button type="button" data-shot="${id}"${n ? ` data-n="${n}"` : ''} aria-label="${esc(t('photoOpen', { what }))}"><img src="${photoSrc(id, n, !strip)}" width="${strip ? 1280 : w}" height="${strip ? 533 : h}"${cover ? '' : ' loading="lazy"'} decoding="async" alt=""></button>
     <figcaption>${told || `<span>${esc(what)}</span>`}<small>${[esc(photoBy(p)), ...photoFrom(p, host => host.replace(/^www\./, ''))].join('<i class="sep"></i>')}</small></figcaption></figure>`;
 }
 // What there is to see at a stop, the sights of a city before the viewpoints of a park: key, name and what the eye meets there.
@@ -3682,8 +3735,9 @@ function openJournal() {
 }
 function renderJournal() {
   const box = $('journalBody'), jump = $('journalJump'), key = journalKey(), place = journalAt?.key === key ? journalAt.i : 0;
-  jump.hidden = !here('cards');
-  if (!here('cards')) return void (box.innerHTML = waiting('cards'));
+  const need = ofTrip();
+  jump.hidden = !here(need);
+  if (!here(need)) return void (box.innerHTML = waiting(need));
   const cover = coverOf(), leaves = journalLeaves(cover), ids = leaves.flatMap(l => l.ids), title = routeTitle(thisRoute());
   const n = ids.reduce((s, id) => s + !!DATA.PHOTOS[id] + morePhotos(id).length, 0), lent = ids.some(id => (CITY_ATTRACTIONS[id] || []).some(a => a.why && !a.sources));
   box.innerHTML = `<div class="cover">${cover ? shotHtml(cover.id, cover.n, '', true) : ''}<div><div><h3>${esc(title)}</h3><p>${dots(distText(tourMiles(plan)), t('journalPhotos', { n: intl('NumberFormat').format(n) }))}</p><p class="hint">${esc(t('journalSeason'))}${sparing() ? ` ${esc(t('journalLite'))}` : ''}</p><p class="hint" id="journalLost" hidden>${esc(t('journalLost'))}</p></div>${sketchHtml(title)}</div></div>` +
@@ -4384,12 +4438,13 @@ function renderCard() {
   if (!c) return;
   const top = el.querySelector('.body')?.scrollTop || 0, asked = el.querySelector('.report'), typing = asked?.contains(document.activeElement) ? document.activeElement : null,
     photo = el.querySelector('.photo'), held = ['[data-currency]', '.photo button'].find(x => document.activeElement?.matches(`#card ${x}`));
-  el.innerHTML = !here('cards') ? `${c.ice ? cardHead(t('regAN'), '') : cardHead(nameOf(POIS[c.id]), esc(placeLine(POIS[c.id])))}<div class="body">${waiting('cards')}</div>` : c.ice ? iceCard(c.ice) : c.sight ? insideCard(c.id, c.sight) : c.line ? lineCard(c.id, c.line) : c.ride != null ? rideCard(c.id, c.ride) : c.hop ? hopCard(c.id, c.hop) : isCampus(POIS[c.id]) ? campusCard(c.id) : isPort(POIS[c.id]) ? portCard(c.id) : poiCard(c.id);
+  const need = c.ice ? cards() : cards(c.id);
+  el.innerHTML = !here(need) ? `${c.ice ? cardHead(t('regAN'), '') : cardHead(nameOf(POIS[c.id]), esc(placeLine(POIS[c.id])))}<div class="body">${waiting(need)}</div>` : c.ice ? iceCard(c.ice) : c.sight ? insideCard(c.id, c.sight) : c.line ? lineCard(c.id, c.line) : c.ride != null ? rideCard(c.id, c.ride) : c.hop ? hopCard(c.id, c.hop) : isCampus(POIS[c.id]) ? campusCard(c.id) : isPort(POIS[c.id]) ? portCard(c.id) : poiCard(c.id);
   const again = el.querySelector('.photo');
   if (photo && again?.dataset.key === photo.dataset.key) again.replaceWith(photo); // the same picture stays, so that it does not blink
   el.dataset.key = c.ice ? `antarctica/${c.ice}` : `${c.id}/${c.sight || c.line || c.ride || c.hop || ''}`;
   cardPrices(el.querySelector('.body'), c.id);
-  if (here('cards') && /^https?:$/.test(location.protocol)) {
+  if (here(need) && /^https?:$/.test(location.protocol)) {
     // the weather or the exchange rates may arrive while someone is writing: the same box goes back in
     const key = `${state.lang} ${el.dataset.key}`;
     el.querySelector('.body').append(asked?.dataset.key === key ? asked : reportBox(key));
@@ -4408,6 +4463,7 @@ function openCard(id, sight = null, line = null, ride = null, hop = null, ice = 
     id = at;
   }
   state.card = { id, sight, line, ride, hop, ice };
+  seeTo(true);
   if (!ice) loadLive(id);
   if (!ice) loadWeather(id);
   loadRates();
@@ -4509,13 +4565,22 @@ let parkIds = [];
 function microParks(center) {
   return parkIds.filter(id => Math.abs(POIS[id].lat - center[0]) < 1.5 && Math.abs(POIS[id].lon - center[1]) < 2);
 }
+// The shelves with what the map shows between and around the stops: nothing from afar, on the way in what lies on the screen, near by what is drawn around its middle.
+function shelvesNear(center) {
+  const z = Math.round(state.zoom);
+  if (!center || z < 7) return [];
+  const seen = isMicro() ? p => Math.abs(p.lat - center[0]) < 2 && Math.abs(p.lon - center[1]) < 3 : engine().sees();
+  return [...new Set(STOPS.filter(seen).map(p => shelfOf(p.id)))];
+}
 // What is worth drawing around this point. The key changes only when the answer does.
 function nearby(center) {
+  const shelves = shelvesNear(center);
+  if (String(shelves) !== String(inSight)) { inSight = shelves; seeTo(); }
   const cities = center && isMicro() ? microCities(center) : [], parks = center && isMicro() ? microParks(center) : [];
   // the zone colours need explaining only when zones are near enough to see
   const zones = cities.some(id => CITY_MICRO[id] && Math.abs(CITY_MICRO[id].center[0] - center[0]) < 0.5 && Math.abs(CITY_MICRO[id].center[1] - center[1]) < 0.8);
   const unis = center && isMicro() ? shownCampuses().filter(p => !order.has(p.id) && Math.abs(p.lat - center[0]) < 1 && Math.abs(p.lon - center[1]) < 1.5) : [];
-  const ports = center && isMicro() ? PORTS.filter(p => isShown(p) && Math.abs(p.lat - center[0]) < 1 && Math.abs(p.lon - center[1]) < 1.5) : [];
+  const ports = center && isMicro() && HERE.has('routes') ? PORTS.filter(p => isShown(p) && Math.abs(p.lat - center[0]) < 1 && Math.abs(p.lon - center[1]) < 1.5) : [];
   const sights = sightsInView(), wcs = wcInView(center, cities);
   return { cities, parks, zones, unis, ports, sights, wcs, key: `${wcs.map(w => w.key)}|${cities}|${parks}|${zones}|${unis.map(p => p.id)}|${ports.map(p => p.id)}|${sights.map(s => s.a.id)}|${parks.length && [state.camps, state.travel, state.rvType, state.rvFt, state.startDate, roadsVersion]}|${insideOnTrip()}` };
 }
@@ -5316,6 +5381,7 @@ on('langSelect', 'change', e => {
   state.lang = e.target.value;
   applyLanguage();
   tripChanged();
+  if (here(inUse())) settled();
 });
 on('originBtn', 'click', () => openPicker('start'));
 on('endBtn', 'click', () => openPicker('end'));
@@ -5789,15 +5855,15 @@ document.fonts?.ready.then(() => engine().tidy());
 // Lists made from it once, and again when more has come.
 function listData() {
   sightCities = [...new Set([...Object.keys(CITY_MICRO), ...Object.keys(CITY_ATTRACTIONS)])]; // not every city has safety zones
-  clearSights = Object.entries(CITY_ATTRACTIONS).flatMap(([id, list]) => list.filter(a => a.zoom).map(a => ({ id, a })));
+  clearSights = byStop(CITY_ATTRACTIONS).flatMap(([id, list]) => list.filter(a => a.zoom).map(a => ({ id, a })));
   parkIds = Object.keys(POIS).filter(hasPark);
-  for (const [stop, list] of Object.entries(AIR.rides)) if (core.countryOf(POIS[stop]) === 'JP') for (const r of list) r.japan = flyer(r).japan = true;
-  RIDES = Object.entries(AIR.rides).flatMap(([stop, list]) => list.map((r, i) => ({ ...r, stop, i })));
+  if (HERE.has('common')) for (const [stop, list] of Object.entries(AIR.rides)) if (core.countryOf(POIS[stop]) === 'JP') for (const r of list) r.japan = flyer(r).japan = true;
+  RIDES = byStop(AIR.rides).flatMap(([stop, list]) => list.map((r, i) => ({ ...r, stop, i })));
   HOP_KEYS = Object.keys(HOPS.routes).filter(k => HOPS.routes[k].airlines.length);
 }
 // The places inside stops that a saved trip or a link names are put where they are; one we no longer have gives way to its stop.
 function settlePlaces() {
-  const now = HERE.has('cards') && [...order.keys()].some(id => POIS[id].waits), { waited, lost } = HERE.has('cards') ? core.settle() : { waited: 0 };
+  const now = [...order.keys()].some(id => POIS[id].waits && shelfCame(id)), { waited, lost } = core.settle(shelfCame);
   if (!waited) return false;
   const back = id => lost.includes(id) ? id.split('~')[0] : id;
   for (const r of lost.length ? [state, draft, ...state.trips] : []) {
@@ -5811,51 +5877,96 @@ function settlePlaces() {
   tripChanged({ fit: now });
   return true;
 }
-// More data has come: what is on the screen is drawn again with it.
-function arrived(part) {
-  if (part === 'english' && inChinese()) return renderNews();
-  listData();
-  spots = texts = landsFor = null;
-  if (part === 'routes') {
-    Object.assign(core, createCore(DATA));
-    tourTrips.clear();
-    tripChanged();
-    if ($('planDialog').open) renderPlan();
-  } else {
-    if (state.card && !state.card.ice) { loadLive(state.card.id); loadWeather(state.card.id); }
-    if (!settlePlaces()) {
-      loadTripWeather();
-      redraw();
-    }
+// More data has come, or will not: what is on the screen and made of it is drawn again. The rest of the world comes in unseen.
+function arrived(names) {
+  if (!names.length) return;
+  const came = names.filter(x => HERE.has(x)), mine = inFull(inUse()), ours = names.some(x => mine.includes(x)), roads = came.some(x => ROADS_TOO.includes(x)) && here(ROADS_TOO);
+  if (came.length) {
+    listData();
+    spots = landsFor = null;
+    texts &&= texts.map(x => came.includes(shelfOf(x.p.id)) || came.includes(english(shelfOf(x.p.id))) ? { p: x.p } : x);
   }
-  if ($('originDialog').open) renderOrigin();
-  if ($('findDialog').open) renderFind();
-  if ($('exportDialog').open) renderExport();
-  if ($('shareDialog').open) renderShare();
-  if ($('readDialog').open && !reading.file) renderRead();
-  if ($('journalDialog').open) renderJournal();
+  if (roads) { Object.assign(core, createCore(DATA)); tourTrips.clear(); }
+  if (ours && state.card && !state.card.ice) { loadLive(state.card.id); loadWeather(state.card.id); }
+  if (!settlePlaces()) {
+    if (roads) tripChanged();
+    else if (ours) { if (tap) renderTap(); loadTripWeather(); redraw(); }
+  }
+  if (roads && $('planDialog').open) renderPlan();
+  // A list that is being read is not taken away from under the finger: it is drawn again once all it waits for is here, or will not come.
+  const due = id => {
+    const parts = $(id).querySelector('[data-waits]')?.dataset.waits.split(' ');
+    return parts && (!$(id).querySelector('button') || here(parts) || lostText(parts));
+  };
+  if ($('originDialog').open && due('originBody')) renderOrigin();
+  if ($('findDialog').open && due('findBody')) renderFind();
+  if (names.some(x => inFull(ofTrip()).includes(x))) {
+    if ($('exportDialog').open) renderExport();
+    if ($('shareDialog').open) renderShare();
+    if ($('readDialog').open && !reading.file) renderRead();
+    if ($('journalDialog').open) renderJournal();
+  }
   renderNews();
+  if (here(inUse()) || lostText(inUse())) settled();
 }
-on('news', 'click', e => { if (e.target.closest('button')) location.reload(); });
-for (const x of ['online', 'offline']) addEventListener(x, () => { renderNews(); if (x === 'online') { tileErrors = 0; engine().setBase(); } });
+// Nothing is waited for any more: what has come is kept on the device, and the rest of the world is fetched, so that every place opens at once and
+// without a signal. Whoever is thrifty has to ask for it.
+const calm = () => new Promise(ok => window.requestIdleCallback ? requestIdleCallback(ok, { timeout: 2000 }) : setTimeout(ok, 50));
+function settled() {
+  if (!stocking) keepPage();
+  stock();
+}
+async function stock() {
+  const rest = () => inFull(EVERY).filter(x => !HERE.has(x) && !LOST.has(x));
+  if (stocking || thrifty() && !everything || !rest().length) return;
+  stocking = true;
+  renderKept();
+  const groups = {};
+  for (const p of STOPS) groups[shelfOf(p.id)] ||= core.continentOf(p);
+  for (const name of [...EVERY].sort((a, b) => (groups[b] === state.group) - (groups[a] === state.group))) {
+    await want(inUse());
+    if (!here([name])) { await calm(); await want([name], true); }
+  }
+  stocking = false;
+  if (rest().length) return stock(); // the language was changed on the way
+  keepPage();
+  renderKept();
+}
+on('news', 'click', e => {
+  if (!e.target.closest('button')) return;
+  if (lostText(inUse()) === 'loadingOld') return location.reload();
+  seeTo(true);
+  redraw();
+});
+for (const x of ['online', 'offline']) addEventListener(x, () => {
+  if (x === 'online') { LOST.clear(); tileErrors = 0; engine().setBase(); redraw(); if (here(inUse())) stock(); }
+  renderNews();
+  renderKept();
+});
 
 // ===================================================================== without a signal
-// The page keeps itself on the device, see sw.js.
+// The page and its data are kept on the device, see sw.js. `kept`: the parts that are, once it says so.
 async function keepPage() {
   if (!navigator.serviceWorker || !/^https?:$/.test(location.protocol)) return;
   try {
-    navigator.serviceWorker.addEventListener('message', e => { kept = !!e.data.kept; renderKept(); });
+    navigator.serviceWorker.onmessage = e => { kept = e.data.kept && new Set(e.data.parts); renderKept(); renderNews(); };
     await navigator.serviceWorker.register('sw.js');
-    (await navigator.serviceWorker.ready).active.postMessage({ version: document.querySelector('meta[name=version]').content, spare: !!navigator.connection?.saveData });
+    (await navigator.serviceWorker.ready).active.postMessage({ version: document.querySelector('meta[name=version]').content, parts: [...HERE] });
   } catch { /* the site works without it */ }
 }
 function renderKept() {
-  const apple = /iPhone|iPad/.test(navigator.userAgent) || /Macintosh/.test(navigator.userAgent) && navigator.maxTouchPoints > 1;
-  $('kept').hidden = !kept;
-  $('kept').textContent = [t('keptNote'), apple && !navigator.standalone && t('keptApple')].filter(Boolean).join(' ');
+  const apple = /iPhone|iPad/.test(navigator.userAgent) || /Macintosh/.test(navigator.userAgent) && navigator.maxTouchPoints > 1, el = $('kept');
+  const lacks = inFull(EVERY).filter(x => !kept || !kept.has(x)), size = lacks.reduce((s, x) => s + Object.values(FILES[x]).reduce((a, b) => a + b, 0), 0) / 1e3;
+  el.hidden = !kept || !kept.size;
+  el.textContent = [t(lacks.length ? 'keptPart' : 'keptNote'), apple && !navigator.standalone && t('keptApple')].filter(Boolean).join(' ');
+  if (lacks.length && navigator.onLine !== false && !sparing()) el.insertAdjacentHTML('beforeend', ` <button type="button" class="link"${stocking ? ' disabled' : ''}>${esc(t(stocking ? 'keptOn' : 'keptRest', { mb: intl('NumberFormat', { maximumFractionDigits: 1 }).format(Math.max(.1, size)) }))}</button>`);
 }
-function ended() {
-  renderNews();
-  if (HERE.has('english')) keepPage();
-}
-return { arrived, ended };
+on('kept', 'click', e => {
+  if (!e.target.closest('button')) return;
+  everything = true;
+  for (const [x, why] of [...LOST]) if (why === 'cut') LOST.delete(x);
+  if (inFull(EVERY).every(x => HERE.has(x))) keepPage(); else stock();
+});
+seeTo();
+if (here(inUse())) settled();
+return { arrived };

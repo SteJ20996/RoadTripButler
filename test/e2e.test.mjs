@@ -7,6 +7,9 @@ import { createRequire } from 'node:module';
 const { chromium } = createRequire(import.meta.url)('playwright');
 // Served from a made-up https address, as on the live site: scripts that run before a file:// page cannot see its saved state.
 const PAGE = 'https://page.test/', HTML = readFileSync(new URL('../index.html', import.meta.url), 'utf8');
+// The files with the data that the page brings in, see src/load.js.
+const PARTS = new Map(), partOf = path => { if (!PARTS.has(path)) PARTS.set(path, readFileSync(new URL(`..${path}`, import.meta.url))); return PARTS.get(path); };
+const FILES = JSON.parse(/id="data-files">(.*?)<\/script>/.exec(HTML)[1]), fileOf = name => `/parts/${Object.keys(FILES[name])[0]}`;
 const VERSION = readFileSync(new URL('../version.txt', import.meta.url), 'utf8');
 const FAKE = readFileSync(new URL('fake-google.js', import.meta.url), 'utf8');
 const D = JSON.parse(readFileSync(new URL('../data/sjrt01_full_geo_data.json', import.meta.url), 'utf8'));
@@ -35,13 +38,15 @@ const TRIP = { hello: true, shortLink: false, lang: 'zh-TW', rangeSet: false, or
 async function open(t, { state = {}, phone, locale = 'en-US', google, roads = CLOSED, weather = true, rates = true, tilesUpTo = 99, hash = '', ...more } = {}) {
   const ctx = await browser.newContext({ locale, serviceWorkers: 'block', ...(more.geo && { geolocation: more.geo, permissions: ['geolocation'] }), ...(phone ? { viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true } : { viewport: { width: 1280, height: 800 } }) });
   ctx.setDefaultTimeout(8000);
-  const page = await ctx.newPage(), errors = [], urls = [];
+  const page = await ctx.newPage(), errors = [], urls = [], data = [];
   if (more.now) await page.clock.setFixedTime(more.now);
   page.on('pageerror', e => errors.push(e.message));
   page.on('console', m => { if (m.type() === 'error' && !((more.report || more.server) && /400|429|ERR_FAILED/.test(m.text())) && !(tilesUpTo < 99 && /404/.test(m.text())) && !((!rates || more.photos) && /ERR_FAILED/.test(m.text()))) errors.push(m.text()); });
   await ctx.route(/^https?:/, r => {
     const u = r.request().url();
     if (u.split('#')[0] === PAGE) return r.fulfill({ contentType: 'text/html; charset=utf-8', body: HTML });
+    if (u.startsWith(`${PAGE}parts/`)) data.push(u.split('/').pop());
+    if (u.startsWith(`${PAGE}parts/`)) return r.fulfill({ contentType: 'application/json', body: partOf(new URL(u).pathname) });
     urls.push(u);
     if (+u.match(/arcgisonline.*\/tile\/(\d+)/)?.[1] > tilesUpTo) return r.fulfill({ status: 404 });
     if (u.startsWith(`${PAGE}photos/`)) return more.photos?.off ? r.abort() : r.fulfill({ contentType: 'image/webp', body: readFileSync(new URL(`..${new URL(u).pathname}`, import.meta.url)) });
@@ -62,13 +67,22 @@ async function open(t, { state = {}, phone, locale = 'en-US', google, roads = CL
     for (const [k, v] of [['languages', says], ['language', says?.[0] || '']]) Object.defineProperty(navigator, k, { get: () => v });
     if (saved && !localStorage.sjrt01_state) localStorage.sjrt01_state = saved;
   }, [more.says, more.saved]);
+  // These tests are about the page once all has come, also after another language is chosen or the page is opened again.
+  const full = () => page.waitForSelector('html[data-full]', { state: 'attached' }), { reload, selectOption } = page;
+  page.reload = async (...a) => { const got = await reload.apply(page, a); await full(); return got; };
+  page.selectOption = async (q, ...a) => { const got = await selectOption.call(page, q, ...a); if (/lang/i.test(q)) await full(); return got; };
   await page.goto(PAGE + hash);
   await page.waitForSelector('#dayList > *', { state: 'attached' });
+  await full();
   t.after(async () => { await ctx.close(); assert.deepEqual(errors, []); });
-  page.urls = urls;
+  Object.assign(page, { urls, data }); // `data`: the names of the files of its own that it has asked for
   return page;
 }
-const text = (page, sel) => page.locator(sel).first().innerText();
+// The days of a trip have no text to be read before they are laid out, which is a moment after their tab is opened.
+const text = async (page, sel) => {
+  if (/dayList|\.day\b|pane-trip/.test(sel)) await page.evaluate(() => new Promise(ok => requestAnimationFrame(() => requestAnimationFrame(ok))));
+  return page.locator(sel).first().innerText();
+};
 // The rows of the place list are drawn only when they come into view, a moment after they are written.
 const listed = async p => { await p.waitForFunction(() => document.querySelector('#placeList').innerText); return text(p, '#placeList'); };
 // Days in a row at one stop are one block, so a block says how many days it has.
@@ -93,7 +107,11 @@ async function useGoogle(page) {
 }
 // The page from a server of its own, for what depends on how it arrives and on the worker that keeps it. `on.page` answers for the page.
 async function serve(t, page) {
-  const on = { page: page || (r => r.end(HTML)), version: r => r.end(VERSION), asked: [] }, file = p => readFileSync(new URL(`../${p}`, import.meta.url));
+  const on = { page: page || (r => r.end(HTML)), version: r => r.end(VERSION), asked: [], part: (r, path) => {
+    r.setHeader('content-type', 'application/json');
+    r.setHeader('cache-control', 'public, max-age=31536000, immutable'); // as _headers says
+    r.end(partOf(path));
+  } }, file = p => readFileSync(new URL(`../${p}`, import.meta.url));
   const srv = createServer((q, r) => {
     const path = q.url.split('?')[0];
     on.asked.push(path);
@@ -101,6 +119,7 @@ async function serve(t, page) {
     r.setHeader('cache-control', 'public, max-age=0, must-revalidate'); // as Cloudflare sends it
     if (path === '/') return on.page(r);
     if (path === '/version.txt') return on.version(r);
+    if (path.startsWith('/parts/')) return on.part(r, path);
     if (path === '/sw.js') return r.end(file('sw.js'));
     r.statusCode = 404;
     r.end();
@@ -121,7 +140,14 @@ async function visitor(t, state, more = {}) {
   t.after(async () => { await ctx.close(); assert.deepEqual(errors, []); });
   return page;
 }
-const kept = page => page.waitForSelector('#kept:not([hidden])');
+const kept = page => page.waitForSelector('#kept:not([hidden])'), allKept = page => page.waitForFunction(() => /本站已存到這台裝置/.test(document.getElementById('kept').textContent));
+// Holds back the files that `which` names until `go()`.
+function hold(s, which) {
+  const give = s.part, waiting = [];
+  let open = false;
+  s.part = (r, path) => { if (open || !which.test(path)) give(r, path); else waiting.push(() => give(r, path)); };
+  return () => { open = true; waiting.splice(0).forEach(f => f()); };
+}
 const opts = { concurrency: 4 };
 
 test('browser', opts, async s => {
@@ -3002,7 +3028,7 @@ test('browser', opts, async s => {
       // a sight without a pin is found on the card that tells about it
       assert.match((await find('達文西')).text[0], /^米蘭.*｜.*達文西/);
       assert.match((await find('天安門')).sight[0], /天安門廣場.*北京/, 'a quarter by its name');
-      assert.equal(await p.locator('#data-english').count(), 1, 'none of this reads the English texts, which takes a phone a moment');
+      assert.ok(p.data.length > 25 && !p.data.some(f => f.includes('-en')), 'none of this needs the English texts');
       // too much is cut short, and shown when asked for
       const japan = await find('日本'), more = p.locator('#findBody [data-more=stop]');
       assert.equal(japan.stop.length, 5);
@@ -3738,14 +3764,7 @@ test('browser', opts, async s => {
       await useGoogle(p); // a second key can be tried
     }),
     s.test('the map and the plan can be used while the rest of the page is on its way', async t => {
-      const [roads, cards] = ['routes', 'cards'].map(x => HTML.indexOf(`<script type="application/json" id="data-${x}"`)), go = [];
-      const s = await serve(t, async r => {
-        r.write(HTML.slice(0, roads));
-        await new Promise(ok => go.push(ok));
-        r.write(HTML.slice(roads, cards));
-        await new Promise(ok => go.push(ok));
-        r.end(HTML.slice(cards));
-      });
+      const s = await serve(t), go = [/\/(roads|routes)\./, /\/(?!roads\.|routes\.)[^/]+$/].map(x => hold(s, x));
       const p = await visitor(t, { origin: '', selected: [], states: [] }, { serviceWorkers: 'block' });
       await p.goto(s.url, { waitUntil: 'commit' });
       await p.waitForSelector('#news:not([hidden])');
@@ -3872,13 +3891,25 @@ test('browser', opts, async s => {
       await p.click('#placeList [data-pick=nara]');
       assert.ok(await p.evaluate(() => [...document.querySelectorAll('#leafletMap .dot')].some(e => e.kept)));
       assert.equal(await p.locator('#leafletMap .pin').count(), 1, 'the first stop on an empty map is the start');
-      // the English stays as it came until it is read
-      assert.equal(await p.locator('#data-english').count(), 1);
+      // the English is not fetched until it is read
+      assert.ok(!p.data.some(f => f.includes('-en')));
       await p.selectOption('#langSelect', 'en');
       await p.fill('#placeSearch', 'Nara');
       await p.click('#placeList [data-open=nara]');
-      assert.equal(await p.locator('#data-english').count(), 0);
+      assert.ok(p.data.includes('japan-middle-en.json'));
       assert.match(await text(p, '#card'), /A thousand wild deer wander/);
+    }),
+    s.test('an RV trip near a border is not exported before the campgrounds on the other side are known', async t => {
+      const s = await serve(t), go = hold(s, /\/canada[^/]*\.json/);
+      const p = await visitor(t, { origin: 'seattle', selected: ['seattle', 'olympic'], states: [], travel: 'rv' }, { serviceWorkers: 'block' });
+      await p.goto(s.url, { waitUntil: 'commit' });
+      await p.click('#tab-trip');
+      await p.waitForSelector('#dayList .day');
+      await p.click('#tripTools [data-tool=export]');
+      await p.waitForTimeout(600);
+      assert.doesNotMatch(await p.inputValue('#exportText'), /露營/);
+      go();
+      await p.waitForFunction(() => /露營/.test(document.getElementById('exportText').value));
     }),
     s.test('choosing a start: the first tiles keep clear of the buttons above them, in every part of the world', async t => {
       for (const phone of [false, true]) {
@@ -3891,19 +3922,23 @@ test('browser', opts, async s => {
         }
       }
     }),
-    s.test('a reader of English waits for the English of the cards, not a reader of Chinese', async t => {
-      const at = HTML.indexOf('<script type="application/json" id="data-english"'), go = [];
-      const s = await serve(t, async r => { r.write(HTML.slice(0, at)); await new Promise(ok => go.push(ok)); r.end(HTML.slice(at)); });
+    s.test('a reader of English waits for the English of the cards, a reader of Chinese does not even fetch it', async t => {
       for (const [lang, wait] of [['zh-TW', null], ['en', /still loading|Loading/]]) {
+        const s = await serve(t), go = hold(s, /-en\.json/);
         const p = await visitor(t, { lang, origin: 'denver', selected: ['denver', 'yellowstone'], states: [], travel: 'rv' }, { serviceWorkers: 'block' });
         await p.goto(s.url, { waitUntil: 'commit' });
         await p.click('#tab-trip');
         await p.locator('#dayList [data-open=yellowstone]').first().click();
-        if (!wait) { await p.waitForFunction(() => document.getElementById('card').innerText.length > 1500); continue; }
+        if (!wait) {
+          await p.waitForFunction(() => document.getElementById('card').innerText.length > 1500);
+          await p.waitForSelector('html[data-full]', { state: 'attached' });
+          assert.ok(!s.asked.some(x => x.includes('-en.')));
+          continue;
+        }
         await p.waitForTimeout(600);
         assert.match(await text(p, '#card'), wait);
         for (const at of ['#card', '#pane-trip', '.leaflet-marker-pane']) assert.doesNotMatch(await text(p, at), /[\u3400-\u9fff]/, at);
-        go.forEach(ok => ok());
+        go();
         await p.waitForFunction(() => /Old Faithful/.test(document.getElementById('card').innerText));
         await p.waitForSelector('#lands');
         await p.click('#card .x');
@@ -3915,49 +3950,118 @@ test('browser', opts, async s => {
         await p.waitForSelector('#news', { state: 'hidden' });
       }
     }),
-    s.test('a connection that breaks off leaves a usable trip, and says what may be missing', async t => {
-      const s = await serve(t, r => r.end(HTML.slice(0, HTML.indexOf('id="data-cards-1"') + 5e5)));
+    s.test('a connection that breaks off leaves a usable trip, says what may be missing, and tries again when asked', async t => {
+      const s = await serve(t), give = s.part;
+      s.part = (r, path) => /\/(roads|routes)\./.test(path) ? give(r, path) : r.destroy();
       const p = await visitor(t, {}, { serviceWorkers: 'block' });
       await p.goto(s.url);
+      await p.waitForSelector('#dayList .day'); // as soon as the roads are there
       assert.ok(await p.locator('#dayList .day').count() > 2);
-      assert.match(await text(p, '#news'), /封閉與安全資訊可能不齊/);
-      await p.locator('#dayList [data-open]').first().click();
-      assert.match(await text(p, '#card'), /可能不齊/);
-      s.page = r => r.end(HTML);
+      await p.waitForFunction(() => /封閉與安全資訊可能不齊/.test(document.getElementById('news').innerText));
+      await p.locator('#dayList [data-open=zion]').first().click();
+      await p.waitForFunction(() => /可能不齊/.test(document.getElementById('card').innerText));
+      s.part = give;
+      await p.click('#news button');
+      await p.waitForSelector('#news', { state: 'hidden' });
+      assert.ok((await text(p, '#card')).length > 500);
+      assert.ok(await p.locator('#dayList .day').count() > 2);
+    }),
+    s.test('a page that is older than the site says so, and opens again as the new one', async t => {
+      const s = await serve(t), give = s.part;
+      s.part = (r, path) => { if (/\/(roads|routes)\./.test(path)) return give(r, path); r.statusCode = 404; r.end(); };
+      const p = await visitor(t, {}, { serviceWorkers: 'block' });
+      await p.goto(s.url);
+      await p.waitForFunction(() => /網站剛更新/.test(document.getElementById('news').innerText));
+      s.part = give;
       await Promise.all([p.waitForNavigation(), p.click('#news button')]);
+      await p.waitForSelector('#dayList .day');
       await p.waitForSelector('#news', { state: 'hidden' });
     }),
-    s.test('after one visit the site opens without a signal, and a new version shows at once', async t => {
-      const s = await serve(t), p = await visitor(t, {}), days = () => p.locator('#dayList .day').count(), title = () => p.title();
+    s.test('over a mobile network only what is looked at is fetched, and the rest of the world when asked for', async t => {
+      const s = await serve(t), p = await visitor(t, {}), asked = () => [...new Set(s.asked.filter(x => x.startsWith('/parts/')).map(x => x.split('/').pop().replace('.json', '')))].sort();
+      await p.addInitScript(() => Object.defineProperty(navigator, 'connection', { value: { type: 'cellular', saveData: false } }));
       await p.goto(s.url);
       await kept(p);
-      const before = await days();
+      const base = ['common', 'mexico', 'roads', 'routes', 'us-west']; // Tijuana lies on the screen beside San Diego
+      assert.deepEqual(asked(), base);
+      assert.match(await text(p, '#kept'), /這趟行程和看過的地區已存到這台裝置/);
+      // Another part of the world: its card brings it.
+      await p.click('#tab-places');
+      await p.fill('#placeSearch', '巴黎');
+      await p.click('#placeList [data-open=paris]');
+      await p.waitForFunction(() => document.getElementById('card').innerText.length > 1500);
+      assert.deepEqual(asked(), [...base, 'france'].sort());
+      // A start is found by its name without the rest of the world, and the places inside a city come when they are looked at.
+      await p.click('#card .x');
+      await p.click('#tab-trip');
+      await p.click('#originBtn');
+      await p.fill('#originSearch', '東京');
+      await p.click('#originBody [data-into=tokyo]');
+      await p.waitForFunction(() => /淺草/.test(document.getElementById('originBody').innerText));
+      assert.deepEqual(asked(), [...base, 'france', 'japan-east'].sort());
+      await p.keyboard.press('Escape');
+      await p.click('#tab-places');
+      // Without a signal it says what is not on the device, and what is there still reads.
+      await p.context().setOffline(true);
+      await p.waitForFunction(() => /看過的地區/.test(document.getElementById('news').innerText));
+      await p.fill('#placeSearch', '開普敦');
+      await p.click('#placeList [data-open=capetown]');
+      await p.waitForFunction(() => /還沒存到這台裝置/.test(document.getElementById('card').innerText));
+      await p.context().setOffline(false);
+      await p.waitForFunction(() => document.getElementById('card').innerText.length > 1500);
+      await p.click('#card .x');
+      // All of it, when asked for, and how much that is.
+      await p.click('#tab-trip');
+      const button = p.locator('#kept button');
+      assert.match(await button.innerText(), /^存下全部地區（約 \d(\.\d)? MB）$/);
+      await button.click();
+      await allKept(p);
+      assert.equal(await button.count(), 0);
+      assert.deepEqual(asked(), Object.keys(FILES).filter(x => !x.endsWith('-en')).sort());
+      // Opened again without a signal it says that all of it is there, though it has not read the rest of the world yet.
+      await p.context().setOffline(true);
+      await p.reload();
+      await p.waitForFunction(() => /目前沒有網路。行程、卡片/.test(document.getElementById('news').textContent));
+    }),
+    s.test('after one visit the site opens without a signal, and a new version shows at once', async t => {
+      const s = await serve(t), p = await visitor(t, {}), days = () => p.locator('#dayList .day').count(), give = s.part;
+      const stored = () => p.evaluate(async () => (await (await caches.open('page')).match(`${location.origin}/`)).headers.get('x-version')), parts = () => p.evaluate(async () => (await (await caches.open('parts')).keys()).map(r => new URL(r.url).pathname));
+      // A new version in which some files are not the same as before.
+      const newer = (version, ...names) => names.reduce((html, name) => html.replaceAll(fileOf(name).slice(7), `${version.slice(0, 10)}/${name}.json`), HTML).replace(VERSION.trim(), version).replace('</head>', '<meta name="fresh"></head>');
+      s.part = (r, path) => give(r, path.includes('abcdef1234') ? fileOf(path.split('/').pop().replace('.json', '')) : path);
+      await p.goto(s.url);
+      await allKept(p);
+      const before = await days(), had = await parts();
+      assert.equal(had.length, Object.entries(FILES).filter(([x]) => !x.endsWith('-en')).flatMap(([, x]) => Object.keys(x)).length);
       // The next opening only asks which version is current.
       s.asked.length = 0;
       await p.reload();
-      await kept(p);
+      await allKept(p);
       assert.deepEqual(s.asked.filter(x => x !== '/sw.js'), ['/version.txt']);
-      // A new version is there on the very next opening.
-      const next = HTML.replace(VERSION.trim(), 'abcdef123456').replace('</head>', '<meta name="fresh"></head>');
-      s.page = r => r.end(next);
+      // A new version is there on the very next opening, and brings only what is not the same.
+      s.page = r => r.end(newer('abcdef123456', 'france', 'us-west'));
       s.version = r => r.end('abcdef123456\n');
+      s.asked.length = 0;
       await p.reload();
       assert.equal(await p.locator('meta[name=fresh]').count(), 1);
-      await kept(p);
+      await allKept(p);
+      assert.deepEqual([...new Set(s.asked)].filter(x => x !== '/sw.js').sort(), ['/', '/parts/abcdef1234/france.json', '/parts/abcdef1234/us-west.json', '/version.txt']);
+      assert.equal(await stored(), 'abcdef123456');
+      assert.deepEqual((await parts()).sort(), [...had.filter(x => !/\/(france|us-west)\./.test(x)), '/parts/abcdef1234/france.json', '/parts/abcdef1234/us-west.json'].sort(), 'what is no longer needed is gone');
       // No answer in time: the kept page opens, and the newer one the time after.
       s.page = r => r.end(HTML);
       s.version = r => setTimeout(() => r.end(VERSION), 2500);
-      const from = Date.now();
+      const start = Date.now();
       await p.reload({ waitUntil: 'domcontentloaded' });
-      assert.ok(Date.now() - from < 12e3);
+      assert.ok(Date.now() - start < 12e3);
       assert.equal(await p.locator('meta[name=fresh]').count(), 1);
-      const stored = () => p.evaluate(async () => (await (await caches.open('page')).match(location.href)).headers.get('x-version'));
-      for (let i = 0; i < 60 && await stored() !== VERSION.trim(); i++) await p.waitForTimeout(100);
+      for (let i = 0; i < 80 && await stored() !== VERSION.trim(); i++) await p.waitForTimeout(100);
       assert.equal(await stored(), VERSION.trim());
       // Nobody answers at all.
       s.close();
       await p.context().setOffline(true);
       await p.reload();
+      await p.waitForSelector('html[data-full]', { state: 'attached' });
       assert.equal(await p.locator('meta[name=fresh]').count(), 0);
       assert.equal(await days(), before);
       assert.match(await text(p, '#news'), /目前沒有網路/);
@@ -3968,7 +4072,41 @@ test('browser', opts, async s => {
       // A language page leads to the app as well.
       await p.goto(`${s.url}en`);
       assert.equal(p.url(), s.url);
+      await p.waitForSelector('#dayList .day');
       assert.equal(await days(), before);
+    }),
+    s.test('a new version whose files do not come leaves what was kept as it is', async t => {
+      const s = await serve(t), p = await visitor(t, {}), give = s.part;
+      const stored = () => p.evaluate(async () => (await (await caches.open('page')).match(`${location.origin}/`)).headers.get('x-version'));
+      await p.goto(s.url);
+      await allKept(p);
+      s.page = r => r.end(HTML.replaceAll(fileOf('us-west').slice(7), 'abcdef1234/us-west.json').replace(VERSION.trim(), 'abcdef123456'));
+      s.version = r => r.end('abcdef123456\n');
+      s.part = (r, path) => path.includes('abcdef1234') ? r.destroy() : give(r, path);
+      await p.reload();
+      await p.waitForFunction(() => /可能不齊/.test(document.getElementById('news').innerText));
+      await p.waitForTimeout(500);
+      assert.equal(await stored(), VERSION.trim());
+      await p.context().setOffline(true);
+      await p.reload();
+      await p.waitForSelector('html[data-full]', { state: 'attached' });
+      await p.locator('#dayList [data-open=zion]').first().click();
+      assert.ok((await text(p, '#card')).length > 500, 'the version before, with all it had');
+      // and once they come, the new one takes its place
+      s.part = (r, path) => give(r, path.includes('abcdef1234') ? fileOf('us-west') : path);
+      await p.context().setOffline(false);
+      await p.reload();
+      await allKept(p);
+      assert.equal(await stored(), 'abcdef123456');
+    }),
+    s.test('a page kept by the script of the time before the files gives way without a gap', async t => {
+      const s = await serve(t), p = await visitor(t, {});
+      await p.goto(`${s.url}version.txt`);
+      await p.evaluate(async () => (await caches.open('page')).put(`${location.origin}/`, new Response('<title>old</title>', { headers: { 'content-type': 'text/html', 'x-version': '0123456789ab' } })));
+      await p.goto(s.url);
+      await allKept(p);
+      const now = await p.evaluate(async () => [(await (await caches.open('page')).match(`${location.origin}/`)).headers.get('x-version'), (await (await caches.open('parts')).keys()).length]);
+      assert.deepEqual(now, [VERSION.trim(), Object.values(FILES).flatMap(Object.keys).length], 'it had everything, and so does this one');
     }),
     s.test('an error on a card can be reported, and nothing written is lost when it does not go through', async t => {
       const sent = [];
@@ -4287,7 +4425,7 @@ test('browser', opts, async s => {
     }),
     s.test('the address without https leads on, with the trips saved there and without a key', async t => {
       const p = await visitor(t, null, { serviceWorkers: 'block' }), old = 'http://roadtripbutler.com/', now = 'https://roadtripbutler.com/';
-      await p.context().route(/^https?:\/\/roadtripbutler\.com\/(plain)?$/, r => r.fulfill({ contentType: 'text/html; charset=utf-8', body: r.request().url().endsWith('plain') ? '<p>' : HTML }));
+      await p.context().route(/^https?:\/\/roadtripbutler\.com\/((plain)?$|parts\/)/, r => r.request().url().includes('/parts/') ? r.fulfill({ contentType: 'application/json', body: partOf(new URL(r.request().url()).pathname) }) : r.fulfill({ contentType: 'text/html; charset=utf-8', body: r.request().url().endsWith('plain') ? '<p>' : HTML }));
       const trips = [{ origin: 'seattle', end: '', selected: ['seattle', 'rainier'], days: 2 }];
       await p.goto(`${old}plain`);
       await p.evaluate(x => { localStorage.sjrt01_state = JSON.stringify(x); localStorage.sjrt01_gmaps_key = 'secret'; }, { ...TRIP, trips });
@@ -4323,7 +4461,7 @@ test('browser', opts, async s => {
       assert.deepEqual(seen.map(x => x.cover), seen.map((_, i) => !i), 'one on the cover, before all others');
       assert.deepEqual(seen.map(x => x.lazy), seen.map((_, i) => !!i), 'only that one is fetched at once');
       for (const x of seen) {
-        const [, id, n] = x.src.match(/^photos\/(\w+?)-(l|\d)\.webp$/), from = n === 'l' ? photos[id] : more[id][n - 2];
+        const [, id, n] = x.src.match(/^photos\/(\w+?)-(l|\d)\.webp\?v=\w{8}$/), from = n === 'l' ? photos[id] : more[id][n - 2];
         assert.ok(x.told.includes(`照片：${from.by}`) && x.from === from.page, x.src);
       }
       assert.match(await text(p, `${box} .cover`), new RegExp(`照片 ${seen.length} 張`));
@@ -4339,7 +4477,7 @@ test('browser', opts, async s => {
       assert.deepEqual(await canyon.locator('.official a').evaluateAll(l => l.map(a => a.href)), JSON.parse(readFileSync(new URL('../data/photos.json', import.meta.url), 'utf8')).elsewhere.ac.map(x => x.url));
       assert.equal(await p.locator(`${box} .official`).count(), 1);
       assert.equal(photos.mv.terms, 'own');
-      assert.deepEqual(seen.filter(x => x.src === 'photos/mv-l.webp').map(x => [x.told, x.from ?? null]), [['照片：RoadTrip Butler', null]]);
+      assert.deepEqual(seen.filter(x => x.src.startsWith('photos/mv-l.webp')).map(x => [x.told, x.from ?? null]), [['照片：RoadTrip Butler', null]]);
       // The menu leads to a day and names the one in view; a photo opens large over the journal and says its terms.
       const days = await p.$$eval('#journalJump option', l => l.map(o => o.value)), last = days.at(-1);
       assert.equal(days.length, await p.locator(`${box} .leaf`).count());
@@ -4350,7 +4488,7 @@ test('browser', opts, async s => {
       await p.waitForFunction(x => document.querySelector('#journalJump').value === x, at);
       await one.click();
       await p.waitForFunction(() => document.querySelector('#photoDialog img')?.naturalWidth);
-      assert.equal(await p.getAttribute('#photoDialog img', 'src'), `photos/${id}-${n + 1}.webp`);
+      assert.equal((await p.getAttribute('#photoDialog img', 'src')).split('?')[0], `photos/${id}-${n + 1}.webp`);
       assert.match(await text(p, '#photoDialog .told'), /照片：NPS.*美國政府作品，公有領域/s);
       await p.keyboard.press('Escape');
       assert.ok(await p.isHidden('#photoDialog') && await p.isVisible('#journalDialog'), 'only the photo closes');
@@ -4376,7 +4514,7 @@ test('browser', opts, async s => {
       const saver = await open(t, { phone: true, state });
       await saver.evaluate(() => Object.defineProperty(navigator, 'connection', { value: { saveData: true } }));
       await saver.evaluate(() => document.querySelector('[data-tool=journal]').click());
-      assert.deepEqual((await saver.$$eval(`${box} .shot img`, l => l.map(e => e.getAttribute('src')))).sort(), ['bryce', 'gc', 'lv', 'zion'].map(x => `photos/${x}.webp`));
+      assert.deepEqual((await saver.$$eval(`${box} .shot img`, l => l.map(e => e.getAttribute('src').split('?')[0]))).sort(), ['bryce', 'gc', 'lv', 'zion'].map(x => `photos/${x}.webp`));
       assert.match(await text(saver, `${box} .cover`), /data saver is on/);
       const p = await opened({ photos: { off: true } });
       await p.waitForSelector(`${box} .cover .shot.lost`, { state: 'attached' });
@@ -4393,7 +4531,7 @@ test('browser', opts, async s => {
       assert.equal(await p.locator('#journalBody h4').count(), 2, 'the pier is no stop of its own');
     }),
     s.test('a photo comes with the card and opens large', async t => {
-      const seen = p => p.urls.filter(u => u.includes('/photos/')).map(u => u.split('/').pop()), box = '#card .photo', big = '#photoDialog img';
+      const seen = p => p.urls.filter(u => u.includes('/photos/')).map(u => u.split('/').pop().split('?')[0]), box = '#card .photo', big = '#photoDialog img';
       const show = async (p, id, typed) => { await p.click('#tab-places'); await p.fill('#placeSearch', typed); await p.click(`#placeList [data-open=${id}]`); };
       const loaded = (p, sel) => p.waitForFunction(x => document.querySelector(x)?.naturalWidth, sel);
       const { photos, elsewhere } = JSON.parse(readFileSync(new URL('../data/photos.json', import.meta.url), 'utf8'));
