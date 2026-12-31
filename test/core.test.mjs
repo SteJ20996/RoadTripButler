@@ -2929,19 +2929,23 @@ test('a sight, a quarter or a photo spot can be the start, a stop or the end of 
 });
 
 test('the public toilets of a city come from one source, lie in the city and never carry a code', () => {
-  const { days, hours, cities } = JSON.parse(read('data/toilets.json')), page = pageData(read('index.html')), core = createCore(page);
-  for (const from of ['osm', 'nyc']) assert.match(days[from], /^20\d\d-\d\d-\d\d$/);
+  const { from: lists, hours, cities } = JSON.parse(read('data/toilets.json')), page = pageData(read('index.html')), core = createCore(page);
+  for (const [k, l] of Object.entries(lists)) {
+    assert.match(l.day, /^20\d\d-\d\d-\d\d$/, k);
+    for (const { title, url } of [l, ...k === 'osm' || k === 'nyc' ? [] : [l.terms]]) assert.ok(title && url.startsWith('https://'), `${k}: who made the list and under what terms`);
+  }
+  assert.deepEqual(Object.keys(lists).sort(), [...new Set(Object.values(cities).map(c => c.from))].sort());
   assert.equal(new Set(hours).size, hours.length);
   assert.ok(Object.keys(cities).length >= 100 && cities.nyc.list.length > 900);
   for (const [id, { from, at, list }] of Object.entries(cities)) {
     assert.ok(page.POIS[id], id);
-    assert.equal(from, id === 'nyc' ? 'nyc' : 'osm', id);
+    assert.ok(lists[from] && (from === 'osm' || from === id), `${id}: a list of its own, or OpenStreetMap, never both`);
     assert.ok(list.length > 0, id);
     for (const [north, east, bits, when = 0, name = '', cost = '', ...more] of list) {
       const to = `${id} ${name}`, spot = { lat: at[0] + north / 1e5, lon: at[1] + east / 1e5 };
       assert.ok(core.straightMiles(page.POIS[id], spot) < 40, to);
       assert.ok(Number.isInteger(bits) && bits >= 0 && bits < 512 && (bits >> 2 & 3) < 3, to);
-      assert.ok(when >= 0 && when <= hours.length && typeof name === 'string' && name.length <= (from === 'nyc' ? 90 : 44) && !more.length, to);
+      assert.ok(when >= 0 && when <= hours.length && typeof name === 'string' && name.length <= (from === 'osm' ? 44 : 90) && !more.length, to);
       assert.match(cost, /^$|^[A-Z]{3} \d+(\.\d+)?$/, to);
       assert.doesNotMatch(name, /\b(pass)?code\b|密[碼码]|暗証|비밀번호|clave|contraseña|senha|كلمة/i, to);
       assert.ok(!cost || (bits >> 2 & 3) === 2, `${to}: a price, but not marked as paid`);
