@@ -16400,6 +16400,2546 @@
     ],
     "foods": []
    }
+  },
+  "raleigh": {
+   "micro": {
+    "center": [
+     35.7804,
+     -78.6391
+    ],
+    "zoom": 12,
+    "zones": [
+     {
+      "name": "費耶特維爾街與倉庫區 Fayetteville St & Warehouse District",
+      "tier": "safe",
+      "score": 90,
+      "grade": "A+",
+      "note": "走路到博物館和餐廳；2026 年 8 月這條街的夜店有四人中槍",
+      "hotels": "Raleigh Marriott City Center / Residence Inn Raleigh Downtown",
+      "coords": [
+       [
+        35.7803,
+        -78.648
+       ],
+       [
+        35.7803,
+        -78.6386
+       ],
+       [
+        35.7715,
+        -78.6386
+       ],
+       [
+        35.7715,
+        -78.648
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Downtown Raleigh Hotels (visitRaleigh)",
+        "url": "https://www.visitraleigh.com/places-to-stay/downtown-raleigh-hotels/"
+       },
+       {
+        "title": "Fayetteville Street (visitRaleigh)",
+        "url": "https://www.visitraleigh.com/plan-a-trip/cities-and-towns/raleigh/downtown-raleigh/fayetteville-street/"
+       },
+       {
+        "title": "Raleigh Travel Guide (AAA, 2026)",
+        "url": "https://www.aaa.com/tripcanvas/article/raleigh-travel-guide-CM1481"
+       },
+       {
+        "title": "4 injured in shooting at downtown Raleigh nightclub (ABC11, 8/2026)",
+        "url": "https://abc11.com/post/4-injured-shooting-inside-downtown-raleigh-nightclub-police-say/19722819/"
+       }
+      ],
+      "checked": "2026-12-31"
+     },
+     {
+      "name": "北丘區 North Hills (Midtown)",
+      "tier": "safe",
+      "score": 88,
+      "grade": "A",
+      "note": "露天步行商區，餐廳、戲院和飯店走路就到，開車進城方便",
+      "hotels": "Renaissance Raleigh North Hills Hotel / AC Hotel Raleigh North Hills",
+      "coords": [
+       [
+        35.8425,
+        -78.6485
+       ],
+       [
+        35.8425,
+        -78.6355
+       ],
+       [
+        35.8315,
+        -78.6355
+       ],
+       [
+        35.8315,
+        -78.6485
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Midtown Raleigh Hotels (visitRaleigh)",
+        "url": "https://www.visitraleigh.com/places-to-stay/midtown-raleigh-hotels/"
+       },
+       {
+        "title": "Midtown Raleigh (visitRaleigh)",
+        "url": "https://www.visitraleigh.com/plan-a-trip/cities-and-towns/raleigh/midtown-raleigh/"
+       },
+       {
+        "title": "Raleigh Travel Guide (AAA, 2026)",
+        "url": "https://www.aaa.com/tripcanvas/article/raleigh-travel-guide-CM1481"
+       }
+      ],
+      "checked": "2026-12-31"
+     },
+     {
+      "name": "格倫伍德南深夜 Glenwood South, late at night",
+      "tier": "warn",
+      "score": 54,
+      "grade": "C",
+      "note": "酒吧街，2026 年 1 月和七月都在凌晨 1:00 到 3:00 之間有人中槍",
+      "advice": "吃飯喝酒可以，過了午夜就叫車離開，遇到打架馬上走開",
+      "coords": [
+       [
+        35.7895,
+        -78.6505
+       ],
+       [
+        35.7895,
+        -78.644
+       ],
+       [
+        35.7815,
+        -78.644
+       ],
+       [
+        35.7815,
+        -78.6505
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Raleigh Police Investigating Multiple Shootings (City of Raleigh, 7/2026)",
+        "url": "https://content.govdelivery.com/accounts/NCRALEIGH/bulletins/41f296a"
+       },
+       {
+        "title": "Uninvolved bystander shot on Glenwood Avenue after fight (WRAL, 1/2026)",
+        "url": "https://www.wral.com/news/local/uninvolved-person-shot-altercation-glenwood-ave-jan-2026/"
+       },
+       {
+        "title": "Raleigh officials say downtown security measures are working (INDY Week)",
+        "url": "https://indyweek.com/news/raleigh-officials-say-downtown-security-measures-are-working/"
+       }
+      ],
+      "checked": "2026-12-31"
+     },
+     {
+      "name": "摩爾廣場與公車總站 Moore Square & GoRaleigh Station",
+      "tier": "warn",
+      "score": 48,
+      "grade": "C-",
+      "note": "2026 年 8 月警方公布販毒調查，35 人被捕，點名廣場和公車站",
+      "advice": "白天逛完就走，天黑後別在廣場和車站逗留，別理兜售",
+      "coords": [
+       [
+        35.7796,
+        -78.638
+       ],
+       [
+        35.7796,
+        -78.6325
+       ],
+       [
+        35.775,
+        -78.6325
+       ],
+       [
+        35.775,
+        -78.638
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Joint ALE and RPD Investigation in Moore Square, 35 arrests (NC DPS, 8/2026)",
+        "url": "https://www.ncdps.gov/news/press-releases/2026/08/19/joint-ale-and-rpd-investigation-targets-illegal-activity-moore-square-yields-35-arrests"
+       }
+      ],
+      "checked": "2026-12-31"
+     }
+    ],
+    "viral": [
+     {
+      "name": "州議會大廈正面 State Capitol",
+      "lat": 35.7796,
+      "lon": -78.63915
+     },
+     {
+      "name": "迪克斯公園天際線 Dix Park",
+      "lat": 35.77083,
+      "lon": -78.66028
+     }
+    ],
+    "foods": []
+   }
+  },
+  "richmond": {
+   "micro": {
+    "center": [
+     37.5385,
+     -77.4336
+    ],
+    "zoom": 12,
+    "zones": [
+     {
+      "name": "藝術區與富蘭克林街 Arts District & W Franklin St",
+      "tier": "safe",
+      "score": 88,
+      "grade": "A",
+      "note": "藝廊、餐廳和老飯店，走路到議會大廈，開車到美術館約 10 分鐘",
+      "hotels": "Quirk Hotel Richmond / The Jefferson Hotel",
+      "coords": [
+       [
+        37.5472,
+        -77.449
+       ],
+       [
+        37.5472,
+        -77.4375
+       ],
+       [
+        37.5395,
+        -77.4375
+       ],
+       [
+        37.5395,
+        -77.449
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Hotels (Visit Richmond VA)",
+        "url": "https://www.visitrichmondva.com/hotels/"
+       },
+       {
+        "title": "Arts District (Visit Richmond VA)",
+        "url": "https://www.visitrichmondva.com/about/neighborhoods/arts-district/"
+       },
+       {
+        "title": "Trendy Neighborhood Guide to Richmond (Virginia Tourism)",
+        "url": "https://www.virginia.org/blog/post/trendy-neighborhood-guide-richmond-virginia/"
+       },
+       {
+        "title": "Best neighborhoods in Richmond (Lonely Planet)",
+        "url": "https://www.lonelyplanet.com/articles/best-neighborhoods-in-richmond-virginia"
+       },
+       {
+        "title": "Where to Stay in Richmond, VA (Treksplorer)",
+        "url": "https://www.treksplorer.com/where-to-stay-in-richmond-va-usa/"
+       }
+      ],
+      "checked": "2026-12-31"
+     },
+     {
+      "name": "博物館區與史考特區 Museum District & Scott's Addition",
+      "tier": "safe",
+      "score": 86,
+      "grade": "A",
+      "note": "美術館、凱瑞鎮小店和啤酒廠都在附近，路邊好停車",
+      "hotels": "The Boulevard Inn / Courtyard Richmond Scott's Addition",
+      "coords": [
+       [
+        37.5715,
+        -77.487
+       ],
+       [
+        37.5715,
+        -77.4685
+       ],
+       [
+        37.5515,
+        -77.4685
+       ],
+       [
+        37.5515,
+        -77.487
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Trendy Neighborhood Guide to Richmond (Virginia Tourism)",
+        "url": "https://www.virginia.org/blog/post/trendy-neighborhood-guide-richmond-virginia/"
+       },
+       {
+        "title": "Best neighborhoods in Richmond (Lonely Planet)",
+        "url": "https://www.lonelyplanet.com/articles/best-neighborhoods-in-richmond-virginia"
+       },
+       {
+        "title": "Museum District (Visit Richmond VA)",
+        "url": "https://www.visitrichmondva.com/about/neighborhoods/museum-district/"
+       },
+       {
+        "title": "Scott's Addition (Visit Richmond VA)",
+        "url": "https://www.visitrichmondva.com/about/neighborhoods/scotts-addition/"
+       },
+       {
+        "title": "Where to Stay in Richmond, VA (Treksplorer)",
+        "url": "https://www.treksplorer.com/where-to-stay-in-richmond-va-usa/"
+       }
+      ],
+      "checked": "2026-12-31"
+     },
+     {
+      "name": "肖科谷酒吧街深夜 Shockoe Bottom bars, late at night",
+      "tier": "warn",
+      "score": 54,
+      "grade": "C",
+      "note": "2026 年 2 月凌晨北 18 街槍擊，兩死七傷；警方加派夜間巡邏",
+      "advice": "白天逛市場和愛倫坡博物館沒問題，酒吧打烊前就叫車離開",
+      "coords": [
+       [
+        37.5368,
+        -77.4295
+       ],
+       [
+        37.5368,
+        -77.4235
+       ],
+       [
+        37.5315,
+        -77.4235
+       ],
+       [
+        37.5315,
+        -77.4295
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Police chief on mass shooting in Shockoe Bottom (WTVR, 2/2026)",
+        "url": "https://www.wtvr.com/news/local-news/police-chief-rick-edwards-richmond-mass-shooting-shokoe-bottom-feb-21-2026"
+       },
+       {
+        "title": "Leaders detail new safety plans for Shockoe Bottom (WTVR, 3/2026)",
+        "url": "https://www.wtvr.com/news/local-news/shockoe-bottom-safety-plans-march-19-2026"
+       },
+       {
+        "title": "Shockoe Bottom gun violence surges early in 2026 (Axios, 2/2026)",
+        "url": "https://www.axios.com/local/richmond/2026/02/26/shockoe-bottom-gun-violence-2026-richmond-police-data"
+       }
+      ],
+      "checked": "2026-12-31"
+     }
+    ],
+    "viral": [
+     {
+      "name": "利比山公園俯瞰河灣 Libby Hill Park",
+      "lat": 37.52652,
+      "lon": -77.41747
+     },
+     {
+      "name": "貝爾島人行橋 Belle Isle Bridge",
+      "lat": 37.53429,
+      "lon": -77.44945
+     }
+    ],
+    "foods": []
+   }
+  },
+  "puebla": {
+   "micro": {
+    "center": [
+     19.0433,
+     -98.1983
+    ],
+    "zoom": 12,
+    "zones": [
+     {
+      "name": "老城主教座堂一帶 Old town around the cathedral",
+      "tier": "safe",
+      "score": 89,
+      "grade": "A",
+      "note": "博物館和餐廳走路就到，老宅飯店多；深夜別走沒人的小街",
+      "hotels": "Cartesiano Boutique & Wellness Hotel / Quinta Real Puebla",
+      "coords": [
+       [
+        19.0463,
+        -98.2035
+       ],
+       [
+        19.0463,
+        -98.1905
+       ],
+       [
+        19.0375,
+        -98.1905
+       ],
+       [
+        19.0375,
+        -98.2035
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Guía de Viaje (Visit Puebla)",
+        "url": "https://visitpuebla.mx/travel-guide"
+       },
+       {
+        "title": "15 Best Hotels in Puebla Mexico 2026 (Let's Travel to Mexico)",
+        "url": "https://letstraveltomexico.com/best-hotels-in-puebla/"
+       },
+       {
+        "title": "Best hotels in Puebla (The Hotel Guru)",
+        "url": "https://thehotelguru.com/best-hotels-in/mexico/puebla"
+       },
+       {
+        "title": "Where to Stay in Puebla (360 Nations, 2026)",
+        "url": "https://360nations.com/north-america/mexico/cities/puebla/where-to-stay.html"
+       },
+       {
+        "title": "Is Puebla Safe? (Travel Safe Abroad, 2026)",
+        "url": "https://www.travelsafe-abroad.com/mexico/puebla/"
+       }
+      ],
+      "checked": "2026-12-31"
+     },
+     {
+      "name": "喬盧拉金字塔周邊 Cholula, around the pyramid",
+      "tier": "safe",
+      "score": 87,
+      "grade": "A",
+      "note": "小鎮廣場、市場和金字塔走路就到，開車到老城約 20 到 40 分鐘",
+      "hotels": "Estrella de Belem B&B and Spa / Quinta Luna",
+      "coords": [
+       [
+        19.068,
+        -98.3125
+       ],
+       [
+        19.068,
+        -98.2985
+       ],
+       [
+        19.0545,
+        -98.2985
+       ],
+       [
+        19.0545,
+        -98.3125
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Where to Stay in Cholula (Northabroad)",
+        "url": "https://northabroad.com/where-to-stay-cholula/"
+       },
+       {
+        "title": "15 Best Hotels in Puebla Mexico 2026 (Let's Travel to Mexico)",
+        "url": "https://letstraveltomexico.com/best-hotels-in-puebla/"
+       },
+       {
+        "title": "Where to Stay in Puebla (360 Nations, 2026)",
+        "url": "https://360nations.com/north-america/mexico/cities/puebla/where-to-stay.html"
+       }
+      ],
+      "checked": "2026-12-31"
+     },
+     {
+      "name": "五月五日街北段 Av. 5 de Mayo, north of 8 Poniente",
+      "tier": "warn",
+      "score": 60,
+      "grade": "C+",
+      "note": "2026 年 5 月 Centro Joyero 銀樓遭持槍搶劫；12 月 26 日追搶匪時有人開槍",
+      "advice": "人多時看好手機和包包，別戴貴重首飾，天黑後往廣場方向走",
+      "coords": [
+       [
+        19.054,
+        -98.2
+       ],
+       [
+        19.054,
+        -98.1925
+       ],
+       [
+        19.0472,
+        -98.1925
+       ],
+       [
+        19.0472,
+        -98.2
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Asalto en el Centro Joyero de Puebla (N+, 5/2026)",
+        "url": "https://www.nmas.com.mx/puebla/asalto-centro-joyero-puebla-robo-joyeria-calle-5-mayo-deja-dos-detenidos-centro-historico/"
+       },
+       {
+        "title": "Sujeto que disparó al aire en el Centro Histórico (N+, 12/2026)",
+        "url": "https://www.nmas.com.mx/puebla/seguridad/militar-retirado-disparos-corredor-5-de-mayo-plaza-victoria-centro-historico-ssp-puebla/"
+       },
+       {
+        "title": "Caen siete integrantes de Los Keos (N+)",
+        "url": "https://www.nmas.com.mx/puebla/siete-detenidos-banda-los-keos-por-robo-y-narcomenudeo-en-centro-historico-de-puebla/"
+       }
+      ],
+      "checked": "2026-12-31"
+     },
+     {
+      "name": "安赫洛波利斯酒吧深夜 Isla de Angelópolis bars at night",
+      "tier": "warn",
+      "score": 48,
+      "grade": "C-",
+      "note": "2026 年 2 月 14 日凌晨酒吧外槍擊，三死；四月一週內四起領錢後被搶",
+      "advice": "晚上別待到酒吧散場，在店裡叫好車再出來；白天在商場裡領錢",
+      "coords": [
+       [
+        19.0385,
+        -98.237
+       ],
+       [
+        19.0385,
+        -98.2275
+       ],
+       [
+        19.0295,
+        -98.2275
+       ],
+       [
+        19.0295,
+        -98.237
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Balacera frente a Bar Sala de Despecho deja 3 muertos (UnoTV, 2/2026)",
+        "url": "https://www.unotv.com/estados/puebla/balacera-frente-a-bar-sala-de-despecho-deja-3-muertos-detienen-a-4-en-puebla/"
+       },
+       {
+        "title": "Tres exmilitares heridos tras violento asalto en Puebla (UnoTV, 4/2026)",
+        "url": "https://www.unotv.com/estados/puebla/tres-exmilitares-heridos-tras-violento-asalto-en-puebla/"
+       },
+       {
+        "title": "Proponen botones de pánico en bares de Puebla (Infobae, 2/2026)",
+        "url": "https://www.infobae.com/mexico/2026/02/26/proponen-botones-de-panico-obligatorios-en-bares-de-puebla-tras-ataque-en-sala-de-despecho/"
+       }
+      ],
+      "checked": "2026-12-31"
+     }
+    ],
+    "viral": [
+     {
+      "name": "廣場上看主教座堂 Zócalo de Puebla",
+      "lat": 19.04358,
+      "lon": -98.19813
+     },
+     {
+      "name": "金字塔頂的雷梅迪奧斯聖母堂 Santuario de los Remedios",
+      "lat": 19.0575,
+      "lon": -98.30194
+     }
+    ],
+    "foods": []
+   }
+  },
+  "belohorizonte": {
+   "micro": {
+    "center": [
+     -19.9322,
+     -43.9381
+    ],
+    "zoom": 12,
+    "zones": [
+     {
+      "name": "盧爾德斯區 Lourdes",
+      "tier": "safe",
+      "score": 89,
+      "grade": "A",
+      "note": "安靜的住宅區，餐廳多，走路到自由廣場；晚上去老市中心叫車",
+      "hotels": "Fasano Belo Horizonte / Mercure Belo Horizonte Lourdes",
+      "coords": [
+       [
+        -19.9275,
+        -43.949
+       ],
+       [
+        -19.9275,
+        -43.9402
+       ],
+       [
+        -19.9385,
+        -43.9402
+       ],
+       [
+        -19.9385,
+        -43.949
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Onde ficar em Belo Horizonte (360meridianos)",
+        "url": "https://www.360meridianos.com/dica/onde-ficar-em-belo-horizonte"
+       },
+       {
+        "title": "Onde ficar em Belo Horizonte (Melhores Destinos)",
+        "url": "https://guia.melhoresdestinos.com.br/onde-ficar-em-belo-horizonte-hoteis.html"
+       },
+       {
+        "title": "Onde ficar em Belo Horizonte (Travel.com.br, 11/2026)",
+        "url": "https://travel.com.br/belo-horizonte/onde-ficar/"
+       },
+       {
+        "title": "The 10 best things to do in Belo Horizonte (Lonely Planet)",
+        "url": "https://www.lonelyplanet.com/articles/top-things-to-do-in-belo-horizonte"
+       }
+      ],
+      "checked": "2026-12-31"
+     },
+     {
+      "name": "薩瓦西區 Savassi",
+      "tier": "safe",
+      "score": 87,
+      "grade": "A",
+      "note": "飯店和酒吧最多；2026 年上半年這裡手機失竊也多，走路別拿在手上",
+      "hotels": "Holiday Inn Belo Horizonte Savassi / Radisson Blu Belo Horizonte",
+      "coords": [
+       [
+        -19.931,
+        -43.9392
+       ],
+       [
+        -19.931,
+        -43.928
+       ],
+       [
+        -19.942,
+        -43.928
+       ],
+       [
+        -19.942,
+        -43.9392
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Onde ficar em Belo Horizonte (360meridianos)",
+        "url": "https://www.360meridianos.com/dica/onde-ficar-em-belo-horizonte"
+       },
+       {
+        "title": "Onde ficar em Belo Horizonte (Melhores Destinos)",
+        "url": "https://guia.melhoresdestinos.com.br/onde-ficar-em-belo-horizonte-hoteis.html"
+       },
+       {
+        "title": "Onde ficar em Belo Horizonte (Travel.com.br, 11/2026)",
+        "url": "https://travel.com.br/belo-horizonte/onde-ficar/"
+       },
+       {
+        "title": "Gangue da Maçã: ação contra roubos de celulares em BH (Metrópoles, 12/2026)",
+        "url": "https://www.metropoles.com/minas-gerais/gangue-da-maca-acao-contra-roubos-de-celulares-em-bh-apreende-menor"
+       },
+       {
+        "title": "Jovem visita luzes da Praça da Liberdade e flagra roubo (Estado de Minas, 12/2026)",
+        "url": "https://www.em.com.br/gerais/2026/12/7560795-jovem-visita-luzes-da-praca-da-liberdade-e-flagra-roubo.html"
+       }
+      ],
+      "checked": "2026-12-31"
+     },
+     {
+      "name": "巴士總站到九月七日廣場 Bus station to Praça Sete at night",
+      "tier": "warn",
+      "score": 54,
+      "grade": "C",
+      "note": "2026 年 7 月 28 日晚上有人在車站旁被刺傷搶劫，11 月 18 日凌晨大道上又有人被打搶手機",
+      "advice": "白天逛沒問題，看好手機；天黑後別走路穿過，叫車到門口",
+      "coords": [
+       [
+        -19.9115,
+        -43.9455
+       ],
+       [
+        -19.9115,
+        -43.9335
+       ],
+       [
+        -19.9205,
+        -43.9335
+       ],
+       [
+        -19.9205,
+        -43.9455
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Casal esfaqueia homem e rouba R$ 1,2 mil perto da Rodoviária (Estado de Minas, 7/2026)",
+        "url": "https://www.em.com.br/gerais/2026/07/7469826-casal-esfaqueia-homem-e-rouba-rs-12-mil-perto-da-rodoviaria-de-bh.html"
+       },
+       {
+        "title": "Trio agride e rouba celular de homem no Centro de BH (Estado de Minas, 11/2026)",
+        "url": "https://www.em.com.br/gerais/2026/11/7540771-trio-agride-e-rouba-celular-de-homem-no-centro-de-bh.html"
+       },
+       {
+        "title": "Gangue da Maçã: ação contra roubos de celulares em BH (Metrópoles, 12/2026)",
+        "url": "https://www.metropoles.com/minas-gerais/gangue-da-maca-acao-contra-roubos-de-celulares-em-bh-apreende-menor"
+       },
+       {
+        "title": "Onde ficar em Belo Horizonte (360meridianos)",
+        "url": "https://www.360meridianos.com/dica/onde-ficar-em-belo-horizonte"
+       },
+       {
+        "title": "Onde ficar em Belo Horizonte (Melhores Destinos)",
+        "url": "https://guia.melhoresdestinos.com.br/onde-ficar-em-belo-horizonte-hoteis.html"
+       }
+      ],
+      "checked": "2026-12-31"
+     }
+    ],
+    "viral": [
+     {
+      "name": "曼加貝拉斯觀景台 Mirante do Mangabeiras",
+      "lat": -19.95091,
+      "lon": -43.9128
+     },
+     {
+      "name": "潘普利亞教堂的藍白瓷磚牆 Igreja da Pampulha",
+      "lat": -19.85829,
+      "lon": -43.97893
+     }
+    ],
+    "foods": []
+   }
+  },
+  "liverpool": {
+   "micro": {
+    "center": [
+     53.4049,
+     -2.989
+    ],
+    "zoom": 12,
+    "zones": [
+     {
+      "name": "皇家阿爾伯特碼頭與河岸 Royal Albert Dock and waterfront",
+      "tier": "safe",
+      "score": 90,
+      "grade": "A+",
+      "note": "指南推薦第一次來和帶小孩的人住這裡，博物館、渡輪都走路到",
+      "hotels": "Pullman Liverpool / Malmaison Liverpool",
+      "coords": [
+       [
+        53.4095,
+        -3.0
+       ],
+       [
+        53.4095,
+        -2.9885
+       ],
+       [
+        53.395,
+        -2.9885
+       ],
+       [
+        53.395,
+        -3.0
+       ]
+      ],
+      "sources": [
+       {
+        "title": "The Hotel Guru: Where to stay in Liverpool",
+        "url": "https://www.thehotelguru.com/en-gb/where-to-stay/liverpool"
+       },
+       {
+        "title": "VisitLiverpool: Waterfront",
+        "url": "https://www.visitliverpool.com/explore/liverpool-city-centre/waterfront/"
+       },
+       {
+        "title": "Avanti West Coast: Where to stay in Liverpool",
+        "url": "https://www.avantiwestcoast.co.uk/travel-information/destinations/trains-to-liverpool/where-to-stay-in-liverpool"
+       }
+      ],
+      "checked": "2026-12-31"
+     },
+     {
+      "name": "喬治亞區與希望街 Georgian Quarter and Hope Street",
+      "tier": "safe",
+      "score": 88,
+      "grade": "A",
+      "note": "石板街、老排屋和兩座大教堂，餐廳、劇院與音樂廳都在希望街上",
+      "hotels": "Hope Street Hotel / 2 Blackburne Terrace",
+      "coords": [
+       [
+        53.4043,
+        -2.9752
+       ],
+       [
+        53.4043,
+        -2.963
+       ],
+       [
+        53.396,
+        -2.963
+       ],
+       [
+        53.396,
+        -2.9752
+       ]
+      ],
+      "sources": [
+       {
+        "title": "VisitLiverpool: Georgian Quarter",
+        "url": "https://www.visitliverpool.com/explore/liverpool-city-centre/georgian-quarter/"
+       },
+       {
+        "title": "The Broke Backpacker: Where to stay in Liverpool",
+        "url": "https://www.thebrokebackpacker.com/where-to-stay-in-liverpool-england/"
+       }
+      ],
+      "checked": "2026-12-31"
+     },
+     {
+      "name": "康瑟特廣場夜店區（夜裡） Concert Square area late at night",
+      "tier": "warn",
+      "score": 48,
+      "grade": "C-",
+      "note": "2026 年 4 月、十月都有年輕人深夜在這幾條街無故被打，重傷送醫",
+      "advice": "白天逛街吃飯沒問題；半夜後別逗留，遇爭吵就走開，直接叫車",
+      "coords": [
+       [
+        53.4056,
+        -2.9855
+       ],
+       [
+        53.4056,
+        -2.9768
+       ],
+       [
+        53.4004,
+        -2.9768
+       ],
+       [
+        53.4004,
+        -2.9855
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Birkenhead News: Man sought following serious assault in Concert Square (October 2026)",
+        "url": "https://www.birkenhead.news/man-sought-following-serious-assault-in-liverpool-city-centre/"
+       },
+       {
+        "title": "Brit Brief: CCTV appeal after unprovoked attack on Slater Street (June 2026)",
+        "url": "https://www.britbrief.co.uk/crime/police/cctv-appeal-after-unprovoked-attack-near-spanish-caravan.html"
+       },
+       {
+        "title": "Liverpool Express: New licensing proposals (November 2026)",
+        "url": "https://liverpoolexpress.co.uk/liverpool-residents-to-have-say-on-new-midnight-licensing-proposals/"
+       }
+      ],
+      "checked": "2026-12-31"
+     }
+    ],
+    "viral": [
+     {
+      "name": "披頭四雕像與三女神 Pier Head",
+      "lat": 53.40451,
+      "lon": -2.9964
+     },
+     {
+      "name": "索爾特豪斯碼頭看紅磚倉庫 Salthouse Dock",
+      "lat": 53.4005,
+      "lon": -2.98971
+     }
+    ],
+    "foods": []
+   }
+  },
+  "cardiff": {
+   "micro": {
+    "center": [
+     51.4814,
+     -3.18
+    ],
+    "zoom": 12,
+    "zones": [
+     {
+      "name": "卡地夫灣水岸 Cardiff Bay waterfront",
+      "tier": "safe",
+      "score": 90,
+      "grade": "A+",
+      "note": "旅遊局推薦的湖畔區，餐廳、劇院和議會都走得到，火車公車進城很快",
+      "hotels": "voco St. David's / Future Inn Cardiff Bay",
+      "coords": [
+       [
+        51.4688,
+        -3.1725
+       ],
+       [
+        51.4688,
+        -3.1565
+       ],
+       [
+        51.458,
+        -3.1565
+       ],
+       [
+        51.458,
+        -3.1725
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Visit Cardiff: Cardiff Bay",
+        "url": "https://www.visitcardiff.com/discover/neighbourhoods/cardiff-bay/"
+       },
+       {
+        "title": "Plum Guide: Where to stay in Cardiff",
+        "url": "https://www.plumguide.com/journal/where-to-stay-in-cardiff"
+       }
+      ],
+      "checked": "2026-12-31"
+     },
+     {
+      "name": "龐特卡納與大教堂路 Pontcanna and Cathedral Road",
+      "tier": "safe",
+      "score": 88,
+      "grade": "A",
+      "note": "綠樹成排的老排屋區，安靜、適合帶小孩，穿過公園就到城堡",
+      "hotels": "Lincoln House Hotel / Georgian Hotel",
+      "coords": [
+       [
+        51.4905,
+        -3.206
+       ],
+       [
+        51.4905,
+        -3.1875
+       ],
+       [
+        51.4805,
+        -3.1875
+       ],
+       [
+        51.4805,
+        -3.206
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Visit Cardiff: Pontcanna",
+        "url": "https://www.visitcardiff.com/discover/neighbourhoods/pontcanna/"
+       },
+       {
+        "title": "Plum Guide: Where to stay in Cardiff",
+        "url": "https://www.plumguide.com/journal/where-to-stay-in-cardiff"
+       }
+      ],
+      "checked": "2026-12-31"
+     },
+     {
+      "name": "聖瑪莉街與海斯街（夜裡） St Mary Street and The Hayes, late",
+      "tier": "warn",
+      "score": 48,
+      "grade": "C-",
+      "note": "2026 年 3 月、十一月凌晨，海斯街兩度有人被打，各有 2 人受害",
+      "advice": "白天逛街沒問題；酒吧散場後別逗留，走燈亮的大路或叫車",
+      "coords": [
+       [
+        51.4812,
+        -3.182
+       ],
+       [
+        51.4812,
+        -3.1745
+       ],
+       [
+        51.4765,
+        -3.1745
+       ],
+       [
+        51.4765,
+        -3.182
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Brit Brief: Police seek three men after Cardiff arcade assault (November 2026)",
+        "url": "https://britbrief.co.uk/crime/police/police-seek-three-men-after-cardiff-arcade-assault.html"
+       },
+       {
+        "title": "Cardiff Daily: Two men hospitalised near Hayes Island (March 2026)",
+        "url": "https://cardiffdaily.co.uk/local/city-centre/early-assault-hospitalises-men-city-centre/"
+       }
+      ],
+      "checked": "2026-12-31"
+     }
+    ],
+    "viral": [
+     {
+      "name": "羅德達爾廣場看千禧中心 Roald Dahl Plass",
+      "lat": 51.46395,
+      "lon": -3.16416
+     },
+     {
+      "name": "佩納斯碼頭 Penarth Pier",
+      "lat": 51.435,
+      "lon": -3.16601
+     }
+    ],
+    "foods": []
+   }
+  },
+  "antwerp": {
+   "micro": {
+    "center": [
+     51.2213,
+     4.3997
+    ],
+    "zoom": 12,
+    "zones": [
+     {
+      "name": "老城與大市集廣場 Old town around the Grote Markt",
+      "tier": "safe",
+      "score": 92,
+      "grade": "A+",
+      "note": "多家指南推薦第一次來住這裡，教堂、廣場和河岸都走得到",
+      "hotels": "Hilton Antwerp Old Town / Hotel Julien",
+      "coords": [
+       [
+        51.2243,
+        4.395
+       ],
+       [
+        51.2243,
+        4.4065
+       ],
+       [
+        51.2168,
+        4.4065
+       ],
+       [
+        51.2168,
+        4.395
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Santorini Dave: Where to stay in Antwerp",
+        "url": "https://santorinidave.com/best-places-antwerp"
+       },
+       {
+        "title": "Full Suitcase: Where to stay in Antwerp",
+        "url": "https://fullsuitcase.com/where-to-stay-in-antwerp/"
+       },
+       {
+        "title": "Kiwi.com Stories: Where to stay in Antwerp",
+        "url": "https://www.kiwi.com/stories/where-to-stay-in-antwerp/"
+       }
+      ],
+      "checked": "2026-12-31"
+     },
+     {
+      "name": "南區美術館一帶 Het Zuid, around the Royal Museum",
+      "tier": "safe",
+      "score": 90,
+      "grade": "A+",
+      "note": "林蔭大道旁的美術館區，餐廳多，晚上比老城安靜",
+      "hotels": "Hotel Pilar / Hotel Maison Emile",
+      "coords": [
+       [
+        51.2135,
+        4.387
+       ],
+       [
+        51.2135,
+        4.3995
+       ],
+       [
+        51.2045,
+        4.3995
+       ],
+       [
+        51.2045,
+        4.387
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Santorini Dave: Where to stay in Antwerp",
+        "url": "https://santorinidave.com/best-places-antwerp"
+       },
+       {
+        "title": "Kiwi.com Stories: Where to stay in Antwerp",
+        "url": "https://www.kiwi.com/stories/where-to-stay-in-antwerp/"
+       },
+       {
+        "title": "The Broke Backpacker: Where to stay in Antwerp",
+        "url": "https://www.thebrokebackpacker.com/where-to-stay-in-antwerp-belgium/"
+       }
+      ],
+      "checked": "2026-12-31"
+     },
+     {
+      "name": "科寧克廣場與北鐵道公園 De Coninckplein and Park Spoor Noord",
+      "tier": "warn",
+      "score": 48,
+      "grade": "C-",
+      "note": "警方 2026 年多次在這一帶取締毒品和滋擾，2 月 18 日一晚逮捕 11 人",
+      "advice": "白天路過沒問題；天黑後別逗留，回車站走燈亮的大路",
+      "coords": [
+       [
+        51.2315,
+        4.4165
+       ],
+       [
+        51.2315,
+        4.4275
+       ],
+       [
+        51.2192,
+        4.4275
+       ],
+       [
+        51.2192,
+        4.4165
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Politie Antwerpen: Elf arrestaties tijdens actie Cerberus (February 2026)",
+        "url": "https://www.politieantwerpen.be/nieuws/elf-arrestaties-tijdens-actie-cerberus"
+       },
+       {
+        "title": "Politie Antwerpen: Regio City, December 2026",
+        "url": "https://www.politieantwerpen.be/dienstverlening/wijkwerking/regios/regio-city"
+       },
+       {
+        "title": "Politie Antwerpen: Dealer verwondt politieman",
+        "url": "https://www.politieantwerpen.be/nieuws/illegale-dealer-verwondt-politieman-tweede-dealer-draagt-enkelband"
+       }
+      ],
+      "checked": "2026-12-31"
+     }
+    ],
+    "viral": [
+     {
+      "name": "左岸看老城天際線 Linkeroever",
+      "lat": 51.22067,
+      "lon": 4.38839
+     },
+     {
+      "name": "大市集廣場布拉博噴泉 Brabofontein",
+      "lat": 51.2212,
+      "lon": 4.3999
+     }
+    ],
+    "foods": []
+   }
+  },
+  "gothenburg": {
+   "micro": {
+    "center": [
+     57.7072,
+     11.9668
+    ],
+    "zoom": 12,
+    "zones": [
+     {
+      "name": "哈加與林內區 Haga and Linné",
+      "tier": "safe",
+      "score": 93,
+      "grade": "A+",
+      "note": "三家指南都推薦：石板老街、咖啡館，走路到大公園，比市中心安靜",
+      "hotels": "Hotel Vasa / Linnéplatsens Hotell",
+      "coords": [
+       [
+        57.6991,
+        11.9508
+       ],
+       [
+        57.6991,
+        11.967
+       ],
+       [
+        57.6895,
+        11.967
+       ],
+       [
+        57.6895,
+        11.9508
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Miss Tourist: Where to stay in Gothenburg",
+        "url": "https://misstourist.com/where-to-stay-in-gothenburg-sweden/"
+       },
+       {
+        "title": "The Broke Backpacker: Where to stay in Gothenburg",
+        "url": "https://www.thebrokebackpacker.com/where-to-stay-in-gothenburg-sweden/"
+       },
+       {
+        "title": "Routes North: Where to stay in Gothenburg",
+        "url": "https://www.routesnorth.com/sweden/gothenburg/where-to-stay-in-gothenburg/"
+       }
+      ],
+      "checked": "2026-12-31"
+     },
+     {
+      "name": "遊樂園與展覽館一帶 Lorensberg, around Liseberg",
+      "tier": "safe",
+      "score": 91,
+      "grade": "A+",
+      "note": "指南推薦帶小孩的家庭住這裡，樂園、科學館和 Volvo 展館走路就到",
+      "hotels": "Gothia Towers / Liseberg Grand Curiosa Hotel",
+      "coords": [
+       [
+        57.6995,
+        11.9815
+       ],
+       [
+        57.6995,
+        11.998
+       ],
+       [
+        57.691,
+        11.998
+       ],
+       [
+        57.691,
+        11.9815
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Miss Tourist: Where to stay in Gothenburg",
+        "url": "https://misstourist.com/where-to-stay-in-gothenburg-sweden/"
+       },
+       {
+        "title": "Routes North: Where to stay in Gothenburg",
+        "url": "https://www.routesnorth.com/sweden/gothenburg/where-to-stay-in-gothenburg/"
+       }
+      ],
+      "checked": "2026-12-31"
+     },
+     {
+      "name": "大道夜店區 Avenyn (Kungsportsavenyn) at night",
+      "tier": "warn",
+      "score": 54,
+      "grade": "C",
+      "note": "警方記錄 2026 年 11 月 15 日、12 月 11 日和 26 日深夜，酒吧、夜店和速食店外有人被打",
+      "advice": "白天逛街沒問題；半夜避開夜店門口的人群，直接搭車回去",
+      "coords": [
+       [
+        57.7035,
+        11.971
+       ],
+       [
+        57.7035,
+        11.9795
+       ],
+       [
+        57.697,
+        11.9795
+       ],
+       [
+        57.697,
+        11.971
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Polisen: Sammanfattning kväll och natt, 15 november 2026",
+        "url": "https://polisen.se/aktuellt/handelser/2026/november/15/15-november-07.00-sammanfattning-kvall-och-natt-vastra-gotalands-lan"
+       },
+       {
+        "title": "Polisen: Sammanfattning kväll och natt, 11 december 2026",
+        "url": "https://polisen.se/aktuellt/handelser/2026/december/11/11-december-06.51-sammanfattning-kvall-och-natt-vastra-gotalands-lan/"
+       },
+       {
+        "title": "Polisen: Sammanfattning natt, 26 december 2026",
+        "url": "https://polisen.se/aktuellt/handelser/2026/december/26/26-december-07.00-sammanfattning-natt-vastra-gotalands-lan"
+       }
+      ],
+      "checked": "2026-12-31"
+     },
+     {
+      "name": "布倫斯公園轉車站 Brunnsparken tram hub",
+      "tier": "warn",
+      "score": 48,
+      "grade": "C-",
+      "note": "市府 2024 年的報告點名這裡有毒品犯罪；2026 年 11 月 24 日多人打架，一人被捕",
+      "advice": "轉電車沒問題，晚上別在廣場上逗留",
+      "coords": [
+       [
+        57.7098,
+        11.9645
+       ],
+       [
+        57.7098,
+        11.9725
+       ],
+       [
+        57.7053,
+        11.9725
+       ],
+       [
+        57.7053,
+        11.9645
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Göteborgs Stad: LOV3 i Göteborg, en utvärdering (2024)",
+        "url": "https://www4.goteborg.se/prod/Intraservice/Namndhandlingar/SamrumPortal.nsf/B05F609B85601C58C1258C0B0026090D/%24File/15_20250115.pdf?OpenElement="
+       },
+       {
+        "title": "Polisen: Misshandel, Göteborg, 24 november 2026",
+        "url": "https://polisen.se/aktuellt/handelser/2026/november/24/24-november-17.08-misshandel-goteborg"
+       }
+      ],
+      "checked": "2026-12-31"
+     }
+    ],
+    "viral": [
+     {
+      "name": "海神像與美術館台階 Poseidon",
+      "lat": 57.69718,
+      "lon": 11.97959
+     },
+     {
+      "name": "皇冠堡山頂 Skansen Kronan",
+      "lat": 57.69601,
+      "lon": 11.95534
+     }
+    ],
+    "foods": []
+   }
+  },
+  "bern": {
+   "micro": {
+    "center": [
+     46.948,
+     7.4474
+    ],
+    "zoom": 12,
+    "zones": [
+     {
+      "name": "伯恩老城 Altstadt",
+      "tier": "safe",
+      "score": 93,
+      "grade": "A+",
+      "note": "三家指南都首推的住處，拱廊、餐館和景點都在門口，火車站也走得到。",
+      "hotels": "NH Bern The Bristol / Stay KooooK Bern City",
+      "coords": [
+       [
+        46.95,
+        7.4405
+       ],
+       [
+        46.95,
+        7.459
+       ],
+       [
+        46.9455,
+        7.459
+       ],
+       [
+        46.9455,
+        7.4405
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Where to Stay in Bern (The Hotel Guru)",
+        "url": "https://www.thehotelguru.com/en-gb/where-to-stay/bern"
+       },
+       {
+        "title": "Where to Stay in Bern (22places)",
+        "url": "https://www.22places.com/where-to-stay-in-bern/"
+       },
+       {
+        "title": "Where to Stay in Bern (Destinationless Travel)",
+        "url": "https://destinationlesstravel.com/where-to-stay-in-bern-switzerland/"
+       }
+      ],
+      "checked": "2026-12-31"
+     },
+     {
+      "name": "布萊滕萊因與洛林區 Breitenrain-Lorraine",
+      "tier": "safe",
+      "score": 91,
+      "grade": "A+",
+      "note": "兩家指南推薦的安靜住宅區，過橋就是老城，房價比老城低。",
+      "hotels": "Hotel Marthahaus / Swissôtel Kursaal Bern",
+      "coords": [
+       [
+        46.9635,
+        7.4445
+       ],
+       [
+        46.9635,
+        7.459
+       ],
+       [
+        46.952,
+        7.459
+       ],
+       [
+        46.952,
+        7.4445
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Where to Stay in Bern (22places)",
+        "url": "https://www.22places.com/where-to-stay-in-bern/"
+       },
+       {
+        "title": "Where to Stay in Bern (Destinationless Travel)",
+        "url": "https://destinationlesstravel.com/where-to-stay-in-bern-switzerland/"
+       }
+      ],
+      "checked": "2026-12-31"
+     },
+     {
+      "name": "舒茲馬特廣場 Schützenmatte by the Reitschule",
+      "tier": "warn",
+      "score": 48,
+      "grade": "C-",
+      "note": "2026 年夏天和秋天各有一名男子在廣場上被尖物刺傷，警方都徵求目擊者。",
+      "advice": "傍晚後別在廣場逗留，改走火車站前的大路。",
+      "coords": [
+       [
+        46.9555,
+        7.4365
+       ],
+       [
+        46.9555,
+        7.4428
+       ],
+       [
+        46.9508,
+        7.4428
+       ],
+       [
+        46.9508,
+        7.4365
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Schwerer Angriff auf der Schützenmatte (Polizeimeldungen Bern, 10/2026)",
+        "url": "https://polizeimeldungen-bern.ch/2026/10/03/schwerer-angriff-auf-der-schuetzenmatte-mann-mit-spitzem-gegenstand-verletzt/"
+       },
+       {
+        "title": "Bern: Mann bei Angriff mit scharfem Gegenstand verletzt (Polizeiticker, 7/2026)",
+        "url": "https://polizeiticker.ch/artikel/bern-be-mann-bei-angriff-mit-scharfem-gegenstand-verletzt-282140"
+       },
+       {
+        "title": "Stadt Bern will vorzeitig mit der Aufwertung der Schütz beginnen (nau.ch, 12/2025)",
+        "url": "https://www.nau.ch/politik/regional/stadt-bern-will-vorzeitig-mit-der-aufwertung-der-schutz-beginnen-67077297"
+       }
+      ],
+      "checked": "2026-12-31"
+     }
+    ],
+    "viral": [
+     {
+      "name": "玫瑰園觀景台 Rosengarten",
+      "lat": 46.95104,
+      "lon": 7.4604
+     },
+     {
+      "name": "時鐘塔東面 Zytglogge",
+      "lat": 46.948,
+      "lon": 7.44835
+     }
+    ],
+    "foods": []
+   }
+  },
+  "genoa": {
+   "micro": {
+    "center": [
+     44.4072,
+     8.934
+    ],
+    "zoom": 12,
+    "zones": [
+     {
+      "name": "聖文森佐與卡里尼亞諾 San Vincenzo & Carignano",
+      "tier": "safe",
+      "score": 88,
+      "grade": "A",
+      "note": "兩家指南推薦的購物和美食區，走得到老城，也在布里尼奧萊車站旁。",
+      "hotels": "Hotel Bristol Palace / Starhotels President",
+      "coords": [
+       [
+        44.4105,
+        8.9355
+       ],
+       [
+        44.4105,
+        8.952
+       ],
+       [
+        44.3995,
+        8.952
+       ],
+       [
+        44.3995,
+        8.9355
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Where to Stay in Genoa (Destinationless Travel)",
+        "url": "https://destinationlesstravel.com/where-to-stay-in-genoa-italy/"
+       },
+       {
+        "title": "Where to Stay in Genoa 2026 (Nomads Travel Guide)",
+        "url": "https://www.nomads-travel-guide.com/where-to-stay-in-genoa-the-6-best-areas"
+       }
+      ],
+      "checked": "2026-12-31"
+     },
+     {
+      "name": "內爾維 Nervi",
+      "tier": "safe",
+      "score": 86,
+      "grade": "A",
+      "note": "三家指南推薦的安靜海邊區，火車 10 到 15 分鐘到布里尼奧萊車站。",
+      "hotels": "Capitolo Riviera / Hotel Esperia",
+      "coords": [
+       [
+        44.388,
+        9.028
+       ],
+       [
+        44.388,
+        9.056
+       ],
+       [
+        44.3785,
+        9.056
+       ],
+       [
+        44.3785,
+        9.028
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Where to Stay in Genoa (Miss Tourist)",
+        "url": "https://misstourist.com/where-to-stay-in-genoa-italy/"
+       },
+       {
+        "title": "Where to Stay in Genoa (Destinationless Travel)",
+        "url": "https://destinationlesstravel.com/where-to-stay-in-genoa-italy/"
+       },
+       {
+        "title": "Where to stay in Genoa (easyJet Traveller)",
+        "url": "https://www.easyjet.com/en/traveller/where-to-stay/genoa/"
+       }
+      ],
+      "checked": "2026-12-31"
+     },
+     {
+      "name": "普雷街 Via Prè",
+      "tier": "warn",
+      "score": 48,
+      "grade": "C-",
+      "note": "2025 年夏秋接連有人在街上被刺傷；2026 年秋天市府宣布在此設警察據點。",
+      "advice": "晚上別走這條巷子，改走平行的巴爾比街。",
+      "coords": [
+       [
+        44.4166,
+        8.9215
+       ],
+       [
+        44.4166,
+        8.9275
+       ],
+       [
+        44.4124,
+        8.9275
+       ],
+       [
+        44.4124,
+        8.9215
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Via Prè, presidio fisso di polizia (Genova Quotidiana, 10/2026)",
+        "url": "https://genovaquotidiana.com/2026/10/13/via-pre-presidio-fisso-di-polizia-e-alloggi-per-gli-agenti-il-piano-per-la-sicurezza-del-centro-storico/"
+       },
+       {
+        "title": "Genova: accoltellato un uomo nel centro storico (Telenord, 9/2025)",
+        "url": "https://telenord.it/genova-accoltellato-un-uomo-nel-centro-storico-93996"
+       },
+       {
+        "title": "Genova, coltellate in via Pré (Liguria Oggi, 11/2025)",
+        "url": "https://liguriaoggi.it/2025/11/01/genova-coltellate-in-via-pre-ancora-sangue-nel-centro-storico/"
+       }
+      ],
+      "checked": "2026-12-31"
+     }
+    ],
+    "viral": [
+     {
+      "name": "卡斯泰雷托觀景台 Spianata Castelletto",
+      "lat": 44.41255,
+      "lon": 8.93299
+     },
+     {
+      "name": "博卡達塞海灘 Boccadasse",
+      "lat": 44.38972,
+      "lon": 8.97453
+     }
+    ],
+    "foods": []
+   }
+  },
+  "bari": {
+   "micro": {
+    "center": [
+     41.1285,
+     16.8696
+    ],
+    "zoom": 12,
+    "zones": [
+     {
+      "name": "穆拉特新城北段 Murat, northern part",
+      "tier": "safe",
+      "score": 88,
+      "grade": "A",
+      "note": "三家指南推薦的購物街區，走路就到老城和劇院。",
+      "hotels": "JR Hotels Oriente / Palazzo Gatto Bianco",
+      "coords": [
+       [
+        41.1268,
+        16.8625
+       ],
+       [
+        41.1268,
+        16.875
+       ],
+       [
+        41.1227,
+        16.875
+       ],
+       [
+        41.1227,
+        16.8625
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Where to Stay in Bari (Destinationless Travel)",
+        "url": "https://destinationlesstravel.com/where-to-stay-in-bari-italy/"
+       },
+       {
+        "title": "Where To Stay In Bari 2026 (Tara O'Reilly)",
+        "url": "https://taraohreilly.com/best-place-to-stay-in-bari-complete-neighbourhood-guide/"
+       },
+       {
+        "title": "Where to Stay in Bari (Miss Tourist)",
+        "url": "https://misstourist.com/where-to-stay-in-bari-italy/"
+       }
+      ],
+      "checked": "2026-12-31"
+     },
+     {
+      "name": "馬東內拉海濱 Madonnella seafront",
+      "tier": "safe",
+      "score": 86,
+      "grade": "A",
+      "note": "三家指南推薦的安靜海邊住宅區，走 10 到 20 分鐘到老城。",
+      "hotels": "Grande Albergo delle Nazioni / Anna Suites",
+      "coords": [
+       [
+        41.1238,
+        16.876
+       ],
+       [
+        41.1238,
+        16.89
+       ],
+       [
+        41.1165,
+        16.89
+       ],
+       [
+        41.1165,
+        16.876
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Where to Stay in Bari (Destinationless Travel)",
+        "url": "https://destinationlesstravel.com/where-to-stay-in-bari-italy/"
+       },
+       {
+        "title": "Where To Stay In Bari 2026 (Tara O'Reilly)",
+        "url": "https://taraohreilly.com/best-place-to-stay-in-bari-complete-neighbourhood-guide/"
+       },
+       {
+        "title": "Where to Stay in Bari (Miss Tourist)",
+        "url": "https://misstourist.com/where-to-stay-in-bari-italy/"
+       }
+      ],
+      "checked": "2026-12-31"
+     },
+     {
+      "name": "翁貝托一世廣場 Piazza Umberto I",
+      "tier": "warn",
+      "score": 48,
+      "grade": "C-",
+      "note": "2026 年冬天兩名年輕遊客在此被人持棍逼交手機，一名 60 歲男子被打傷搶走手機。",
+      "advice": "晚上從車站出來別穿過廣場，走斯帕拉諾街或搭計程車。",
+      "coords": [
+       [
+        41.1222,
+        16.8665
+       ],
+       [
+        41.1222,
+        16.8735
+       ],
+       [
+        41.118,
+        16.8735
+       ],
+       [
+        41.118,
+        16.8665
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Bari, tentata rapina in piazza Umberto (La Gazzetta del Mezzogiorno, 1/2026)",
+        "url": "https://www.lagazzettadelmezzogiorno.it/news/bari/1918621/bari-tentata-rapina-in-piazza-umberto-in-due-minacciano-turisti-con-bastone-arrestati-24enne-e-17enne.html"
+       },
+       {
+        "title": "Bari, 60enne aggredito in piazza Umberto (Telenorba, 2/2026)",
+        "url": "https://telenorba.it/2026/02/27/bari-60enne-aggredito-con-pugni-al-volto-in-piazza-umberto-arrestato-un-tunisino/"
+       }
+      ],
+      "checked": "2026-12-31"
+     },
+     {
+      "name": "老城北端巷弄 North end of Bari Vecchia",
+      "tier": "warn",
+      "score": 48,
+      "grade": "C-",
+      "note": "2026 年春天這裡 10 天內兩度發生幫派槍擊，一名 85 歲婦人在家中受輕傷。",
+      "advice": "晚上走聖殿廣場和東側城牆步道，別鑽進北邊的暗巷。",
+      "coords": [
+       [
+        41.1338,
+        16.864
+       ],
+       [
+        41.1338,
+        16.8697
+       ],
+       [
+        41.1296,
+        16.8697
+       ],
+       [
+        41.1296,
+        16.864
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Sparatoria a Barivecchia, ferita una donna di 85 anni (AGI, 4/2026)",
+        "url": "https://www.agi.it/cronaca/news/2026-04-29/bari-sparatoria-ferita-donna-36812915/"
+       },
+       {
+        "title": "Sparatoria a Bari Vecchia, 21enne gambizzato (Il Quotidiano del Sud, 4/2026)",
+        "url": "https://www.quotidianodelsud.it/puglia/bari/cronache/criminalita/2026/04/20/sparatoria-a-bari-vecchia-21enne-gambizzato"
+       },
+       {
+        "title": "Spari a Bari Vecchia (StatoQuotidiano, 4/2026)",
+        "url": "https://www.statoquotidiano.it/29/04/2026/spari-a-bari-vecchia-atto-intimidatorio-contro-il-clan-strisciuglio-ferita-unanziana/1309948/"
+       }
+      ],
+      "checked": "2026-12-31"
+     }
+    ],
+    "viral": [
+     {
+      "name": "聖安東尼堡城牆 Fortino di Sant'Antonio",
+      "lat": 41.12827,
+      "lon": 16.87368
+     },
+     {
+      "name": "海濱大道 Lungomare Nazario Sauro",
+      "lat": 41.11998,
+      "lon": 16.88685
+     }
+    ],
+    "foods": []
+   }
+  },
+  "zaragoza": {
+   "micro": {
+    "center": [
+     41.6561,
+     -0.8783
+    ],
+    "zoom": 12,
+    "zones": [
+     {
+      "name": "皮拉爾廣場與主教座堂 Plaza del Pilar and La Seo",
+      "tier": "safe",
+      "score": 87,
+      "grade": "A",
+      "note": "三家指南推薦第一次來的人住老城，景點都走得到；週末晚上較吵。",
+      "hotels": "Hotel Sauce / Hotel Pilar Plaza",
+      "coords": [
+       [
+        41.6578,
+        -0.8798
+       ],
+       [
+        41.6578,
+        -0.8735
+       ],
+       [
+        41.6528,
+        -0.8735
+       ],
+       [
+        41.6528,
+        -0.8798
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Where to Stay in Zaragoza: Best Areas & Hotels in 2026 (Xixerone)",
+        "url": "https://xixerone.com/en/where-to-stay-in-zaragoza-spain/"
+       },
+       {
+        "title": "Where to stay in Zaragoza: 3 best areas (Come Ama Viaja)",
+        "url": "https://comeamaviaja.com/en/where-to-stay-in-zaragoza/"
+       },
+       {
+        "title": "Where to Stay in Zaragoza: Best Areas Compared (Zaragoza Hoteles)",
+        "url": "https://zaragozahoteles.com/where-to-stay-in-zaragoza/"
+       },
+       {
+        "title": "Best hotels in Zaragoza (The Hotel Guru)",
+        "url": "https://www.thehotelguru.com/best-hotels-in/spain/zaragoza"
+       }
+      ],
+      "checked": "2026-12-31"
+     },
+     {
+      "name": "獨立大道一帶 Around Paseo de la Independencia",
+      "tier": "safe",
+      "score": 85,
+      "grade": "A",
+      "note": "商店多、有電車的寬闊街區，走路約 15 分鐘到皮拉爾廣場。行李別留在車上。",
+      "hotels": "NH Collection Gran Hotel / Hotel Palafox",
+      "coords": [
+       [
+        41.6518,
+        -0.8875
+       ],
+       [
+        41.6518,
+        -0.8775
+       ],
+       [
+        41.6468,
+        -0.8775
+       ],
+       [
+        41.6468,
+        -0.8875
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Where to Stay in Zaragoza: Best Areas & Hotels in 2026 (Xixerone)",
+        "url": "https://xixerone.com/en/where-to-stay-in-zaragoza-spain/"
+       },
+       {
+        "title": "Where to stay in Zaragoza: 3 best areas (Come Ama Viaja)",
+        "url": "https://comeamaviaja.com/en/where-to-stay-in-zaragoza/"
+       },
+       {
+        "title": "Where to Stay in Zaragoza: Best Areas Compared (Zaragoza Hoteles)",
+        "url": "https://zaragozahoteles.com/where-to-stay-in-zaragoza/"
+       },
+       {
+        "title": "Roba el equipaje a unos turistas en Zaragoza (Aragón Digital, 7/2026)",
+        "url": "https://www.aragondigital.es/articulo/sucesos/roba-equipaje-turistas-zaragoza-es-detenido-usar-tarjetas-bancarias/20260707125418994171.html"
+       }
+      ],
+      "checked": "2026-12-31"
+     },
+     {
+      "name": "阿蘭達伯爵街與博吉耶羅街 Calle Conde Aranda, Calle Boggiero",
+      "tier": "warn",
+      "score": 48,
+      "grade": "C-",
+      "note": "2026 年 3 起街頭搶劫：兩人被扯走金項鍊，一人凌晨被利器抵住脖子。",
+      "advice": "項鍊收進衣服裡，深夜往阿爾哈費里亞宮方向改搭計程車。",
+      "coords": [
+       [
+        41.6568,
+        -0.8925
+       ],
+       [
+        41.6568,
+        -0.8845
+       ],
+       [
+        41.6525,
+        -0.8845
+       ],
+       [
+        41.6525,
+        -0.8925
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Amenaza a un hombre con un objeto punzante en la calle Conde Aranda (Aragón Digital, 12/2026)",
+        "url": "https://www.aragondigital.es/articulo/sucesos/amenaza-hombre-objeto-punzante-cuello-robarle-calle-conde-aranda-zaragoza/202612091745411027116.html"
+       },
+       {
+        "title": "A prisión un joven de 22 años por robos por el método del tirón (Aragón Digital, 5/2026)",
+        "url": "https://www.aragondigital.es/articulo/sucesos/prision-joven-22-anos-acusado-menos-dos-robos-metodo-tiron-zaragoza/20260526201153985933.html"
+       },
+       {
+        "title": "La Policía detiene a un joven por una oleada de robos con violencia (elDiario.es, 4/2026)",
+        "url": "https://www.eldiario.es/aragon/zaragoza/policia-detiene-joven-20-anos-oleada-robos-violencia-personas-avanzada-edad-zaragoza_1_13137971.html"
+       }
+      ],
+      "checked": "2026-12-31"
+     }
+    ],
+    "viral": [
+     {
+      "name": "聖拉薩羅露臺 Balcón de San Lázaro",
+      "lat": 41.65817,
+      "lon": -0.87446
+     },
+     {
+      "name": "石橋 Puente de Piedra",
+      "lat": 41.65725,
+      "lon": -0.87531
+     }
+    ],
+    "foods": []
+   }
+  },
+  "tirana": {
+   "micro": {
+    "center": [
+     41.3275,
+     19.8189
+    ],
+    "zoom": 12,
+    "zones": [
+     {
+      "name": "布洛庫區 Blloku",
+      "tier": "safe",
+      "score": 91,
+      "grade": "A+",
+      "note": "餐廳酒吧最多，走路到廣場約 15 分鐘，週末晚上吵，訂房挑安靜的街",
+      "hotels": "Xheko Imperial / La Bohème Hotel",
+      "coords": [
+       [
+        41.3232,
+        19.8105
+       ],
+       [
+        41.3232,
+        19.819
+       ],
+       [
+        41.3172,
+        19.819
+       ],
+       [
+        41.3172,
+        19.8105
+       ]
+      ],
+      "sources": [
+       {
+        "title": "The Hotel Guru: where to stay in Tirana",
+        "url": "https://www.thehotelguru.com/where-to-stay/tirana"
+       },
+       {
+        "title": "Albania Spirit: where to stay in Tirana",
+        "url": "https://www.albania-spirit.com/guides/where-to-stay-tirana/"
+       },
+       {
+        "title": "City of Tirana: accommodations",
+        "url": "https://tirana.al/en/points-of-interest/accommodations"
+       }
+      ],
+      "checked": "2026-12-31"
+     },
+     {
+      "name": "新市集一帶 Around Pazari i Ri",
+      "tier": "safe",
+      "score": 89,
+      "grade": "A",
+      "note": "市場和小館子旁邊的老街區，走路可到斯坎德培廣場，適合第一次來",
+      "hotels": "Lot Boutique Hotel / Sar'Otel",
+      "coords": [
+       [
+        41.3335,
+        19.82
+       ],
+       [
+        41.3335,
+        19.8285
+       ],
+       [
+        41.3282,
+        19.8285
+       ],
+       [
+        41.3282,
+        19.82
+       ]
+      ],
+      "sources": [
+       {
+        "title": "The Hotel Guru: where to stay in Tirana",
+        "url": "https://www.thehotelguru.com/where-to-stay/tirana"
+       },
+       {
+        "title": "Real Journey Travels: where to stay in Tirana",
+        "url": "https://www.realjourneytravels.com/where-to-stay-in-tirana/"
+       },
+       {
+        "title": "City of Tirana: accommodations",
+        "url": "https://tirana.al/en/points-of-interest/accommodations"
+       }
+      ],
+      "checked": "2026-12-31"
+     },
+     {
+      "name": "總理府到國會 Prime Minister's Office to Parliament",
+      "tier": "warn",
+      "score": 48,
+      "grade": "C-",
+      "note": "2026 年多次示威，有人丟汽油彈和石塊，警方用催淚瓦斯和水柱",
+      "advice": "平常可以走。看到人群聚集就繞開，當天先看新聞，車別停在大道邊",
+      "coords": [
+       [
+        41.3268,
+        19.8193
+       ],
+       [
+        41.3268,
+        19.825
+       ],
+       [
+        41.3185,
+        19.825
+       ],
+       [
+        41.3185,
+        19.8193
+       ]
+      ],
+      "sources": [
+       {
+        "title": "GOV.UK: Albania, demonstrations in central Tirana",
+        "url": "https://www.gov.uk/foreign-travel-advice/albania"
+       },
+       {
+        "title": "Euronews: police fire tear gas as protest turns violent (February 2026)",
+        "url": "https://www.euronews.com/2026/02/11/police-fire-tear-gas-as-albania-opposition-protest-turns-violent"
+       },
+       {
+        "title": "Koha Jonë: protest in Tirana ends after hours of clashes (19 December 2026)",
+        "url": "https://kohajone.com/aktualitet/perfundon-protesta-ne-tirane-pas-oresh-tensionesh-dhe-perplasjesh-molotove-zjarre-dhe-deme/"
+       },
+       {
+        "title": "OSAC: Albania country security report 2026",
+        "url": "https://www.balkanweb.com/wp-content/uploads/2026/07/2026-OSAC-CSR-Albania.pdf"
+       }
+      ],
+      "checked": "2026-12-31"
+     }
+    ],
+    "viral": [
+     {
+      "name": "地拉那金字塔頂 Piramida",
+      "lat": 41.32302,
+      "lon": 19.82132
+     },
+     {
+      "name": "斯坎德培廣場 Sheshi Skënderbej",
+      "lat": 41.3277,
+      "lon": 19.81853
+     }
+    ],
+    "foods": []
+   }
+  },
+  "alexandria": {
+   "micro": {
+    "center": [
+     31.2005,
+     29.899
+    ],
+    "zoom": 12,
+    "zones": [
+     {
+      "name": "薩德扎格盧勒廣場 Saad Zaghloul Square, Raml Station",
+      "tier": "safe",
+      "score": 90,
+      "grade": "A+",
+      "note": "老飯店和咖啡館都在這，走路到古蹟和圖書館都不遠，房間挑隔音好的",
+      "hotels": "Steigenberger Cecil / Le Metropole",
+      "coords": [
+       [
+        31.2032,
+        29.895
+       ],
+       [
+        31.2032,
+        29.904
+       ],
+       [
+        31.1972,
+        29.904
+       ],
+       [
+        31.1972,
+        29.895
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Avygeo: where to stay in Alexandria",
+        "url": "https://www.avygeo.com/en/guide/africa/egypt/90-alexandria/where-to-stay"
+       },
+       {
+        "title": "Sac à Voyage: safe and unsafe areas of Alexandria (2026)",
+        "url": "https://sacavoyage.fr/en/insecurite-a-alexandrie-quartiers-a-eviter/"
+       },
+       {
+        "title": "Journeys by Breadfast: Alexandria neighborhoods and hotels (2026)",
+        "url": "https://journeys.breadfast.com/destinations/eg/alex"
+       }
+      ],
+      "checked": "2026-12-31"
+     },
+     {
+      "name": "斯坦利到聖斯特法諾 Stanley to San Stefano",
+      "tier": "safe",
+      "score": 88,
+      "grade": "A",
+      "note": "海邊的中高級住宅區，有沙灘和商場，進市中心塞車時要半小時以上",
+      "hotels": "Four Seasons San Stefano / Romance Alexandria",
+      "coords": [
+       [
+        31.249,
+        29.9455
+       ],
+       [
+        31.249,
+        29.9695
+       ],
+       [
+        31.233,
+        29.9695
+       ],
+       [
+        31.233,
+        29.9455
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Journeys by Breadfast: Alexandria neighborhoods and hotels (2026)",
+        "url": "https://journeys.breadfast.com/destinations/eg/alex"
+       },
+       {
+        "title": "Avygeo: where to stay in Alexandria",
+        "url": "https://www.avygeo.com/en/guide/africa/egypt/90-alexandria/where-to-stay"
+       },
+       {
+        "title": "Sac à Voyage: safe and unsafe areas of Alexandria (2026)",
+        "url": "https://sacavoyage.fr/en/insecurite-a-alexandrie-quartiers-a-eviter/"
+       }
+      ],
+      "checked": "2026-12-31"
+     },
+     {
+      "name": "蒙塔扎花園一帶 Montazah Gardens",
+      "tier": "safe",
+      "score": 86,
+      "grade": "A",
+      "note": "花園裡和門口的海邊飯店，適合帶小孩，離市中心約 15 公里，夏天房價高",
+      "hotels": "Rixos Montaza / Helnan Royal",
+      "coords": [
+       [
+        31.2925,
+        30.008
+       ],
+       [
+        31.2925,
+        30.024
+       ],
+       [
+        31.28,
+        30.024
+       ],
+       [
+        31.28,
+        30.008
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Journeys by Breadfast: Alexandria neighborhoods and hotels (2026)",
+        "url": "https://journeys.breadfast.com/destinations/eg/alex"
+       },
+       {
+        "title": "Avygeo: where to stay in Alexandria",
+        "url": "https://www.avygeo.com/en/guide/africa/egypt/90-alexandria/where-to-stay"
+       }
+      ],
+      "checked": "2026-12-31"
+     }
+    ],
+    "viral": [
+     {
+      "name": "斯坦利橋 Stanley Bridge",
+      "lat": 31.23502,
+      "lon": 29.94852
+     },
+     {
+      "name": "東港漁船看城堡 Eastern Harbour",
+      "lat": 31.2088,
+      "lon": 29.8845
+     }
+    ],
+    "foods": []
+   }
+  },
+  "rabat": {
+   "micro": {
+    "center": [
+     34.025,
+     -6.836
+    ],
+    "zoom": 12,
+    "zones": [
+     {
+      "name": "老城與烏達雅堡一帶 Medina and Kasbah des Oudayas",
+      "tier": "safe",
+      "score": 92,
+      "grade": "A+",
+      "note": "住傳統庭院宅邸，走路就能看完主要古蹟，車開不進巷子，行李要自己提一段",
+      "hotels": "Riad Dar Rabiaa / Dar Shâan",
+      "coords": [
+       [
+        34.0335,
+        -6.8425
+       ],
+       [
+        34.0335,
+        -6.8285
+       ],
+       [
+        34.0225,
+        -6.8285
+       ],
+       [
+        34.0225,
+        -6.8425
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Time Out: the best things to do in Rabat (September 2026)",
+        "url": "https://www.timeout.com/africa/best-things-to-do-in-rabat-morocco"
+       },
+       {
+        "title": "Lonely Planet: ultimate weekend in Rabat",
+        "url": "https://www.lonelyplanet.com/articles/weekend-itinerary-rabat"
+       },
+       {
+        "title": "Avygeo: where to stay in Rabat (December 2026)",
+        "url": "https://www.avygeo.com/fr/guide/afrique/maroc/2124-rabat/ou-dormir"
+       },
+       {
+        "title": "22places: where to stay in Rabat (October 2026)",
+        "url": "https://www.22places.com/fr/ou-dormir-a-rabat/"
+       }
+      ],
+      "checked": "2026-12-31"
+     },
+     {
+      "name": "哈桑區 Hassan",
+      "tier": "safe",
+      "score": 90,
+      "grade": "A+",
+      "note": "安靜又居中，好停車。2026 年夏天市中心有女子遭持刀搶劫，嫌犯已落網",
+      "hotels": "La Tour Hassan Palace / Le Pietri Urban Hotel",
+      "coords": [
+       [
+        34.022,
+        -6.834
+       ],
+       [
+        34.022,
+        -6.819
+       ],
+       [
+        34.0125,
+        -6.819
+       ],
+       [
+        34.0125,
+        -6.834
+       ]
+      ],
+      "sources": [
+       {
+        "title": "22places: where to stay in Rabat (October 2026)",
+        "url": "https://www.22places.com/fr/ou-dormir-a-rabat/"
+       },
+       {
+        "title": "Voyage Avec Nous: where to stay in Rabat (June 2026)",
+        "url": "https://www.voyageavecnous.fr/ou-dormir-a-rabat/"
+       },
+       {
+        "title": "Avygeo: where to stay in Rabat (December 2026)",
+        "url": "https://www.avygeo.com/fr/guide/afrique/maroc/2124-rabat/ou-dormir"
+       },
+       {
+        "title": "Le360: a repeat offender arrested after attacks on women in Rabat (August 2026)",
+        "url": "https://fr.le360.ma/societe/rabat-un-recidiviste-arrete-apres-une-serie-dagressions-contre-des-femmes_NJSU2MYNEJFIXDP5SO7CT4RIAE/"
+       }
+      ],
+      "checked": "2026-12-31"
+     },
+     {
+      "name": "阿格達勒區 Agdal",
+      "tier": "safe",
+      "score": 88,
+      "grade": "A",
+      "note": "露天咖啡座和商店多，飯店房間較大，但沒有古蹟，搭電車約 15 分鐘進市中心",
+      "hotels": "Flower Town Hotel & Spa / Hôtel Atlantic Agdal",
+      "coords": [
+       [
+        34.004,
+        -6.861
+       ],
+       [
+        34.004,
+        -6.843
+       ],
+       [
+        33.989,
+        -6.843
+       ],
+       [
+        33.989,
+        -6.861
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Avygeo: where to stay in Rabat (December 2026)",
+        "url": "https://www.avygeo.com/fr/guide/afrique/maroc/2124-rabat/ou-dormir"
+       },
+       {
+        "title": "Voyage Avec Nous: where to stay in Rabat (June 2026)",
+        "url": "https://www.voyageavecnous.fr/ou-dormir-a-rabat/"
+       },
+       {
+        "title": "Un Sac sur le Dos: where to stay in Rabat (May 2026)",
+        "url": "https://unsacsurledos.com/ou-dormir-a-rabat/"
+       }
+      ],
+      "checked": "2026-12-31"
+     }
+    ],
+    "viral": [
+     {
+      "name": "烏達雅堡河口觀景台 Plateforme du Sémaphore",
+      "lat": 34.0332,
+      "lon": -6.8353
+     },
+     {
+      "name": "哈桑塔石柱廣場 Esplanade de la Tour Hassan",
+      "lat": 34.0241,
+      "lon": -6.8228
+     }
+    ],
+    "foods": []
+   }
+  },
+  "bandung": {
+   "micro": {
+    "center": [
+     -6.9217,
+     107.6071
+    ],
+    "zoom": 12,
+    "zones": [
+     {
+      "name": "布拉加街與亞非街 Braga and Asia Afrika",
+      "tier": "safe",
+      "score": 93,
+      "grade": "A+",
+      "note": "老城中心，走路逛老樓、咖啡館和夜生活，週末晚上吵，週日布拉加街封街",
+      "hotels": "Savoy Homann Hotel / Grand Hotel Preanger",
+      "coords": [
+       [
+        -6.914,
+        107.604
+       ],
+       [
+        -6.914,
+        107.615
+       ],
+       [
+        -6.9237,
+        107.615
+       ],
+       [
+        -6.9237,
+        107.604
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Agoda: where to stay in Bandung",
+        "url": "https://www.agoda.com/travel-guides/indonesia/bandung/where-to-stay-in-bandung-hotels-near-top-activities-shopping-spots/"
+       },
+       {
+        "title": "AirAsia: things to do in Bandung",
+        "url": "https://www.airasia.com/blog/indonesia/bandung/things-to-do-in-bandung/"
+       },
+       {
+        "title": "Rough Guides: Bandung",
+        "url": "https://www.roughguides.com/indonesia/java/bandung/"
+       },
+       {
+        "title": "Wikivoyage: Central Bandung",
+        "url": "https://en.wikivoyage.org/wiki/Bandung/Central"
+       }
+      ],
+      "checked": "2026-12-31"
+     },
+     {
+      "name": "沙嗲大樓與里奧街 Gedung Sate and Jalan Riau",
+      "tier": "safe",
+      "score": 91,
+      "grade": "A+",
+      "note": "林蔭多又安靜，走路到博物館和暢貨店，飯店有停車位，第一次來最合適",
+      "hotels": "Aryaduta Bandung / Hotel Santika Bandung",
+      "coords": [
+       [
+        -6.8985,
+        107.6105
+       ],
+       [
+        -6.8985,
+        107.626
+       ],
+       [
+        -6.9125,
+        107.626
+       ],
+       [
+        -6.9125,
+        107.6105
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Agoda: where to stay in Bandung",
+        "url": "https://www.agoda.com/travel-guides/indonesia/bandung/where-to-stay-in-bandung-hotels-near-top-activities-shopping-spots/"
+       },
+       {
+        "title": "The Broke Backpacker: where to stay in Bandung",
+        "url": "https://www.thebrokebackpacker.com/where-to-stay-in-bandung-indonesia/"
+       },
+       {
+        "title": "Rough Guides: Bandung",
+        "url": "https://www.roughguides.com/indonesia/java/bandung/"
+       }
+      ],
+      "checked": "2026-12-31"
+     },
+     {
+      "name": "科波高架橋一帶 Kopo flyover, Jalan Soekarno-Hatta",
+      "tier": "warn",
+      "score": 48,
+      "grade": "C-",
+      "note": "2026 年深夜有機車騎士在高架橋被砍傷，巴士總站前也有人遭假警察搶車",
+      "advice": "半夜別在這段路停車，車門上鎖，遇事打 110。白天開車經過沒問題",
+      "coords": [
+       [
+        -6.938,
+        107.5825
+       ],
+       [
+        -6.938,
+        107.6
+       ],
+       [
+        -6.951,
+        107.6
+       ],
+       [
+        -6.951,
+        107.5825
+       ]
+      ],
+      "sources": [
+       {
+        "title": "detikJabar: two held for the robbery on the Kopo flyover (July 2026)",
+        "url": "https://www.detik.com/jabar/hukum-dan-kriminal/d-8574083/polisi-berhasil-ringkus-begal-sadis-di-flyover-kopo-bandung"
+       },
+       {
+        "title": "detikJabar: robbers posing as police near Leuwipanjang terminal (May 2026)",
+        "url": "https://www.detik.com/jabar/berita/d-8478456/begal-tuduh-begal-di-bandung-pelaku-ngaku-polisi-demi-perdaya-korban"
+       },
+       {
+        "title": "JawaPos: places and times prone to robbery in Bandung (July 2026)",
+        "url": "https://www.jawapos.com/kasuistika/2607210286/daftar-lokasi-dan-waktu-rawan-begal-di-bandung-pengendara-diminta-tingkatkan-kewaspadaan?page=all"
+       }
+      ],
+      "checked": "2026-12-31"
+     }
+    ],
+    "viral": [
+     {
+      "name": "加西布廣場看沙嗲大樓 Lapangan Gasibu",
+      "lat": -6.90031,
+      "lon": 107.61871
+     },
+     {
+      "name": "覆舟火山口邊 Kawah Ratu",
+      "lat": -6.7596,
+      "lon": 107.6098
+     }
+    ],
+    "foods": []
+   }
   }
  }
 }

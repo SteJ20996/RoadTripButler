@@ -1181,6 +1181,22 @@ stop|curitiba||كوريتيبا
 stop|colombo||كولومبو
 stop|cebu|Cebu|سيبو
 stop|surabaya|Surabaia|سورابايا
+stop|raleigh||رالي
+stop|richmond||ريتشموند
+stop|puebla||بويبلا
+stop|belohorizonte||بيلو هوريزونتي
+stop|liverpool||ليفربول
+stop|cardiff||كارديف
+stop|antwerp|Antuérpia|أنتويرب
+stop|gothenburg|Gotemburgo|غوتنبرغ
+stop|bern|Berna|برن
+stop|genoa|Gênova|جنوة
+stop|bari||باري
+stop|zaragoza|Saragoça|سرقسطة
+stop|tirana||تيرانا
+stop|alexandria||الإسكندرية
+stop|rabat||الرباط
+stop|bandung||باندونغ
 uni|u_49108|Instituto de Tecnologia de Massachusetts|معهد ماساتشوستس للتقانة
 uni|u_189022||كلية لندن الإمبراطورية
 uni|u_41506|Universidade Stanford|جامعة ستانفورد
@@ -1520,6 +1536,7 @@ area|MX-NL|Nuevo León|نويفو ليون
 area|MX-JAL|Jalisco|خاليسكو
 area|MX-GTO|Guanajuato|غواناخواتو
 area|MX-CDMX|Região da Cidade do México|مدينة مكسيكو وضواحيها
+area|MX-PUE|Puebla|بويبلا
 area|MX-OAX|Oaxaca|أواكساكا
 area|MX-QROO|Quintana Roo|كينتانا رو
 area|MX-YUC|Yucatán|يوكاتان
@@ -1589,6 +1606,7 @@ tour|ca_yt|Círculo Dourado do Yukon: Kluane, Haines e Skagway|الدائرة ا
 tour|na_year|América do Norte em 365 dias|أمريكا الشمالية في 365 يومًا
 tour|it_lakes|Lagos italianos e Dolomitas|البحيرات الإيطالية والدولوميت
 tour|it_northwest|Noroeste da Itália: Turim, Cinque Terre e Lago de Como|شمال غرب إيطاليا: تورينو وتشينكوي تيري وبحيرة كومو
+tour|eu_riviera|Riviera: Nice, Gênova e Cinque Terre|ساحل الريفييرا: نيس وجنوة وتشينكوي تيري
 tour|it_tuscany|Toscana e Cinque Terre|توسكانا وتشينكوي تيري
 tour|it_south|Sul da Itália: de Nápoles à Puglia|جنوب إيطاليا: من نابولي إلى بوليا
 tour|fr_normandy|Normandia e castelos do Loire|نورماندي وقلاع اللوار
@@ -1597,10 +1615,12 @@ tour|fr_provence|Provença e Riviera|بروفانس والريفييرا
 tour|fr_southwest|Bordeaux e o sudoeste|بوردو والجنوب الغربي
 tour|es_andalusia|Andaluzia e as aldeias brancas|الأندلس والقرى البيضاء
 tour|es_north|Costa verde do norte da Espanha|الساحل الأخضر في شمال إسبانيا
+tour|es_ebro|Madri, Saragoça e Barcelona|مدريد وسرقسطة وبرشلونة
 tour|gb_highlands|Terras Altas da Escócia e Skye|مرتفعات اسكتلندا وجزيرة سكاي
 tour|gb_southwest|Stonehenge, Cotswolds, Bath e Cornualha|ستونهنج وكوتسوولدز وباث وكورنوال
 tour|gb_heart|Coração da Inglaterra: Cotswolds, Birmingham e Peak District|وسط إنجلترا: كوتسوولدز وبرمنغهام وبيك ديستريكت
 tour|gb_parks|Parques nacionais da Inglaterra e do País de Gales|المتنزهات الوطنية في إنجلترا وويلز
+tour|gb_wales|País de Gales de norte a sul: Liverpool, Snowdonia e Cardiff|عبر ويلز: ليفربول وسنودونيا وكارديف
 tour|de_romantic|Rota Romântica e Baviera|الطريق الرومانسي وبافاريا
 tour|de_rhine|Reno, Mosela e Floresta Negra|الراين وموزيل والغابة السوداء
 tour|de_saxony|Berlim, Leipzig e Dresden|برلين ولايبزيغ ودريسدن
@@ -1610,6 +1630,8 @@ tour|pt_all|Portugal de norte a sul|البرتغال من الشمال إلى ا
 tour|gr_mainland|Grécia continental|البر اليوناني
 tour|hr_coast|Costa da Croácia|ساحل كرواتيا
 tour|no_fjords|Fiordes da Noruega|مضايق النرويج البحرية
+tour|eu_kattegat|Copenhague, Gotemburgo e Oslo|كوبنهاغن وغوتنبرغ وأوسلو
+tour|se_south|Sul da Suécia: Estocolmo, Gotemburgo e Copenhague|جنوب السويد: ستوكهولم وغوتنبرغ وكوبنهاغن
 tour|is_ring|Ring Road da Islândia|الطريق الدائري في آيسلندا
 tour|pl_loop|Volta pela Polônia|جولة في بولندا
 tour|ro_transylvania|Volta pela Transilvânia|جولة في ترانسيلفانيا
@@ -1617,12 +1639,13 @@ tour|bg_loop|Volta pela Bulgária|جولة في بلغاريا
 tour|cz_loop|Praga e Boêmia|براغ وبوهيميا
 tour|be_flanders|Cidades históricas de Flandres|مدن فلاندرز التاريخية
 tour|si_loop|Eslovênia: dos lagos à costa|سلوفينيا: من البحيرات إلى الساحل
-tour|al_south|Sul da Albânia|جنوب ألبانيا
+tour|al_south|Albânia: de Tirana ao litoral sul|ألبانيا: من تيرانا إلى الساحل الجنوبي
 tour|th_north|Volta pelo norte da Tailândia|جولة في شمال تايلاند
 tour|th_central|Arredores de Bangcoc|حول بانكوك
 tour|vn_central|Centro do Vietnã|وسط فيتنام
 tour|my_west|Costa oeste da Malásia|ساحل ماليزيا الغربي
 tour|id_java|Java, Bali e Lombok|جاوة وبالي ولومبوك
+tour|id_westjava|Java Ocidental: Jacarta, Bandung e Yogyakarta|غرب جاوة: جاكرتا وباندونغ ويوجياكرتا
 tour|lk_south|Sri Lanka: de Sigiriya a Galle|سريلانكا: من سيغيريا إلى غالي
 tour|kh_south|Camboja: de Angkor a Kampot|كمبوديا: من أنغكور إلى كامبوت
 tour|np_loop|Triângulo do Nepal|مثلث نيبال
@@ -1662,6 +1685,7 @@ tour|ca_quebec|Quebec e Gaspésia|كيبك وغاسبيزي
 tour|ca_maritimes|Províncias Marítimas do Canadá|المقاطعات البحرية الكندية
 tour|mx_yucatan|Península de Yucatán|شبه جزيرة يوكاتان
 tour|mx_bajio|México colonial|قلب المكسيك الاستعماري
+tour|mx_oaxaca|Cidade do México, Puebla e Oaxaca|مكسيكو سيتي وبويبلا وأواكساكا
 tour|us_ca1|Highway 1 da Califórnia|الطريق السريع 1 في كاليفورنيا
 tour|us_norcal|Norte da Califórnia: Napa, Sacramento, Tahoe e Yosemite|شمال كاليفورنيا: نابا وساكرامنتو وتاهو ويوسمايت
 tour|us_caparks|Sequoia, Kings Canyon e Yosemite|سيكويا وكينغز كانيون ويوسمايت
@@ -1733,6 +1757,7 @@ tour|us_nv|Nevada: Great Basin e Lago Tahoe|نيفادا: غريت بيسن وب
 tour|us_tn|Tennessee: de Nashville às Smokies|تينيسي: من ناشفيل إلى سموكي ماونتنز
 tour|us_music|Rota da música: Nashville, Memphis e Nova Orleans|رحلة الموسيقى الأمريكية: ناشفيل وممفيس ونيو أورلينز
 tour|us_nc|Carolina do Norte: das montanhas aos Outer Banks|كارولاينا الشمالية: من الجبال إلى أوتر بانكس
+tour|us_tidewater|Washington, Richmond, Outer Banks e Raleigh|واشنطن وريتشموند وأوتر بانكس ورالي
 tour|cn_hulun|Hulunbuir, Mohe e Arxan|هولونبوير وموهي وأرشان
 tour|cn_ejina|Choupos de Ejina e Deserto de Badain Jaran|حور إيجينا وصحراء بادين جاران
 tour|jp_niigata|Niigata e Ilha de Sado|نييغاتا وجزيرة سادو

@@ -17,6 +17,7 @@ akan|JP-01|Hokkaidō|
 albany_au|AU-WA|Western Australia|
 alberobello|IT-BA|Bari|Apulia
 alesund|NO-15|Møre og Romsdal|
+alexandria|EG-ALX|Alexandria|
 algarve|PT-08|Faro|
 algonquin|CA-ON|Ontario|
 alicesprings|AU-NT|Northern Territory|
@@ -33,6 +34,7 @@ andong|KR-47|North Gyeongsang|
 ankara|TR-06|Ankara|
 annecy|FR-74|Haute-Savoie|Auvergne-Rhône-Alpes
 antalya|TR-07|Antalya|
+antwerp|BE-VAN|Antwerp|
 anyang|CN-HA|Henan|
 aomori|JP-02|Aomori Prefecture|
 apia|WS-TU|Tuamasaga|
@@ -63,6 +65,7 @@ bali|ID-BA|Bali|
 baltimore|US-MD|Maryland|
 bama|CN-GX|Guangxi|
 banaue|PH-IFU|Ifugao|
+bandung|ID-JB|West Java|
 banff|CA-AB|Alberta|
 bangalore|IN-KA|Karnataka|
 bangkok|TH-10|Bangkok|
@@ -71,6 +74,7 @@ baoji|CN-SN|Shaanxi|
 baotou|CN-NM|Inner Mongolia|
 barcelona|ES-B|Barcelona|Cataluña
 bariloche|AR-R|Río Negro|
+bari|IT-BA|Bari|Apulia
 barossa|AU-SA|South Australia|
 bath|GB-BAS|Bath and North East Somerset|England
 baxoi|CN-XZ|Tibet|
@@ -83,12 +87,14 @@ beihai|CN-GX|Guangxi|
 beijing|CN-BJ|Beijing|
 belfast|GB-BFS|Belfast|Northern Ireland
 belgrade|RS-00|Belgrade|
+belohorizonte|BR-MG|Minas Gerais|
 benxi|CN-LN|Liaoning|
 beppu|JP-44|Ōita Prefecture|
 berat|AL-01|Berat|
 berchtesgaden|DE-BY|Bavaria|
 bergen|NO-12|Hordaland|
 berlin|DE-BE|Berlin|
+bern|CH-BE|Bern|
 biarritz|FR-64|Pyrenees-Atlantics|Nouvelle-Aquitaine
 bigbend|US-TX|Texas|
 bigsouthfork|US-TN|Tennessee|
@@ -153,6 +159,7 @@ capetown|ZA-WC|Western Cape|
 capitolreef|US-UT|Utah|
 cappadocia|TR-50|Nevşehir|
 carcassonne|FR-11|Aude|Occitanie
+cardiff|GB-CRF|Cardiff|Wales
 carlsbad|US-NM|New Mexico|
 carnarvongorge|AU-QLD|Queensland|
 cartagena|CO-BOL|Bolívar|
@@ -335,6 +342,7 @@ gc|US-AZ|Arizona|
 gdansk|PL-PM|Pomeranian Voivodeship|
 geiranger|NO-15|Møre og Romsdal|
 geneva|CH-GE|Geneva|
+genoa|IT-GE|Liguria|Liguria
 gettysburg|US-PA|Pennsylvania|
 ghent|BE-VOV|East Flanders|
 giantscauseway|GB-MYL|Moyle|Northern Ireland
@@ -346,6 +354,7 @@ glasgow|GB-GLG|Glasgow|Scotland
 glencoe|GB-HLD|Highland|Scotland
 goa|IN-GA|Goa|
 goldcoast|AU-QLD|Queensland|
+gothenburg|SE-O|Västra Götaland|
 goto|JP-42|Nagasaki Prefecture|
 grampians|AU-VIC|Victoria|
 granada|ES-GR|Granada|Andalucía
@@ -578,6 +587,7 @@ litang|CN-SC|Sichuan|
 litchfield|AU-NT|Northern Territory|
 liuqiu|TW-PIF|Pingtung|
 liuzhou|CN-GX|Guangxi|
+liverpool|GB-LIV|Liverpool|England
 livingstone|ZM-07|Southern|
 ljubljana|SI-061|Ljubljana|
 lofoten|NO-18|Nordland|
@@ -839,6 +849,7 @@ princegeorge|CA-BC|British Columbia|
 provence|FR-84|Vaucluse|Provence-Alpes-Côte-d'Azur
 providence|US-RI|Rhode Island|
 pucon|CL-AR|Araucanía|
+puebla|MX-PUE|Puebla|
 puertoescondido|MX-OAX|Oaxaca|
 puertomadryn|AR-U|Chubut|
 puertovallarta|MX-JAL|Jalisco|
@@ -857,7 +868,9 @@ quanzhou|CN-FJ|Fujian|
 quebec_city|CA-QC|Quebec|
 queenstown|NZ-OTA|Otago|
 quito|EC-P|Pichincha|
+rabat|MA-07|Rabat-Salé-Zemmour-Zaër|
 rainier|US-WA|Washington|
+raleigh|US-NC|North Carolina|
 ranthambore|IN-RJ|Rajasthan|
 ranwu|CN-XZ|Tibet|
 rapanui|CL-VS|Valparaíso|
@@ -870,6 +883,7 @@ reunion|FR-RE|Réunion|Réunion
 reykjavik|IS-0|Reykjavík|
 rhinevalley|DE-RP|Rhineland-Palatinate|
 rhodes|GR-L|South Aegean|
+richmond|US-VA|Virginia|
 riga|LV-RIX|Riga|
 rila|BG-10|Kyustendil|
 rio|BR-RJ|Rio de Janeiro|
@@ -1025,6 +1039,7 @@ tianjin|CN-TJ|Tianjin|
 tiantangzhai|CN-AH|Anhui|
 tianzhushan|CN-AH|Anhui|
 tijuana|MX-BCN|Baja California|
+tirana|AL-11|Tirana|
 tofino|CA-BC|British Columbia|
 tokushima|JP-36|Tokushima Prefecture|
 tokyo|JP-13|Tokyo|
@@ -1433,6 +1448,7 @@ zagreb|HR-21|Zagreb|
 zakopane|PL-MA|Lesser Poland Voivodeship|
 zamami|JP-47|Okinawa Prefecture|
 zanzibar|TZ-15|Mjini Magharibi|
+zaragoza|ES-Z|Zaragoza|Aragón
 zermatt|CH-VS|Valais|
 zhagana|CN-GS|Gansu|
 zhangjiajie|CN-HN|Hunan|

@@ -410,7 +410,9 @@ function renderNews() {
   if (!plan) return; // the page is only being set up
   const parts = inUse(), lost = lostText(parts), text = lost || (!here(parts) ? 'loadingMore' : navigator.onLine !== false ? '' : inFull(EVERY).every(x => HERE.has(x) || kept?.has(x)) ? 'offline' : 'offlinePart');
   $('news').hidden = !text;
-  $('news').innerHTML = text && `${esc(t(text))}${lost ? ` <button type="button" class="link">${esc(t('reload'))}</button>` : ''}`;
+  // Written only when it says something else: a button that is made anew while it is being pressed does nothing.
+  const news = text && `${esc(t(text))}${lost ? ` <button type="button" class="link">${esc(t('reload'))}</button>` : ''}`;
+  if (news !== renderNews.shown) $('news').innerHTML = renderNews.shown = news;
 }
 // The route stays the same; only what is shown about nights and campgrounds changes.
 function travelChanged() {
