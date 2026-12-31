@@ -41,6 +41,76 @@
      "url": "https://upandawaymag.com/thailands-khao-yai-national-park-closes-indefinitely-after-flash-floods-destroy-bridge-to-popular-waterfall/"
     }
    ]
+  },
+  "jerusalem": {
+   "text": "德國外交部（2026/12/15）勸阻前往耶路撒冷全城和以色列各地，說當地情勢仍很不穩定，隨時可能突然升高。出發前也要查自己國家的警示、航班與保險是否承保。安全分沒有把這項算進去。",
+   "checked": "2026-12-31",
+   "sources": [
+    {
+     "title": "German Federal Foreign Office: Israel, travel and safety advice (12/15/2026)",
+     "url": "https://www.auswaertiges-amt.de/de/service/laender/israel-node/israelsicherheit-203814"
+    }
+   ]
+  },
+  "telaviv": {
+   "text": "德國外交部（2026/12/15）勸阻前往以色列各地，說當地情勢仍很不穩定，隨時可能突然升高。出發前也要查自己國家的警示、航班與保險是否承保。安全分沒有把這項算進去。",
+   "checked": "2026-12-31",
+   "sources": [
+    {
+     "title": "German Federal Foreign Office: Israel, travel and safety advice (12/15/2026)",
+     "url": "https://www.auswaertiges-amt.de/de/service/laender/israel-node/israelsicherheit-203814"
+    }
+   ]
+  },
+  "haifa": {
+   "text": "德國外交部（2026/12/15）勸阻前往以色列各地，85 號公路以北更是強烈勸阻，說當地情勢仍很不穩定，隨時可能突然升高。出發前也要查自己國家的警示、航班與保險是否承保。安全分沒有把這項算進去。",
+   "checked": "2026-12-31",
+   "sources": [
+    {
+     "title": "German Federal Foreign Office: Israel, travel and safety advice (12/15/2026)",
+     "url": "https://www.auswaertiges-amt.de/de/service/laender/israel-node/israelsicherheit-203814"
+    }
+   ]
+  },
+  "galilee": {
+   "text": "德國外交部（2026/12/15）勸阻前往以色列各地，85 號公路以北更是強烈勸阻，說當地情勢仍很不穩定，隨時可能突然升高。出發前也要查自己國家的警示、航班與保險是否承保。安全分沒有把這項算進去。",
+   "checked": "2026-12-31",
+   "sources": [
+    {
+     "title": "German Federal Foreign Office: Israel, travel and safety advice (12/15/2026)",
+     "url": "https://www.auswaertiges-amt.de/de/service/laender/israel-node/israelsicherheit-203814"
+    }
+   ]
+  },
+  "deadsea_il": {
+   "text": "德國外交部（2026/12/15）勸阻前往以色列各地，說當地情勢仍很不穩定，隨時可能突然升高。出發前也要查自己國家的警示、航班與保險是否承保。安全分沒有把這項算進去。",
+   "checked": "2026-12-31",
+   "sources": [
+    {
+     "title": "German Federal Foreign Office: Israel, travel and safety advice (12/15/2026)",
+     "url": "https://www.auswaertiges-amt.de/de/service/laender/israel-node/israelsicherheit-203814"
+    }
+   ]
+  },
+  "mitzperamon": {
+   "text": "德國外交部（2026/12/15）勸阻前往以色列各地，說當地情勢仍很不穩定，隨時可能突然升高。出發前也要查自己國家的警示、航班與保險是否承保。安全分沒有把這項算進去。",
+   "checked": "2026-12-31",
+   "sources": [
+    {
+     "title": "German Federal Foreign Office: Israel, travel and safety advice (12/15/2026)",
+     "url": "https://www.auswaertiges-amt.de/de/service/laender/israel-node/israelsicherheit-203814"
+    }
+   ]
+  },
+  "eilat": {
+   "text": "德國外交部（2026/12/15）勸阻前往以色列各地，說當地情勢仍很不穩定，隨時可能突然升高。出發前也要查自己國家的警示、航班與保險是否承保。安全分沒有把這項算進去。",
+   "checked": "2026-12-31",
+   "sources": [
+    {
+     "title": "German Federal Foreign Office: Israel, travel and safety advice (12/15/2026)",
+     "url": "https://www.auswaertiges-amt.de/de/service/laender/israel-node/israelsicherheit-203814"
+    }
+   ]
   }
  },
  "cities": {
@@ -5597,6 +5667,222 @@
      "fr": "Fox Theatre",
      "es": "Fox Theatre (Detroit)"
     }
+   },
+   {
+    "name": "萊特非裔美國人歷史博物館 Charles H. Wright Museum of African American History",
+    "lat": 42.35901,
+    "lon": -83.06096,
+    "kind": "museum",
+    "why": "常設展有 20 多間展廳，從非洲古文明走到擠滿人的奴隸船模型，再到地下鐵路與民權運動；館藏超過 35,000 件。",
+    "url": "https://www.thewright.org/visit",
+    "note": "週一休館；成人 15 美元，特展另加 10 美元",
+    "sources": [
+     {
+      "title": "Visit (The Wright)",
+      "url": "https://www.thewright.org/visit"
+     },
+     {
+      "title": "And Still We Rise (The Wright)",
+      "url": "https://www.thewright.org/exhibitions/and-still-we-rise"
+     },
+     {
+      "title": "The 20 best things to do in Detroit (Lonely Planet, 7/2025)",
+      "url": "https://www.lonelyplanet.com/articles/top-things-to-do-in-detroit"
+     }
+    ],
+    "checked": "2026-12-31"
+   },
+   {
+    "name": "福特皮凱特工廠 Ford Piquette Avenue Plant",
+    "lat": 42.3692,
+    "lon": -83.0656,
+    "kind": "museum",
+    "why": "亨利福特造出第一輛 T 型車的廠房，現在停著 65 輛以上的老車，看得到福特早期用字母命名的車款，也有凱迪拉克與斯圖貝克。",
+    "url": "https://www.fordpiquetteplant.org/visit/",
+    "note": "週一、週二休館；成人 25 美元，10:00、12:00、14:00 有導覽",
+    "sources": [
+     {
+      "title": "Visit (Ford Piquette Avenue Plant)",
+      "url": "https://www.fordpiquetteplant.org/visit/"
+     },
+     {
+      "title": "Ford Piquette Avenue Plant",
+      "url": "https://www.fordpiquetteplant.org/"
+     },
+     {
+      "title": "The 20 best things to do in Detroit (Lonely Planet, 7/2025)",
+      "url": "https://www.lonelyplanet.com/articles/top-things-to-do-in-detroit"
+     }
+    ],
+    "checked": "2026-12-31"
+   },
+   {
+    "name": "福特胭脂河工廠導覽 Ford Rouge Factory Tour",
+    "lat": 42.30991,
+    "lon": -83.15735,
+    "kind": "museum",
+    "why": "從亨利福特博物館搭接駁車進廠，沿著高架步道往下看 F-150 皮卡的總裝線，廠房屋頂則種滿植物，可從觀景台俯瞰。",
+    "url": "https://www.thehenryford.org/visit/ford-rouge-factory-tour/",
+    "note": "週日休；2027 年 3 月 29 日到 4 月 25 日產線停工，步道仍開放",
+    "sources": [
+     {
+      "title": "Ford Rouge Factory Tour (The Henry Ford)",
+      "url": "https://www.thehenryford.org/visit/ford-rouge-factory-tour/"
+     },
+     {
+      "title": "Observation Deck Tour (The Henry Ford)",
+      "url": "https://www.thehenryford.org/visit/ford-rouge-factory-tour/highlights/observation-deck-tour"
+     }
+    ],
+    "checked": "2026-12-31"
+   },
+   {
+    "name": "戈迪豪國際大橋步道 Gordie Howe International Bridge path",
+    "lat": 42.29755,
+    "lon": -83.1016,
+    "kind": "view",
+    "why": "2026 年新通車的美加邊境大橋，旁邊有車道隔開的步道與自行車道，走上橋就能看底特律河兩岸，單程約 2.9 公里。",
+    "url": "https://gordiehoweinternationalbridge.com/",
+    "note": "步行免費，但要過海關，得帶護照；十一月到三月只開到 16:00",
+    "sources": [
+     {
+      "title": "The Gordie Howe Bridge Offers a New Way to Experience Detroit and Windsor (Visit Detroit)",
+      "url": "https://visitdetroit.com/media/press-releases/the-gordie-howe-bridge-offers-a-new-way-to-experience-detroit-and-windsor/"
+     },
+     {
+      "title": "Gordie Howe International Bridge opens free walking and bike path (ClickOnDetroit, 8/2026)",
+      "url": "https://www.clickondetroit.com/news/local/2026/08/06/gordie-howe-international-bridge-opens-free-walking-and-bike-path-between-detroit-and-canada/"
+     },
+     {
+      "title": "Pedestrians, cyclists can cross for free (ClickOnDetroit, 7/2026)",
+      "url": "https://www.clickondetroit.com/news/local/2026/07/28/pedestrians-cyclists-can-cross-gordie-howe-international-bridge-for-free-beginning-aug-5/"
+     }
+    ],
+    "checked": "2026-12-31"
+   },
+   {
+    "name": "海德堡計畫 Heidelberg Project",
+    "lat": 42.35818,
+    "lon": -83.02265,
+    "kind": "area",
+    "why": "藝術家泰瑞蓋頓從 1986 年起改造童年住的街道，老屋畫滿彩色圓點，空地上用舊電視、鞋子和吸塵器拼成裝置。",
+    "url": "https://www.heidelberg.org/",
+    "sources": [
+     {
+      "title": "Detroit's Heidelberg art to make cameo in Wisconsin (BridgeDetroit, 9/2025)",
+      "url": "https://www.bridgedetroit.com/detroits-heidelberg-art-to-make-cameo-in-wisconsin/"
+     },
+     {
+      "title": "The Heidelberg Project (Time Out)",
+      "url": "https://www.timeout.com/detroit/art/the-heidelberg-project"
+     },
+     {
+      "title": "The 20 best things to do in Detroit (Lonely Planet, 7/2025)",
+      "url": "https://www.lonelyplanet.com/articles/top-things-to-do-in-detroit"
+     }
+    ],
+    "checked": "2026-12-31"
+   },
+   {
+    "name": "戰神廣場公園 Campus Martius Park",
+    "lat": 42.3316,
+    "lon": -83.0466,
+    "kind": "area",
+    "why": "五條大街交會的市中心廣場，中央有噴泉和露天座；天暖時鋪上沙灘、擺出躺椅，冬天變成溜冰場，四周都是高樓。",
+    "url": "https://downtowndetroit.org/experience-downtown/things-to-do/the-rink/",
+    "sources": [
+     {
+      "title": "Campus Martius Park (Lonely Planet)",
+      "url": "https://www.lonelyplanet.com/points-of-interest/campus-martius-park/1581103"
+     },
+     {
+      "title": "The Rink at Campus Martius Park (Downtown Detroit Partnership)",
+      "url": "https://downtowndetroit.org/experience-downtown/things-to-do/the-rink/"
+     },
+     {
+      "title": "Campus Martius Park (American Planning Association)",
+      "url": "https://planning.org/greatplaces/spaces/2010/campusmartiuspark.htm"
+     }
+    ],
+    "checked": "2026-12-31"
+   },
+   {
+    "name": "威爾遜百年公園 Ralph C. Wilson, Jr. Centennial Park",
+    "lat": 42.32159,
+    "lon": -83.06609,
+    "kind": "family",
+    "why": "2025 年秋天開放的河濱公園，約 9 公頃：孩子能攀爬、溜滑梯、玩水，旁邊是種著柳樹、架了小橋與碼頭的水花園。",
+    "url": "https://www.detroitriverfront.org/plan-your-visit/parks-greenways/ralph-c-wilson-jr-centennial-park",
+    "sources": [
+     {
+      "title": "Ralph C. Wilson, Jr. Centennial Park (Detroit Riverfront Conservancy)",
+      "url": "https://www.detroitriverfront.org/plan-your-visit/parks-greenways/ralph-c-wilson-jr-centennial-park"
+     }
+    ],
+    "checked": "2026-12-31"
+   },
+   {
+    "name": "底特律動物園 Detroit Zoo",
+    "lat": 42.47493,
+    "lon": -83.15795,
+    "kind": "family",
+    "why": "從約 21 公尺長的玻璃隧道看北極熊和海獺；企鵝館的水池深約 7.6 公尺，住著五種企鵝，隔著大片壓克力牆看牠們潛水。",
+    "url": "https://detroitzoo.org/visit/",
+    "note": "現場票 27 美元，網路票 14 到 24 美元；停車 8 美元",
+    "sources": [
+     {
+      "title": "Things to Do (Detroit Zoo)",
+      "url": "https://detroitzoo.org/things-to-do/"
+     },
+     {
+      "title": "Visit (Detroit Zoo)",
+      "url": "https://detroitzoo.org/visit/"
+     },
+     {
+      "title": "Polk Penguin Conservation Center (Detroit Zoo)",
+      "url": "https://penguins.detroitzoo.org/"
+     }
+    ],
+    "checked": "2026-12-31"
+   },
+   {
+    "name": "克蘭布魯克美術館 Cranbrook Art Museum",
+    "lat": 42.58365,
+    "lon": -83.24801,
+    "kind": "museum",
+    "why": "藏在約 129 公頃的藝術校園裡，四周是雕塑、噴泉與花園；館內展現代藝術與設計，還能預約看建築師萊特設計的史密斯宅。",
+    "url": "https://cranbrookartmuseum.org/visit/",
+    "note": "週一、週二休館；史密斯宅五月到十一月開放，要預約",
+    "sources": [
+     {
+      "title": "Plan Your Visit (Cranbrook Art Museum)",
+      "url": "https://cranbrookartmuseum.org/visit/"
+     },
+     {
+      "title": "Cranbrook House and Gardens",
+      "url": "https://housegardens.cranbrook.edu/"
+     }
+    ],
+    "checked": "2026-12-31"
+   },
+   {
+    "name": "佩瓦比克陶藝坊 Pewabic Pottery",
+    "lat": 42.36124,
+    "lon": -82.98159,
+    "kind": "museum",
+    "why": "1903 年創立的陶藝坊，以帶虹彩的釉色聞名；老櫃子、工作台和混土機至今還在用，可以參觀，也能報名替磁磚上釉。",
+    "url": "https://www.pewabic.org/",
+    "sources": [
+     {
+      "title": "Pewabic Pottery (National Park Service)",
+      "url": "https://www.nps.gov/places/pewabic-pottery.htm"
+     },
+     {
+      "title": "Pewabic Pottery (Visit Detroit)",
+      "url": "https://visitdetroit.com/directory/pewabic-pottery-education/"
+     }
+    ],
+    "checked": "2026-12-31"
    }
   ],
   "indianapolis": [
@@ -8460,6 +8746,231 @@
     "i18n": {
      "fr": "The Maryland Zoo"
     }
+   },
+   {
+    "name": "國家鐵路博物館 National Museum of Railroad History & Innovation",
+    "lat": 39.2856,
+    "lon": -76.6323,
+    "kind": "museum",
+    "why": "原名 B&O 鐵路博物館，2026 年改名：圓形車庫裡停滿老火車頭，還能搭車跑一段美國最早鋪設的商業鐵路。",
+    "url": "https://nationalrailroad.org/visit-the-bo/plan-your-visit/",
+    "note": "免費停車；2027 年 1 月 28 日起多一棟新展館",
+    "sources": [
+     {
+      "title": "Plan Your Visit (National Museum of Railroad History & Innovation)",
+      "url": "https://nationalrailroad.org/visit-the-bo/plan-your-visit/"
+     },
+     {
+      "title": "About the museum",
+      "url": "https://www.borail.org/about/"
+     },
+     {
+      "title": "B&O Railroad Museum becomes the National Museum of Railroad History & Innovation (The Baltimore Times, 7/2026)",
+      "url": "https://baltimoretimes-online.com/detail/bo-railroad-museum-the-birthplace-of-american-railroading-becomes-the-national-museum-of-railroad-history-innovation"
+     }
+    ],
+    "checked": "2026-12-31"
+   },
+   {
+    "name": "巴爾的摩美術館 Baltimore Museum of Art",
+    "lat": 39.326,
+    "lon": -76.619,
+    "kind": "museum",
+    "why": "馬諦斯作品收藏量居世界之冠的美術館，常設展完全免費；戶外還有雕塑花園，週四開到晚上。",
+    "url": "https://artbma.org/plan-your-visit/",
+    "note": "週一、週二休館，週四到 21:00；免費，先領票",
+    "sources": [
+     {
+      "title": "Plan Your Visit (Baltimore Museum of Art)",
+      "url": "https://artbma.org/plan-your-visit/"
+     },
+     {
+      "title": "Things to Do in Baltimore (Visit Baltimore)",
+      "url": "https://baltimore.org/what-to-do/"
+     }
+    ],
+    "checked": "2026-12-31"
+   },
+   {
+    "name": "喬治皮博迪圖書館 George Peabody Library",
+    "lat": 39.2972,
+    "lon": -76.615,
+    "kind": "landmark",
+    "why": "1878 年啟用的閱覽室，五層鑄鐵雕花迴廊從大理石地板一路疊到約 19 公尺高的天窗，常被選為世界最美圖書館。",
+    "url": "https://www.library.jhu.edu/library-hours/george-peabody-library/",
+    "note": "免費；週五、週六不開，樓上迴廊不能上去",
+    "sources": [
+     {
+      "title": "George Peabody Library (Johns Hopkins Sheridan Libraries)",
+      "url": "https://www.library.jhu.edu/library-hours/george-peabody-library/"
+     },
+     {
+      "title": "George Peabody Library (Atlas Obscura)",
+      "url": "https://www.atlasobscura.com/places/george-peabody-library"
+     }
+    ],
+    "checked": "2026-12-31"
+   },
+   {
+    "name": "聯邦山公園 Federal Hill Park",
+    "lat": 39.2797,
+    "lon": -76.6085,
+    "kind": "view",
+    "why": "內港南岸的小山丘，正對著港口與市中心高樓；山頂擺著仿製大砲，紀念 1812 年戰爭時這裡是防守據點。",
+    "url": "https://baltimore.org/neighborhoods/federal-hill/",
+    "sources": [
+     {
+      "title": "Federal Hill Baltimore Neighborhood Guide (Visit Baltimore)",
+      "url": "https://baltimore.org/neighborhoods/federal-hill/"
+     },
+     {
+      "title": "Guide to Neighborhoods in Baltimore (Visit Baltimore)",
+      "url": "https://baltimore.org/guides/baltimore-neighborhood-guide/"
+     }
+    ],
+    "checked": "2026-12-31"
+   },
+   {
+    "name": "列辛頓市場 Lexington Market",
+    "lat": 39.292,
+    "lon": -76.6206,
+    "kind": "market",
+    "why": "開了兩百多年、從沒停過的公有市場，新館裡老攤位和新店家並排，吃蟹餅、炸雞、買菜一次解決。",
+    "url": "https://www.lexingtonmarket.com/",
+    "note": "附設停車場在帕卡街 210 號",
+    "sources": [
+     {
+      "title": "Lexington Market",
+      "url": "https://www.lexingtonmarket.com/"
+     },
+     {
+      "title": "Faidley's Seafood (Lexington Market)",
+      "url": "https://www.lexingtonmarket.com/merchants/faidleys-seafood"
+     }
+    ],
+    "checked": "2026-12-31"
+   },
+   {
+    "name": "漢普登大道街區 Hampden, The Avenue",
+    "lat": 39.3312,
+    "lon": -76.632,
+    "kind": "area",
+    "why": "磨坊工人的老社區，三十六街上一間接一間都是古著店、怪奇小店和酒館；十二月附近的三十四街掛滿燈飾。",
+    "url": "https://baltimore.org/neighborhoods/hampden/",
+    "sources": [
+     {
+      "title": "Explore Baltimore's Hampden Neighborhood (Visit Baltimore)",
+      "url": "https://baltimore.org/neighborhoods/hampden/"
+     },
+     {
+      "title": "Guide to Neighborhoods in Baltimore (Visit Baltimore)",
+      "url": "https://baltimore.org/guides/baltimore-neighborhood-guide/"
+     }
+    ],
+    "checked": "2026-12-31"
+   },
+   {
+    "name": "路易斯博物館 Reginald F. Lewis Museum",
+    "lat": 39.2873,
+    "lon": -76.6034,
+    "kind": "museum",
+    "why": "講馬里蘭四百年非裔歷史的大館：這裡是蓄奴州與自由州的交界，展覽從逃亡路線一路說到藝術與社區生活。",
+    "url": "https://www.lewismuseum.org/visit/",
+    "note": "週二、週三休館；成人 15 美元",
+    "sources": [
+     {
+      "title": "Visit (The Lewis)",
+      "url": "https://www.lewismuseum.org/visit/"
+     },
+     {
+      "title": "The Lewis",
+      "url": "https://www.lewismuseum.org/"
+     }
+    ],
+    "checked": "2026-12-31"
+   },
+   {
+    "name": "馬里蘭科學中心 Maryland Science Center",
+    "lat": 39.2813,
+    "lon": -76.612,
+    "kind": "family",
+    "why": "內港邊的三層樓科學館，孩子可以推拉堆疊、玩水、看巨大的恐龍模型；門票含天文館，樓頂還有觀星台。",
+    "url": "https://www.mdsci.org/plan-a-visit/tickets-hours/",
+    "note": "休館日依季節變動，去之前看官網月曆",
+    "sources": [
+     {
+      "title": "Tickets & Hours (Maryland Science Center)",
+      "url": "https://www.mdsci.org/plan-a-visit/tickets-hours/"
+     },
+     {
+      "title": "Exhibits & Encounters (Maryland Science Center)",
+      "url": "https://www.mdsci.org/whats-happening/exhibits-encounters/"
+     },
+     {
+      "title": "Things to Do in Baltimore (Visit Baltimore)",
+      "url": "https://baltimore.org/what-to-do/"
+     }
+    ],
+    "checked": "2026-12-31"
+   },
+   {
+    "name": "羅林斯溫室植物園 Rawlings Conservatory",
+    "lat": 39.31807,
+    "lon": -76.6463,
+    "kind": "nature",
+    "why": "1888 年的玻璃鐵骨溫室，是全美仍在開放的同類建築中最老的一座；五間溫室各有各的氣候，逛一圈像換了幾個國家。",
+    "url": "https://rawlingsconservatory.org/visit-us/",
+    "note": "週一、週二休館；停車免費",
+    "sources": [
+     {
+      "title": "Visit (H.P. Rawlings Conservatory)",
+      "url": "https://rawlingsconservatory.org/visit-us/"
+     },
+     {
+      "title": "Guide to Neighborhoods in Baltimore (Visit Baltimore)",
+      "url": "https://baltimore.org/guides/baltimore-neighborhood-guide/"
+     }
+    ],
+    "checked": "2026-12-31"
+   },
+   {
+    "name": "帕塔普斯科谷州立公園 Patapsco Valley State Park",
+    "lat": 39.2221,
+    "lon": -76.7042,
+    "kind": "nature",
+    "why": "城外的河谷森林，從阿瓦隆區過一座吊橋，走約 500 公尺就到瀑布；附近還有 1835 年的八拱石造鐵路橋。",
+    "url": "https://dnr.maryland.gov/publiclands/Pages/central/patapsco.aspx",
+    "sources": [
+     {
+      "title": "Patapsco Valley State Park (America's State Parks, 10/2026)",
+      "url": "https://www.americasstateparks.org/state-park/patapsco-valley/"
+     }
+    ],
+    "checked": "2026-12-31"
+   },
+   {
+    "name": "安納波利斯主街與市港 Main Street & City Dock, Annapolis",
+    "lat": 38.9774,
+    "lon": -76.4872,
+    "kind": "area",
+    "why": "紅磚人行道從州議會所在的山丘往下走到水邊，兩旁是航海小店與海鮮館，坐在碼頭就能看帆船開進小港灣。",
+    "url": "https://www.visitannapolis.org/plan/itineraries/walkable-downtown/",
+    "note": "碼頭防洪工程中，新公園預計 2027 年七月開放",
+    "sources": [
+     {
+      "title": "Walkable & Historic Downtown (Visit Annapolis)",
+      "url": "https://www.visitannapolis.org/plan/itineraries/walkable-downtown/"
+     },
+     {
+      "title": "This Chesapeake Bay Downtown Is the Most Walkable (WorldAtlas, 1/2026)",
+      "url": "https://www.worldatlas.com/cities/this-chesapeake-bay-downtown-is-the-most-walkable.html"
+     },
+     {
+      "title": "City Dock Project Accelerates (City of Annapolis, 8/2026)",
+      "url": "https://www.annapolis.gov/m/newsflash/home/detail/2191"
+     }
+    ],
+    "checked": "2026-12-31"
    }
   ],
   "dover": [
@@ -9193,6 +9704,255 @@
      "ko": "더 프릭 피츠버그",
      "fr": "Frick Art & Historical Center"
     }
+   },
+   {
+    "name": "三河匯流點州立公園 Point State Park",
+    "lat": 40.4417,
+    "lon": -80.0098,
+    "kind": "area",
+    "why": "站在市中心尖端，看阿勒格尼河與莫農加希拉河匯成俄亥俄河；園裡的皮特堡博物館講匹茲堡怎麼從一座堡壘開始。",
+    "url": "https://www.pa.gov/agencies/dcnr/recreation/where-to-go/state-parks/find-a-park/point-state-park",
+    "note": "公園日出到日落開放；博物館每天 10:00 到 17:00",
+    "sources": [
+     {
+      "title": "Point State Park (Pennsylvania DCNR)",
+      "url": "https://www.pa.gov/agencies/dcnr/recreation/where-to-go/state-parks/find-a-park/point-state-park"
+     },
+     {
+      "title": "Fort Pitt Museum (Heinz History Center)",
+      "url": "https://www.heinzhistorycenter.org/whats-on/fort-pitt/"
+     },
+     {
+      "title": "Top things to do in Pittsburgh (Lonely Planet, 6/2025)",
+      "url": "https://www.lonelyplanet.com/articles/top-things-to-do-in-pittsburgh"
+     }
+    ],
+    "checked": "2026-12-31"
+   },
+   {
+    "name": "落水山莊 Fallingwater",
+    "lat": 39.9063,
+    "lon": -79.468,
+    "kind": "landmark",
+    "why": "建築師萊特 1935 年設計的世界遺產，一層層露台懸在瀑布上方；三年大修剛結束，鷹架已全部拆除，重新看得到全貌。",
+    "url": "https://fallingwater.org/visit/fallingwater-tours/2027-guided-architectural-tour/",
+    "book": "must",
+    "note": "2027 年 3 月 6 日起開放，週三休；導覽 42 美元，未滿 6 歲不能進屋",
+    "sources": [
+     {
+      "title": "2027 Guided Architectural Tour (Fallingwater)",
+      "url": "https://fallingwater.org/visit/fallingwater-tours/2027-guided-architectural-tour/"
+     },
+     {
+      "title": "Fallingwater Tours",
+      "url": "https://fallingwater.org/visit/fallingwater-tours/"
+     },
+     {
+      "title": "Fallingwater to reopen for its 90th anniversary (3/2026)",
+      "url": "https://fallingwater.org/fallingwater-to-reopen-for-its-90th-anniversary-and-63rd-tour-season/"
+     }
+    ],
+    "checked": "2026-12-31"
+   },
+   {
+    "name": "床墊工廠美術館 Mattress Factory",
+    "lat": 40.45733,
+    "lon": -80.01235,
+    "kind": "museum",
+    "why": "舊廠房改成的裝置藝術館，作品大到占滿整間房：走進草間彌生的圓點世界，或站在詹姆斯特瑞爾的光線裝置裡。",
+    "url": "https://mattress.org/visit/",
+    "note": "週一、週二休館；成人 22 美元",
+    "sources": [
+     {
+      "title": "Visit (Mattress Factory)",
+      "url": "https://mattress.org/visit/"
+     },
+     {
+      "title": "The Mattress Factory (Discover the Burgh, 7/2026)",
+      "url": "https://www.discovertheburgh.com/mattress-factory/"
+     },
+     {
+      "title": "Top things to do in Pittsburgh (Lonely Planet, 6/2025)",
+      "url": "https://www.lonelyplanet.com/articles/top-things-to-do-in-pittsburgh"
+     }
+    ],
+    "checked": "2026-12-31"
+   },
+   {
+    "name": "蘭迪樂園 Randyland",
+    "lat": 40.45793,
+    "lon": -80.00962,
+    "kind": "area",
+    "why": "街角的老房子從牆面到屋簷全塗成螢光色，院子裡擠滿塑膠紅鶴、假人頭和舊招牌，是服務生蘭迪花了約 30 年拼出來的。",
+    "url": "https://www.discovertheburgh.com/randyland/",
+    "note": "免費，歡迎捐款；開放時間不固定，冬天可能不開",
+    "sources": [
+     {
+      "title": "Randyland (Discover the Burgh, 3/2026)",
+      "url": "https://www.discovertheburgh.com/randyland/"
+     },
+     {
+      "title": "Randyland (Roadside America)",
+      "url": "https://www.roadsideamerica.com/story/35063"
+     }
+    ],
+    "checked": "2026-12-31"
+   },
+   {
+    "name": "肯尼伍德樂園 Kennywood",
+    "lat": 40.38909,
+    "lon": -79.86802,
+    "kind": "family",
+    "why": "超過百年的老牌遊樂園，三座木造雲霄飛車還在跑，其中一座 1920 年就啟用，旁邊是翻好幾圈的鋼造新車；孩子有自己的遊樂區。",
+    "url": "https://www.visitpittsburgh.com/directory/kennywood/",
+    "note": "2027 年 4 月 17 日開園，之後只開特定日期",
+    "sources": [
+     {
+      "title": "Kennywood (Visit Pittsburgh)",
+      "url": "https://www.visitpittsburgh.com/directory/kennywood/"
+     },
+     {
+      "title": "Kennywood (Discover the Burgh, 4/2026)",
+      "url": "https://www.discovertheburgh.com/kennywood/"
+     },
+     {
+      "title": "2027 opening dates for Kennywood announced (WPXI, 11/2026)",
+      "url": "https://www.wpxi.com/news/local/2027-opening-dates-kennywood-sandcastle-idlewild-announced/AQ3G2TXQCRHPPOXWPMHWZNGY5Y/"
+     }
+    ],
+    "checked": "2026-12-31"
+   },
+   {
+    "name": "海盜隊主場 PNC Park",
+    "lat": 40.4469,
+    "lon": -80.0057,
+    "kind": "landmark",
+    "why": "2001 年啟用的棒球場，看台正對著阿勒格尼河與市中心高樓；不看比賽也能參加導覽，走進記者席和包廂。",
+    "url": "https://www.mlb.com/pirates/ballpark/tours",
+    "note": "球場只收卡，不收現金；導覽最好先買票",
+    "sources": [
+     {
+      "title": "PNC Park (Pittsburgh Pirates)",
+      "url": "https://www.mlb.com/pirates/ballpark"
+     },
+     {
+      "title": "Tours of PNC Park (Pittsburgh Pirates)",
+      "url": "https://www.mlb.com/pirates/ballpark/tours"
+     },
+     {
+      "title": "Behind the Scenes Tour at PNC Park (Discover the Burgh)",
+      "url": "https://www.discovertheburgh.com/pnc-park-tour/"
+     }
+    ],
+    "checked": "2026-12-31"
+   },
+   {
+    "name": "亨氏歷史中心 Heinz History Center",
+    "lat": 40.44644,
+    "lon": -79.99275,
+    "kind": "museum",
+    "why": "六層樓的磚造老樓，看得到老電車、羅傑斯先生兒童節目的原版布景，還有亨氏番茄醬 150 年的故事和西賓州運動館。",
+    "url": "https://www.heinzhistorycenter.org/whats-on/history-center/",
+    "note": "每天 10:00 到 17:00",
+    "sources": [
+     {
+      "title": "Heinz History Center",
+      "url": "https://www.heinzhistorycenter.org/whats-on/history-center/"
+     },
+     {
+      "title": "Best neighborhoods in Pittsburgh (Lonely Planet)",
+      "url": "https://www.lonelyplanet.com/articles/best-neighborhoods-in-pittsburgh"
+     }
+    ],
+    "checked": "2026-12-31"
+   },
+   {
+    "name": "凱莉高爐 Carrie Blast Furnaces",
+    "lat": 40.41111,
+    "lon": -79.88256,
+    "kind": "landmark",
+    "why": "鋼鐵城留下來的煉鐵高爐，廠區裡有塗鴉牆和一座鹿頭雕塑；導覽帶你走進爐區，志工裡不少人曾在這裡上班。",
+    "url": "https://riversofsteel.com/experiences/tours/",
+    "book": "must",
+    "note": "只能跟導覽進去，夏天週六、週日有場次，要先預約",
+    "sources": [
+     {
+      "title": "Tours (Rivers of Steel)",
+      "url": "https://riversofsteel.com/experiences/tours/"
+     },
+     {
+      "title": "Carrie Furnace Tour (Discover the Burgh, 10/2026)",
+      "url": "https://www.discovertheburgh.com/carrie-furnaces/"
+     },
+     {
+      "title": "Top things to do in Pittsburgh (Lonely Planet, 6/2025)",
+      "url": "https://www.lonelyplanet.com/articles/top-things-to-do-in-pittsburgh"
+     }
+    ],
+    "checked": "2026-12-31"
+   },
+   {
+    "name": "聖安東尼教堂 Saint Anthony's Chapel",
+    "lat": 40.46454,
+    "lon": -79.98391,
+    "kind": "landmark",
+    "why": "山坡上的小教堂收藏五千多件聖髑，據說數量僅次於梵蒂岡；聖物匣沿牆一路排到前方，還有真人大小的木雕苦路。",
+    "url": "https://www.visitpittsburgh.com/blog/st-anthonys-chapel-of-pittsburgh/",
+    "note": "週五沒有導覽",
+    "sources": [
+     {
+      "title": "St. Anthony's Chapel of Pittsburgh (Visit Pittsburgh)",
+      "url": "https://www.visitpittsburgh.com/blog/st-anthonys-chapel-of-pittsburgh/"
+     },
+     {
+      "title": "Saint Anthony Chapel (Discover the Burgh, 10/2025)",
+      "url": "https://www.discovertheburgh.com/st-anthony-chapel/"
+     }
+    ],
+    "checked": "2026-12-31"
+   },
+   {
+    "name": "勞倫斯維爾巴特勒街 Butler Street, Lawrenceville",
+    "lat": 40.47148,
+    "lon": -79.95969,
+    "kind": "area",
+    "why": "約 3 公里長的老街，小店、餐廳和至少六家啤酒廠一間接一間；走累了轉進旁邊的阿勒格尼墓園，山坡上全是老雕像。",
+    "url": "https://www.visitpittsburgh.com/neighborhoods/lawrenceville/",
+    "sources": [
+     {
+      "title": "Central Lawrenceville (Visit Pittsburgh)",
+      "url": "https://www.visitpittsburgh.com/neighborhoods/lawrenceville/"
+     },
+     {
+      "title": "How to Choose Where to Stay When You Visit Pittsburgh (Discover the Burgh)",
+      "url": "https://www.discovertheburgh.com/visit-pittsburgh-guide/"
+     },
+     {
+      "title": "Where to Stay in Pittsburgh (Travel Lemming, 11/2026)",
+      "url": "https://travellemming.com/where-to-stay-in-pittsburgh/"
+     }
+    ],
+    "checked": "2026-12-31"
+   },
+   {
+    "name": "俄亥俄派爾州立公園 Ohiopyle State Park",
+    "lat": 39.8681,
+    "lon": -79.4943,
+    "kind": "nature",
+    "why": "約 80 平方公里的山林峽谷，夏天看皮艇衝過激流；黃瓜瀑布高約 9 公尺，沿河步道旁還有天然岩石滑水道。",
+    "url": "https://www.pa.gov/agencies/dcnr/recreation/where-to-go/state-parks/find-a-park/ohiopyle-state-park",
+    "note": "每天日出到日落；離落水山莊很近",
+    "sources": [
+     {
+      "title": "Ohiopyle State Park (Pennsylvania DCNR)",
+      "url": "https://www.pa.gov/agencies/dcnr/recreation/where-to-go/state-parks/find-a-park/ohiopyle-state-park"
+     },
+     {
+      "title": "Ohiopyle State Park (Discover the Burgh, 9/2025)",
+      "url": "https://www.discovertheburgh.com/ohiopyle-state-park/"
+     }
+    ],
+    "checked": "2026-12-31"
    }
   ],
   "jerseycity": [
@@ -11835,6 +12595,269 @@
      "ja": "カナダ航空宇宙博物館",
      "fr": "Musée de l'aviation et de l'espace du Canada"
     }
+   },
+   {
+    "name": "粉紅湖 Pink Lake, Gatineau Park",
+    "lat": 45.4679,
+    "lon": -75.8065,
+    "kind": "nature",
+    "why": "加蒂諾公園最特別的湖，湖水其實是綠色的，名字來自 1826 年定居的平克家族。環湖步道 2.3 公里，有階梯和觀景台。",
+    "url": "https://ncc-ccn.gc.ca/places/pink-lake",
+    "note": "冬天車輛不能進，步道也關；夏天只在部分時段開放自駕，先查時刻表",
+    "sources": [
+     {
+      "title": "Pink Lake (National Capital Commission)",
+      "url": "https://ncc-ccn.gc.ca/places/pink-lake"
+     },
+     {
+      "title": "Getting Around on the Gatineau Park Parkways (National Capital Commission)",
+      "url": "https://ncc-ccn.gc.ca/places/getting-around-on-the-gatineau-park-parkways"
+     },
+     {
+      "title": "The Gift of Gatineau (Canada's History)",
+      "url": "https://canadashistory.ca/explore/travel/the-gift-of-gatineau"
+     }
+    ],
+    "checked": "2026-12-31"
+   },
+   {
+    "name": "加拿大自然博物館 Canadian Museum of Nature",
+    "lat": 45.4128,
+    "lon": -75.6886,
+    "kind": "museum",
+    "why": "像城堡一樣的砂岩建築，1912 年落成。裡面有恐龍骨架、一整副藍鯨骨骼、大型哺乳動物場景和北極展廳。",
+    "url": "https://nature.ca/en/visit-us/plan-your-visit/",
+    "note": "成人 26 加元（未稅），未滿 25 歲免費；5/20 前週二休館",
+    "sources": [
+     {
+      "title": "Hours (Canadian Museum of Nature)",
+      "url": "https://nature.ca/en/visit-us/plan-your-visit/hours/"
+     },
+     {
+      "title": "Admission Fees (Canadian Museum of Nature)",
+      "url": "https://nature.ca/en/visit-us/plan-your-visit/admission-fees/"
+     },
+     {
+      "title": "Canadian Museum of Nature (613today)",
+      "url": "https://www.613today.ca/places/canadian-museum-of-nature"
+     }
+    ],
+    "checked": "2026-12-31"
+   },
+   {
+    "name": "沉浸式國會體驗 Parliament: The Immersive Experience",
+    "lat": 45.4212,
+    "lon": -75.7012,
+    "kind": "show",
+    "why": "國會中央大樓 2019 年起封館整修，這裡用 360 度投影帶你走進議事廳、國會圖書館與和平塔，另有小型展覽。",
+    "url": "https://visit.parl.ca/en/immersive",
+    "book": "advised",
+    "note": "免費，建議先上網訂票，當天不一定有位",
+    "sources": [
+     {
+      "title": "Parliament: The Immersive Experience (Visit Parliament)",
+      "url": "https://visit.parl.ca/en/immersive"
+     },
+     {
+      "title": "New visitor attraction (Senate of Canada)",
+      "url": "https://sencanada.ca/en/newsroom/new-visitor-attraction-an-immersive-experience-that-showcases-canadas-parliament/"
+     }
+    ],
+    "checked": "2026-12-31"
+   },
+   {
+    "name": "皇家加拿大鑄幣廠 Royal Canadian Mint",
+    "lat": 45.4315,
+    "lon": -75.6985,
+    "kind": "museum",
+    "why": "1908 年創立的鑄幣廠，至今仍在這棟老建築裡做收藏幣、金銀條塊和獎牌。導覽員帶你看製程，也講「百萬元硬幣」的故事。",
+    "url": "https://www.mint.ca/en/visit-the-mint/ottawa-mint",
+    "note": "成人 14 加元（未稅）；九月到隔年五月下旬週一不開",
+    "sources": [
+     {
+      "title": "Ottawa Mint (Royal Canadian Mint)",
+      "url": "https://www.mint.ca/en/visit-the-mint/ottawa-mint"
+     },
+     {
+      "title": "Guided Tours (Royal Canadian Mint)",
+      "url": "https://www.mint.ca/en/visit-the-mint/guided-tours"
+     }
+    ],
+    "checked": "2026-12-31"
+   },
+   {
+    "name": "聖母主教座堂 Notre-Dame Cathedral Basilica",
+    "lat": 45.4299,
+    "lon": -75.6962,
+    "kind": "landmark",
+    "why": "渥太華最老的教堂，兩座尖塔閃著錫皮的銀光。走進去抬頭看，靛藍拱頂上綴滿金色星星，祭壇周圍全是木雕。",
+    "note": "免費；彌撒和婚禮時不開放參觀",
+    "sources": [
+     {
+      "title": "Notre Dame Cathedral-Basilica (Lonely Planet)",
+      "url": "https://www.lonelyplanet.com/points-of-interest/notre-dame-cathedral-basilica/1083905"
+     },
+     {
+      "title": "Notre-Dame Cathedral Basilica (613today)",
+      "url": "https://www.613today.ca/places/notre-dame-cathedral-basilica"
+     }
+    ],
+    "checked": "2026-12-31"
+   },
+   {
+    "name": "麗都廳 Rideau Hall",
+    "lat": 45.4445,
+    "lon": -75.6858,
+    "kind": "landmark",
+    "why": "加拿大總督的官邸，1838 年建的石造別墅，1867 年起歷任總督都住在這裡。可以跟導覽看廳堂，再到大花園散步。",
+    "url": "https://www.gg.ca/en/visit-us/rideau-hall",
+    "book": "advised",
+    "note": "免費；七月到 9/6 免預約，其他平日要提前 72 小時申請",
+    "sources": [
+     {
+      "title": "Guided tours of the residence (The Governor General of Canada)",
+      "url": "https://gg.ca/en/visit-us/rideau-hall/what-see-and-do/residence"
+     },
+     {
+      "title": "Plan your visit (The Governor General of Canada)",
+      "url": "https://www.gg.ca/en/visit-us/rideau-hall/plan-your-visit"
+     }
+    ],
+    "checked": "2026-12-31"
+   },
+   {
+    "name": "加拿大科技博物館 Canada Science and Technology Museum",
+    "lat": 45.4036,
+    "lon": -75.619,
+    "kind": "family",
+    "why": "可以動手玩的博物館：老火車頭、站進去就失去平衡的「瘋狂廚房」、每天的科學實驗秀，還有幼兒遊戲區。",
+    "url": "https://ingenium.ca/scitech/en/visit/",
+    "note": "成人 19.50 加元（未稅），未滿 25 歲免費；週一去前先查",
+    "sources": [
+     {
+      "title": "Plan your visit (Canada Science and Technology Museum)",
+      "url": "https://ingenium.ca/scitech/en/visit/"
+     },
+     {
+      "title": "Canada Science and Technology Museum (613today)",
+      "url": "https://www.613today.ca/places/canada-science-and-technology-museum"
+     }
+    ],
+    "checked": "2026-12-31"
+   },
+   {
+    "name": "梅爾布魯濕原 Mer Bleue Bog",
+    "lat": 45.3945,
+    "lon": -75.5128,
+    "kind": "nature",
+    "why": "約 7,700 年的泥炭濕原，木棧道帶你走進本來要到更北邊才看得到的地景，有茅膏菜和瓶子草等食蟲植物。",
+    "url": "https://ncc-ccn.gc.ca/places/mer-bleue",
+    "note": "免費；停 P22 停車場，8:00 開到日落，狗不能上木棧道",
+    "sources": [
+     {
+      "title": "Mer Bleue (National Capital Commission)",
+      "url": "https://ncc-ccn.gc.ca/places/mer-bleue"
+     },
+     {
+      "title": "Mer Bleue Bog (613today)",
+      "url": "https://www.613today.ca/places/mer-bleue-bog"
+     },
+     {
+      "title": "Mer Bleue Trail (Curiocity, 10/2025)",
+      "url": "https://curiocity.com/mer-bleue-trail-ontario/"
+     }
+    ],
+    "checked": "2026-12-31"
+   },
+   {
+    "name": "歐米加公園 Parc Omega",
+    "lat": 45.6825,
+    "lon": -74.9438,
+    "kind": "family",
+    "why": "自己開車慢慢逛的野生動物園，在魁北克的蒙特貝洛：鹿會走到車窗邊吃紅蘿蔔，路上還有野牛、狼和黑熊。",
+    "url": "https://tourismeoutaouais.com/en/attractions/parc-omega/",
+    "note": "全年開放；只能餵紅蘿蔔，猛獸區車窗要關好",
+    "sources": [
+     {
+      "title": "Parc Oméga (Outaouais Tourism)",
+      "url": "https://tourismeoutaouais.com/en/attractions/parc-omega/"
+     },
+     {
+      "title": "Parc Omega (613today)",
+      "url": "https://www.613today.ca/places/parc-omega"
+     },
+     {
+      "title": "Parc Oméga (Bonjour Québec)",
+      "url": "https://www.bonjourquebec.com/en-us/listing/to-see-and-do/parc-omega/0njb"
+     }
+    ],
+    "checked": "2026-12-31"
+   },
+   {
+    "name": "道斯湖鬱金香公園 Commissioners Park, Dow's Lake",
+    "lat": 45.3975,
+    "lon": -75.7065,
+    "kind": "nature",
+    "why": "麗都運河邊的湖畔花園，每年五月開出三十多萬朵鬱金香，紀念荷蘭送花給加拿大的情誼；夏天換成其他花壇。",
+    "url": "https://tulipfestival.ca/",
+    "note": "2027 年鬱金香節 5/7 到 5/16，入園免費",
+    "sources": [
+     {
+      "title": "Canadian Tulip Festival",
+      "url": "https://tulipfestival.ca/"
+     },
+     {
+      "title": "Canadian Tulip Festival (Ottawa Tourism)",
+      "url": "https://ottawatourism.ca/en/event-calendar/canadian-tulip-festival"
+     },
+     {
+      "title": "Commissioners Park (613today)",
+      "url": "https://www.613today.ca/places/commissioners-park"
+     }
+    ],
+    "checked": "2026-12-31"
+   },
+   {
+    "name": "格利伯區班克街 Bank Street, The Glebe",
+    "lat": 45.4035,
+    "lon": -75.688,
+    "kind": "area",
+    "why": "當地人逛街吃早午餐的老街區，獨立小店、唱片行和酒館沿街排開，南端是 1898 年的亞伯丁展覽館，人稱「牛城堡」。",
+    "url": "https://intheglebe.ca/",
+    "note": "2027 年六月起設公車專用道，路邊車位變少",
+    "sources": [
+     {
+      "title": "The Glebe: A Walking Guide (Via Ottawa, 12/2026)",
+      "url": "https://viaottawa.ca/the-glebe-neighbourhood-walking-guide/"
+     },
+     {
+      "title": "The Glebe Ottawa: Restaurants, Shops & Bank Street Guide (Via Ottawa, 12/2026)",
+      "url": "https://viaottawa.ca/glebe-ottawa-complete-guide/"
+     },
+     {
+      "title": "Bank Street bus-only lanes coming to the Glebe in 2027 (CBC, 2026)",
+      "url": "https://www.cbc.ca/lite/story/9.7156945"
+     }
+    ],
+    "checked": "2026-12-31"
+   },
+   {
+    "name": "少校山公園 Major's Hill Park",
+    "lat": 45.4275,
+    "lon": -75.6971,
+    "kind": "view",
+    "why": "渥太華最老的公園，就在勞里爾堡飯店後方的小丘上：往西看得到國會山莊與和平塔，低頭是運河的八道船閘。",
+    "sources": [
+     {
+      "title": "Major's Hill Park (613today)",
+      "url": "https://www.613today.ca/places/majors-hill-park"
+     },
+     {
+      "title": "Commissioners Park (613today)",
+      "url": "https://www.613today.ca/places/commissioners-park"
+     }
+    ],
+    "checked": "2026-12-31"
    }
   ],
   "montreal": [
@@ -34201,6 +35224,235 @@
     "kind": "family",
     "why": "從可可豆講到巧克力成品，附試吃與製作示範，適合帶小孩。",
     "url": "http://choco-story-brugge.be/en/"
+   },
+   {
+    "name": "布魯日市政廳 Stadhuis",
+    "lat": 51.20815,
+    "lon": 3.22715,
+    "kind": "landmark",
+    "why": "1376 到 1421 年蓋的哥德式市政廳，二樓大廳的木拱頂保留 14 世紀彩繪托座，牆上壁畫畫的是布魯日的歷史。",
+    "url": "https://www.museabrugge.be/en/visit/locations/stadhuis",
+    "note": "每天開放；週末憑票可再看旁邊的 Brugse Vrije。",
+    "sources": [
+     {
+      "title": "Stadhuis (Musea Brugge)",
+      "url": "https://www.museabrugge.be/en/visit/locations/stadhuis"
+     }
+    ],
+    "checked": "2026-12-31"
+   },
+   {
+    "name": "聖血聖殿 Heilig-Bloedbasiliek",
+    "lat": 51.20813,
+    "lon": 3.2267,
+    "kind": "landmark",
+    "why": "樓下是厚重石柱的羅馬式小堂，樓上是 19 世紀末重新彩繪的禮拜堂，供奉相傳由十字軍帶回的聖血遺物。",
+    "url": "https://www.holyblood.com/",
+    "note": "每天 10:00 到 17:15；寶物館 5 歐元，教堂免費。",
+    "sources": [
+     {
+      "title": "Basilica of the Holy Blood (Visit Bruges)",
+      "url": "https://www.visitbruges.be/en/things-to-do/culture-and-heritage/basiliek-van-het-heilig-bloed-basilica-holy-blood"
+     },
+     {
+      "title": "Heilig Bloedbasiliek",
+      "url": "https://www.holyblood.com/"
+     }
+    ],
+    "checked": "2026-12-31"
+   },
+   {
+    "name": "布魯斯克美術館 BRUSK",
+    "lat": 51.20545,
+    "lon": 3.22798,
+    "kind": "museum",
+    "why": "2026 年 5 月開幕的新展覽館，有兩間挑高大展廳；格羅寧格美術館整修期間，范艾克、梅姆林等人的名作移到這裡。",
+    "url": "https://www.museabrugge.be/en/visit/locations/brusk",
+    "note": "週一休；名作展 2027/3/12 到 2031/6/30。",
+    "sources": [
+     {
+      "title": "BRUSK (Musea Brugge)",
+      "url": "https://www.museabrugge.be/en/visit/locations/brusk"
+     },
+     {
+      "title": "BRUSK (Visit Bruges)",
+      "url": "https://www.visitbruges.be/en/things-to-do/culture-and-heritage/musea-brugge/museum-locations/brusk"
+     },
+     {
+      "title": "Groeningemuseum (Musea Brugge)",
+      "url": "https://www.museabrugge.be/en/visit/locations/groeningemuseum"
+     }
+    ],
+    "checked": "2026-12-31"
+   },
+   {
+    "name": "布魯日運河遊船 Reien",
+    "lat": 51.20782,
+    "lon": 3.2275,
+    "kind": "view",
+    "why": "從市中心五處碼頭上船，在揚范艾克廣場到貝居安會院之間繞行，從水面看低矮石橋、後院花園和成群天鵝。",
+    "url": "https://www.visitbruges.be/en/things-to-do/sightseeing/bruges-boat",
+    "book": "none",
+    "note": "3/15 到 10/31 每天開；散客不能預約，現場買票。",
+    "sources": [
+     {
+      "title": "Bruges by boat (Visit Bruges)",
+      "url": "https://www.visitbruges.be/en/things-to-do/sightseeing/bruges-boat"
+     },
+     {
+      "title": "Canals of Bruges (Visit Bruges)",
+      "url": "https://www.visitbruges.be/en/things-to-do/sights/canals-of-bruges"
+     }
+    ],
+    "checked": "2026-12-31"
+   },
+   {
+    "name": "聖約翰風車 Sint-Janshuismolen",
+    "lat": 51.21548,
+    "lon": 3.23811,
+    "kind": "landmark",
+    "why": "東側舊城牆土堤上有四座風車，這座建於 1770 年，至今仍磨穀物；爬上陡梯可看機械運轉和整片綠堤。",
+    "url": "https://www.museabrugge.be/en/visit/locations/sint-janshuismolen",
+    "note": "4/1 到 11/2 開放，週一休；土堤隨時可走。",
+    "sources": [
+     {
+      "title": "Sint-Janshuismolen (Musea Brugge)",
+      "url": "https://www.museabrugge.be/en/visit/locations/sint-janshuismolen"
+     }
+    ],
+    "checked": "2026-12-31"
+   },
+   {
+    "name": "半月啤酒廠 De Halve Maan",
+    "lat": 51.20217,
+    "lon": 3.22394,
+    "kind": "landmark",
+    "why": "1856 年起由同一家族釀酒，導覽從釀造間看到歷代老設備，爬上屋頂看老城全景，最後喝一杯未過濾的啤酒。",
+    "url": "https://www.halvemaan.be/en/visit/brewery",
+    "note": "導覽含一杯啤酒 16 歐元，要走 220 階。",
+    "sources": [
+     {
+      "title": "Visit our brewery (De Halve Maan)",
+      "url": "https://www.halvemaan.be/en/visit/brewery"
+     },
+     {
+      "title": "De Halve Maan",
+      "url": "https://www.halvemaan.be/en"
+     }
+    ],
+    "checked": "2026-12-31"
+   },
+   {
+    "name": "達默 Damme",
+    "lat": 51.25166,
+    "lon": 3.28167,
+    "kind": "area",
+    "why": "布魯日從前的外港，沿一條 5 公里長、兩旁種滿白楊樹的運河騎車或搭船就到；小鎮上有好幾家舊書店。",
+    "url": "https://www.visitdamme.be/en",
+    "note": "每月第二個週日有書市；遊船冬天停駛。",
+    "sources": [
+     {
+      "title": "Historical towns (Visit Bruges)",
+      "url": "https://www.visitbruges.be/en/things-to-do/outside-bruges/historical-towns-and-art-cities"
+     },
+     {
+      "title": "Damme Book Town (Visit Damme)",
+      "url": "https://www.visitdamme.be/en/boekendorp"
+     },
+     {
+      "title": "De Lamme Goedzak",
+      "url": "https://lammegoedzakdamme.com/en/tarieven"
+     }
+    ],
+    "checked": "2026-12-31"
+   },
+   {
+    "name": "茲溫自然公園 Zwin Natuur Park",
+    "lat": 51.35844,
+    "lon": 3.34963,
+    "kind": "nature",
+    "why": "海邊的鹽沼，潮水一天兩次灌進溪溝。1.7 公里的小屋步道可以躲著看水鳥，展館用候鳥當主角，適合帶小孩。",
+    "url": "https://www.zwin.be/en",
+    "note": "開放日依季節變動，先看官網日曆。",
+    "sources": [
+     {
+      "title": "Discover the park (Zwin Natuur Park)",
+      "url": "https://www.zwin.be/en/zwin-nature-park/discover-the-park"
+     },
+     {
+      "title": "Zwin Nature Park",
+      "url": "https://www.zwin.be/en/zwin-nature-park"
+     }
+    ],
+    "checked": "2026-12-31"
+   },
+   {
+    "name": "德漢海灘與別墅區 De Haan",
+    "lat": 51.2753,
+    "lon": 3.03177,
+    "kind": "beach",
+    "why": "沒有高樓的海邊小鎮：細沙長灘背後是沙丘，1889 年劃定的別墅區滿是白牆、塔樓和木構山牆，愛因斯坦 1933 年住過這裡。",
+    "url": "https://www.visitdehaan.be/en",
+    "note": "海岸電車站就在別墅區旁。",
+    "sources": [
+     {
+      "title": "Concession District (Hi Flanders)",
+      "url": "https://www.hiflanders.be/en/experiences/belle-epoque-villa-district"
+     },
+     {
+      "title": "De Haan (Le Bonbon)",
+      "url": "https://en.lebonbon.fr/lille/travel/a-1h-lille-this-belle-epoque-seaside-resort-is-considered-one-of/"
+     },
+     {
+      "title": "The Concession, Le Coq (Bruxelles Secrète)",
+      "url": "https://bruxellessecrete.com/en/the-concession-le-coq/"
+     }
+    ],
+    "checked": "2026-12-31"
+   },
+   {
+    "name": "大西洋壁壘戰壕博物館 Atlantikwall Raversyde",
+    "lat": 51.20066,
+    "lon": 2.84721,
+    "kind": "museum",
+    "why": "奧斯坦德旁的沙丘裡，兩次大戰的德軍海防陣地，超過 60 座碉堡、觀測所和砲位用露天與地下通道相連。",
+    "url": "https://www.raversyde.be/en/atlantikwall-raversyde",
+    "note": "冬季關閉，這次到 2027/3/13；平日週一休。",
+    "sources": [
+     {
+      "title": "Atlantikwall Raversyde",
+      "url": "https://www.raversyde.be/en/atlantikwall-raversyde"
+     },
+     {
+      "title": "Calendar and opening hours (Raversyde)",
+      "url": "https://www.raversyde.be/en/practical-info/calendar-and-opening-hours"
+     }
+    ],
+    "checked": "2026-12-31"
+   },
+   {
+    "name": "伊珀爾戰場博物館與梅寧門 In Flanders Fields Museum",
+    "lat": 50.85103,
+    "lon": 2.8854,
+    "kind": "museum",
+    "why": "戰後重建的布料廳裡，講一次大戰的西法蘭德斯前線；每晚 8 點，梅寧門拱道下停止車流，號手吹奏《最後崗位》。",
+    "url": "https://www.inflandersfields.be/en",
+    "note": "11/16 到 3/31 週一休；2027/6/25 到 6/26 休館。",
+    "sources": [
+     {
+      "title": "Museum (In Flanders Fields)",
+      "url": "https://www.inflandersfields.be/en/in-flanders-fields-museum-1"
+     },
+     {
+      "title": "Visit (In Flanders Fields)",
+      "url": "https://www.inflandersfields.be/en/bezoek-e"
+     },
+     {
+      "title": "Last Post Association",
+      "url": "https://lastpost.be/"
+     }
+    ],
+    "checked": "2026-12-31"
    }
   ],
   "luxembourg": [
@@ -35611,6 +36863,244 @@
     "kind": "family",
     "why": "講人體、健康與生命各階段的互動博物館，設有兒童展區。",
     "url": "http://www.dhmd.de/en/"
+   },
+   {
+    "name": "森柏歌劇院 Semperoper",
+    "lat": 51.05454,
+    "lon": 13.73523,
+    "kind": "landmark",
+    "why": "劇院廣場上的歌劇院，1945 年被炸毀，1985 年以韋伯的《魔彈射手》重新開幕。不看戲也能跟導覽進去看建築、聽故事。",
+    "url": "https://www.semperoper-erleben.de/highlightfuhrung",
+    "book": "advised",
+    "note": "導覽幾乎天天有，大人 16 歐元，先上網訂。",
+    "sources": [
+     {
+      "title": "Semperoper (Stadt Dresden)",
+      "url": "https://www.dresden.de/de/tourismus/sehen/sehenswuerdigkeiten/altstadt/semperoper.php"
+     },
+     {
+      "title": "Highlightführung (Semperoper Erleben)",
+      "url": "https://www.semperoper-erleben.de/highlightfuhrung"
+     }
+    ],
+    "checked": "2026-12-31"
+   },
+   {
+    "name": "王侯隊伍瓷磚壁畫 Fürstenzug",
+    "lat": 51.05275,
+    "lon": 13.73898,
+    "kind": "landmark",
+    "why": "王宮馬廄院外牆上 101 公尺長的壁畫，用 24,000 多片邁森瓷磚拼成，35 位薩克森君主騎著馬一路排開。",
+    "url": "https://www.dresden.de/de/tourismus/sehen/sehenswuerdigkeiten/altstadt/stallhof-und-fuerstenzug.php",
+    "note": "在街邊外牆上，隨時看得到，不用門票。",
+    "sources": [
+     {
+      "title": "Stallhof und Fürstenzug (Stadt Dresden)",
+      "url": "https://www.dresden.de/de/tourismus/sehen/sehenswuerdigkeiten/altstadt/stallhof-und-fuerstenzug.php"
+     }
+    ],
+    "checked": "2026-12-31"
+   },
+   {
+    "name": "阿爾貝提努美術館 Albertinum",
+    "lat": 51.05207,
+    "lon": 13.74429,
+    "kind": "museum",
+    "why": "從弗里德里希的浪漫派風景畫，到德勒斯登出生的李希特，繪畫和雕塑放在一起看，中庭上方還懸著一座庫房橋。",
+    "url": "https://albertinum.skd.museum/en/visit/",
+    "note": "週一休，大人 14 歐元；羅丹特展到 2027/8/22。",
+    "sources": [
+     {
+      "title": "Albertinum (Staatliche Kunstsammlungen Dresden)",
+      "url": "https://albertinum.skd.museum/en/"
+     },
+     {
+      "title": "Visit (Albertinum)",
+      "url": "https://albertinum.skd.museum/en/visit/"
+     },
+     {
+      "title": "Albertinum (Stadt Dresden)",
+      "url": "https://www.dresden.de/de/tourismus/sehen/sehenswuerdigkeiten/altstadt/albertinum.php"
+     }
+    ],
+    "checked": "2026-12-31"
+   },
+   {
+    "name": "藝術庭院 Kunsthofpassage",
+    "lat": 51.06789,
+    "lon": 13.7543,
+    "kind": "area",
+    "why": "外新城裡相通的五個後院，各有主題。「元素之院」的牆上爬滿水管，下雨時會奏出樂音，院裡有小店和咖啡館。",
+    "url": "https://kunsthof-dresden.de/",
+    "note": "庭院全天開放，從阿勞恩街 70 號進去。",
+    "sources": [
+     {
+      "title": "Kunsthof (Stadt Dresden)",
+      "url": "https://www.dresden.de/de/tourismus/sehen/sehenswuerdigkeiten/neustadt/kunsthof.php"
+     },
+     {
+      "title": "Kunsthofpassage (Dresden Marketing)",
+      "url": "https://www.visit-dresden-elbland.de/en/poi/kunsthofpassage-the-hidden-jewel-of-the-outer-new-town/"
+     }
+    ],
+    "checked": "2026-12-31"
+   },
+   {
+    "name": "普芬德乳品店 Pfunds Molkerei",
+    "lat": 51.0638,
+    "lon": 13.75982,
+    "kind": "landmark",
+    "why": "1892 年起的乳品店，牆面、地板和櫃台貼滿近 248 平方公尺的手繪瓷磚，畫著牧場、奇獸和花草，可以喝杯鮮奶、嘗起司。",
+    "url": "https://www.pfunds.de/",
+    "note": "週一到週六 10:00 到 18:00；週日休，將臨期除外。",
+    "sources": [
+     {
+      "title": "Dresdner Molkerei Gebrüder Pfund",
+      "url": "https://www.pfunds.de/"
+     },
+     {
+      "title": "Pfunds Molkerei (Stadt Dresden)",
+      "url": "https://www.dresden.de/de/tourismus/sehen/sehenswuerdigkeiten/neustadt/pfunds-molkerei.php"
+     }
+    ],
+    "checked": "2026-12-31"
+   },
+   {
+    "name": "易北河明輪蒸汽船 Sächsische Dampfschifffahrt",
+    "lat": 51.0539,
+    "lon": 13.7422,
+    "kind": "view",
+    "why": "1879 到 1929 年下水的九艘明輪蒸汽船還在載客，從老城碼頭出發，沿河看宮殿、葡萄園和別墅，也能坐到皮爾尼茨宮。",
+    "url": "https://www.saechsische-dampfschifffahrt.de/en/fahrten/l72-river-sightseeing-cruise/",
+    "book": "advised",
+    "note": "市區航線 15.50 歐元起；部分班次是現代船，訂前先看船名。",
+    "sources": [
+     {
+      "title": "Dampfschiffahrt (Stadt Dresden)",
+      "url": "https://www.dresden.de/de/tourismus/sehen/sehenswuerdigkeiten/stadtgebiet/dampfschiffahrt.php"
+     },
+     {
+      "title": "River Sightseeing Cruise (Sächsische Dampfschifffahrt)",
+      "url": "https://www.saechsische-dampfschifffahrt.de/en/fahrten/l72-river-sightseeing-cruise/"
+     },
+     {
+      "title": "Fleet (Sächsische Dampfschifffahrt)",
+      "url": "https://www.saechsische-dampfschifffahrt.de/en/fleet/"
+     }
+    ],
+    "checked": "2026-12-31"
+   },
+   {
+    "name": "懸吊登山鐵道 Schwebebahn",
+    "lat": 51.05358,
+    "lon": 13.81649,
+    "kind": "view",
+    "why": "1901 年通車，車廂吊在鐵軌下爬上洛施維茨的山坡。山頂站的瞭望台望向易北河谷，腳下是藍色奇蹟橋。",
+    "url": "https://www.dvb.de/de-de/entdecken/bergbahnen/schwebebahn",
+    "note": "2027/11/1 到 11/12 檢修停駛；輪椅無法搭乘。",
+    "sources": [
+     {
+      "title": "Schwebebahn (Dresdner Verkehrsbetriebe)",
+      "url": "https://www.dvb.de/de-de/entdecken/bergbahnen/schwebebahn"
+     },
+     {
+      "title": "Blaues Wunder und Bergbahnen (Stadt Dresden)",
+      "url": "https://www.dresden.de/de/tourismus/sehen/sehenswuerdigkeiten/stadtgebiet/blaues-wunder-und-bergbahnen.php"
+     },
+     {
+      "title": "Where to Stay in Dresden (22places)",
+      "url": "https://www.22places.com/where-to-stay-in-dresden/"
+     }
+    ],
+    "checked": "2026-12-31"
+   },
+   {
+    "name": "大花園與公園小火車 Großer Garten",
+    "lat": 51.03865,
+    "lon": 13.76256,
+    "kind": "family",
+    "why": "約 2 平方公里的巴洛克公園，1683 年的宮殿在正中央，池塘可以划船。1950 年開跑的小火車由孩子幫忙調度和隨車。",
+    "url": "https://www.visit-dresden-elbland.de/en/poi/grosser-garten-dresden/",
+    "note": "公園全天開放；小火車春天到秋天才開。",
+    "sources": [
+     {
+      "title": "Großer Garten (Stadt Dresden)",
+      "url": "https://www.dresden.de/de/tourismus/sehen/sehenswuerdigkeiten/stadtgebiet/grosser-garten.php"
+     },
+     {
+      "title": "Großer Garten Dresden (Dresden Marketing)",
+      "url": "https://www.visit-dresden-elbland.de/en/poi/grosser-garten-dresden/"
+     },
+     {
+      "title": "Dresden Elbland with children (Dresden Marketing)",
+      "url": "https://www.visit-dresden-elbland.de/en/holidays-with-children/"
+     }
+    ],
+    "checked": "2026-12-31"
+   },
+   {
+    "name": "莫里茨堡 Schloss Moritzburg",
+    "lat": 51.16756,
+    "lon": 13.67949,
+    "kind": "landmark",
+    "why": "奧古斯特二世的狩獵行宮，立在池塘中的小島上。廳裡有皮革壁紙、狩獵戰利品和羽毛廳，也是童話片《給灰姑娘的三顆榛果》的場景。",
+    "url": "https://www.visit-dresden-elbland.de/en/poi/moritzburg-castle/",
+    "note": "大人 12 歐元；9:30 到 17:00，16:45 後不能進場。",
+    "sources": [
+     {
+      "title": "Moritzburg Castle (Dresden Marketing)",
+      "url": "https://www.visit-dresden-elbland.de/en/poi/moritzburg-castle/"
+     },
+     {
+      "title": "Moritzburg (Dresden Marketing)",
+      "url": "https://www.visit-dresden-elbland.de/en/moritzburg/"
+     }
+    ],
+    "checked": "2026-12-31"
+   },
+   {
+    "name": "邁森城堡與大教堂 Albrechtsburg Meissen",
+    "lat": 51.16673,
+    "lon": 13.47127,
+    "kind": "landmark",
+    "why": "河岸高處並立著 15 世紀的城堡和哥德式大教堂。18 世紀初，歐洲第一家瓷器廠就設在這座城堡裡，山下是邁森老城。",
+    "url": "https://www.visit-dresden-elbland.de/en/poi/albrechts-castle-meissen/",
+    "note": "城堡週二休，假日除外；兩處聯票 17.50 歐元。",
+    "sources": [
+     {
+      "title": "Albrecht's castle Meissen (Dresden Marketing)",
+      "url": "https://www.visit-dresden-elbland.de/en/poi/albrechts-castle-meissen/"
+     },
+     {
+      "title": "Cathedral of Meissen (Dresden Marketing)",
+      "url": "https://www.visit-dresden-elbland.de/en/poi/cathedral-of-meissen/"
+     }
+    ],
+    "checked": "2026-12-31"
+   },
+   {
+    "name": "邁森瓷器廠 Haus Meissen",
+    "lat": 51.15664,
+    "lon": 13.46494,
+    "kind": "museum",
+    "why": "有 300 多年歷史的瓷器廠，示範工坊裡看師傅塑形、手繪藍劍標誌的瓷器，展廳擺出歷代作品，也能報名動手做。",
+    "url": "https://www.erlebniswelt-meissen.com/en/",
+    "note": "每天 10:00 到 17:00；票價含工坊語音導覽，有中文。",
+    "sources": [
+     {
+      "title": "Plan your visit at House of MEISSEN",
+      "url": "https://www.erlebniswelt-meissen.com/en/"
+     },
+     {
+      "title": "House of Meissen theme world (Dresden Marketing)",
+      "url": "https://www.visit-dresden-elbland.de/en/poi/house-of-meissen-theme-world/"
+     },
+     {
+      "title": "Meissen (Dresden Marketing)",
+      "url": "https://www.visit-dresden-elbland.de/en/meissen/"
+     }
+    ],
+    "checked": "2026-12-31"
    }
   ],
   "berchtesgaden": [
@@ -35866,6 +37356,215 @@
     "kind": "family",
     "why": "市中心的科學博物館，從自然史、地質到物理天文都有互動展示。",
     "url": "https://www.hausdernatur.at/en"
+   },
+   {
+    "name": "大教堂區博物館 DomQuartier",
+    "lat": 47.79831,
+    "lon": 13.04564,
+    "kind": "museum",
+    "why": "一條路線串起總主教官邸的大廳、大教堂博物館和聖彼得修道院博物館，中途能從管風琴樓座往下看教堂內部。",
+    "url": "https://www.domquartier.at/en/",
+    "note": "週二休，盛夏除外；官邸畫廊預計關到 2027 年秋天。",
+    "sources": [
+     {
+      "title": "Ticket prices and hours (DomQuartier)",
+      "url": "https://www.domquartier.at/en/visit/ticket-prices-hours/"
+     },
+     {
+      "title": "DomQuartier (salzburg.info)",
+      "url": "https://www.salzburg.info/en/sights/top10/domquartier-salzburg"
+     }
+    ],
+    "checked": "2026-12-31"
+   },
+   {
+    "name": "薩爾斯堡大教堂 Salzburger Dom",
+    "lat": 47.79787,
+    "lon": 13.04616,
+    "kind": "landmark",
+    "why": "早期巴洛克大教堂，大圓頂配兩座塔樓，正立面用溫特斯貝格大理石。裡面有莫札特受洗的 1311 年青銅洗禮盆。",
+    "url": "https://www.salzburg.info/en/sights/churches-cemeteries/salzburger-cathedral",
+    "note": "門票 7 歐元；週日和假日 13:00 才開。夏季藝術節的露天演出日會改時間。",
+    "sources": [
+     {
+      "title": "Salzburg Cathedral (salzburg.info)",
+      "url": "https://www.salzburg.info/en/sights/churches-cemeteries/salzburger-cathedral"
+     }
+    ],
+    "checked": "2026-12-31"
+   },
+   {
+    "name": "莫札特故居 Mozart-Wohnhaus",
+    "lat": 47.80259,
+    "lon": 13.04375,
+    "kind": "museum",
+    "why": "莫札特一家 1773 到 1787 年租住的八房公寓，看得到他的鋼琴、手稿文件和家族畫像。房子 1944 年被炸毀大半，1996 年照原圖重建。",
+    "url": "https://mozarteum.at/mozart-museen/mozart-wohnhaus",
+    "note": "每天 9:00 到 17:30，17:00 前入場。",
+    "sources": [
+     {
+      "title": "Mozart Residence (salzburg.info)",
+      "url": "https://www.salzburg.info/en/sights/museums/mozart-residence"
+     },
+     {
+      "title": "Mozart-Wohnhaus (Mozarteum)",
+      "url": "https://mozarteum.at/mozart-museen/mozart-wohnhaus"
+     }
+    ],
+    "checked": "2026-12-31"
+   },
+   {
+    "name": "僧侶山現代美術館 Museum der Moderne",
+    "lat": 47.8009,
+    "lon": 13.0383,
+    "kind": "view",
+    "why": "搭岩壁裡的電梯上僧侶山，美術館外牆是當地大理石，三層樓輪展 20 和 21 世紀藝術，門口平台俯瞰整片老城屋頂。",
+    "url": "https://www.museumdermoderne.at/en/your-visit/",
+    "note": "週一休；含電梯門票 17 歐元。",
+    "sources": [
+     {
+      "title": "Museum der Moderne Mönchsberg (salzburg.info)",
+      "url": "https://www.salzburg.info/en/sights/top10/museum-of-modern-art-moenchsberg"
+     },
+     {
+      "title": "Your visit (Museum der Moderne)",
+      "url": "https://www.museumdermoderne.at/en/your-visit/"
+     }
+    ],
+    "checked": "2026-12-31"
+   },
+   {
+    "name": "卡普齊納山 Kapuzinerberg",
+    "lat": 47.80214,
+    "lon": 13.04717,
+    "kind": "nature",
+    "why": "右岸 640 公尺高的林山，沿苦路小堂上到修道院，棱堡平台正對要塞和老城，再沿舊城牆走進森林，山上有岩羚羊。",
+    "url": "https://www.salzburg.info/en/salzburg/nature-outdoors/kapuzinerberg",
+    "sources": [
+     {
+      "title": "Kapuzinerberg (salzburg.info)",
+      "url": "https://www.salzburg.info/en/salzburg/nature-outdoors/kapuzinerberg"
+     }
+    ],
+    "checked": "2026-12-31"
+   },
+   {
+    "name": "薩爾斯堡提線木偶劇院 Salzburger Marionettentheater",
+    "lat": 47.80323,
+    "lon": 13.04239,
+    "kind": "show",
+    "why": "縮小版的歌劇院，1913 年演到現在。木偶、服裝和布景都由自家工坊做，演《魔笛》、《真善美》和童話。",
+    "url": "https://www.marionetten.at/en/",
+    "book": "advised",
+    "note": "下午的一小時短版適合小孩；場次看官網。",
+    "sources": [
+     {
+      "title": "Salzburg Marionette Theater (salzburg.info)",
+      "url": "https://www.salzburg.info/en/events/event-venues/salzburg-marionette-theatre"
+     },
+     {
+      "title": "Salzburger Marionettentheater",
+      "url": "https://www.marionetten.at/en/"
+     }
+    ],
+    "checked": "2026-12-31"
+   },
+   {
+    "name": "七號機庫 Hangar-7",
+    "lat": 47.79375,
+    "lon": 13.00722,
+    "kind": "museum",
+    "why": "機場旁一座機翼造型的玻璃鋼骨大廳，停著飛牛隊還能飛的老飛機，另有賽車和當代藝術展。",
+    "url": "https://www.hangar-7.com/en/",
+    "note": "免費；每天 9:00 起，關門時間各天不同。",
+    "sources": [
+     {
+      "title": "Hangar-7 (salzburg.info)",
+      "url": "https://www.salzburg.info/en/sights/museums/hangar-7"
+     },
+     {
+      "title": "Opening hours (Hangar-7)",
+      "url": "https://www.hangar-7.com/en/service-info/opening-hours"
+     }
+    ],
+    "checked": "2026-12-31"
+   },
+   {
+    "name": "施蘭納週四市集 Schrannenmarkt",
+    "lat": 47.80589,
+    "lon": 13.04313,
+    "kind": "market",
+    "why": "1906 年起每週四在聖安德烈教堂前擺攤，約 190 攤賣農家蔬果、起司、鮮花，也有現吃的烤雞和魚湯。",
+    "url": "https://www.salzburg.info/en/dining-shopping/markets/schrannenmarkt",
+    "note": "週四 5:00 到 13:00，遇假日改週三。",
+    "sources": [
+     {
+      "title": "Schrannenmarkt (salzburg.info)",
+      "url": "https://www.salzburg.info/en/dining-shopping/markets/schrannenmarkt"
+     }
+    ],
+    "checked": "2026-12-31"
+   },
+   {
+    "name": "薩爾斯堡鹽礦 Salzwelten Salzburg",
+    "lat": 47.66696,
+    "lon": 13.09018,
+    "kind": "family",
+    "why": "哈萊因山上的老鹽礦，坐礦車進山、滑礦工滑道，再搭木筏渡過燈光映照的地下鹽湖，順便看重建的凱爾特村。",
+    "url": "https://www.salzwelten.at/en/salzburg",
+    "note": "4 歲以上才能進；2027/1/11 到 2/5 關閉。",
+    "sources": [
+     {
+      "title": "Salzburg Salt Mine (salzburg.info)",
+      "url": "https://www.salzburg.info/en/sights/excursions/salzburg-salt-mines"
+     },
+     {
+      "title": "Prices and opening hours (Salzwelten)",
+      "url": "https://www.salzwelten.at/en/salzburg/prices-opening-hours"
+     }
+    ],
+    "checked": "2026-12-31"
+   },
+   {
+    "name": "霍亨韋爾芬城堡 Burg Hohenwerfen",
+    "lat": 47.4829,
+    "lon": 13.18857,
+    "kind": "landmark",
+    "why": "11 世紀的城堡，蓋在薩爾察赫河谷上方 155 公尺的岩丘頂。導覽從刑訊室走到鐘樓，庭院有老鷹和禿鷲飛行表演。",
+    "url": "https://www.burg-hohenwerfen.at/en/",
+    "note": "2027/3/26 到 11/7 開放；5/1 到 9/30 以外週一休。",
+    "sources": [
+     {
+      "title": "Hohenwerfen Fortress (salzburg.info)",
+      "url": "https://www.salzburg.info/en/sights/excursions/hohenwerfen-fortress"
+     },
+     {
+      "title": "Opening hours 2027 (Hohenwerfen)",
+      "url": "https://www.burg-hohenwerfen.at/en/your-visit/opening-hours"
+     }
+    ],
+    "checked": "2026-12-31"
+   },
+   {
+    "name": "韋爾芬冰洞 Eisriesenwelt",
+    "lat": 47.51086,
+    "lon": 13.19323,
+    "kind": "nature",
+    "why": "長 42 公里的冰洞，前一公里可以參觀：提著礦燈，走約 1,400 階，看冰柱、冰牆和 20 公尺寬的洞口外的群山。",
+    "url": "https://www.eisriesenwelt.at/en/",
+    "book": "advised",
+    "note": "5/1 開放，冬天關閉；洞內約 0 度，要穿厚衣。",
+    "sources": [
+     {
+      "title": "Eisriesenwelt",
+      "url": "https://www.eisriesenwelt.at/en/"
+     },
+     {
+      "title": "Giant Ice Caves in Werfen (salzburg.info)",
+      "url": "https://www.salzburg.info/en/sights/excursions/ice-caves-in-werfen"
+     }
+    ],
+    "checked": "2026-12-31"
    }
   ],
   "grossglockner": [
@@ -36353,6 +38052,225 @@
       "url": "https://www.geneve.com/en/attractions/international-museum-of-the-red-cross-and-red-crescent"
      }
     ]
+   },
+   {
+    "name": "日內瓦藝術與歷史博物館 Musée d'Art et d'Histoire",
+    "lat": 46.19934,
+    "lon": 6.15151,
+    "kind": "museum",
+    "why": "1910 年落成的大宅裡有考古、繪畫、盔甲和樂器。鎮館的是維茨 1444 年畫的《捕魚神蹟》，背景就是日內瓦湖和薩萊夫山。",
+    "url": "https://www.geneve.com/en/attractions/detail/museum-of-art-and-history",
+    "note": "週一休，週四 12:00 到 21:00；門票自由付，建議至少 5 瑞士法郎。",
+    "sources": [
+     {
+      "title": "Museum of Art and History (Geneva Tourism)",
+      "url": "https://www.geneve.com/en/attractions/detail/museum-of-art-and-history"
+     },
+     {
+      "title": "Musée d'Art et d'Histoire (In Your Pocket)",
+      "url": "https://www.inyourpocket.com/geneva/musee-dart-et-dhistoire_175985v"
+     }
+    ],
+    "checked": "2026-12-31"
+   },
+   {
+    "name": "百達翡麗鐘錶博物館 Patek Philippe Museum",
+    "lat": 46.19845,
+    "lon": 6.13827,
+    "kind": "museum",
+    "why": "五百年的鐘錶史：16 世紀以來的懷錶、會動的音樂人偶、琺瑯彩繪小像，還有一只有 33 項複雜功能的懷錶。",
+    "url": "https://www.patek.com/en/museum/plan-your-visit",
+    "book": "advised",
+    "note": "週一休；週六 10:00 開，其他日子 14:00 才開。",
+    "sources": [
+     {
+      "title": "Patek Philippe Museum (Geneva Tourism)",
+      "url": "https://www.geneve.com/en/attractions/detail/patek-philippe-museum"
+     },
+     {
+      "title": "Plan your visit (Patek Philippe)",
+      "url": "https://www.patek.com/en/museum/plan-your-visit"
+     }
+    ],
+    "checked": "2026-12-31"
+   },
+   {
+    "name": "日內瓦植物園 Jardin botanique",
+    "lat": 46.2258,
+    "lon": 6.14632,
+    "kind": "nature",
+    "why": "萬國宮下方的湖邊綠地，種了 11,000 多種植物，有溫室和大片草坪，出大門往湖邊走就接上一連串湖濱公園。",
+    "url": "https://www.geneve.com/en/attractions/detail/geneva-botanic-garden",
+    "note": "4/1 到 10/24 開到 19:00，其餘月份到 17:00；溫室 17:00 關。",
+    "sources": [
+     {
+      "title": "Geneva Botanic Garden (Geneva Tourism)",
+      "url": "https://www.geneve.com/en/attractions/detail/geneva-botanic-garden"
+     },
+     {
+      "title": "Parks and Gardens (Geneva Tourism)",
+      "url": "https://www.geneve.com/en/see-do/outdoor-wellness/parks-gardens"
+     }
+    ],
+    "checked": "2026-12-31"
+   },
+   {
+    "name": "帕基浴場 Bains des Pâquis",
+    "lat": 46.21031,
+    "lon": 6.15468,
+    "kind": "beach",
+    "why": "伸進湖中的長堤，一頭是燈塔，隔水正對大噴泉。夏天曬太陽、跳水，冬天泡三溫暖後圍著柴爐吃起司鍋。",
+    "url": "https://aubp.ch/en/",
+    "note": "夏季入場大人 2 瑞士法郎；跳台 6/1 起每天 14:00 到 18:00。",
+    "sources": [
+     {
+      "title": "Plage (Bains des Pâquis)",
+      "url": "https://aubp.ch/bains-et-sports/plage/"
+     },
+     {
+      "title": "Swimming in Geneva (Geneva Tourism)",
+      "url": "https://www.geneve.com/en/see-do/outdoor-wellness/swimming-in-geneva"
+     },
+     {
+      "title": "The most beautiful views of Geneva (Geneva Tourism)",
+      "url": "https://www.geneve.com/en/see-do/attractions/the-most-beautiful-views-of-geneva"
+     }
+    ],
+    "checked": "2026-12-31"
+   },
+   {
+    "name": "宗教改革牆 Mur des Réformateurs",
+    "lat": 46.20042,
+    "lon": 6.14597,
+    "kind": "landmark",
+    "why": "老城牆腳下 100 公尺長的石牆，加爾文等四位改革者的 5 公尺高石像站在中間，前面是樹蔭成排的巴斯蒂翁公園。",
+    "url": "https://www.geneve.com/fr/attractions/detail/mur-des-reformateurs",
+    "sources": [
+     {
+      "title": "Le Mur des Réformateurs (Genève Tourisme)",
+      "url": "https://www.geneve.com/fr/attractions/detail/mur-des-reformateurs"
+     },
+     {
+      "title": "Parc des Bastions (Genève Tourisme)",
+      "url": "https://www.geneve.com/fr/attractions/detail/parc-des-bastions"
+     }
+    ],
+    "checked": "2026-12-31"
+   },
+   {
+    "name": "英國花園花鐘 Horloge fleurie",
+    "lat": 46.20438,
+    "lon": 6.15097,
+    "kind": "landmark",
+    "why": "湖邊公園一角的大花鐘，1955 年起每季換花樣，秒針長 2.5 公尺，旁邊就是看大噴泉和天鵝的湖岸。",
+    "url": "https://www.geneve.com/en/attractions/detail/a-botanical-timekeeper-the-flower-clock",
+    "sources": [
+     {
+      "title": "The Flower Clock (Geneva Tourism)",
+      "url": "https://www.geneve.com/en/attractions/detail/a-botanical-timekeeper-the-flower-clock"
+     },
+     {
+      "title": "The most beautiful views of Geneva (Geneva Tourism)",
+      "url": "https://www.geneve.com/en/see-do/attractions/the-most-beautiful-views-of-geneva"
+     }
+    ],
+    "checked": "2026-12-31"
+   },
+   {
+    "name": "卡魯日老城 Carouge",
+    "lat": 46.18407,
+    "lon": 6.14027,
+    "kind": "area",
+    "why": "阿爾沃河對岸的老街區，都靈建築師畫的棋盤街道，粉彩矮房配綠色百葉窗，裡面是陶藝、珠寶工作室和小酒館。",
+    "url": "https://www.geneve.com/en/see-do/history-culture/6-must-see-geneva-districts",
+    "note": "從市中心搭 12 或 18 路電車約 15 分鐘。",
+    "sources": [
+     {
+      "title": "Geneva Neighbourhoods (In Your Pocket)",
+      "url": "https://www.inyourpocket.com/geneva/geneva-neighbourhood-guide_82149f"
+     },
+     {
+      "title": "Explore the Geneva districts (Geneva Tourism)",
+      "url": "https://www.geneve.com/en/see-do/history-culture/6-must-see-geneva-districts"
+     }
+    ],
+    "checked": "2026-12-31"
+   },
+   {
+    "name": "洛桑奧林匹克博物館 The Olympic Museum",
+    "lat": 46.50869,
+    "lon": 6.63407,
+    "kind": "museum",
+    "why": "湖邊公園裡的 3,000 平方公尺展場：1936 年以來每屆的聖火火炬、1913 年的第一面奧運旗、吉祥物和互動遊戲。",
+    "url": "https://www.olympics.com/museum/visit/practical-information",
+    "note": "週一休，少數假日例外；大人 20 瑞士法郎，含語音導覽。",
+    "sources": [
+     {
+      "title": "Exhibition (Olympic Museum)",
+      "url": "https://www.olympics.com/museum/visit/exhibition"
+     },
+     {
+      "title": "Practical information (Olympic Museum)",
+      "url": "https://www.olympics.com/museum/visit/practical-information"
+     }
+    ],
+    "checked": "2026-12-31"
+   },
+   {
+    "name": "洛桑大教堂 Cathédrale de Lausanne",
+    "lat": 46.52262,
+    "lon": 6.63537,
+    "kind": "landmark",
+    "why": "1275 年祝聖的哥德式大教堂，聳立在老城高處。塔樓可看屋頂、湖和阿爾卑斯山；每晚 22:00 到 2:00 守夜人仍在塔上報時。",
+    "url": "https://www.lausanne-tourisme.ch/en/explore/lausanne-cathedral/",
+    "note": "登塔 6 瑞士法郎；玫瑰窗因整修到 2027 年春天看不到。",
+    "sources": [
+     {
+      "title": "Lausanne Cathedral (Lausanne Tourisme)",
+      "url": "https://www.lausanne-tourisme.ch/en/explore/lausanne-cathedral/"
+     }
+    ],
+    "checked": "2026-12-31"
+   },
+   {
+    "name": "卓別林世界 Chaplin's World",
+    "lat": 46.47545,
+    "lon": 6.85139,
+    "kind": "museum",
+    "why": "沃韋山坡上卓別林住了 25 年的莊園，看得到家具和家族照片；另一棟片廠重現他的電影場景，老樹公園望向湖和山。",
+    "url": "https://www.chaplinsworld.com/",
+    "note": "5/1 到 9/30 為 9:00 到 19:00，其餘月份較早關。",
+    "sources": [
+     {
+      "title": "Chaplin's World",
+      "url": "https://www.chaplinsworld.com/"
+     },
+     {
+      "title": "Practical information (Chaplin's World)",
+      "url": "https://www.chaplinsworld.com/practical-information"
+     }
+    ],
+    "checked": "2026-12-31"
+   },
+   {
+    "name": "羅雪奈山齒軌火車 Rochers-de-Naye",
+    "lat": 46.43184,
+    "lon": 6.97882,
+    "kind": "view",
+    "why": "從蒙特勒湖邊搭齒軌火車，爬到 2,000 公尺以上的山頂，看整座湖和阿爾卑斯山，夏天有種了 1,000 種高山植物的花園。",
+    "url": "https://www.mob.ch/en/stories/rochers-de-naye",
+    "note": "2027/4/1 到 5/21 施工停駛；冬季週一、二不到山頂。",
+    "sources": [
+     {
+      "title": "Montreux to Rochers-de-Naye Train (Vaud)",
+      "url": "https://www.vaud.ch/en/tourism/activites/the-cog-railway-montreux-rochers-de-naye/"
+     },
+     {
+      "title": "Rochers-de-Naye line (MOB)",
+      "url": "https://www.mob.ch/en/stories/rochers-de-naye"
+     }
+    ],
+    "checked": "2026-12-31"
    }
   ],
   "engadin": [
@@ -44091,6 +46009,136 @@
       "url": "https://www.dahepiao.com/lvyounews1/20251031535980.html"
      }
     ]
+   },
+   {
+    "name": "獨樂寺 Dule Temple",
+    "lat": 40.0442,
+    "lon": 117.3967,
+    "kind": "landmark",
+    "why": "薊州老街上的遼代木造佛寺，山門和約 23 公尺高的觀音閣建於 984 年，閣裡立著約 16 公尺高的十一面觀音泥塑。",
+    "note": "在市區北邊約 100 公里的薊州區，可和盤山排同一天。",
+    "sources": [
+     {
+      "title": "Dule Temple (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Dule_Temple"
+     },
+     {
+      "title": "千年古刹独乐寺（新华网，2025-09-27）",
+      "url": "https://www.news.cn/photo/20250927/1a13c5eb95d7427ba893d01ea7bd4460/c.html"
+     }
+    ],
+    "checked": "2026-12-31"
+   },
+   {
+    "name": "盤山 Mount Pan",
+    "lat": 40.0833,
+    "lon": 117.2667,
+    "kind": "nature",
+    "why": "薊州區的山林景區，沿石階在樹林與山石間往上走，主峰海拔 858 公尺，秋末樹林染成紅黃色。",
+    "note": "距市區約 120 公里，要留一整天。",
+    "sources": [
+     {
+      "title": "Mount Pan (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mount_Pan"
+     },
+     {
+      "title": "层林尽染引客来（新华网，2026-11-07）",
+      "url": "https://www.news.cn/photo/20261107/98a5f9161a75456aa351322f98f8a04e/c.html"
+     }
+    ],
+    "checked": "2026-12-31"
+   },
+   {
+    "name": "解放橋 Jiefang Bridge",
+    "lat": 39.1317,
+    "lon": 117.2,
+    "kind": "landmark",
+    "why": "天津站西側的全鋼開合橋，1927 年建成，長 97.64 公尺，鋼架橫跨海河，走過去就是津灣廣場的樓群。",
+    "sources": [
+     {
+      "title": "天津解放桥（中国日报网，2023-10-20）",
+      "url": "https://cn.chinadaily.com.cn/a/202310/20/WS65323e87a310d5acd876b02d.html"
+     },
+     {
+      "title": "Jiefang Bridge opened in Tianjin (People's Daily Online, 2023-05-03)",
+      "url": "https://en.people.cn/n3/2023/0503/c90000-20013610.html"
+     }
+    ],
+    "checked": "2026-12-31"
+   },
+   {
+    "name": "望海樓教堂 Wanghailou Church",
+    "lat": 39.1467,
+    "lon": 117.1889,
+    "kind": "landmark",
+    "why": "海河邊的青磚哥德式天主堂，正面三座平頂塔樓，遠看像筆架；1869 年始建，兩度被焚，現在的是 1904 年重建。",
+    "sources": [
+     {
+      "title": "望海樓教堂（維基百科）",
+      "url": "https://zh.wikipedia.org/zh-tw/%E6%9C%9B%E6%B5%B7%E6%A5%BC%E6%95%99%E5%A0%82"
+     },
+     {
+      "title": "Our Lady of Victory Church, Tianjin (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Our_Lady_of_Victory_Church,_Tianjin"
+     }
+    ],
+    "checked": "2026-12-31"
+   },
+   {
+    "name": "梁啟超紀念館 Liang Qichao Memorial Hall",
+    "lat": 39.1361,
+    "lon": 117.1933,
+    "kind": "museum",
+    "why": "學者梁啟超的故居和書齋「飲冰室」，書齋是 1924 年的義式洋樓，由義大利建築師設計，裡面陳列照片與文獻。",
+    "note": "週一休館，國定假日除外。",
+    "sources": [
+     {
+      "title": "天津梁启超纪念馆重新开放（新华网，2025-04-04）",
+      "url": "https://www.xinhuanet.com/20250404/915d1ceed0574a87a7efbb884697ecc8/c.html"
+     },
+     {
+      "title": "天津梁启超纪念馆参观指南（约会博物馆）",
+      "url": "https://www.iwenbo.fun/museum/170.html"
+     }
+    ],
+    "checked": "2026-12-31"
+   },
+   {
+    "name": "天津鼓樓 Tianjin Drum Tower",
+    "lat": 39.14059,
+    "lon": 117.17472,
+    "kind": "landmark",
+    "why": "老城中心的青磚城樓，2001 年重建，樓上掛的是鐘；晚上牆面投影燈光秀，跨年夜在這裡敲鐘。",
+    "sources": [
+     {
+      "title": "天津鼓楼商圈（中新网，2026-01-15）",
+      "url": "https://www.chinanews.com.cn/cj/2026/01-15/10552493.shtml"
+     },
+     {
+      "title": "Tianjin/Central Districts (Wikivoyage)",
+      "url": "https://en.wikivoyage.org/wiki/Tianjin/Central_Districts"
+     }
+    ],
+    "checked": "2026-12-31"
+   },
+   {
+    "name": "天津水上公園 Tianjin Water Park",
+    "lat": 39.0863,
+    "lon": 117.16,
+    "kind": "family",
+    "why": "1950 年建的大公園，一半是水面，三座湖之間小島相連；有盆景園和遊樂場，四季換鬱金香、荷花、菊花和臘梅。",
+    "note": "入園免費，遊樂設施另外收費。",
+    "sources": [
+     {
+      "title": "Tianjin Water Park (Travel China Guide)",
+      "url": "https://www.travelchinaguide.com/attraction/tianjin/water-park.htm"
+     },
+     {
+      "title": "Tianjin/Central Districts (Wikivoyage)",
+      "url": "https://en.wikivoyage.org/wiki/Tianjin/Central_Districts"
+     }
+    ],
+    "checked": "2026-12-31"
    }
   ],
   "chengde": [
@@ -44632,6 +46680,139 @@
       "url": "https://m.jiemian.com/article/15337250.html"
      }
     ]
+   },
+   {
+    "name": "五四廣場 May Fourth Square",
+    "lat": 36.06121,
+    "lon": 120.38019,
+    "kind": "landmark",
+    "why": "浮山灣畔約 10 公頃的臨海廣場，中央是紅色螺旋狀的鋼雕「五月的風」，高 30 公尺、直徑 27 公尺，背後是高樓群。",
+    "sources": [
+     {
+      "title": "May Fourth Square (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/May_Fourth_Square"
+     },
+     {
+      "title": "Qingdao Travel Guide (The China Journey, 2026)",
+      "url": "https://www.thechinajourney.com/qingdao-travel-guide/"
+     }
+    ],
+    "checked": "2026-12-31"
+   },
+   {
+    "name": "奧帆中心 Qingdao Olympic Sailing Center",
+    "lat": 36.05694,
+    "lon": 120.38611,
+    "kind": "landmark",
+    "why": "2008 年奧運帆船賽的場地，2006 年完工，在浮山灣東側伸進海裡；沿碼頭散步，隔著海就看得到五四廣場。",
+    "sources": [
+     {
+      "title": "Qingdao International Sailing Centre (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Qingdao_International_Sailing_Centre"
+     },
+     {
+      "title": "Qingdao Travel Guide (The China Journey, 2026)",
+      "url": "https://www.thechinajourney.com/qingdao-travel-guide/"
+     }
+    ],
+    "checked": "2026-12-31"
+   },
+   {
+    "name": "江蘇路基督教堂 Christ's Church",
+    "lat": 36.065,
+    "lon": 120.32306,
+    "kind": "landmark",
+    "why": "德國建築師設計的新教教堂，1908 至 1910 年建成：黃牆、紅瓦、綠色鐘塔尖頂，牆角鑲著粗獷的花崗石，可登上鐘樓。",
+    "note": "1980 年恢復禮拜，至今仍是教會使用的教堂。",
+    "sources": [
+     {
+      "title": "Christ's Church, Qingdao (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Christ%27s_Church,_Qingdao"
+     },
+     {
+      "title": "Christian Church, Qingdao (Chinatripedia)",
+      "url": "https://chinatripedia.com/christian-church-qingdao/"
+     }
+    ],
+    "checked": "2026-12-31"
+   },
+   {
+    "name": "大鮑島里院街區 Dabaodao",
+    "lat": 36.0703,
+    "lon": 120.3165,
+    "kind": "area",
+    "why": "老城裡最完整的里院群，百餘棟老屋圍著青石天井，紅磚迴廊環繞；修好後開了美術館、咖啡館和小店。",
+    "sources": [
+     {
+      "title": "百年里院：大鲍岛何以成为天然片场（腾讯新闻，2026-11-10）",
+      "url": "https://news.qq.com/rain/a/20261110A09RUJ00"
+     },
+     {
+      "title": "小巷寻宝：青岛百年里院的烟火与新生（观察者网，2026-05-19）",
+      "url": "https://www.guancha.cn/economy/2026_05_19_817559.shtml"
+     }
+    ],
+    "checked": "2026-12-31"
+   },
+   {
+    "name": "小魚山公園 Xiaoyushan Park",
+    "lat": 36.0595,
+    "lon": 120.3335,
+    "kind": "view",
+    "why": "60 公尺高的小山上有座三層八角的覽潮閣，沿螺旋梯登頂，可看棧橋、小青島、第一海水浴場與八大關。",
+    "sources": [
+     {
+      "title": "Little Fish Hill Park (Travel China Guide)",
+      "url": "https://travelchinaguide.com/attraction/shandong/qingdao/xiaoyushan-park.htm"
+     },
+     {
+      "title": "Xiao Yu Hill (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Xiao_Yu_Hill"
+     }
+    ],
+    "checked": "2026-12-31"
+   },
+   {
+    "name": "嶗山巨峰 Jufeng, Laoshan",
+    "lat": 36.1917,
+    "lon": 120.5917,
+    "kind": "nature",
+    "why": "嶗山主峰，海拔 1,132.7 公尺，是中國大陸海岸線上的最高峰；搭索道後再走山路，一路是奇峰怪石。",
+    "note": "從大河東遊客中心換景區車；索道平時 8:30 到 17:00。",
+    "sources": [
+     {
+      "title": "Mount Lao (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mount_Lao"
+     },
+     {
+      "title": "崂山国庆全攻略（鲁网，凤凰网转载，2026-09-30）",
+      "url": "https://i.ifeng.com/c/8wqGYWstMJg"
+     }
+    ],
+    "checked": "2026-12-31"
+   },
+   {
+    "name": "青島市博物館 Qingdao Museum",
+    "lat": 36.1014,
+    "lon": 120.4682,
+    "kind": "museum",
+    "why": "1965 年創立的綜合博物館，看北魏石佛、明清彩瓷、古代錢幣、木版年畫，也有介紹青島歷史的陳列，免費入館。",
+    "note": "週一休館，國定假日除外；展區會分批整修，去前看公告。",
+    "sources": [
+     {
+      "title": "Qingdao Museum (China Daily)",
+      "url": "https://shandong.chinadaily.com.cn/2018-08/28/c_274394.htm"
+     },
+     {
+      "title": "青岛市博物馆免费开放实施办法（官网）",
+      "url": "https://www.qingdaomuseum.cn/service/free"
+     },
+     {
+      "title": "青岛市博物馆发布重要公告（青岛新闻网，2025-06-22）",
+      "url": "https://news.qingdaonews.com/wap/2025-06/22/content_23670030.htm"
+     }
+    ],
+    "checked": "2026-12-31"
    }
   ],
   "nanjing": [
@@ -46607,6 +48788,153 @@
       "url": "https://www.chinahighlights.com/kunming/tours/kunming-highlights.htm"
      }
     ]
+   },
+   {
+    "name": "昆明老街 Kunming Old Street",
+    "lat": 25.0413,
+    "lon": 102.7066,
+    "kind": "area",
+    "why": "清代到民國的老宅街區，光華街、文明街一帶有福林堂老藥鋪、馬家大院和聶耳故居，木窗老屋裡開著咖啡館和小吃店。",
+    "note": "老屋還在分期整修，部分房子可能圍起來。",
+    "sources": [
+     {
+      "title": "昆明老街：守一方文脉 寻一抹咖香（光明日报，云南网转载，2026-10-09）",
+      "url": "https://society.yunnan.cn/system/2026/10/09/034167243.shtml"
+     },
+     {
+      "title": "3 Days in Kunming (The China Journey)",
+      "url": "https://www.thechinajourney.com/3-days-in-kunming/"
+     }
+    ],
+    "checked": "2026-12-31"
+   },
+   {
+    "name": "東西寺塔 East and West Pagodas",
+    "lat": 25.03189,
+    "lon": 102.70668,
+    "kind": "landmark",
+    "why": "兩座十三層的方形磚塔，隔著幾條街相望。西寺塔是南詔時期的古塔，東寺塔是清代移址重建，塔頂立著銅鑄金翅鳥。",
+    "sources": [
+     {
+      "title": "惠光寺塔和常乐寺塔（买购网百科）",
+      "url": "https://www.maigoo.com/citiao/139538.html"
+     },
+     {
+      "title": "Old Kunming: Eastern and Western Pagodas (GoKunming)",
+      "url": "https://www.gokunming.com/cn/blog/item/599/old-kunming-eastern-and-western-pagodas"
+     }
+    ],
+    "checked": "2026-12-31"
+   },
+   {
+    "name": "海埂大壩 Haigeng Dam",
+    "lat": 24.9635,
+    "lon": 102.65,
+    "kind": "view",
+    "why": "滇池邊的長堤，隔水就是西山。每年冬天成群的紅嘴鷗從西伯利亞等地飛來，在堤邊低飛搶食；傍晚看夕陽落到山後。",
+    "note": "紅嘴鷗只在冷天來，夏天看不到。",
+    "sources": [
+     {
+      "title": "“春城”昆明冬赏鸥（新华网，2025-11-10）",
+      "url": "https://www.news.cn/photo/20251110/978838b2c0c9455cb8b56234abc03a11/c.html"
+     },
+     {
+      "title": "滇池畔的“约定”：四十载“春城”人鸥情（新华网，2025-11-02）",
+      "url": "https://www.news.cn/photo/20251102/b46e7254717a41a58c9e709d0efc47c0/c.html"
+     },
+     {
+      "title": "3 Days in Kunming (The China Journey)",
+      "url": "https://www.thechinajourney.com/3-days-in-kunming/"
+     }
+    ],
+    "checked": "2026-12-31"
+   },
+   {
+    "name": "黑龍潭公園 Black Dragon Pool Park",
+    "lat": 25.14082,
+    "lon": 102.74641,
+    "kind": "nature",
+    "why": "山腳下的古泉，兩池相連卻一清一濁，潭邊是明代始建的黑龍宮，往上有道觀龍泉觀和元代種的老杉樹；冬末梅花開。",
+    "sources": [
+     {
+      "title": "昆明市黑龙潭公园（买购网百科）",
+      "url": "https://www.maigoo.com/citiao/115142.html"
+     },
+     {
+      "title": "来春城过花年！昆明2026迎新春系列文旅活动发布（新浪新闻，2026-01-25）",
+      "url": "https://news.sina.cn/znl/2026-01-25/detail-inhipevy1519918.d.html"
+     }
+    ],
+    "checked": "2026-12-31"
+   },
+   {
+    "name": "昆明植物園 Kunming Botanical Garden",
+    "lat": 25.14,
+    "lon": 102.73889,
+    "kind": "nature",
+    "why": "中國科學院研究所的植物園，1938 年創立，有山茶園、杜鵑園和名叫扶荔宮的溫室群；秋冬時楓香大道一路轉紅。",
+    "note": "2027 年春天起西園最高 14 元、東園最高 6 元，之前是 10 元和 5 元。",
+    "sources": [
+     {
+      "title": "Kunming Institute of Botany (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kunming_Botanical_Garden"
+     },
+     {
+      "title": "昆明植物园，门票将调价（网易，2026）",
+      "url": "https://www.163.com/dy/article/LABV9O460552SO56.html"
+     },
+     {
+      "title": "昆明植物园枫叶季启幕（腾讯新闻，2026-10-17）",
+      "url": "https://news.qq.com/rain/a/20261017A00EIO00"
+     }
+    ],
+    "checked": "2026-12-31"
+   },
+   {
+    "name": "澄江化石地博物館 Chengjiang Fossil Site Museum",
+    "lat": 24.63453,
+    "lon": 102.96744,
+    "kind": "museum",
+    "why": "建在化石遺址上的自然博物館，展出寒武紀海洋動物的化石，三層展廳從生命大爆發講到今天的動物，館藏超過 60,000 件。",
+    "note": "週一休館，國定假日除外；要先在官方公眾號預約。",
+    "sources": [
+     {
+      "title": "走进澄江化石地世界自然遗产博物馆（新华网，2026-04-19）",
+      "url": "https://www.news.cn/photo/20260419/eb2ae689fdd2429681e7a172e16b0db9/c.html"
+     },
+     {
+      "title": "澄江化石地世界自然遗产博物馆（买购网百科）",
+      "url": "https://www.maigoo.com/citiao/1261017.html"
+     },
+     {
+      "title": "云南省自然博物馆参观指南（约会博物馆）",
+      "url": "https://www.iwenbo.fun/museum/6243.html"
+     }
+    ],
+    "checked": "2026-12-31"
+   },
+   {
+    "name": "撫仙湖 Fuxian Lake",
+    "lat": 24.55368,
+    "lon": 102.83812,
+    "kind": "nature",
+    "why": "昆明南邊的高原湖，最深 155 公尺，是中國第三深的淡水湖，水清得看得出由淺藍轉深藍；西岸有白沙灘，也能搭帆船。",
+    "note": "湖邊餐館的石鍋魚多半是養殖魚，不是湖裡撈的。",
+    "sources": [
+     {
+      "title": "Fuxian Lake (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Fuxian_Lake"
+     },
+     {
+      "title": "云南抚仙湖水上运动催热高原湖泊游（央广网，2026-09-17）",
+      "url": "https://travel.cnr.cn/dsywzl/20260917/t20260917_527816184.shtml"
+     },
+     {
+      "title": "抚仙湖景区石锅鱼多是养殖鱼（中华网，2026-10-06）",
+      "url": "https://news.china.com/socialgd/10000169/20261006/49778888.html"
+     }
+    ],
+    "checked": "2026-12-31"
    }
   ],
   "shangrila": [
@@ -47834,6 +50162,144 @@
     "q": "Q65063324",
     "kind": "museum",
     "why": "修復後的猶太會堂，展出哈爾濱猶太人歷史，當地社群一度有兩萬人。"
+   },
+   {
+    "name": "老道外中華巴洛克街區 Lao Daowai Chinese Baroque Quarter",
+    "lat": 45.7825,
+    "lon": 126.63631,
+    "kind": "area",
+    "why": "百年前華商蓋的老街：門面是巴洛克立柱和浮雕，穿過門洞卻是木樓梯環繞的中式院落，巷裡有古玩攤、戲臺和老字號。",
+    "sources": [
+     {
+      "title": "新华走笔：坊巷百年（新华网，2026-05-08）",
+      "url": "https://www.news.cn/20260508/fed018beb50f418fbcb9f2833e82327b/c.html"
+     },
+     {
+      "title": "百年老街的苏醒（凤凰网，2026）",
+      "url": "https://news.ifeng.com/c/8yLLhpCGPOi"
+     }
+    ],
+    "checked": "2026-12-31"
+   },
+   {
+    "name": "兆麟公園 Zhaolin Park",
+    "lat": 45.7752,
+    "lon": 126.61706,
+    "kind": "nature",
+    "why": "中央大街旁的老公園，1963 年在這裡辦了第一屆冰燈遊園會；冬夜園裡擺滿點亮的冰雕，其他季節是散步的林蔭。",
+    "note": "冰燈會 2018 年起免費；布置期間會封園，去前看公告。",
+    "sources": [
+     {
+      "title": "冰雪大世界的起点是63年前的一盏冰灯（新华网，2026-12-18）",
+      "url": "https://www.news.cn/local/20261218/d8c0b322bada407a87336a68d5a19b02/c.html"
+     },
+     {
+      "title": "Harbin Ice and Snow Festival Guide (The China Journey, 2026-12)",
+      "url": "https://www.thechinajourney.com/harbin-ice-snow-festival-guide/"
+     }
+    ],
+    "checked": "2026-12-31"
+   },
+   {
+    "name": "哈爾濱文廟 Harbin Confucian Temple",
+    "lat": 45.77385,
+    "lon": 126.66884,
+    "kind": "landmark",
+    "why": "1929 年落成的三進院落孔廟，紅牆黃琉璃瓦，大成殿寬達十一開間；廟裡設有黑龍江省民族博物館。",
+    "sources": [
+     {
+      "title": "哈尔滨文庙雕刻的旧时光（腾讯新闻，2023-11-26）",
+      "url": "https://news.qq.com/rain/a/20231126A0185300"
+     },
+     {
+      "title": "哈尔滨文庙活动周（儒家网，2025）",
+      "url": "https://www.rujiazg.com/article/30803"
+     },
+     {
+      "title": "Harbin (Wikivoyage)",
+      "url": "https://en.wikivoyage.org/wiki/Harbin"
+     }
+    ],
+    "checked": "2026-12-31"
+   },
+   {
+    "name": "聖阿列克謝耶夫教堂 St. Alexeyev Church",
+    "lat": 45.74928,
+    "lon": 126.65367,
+    "kind": "landmark",
+    "why": "果戈里大街邊的紅磚教堂，1935 年落成，帳篷頂鐘樓配洋蔥圓頂；原是東正教堂，1980 年起由天主教會使用。",
+    "sources": [
+     {
+      "title": "圣阿列克谢耶夫教堂旧址（大话哈尔滨）",
+      "url": "https://www.imharbin.com/post/51428"
+     },
+     {
+      "title": "St. Alekseyev Church Harbin",
+      "url": "https://www.icefestivalharbin.com/attraction-p13-harbin-st-alekseyev-church.html"
+     }
+    ],
+    "checked": "2026-12-31"
+   },
+   {
+    "name": "斯大林公園 Stalin Park",
+    "lat": 45.77721,
+    "lon": 126.60545,
+    "kind": "view",
+    "why": "中央大街盡頭的松花江畔步道，榆樹蔭下有俄式涼亭，常有老人合唱、拉手風琴；冬天看得到整片結冰的江面。",
+    "note": "冬天別自行走上江冰，只走開放的活動區。",
+    "sources": [
+     {
+      "title": "来尔滨，在公园邂逅诗意生活（新华网，2025-07-28）",
+      "url": "https://www.news.cn/local/20250728/f927c67fb5654c86a82d54b1367c7719/c.html"
+     },
+     {
+      "title": "Harbin (Wikivoyage)",
+      "url": "https://en.wikivoyage.org/wiki/Harbin"
+     }
+    ],
+    "checked": "2026-12-31"
+   },
+   {
+    "name": "夢幻冰雪館 Harbin Indoor Ice and Snow Theme Park",
+    "lat": 45.7772,
+    "lon": 126.5621,
+    "kind": "family",
+    "why": "冰雪大世界園區裡的室內館，夏天也維持約零下 10 度：真冰雕成的教堂與火車頭打上彩燈，孩子坐雪圈滑下冰道。",
+    "note": "室外冰雪大世界年底開園，冬末冰一融就閉園；夏天看這座室內館。",
+    "sources": [
+     {
+      "title": "尔滨盛夏也能拥抱冰雪（新华网，2026-07-31）",
+      "url": "https://www.news.cn/local/20260731/e40a2c263c43401385eb2f73da2b787b/c.html"
+     },
+     {
+      "title": "哈尔滨冰雪大世界正式闭园（中新网，2026-02-21）",
+      "url": "https://www.chinanews.com/sh/2026/02-21/10575010.shtml"
+     }
+    ],
+    "checked": "2026-12-31"
+   },
+   {
+    "name": "黑龍江省科學技術館 Heilongjiang Science and Technology Museum",
+    "lat": 45.77451,
+    "lon": 126.57002,
+    "kind": "museum",
+    "why": "松花江北岸的互動科學館，可以操作機械和機器人，還有冰壺對戰的冰雪展區；三樓是兒童展區和大興安嶺動植物標本。",
+    "note": "週一休館。",
+    "sources": [
+     {
+      "title": "黑龙江科技馆迎来研学热（中国科技网，2026-05-14）",
+      "url": "https://www.stdaily.com/web/gdxw/2026-05/14/content_516595.html"
+     },
+     {
+      "title": "黑龙江科技馆（买购网百科）",
+      "url": "https://www.maigoo.com/citiao/112246.html"
+     },
+     {
+      "title": "Harbin (Wikivoyage)",
+      "url": "https://en.wikivoyage.org/wiki/Harbin"
+     }
+    ],
+    "checked": "2026-12-31"
    }
   ],
   "changbaishan": [
@@ -77479,6 +79945,263 @@
       "url": "https://www.timeout.com/israel/shopping/mahane-yehuda-market"
      }
     ]
+   },
+   {
+    "name": "聖殿山／尊貴聖所 Temple Mount / al-Haram al-Sharif",
+    "lat": 31.778,
+    "lon": 35.2354,
+    "kind": "landmark",
+    "why": "開闊石板平台中央是貼滿彩釉磚的八角形岩石圓頂，頂著金色圓頂，台階上立著拱廊，四周種柏樹與橄欖樹。",
+    "book": "none",
+    "note": "非穆斯林限週日至週四，約 07:30 起分兩段走木坡道進，帶護照、遮肩膝，可能臨時關閉",
+    "sources": [
+     {
+      "title": "The Jerusalem Guide: Temple Mount opening hours and rules (2026)",
+      "url": "https://www.thejerusalemguide.com/city/jerusalem/articles/inside-the-temple-mount-jerusalem-s-sacred-esplanade"
+     },
+     {
+      "title": "The Jerusalem Guide: Visiting the Dome of the Rock (2026)",
+      "url": "https://www.thejerusalemguide.com/city/jerusalem/articles/standing-under-jerusalem-s-golden-dome"
+     },
+     {
+      "title": "Wikivoyage: Jerusalem/Old City",
+      "url": "https://en.wikivoyage.org/wiki/Jerusalem/Old_City"
+     }
+    ],
+    "checked": "2026-12-31"
+   },
+   {
+    "name": "苦路 Via Dolorosa",
+    "lat": 31.7794,
+    "lon": 35.23207,
+    "kind": "area",
+    "why": "從獅子門附近沿窄巷走到聖墓教堂，途中有 14 處紀念耶稣受難的苦路站，瞧這人拱門橫跨街道上方。",
+    "book": "none",
+    "note": "途中的奧地利朝聖旅館有咖啡館與屋頂平台",
+    "sources": [
+     {
+      "title": "Wikipedia: Via Dolorosa",
+      "url": "https://en.wikipedia.org/wiki/Via_Dolorosa"
+     },
+     {
+      "title": "Wikivoyage: Jerusalem/Old City",
+      "url": "https://en.wikivoyage.org/wiki/Jerusalem/Old_City"
+     }
+    ],
+    "checked": "2026-12-31"
+   },
+   {
+    "name": "聖雅各主教座堂與亞美尼亞區 Cathedral of St. James",
+    "lat": 31.77466,
+    "lon": 35.22891,
+    "kind": "landmark",
+    "why": "亞美尼亞區的教堂只靠油燈照明，地上鋪著地毯，牆上貼藍色彩磚，禮拜前敲打院裡懸掛的木板代替鐘聲。",
+    "book": "none",
+    "note": "只在禮拜時開門，通常約 15:00 到 15:30，要遮肩膝",
+    "sources": [
+     {
+      "title": "iTravelJerusalem: The Armenian Patriarchate and Saint James Cathedral",
+      "url": "https://www.itraveljerusalem.com/attraction/armenian-patriarchate-armenian-quarter"
+     },
+     {
+      "title": "Lonely Planet: St James' Cathedral",
+      "url": "https://www.lonelyplanet.com/points-of-interest/st-james-cathedral/1081925"
+     },
+     {
+      "title": "Wikivoyage: Jerusalem/Old City",
+      "url": "https://en.wikivoyage.org/wiki/Jerusalem/Old_City"
+     }
+    ],
+    "checked": "2026-12-31"
+   },
+   {
+    "name": "胡瓦猶太會堂 Hurva Synagogue",
+    "lat": 31.7751,
+    "lon": 35.23135,
+    "kind": "landmark",
+    "why": "寬大的石造圓頂立在猶太區廣場邊，堂內約櫃高 11 公尺，1864 年的會堂 1948 年被毀，2010 年重建落成。",
+    "book": "advised",
+    "note": "參觀先預約，成人約 24 謝克爾，週五下午與週六不開放",
+    "sources": [
+     {
+      "title": "iTravelJerusalem: Hurva Synagogue",
+      "url": "https://www.itraveljerusalem.com/attraction/hurva-synagogue"
+     },
+     {
+      "title": "Time Out Israel: Hurva Synagogue",
+      "url": "https://www.timeout.com/israel/attractions/hurva-synagogue"
+     },
+     {
+      "title": "Lonely Planet: Hurva Synagogue",
+      "url": "https://www.lonelyplanet.com/points-of-interest/hurva-synagogue/1443308"
+     }
+    ],
+    "checked": "2026-12-31"
+   },
+   {
+    "name": "城牆步道 Ramparts Walk",
+    "lat": 31.7769,
+    "lon": 35.22766,
+    "kind": "view",
+    "why": "走在 16 世紀城牆頂上，南北兩段都從雅法門上去，腳下是各區的屋頂與院落，北段可望見金色圓頂。",
+    "note": "成人約 25 謝克爾，票兩天內可走兩段，沿途沒有遮蔭",
+    "sources": [
+     {
+      "title": "iTravelJerusalem: Ramparts Walks",
+      "url": "https://www.itraveljerusalem.com/attraction/ramparts-walk"
+     },
+     {
+      "title": "The Jerusalem Guide: Temple Mount opening hours and rules (2026)",
+      "url": "https://www.thejerusalemguide.com/city/jerusalem/articles/inside-the-temple-mount-jerusalem-s-sacred-esplanade"
+     },
+     {
+      "title": "Laidback Trip: A visitor's guide to Ramparts Walk",
+      "url": "https://www.laidbacktrip.com/posts/ramparts-walk-jerusalem-travel-guide"
+     }
+    ],
+    "checked": "2026-12-31"
+   },
+   {
+    "name": "錫安山與最後晚餐廳 Cenacle, Mount Zion",
+    "lat": 31.7718,
+    "lon": 35.229,
+    "kind": "landmark",
+    "why": "錫安門外的哥德式石室，相傳是最後晚餐的地點，樓下是大衛王墓，旁邊有聖母安眠修道院的圓錐頂與鐘塔。",
+    "book": "none",
+    "note": "最後晚餐廳免費，大衛王墓男女分開進入",
+    "sources": [
+     {
+      "title": "Wikipedia: Cenacle",
+      "url": "https://en.wikipedia.org/wiki/Cenacle"
+     },
+     {
+      "title": "Wikivoyage: Jerusalem/East",
+      "url": "https://en.wikivoyage.org/wiki/Jerusalem/East"
+     },
+     {
+      "title": "Israel in Photos: Dormition Abbey",
+      "url": "https://www.israel-in-photos.com/dormition-abbey.html"
+     }
+    ],
+    "checked": "2026-12-31"
+   },
+   {
+    "name": "伊斯蘭藝術博物館 Museum for Islamic Art",
+    "lat": 31.76852,
+    "lon": 35.21316,
+    "kind": "museum",
+    "why": "7 至 19 世紀的波斯彩磚、蒙兀兒細密畫與書法，另一廳是數十件古董鐘錶，包括為瑪麗安東妮王后做的寶璣錶。",
+    "url": "https://www.islamicart.co.il/english/",
+    "note": "週日休館，週四開到 19:00，週五與週六 10:00 到 14:00",
+    "sources": [
+     {
+      "title": "iTravelJerusalem: Museum for Islamic Art",
+      "url": "https://www.itraveljerusalem.com/attraction/l-a-mayer-museum-for-islamic-art"
+     },
+     {
+      "title": "Time Out Israel: The Museum for Islamic Art",
+      "url": "https://www.timeout.com/israel/museums/the-museum-for-islamic-art"
+     }
+    ],
+    "checked": "2026-12-31"
+   },
+   {
+    "name": "棉商市集 Souq al-Qattanin",
+    "lat": 31.77802,
+    "lon": 35.23417,
+    "kind": "market",
+    "why": "14 世紀馬穆魯克時代的石拱長廊，陽光從圓形天窗落在約 50 間小店前，盡頭是紅黃石塊相間的雕花大門。",
+    "book": "none",
+    "note": "盡頭的大門非穆斯林不能通過，小店收得早",
+    "sources": [
+     {
+      "title": "iTravelJerusalem: The Cotton Market (Suq El Qattanin)",
+      "url": "https://www.itraveljerusalem.com/attraction/cotton-market-suq-el-qattanin"
+     },
+     {
+      "title": "iTravelJerusalem: Cotton Merchants' Market",
+      "url": "https://www.itraveljerusalem.com/attraction/cotton-merchants-market"
+     },
+     {
+      "title": "The Jerusalem Guide: Temple Mount opening hours and rules (2026)",
+      "url": "https://www.thejerusalemguide.com/city/jerusalem/articles/inside-the-temple-mount-jerusalem-s-sacred-esplanade"
+     }
+    ],
+    "checked": "2026-12-31"
+   },
+   {
+    "name": "聖經動物園 Jerusalem Biblical Zoo",
+    "lat": 31.74635,
+    "lon": 35.17674,
+    "kind": "family",
+    "why": "青山環繞的谷地裡有湖與瀑布，動物區分上下兩層，船形的木造諾亞方舟中心介紹聖經裡提到的動物。",
+    "url": "https://www.jerusalemzoo.org.il/en/info/opening-hours",
+    "book": "advised",
+    "note": "成人 79 謝克爾、兒童 64 謝克爾，人多會額滿，先上網買票",
+    "sources": [
+     {
+      "title": "Jerusalem Biblical Zoo: Opening hours",
+      "url": "https://www.jerusalemzoo.org.il/en/info/opening-hours"
+     },
+     {
+      "title": "Jerusalem Biblical Zoo: About",
+      "url": "https://www.jerusalemzoo.org.il/en/info/about"
+     },
+     {
+      "title": "Time Out Israel: Jerusalem Biblical Zoo",
+      "url": "https://www.timeout.com/israel/attractions/jerusalem-biblical-zoo"
+     }
+    ],
+    "checked": "2026-12-31"
+   },
+   {
+    "name": "艾因凱雷姆 Ein Karem",
+    "lat": 31.7671,
+    "lon": 35.1624,
+    "kind": "area",
+    "why": "綠谷裡的石屋村落，有藝廊與泉水，山坡上聖母訪親堂的壁畫鮮豔，院牆貼滿多種語言的尊主頌磁磚。",
+    "book": "none",
+    "note": "訪親堂中午關門，約 11:45 到 14:30",
+    "sources": [
+     {
+      "title": "Time Out Israel: Ein Karem",
+      "url": "https://www.timeout.com/israel/attractions/ein-karem-neighborhood"
+     },
+     {
+      "title": "Israel in Photos: Ein Kerem",
+      "url": "https://www.israel-in-photos.com/ein-kerem.html"
+     },
+     {
+      "title": "Sacred Destinations: Church of the Visitation",
+      "url": "https://www.sacred-destinations.com/israel/jerusalem-church-of-visitation"
+     }
+    ],
+    "checked": "2026-12-31"
+   },
+   {
+    "name": "瞪羚谷 Gazelle Valley",
+    "lat": 31.75894,
+    "lon": 35.1989,
+    "kind": "nature",
+    "why": "市區裡 20 公頃的谷地，成群山瞪羚在樹叢間走動，湖邊可看翠鳥與鷺鷥，遊客中心可借望遠鏡。",
+    "url": "https://www.gazelle-valley.com/eng/",
+    "book": "none",
+    "note": "免費，天亮到天黑開放，週五提早關門",
+    "sources": [
+     {
+      "title": "Gazelle Valley (official site)",
+      "url": "https://www.gazelle-valley.com/eng/"
+     },
+     {
+      "title": "iTravelJerusalem: Gazelle Valley Park",
+      "url": "https://www.itraveljerusalem.com/attraction/gazelle-valley"
+     },
+     {
+      "title": "Nature Israel: Gazelle Valley",
+      "url": "https://natureisrael.org/gazelle-valley/"
+     }
+    ],
+    "checked": "2026-12-31"
    }
   ],
   "telaviv": [
@@ -92109,6 +94832,220 @@
       "url": "https://www.openstreetmap.org/node/3400741653"
      }
     ]
+   },
+   {
+    "name": "瓜塔佩 Guatapé",
+    "lat": 6.2325,
+    "lon": -75.15861,
+    "kind": "area",
+    "why": "房屋牆腳都做成彩色水泥浮雕，圖案是在地的人物與生活，窄石板街上空掛滿鮮豔的雨傘，巷裡是手工藝小店。",
+    "note": "離麥德林約 81 公里，車程約 2 小時，可和佩尼奧爾巨石同一天去",
+    "sources": [
+     {
+      "title": "Medellín.Travel: Guatapé",
+      "url": "https://www.medellin.travel/guatape/"
+     },
+     {
+      "title": "Lonely Planet: Top things to do in Medellín",
+      "url": "https://www.lonelyplanet.com/articles/top-things-to-do-in-medellin"
+     }
+    ],
+    "checked": "2026-12-31"
+   },
+   {
+    "name": "努蒂巴拉山與帕伊薩小村 Pueblito Paisa",
+    "lat": 6.23667,
+    "lon": -75.58028,
+    "kind": "view",
+    "why": "比城區高 80 公尺的山頂上，重現安蒂奧基亞老村莊：石鋪廣場、噴泉、教堂與彩色屋舍，四面看得到谷地。",
+    "note": "上下山都搭車，檢方 2026 年起訴一個在這裡山徑等地搶劫的集團",
+    "sources": [
+     {
+      "title": "Medellín.Travel: Pueblito Paisa, Cerro Nutibara",
+      "url": "https://www.medellin.travel/pueblito-paisa-cerro-nutibara/"
+     },
+     {
+      "title": "El Colombiano: robberies on city trails (November 2026)",
+      "url": "https://www.elcolombiano.com/medellin/banda-criminal-atracos-turistas-medellin-AE43653157"
+     }
+    ],
+    "checked": "2026-12-31"
+   },
+   {
+    "name": "記憶之家博物館 Museo Casa de la Memoria",
+    "lat": 6.24593,
+    "lon": -75.55666,
+    "kind": "museum",
+    "why": "展覽從受害者的角度講麥德林與哥倫比亞的武裝衝突和暴力，也談和平、和解與人權，另有資料室。",
+    "url": "https://www.museocasadelamemoria.gov.co/",
+    "book": "none",
+    "note": "免費，週一休館，週二至週五 9:00 到 18:00，週末 10:00 到 16:00",
+    "sources": [
+     {
+      "title": "Medellín.Travel: Museo Casa de la Memoria",
+      "url": "https://www.medellin.travel/museo-casa-de-la-memoria/"
+     },
+     {
+      "title": "Atlas Obscura: Museo Casa de la Memoria",
+      "url": "https://www.atlasobscura.com/places/museo-casa-de-la-memoria"
+     }
+    ],
+    "checked": "2026-12-31"
+   },
+   {
+    "name": "麥德林現代藝術博物館 MAMM",
+    "lat": 6.22361,
+    "lon": -75.57417,
+    "kind": "museum",
+    "why": "20 世紀的舊煉鋼廠房接上錯疊的水泥與金屬盒子，懸空樓梯通往露台，可眺望城市，也有電影院。",
+    "url": "https://www.elmamm.org/en/visit-us/",
+    "note": "週一與假日後的週二休館，週二至週五 11:00 到 19:00，週末到 18:00",
+    "sources": [
+     {
+      "title": "Medellín.Travel: MAMM",
+      "url": "https://www.medellin.travel/mamm-8/"
+     },
+     {
+      "title": "MAMM: Visit us",
+      "url": "https://www.elmamm.org/en/visit-us/"
+     }
+    ],
+    "checked": "2026-12-31"
+   },
+   {
+    "name": "烏里韋文化宮 Palacio de la Cultura Rafael Uribe Uribe",
+    "lat": 6.25183,
+    "lon": -75.56768,
+    "kind": "landmark",
+    "why": "黑白磚石相間的哥德復興式宮殿，比利時建築師設計，內有畫廊、圖書館與聽老錄音的聲音資料館，露台可看市中心。",
+    "note": "有免費導覽，就在波特羅廣場旁",
+    "sources": [
+     {
+      "title": "Medellín.Travel: Palacio de la Cultura Rafael Uribe Uribe",
+      "url": "https://www.medellin.travel/palacio-de-la-cultura-rafael-uribe-uribe/"
+     },
+     {
+      "title": "The Colombian Way: Palacio de la Cultura",
+      "url": "https://thecolombianway.com/en/magazine/palacio-de-la-cultura-medellin/"
+     },
+     {
+      "title": "El Colombiano: 100 years of the Palacio de la Cultura",
+      "url": "https://www.elcolombiano.com/medellin/100-anos-histora-palacio-de-la-cultura-CH36644886"
+     }
+    ],
+    "checked": "2026-12-31"
+   },
+   {
+    "name": "聖埃倫娜花農莊園 Fincas silleteras de Santa Elena",
+    "lat": 6.23625,
+    "lon": -75.48282,
+    "kind": "nature",
+    "why": "山區約 17 座花農莊園開放參觀，可走進花田，看農家把鮮花紮上背在身後的木架，聽他們走路下山賣花的往事。",
+    "note": "全年可參觀，離市區約 18 公里，山上比市區冷",
+    "sources": [
+     {
+      "title": "Medellín.Travel: Cultura silletera",
+      "url": "https://www.medellin.travel/cultura-silletera/"
+     },
+     {
+      "title": "Medellín.Travel: Silletera farms in Santa Elena",
+      "url": "https://www.medellin.travel/silletera-farms-medellins-tradition-blooms-in-santa-elena/?lang=en"
+     },
+     {
+      "title": "Alcaldía de Medellín: silletero farms all year round",
+      "url": "https://www.medellin.gov.co/es/sala-de-prensa/noticias/medellin-impulsa-la-promocion-de-las-fincas-silleteras-durante-todo-el-ano/"
+     }
+    ],
+    "checked": "2026-12-31"
+   },
+   {
+    "name": "聖塔菲德安蒂奧基亞 Santa Fe de Antioquia",
+    "lat": 6.5564,
+    "lon": -75.8275,
+    "kind": "area",
+    "why": "1541 年建城，石塊鋪的街道兩旁是白牆與高大木門。近郊的西方大橋 1895 年通車，是橫跨考卡河的吊橋。",
+    "note": "離麥德林約 79 公里，走路逛老城記得帶水",
+    "sources": [
+     {
+      "title": "Medellín.Travel: Santa Fe de Antioquia",
+      "url": "https://www.medellin.travel/santa-fe-de-antioquia/"
+     }
+    ],
+    "checked": "2026-12-31"
+   },
+   {
+    "name": "保育公園 Parque de la Conservación",
+    "lat": 6.22327,
+    "lon": -75.58026,
+    "kind": "family",
+    "why": "收容被查扣的野生動物，步道邊可看數百種鳥類、爬蟲與哺乳動物，由獸醫照顧並評估能否回到群體生活。",
+    "note": "週一休園（遇假日改週二），售票 9:00 到 16:00",
+    "sources": [
+     {
+      "title": "Medellín.Travel: Parque de la Conservación",
+      "url": "https://www.medellin.travel/parque-de-la-conservacion/"
+     }
+    ],
+    "checked": "2026-12-31"
+   },
+   {
+    "name": "城堡博物館 Museo El Castillo",
+    "lat": 6.19,
+    "lon": -75.57,
+    "kind": "museum",
+    "why": "1930 年仿法國羅亞爾河城堡建的豪宅，庭園種柏樹，屋內收藏瓷器、水晶、彩繪玻璃、掛毯與繪畫。",
+    "url": "https://www.museoelcastillo.org/visitanos/",
+    "note": "外國旅客 36,000 披索，英語導覽 11:00 與 15:00，屋內禁止拍照",
+    "sources": [
+     {
+      "title": "Museo El Castillo: Visítanos",
+      "url": "https://www.museoelcastillo.org/visitanos/"
+     },
+     {
+      "title": "Medellín.Travel: Museo El Castillo",
+      "url": "https://www.medellin.travel/museo-el-castillo/"
+     }
+    ],
+    "checked": "2026-12-31"
+   },
+   {
+    "name": "弗洛雷斯市場 Placita de Flórez",
+    "lat": 6.24575,
+    "lon": -75.55992,
+    "kind": "market",
+    "why": "1891 年起的老市場，三層樓約 320 個攤位，賣鮮花、水果、蔬菜、乳酪、玉米餅與手工藝品，聖埃倫娜花農從前在此賣花。",
+    "book": "none",
+    "note": "早上到下午去，電車 Bicentenario 站走過來一個街口",
+    "sources": [
+     {
+      "title": "Medellín.Travel: Placita de Flórez",
+      "url": "https://www.medellin.travel/placita-de-florez/"
+     },
+     {
+      "title": "Alcaldía de Medellín: history of the Placita de Flórez",
+      "url": "https://www.medellin.gov.co/es/sala-de-prensa/noticias/cual-es-la-historia-de-la-placita-de-florez-en-medellin-y-su-relacion-con-los-silleteros/"
+     },
+     {
+      "title": "Colombia.com: market halls to visit in Medellín",
+      "url": "https://www.colombia.com/gastronomia/noticias/guia-de-las-mejores-plazas-de-mercado-en-medellin-591336"
+     }
+    ],
+    "checked": "2026-12-31"
+   },
+   {
+    "name": "馬拉加廳 Salón Málaga",
+    "lat": 6.24654,
+    "lon": -75.56974,
+    "kind": "show",
+    "why": "1957 年開的老咖啡酒館，牆上是歌手的照片，店裡收藏約 7,000 張 78 轉唱片，夜裡有人跳探戈，週六有現場演出。",
+    "note": "在地鐵 San Antonio 站旁，晚上搭車來回",
+    "sources": [
+     {
+      "title": "Medellín.Travel: Salón Málaga",
+      "url": "https://www.medellin.travel/salon-malaga/"
+     }
+    ],
+    "checked": "2026-12-31"
    }
   ],
   "salento": [
@@ -92282,6 +95219,230 @@
     "lon": -75.55173,
     "kind": "museum",
     "why": "設在耶穌會舊學院裡，介紹城市與加勒比海的海軍歷史，但展品多是複製品。"
+   },
+   {
+    "name": "城牆與聖多明哥稜堡 Baluarte de Santo Domingo",
+    "lat": 10.42443,
+    "lon": -75.55418,
+    "kind": "view",
+    "why": "走上舊城的石牆，一邊是加勒比海，一邊是老屋屋頂。朝西的稜堡正對海面，太陽下山時落進海裡。",
+    "book": "none",
+    "note": "免費，日落前 1 小時上牆，深夜別在牆上走",
+    "sources": [
+     {
+      "title": "Cartagena.info: Walled city, two walks",
+      "url": "https://cartagena.info/walled-city-cartagena/"
+     },
+     {
+      "title": "Rough Guides: Cartagena de Indias",
+      "url": "https://www.roughguides.com/colombia/cartagena-caribbean/cartagena-indias/"
+     }
+    ],
+    "checked": "2026-12-31"
+   },
+   {
+    "name": "葛塞馬尼與三一廣場 Getsemaní, Plaza de la Trinidad",
+    "lat": 10.42049,
+    "lon": -75.54543,
+    "kind": "area",
+    "why": "牆外的老街區，窄巷掛著彩旗與雨傘，牆上是大幅壁畫。傍晚後大家聚在黃色教堂前的廣場吃小吃、聽音樂。",
+    "note": "白天看壁畫趁早，巷子沒什麼遮蔭",
+    "sources": [
+     {
+      "title": "Lonely Planet: Top things to do in Cartagena",
+      "url": "https://www.lonelyplanet.com/articles/top-things-to-do-in-cartagena-colombia"
+     },
+     {
+      "title": "Cartagena.info: Getsemaní",
+      "url": "https://cartagena.info/getsemani/"
+     }
+    ],
+    "checked": "2026-12-31"
+   },
+   {
+    "name": "拱室商店街 Las Bóvedas",
+    "lat": 10.42981,
+    "lon": -75.54646,
+    "kind": "market",
+    "why": "城牆裡的 23 間拱頂石室，1798 年完工，先當倉庫，後來關過囚犯，現在是手工藝品與紀念品店，門前有長拱廊。",
+    "book": "none",
+    "sources": [
+     {
+      "title": "Cartagena.info: Walled city, two walks",
+      "url": "https://cartagena.info/walled-city-cartagena/"
+     },
+     {
+      "title": "Cartagena Guides: El Cabrero",
+      "url": "https://www.cartagenaguides.com/areas/el-cabrero"
+     }
+    ],
+    "checked": "2026-12-31"
+   },
+   {
+    "name": "拉斐爾努涅斯故居 Casa Museo Rafael Núñez",
+    "lat": 10.4312,
+    "lon": -75.54412,
+    "kind": "museum",
+    "why": "潟湖邊的兩層木屋，環繞著寬陽台。四度當總統、寫下國歌歌詞的努涅斯住在這裡，書桌與藏書仍在原位。",
+    "book": "none",
+    "note": "免費，週一休館，週二至週五 9:00 到 17:00，週末 10:00 到 16:00",
+    "sources": [
+     {
+      "title": "Cartagena Guides: El Cabrero",
+      "url": "https://www.cartagenaguides.com/areas/el-cabrero"
+     },
+     {
+      "title": "Donde: Three museums with free entrance in Cartagena",
+      "url": "https://donde.co/cartagena/articles/three-museums-free-entrance-cartagena-de-indias-40257"
+     }
+    ],
+    "checked": "2026-12-31"
+   },
+   {
+    "name": "羅薩里奧群島 Islas del Rosario",
+    "lat": 10.18064,
+    "lon": -75.74632,
+    "kind": "beach",
+    "why": "國家公園裡的小珊瑚島群，只能搭船去，可以浮潛看珊瑚礁，島上有小片沙灘、旅館與海灘俱樂部。",
+    "note": "2026 年公園與碼頭費 31,500 披索另付，須有意外險，自備瓶裝水",
+    "sources": [
+     {
+      "title": "Cartagena.info: Rosario Islands",
+      "url": "https://cartagena.info/rosario-islands/"
+     },
+     {
+      "title": "Safe Transfers Colombia: Rosario Islands",
+      "url": "https://safetransferscolombia.com/rosario-islands/"
+     },
+     {
+      "title": "GOV.UK travel advice: Colombia, health",
+      "url": "https://www.gov.uk/foreign-travel-advice/colombia/health"
+     }
+    ],
+    "checked": "2026-12-31"
+   },
+   {
+    "name": "巴魯白沙灘 Playa Blanca",
+    "lat": 10.218,
+    "lon": -75.6125,
+    "kind": "beach",
+    "why": "巴魯半島上長長的白沙灘與淺藍綠海水，後面一排小吃棚。從市區開車就能到，11 點到 15 點遊船靠岸時最擠。",
+    "note": "椅子、餐點、按摩都先談好價格，入園須有意外險，禁帶外食",
+    "sources": [
+     {
+      "title": "Safe Transfers Colombia: Playa Blanca",
+      "url": "https://safetransferscolombia.com/playa-blanca-cartagena/"
+     },
+     {
+      "title": "El Heraldo: city checks at Playa Blanca",
+      "url": "https://www.elheraldo.co/bolivar/2025/04/16/en-playa-blanca-la-alcaldia-de-cartagena-realiza-acompanamiento-y-controles/"
+     },
+     {
+      "title": "El Tiempo: overcharged visitors at Playa Blanca (2025)",
+      "url": "https://www.eltiempo.com/colombia/otras-ciudades/video-muestra-como-descubrieron-a-vendedores-que-querian-estafar-a-turistas-pagando-12-millones-por-comida-y-bebidas-en-cartagena-3476960"
+     }
+    ],
+    "checked": "2026-12-31"
+   },
+   {
+    "name": "哥倫比亞國家鳥園 Aviario Nacional",
+    "lat": 10.20852,
+    "lon": -75.60554,
+    "kind": "family",
+    "why": "巴魯公路旁的鳥園，養著 2,000 多隻鳥，步道經過湖泊與大型鳥舍，也有野生鳥類自己飛來住下。",
+    "note": "9:00 到 17:00，16:00 後不能進，外國成人票約 90,000 披索",
+    "sources": [
+     {
+      "title": "Cartagena.info: Aviario Nacional",
+      "url": "https://cartagena.info/aviario-nacional/"
+     },
+     {
+      "title": "Publimetro: ten years of the Aviario Nacional (2026)",
+      "url": "https://www.publimetro.co/barranquilla/2026/10/07/de-un-terreno-casi-vacio-a-un-refugio-de-aves-la-historia-del-aviario-nacional-que-cumple-10-anos-en-baru/"
+     }
+    ],
+    "checked": "2026-12-31"
+   },
+   {
+    "name": "圖圖莫泥火山 Volcán del Totumo",
+    "lat": 10.74487,
+    "lon": -75.24046,
+    "kind": "nature",
+    "why": "爬木梯上到灰泥堆成的小丘頂，下到火山口泡進溫熱的泥漿裡，再到旁邊的潟湖把泥洗掉。",
+    "note": "曾因地層移動關閉，前一天先問，按摩與沖洗要給小費",
+    "sources": [
+     {
+      "title": "Cartagena.info: Totumo mud volcano",
+      "url": "https://cartagena.info/totumo-mud-volcano/"
+     },
+     {
+      "title": "Cartagena.info: Things to do in Cartagena",
+      "url": "https://cartagena.info/things-to-do-in-cartagena/"
+     },
+     {
+      "title": "Rough Guides: Cartagena de Indias",
+      "url": "https://www.roughguides.com/colombia/cartagena-caribbean/cartagena-indias/"
+     }
+    ],
+    "checked": "2026-12-31"
+   },
+   {
+    "name": "博基亞紅樹林 La Boquilla",
+    "lat": 10.47113,
+    "lon": -75.49687,
+    "kind": "nature",
+    "why": "漁村後方的潟湖，當地人撐著傳統獨木舟帶你穿過枝葉合攏的紅樹林水道，沿途看水鳥，也能學傳統捕魚。",
+    "note": "上船前談好總價與包含的項目，早上較涼、鳥也多",
+    "sources": [
+     {
+      "title": "Diario La Libertad: the city promotes the La Boquilla nature route (2026)",
+      "url": "https://diariolalibertad.com/2026/02/17/con-recorrido-experiencial-alcaldia-de-cartagena-impulsa-la-ruta-ecoturistica-y-comunitaria-de-la-boquilla-2/"
+     },
+     {
+      "title": "Townhouse Cartagena: La Boquilla mangrove tour",
+      "url": "https://www.townhousecartagena.com/answers/la-boquilla-mangrove-tour-cartagena"
+     },
+     {
+      "title": "La Cueva del Manglar: mangrove tours, a complete guide 2026",
+      "url": "https://lacuevadelmanglar.com/blog/tour-manglares-cartagena-guia"
+     }
+    ],
+    "checked": "2026-12-31"
+   },
+   {
+    "name": "聖巴西利奧德帕倫克 San Basilio de Palenque",
+    "lat": 10.10433,
+    "lon": -75.19884,
+    "kind": "area",
+    "why": "逃離奴役的人在 17 世紀建立的村落，至今說自己的帕倫克語。跟著村裡的嚮導認識音樂、草藥與家常菜。",
+    "note": "離市區約 64 公里，選村裡人帶的團，拍人先問",
+    "sources": [
+     {
+      "title": "Cartagena.info: San Basilio de Palenque",
+      "url": "https://cartagena.info/san-basilio-de-palenque/"
+     }
+    ],
+    "checked": "2026-12-31"
+   },
+   {
+    "name": "博卡奇卡聖費爾南多要塞 Fuerte de San Fernando",
+    "lat": 10.31925,
+    "lon": -75.58118,
+    "kind": "landmark",
+    "why": "守著海灣入口的 18 世紀要塞，在鐵拉邦巴島南端。1741 年遭英國艦隊攻擊後重建，對岸還有一座砲台。",
+    "url": "https://fortificacionescartagena.com.co/es/planee-su-visita/fortificaciones-de-bocachica/",
+    "note": "8:00 到 17:00，船從 La Bodeguita 碼頭開，帶點現金",
+    "sources": [
+     {
+      "title": "Fortificaciones de Cartagena: Bocachica forts",
+      "url": "https://fortificacionescartagena.com.co/es/planee-su-visita/fortificaciones-de-bocachica/"
+     },
+     {
+      "title": "Cartagena.info: Tierra Bomba",
+      "url": "https://cartagena.info/tierra-bomba/"
+     }
+    ],
+    "checked": "2026-12-31"
    }
   ],
   "valparaiso": [

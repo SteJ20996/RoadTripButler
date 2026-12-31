@@ -746,6 +746,7 @@ const STRINGS = {
   wcKeys: ['要拿鑰匙', 'Key needed', '열쇠 필요', '鍵が必要', 'Clé nécessaire', 'Con llave', 'Com chave', 'تحتاج إلى مفتاح'],
   wcFree: ['免費', 'Free', '무료', '無料', 'Gratuites', 'Gratis', 'Grátis', 'مجانية'],
   wcPay: ['收費', 'Paid', '유료', '有料', 'Payantes', 'De pago', 'Pagos', 'مدفوعة'],
+  wcTrains: ['首班車到末班車', 'first to last train', '첫차부터 막차까지', '始発から終電まで', 'du premier au dernier train', 'del primer al último tren', 'do primeiro ao último trem', 'من أول قطار إلى آخر قطار'],
   wcAllDay: ['24 小時', '24 hours', '24시간', '24時間', '24 h/24', '24 horas', '24 horas', 'على مدار الساعة'],
   wcWheel: ['輪椅可進', 'Wheelchair access', '휠체어 이용 가능', '車いす可', 'Accessibles en fauteuil', 'Acceso en silla de ruedas', 'Acessíveis a cadeira de rodas', 'يمكن دخولها بكرسي متحرك'],
   wcPart: ['輪椅可部分使用', 'Partly wheelchair accessible', '휠체어 일부 이용 가능', '車いす一部可', 'Accès partiel en fauteuil', 'Acceso parcial en silla de ruedas', 'Acesso parcial para cadeira de rodas', 'يمكن دخولها جزئيًا بكرسي متحرك'],

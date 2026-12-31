@@ -2420,7 +2420,6 @@ function transitHtml(id) {
 // data/toilets.json keeps one as [north, east, who and what, hours, name, price]: hundred-thousandths of a degree from the middle of the city, bits as in
 // tools/toilets.py, and which of the ways to write the hours. A name, a price or hours may be missing.
 const WC_ZOOM = 14, WC_MOST = 160, WC_NEAR = 3; // from how near they are drawn, how many at once, and how many miles from a city one still asks for its toilets
-const WC_FROM = { osm: { title: '© OpenStreetMap contributors, Overture Maps Foundation (ODbL)', url: 'https://www.openstreetmap.org/copyright' }, nyc: { title: 'NYC Open Data: Public Restrooms', url: 'https://data.cityofnewyork.us/d/i7jb-7jku' } };
 const wcRead = new Map();
 function wcOf(id) {
   if (!DATA.TOILETS.cities[id]) return [];
@@ -2436,6 +2435,7 @@ const wcName = w => w.name || t('wc');
 const OH = /\b(?:Mo|Tu|We|Th|Fr|Sa|Su|PH|Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec|off|closed|sunrise|sunset)\b/g;
 function openText(s) {
   if (s === '24/7' || /^(Mo-Su )?00:00-(24:00|23:59)$/.test(s)) return t('wcAllDay');
+  if (s === 'trains') return t('wcTrains');
   if (!s || /[^\d\s:;,+-]/.test(s.replace(OH, ''))) return '';
   const day = i => intl('DateTimeFormat', { weekday: 'short', timeZone: 'UTC' }).format(Date.UTC(2024, 0, 1 + i)), month = i => intl('DateTimeFormat', { month: 'short', timeZone: 'UTC' }).format(Date.UTC(2024, i, 1));
   const says = x => { const d = 'MoTuWeThFrSaSu'.indexOf(x) / 2, m = 'JanFebMarAprMayJunJulAugSepOctNovDec'.indexOf(x) / 3;
@@ -2455,11 +2455,11 @@ const wcNearMe = id => { const { at: [lat, lon] } = DATA.TOILETS.cities[id] || {
 function wcHtml(id) {
   const all = wcOf(id), n = test => all.filter(test).length, say = (key, k) => k && `${t(key)} ${intl('NumberFormat').format(k)}`;
   if (!all.length) return '';
-  const near = wcNearMe(id).slice(0, 3), { from } = DATA.TOILETS.cities[id];
+  const near = wcNearMe(id).slice(0, 3), from = DATA.TOILETS.from[DATA.TOILETS.cities[id].from];
   return `<div class="row-between"><h3>${esc(t('wc'))} ${esc(intl('NumberFormat').format(all.length))}</h3><button type="button" class="link" data-card="wc">${esc(t('showPlace'))}</button></div>
     <p>${dots(say('wcFree', n(w => w.fee === 1)), say('wcPay', n(w => w.fee === 2)), say('wcBuyers', n(w => w.who === 2)), say('wcKeys', n(w => w.who === 3)), say('wcAllDay', n(w => openText(w.hours) === t('wcAllDay'))), say('wcWheel', n(w => w.wheel === 1)))}</p>
     ${near.length ? `<p class="gap"><b>${esc(t('wcNear'))}</b></p><ul class="lines">${near.map(({ w, d }) => `<li>${goTo(w, wcName(w))} ${dots(walkText(d, id), w.who > 1 && t(w.who === 2 ? 'wcBuyers' : 'wcKeys'))} ${onFoot(w)}</li>`).join('')}</ul>` : ''}
-    <p class="hint">${esc(t('wcCode'))}<br>${esc(t('wcOld'))}</p>${sourceHtml({ checked: DATA.TOILETS.days[from], sources: [WC_FROM[from]] }, 'wcData')}`;
+    <p class="hint">${esc(t('wcCode'))}<br>${esc(t('wcOld'))}</p>${sourceHtml({ checked: from.day, sources: [from, ...from.terms ? [from.terms] : []] }, 'wcData')}`;
 }
 // Those on the screen, the ones around its middle first.
 function wcInView(center, cities) {
