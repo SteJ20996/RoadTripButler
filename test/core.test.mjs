@@ -464,7 +464,7 @@ test('every text on the cards of the stops is there in English, with the same fi
   const priced = (s, cur) => core.findPrices(s, cur).map(x => `${x.code} ${x.low} ${x.high || ''}`), kept = (zh, en) => { const left = [...en]; return zh.every(x => left.includes(x) && left.splice(left.indexOf(x), 1)); };
   const figures = s => new Set((s.replace(/(\d),(?=\d{3}(?!\d))/g, '$1').match(/\d+/g) || []).map(Number));
   for (const [id, rows] of groups) for (const [kind, zh] of rows) {
-    const en = english.get(zh), cur = page.POIS[id] ? core.currencyOf(page.POIS[id]) : null;
+    const en = english.get(zh), at = page.POIS[id.split(' ').at(-1)], cur = at ? core.currencyOf(at) : null; // 「sights helsinki」 too
     if (!en) { wrong.push(`${id}: no English for ${zh}`); continue; }
     used.add(zh);
     if (page.ENGLISH[text.textKey(zh)] !== en) wrong.push(`${id}: not in the page: ${en}`);
