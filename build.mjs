@@ -103,6 +103,9 @@ data.TOURS = { top, trips };
 // Public toilets of the cities, as tools/toilets.py wrote them down. They stay apart from the sights: another source, another licence.
 data.TOILETS = JSON.parse(read('data/toilets.json'));
 for (const id of Object.keys(data.TOILETS.cities)) if (!data.POIS[id]) throw new Error(`toilets.json: unknown stop ${id}`);
+// Where a car may stay the night: the rules by country, by state or province and by city, and the places. `at`: the stops whose state or province has rules of its own.
+data.NIGHTS = { ...JSON.parse(read('data/night_stops.json')), at: {} };
+for (const id of Object.keys(data.NIGHTS.cities)) if (!data.POIS[id]) throw new Error(`night_stops.json: unknown stop ${id}`);
 // Antarctica: where ships land, the ways to get there, and the rules. No stop of a road trip.
 data.ICE = JSON.parse(read('data/antarctica.json'));
 setIceZooms(data.ICE.sites, ['portlockroy', 'whalersbay', 'lemairechannel', 'nekoharbour', 'paradiseharbour', 'grytviken', 'stanley', 'capeevans', 'capeadare', 'fildespeninsula', 'brownbluff', 'detailleisland', 'pointwild', 'halfmoonisland', 'petermannisland', 'cuvervilleisland']);
@@ -222,6 +225,7 @@ for (const [id, p] of Object.entries(data.POIS)) {
   const own = !p.state.includes('-') ? `US-${p.state}` : p.state.startsWith('CA-') ? p.state : '';
   const [code, wide] = own ? [own, ''] : regionOf[id], key = sos.regions[code] ? code : wide && sos.regions[`${code.slice(0, 2)}:${wide}`] ? `${code.slice(0, 2)}:${wide}` : '';
   if (key) data.SOS.at[id] = key;
+  if (data.NIGHTS.rules[code]) data.NIGHTS.at[id] = code;
 }
 // What a night costs around every stop: the line of the stop itself, of its region or of its country.
 const landOf = p => p.id === 'macau' ? 'MO' : !p.state.includes('-') ? 'US' : /^(CA|MX)-/.test(p.state) ? p.state.slice(0, 2) : p.state.split('-')[1].replace(/^UK$/, 'GB');
@@ -258,7 +262,8 @@ const script = code => `<script>\n${code.replace(/<\/script/gi, '<\\/script')}\n
 // card may need, and what belongs to one stop stands on the shelf of its part of the world (data/shelves.txt). What is still to come leaves empty lists behind, for the app to begin with.
 const CARD_ONLY = ['sources', 'truth', 'cutoff', 'summary', 'why', 'reserve', 'resUrl', 'hours', 'tour', 'url'];
 const EMPTY = { INTROS: {}, CITY_ATTRACTIONS: {}, GUIDES: {}, PARK_ROADS: { parks: {} }, AIR: { rides: {}, places: {}, operators: {} }, US_CAMPS: { parks: {} }, DRIVING: { countries: {} }, TRANSIT: { cities: {} }, LIMITS: { stops: {} }, PARKING: { stops: {} },
-  CLIMATE: {}, UNI_LISTS: {}, SOS: { countries: {}, regions: {}, cities: {}, consular: [], at: {} }, CHECKS: { stops: {} }, NOTICES: {}, PHOTOS: {}, MORE_PHOTOS: {}, PHOTO_TERMS: {}, PHOTO_SITES: {}, OFFICIAL_PHOTOS: {}, TOILETS: { hours: [], cities: {} } };
+  CLIMATE: {}, UNI_LISTS: {}, SOS: { countries: {}, regions: {}, cities: {}, consular: [], at: {} }, CHECKS: { stops: {} }, NOTICES: {}, PHOTOS: {}, MORE_PHOTOS: {}, PHOTO_TERMS: {}, PHOTO_SITES: {}, OFFICIAL_PHOTOS: {}, TOILETS: { hours: [], cities: {} },
+  NIGHTS: { rules: {}, cities: {}, at: {}, places: [], lists: [] } };
 const ROUTING = { HWY_CORRIDORS: {}, ROAD_LINES: null, ROAD_COUNTRIES: null, PORT_ROADS: null, WINTER: null, LODGING: null, VISIT_HOURS: {}, STAYS: { stops: {}, sights: {} }, HOPS: { airports: {}, airlines: {}, routes: {}, eu: {} }, FERRIES: { ports: {}, firms: {}, lines: [] }, FERRY_WAYS: {},
   PASSES: { atb: {}, passes: {}, stops: {} }, COSTS: { fuel: {}, tolls: {}, tickets: {}, areas: {}, crossings: [] }, CRUISE: { lines: {}, ports: {} } };
 // What is known by stop, and where in the data it lies.

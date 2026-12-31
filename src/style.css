@@ -947,6 +947,11 @@ summary { cursor: pointer; padding: 6px 0; font-weight: 600; }
 .spot.wc { width: 24px; height: 17px; border-radius: 4px; background: #15181d; border: 1.5px solid #fff; color: #fff; font: 700 11px/1 Overpass, sans-serif; box-shadow: 0 0 3px rgb(0 0 0 / .5); }
 .spot.wc.ask { background: #fff; border-color: #15181d; color: #15181d; }
 .spot.wc::before { content: none; }
+/* A place for the night: a moon drawn by us, whole where people may sleep in the car, an outline where only the car is spoken of. */
+.spot.moon { width: 22px; height: 22px; border-radius: 50%; background: #15181d; border: 2px solid #fff; box-shadow: 0 0 3px rgb(0 0 0 / .5); }
+.spot.moon::before { rotate: 0deg; width: 10px; height: 10px; border: 0; border-radius: 50%; background: none; box-shadow: inset -3.5px -2px 0 0 #fff; }
+.spot.moon.maybe { background: #fff; border-color: #15181d; }
+.spot.moon.maybe::before { box-shadow: inset -3.5px -2px 0 0 #15181d; }
 .spot.air { width: 22px; height: 22px; border-radius: 50%; background: #15181d; border: 2px solid #fff; color: #fff; box-shadow: 0 0 3px rgb(0 0 0 / .5); }
 .spot.air::before { content: none; }
 #legend i.spot.air { width: 18px; height: 18px; }
@@ -967,6 +972,7 @@ dl.ride .link { padding: 0; min-height: 0; text-align: start; }
 .lots { list-style: none; border-bottom: 1px solid var(--line); margin: 8px 0; }
 .gap + .gap { margin-top: 8px; }
 #legend i.lot { font-size: 11px; font-style: normal; border-width: 2px; }
+#legend i.moon { width: 17px; height: 17px; border-width: 1.5px; }
 #legend i.wc { width: 21px; height: 15px; font-size: 10px; font-style: normal; }
 #legend label small { display: block; color: var(--muted); }
 .lots li { padding: 9px 0; border-top: 1px solid var(--line); font-size: 14px; }

@@ -28,6 +28,7 @@ const DEFAULTS = {
   safetyWeight: 75, mixPct: 30, flexPct: 150,
   travel: 'car', rvType: 'motor', rvFt: 25, camps: false,
   wc: false, // whether public toilets are shown
+  nights: false, // whether the places are shown where a car may stay the night
   group: 'NA', states: [], recent: [],
   end: '', // empty for a loop
   tripDays: 0, radius: 300, detour: 150, rangeSet: false, // rangeSet: the traveller chose the range, so it is not widened
@@ -674,14 +675,14 @@ function nightHtml(d, i) {
   const n = nightPicks(d, i), within = { d: distText(NIGHT_MILES) };
   if (!n) return '';
   if (!isRv()) {
-    const room = roomNear(n.id, i), where = n.remote ? `<span>${esc(n.remote)}</span>` : n.zones.length ? `<button type="button" class="link" data-open="${n.id}">${dots(...n.zones.map(z => content(z.name)))}</button>` : '';
-    return where || room ? `<div class="sleep"><b>${esc(t('nightArea'))}</b>${where}${room ? `<small data-room="${n.id}" data-night="${i}">${esc(room)}</small>` : ''}</div>` : '';
+    const inCar = nightsLine(n.id), room = roomNear(n.id, i), where = n.remote ? `<span>${esc(n.remote)}</span>` : n.zones.length ? `<button type="button" class="link" data-open="${n.id}">${dots(...n.zones.map(z => content(z.name)))}</button>` : '';
+    return where || room || inCar ? `<div class="sleep">${where || room ? `<b>${esc(t('nightArea'))}</b>` : ''}${where}${room ? `<small data-room="${n.id}" data-night="${i}">${esc(room)}</small>` : ''}${inCar}</div>` : '';
   }
   const own = campsOf(n.id).length;
   const body = !n.any ? own ? `<button type="button" class="link" data-open="${n.id}">${esc(t('noCampAsk', { n: own }))}</button>` : `<span>${esc(t('noCampData', within))}</span>`
     : (n.camps.length ? `<ul>${n.camps.map(x => `<li>${placed(x.c) ? goTo(x.c, guideName(x.c.name)) : `<button type="button" class="link" data-open="${n.id}">${esc(guideName(x.c.name))}</button>`}<small>${dots(...campLine(x))}</small></li>`).join('')}</ul>` : `<span>${esc(t(n.shut ? 'noCampOpen' : 'noCampFit', within))}</span>`) +
       (own > 3 ? `<button type="button" class="link" data-open="${n.id}">${esc(t('seeAll', { n: own }))}</button>` : '');
-  return `<div class="sleep"><b>${esc(t('nightCamp'))}</b>${body}</div>`;
+  return `<div class="sleep"><b>${esc(t('nightCamp'))}</b>${body}${nightsLine(n.id)}</div>`;
 }
 // A driving day with everything there is to say about it: when to leave, and for each leg the arrival, the visit and the notes.
 function dayFacts(d, i) {
@@ -971,7 +972,8 @@ const spotIndex = () => spots ||= [
   ...byStop(CITY_ATTRACTIONS).flatMap(([id, list]) => list.map(a => ({ kind: 'sight', id, a }))),
   ...byStop(CITY_MICRO).filter(([, m]) => m.zones).flatMap(([id, m]) => [...m.zones.map(a => ({ kind: 'zone', id, a })), ...(m.viral || []).map(a => ({ kind: 'view', id, a })), ...(m.foods || []).map(a => ({ kind: 'food', id, a }))]),
   ...byStop(GUIDES).flatMap(([id, g]) => [...(g.viewpoints || []).map(a => ({ kind: 'scenic', id, a })), ...(g.entrances || []).map(a => ({ kind: 'gate', id, a }))]),
-  ...parkIds.flatMap(id => campsOf(id).map(a => ({ kind: 'camp', id, a })))
+  ...parkIds.flatMap(id => campsOf(id).map(a => ({ kind: 'camp', id, a }))),
+  ...nightList().map(a => ({ kind: 'night', id: a.stop, a }))
 ];
 let wordsOf = new WeakMap(); // kept while more spots come in, and until the language changes
 const spotWords = x => { if (!wordsOf.has(x.a)) wordsOf.set(x.a, fold([x.a.name, bothSimplified(x.a.name), spotName(x), ...Object.values(x.a.i18n || {})].join('\n'))); return wordsOf.get(x.a); };
@@ -1072,6 +1074,7 @@ function openSpot(x) {
     return $('card').querySelector('[data-section=camps]')?.scrollIntoView();
   }
   if (kind === 'camp' && !state.camps) { state.camps = true; save(); engine().drawMicro(); }
+  if (kind === 'night' && !state.nights) { state.nights = true; save(); engine().drawMicro(); }
   if (state.card) closeCard();
   lookedAt = { lat: a.lat, lon: a.lon, name: spotName(x), until: performance.now() + 6000 };
   goToPoint(a.lat, a.lon, kind === 'food' ? 15 : 14);
@@ -1092,7 +1095,8 @@ function openTourPlan(x) {
 const found = { hits: [], all: new Set() }; // what the rows on the screen lead to, and the groups shown in full
 const tourLength = (x, after) => `${after ? '<i class="sep"></i>' : ''}${esc(t('tourAbout', { days: daysText(tourTrip(x).days.length) }))}`;
 const WC_WORDS = /[公]?[廁厕][所間间]?|洗手[間间]|[衛卫]生[間间]|化[妝妆]室|(public )?(toilets?|restrooms?|washrooms?|bathrooms?)|\bwc\b|공중화장실|화장실|公衆トイレ|トイレ|お?手洗い?|toilettes?( publiques?)?|baños?( p[úu]blicos?)?|sanitarios?|banheiros?( p[úu]blicos?)?|مراحيض( عامة)?|دورات? مياه|حمامات?/i;
-const FIND_MOST = { wc: 5, tour: 3, region: 3, stop: 5, sight: 6, gate: 3, camp: 3, ice: 4, text: 5 };
+const NIGHT_WORDS = /(可以?)?(在?[車车]上)?[過过]夜的?(停[車车])?(地[方點点]|[點点處处場场])?|(在?[車车][上裡里内內]|露天)[睡住][覺觉]?|睡(在)?[車车][上裡里内內]?|[車车]中泊|休息[區区站]|道の駅|(overnight|night) (car )?(parking|stops?|stays?)|sleep(ing)? in (the |my |a )?(car|van)|car camping|rest (areas?|stops?)|차박|휴게소|차에서 (자기|잠)|車で寝る|aires? de (repos|service)|dormir dans (la|sa|ma) voiture|[áa]reas? de (descanso|descanso)|dormir en el (coche|auto|carro)|dormir no carro|pernoite|النوم في السيارة|المبيت في السيارة|استراحات?/i;
+const FIND_MOST = { night: 5, wc: 5, tour: 3, region: 3, stop: 5, sight: 6, gate: 3, camp: 3, ice: 4, text: 5 };
 let findTimer = 0;
 function renderFind() {
   const typed = $('findBox').value.trim(), q = fold(typed), said = snug(typed), rows = [], body = $('findBody'), held = document.activeElement?.dataset.hit;
@@ -1123,10 +1127,16 @@ function renderFind() {
     group('stop', t('findStops'), [...ranked(named, stopNames, q), ...stops.slice(named.length)], p => stopRow(p), stopNames);
     const twice = new Set(), all = spotsNamed(q).filter(x => { const key = `${x.kind === 'camp' || x.kind === 'gate' ? x.kind : ''} ${x.kind === 'zone' ? x.id : `${x.a.lat},${x.a.lon}`} ${spotName(x)}`, first = !twice.has(key); twice.add(key); return first; });
     const spotRow = icon => x => ({ icon: `spot ${icon || x.kind}`, name: spotName(x), sub: dots(nameOf(POIS[x.id])), go: () => openSpot(x) }), names = spotNames;
-    const sights = ranked(all.filter(x => !['gate', 'camp'].includes(x.kind)), names, q);
+    const sights = ranked(all.filter(x => !['gate', 'camp', 'night'].includes(x.kind)), names, q);
     group('sight', t('legSights'), sights, spotRow());
     group('gate', t('entrances'), ranked(all.filter(x => x.kind === 'gate'), names, q), spotRow());
     group('camp', t('camps'), ranked(all.filter(x => x.kind === 'camp'), names, q), spotRow());
+    // 「鹽湖城 過夜停車」, "rest area": the places close to the stop that answers to the rest of the words, or to the middle of the map; else those of that name.
+    const nightRow = d => a => ({ icon: `spot moon${a.sleep === 'yes' ? '' : ' maybe'}`, name: guideName(a.name), sub: dots(nameOf(POIS[a.stop]), d && distText(core.straightMiles(d, a)), t(NIGHT_SLEEP[a.sleep])), go: () => openNight(a) });
+    if (NIGHT_WORDS.test(typed)) {
+      const rest = fold(typed.replace(NIGHT_WORDS, ' ').trim()), of = rest && ranked(Object.values(POIS).filter(p => has(haystack().get(p.id), rest)), stopNames, rest)[0], at = of || engine().view();
+      if (!rest || of) group('night', of ? `${t('ns')} (${nameOf(of)})` : t('ns'), [...of ? [of] : [], ...nightList().map(a => [core.straightMiles(at, a), a]).filter(x => x[0] <= NIGHT_FAR).sort((a, b) => a[0] - b[0]).slice(0, 30).map(x => x[1])], x => x === of ? { ...stopRow(of), go: () => openNights(of.id) } : nightRow(at)(x), () => [typed]);
+    } else group('night', t('ns'), ranked(all.filter(x => x.kind === 'night'), names, q).map(x => x.a), nightRow(), a => spotNames({ a }));
     // 「紐約 廁所」, "restroom": the cities with toilets that answer to the rest of the words, or those closest to the middle of the map
     if (WC_WORDS.test(typed)) {
       const rest = fold(typed.replace(WC_WORDS, ' ').trim()), at = engine().view(), ids = Object.keys(DATA.TOILETS.cities).map(id => POIS[id]);
@@ -2533,6 +2543,61 @@ function showWc(id) {
   engine().refreshMicro();
 }
 
+// ---------------------------------------------------------------- where a car may stay the night
+// data/night_stops.json: the rules on rest areas, streets and open land by country, by state or province and by city, and places somebody in charge says a car may
+// stay at. `sleep` keeps two things apart: whether people may sleep in it there, or only the car may stand there. Long official lists come short, as
+// [north, east, name, state, bits] with what they share told once.
+const { NIGHTS } = DATA;
+const NIGHT_ZOOM = 7, NIGHT_MOST = 120, NIGHT_NEAR = 50, NIGHT_FAR = 150, NIGHT_SHOWN = 5; // from how near they are drawn, how many at once, how many miles from a stop still counts, or in a search, how many a card shows at first
+const NIGHT_TOPICS = ['rest', 'street', 'land'], NIGHT_CAN = { yes: 'nsYes', limited: 'nsLimited', no: 'nsNo', unclear: 'nsUnclear' }, NIGHT_SLEEP = { yes: 'nsSleep', no: 'nsCarOnly', unstated: 'nsUnsaid' };
+let nightRead = null;
+const nightList = () => nightRead ||= [...NIGHTS.places, ...NIGHTS.lists.flatMap(({ rows, at, ...shared }) => rows.map(([lat, lon, name, region, stop, bits = 0]) => ({ ...shared, lat, lon, name, region, stop, ...(bits & 1 && { toilet: true }), ...(at?.[region] || {}) })))].map((x, i) => ({ ...x, key: i }));
+const nightRules = id => { const at = homeOf(id), of = { ...NIGHTS.rules[core.countryAt(POIS[at])], ...NIGHTS.rules[NIGHTS.at[at]] }; return NIGHTS.cities[at] ? { ...of, city: NIGHTS.cities[at] } : of; };
+// Those around a stop that are reached without a ferry, the closest first.
+const nightsNear = id => id ? nightList().map(a => ({ a, d: core.straightMiles(POIS[homeOf(id)], a) })).filter(x => x.d <= NIGHT_NEAR && (x.a.stop === homeOf(id) || !core.seaLegType(homeOf(id), x.a.stop))).sort((a, b) => a.d - b.d) : [];
+const nightSays = a => [a.hours && t('nsHours', { n: a.hours }), a.price && content(a.price), a.toilet && t('nsToilet'), a.open && content(a.open), a.book && t('bookMust')].filter(Boolean);
+const nightFacts = (a, d) => `<b class="${a.sleep === 'yes' ? '' : 'dim'}">${esc(t(NIGHT_SLEEP[a.sleep]))}</b><span>${dots(t(`ns_${a.kind}`), d > 1 && t('distAway', { d: distText(d) }), ...nightSays(a))}</span>
+  ${a.note ? `<span>${esc(content(a.note))}</span>` : ''}${a.hearsay ? `<span class="dim">${esc(t('hearsayOther'))}</span>` : ''}${a.credit ? `<span class="dim">${outLink(a.licence, a.credit)}</span>` : ''}<span class="acts">${directions(a)}${outLink(a.url, t('details'))}</span>`;
+const shortPlace = s => state.lang.startsWith('zh') ? content(s.match(NAME_SPLIT)?.[1] || s) : guideName(s);
+// A place in a quarter that asks for care says so: the quarters are boxes.
+const careAt = a => Object.values(CITY_MICRO).flatMap(c => c.zones).find(z => z.tier !== 'safe' && [a.lat, a.lon].every((x, i) => { const side = z.coords.map(c => c[i]); return x >= Math.min(...side) && x <= Math.max(...side); }));
+const nightPopup = a => { const z = careAt(a); return `<div class="zone-pop"><b>${esc(guideName(a.name))}</b>${nightFacts(a)}${z ? `<span>${score(`${z.score} ${z.grade}`, z.tier)} ${esc(content(z.name))}${/^zh|^ja/.test(state.lang) ? '：' : ': '}${esc(content(z.note))}</span>` : ''}</div>`; };
+function nightStopsHtml(id) {
+  const rules = nightRules(id), topics = ['city', ...NIGHT_TOPICS].filter(k => rules[k]), near = nightsNear(id), row = ({ a, d }) => `<li><button type="button" class="link" data-night-at="${a.key}">${esc(guideName(a.name))}</button>${nightFacts(a, d)}</li>`;
+  if (!topics.length && !near.length) return '';
+  return `<div class="row-between" data-section="nights"><h3>${esc(t('ns'))}</h3>${near.length ? `<button type="button" class="link" data-card="nights">${esc(t('showPlace'))}</button>` : ''}</div>
+    ${topics.map(k => `<p class="gap"><b>${esc(t(`ns_on_${k}`))}${/^zh|^ja/.test(state.lang) ? '：' : ': '}${esc(t(NIGHT_CAN[rules[k].can]))}</b><br>${esc(content(rules[k].text))}</p>`).join('')}
+    ${near.length ? `<ul class="lots sleeps">${near.slice(0, NIGHT_SHOWN).map(row).join('')}</ul>${near.length > NIGHT_SHOWN ? `<details class="tips"><summary>${esc(t('findMore', { n: near.length - NIGHT_SHOWN }))}</summary><ul class="lots sleeps">${near.slice(NIGHT_SHOWN, NIGHT_SHOWN + 25).map(row).join('')}</ul></details>` : ''}` : ''}
+    <p class="hint">${esc(t('nsHint'))}</p>${sourceHtml({ checked: NIGHTS.checked, sources: [...new Map(topics.map(k => [rules[k].url, { title: rules[k].title, url: rules[k].url }])).values()] })}`;
+}
+// Under the night of a day: how many places there are to sleep in the car, and how far the closest is.
+function nightsLine(id) {
+  const list = nightsNear(id).filter(x => x.a.sleep === 'yes');
+  return list.length ? `<button type="button" class="link" data-nights="${homeOf(id)}">${esc(t('nsDayLine', { r: distText(NIGHT_NEAR), n: list.length, d: distText(Math.max(1, list[0].d)) }))}</button>` : '';
+}
+function nightsInView(center) {
+  if (!state.nights || !center || state.zoom < NIGHT_ZOOM) return [];
+  const seen = engine().sees(), far = x => Math.hypot(x.lat - center[0], (x.lon - center[1]) * Math.cos(center[0] * Math.PI / 180));
+  return nightList().filter(seen).map(x => [far(x), x]).sort((a, b) => a[0] - b[0]).slice(0, NIGHT_MOST).map(x => x[1]);
+}
+const openNight = a => openSpot({ kind: 'night', id: a.stop, a });
+// The card of a stop, at what it says about the night.
+function openNights(id) {
+  openStopCard(POIS[id]);
+  $('card').querySelector('[data-section=nights]')?.scrollIntoView();
+}
+function seeNights(on) { state.nights = on; save(); engine().refreshMicro(); }
+// The stop in the middle, and as much around it as the closest of its places need.
+function showNights(id) {
+  const some = nightsNear(id).slice(0, NIGHT_SHOWN), far = some.at(-1).d;
+  state.nights = true;
+  save();
+  const p = POIS[homeOf(id)], box = $('stage').getBoundingClientRect(), room = Math.min(box.width - (isPhone() ? 0 : cardOver()), box.height) / 2 - 45;
+  const zoom = Math.max(NIGHT_ZOOM, Math.min(13, Math.floor(Math.log2(EARTH_ROUND * Math.cos(p.lat * Math.PI / 180) * room / (256 * Math.max(far, 1) * 1609.344)))));
+  if (isPhone()) goToPoint(p.lat, p.lon, zoom); else engine().setView(besideCard(p, zoom), true);
+  engine().refreshMicro();
+}
+
 // ---------------------------------------------------------------- entrance fees and annual passes
 const { PASSES } = DATA;
 function passHtml(id) {
@@ -3177,6 +3242,8 @@ function tripText(full = true, part = null) {
     else if (d.cruise?.ashore) put(`${title(d.cruise.to)} | ${t('crAshoreEnd')}`, ...facts(d.cruise.to, i));
     const n = i < plan.days.length - 1 && !d.cruise && nightPicks(d, i);
     if (n && !isRv()) { const where = and(n.remote || n.zones.map(z => content(z.name)).join(zh ? '、' : semi()), roomNear(n.id, i)); if (where) put(pair(t('nightArea'), where)); }
+    const cars = n ? nightsNear(n.id).filter(x => x.a.sleep === 'yes').slice(0, 2) : [];
+    if (cars.length) put(pair(t('tip_sleep'), cars.map(({ a, d }) => `${guideName(a.name)} (${place(a)}; ${[d > 5 && t('distAway', { d: distText(d) }), ...nightSays(a)].filter(Boolean).join(semi())})`).join(semi())));
     const own = n?.camps ? campsOf(n.id) : [];
     if (n?.camps) put(pair(t('nightCamp'), n.camps.map(x => `${guideName(x.c.name)} (${placed(x.c) ? `${place(x.c)}; ` : x.c.find !== guideName(x.c.name) ? `${x.c.find}; ` : ''}${campLine(x).filter(Boolean).join(semi())})`).join(semi()) || (n.any || !own.length ? t(n.shut ? 'noCampOpen' : n.any ? 'noCampFit' : 'noCampData', { d: distText(NIGHT_MILES) }) : [t('noCampAsk', { n: own.length }), ...own.map(c => `${guideName(c.name)}${c.reserve ? ` (${content(c.reserve)})` : ''}`)].join(semi()))));
     dayLinks(d).forEach(x => put(`${pair(t('directions'), x.name)} ${x.url}`));
@@ -3242,6 +3309,7 @@ function tripMap(full, part) {
       line(trip, [core.cruisePaths(v)[0]], plan.days[v.firstNight].color);
       for (const id of new Set([v.port, v.to || v.port])) for (const x of CRUISE.ports[id].terminals) put('quay', x, guideName(x.name), [trip], CRUISE.ports[id].url);
     }
+    if (state.nights && i < plan.days.length - 1 && !d.cruise) for (const { a } of nightsNear(nightPicks(d, i)?.id).filter(x => x.a.sleep === 'yes').slice(0, 2)) put('camp', a, guideName(a.name), [`${name} ${t('tip_sleep')}`, nightSays(a).join(semi()), content(a.note || '')], a.url);
     if (isRv() && i < plan.days.length - 1 && !d.cruise) for (const x of nightPicks(d, i)?.camps || []) camp(x.c, `${name} ${t('nightCamp')}`);
   });
   const stops = [...visits].map(([id, { i, when }]) => ({ kind: 'stop', ...driveTo(id), name: `${order.has(id) ? `${String(order.get(id) + 1).padStart(2, 0)} ` : ''}${nameOf(POIS[id])}`, text: [...when, ...facts(id, i).map(x => x.replace(/^ +- /, ''))], url: (POIS[id].of || POIS[id]).resUrl || (POIS[id].of || POIS[id]).url }));
@@ -3766,7 +3834,7 @@ function poiCard(id) {
   let body = photoHtml(id) + (warn ? `<div class="cut advised ${warn.level}"><h3>${esc(t(`warn_${warn.level}`))}</h3><p>${esc(content(warn.text))}</p>${sourceHtml({ checked: warn.updated, sources: [{ title: 'GOV.UK', url: warn.url }] })}</div>` : '');
   body += notice ? `<div class="cut"><h3>${esc(t('notice'))}</h3><p>${esc(content(notice.text))}</p>${sourceHtml(notice)}</div>` : '';
   const intro = DATA.INTROS[id];
-  body += `<p>${esc(content(p.summary))}</p>${intro?.text ? `<p>${esc(content(intro.text))}</p>${sourceHtml(intro)}` : ''}${limitHtml(id)}${parkingHtml(id)}${stayHtml(DATA.STAYS.stops[id], id)}${sightsHtml(id)}${airHtml(id)}${ferriesHtml(id)}${hopsHtml(id)}${transitHtml(id)}${wcHtml(id)}${weatherHtml(id)}${passHtml(id)}${parkHtml(id)}`;
+  body += `<p>${esc(content(p.summary))}</p>${intro?.text ? `<p>${esc(content(intro.text))}</p>${sourceHtml(intro)}` : ''}${limitHtml(id)}${parkingHtml(id)}${nightStopsHtml(id)}${stayHtml(DATA.STAYS.stops[id], id)}${sightsHtml(id)}${airHtml(id)}${ferriesHtml(id)}${hopsHtml(id)}${transitHtml(id)}${wcHtml(id)}${weatherHtml(id)}${passHtml(id)}${parkHtml(id)}`;
   body += `<h3>${esc(t('truth'))}</h3><p><b>${esc(content(noEmoji(p.truth.badge)))}</b><br>${esc(content(p.truth.fact))}</p>${p.estimated ? `<p class="hint">${esc(t({ advisory: 'safetyAdvisedNote', country: 'safetyCountryNote' }[p.safetyCap] || 'safetyGuessNote'))}</p>` : ''}`;
   const check = DATA.CHECKS.stops[id];
   body += factsHtml(p) + (check ? sourceHtml({ checked: DATA.CHECKS.checked, sources: check.sources }) + (check.open ? `<p class="hint">${esc(t('cardOpen'))}</p>` : '') : '') + licenceHtml(p) + landHtml(p) + sosHtml(p);
@@ -4584,8 +4652,8 @@ function nearby(center) {
   const zones = cities.some(id => CITY_MICRO[id] && Math.abs(CITY_MICRO[id].center[0] - center[0]) < 0.5 && Math.abs(CITY_MICRO[id].center[1] - center[1]) < 0.8);
   const unis = center && isMicro() ? shownCampuses().filter(p => !order.has(p.id) && Math.abs(p.lat - center[0]) < 1 && Math.abs(p.lon - center[1]) < 1.5) : [];
   const ports = center && isMicro() && HERE.has('routes') ? PORTS.filter(p => isShown(p) && Math.abs(p.lat - center[0]) < 1 && Math.abs(p.lon - center[1]) < 1.5) : [];
-  const sights = sightsInView(), wcs = wcInView(center, cities);
-  return { cities, parks, zones, unis, ports, sights, wcs, key: `${wcs.map(w => w.key)}|${cities}|${parks}|${zones}|${unis.map(p => p.id)}|${ports.map(p => p.id)}|${sights.map(s => s.a.id)}|${parks.length && [state.camps, state.travel, state.rvType, state.rvFt, state.startDate, roadsVersion]}|${insideOnTrip()}` };
+  const sights = sightsInView(), wcs = wcInView(center, cities), nights = nightsInView(center);
+  return { cities, parks, zones, unis, ports, sights, wcs, nights, key: `${wcs.map(w => w.key)}|${nights.map(x => x.key)}|${cities}|${parks}|${zones}|${unis.map(p => p.id)}|${ports.map(p => p.id)}|${sights.map(s => s.a.id)}|${parks.length && [state.camps, state.travel, state.rvType, state.rvFt, state.startDate, roadsVersion]}|${insideOnTrip()}` };
 }
 function parkItems(parks) {
   const items = [], seen = new Set();
@@ -4630,9 +4698,10 @@ function zonePopup(z) {
 const ZONE_SPLIT = new RegExp(`^([${CJK}][${CJK}\\d·–-]*)\\s+[^${CJK}]+$`);
 const shortZone = z => content(state.lang.startsWith('zh') && z.name.match(ZONE_SPLIT)?.[1] || z.name);
 const shortSight = a => state.lang.startsWith('zh') ? content(a.name.match(NAME_SPLIT)?.[1] || a.name) : sightName(a);
-function microItems({ cities, unis, ports, sights, wcs }) {
+function microItems({ cities, unis, ports, sights, wcs, nights }) {
   const items = sights.filter(({ id, a }) => !order.has(core.insideId(id, 'sight', a))).map(({ id, a }) => ({ lat: a.lat, lon: a.lon, z: 0, title: state.labelMode === 'none' ? '' : shortSight(a), open: () => { openCard(id, a.id); uncover(a); }, html: '<div class="item spot sight clear"></div>' }));
   for (const w of wcs) items.push({ lat: w.lat, lon: w.lon, z: 150, title: wcName(w), popup: wcPopup(w), html: `<div class="item spot wc${w.who > 1 ? ' ask' : ''}">WC</div>` });
+  for (const x of nights) items.push({ lat: x.lat, lon: x.lon, z: 160, title: guideName(x.name), popup: nightPopup(x), html: `<div class="item spot moon${x.sleep === 'yes' ? '' : ' maybe'}"></div>${isMicro() ? label('near', shortPlace(x.name), 9) : ''}` });
   for (const p of unis) items.push({ lat: p.lat, lon: p.lon, z: 310, title: mapName(p), open: () => { openCard(p.id); uncover(p); }, html: `<div class="item dot campus"></div>${label('near', mapName(p), 9)}` });
   for (const p of ports) for (const x of CRUISE.ports[p.id].terminals) {
     const name = CRUISE.ports[p.id].terminals.length > 1 ? guideName(x.name) : mapName(p);
@@ -4959,7 +5028,7 @@ const leafletEngine = {
   styleLines() { const s = lineStyle(); this.lines.forEach(l => l.layer.setStyle(hiddenWay(l.way) ? { ...s[l.kind], opacity: 0 } : s[l.kind])); },
   drawMicro() {
     const at = this.map.getCenter(), c = at.wrap(), by = Math.round(at.lng - c.lng), around = nearby([c.lat, c.lng]), { cities, parks } = around, key = `${around.key}|${by}`;
-    if (!isMicro() && !around.sights.length) { if (this.map.hasLayer(this.micro)) { this.micro.remove(); renderLegend(around); } return; }
+    if (!isMicro() && !around.sights.length && !around.nights.length) { if (this.map.hasLayer(this.micro)) { this.micro.remove(); renderLegend(around); } return; }
     this.micro.addTo(this.map);
     if (key === this.cityKey) return;
     this.cityKey = key;
@@ -5288,13 +5357,14 @@ function renderLegend({ zones, parks, cities, unis, ports, sights }) {
     (isMicro() ? ports.length : PORTS.some(isShown)) && ['dot port', 'typePort'], iceNear() && ['dot ice', 'iceLegend']].filter(Boolean)
     .map(([k, s, mark = '']) => `<li><i class="${k}">${mark}</i>${esc(t(s))}</li>`).join('');
   const wcRow = isMicro() && cities.some(id => DATA.TOILETS.cities[id]) ? `<li><label><input type="checkbox" id="wcToggle"${state.wc ? ' checked' : ''}><i class="spot wc">WC</i><span>${esc(t('wc'))}${state.wc && state.zoom < WC_ZOOM ? ` <small>${esc(t('wcZoom'))}</small>` : ''}</span></label></li>` : '';
-  const sightList = (spots || wcRow) && `<ul>${spots}${wcRow}</ul>`, parkList = parks.length ? `<ul>${[['gate', 'entrances'], ['scenic', 'viewpoints']].map(([k, s]) => `<li><i class="spot ${k}"></i>${esc(t(s))}</li>`).join('')}
+  const nightRow = nightList().length ? `<li><label><input type="checkbox" id="nightToggle"${state.nights ? ' checked' : ''}><i class="spot moon"></i><span>${esc(t('ns'))}${state.nights && state.zoom < NIGHT_ZOOM ? ` <small>${esc(t('wcZoom'))}</small>` : ''}</span></label></li>` : '';
+  const sightList = `<ul>${spots}${wcRow}${nightRow}</ul>`, parkList = parks.length ? `<ul>${[['gate', 'entrances'], ['scenic', 'viewpoints']].map(([k, s]) => `<li><i class="spot ${k}"></i>${esc(t(s))}</li>`).join('')}
       ${parks.some(id => ROADS.parks[id]) ? `<li><i class="ln drive"></i>${esc(t('bestDrive'))}</li><li><i class="ln shut"></i>${esc(t('legShut'))}</li>` : ''}
       <li><label><input type="checkbox" id="campToggle"${state.camps ? ' checked' : ''}><i class="spot camp"></i>${esc(t('showCamps'))}</label></li></ul>` : '';
   const zoneList = zones || !parks.length && !spots ? `<ul>${[['safe', 'legSafe'], ['warn', 'legWarn'], ['danger', 'legDanger']].map(([k, s]) => `<li class="t-${k}"><i class="box"></i>${esc(t(s))}</li>`).join('')}</ul><p>${esc(t('legApprox'))}</p>` : '';
   // On a phone only the first list shows until the button is pressed: the safety colours in a city, the entrances in a park.
   $('legend').innerHTML = `<button type="button" class="leg-more" aria-expanded="${$('legend').classList.contains('open')}"><span class="sr">${esc(t('legAll'))}</span></button>` + (!isMicro()
-    ? `<ul><li><i class="ln"></i>${esc(t('legRoute'))}</li><li><i class="ln sea"></i>${esc(t('legSea'))}</li>${plan.voyage || iceNear() ? `<li><i class="ln sea"></i>${esc(t('crLegend'))}</li>` : ''}${plan.days.some(d => d.legs.some(l => l.parts > 1)) ? `<li><i class="bed"></i>${esc(t('overnight'))}</li>` : ''}${spots}</ul><p id="legHint">${hintText()}</p>`
+    ? `<ul><li><i class="ln"></i>${esc(t('legRoute'))}</li><li><i class="ln sea"></i>${esc(t('legSea'))}</li>${plan.voyage || iceNear() ? `<li><i class="ln sea"></i>${esc(t('crLegend'))}</li>` : ''}${plan.days.some(d => d.legs.some(l => l.parts > 1)) ? `<li><i class="bed"></i>${esc(t('overnight'))}</li>` : ''}${spots}</ul><p id="legHint">${hintText()}</p>${nightRow && `<ul>${nightRow}</ul>`}`
     : zoneList ? zoneList + sightList + parkList : parkList + sightList);
 }
 // How long a distance is on the screen. Both maps use Web Mercator on tiles of 256 pixels, on which a pixel is worth less
@@ -5624,6 +5694,7 @@ let followTimer = 0;
 document.querySelector('.panes').addEventListener('scroll', () => { followTimer ||= requestAnimationFrame(() => { followTimer = 0; followJump(); }); }, { passive: true });
 on('dayList', 'click', e => { if (!e.target.closest('[data-keepcar]')) return; state.keepCar = true; tripChanged(); toast(t('toastKeepCar')); });
 on('dayList', 'click', e => { const b = e.target.closest('[data-stay]'); if (b) stepStay(b, e.timeStamp); });
+on('dayList', 'click', e => { const b = e.target.closest('[data-nights]'); if (b) openNights(b.dataset.nights); });
 on('dayList', 'click', e => { const b = e.target.closest('[data-hop]'); if (b) openCrossing(b.dataset.to, b.dataset.hop); });
 on('dayList', 'click', e => {
   const kind = e.target.closest('[data-kind]')?.dataset.kind;
@@ -5657,9 +5728,10 @@ on('placeList', 'click', e => {
   if (b) openInside(b.dataset.see);
 });
 on('card', 'click', e => {
-  const b = e.target.closest('[data-card], [data-sight], [data-go], [data-open], [data-line], [data-ride], [data-hop], [data-ice], [data-ice-map]');
+  const b = e.target.closest('[data-card], [data-sight], [data-go], [data-open], [data-line], [data-ride], [data-hop], [data-ice], [data-ice-map], [data-night-at]');
   if (!b) return;
   const { id, sight } = state.card, own = sight ? `${id}~${sight}` : id;
+  if (b.dataset.nightAt) return openNight(nightList()[b.dataset.nightAt]);
   if (b.dataset.ice) return openIce(b.dataset.ice);
   if (b.dataset.iceMap) return showIce(b.dataset.iceMap, true);
   if (b.dataset.open) return openCard(b.dataset.open);
@@ -5672,7 +5744,7 @@ on('card', 'click', e => {
   if (b.dataset.card === 'ferries') return openFerries(id);
   if (b.dataset.sight) return openCard(id, b.dataset.sight);
   if (b.dataset.go) return goToPoint(...b.dataset.go.split(',').map(Number));
-  ({ close: closeCard, back: () => backToStop(id), toggle: () => toggleStop(own), voyage: () => addVoyage(b.dataset.port || id, +b.dataset.trip), unvoyage: removeVoyage, origin: () => chooseOrigin(own), end: () => chooseEnd(own), loop: () => setEnd(''), fly: () => flyToCity(id), lots: () => flyToLots(id), wc: () => showWc(id), park: () => flyToPark(id), drive: () => flyToDrive(id), date: showDate, sights: () => showSights(id),
+  ({ close: closeCard, back: () => backToStop(id), toggle: () => toggleStop(own), voyage: () => addVoyage(b.dataset.port || id, +b.dataset.trip), unvoyage: removeVoyage, origin: () => chooseOrigin(own), end: () => chooseEnd(own), loop: () => setEnd(''), fly: () => flyToCity(id), lots: () => flyToLots(id), wc: () => showWc(id), nights: () => showNights(id), park: () => flyToPark(id), drive: () => flyToDrive(id), date: showDate, sights: () => showSights(id),
     show: () => { const at = placeAt(own); goToPoint(at.lat, at.lon); } })[b.dataset.card]();
 });
 // In the small window of a quarter on the map. Leaflet keeps presses in there to itself, so listen on the way down.
@@ -5708,6 +5780,7 @@ $('card').addEventListener('toggle', e => { // does not bubble, so listen on the
   if (key) openSections[e.target.open ? 'add' : 'delete'](key);
 }, true);
 on('legend', 'change', e => {
+  if (e.target.id === 'nightToggle') { seeNights(e.target.checked); return $('nightToggle')?.focus(); }
   if (e.target.id === 'wcToggle') { setWc(e.target.checked); return $('wcToggle')?.focus(); }
   if (e.target.id !== 'campToggle') return;
   state.camps = e.target.checked;
@@ -5886,7 +5959,7 @@ function arrived(names) {
   const came = names.filter(x => HERE.has(x)), mine = inFull(inUse()), ours = names.some(x => mine.includes(x)), roads = came.some(x => ROADS_TOO.includes(x)) && here(ROADS_TOO);
   if (came.length) {
     listData();
-    spots = landsFor = null;
+    spots = landsFor = nightRead = null;
     texts &&= texts.map(x => came.includes(shelfOf(x.p.id)) || came.includes(english(shelfOf(x.p.id))) ? { p: x.p } : x);
   }
   if (roads) { Object.assign(core, createCore(DATA)); tourTrips.clear(); }

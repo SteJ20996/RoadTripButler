@@ -3060,6 +3060,56 @@ test('the public toilets of a city come from one source, lie in the city and nev
   assert.deepEqual(pageData(read('index.html'), ['places']).TOILETS.cities, {}, 'they arrive with the cards, not with the map');
 });
 
+test('where a car may stay the night: every rule and place names its page, and the car is told apart from the people in it', () => {
+  const file = JSON.parse(read('data/night_stops.json')), page = pageData(read('index.html')), core = createCore(page), said = readEnglish(read('data/english.txt'));
+  assert.match(file.checked, /^20\d\d-\d\d-\d\d$/);
+  const known = s => { if (/[\u3400-\u9fff]/.test(s)) assert.ok(said.has(s), `no English: ${s}`); };
+  const lands = new Set(Object.values(page.POIS).map(p => core.countryAt(p))), own = new Set(Object.values(page.NIGHTS.at));
+  assert.ok(Object.keys(file.rules).length >= 100);
+  for (const [code, topics] of Object.entries(file.rules)) {
+    assert.ok(code.includes('-') ? own.has(code) : lands.has(code), `${code}: no stop there`);
+    for (const [topic, x] of [...Object.entries(topics)]) {
+      const to = `${code} ${topic}`;
+      assert.ok(['rest', 'street', 'land'].includes(topic) && ['yes', 'limited', 'no', 'unclear'].includes(x.can), to);
+      assert.ok(x.text.length <= 90 && x.title && /^https?:\/\//.test(x.url), to);
+      assert.ok(!x.hours || x.hours > 0 && x.hours <= 72, to);
+      known(x.text);
+    }
+  }
+  for (const [id, x] of Object.entries(file.cities)) { assert.ok(page.POIS[id] && x.text && x.title && /^https?:\/\//.test(x.url), id); known(x.text); }
+  const seen = new Set(), once = (lat, lon, to) => { const k = `${lat.toFixed(3)} ${lon.toFixed(3)}`; assert.ok(!seen.has(k), `${to}: twice`); seen.add(k); };
+  const placed = (a, to) => {
+    assert.ok(page.POIS[a.stop] && core.countryAt(page.POIS[a.stop]) === a.region.split('-')[0], `${to}: beside a stop of its own country`);
+    assert.ok(core.straightMiles(page.POIS[a.stop], a) < 260, `${to}: far from every stop`);
+    assert.ok(a.name.length <= 80 && (/[A-Za-z]$|[A-Za-z][^\u3400-\u9fff]*$/.test(a.name) || said.has(a.name)), `${to}: a name for those who read no Chinese`);
+  };
+  assert.ok(file.places.length >= 250);
+  for (const a of file.places) {
+    const to = `${a.region} ${a.name}`;
+    placed(a, to); once(a.lat, a.lon, to);
+    assert.ok(['rest', 'service', 'truckstop', 'lot', 'camp', 'land', 'store'].includes(a.kind) && ['yes', 'no', 'unstated'].includes(a.sleep), to);
+    assert.ok(a.note && a.title && /^https?:\/\//.test(a.url), to);
+    for (const s of [a.note, a.price, a.open]) if (s) known(s);
+  }
+  // the long lists: one maker, one rule, and nothing told that the list does not say
+  assert.ok(file.lists.length >= 14 && file.lists.reduce((n, l) => n + l.rows.length, 0) > 400);
+  for (const l of file.lists) {
+    assert.ok(l.title && /^https:\/\//.test(l.url) && ['yes', 'unstated'].includes(l.sleep) && l.kind === 'rest', l.title);
+    assert.ok(!l.credit || l.licence.startsWith('https://') && l.notice, l.title);
+    known(l.note);
+    for (const [lat, lon, name, region, stop, bits = 0, ...more] of l.rows) {
+      placed({ lat, lon, name, region, stop }, name);
+      assert.ok(!more.length && [0, 1].includes(bits) && file.rules[region].rest.can !== 'no', name);
+    }
+  }
+  // Places known to be shut at the end of 2026, and firms whose own pages say nothing on cars, stay out.
+  assert.doesNotMatch(JSON.stringify([file.places, file.lists]), /Tejon Pass|Huetter Rest Area, I-90 WB|Walmart|Cracker Barrel/);
+  // The rule of a state goes before that of its country, topic by topic.
+  assert.equal(page.NIGHTS.at.honolulu, 'US-HI');
+  assert.notEqual(file.rules['US-HI'].street.text, file.rules.US.street.text);
+  assert.equal(pageData(read('index.html'), ['places']).NIGHTS.places.length, 0, 'they arrive with the cards, not with the map');
+});
+
 test('places that were waited for are put where they are', () => {
   const page = pageData(read('index.html')), data = { ...page, CITY_ATTRACTIONS: {} }, c = createCore(data), id = 'tokyo~att_tyo_tnm';
   c.stop(id, true), c.stop('tokyo~gone', true);

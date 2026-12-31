@@ -67,6 +67,10 @@ export function cardTexts(d) {
   for (const [id, s] of Object.entries(d.ICE.sites)) add(`antarctica ${id}`, [['what there is', s.what], ['rules here', s.rule]]);
   for (const [id, w] of Object.entries(d.ICE.ways)) add(`way to antarctica ${id}`, [['way', w.name], ['what it is', w.what], ...w.firms.map(f => ['company note', f.note]), ...(w.prices || []).map(p => ['price of', p.what])]);
   for (const g of d.ICE.rules) add(`antarctica ${g.key}`, g.list.map(r => ['rule', r.zh]));
+  // The nights: rules by country or region, places, and what the entries of a long official list share.
+  for (const [code, r] of Object.entries(d.NIGHTS.rules)) add(`nights ${code}`, Object.entries(r).map(([k, x]) => [k, x.text]));
+  for (const [id, x] of Object.entries(d.NIGHTS.cities)) add(`night rule ${id}`, [['rule', x.text]]);
+  for (const x of [...d.NIGHTS.places, ...d.NIGHTS.lists]) add(`night at ${x.name || x.title}`, [['place', only(x.name)], ['price', x.price], ['season', x.open], ['note', x.note], ...Object.values(x.at || {}).map(y => ['note', y.note])]);
   add('road numbers', Object.values(d.HWY_CORRIDORS).map(c => ['road', c.hwy]));
   return groups;
 }

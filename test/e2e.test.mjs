@@ -438,6 +438,31 @@ test('browser', opts, async s => {
       await p.reload();
       assert.equal(await p.evaluate(() => JSON.parse(localStorage.sjrt01_state).camps), false);
     }),
+    s.test('a place for the night is found by its stop, drawn when asked for, and says whether one may sleep in the car', async t => {
+      const p = await open(t, { state: { lang: 'en' } }), pins = p.locator('#leafletMap .spot.moon'), card = p.locator('#card');
+      await p.click('#findBtn');
+      await p.fill('#findBox', 'boise rest area');
+      const hits = p.locator('#findBody [data-group=night] button[data-hit]');
+      assert.match(await hits.first().innerText(), /^Boise/);
+      assert.match(await hits.nth(1).innerText(), /(\d+ mi|km)[^]*(You may sleep in the car|Whether you may sleep in it is not said)/);
+      assert.equal(await pins.count(), 0); // off until asked for
+      await hits.first().click();
+      const nights = await card.innerText();
+      assert.match(nights, /Overnight parking[^]*Highway rest areas: with limits/);
+      assert.match(nights, /signs and staff on the spot come first/);
+      assert.ok(await card.locator('[data-night-at]').count() >= 5);
+      await card.locator('[data-card=nights]').click();
+      await p.waitForFunction(() => document.querySelectorAll('#leafletMap .spot.moon').length >= 5);
+      assert.ok(await p.isChecked('#nightToggle'));
+      assert.equal(await p.evaluate(() => JSON.parse(localStorage.sjrt01_state).nights), true);
+      await card.locator('[data-night-at]').first().click();
+      const pop = p.locator('.zone-pop');
+      assert.match(await pop.innerText(), /You may sleep in the car|Whether you may sleep in it is not said/);
+      assert.equal(await pop.locator('a[href^="https://"]').count(), 2); // the way there, and the page it was read on
+      await p.uncheck('#nightToggle');
+      assert.equal(await pins.count(), 0);
+      assert.equal(await p.evaluate(() => JSON.parse(localStorage.sjrt01_state).nights), false);
+    }),
     s.test('public toilets are shown when asked for, with who may use them, and without the codes of shops', async t => {
       const p = await open(t, { state: { lang: 'en' } }), pins = p.locator('#leafletMap .spot.wc');
       await p.click('#findBtn');
@@ -615,9 +640,9 @@ test('browser', opts, async s => {
       const tips = p.locator('#dayList .tip [data-open=paris]'), tip = tips.filter({ hasText: '停車換乘' });
       assert.deepEqual(await tips.allTextContents(), ['巴黎限制車輛，點這裡看時段和範圍', `停車換乘：${lots.paris.park[0].name}`]); // why not to drive in, then where to leave the car
       await tip.click();
-      assert.equal(await p.locator('#card .lots > li').count(), lots.paris.park.length);
+      assert.equal(await p.locator('#card .lots:not(.sleeps) > li').count(), lots.paris.park.length);
       assert.match(await text(p, '#card .body'), /停車換乘/);
-      const ride = p.locator('#card .lots a[href*="travelmode=transit"]').first();
+      const ride = p.locator('#card .lots:not(.sleeps) a[href*="travelmode=transit"]').first();
       assert.match(await ride.getAttribute('href'), new RegExp(`origin=${lots.paris.park[0].lat},${lots.paris.park[0].lon}&destination=48`));
       await p.click('#card [data-card=lots]');
       await p.waitForFunction(n => document.querySelectorAll('#leafletMap .spot.lot').length >= n, lots.paris.park.length);
