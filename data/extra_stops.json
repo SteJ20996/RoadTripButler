@@ -1,10 +1,11 @@
 {
- "note": "Stops asked for one at a time after the four batches: Long Island, New York; and the Alaska Highway, the Yukon, the Lynn Canal, El Paso, Ciudad Juárez and Thunder Bay, for the year-long loop of North America; five stops on the G318, for the road from Chengdu to Lhasa; four sights people looked for in vain: Stonehenge, Ephesus, Pamukkale and Boracay. The pins of those four stand where the car or the boat stops, from Wikivoyage and English Heritage; and sixteen large cities, from Frankfurt to São Paulo, whose pins stand in the old or central quarter; and sixteen more, from San Antonio to Surabaya, placed the same way. Positions come from Wikidata (CC0); the safety score is worked out in tools/add_stops.mjs. See README.",
+ "note": "Stops asked for one at a time after the four batches: Long Island, New York; and the Alaska Highway, the Yukon, the Lynn Canal, El Paso, Ciudad Juárez and Thunder Bay, for the year-long loop of North America; five stops on the G318, for the road from Chengdu to Lhasa; four sights people looked for in vain: Stonehenge, Ephesus, Pamukkale and Boracay. The pins of those four stand where the car or the boat stops, from Wikivoyage and English Heritage; and sixteen large cities, from Frankfurt to São Paulo, whose pins stand in the old or central quarter; sixteen more, from San Antonio to Surabaya, and sixteen more, from Raleigh to Bandung, are placed the same way. Positions come from Wikidata (CC0); the safety score is worked out in tools/add_stops.mjs. See README.",
  "checked": "2026-12-31",
  "overviews": {
   "all50": [],
   "all_na": [
-   "CA-YT"
+   "CA-YT",
+   "MX-PUE"
   ],
   "alaska": [],
   "ea_all": [],
@@ -48,7 +49,20 @@
   "curitiba",
   "colombo",
   "cebu",
-  "surabaya"
+  "surabaya",
+  "belohorizonte",
+  "liverpool",
+  "cardiff",
+  "antwerp",
+  "gothenburg",
+  "bern",
+  "genoa",
+  "bari",
+  "zaragoza",
+  "tirana",
+  "alexandria",
+  "rabat",
+  "bandung"
  ],
  "stops": {
   "huntington": {
@@ -3351,6 +3365,900 @@
     {
      "title": "detikJatim: September 19, 1945, the Dutch flag torn at Hotel Yamato",
      "url": "https://www.detik.com/jatim/budaya/d-6938336/19-september-1945-saat-arek-suroboyo-robek-bendera-belanda-di-hotel-yamato"
+    }
+   ]
+  },
+  "raleigh": {
+   "name": "羅里 Raleigh",
+   "state": "NC",
+   "type": "city",
+   "lat": 35.7804,
+   "lon": -78.6391,
+   "summary": "免費看恐龍化石和羅丹雕塑、1840 年的州議會大廈、用廢木料搭的五隻巨怪躲在迪克斯公園的樹林裡，再往西北到杜克大學的禮拜堂和狐猴中心。",
+   "hours": "自然科學博物館週一休館，藝術博物館週一、週二休館，都是 10:00 到 17:00；州議會大廈週日不開。",
+   "cutoff": "靠右行駛。NC-540 的 Triangle Expressway 要收費，沒有 NC Quick Pass 帳戶會照車籍地址寄帳單，費率加倍，租車先問清楚。上下班時間避開 I-440 和 I-540。",
+   "reserve": "市區景點不用訂；狐猴中心要先付費預約導覽。",
+   "resUrl": "https://www.visitraleigh.com/",
+   "truth": {
+    "badge": "歷史博物館 2028 才開",
+    "fact": "北卡羅來納歷史博物館整修中，官方說 2028 年才重新開放。同一區開著的是自然科學博物館和州議會大廈，都免費，藝術博物館的常設展也免費。"
+   },
+   "i18n": {
+    "ko": "롤리",
+    "ja": "ローリー",
+    "fr": "Raleigh",
+    "es": "Raleigh"
+   },
+   "sources": [
+    {
+     "title": "15 best free attractions in Raleigh (visitRaleigh, 3/2026)",
+     "url": "https://www.visitraleigh.com/plan-a-trip/visitraleigh-insider-blog/post/best-free-attractions-to-visit-in-raleigh-nc/"
+    },
+    {
+     "title": "Plan Your Visit (North Carolina Museum of Art)",
+     "url": "https://ncartmuseum.org/plan-your-visit/"
+    },
+    {
+     "title": "North Carolina State Capitol (NC Historic Sites)",
+     "url": "https://historicsites.nc.gov/all-sites/n-c-state-capitol"
+    },
+    {
+     "title": "NC Museum of History shares new renderings, reopening in 2028 (NC DNCR, 8/2026)",
+     "url": "https://www.dncr.nc.gov/news/press-releases/2026/08/24/north-carolina-museum-history-shares-new-renderings-future-educational-spaces"
+    },
+    {
+     "title": "Museum hosts Staying Alive exhibition, with hours (NC DNCR, 3/2026)",
+     "url": "https://www.dncr.nc.gov/news/press-releases/2026/03/03/museum-hosts-staying-alive-exhibition-starting-march-14"
+    },
+    {
+     "title": "Annual Toll Rate Increase for the Triangle Expressway (NCDOT, 12/2026)",
+     "url": "https://www.ncdot.gov/news/press-releases/Pages/2026/2026-12-28-annual-toll-rate-increase-triangle-expressway-monroe-expressway.aspx"
+    },
+    {
+     "title": "Ways to Pay (NC Quick Pass)",
+     "url": "https://www.ncquickpass.com/ways-to-pay"
+    },
+    {
+     "title": "Trolls at Dix Park (Dix Park)",
+     "url": "https://dixpark.org/trolls"
+    },
+    {
+     "title": "Raleigh Travel Guide (AAA, 2026)",
+     "url": "https://www.aaa.com/tripcanvas/article/raleigh-travel-guide-CM1481"
+    }
+   ]
+  },
+  "richmond": {
+   "name": "里奇蒙 Richmond",
+   "state": "VA",
+   "type": "city",
+   "lat": 37.5385,
+   "lon": -77.4336,
+   "summary": "免費的維吉尼亞美術館有法貝熱彩蛋，傑佛遜設計的州議會大廈、好萊塢公墓、河中央的貝爾島，往東南一小時到威廉斯堡和詹姆斯敦。",
+   "hours": "維吉尼亞美術館每天 10:00 開，週三到週五到 21:00；州議會大廈週日 13:00 才開；愛倫坡博物館週一休館。",
+   "cutoff": "靠右行駛。Powhite Parkway 和 Boulevard Bridge 不收現金，沒有 E-ZPass 會拍車牌寄帳單，前者每次 2 美元，後者 1 美元；租車先問怎麼收。",
+   "reserve": "市區多半不用訂；聖約翰教堂導覽 30 天內才開放預訂。",
+   "resUrl": "https://www.visitrichmondva.com/",
+   "truth": {
+    "badge": "美術館全年免費",
+    "fact": "維吉尼亞美術館一年 365 天都開，常設展免費，週三到週五晚上開到 21:00，遇到別處週一休館或國定假日關門，就排這裡。"
+   },
+   "i18n": {
+    "ko": "리치먼드",
+    "ja": "リッチモンド",
+    "fr": "Richmond",
+    "es": "Richmond"
+   },
+   "sources": [
+    {
+     "title": "Virginia Museum of Fine Arts (Visit Richmond VA)",
+     "url": "https://www.visitrichmondva.com/listing/virginia-museum-of-fine-arts-%28vmfa%29/878/"
+    },
+    {
+     "title": "Touring the Capitol, regular hours (Virginia General Assembly)",
+     "url": "https://vga.virginia.gov/?p=53"
+    },
+    {
+     "title": "All-Electronic Tolling (Richmond Metropolitan Transportation Authority, 2026)",
+     "url": "https://www.rmtaonline.org/all-electronic-tolling/"
+    },
+    {
+     "title": "Visit (Poe Museum)",
+     "url": "https://poemuseum.org/visit/"
+    },
+    {
+     "title": "Historic St. John's Church",
+     "url": "https://www.historicstjohnschurch.org/home"
+    },
+    {
+     "title": "Belle Isle (Visit Richmond VA)",
+     "url": "https://www.visitrichmondva.com/things-to-do/outdoors/belle-isle/"
+    },
+    {
+     "title": "Richmond (Wikivoyage)",
+     "url": "https://en.wikivoyage.org/wiki/Richmond_(Virginia)"
+    }
+   ]
+  },
+  "puebla": {
+   "name": "普埃布拉 Puebla",
+   "state": "MX-PUE",
+   "type": "city",
+   "lat": 19.0433,
+   "lon": -98.1983,
+   "summary": "主教座堂、金光閃閃的玫瑰經小堂、帕拉福斯圖書館和阿帕羅博物館都在老城，走路就到；西邊喬盧拉有一座教堂蓋在金字塔上。",
+   "hours": "阿帕羅博物館週二休館；帕拉福斯圖書館和巴洛克博物館週一休館；喬盧拉金字塔週三到週日 9:00 到 17:00。",
+   "cutoff": "靠右行駛。從墨西哥城走收費公路約 2 小時，過路費共 235 披索（2026 年 12 月）。波波卡特佩特火山黃色警戒，火山口 12 公里內禁止進入。六到九月多雨。",
+   "reserve": "喬盧拉金字塔的隧道要先上網預約，名額每天 500 人。",
+   "resUrl": "https://www.inah.gob.mx/zonas/zona-arqueologica-de-cholula",
+   "truth": {
+    "badge": "金字塔隧道週末不開",
+    "fact": "喬盧拉金字塔裡的隧道關了六年多，預定 2027 年 1 月 27 日重開，但只開週三到週五，還要先上網預約；週末去只能看外面和山頂教堂。"
+   },
+   "i18n": {
+    "ko": "푸에블라",
+    "ja": "プエブラ",
+    "fr": "Puebla",
+    "es": "Puebla"
+   },
+   "sources": [
+    {
+     "title": "Visita (Museo Amparo, 12/2026)",
+     "url": "https://museoamparo.com/visita"
+    },
+    {
+     "title": "Biblioteca Palafoxiana (Museo Amparo)",
+     "url": "https://museoamparo.com/descubre/Entretenimiento/31/biblioteca-palafoxiana"
+    },
+    {
+     "title": "Museo Internacional del Barroco (Museos Puebla)",
+     "url": "https://museospuebla.puebla.gob.mx/museos/item/143-museo-internacional-del-barroco"
+    },
+    {
+     "title": "Zona Arqueológica Cholula (INAH, 12/2026)",
+     "url": "https://www.inah.gob.mx/zonas/zona-arqueologica-de-cholula"
+    },
+    {
+     "title": "Anuncian reapertura de túneles de Pirámide de Cholula (N+, 12/2026)",
+     "url": "https://www.nmas.com.mx/puebla/cultura/fecha-reapertura-tuneles-piramide-san-andres-cholula-puebla-dias-y-horarios-de-los-recorridos/"
+    },
+    {
+     "title": "Suben las tarifas en casetas de Puebla (Grupo Animal, 12/2026)",
+     "url": "https://grupoanimal.mx/economia/costo-tarifas-casetas-puebla"
+    },
+    {
+     "title": "Popocatépetl permanece en Amarillo Fase 2 este 30 de diciembre (Tribuna Noticias, citing CENAPRED)",
+     "url": "https://tribunanoticias.mx/popocatepetl-permanece-en-amarillo-fase-2-este-30-de-diciembre/"
+    },
+    {
+     "title": "Guía de Viaje (Visit Puebla)",
+     "url": "https://visitpuebla.mx/travel-guide"
+    }
+   ]
+  },
+  "belohorizonte": {
+   "name": "貝洛奧里藏特 Belo Horizonte",
+   "state": "SA-BR",
+   "type": "city",
+   "lat": -19.9322,
+   "lon": -43.9381,
+   "summary": "尼邁耶設計的波浪屋頂教堂立在潘普利亞湖邊，自由廣場的老官廳改成免費博物館，中央市場賣起司和甘蔗酒；戶外藝術園 Inhotim 約 60 公里。",
+   "hours": "潘普利亞的教堂週一休，湖邊兩座小博物館週一、週二休；Inhotim 週三到週日開；嬉皮市集只在週日 8:00 到 14:00。",
+   "cutoff": "靠右行駛。BR-040 往孔戈尼亞斯和里約方向，小客車每站收 13.60 雷亞爾（2026）。十月到三月多雨。停紅燈時會有人伸手進車窗搶手機，警方提醒別架在擋風玻璃上。",
+   "reserve": "Inhotim 週三免費，但要先在 Sympla 網站領票。",
+   "resUrl": "https://www.inhotim.org.br/visite/ingressos/",
+   "truth": {
+    "badge": "潘普利亞美術館關閉",
+    "fact": "潘普利亞湖邊由舊賭場改成的美術館關了快七年，整修要到 2027 年上半年才開工，別排進行程；同一湖邊的教堂、舞廳之家和庫比契克故居照常開放。"
+   },
+   "i18n": {
+    "ko": "벨루오리존치",
+    "ja": "ベロオリゾンテ",
+    "fr": "Belo Horizonte",
+    "es": "Belo Horizonte"
+   },
+   "sources": [
+    {
+     "title": "Museu de Arte da Pampulha: um sonho ainda distante (Estado de Minas, 5/2026)",
+     "url": "https://www.em.com.br/gerais/2026/05/7427095-um-sonho-ainda-distante.html"
+    },
+    {
+     "title": "Igreja São Francisco de Assis (Portal Belo Horizonte)",
+     "url": "https://portalbelohorizonte.com.br/pampulha/conjunto-moderno/igreja-sao-francisco-assis"
+    },
+    {
+     "title": "Casa do Baile (Portal Belo Horizonte)",
+     "url": "https://portalbelohorizonte.com.br/pampulha/conjunto-moderno/casa-do-baile"
+    },
+    {
+     "title": "Circuito Liberdade (Portal Belo Horizonte)",
+     "url": "https://portalbelohorizonte.com.br/trade/principais-atrativos/circuito-liberdade"
+    },
+    {
+     "title": "Mercado Central (Portal Belo Horizonte)",
+     "url": "https://portalbelohorizonte.com.br/trade/principais-atrativos/mercado-central"
+    },
+    {
+     "title": "Feira Hippie da Afonso Pena (Portal Belo Horizonte)",
+     "url": "https://portalbelohorizonte.com.br/trade/principais-atrativos/feira-hippie-feira-de-arte-e-artesanato-da-afonso-pena"
+    },
+    {
+     "title": "Inhotim, horários",
+     "url": "https://www.inhotim.org.br/visite/horarios/"
+    },
+    {
+     "title": "Pedágio da BR-040 entre Belo Horizonte e Juiz de Fora sobe para R$ 13,60 (Itatiaia, 2/2026)",
+     "url": "https://www.itatiaia.com.br/juizdefora/pedagio-da-br-040-entre-belo-horizonte-e-juiz-de-fora-sobe-para-r-13-60/"
+    },
+    {
+     "title": "Roubo de celulares em viaduto de BH acende alerta (Estado de Minas, 8/2026)",
+     "url": "https://www.em.com.br/gerais/2026/08/7482082-roubo-de-celulares-em-viaduto-de-bh-acende-alerta.html"
+    },
+    {
+     "title": "Quando ir a Belo Horizonte (Melhores Destinos)",
+     "url": "https://guia.melhoresdestinos.com.br/quando-ir-a-belo-horizonte-203-2584-p.html"
+    }
+   ]
+  },
+  "liverpool": {
+   "name": "利物浦 Liverpool",
+   "state": "EU-UK",
+   "type": "city",
+   "lat": 53.4049,
+   "lon": -2.989,
+   "summary": "默西河口的港都：皇家阿爾伯特碼頭紅磚倉庫、三女神大樓、披頭四的洞穴俱樂部、希望街兩端的兩座大教堂、克羅斯比海灘的百尊鐵人",
+   "hours": "利物浦主教座堂平日 10:00 到 16:00、週末到 17:00，都會大教堂每天 7:30 到 18:00，都免費",
+   "cutoff": "靠左開車。過默西河隧道小客車一趟 2.40 英鎊，在收費站付，不找零。默西門戶大橋沒有收費站，隔天半夜前要上網付清，不付會收到罰單",
+   "reserve": "美術館和兩座大教堂免預約；草莓園、河上遊船可先上網買票",
+   "resUrl": "https://www.visitliverpool.com/",
+   "truth": {
+    "badge": "碼頭三館整修中",
+    "fact": "泰特利物浦美術館到 2027 年秋天才重開，現在先在附近的小展場展出。旁邊的海事博物館、國際奴隸制博物館也關著，最快 2028 年重開"
+   },
+   "i18n": {
+    "ko": "리버풀",
+    "ja": "リヴァプール",
+    "fr": "Liverpool",
+    "es": "Liverpool"
+   },
+   "sources": [
+    {
+     "title": "Liverpool Cathedral: Opening Hours",
+     "url": "https://liverpoolcathedral.org.uk/plan-your-visit/opening-hours/"
+    },
+    {
+     "title": "Liverpool Metropolitan Cathedral: Plan Your Visit",
+     "url": "https://liverpoolmetrocathedral.org.uk/visit/"
+    },
+    {
+     "title": "Merseytravel: Tunnel tolls, fees and charges",
+     "url": "https://www.merseytravel.gov.uk/tunnels/tolls-fees-and-charges/"
+    },
+    {
+     "title": "Merseyflow: Mersey Gateway Bridge tolls",
+     "url": "https://www.merseyflow.co.uk/"
+    },
+    {
+     "title": "Tate: Tate Liverpool to reopen in autumn 2027",
+     "url": "https://www.tate.org.uk/press/press-releases/tate-liverpool-to-reopen-in-autumn-2027-with-landmark-surrealism-exhibition"
+    },
+    {
+     "title": "Culture Liverpool: Planning approved for the International Slavery Museum and Maritime Museum",
+     "url": "https://cultureliverpool.co.uk/news/planning-approved-for-international-slavery-museum-and-maritime-museum-redevelopment/"
+    },
+    {
+     "title": "VisitLiverpool: Waterfront",
+     "url": "https://www.visitliverpool.com/explore/liverpool-city-centre/waterfront/"
+    }
+   ]
+  },
+  "cardiff": {
+   "name": "卡地夫 Cardiff",
+   "state": "EU-UK",
+   "type": "city",
+   "lat": 51.4814,
+   "lon": -3.18,
+   "summary": "威爾斯首府：市中心的羅馬、諾曼加維多利亞城堡，玻璃頂老商場街和老市場，國家博物館的印象派，舊煤港卡地夫灣，近郊還有紅堡和卡菲利城堡",
+   "hours": "卡地夫城堡三月到十月平日 10:00、週末 9:00 開門，17:00 最後入場；國家博物館週一休館",
+   "cutoff": "靠左開車。市中心多是徒步區，公車專用道有攝影機拍照開罰，車停好再走路逛。橄欖球比賽日很擠，2027 年 7 月 4 日環法賽進城，沿線封路",
+   "reserve": "城堡、博物館免預約；千禧中心的戲和體育場導覽先上網訂",
+   "resUrl": "https://www.visitcardiff.com/",
+   "truth": {
+    "badge": "過夜加收觀光稅",
+    "fact": "2027 年 4 月 1 日起，在卡地夫過夜每人每晚多收 1.3 英鎊觀光稅，含增值稅是 1.56 英鎊；露營車位和青年旅館床位只收大人，每晚 0.75 英鎊"
+   },
+   "i18n": {
+    "ko": "카디프",
+    "ja": "カーディフ",
+    "fr": "Cardiff",
+    "es": "Cardiff"
+   },
+   "sources": [
+    {
+     "title": "Cardiff Castle: Opening Times",
+     "url": "https://www.cardiffcastle.com/visit/opening-times/"
+    },
+    {
+     "title": "Visit Cardiff: Visitor Levy",
+     "url": "https://www.visitcardiff.com/visitor-levy/"
+    },
+    {
+     "title": "Visit Cardiff: Tour de France Grand Départ 2027",
+     "url": "https://www.visitcardiff.com/grand-depart-2027/"
+    },
+    {
+     "title": "Nation.Cymru: Bus lane fines generate almost £3 million",
+     "url": "https://nation.cymru/news/bus-lane-fines-generate-almost-3-million-for-welsh-council"
+    },
+    {
+     "title": "Visit Cardiff: History in Cardiff",
+     "url": "https://www.visitcardiff.com/discover/history-heritage/"
+    },
+    {
+     "title": "Visit Cardiff: Cardiff Bay",
+     "url": "https://www.visitcardiff.com/discover/neighbourhoods/cardiff-bay/"
+    }
+   ]
+  },
+  "antwerp": {
+   "name": "安特衛普 Antwerp",
+   "state": "EU-BE",
+   "type": "city",
+   "lat": 51.2213,
+   "lon": 4.3997,
+   "summary": "斯海爾德河邊的大港和魯本斯的家鄉：掛著他畫作的大教堂、大市集廣場的行會大樓、最老的印刷機、鐵路大教堂般的車站和倉庫疊成的 MAS 博物館",
+   "hours": "皇家美術館每天 10:00 開門，週四多半開到 22:00；普朗坦印刷博物館和 MAS 週二到週日 10:00 到 17:00，週一休館",
+   "cutoff": "靠右開車。老城多單行道、電車和窄巷，別開進去，停城外 P+R 再搭電車。外國車牌進低排放區要登記。2027 年 3 月底前，河底隧道沒有電車，左岸改搭接駁車",
+   "reserve": "皇家美術館先上網選時段，每半小時一場",
+   "resUrl": "https://kmska.be/en/book-your-ticket",
+   "truth": {
+    "badge": "魯本斯故居整修",
+    "fact": "魯本斯的家和畫室整修到 2030 年，進不去；但旁邊的花園、圖書館和多媒體展 Rubens Experience 照常開放，真跡去大教堂和皇家美術館看"
+   },
+   "i18n": {
+    "ko": "안트베르펜",
+    "ja": "アントウェルペン",
+    "fr": "Anvers",
+    "es": "Amberes"
+   },
+   "sources": [
+    {
+     "title": "Rubenshuis: Artist's residence",
+     "url": "https://rubenshuis.be/en/artists-residence"
+    },
+    {
+     "title": "Rubenshuis",
+     "url": "https://rubenshuis.be/en"
+    },
+    {
+     "title": "KMSKA: Opening hours and tickets",
+     "url": "https://kmska.be/en/opening-hours-and-tickets"
+    },
+    {
+     "title": "Museum Plantin-Moretus: Plan your visit",
+     "url": "https://museumplantinmoretus.be/en/plan-your-visit"
+    },
+    {
+     "title": "MAS: How, when and getting here",
+     "url": "https://mas.be/en/page/how-when-get-here"
+    },
+    {
+     "title": "Antwerp Planner: Car parks, P+R and the LEZ (2026)",
+     "url": "https://antwerpplanner.com/parking-in-antwerp/"
+    },
+    {
+     "title": "Santorini Dave: Where to stay in Antwerp",
+     "url": "https://santorinidave.com/best-places-antwerp"
+    }
+   ]
+  },
+  "gothenburg": {
+   "name": "哥德堡 Gothenburg",
+   "state": "EU-SE",
+   "type": "city",
+   "lat": 57.7072,
+   "lon": 11.9668,
+   "summary": "瑞典西岸的港口大城：像教堂的魚市場、哈加區的木屋小巷和大肉桂捲、Liseberg 遊樂園、Volvo 展館，還有搭渡輪就到的無車群島",
+   "hours": "美術館週二到週日 11:00 開門，週三開到 20:00，週一休館；Liseberg 樂園 2027 年夏季從 4 月 17 日開到 9 月 26 日",
+   "cutoff": "靠右開車。平日 06:00 到 18:29 進出市區要付壅塞稅，外國車牌也會收到帳單。12 月 1 日到 3 月 31 日車子要裝冬季胎。城外的通勤停車場多半免費，停好換電車進城最省事",
+   "reserve": "Universeum 先上網買，現場每張貴 30 瑞典克朗；Liseberg 也有網路價",
+   "resUrl": "https://www.goteborg.com/en",
+   "truth": {
+    "badge": "美術館 2028 年關",
+    "fact": "哥德堡美術館 2027 年照常開放，但 2028 年起閉館大整修，照目前的時程要到 2032 年才重開；想看梵谷、莫內和北歐畫家，趁這一年"
+   },
+   "i18n": {
+    "ko": "예테보리",
+    "ja": "ヨーテボリ",
+    "fr": "Göteborg",
+    "es": "Gotemburgo"
+   },
+   "sources": [
+    {
+     "title": "Goteborg.com: Welcome to Gothenburg",
+     "url": "https://www.goteborg.com/en/guides/welcome-to-gothenburg"
+    },
+    {
+     "title": "Goteborg.com: Gothenburg Museum of Art",
+     "url": "https://www.goteborg.com/en/places/gothenburg-museum-of-art/"
+    },
+    {
+     "title": "Göteborgs konstmuseum: Visit the museum",
+     "url": "https://goteborgskonstmuseum.se/en/visit/"
+    },
+    {
+     "title": "Liseberg: Tickets and prices",
+     "url": "https://www.liseberg.se/en/park/tickets-prices"
+    },
+    {
+     "title": "Swedish Transport Agency: Hours and amounts in Gothenburg",
+     "url": "https://www.transportstyrelsen.se/en/road/vehicles/taxes-and-fees/road-tolls/congestion-taxes-in-stockholm-and-gothenburg/congestion-tax-in-gothenburg/hours-and-amounts-in-gothenburg/"
+    },
+    {
+     "title": "Universeum: Biljetter och priser",
+     "url": "https://www.universeum.se/besok/biljetter"
+    },
+    {
+     "title": "GOV.UK: Foreign travel advice, Sweden",
+     "url": "https://www.gov.uk/foreign-travel-advice/sweden/safety-and-security"
+    },
+    {
+     "title": "Parkering Göteborg: Pendelparkeringar",
+     "url": "https://www.parkeringgoteborg.se/parkera/pendelparkering/"
+    }
+   ]
+  },
+  "bern": {
+   "name": "伯恩 Bern",
+   "state": "EU-CH",
+   "type": "city",
+   "lat": 46.948,
+   "lon": 7.4474,
+   "summary": "世界遺產老城：時鐘塔、6 公里拱廊、100 公尺高的大教堂和愛因斯坦故居；河對岸有棕熊、玫瑰園和保羅克利中心。",
+   "hours": "保羅克利中心和伯恩美術館週一休；愛因斯坦故居 2027 年只開 2/1 到 12/19，10:00 到 17:00。",
+   "cutoff": "靠右行駛。走高速公路要先買 40 瑞士法郎的年票（Vignette），沒買罰 200 瑞士法郎。老城有車輛管制，停進地下停車場再走路，景點幾乎都走得到。",
+   "reserve": "時鐘塔內部和聯邦大廈要跟導覽，先上網預約；其他不用。",
+   "resUrl": "https://bern.com/en",
+   "truth": {
+    "badge": "歷史館將封館",
+    "fact": "伯恩歷史博物館（愛因斯坦館也在裡面）從 2027 年年中開始清空，整修到 2032 年；想看常設展，上半年最保險。"
+   },
+   "i18n": {
+    "ko": "베른",
+    "ja": "ベルン",
+    "fr": "Berne",
+    "es": "Berna"
+   },
+   "sources": [
+    {
+     "title": "Bern Old Town: UNESCO World Heritage Site (BLS)",
+     "url": "https://bls.ch/en/freizeit-und-ferien/ausfluege/bern-altstadt"
+    },
+    {
+     "title": "Tickets & Opening hours (Zentrum Paul Klee)",
+     "url": "https://www.zpk.org/en/information"
+    },
+    {
+     "title": "Kunstmuseum Bern",
+     "url": "https://www.kunstmuseumbern.ch/en"
+    },
+    {
+     "title": "Einsteinhaus Bern",
+     "url": "https://www.einstein-bern.ch/"
+    },
+    {
+     "title": "Vignette 2027 (ch.ch, Swiss authorities)",
+     "url": "https://www.ch.ch/en/vehicles-and-traffic/cars-and-other-vehicles/motorway-vignette/"
+    },
+    {
+     "title": "BHM Angebotsübersicht 2027 (Bernisches Historisches Museum)",
+     "url": "https://a.storyblok.com/f/272028/x/24b179a491/bhm_angebotsuebersicht-2027_2-0.pdf"
+    },
+    {
+     "title": "Bern (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Bern"
+    }
+   ]
+  },
+  "genoa": {
+   "name": "熱那亞 Genoa",
+   "state": "EU-IT",
+   "type": "city",
+   "lat": 44.4072,
+   "lon": 8.934,
+   "summary": "歐洲數一數二大的中世紀老城，巷弄裡藏著新街的世界遺產宮殿；港邊有大水族館和 77 公尺高的燈塔，東邊是漁村博卡達塞。",
+   "hours": "水族館天天開。王宮週一休，週日也只有每月第一個下午開；新街三宮週一只開紅宮。",
+   "cutoff": "靠右行駛。老城是 24 小時的車輛管制區，車牌鏡頭全年拍照開單，別跟著導航鑽進巷子；車停舊港停車場再走路。城市夾在山海之間，路窄坡陡。",
+   "reserve": "水族館先上網買指定日期時段的票；其他多半不用訂。",
+   "resUrl": "https://www.visitgenoa.it/en",
+   "truth": {
+    "badge": "週一博物館少",
+    "fact": "王宮門票 2027 年起從 12 歐元漲到 16 歐元，但同一張票也能進史賓諾拉宮，一年內都有效，不必同一天看完。"
+   },
+   "i18n": {
+    "ko": "제노바",
+    "ja": "ジェノヴァ",
+    "fr": "Gênes",
+    "es": "Génova"
+   },
+   "sources": [
+    {
+     "title": "Your guide to the ultimate weekend in Genoa (Lonely Planet)",
+     "url": "https://www.lonelyplanet.com/articles/ultimate-weekend-in-genoa"
+    },
+    {
+     "title": "Strada Nuova Museums (Musei di Genova)",
+     "url": "https://www.museidigenova.it/en/strada-nuova-museums"
+    },
+    {
+     "title": "Orari e biglietti (Palazzo Reale di Genova)",
+     "url": "https://palazzorealegenova.cultura.gov.it/orari-e-biglietti/"
+    },
+    {
+     "title": "Aquarium of Genoa",
+     "url": "https://www.acquariodigenova.it/en/"
+    },
+    {
+     "title": "ZTL Genoa 2026: guide to zones and gates (Autovia)",
+     "url": "https://www.autovia.it/en/ztl-genoa-guide/"
+    },
+    {
+     "title": "Lanterna (Visitgenoa)",
+     "url": "https://www.visitgenoa.it/en/node/22048"
+    },
+    {
+     "title": "Neighborhoods (Visitgenoa)",
+     "url": "https://www.visitgenoa.it/en/neighborhoods"
+    }
+   ]
+  },
+  "bari": {
+   "name": "巴里 Bari",
+   "state": "EU-IT",
+   "type": "city",
+   "lat": 41.1285,
+   "lon": 16.8696,
+   "summary": "老城窄巷裡有聖尼古拉聖殿、婦人當街捏貓耳朵麵的小巷和諾曼人建的城堡，外頭是長長的海濱大道。開車可到特拉尼的海邊大教堂和八角形的蒙特城堡。",
+   "hours": "施瓦本城堡週一休，週日只到 13:30。蒙特城堡天天開，夏季 10:00 到 18:45，冬季 9:00 到 17:45。",
+   "cutoff": "靠右行駛。整個老城都是車輛管制區，電子門的鏡頭會拍車牌，遊客和飯店客人都沒有通行證。車停外圍的轉乘停車場再進城，路邊藍線格白天要付費。",
+   "reserve": "多數景點不用訂；蒙特城堡每時段最多 120 人，旺季早點到。",
+   "resUrl": "https://museipuglia.cultura.gov.it/biglietti/",
+   "truth": {
+    "badge": "老城不能開車進去",
+    "fact": "聖誕老人的原型聖尼古拉就葬在這裡：1087 年 62 名巴里水手把他的遺骨從今天的土耳其運回來，天主教和東正教徒至今都來地下室朝聖。"
+   },
+   "i18n": {
+    "ko": "바리",
+    "ja": "バーリ",
+    "fr": "Bari",
+    "es": "Bari"
+   },
+   "sources": [
+    {
+     "title": "The 8 best things to do in Bari (Lonely Planet)",
+     "url": "https://www.lonelyplanet.com/articles/top-things-to-do-in-bari-italy"
+    },
+    {
+     "title": "Bari Vecchia (Italia.it)",
+     "url": "https://www.italia.it/en/puglia/bari/bari-vecchia"
+    },
+    {
+     "title": "Basilica di San Nicola (Italia.it)",
+     "url": "https://www.italia.it/it/puglia/bari/cattedrale-di-san-nicola"
+    },
+    {
+     "title": "Basilica di San Nicola di Bari (Museionline)",
+     "url": "https://museionline.info/puglia-musei-monumenti/basilica-di-san-nicola-di-bari"
+    },
+    {
+     "title": "Castello Svevo di Bari (Ministry of Culture)",
+     "url": "https://cultura.gov.it/index.php/luogo/castello-svevo-di-bari"
+    },
+    {
+     "title": "Orari di apertura (Castel del Monte)",
+     "url": "https://casteldelmonte.cultura.gov.it/orari-di-apertura/"
+    },
+    {
+     "title": "ZTL Puglia guide (Autovia)",
+     "url": "https://www.autovia.it/en/ztl-puglia-guide/"
+    }
+   ]
+  },
+  "zaragoza": {
+   "name": "薩拉戈薩 Zaragoza",
+   "state": "EU-ES",
+   "type": "city",
+   "lat": 41.6561,
+   "lon": -0.8783,
+   "summary": "厄波羅河畔的皮拉爾聖母聖殿有彩瓦圓頂和哥雅壁畫，城西是 11 世紀的伊斯蘭宮殿，老城還有羅馬劇場遺跡和 El Tubo 塔帕斯小巷。",
+   "hours": "阿爾哈費里亞宮冬季 10:00 到 18:00，週日只到 14:00。哥雅美術館週一休，週日只到 14:00。",
+   "cutoff": "靠右行駛。老城週一到週五白天是低排放區，外國車牌要先向市府登記，車停在區外就不用。秋天的皮拉爾節人潮多、房價翻倍，要早訂；夏天常超過 35 度。",
+   "reserve": "阿爾哈費里亞宮建議先上網買票；老貝爾奇特只能跟導覽進去，先看好場次。",
+   "resUrl": "https://tickets.aljaferia.es/",
+   "truth": {
+    "badge": "大博物館還關著",
+    "fact": "市中心的薩拉戈薩博物館從 2023 年秋天起整修關閉，到 2026 年底還沒有重開日期。想看哥雅，去 2026 年秋天擴建重開的哥雅美術館。"
+   },
+   "i18n": {
+    "ko": "사라고사",
+    "ja": "サラゴサ",
+    "fr": "Saragosse",
+    "es": "Zaragoza"
+   },
+   "sources": [
+    {
+     "title": "The best things to do in Zaragoza (Lonely Planet)",
+     "url": "https://www.lonelyplanet.com/articles/top-things-to-do-in-zaragoza"
+    },
+    {
+     "title": "A guide to Zaragoza, Spain (Lonely Planet)",
+     "url": "https://www.lonelyplanet.com/articles/guide-to-zaragoza-spain"
+    },
+    {
+     "title": "Museums and monuments opening hours, January 2027 (Zaragoza Turismo)",
+     "url": "https://www.zaragoza.es/cont/paginas/turismo/pdf/horarios%20monumentos%20zaragoza_en.pdf"
+    },
+    {
+     "title": "Zona de Bajas Emisiones: registro (Ayuntamiento de Zaragoza)",
+     "url": "https://www.zaragoza.es/sede/servicio/tramite/42155"
+    },
+    {
+     "title": "Cierre por obras de nuestra sede central (Museo de Zaragoza)",
+     "url": "http://www.museodezaragoza.es/cierre-por-obras-de-nuestra-sede-central/"
+    },
+    {
+     "title": "Primeras pinturas de Sijena vuelven a casa (Aragón Digital, 12/2026)",
+     "url": "https://aragondigital.es/articulo/cultura/primeras-pinturas-sijena-vuelven-casa/202612310930001031107.html"
+    },
+    {
+     "title": "El Museo Goya reabre ampliado y renovado (EFE/Infobae, 10/2026)",
+     "url": "https://www.infobae.com/espana/agencias/2026/10/08/el-museo-goya-reabre-ampliado-renovado-y-con-una-gran-muestra-temporal-del-genio-aragones/"
+    },
+    {
+     "title": "Dónde dormir en Zaragoza (Avygeo, 2026)",
+     "url": "https://www.avygeo.com/es/guide/europa/espana/3116-zaragoza/donde-dormir"
+    }
+   ]
+  },
+  "tirana": {
+   "name": "地拉那 Tirana",
+   "state": "EU-AL",
+   "type": "city",
+   "lat": 41.3275,
+   "lon": 19.8189,
+   "summary": "斯坎德培廣場與彩繪清真寺、可以走上頂的金字塔、獨裁者的地下碉堡和秘密警察的竊聽站，搭纜車上代伊特山，再去克魯亞山城。",
+   "hours": "地堡藝術館 1 每天 9:30 到 16:30，地堡藝術館 2 每天 9:30 到 18:30，代伊特山纜車平常週二停駛",
+   "cutoff": "靠右行駛。市中心又塞又難停，車停好改用走的。北邊 Thumanë到 Kashar 的高速公路，小客車全程收 250 列克，現金或刷卡。市中心常有示威封路，當天先看新聞。",
+   "reserve": "多數景點現場買票，纜車票只在山下站賣",
+   "resUrl": "https://www.visit-tirana.com/",
+   "truth": {
+    "badge": "國家歷史博物館休館中",
+    "fact": "廣場上那座全國最大的國家歷史博物館，2024 年起閉館整修，預計到 2028 年才重開，現在只看得到正面的大馬賽克。"
+   },
+   "i18n": {
+    "ko": "티라나",
+    "ja": "ティラナ",
+    "fr": "Tirana",
+    "es": "Tirana"
+   },
+   "sources": [
+    {
+     "title": "Bunk'Art: opening hours (official)",
+     "url": "https://bunkart.al/"
+    },
+    {
+     "title": "Dajti Ekspres: tickets and opening times (official)",
+     "url": "https://dajtiekspres.com/rates-and-opening-hours/"
+    },
+    {
+     "title": "Balkanweb: the National History Museum is closed until 2028",
+     "url": "https://www.balkanweb.com/?p=2953860"
+    },
+    {
+     "title": "Tolls.eu: motorway toll Albania 2026",
+     "url": "https://www.tolls.eu/albania"
+    },
+    {
+     "title": "City of Tirana: one, two and three days in Tirana",
+     "url": "https://tirana.al/en/page/1-2-3-days-in-tirana"
+    },
+    {
+     "title": "GOV.UK: Albania travel advice",
+     "url": "https://www.gov.uk/foreign-travel-advice/albania/safety-and-security"
+    }
+   ]
+  },
+  "alexandria": {
+   "name": "亞歷山卓 Alexandria",
+   "state": "MEA-EG",
+   "type": "city",
+   "lat": 31.2005,
+   "lon": 29.899,
+   "summary": "像圓盤斜插進地裡的亞歷山大圖書館、燈塔遺址上的蓋特貝城堡、羅馬人的地下墓穴，還有王室珠寶、海濱大道和秤重賣的鮮魚。",
+   "hours": "圖書館週一到週四 10:00 到 18:00，週六日 10:00 到 14:00，週五休館。蓋特貝城堡每天 9:00 到 18:00",
+   "cutoff": "靠右行駛。市區開車兇又難停，車停好改叫 Uber。往開羅的沙漠公路約 220 公里，開 2.5 到 3 小時，要付過路費。夏天海邊擠滿開羅人，冬天暴風雨會淹路。",
+   "reserve": "多數景點現場買票，圖書館門票含導覽",
+   "resUrl": "https://www.bibalex.org/en/Page/BA_Visiting",
+   "truth": {
+    "badge": "拉姆勒老電車停駛中",
+    "fact": "舊導覽常推薦的藍色拉姆勒電車，2026 年春天起停駛拆軌重建，省長說工期約兩年，沿海岸移動改搭計程車或小巴。"
+   },
+   "i18n": {
+    "ko": "알렉산드리아",
+    "ja": "アレクサンドリア",
+    "fr": "Alexandrie",
+    "es": "Alejandría"
+   },
+   "sources": [
+    {
+     "title": "Bibliotheca Alexandrina: opening hours (official)",
+     "url": "https://www.bibalex.org/libraries/presentation/static/15320.aspx"
+    },
+    {
+     "title": "Bibliotheca Alexandrina: tickets (official)",
+     "url": "https://www.bibalex.org/en/Page/BA_Visiting"
+    },
+    {
+     "title": "EgyMonuments: Qaitbay Fort (official)",
+     "url": "https://egymonuments.gov.eg/monuments/qaitbay-fort/"
+    },
+    {
+     "title": "Masrawy: the governor on the new metro and the return of the Raml tram (November 2026)",
+     "url": "https://www.masrawy.com/news/news_regions/details/2026/11/17/3080022"
+    },
+    {
+     "title": "AFP in Al-Monitor: Alexandria bids farewell to its historic tram (2026)",
+     "url": "https://www.al-monitor.com/originals/2026/02/alexandria-bids-farewell-historic-tram-latest-urban-upheaval"
+    },
+    {
+     "title": "This is Egypt: Alexandria from Cairo by road (2026)",
+     "url": "https://thisis-egypt.com/guides/alexandria-day-trip-from-cairo-train-or-driver"
+    },
+    {
+     "title": "The Egypt Guides: renting a car in Egypt",
+     "url": "https://www.theegyptguides.com/practical/renting-a-car-in-egypt/"
+    },
+    {
+     "title": "World Standards: driving side by country",
+     "url": "https://www.worldstandards.eu/cars/list-of-left-driving-countries/"
+    },
+    {
+     "title": "Daily News Egypt: storms flood Alexandria",
+     "url": "https://www.dailynewsegypt.com/2025/05/31/severe-storms-paralyze-alexandria-with-hail-flash-floods-and-power-outages/"
+    },
+    {
+     "title": "Avygeo: where to stay in Alexandria",
+     "url": "https://www.avygeo.com/en/guide/africa/egypt/90-alexandria/where-to-stay"
+    }
+   ],
+   "advisory": {
+    "level": "parts",
+    "text": "英國勸阻前往埃及部分邊境和沙漠，本市不在內。2023 和 2024 年本市各有外國人遭槍殺",
+    "url": "https://www.gov.uk/foreign-travel-advice/egypt",
+    "updated": "2026-12-04"
+   }
+  },
+  "rabat": {
+   "name": "拉巴特 Rabat",
+   "state": "MEA-MA",
+   "type": "city",
+   "lat": 34.025,
+   "lon": -6.836,
+   "summary": "懸崖上藍白巷弄的烏達雅堡、沒蓋完的哈桑塔與穆罕默德五世陵，還有白鸛築巢的羅馬遺址謝拉、好逛的老城和札哈設計的劇院。",
+   "hours": "謝拉遺址每天 9:00 開門，冬季到 18:00，夏季到 20:00。國家博物館 10:00 到 18:00，週二休館",
+   "cutoff": "靠右行駛。從卡薩布蘭加來的高速公路要收過路費，備好現金。老城巷子車進不去，市中心車位難找，停進地下停車場，再走路或搭電車。",
+   "reserve": "無需預約，謝拉門票可以事先上網買",
+   "resUrl": "https://www.chellah.site/informations-pratiques/",
+   "truth": {
+    "badge": "多數博物館週二休館",
+    "fact": "國家博物館基金會的現代藝術館、歷史文明館和攝影館都在週二休館，烏達雅堡裡的安達魯西亞花園也是，別把市區行程排在週二。"
+   },
+   "i18n": {
+    "ko": "라바트",
+    "ja": "ラバト",
+    "fr": "Rabat",
+    "es": "Rabat"
+   },
+   "sources": [
+    {
+     "title": "Chellah: practical information (official)",
+     "url": "https://www.chellah.site/informations-pratiques/"
+    },
+    {
+     "title": "National Museums Foundation: Mohammed VI Museum (official)",
+     "url": "https://fnm.ma/museums/31"
+    },
+    {
+     "title": "National Museums Foundation: Museum of History and Civilizations (official)",
+     "url": "https://fnm.ma/museums/27"
+    },
+    {
+     "title": "National Museums Foundation: National Museum of Photography (official)",
+     "url": "https://fnm.ma/museums/36"
+    },
+    {
+     "title": "Time Out: the best things to do in Rabat (September 2026)",
+     "url": "https://www.timeout.com/africa/best-things-to-do-in-rabat-morocco"
+    },
+    {
+     "title": "Lonely Planet: a guide to Rabat (updated September 2026)",
+     "url": "https://www.lonelyplanet.com/articles/guide-to-rabat-morocco"
+    },
+    {
+     "title": "National Geographic: why 2026 is the year to explore Rabat",
+     "url": "https://www.nationalgeographic.com/travel/best-of-the-world-2026/article/rabat-morocco"
+    },
+    {
+     "title": "TollGuru: Morocco toll roads 2026",
+     "url": "https://tollguru.com/toll-wiki/morocco-toll"
+    },
+    {
+     "title": "Avygeo: where to stay in Rabat (December 2026)",
+     "url": "https://www.avygeo.com/fr/guide/afrique/maroc/2124-rabat/ou-dormir"
+    },
+    {
+     "title": "World Standards: driving side by country",
+     "url": "https://www.worldstandards.eu/cars/list-of-left-driving-countries/"
+    }
+   ]
+  },
+  "bandung": {
+   "name": "萬隆 Bandung",
+   "state": "SEA-ID",
+   "type": "city",
+   "lat": -6.9217,
+   "lon": 107.6071,
+   "summary": "火山圍繞的涼爽高原城市，看 Gedung Sate 和 Braga 街的裝飾藝術老樓，聽竹琴表演，再開車上覆舟火山口和乳白色的火口湖。",
+   "hours": "覆舟火山每天 8:00 到 17:00。地質博物館週五休館，Gedung Sate 博物館週日、週一休館",
+   "cutoff": "靠左行駛。週末和假日，Pasteur 交流道進市區、上山往 Lembang 都很塞，Lembang 還會臨時改單行道，早點出發。高速公路過路費刷電子票卡，先買卡加值。",
+   "reserve": "竹琴表演和 Gedung Sate 博物館先上網預約",
+   "resUrl": "https://angklung-udjo.co.id/",
+   "truth": {
+    "badge": "週末山路很塞",
+    "fact": "1955 年亞非會議的會場獨立大廈，展廳從 2026 年底起緊急維修，還沒公布重開日期。萬隆動物園 2026 年也關閉了，想去的話先查最新消息。"
+   },
+   "i18n": {
+    "ko": "반둥",
+    "ja": "バンドン",
+    "fr": "Bandung",
+    "es": "Bandung"
+   },
+   "sources": [
+    {
+     "title": "Rough Guides: Bandung",
+     "url": "https://www.roughguides.com/indonesia/java/bandung/"
+    },
+    {
+     "title": "detikJabar: six museums in Bandung, hours and prices (December 2026)",
+     "url": "https://www.detik.com/jabar/berita/d-8816737/6-wisata-museum-di-bandung-untuk-liburan-edukatif-bareng-anak"
+    },
+    {
+     "title": "Saung Angklung Udjo (official)",
+     "url": "https://angklung-udjo.co.id/"
+    },
+    {
+     "title": "detikJabar: the daily traffic jam at Pasteur in Bandung (June 2026)",
+     "url": "https://www.detik.com/jabar/berita/d-8550923/macet-pasteur-bandung-yang-tak-ada-liburnya"
+    },
+    {
+     "title": "CNN Indonesia: one-way traffic at the Lembang sights (December 2026)",
+     "url": "https://www.cnnindonesia.com/nasional/20261225173642-20-1442961/libur-natal-polisi-terapkan-one-way-di-kawasan-wisata-lembang"
+    },
+    {
+     "title": "IDN Times: tolls from Jakarta to Bandung (December 2026)",
+     "url": "https://www.idntimes.com/business/finance/berapa-tarif-tol-jakarta-ke-bandung-saat-libur-nataru-2026-2027-q9t01-00-g9v5v-kcky0g"
+    },
+    {
+     "title": "Metro TV: Bandung Zoo still closed over the holidays (December 2026)",
+     "url": "https://www.metrotvnews.com/read/NnjCR7az-bandung-zoo-belum-dibuka-saat-libur-nataru-ini-alasannya"
+    },
+    {
+     "title": "CNN Indonesia: how to visit Tangkuban Parahu (January 2024)",
+     "url": "https://www.cnnindonesia.com/gaya-hidup/20240131105951-275-1056583/rute-aktivitas-dan-tiket-masuk-gunung-tangkuban-parahu-terbaru"
+    },
+    {
+     "title": "Wikivoyage: Bandung",
+     "url": "https://en.wikivoyage.org/wiki/Bandung"
     }
    ]
   }

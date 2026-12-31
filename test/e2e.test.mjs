@@ -394,8 +394,8 @@ test('browser', opts, async s => {
     s.test('researched cities show zones, sights, sources and the date checked', async t => {
       const p = await open(t);
       await p.click('#findBtn');
-      assert.equal(await p.locator('#findBody [data-city]').count(), 177);
-      assert.match(await text(p, '#findBody h3'), /177/);
+      assert.equal(await p.locator('#findBody [data-city]').count(), 193);
+      assert.match(await text(p, '#findBody h3'), /193/);
       await p.keyboard.press('Escape');
       await fly(p, 'berlin');
       assert.ok(await p.locator('#leafletMap .leaflet-zones-pane path').count() >= 4);
@@ -1023,7 +1023,7 @@ test('browser', opts, async s => {
       assert.match(await text(p, '#originBody h3'), /跨國路線/);
       assert.ok(await p.$$eval('#originBody h3', l => l.length) >= 18, 'and a heading for each country');
       await p.selectOption('#tourLand', 'FR');
-      assert.deepEqual(await rows(), ['fr_normandy', 'fr_alsace', 'fr_provence', 'fr_southwest', 'eu_west']);
+      assert.deepEqual(await rows(), ['fr_normandy', 'fr_alsace', 'fr_provence', 'fr_southwest', 'eu_riviera', 'eu_west']);
       assert.deepEqual(await p.$$eval('#originBody h3', l => l.map(h => h.textContent)), ['法國', '跨國路線']);
       await p.fill('#originSearch', '青海湖');
       assert.deepEqual(await rows(), ['cn_qinggan']);
@@ -3039,7 +3039,7 @@ test('browser', opts, async s => {
       // the first press on × empties the box, the second puts it away
       await p.click('#findClear');
       assert.equal(await p.inputValue('#findBox'), '');
-      assert.equal(await p.locator('#findBody [data-city]').count(), 177);
+      assert.equal(await p.locator('#findBody [data-city]').count(), 193);
       await p.click('#findClear');
       assert.equal(await p.locator('#findDialog').isVisible(), false);
     }),
@@ -3952,7 +3952,11 @@ test('browser', opts, async s => {
     }),
     s.test('a connection that breaks off leaves a usable trip, says what may be missing, and tries again when asked', async t => {
       const s = await serve(t), give = s.part;
-      s.part = (r, path) => /\/(roads|routes)\./.test(path) ? give(r, path) : r.destroy();
+      let last = 0;
+      s.part = (r, path) => {
+        if (/\/(us-west|mexico)\./.test(path)) last = Date.now(); // the places of this trip and of the map beside it
+        return /\/(roads|routes)\./.test(path) ? give(r, path) : r.destroy();
+      };
       const p = await visitor(t, {}, { serviceWorkers: 'block' });
       await p.goto(s.url);
       await p.waitForSelector('#dayList .day'); // as soon as the roads are there
@@ -3960,6 +3964,8 @@ test('browser', opts, async s => {
       await p.waitForFunction(() => /封閉與安全資訊可能不齊/.test(document.getElementById('news').innerText));
       await p.locator('#dayList [data-open=zion]').first().click();
       await p.waitForFunction(() => /可能不齊/.test(document.getElementById('card').innerText));
+      // The open card has asked for them again. A last try, four seconds after the one before, would bring them without the button.
+      while (Date.now() - last < 5000) await p.waitForTimeout(200);
       s.part = give;
       await p.click('#news button');
       await p.waitForSelector('#news', { state: 'hidden' });
@@ -3972,6 +3978,10 @@ test('browser', opts, async s => {
       const p = await visitor(t, {}, { serviceWorkers: 'block' });
       await p.goto(s.url);
       await p.waitForFunction(() => /網站剛更新/.test(document.getElementById('news').innerText));
+      // The button stays the same one while the other parts fail one after the other, or a press in that moment would be lost.
+      const button = await p.$('#news button');
+      await p.waitForTimeout(3000);
+      assert.ok(await button.evaluate(x => x.isConnected));
       s.part = give;
       await Promise.all([p.waitForNavigation(), p.click('#news button')]);
       await p.waitForSelector('#dayList .day');

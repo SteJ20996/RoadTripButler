@@ -5210,6 +5210,88 @@
    "quote": "The Government of Sri Lanka is limiting purchases of fuel in response to the situation in the Middle East. All vehicles will be allocated a weekly fuel quota.",
    "note": "The QR code quota came back on March 15, 2026. In June 2026 the Ceylon Petroleum Corporation was studying whether to end it (Ada Derana). No report of its end found, and the GOV.UK page of December 23, 2026 still describes it.",
    "checked": "2026-12-31"
+  },
+  "puebla": {
+   "text": "墨西哥城、墨西哥州、伊達爾哥、莫雷洛斯和特拉斯卡拉的車，在普埃布拉州要有有效的驗車證明，租車時先問。外州車超速會當場開罰，扣一面車牌當保證，環城公路和 Vía Atlixcáyotl 抓得最勤。",
+   "url": "https://smadsot.puebla.gob.mx/images/Verificacion/PERIODICO_VERIFICACION_2026_1ER_SEMESTRE.pdf",
+   "title": "Programa de Verificación Vehicular, primer semestre 2026 (Gobierno de Puebla)",
+   "quote": "Los vehículos registrados en las entidades pertenecientes a la Comisión Ambiental de la Megalópolis (CAMe) que circulen en el Territorio del Estado, deberán contar con una verificación vigente avalada por la CAMe.",
+   "note": "Cars from states without an obligatory program 'podrán circular libremente'. No Hoy No Circula weekday ban found for Puebla city. It applies in Mexico City and the State of Mexico. Speeding rule: https://www.excelsior.com.mx/nacional/puebla-endurece-operativos-contra-autos-placas-foraneas (16 Dec 2025, in force since January 2026). Amount of the fine not found. A rule for cars with United States plates was not found.",
+   "checked": "2026-12-31"
+  },
+  "antwerp": {
+   "text": "環狀公路 R1 以內和左岸是低排放區，攝影機全天查車牌：柴油車要 Euro 5、汽油車 Euro 2 以上，露營車也算。外國車牌（荷蘭除外）最晚進城隔天要在 lez.antwerpen.be 免費登記，否則罰 150 歐元；不合格的車可買 45 歐元日票。",
+   "url": "https://antwerpplanner.com/parking-in-antwerp/",
+   "title": "Antwerp Planner: Car parks, P+R and the LEZ (2026)",
+   "quote": "Foreign-registered vehicles (except Dutch ones) must be registered once, for free, at lez.antwerpen.be, before entering or at the latest the day after. Fine: €150 for a first offence",
+   "note": "GOV.UK (Belgium, updated 2026-12-18) and City Camping Antwerp confirm that foreign vehicles must register. Second fine within 12 months EUR 250, then EUR 350. Day pass up to 12 times a year. Tighter rules planned for 2026 were dropped, a review is planned from 2027: check again. myrouteplanner.be still says Euro 5 diesel is banned, which is outdated. The registration also counts for Ghent, not for Brussels.",
+   "checked": "2026-12-31"
+  },
+  "gothenburg": {
+   "text": "平日 06:00 到 18:29 過收費點要付壅塞稅，每次 9 瑞典克朗到 22 瑞典克朗，一天最多 60 瑞典克朗；七月、國定假日和前一天免收。不用停車，攝影機拍車牌，外國車由 EPASS24 寄帳單，逾期加 500 瑞典克朗。環保區只管 3.5 公噸以上的貨車和巴士。",
+   "url": "https://www.transportstyrelsen.se/en/road/vehicles/taxes-and-fees/road-tolls/congestion-taxes-in-stockholm-and-gothenburg/congestion-tax-in-gothenburg/hours-and-amounts-in-gothenburg/",
+   "title": "Swedish Transport Agency: Hours and amounts in Gothenburg",
+   "hours": [
+    [
+     "06:00",
+     "18:29"
+    ]
+   ],
+   "days": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "quote": "The maximum amount per day and vehicle is 60 SEK. Congestion tax is not charged on public holidays, days before a public holiday and during the month of July.",
+   "note": "Several points within 60 minutes count once, at the highest amount. SEK 9 at 06:00-06:29, 08:30-14:59 and 18:00-18:29, SEK 16 at 06:30-06:59, 08:00-08:29, 15:00-15:29 and 17:00-17:59, SEK 22 at 07:00-07:59 and 15:30-16:59. Foreign cars, EPASS24 and the SEK 500: European Consumer Centre Germany (evz.de). Environmental zone class 1 only: kommunregler.se, a private site checked 2026-11-20; nybil.nu says otherwise. Motorhomes over 3.5 t: nothing found that names them.",
+   "checked": "2026-12-31"
+  },
+  "bern": {
+   "text": "老城對行車和停車有管制：下老城的停車證只發給居民和店家，上老城完全不發。遊客請停公共停車場，不要把車開進拱廊街道找車位。",
+   "url": "https://www.bern.ch/themen/mobilitat-und-verkehr/motorrad-und-auto/parkieren/pakaaltstadt",
+   "title": "Parkkarten Innenstadt (Stadt Bern)",
+   "quote": "Für das Parkieren in der Oberen Altstadt werden keine Parkierbewilligungen erteilt.",
+   "note": "The page rests on the city's Verordnung über Fahr- und Parkierbeschränkungen in der Oberen und Unteren Altstadt. No low-emission zone or toll found for Bern.",
+   "checked": "2026-12-31"
+  },
+  "genoa": {
+   "text": "老城（Centro Storico）全年 24 小時管制，11 處電子門用鏡頭查車牌，沒有遊客許可；住管制區內請飯店先登記車牌。平日 7:00 到 19:00，Euro 4 以下柴油車也不能開進市中心。",
+   "url": "https://www.sicurauto.it/news/attualita-e-curiosita/ztl-genova-mappa-orari-e-parcheggi/",
+   "title": "Ztl Genova 2026: mappa, orari e parcheggi (SicurAuto)",
+   "quote": "La Ztl di Genova ‘Centro Storico’ ha validità in tutti i giorni dell’anno e nell’intero arco della giornata.",
+   "note": "The official page genovaparcheggi.com answers our program with a captcha, so it was not used. Boccadasse, Molo and the small harbors of Nervi have ZTLs of their own, also 24 h (autovia.it, sicurauto.it). Emissions: city ordinance in force since 1 July 2025, private diesel cars Euro 4 and petrol cars Euro 1 or older, area 1, Monday to Friday 7 to 19 (mentelocale.it/genova/88087). The gates of 2008 are being replaced with new cameras (mentelocale.it, May 2026).",
+   "checked": "2026-12-31"
+  },
+  "bari": {
+   "text": "老城（Bari Vecchia）從艾曼紐二世大道到海邊全是車輛管制區，7 處電子門用鏡頭查車牌，多數街道全年 24 小時要通行證，遊客辦不到，飯店客人也不例外；違規罰 83 到 332 歐元。",
+   "url": "https://www.autovia.it/en/ztl-puglia-guide/",
+   "title": "ZTL Puglia guide (Autovia)",
+   "quote": "The Bari ZTL covers the whole Old Town (Bari Vecchia), divided into 4 sectors ... with 7 electronic OCR gates (V1-V7). In Bari there are no generic temporary permits for tourists. No specific exemptions are provided for guests of accommodation inside the ZTL.",
+   "note": "Some 'red' streets are open to all on weekdays by day: 7 to 20 per sicurauto.it, 6 to 21 per parkingmycar.it, so no hours are given. From 1 July 2026 a new gate at Piazza Federico II di Svevia, corner Piazza Massari, by the castle (moveo.telepass.com, 18 June 2026). The operator's page (amtab.it) gives only the perimeter.",
+   "checked": "2026-12-31"
+  },
+  "zaragoza": {
+   "text": "Coso、Conde Aranda 和 San Vicente de Paúl 等街圍起的老城是低排放區，週一到週五 8:00 到 20:00 管制，外圈街道可走。沒有西班牙環保貼紙的外國車要先向市府登記，否則可罰 200 歐元。市府打算 2027 年 4 月 1 日起只在空污時管制。",
+   "url": "https://www.zaragoza.es/sede/servicio/tramite/42155",
+   "title": "Zona de Bajas Emisiones: registro (Ayuntamiento de Zaragoza)",
+   "hours": [
+    [
+     "08:00",
+     "20:00"
+    ]
+   ],
+   "days": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "quote": "La Zona de Bajas Emisiones (ZBE) está delimitada por el Paseo Echegaray y Caballero, San Vicente de Paúl, Coso, Plaza de España, Conde Aranda, Mayoral, Plaza de Santo Domingo y la calle Ramón Celma ... Los vehículos pueden circular libremente por las calles que forman el perímetro",
+   "note": "In force with fines since 12 December 2025. Stickers B, C, ECO and 0 enter freely. Cars without a sticker have 15 minutes to cross. Hotel guests and users of connected public garages can be authorized. After one year only parked cars had been fined and the cameras were not working yet (diariodezaragoza.es). The reform agreed by PP and Vox still needs public information and a council vote, planned date 1 April 2027. The central government pressed for stricter enforcement in November 2026 (elespanol.com).",
+   "checked": "2026-12-31"
   }
  }
 }

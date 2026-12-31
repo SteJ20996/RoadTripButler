@@ -87,6 +87,8 @@ palmsprings | gsa | 141;10-1:186;2-4:192 | Palm Springs
 parkcity | gsa | 227;12-3:499 | Park City
 mackinac | gsa | 123;6-8:230;9-10:179 | Petoskey
 philadelphia | gsa | 185;7-8:174;9-11:227 | Philadelphia
+raleigh | gsa | 142 | Raleigh
+richmond | gsa | 161 | Richmond
 phx | gsa | 165;2-3:232;4-5:171;6-8:122 | Phoenix / Scottsdale
 pittsburgh | gsa | 144 | Pittsburgh
 olympic | gsa | 131;6-9:252 | Port Angeles / Port Townsend
@@ -267,6 +269,7 @@ ES-M | ine | 148 | 馬德里
 ES-CO,ES-GR,ES-MA,ES-SE | ine | 122 | 安達魯西亞
 ES-BI,ES-SS | ine | 122 | 巴斯克
 ES-C | ine | 76.9 | 加利西亞
+ES-HU,ES-TE,ES-Z | ine | 79.1 | 亞拉岡
 ES-O | ine | 83.2 | 阿斯圖里亞斯
 ES-PM | ine | 158 | 巴利亞利群島
 ES-TF | ine | 142 | 加那利群島
@@ -335,6 +338,7 @@ NL | hosta | 155 | 全國；阿姆斯特丹更貴，但沒有公開的數字
 @bfs | CHF | 1.8 | 2025-12-31 | Beherbergungsertrag 2025 (Bundesamt für Statistik, SWI swissinfo) | https://www.swissinfo.ch/eng/tourism-trends/swiss-hotel-industry-increases-turnover-last-year/91341136 | 瑞士統計局：每位客人每晚的住宿收入。一間房平均不到兩人住，乘 1.8 換成一間房；與業界引用的平均房價 270 歐元相近
 CH | bfs | 139.8 | 全國
 CH-GE,CH-ZH | bfs | 152 | 大城市
+bern | bfs | 152 | 大城市
 CH-BE,CH-GR,CH-LU,CH-VS | bfs | 145 | 山區
 @stat_ee | EUR | 1.8 | 2025-12-31 | TU110: Accommodation by county (Statistics Estonia) | https://andmed.stat.ee/en/stat/majandus__turism-ja-majutus__majutus/TU110 | 愛沙尼亞統計局：每人每晚的平均價，乘 1.8 換成一間房
 EE | stat_ee | 51 | 全國

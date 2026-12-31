@@ -8226,6 +8226,131 @@
    "max": 16,
    "basis": "estimate",
    "note": "市區一天，去特羅烏蘭看滿者伯夷遺跡再加一天"
+  },
+  "raleigh": {
+   "min": 16,
+   "max": 24,
+   "basis": "official",
+   "note": "旅遊局說第一次來兩到三天剛好",
+   "url": "https://www.visitraleigh.com/plan-a-trip/visitraleigh-insider-blog/post/30-can-t-miss-things-to-do-in-raleigh-n-c-/",
+   "title": "30 Can't-Miss Things to Do in Raleigh (visitRaleigh)",
+   "checked": "2026-12-31"
+  },
+  "richmond": {
+   "min": 16,
+   "max": 24,
+   "basis": "guide",
+   "note": "導遊網站排兩到三天，威廉斯堡另加一天",
+   "url": "https://virginiatraveltips.com/weekend-in-richmond-itinerary/",
+   "title": "Weekend in Richmond Itinerary: 2-3 Days (Virginia Travel Tips)",
+   "checked": "2026-12-31"
+  },
+  "puebla": {
+   "min": 16,
+   "max": 24,
+   "basis": "estimate",
+   "note": "老城一天，喬盧拉一天，想慢慢看排三天"
+  },
+  "belohorizonte": {
+   "min": 20,
+   "max": 32,
+   "basis": "guide",
+   "note": "市區和潘普利亞兩天，Inhotim 再一天；慢慢看排四天",
+   "url": "https://www.360meridianos.com/dica/o-que-fazer-em-belo-horizonte",
+   "title": "O que fazer em Belo Horizonte (360meridianos)",
+   "checked": "2026-12-31"
+  },
+  "liverpool": {
+   "min": 12,
+   "max": 20,
+   "basis": "estimate",
+   "note": "市區兩天，克羅斯比海灘再加半天"
+  },
+  "cardiff": {
+   "min": 12,
+   "max": 24,
+   "basis": "estimate",
+   "note": "市區和海灣兩天，城堡與山區再一天"
+  },
+  "antwerp": {
+   "min": 16,
+   "max": 24,
+   "basis": "guide",
+   "note": "老城、大教堂和南區兩天，加動物園和祖倫堡三天",
+   "url": "https://www.kiwi.com/stories/where-to-stay-in-antwerp/",
+   "title": "Kiwi.com Stories: Where to stay in Antwerp",
+   "checked": "2026-12-31"
+  },
+  "gothenburg": {
+   "min": 8,
+   "max": 24,
+   "basis": "official",
+   "note": "市區走一天，加樂園和群島共三天",
+   "url": "https://www.goteborg.com/en/guides/one-day-in-gothenburg-itinerary/",
+   "title": "Goteborg.com: One day in Gothenburg, an eight-hour itinerary",
+   "checked": "2026-12-31"
+  },
+  "bern": {
+   "min": 10,
+   "max": 16,
+   "basis": "estimate",
+   "note": "老城和對岸一天，博物館加古騰山再一天。"
+  },
+  "genoa": {
+   "min": 12,
+   "max": 20,
+   "basis": "estimate",
+   "note": "老城和宮殿一天，港口一天，再加海岸半天。"
+  },
+  "bari": {
+   "min": 8,
+   "max": 16,
+   "basis": "estimate",
+   "note": "老城和海濱一天，海岸小鎮或蒙特城堡再一天。"
+  },
+  "zaragoza": {
+   "min": 16,
+   "basis": "guide",
+   "note": "《孤獨星球》說兩天夠看主要景點。",
+   "url": "https://www.lonelyplanet.com/articles/guide-to-zaragoza-spain",
+   "title": "A guide to Zaragoza, Spain (Lonely Planet)",
+   "checked": "2026-12-31"
+  },
+  "tirana": {
+   "min": 8,
+   "max": 24,
+   "basis": "official",
+   "note": "市區走一天，代伊特山和近郊再加一到兩天",
+   "url": "https://tirana.al/en/page/1-2-3-days-in-tirana",
+   "title": "City of Tirana: one, two and three days in Tirana",
+   "checked": "2026-12-31"
+  },
+  "alexandria": {
+   "min": 8,
+   "max": 16,
+   "basis": "guide",
+   "note": "兩天走完市區古蹟，去阿拉曼再多留一天",
+   "url": "https://journeys.breadfast.com/blog/alexandria-attractions-must-see-spots-2026",
+   "title": "Journeys by Breadfast: Alexandria attractions (2026)",
+   "checked": "2026-12-31"
+  },
+  "rabat": {
+   "min": 10,
+   "max": 16,
+   "basis": "official",
+   "note": "摩洛哥旅遊局建議停留 2 天",
+   "url": "https://www.visitmorocco.com/en/travel/rabat",
+   "title": "Visit Morocco: Rabat (official)",
+   "checked": "2026-12-31"
+  },
+  "bandung": {
+   "min": 16,
+   "max": 26,
+   "basis": "guide",
+   "note": "Rough Guides 建議 3 天，要上山健行就排 4 天",
+   "url": "https://www.roughguides.com/indonesia/java/bandung/",
+   "title": "Rough Guides: Bandung",
+   "checked": "2026-12-31"
   }
  },
  "sights": {
