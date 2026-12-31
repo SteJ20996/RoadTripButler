@@ -39,9 +39,9 @@ a { color: var(--act); }
   <h3>還沒有設定審核密碼</h3>
   <ol>
     <li>打開 Cloudflare，左邊選 Workers &amp; Pages，再選 roadtripbutler。</li>
-    <li>選上方的 Settings，在 Variables and Secrets 按 Add。</li>
-    <li>Type 選 Secret，Variable name 填 <b>REVIEW_KEY</b>，Value 填一個自己取的密碼，至少 16 個字元。</li>
-    <li>按 Deploy，再回到這一頁重新整理。</li>
+    <li>選上方的 Settings，在最上面的 Runtime variables 按 Add variable。下面 Builds 裡的那一個沒有用。</li>
+    <li>Key 填 <b>REVIEW_KEY</b>，Value 填一個自己取的密碼，至少 16 個字元，再勾右邊的 Secret。</li>
+    <li>按 Add variable and deploy，再回到這一頁重新整理。</li>
   </ol>
 </div>
 <main id="list" hidden></main>
