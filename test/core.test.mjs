@@ -464,7 +464,7 @@ test('every text on the cards of the stops is there in English, with the same fi
   const priced = (s, cur) => core.findPrices(s, cur).map(x => `${x.code} ${x.low} ${x.high || ''}`), kept = (zh, en) => { const left = [...en]; return zh.every(x => left.includes(x) && left.splice(left.indexOf(x), 1)); };
   const figures = s => new Set((s.replace(/(\d),(?=\d{3}(?!\d))/g, '$1').match(/\d+/g) || []).map(Number));
   for (const [id, rows] of groups) for (const [kind, zh] of rows) {
-    const en = english.get(zh), cur = page.POIS[id] ? core.currencyOf(page.POIS[id]) : null;
+    const en = english.get(zh), at = page.POIS[id.split(' ').at(-1)], cur = at ? core.currencyOf(at) : null; // 「sights helsinki」 too
     if (!en) { wrong.push(`${id}: no English for ${zh}`); continue; }
     used.add(zh);
     if (page.ENGLISH[text.textKey(zh)] !== en) wrong.push(`${id}: not in the page: ${en}`);
@@ -514,8 +514,8 @@ test('Portuguese and Arabic: every name is there, each in its own script', () =>
 
 test('only mainland China is shifted to GCJ-02', () => {
   for (const p of P) assert.equal(core.isInMainlandChina(p.lat, p.lon), p.state === 'EA-CN', p.id);
-  const inside = { Dandong: [40.13, 124.37], Huangqi: [26.33, 119.88], Pingtan: [25.5, 119.79], Mohe: [53.48, 122.35], Heixiazi: [48.3, 134.6], Taxkorgan: [37.77, 75.23], Harbin: [45.8, 126.53], Urumqi: [43.82, 87.62], Kashgar: [39.47, 75.99], Sanya: [18.25, 109.51], Shenzhen: [22.54, 114.06], Zhuhai: [22.27, 113.57], Xiamen: [24.48, 118.09], Qingdao: [36.07, 120.38], Nanning: [22.82, 108.32] };
-  const outside = { Pyongyang: [39.02, 125.75], Ulaanbaatar: [47.89, 106.91], Vladivostok: [43.12, 131.89], Kathmandu: [27.71, 85.32], Kinmen: [24.44, 118.38], Nangan: [26.15, 119.93], Beigan: [26.22, 119.99], Dongyin: [26.37, 120.49], HongKongIsland: [22.28, 114.16], HKAirport: [22.31, 113.92], Macau: [22.19, 113.55], Taichung: [24.15, 120.67], Almaty: [43.24, 76.89] };
+  const inside = { Dandong: [40.13, 124.37], XiamenNorthEast: [24.534, 118.174], XiamenEast: [24.47, 118.19], Huangqi: [26.33, 119.88], Pingtan: [25.5, 119.79], Mohe: [53.48, 122.35], Heixiazi: [48.3, 134.6], Taxkorgan: [37.77, 75.23], Harbin: [45.8, 126.53], Urumqi: [43.82, 87.62], Kashgar: [39.47, 75.99], Sanya: [18.25, 109.51], Shenzhen: [22.54, 114.06], Zhuhai: [22.27, 113.57], Xiamen: [24.48, 118.09], Qingdao: [36.07, 120.38], Nanning: [22.82, 108.32] };
+  const outside = { Pyongyang: [39.02, 125.75], Ulaanbaatar: [47.89, 106.91], Vladivostok: [43.12, 131.89], Kathmandu: [27.71, 85.32], Kinmen: [24.44, 118.38], Lieyu: [24.43, 118.24], Dadan: [24.383, 118.165], Nangan: [26.15, 119.93], Beigan: [26.22, 119.99], Dongyin: [26.37, 120.49], HongKongIsland: [22.28, 114.16], HKAirport: [22.31, 113.92], Macau: [22.19, 113.55], Taichung: [24.15, 120.67], Almaty: [43.24, 76.89] };
   for (const [n, c] of Object.entries(inside)) assert.ok(core.isInMainlandChina(...c), n);
   for (const [n, c] of Object.entries(outside)) assert.ok(!core.isInMainlandChina(...c), n);
   for (const [id, m] of Object.entries(D.CITY_MICRO)) {
@@ -2926,6 +2926,29 @@ test('a sight, a quarter or a photo spot can be the start, a stop or the end of 
   assert.equal(early.stop(museum), undefined);
   const wait = early.stop(museum, true);
   assert.deepEqual([wait.waits, wait.lat, wait.name], [true, data.POIS.tokyo.lat, data.POIS.tokyo.name]);
+});
+
+test('the public toilets of a city come from one source, lie in the city and never carry a code', () => {
+  const { days, hours, cities } = JSON.parse(read('data/toilets.json')), page = pageData(read('index.html')), core = createCore(page);
+  for (const from of ['osm', 'nyc']) assert.match(days[from], /^20\d\d-\d\d-\d\d$/);
+  assert.equal(new Set(hours).size, hours.length);
+  assert.ok(Object.keys(cities).length >= 100 && cities.nyc.list.length > 900);
+  for (const [id, { from, at, list }] of Object.entries(cities)) {
+    assert.ok(page.POIS[id], id);
+    assert.equal(from, id === 'nyc' ? 'nyc' : 'osm', id);
+    assert.ok(list.length > 0, id);
+    for (const [north, east, bits, when = 0, name = '', cost = '', ...more] of list) {
+      const to = `${id} ${name}`, spot = { lat: at[0] + north / 1e5, lon: at[1] + east / 1e5 };
+      assert.ok(core.straightMiles(page.POIS[id], spot) < 40, to);
+      assert.ok(Number.isInteger(bits) && bits >= 0 && bits < 512 && (bits >> 2 & 3) < 3, to);
+      assert.ok(when >= 0 && when <= hours.length && typeof name === 'string' && name.length <= (from === 'nyc' ? 90 : 44) && !more.length, to);
+      assert.match(cost, /^$|^[A-Z]{3} \d+(\.\d+)?$/, to);
+      assert.doesNotMatch(name, /\b(pass)?code\b|密[碼码]|暗証|비밀번호|clave|contraseña|senha|كلمة/i, to);
+      assert.ok(!cost || (bits >> 2 & 3) === 2, `${to}: a price, but not marked as paid`);
+    }
+  }
+  assert.deepEqual(Object.keys(page.TOILETS.cities), Object.keys(cities));
+  assert.match(read('index.html'), /"TOILETS":\{"hours":\[\],"cities":\{\}\}/, 'they arrive with the cards, not with the map');
 });
 
 test('places that were waited for are put where they are', () => {
