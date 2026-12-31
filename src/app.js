@@ -4487,6 +4487,10 @@ function microZones(cities) {
 function zonePopup(z) {
   return `<div class="zone-pop"><b>${esc(content(z.name))}</b>${score(`${z.score} ${z.grade}`, z.tier)}<br>${esc(content(z.note))}<br>${zoneTip(z)}<br><button type="button" class="link" data-inside="${z.at}">${esc(t('insideUse'))}</button></div>`;
 }
+// 「夫子廟與老城南 Confucius Temple and the old south」 is wider than a phone: on the map a Chinese reader gets the Chinese half, the card has all of it.
+// Names that mix the two (「Marina Bay 濱海灣 / Clarke Quay」) stay whole.
+const ZONE_SPLIT = new RegExp(`^([${CJK}][${CJK}\\d·–-]*)\\s+[^${CJK}]+$`);
+const shortZone = z => content(state.lang.startsWith('zh') && z.name.match(ZONE_SPLIT)?.[1] || z.name);
 const shortSight = a => state.lang.startsWith('zh') ? content(a.name.match(NAME_SPLIT)?.[1] || a.name) : sightName(a);
 function microItems({ cities, unis, ports, sights }) {
   const items = sights.filter(({ id, a }) => !order.has(core.insideId(id, 'sight', a))).map(({ id, a }) => ({ lat: a.lat, lon: a.lon, z: 0, title: state.labelMode === 'none' ? '' : shortSight(a), open: () => { openCard(id, a.id); uncover(a); }, html: '<div class="item spot sight clear"></div>' }));
@@ -4499,7 +4503,7 @@ function microItems({ cities, unis, ports, sights }) {
     for (const z of CITY_MICRO[id]?.zones || []) {
       const lat = Math.max(...z.coords.map(c => c[0])); // label sits on the top edge, clear of the colour
       const lon = (Math.min(...z.coords.map(c => c[1])) + Math.max(...z.coords.map(c => c[1]))) / 2;
-      items.push({ lat, lon, z: z.tier === 'danger' ? 4000 : 100, html: label('zone', `${content(z.name)} ${z.score}`, { danger: 1, warn: 2, safe: 3 }[z.tier], z.tier) });
+      items.push({ lat, lon, z: z.tier === 'danger' ? 4000 : 100, html: label('zone', `${shortZone(z)} ${z.score}`, { danger: 1, warn: 2, safe: 3 }[z.tier], z.tier) });
     }
     const spot = (s, kind) => {
       const name = content(noEmoji(s.name));

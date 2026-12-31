@@ -294,6 +294,21 @@ test('browser', opts, async s => {
       await p.waitForFunction(() => +document.getElementById('zoomLevel').textContent < 10);
       assert.equal(await zones(), 0);
     }),
+    s.test('zone names on a phone: the Chinese half on the Chinese map, all of it on the card', async t => {
+      const p = await open(t, { phone: true });
+      const names = () => p.$$eval('.lbl.zone', all => all.map(e => [e.textContent.trim(), Math.round(e.getBoundingClientRect().width)]));
+      await fly(p, 'krakow');
+      const zones = JSON.parse(readFileSync(new URL('../data/big_cities.json', import.meta.url), 'utf8')).cities.krakow.micro.zones, seen = await names();
+      for (const z of zones) assert.ok(seen.some(x => x[0] === `${z.name.split(' ')[0]} ${z.score}`), z.name);
+      assert.ok(seen.every(x => x[1] < 390), JSON.stringify(seen));
+      // several places in one name, some without a Chinese one: nothing may be lost
+      await fly(p, 'singapore');
+      await p.waitForFunction(() => [...document.querySelectorAll('.lbl.zone')].some(e => /濱海灣.*Clarke Quay/.test(e.textContent)));
+      await p.click('#findBtn');
+      await p.fill('#findBox', '克拉科夫');
+      await p.locator('#findBody [data-group=stop] button').first().click();
+      assert.match(await p.locator('#card .zones').innerText(), /集市廣場與周邊街道 Main Market Square and nearby streets/);
+    }),
     s.test('hours sliders respect each other and split long drives', async t => {
       const p = await open(t, { state: { origin: 'santiago', selected: ['santiago', 'atacama', 'uyuni', 'patagonia_cl', 'elcalafate'], states: [], group: 'SA' } });
       assert.ok(await p.locator('.stop.night').count() > 0);
@@ -353,8 +368,8 @@ test('browser', opts, async s => {
     s.test('researched cities show zones, sights, sources and the date checked', async t => {
       const p = await open(t);
       await p.click('#findBtn');
-      assert.equal(await p.locator('#findBody [data-city]').count(), 116);
-      assert.match(await text(p, '#findBody h3'), /116/);
+      assert.equal(await p.locator('#findBody [data-city]').count(), 131);
+      assert.match(await text(p, '#findBody h3'), /131/);
       await p.keyboard.press('Escape');
       await fly(p, 'berlin');
       assert.ok(await p.locator('#leafletMap .leaflet-zones-pane path').count() >= 4);
@@ -2970,7 +2985,7 @@ test('browser', opts, async s => {
       // the first press on × empties the box, the second puts it away
       await p.click('#findClear');
       assert.equal(await p.inputValue('#findBox'), '');
-      assert.equal(await p.locator('#findBody [data-city]').count(), 116);
+      assert.equal(await p.locator('#findBody [data-city]').count(), 131);
       await p.click('#findClear');
       assert.equal(await p.locator('#findDialog').isVisible(), false);
     }),
