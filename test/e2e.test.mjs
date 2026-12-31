@@ -368,8 +368,8 @@ test('browser', opts, async s => {
     s.test('researched cities show zones, sights, sources and the date checked', async t => {
       const p = await open(t);
       await p.click('#findBtn');
-      assert.equal(await p.locator('#findBody [data-city]').count(), 131);
-      assert.match(await text(p, '#findBody h3'), /131/);
+      assert.equal(await p.locator('#findBody [data-city]').count(), 146);
+      assert.match(await text(p, '#findBody h3'), /146/);
       await p.keyboard.press('Escape');
       await fly(p, 'berlin');
       assert.ok(await p.locator('#leafletMap .leaflet-zones-pane path').count() >= 4);
@@ -411,6 +411,34 @@ test('browser', opts, async s => {
       assert.ok(await pins('scenic') >= 4);
       await p.reload();
       assert.equal(await p.evaluate(() => JSON.parse(localStorage.sjrt01_state).camps), false);
+    }),
+    s.test('public toilets are shown when asked for, with who may use them, and without the codes of shops', async t => {
+      const p = await open(t, { state: { lang: 'en' } }), pins = p.locator('#leafletMap .spot.wc');
+      await p.click('#findBtn');
+      await p.fill('#findBox', 'new york toilet');
+      await p.click('#findBody [data-group=wc] button');
+      await p.waitForFunction(() => document.querySelectorAll('#leafletMap .spot.wc').length > 10);
+      assert.equal(await p.textContent('#zoomLevel'), '15');
+      assert.ok(await p.isChecked('#wcToggle'));
+      const [x, y] = await pins.evaluateAll(all => all.map(e => e.getBoundingClientRect()).map(r => [r.x + r.width / 2, r.y + r.height / 2])
+        .find(([x, y]) => document.elementFromPoint(x, y)?.classList.contains('wc'))); // one that no sight covers
+      await p.mouse.click(x, y);
+      const pop = await p.locator('.zone-pop').innerText();
+      assert.match(pop, /Open to everyone|Ask at the desk for the key/);
+      assert.match(pop, /Directions/);
+      assert.match(await p.locator('.zone-pop a').getAttribute('href'), /travelmode=walking&destination=40\.\d+,-7[34]\.\d+/);
+      await p.uncheck('#wcToggle');
+      assert.equal(await pins.count(), 0);
+      assert.equal(await p.evaluate(() => JSON.parse(localStorage.sjrt01_state).wc), false);
+      await p.click('#findBtn');
+      await p.fill('#findBox', 'New York City');
+      await p.click('#findBody [data-group=stop] button');
+      const card = p.locator('#card');
+      assert.match(await card.innerText(), /Public toilets \d{3}/);
+      assert.match(await card.innerText(), /Codes change often and are meant for customers, so they are not listed here/);
+      assert.ok(await card.locator('a[href="https://data.cityofnewyork.us/d/i7jb-7jku"]').count());
+      await card.locator('[data-card=wc]').click();
+      await p.waitForFunction(() => document.querySelectorAll('#leafletMap .spot.wc').length > 10);
     }),
     s.test('a park added later is found, scored as an estimate, and dates nobody published are marked', async t => {
       const p = await open(t, { state: { lang: 'en' } });
@@ -2985,7 +3013,7 @@ test('browser', opts, async s => {
       // the first press on × empties the box, the second puts it away
       await p.click('#findClear');
       assert.equal(await p.inputValue('#findBox'), '');
-      assert.equal(await p.locator('#findBody [data-city]').count(), 131);
+      assert.equal(await p.locator('#findBody [data-city]').count(), 146);
       await p.click('#findClear');
       assert.equal(await p.locator('#findDialog').isVisible(), false);
     }),

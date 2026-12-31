@@ -1168,10 +1168,11 @@
   },
   "austin": {
    "fix": {
+    "summary": "德州首府，也是現場音樂、科技與德州烤肉之都；深夜的第六街酒吧區要小心。",
     "hours": "德州議會大廈 平日 07:00-20:00、週末 09:00 起；國會橋蝙蝠 3-10 月日落前後；Franklin BBQ 週二-日 11:00 賣到售完（週一休）",
     "resUrl": "https://www.austintexas.org/"
    },
-   "why": "hours: Capitol 07:00 every day -> weekends from 09:00; bats Mar-Nov -> Mar-Oct; Franklin closed Monday. Per the State Preservation Board, Texas Parks and Wildlife and Franklin. resUrl: old address gone (2026-12-30).",
+   "why": "hours: Capitol 07:00 every day -> weekends from 09:00; bats Mar-Nov -> Mar-Oct; Franklin closed Monday. Per the State Preservation Board, Texas Parks and Wildlife and Franklin. resUrl: old address gone (2026-12-30). summary: \"among the safest of the big Texas cities\" taken out: three people were killed on West Sixth Street in March 2026 and more shootings followed in the fall (2026-12-31).",
    "sources": [
     {
      "title": "State Preservation Board: Capitol hours",
@@ -1184,6 +1185,10 @@
     {
      "title": "TPWD: Congress Avenue Bridge bats",
      "url": "https://tpwd.texas.gov/huntwild/wild/species/bats/bat-watching-sites/congress-avenue-bridge.phtml"
+    },
+    {
+     "title": "FOX 7 Austin: police expanding safety improvements after 6th Street mass shooting (April 2026)",
+     "url": "https://www.fox7austin.com/news/downtown-austin-safety-improvement-expansion"
     }
    ]
   },

@@ -27,6 +27,7 @@ const DEFAULTS = {
   idealHours: 6.5, limitHours: 9, colorMode: 'day',
   safetyWeight: 75, mixPct: 30, flexPct: 150,
   travel: 'car', rvType: 'motor', rvFt: 25, camps: false,
+  wc: false, // whether public toilets are shown
   group: 'NA', states: [], recent: [],
   end: '', // empty for a loop
   tripDays: 0, radius: 300, detour: 150, rangeSet: false, // rangeSet: the traveller chose the range, so it is not widened
@@ -1037,7 +1038,8 @@ function openTourPlan(x) {
 
 const found = { hits: [], all: new Set() }; // what the rows on the screen lead to, and the groups shown in full
 const tourLength = (x, after) => `${after ? '<i class="sep"></i>' : ''}${esc(t('tourAbout', { days: daysText(tourTrip(x).days.length) }))}`;
-const FIND_MOST = { tour: 3, region: 3, stop: 5, sight: 6, gate: 3, camp: 3, ice: 4, text: 5 };
+const WC_WORDS = /[公]?[廁厕][所間间]?|洗手[間间]|[衛卫]生[間间]|化[妝妆]室|(public )?(toilets?|restrooms?|washrooms?|bathrooms?)|\bwc\b|공중화장실|화장실|公衆トイレ|トイレ|お?手洗い?|toilettes?( publiques?)?|baños?( p[úu]blicos?)?|sanitarios?|banheiros?( p[úu]blicos?)?|مراحيض( عامة)?|دورات? مياه|حمامات?/i;
+const FIND_MOST = { wc: 5, tour: 3, region: 3, stop: 5, sight: 6, gate: 3, camp: 3, ice: 4, text: 5 };
 let findTimer = 0;
 function renderFind() {
   const typed = $('findBox').value.trim(), q = fold(typed), said = snug(typed), rows = [], body = $('findBody'), held = document.activeElement?.dataset.hit;
@@ -1072,6 +1074,12 @@ function renderFind() {
     group('sight', t('legSights'), sights, spotRow());
     group('gate', t('entrances'), ranked(all.filter(x => x.kind === 'gate'), names, q), spotRow());
     group('camp', t('camps'), ranked(all.filter(x => x.kind === 'camp'), names, q), spotRow());
+    // 「紐約 廁所」, "restroom": the cities with toilets that answer to the rest of the words, or those closest to the middle of the map
+    if (WC_WORDS.test(typed)) {
+      const rest = fold(typed.replace(WC_WORDS, ' ').trim()), at = engine().view(), ids = Object.keys(DATA.TOILETS.cities).map(id => POIS[id]);
+      const list = rest ? ranked(ids.filter(p => has(haystack().get(p.id), rest)), stopNames, rest) : ids.map(p => [core.straightMiles(at, p), p]).sort((a, b) => a[0] - b[0]).map(x => x[1]);
+      group('wc', t('wc'), list.slice(0, 5), p => ({ icon: 'spot wc', name: nameOf(p), sub: esc(`${t('wc')} ${intl('NumberFormat').format(wcOf(p.id).length)}`), go: () => showWc(p.id) }), () => [typed]);
+    }
     const ice = iceFound(q);
     group('ice', t('regAN'), ice, key => ({ icon: 'dot ice', name: key === 'guide' ? t('iceGuide') : iceName(ICE.sites[key.slice(5)]), sub: key === 'guide' ? '' : esc(iceArea(ICE.sites[key.slice(5)])), go: () => showIce(key) }));
     if (q.length > 1 && here('cards') && !regions.length && named.length + sights.length + ice.length < 3) {
@@ -2073,11 +2081,11 @@ function socialHtml(tags) {
 const gate = url => /(^|\.)ioverlander\.com$/.test(new URL(url).hostname) ? ` (${t('needLogin')})` : '';
 const pageName = ({ url, title }) => (inChinese() || !/[\u3400-\u9fff]/.test(title) || state.lang === 'ja' && /[\u3040-\u30ff]/.test(title) ? content(title) : new URL(url).host.replace(/^www\./, '')) + gate(url);
 // Entries added after the original catalogue carry their sources and the day they were checked.
-function sourceHtml(x) {
+function sourceHtml(x, dated = 'checkedOn') {
   if (!x.sources?.length) return '';
   const day = intl('DateTimeFormat', { dateStyle: 'medium', timeZone: 'UTC' }).format(new Date(x.checked));
   const links = x.sources.map(s => s.url ? `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(pageName(s))}</a>` : esc(content(s.title))).join('<i class="sep"></i>');
-  return `<small class="src">${esc(t('sources'))}: ${links} (${esc(t('checkedOn', { d: day }))})</small>`;
+  return `<small class="src">${esc(t('sources'))}: ${links} (${esc(t(dated, { d: day }))})</small>`;
 }
 const zoneTip = z => `${esc(t(z.advice ? 'advice' : 'hotels'))}: ${esc(content(z.advice || z.hotels))}`;
 function factsHtml(x) {
@@ -2406,6 +2414,68 @@ function transitHtml(id) {
     ${line('rideTicket', r.ticket, r.ticketUrl)}${line('rideLast', r.last, r.lastUrl)}
     ${r.trips?.length ? `<p class="gap"><b>${esc(t('rideTrips'))}</b></p><ul class="lines">${r.trips.map(x => `<li>${outLink(x.url, sightName({ name: x.to }))} ${esc(content(x.by))}</li>`).join('')}</ul>` : ''}
     ${sourceHtml({ checked: TRANSIT.checked, sources: r.sources })}`;
+}
+
+// ---------------------------------------------------------------- public toilets
+// data/toilets.json keeps one as [north, east, who and what, hours, name, price]: hundred-thousandths of a degree from the middle of the city, bits as in
+// tools/toilets.py, and which of the ways to write the hours. A name, a price or hours may be missing.
+const WC_ZOOM = 14, WC_MOST = 160, WC_NEAR = 3; // from how near they are drawn, how many at once, and how many miles from a city one still asks for its toilets
+const WC_FROM = { osm: { title: '© OpenStreetMap contributors, Overture Maps Foundation (ODbL)', url: 'https://www.openstreetmap.org/copyright' }, nyc: { title: 'NYC Open Data: Public Restrooms', url: 'https://data.cityofnewyork.us/d/i7jb-7jku' } };
+const wcRead = new Map();
+function wcOf(id) {
+  if (!DATA.TOILETS.cities[id]) return [];
+  if (!wcRead.has(id)) {
+    const { at: [lat, lon], list } = DATA.TOILETS.cities[id];
+    wcRead.set(id, list.map(([y, x, bits, hours, name = '', cost = ''], i) => ({ key: `${id}${i}`, lat: +(lat + y / 1e5).toFixed(5), lon: +(lon + x / 1e5).toFixed(5), name, cost, hours: hours ? DATA.TOILETS.hours[hours - 1] : '',
+      who: bits & 3, fee: bits >> 2 & 3, wheel: bits >> 4 & 3, baby: !!(bits & 64), season: !!(bits & 128), later: !!(bits & 256) })));
+  }
+  return wcRead.get(id);
+}
+const wcName = w => w.name || t('wc');
+// The hours as OpenStreetMap writes them (Mo-Fr 08:00-18:00; Su off) in the words of the reader; nothing for what this does not understand.
+const OH = /\b(?:Mo|Tu|We|Th|Fr|Sa|Su|PH|Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec|off|closed|sunrise|sunset)\b/g;
+function openText(s) {
+  if (s === '24/7' || /^(Mo-Su )?00:00-(24:00|23:59)$/.test(s)) return t('wcAllDay');
+  if (!s || /[^\d\s:;,+-]/.test(s.replace(OH, ''))) return '';
+  const day = i => intl('DateTimeFormat', { weekday: 'short', timeZone: 'UTC' }).format(Date.UTC(2024, 0, 1 + i)), month = i => intl('DateTimeFormat', { month: 'short', timeZone: 'UTC' }).format(Date.UTC(2024, i, 1));
+  const says = x => { const d = 'MoTuWeThFrSaSu'.indexOf(x) / 2, m = 'JanFebMarAprMayJunJulAugSepOctNovDec'.indexOf(x) / 3;
+    return x.length === 2 && Number.isInteger(d) && d >= 0 ? day(d) : x.length === 3 && Number.isInteger(m) && m >= 0 ? month(m) : t({ PH: 'wcHoliday', off: 'wcShut', closed: 'wcShut', sunrise: 'wcDawn', sunset: 'wcDusk' }[x]); };
+  const plain = s.replace(/^Mo-Su (?=[\d:, -]+$)/, ''), out = plain.replace(OH, says).replace(/\s*;\s*/g, semi()).replace(/\s*,\s*/g, listSep()).replace(/\s*-\s*/g, '–');
+  return /^[\d:, -]+$/.test(plain) ? t('wcDaily', { h: out }) : out;
+}
+const wcWho = w => w.who ? t(['', 'wcAny', 'wcBuy', 'wcKey'][w.who]) : '', wcFee = w => w.cost ? `${t('wcPay')} ${w.cost}` : w.fee ? t(['', 'wcFree', 'wcPay'][w.fee]) : '';
+const wcBits = w => dots(w.wheel && t(['', 'wcWheel', 'wcPart', 'wcSteps'][w.wheel]), w.baby && t('wcBaby'));
+const wcHours = w => dots(openText(w.hours) || t('wcNoHours'), w.later && t('wcLater'), w.season && t('wcSeason'));
+// On foot, on the map that knows the country.
+const onFoot = o => inChina(o) ? outLink(amapLink(null, o, 'walk'), t('directions')) : inKorea(o) ? directions(o) : outLink(`https://www.google.com/maps/dir/?api=1&travelmode=walking&destination=${o.lat},${o.lon}`, t('directions'));
+const wcPopup = w => `<div class="zone-pop"><b>${esc(wcName(w))}</b>${w.name ? `<span>${esc(t('wc'))}</span>` : ''}<span>${dots(wcWho(w), wcFee(w))}</span><span>${wcHours(w)}</span><span>${wcBits(w)}</span><span class="acts">${onFoot(w)}</span></div>`;
+// As far as one walks: feet or metres, and miles or kilometres from half a mile on.
+const walkText = (mi, id) => usesMiles(id) ? mi < 0.5 ? unitFmt(Math.max(50, Math.round(mi * 5280 / 50) * 50), 'foot', 0) : unitFmt(mi, 'mile', 1) : mi < 0.6 ? unitFmt(Math.max(10, Math.round(mi * 160.9344) * 10), 'meter', 0) : unitFmt(mi * 1.609344, 'kilometer', 1);
+const wcNearMe = id => { const { at: [lat, lon] } = DATA.TOILETS.cities[id] || { at: [0, 0] }; return me.at && core.straightMiles(me.at, { lat, lon }) < 20 ? wcOf(id).map(w => ({ w, d: core.straightMiles(me.at, w) })).filter(x => x.d < WC_NEAR).sort((a, b) => a.d - b.d) : []; };
+function wcHtml(id) {
+  const all = wcOf(id), n = test => all.filter(test).length, say = (key, k) => k && `${t(key)} ${intl('NumberFormat').format(k)}`;
+  if (!all.length) return '';
+  const near = wcNearMe(id).slice(0, 3), { from } = DATA.TOILETS.cities[id];
+  return `<div class="row-between"><h3>${esc(t('wc'))} ${esc(intl('NumberFormat').format(all.length))}</h3><button type="button" class="link" data-card="wc">${esc(t('showPlace'))}</button></div>
+    <p>${dots(say('wcFree', n(w => w.fee === 1)), say('wcPay', n(w => w.fee === 2)), say('wcBuyers', n(w => w.who === 2)), say('wcKeys', n(w => w.who === 3)), say('wcAllDay', n(w => openText(w.hours) === t('wcAllDay'))), say('wcWheel', n(w => w.wheel === 1)))}</p>
+    ${near.length ? `<p class="gap"><b>${esc(t('wcNear'))}</b></p><ul class="lines">${near.map(({ w, d }) => `<li>${goTo(w, wcName(w))} ${dots(walkText(d, id), w.who > 1 && t(w.who === 2 ? 'wcBuyers' : 'wcKeys'))} ${onFoot(w)}</li>`).join('')}</ul>` : ''}
+    <p class="hint">${esc(t('wcCode'))}<br>${esc(t('wcOld'))}</p>${sourceHtml({ checked: DATA.TOILETS.days[from], sources: [WC_FROM[from]] }, 'wcData')}`;
+}
+// Those on the screen, the ones around its middle first.
+function wcInView(center, cities) {
+  if (!state.wc || !center || state.zoom < WC_ZOOM) return [];
+  const seen = engine().sees(), far = w => Math.hypot(w.lat - center[0], (w.lon - center[1]) * Math.cos(center[0] * Math.PI / 180));
+  return cities.flatMap(wcOf).filter(seen).map(w => [far(w), w]).sort((a, b) => a[0] - b[0]).slice(0, WC_MOST).map(x => x[1]);
+}
+function setWc(on) { state.wc = on; save(); engine().refreshMicro(); }
+// To the traveller if they are in the city, else to the toilet closest to the middle of its sights.
+function showWc(id) {
+  const mine = wcNearMe(id)[0]?.w, [lat, lon] = CITY_ATTRACTIONS[id]?.length ? sightsMiddle(id) : [POIS[id].lat, POIS[id].lon];
+  const at = mine || wcOf(id).reduce((a, w) => core.straightMiles({ lat, lon }, w) < core.straightMiles({ lat, lon }, a) ? w : a), zoom = WC_ZOOM + 1, hidden = isPhone() || !state.card ? 0 : cardOver();
+  state.wc = true;
+  save();
+  goToPoint(at.lat, at.lon - hidden / 2 * 360 / (256 * 2 ** zoom), zoom);
+  engine().refreshMicro();
 }
 
 // ---------------------------------------------------------------- entrance fees and annual passes
@@ -3639,7 +3709,7 @@ function poiCard(id) {
   let body = photoHtml(id) + (warn ? `<div class="cut advised ${warn.level}"><h3>${esc(t(`warn_${warn.level}`))}</h3><p>${esc(content(warn.text))}</p>${sourceHtml({ checked: warn.updated, sources: [{ title: 'GOV.UK', url: warn.url }] })}</div>` : '');
   body += notice ? `<div class="cut"><h3>${esc(t('notice'))}</h3><p>${esc(content(notice.text))}</p>${sourceHtml(notice)}</div>` : '';
   const intro = DATA.INTROS[id];
-  body += `<p>${esc(content(p.summary))}</p>${intro?.text ? `<p>${esc(content(intro.text))}</p>${sourceHtml(intro)}` : ''}${limitHtml(id)}${parkingHtml(id)}${stayHtml(DATA.STAYS.stops[id], id)}${sightsHtml(id)}${airHtml(id)}${ferriesHtml(id)}${hopsHtml(id)}${transitHtml(id)}${weatherHtml(id)}${passHtml(id)}${parkHtml(id)}`;
+  body += `<p>${esc(content(p.summary))}</p>${intro?.text ? `<p>${esc(content(intro.text))}</p>${sourceHtml(intro)}` : ''}${limitHtml(id)}${parkingHtml(id)}${stayHtml(DATA.STAYS.stops[id], id)}${sightsHtml(id)}${airHtml(id)}${ferriesHtml(id)}${hopsHtml(id)}${transitHtml(id)}${wcHtml(id)}${weatherHtml(id)}${passHtml(id)}${parkHtml(id)}`;
   body += `<h3>${esc(t('truth'))}</h3><p><b>${esc(content(noEmoji(p.truth.badge)))}</b><br>${esc(content(p.truth.fact))}</p>${p.estimated ? `<p class="hint">${esc(t({ advisory: 'safetyAdvisedNote', country: 'safetyCountryNote' }[p.safetyCap] || 'safetyGuessNote'))}</p>` : ''}`;
   const check = DATA.CHECKS.stops[id];
   body += factsHtml(p) + (check ? sourceHtml({ checked: DATA.CHECKS.checked, sources: check.sources }) + (check.open ? `<p class="hint">${esc(t('cardOpen'))}</p>` : '') : '') + licenceHtml(p) + landHtml(p) + sosHtml(p);
@@ -4446,8 +4516,8 @@ function nearby(center) {
   const zones = cities.some(id => CITY_MICRO[id] && Math.abs(CITY_MICRO[id].center[0] - center[0]) < 0.5 && Math.abs(CITY_MICRO[id].center[1] - center[1]) < 0.8);
   const unis = center && isMicro() ? shownCampuses().filter(p => !order.has(p.id) && Math.abs(p.lat - center[0]) < 1 && Math.abs(p.lon - center[1]) < 1.5) : [];
   const ports = center && isMicro() ? PORTS.filter(p => isShown(p) && Math.abs(p.lat - center[0]) < 1 && Math.abs(p.lon - center[1]) < 1.5) : [];
-  const sights = sightsInView();
-  return { cities, parks, zones, unis, ports, sights, key: `${cities}|${parks}|${zones}|${unis.map(p => p.id)}|${ports.map(p => p.id)}|${sights.map(s => s.a.id)}|${parks.length && [state.camps, state.travel, state.rvType, state.rvFt, state.startDate, roadsVersion]}|${insideOnTrip()}` };
+  const sights = sightsInView(), wcs = wcInView(center, cities);
+  return { cities, parks, zones, unis, ports, sights, wcs, key: `${wcs.map(w => w.key)}|${cities}|${parks}|${zones}|${unis.map(p => p.id)}|${ports.map(p => p.id)}|${sights.map(s => s.a.id)}|${parks.length && [state.camps, state.travel, state.rvType, state.rvFt, state.startDate, roadsVersion]}|${insideOnTrip()}` };
 }
 function parkItems(parks) {
   const items = [], seen = new Set();
@@ -4492,8 +4562,9 @@ function zonePopup(z) {
 const ZONE_SPLIT = new RegExp(`^([${CJK}][${CJK}\\d·–-]*)\\s+[^${CJK}]+$`);
 const shortZone = z => content(state.lang.startsWith('zh') && z.name.match(ZONE_SPLIT)?.[1] || z.name);
 const shortSight = a => state.lang.startsWith('zh') ? content(a.name.match(NAME_SPLIT)?.[1] || a.name) : sightName(a);
-function microItems({ cities, unis, ports, sights }) {
+function microItems({ cities, unis, ports, sights, wcs }) {
   const items = sights.filter(({ id, a }) => !order.has(core.insideId(id, 'sight', a))).map(({ id, a }) => ({ lat: a.lat, lon: a.lon, z: 0, title: state.labelMode === 'none' ? '' : shortSight(a), open: () => { openCard(id, a.id); uncover(a); }, html: '<div class="item spot sight clear"></div>' }));
+  for (const w of wcs) items.push({ lat: w.lat, lon: w.lon, z: 150, title: wcName(w), popup: wcPopup(w), html: `<div class="item spot wc${w.who > 1 ? ' ask' : ''}">WC</div>` });
   for (const p of unis) items.push({ lat: p.lat, lon: p.lon, z: 310, title: mapName(p), open: () => { openCard(p.id); uncover(p); }, html: `<div class="item dot campus"></div>${label('near', mapName(p), 9)}` });
   for (const p of ports) for (const x of CRUISE.ports[p.id].terminals) {
     const name = CRUISE.ports[p.id].terminals.length > 1 ? guideName(x.name) : mapName(p);
@@ -5148,7 +5219,8 @@ function renderLegend({ zones, parks, cities, unis, ports, sights }) {
   const spots = [sights.length && ['spot sight clear', 'legSights'], cities.some(id => CITY_ATTRACTIONS[id]) && ['spot sight', 'attractions'], isMicro() && cities.some(id => TRANSIT.cities[id]) && ['spot lot', 'ride', 'P'], isMicro() && cities.some(id => AIR.rides[id]) && ['spot air', 'air', WINGS], (isMicro() ? unis.length : showsCampuses()) && ['dot campus', 'typeCampus'],
     (isMicro() ? ports.length : PORTS.some(isShown)) && ['dot port', 'typePort'], iceNear() && ['dot ice', 'iceLegend']].filter(Boolean)
     .map(([k, s, mark = '']) => `<li><i class="${k}">${mark}</i>${esc(t(s))}</li>`).join('');
-  const sightList = spots && `<ul>${spots}</ul>`, parkList = parks.length ? `<ul>${[['gate', 'entrances'], ['scenic', 'viewpoints']].map(([k, s]) => `<li><i class="spot ${k}"></i>${esc(t(s))}</li>`).join('')}
+  const wcRow = isMicro() && cities.some(id => DATA.TOILETS.cities[id]) ? `<li><label><input type="checkbox" id="wcToggle"${state.wc ? ' checked' : ''}><i class="spot wc">WC</i><span>${esc(t('wc'))}${state.wc && state.zoom < WC_ZOOM ? ` <small>${esc(t('wcZoom'))}</small>` : ''}</span></label></li>` : '';
+  const sightList = (spots || wcRow) && `<ul>${spots}${wcRow}</ul>`, parkList = parks.length ? `<ul>${[['gate', 'entrances'], ['scenic', 'viewpoints']].map(([k, s]) => `<li><i class="spot ${k}"></i>${esc(t(s))}</li>`).join('')}
       ${parks.some(id => ROADS.parks[id]) ? `<li><i class="ln drive"></i>${esc(t('bestDrive'))}</li><li><i class="ln shut"></i>${esc(t('legShut'))}</li>` : ''}
       <li><label><input type="checkbox" id="campToggle"${state.camps ? ' checked' : ''}><i class="spot camp"></i>${esc(t('showCamps'))}</label></li></ul>` : '';
   const zoneList = zones || !parks.length && !spots ? `<ul>${[['safe', 'legSafe'], ['warn', 'legWarn'], ['danger', 'legDanger']].map(([k, s]) => `<li class="t-${k}"><i class="box"></i>${esc(t(s))}</li>`).join('')}</ul><p>${esc(t('legApprox'))}</p>` : '';
@@ -5531,7 +5603,7 @@ on('card', 'click', e => {
   if (b.dataset.card === 'ferries') return openFerries(id);
   if (b.dataset.sight) return openCard(id, b.dataset.sight);
   if (b.dataset.go) return goToPoint(...b.dataset.go.split(',').map(Number));
-  ({ close: closeCard, back: () => backToStop(id), toggle: () => toggleStop(own), voyage: () => addVoyage(b.dataset.port || id, +b.dataset.trip), unvoyage: removeVoyage, origin: () => chooseOrigin(own), end: () => chooseEnd(own), loop: () => setEnd(''), fly: () => flyToCity(id), lots: () => flyToLots(id), park: () => flyToPark(id), drive: () => flyToDrive(id), date: showDate, sights: () => showSights(id),
+  ({ close: closeCard, back: () => backToStop(id), toggle: () => toggleStop(own), voyage: () => addVoyage(b.dataset.port || id, +b.dataset.trip), unvoyage: removeVoyage, origin: () => chooseOrigin(own), end: () => chooseEnd(own), loop: () => setEnd(''), fly: () => flyToCity(id), lots: () => flyToLots(id), wc: () => showWc(id), park: () => flyToPark(id), drive: () => flyToDrive(id), date: showDate, sights: () => showSights(id),
     show: () => { const at = placeAt(own); goToPoint(at.lat, at.lon); } })[b.dataset.card]();
 });
 // In the small window of a quarter on the map. Leaflet keeps presses in there to itself, so listen on the way down.
@@ -5567,6 +5639,7 @@ $('card').addEventListener('toggle', e => { // does not bubble, so listen on the
   if (key) openSections[e.target.open ? 'add' : 'delete'](key);
 }, true);
 on('legend', 'change', e => {
+  if (e.target.id === 'wcToggle') { setWc(e.target.checked); return $('wcToggle')?.focus(); }
   if (e.target.id !== 'campToggle') return;
   state.camps = e.target.checked;
   save();

@@ -99,6 +99,9 @@ data.TOURS = { top, trips };
   const { airports, airlines, routes, eu } = JSON.parse(read('data/island_flights.json'));
   data.HOPS = { airports, airlines, routes, eu };
 }
+// Public toilets of the cities, as tools/toilets.py wrote them down. They stay apart from the sights: another source, another licence.
+data.TOILETS = JSON.parse(read('data/toilets.json'));
+for (const id of Object.keys(data.TOILETS.cities)) if (!data.POIS[id]) throw new Error(`toilets.json: unknown stop ${id}`);
 // Antarctica: where ships land, the ways to get there, and the rules. No stop of a road trip.
 data.ICE = JSON.parse(read('data/antarctica.json'));
 setIceZooms(data.ICE.sites, ['portlockroy', 'whalersbay', 'lemairechannel', 'nekoharbour', 'paradiseharbour', 'grytviken', 'stanley', 'capeevans', 'capeadare', 'fildespeninsula', 'brownbluff', 'detailleisland', 'pointwild', 'halfmoonisland', 'petermannisland', 'cuvervilleisland']);
@@ -251,7 +254,7 @@ const script = code => `<script>\n${code.replace(/<\/script/gi, '<\\/script')}\n
 // The data in the order they are needed, see src/load.js. What comes last leaves empty lists behind, for the app to begin with.
 const CARD_ONLY = ['sources', 'truth', 'cutoff', 'summary', 'why', 'reserve', 'resUrl', 'hours', 'tour', 'url'];
 const EMPTY = { INTROS: {}, CITY_ATTRACTIONS: {}, GUIDES: {}, PARK_ROADS: { parks: {} }, AIR: { rides: {}, places: {}, operators: {} }, US_CAMPS: { parks: {} }, DRIVING: { countries: {} }, TRANSIT: { cities: {} }, LIMITS: { stops: {} }, PARKING: { stops: {} },
-  CLIMATE: {}, UNI_LISTS: {}, SOS: { countries: {}, regions: {}, cities: {}, consular: [], at: {} }, CHECKS: { stops: {} }, NOTICES: {}, PHOTOS: {}, MORE_PHOTOS: {}, PHOTO_TERMS: {}, PHOTO_SITES: {}, OFFICIAL_PHOTOS: {} };
+  CLIMATE: {}, UNI_LISTS: {}, SOS: { countries: {}, regions: {}, cities: {}, consular: [], at: {} }, CHECKS: { stops: {} }, NOTICES: {}, PHOTOS: {}, MORE_PHOTOS: {}, PHOTO_TERMS: {}, PHOTO_SITES: {}, OFFICIAL_PHOTOS: {}, TOILETS: { hours: [], cities: {} } };
 const ROUTING = { ROAD_LINES: null, ROAD_COUNTRIES: null, PORT_ROADS: null, WINTER: null, LODGING: null, VISIT_HOURS: {}, STAYS: { stops: {}, sights: {} }, HOPS: { airports: {}, airlines: {}, routes: {}, eu: {} }, FERRIES: { ports: {}, firms: {}, lines: [] }, FERRY_WAYS: {},
   PASSES: { atb: {}, passes: {}, stops: {} }, COSTS: { fuel: {}, tolls: {}, tickets: {}, areas: {}, crossings: [] }, CRUISE: { lines: {}, ports: {} } };
 const parts = { places: {}, routes: { SIGHT_COUNTS: Object.fromEntries(Object.entries(data.CITY_ATTRACTIONS).map(([id, list]) => [id, list.length])) }, cards: {} };
