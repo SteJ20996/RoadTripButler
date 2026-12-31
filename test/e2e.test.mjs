@@ -394,8 +394,8 @@ test('browser', opts, async s => {
     s.test('researched cities show zones, sights, sources and the date checked', async t => {
       const p = await open(t);
       await p.click('#findBtn');
-      assert.equal(await p.locator('#findBody [data-city]').count(), 193);
-      assert.match(await text(p, '#findBody h3'), /193/);
+      assert.equal(await p.locator('#findBody [data-city]').count(), 209);
+      assert.match(await text(p, '#findBody h3'), /209/);
       await p.keyboard.press('Escape');
       await fly(p, 'berlin');
       assert.ok(await p.locator('#leafletMap .leaflet-zones-pane path').count() >= 4);
@@ -437,6 +437,31 @@ test('browser', opts, async s => {
       assert.ok(await pins('scenic') >= 4);
       await p.reload();
       assert.equal(await p.evaluate(() => JSON.parse(localStorage.sjrt01_state).camps), false);
+    }),
+    s.test('a place for the night is found by its stop, drawn when asked for, and says whether one may sleep in the car', async t => {
+      const p = await open(t, { state: { lang: 'en' } }), pins = p.locator('#leafletMap .spot.moon'), card = p.locator('#card');
+      await p.click('#findBtn');
+      await p.fill('#findBox', 'boise rest area');
+      const hits = p.locator('#findBody [data-group=night] button[data-hit]');
+      assert.match(await hits.first().innerText(), /^Boise/);
+      assert.match(await hits.nth(1).innerText(), /(\d+ mi|km)[^]*(You may sleep in the car|Whether you may sleep in it is not said)/);
+      assert.equal(await pins.count(), 0); // off until asked for
+      await hits.first().click();
+      const nights = await card.innerText();
+      assert.match(nights, /Overnight parking[^]*Highway rest areas: with limits/);
+      assert.match(nights, /signs and staff on the spot come first/);
+      assert.ok(await card.locator('[data-night-at]').count() >= 5);
+      await card.locator('[data-card=nights]').click();
+      await p.waitForFunction(() => document.querySelectorAll('#leafletMap .spot.moon').length >= 5);
+      assert.ok(await p.isChecked('#nightToggle'));
+      assert.equal(await p.evaluate(() => JSON.parse(localStorage.sjrt01_state).nights), true);
+      await card.locator('[data-night-at]').first().click();
+      const pop = p.locator('.zone-pop');
+      assert.match(await pop.innerText(), /You may sleep in the car|Whether you may sleep in it is not said/);
+      assert.equal(await pop.locator('a[href^="https://"]').count(), 2); // the way there, and the page it was read on
+      await p.uncheck('#nightToggle');
+      assert.equal(await pins.count(), 0);
+      assert.equal(await p.evaluate(() => JSON.parse(localStorage.sjrt01_state).nights), false);
     }),
     s.test('public toilets are shown when asked for, with who may use them, and without the codes of shops', async t => {
       const p = await open(t, { state: { lang: 'en' } }), pins = p.locator('#leafletMap .spot.wc');
@@ -615,9 +640,9 @@ test('browser', opts, async s => {
       const tips = p.locator('#dayList .tip [data-open=paris]'), tip = tips.filter({ hasText: '停車換乘' });
       assert.deepEqual(await tips.allTextContents(), ['巴黎限制車輛，點這裡看時段和範圍', `停車換乘：${lots.paris.park[0].name}`]); // why not to drive in, then where to leave the car
       await tip.click();
-      assert.equal(await p.locator('#card .lots > li').count(), lots.paris.park.length);
+      assert.equal(await p.locator('#card .lots:not(.sleeps) > li').count(), lots.paris.park.length);
       assert.match(await text(p, '#card .body'), /停車換乘/);
-      const ride = p.locator('#card .lots a[href*="travelmode=transit"]').first();
+      const ride = p.locator('#card .lots:not(.sleeps) a[href*="travelmode=transit"]').first();
       assert.match(await ride.getAttribute('href'), new RegExp(`origin=${lots.paris.park[0].lat},${lots.paris.park[0].lon}&destination=48`));
       await p.click('#card [data-card=lots]');
       await p.waitForFunction(n => document.querySelectorAll('#leafletMap .spot.lot').length >= n, lots.paris.park.length);
@@ -1023,7 +1048,7 @@ test('browser', opts, async s => {
       assert.match(await text(p, '#originBody h3'), /跨國路線/);
       assert.ok(await p.$$eval('#originBody h3', l => l.length) >= 18, 'and a heading for each country');
       await p.selectOption('#tourLand', 'FR');
-      assert.deepEqual(await rows(), ['fr_normandy', 'fr_alsace', 'fr_provence', 'fr_southwest', 'eu_riviera', 'eu_west']);
+      assert.deepEqual(await rows(), ['fr_normandy', 'fr_alsace', 'fr_provence', 'fr_southwest', 'fr_sea2sea', 'eu_upperrhine', 'eu_riviera', 'eu_west']);
       assert.deepEqual(await p.$$eval('#originBody h3', l => l.map(h => h.textContent)), ['法國', '跨國路線']);
       await p.fill('#originSearch', '青海湖');
       assert.deepEqual(await rows(), ['cn_qinggan']);
@@ -3039,7 +3064,7 @@ test('browser', opts, async s => {
       // the first press on × empties the box, the second puts it away
       await p.click('#findClear');
       assert.equal(await p.inputValue('#findBox'), '');
-      assert.equal(await p.locator('#findBody [data-city]').count(), 193);
+      assert.equal(await p.locator('#findBody [data-city]').count(), 209);
       await p.click('#findClear');
       assert.equal(await p.locator('#findDialog').isVisible(), false);
     }),
@@ -3764,7 +3789,7 @@ test('browser', opts, async s => {
       await useGoogle(p); // a second key can be tried
     }),
     s.test('the map and the plan can be used while the rest of the page is on its way', async t => {
-      const s = await serve(t), go = [/\/(roads|routes)\./, /\/(?!roads\.|routes\.)[^/]+$/].map(x => hold(s, x));
+      const s = await serve(t), go = [/\/(roads|routes)(-\d+)?\./, /\/(?!(roads|routes)(-\d+)?\.)[^/]+$/].map(x => hold(s, x));
       const p = await visitor(t, { origin: '', selected: [], states: [] }, { serviceWorkers: 'block' });
       await p.goto(s.url, { waitUntil: 'commit' });
       await p.waitForSelector('#news:not([hidden])');
@@ -3955,7 +3980,7 @@ test('browser', opts, async s => {
       let last = 0;
       s.part = (r, path) => {
         if (/\/(us-west|mexico)\./.test(path)) last = Date.now(); // the places of this trip and of the map beside it
-        return /\/(roads|routes)\./.test(path) ? give(r, path) : r.destroy();
+        return /\/(roads|routes)(-\d+)?\./.test(path) ? give(r, path) : r.destroy();
       };
       const p = await visitor(t, {}, { serviceWorkers: 'block' });
       await p.goto(s.url);
@@ -3974,7 +3999,7 @@ test('browser', opts, async s => {
     }),
     s.test('a page that is older than the site says so, and opens again as the new one', async t => {
       const s = await serve(t), give = s.part;
-      s.part = (r, path) => { if (/\/(roads|routes)\./.test(path)) return give(r, path); r.statusCode = 404; r.end(); };
+      s.part = (r, path) => { if (/\/(roads|routes)(-\d+)?\./.test(path)) return give(r, path); r.statusCode = 404; r.end(); };
       const p = await visitor(t, {}, { serviceWorkers: 'block' });
       await p.goto(s.url);
       await p.waitForFunction(() => /網站剛更新/.test(document.getElementById('news').innerText));
@@ -3988,7 +4013,7 @@ test('browser', opts, async s => {
       await p.waitForSelector('#news', { state: 'hidden' });
     }),
     s.test('over a mobile network only what is looked at is fetched, and the rest of the world when asked for', async t => {
-      const s = await serve(t), p = await visitor(t, {}), asked = () => [...new Set(s.asked.filter(x => x.startsWith('/parts/')).map(x => x.split('/').pop().replace('.json', '')))].sort();
+      const s = await serve(t), p = await visitor(t, {}), asked = () => [...new Set(s.asked.filter(x => x.startsWith('/parts/')).map(x => x.split('/').pop().replace(/(-\d+)?\.json$/, '')))].sort(); // a large part comes in pieces
       await p.addInitScript(() => Object.defineProperty(navigator, 'connection', { value: { type: 'cellular', saveData: false } }));
       await p.goto(s.url);
       await kept(p);
