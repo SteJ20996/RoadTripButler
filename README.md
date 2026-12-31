@@ -1498,11 +1498,11 @@ node tools/port_roads.mjs save /tmp/pairs.json /tmp/port_lines.json
 **第一次要先設審核密碼**（沒設以前投稿照收，只是還不能公開）：
 
 1. 打開 Cloudflare，左邊選 Workers & Pages，再選 `roadtripbutler`。
-2. 選 Settings，在 Variables and Secrets 按 Add。
-3. Type 選 Secret，Variable name 填 `REVIEW_KEY`，Value 填自己取的密碼，至少 16 個字元，不要和別處用過的相同。
-4. 按 Deploy。
+2. 選 Settings，在**最上面**的 Runtime variables 那一區按 Add variable。下面 Builds 裡也有一個 Variables and secrets，填在那裡沒有用：[那是建置時用的，網站讀不到](https://developers.cloudflare.com/workers/ci-cd/builds/configuration/)。
+3. 只勾 Production。Key 填 `REVIEW_KEY`，Value 填自己取的密碼，至少 16 個字元，不要和別處用過的相同，再勾右邊的 Secret。
+4. 按 Add variable and deploy。
 
-步驟依 [Cloudflare 的說明](https://developers.cloudflare.com/workers/configuration/secrets/)。密碼不要寫進 `wrangler.jsonc` 或任何檔案：這個儲存庫是公開的，而且同名的一般變數會把它蓋掉。
+這是 2026-12-31 看到的畫面，和 [Cloudflare 的說明](https://developers.cloudflare.com/workers/configuration/secrets/)用字不同。密碼不要寫進 `wrangler.jsonc` 或任何檔案：這個儲存庫是公開的，而且同名的一般變數會把它蓋掉。
 
 **審核**在 `roadtripbutler.com/review`。輸入密碼後，等待審核的排在上面，可以先在地圖上打開看，改錯字，再按「公開」或「不採用並刪除」。公開的可以再改、撤下或刪除，網站上最多五分鐘後更新。不會寄通知，要自己去看。
 
