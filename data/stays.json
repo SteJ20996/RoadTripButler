@@ -8351,6 +8351,122 @@
    "url": "https://www.roughguides.com/indonesia/java/bandung/",
    "title": "Rough Guides: Bandung",
    "checked": "2026-12-31"
+  },
+  "buffalony": {
+   "min": 16,
+   "basis": "official",
+   "note": "紐約州旅遊局排了 48 小時的行程",
+   "url": "https://www.iloveny.com/blog/post/48-hours-in-buffalo-and-niagara-falls/",
+   "title": "I LOVE NY: The Best Things to Do in Buffalo in 48 Hours",
+   "checked": "2026-12-31"
+  },
+  "virginiabeach": {
+   "min": 16,
+   "max": 24,
+   "basis": "estimate",
+   "note": "海濱 1 天，諾福克與門羅堡 1 天，可加開普查爾斯"
+  },
+  "spokane": {
+   "min": 12,
+   "max": 20,
+   "basis": "estimate",
+   "note": "市區 1 天，加半天到 1 天去科達倫或帕盧斯"
+  },
+  "queretaro": {
+   "min": 10,
+   "max": 20,
+   "basis": "estimate",
+   "note": "老城 1 天，加半天到 1 天去巨岩與酒莊小鎮"
+  },
+  "cordobaar": {
+   "min": 16,
+   "max": 24,
+   "basis": "official",
+   "note": "市區兩天，山區莊園或國家公園再加一天",
+   "url": "https://turismo.cordoba.gob.ar/cordoba-capital-en-48-horas/",
+   "title": "Turismo Córdoba Capital: 48 horas en Córdoba Capital",
+   "checked": "2026-12-31"
+  },
+  "thehague": {
+   "min": 14,
+   "max": 20,
+   "basis": "estimate",
+   "note": "美術館一天、海邊與和平宮一天，萊頓半天"
+  },
+  "newcastle": {
+   "min": 14,
+   "max": 22,
+   "basis": "estimate",
+   "note": "市區一天、海邊半天，杜倫或長城再一天"
+  },
+  "nantes": {
+   "min": 14,
+   "max": 22,
+   "basis": "estimate",
+   "note": "市區兩天；克里松、聖納澤爾或狂人國再加一天"
+  },
+  "montpellier": {
+   "min": 10,
+   "max": 18,
+   "basis": "guide",
+   "note": "市區兩天，海邊與聖吉揚另加一天",
+   "url": "https://www.22places.com/fr/que-faire-a-montpellier/",
+   "title": "22places: Que faire à Montpellier",
+   "checked": "2026-12-31"
+  },
+  "basel": {
+   "min": 10,
+   "max": 18,
+   "basis": "estimate",
+   "note": "市區一天半，郊外維特拉或古羅馬城再加半天"
+  },
+  "graz": {
+   "min": 10,
+   "max": 18,
+   "basis": "estimate",
+   "note": "市區一天，艾根貝格宮半天，城堡或巧克力廠再加半天"
+  },
+  "brno": {
+   "min": 10,
+   "max": 18,
+   "basis": "estimate",
+   "note": "市區一天，洞穴半天，城堡或萊德尼采再半天"
+  },
+  "aarhus": {
+   "min": 16,
+   "max": 24,
+   "basis": "guide",
+   "note": "市區兩天，樂高樂園或耶靈再加一天",
+   "url": "https://www.lonelyplanet.com/articles/guide-to-aarhus",
+   "title": "Lonely Planet: A first-time guide to Aarhus",
+   "checked": "2026-12-31"
+  },
+  "tangier": {
+   "min": 12,
+   "max": 16,
+   "basis": "official",
+   "note": "官方建議兩天；艾西拉或得土安再加一天",
+   "url": "https://www.visitmorocco.com/en/travel/tangier",
+   "title": "Visit Morocco: Tangier",
+   "checked": "2026-12-31"
+  },
+  "konya": {
+   "min": 14,
+   "max": 22,
+   "basis": "guide",
+   "note": "要去 Sille、加泰土丘或貝伊謝希爾，至少留兩到三天",
+   "url": "https://www.oggusto.com/seyahat/yurtici/konya-gezilecek-yerler",
+   "title": "Oggusto: Konya gezilecek yerler",
+   "checked": "2026-12-31"
+  },
+  "nhatrang": {
+   "min": 16,
+   "max": 24,
+   "basis": "guide",
+   "note": "兩到三天：一天看市區，其餘給海灘、小島或泥漿溫泉",
+   "url": "https://localvietnam.com/khanh-hoa/nha-trang/nha-trang-best-things-to-do-travel-guide/",
+   "title": "Local Vietnam: Nha Trang travel guide",
+   "checked": "2026-12-31"
   }
  },
  "sights": {

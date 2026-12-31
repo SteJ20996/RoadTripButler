@@ -1,11 +1,12 @@
 {
- "note": "Stops asked for one at a time after the four batches: Long Island, New York; and the Alaska Highway, the Yukon, the Lynn Canal, El Paso, Ciudad Juárez and Thunder Bay, for the year-long loop of North America; five stops on the G318, for the road from Chengdu to Lhasa; four sights people looked for in vain: Stonehenge, Ephesus, Pamukkale and Boracay. The pins of those four stand where the car or the boat stops, from Wikivoyage and English Heritage; and sixteen large cities, from Frankfurt to São Paulo, whose pins stand in the old or central quarter; sixteen more, from San Antonio to Surabaya, and sixteen more, from Raleigh to Bandung, are placed the same way. Positions come from Wikidata (CC0); the safety score is worked out in tools/add_stops.mjs. See README.",
+ "note": "Stops asked for one at a time after the four batches: Long Island, New York; and the Alaska Highway, the Yukon, the Lynn Canal, El Paso, Ciudad Juárez and Thunder Bay, for the year-long loop of North America; five stops on the G318, for the road from Chengdu to Lhasa; four sights people looked for in vain: Stonehenge, Ephesus, Pamukkale and Boracay. The pins of those four stand where the car or the boat stops, from Wikivoyage and English Heritage; and sixteen large cities, from Frankfurt to São Paulo, whose pins stand in the old or central quarter; sixteen more, from San Antonio to Surabaya, sixteen more, from Raleigh to Bandung, and sixteen more, from Buffalo to Nha Trang, are placed the same way. Positions come from Wikidata (CC0); the safety score is worked out in tools/add_stops.mjs. See README.",
  "checked": "2026-12-31",
  "overviews": {
   "all50": [],
   "all_na": [
    "CA-YT",
-   "MX-PUE"
+   "MX-PUE",
+   "MX-QRO"
   ],
   "alaska": [],
   "ea_all": [],
@@ -62,7 +63,19 @@
   "tirana",
   "alexandria",
   "rabat",
-  "bandung"
+  "bandung",
+  "cordobaar",
+  "thehague",
+  "newcastle",
+  "nantes",
+  "montpellier",
+  "basel",
+  "graz",
+  "brno",
+  "aarhus",
+  "tangier",
+  "konya",
+  "nhatrang"
  ],
  "stops": {
   "huntington": {
@@ -4259,6 +4272,872 @@
     {
      "title": "Wikivoyage: Bandung",
      "url": "https://en.wikivoyage.org/wiki/Bandung"
+    }
+   ]
+  },
+  "buffalony": {
+   "name": "水牛城 Buffalo",
+   "state": "NY",
+   "type": "city",
+   "lat": 42.8864,
+   "lon": -78.8784,
+   "summary": "伊利湖畔的建築城：萊特設計的馬丁之家、AKG 美術館、裝飾藝術風市政廳與河邊巨大穀倉，也是辣雞翅的老家，離尼加拉瀑布不到 30 公里",
+   "hours": "AKG 美術館與馬丁之家都是週二、週三休館；海軍公園冬天只開週六、週日",
+   "cutoff": "靠右行駛。冬天的湖效應大雪會讓郡政府下令禁止行車，出發前查公告；過和平橋去加拿大要帶護照，橋費 8 美元，不收現金",
+   "reserve": "馬丁之家導覽要先訂，常賣完；AKG 美術館可現場買票",
+   "resUrl": "https://martinhouse.org/tours/",
+   "truth": {
+    "badge": "週二週三都休館",
+    "fact": "馬丁之家 2027 年 1 月起停止導覽，2 月 12 日重開，票從 1 月 11 日開賣；湖邊的格雷克里夫一、二月也不開放。想看萊特的兩棟房子，請排三月以後"
+   },
+   "i18n": {
+    "ko": "버펄로",
+    "ja": "バッファロー",
+    "fr": "Buffalo",
+    "es": "Búfalo"
+   },
+   "sources": [
+    {
+     "title": "Buffalo AKG Art Museum: Hours & Admission",
+     "url": "https://buffaloakg.org/hours-admission"
+    },
+    {
+     "title": "Martin House: Site Hours",
+     "url": "https://martinhouse.org/visit/prepare/hours/"
+    },
+    {
+     "title": "Martin House: Tours",
+     "url": "https://martinhouse.org/tours/"
+    },
+    {
+     "title": "Buffalo Naval Park: Hours & Admission",
+     "url": "https://buffalonavalpark.org/visit/hours-admission/"
+    },
+    {
+     "title": "Peace Bridge: Toll Rates",
+     "url": "https://www.peacebridge.com/e-zpass/"
+    },
+    {
+     "title": "Graycliff: Tours",
+     "url": "https://experiencegraycliff.org/visit/tours/"
+    },
+    {
+     "title": "Wikipedia: Buffalo, New York",
+     "url": "https://en.wikipedia.org/wiki/Buffalo,_New_York"
+    }
+   ]
+  },
+  "virginiabeach": {
+   "name": "維吉尼亞海灘 Virginia Beach",
+   "state": "VA",
+   "type": "city",
+   "lat": 36.8508,
+   "lon": -75.9779,
+   "summary": "大西洋邊約 5 公里長的海濱步道與海神像、落羽松沼澤與水族館；隔壁諾福克有威斯康辛號戰艦與克萊斯勒美術館，過海灣大橋到小鎮開普查爾斯",
+   "hours": "克萊斯勒美術館與威斯康辛號戰艦都是週一休館；水族館每天 9:00 到 17:00",
+   "cutoff": "靠右行駛。往開普查爾斯的海灣大橋隧道單程 16 美元，5 月 15 日到 9 月 12 日的週五到週日 21 美元；諾福克兩條隧道另外拍車牌收費，走前先查",
+   "reserve": "水族館建議先上網訂票；克萊斯勒美術館免費、免預約",
+   "resUrl": "https://virginiaaquarium.com/admission-information",
+   "truth": {
+    "badge": "燈塔外國人進不去",
+    "fact": "亨利角燈塔在軍事基地裡，沒有美國軍方通行許可的外國人不准進去；美國人也要先買定時票、填安檢表並帶 REAL ID。想看海灣改去第一登陸州立公園"
+   },
+   "i18n": {
+    "ko": "버지니아비치",
+    "ja": "バージニアビーチ",
+    "fr": "Virginia Beach",
+    "es": "Virginia Beach"
+   },
+   "sources": [
+    {
+     "title": "Virginia Aquarium: Admission Information",
+     "url": "https://virginiaaquarium.com/admission-information"
+    },
+    {
+     "title": "Chrysler Museum of Art: Visit",
+     "url": "https://chrysler.org/visit/"
+    },
+    {
+     "title": "Nauticus: Hours & Tickets",
+     "url": "https://nauticus.org/visit/hours-tickets/"
+    },
+    {
+     "title": "Preservation Virginia: Cape Henry Lighthouse",
+     "url": "https://preservationvirginia.org/historic-sites/cape-henry-lighthouse/"
+    },
+    {
+     "title": "Chesapeake Bay Bridge-Tunnel: Tolls",
+     "url": "https://www.cbbt.com/tolls/"
+    },
+    {
+     "title": "Virginia State Parks: First Landing",
+     "url": "https://www.dcr.virginia.gov/state-parks/first-landing"
+    },
+    {
+     "title": "WorldAtlas: Bike the Virginia Beach Boardwalk's Three Miles of Monuments",
+     "url": "https://www.worldatlas.com/travel-stories/bike-the-virginia-beach-boardwalk-s-three-miles-of-monuments.html"
+    }
+   ]
+  },
+  "spokane": {
+   "name": "斯波坎 Spokane",
+   "state": "WA",
+   "type": "city",
+   "lat": 47.6588,
+   "lon": -117.426,
+   "summary": "市中心就有瀑布：河濱公園的吊橋、空中纜車與 1909 年旋轉木馬，加上曼尼托公園花園、西北藝術文化博物館；往南看帕盧斯麥田，往東到科達倫湖",
+   "hours": "西北藝術文化博物館週二到週日 10:00 到 17:00，週一休；聖約翰座堂平日 10:00 到 16:00 可參觀",
+   "cutoff": "靠右行駛。冬天會積雪，斯特普托孤峰的上山路冬天不養護；往科達倫的 I-90 有拓寬工程，愛達荷往西的休特休息站小客車關到 2029 年",
+   "reserve": "無需預約；夏天露營要先訂位",
+   "resUrl": "https://www.visitspokane.com/",
+   "truth": {
+    "badge": "州立公園要買證",
+    "fact": "華盛頓州立公園停車要有 Discover Pass，一天 10 美元、一年 45 美元（2026 年）。兩小時外的帕盧斯瀑布不准露營車與拖車進入，下到谷底的步道也永久關閉"
+   },
+   "i18n": {
+    "ko": "스포캔",
+    "ja": "スポケーン",
+    "fr": "Spokane",
+    "es": "Spokane"
+   },
+   "sources": [
+    {
+     "title": "Northwest Museum of Arts and Culture: Visit",
+     "url": "https://www.northwestmuseum.org/visit/plan-your-visit"
+    },
+    {
+     "title": "Visit Spokane: Riverfront Park",
+     "url": "https://www.visitspokane.com/things-to-do/outdoors/parks-gardens/riverfront-park/"
+    },
+    {
+     "title": "St. John's Cathedral: Visiting",
+     "url": "https://www.stjohns-cathedral.org/"
+    },
+    {
+     "title": "Washington State Parks: Steptoe Butte",
+     "url": "https://parks.wa.gov/find-parks/state-parks/steptoe-butte-state-park-heritage-site"
+    },
+    {
+     "title": "Washington State Parks: Palouse Falls",
+     "url": "https://parks.wa.gov/find-parks/state-parks/palouse-falls-state-park-heritage-site"
+    },
+    {
+     "title": "Idaho Transportation Department: Huetter Rest Area closure",
+     "url": "https://itd.idaho.gov/news/years-long-closure-of-westbound-huetter-rest-area-for-passenger-vehicles-for-i-90-construction-starts-tomorrow/"
+    },
+    {
+     "title": "Seattle Met: Spokane Guide (2026)",
+     "url": "https://www.seattlemet.com/travel-and-outdoors/day-road-trips/spokane-guide/"
+    }
+   ]
+  },
+  "queretaro": {
+   "name": "克雷塔羅 Querétaro",
+   "state": "MX-QRO",
+   "type": "city",
+   "lat": 20.5931,
+   "lon": -100.392,
+   "summary": "74 拱的石砌水道橋、巴洛克修道院與噴泉廣場，老城走路就能逛完；城外有埃爾塞里托金字塔、貝爾納爾巨岩與酒莊小鎮",
+   "hours": "大區博物館週二到週日 9:00 到 18:00，週一休；埃爾塞里托金字塔只在週三到週日 9:00 到 16:30 開放",
+   "cutoff": "靠右行駛。老城停車難，車放停車樓再走路。往墨西哥城的 57D 公路收 230 披索（2026 年 12 月），外地車牌平日 5:00 到 11:00 不准進墨西哥城",
+   "reserve": "無需預約；在貝爾納爾露營要先訂位付款",
+   "resUrl": "https://queretaro.travel/",
+   "truth": {
+    "badge": "外國人票價加倍",
+    "fact": "大區博物館 2026 年對外國人收 210 披索，墨西哥人 105 披索，週日免費只給本國人與居民；2027 年 1 月起調整票價，出發前先查"
+   },
+   "i18n": {
+    "ko": "케레타로",
+    "ja": "ケレタロ",
+    "fr": "Santiago de Querétaro",
+    "es": "Santiago de Querétaro"
+   },
+   "sources": [
+    {
+     "title": "Hay Festival Querétaro: Tourist attractions",
+     "url": "https://www.hayfestival.com/queretaro/tourist-attractions"
+    },
+    {
+     "title": "Organization of World Heritage Cities: Querétaro",
+     "url": "https://www.ovpm.org/city/queretaro-mexico/"
+    },
+    {
+     "title": "Wanderlog: Museo Regional de Querétaro",
+     "url": "https://wanderlog.com/place/details/201855"
+    },
+    {
+     "title": "adn Noticias: La pirámide de 30 metros a 7 km del centro (8/2026)",
+     "url": "https://www.adn40.mx/mexico/2026-08-03/la-piramide-de-30-metros-a-solo-7-km-del-centro-de-queretaro-la-entrada-es-gratuita/"
+    },
+    {
+     "title": "Chilango: Precios de entrada a museos y zonas arqueológicas 2026",
+     "url": "https://www.chilango.com/que-hacer/arte-y-cultura/precios-de-entrada-museos-cdmx-zonas-arqueologicas-del-pais-2026/"
+    },
+    {
+     "title": "Infobae: INAH anuncia nuevas tarifas en 2027 (12/2026)",
+     "url": "https://infobae.com/mexico/2026/12/25/inah-anuncia-nuevas-tarifas-para-museos-y-zonas-arqueologicas-en-2027"
+    },
+    {
+     "title": "N+: Costo caseta México-Querétaro (12/2026)",
+     "url": "https://www.nmas.com.mx/sociedad/costo-caseta-mexico-queretaro-nueva-tarifa-aumento-capufe-diciembre-2026/"
+    },
+    {
+     "title": "GOV.UK: Mexico travel advice, safety and security",
+     "url": "https://www.gov.uk/foreign-travel-advice/mexico/safety-and-security"
+    },
+    {
+     "title": "Avygeo: Dónde dormir en Querétaro",
+     "url": "https://www.avygeo.com/es/guide/america/mexico/47105-queretaro/donde-dormir"
+    }
+   ],
+   "advisory": {
+    "level": "parts",
+    "text": "英國勸阻非必要前往鄰州瓜納華托 45D 公路西南側，含塞拉亞；克雷塔羅不在內",
+    "url": "https://www.gov.uk/foreign-travel-advice/mexico",
+    "updated": "2026-11-24"
+   }
+  },
+  "cordobaar": {
+   "name": "科爾多瓦 Córdoba Argentina",
+   "state": "SA-AR",
+   "type": "city",
+   "lat": -31.4167,
+   "lon": -64.1833,
+   "summary": "阿根廷第二大城：世界遺產耶穌會街區、殖民時期主教座堂、新哥德式嘉布遣教堂、卡尼亞達石堤，還有古埃梅斯的週末市集與酒吧",
+   "hours": "大學歷史博物館平日 9:30 到 17:30、週六到 14:30，週日休；費雷拉宮等省立美術館週一休",
+   "cutoff": "靠右行駛。平日市中心部分街道限行，外地旅客可免費領通行貼紙；全國公路收費站 2027 年起不收現金，備好感應卡；夏天可到 35°C，暴雨後離溪邊遠一點",
+   "reserve": "嘉布遣教堂塔樓導覽先預約；神鷹峽谷先上網登記",
+   "resUrl": "https://turismo.cordoba.gob.ar/",
+   "truth": {
+    "badge": "免費通行貼紙",
+    "fact": "開車來的外地旅客，帶證件與行照到旅遊服務中心就能免費領貼紙，6 天內可開進市中心限行街道，另有 1 天免費停車"
+   },
+   "i18n": {
+    "ko": "코르도바",
+    "ja": "コルドバ",
+    "fr": "Córdoba",
+    "es": "Córdoba"
+   },
+   "sources": [
+    {
+     "title": "Turismo Córdoba Capital: Museos y espacios culturales",
+     "url": "https://turismo.cordoba.gob.ar/museos/"
+    },
+    {
+     "title": "Museo Histórico UNC",
+     "url": "https://www.museohistorico.unc.edu.ar/"
+    },
+    {
+     "title": "Turismo Córdoba Capital: Obleas Libre Tránsito para Turistas",
+     "url": "https://turismo.cordoba.gob.ar/obleas-libre-transito-para-turistas/"
+    },
+    {
+     "title": "Turismo Córdoba Capital: Datos útiles (2026)",
+     "url": "https://turismo.cordoba.gob.ar/wp-content/uploads/2026/07/DATOS-UTILES-CIUDAD-DE-CORDOBA.pdf"
+    },
+    {
+     "title": "Visit Argentina: Turismo religioso en Córdoba",
+     "url": "https://www.argentina.travel/novedades/turismo-religioso-en-cordoba-itinerario-de-un-dia-para-quienes-viajan-a-la-misa-del-papa-leon-xiv"
+    },
+    {
+     "title": "Ámbito: Peajes sin efectivo desde enero",
+     "url": "https://www.ambito.com/informacion-general/peajes-efectivo-que-rutas-y-autopistas-dejaran-aceptar-pagos-efectivo-enero-n6360605"
+    },
+    {
+     "title": "Wikipedia: Córdoba, Argentina",
+     "url": "https://en.wikipedia.org/wiki/C%C3%B3rdoba,_Argentina"
+    }
+   ]
+  },
+  "thehague": {
+   "name": "海牙 The Hague",
+   "state": "EU-NL",
+   "type": "city",
+   "lat": 52.0799,
+   "lon": 4.3113,
+   "summary": "維梅爾的《戴珍珠耳環的少女》在莫瑞泰斯美術館，還有艾雪的視錯覺版畫、蒙德里安、360 度海景畫、和平宮與斯海弗寧恩海灘",
+   "hours": "莫瑞泰斯美術館週一 13:00 到 18:00，其他天 10:00 到 18:00；艾雪、全景畫、汽車與市立美術館週一休",
+   "cutoff": "靠右行駛。市中心限車又貴，車停城邊的 P+R 再搭電車；熱天海灘附近早上就塞滿，早點到；老舊柴油車不能進中心",
+   "reserve": "莫瑞泰斯美術館先上網買時段票；和平宮導覽約兩週前開放訂位",
+   "resUrl": "https://www.mauritshuis.nl/en/visit/",
+   "truth": {
+    "badge": "騎士廳整修中",
+    "fact": "國會所在的內廷和騎士廳正在大整修，預計 2031 年夏天才能再走進去；現在只能隔著霍夫池看外觀和工地"
+   },
+   "i18n": {
+    "ko": "헤이그",
+    "ja": "デン・ハーグ",
+    "fr": "La Haye",
+    "es": "La Haya"
+   },
+   "sources": [
+    {
+     "title": "Mauritshuis: Visit",
+     "url": "https://www.mauritshuis.nl/en/visit/"
+    },
+    {
+     "title": "Escher in The Palace: Plan your visit",
+     "url": "https://www.escherinhetpaleis.nl/en/visit"
+    },
+    {
+     "title": "Rijksoverheid: Bezoekers wandelen in zomer 2031 weer over het Binnenhof",
+     "url": "https://www.rijksoverheid.nl/actueel/nieuws/2025/11/17/bezoekers-wandelen-in-zomer-2031-weer-over-het-binnenhof"
+    },
+    {
+     "title": "Gemeenteblad 2026, 126700: milieuzones Den Haag",
+     "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-126700.html"
+    },
+    {
+     "title": "HTM: Fares 2027",
+     "url": "https://www.htm.nl/en/tickets-and-subscriptions/products-rates/"
+    },
+    {
+     "title": "ANWB: Parkeren in Den Haag",
+     "url": "https://www.anwb.nl/verkeer/nederland/parkeren/goedkoop-of-gratis-parkeren-in-denhaag"
+    },
+    {
+     "title": "Wikipedia: The Hague",
+     "url": "https://en.wikipedia.org/wiki/The_Hague"
+    }
+   ]
+  },
+  "newcastle": {
+   "name": "紐卡索 Newcastle upon Tyne",
+   "state": "EU-UK",
+   "type": "city",
+   "lat": 54.9714,
+   "lon": -1.6107,
+   "summary": "泰恩河上七座橋、會傾斜的千禧橋、城堡屋頂的視野、1835 年的室內市場與喬治亞街屋；北方天使、杜倫大教堂與哈德良長城都不遠",
+   "hours": "格蘭傑市場週一到週六 9:00 到 17:30；BALTIC 藝術中心週三到週日 10:00 到 18:00；大北方博物館每天開",
+   "cutoff": "靠左行駛。過泰恩隧道每次 2.60 英鎊，現場沒有收費亭，隔天午夜前要上網付清，漏付會收罰單；泰恩橋整修到 2028 年，容易塞；足球比賽日避開市中心",
+   "reserve": "大多不必訂；哈德良長城的要塞先上網買票，最多省 15%",
+   "resUrl": "https://newcastlegateshead.com/",
+   "truth": {
+    "badge": "隧道費隔天前付",
+    "fact": "泰恩橋正在大整修：2027 年年初起輪到主拱，會搭起大片鷹架，預計 2028 年秋天、滿 100 歲前完工。拍橋改找旁邊的千禧橋"
+   },
+   "i18n": {
+    "ko": "뉴캐슬어폰타인",
+    "ja": "ニューカッスル・アポン・タイン",
+    "fr": "Newcastle upon Tyne",
+    "es": "Newcastle upon Tyne"
+   },
+   "sources": [
+    {
+     "title": "NewcastleGateshead: Quayside",
+     "url": "https://newcastlegateshead.com/explore/quayside"
+    },
+    {
+     "title": "NewcastleGateshead: Gateshead Millennium Bridge",
+     "url": "https://newcastlegateshead.com/business-directory/things-to-do/gateshead-millennium-bridge"
+    },
+    {
+     "title": "Newcastle City Council: Grainger Market",
+     "url": "https://www.newcastle.gov.uk/services/grainger-market-0"
+    },
+    {
+     "title": "Baltic Centre for Contemporary Art: Visit",
+     "url": "https://baltic.art/experience-your-baltic/"
+    },
+    {
+     "title": "Tyne Tunnels (TT2): Toll prices",
+     "url": "https://www.tt2.co.uk/toll-information/toll-prices/"
+    },
+    {
+     "title": "Newcastle City Council: Tyne Bridge closures as major milestone approaches",
+     "url": "https://new.newcastle.gov.uk/news/2026/tyne-bridge-closures-major-milestone-approaches"
+    },
+    {
+     "title": "Great North Museum: Hancock",
+     "url": "https://www.northeastmuseums.org.uk/greatnorthmuseum"
+    }
+   ]
+  },
+  "nantes": {
+   "name": "南特 Nantes",
+   "state": "EU-FR",
+   "type": "city",
+   "lat": 47.216,
+   "lon": -1.55,
+   "summary": "會走路的巨型機械象、布列塔尼公爵城堡、19 世紀的波默雷拱廊、美術館與植物園；搭渡輪到彩色漁村，開車去克里松城堡與狂人國",
+   "hours": "城堡博物館 10:00 到 18:00，週一休；美術館 11:00 到 19:00，週二休；盛夏時城堡天天開",
+   "cutoff": "靠右行駛。市中心多是行人徒步區，把車停外圍的 P+R 換電車最省事。往機械島的安妮布列塔尼橋施工到 2027 年底，夏天鋪軌時會暫時封閉，開車要繞別的橋",
+   "reserve": "機械島的遊覽與狂人國先上網訂；城堡與市場不必訂",
+   "resUrl": "https://www.levoyageanantes.fr/en/",
+   "truth": {
+    "badge": "週末電車免費",
+    "fact": "週六和週日，全城的電車、公車和渡輪都免費，有柵欄的 P+R 停車場也免費，出場前要先驗過票；只有機場專車照收錢"
+   },
+   "i18n": {
+    "ko": "낭트",
+    "ja": "ナント",
+    "fr": "Nantes",
+    "es": "Nantes"
+   },
+   "sources": [
+    {
+     "title": "Le Voyage à Nantes: Machines de l'île",
+     "url": "https://www.levoyageanantes.fr/en/to-do/machines-de-lile/"
+    },
+    {
+     "title": "Château des ducs de Bretagne: Opening times",
+     "url": "https://www.chateaunantes.fr/en/practical-information/opening-times-and-access/"
+    },
+    {
+     "title": "Le Voyage à Nantes: Musée d'arts de Nantes",
+     "url": "https://www.levoyageanantes.fr/en/places/nantes-arts-museum/"
+    },
+    {
+     "title": "Le Voyage à Nantes: Passage Pommeraye",
+     "url": "https://www.levoyageanantes.fr/en/places/passage-pommeraye/"
+    },
+    {
+     "title": "Nantes Métropole: Pont Anne-de-Bretagne, les prochaines étapes du chantier",
+     "url": "https://metropole.nantes.fr/actualites/pont-anne-de-bretagne-quelles-sont-les-prochaines-etapes-du-chantier"
+    },
+    {
+     "title": "Nantes Métropole: Se déplacer et stationner à Nantes la nuit",
+     "url": "https://metropole.nantes.fr/actualites/nos-bons-plans-pour-se-deplacer-et-stationner-a-nantes-la-nuit"
+    },
+    {
+     "title": "Naolib: Parkings-relais (P+R), tarifs",
+     "url": "https://naolib.fr/fr/tarifs/parkings-relais-pr"
+    },
+    {
+     "title": "Nantes Métropole: Les incontournables du patrimoine nantais",
+     "url": "https://metropole.nantes.fr/que-faire-a-nantes/les-incontournables-du-patrimoine-nantais"
+    }
+   ]
+  },
+  "montpellier": {
+   "name": "蒙彼利埃 Montpellier",
+   "state": "EU-FR",
+   "type": "city",
+   "lat": 43.6112,
+   "lon": 3.8767,
+   "summary": "中世紀老城「盾徽區」、喜劇廣場、法布爾美術館、佩魯長廊與水道橋，加上波菲爾設計的安提岡新古典社區，離地中海約 11 公里",
+   "hours": "法布爾美術館週二到週日上午 11 點到下午 6 點，週一休館；植物園中午 12 點開門，週一也不開",
+   "cutoff": "靠右開車。老城是大片徒步區，沒有通行證開進去會被罰，把車留在外圍的 P+tram 停車場換電車。七、八月悶熱，週六市中心可能有抗議封街",
+   "reserve": "美術館現場買票即可；餐廳建議先訂位",
+   "resUrl": "https://www.montpellier-france.com/",
+   "truth": {
+    "badge": "免費電車不含遊客",
+    "fact": "公車電車免費只限持證的大都會區居民，遊客照樣要買票。動物園從 2026 年 8 月 1 日起整修 29 個月，全面關閉"
+   },
+   "i18n": {
+    "ko": "몽펠리에",
+    "ja": "モンペリエ",
+    "fr": "Montpellier",
+    "es": "Montpellier"
+   },
+   "sources": [
+    {
+     "title": "Musée Fabre: Informations pratiques",
+     "url": "https://museefabre.fr/informations-pratiques"
+    },
+    {
+     "title": "Université de Montpellier: Jardin des plantes",
+     "url": "https://www.umontpellier.fr/universite/patrimoine/jardin-des-plantes"
+    },
+    {
+     "title": "Montpellier Tourism: Top 10 tips for a successful stay",
+     "url": "https://www.montpellier-france.com/discover/a-thousand-years-of-history/visit/top-10-tips-for-a-successful-stay/"
+    },
+    {
+     "title": "Ville de Montpellier: Getting around for free, the Free Pass",
+     "url": "https://www.montpellier.fr/en/daily-life/living-here/get-around/get-around-in-common-transportation/get-around-for-free"
+    },
+    {
+     "title": "Zoo de Montpellier",
+     "url": "https://zoo.montpellier.fr/"
+    },
+    {
+     "title": "Ville de Montpellier: Les aires piétonnes de Montpellier",
+     "url": "https://www.montpellier.fr/en/life-daily/living-here/emergencies-security-and-prevention/securing-the-public-way/les-aires-pietonnes-de-montpellier"
+    }
+   ]
+  },
+  "basel": {
+   "name": "巴塞爾 Basel",
+   "state": "EU-CH",
+   "type": "city",
+   "lat": 47.5581,
+   "lon": 7.5878,
+   "summary": "紅砂岩大教堂與萊茵河觀景台、紅色市政廳、巴塞爾美術館、丁格利博物館、貝耶勒基金會，近郊還有維特拉設計博物館與古羅馬城奧古斯塔勞里卡",
+   "hours": "巴塞爾美術館週一休館，週三開到晚上 8 點；丁格利博物館也是週一休館，週四開到晚上 9 點",
+   "cutoff": "靠右開車。上瑞士高速公路前要有年票，40 瑞士法郎，沒有就罰 200 瑞士法郎。老城核心禁行汽車，停好車改搭電車或走路最省事。德國、法國就在隔壁，過境帶護照",
+   "reserve": "貝耶勒基金會建議先在網路買票；六月巴塞爾藝術展期間旅館要早訂",
+   "resUrl": "https://www.fondationbeyeler.ch/en/visit",
+   "truth": {
+    "badge": "住旅館送電車票",
+    "fact": "在巴塞爾城市州過夜的旅客免費拿到 Basel Card，整段住宿期間大眾運輸免費，博物館與動物園優惠 25%，當天來回的人買不到"
+   },
+   "i18n": {
+    "ko": "바젤",
+    "ja": "バーゼル",
+    "fr": "Bâle",
+    "es": "Basilea"
+   },
+   "sources": [
+    {
+     "title": "Kunstmuseum Basel: Plan your visit",
+     "url": "https://kunstmuseumbasel.ch/en/visit/plan-your-visit"
+    },
+    {
+     "title": "Museum Tinguely",
+     "url": "https://www.tinguely.ch/en.html"
+    },
+    {
+     "title": "Fondation Beyeler: Opening hours",
+     "url": "https://www.fondationbeyeler.ch/en/visit/opening-hours"
+    },
+    {
+     "title": "ch.ch: Motorway vignette 2027",
+     "url": "https://www.ch.ch/en/vehicles-and-traffic/cars-and-other-vehicles/motorway-vignette/"
+    },
+    {
+     "title": "basel.com: Basel Card",
+     "url": "https://www.basel.com/en/visit-basel/plan-your-trip/baselcard"
+    },
+    {
+     "title": "basel.com: Sights and museums",
+     "url": "https://www.basel.com/en/visit-basel/experience-basel/sights-museums"
+    }
+   ]
+  },
+  "graz": {
+   "name": "格拉茲 Graz",
+   "state": "EU-AT",
+   "type": "city",
+   "lat": 47.0707,
+   "lon": 15.4386,
+   "summary": "城堡山與鐘樓、紅瓦屋頂的世界遺產老城、30,000 多件兵器的軍械庫、像藍色外星生物的美術館，郊區有艾根貝格宮與它的 24 間華麗廳室",
+   "hours": "軍械庫、美術館週二到週日開放，週一休館；艾根貝格宮廳室 2027 年 3 月 20 日才重新開放",
+   "cutoff": "靠右開車，上奧地利高速公路前先買電子通行證。老城多是徒步區，路邊停車最多 3 小時，平日收費到晚上 8 點，把車停在外圍的 P+R 換電車最輕鬆",
+   "reserve": "艾根貝格宮廳室只能跟導覽，先線上選時段；巧克力工廠週六要預約",
+   "resUrl": "https://www.museum-joanneum.at/en/tickets",
+   "truth": {
+    "badge": "冬天兵器庫只能跟團",
+    "fact": "軍械庫冬天不能自己逛：2027 年 3 月 19 日以前，除了少數日子都要跟導覽進去，英文場通常是 12:30"
+   },
+   "i18n": {
+    "ko": "그라츠",
+    "ja": "グラーツ",
+    "fr": "Graz",
+    "es": "Graz"
+   },
+   "sources": [
+    {
+     "title": "Universalmuseum Joanneum: Styrian Armoury",
+     "url": "https://www.museum-joanneum.at/en/styrian-armoury"
+    },
+    {
+     "title": "Universalmuseum Joanneum: Schloss Eggenberg",
+     "url": "https://www.museum-joanneum.at/en/palace-and-gardens-schloss-eggenberg"
+    },
+    {
+     "title": "Kunsthaus Graz: Admission and opening hours",
+     "url": "https://www.museum-joanneum.at/en/kunsthaus-graz/your-visit/admission"
+    },
+    {
+     "title": "Graz Tourism: Top 10 sights",
+     "url": "https://www.graztourismus.at/en/sightseeing-culture/sights/top-10-sights"
+    },
+    {
+     "title": "Graz Tourism: Parking in and around Graz",
+     "url": "https://www.graztourismus.at/en/getting-there-and-public-transport/parking-in-graz"
+    },
+    {
+     "title": "European Consumer Centre Germany: Tolls and vignettes in Austria",
+     "url": "https://www.evz.de/en/topics/transport/car/fines-abroad/vignettes-austria/"
+    }
+   ]
+  },
+  "brno": {
+   "name": "布爾諾 Brno",
+   "state": "EU-CZ",
+   "type": "city",
+   "lat": 49.1951,
+   "lon": 16.6068,
+   "summary": "密斯的現代主義別墅、山頂城堡底下的地牢、藏著五萬副遺骨的納骨堂與磚造地下水庫，城外還有能坐船的鐘乳石洞和拿破崙戰場",
+   "hours": "圖根哈特別墅 9:00 到 17:00，週一休；納骨堂與地下水庫也是週一休；動物園每天開",
+   "cutoff": "靠右開車，上捷克高速公路前先買電子通行證。老城 A 區外來車不能進，把車停在 P+R，轉大眾運輸進城",
+   "reserve": "圖根哈特別墅門票一開賣常常幾分鐘就賣完，先訂；普恩克瓦洞穴也要訂",
+   "resUrl": "https://www.vilatugendhat.cz/en/tour-and-tickets/",
+   "truth": {
+    "badge": "別墅門票要早訂",
+    "fact": "1645 年瑞典軍說中午前攻不下就撤兵，傳說守軍把主教座堂的午鐘提早一小時敲響，騙走了敵人"
+   },
+   "i18n": {
+    "ko": "브르노",
+    "ja": "ブルノ",
+    "fr": "Brno",
+    "es": "Brno"
+   },
+   "sources": [
+    {
+     "title": "Villa Tugendhat: Tours and tickets",
+     "url": "https://www.vilatugendhat.cz/en/tour-and-tickets/"
+    },
+    {
+     "title": "VisitCzechia: Brno",
+     "url": "https://www.visitczechia.com/en-us/things-to-do/places/landmarks/cities/t-brno"
+    },
+    {
+     "title": "The Week: A long weekend in Brno (June 2026)",
+     "url": "https://theweek.com/culture-life/travel/escape-the-crowds-with-a-long-weekend-in-brno"
+    },
+    {
+     "title": "Autotrip.cz: Parking in Brno, zones, prices and P+R 2026",
+     "url": "https://autotrip.cz/parkovani-v-brne/"
+    },
+    {
+     "title": "Zoo Brno: Opening hours",
+     "url": "https://www.zoobrno.cz/oteviraci-doba"
+    },
+    {
+     "title": "Seznam Zprávy: The underground of Brno",
+     "url": "https://www.seznamzpravy.cz/clanek/magazin-cestovani-brnenske-podzemi-277432"
+    }
+   ]
+  },
+  "aarhus": {
+   "name": "奧胡斯 Aarhus",
+   "state": "EU-DK",
+   "type": "city",
+   "lat": 56.1567,
+   "lon": 10.2108,
+   "summary": "丹麥第二大城：ARoS 屋頂的彩虹環形步道、把百年老屋搬來重建的老城露天博物館、莫斯高的泥炭沼古屍，還有拉丁區石板巷與港邊的冰山公寓",
+   "hours": "ARoS 到 2027 年 5 月底週一休館，六月到九月天天開；老城露天博物館全年天天開",
+   "cutoff": "靠右開車。市中心街邊停車週一到週六早上 8 點收到晚上 11 點，柴油車要符合環保區規定；從哥本哈根開來要過收費的大貝爾特橋，小客車單程刷卡 235 丹麥克朗（2026 年）",
+   "reserve": "老城露天博物館先在網上買票，免排隊",
+   "resUrl": "https://www.dengamleby.dk/en/plan-your-visit/tickets-and-opening-hours/",
+   "truth": {
+    "badge": "未滿 18 歲免費",
+    "fact": "三座大館 ARoS、莫斯高與老城露天博物館，未滿 18 歲都免費，全家同行差很多；莫斯高的草皮屋頂不買票也能走上去看海灣"
+   },
+   "i18n": {
+    "ko": "오르후스",
+    "ja": "オーフス",
+    "fr": "Aarhus",
+    "es": "Aarhus"
+   },
+   "sources": [
+    {
+     "title": "ARoS: Practical information",
+     "url": "https://www.aros.dk/en/practical/"
+    },
+    {
+     "title": "Den Gamle By: Tickets and opening hours",
+     "url": "https://www.dengamleby.dk/en/plan-your-visit/tickets-and-opening-hours/"
+    },
+    {
+     "title": "Moesgaard: Opening hours and information",
+     "url": "https://www.moesgaardmuseum.dk/en/visit-us/opening-hours-and-information"
+    },
+    {
+     "title": "Moesgaard: Tickets and annual pass",
+     "url": "https://www.moesgaardmuseum.dk/en/visit-us/tickets-and-annual-pass"
+    },
+    {
+     "title": "Aarhus Kommune: Priser og betaling",
+     "url": "https://aarhus.dk/borger/trafik-og-parkering/parkering/parkering-i-aarhus/priser-og-betaling"
+    },
+    {
+     "title": "Miljoezoner.dk: Low emission zones in Denmark",
+     "url": "https://www.miljoezoner.dk/en"
+    },
+    {
+     "title": "Storebælt: Prices",
+     "url": "https://storebaelt.dk/en/prices/"
+    },
+    {
+     "title": "Moesgaard: Building and landscape",
+     "url": "https://www.moesgaardmuseum.dk/en/visit-us/building-and-landscape"
+    }
+   ]
+  },
+  "tangier": {
+   "name": "丹吉爾 Tangier",
+   "state": "MEA-MA",
+   "type": "city",
+   "lat": 35.7847,
+   "lon": -5.813,
+   "summary": "直布羅陀海峽邊的白色老城：山頂的卡斯巴宮殿博物館、大索科與小索科廣場、懸崖上的 Hafa 茶座，城外還有斯帕特爾角燈塔與赫丘力士洞窟",
+   "hours": "卡斯巴博物館與哈里斯別墅 10:00 到 18:00，週二休館；美國公使館天天 10:00 開",
+   "cutoff": "靠右開車，酒後一滴都不能開，夜間行車危險。卡斯巴裡面車開不進去，車停老城外再走上坡；從西班牙塔里法搭船約 1 小時，直接停在市區港口",
+   "reserve": "博物館無需預約；開車上渡輪要先訂位",
+   "resUrl": "https://www.visitmorocco.com/en/travel/tangier",
+   "truth": {
+    "badge": "港口有兩個",
+    "fact": "船票先看清楚港口：塔里法的船停市區的 Tanger Ville，阿爾赫西拉斯的船停 Tanger Med，在城東約 45 公里外"
+   },
+   "i18n": {
+    "ko": "탕헤르",
+    "ja": "タンジェ",
+    "fr": "Tanger",
+    "es": "Tánger"
+   },
+   "sources": [
+    {
+     "title": "Fondation Nationale des Musées: Musée de la Kasbah",
+     "url": "https://www.fnm.ma/museums/28"
+    },
+    {
+     "title": "Fondation Nationale des Musées: Villa Harris",
+     "url": "https://www.fnm.ma/museums/32"
+    },
+    {
+     "title": "Tangier American Legation: Visitor info",
+     "url": "https://legation.org/infovisitor"
+    },
+    {
+     "title": "GOV.UK: Morocco travel advice, safety and security",
+     "url": "https://www.gov.uk/foreign-travel-advice/morocco/safety-and-security"
+    },
+    {
+     "title": "Ferryhopper: Ferries from Spain to Morocco 2026",
+     "url": "https://www.ferryhopper.com/en/blog/ferry-news/spain-morocco-ferry-routes-2026"
+    },
+    {
+     "title": "Avygeo: Where to stay in Tangier",
+     "url": "https://www.avygeo.com/en/guide/africa/morocco/52505-tangier/where-to-stay"
+    },
+    {
+     "title": "Visit Morocco: Tangier",
+     "url": "https://www.visitmorocco.com/en/travel/tangier"
+    },
+    {
+     "title": "Cap Spartel Lighthouse: Schedule and prices",
+     "url": "https://www.lecapspartel.com/en/horaire-et-tarifs"
+    }
+   ]
+  },
+  "konya": {
+   "name": "孔亞 Konya",
+   "state": "MEA-TR",
+   "type": "city",
+   "lat": 37.8713,
+   "lon": 32.5046,
+   "summary": "塞爾柱王朝的舊都：青綠圓頂下的梅夫拉納聖陵、旋轉舞儀式、卡拉泰彩瓷博物館與老市集，城外有石頭村 Sille 和 9,000 年前的加泰土丘",
+   "hours": "梅夫拉納博物館與加泰土丘天天 09:00 開，冬季到 17:00；Sille 的博物館週一休館",
+   "cutoff": "靠右開車。2025 年尖峰時段市區平均時速約 26 公里，把車停在老市集旁再走路。往安塔利亞要翻山，四月都可能下雪，帶雪鏈或裝冬季胎",
+   "reserve": "博物館無需預約；週六晚上的旋轉舞儀式先買票",
+   "resUrl": "https://muze.gov.tr/muze-detay?SectionId=MEV01&DistId=MEV",
+   "truth": {
+    "badge": "兩座館關閉",
+    "fact": "旅遊書常寫的考古博物館，官網標示關閉；İnce Minare 石雕館 2024 年 10 月起整修，沒查到重開消息。塞爾柱文物改看卡拉泰彩瓷館"
+   },
+   "i18n": {
+    "ko": "코니아",
+    "ja": "コンヤ",
+    "fr": "Konya",
+    "es": "Konya"
+   },
+   "sources": [
+    {
+     "title": "Ministry of Culture and Tourism: Mevlana Museum",
+     "url": "https://muze.gov.tr/muze-detay?SectionId=MEV01&DistId=MEV"
+    },
+    {
+     "title": "Ministry of Culture and Tourism: Çatalhöyük Archaeological Site",
+     "url": "https://muze.gov.tr/muze-detay?SectionId=KCO01&DistId=MRK"
+    },
+    {
+     "title": "Ministry of Culture and Tourism: Konya Archaeological Museum",
+     "url": "https://muze.gov.tr/muze-detay?SectionId=KAM01&DistId=MRK"
+    },
+    {
+     "title": "Turkish Museums: Konya Karatay Tile Works Museum",
+     "url": "https://turkishmuseums.com/museum/detail/2128-konya-karatay-tile-works-museum/2128/4"
+    },
+    {
+     "title": "Haberler.com / AA: İnce Minareli Medrese'nin restorasyonu başladı (October 15, 2024)",
+     "url": "https://www.haberler.com/guncel/ince-minareli-medrese-nin-restorasyonu-basladi-17931586-haberi/"
+    },
+    {
+     "title": "The Konya News: Discover Sille's three museums (May 4, 2026)",
+     "url": "https://www.thekonyanews.com/2026/05/04/art/discover-silles-three-museums.html"
+    },
+    {
+     "title": "TomTom Traffic Index: Konya 2025",
+     "url": "https://www.tomtom.com/traffic-index/city/konya"
+    },
+    {
+     "title": "Alanya-Go: Snow surprise on the Alanya-Konya road",
+     "url": "https://www.alanya-go.com/en/news/3311-a-challenge-awaits-those-returning-from-vacation-snow-surprise-on-the-alanya-konya-road"
+    },
+    {
+     "title": "Pixidia: Seb-i Arus Konya 2026",
+     "url": "https://pixidia.com/en/seb-i-arus-konya-2026-whirling-dervishes/"
+    }
+   ]
+  },
+  "nhatrang": {
+   "name": "芽莊 Nha Trang",
+   "state": "SEA-VN",
+   "type": "city",
+   "lat": 12.2451,
+   "lon": 109.1943,
+   "summary": "海灣邊的沙灘城市：磚紅色的婆那加占婆塔、鐘嶼的疊石、山頂的白色大佛和山丘大教堂，還有越過海面的纜車與泥漿溫泉",
+   "hours": "旅遊局網站：婆那加占婆塔 06:00 到 17:30，隆山寺 07:00 到 17:30，海洋學博物館 07:30 到 17:00",
+   "cutoff": "靠右開車，喝了酒一滴都不能開。九到十二月是雨季，街道會淹水；往大叻的 Khánh Lê山路常落石，雨季 18:00 到 05:00 封閉，請白天走",
+   "reserve": "多半不用預約；泥漿溫泉在現場買票，比訂票平台便宜",
+   "resUrl": "https://dulichso.khanhhoa.gov.vn/",
+   "truth": {
+    "badge": "秋冬浪大",
+    "fact": "2025 年 10 月海浪高達 2 公尺，好幾名遊客被救起。立了禁泳牌的地方和浮標外面都不准游泳；想下水，一到八月天氣最好"
+   },
+   "i18n": {
+    "ko": "냐짱",
+    "ja": "ニャチャン",
+    "fr": "Nha Trang",
+    "es": "Nha Trang"
+   },
+   "sources": [
+    {
+     "title": "Khánh Hòa tourism portal: Tháp Bà Po Nagar",
+     "url": "https://dulichso.khanhhoa.gov.vn/article/thap-ba-po-nagar-77f"
+    },
+    {
+     "title": "Khánh Hòa tourism portal: Chùa Long Sơn",
+     "url": "https://dulichso.khanhhoa.gov.vn/article/chua-long-son-b4e"
+    },
+    {
+     "title": "Khánh Hòa tourism portal: Viện Hải dương học",
+     "url": "https://dulichso.khanhhoa.gov.vn/article/vien-hai-duong-hoc-bb4"
+    },
+    {
+     "title": "Vietnam Tourism: Nha Trang",
+     "url": "https://vietnam.travel/place-to-go/south-central-coast-central-highlands/nha-trang/"
+    },
+    {
+     "title": "Tuoi Tre News: Near-drownings off Nha Trang (October 28, 2025)",
+     "url": "https://news.tuoitre.vn/tourists-ignore-warnings-as-several-near-drownings-reported-off-vietnams-nha-trang-coast-10325102812235959.htm"
+    },
+    {
+     "title": "SGGP: 10 hành vi bị cấm tại công viên bờ biển Nha Trang (March 26, 2025)",
+     "url": "https://www.sggp.org.vn/10-hanh-vi-bi-cam-tai-cong-vien-bo-bien-nha-trang-post787722.html"
+    },
+    {
+     "title": "Tien Phong: Khánh Hòa cấm các phương tiện qua đèo Khánh Lê vào ban đêm (November 11, 2026)",
+     "url": "https://tienphong.vn/khanh-hoa-cam-cac-phuong-tien-di-qua-deo-khanh-le-vao-ban-dem-post1893466.tpo"
+    },
+    {
+     "title": "VnExpress: Nỗi lo đá rơi trên cung đèo nối Nha Trang - Đà Lạt (December 25, 2026)",
+     "url": "https://vnexpress.net/noi-lo-da-roi-tren-cung-deo-noi-nha-trang-da-lat-5159722.html"
+    },
+    {
+     "title": "VnExpress International: Floods inundate Nha Trang and Quy Nhon",
+     "url": "https://e.vnexpress.net/photo/environment/floods-inundate-vietnams-tourist-cities-nha-trang-and-quy-nhon-after-heavy-rain-5150034.html"
+    },
+    {
+     "title": "Tuoi Tre News: Zero tolerance for drink-driving (January 7, 2026)",
+     "url": "https://news.tuoitre.vn/vietnam-deputy-pm-urges-zero-tolerance-for-drink-driving-calls-it-a-crime-103260107165923761.htm"
+    },
+    {
+     "title": "Local Vietnam: Best mud baths in Nha Trang",
+     "url": "https://localvietnam.com/khanh-hoa/nha-trang/best-mud-bath-nha-trang/"
     }
    ]
   }

@@ -1,4 +1,5 @@
 # stop|ISO 3166-2|region|wider region; from Natural Earth admin 1 (public domain), tools/admin1.py
+aarhus|DK-82|Central Denmark|
 abashiri|JP-01|Hokkaidō|
 abeltasman|NZ-TAS|Tasman|
 abisko|SE-BD|Norrbotten|
@@ -76,6 +77,7 @@ barcelona|ES-B|Barcelona|Cataluña
 bariloche|AR-R|Río Negro|
 bari|IT-BA|Bari|Apulia
 barossa|AU-SA|South Australia|
+basel|CH-BS|Basel-Stadt|
 bath|GB-BAS|Bath and North East Somerset|England
 baxoi|CN-XZ|Tibet|
 baxter|US-ME|Maine|
@@ -127,6 +129,7 @@ bozhou|CN-AH|Anhui|
 bratislava|SK-BL|Bratislava|
 bright|AU-VIC|Victoria|
 brisbane|AU-QLD|Queensland|
+brno|CZ-JM|South Moravian|
 brokenhill|AU-NSW|New South Wales|
 bromo|ID-JI|East Java|
 broome|AU-WA|Western Australia|
@@ -138,6 +141,7 @@ bryce|US-UT|Utah|
 bucharest|RO-B|Bucharest|
 budapest|HU-BU|Budapest|
 buenosaires|AR-C|Buenos Aires|
+buffalony|US-NY|New York|
 buffalo|US-NY|New York|
 busan|KR-26|Busan|
 buyeo|KR-44|South Chungcheong|
@@ -217,6 +221,7 @@ congaree|US-SC|South Carolina|
 cooberpedy|AU-SA|South Australia|
 copenhagen|DK-84|Denmark|
 cordoba_es|ES-CO|Córdoba|Andalucía
+cordobaar|AR-X|Córdoba|
 corfu|GR-F|Ionian Islands|
 cornwall|GB-CON|Cornwall|England
 corsica|FR-2A|Corse-du-Sud|Corse
@@ -359,6 +364,7 @@ goto|JP-42|Nagasaki Prefecture|
 grampians|AU-VIC|Victoria|
 granada|ES-GR|Granada|Andalucía
 grandteton|US-WY|Wyoming|
+graz|AT-6|Styria|
 greatbasin|US-NV|Nevada|
 greatoceanroad|AU-VIC|Victoria|
 greatsanddunes|US-CO|Colorado|
@@ -537,6 +543,7 @@ kohsamui|TH-84|Surat Thani|
 koktokay|CN-XJ|Xinjiang|
 komagane|JP-20|Nagano Prefecture|
 komodo|ID-NT|East Nusa Tenggara|
+konya|TR-42|Konya|
 kotakinabalu|MY-12|Sabah|
 kotor|ME-06|Cetinje|
 kouchibouguac|CA-NB|New Brunswick|
@@ -667,6 +674,7 @@ monterrey|MX-NLE|Nuevo León|
 montevideo|UY-MO|Montevideo|
 montgomery|US-AL|Alabama|
 montpelier|US-VT|Vermont|
+montpellier|FR-34|Hérault|Occitanie
 montreal|CA-QC|Quebec|
 montstmichel|FR-50|Manche|Normandie
 monttremblant|CA-QC|Quebec|
@@ -695,6 +703,7 @@ namtso|CN-XZ|Tibet|
 nanchang|CN-JX|Jiangxi|
 nanjing|CN-JS|Jiangsu|
 nanning|CN-GX|Guangxi|
+nantes|FR-44|Loire-Atlantique|Pays de la Loire
 nanyang|CN-HA|Henan|
 napa|US-CA|California|
 napier|NZ-HKB|Hawke's Bay|
@@ -706,8 +715,10 @@ nashville|US-TN|Tennessee|
 nasu|JP-09|Tochigi Prefecture|
 nazca|PE-ICA|Ica|
 neuschwanstein|DE-BY|Bavaria|
+newcastle|GB-NET|Newcastle upon Tyne|England
 neworleans|US-LA|Louisiana|
 newrivergorge|US-WV|West Virginia|
+nhatrang|VN-34|Khánh Hòa|
 niagara_ca|CA-ON|Ontario|
 nice|FR-06|Alpes-Maritimes|Provence-Alpes-Côte-d'Azur
 niigata|JP-15|Niigata Prefecture|
@@ -867,6 +878,7 @@ qiqihar|CN-HL|Heilongjiang|
 quanzhou|CN-FJ|Fujian|
 quebec_city|CA-QC|Quebec|
 queenstown|NZ-OTA|Otago|
+queretaro|MX-QUE|Querétaro|
 quito|EC-P|Pichincha|
 rabat|MA-07|Rabat-Salé-Zemmour-Zaër|
 rainier|US-WA|Washington|
@@ -980,6 +992,7 @@ songshan|CN-HA|Henan|
 sossusvlei|NA-HA|Hardap|
 sounkyo|JP-01|Hokkaidō|
 split|HR-17|Split-Dalmatia|
+spokane|US-WA|Washington|
 starvedrock|US-IL|Illinois|
 stellenbosch|ZA-WC|Western Cape|
 stjohns|CA-NL|Newfoundland and Labrador|
@@ -1017,6 +1030,7 @@ tallinn|EE-37|Harju|
 tallulah|US-GA|Georgia|
 tampa|US-FL|Florida|
 tanegashima|JP-46|Kagoshima Prefecture|
+tangier|MA-01|Tangier-Tetouan|
 tanna|VU-TAE|Tafea|
 taranaki|NZ-TKI|Taranaki|
 tarangire|TZ-26|Manyara|
@@ -1031,6 +1045,7 @@ tenerife|ES-TF|Santa Cruz de Tenerife|Canary Is.
 tengchong|CN-YN|Yunnan|
 teotihuacan|MX-MEX|State of Mexico|
 ternopil|UA-61|Ternopil|
+thehague|NL-ZH|South Holland|
 theodoreroosevelt|US-ND|North Dakota|
 thessaloniki|GR-B|Centre Macedonia|
 thousandislands|CA-ON|Ontario|
@@ -1363,6 +1378,7 @@ vienna|AT-9|Vienna|
 vientiane|LA-VI|Vientiane Prefecture|
 vik|IS-8|Southern|
 vilnius|LT-VL|Vilnius|
+virginiabeach|US-VA|Virginia|
 vof|US-NV|Nevada|
 voyageurs|US-MN|Minnesota|
 wachau|AT-3|Lower Austria|

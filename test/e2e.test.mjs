@@ -394,8 +394,8 @@ test('browser', opts, async s => {
     s.test('researched cities show zones, sights, sources and the date checked', async t => {
       const p = await open(t);
       await p.click('#findBtn');
-      assert.equal(await p.locator('#findBody [data-city]').count(), 193);
-      assert.match(await text(p, '#findBody h3'), /193/);
+      assert.equal(await p.locator('#findBody [data-city]').count(), 209);
+      assert.match(await text(p, '#findBody h3'), /209/);
       await p.keyboard.press('Escape');
       await fly(p, 'berlin');
       assert.ok(await p.locator('#leafletMap .leaflet-zones-pane path').count() >= 4);
@@ -1023,7 +1023,7 @@ test('browser', opts, async s => {
       assert.match(await text(p, '#originBody h3'), /跨國路線/);
       assert.ok(await p.$$eval('#originBody h3', l => l.length) >= 18, 'and a heading for each country');
       await p.selectOption('#tourLand', 'FR');
-      assert.deepEqual(await rows(), ['fr_normandy', 'fr_alsace', 'fr_provence', 'fr_southwest', 'eu_riviera', 'eu_west']);
+      assert.deepEqual(await rows(), ['fr_normandy', 'fr_alsace', 'fr_provence', 'fr_southwest', 'fr_sea2sea', 'eu_upperrhine', 'eu_riviera', 'eu_west']);
       assert.deepEqual(await p.$$eval('#originBody h3', l => l.map(h => h.textContent)), ['法國', '跨國路線']);
       await p.fill('#originSearch', '青海湖');
       assert.deepEqual(await rows(), ['cn_qinggan']);
@@ -3039,7 +3039,7 @@ test('browser', opts, async s => {
       // the first press on × empties the box, the second puts it away
       await p.click('#findClear');
       assert.equal(await p.inputValue('#findBox'), '');
-      assert.equal(await p.locator('#findBody [data-city]').count(), 193);
+      assert.equal(await p.locator('#findBody [data-city]').count(), 209);
       await p.click('#findClear');
       assert.equal(await p.locator('#findDialog').isVisible(), false);
     }),
@@ -3764,7 +3764,7 @@ test('browser', opts, async s => {
       await useGoogle(p); // a second key can be tried
     }),
     s.test('the map and the plan can be used while the rest of the page is on its way', async t => {
-      const s = await serve(t), go = [/\/(roads|routes)\./, /\/(?!roads\.|routes\.)[^/]+$/].map(x => hold(s, x));
+      const s = await serve(t), go = [/\/(roads|routes)(-\d+)?\./, /\/(?!(roads|routes)(-\d+)?\.)[^/]+$/].map(x => hold(s, x));
       const p = await visitor(t, { origin: '', selected: [], states: [] }, { serviceWorkers: 'block' });
       await p.goto(s.url, { waitUntil: 'commit' });
       await p.waitForSelector('#news:not([hidden])');
@@ -3955,7 +3955,7 @@ test('browser', opts, async s => {
       let last = 0;
       s.part = (r, path) => {
         if (/\/(us-west|mexico)\./.test(path)) last = Date.now(); // the places of this trip and of the map beside it
-        return /\/(roads|routes)\./.test(path) ? give(r, path) : r.destroy();
+        return /\/(roads|routes)(-\d+)?\./.test(path) ? give(r, path) : r.destroy();
       };
       const p = await visitor(t, {}, { serviceWorkers: 'block' });
       await p.goto(s.url);
@@ -3974,7 +3974,7 @@ test('browser', opts, async s => {
     }),
     s.test('a page that is older than the site says so, and opens again as the new one', async t => {
       const s = await serve(t), give = s.part;
-      s.part = (r, path) => { if (/\/(roads|routes)\./.test(path)) return give(r, path); r.statusCode = 404; r.end(); };
+      s.part = (r, path) => { if (/\/(roads|routes)(-\d+)?\./.test(path)) return give(r, path); r.statusCode = 404; r.end(); };
       const p = await visitor(t, {}, { serviceWorkers: 'block' });
       await p.goto(s.url);
       await p.waitForFunction(() => /網站剛更新/.test(document.getElementById('news').innerText));
@@ -3988,7 +3988,7 @@ test('browser', opts, async s => {
       await p.waitForSelector('#news', { state: 'hidden' });
     }),
     s.test('over a mobile network only what is looked at is fetched, and the rest of the world when asked for', async t => {
-      const s = await serve(t), p = await visitor(t, {}), asked = () => [...new Set(s.asked.filter(x => x.startsWith('/parts/')).map(x => x.split('/').pop().replace('.json', '')))].sort();
+      const s = await serve(t), p = await visitor(t, {}), asked = () => [...new Set(s.asked.filter(x => x.startsWith('/parts/')).map(x => x.split('/').pop().replace(/(-\d+)?\.json$/, '')))].sort(); // a large part comes in pieces
       await p.addInitScript(() => Object.defineProperty(navigator, 'connection', { value: { type: 'cellular', saveData: false } }));
       await p.goto(s.url);
       await kept(p);

@@ -259,7 +259,7 @@ const script = code => `<script>\n${code.replace(/<\/script/gi, '<\\/script')}\n
 const CARD_ONLY = ['sources', 'truth', 'cutoff', 'summary', 'why', 'reserve', 'resUrl', 'hours', 'tour', 'url'];
 const EMPTY = { INTROS: {}, CITY_ATTRACTIONS: {}, GUIDES: {}, PARK_ROADS: { parks: {} }, AIR: { rides: {}, places: {}, operators: {} }, US_CAMPS: { parks: {} }, DRIVING: { countries: {} }, TRANSIT: { cities: {} }, LIMITS: { stops: {} }, PARKING: { stops: {} },
   CLIMATE: {}, UNI_LISTS: {}, SOS: { countries: {}, regions: {}, cities: {}, consular: [], at: {} }, CHECKS: { stops: {} }, NOTICES: {}, PHOTOS: {}, MORE_PHOTOS: {}, PHOTO_TERMS: {}, PHOTO_SITES: {}, OFFICIAL_PHOTOS: {}, TOILETS: { hours: [], cities: {} } };
-const ROUTING = { ROAD_LINES: null, ROAD_COUNTRIES: null, PORT_ROADS: null, WINTER: null, LODGING: null, VISIT_HOURS: {}, STAYS: { stops: {}, sights: {} }, HOPS: { airports: {}, airlines: {}, routes: {}, eu: {} }, FERRIES: { ports: {}, firms: {}, lines: [] }, FERRY_WAYS: {},
+const ROUTING = { HWY_CORRIDORS: {}, ROAD_LINES: null, ROAD_COUNTRIES: null, PORT_ROADS: null, WINTER: null, LODGING: null, VISIT_HOURS: {}, STAYS: { stops: {}, sights: {} }, HOPS: { airports: {}, airlines: {}, routes: {}, eu: {} }, FERRIES: { ports: {}, firms: {}, lines: [] }, FERRY_WAYS: {},
   PASSES: { atb: {}, passes: {}, stops: {} }, COSTS: { fuel: {}, tolls: {}, tickets: {}, areas: {}, crossings: [] }, CRUISE: { lines: {}, ports: {} } };
 // What is known by stop, and where in the data it lies.
 const BY_STOP = { CITY_ATTRACTIONS: [], GUIDES: [], PARK_ROADS: ['parks'], AIR: ['rides', 'places'], US_CAMPS: ['parks'], TRANSIT: ['cities'], LIMITS: ['stops'], PARKING: ['stops'], CLIMATE: [], CHECKS: ['stops'], NOTICES: [], PHOTOS: [], MORE_PHOTOS: [], OFFICIAL_PHOTOS: [], TOILETS: ['cities'], INTROS: [] };
@@ -298,6 +298,10 @@ for (const [key, value] of Object.entries(data)) {
     parts.places.STAYS = ROUTING.STAYS;
     parts.routes.STAYS = rest;
     for (const [id, list] of Object.entries(data.CITY_ATTRACTIONS)) (parts[shelfOf(id)].STAYS ||= { sights: {} }) && list.forEach(a => { parts[shelfOf(id)].STAYS.sights[a.id] = sights[a.id]; });
+  } else if (key === 'TOURS') {
+    // where the advice for a suggested route comes from is told with its days, which take the roads
+    parts.places.TOURS = { ...value, trips: Object.fromEntries(Object.entries(value.trips).map(([id, x]) => [id, without(x, ['sources'])])) };
+    parts.routes.TOURS = { trips: Object.fromEntries(Object.entries(value.trips).map(([id, { sources }]) => [id, { sources }])) };
   } else if (key in BY_STOP) {
     const inside = BY_STOP[key];
     parts.places[key] = EMPTY[key];

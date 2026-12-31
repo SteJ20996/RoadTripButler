@@ -126,6 +126,9 @@ const LARGER = { eu_all: ['glasgow', 'birmingham', 'turin', 'toulouse', 'leipzig
 // and the sixteen after those
 const THIRD_NA = ['raleigh', 'richmond', 'puebla'];
 const THIRD = { sa_all: ['belohorizonte'], eu_all: ['liverpool', 'cardiff', 'antwerp', 'gothenburg', 'bern', 'genoa', 'bari', 'zaragoza', 'tirana'], mea_all: ['alexandria', 'rabat'], sea_all: ['bandung'] };
+// the fourth batch of sixteen cities (2026-12-31)
+const FOURTH_NA = ['buffalony', 'virginiabeach', 'spokane', 'queretaro'];
+const FOURTH = { sa_all: ['cordobaar'], eu_all: ['thehague', 'newcastle', 'nantes', 'montpellier', 'basel', 'graz', 'brno', 'aarhus'], mea_all: ['tangier', 'konya'], sea_all: ['nhatrang'] };
 test('the stops added one by one are complete, sourced and joined to the roads', () => {
   assert.match(EXTRA.checked, /^\d{4}-\d\d-\d\d$/);
   const all = pageData(read('index.html')), app = createCore(all), ids = Object.keys(EXTRA.stops);
@@ -133,8 +136,8 @@ test('the stops added one by one are complete, sourced and joined to the roads',
   const g318 = ['litang', 'markam', 'baxoi', 'ranwu', 'bomi'], famous = { stonehenge: 'eu_all', ephesus: 'mea_all', pamukkale: 'mea_all', boracay: 'sea_all' };
   for (const [r, l] of Object.entries(LARGE)) for (const id of l) famous[id] = r;
   const first = Object.keys(famous);
-  for (const [r, l] of [...Object.entries(LARGER), ...Object.entries(THIRD)]) for (const id of l) famous[id] = r;
-  assert.deepEqual(ids, [...island, ...north, 'elpaso', 'ciudadjuarez', 'thunderbay', ...g318, ...first, ...LARGE_NA, ...Object.values(LARGER).flat(), ...THIRD_NA, ...Object.values(THIRD).flat()]);
+  for (const [r, l] of [...Object.entries(LARGER), ...Object.entries(THIRD), ...Object.entries(FOURTH)]) for (const id of l) famous[id] = r;
+  assert.deepEqual(ids, [...island, ...north, 'elpaso', 'ciudadjuarez', 'thunderbay', ...g318, ...first, ...LARGE_NA, ...Object.values(LARGER).flat(), ...THIRD_NA, ...Object.values(THIRD).flat(), ...FOURTH_NA, ...Object.values(FOURTH).flat()]);
   for (const id of ids) {
     const p = all.POIS[id];
     for (const k of ['name', 'summary', 'hours', 'cutoff', 'reserve']) assert.ok(p[k]?.length > 1, `${id} ${k}`);
@@ -174,7 +177,7 @@ test('Stonehenge, Ephesus, Pamukkale and Boracay: by the road that is there, wit
   for (const id of ['stonehenge', 'ephesus', 'pamukkale']) assert.ok(rv[id].camps.length && all.PARKING.stops[id], id);
   for (const id of ['stonehenge', 'ephesus', 'pamukkale', 'boracay']) assert.ok(all.PASSES.stops[id], id);
   const loop = app.tour('tr_loop'), trip = app.wholeTrip({ origin: 'istanbul', idealHours: 6.5, limitHours: 9, departHour: 9, today: '2027-05-10', tour: 'tr_loop' }, loop.stops, 1);
-  assert.deepEqual(trip.route, ['istanbul', 'ephesus', 'pamukkale', 'cappadocia', 'ankara', 'istanbul']);
+  assert.deepEqual(trip.route, ['istanbul', 'ephesus', 'pamukkale', 'konya', 'cappadocia', 'ankara', 'istanbul']);
   assert.ok(app.tour('gb_southwest').stops.includes('stonehenge'));
 });
 
@@ -238,6 +241,27 @@ test('a third sixteen: the same for each, sights that waited at a neighbour now 
   // three sights stood on the card of a neighbour before
   const see = id => all.CITY_ATTRACTIONS[id].map(a => a.name).join();
   for (const [from, to, name] of [['manchester', 'liverpool', 'Royal Albert Dock'], ['casablanca', 'rabat', 'Hassan Tower'], ['casablanca', 'rabat', 'Kasbah des Oudayas']]) { assert.ok(!see(from).includes(name), `${name} is still in ${from}`); assert.ok(see(to).includes(name), `${name} is not in ${to}`); }
+});
+
+test('a fourth sixteen: the same for each, new routes on roads that were traced, and one Córdoba on either side of the ocean', () => {
+  const all = pageData(read('index.html')), app = createCore(all), rv = JSON.parse(read('data/rv_cities.json')).cities, ids = [...FOURTH_NA, ...Object.values(FOURTH).flat()];
+  const wc = JSON.parse(read('data/toilets.json')).cities;
+  assert.equal(ids.length, 16);
+  for (const id of ids) {
+    const m = all.CITY_MICRO[id], tiers = m.zones.map(z => z.tier);
+    assert.ok(tiers.filter(t => t === 'safe').length > 1 && tiers.length >= 3 && m.foods.length === 5 && m.viral.length === 2, id);
+    assert.ok(SEE.cities[id].length >= 10 && all.PARKING.stops[id] && all.INTROS[id].text.length > 70 && wc[id], id);
+    if (rv[id]) assert.ok(rv[id].camps.length, id);
+  }
+  const routes = { us_inlandnw: ['seattle', 'glacier'], ar_center: ['buenosaires', 'mendoza'], gb_northeast: ['york', 'edinburgh'], fr_sea2sea: ['montpellier', 'nantes'], eu_upperrhine: ['basel', 'basel'], at_styria: ['vienna', 'bled'], cz_moravia: ['prague', 'vienna'], dk_jutland: ['copenhagen', 'hamburg'], ma_north: ['tangier', 'tangier'], vn_south: ['hcmc', 'hcmc'], nl_cities: ['amsterdam', 'amsterdam'] };
+  for (const [id, [from, to]] of Object.entries(routes)) {
+    const x = app.tour(id), way = [x.origin, ...x.stops.filter(s => s !== x.origin && s !== x.end), x.end || x.origin]; assert.deepEqual([way[0], way.at(-1)], [from, to], id);
+    for (let i = 1; i < way.length; i++) { const leg = app.legInfo(way[i - 1], way[i]); assert.ok(!leg.sea && app.roadBetween(way[i - 1], way[i]).pts().length > 8, `${id} ${way[i - 1]} ${way[i]}`); }
+  }
+  for (const [id, city] of Object.entries({ us_ny: 'buffalony', us_tidewater: 'virginiabeach', mx_bajio: 'queretaro', eu_benelux: 'thehague', tr_loop: 'konya', ma_loop: 'tangier' })) assert.ok([app.tour(id).origin, ...app.tour(id).stops].includes(city), id);
+  // two cities share a name: each keeps its own country, and both answer to either way of writing it
+  assert.deepEqual(['cordoba_es', 'cordobaar'].map(id => app.countryAt(all.POIS[id])), ['ES', 'AR']);
+  assert.notEqual(all.POIS.cordoba_es.name, all.POIS.cordobaar.name);
 });
 
 test('the third batch is complete and sourced, its safety no higher than its country and the UK Foreign Office allow', () => {
@@ -2832,7 +2856,7 @@ test('outside Asia every stop names a campsite, and the few without one are know
   const { parks } = JSON.parse(read('data/parks.json')), us = JSON.parse(read('data/campgrounds_us.json')).parks, own = id => [...camps(id), ...(parks[id]?.camps || []), ...(us[id] || [])];
   const north = P.filter(p => core.continentOf(p) === 'NA' && !['campus', 'port', 'cruise'].includes(p.type)).map(p => p.id);
   assert.deepEqual(north.filter(id => !own(id).length).sort(), []);
-  assert.deepEqual(north.filter(id => !own(id).some(c => c.rv)).sort(), ['bacalar', 'biscayne', 'canaveral', 'congaree', 'cumberlandgap', 'cumberlandisland', 'drytortugas', 'glacierbay', 'guanajuato', 'haleakala', 'hawaiivolcanoes', 'honolulu', 'isleroyale', 'kauai', 'kenaifjords', 'maui', 'monterrey', 'puebla', 'puertoescondido', 'saguaro', 'whitesands']); // tents only, or an island without a road
+  assert.deepEqual(north.filter(id => !own(id).some(c => c.rv)).sort(), ['bacalar', 'biscayne', 'canaveral', 'congaree', 'cumberlandgap', 'cumberlandisland', 'drytortugas', 'glacierbay', 'guanajuato', 'haleakala', 'hawaiivolcanoes', 'honolulu', 'isleroyale', 'kauai', 'kenaifjords', 'maui', 'monterrey', 'puebla', 'puertoescondido', 'queretaro', 'saguaro', 'whitesands']); // tents only, or an island without a road
   // Narok County lets nobody drive their own car through the reserve. Both places that speak of cars there have to say so.
   assert.match(D.POIS.maasaimara.cutoff, /禁止私人車輛獵遊/);
   assert.match(JSON.parse(read('data/city_limits.json')).stops.maasaimara.text, /禁止私人車輛獵遊/);

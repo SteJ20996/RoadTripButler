@@ -1197,6 +1197,22 @@ stop|tirana||تيرانا
 stop|alexandria||الإسكندرية
 stop|rabat||الرباط
 stop|bandung||باندونغ
+stop|buffalony||بافالو
+stop|virginiabeach||فيرجينيا بيتش
+stop|spokane||سبوكان
+stop|queretaro||كويريتارو
+stop|cordobaar|Córdoba (Argentina)|قرطبة (الأرجنتين)
+stop|thehague|Haia|لاهاي
+stop|newcastle||نيوكاسل أبون تاين
+stop|nantes||نانت
+stop|montpellier||مونبلييه
+stop|basel|Basileia|بازل
+stop|graz||غراتس
+stop|brno||برنو
+stop|aarhus||آرهوس
+stop|tangier|Tânger|طنجة
+stop|konya||قونية
+stop|nhatrang||نها ترانغ
 uni|u_49108|Instituto de Tecnologia de Massachusetts|معهد ماساتشوستس للتقانة
 uni|u_189022||كلية لندن الإمبراطورية
 uni|u_41506|Universidade Stanford|جامعة ستانفورد
@@ -1536,6 +1552,7 @@ area|MX-NL|Nuevo León|نويفو ليون
 area|MX-JAL|Jalisco|خاليسكو
 area|MX-GTO|Guanajuato|غواناخواتو
 area|MX-CDMX|Região da Cidade do México|مدينة مكسيكو وضواحيها
+area|MX-QRO|Querétaro|كويريتارو
 area|MX-PUE|Puebla|بويبلا
 area|MX-OAX|Oaxaca|أواكساكا
 area|MX-QROO|Quintana Roo|كينتانا رو
@@ -1611,14 +1628,17 @@ tour|it_tuscany|Toscana e Cinque Terre|توسكانا وتشينكوي تيري
 tour|it_south|Sul da Itália: de Nápoles à Puglia|جنوب إيطاليا: من نابولي إلى بوليا
 tour|fr_normandy|Normandia e castelos do Loire|نورماندي وقلاع اللوار
 tour|fr_alsace|Champagne e vinhos da Alsácia|شامبانيا وكروم الألزاس
+tour|eu_upperrhine|Alto Reno: Basileia, Colmar, Estrasburgo e a Floresta Negra|الراين الأعلى: بازل وكولمار وستراسبورغ والغابة السوداء
 tour|fr_provence|Provença e Riviera|بروفانس والريفييرا
 tour|fr_southwest|Bordeaux e o sudoeste|بوردو والجنوب الغربي
+tour|fr_sea2sea|Do Mediterrâneo ao Atlântico: Montpellier, Toulouse, Bordeaux e Nantes|من المتوسط إلى الأطلسي: مونبلييه وتولوز وبوردو ونانت
 tour|es_andalusia|Andaluzia e as aldeias brancas|الأندلس والقرى البيضاء
 tour|es_north|Costa verde do norte da Espanha|الساحل الأخضر في شمال إسبانيا
 tour|es_ebro|Madri, Saragoça e Barcelona|مدريد وسرقسطة وبرشلونة
 tour|gb_highlands|Terras Altas da Escócia e Skye|مرتفعات اسكتلندا وجزيرة سكاي
 tour|gb_southwest|Stonehenge, Cotswolds, Bath e Cornualha|ستونهنج وكوتسوولدز وباث وكورنوال
 tour|gb_heart|Coração da Inglaterra: Cotswolds, Birmingham e Peak District|وسط إنجلترا: كوتسوولدز وبرمنغهام وبيك ديستريكت
+tour|gb_northeast|York, Newcastle e Edimburgo|يورك ونيوكاسل وإدنبرة
 tour|gb_parks|Parques nacionais da Inglaterra e do País de Gales|المتنزهات الوطنية في إنجلترا وويلز
 tour|gb_wales|País de Gales de norte a sul: Liverpool, Snowdonia e Cardiff|عبر ويلز: ليفربول وسنودونيا وكارديف
 tour|de_romantic|Rota Romântica e Baviera|الطريق الرومانسي وبافاريا
@@ -1626,23 +1646,27 @@ tour|de_rhine|Reno, Mosela e Floresta Negra|الراين وموزيل والغا
 tour|de_saxony|Berlim, Leipzig e Dresden|برلين ولايبزيغ ودريسدن
 tour|ch_grand|Volta pela Suíça|جولة في سويسرا
 tour|at_alps|Áustria: de Viena aos Alpes|النمسا: من فيينا إلى جبال الألب
+tour|at_styria|Viena, Graz, Liubliana e o lago Bled|فيينا وغراتس وليوبليانا وبحيرة بليد
 tour|pt_all|Portugal de norte a sul|البرتغال من الشمال إلى الجنوب
 tour|gr_mainland|Grécia continental|البر اليوناني
 tour|hr_coast|Costa da Croácia|ساحل كرواتيا
 tour|no_fjords|Fiordes da Noruega|مضايق النرويج البحرية
 tour|eu_kattegat|Copenhague, Gotemburgo e Oslo|كوبنهاغن وغوتنبرغ وأوسلو
+tour|dk_jutland|Copenhague, Aarhus e Hamburgo|كوبنهاغن وآرهوس وهامبورغ
 tour|se_south|Sul da Suécia: Estocolmo, Gotemburgo e Copenhague|جنوب السويد: ستوكهولم وغوتنبرغ وكوبنهاغن
 tour|is_ring|Ring Road da Islândia|الطريق الدائري في آيسلندا
 tour|pl_loop|Volta pela Polônia|جولة في بولندا
 tour|ro_transylvania|Volta pela Transilvânia|جولة في ترانسيلفانيا
 tour|bg_loop|Volta pela Bulgária|جولة في بلغاريا
 tour|cz_loop|Praga e Boêmia|براغ وبوهيميا
+tour|cz_moravia|Praga, Kutná Hora, Brno e Viena|براغ وكوتنا هورا وبرنو وفيينا
 tour|be_flanders|Cidades históricas de Flandres|مدن فلاندرز التاريخية
 tour|si_loop|Eslovênia: dos lagos à costa|سلوفينيا: من البحيرات إلى الساحل
 tour|al_south|Albânia: de Tirana ao litoral sul|ألبانيا: من تيرانا إلى الساحل الجنوبي
 tour|th_north|Volta pelo norte da Tailândia|جولة في شمال تايلاند
 tour|th_central|Arredores de Bangcoc|حول بانكوك
 tour|vn_central|Centro do Vietnã|وسط فيتنام
+tour|vn_south|Sul do Vietnã: Cidade de Ho Chi Minh, Da Lat e Nha Trang|جنوب فيتنام: مدينة هو تشي منه ودا لات ونها ترانغ
 tour|my_west|Costa oeste da Malásia|ساحل ماليزيا الغربي
 tour|id_java|Java, Bali e Lombok|جاوة وبالي ولومبوك
 tour|id_westjava|Java Ocidental: Jacarta, Bandung e Yogyakarta|غرب جاوة: جاكرتا وباندونغ ويوجياكرتا
@@ -1655,6 +1679,7 @@ tour|in_south|Sul da Índia: Chennai, Hampi e Hyderabad|جنوب الهند: ت�
 tour|za_garden|Garden Route da África do Sul|طريق الحدائق في جنوب أفريقيا
 tour|za_kruger|Kruger e Drakensberg|كروغر ودراكنزبرغ
 tour|ma_loop|Volta pelo Marrocos|جولة في المغرب
+tour|ma_north|Norte do Marrocos: Tânger, Chefchaouen, Fez e Rabat|شمال المغرب: طنجة وشفشاون وفاس والرباط
 tour|tz_north|Safári no norte da Tanzânia|سفاري شمال تنزانيا
 tour|na_loop|Volta pela Namíbia|جولة في ناميبيا
 tour|tr_loop|Turquia: Éfeso, Pamukkale e Capadócia|تركيا: أفسس وباموق قلعة وكابادوكيا
@@ -1665,6 +1690,7 @@ tour|pe_south|Sul do Peru: de Lima a Cusco|جنوب بيرو: من ليما إل
 tour|cl_austral|Lagos do Chile e Carretera Austral|بحيرات تشيلي وكاريتيرا أوسترال
 tour|cl_elqui|Valparaíso e Vale do Elqui|فالبارايسو ووادي إلكي
 tour|ar_ruta40|Ruta 40 da Argentina|الطريق 40 في الأرجنتين
+tour|ar_center|Buenos Aires, Córdoba e Mendoza|بوينس آيرس وقرطبة ومندوزا
 tour|br_gold|Rio, Paraty e Ouro Preto|ريو وباراتي وأورو بريتو
 tour|br_coast|São Paulo, Paraty e Rio: a Costa Verde|ساو باولو وباراتي وريو: الساحل الأخضر في البرازيل
 tour|br_south|Sul do Brasil: São Paulo, Curitiba e Florianópolis|جنوب البرازيل: ساو باولو وكوريتيبا وفلوريانوبوليس
@@ -1697,6 +1723,7 @@ tour|us_nm|Volta pelo Novo México|جولة في نيو مكسيكو
 tour|us_tx|Volta pelo Texas|جولة في تكساس
 tour|us_or|Oregon: cachoeiras, Crater Lake e costa|أوريغون: الشلالات وبحيرة كريتر والساحل
 tour|us_wa|Os três parques nacionais de Washington|متنزهات واشنطن الوطنية الثلاثة
+tour|us_inlandnw|Seattle, North Cascades, Spokane e Glacier|سياتل ونورث كاسكيدز وسبوكان وغلاسير
 tour|us_yellowstone|De Yellowstone a Glacier|من يلوستون إلى غلاسير
 tour|us_id|Sul de Idaho|جنوب أيداهو
 tour|us_dakota|Dakotas: Mount Rushmore e Badlands|داكوتا: جبل راشمور وبادلاندز
@@ -1752,6 +1779,7 @@ tour|ie_ring|Volta pela Irlanda|جولة في أيرلندا
 tour|eu_baltic|Os três países bálticos|دول البلطيق الثلاث
 tour|eu_danube|Praga, Viena e Budapeste|براغ وفيينا وبودابست
 tour|eu_benelux|Volta pelo Benelux|جولة في بنلوكس
+tour|nl_cities|Países Baixos: Amsterdã, Haia e Roterdã|هولندا: أمستردام ولاهاي وروتردام
 tour|vn_north|Norte do Vietnã: Ha Long, Ninh Binh e Sapa|شمال فيتنام: ها لونغ ونينه بينه وسا با
 tour|us_nv|Nevada: Great Basin e Lago Tahoe|نيفادا: غريت بيسن وبحيرة تاهو
 tour|us_tn|Tennessee: de Nashville às Smokies|تينيسي: من ناشفيل إلى سموكي ماونتنز

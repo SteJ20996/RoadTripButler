@@ -33436,6 +33436,655 @@
      "url": "https://www.detik.com/jabar/wisata/d-8814241/liburan-seru-ini-7-spot-campervan-hits-di-bandung-dan-sekitarnya"
     }
    ]
+  },
+  "buffalony": {
+   "checked": "2026-12-31",
+   "camps": [
+    {
+     "name": "Niagara Falls / Grand Island KOA Holiday",
+     "lat": 43.03121,
+     "lon": -78.97331,
+     "rv": true,
+     "tent": true,
+     "hookups": true,
+     "season": "4 月 1 日開營",
+     "reserve": "網路或電話預訂；在大島上，往市區約 18 公里",
+     "bookUrl": "https://koa.com/campgrounds/niagara-falls-new-york/",
+     "url": "https://koa.com/campgrounds/niagara-falls-new-york/"
+    },
+    {
+     "name": "HTR Niagara (Branches of Niagara)",
+     "lat": 43.02132,
+     "lon": -78.99061,
+     "rv": true,
+     "tent": true,
+     "hookups": true,
+     "season": "2027 年 4 月 9 日到 10 月 24 日",
+     "reserve": "網路預訂；有全接駁車位、帳篷位與小木屋",
+     "bookUrl": "https://www.htrresorts.com/destinations/niagara/",
+     "url": "https://www.htrresorts.com/destinations/niagara/"
+    },
+    {
+     "name": "Evangola State Park Campground",
+     "lat": 42.60667,
+     "lon": -79.10194,
+     "rv": true,
+     "tent": true,
+     "hookups": true,
+     "dump": true,
+     "water": true,
+     "showers": true,
+     "season": "2027 年 5 月 14 日到 10 月 11 日",
+     "reserve": "ReserveAmerica 預訂；伊利湖沙灘旁，離市區約 36 公里",
+     "hearsay": true,
+     "url": "https://campflare.com/campground/evangola-state-park-302"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "KOA: Niagara Falls / Grand Island KOA Holiday",
+     "url": "https://koa.com/campgrounds/niagara-falls-new-york/"
+    },
+    {
+     "title": "HTR Niagara: RV Camping & Glamping",
+     "url": "https://www.htrresorts.com/destinations/niagara/"
+    },
+    {
+     "title": "Campflare: Evangola State Park",
+     "url": "https://campflare.com/campground/evangola-state-park-302"
+    }
+   ]
+  },
+  "virginiabeach": {
+   "checked": "2026-12-31",
+   "camps": [
+    {
+     "name": "First Landing State Park Campground",
+     "find": "First Landing State Park Campground, 2500 Shore Drive, Virginia Beach, VA",
+     "rv": true,
+     "tent": true,
+     "rvMaxM": 15.2,
+     "hookups": true,
+     "showers": true,
+     "season": "三月第一個週五到十二月第一個週一",
+     "reserve": "州立公園網站預訂，最早 11 個月前；離海濱步道約 7 公里",
+     "url": "https://www.dcr.virginia.gov/state-parks/first-landing"
+    },
+    {
+     "name": "Virginia Beach KOA Holiday",
+     "lat": 36.7976,
+     "lon": -75.99151,
+     "rv": true,
+     "tent": true,
+     "reserve": "網路預訂；夏天有接駁車到海邊，離步道約 6 公里",
+     "bookUrl": "https://koa.com/campgrounds/virginia-beach/",
+     "url": "https://koa.com/campgrounds/virginia-beach/"
+    },
+    {
+     "name": "Kiptopeke State Park Campground",
+     "lat": 37.16917,
+     "lon": -75.97916,
+     "rv": true,
+     "tent": true,
+     "hookups": true,
+     "season": "三月第一個週五到十二月第一個週一",
+     "reserve": "州立公園網站預訂；在海灣大橋隧道北端外約 5 公里，過橋要付費",
+     "url": "https://www.dcr.virginia.gov/state-parks/kiptopeke"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Virginia State Parks: First Landing",
+     "url": "https://www.dcr.virginia.gov/state-parks/first-landing"
+    },
+    {
+     "title": "KOA: Virginia Beach KOA Holiday",
+     "url": "https://koa.com/campgrounds/virginia-beach/"
+    },
+    {
+     "title": "Virginia State Parks: Kiptopeke",
+     "url": "https://www.dcr.virginia.gov/state-parks/kiptopeke"
+    }
+   ]
+  },
+  "spokane": {
+   "checked": "2026-12-31",
+   "camps": [
+    {
+     "name": "Riverside State Park, Bowl and Pitcher",
+     "lat": 47.69664,
+     "lon": -117.49346,
+     "rv": true,
+     "tent": true,
+     "rvMaxM": 13.7,
+     "hookups": true,
+     "dump": true,
+     "showers": true,
+     "reserve": "州立公園網站預訂；松林河邊，離市中心約 8 公里",
+     "url": "https://parks.wa.gov/find-parks/state-parks/riverside-state-park"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Washington State Parks: Riverside",
+     "url": "https://parks.wa.gov/find-parks/state-parks/riverside-state-park"
+    }
+   ]
+  },
+  "queretaro": {
+   "checked": "2026-12-31",
+   "camps": [
+    {
+     "name": "Chichi'dho, Peña de Bernal",
+     "find": "Chichidho, Bernal, Querétaro",
+     "tent": true,
+     "showers": true,
+     "price": "250 披索（2026 年 12 月官網）",
+     "reserve": "官網預訂並先付款，不退費；有廚房與淋浴，最後一段路很陡",
+     "bookUrl": "https://www.chichidho.com/en/reservas",
+     "url": "https://www.chichidho.com/en/info"
+    },
+    {
+     "name": "Parque Joya La Barreta",
+     "lat": 20.80898,
+     "lon": -100.52865,
+     "tent": true,
+     "price": "每頂帳篷約 32 披索，入園約 16 披索（網頁未註明年份）",
+     "reserve": "橡樹林公園，離胡里基亞約 30 分鐘；有廁所與烤肉架，不准帶寵物",
+     "url": "https://queretaro.travel/lugares/joya-la-barreta-el-lugar-para-un-dia-de-campo/"
+    },
+    {
+     "name": "Balneario San Joaquín, Ezequiel Montes",
+     "find": "Balneario San Joaquín, carretera San Juan del Río-Xilitla km 33.3, Ezequiel Montes",
+     "tent": true,
+     "price": "每人每晚 80 披索，入場 180 披索（2026 年）",
+     "reserve": "泳池樂園裡的營地，至少住一天一夜；先問開放日，不准帶寵物",
+     "url": "https://www.adn40.mx/mexico/2026-08-25/el-balneario-de-queretaro-donde-puedes-acampar-por-80-pesos-cuanto-cuesta-la-entrada-y-cual-es-el-grupo-que-entra-gratis/"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Chichi'dho: Information",
+     "url": "https://www.chichidho.com/en/info"
+    },
+    {
+     "title": "Turismo Querétaro: Joya La Barreta",
+     "url": "https://queretaro.travel/lugares/joya-la-barreta-el-lugar-para-un-dia-de-campo/"
+    },
+    {
+     "title": "adn Noticias: Balneario San Joaquín (8/2026)",
+     "url": "https://www.adn40.mx/mexico/2026-08-25/el-balneario-de-queretaro-donde-puedes-acampar-por-80-pesos-cuanto-cuesta-la-entrada-y-cual-es-el-grupo-que-entra-gratis/"
+    }
+   ]
+  },
+  "cordobaar": {
+   "checked": "2026-12-31",
+   "camps": [
+    {
+     "name": "Camping Municipal General San Martín",
+     "find": "Camping Municipal General San Martín, Miguel Lillo, Córdoba, Argentina",
+     "rv": true,
+     "tent": true,
+     "hookups": true,
+     "showers": true,
+     "reserve": "在市區西北的聖馬丁公園內，有電源柱、熱水淋浴與泳池；先打電話問當季價格",
+     "hearsay": true,
+     "url": "https://hoydia.com.ar/informacion-general/camping-municipal-san-martin-cuanto-cuesta-acampar-o-pasar-un-dia-en-la-pile"
+    },
+    {
+     "name": "Camping Socavón",
+     "find": "Camping Socavón, Cabalango, Córdoba, Argentina",
+     "tent": true,
+     "price": "約每人每晚 18,000 阿根廷披索（2026 年 12 月）",
+     "reserve": "在卡洛斯帕斯附近的河谷小村卡瓦蘭戈，先聯絡確認空位",
+     "hearsay": true,
+     "url": "https://viapais.com.ar/cordoba/dormir-junto-rio-cordoba-3-campings-escapada-economica-verano-2027_0_hXOukrIZiT.html"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Hoy Día Córdoba: Camping municipal San Martín",
+     "url": "https://hoydia.com.ar/informacion-general/camping-municipal-san-martin-cuanto-cuesta-acampar-o-pasar-un-dia-en-la-pile"
+    },
+    {
+     "title": "Vía País: Dormir junto al río en Córdoba, 3 campings",
+     "url": "https://viapais.com.ar/cordoba/dormir-junto-rio-cordoba-3-campings-escapada-economica-verano-2027_0_hXOukrIZiT.html"
+    }
+   ]
+  },
+  "thehague": {
+   "checked": "2026-12-31",
+   "camps": [
+    {
+     "name": "Camping Duinhorst",
+     "find": "Camping Duinhorst, Buurtweg 135, Wassenaar, Netherlands",
+     "rv": true,
+     "tent": true,
+     "rvMaxM": 9,
+     "hookups": true,
+     "dump": true,
+     "water": true,
+     "season": "三月底到九月底",
+     "reserve": "官網訂；離市中心 5 公里，有電，可倒汙水；承租人要滿 25 歲",
+     "bookUrl": "https://www.duinhorst.nl/kamperen/camper/",
+     "url": "https://www.duinhorst.nl/kamperen/camper/"
+    },
+    {
+     "name": "Vakantiepark Delftse Hout",
+     "find": "Vakantiepark Delftse Hout, Delft, Netherlands",
+     "rv": true,
+     "hookups": true,
+     "showers": true,
+     "price": "兩人約 38 到 49 歐元（2026 年）",
+     "reserve": "官網訂；走路或騎車約 15 分鐘到台夫特老城，再搭車到海牙",
+     "hearsay": true,
+     "bookUrl": "https://www.delftsehout.nl/",
+     "url": "https://www.campercontact.com/en/netherlands/south-holland/delft/5484/vakantiepark-delftse-hout.md"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Camping Duinhorst: Camper",
+     "url": "https://www.duinhorst.nl/kamperen/camper/"
+    },
+    {
+     "title": "Campercontact: Vakantiepark Delftse Hout",
+     "url": "https://www.campercontact.com/en/netherlands/south-holland/delft/5484/vakantiepark-delftse-hout.md"
+    }
+   ]
+  },
+  "newcastle": {
+   "checked": "2026-12-31",
+   "camps": [
+    {
+     "name": "Durham Grange Club Campsite",
+     "lat": 54.7955,
+     "lon": -1.5337,
+     "rv": true,
+     "tent": true,
+     "season": "2027 年 3 月中到十一月初",
+     "reserve": "官網訂；非會員也收，但每晚貴 15 英鎊；76 個車位，帳篷位只有 2 個",
+     "bookUrl": "https://www.caravanclub.co.uk/club-sites/england/north-east-england/county-durham/durham-grange-club-campsite/",
+     "url": "https://www.caravanclub.co.uk/club-sites/england/north-east-england/county-durham/durham-grange-club-campsite/"
+    },
+    {
+     "name": "Amble Braid Car Park",
+     "find": "Braid Car Park, Amble, Northumberland, UK",
+     "rv": true,
+     "price": "每晚 15 英鎊（2026 年）",
+     "reserve": "郡政府網站訂，只收有廁所與水槽的露營車，同地點不能連住兩晚",
+     "bookUrl": "https://nccform.northumberland.gov.uk/form/motorhome",
+     "url": "https://nccform.northumberland.gov.uk/form/motorhome"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Caravan and Motorhome Club: Durham Grange",
+     "url": "https://www.caravanclub.co.uk/club-sites/england/north-east-england/county-durham/durham-grange-club-campsite/"
+    },
+    {
+     "title": "Northumberland County Council: Motorhome bookings",
+     "url": "https://nccform.northumberland.gov.uk/form/motorhome"
+    }
+   ]
+  },
+  "nantes": {
+   "checked": "2026-12-31",
+   "camps": [
+    {
+     "name": "Nantes Camping",
+     "lat": 47.24267,
+     "lon": -1.55666,
+     "rv": true,
+     "season": "全年",
+     "reserve": "官網訂；在 Petit-Port，門口搭電車進城；有泳池",
+     "bookUrl": "https://www.nantes-camping.fr/en/",
+     "url": "https://www.nantes-camping.fr/en/"
+    },
+    {
+     "name": "Camping-Car Park Nantes Petit-Port",
+     "lat": 47.24331,
+     "lon": -1.55674,
+     "rv": true,
+     "season": "四月到十月底",
+     "price": "每晚約 15 歐元（2026 年）",
+     "reserve": "可線上訂；只收露營車，每位 50 平方公尺；旁邊就是電車站",
+     "bookUrl": "https://campingcarpark.com/en_GB/motor-home/pays-de-la-loire/loire-atlantique/nantes-petit-port",
+     "url": "https://campingcarpark.com/en_GB/motor-home/pays-de-la-loire/loire-atlantique/nantes-petit-port"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Nantes Camping",
+     "url": "https://www.nantes-camping.fr/en/"
+    },
+    {
+     "title": "Camping-Car Park: Nantes Petit-Port",
+     "url": "https://campingcarpark.com/en_GB/motor-home/pays-de-la-loire/loire-atlantique/nantes-petit-port"
+    }
+   ]
+  },
+  "montpellier": {
+   "checked": "2026-12-31",
+   "camps": [
+    {
+     "name": "Camping Le Parc, Lattes",
+     "lat": 43.57717,
+     "lon": 3.92697,
+     "rv": true,
+     "tent": true,
+     "hookups": true,
+     "dump": true,
+     "water": true,
+     "showers": true,
+     "season": "全年",
+     "reserve": "網站或電話預訂；走 800 公尺可搭電車 3 號線進城",
+     "bookUrl": "https://www.leparccamping.com/",
+     "url": "https://www.leparccamping.com/location-emplacement-lattes/"
+    },
+    {
+     "name": "Camping Montpellier Plage, Palavas-les-Flots",
+     "lat": 43.53336,
+     "lon": 3.94817,
+     "rv": true,
+     "tent": true,
+     "hookups": true,
+     "season": "2027 年 4 月 24 日到 9 月 19 日",
+     "reserve": "網站預訂，付 30% 訂金；在海灘旁，夜間 0:00 到 5:00 不能開車進出",
+     "bookUrl": "https://www.camping-montpellier-plage.com/",
+     "url": "https://www.camping-montpellier-plage.com/"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Camping Le Parc: Location d'emplacement à Lattes",
+     "url": "https://www.leparccamping.com/location-emplacement-lattes/"
+    },
+    {
+     "title": "Camping Montpellier Plage",
+     "url": "https://www.camping-montpellier-plage.com/"
+    }
+   ]
+  },
+  "basel": {
+   "checked": "2026-12-31",
+   "camps": [
+    {
+     "name": "Camping Waldhort, Reinach BL",
+     "lat": 47.49969,
+     "lon": 7.6029,
+     "rv": true,
+     "tent": true,
+     "hookups": true,
+     "dump": true,
+     "water": true,
+     "showers": true,
+     "season": "三月初到十月底（2026 年）",
+     "price": "約 49 瑞士法郎（2026 年，兩人）",
+     "reserve": "旺季先訂；離市區約 7 公里，附近有車站，附巴塞爾交通票",
+     "hearsay": true,
+     "bookUrl": "https://www.camping-waldhort.ch/",
+     "url": "https://www.campercontact.com/en/switzerland/basel-landschaft/reinach/74823/camping-waldhort"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Campercontact: Camping Waldhort",
+     "url": "https://www.campercontact.com/en/switzerland/basel-landschaft/reinach/74823/camping-waldhort"
+    }
+   ]
+  },
+  "graz": {
+   "checked": "2026-12-31",
+   "camps": [
+    {
+     "name": "Camper-Parking Self-Service-Place City of Graz",
+     "lat": 47.04238,
+     "lon": 15.43528,
+     "rv": true,
+     "tent": true,
+     "hookups": true,
+     "water": true,
+     "showers": true,
+     "season": "全年（請先確認）",
+     "price": "20 歐元起（2026 年）",
+     "reserve": "自助入場；15 個車位、3 個帳篷位，在 Puntigam 區",
+     "hearsay": true,
+     "url": "https://www.promobil.de/stellplatz/camper-parking-self-service-place-city-of-graz-6a65611de539ab00084bec1f.html"
+    },
+    {
+     "name": "Reisemobil-Stellplatz Graz",
+     "lat": 47.02445,
+     "lon": 15.39717,
+     "rv": true,
+     "hookups": true,
+     "dump": true,
+     "water": true,
+     "showers": true,
+     "season": "全年",
+     "price": "約 29 歐元（2026 年）",
+     "reserve": "24 小時可入場；走 200 公尺搭 32 路公車進城，旁邊有露天泳池",
+     "url": "https://graztourismus.at/en/accommodation-packages/accommodation/reisemobil-stellplatz-graz_acc_787"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "promobil: Camper-Parking Self-Service-Place City of Graz",
+     "url": "https://www.promobil.de/stellplatz/camper-parking-self-service-place-city-of-graz-6a65611de539ab00084bec1f.html"
+    },
+    {
+     "title": "Graz Tourism: Reisemobil-Stellplatz Graz",
+     "url": "https://graztourismus.at/en/accommodation-packages/accommodation/reisemobil-stellplatz-graz_acc_787"
+    }
+   ]
+  },
+  "brno": {
+   "checked": "2026-12-31",
+   "camps": [
+    {
+     "name": "Camp Alpa",
+     "lat": 49.20652,
+     "lon": 16.41556,
+     "rv": true,
+     "tent": true,
+     "hookups": true,
+     "water": true,
+     "showers": true,
+     "season": "4 月 1 日到 10 月 15 日",
+     "price": "約 450 捷克克朗（2026 年）",
+     "reserve": "不用預約，每天收客；離市區 15 公里，在 D1 高速公路旁",
+     "url": "https://www.campalpa.cz/cs/home"
+    },
+    {
+     "name": "Kemp Oáza",
+     "lat": 49.21085,
+     "lon": 16.40897,
+     "rv": true,
+     "tent": true,
+     "showers": true,
+     "season": "全年（請先確認）",
+     "price": "約 800 捷克克朗（2026 年）",
+     "reserve": "老農莊果園裡的家庭營地，入口較窄，最長 8 公尺",
+     "hearsay": true,
+     "url": "https://www.campercontact.com/en/md/77562"
+    },
+    {
+     "name": "Camperplaats Brno",
+     "lat": 49.17935,
+     "lon": 16.58715,
+     "rv": true,
+     "hookups": true,
+     "dump": true,
+     "water": true,
+     "showers": true,
+     "season": "全年",
+     "price": "30 歐元（2026 年）",
+     "reserve": "自動繳費機入場，不能預約；離市中心 4 公里，車長 12 公尺內",
+     "hearsay": true,
+     "url": "https://www.campercontact.com/en/md/157875"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Camp Alpa",
+     "url": "https://www.campalpa.cz/cs/home"
+    },
+    {
+     "title": "campercontact: Kemp Oáza",
+     "url": "https://www.campercontact.com/en/md/77562"
+    },
+    {
+     "title": "campercontact: Camperplaats Brno",
+     "url": "https://www.campercontact.com/en/md/157875"
+    }
+   ]
+  },
+  "aarhus": {
+   "checked": "2026-12-31",
+   "camps": [
+    {
+     "name": "DCU-Camping Aarhus - Blommehaven",
+     "find": "DCU-Camping Blommehaven, Ørneredevej 35, 8270 Højbjerg",
+     "rv": true,
+     "tent": true,
+     "hookups": true,
+     "dump": true,
+     "water": true,
+     "showers": true,
+     "season": "2027 年 3 月 12 日到 10 月 24 日",
+     "reserve": "網路預訂；森林裡、緊鄰海灘，離市中心約 5 公里",
+     "bookUrl": "https://dcu.dk/en/dcu-camping/aarhus-blommehaven",
+     "url": "https://dcu.dk/en/dcu-camping/aarhus-blommehaven"
+    },
+    {
+     "name": "First Camp City - Aarhus",
+     "find": "First Camp City Aarhus, Randersvej 400, 8200 Aarhus N",
+     "rv": true,
+     "tent": true,
+     "hookups": true,
+     "dump": true,
+     "showers": true,
+     "season": "全年",
+     "reserve": "網路預訂或當天到，可入場到晚上 11:30；開車約 20 分鐘到市區",
+     "bookUrl": "https://firstcamp.dk/destinationer/aarhus-jylland",
+     "url": "https://firstcamp.dk/destinationer/aarhus-jylland"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "DCU: DCU-Camping Aarhus - Blommehaven",
+     "url": "https://dcu.dk/en/dcu-camping/aarhus-blommehaven"
+    },
+    {
+     "title": "First Camp City - Aarhus",
+     "url": "https://firstcamp.dk/destinationer/aarhus-jylland"
+    }
+   ]
+  },
+  "tangier": {
+   "checked": "2026-12-31",
+   "camps": [
+    {
+     "name": "Camping Miramonte Resort",
+     "lat": 35.79085,
+     "lon": -5.83267,
+     "rv": true,
+     "hookups": true,
+     "dump": true,
+     "water": true,
+     "showers": true,
+     "price": "約 200 迪拉姆（2026 年）",
+     "reserve": "先打電話；坡道很陡，走路約半小時到老城，淋浴免費",
+     "hearsay": true,
+     "url": "https://www.campercontact.com/en/md/75017"
+    },
+    {
+     "name": "Camping Echrigui, Asilah",
+     "lat": 35.47215,
+     "lon": -6.02782,
+     "rv": true,
+     "hookups": true,
+     "dump": true,
+     "water": true,
+     "showers": true,
+     "price": "約 108 迪拉姆（2026 年）",
+     "reserve": "當天到；設備老舊但堪用，離艾西拉市中心 350 公尺，靠海",
+     "hearsay": true,
+     "url": "https://www.campercontact.com/en/md/53921"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Campercontact: Camping Miramonte Resort",
+     "url": "https://www.campercontact.com/en/md/75017"
+    },
+    {
+     "title": "Campercontact: Camping Echrigui",
+     "url": "https://www.campercontact.com/en/md/53921"
+    }
+   ]
+  },
+  "konya": {
+   "checked": "2026-12-31",
+   "camps": [
+    {
+     "name": "Karatay Karavan Parkı",
+     "lat": 37.86947,
+     "lon": 32.55037,
+     "rv": true,
+     "rvMaxM": 8,
+     "hookups": true,
+     "dump": true,
+     "water": true,
+     "showers": true,
+     "price": "約 600-900 里拉（2026 年）",
+     "reserve": "不能預訂，24 個車位；區公所經營、有圍籬，離市中心約 5 公里，可騎車進城",
+     "hearsay": true,
+     "url": "https://www.campercontact.com/en/md/26815"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Campercontact: Karatay Karavan Parki",
+     "url": "https://www.campercontact.com/en/md/26815"
+    }
+   ]
+  },
+  "nhatrang": {
+   "checked": "2026-12-31",
+   "camps": [
+    {
+     "name": "Z Camp Nha Trang",
+     "find": "Z Camp Nha Trang, Hồ Kênh Hạ, Phước Đồng, Nha Trang",
+     "tent": true,
+     "price": "約 80,000-800,000 越南盾",
+     "reserve": "湖邊營地，離市中心約 10 公里，有帳篷、烤肉和獨木舟；先打電話問車能不能停過夜",
+     "hearsay": true,
+     "url": "https://crystalbay.com/en/58-from-beaches-to-mountains-the-most-beautiful-places-to-camp-in-nha-trang-n62254.html"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Crystal Bay: The most beautiful places to camp in Nha Trang",
+     "url": "https://crystalbay.com/en/58-from-beaches-to-mountains-the-most-beautiful-places-to-camp-in-nha-trang-n62254.html"
+    }
+   ]
   }
  }
 }

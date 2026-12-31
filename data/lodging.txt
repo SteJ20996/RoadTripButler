@@ -78,6 +78,7 @@ neworleans,port_neworleans | gsa | 162;2-5:188;6-8:138 | New Orleans
 nyc,port_newyork | gsa | 296;7-8:250;9-12:358;1-2:189 | New York City
 jerseycity,port_capeliberty | gsa | 164;9-12:175 | Newark
 buffalo | gsa | 113;6-8:148 | Niagara Falls
+buffalony | gsa | 144 | Buffalo
 assateague | gsa | 115;6-8:306 | Ocean City
 okc | gsa | 121 | Oklahoma City
 omaha | gsa | 128 | Omaha
@@ -89,6 +90,7 @@ mackinac | gsa | 123;6-8:230;9-10:179 | Petoskey
 philadelphia | gsa | 185;7-8:174;9-11:227 | Philadelphia
 raleigh | gsa | 142 | Raleigh
 richmond | gsa | 161 | Richmond
+virginiabeach | gsa | 129;6-8:212 | Virginia Beach
 phx | gsa | 165;2-3:232;4-5:171;6-8:122 | Phoenix / Scottsdale
 pittsburgh | gsa | 144 | Pittsburgh
 olympic | gsa | 131;6-9:252 | Port Angeles / Port Townsend
@@ -97,6 +99,7 @@ providence | gsa | 161 | Providence / Bristol
 slc,bonn | gsa | 152 | Salt Lake City
 sd,port_sandiego | gsa | 208;6-7:249 | San Diego
 sf,port_sanfrancisco | gsa | 232;9-12:279;1-3:325 | San Francisco
+spokane | gsa | 126 | Spokane
 sacramento | gsa | 156 | Sacramento
 sanantonio | gsa | 149 | San Antonio
 sb | gsa | 214;7-8:277 | Santa Barbara
@@ -339,6 +342,7 @@ NL | hosta | 155 | 全國；阿姆斯特丹更貴，但沒有公開的數字
 CH | bfs | 139.8 | 全國
 CH-GE,CH-ZH | bfs | 152 | 大城市
 bern | bfs | 152 | 大城市
+basel | bfs | 152 | 大城市
 CH-BE,CH-GR,CH-LU,CH-VS | bfs | 145 | 山區
 @stat_ee | EUR | 1.8 | 2025-12-31 | TU110: Accommodation by county (Statistics Estonia) | https://andmed.stat.ee/en/stat/majandus__turism-ja-majutus__majutus/TU110 | 愛沙尼亞統計局：每人每晚的平均價，乘 1.8 換成一間房
 EE | stat_ee | 51 | 全國

@@ -1317,13 +1317,14 @@ function tourRow(x) {
 // Why these months, where that comes from, and whether the dates chosen fall in them.
 function tourNote(x) {
   if (!x.months) return '';
+  const { sources } = DATA.TOURS.trips[x.id]; // these come with the roads
   const months = new Set(), from = draft.prefs.startDate;
   if (from) for (let i = 0; i < (x.start ? 1 : draft.days); i++) months.add(new Date(Date.parse(from) + i * 864e5).getUTCMonth() + 1);
   const off = [...months].filter(m => !x.months.includes(m));
   return `<div class="tour-note"><p><b>${esc(tourWhen(x))}</b> ${esc(x.why.map(w => t(`why_${w}`)).join(' '))}${x.driver ? ` ${esc(t('tourDriver'))}` : ''}</p>
     ${off.length ? `<p class="off">${esc(t('tourOff', { m: monthsText(off) }))}</p>` : ''}
     ${x.note ? `<p>${esc(state.lang.startsWith('zh') ? content(x.note[0]) : x.note[1])} ${outLink(x.note[3], pageName({ url: x.note[3], title: x.note[2] }))}</p>` : ''}
-    <p class="hint">${esc(t('tourFrom'))} ${x.sources.map(([title, url]) => `<a href="${esc(url)}" target="_blank" rel="noopener">${esc(pageName({ url, title }))}</a>`).join(listSep())}</p></div>`;
+    ${sources ? `<p class="hint">${esc(t('tourFrom'))} ${sources.map(([title, url]) => `<a href="${esc(url)}" target="_blank" rel="noopener">${esc(pageName({ url, title }))}</a>`).join(listSep())}</p>` : ''}</div>`;
 }
 // ---- routes that visitors offered and the owner of the site has read (src/routes.js); they are asked for when the list is opened
 let offered = [], offeredAt = 0;
