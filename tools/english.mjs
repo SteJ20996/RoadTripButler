@@ -72,13 +72,16 @@ export function cardTexts(d) {
 }
 export const readEnglish = text => new Map(text.split('\n').filter(l => l && !l.startsWith('# ')).map(l => l.split('\t')).map(([zh, en]) => [zh, en]));
 
-// The data as they stand in the page, its parts and the pieces of the large ones put together again.
+// The data as the app has them once all has come: those in the page and those in the files it names (parts/, see build.mjs), put together again.
+// `parts`: 'places', 'routes' with the roads, 'cards' for what is common to them and on every shelf, 'english', or the name of one part.
+export function filesIn(page) { return JSON.parse(/id="data-files">(.*?)<\/script>/.exec(page)[1]); }
 export function pageData(page, parts = ['places', 'routes', 'cards', 'english']) {
-  const data = {};
+  const data = {}, files = filesIn(page), all = Object.keys(files), english = all.filter(x => x.endsWith('-en'));
+  const which = { routes: ['roads', 'routes'], cards: all.filter(x => !['roads', 'routes', ...english].includes(x)), english };
   const isMap = x => !!x && typeof x === 'object' && !Array.isArray(x), fill = (a, b) => { for (const [k, v] of Object.entries(b)) if (isMap(a[k]) && isMap(v)) fill(a[k], v); else a[k] = v; };
-  for (const part of parts) for (const m of page.matchAll(new RegExp(`id="data-${part}(-\\d+)?">`, 'g'))) {
-    const at = m.index + m[0].length;
-    fill(data, JSON.parse(page.slice(at, page.indexOf('</script>', at))));
+  for (const part of parts) {
+    if (part === 'places') fill(data, JSON.parse(/id="data-places">(.*?)<\/script>/.exec(page)[1]));
+    else for (const name of which[part] || [part]) for (const file of Object.keys(files[name])) fill(data, JSON.parse(readFileSync(new URL(`../parts/${file}`, import.meta.url), 'utf8')));
   }
   return data;
 }

@@ -213,7 +213,7 @@ const sharedNote = () => [t('shMap'), onOsm() && `${t('roadData')} © OpenStreet
 // ---- the picture: 3 to 4, which the photo apps take as it is. The way and the days, photos of two sights, and the site small in the corner.
 async function tripPicture(withCode) {
   const p = paper(1080, 1440), pad = 40, inner = p.wide - 2 * pad, gap = 24, ids = sharePhotos();
-  const [mark, ...photos] = await Promise.all([markPicture(), ...ids.map(id => pictureAt(`photos/${id}-l.webp`))]);
+  const [mark, ...photos] = await Promise.all([markPicture(), ...ids.map(id => pictureAt(photoSrc(id, 0, true)))]);
   const shown = ids.map((id, i) => ({ x: DATA.PHOTOS[id], img: photos[i] })).filter(s => s.img), code = withCode && qrCode(routeLink()), side = 190;
   const top = drawBand(p, mark, pad) + gap, footY = p.high - pad - (code ? side + 28 : 104);
   // photos from below, as high as what is said of them allows

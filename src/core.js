@@ -65,9 +65,10 @@ function createCore(DATA) {
     Object.defineProperty(POIS, id, { value, enumerable: false, configurable: true, writable: true });
     return value;
   }
-  // Once the sights are here: puts the places that were waited for where they are, and tells which of them the data do not have.
-  function settle() {
-    const waited = Object.getOwnPropertyNames(POIS).filter(id => POIS[id].waits), lost = waited.filter(id => !stop(id));
+  // Once the sights of some stops are here: puts the places that were waited for where they are, and tells which of them the data do not have.
+  function settle(come = () => true) {
+    const waited = Object.getOwnPropertyNames(POIS).filter(id => POIS[id].waits && come(id)), lost = waited.filter(id => !stop(id));
+    if (!waited.length) return { waited: 0, lost };
     for (const id of lost) delete POIS[id];
     for (const kept of [waysKnown, townRoads]) kept.clear();
     return { waited: waited.length, lost };

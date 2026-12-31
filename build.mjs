@@ -1,6 +1,7 @@
-// Assembles src/, data/ and vendor/ into one self-contained HTML file: node build.mjs
+// Assembles src/, data/ and vendor/ into the page, index.html, and the files with the data it brings in later, parts/: node build.mjs
 import { createHash } from 'node:crypto';
-import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { gzipSync } from 'node:zlib';
 import { addStops, addAreas, addCampuses, addNames, addPorts, addRoads, addSights, markMedia, movePins } from './tools/add_stops.mjs';
 import { readTickets } from './tools/costs.mjs';
 import { ferriesFor, shortFerries } from './tools/ferries.mjs';
@@ -140,8 +141,10 @@ for (const id of Object.keys(data.COSTS.tickets)) if (!data.POIS[id]) throw new 
 {
   const { photos, more = {}, elsewhere, terms, sites } = JSON.parse(read('data/photos.json'));
   // Further photos of a stop, for the journal: photos/<stop>-2.webp, -3 and so on. `sight` is the sight (its id) or the viewpoint (its name) it shows, `cover` says it may open a journal.
-  data.MORE_PHOTOS = Object.fromEntries(Object.entries(more).map(([id, list]) => [id, list.map(({ sight, cover, by, author, title, caption, page, size, terms }) => ({ ...(sight && { sight }), ...(cover && { cover }), by, ...(author && { author }), ...(title && { title }), caption, page, size, terms }))]));
-  data.PHOTOS = Object.fromEntries(Object.entries(photos).map(([id, { by, author, title, caption, page, size, terms }]) => [id, { by, ...(author && { author }), ...(title && { title }), caption, ...(page && { page }), size, terms }]));
+  // A mark of what is in the picture stands behind its address: another picture, another address, and what a browser keeps is never out of date.
+  const mark = (...names) => createHash('sha256').update(Buffer.concat(names.map(n => readFileSync(new URL(`photos/${n}.webp`, import.meta.url))))).digest('hex').slice(0, 8);
+  data.MORE_PHOTOS = Object.fromEntries(Object.entries(more).map(([id, list]) => [id, list.map(({ sight, cover, by, author, title, caption, page, size, terms }, i) => ({ ...(sight && { sight }), ...(cover && { cover }), by, ...(author && { author }), ...(title && { title }), caption, page, size, terms, v: mark(`${id}-${i + 2}`) }))]));
+  data.PHOTOS = Object.fromEntries(Object.entries(photos).map(([id, { by, author, title, caption, page, size, terms }]) => [id, { by, ...(author && { author }), ...(title && { title }), caption, ...(page && { page }), size, terms, v: mark(id, `${id}-l`) }]));
   data.PHOTO_TERMS = Object.fromEntries(Object.entries(terms).map(([k, { name, url, alike }]) => [k, { name, url, ...(alike && { alike }) }]));
   data.OFFICIAL_PHOTOS = elsewhere; // places whose rules keep our photos off: where official ones stand
   data.PHOTO_SITES = Object.fromEntries(Object.entries(sites).map(([host, { name }]) => [host, name]));
@@ -251,64 +254,92 @@ const leafletCss = read('vendor/leaflet/leaflet.css').replace(/background-image:
 
 const json = v => JSON.stringify(v).replace(/</g, '\\u003c');
 const script = code => `<script>\n${code.replace(/<\/script/gi, '<\\/script')}\n</script>`;
-// The data in the order they are needed, see src/load.js. What comes last leaves empty lists behind, for the app to begin with.
+// The page itself holds the app and the places. The rest is in files of its own, see src/load.js: `roads` and `routes` are what a trip is worked out with, `common` what every
+// card may need, and what belongs to one stop stands on the shelf of its part of the world (data/shelves.txt). What is still to come leaves empty lists behind, for the app to begin with.
 const CARD_ONLY = ['sources', 'truth', 'cutoff', 'summary', 'why', 'reserve', 'resUrl', 'hours', 'tour', 'url'];
 const EMPTY = { INTROS: {}, CITY_ATTRACTIONS: {}, GUIDES: {}, PARK_ROADS: { parks: {} }, AIR: { rides: {}, places: {}, operators: {} }, US_CAMPS: { parks: {} }, DRIVING: { countries: {} }, TRANSIT: { cities: {} }, LIMITS: { stops: {} }, PARKING: { stops: {} },
   CLIMATE: {}, UNI_LISTS: {}, SOS: { countries: {}, regions: {}, cities: {}, consular: [], at: {} }, CHECKS: { stops: {} }, NOTICES: {}, PHOTOS: {}, MORE_PHOTOS: {}, PHOTO_TERMS: {}, PHOTO_SITES: {}, OFFICIAL_PHOTOS: {}, TOILETS: { hours: [], cities: {} } };
 const ROUTING = { ROAD_LINES: null, ROAD_COUNTRIES: null, PORT_ROADS: null, WINTER: null, LODGING: null, VISIT_HOURS: {}, STAYS: { stops: {}, sights: {} }, HOPS: { airports: {}, airlines: {}, routes: {}, eu: {} }, FERRIES: { ports: {}, firms: {}, lines: [] }, FERRY_WAYS: {},
   PASSES: { atb: {}, passes: {}, stops: {} }, COSTS: { fuel: {}, tolls: {}, tickets: {}, areas: {}, crossings: [] }, CRUISE: { lines: {}, ports: {} } };
-const parts = { places: {}, routes: { SIGHT_COUNTS: Object.fromEntries(Object.entries(data.CITY_ATTRACTIONS).map(([id, list]) => [id, list.length])) }, cards: {} };
+// What is known by stop, and where in the data it lies.
+const BY_STOP = { CITY_ATTRACTIONS: [], GUIDES: [], PARK_ROADS: ['parks'], AIR: ['rides', 'places'], US_CAMPS: ['parks'], TRANSIT: ['cities'], LIMITS: ['stops'], PARKING: ['stops'], CLIMATE: [], CHECKS: ['stops'], NOTICES: [], PHOTOS: [], MORE_PHOTOS: [], OFFICIAL_PHOTOS: [], TOILETS: ['cities'], INTROS: [] };
+const SHELVES = lines(read('data/shelves.txt')).map(([name, ...codes]) => [name, codes]), shelfAt = {};
+for (const p of Object.values(data.POIS)) {
+  const code = p.area || p.state, at = states[code]?.area?.length === 1 ? `US-${states[code].area}` : code, fits = SHELVES.flatMap(([name, codes]) => codes.filter(c => at.startsWith(c)).map(c => [c.length, name])).sort((a, b) => b[0] - a[0])[0];
+  if (!fits) throw new Error(`shelves.txt: no file for ${p.id} (${at})`);
+  shelfAt[code] = fits[1];
+}
+const shelfOf = id => shelfAt[data.POIS[id].area || data.POIS[id].state];
+const parts = { places: {}, roads: {}, routes: { SIGHT_COUNTS: Object.fromEntries(Object.entries(data.CITY_ATTRACTIONS).map(([id, list]) => [id, list.length])) }, common: {}, ...Object.fromEntries(SHELVES.map(([name]) => [name, {}])) };
+// How many places inside a stop can be chosen, for the lists to say so before its shelf is here: as placesIn() in src/core.js counts them.
+parts.places.INSIDE = Object.fromEntries(Object.keys(data.POIS).map(id => [id, (data.CITY_MICRO[id]?.zones?.length || 0) + (data.CITY_MICRO[id]?.viral?.length || 0) + (data.CITY_ATTRACTIONS[id]?.length || 0)]).filter(x => x[1]));
+// Puts what is known of a stop on its shelf, under the same names as in the data.
+const shelve = (id, path, value) => { let at = parts[shelfOf(id)]; for (const k of path) at = at[k] ||= {}; at[id] = value; };
+const without = (x, keys) => Object.fromEntries(Object.entries(x).filter(([k]) => !keys.includes(k)));
+parts.places.SHELVES = {};
+for (const [code, name] of Object.entries(shelfAt)) (parts.places.SHELVES[name] ||= []).push(code);
 for (const [key, value] of Object.entries(data)) {
   if (key === 'POIS') {
-    const pick = keep => Object.fromEntries(Object.entries(value).map(([id, p]) => [id, Object.fromEntries(Object.entries(p).filter(([k]) => CARD_ONLY.includes(k) !== keep))]));
-    parts.places.POIS = pick(true);
-    parts.cards.POIS = pick(false);
+    const pick = (p, keep) => Object.fromEntries(Object.entries(p).filter(([k]) => CARD_ONLY.includes(k) !== keep));
+    parts.places.POIS = Object.fromEntries(Object.entries(value).map(([id, p]) => [id, pick(p, true)]));
+    for (const [id, p] of Object.entries(value)) shelve(id, [key], pick(p, false));
   } else if (key === 'CITY_MICRO') {
     // where a city stands comes first; its zones, foods and photo spots are only drawn close by
     parts.places.CITY_MICRO = Object.fromEntries(Object.entries(value).map(([id, { center, zoom }]) => [id, { center, zoom }]));
-    parts.cards.CITY_MICRO = Object.fromEntries(Object.entries(value).map(([id, { center, zoom, ...rest }]) => [id, rest]));
+    for (const [id, m] of Object.entries(value)) shelve(id, [key], without(m, ['center', 'zoom']));
   } else if (key === 'ICE') {
     // what the map and the lists need comes first, what only the cards say comes later
     const LATER = ['what', 'rule', 'sources', 'firms', 'prices'], pick = later => Object.fromEntries(['sites', 'ways'].map(kind => [kind,
       Object.fromEntries(Object.entries(value[kind]).map(([id, x]) => [id, Object.fromEntries(Object.entries(x).filter(([k]) => LATER.includes(k) === later))]))]));
     parts.places.ICE = { checked: value.checked, ...pick(false), rules: [] };
-    parts.cards.ICE = { ...pick(true), rules: value.rules };
+    parts.common.ICE = { ...pick(true), rules: value.rules };
   } else if (key === 'STAYS') {
     const { sights, ...rest } = value;
     parts.places.STAYS = ROUTING.STAYS;
     parts.routes.STAYS = rest;
-    parts.cards.STAYS = { sights };
+    for (const [id, list] of Object.entries(data.CITY_ATTRACTIONS)) (parts[shelfOf(id)].STAYS ||= { sights: {} }) && list.forEach(a => { parts[shelfOf(id)].STAYS.sights[a.id] = sights[a.id]; });
+  } else if (key in BY_STOP) {
+    const inside = BY_STOP[key];
+    parts.places[key] = EMPTY[key];
+    if (inside.length) parts.common[key] = without(value, inside);
+    for (const path of inside.length ? inside.map(k => [k]) : [[]]) for (const [id, x] of Object.entries(path.reduce((o, k) => o[k], value))) shelve(id, [key, ...path], x);
   } else if (key in EMPTY) {
     parts.places[key] = EMPTY[key];
-    parts.cards[key] = value;
+    parts.common[key] = value;
   } else if (key in ROUTING) {
     if (ROUTING[key]) parts.places[key] = ROUTING[key];
-    parts.routes[key] = value;
+    parts[/^(ROAD|PORT_ROADS)/.test(key) ? 'roads' : 'routes'][key] = value; // the roads are large, seldom change, and only the planner needs them
   } else parts.places[key] = value;
 }
 // The English of what the cards say, for everyone who does not read Chinese. A text without one stops the build.
 const text = new Function(read('src/i18n.js') + ';return { STRINGS, PRESET_NAMES, LANG_COL, textKey }')();
-const english = readEnglish(read('data/english.txt')), texts = [...new Set(cardTexts(data).flatMap(([, rows]) => rows.map(([, zh]) => zh)))], bare = texts.filter(zh => !english.get(zh));
+const english = readEnglish(read('data/english.txt')), said = cardTexts(data), texts = [...new Set(said.flatMap(([, rows]) => rows.map(([, zh]) => zh)))], bare = texts.filter(zh => !english.get(zh));
 if (bare.length) throw new Error(`data/english.txt: ${bare.length} texts have no English, first: ${bare[0]}`);
-const ENGLISH = Object.fromEntries(texts.map(zh => [text.textKey(zh), english.get(zh)]));
-if (Object.keys(ENGLISH).length !== texts.length) throw new Error('two texts share a key: change textKey in src/i18n.js');
+if (new Set(texts.map(text.textKey)).size !== texts.length) throw new Error('two texts share a key: change textKey in src/i18n.js');
 parts.places.ENGLISH = {};
 // A sight whose name has no Latin letters keeps its English name with it: a search in Chinese must not have to read all the English first.
 for (const a of [...Object.values(data.CITY_ATTRACTIONS).flat(), ...Object.values(data.CITY_MICRO).flatMap(m => [...(m.viral || []), ...(m.foods || [])])]) {
   const en = english.get(noEmoji(a.name));
   if (en && !a.i18n?.en && !/[a-z]{3}/i.test(a.name)) a.i18n = { ...a.i18n, en };
 }
-parts.english = { ENGLISH };
-const store = (id, value) => `<script type="application/json" id="data-${id}">${json(value)}</script>`;
-const say = (event, id) => `<script>dispatchEvent(new CustomEvent('${event}', { detail: '${id}' }))</script>`;
-// A large part in pieces of up to 2 MB; the page puts them together again (src/load.js). Lists are never cut, only what has names.
-const PIECE = 2e6;
+// The English of a shelf stands in a file beside it, `france-en`, for those who read it. What is not said of one stop, or is said all over, goes with `common`.
+{
+  const at = {};
+  for (const [group, rows] of said) {
+    const id = group.split(' ').at(-1), name = /^(sights |flights |NPS campgrounds )?\w+$/.test(group) && data.POIS[id] ? shelfOf(id) : 'common';
+    for (const [, zh] of rows) (at[text.textKey(zh)] ||= { zh, on: new Set() }).on.add(name);
+  }
+  for (const [key, { zh, on }] of Object.entries(at)) for (const name of on.has('common') || on.size > 5 ? ['common'] : on) ((parts[`${name}-en`] ||= { ENGLISH: {} }).ENGLISH)[key] = english.get(zh);
+}
+// A part of up to 2 MB is one file, a larger one several, each short enough to be read without holding up a phone. Lists are never cut, only what has names.
+// The name of a file holds a mark of what is in it, so it may be kept for good: other contents, another name.
+const PIECE = 2.1e6;
 const isMap = x => !!x && typeof x === 'object' && !Array.isArray(x);
 function piecesOf(value) {
   const all = [{}];
   let size = 0;
   const add = (key, sub, x) => {
-    const n = JSON.stringify(x).length;
+    const n = Buffer.byteLength(JSON.stringify(x));
     if (size && size + n > PIECE) { all.push({}); size = 0; }
     size += n;
     if (sub === null) all.at(-1)[key] = x; else (all.at(-1)[key] ||= {})[sub] = x;
@@ -316,10 +347,21 @@ function piecesOf(value) {
   for (const [key, x] of Object.entries(value)) isMap(x) && Object.keys(x).length ? Object.entries(x).forEach(([sub, y]) => add(key, sub, y)) : add(key, null, x);
   return all;
 }
-const later = part => {
-  const all = part === 'english' ? [parts.english] : piecesOf(parts[part]); // the English is read in one go, or not at all
-  return all.map((x, i) => i < all.length - 1 ? `${store(`${part}-${i + 1}`, x)}\n${say('piece', `${part}-${i + 1}`)}` : `${store(part, x)}\n${say('data', part)}`).join('\n');
-};
+// Each stands in a folder named after what is in it, so that another content has another address. The file name stays, by which git finds the version before.
+const FILES = {}, made = new Set(), folder = new URL('parts/', import.meta.url);
+for (const [name, value] of Object.entries(parts)) {
+  if (name === 'places') continue;
+  FILES[name] = {};
+  for (const [i, x] of piecesOf(value).entries()) {
+    const body = JSON.stringify(x), mark = createHash('sha256').update(body).digest('hex').slice(0, 10), file = `${mark}/${name}${i ? `-${i + 1}` : ''}.json`;
+    mkdirSync(new URL(mark, folder), { recursive: true });
+    writeFileSync(new URL(file, folder), body);
+    made.add(mark);
+    FILES[name][file] = Math.round(gzipSync(body).length / 1e3); // about as many thousand bytes as come over the line
+  }
+}
+for (const mark of readdirSync(folder)) if (!made.has(mark)) rmSync(new URL(mark, folder), { recursive: true }); // of an earlier build
+const store = (id, value) => `<script type="application/json" id="data-${id}">${json(value)}</script>`;
 const cnWords = readWords(read('data/cn_words.txt'));
 const findWords = read('data/find_words.txt').split('\n').filter(l => l && l[0] !== '#').flatMap(l => { const [typed, used] = l.split(' = '); return typed.split(', ').map(x => [x, used]); });
 const app = `(() => {\n'use strict';\nfunction startApp() {\nconst EXTRA_NAMES = ${json(names)};\nconst STATES = ${json(states)};\nconst T2S = ${read('data/t2s_chars.json').trim()};\nconst CN_WORDS = ${json(cnWords)};\nconst SPELLINGS = ${json(lines(read('data/tw_names.txt')).map(l => l.slice(0, 2)))};\nconst FIND_WORDS = ${json(findWords)};\n${read('src/simplified.js')}\n${read('src/core.js')}\n${read('src/i18n.js')}\n${read('src/share.js')}\n${read('src/app.js')}\n}\n${read('src/load.js')}\n})();`;
@@ -331,7 +373,7 @@ const page = read('src/index.html')
   .replace('<!-- build:head -->', () => `${headOf({ lang: 'en', tag: 'en', title: 'RoadTrip Butler: Free Road Trip Planner and Map' }, routes)}\n<link rel="manifest" href="manifest.webmanifest">\n${SITE_NAME}`)
   .replace('<!-- build:intro -->', () => `${introOf(routes)}\n${script(read('src/intro.js'))}`)
   .replace('<!-- build:styles -->', () => `<style>\n${leafletCss}\n${fonts}\n:root { --logo: ${LOGO_CSS}; }\n${logos}\n${style}</style>`)
-  .replace('<!-- build:scripts -->', () => `${script(read('vendor/leaflet/leaflet.js').replace(/\/\/# sourceMappingURL.*/, ''))}\n${store('places', parts.places)}\n${script(app)}\n${later('routes')}\n${later('cards')}\n${later('english')}`);
+  .replace('<!-- build:scripts -->', () => `${script(read('vendor/leaflet/leaflet.js').replace(/\/\/# sourceMappingURL.*/, ''))}\n${store('files', FILES)}\n${store('places', parts.places)}\n${script(app)}`);
 // Which version this is, for sw.js to see that there is a new one without fetching it.
 const version = createHash('sha256').update(page).digest('hex').slice(0, 12), html = page.replace('<meta charset="UTF-8">\n', m => `${m}<meta name="version" content="${version}">\n`);
 writeFileSync(new URL('version.txt', import.meta.url), `${version}\n`);

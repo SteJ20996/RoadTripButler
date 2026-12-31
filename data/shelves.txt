@@ -1,0 +1,32 @@
+# The files in parts/ that hold what is read on the cards, see build.mjs: the name of the file, then the places in it.
+# A place is the beginning of a code: a group (EU), a country (EU-FR), a region (EA-CN-BJ) or, for the United States, a part of the country (US-W, see states.txt).
+# The longest one that fits a stop counts. A file that grows past 2 MB should be cut in two here: a test says so. A visitor's browser keeps a file
+# for as long as nothing in it changes, so do not move places about without a reason.
+us-west US-W
+us-midwest US-M
+us-south US-S
+us-northeast US-N
+canada CA-
+mexico MX-
+europe EU
+france EU-FR
+germany EU-DE
+italy EU-IT
+spain EU-ES
+britain EU-UK
+asia EA
+china-north EA-CN-BJ EA-CN-TJ EA-CN-HE EA-CN-SX EA-CN-NM EA-CN-LN EA-CN-JL EA-CN-HL
+china-east EA-CN-SH EA-CN-JS EA-CN-ZJ EA-CN-AH EA-CN-FJ EA-CN-JX EA-CN-SD
+china-south EA-CN-HA EA-CN-HB EA-CN-HN EA-CN-GD EA-CN-GX EA-CN-HI
+china-west EA-CN-CQ EA-CN-SC EA-CN-GZ EA-CN-YN EA-CN-XZ EA-CN-SN EA-CN-GS EA-CN-QH EA-CN-NX EA-CN-XJ
+japan-east EA-JP-H EA-JP-T EA-JP-K EA-JP-Y
+japan-middle EA-JP-C EA-JP-N EA-JP-W
+japan-west EA-JP-S EA-JP-SK EA-JP-Q EA-JP-O
+korea EA-KR
+taiwan EA-TW
+southeast-asia SEA
+india SEA-IN
+africa-middle-east MEA
+south-america SA
+australia OC-AU
+oceania OC

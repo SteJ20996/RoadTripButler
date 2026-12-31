@@ -6,7 +6,7 @@ import { addStops, addAreas, addCampuses, addPorts, addRoads, addSights, markMed
 import { readTickets } from '../tools/costs.mjs';
 import { ferriesFor, shortFerries } from '../tools/ferries.mjs';
 import { lodgingFor, readLodging } from '../tools/lodging.mjs';
-import { cardTexts, pageData, readEnglish, HAN } from '../tools/english.mjs';
+import { cardTexts, filesIn, pageData, readEnglish, HAN } from '../tools/english.mjs';
 import { ICON_CSS, LOGO_CSS } from '../tools/logo.mjs';
 import { PAGES, ROUTE_PAGES, SITE, TEXTS } from '../tools/pages.mjs';
 import { markOf, routePictures } from '../tools/route_pictures.mjs';
@@ -2521,7 +2521,7 @@ test('each language has a page of its own for search engines, and they all point
   assert.deepEqual([...read('sitemap.xml').matchAll(/<loc>([^<]+)</g)].map(m => m[1]), [`${SITE}/`, ...PAGES.map(p => `${SITE}/${p.path}`), ...ROUTE_PAGES.flatMap(p => core.TOURS.map(x => `${SITE}/${p.path}/${slugOf(x.id)}`))]);
   assert.ok(read('robots.txt').includes(`Sitemap: ${SITE}/sitemap.xml`) && !read('robots.txt').includes('Disallow'));
   assert.deepEqual(Object.keys(TEXTS).sort(), Object.keys(text.LANG_COL).sort());
-  assert.deepEqual(open.filter(f => !/^(share|en|zh-hans|zh-hant)\//.test(f)).sort(), ['index.html', 'version.txt', 'sw.js', 'manifest.webmanifest', 'icon-512.png', 'icon-mask-512.png', 'sitemap.xml', 'robots.txt', 'favicon.png', 'favicon.ico', 'photos/', 'photos/*.webp', ...PAGES.map(p => `${p.path}.html`)].sort(), 'nothing else is published');
+  assert.deepEqual(open.filter(f => !/^(share|en|zh-hans|zh-hant)\//.test(f)).sort(), ['index.html', 'version.txt', 'sw.js', 'manifest.webmanifest', 'icon-512.png', 'icon-mask-512.png', 'sitemap.xml', 'robots.txt', 'favicon.png', 'favicon.ico', 'parts/', 'parts/*/', 'parts/*/*.json', 'photos/', 'photos/*.webp', ...PAGES.map(p => `${p.path}.html`)].sort(), 'nothing else is published');
 });
 
 test('the same logo stands on every page, and is there for browsers and search engines', () => {
@@ -2625,23 +2625,29 @@ test('each suggested route has a page of its own in English and Chinese that can
   assert.ok([...pacific.matchAll(/<circle cx="([\d.]+)"/g)].map(m => +m[1]).sort((a, b) => a - b).every((v, i, all) => !i || v - all[i - 1] < 200));
 });
 
-test('the page carries its data in the order they are needed, and says which version it is', () => {
-  const page = read('index.html'), ids = [...page.matchAll(/<script type="application\/json" id="data-([\w-]+)">/g)], at = part => ids.find(m => m[1].replace(/-\d+$/, '') === part)?.index, part = p => pageData(page, [p]);
-  const [places, routes, cards] = ['places', 'routes', 'cards'].map(part);
-  assert.ok(at('places') > 0 && at('places') < page.indexOf('function startApp()') && page.indexOf('function startApp()') < at('routes') && at('routes') < at('cards'));
-  assert.deepEqual(Object.keys(places.POIS), Object.keys(cards.POIS));
+test('the page brings the places, and the rest stands in files that are named after what is in them', () => {
+  const page = read('index.html'), files = filesIn(page), part = p => pageData(page, [p]), [places, routes, cards] = ['places', 'routes', 'cards'].map(part);
+  assert.deepEqual([...page.matchAll(/<script type="application\/json" id="data-([\w-]+)">/g)].map(m => m[1]), ['files', 'places']);
+  assert.ok(page.indexOf('id="data-places"') < page.indexOf('function startApp()'));
+  assert.ok(Buffer.byteLength(page) < 2.4e6, 'what a first visit waits for stays small');
+  // Every file there is is named by the page, holds what its folder says, and stays far below the 25 MiB that Cloudflare takes.
+  const all = Object.values(files).flatMap(Object.keys);
+  assert.deepEqual(readdirSync(new URL('../parts/', import.meta.url)).sort(), all.map(f => f.split('/')[0]).sort());
+  for (const f of all) {
+    const body = readFileSync(new URL(`../parts/${f}`, import.meta.url));
+    assert.equal(createHash('sha256').update(body).digest('hex').slice(0, 10), f.split('/')[0], f);
+    assert.ok(body.length < 2.3e6, `${f} is short enough to read in one go`);
+  }
+  // `_headers` lets browsers keep them for good, and the photos, whose address says which picture it is.
+  assert.deepEqual([...read('_headers').matchAll(/^(\/\S+)\n  Cache-Control: (.*)$/gm)].map(m => m.slice(1)), ['/parts/*', '/photos/*'].map(p => [p, 'public, max-age=31536000, immutable']));
+  assert.deepEqual(Object.keys(places.POIS).sort(), Object.keys(cards.POIS).sort());
   assert.ok(Object.keys(D.POIS).every(id => id in places.POIS));
   assert.ok(routes.ROAD_LINES.roads.length > 900 && !places.ROAD_LINES, 'no figures without the roads');
   for (const id of ['la', 'zion']) assert.ok(places.POIS[id].name && !places.POIS[id].summary && cards.POIS[id].summary && cards.POIS[id].truth.fact, id);
-  assert.deepEqual(Object.keys(places.CITY_MICRO), Object.keys(cards.CITY_MICRO));
+  assert.deepEqual(Object.keys(places.CITY_MICRO).sort(), Object.keys(cards.CITY_MICRO).sort());
   assert.ok(places.CITY_MICRO.la.center && !places.CITY_MICRO.la.zones && cards.CITY_MICRO.la.zones.length, 'the zones come with the cards');
-  // A large part comes in pieces, each told of as it arrives, and only the last one says that the part is here.
-  for (const [, id] of ids.slice(1)) assert.ok(page.includes(`</script>\n<script>dispatchEvent(new CustomEvent('${/-\d+$/.test(id) ? 'piece' : 'data'}', { detail: '${id}' }))</script>`), id);
-  assert.deepEqual(ids.map(m => m[1]).filter(id => !/-\d+$/.test(id)), ['places', 'routes', 'cards', 'english']);
-  for (const { index, 1: id } of ids) assert.ok(id === 'english' || page.indexOf('</script>', index) - index < 2.2e6, `${id} is short enough to read in one go`);
   // Whatever comes last leaves an empty place for the app to begin with, or it would stop at the start.
   for (const key of [...Object.keys(routes), ...Object.keys(cards)]) assert.ok(key in places || ['ROAD_LINES', 'ROAD_COUNTRIES', 'PORT_ROADS', 'SIGHT_COUNTS', 'WINTER', 'LODGING'].includes(key), key);
-  assert.ok(Buffer.byteLength(page.slice(0, at('routes'))) < 2.4e6, 'what a first visit waits for stays small');
   assert.equal(page.match(/<meta name="version" content="(\w+)">/)[1], read('version.txt').trim());
   assert.ok(page.slice(0, 5000).includes('<meta name="version"') && page.trimEnd().endsWith('</html>'), 'as sw.js looks for it');
   const { icons } = JSON.parse(read('manifest.webmanifest'));
@@ -2825,6 +2831,29 @@ test('outside Asia every stop names a campsite, and the few without one are know
   assert.ok(!sold.test(read('index.html')));
 });
 
+test('what is known of a stop stands on its shelf, and nothing of it is missing or told twice', () => {
+  const page = read('index.html'), files = filesIn(page), places = pageData(page, ['places']), code = Object.fromEntries(Object.entries(places.SHELVES).flatMap(([name, list]) => list.map(c => [c, name])));
+  const shelfOf = p => code[p.area || p.state], on = {}, whole = pageData(page);
+  assert.deepEqual(Object.keys(files).filter(x => !x.endsWith('-en')).sort(), ['common', 'roads', 'routes', ...Object.keys(places.SHELVES)].sort());
+  for (const p of Object.values(places.POIS)) (on[shelfOf(p)] ||= []).push(p.id);
+  assert.ok(!('undefined' in on) && Object.keys(on).length === Object.keys(places.SHELVES).length, 'every stop has one, and none is empty');
+  for (const [name, ids] of Object.entries(on)) {
+    const shelf = pageData(page, [name]), mine = new Set(ids);
+    for (const key of ['POIS', 'CITY_MICRO', 'CITY_ATTRACTIONS', 'GUIDES']) for (const id of Object.keys(shelf[key] || {})) assert.ok(mine.has(id), `${name}: ${key} of ${id}`);
+    assert.ok(ids.every(id => shelf.POIS[id]), name);
+  }
+  // The number of places inside a stop is known before they are.
+  const inside = id => (whole.CITY_MICRO[id]?.zones?.length || 0) + (whole.CITY_MICRO[id]?.viral?.length || 0) + (whole.CITY_ATTRACTIONS[id]?.length || 0);
+  for (const id of Object.keys(places.POIS)) assert.equal(places.INSIDE[id] || 0, inside(id), id);
+  // Whoever reads English has a file beside each shelf with all of its texts, or finds them in the one for all.
+  const common = pageData(page, ['common-en']).ENGLISH;
+  for (const [id, name] of [['zion', 'us-west'], ['paris', 'france'], ['kyoto', 'japan-middle'], ['cusco', 'south-america']]) {
+    assert.equal(shelfOf(places.POIS[id]), name);
+    const english = { ...common, ...pageData(page, [`${name}-en`]).ENGLISH };
+    for (const [, zh] of cardTexts(whole).find(g => g[0] === id)[1]) if (/[\u3400-\u9fff]/.test(zh) && whole.ENGLISH[text.textKey(zh)]) assert.ok(english[text.textKey(zh)], `${id}: ${zh}`);
+  }
+});
+
 test('every photo is sharp, free to use and says where it comes from', () => {
   const { photos, more, none, elsewhere, checked, terms, sites } = JSON.parse(read('data/photos.json')), page = pageData(read('index.html')), english = readEnglish(read('data/english.txt'));
   assert.match(checked, /^20\d\d-\d\d-\d\d$/);
@@ -2876,7 +2905,9 @@ test('every photo is sharp, free to use and says where it comes from', () => {
     // A department has an English name; a person's stays as they write it.
     if (!p.title && /[\u3400-\u9fff]/.test(p.by)) assert.ok(english.get(p.by), id);
     assert.ok(p.caption.length <= 40 && english.get(p.caption), id);
-    assert.deepEqual(shown, { ...(p.sight && { sight: p.sight }), ...(p.cover && { cover: 1 }), by: p.by, ...(p.author && { author: p.author }), ...(p.title && { title: p.title }), caption: p.caption, ...(p.page && { page: p.page }), size: p.size, terms: p.terms }, id);
+    assert.deepEqual(shown, { ...(p.sight && { sight: p.sight }), ...(p.cover && { cover: 1 }), by: p.by, ...(p.author && { author: p.author }), ...(p.title && { title: p.title }), caption: p.caption, ...(p.page && { page: p.page }), size: p.size, terms: p.terms, v: shown.v }, id);
+    const mark = createHash('sha256').update(Buffer.concat((photos[id] ? [id, `${id}-l`] : [id]).map(x => readFileSync(new URL(`../photos/${x}.webp`, import.meta.url))))).digest('hex').slice(0, 8);
+    assert.equal(shown.v, mark, `${id}: another picture has another address, so that none is shown from memory`);
     for (const [end, size, most] of photos[id] ? [['', [1280, 533], 34e4], ['-l', p.size, 13e5]] : [['', p.size, 3e5]]) {
       const file = readFileSync(new URL(`../photos/${id}${end}.webp`, import.meta.url));
       assert.equal(file.toString('latin1', 8, 16), 'WEBPVP8 ', `${id}: a plain picture, with nothing about the camera or the place in it`);
@@ -2977,8 +3008,8 @@ test('the public toilets of a city come from one source, lie in the city and nev
       assert.ok(!cost || (bits >> 2 & 3) === 2, `${to}: a price, but not marked as paid`);
     }
   }
-  assert.deepEqual(Object.keys(page.TOILETS.cities), Object.keys(cities));
-  assert.match(read('index.html'), /"TOILETS":\{"hours":\[\],"cities":\{\}\}/, 'they arrive with the cards, not with the map');
+  assert.deepEqual(Object.keys(page.TOILETS.cities).sort(), Object.keys(cities).sort());
+  assert.deepEqual(pageData(read('index.html'), ['places']).TOILETS.cities, {}, 'they arrive with the cards, not with the map');
 });
 
 test('places that were waited for are put where they are', () => {
@@ -2990,6 +3021,10 @@ test('places that were waited for are put where they are', () => {
   assert.equal(data.POIS[id].of.id, 'att_tyo_tnm');
   assert.ok(!data.POIS[id].waits && !Object.hasOwn(data.POIS, 'tokyo~gone'));
   assert.deepEqual(c.settle(), { waited: 0, lost: [] });
+  // as long as what is known of its city has not come, a place goes on waiting
+  c.stop('paris~gone', true), c.stop('kyoto~gone', true);
+  assert.deepEqual(c.settle(x => x.startsWith('kyoto')), { waited: 1, lost: ['kyoto~gone'] });
+  assert.ok(data.POIS['paris~gone'].waits);
 });
 
 test('the QR code and the PDF of a shared trip are made to their standards', async () => {
