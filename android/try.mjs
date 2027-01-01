@@ -19,6 +19,7 @@ const until = async (what, seconds, test) => {
 mkdirSync(out, { recursive: true });
 let shots = 0;
 const shot = name => writeFileSync(join(out, `${++shots}-${name}.png`), adb('exec-out', 'screencap', '-p'));
+process.on('uncaughtException', e => { try { shot('failed'); console.log(front()); } catch {} console.error(e); process.exit(1); });
 
 // The files of the checkout, under the name of the site, with a certificate made for the occasion.
 const dir = mkdtempSync(join(tmpdir(), 'try-')), pem = f => join(dir, f);
