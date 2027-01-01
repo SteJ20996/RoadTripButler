@@ -481,12 +481,12 @@
      "open": true
     },
     {
-     "name": "惡水路南段 Badwater Road (CA-178)",
-     "stretch": "惡水盆地以南到 Shoshone",
+     "name": "惡水路 Badwater Road (CA-178)",
+     "stretch": "全線，從 CA-190 經惡水盆地到 Shoshone",
      "from": "01-01",
      "to": "12-31",
      "fixed": false,
-     "how": "2026年12月山洪後封閉，重開日未公布；北段到惡水盆地已通車",
+     "how": "南段2026年12月初山洪後就封，12月31日起北段到惡水盆地也因暴雨封閉，重開日未公布",
      "year": 2027,
      "url": "https://www.nps.gov/deva/planyourvisit/conditions.htm",
      "title": "Alerts & Conditions - Death Valley National Park (U.S. National Park Service)",
@@ -496,6 +496,7 @@
      ],
      "through": true,
      "line": [
+      "oym}ExxehUzFkEjOgAjQXbKzBrJgCh]i@dHnDpBPhRyLjIoD|lA{R`VmA`nB|NfNzKrS~JlEdAnD_@rdIgaClmIyaE|JoKb[kq@~MgRb`BekAdNsEvgA_Nxr@ea@bGPrIjG",
       "uxfzE|hdgU}mBrxCeuAfqA_K`IwdBpm@kIVgX{DmHx@{GvEiNtV{GpGi}B`y@oHfHeK|AcHdKwF`EiH|@oX{FqLhCiQdOwMlC{K|H}WbBsGlDeCfGkAz@sHR_qAtg@cPhLgLmAoELuKrF{Dx@cVwCgKuNwC_BwIcAiGyF}@aEUmL`HuRTkDsAgEaNoPoKoFucDmfAwGiE{ZuX}Dw@iBb@sTzOaK`CmDnBaUb]gLdKmBbD}AlFo@nHeObcCuBlEiBxA}a@tRqJd@a^a@}\\aM{PyTqCyB}Dw@iSq@gNdDsDfCyNzh@qCdEqDdBuWrB_EmBuZoh@cCyBoRqAkY`KgEBuF}@sAaAgJiSmBqBwCeAcLAkDXsClBuN|WqCnBu[vEyNsF_F?iCvAoLxNeOtC_Ei@sXwToDM{BbBiOfWqXzSeCIcTmGmG_I}Aw@ag@|@cCtAmDhLaBhC{GhD{CXyOgHwKoP",
       "o}b|EdtugUpAwGeAwD"
      ],
@@ -538,6 +539,27 @@
      "open": true
     },
     {
+     "name": "但丁觀景路與移民峽谷路（暴雨封閉） Dantes View / Emigrant Canyon Roads",
+     "stretch": "兩條路全線",
+     "from": "01-01",
+     "to": "12-31",
+     "fixed": false,
+     "how": "2026年12月31日起因暴雨封閉，重開日未公布；同日只剩CA-190、Beatty Cutoff、Daylight Pass三條柏油路開放",
+     "year": 2027,
+     "url": "https://www.nps.gov/deva/planyourvisit/conditions.htm",
+     "title": "Alerts & Conditions - Death Valley National Park (U.S. National Park Service)",
+     "kind": "shut",
+     "live": [
+      "Dantes View Road",
+      "Emigrant Canyon Road"
+     ],
+     "line": [
+      "q|v}E~{njUj@iCvF_JzDwClS{FvWc@vHiEpm@sh@dBsEf@aNfE_FfMmDrIt@ndA}Evk@wT~CqEhEyObEyD~NmF`IaF`WuEfRuHvJ]`NyCxDsCdGcL`P^vNxFbE]nWk^lZmDhIwGxIqUe@}NlAoGzBcClNaF|PmZzKuBnIgEvC{CxFuMpCmAbLw@`GuFlGeJfGg`@vDkGrYyO~OmFtJmLbR{KbYo]nFmExe@sP`m@u^pOwDvpC~JpKs@~@hA^pCuAhIThDfI|c@xDpHxHdF~FdAvJRpIrF~DJfFbBtEvH~Ic@lBdCvBcATtFxFnCdEe@dKvJbC?rQuEnDqG[qF^kDdCsAnAThCiBb@nCh@FrAkDtBiAXaG`Au@pAFpAlBfCbQbBtb@rKnd@~N~`@hAlIf@lQpBtFnFxBpc@n@~DfAlLvT`K`c@~BdCtSxJ~C\\|LyC~m@wFjJ~D`B~AtCtMjDlIFdKpDd@BbCnBlGlCK|C`AzBgAVkAa@oFnBwH",
+      "gd}|EjwigUfJmBna@qA|KuAxCqAfBsBlL{XpY{X|Vy`@d^aTj_@_Fh]SdKqCtJt@vk@wDvCThKfH|I~@zIgEdF{EhKaDjIgKfCgBrCiIvNmPnOcFzHb@lOmAxLz@~LuB`EAtQcGfFeDzL}YbGkGjKcGnOwCnHkDfHyL~FkExEiAnEIrEt@lb@bQ|m@hf@fCdDlOv[tDfDvLrGrK`O|RtFhE|Cn]np@t[j[pIdF`BtGnHtEpDjJvPpM~@dD\\rJ~AzBp@pDzGrGdDN~@r@PnEeAfIHxBzFjNjA`AXrGpAvBpGjDzAzEtEbFE~@}BjDqBvA_DdAgAoC{AjF{CFEjBmAp@I|AjElB"
+     ],
+     "open": true
+    },
+    {
      "name": "但丁觀景路與移民峽谷路 Dantes View / Emigrant Canyon Roads",
      "stretch": "兩條路全線",
      "from": "01-01",
@@ -566,7 +588,7 @@
      "惡水盆地 Badwater Basin",
      "梅斯基特沙丘 Mesquite Flat Sand Dunes"
     ],
-    "note": "官方說惡水路最熱門，來回約1.5小時。藝術家車道洪災後未開，重開可加",
+    "note": "官方說惡水路最熱門，來回約1.5小時。2026年12月31日起惡水路與藝術家車道都因暴雨封閉，重開前只能走CA-190看札布里斯基角與沙丘",
     "url": "https://www.nps.gov/deva/faqs.htm",
     "title": "Frequently Asked Questions - Death Valley National Park (U.S. National Park Service)",
     "line": [
@@ -4284,7 +4306,7 @@
      "fixed": true,
      "how": "禁停 RV 與巴士",
      "kind": "limited",
-     "url": "https://home.nps.gov/caco/learn/news/upload/2026_VISITOR_GUIDE_508.pdf",
+     "url": "https://www.nps.gov/caco/learn/news/upload/2026_VISITOR_GUIDE_508.pdf",
      "title": "Cape Cod National Seashore 2026 Visitor Guide (NPS)",
      "line": [
       "kzt~Fvn`jLlB{FVsGgAiDsBc@C|AtCx@l@lB"
@@ -4298,7 +4320,7 @@
      "fixed": true,
      "how": "禁停 RV 與巴士",
      "kind": "limited",
-     "url": "https://home.nps.gov/caco/learn/news/upload/2026_VISITOR_GUIDE_508.pdf",
+     "url": "https://www.nps.gov/caco/learn/news/upload/2026_VISITOR_GUIDE_508.pdf",
      "title": "Cape Cod National Seashore 2026 Visitor Guide (NPS)",
      "line": [
       "cjs_Gv~vjLyKgFmCG"

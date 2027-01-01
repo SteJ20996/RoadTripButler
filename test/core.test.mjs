@@ -2999,8 +2999,8 @@ test('outside Asia every stop names a campsite, and the few without one are know
   assert.ok(limits.buenosaires.quiet && !limits.buenosaires.hours && /暫停/.test(limits.buenosaires.text));
   // News of a closed road goes out of date: it has to end by itself.
   for (const id of ['nazca', 'banos', 'colonia']) assert.match(limits[id].ends, /^2027-03-/, id);
-  // Two old addresses of campsites now belong to a casino and to an advertiser. The last two sites tell city rules that contradict each other.
-  const sold = /camping-absalon\.dk|portonbiondirovinj\.com|hoianmemoriesland\.com|hamamatsu-navi\.jp|froggyland\.net|bomjesus\.org|vascoplanet\.com|campingzaragoza\.com|bozemanmt\.com|cityrulelookup\.com|parksy\.com/;
+  // Two old addresses of campsites now belong to a casino and to an advertiser. The ticket site of the Peruvian parks and the site of a Greek campsite carry hidden links to casinos (January 2027). The last two sites tell city rules that contradict each other.
+  const sold = /camping-absalon\.dk|portonbiondirovinj\.com|hoianmemoriesland\.com|hamamatsu-navi\.jp|froggyland\.net|bomjesus\.org|vascoplanet\.com|campingzaragoza\.com|bozemanmt\.com|visitaareasnaturales\.sernanp|newtriton\.gr|gironde-tourisme\.com|cityrulelookup\.com|parksy\.com/;
   for (const f of ['rv_cities', 'parking', 'city_limits', 'drive_tips', 'city_sights', 'asia_sights', 'world_stops', 'more_stops', 'asia_stops', 'extra_stops', 'card_checks', 'stays', 'universities', 'night_stops'])
     assert.ok(!sold.test(read(`data/${f}.json`)), f);
   assert.ok(!sold.test(read('index.html')));

@@ -390,7 +390,8 @@
    "page_date": "2026-10-08",
    "until": "2027 年 4 月 7 日",
    "quote": "工作日、周末及法定节假日08:00‑23:00禁止机动车通行",
-   "note": "每半年續一次。跨年夜和長假另有臨時管制。"
+   "note": "每半年續一次。跨年夜和長假另有臨時管制。",
+   "checked": "2027-01-01"
   },
   "urumqi": {
    "text": "2026 年 3 月市公安局提出草案：平日北京時間 9:30–10:30、19:30–20:30，東二環和高速圍起的市區不准外地小車。是否已實施未查到。",
@@ -1121,13 +1122,13 @@
    "checked": "2026-12-28"
   },
   "pokhara": {
-   "text": "加德滿都來的普里特維公路拓寬施工，常每天固定封路幾小時，時段每幾週就改，例如 2026 年 12 月 27 至 31 日是 12:00 至 16:00，在 Benighat Rorang 的 Khahare 橋附近。出發前先查。",
-   "url": "https://www.en.meroauto.com/mugling-nagdhunga-road-to-remain-closed-for-4-hours-daily-for-five-days-from-today/",
-   "title": "MeroAuto：Mugling 至 Nagdhunga 公路每日封閉 4 小時",
-   "page_date": "2026-12-26",
-   "until": "2026 年 12 月 31 日，之後看新公告",
-   "note": "Closures on this road change every few weeks. Also applies to the way to Chitwan as far as Mugling.",
-   "checked": "2026-12-28"
+   "text": "加德滿都來的普里特維公路拓寬施工，常每天固定封路幾小時，時段每幾週就改，例如 2027 年 1 月 1 至 4 日是 11:00 至 16:00，在出加德滿都的 Nagdhunga 到 Piplamod 之間，可改走 Nagdhunga 隧道。出發前先查。",
+   "url": "https://www.en.meroauto.com/nagdhunga-naubise-road-section-to-remain-closed-for-four-days/",
+   "title": "MeroAuto：Nagdhunga 至 Naubise 路段封閉四天",
+   "page_date": "2026-12-31",
+   "until": "2027 年 1 月 4 日，之後看新公告",
+   "note": "Closures on this road change every few weeks. Between December 27 and 31, 2026 it was 12:00 to 16:00 near the Khahare bridge in Benighat Rorang (https://www.en.meroauto.com/mugling-nagdhunga-road-to-remain-closed-for-4-hours-daily-for-five-days-from-today/). The Sitapaila–Ramkot–Bhimdhunga–Dharke road is another way around. Also applies to the way to Chitwan as far as Mugling.",
+   "checked": "2027-01-01"
   },
   "chitwan": {
    "text": "Narayangadh 至 Mugling 公路整治山崩，2026 年 11 月 29 日起每天 11:00 至 16:00 封閉，結束日期未定。出發前先查有沒有恢復通車。",
@@ -1402,7 +1403,7 @@
    "checked": "2026-12-28"
   },
   "florence": {
-   "text": "老城 ZTL 平日 7:30 至 20:00、週六 7:30 至 16:00 禁外來車。4 月第一個週四（2027 年是 4 月 1 日）到 10 月初，週四至週六夜間 23 至 3 時也禁。住區內請旅館在進入後 3 小時內登記車牌。罰 83 至 333 歐元，沒登記就停電車站外圍。",
+   "text": "老城 ZTL 平日 7:30 至 20:00、週六 7:30 至 16:00 禁外來車。2027/4/1 到 10/3，週四 23 時、週五 20 時、週六 16 時起也禁到隔天 3 時。住區內請旅館在進入後 3 小時內登記車牌。罰 83 至 333 歐元。另有環保區，汽油 Euro 1、柴油 Euro 2 以下禁入。",
    "days": [
     1,
     2,
@@ -1416,12 +1417,12 @@
      "20:00"
     ]
    ],
-   "url": "https://www.destinationflorence.com/sites/default/files/2025-07/ZTL%20MAP.pdf",
-   "title": "Destination Florence：ZTL 地圖",
-   "page_date": "2025-07",
-   "quote": "no later than 3 hours after entering the ZTL",
-   "note": "Fine and night hours: sicurauto.it, April 1, 2026. Pedestrian areas and bus lanes are closed 24 hours even for registered guests.",
-   "checked": "2026-12-28"
+   "url": "https://florence-on-line.com/travel-tips/maps/florence-driving-map-ztl.html",
+   "title": "Florence-On-Line：ZTL 時段與地圖（民間網站，引用市府手冊）",
+   "page_date": "2026-12",
+   "quote": "no later than 3 hours after you pass the gate",
+   "note": "The city brochure this rested on (Destination Florence, July 2025) is gone; this private guide quotes it and gives the 2027 dates and the green zone stage of December 1, 2026. Fine: sicurauto.it, April 1, 2026 (the guide rounds it to 80–335). Pedestrian areas and bus lanes are closed 24 hours even for registered guests.",
+   "checked": "2027-01-01"
   },
   "venice": {
    "text": "本島沒有車道，車只能開到羅馬廣場或 Tronchetto 停車場。2027 年 3 月 26 日至 8 月 15 日間有 72 天，8:30 至 16:30 進城的一日客要付 5 歐元，抵達前 9 天內才付是 10 歐元。過夜旅客免付，但要上網登記。",
@@ -2868,13 +2869,13 @@
    "checked": "2026-12-28"
   },
   "bled": {
-   "text": "Vršič 山口冬天有雪或雪崩危險時全線封閉。通行免費，兩側有柵欄，右線進山頂停車場，約 80 格，滿了不放行，左線直接過山。2026 年底前停車免費，2027 年收費未公布。夏天可搭 Kranjska Gora 至 Bovec 的公車。",
+   "text": "Vršič 山口冬天有雪或雪崩危險時全線封閉。通行免費，兩側有柵欄，右線進山頂停車場，約 80 格，滿了不放行，左線直接過山。停車免費只到 2026 年底，2027 年 1 月 1 日時還查不到收費標準。夏天可搭 Kranjska Gora 至 Bovec 的公車。",
    "url": "https://www.gov.si/en/news/2026-08-10-new-parking-spaces-at-the-top-of-the-vrsic-pass-to-be-available-from-1-september-2026/",
    "title": "斯洛維尼亞政府：Vršič 山口新停車制度",
    "page_date": "2026-08-10",
    "quote": "The right lane is intended for visitors who wish to park at the top of the pass. At the barrier, they will take a parking ticket and will be allowed access only if parking spaces are available.",
    "note": "Winter closure: erjavcevakoca.com (updated 2026-04-26). The free bus ran June 1 to September 30, 2026. Around the lake itself there is no ban, only paid and time-limited parking, steering of traffic in summer and a trial closure at Pod Jelovico (slovenia.info 2026-06-12).",
-   "checked": "2026-12-28"
+   "checked": "2027-01-01"
   },
   "piran": {
    "text": "歷史中心用柵欄管制。外來車只能免費進入 15 分鐘上下客，超過後 3 至 10 月每小時 6 歐元、11 至 2 月 4 歐元，每日上限 60 或 40 歐元。車停 Fornače 或 Arze 車庫，再搭 1 歐元小巴。",
@@ -4192,13 +4193,13 @@
    "checked": "2026-12-28"
   },
   "bigsur": {
-   "text": "Bixby Bridge 橋頭與 Old Coast Road 從 2026 年 8 月 6 日起一年內禁止停車，違停會開單。1 號公路沿線不得在路邊過夜，違規露營罰 1,000 美元。",
+   "text": "1 號公路大蘇爾段有 49 英里（Fernwood 到 Ragged Point）因年底暴風雨全封，2026/12/31 時還沒重開，請改走 US-101。Bixby Bridge 橋頭與 Old Coast Road 到 2027/8/5 禁止停車。沿線不得在路邊過夜，違規露營罰 1,000 美元。",
    "url": "https://www.seemonterey.com/plan-your-visit/travel-alert/",
    "title": "蒙特雷郡旅遊局：旅遊警示",
    "page_date": "2026-12",
    "quote": "Starting August 6, 2026, the County of Monterey implemented a 12-month no-parking zone near Bixby Bridge, including Old Coast Road. … Monterey County has increased the fine for illegal camping to $1,000",
    "ends": "2027-08-05",
-   "checked": "2026-12-28"
+   "checked": "2027-01-01"
   },
   "sedona": {
    "text": "塞多納到弗拉格斯塔夫的 89A 公路在 Pine Flat 營地到 Oak Creek Vista 之間約 3 英里仍封閉（2026 年 11 月洪水），2027 年 1 月動工，可能修到 2027 年底。兩地往來走 I-17 和 SR 179。",
@@ -5053,12 +5054,12 @@
    "checked": "2026-12-29"
   },
   "dusseldorf": {
-   "text": "環保區（Umweltzone）2026 年底仍有效，沒有廢除日期：要貼綠色貼紙，外國車也一樣，罰 100 歐元。特奧多爾·霍伊斯橋禁 3.5 公噸以上車輛，預計 2026 年底起整修約兩年半，只剩單線、限速 30 公里；重車改走萊茵膝橋。",
+   "text": "環保區（Umweltzone）2026 年底仍有效，沒有廢除日期：要貼綠色貼紙，外國車也一樣，罰 100 歐元。特奧多爾·霍伊斯橋禁 3.5 公噸以上車輛，預計 2027 年 1 月底起整修約兩年半，只剩單線、限速 30 公里；重車改走萊茵膝橋。",
    "url": "https://www.duesseldorf.de/medienportal/pressedienst-einzelansicht/pld/grossraeumiges-umleitungskonzept-waehrend-theodor-heuss-bruecken-sanierung",
    "title": "Umleitungskonzept Theodor-Heuss-Brücke (Stadt Düsseldorf)",
    "quote": "Während der voraussichtlich zweieinhalb Jahre dauernden Sanierung kann die Theodor-Heuss-Brücke in beide Richtungen nur einspurig mit einer Geschwindigkeitsbegrenzung von 30 Stundenkilometer befahren werden",
-   "note": "Umweltzone: https://gis.uba.de/website/umweltzonen/ (Düsseldorf aktiv) and https://www.duesseldorf.de/kfz/feinstaub . The city page still says a fine of 80 euros, ADAC (13.10.2026) says 100. Weight limit since 1 February 2026 (city page). Whether the one-lane works have really begun I could not confirm. No diesel ban found.",
-   "checked": "2026-12-30"
+   "note": "Umweltzone: https://gis.uba.de/website/umweltzonen/ (Düsseldorf aktiv) and https://www.duesseldorf.de/kfz/feinstaub . The city page still says a fine of 80 euros, ADAC (13.10.2026) says 100. Weight limit since 1 February 2026 (city page). No diesel ban found. Start of the large repair: expected at the end of January 2027 (city press release of November 30, 2026, https://www.duesseldorf.de/medienportal/pressedienst-einzelansicht/pld/theodor-heuss-bruecke-sonderpruefung-der-kragarme-ab-4-dezember).",
+   "checked": "2027-01-01"
   },
   "frankfurt": {
    "text": "環保區（Umweltzone）2026 年底仍有效，沒有廢除日期：要有綠色貼紙，外國車也一樣，沒貼罰 100 歐元。E 字尾電動車牌自 2026/10 免貼。貼紙約 5 到 20 歐元，驗車廠和 TÜV 買得到。",
