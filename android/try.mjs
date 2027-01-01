@@ -19,7 +19,7 @@ const until = async (what, seconds, test) => {
 mkdirSync(out, { recursive: true });
 let shots = 0;
 const shot = name => writeFileSync(join(out, `${++shots}-${name}.png`), adb('exec-out', 'screencap', '-p'));
-process.on('uncaughtException', e => { try { shot('failed'); console.log(front()); } catch {} console.error(e); process.exit(1); });
+process.on('uncaughtException', e => { try { shot('failed'); writeFileSync(join(out, 'log.txt'), adb('logcat', '-d')); console.log(front()); } catch {} console.error(e); process.exit(1); });
 
 // The files of the checkout, under the name of the site, with a certificate made for the occasion.
 const dir = mkdtempSync(join(tmpdir(), 'try-')), pem = f => join(dir, f);
@@ -54,11 +54,14 @@ async function page(line) {
   assert.ok(!result.exceptionDetails, JSON.stringify(result.exceptionDetails));
   return result.result.value;
 }
-const front = () => shell('dumpsys activity activities | grep -m1 -E "topResumedActivity|mResumedActivity"').trim(), shown = () => /customtabs|webapps/.test(front());
+const front = () => shell('dumpsys activity activities').match(/(?:topResumedActivity|mResumedActivity).*/)?.[0] || '', shown = () => /customtabs|webapps/.test(front());
 const over = () => page(`[['dialog[open]','window'],['#card:not([hidden])','card'],['#panel.open','sheet']].filter(([q])=>document.querySelector(q)).map(x=>x[1]).join()`);
 const back = async () => { shell('input keyevent KEYCODE_BACK'); await wait(1500); };
 const full = () => until('the page with its data', 120, () => page(`document.documentElement.hasAttribute('data-full')`));
 
+// The home screen comes a while after the system says it is ready, and would lie over anything opened before it.
+await until('the home screen', 120, () => /launcher/i.test(front()));
+await wait(10000);
 shell(`am start -W -n ${OPENS}`);
 await wait(2500);
 shot('opening');
