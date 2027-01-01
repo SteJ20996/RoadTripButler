@@ -3955,8 +3955,20 @@
     {
      "title": "Waiʻānapanapa State Park",
      "url": "https://dlnr.hawaii.gov/dsp/parks/maui/waianapanapa-state-park/"
+    },
+    {
+     "title": "Hawaii Guide - Road to Hana",
+     "url": "https://www.hawaii-guide.com/maui/sights/road-to-hana"
+    },
+    {
+     "title": "Wikipedia - Hana Highway",
+     "url": "https://en.wikipedia.org/wiki/Hana_Highway"
     }
-   ]
+   ],
+   "fix": {
+    "summary": "620 個彎道與 59 座橋（其中 46 座是單線橋）的熱帶雨林海岸公路「哈納之路」、黑沙灘、瀑布與頂級浮潛勝地。"
+   },
+   "why": "summary: 59 bridges, of which 46 are one lane wide, not 59 one-lane bridges (January 1, 2027)."
   },
   "kauai": {
    "fix": {
@@ -4761,9 +4773,9 @@
   },
   "cairns": {
    "fix": {
-    "hours": "外堡礁遊船約 08:00–17:00；庫蘭達纜車首班 08:45、末班 14:00，回程末班 15:15；2027/7/19–8/30 停駛"
+    "hours": "外堡礁遊船約 08:00–17:00；庫蘭達纜車首班 08:45、末班 14:00，回程末班 15:15；2027/5/18–5/31 和 7/19–8/30 停駛，8/31–12/5 只開到紅峰站折返"
    },
-   "why": "hours: Skyrail 08:30-16:00 -> first departure 08:45, last 14:00, last one-way from Kuranda 15:15, closed 19 Jul-30 Aug 2027; operator's visit and upgrade pages.",
+   "why": "hours: Skyrail 08:30-16:00 -> first departure 08:45, last 14:00, last one-way from Kuranda 15:15, closed 19 Jul-30 Aug 2027; operator's visit and upgrade pages. hours: also closed May 18-31, 2027, and only a Smithfield to Red Peak loop from August 31 to December 5 (January 1, 2027).",
    "sources": [
     {
      "title": "Skyrail - Your visit",
@@ -4772,6 +4784,10 @@
     {
      "title": "Skyrail - Upgrade closure",
      "url": "https://skyrail.com.au/upgrade/"
+    },
+    {
+     "title": "Skyrail - Visitor notices",
+     "url": "https://skyrail.com.au/visitor-information/notices/"
     }
    ]
   },
@@ -5258,9 +5274,10 @@
   },
   "palawan": {
    "fix": {
-    "cutoff": "愛妮島班機少且價高（馬尼拉線 2026/3/29 起改由克拉克機場起飛，由 Cebgo 執飛）；跳島另付環境費 ₱400（10 天有效），大潟湖再加 ₱200"
+    "cutoff": "愛妮島班機少且價高（馬尼拉線 2026/3/29 起改由克拉克機場起飛，由 Cebgo 執飛）；跳島另付環境費 ₱400（效期有 5 天和 10 天兩種說法），大潟湖再加 ₱200",
+    "summary": "菲律賓最後生態秘境！巨型黑色喀斯特海崖環抱的 Big Lagoon 翡翠潟湖。二戰沉船在約 120 公里外的科隆島（Coron），快船約 3.5 小時。"
    },
-   "why": "cutoff: direct AirSWIFT flights from Manila -> moved from Manila NAIA to Clark on 29 Mar 2026 and flown by Cebgo since 1 Jul 2026; eco fee P400 and lagoon fee P200 added; Cebu Pacific help pages and a guide rechecked Nov 2026.",
+   "why": "cutoff: direct AirSWIFT flights from Manila -> moved from Manila NAIA to Clark on 29 Mar 2026 and flown by Cebgo since 1 Jul 2026; eco fee P400 and lagoon fee P200 added; Cebu Pacific help pages and a guide rechecked Nov 2026. summary: Coron is another island, not part of El Nido (January 1, 2027). cutoff: the guides disagree on how long the eco fee is valid and no official text was found (January 1, 2027).",
    "sources": [
     {
      "title": "Cebu Pacific: AirSWIFT transitions into Cebgo operations",
@@ -5269,6 +5286,14 @@
     {
      "title": "Suroy - El Nido travel guide 2026",
      "url": "https://suroy.ph/el-nido-travel-guide/"
+    },
+    {
+     "title": "Wikivoyage - El Nido",
+     "url": "https://en.wikivoyage.org/wiki/El_Nido"
+    },
+    {
+     "title": "Palawan Island - fees",
+     "url": "https://palawanisland.com/palawan-fees/"
     }
    ]
   },

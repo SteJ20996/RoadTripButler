@@ -60401,7 +60401,7 @@
     "lon": 109.14031,
     "q": "Q10903667",
     "kind": "beach",
-    "why": "市區南邊的沙灘，免費進入，適合帶孩子玩水；往潿洲島的客運碼頭也在這一帶。",
+    "why": "市區南邊的沙灘，免費進入；大雨過後水質常不合格，帶孩子下水前先查當週的水質週報。往潿洲島的客運碼頭也在這一帶。",
     "book": "none",
     "sources": [
      {
@@ -90571,7 +90571,7 @@
     "lat": -28.64077,
     "lon": 153.61494,
     "kind": "beach",
-    "why": "鎮中心前的主海灘，浪通常較小、在近岸破碎；整個夏季都有救生員巡邏。",
+    "why": "鎮中心前的主海灘，浪通常較小、在近岸破碎；全年都有救生員巡邏。",
     "sources": [
      {
       "title": "Byron Bay – Wikivoyage",
@@ -92861,7 +92861,7 @@
     "lat": -22.30302,
     "lon": 166.44335,
     "kind": "beach",
-    "why": "市區南邊的海灘，午後常見風箏衝浪與風浪板，可從海灘搭水上計程車到外海鴨島的浮潛步道。",
+    "why": "市區南邊的海灘，午後常見風箏衝浪與風浪板，可從海灘搭水上計程車到外海鴨島的浮潛步道。這裡和鴨島都在防鯊網外，市府說下水風險自負。",
     "sources": [
      {
       "title": "Nouméa – Wikivoyage",
@@ -92874,7 +92874,7 @@
     "lat": -22.29704,
     "lon": 166.43838,
     "kind": "beach",
-    "why": "避風的海灣，帆船岩一帶離岸幾公尺就有珊瑚與魚群，適合浮潛初學者。",
+    "why": "避風的海灣，防鯊網內全年有救生員。帆船岩一帶離岸幾公尺就有珊瑚與魚群；出了防鯊網，下水風險自負。",
     "sources": [
      {
       "title": "Nouméa – Wikivoyage",
@@ -136147,6 +136147,3263 @@
      {
       "title": "South Carolina's Hammock Coast: The Rice Museum",
       "url": "https://hammockcoastsc.com/destinations/rice-museum/"
+     }
+    ],
+    "checked": "2027-01-01"
+   }
+  ],
+  "amalfi": [
+   {
+    "name": "波西塔諾大海灘 Spiaggia Grande",
+    "lat": 40.62765,
+    "lon": 14.48789,
+    "kind": "beach",
+    "why": "約400公尺長的海灘窩在海灣裡，抬頭就是沿山坡往下排的房子；旁邊碼頭有船去利加利群島。",
+    "url": "https://www.italia.it/en/campania/salerno/positano",
+    "sources": [
+     {
+      "title": "Italia.it: Positano",
+      "url": "https://www.italia.it/en/campania/salerno/positano"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "福尼洛海灘 Spiaggia di Fornillo",
+    "lat": 40.62635,
+    "lon": 14.48225,
+    "kind": "beach",
+    "why": "波西塔諾的小海灣，鋪著卵石和碎石，從鎮上走路就到，海底好看，適合浮潛。",
+    "url": "https://www.italia.it/en/campania/salerno/positano",
+    "sources": [
+     {
+      "title": "Italia.it: Positano",
+      "url": "https://www.italia.it/en/campania/salerno/positano"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "杜奧利奧海灘 Spiaggia del Duoglio",
+    "lat": 40.62582,
+    "lon": 14.58768,
+    "kind": "beach",
+    "why": "陡崖下的卵石小灣，要走400級階梯下去，或從阿瑪菲碼頭搭小船；水很清，下午就沒有太陽，早點去。",
+    "url": "https://www.italia.it/en/campania/salerno/amalfi",
+    "sources": [
+     {
+      "title": "Italia.it: Amalfi",
+      "url": "https://www.italia.it/en/campania/salerno/amalfi"
+     },
+     {
+      "title": "Napolike: the beaches of the Amalfi Coast",
+      "url": "https://www.napolike.it/spiagge-piu-belle-costiera-amalfitana"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "馬約里海灘 Spiaggia di Maiori",
+    "lat": 40.64734,
+    "lon": 14.64243,
+    "kind": "beach",
+    "why": "這段海岸最大的海灘，將近1公里長，中段水淺又平靜，後面是平坦的濱海步道，不必爬樓梯，帶孩子最省力。",
+    "url": "https://www.italia.it/en/campania/salerno/maiori",
+    "sources": [
+     {
+      "title": "Italia.it: Maiori",
+      "url": "https://www.italia.it/en/campania/salerno/maiori"
+     },
+     {
+      "title": "Napolike: the beaches of the Amalfi Coast",
+      "url": "https://www.napolike.it/spiagge-piu-belle-costiera-amalfitana"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "阿瑪菲主教座堂 Duomo di Amalfi",
+    "lat": 40.63445,
+    "lon": 14.60299,
+    "kind": "landmark",
+    "why": "大階梯上方的阿拉伯諾曼風立面是19世紀末重做的，鑲著拜占庭式馬賽克；旁邊的天堂迴廊建於13世紀，交錯尖拱圍著棕櫚庭院和石棺。",
+    "sources": [
+     {
+      "title": "Italia.it: Duomo di Sant'Andrea",
+      "url": "https://www.italia.it/it/campania/salerno/amalfi/duomo-di-sant-andrea"
+     },
+     {
+      "title": "UNESCO Amalfi Coast: Chiostro del Paradiso",
+      "url": "https://www.unescoamalficoast.it/amalfi/chiostro-del-paradiso/?lang=en"
+     },
+     {
+      "title": "Wikipedia: Amalfi Cathedral",
+      "url": "https://en.wikipedia.org/wiki/Amalfi_Cathedral"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "阿瑪菲紙博物館 Museo della Carta",
+    "lat": 40.63971,
+    "lon": 14.60014,
+    "kind": "family",
+    "why": "在阿瑪菲造紙匠街的老紙坊裡，跟著導覽看手工紙怎麼做，再自己動手抄一張。",
+    "url": "https://www.museodellacarta.it/",
+    "note": "2027年1月至2月只開週六和週日，3月起每天10:00至19:00",
+    "sources": [
+     {
+      "title": "Museo della Carta",
+      "url": "https://www.museodellacarta.it/"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "魯佛洛別墅 Villa Rufolo",
+    "lat": 40.64901,
+    "lon": 14.612,
+    "kind": "landmark",
+    "why": "拉維洛廣場旁的13世紀宅邸，有摩爾式塔樓和迴廊；下層花園種成幾何花壇，夏天音樂節的舞台就架在海的上方。",
+    "url": "https://www.italia.it/en/campania/salerno/ravello/villa-rufolo-gardens",
+    "sources": [
+     {
+      "title": "Italia.it: Villa Rufolo gardens",
+      "url": "https://www.italia.it/en/campania/salerno/ravello/villa-rufolo-gardens"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "辛布羅內別墅無限露台 Villa Cimbrone",
+    "lat": 40.64443,
+    "lon": 14.61107,
+    "kind": "view",
+    "why": "拉維洛崖邊的大花園，一直走到盡頭的「無限露台」，陽台上立著一排18世紀的大理石胸像，前面就是海岸和海。",
+    "url": "https://www.hotelvillacimbrone.com/villa-cimbrone/",
+    "note": "10歐元，花園每天開放；別墅本身是飯店",
+    "sources": [
+     {
+      "title": "Villa Cimbrone",
+      "url": "https://www.hotelvillacimbrone.com/villa-cimbrone/"
+     },
+     {
+      "title": "Italia.it: Ravello",
+      "url": "https://www.italia.it/en/campania/salerno/ravello"
+     },
+     {
+      "title": "Wikipedia: Villa Cimbrone",
+      "url": "https://en.wikipedia.org/wiki/Villa_Cimbrone"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "眾神之路 Sentiero degli Dei",
+    "lat": 40.62926,
+    "lon": 14.53977,
+    "kind": "nature",
+    "why": "從博梅拉諾到諾切萊約7公里的山徑，在海拔約630公尺的高處俯看海岸，多半是下坡；再走1,700級石階就到波西塔諾。",
+    "note": "可從阿瑪菲搭5080路公車到博梅拉諾",
+    "sources": [
+     {
+      "title": "Lonely Planet: Path of the Gods",
+      "url": "https://www.lonelyplanet.com/articles/hike-path-of-the-gods-amalfi-coast"
+     },
+     {
+      "title": "Italia.it: Positano",
+      "url": "https://www.italia.it/en/campania/salerno/positano"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "富羅雷峽灣 Fiordo di Furore",
+    "lat": 40.61429,
+    "lon": 14.55447,
+    "kind": "nature",
+    "why": "溪水切開懸崖形成的窄縫，底下是迷你卵石灘和幾間漁村老屋，30公尺高的公路橋橫跨在頭上。",
+    "note": "從橋邊走約200級階梯下去；太陽只照到11:00至14:30",
+    "sources": [
+     {
+      "title": "Atlas Obscura: Fiordo di Furore",
+      "url": "https://www.atlasobscura.com/places/fiordo-di-furore"
+     },
+     {
+      "title": "Napolike: the beaches of the Amalfi Coast",
+      "url": "https://www.napolike.it/spiagge-piu-belle-costiera-amalfitana"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "波西塔諾羅馬考古博物館 MAR Positano",
+    "lat": 40.62843,
+    "lon": 14.4874,
+    "kind": "museum",
+    "why": "教堂地下的1世紀羅馬別墅，被維蘇威火山噴發掩埋；看得到畫滿第四龐貝風格壁畫的餐廳，還有中世紀墓室。",
+    "url": "https://marpositano.it/web/biglietteria/",
+    "note": "15歐元；4月至10月9:00至21:00，冬季10:00至16:00",
+    "sources": [
+     {
+      "title": "MAR Positano",
+      "url": "https://www.marpositano.it/"
+     },
+     {
+      "title": "MAR Positano: tickets and hours",
+      "url": "https://marpositano.it/web/biglietteria/"
+     },
+     {
+      "title": "Italia.it: Positano",
+      "url": "https://www.italia.it/en/campania/salerno/positano"
+     }
+    ],
+    "checked": "2027-01-01"
+   }
+  ],
+  "cinqueterre": [
+   {
+    "name": "愛之路 Via dell'Amore",
+    "lat": 44.10167,
+    "lon": 9.73333,
+    "kind": "nature",
+    "why": "里奧馬焦雷到馬納羅拉的1公里平坦步道，鑿在海面上約30公尺的岩壁裡，有扶手和長椅，邊走邊看崖壁和海。",
+    "url": "https://card.parconazionale5terre.it/",
+    "book": "must",
+    "note": "須有五漁村卡並預約時段，從里奧馬焦雷單向進入",
+    "sources": [
+     {
+      "title": "cinqueterre.eu.com: Via dell'Amore",
+      "url": "https://www.cinqueterre.eu.com/en/via-dell-amore"
+     },
+     {
+      "title": "Italia.it: Via dell'Amore",
+      "url": "https://www.italia.it/en/liguria/la-spezia/via-dell-amore-in-the-cinque-terre"
+     },
+     {
+      "title": "Cinque Terre National Park: Cinque Terre Card",
+      "url": "https://card.parconazionale5terre.it/"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "馬納羅拉觀景台 Manarola Belvedere",
+    "lat": 44.10684,
+    "lon": 9.72849,
+    "kind": "view",
+    "why": "黃色到暖橘色的房子立在深色崖壁上，是一層層互相靠著的熱那亞式「塔屋」；水邊的觀景台視野開闊，看得到海岸。",
+    "url": "https://www.italia.it/en/liguria/la-spezia/manarola",
+    "sources": [
+     {
+      "title": "Italia.it: Manarola",
+      "url": "https://www.italia.it/en/liguria/la-spezia/manarola"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "韋爾納扎 Vernazza",
+    "lat": 44.13401,
+    "lon": 9.68423,
+    "kind": "area",
+    "why": "小港邊停著漁船，彩色高樓間的窄巷都從這裡散開；安提阿聖瑪利亞教堂的窗戶朝著海，崖上有多利亞城堡。",
+    "url": "https://www.italia.it/en/liguria/la-spezia/vernazza",
+    "sources": [
+     {
+      "title": "Italia.it: Vernazza",
+      "url": "https://www.italia.it/en/liguria/la-spezia/vernazza"
+     },
+     {
+      "title": "cinqueterre.eu.com: beaches",
+      "url": "https://www.cinqueterre.eu.com/en/cinque-terre-beaches"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "科爾尼利亞 Corniglia",
+    "lat": 44.11986,
+    "lon": 9.71003,
+    "kind": "area",
+    "why": "五村中唯一不能直通海邊的村子，蓋在100公尺高的崖頂；從車站爬33段、377級階梯上去，逛石屋巷弄和聖彼得教堂。",
+    "url": "https://www.italia.it/en/liguria/la-spezia/corniglia",
+    "sources": [
+     {
+      "title": "Italia.it: Corniglia",
+      "url": "https://www.italia.it/en/liguria/la-spezia/corniglia"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "蒙特羅索費吉納海灘 Fegina Beach",
+    "lat": 44.14557,
+    "lon": 9.64906,
+    "kind": "beach",
+    "why": "五村中唯一寬闊的沙灘，沙裡混著小石子，出車站下幾級階梯就到；有免費區和收費區，盡頭立著14公尺高的海神像。",
+    "url": "https://www.italia.it/en/liguria/la-spezia/monterosso-al-mare",
+    "sources": [
+     {
+      "title": "Italia.it: Monterosso al Mare",
+      "url": "https://www.italia.it/en/liguria/la-spezia/monterosso-al-mare"
+     },
+     {
+      "title": "cinqueterre.eu.com: beaches",
+      "url": "https://www.cinqueterre.eu.com/en/cinque-terre-beaches"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "萊萬托海灘 Levanto Beach",
+    "lat": 44.17022,
+    "lon": 9.60829,
+    "kind": "beach",
+    "why": "這一帶少見的長沙灘，分免費區和收費區，能租獨木舟、腳踏船和衝浪板；離車站走路約10分鐘，在五漁村西北邊。",
+    "sources": [
+     {
+      "title": "cinqueterre.eu.com: beaches",
+      "url": "https://www.cinqueterre.eu.com/en/cinque-terre-beaches"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "博納索拉海灘 Bonassola Beach",
+    "lat": 44.18194,
+    "lon": 9.58309,
+    "kind": "beach",
+    "why": "以沙為主、混著小石子的大海灘，水很清，適合浮潛；有兩大片免費區，出車站2分鐘就到，也能從萊萬托穿隧道走來。",
+    "sources": [
+     {
+      "title": "cinqueterre.eu.com: beaches",
+      "url": "https://www.cinqueterre.eu.com/en/cinque-terre-beaches"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "萊萬托至弗拉穆拉隧道單車道 Levanto–Framura Cycle Path",
+    "lat": 44.17273,
+    "lon": 9.60206,
+    "kind": "family",
+    "why": "約5公里、好走的步道兼單車道，走舊鐵路隧道，出洞口就看到崖壁和海，中途停博納索拉；萊萬托租得到兒童單車。",
+    "note": "可從弗拉穆拉搭火車回萊萬托",
+    "sources": [
+     {
+      "title": "cinqueterre.eu.com: bike path Levanto, Bonassola, Framura",
+      "url": "https://www.cinqueterre.eu.com/en/bike-path-levanto-bonassola"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "韋爾納扎至蒙特羅索步道 Sentiero Azzurro",
+    "lat": 44.13516,
+    "lon": 9.68385,
+    "kind": "nature",
+    "why": "藍色步道中開放的一段，一會兒鑽進樹林、一會兒視野打開，看得到海和高聳的海岸線；有些路段很窄，建議穿健行鞋。",
+    "note": "2026年12月29日查詢時開放，出發前再確認",
+    "sources": [
+     {
+      "title": "Le Cinque Terre.org: state of the trails, December 29, 2026",
+      "url": "https://www.lecinqueterre.org/trekking/statodeisentieri.php"
+     },
+     {
+      "title": "Italia.it: Vernazza",
+      "url": "https://www.italia.it/en/liguria/la-spezia/vernazza"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "韋內雷港 Porto Venere",
+    "lat": 44.0513,
+    "lon": 9.83268,
+    "kind": "landmark",
+    "why": "岩岬上的聖彼得教堂1198年祝聖，外牆是黑白條紋；上方的多利亞城堡起於12世紀，從稜堡俯看詩人灣。",
+    "url": "https://www.italia.it/it/liguria/portovenere/monumenti/castello-doria",
+    "note": "城堡每天10:00至17:30",
+    "sources": [
+     {
+      "title": "Wikipedia: Porto Venere",
+      "url": "https://en.wikipedia.org/wiki/Porto_Venere"
+     },
+     {
+      "title": "Italia.it: Castello Doria",
+      "url": "https://www.italia.it/it/liguria/portovenere/monumenti/castello-doria"
+     }
+    ],
+    "checked": "2027-01-01"
+   }
+  ],
+  "santorini": [
+   {
+    "name": "伊亞 Oia",
+    "lat": 36.46234,
+    "lon": 25.37569,
+    "kind": "area",
+    "why": "白、赭、粉紅和鈷藍色的洞穴屋與船長宅邸沿崖排開，遊客聚在城堡遺跡看日落；往下有阿穆迪和阿爾梅尼兩個舊港。",
+    "url": "https://santorini.gr/villagescpt/oia/",
+    "sources": [
+     {
+      "title": "Municipality of Thira: Oia",
+      "url": "https://santorini.gr/villagescpt/oia/"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "費拉至伊亞火山口步道 Fira to Oia Caldera Trail",
+    "lat": 36.42,
+    "lon": 25.43167,
+    "kind": "nature",
+    "why": "沿火山口邊緣走約10公里，石板街和土路交替，經過菲羅斯特法尼和伊梅羅維利；往伊亞方向整體是下坡。",
+    "note": "幾乎沒有遮蔭，夏天避開中午",
+    "sources": [
+     {
+      "title": "Earth Trekkers: Fira to Oia hike",
+      "url": "https://www.earthtrekkers.com/hike-fira-to-oia-or-oia-to-fira-santorini/"
+     },
+     {
+      "title": "Discover Greece: hiking trails on Santorini",
+      "url": "https://www.discovergreece.com/experiences/explore-best-hiking-trails-santorini"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "斯卡羅斯岩 Skaros Rock",
+    "lat": 36.43233,
+    "lon": 25.41815,
+    "kind": "view",
+    "why": "從伊梅羅維利走石階下到突出海面的岩岬，上面有堡壘殘跡，可以看到火山島、錫拉夏島和火山口裡的船。",
+    "note": "風大時岩岬上陣風很強",
+    "sources": [
+     {
+      "title": "Discover Greece: hiking trails on Santorini",
+      "url": "https://www.discovergreece.com/experiences/explore-best-hiking-trails-santorini"
+     },
+     {
+      "title": "Earth Trekkers: Fira to Oia hike",
+      "url": "https://www.earthtrekkers.com/hike-fira-to-oia-or-oia-to-fira-santorini/"
+     },
+     {
+      "title": "Municipality of Thira: Imerovigli",
+      "url": "https://santorini.gr/villagescpt/imerovigli/"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "阿克羅提利遺址 Akrotiri",
+    "lat": 36.35219,
+    "lon": 25.40343,
+    "kind": "landmark",
+    "why": "青銅時代晚期被火山灰埋住的城鎮，現在罩在大屋頂下；走道旁看得到有排水溝的街道、廣場和多層樓房。",
+    "url": "https://www.hh.gr/en/?p=8878",
+    "note": "20歐元；11月至3月週二休",
+    "sources": [
+     {
+      "title": "Hellenic Heritage: Akrotiri",
+      "url": "https://www.hh.gr/en/?p=8878"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "史前錫拉博物館 Museum of Prehistoric Thera",
+    "lat": 36.41723,
+    "lon": 25.43269,
+    "kind": "museum",
+    "why": "阿克羅提利出土的28幅壁畫，有漁夫、船隊細密畫、採番紅花的人和猴子，顏色依然鮮明；另有火山灰裡保存下來的日用器物。",
+    "url": "https://www.hh.gr/en/destinations/prehistoric-thera-museum/",
+    "note": "10歐元；週二休",
+    "sources": [
+     {
+      "title": "Hellenic Heritage: Museum of Prehistoric Thera",
+      "url": "https://www.hh.gr/en/destinations/prehistoric-thera-museum/"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "古錫拉 Ancient Thera",
+    "lat": 36.36409,
+    "lon": 25.47781,
+    "kind": "landmark",
+    "why": "海拔396公尺山脊上的古城，有市集、劇場、神廟和住宅的遺跡，岩壁上留著阿爾特米多羅斯刻的銘文和符號，海景沒有遮擋。",
+    "url": "https://www.hh.gr/en/?p=8930",
+    "note": "10歐元；週三休，12月至2月須預約；從卡馬里步行70分鐘",
+    "sources": [
+     {
+      "title": "Hellenic Heritage: Ancient Thera",
+      "url": "https://www.hh.gr/en/?p=8930"
+     },
+     {
+      "title": "Municipality of Thira: archaeological sites",
+      "url": "https://santorini.gr/archaeolog/"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "新卡美尼火山島 Nea Kameni",
+    "lat": 36.40454,
+    "lon": 25.39726,
+    "kind": "nature",
+    "why": "搭船到火山口中央的紅黑色熔岩島，沿步道走到127公尺高的頂點，看1940年形成的兩個火山口；船通常再開到溫泉灣游泳。",
+    "url": "https://santorini.gr/volcano/",
+    "note": "只能搭船；上岸後走到火山口約30分鐘",
+    "sources": [
+     {
+      "title": "Municipality of Thira: the volcano",
+      "url": "https://santorini.gr/volcano/"
+     },
+     {
+      "title": "Discover Greece: Santorini",
+      "url": "https://www.discovergreece.com/cyclades/santorini"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "卡馬里海灘 Kamari Beach",
+    "lat": 36.37587,
+    "lon": 25.48566,
+    "kind": "beach",
+    "why": "一長條黑色火山沙灘，旁邊的山上就是古錫拉；背後是卡馬里村，白天能做日光浴，晚上也熱鬧。",
+    "url": "https://santorini.gr/beachescpt/kamari/",
+    "sources": [
+     {
+      "title": "Municipality of Thira: Kamari Beach",
+      "url": "https://santorini.gr/beachescpt/kamari/"
+     },
+     {
+      "title": "Hellenic Heritage: Ancient Thera",
+      "url": "https://www.hh.gr/en/?p=8930"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "佩里薩海灘 Perissa Beach",
+    "lat": 36.35372,
+    "lon": 25.47368,
+    "kind": "beach",
+    "why": "開闊的黑沙灘，躺椅、水上活動和家庭設施齊全；往南接著佩里沃洛斯，那一段餐廳、酒吧和水上運動更多。",
+    "url": "https://santorini.gr/beachescpt/perissa/",
+    "sources": [
+     {
+      "title": "Municipality of Thira: Perissa Beach",
+      "url": "https://santorini.gr/beachescpt/perissa/"
+     },
+     {
+      "title": "Municipality of Thira: Perivolos Beach",
+      "url": "https://santorini.gr/beachescpt/perivolos/"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "弗利哈達海灘 Vlychada Beach",
+    "lat": 36.33997,
+    "lon": 25.43106,
+    "kind": "beach",
+    "why": "沙灘後面是荒涼的淺色崖壁，市府形容像月球表面，和寬闊的藍色海面成強烈對比。",
+    "url": "https://santorini.gr/beachescpt/vlychada/",
+    "sources": [
+     {
+      "title": "Municipality of Thira: Vlychada Beach",
+      "url": "https://santorini.gr/beachescpt/vlychada/"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "番茄工業博物館 Tomato Industrial Museum",
+    "lat": 36.33877,
+    "lon": 25.43057,
+    "kind": "family",
+    "why": "設在諾米科斯家族的舊番茄工廠，從種子講到罐頭，有老機器和擴增實境；體驗活動可以煮番茄糊、封罐、做自己的標籤。",
+    "url": "https://www.tomatomuseum.gr/en/",
+    "note": "12歐元；4月至11月開放，週一休",
+    "sources": [
+     {
+      "title": "Tomato Industrial Museum D. Nomikos",
+      "url": "https://www.tomatomuseum.gr/en/"
+     },
+     {
+      "title": "Municipality of Thira: Tomato Industrial Museum",
+      "url": "https://santorini.gr/museums/tomato-industrial-museum/"
+     }
+    ],
+    "checked": "2027-01-01"
+   }
+  ],
+  "phuket": [
+   {
+    "name": "卡塔海灘 Kata Beach",
+    "lat": 7.81952,
+    "lon": 98.29816,
+    "kind": "beach",
+    "why": "約1.5公里的弧形細沙灘，外海有座小島；11月到4月水清浪小，適合游泳，季風月份浪大，變成學衝浪的地方。",
+    "sources": [
+     {
+      "title": "Window on Phuket: Kata Beach",
+      "url": "https://windowonphuket.com/kata-beach-phuket/"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "奈漢海灘 Nai Harn Beach",
+    "lat": 7.77575,
+    "lon": 98.30571,
+    "kind": "beach",
+    "why": "長滿樹的山丘圍著沙灘，樹下有幾家餐廳可以乘涼，後面是湖和停車場；11月到4月海灣裡停著一艘艘帆船。",
+    "sources": [
+     {
+      "title": "Window on Phuket: Nai Harn Beach",
+      "url": "https://windowonphuket.com/nai-harn-beach-phuket/"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "邁考海灘 Mai Khao Beach",
+    "lat": 8.15406,
+    "lon": 98.2958,
+    "kind": "beach",
+    "why": "普吉最長的海灘，約10公里，人少、適合長長地散步；南端緊鄰機場跑道，風向對的時候，飛機低空掠過沙灘降落。",
+    "sources": [
+     {
+      "title": "Window on Phuket: Mai Khao Beach",
+      "url": "https://windowonphuket.com/mai-khao-beach/"
+     },
+     {
+      "title": "Thai National Parks: Sirinat",
+      "url": "https://www.thainationalparks.com/sirinat-national-park"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "馬雅灣 Maya Bay",
+    "lat": 7.67818,
+    "lon": 98.76567,
+    "kind": "nature",
+    "why": "電影《海灘》的拍攝地，約100公尺高的石灰岩壁圍住白沙灘；船停在島的背面，再走木棧道過去，只能踩水到膝蓋。",
+    "book": "advised",
+    "note": "每年8月1日至9月30日關閉；一般是跟團搭船去",
+    "sources": [
+     {
+      "title": "Aster of Asia: Maya Bay rules in 2026",
+      "url": "https://asterofasia.com/blog/maya-bay-phi-phi-rules-best-time-to-visit-2026"
+     },
+     {
+      "title": "Thai National Parks: Phi Phi Islands",
+      "url": "https://www.thainationalparks.com/hat-noppharat-thara-mu-ko-phi-phi-national-park"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "攀牙灣詹姆士龐德島 Khao Phing Kan",
+    "lat": 8.2754,
+    "lon": 98.50059,
+    "kind": "nature",
+    "why": "石灰岩山從海面直直升起，從小島沙灘看對面釘子形的大石柱；1974年的龐德電影《金鎗人》在這裡拍過。",
+    "note": "只能搭船；常和划獨木舟鑽海蝕洞一起走",
+    "sources": [
+     {
+      "title": "Atlas Obscura: James Bond Island",
+      "url": "https://www.atlasobscura.com/places/james-bond-island"
+     },
+     {
+      "title": "Window on Phuket: Phang Nga Bay",
+      "url": "https://windowonphuket.com/phang-nga-bay/"
+     },
+     {
+      "title": "Thai National Parks: Ao Phang Nga",
+      "url": "https://www.thainationalparks.com/ao-phang-nga-national-park"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "普吉老城塔朗路 Phuket Old Town",
+    "lat": 7.88553,
+    "lon": 98.38685,
+    "kind": "area",
+    "why": "靠錫礦致富的年代蓋的中西合璧店屋，拱廊一間接一間，有百葉窗和灰泥雕花；星期天傍晚塔朗路封街變成夜市。",
+    "note": "週日夜市16:00至22:00",
+    "sources": [
+     {
+      "title": "Window on Phuket: Old Town guide",
+      "url": "https://windowonphuket.com/phuket-old-town-guide/"
+     },
+     {
+      "title": "Aster of Asia: Phuket Old Town and the Sunday market",
+      "url": "https://asterofasia.com/blog/phuket-old-town-half-day-sunday-market"
+     },
+     {
+      "title": "Audiala: Sino-European buildings",
+      "url": "https://audiala.com/en/thailand/phuket/ancient-buildings-in-sino-european-style"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "普吉大佛 Big Buddha",
+    "lat": 7.82768,
+    "lon": 98.3129,
+    "kind": "landmark",
+    "why": "山頂上45公尺高的白色大理石坐佛，旁邊還有一尊約12公尺高的金色佛像；從平台看得到查龍灣和安達曼海。",
+    "note": "2026年3月重開，每天9:00至18:00；大雨時先確認",
+    "sources": [
+     {
+      "title": "Window on Phuket: Big Buddha",
+      "url": "https://windowonphuket.com/?p=7357"
+     },
+     {
+      "title": "The Phuket News: Big Buddha reopens",
+      "url": "https://www.thephuketnews.com/big-buddha-reopens-99432.php"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "查龍寺 Wat Chalong",
+    "lat": 7.84657,
+    "lon": 98.33748,
+    "kind": "landmark",
+    "why": "普吉最大的佛寺，60公尺高的金色佛塔可以爬上去，一層層都是佛像，頂上有露台；願望成真的人在磚爐裡放鞭炮還願。",
+    "note": "免費，約7:00至17:00；肩膀和膝蓋要遮住",
+    "sources": [
+     {
+      "title": "Thai Holiday Guide: Wat Chalong",
+      "url": "https://www.thaiholidayguide.com/attraction/wat-chalong/"
+     },
+     {
+      "title": "Window on Phuket: Wat Chalong",
+      "url": "https://windowonphuket.com/wat-chalong-phuket/"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "神仙半島 Promthep Cape",
+    "lat": 7.76199,
+    "lon": 98.30531,
+    "kind": "view",
+    "why": "普吉最南端的岬角，平台朝西看夕陽落海，前方是長滿棕櫚的山脊；旁邊有擺滿大象像的神壇和一座燈塔。",
+    "note": "日落前人車最多，早點到",
+    "sources": [
+     {
+      "title": "Window on Phuket: Promthep Cape",
+      "url": "https://windowonphuket.com/promthep-cape-phuket-visitor-guide/"
+     },
+     {
+      "title": "Window on Phuket: viewpoints",
+      "url": "https://windowonphuket.com/phuket-viewpoints-coastal-hill-and-bay-views/"
+     },
+     {
+      "title": "GPSmyCity: Promthep Viewpoint",
+      "url": "https://www.gpsmycity.com/attractions/promthep-viewpoint-33820.html"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "卡隆觀景台 Karon Viewpoint",
+    "lat": 7.8055,
+    "lon": 98.303,
+    "kind": "view",
+    "why": "一眼看到卡塔諾伊、卡塔和卡隆三個海灣一個接一個；平台就在路邊，幾乎不用走路。",
+    "sources": [
+     {
+      "title": "Window on Phuket: viewpoints",
+      "url": "https://windowonphuket.com/phuket-viewpoints-coastal-hill-and-bay-views/"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "普吉水族館 Phuket Aquarium",
+    "lat": 7.8035,
+    "lon": 98.40795,
+    "kind": "family",
+    "why": "海洋生物研究中心辦的小水族館，有小丑魚、海鰻、隧道水槽和觸摸池；戶外池裡是受傷後在休養的海龜。",
+    "note": "大人300泰銖、兒童150泰銖，每天8:30至16:30",
+    "sources": [
+     {
+      "title": "Thai Holiday Guide: Phuket Aquarium",
+      "url": "https://www.thaiholidayguide.com/attraction/phuket-aquarium/"
+     }
+    ],
+    "checked": "2027-01-01"
+   }
+  ],
+  "cairns": [
+   {
+    "name": "摩爾礁 Moore Reef",
+    "lat": -16.8667,
+    "lon": 146.233,
+    "kind": "nature",
+    "why": "離岸47公里的外堡礁，船停在兩層樓的海上平台；可以下水浮潛看珊瑚，不想弄濕就坐玻璃底船、半潛艇或進水下觀景室。",
+    "url": "https://sunlover.com.au/moore-reef/",
+    "book": "advised",
+    "note": "凱恩斯 10:15 出發，17:30 回港，約4小時在礁上",
+    "sources": [
+     {
+      "title": "Sunlover Reef Cruises: Moore Reef",
+      "url": "https://sunlover.com.au/moore-reef/"
+     },
+     {
+      "title": "Reef Magic",
+      "url": "https://www.reefmagic.com.au/"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "棕櫚灣海灘 Palm Cove",
+    "lat": -16.76458,
+    "lon": 145.67588,
+    "kind": "beach",
+    "why": "車道就在沙灘旁，路邊好停車；粗沙灘面對外海1公里、有兩座小峰的Double Island，北端有一座釣魚棧橋。",
+    "sources": [
+     {
+      "title": "Surf Life Saving Australia BeachSafe: Palm Cove",
+      "url": "https://beachsafe.org.au/beach/qld/cairns/clifton-beach/palm-cove"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "四哩海灘 Four Mile Beach",
+    "lat": -16.50167,
+    "lon": 145.46667,
+    "kind": "beach",
+    "why": "從70公尺高的Island Point往南伸展4公里，又低又平，退潮時沙灘寬達200公尺；北端離道格拉斯港鎮中心1公里。",
+    "sources": [
+     {
+      "title": "Surf Life Saving Australia BeachSafe: Port Douglas (Four Mile)",
+      "url": "https://beachsafe.org.au/beach/qld/cairns/port-douglas/port-douglas-four-mile"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "努迪海灘 Nudey Beach",
+    "lat": -16.93589,
+    "lon": 145.98304,
+    "kind": "beach",
+    "why": "在費茲羅伊島國家公園裡，步道穿過雨林和巨大的花崗岩才到，來回約45分鐘；直接從沙灘下水浮潛，運氣好會看到綠蠵龜。",
+    "note": "凱恩斯搭船到島上45分鐘；名字雖叫Nudey，泳衣要穿",
+    "sources": [
+     {
+      "title": "Fitzroy Island Resort: National park walks",
+      "url": "https://fitzroyisland.com/explore-fitzroy/national-park-walks"
+     },
+     {
+      "title": "Qantas Travel Insider: Great Barrier Reef islands",
+      "url": "https://qantas.com/travelinsider/en/explore/australia/queensland/great-barrier-reef/getaway-to-rugged-fitzroy-island.html"
+     },
+     {
+      "title": "Fitzroy Island Resort",
+      "url": "https://www.fitzroyisland.com/"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "凱恩斯濱海潟湖泳池 Cairns Esplanade Lagoon",
+    "lat": -16.91917,
+    "lon": 145.77778,
+    "kind": "family",
+    "why": "市區海邊是泥灘，要游泳就到這座4,800平方公尺的免費海水泳池，池邊有沙地；濱海步道北端還有Muddy's戲水遊樂場。",
+    "note": "06:00-21:00 開放，週三從 12:00 起",
+    "sources": [
+     {
+      "title": "BIG4: Cairns Lagoon",
+      "url": "https://www.big4.com.au/caravan-parks/qld/tropical-north/ingenia-holidays-cairns-coconut/whats-local/cairns-lagoon-5d77049e4ab9c4444759c044"
+     },
+     {
+      "title": "Surf Life Saving Queensland: North Queensland Beach Reports",
+      "url": "https://lifesaving.com.au/nqb-beach-report"
+     },
+     {
+      "title": "Autopia Tours: Cairns Esplanade",
+      "url": "https://autopiatours.com.au/travel-blog/cairns-esplanade/"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "庫蘭達空中纜車 Skyrail Rainforest Cableway",
+    "lat": -16.84727,
+    "lon": 145.69569,
+    "kind": "view",
+    "why": "在雨林樹冠上方滑行7.5公里到庫蘭達，中途可下車兩次：Red Peak走木棧道，Barron Falls看峽谷和瀑布。",
+    "url": "https://skyrail.com.au/",
+    "book": "must",
+    "note": "2027年5月18-31日、7月19日-8月30日停駛，之後到12月5日只開半段",
+    "sources": [
+     {
+      "title": "Skyrail: Plan your visit",
+      "url": "https://skyrail.com.au/plan/your-visit/"
+     },
+     {
+      "title": "Skyrail: Closure dates and notices",
+      "url": "https://skyrail.com.au/visitor-information/notices/"
+     },
+     {
+      "title": "Skyrail: Cableway upgrade project",
+      "url": "https://skyrail.com.au/upgrade/"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "庫蘭達景觀鐵路 Kuranda Scenic Railway",
+    "lat": -16.92528,
+    "lon": 145.77222,
+    "kind": "landmark",
+    "why": "1891年通車的山線，木造老車廂從海平面爬到327公尺，過55座橋和15條隧道，中途停Barron Falls看瀑布。",
+    "url": "https://www.ksr.com.au/",
+    "book": "must",
+    "note": "凱恩斯 08:30、09:30 發車，庫蘭達 14:00、15:30 回程",
+    "sources": [
+     {
+      "title": "Kuranda Scenic Railway",
+      "url": "https://www.ksr.com.au/"
+     },
+     {
+      "title": "Kuranda Scenic Railway: Journey map",
+      "url": "https://www.ksr.com.au/the-rail-experience/journey-map"
+     },
+     {
+      "title": "Skyrail: Plan your visit",
+      "url": "https://skyrail.com.au/plan/your-visit/"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "庫蘭達村與市集 Kuranda Village",
+    "lat": -16.8197,
+    "lon": 145.6369,
+    "kind": "area",
+    "why": "雨林圍繞的小村，兩座市集賣原住民工藝、皮件、木雕和手工首飾，常有街頭藝人表演；村裡還有幾條短短的雨林步道。",
+    "note": "雨林市集每天 10:00-15:00，Heritage市集只開週三到週日",
+    "sources": [
+     {
+      "title": "Kuranda.org: Kuranda Markets",
+      "url": "https://www.kuranda.org/markets"
+     },
+     {
+      "title": "Skyrail: Kuranda",
+      "url": "https://skyrail.com.au/experience/kuranda/"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "羅斯蒂市場 Rusty's Market",
+    "lat": -16.92444,
+    "lon": 145.7746,
+    "kind": "market",
+    "why": "1975年從六個小攤開始，現在約180個攤位，擺滿當地種的熱帶蔬果、香料和香草，也有各國小吃。",
+    "url": "https://www.rustysmarkets.com.au/",
+    "note": "只開週五、週六 05:00-16:00，週日 05:00-15:00",
+    "sources": [
+     {
+      "title": "Rusty's Markets",
+      "url": "https://www.rustysmarkets.com.au/"
+     },
+     {
+      "title": "Cairns Central Plaza: Rusty's Markets",
+      "url": "https://cairnscentralplaza.com.au/rustys-markets"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "凱恩斯博物館 Cairns Museum",
+    "lat": -16.922,
+    "lon": 145.7753,
+    "kind": "museum",
+    "why": "在歷史悠久的School of Arts大樓裡，4個常設展間用老照片和物件講北昆士蘭的生活，還有給孩子動手玩的展品。",
+    "url": "https://cairnsmuseum.org.au/",
+    "note": "週一至週六 10:00-16:00，週日休館",
+    "sources": [
+     {
+      "title": "Cairns Museum",
+      "url": "https://cairnsmuseum.org.au/"
+     },
+     {
+      "title": "Cairns Museum: Visit",
+      "url": "https://cairnsmuseum.org.au/visit/"
+     }
+    ],
+    "checked": "2027-01-01"
+   }
+  ],
+  "whitsundays": [
+   {
+    "name": "白天堂沙灘 Whitehaven Beach",
+    "lat": -20.28,
+    "lon": 149.04,
+    "kind": "beach",
+    "why": "聖靈島東岸7公里長的白沙灘，沙子98%是純矽砂，曬了太陽踩起來也不燙；大多跟船團來，也有水上飛機和直升機。",
+    "book": "advised",
+    "note": "沙灘上沒有任何設施，飲水自備",
+    "sources": [
+     {
+      "title": "Tourism Whitsundays: Whitehaven Beach and Hill Inlet",
+      "url": "https://www.tourismwhitsundays.com.au/icons/whitehaven-beach-hill-inlet"
+     },
+     {
+      "title": "Surf Life Saving Australia BeachSafe: Whitehaven",
+      "url": "https://beachsafe.org.au/beach/qld/whitsunday/hamilton-island/whitehaven"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "希爾灣觀景台 Hill Inlet Lookout",
+    "lat": -20.24185,
+    "lon": 149.02381,
+    "kind": "view",
+    "why": "從Tongue Bay上岸，走一小段上坡到山脊的觀景台，俯瞰白沙和藍綠海水隨潮汐變出的漩渦花紋，退潮時對比最清楚。",
+    "book": "advised",
+    "note": "不是每個白天堂船團都會停，訂之前先問",
+    "sources": [
+     {
+      "title": "Tourism Whitsundays: Hill Inlet Lookout Track",
+      "url": "https://www.tourismwhitsundays.com.au/products/hill-inlet-lookout-track-whitsunday-islands-national-park"
+     },
+     {
+      "title": "Tourism Whitsundays: Hill Inlet",
+      "url": "https://www.tourismwhitsundays.com.au/hill-inlet"
+     },
+     {
+      "title": "Tourism Whitsundays: Whitehaven Beach and Hill Inlet",
+      "url": "https://www.tourismwhitsundays.com.au/icons/whitehaven-beach-hill-inlet"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "心形礁觀光飛行 Heart Reef Scenic Flight",
+    "lat": -20.27844,
+    "lon": 148.75574,
+    "kind": "view",
+    "why": "心形礁只能從空中看，不能下水；小飛機先掠過群島、白天堂沙灘和希爾灣，再飛到外海繞看Hardy Reef上那顆心。",
+    "book": "advised",
+    "note": "這裡是艾爾利海灘一側的起飛點；看天氣飛",
+    "sources": [
+     {
+      "title": "Tourism Whitsundays: Heart Reef",
+      "url": "https://www.tourismwhitsundays.com.au/icons/heart-reef"
+     },
+     {
+      "title": "Tourism Whitsundays: 60 Minute Scenic Flight",
+      "url": "https://www.tourismwhitsundays.com.au/products/60-minute-scenic-flight"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "艾爾利海灘潟湖泳池 Airlie Beach Lagoon",
+    "lat": -20.26743,
+    "lon": 148.71733,
+    "kind": "family",
+    "why": "鎮中心海邊的免費泳池，建在防波堤上，望得到珊瑚海；大池最深2公尺，兒童池1.5公尺，旁邊有草地、遊樂場和烤肉區。",
+    "note": "9月到5月 05:30-21:00，6月到8月到 19:00",
+    "sources": [
+     {
+      "title": "Tourism Whitsundays: Airlie Beach Lagoon",
+      "url": "https://www.tourismwhitsundays.com.au/airlie-beach-lagoon"
+     },
+     {
+      "title": "Sailing Whitsundays: Airlie Beach Lagoon",
+      "url": "https://sailing-whitsundays.com/article/airlie-beach-lagoon"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "艾爾利海灘週六市集 Airlie Beach Community Market",
+    "lat": -20.26875,
+    "lon": 148.72095,
+    "kind": "market",
+    "why": "獅子會辦在海濱草地的早市，賣當地農產、畫作、手工藝和本地製作的紀念品；有郵輪靠岸的日子也會擺攤。",
+    "note": "每週六早上",
+    "sources": [
+     {
+      "title": "Tourism Whitsundays: Lions Airlie Beach Community Market",
+      "url": "https://www.tourismwhitsundays.com.au/products/lions-airlie-beach-community-market"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "雪松溪瀑布 Cedar Creek Falls",
+    "lat": -20.408,
+    "lon": 148.71102,
+    "kind": "nature",
+    "why": "水從岩壁落進天然淡水池，可以下水，從停車場走一小段就到；雨後水最大，乾季可能只剩細流，甚至斷流。",
+    "note": "離艾爾利海灘車程30分鐘，免費；禁止跳水",
+    "sources": [
+     {
+      "title": "Tourism Whitsundays: Cedar Creek Falls",
+      "url": "https://www.tourismwhitsundays.com.au/mainland/cedar-creek-falls"
+     },
+     {
+      "title": "Tourism Whitsundays: Cedar Creek Falls (listing)",
+      "url": "https://www.tourismwhitsundays.com.au/products/cedar-creek-falls"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "貓眼海灘 Catseye Beach",
+    "lat": -20.35,
+    "lon": 148.96,
+    "kind": "beach",
+    "why": "漢密爾頓島的主沙灘，長800公尺，朝東北；水面平靜，可租獨木舟和立槳，退潮時露出幾百公尺寬的沙岩和礁石平台。",
+    "note": "島上的海灘和泳池都沒有救生員",
+    "sources": [
+     {
+      "title": "Surf Life Saving Australia BeachSafe: Catseye Bay",
+      "url": "https://beachsafe.org.au/beach/qld/whitsunday/hamilton-island/catseye-bay"
+     },
+     {
+      "title": "Hamilton Island: General island safety information",
+      "url": "https://www.hamiltonisland.com.au/destination/general-island-safety-information"
+     },
+     {
+      "title": "Tourism Whitsundays: Hamilton Island",
+      "url": "https://www.tourismwhitsundays.com.au/whitsundays-islands/hamilton-island"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "一樹丘觀景台 One Tree Hill",
+    "lat": -20.3387,
+    "lon": 148.95295,
+    "kind": "view",
+    "why": "漢密爾頓島的山頂觀景台，傍晚看太陽落到群島後方，天空轉成橘黃色；下午起有餐車賣調酒，週二、週五和週日有現場音樂。",
+    "url": "https://www.hamiltonisland.com.au/one-tree-hill",
+    "sources": [
+     {
+      "title": "Hamilton Island: One Tree Hill",
+      "url": "https://www.hamiltonisland.com.au/one-tree-hill"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "鮑恩馬蹄灣 Horseshoe Bay",
+    "lat": -19.97953,
+    "lon": 148.26146,
+    "kind": "beach",
+    "why": "只有150公尺長的小沙灘，兩頭是圓滾滾的花崗岩巨石，車子能開到沙灘後面；浪通常不到0.5公尺，可從岸邊直接浮潛。",
+    "note": "只有聖誕和復活節學校假期有救生員",
+    "sources": [
+     {
+      "title": "Surf Life Saving Australia BeachSafe: Horseshoe Bay",
+      "url": "https://beachsafe.org.au/beach/qld/whitsunday/queens-beach/horseshoe-bay-2"
+     },
+     {
+      "title": "Tourism Whitsundays: Bowen",
+      "url": "https://www.tourismwhitsundays.com.au/mainland/bowen"
+     },
+     {
+      "title": "Surf Life Saving Queensland: NBB Beach Report",
+      "url": "https://lifesaving.com.au/nbb-beach-report"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "普羅瑟派恩歷史博物館 Proserpine Historical Museum",
+    "lat": -20.40531,
+    "lon": 148.59278,
+    "kind": "museum",
+    "why": "在甘蔗和牧牛小鎮上，由志工經營；用老照片、文件和器物講Ngaro等原住民族、早期歐洲拓荒者和戰後移民的故事。",
+    "sources": [
+     {
+      "title": "Tourism Whitsundays: Proserpine Historical Museum",
+      "url": "https://www.tourismwhitsundays.com.au/products/proserpine-historical-museum"
+     }
+    ],
+    "checked": "2027-01-01"
+   }
+  ],
+  "greatoceanroad": [
+   {
+    "name": "十二門徒岩 Twelve Apostles",
+    "lat": -38.66583,
+    "lon": 143.10444,
+    "kind": "landmark",
+    "why": "南冰洋從石灰岩崖切出來的海蝕柱，最高約50公尺，原本9座，現在剩7座；日出和日落時，岩柱的顏色變化最明顯。",
+    "url": "https://www.twelveapostles.org.au/plan-your-visit/",
+    "book": "must",
+    "note": "夏季停車場 06:00-21:00，遊客中心最後入場 19:00",
+    "sources": [
+     {
+      "title": "Twelve Apostles: Plan your visit",
+      "url": "https://www.twelveapostles.org.au/plan-your-visit/"
+     },
+     {
+      "title": "Wikipedia: The Twelve Apostles (Victoria)",
+      "url": "https://en.wikipedia.org/wiki/The_Twelve_Apostles_(Victoria)"
+     },
+     {
+      "title": "Visit Great Ocean Road: Unique geology of Port Campbell National Park",
+      "url": "https://visitgreatoceanroad.org.au/visit12apostles/top-4-places-to-view-the-unique-geology-of-port-campbell-national-park/"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "吉布森階梯 Gibson Steps",
+    "lat": -38.67037,
+    "lon": 143.11376,
+    "kind": "beach",
+    "why": "順著鑿在崖壁上的階梯走到沙灘，從底下仰望20到30公尺高的石灰岩壁和Gog、Magog兩座海蝕柱，愈往下岩層愈古老。",
+    "note": "只適合散步；天候、潮水不好時會關，先看告示",
+    "sources": [
+     {
+      "title": "Surf Life Saving Australia BeachSafe: Gibson Steps",
+      "url": "https://beachsafe.org.au/beach/vic/corangamite/princetown/gibson-steps"
+     },
+     {
+      "title": "Visit Great Ocean Road: Unique geology of Port Campbell National Park",
+      "url": "https://visitgreatoceanroad.org.au/visit12apostles/top-4-places-to-view-the-unique-geology-of-port-campbell-national-park/"
+     },
+     {
+      "title": "Twelve Apostles: Explore the region",
+      "url": "https://www.twelveapostles.org.au/explore-the-region/"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "洛克阿德峽谷 Loch Ard Gorge",
+    "lat": -38.64776,
+    "lon": 143.07159,
+    "kind": "beach",
+    "why": "1878年Loch Ard號沉沒，54人只有兩名青少年漂進峽谷生還；高崖夾著80公尺長沙灘，2026年10月31日重開。",
+    "note": "峽谷口有強流，不建議游泳；別越過崖下圍欄",
+    "sources": [
+     {
+      "title": "Visit Great Ocean Road: Loch Ard Gorge",
+      "url": "https://visitgreatoceanroad.org.au/visit12apostles/loch-ard-gorge/"
+     },
+     {
+      "title": "Secret Melbourne: Loch Ard Gorge",
+      "url": "https://secretmelbourne.com/loch-ard-gorge-great-ocean-road/"
+     },
+     {
+      "title": "Surf Life Saving Australia BeachSafe: Loch Ard Gorge",
+      "url": "https://beachsafe.org.au/beach/vic/corangamite/port-campbell/loch-ard-gorge"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "坎貝爾港海灘 Port Campbell Bay",
+    "lat": -38.61932,
+    "lon": 142.99271,
+    "kind": "beach",
+    "why": "懸崖間的小港灣，沙灘150公尺長，狹窄的灣口把外海大浪擋到平均0.5公尺；沙灘後面就是小鎮，附近有廁所和野餐桌。",
+    "note": "只在夏天有救生隊",
+    "sources": [
+     {
+      "title": "Surf Life Saving Australia BeachSafe: Port Campbell",
+      "url": "https://beachsafe.org.au/beach/vic/corangamite/port-campbell/port-campbell"
+     },
+     {
+      "title": "Visit Great Ocean Road: Port Campbell Bay",
+      "url": "https://visitgreatoceanroad.org.au/visit12apostles/port-campbell-bay/"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "倫敦橋 London Bridge",
+    "lat": -38.62194,
+    "lon": 142.9325,
+    "kind": "landmark",
+    "why": "原是連著岸的雙拱岩橋，1990年1月15日靠岸那一拱突然崩塌，兩名遊客困在外側，由警方直升機救走；現在海裡只剩一座拱門。",
+    "sources": [
+     {
+      "title": "Wikipedia: London Arch",
+      "url": "https://en.wikipedia.org/wiki/London_Arch"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "群島灣 Bay of Islands",
+    "lat": -38.563,
+    "lon": 142.78,
+    "kind": "view",
+    "why": "Peterborough西邊的海灣，水裡散布著顏色很淺的石灰岩柱，陰天也好拍；主觀景台來回只要走280公尺，適合等日落。",
+    "sources": [
+     {
+      "title": "Visit Great Ocean Road: Bay of Islands",
+      "url": "https://visitgreatoceanroad.org.au/visit12apostles/local-attractions/bay-of-islands/"
+     },
+     {
+      "title": "Twelve Apostles: Explore the region",
+      "url": "https://www.twelveapostles.org.au/explore-the-region/"
+     },
+     {
+      "title": "Wikipedia: Bay of Islands Coastal Park",
+      "url": "https://en.wikipedia.org/wiki/Bay_of_Islands_Coastal_Park"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "奧特韋角燈塔 Cape Otway Lightstation",
+    "lat": -38.85656,
+    "lon": 143.51172,
+    "kind": "museum",
+    "why": "1848年設在90公尺高的海崖上，俯瞰巴斯海峽和南冰洋交會處；園區有1859年的電報站、二戰遺跡，導覽員會講沉船故事。",
+    "url": "https://www.lightstation.com/",
+    "note": "2026-2027年夏季只開週五到週二；塔身整修，門票半價",
+    "sources": [
+     {
+      "title": "Cape Otway Lightstation",
+      "url": "https://www.lightstation.com/"
+     },
+     {
+      "title": "Visit Great Ocean Road: Cape Otway Lightstation",
+      "url": "https://visitgreatoceanroad.org.au/attractions/cape-otway-lightstation/"
+     },
+     {
+      "title": "Wikipedia: Cape Otway Lighthouse",
+      "url": "https://en.wikipedia.org/wiki/Cape_Otway_Lighthouse"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "霍普頓瀑布 Hopetoun Falls",
+    "lat": -38.66778,
+    "lon": 143.57028,
+    "kind": "nature",
+    "why": "奧特韋國家公園裡30公尺高的瀑布，直落Aire River；觀景台離停車場只有20公尺，也可以走陡坡下到瀑布底的水潭。",
+    "note": "從阿波羅灣開車約55分鐘，狗不能進",
+    "sources": [
+     {
+      "title": "Visit Great Ocean Road: Hopetoun Falls",
+      "url": "https://visitgreatoceanroad.org.au/attractions/hopetoun-falls/"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "阿波羅灣海灘 Apollo Bay Beach",
+    "lat": -38.74306,
+    "lon": 143.675,
+    "kind": "beach",
+    "why": "3公里長的新月形沙灘，背後是連綿的綠色山丘；南端有港口堤防擋浪，適合下水，愈往北浪和離岸流愈大，是衝浪的地方。",
+    "sources": [
+     {
+      "title": "Visit Great Ocean Road: Apollo Bay Beaches",
+      "url": "https://visitgreatoceanroad.org.au/visitapollobay/local-attractions/apollo-bay-beaches/"
+     },
+     {
+      "title": "Surf Life Saving Australia BeachSafe: Apollo Bay",
+      "url": "https://beachsafe.org.au/beach/vic/colac-otway/apollo-bay/apollo-bay"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "肯尼特河 Kennett River",
+    "lat": -38.66806,
+    "lon": 143.86306,
+    "kind": "family",
+    "why": "海邊小村，是澳洲看野生無尾熊的好地點之一，抬頭在桉樹上找牠們睡覺；也常見鳳頭鸚鵡、玫瑰鸚鵡和笑翠鳥。",
+    "note": "沙灘兩側岩石旁長年有強離岸流，不適合游泳",
+    "sources": [
+     {
+      "title": "Wikipedia: Kennett River, Victoria",
+      "url": "https://en.wikipedia.org/wiki/Kennett_River,_Victoria"
+     },
+     {
+      "title": "Visit Great Ocean Road: Wildlife on the Otway Coast",
+      "url": "https://visitgreatoceanroad.org.au/visitotways/local-attractions/wildlife-on-the-otway-coast/"
+     },
+     {
+      "title": "Surf Life Saving Australia BeachSafe: Kennett River",
+      "url": "https://beachsafe.org.au/beach/vic/colac-otway/kennett-river/kennett-river"
+     }
+    ],
+    "checked": "2027-01-01"
+   }
+  ],
+  "abeltasman": [
+   {
+    "name": "凱特里特里海灘 Kaiteriteri Beach",
+    "lat": -41.03758,
+    "lon": 173.01709,
+    "kind": "beach",
+    "why": "金色沙灘，水上計程車和獨木舟從這裡進國家公園；從藍橋走5分鐘、下木棧梯，就是人少的Little Kaiteriteri。",
+    "sources": [
+     {
+      "title": "Nelson Tasman: Kaiteriteri Beach",
+      "url": "https://www.nelsontasman.nz/scenic-attractions/kaiteriteri-beach/"
+     },
+     {
+      "title": "Nelson Tasman: Little Kaiteriteri Beach",
+      "url": "https://www.nelsontasman.nz/scenic-attractions/little-kaiteriteri-beach/"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "裂蘋果岩 Split Apple Rock",
+    "lat": -41.01829,
+    "lon": 173.02019,
+    "kind": "landmark",
+    "why": "淺水裡一顆巨大的花崗岩從正中間裂成兩半，像切開的蘋果；可從Moonraker Way沿步道走到沙灘看，或划獨木舟繞一圈。",
+    "sources": [
+     {
+      "title": "Nelson Tasman: Split Apple Rock",
+      "url": "https://www.nelsontasman.nz/scenic-attractions/split-apple-rock/"
+     },
+     {
+      "title": "Nelson Tasman: Five ways to visit Split Apple Rock",
+      "url": "https://www.nelsontasman.nz/explore/features/five-ways-to-visit-split-apple-rock/"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "安克雷奇灣 Anchorage Bay",
+    "lat": -40.95669,
+    "lon": 173.05806,
+    "kind": "beach",
+    "why": "國家公園裡有岬角擋風的海灣，遊艇常來下錨；從Marahau走12.4公里約4小時，或搭水上計程車，退潮時能看大象岩。",
+    "sources": [
+     {
+      "title": "Nelson Tasman: Anchorage Bay",
+      "url": "https://www.nelsontasman.nz/scenic-attractions/anchorage-bay/"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "托塔拉努伊海灘 Tōtaranui Beach",
+    "lat": -40.82248,
+    "lon": 173.00507,
+    "kind": "beach",
+    "why": "1公里長的月牙形沙灘，花崗岩風化的礦物讓沙色比別處更金；是國家公園裡少數開車能到的海灘。",
+    "sources": [
+     {
+      "title": "Nelson Tasman: Tōtaranui Beach",
+      "url": "https://www.nelsontasman.nz/scenic-attractions/totaranui-beach/"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "瓦拉里基海灘 Wharariki Beach",
+    "lat": -40.50271,
+    "lon": 172.67892,
+    "kind": "beach",
+    "why": "西岸的強風沙灘，兩座拱門島曾出現在Windows 10的電腦畫面；岸邊有岩洞和潮池，常見海豹，從停車場走20分鐘。",
+    "note": "水流強，不適合游泳；離海豹至少20公尺",
+    "sources": [
+     {
+      "title": "Nelson Tasman: Wharariki Beach",
+      "url": "https://www.nelsontasman.nz/scenic-attractions/wharariki-beach/"
+     },
+     {
+      "title": "Department of Conservation: Wharariki Beach Track",
+      "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/nelson-tasman/places/farewell-spit-and-puponga-farm-park/things-to-do/tracks/wharariki-beach-track/"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "懷科魯普普泉 Te Waikoropupū Springs",
+    "lat": -40.84801,
+    "lon": 172.76994,
+    "kind": "nature",
+    "why": "紐西蘭最大的淡水泉，每秒湧出約14,000公升，能見度約76公尺；林間環線走到觀景台，能看到鰻魚和小魚游動。",
+    "note": "毛利人的聖地，不能下水，也不能碰水",
+    "sources": [
+     {
+      "title": "Nelson Tasman: Te Waikoropupū Springs",
+      "url": "https://www.nelsontasman.nz/scenic-attractions/te-waikoropupu-springs/"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "瑪普瓦碼頭 Māpua Wharf",
+    "lat": -41.25617,
+    "lon": 173.10168,
+    "kind": "area",
+    "why": "從前出口水果的碼頭，舊冷藏倉庫改成餐廳、藝廊和酒吧，只准行人進入；單車渡輪從這裡開往對面的Rabbit Island。",
+    "sources": [
+     {
+      "title": "Nelson Tasman: Māpua Wharf",
+      "url": "https://www.nelsontasman.nz/scenic-attractions/mapua-wharf/"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "尼爾森週六市集 Nelson Saturday Market",
+    "lat": -41.27339,
+    "lon": 173.28222,
+    "kind": "market",
+    "why": "開了40多年的早市，攤位擺滿當地蔬果、手工藝品和熟食，可以買了直接在廣場上吃早午餐。",
+    "note": "只在週六 08:00-13:00，Montgomery Square",
+    "sources": [
+     {
+      "title": "Nelson Tasman: The Nelson Saturday Market",
+      "url": "https://www.nelsontasman.nz/activities-day-trips/the-nelson-saturday-market/"
+     },
+     {
+      "title": "Nelson Tasman: Magical markets",
+      "url": "https://www.nelsontasman.nz/explore/features/magical-markets/"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "紐西蘭中心點 Centre of New Zealand",
+    "lat": -41.27271,
+    "lon": 173.29955,
+    "kind": "view",
+    "why": "1870年代大地測量的中央基準點；從植物保護區往上走20分鐘到觀景台，看尼爾森市區、塔斯曼灣和遠處的山脈。",
+    "sources": [
+     {
+      "title": "Nelson Tasman: Centre of New Zealand",
+      "url": "https://www.nelsontasman.nz/scenic-attractions/centre-of-new-zealand/"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "迷宮岩公園 Labyrinth Rocks Park",
+    "lat": -40.85007,
+    "lon": 172.82399,
+    "kind": "family",
+    "why": "石灰岩和樹叢天然圍成的迷宮，石縫裡藏著小玩偶；孩子可以玩尋寶，找出長得像親嘴豬、女巫和劍龍的岩石。",
+    "sources": [
+     {
+      "title": "Nelson Tasman: Labyrinth Rocks Park",
+      "url": "https://www.nelsontasman.nz/activities-day-trips/labyrinth-rocks-park/"
+     }
+    ],
+    "checked": "2027-01-01"
+   }
+  ],
+  "maui": [
+   {
+    "name": "懷阿納帕納帕黑沙灘 Waiʻānapanapa State Park",
+    "lat": 20.78866,
+    "lon": -156.00357,
+    "kind": "beach",
+    "why": "一小片黑沙灘Pailoa，旁邊有天然石拱、海蝕柱、噴水洞和露兜樹林，還看得到海鳥聚居地；沒有救生員、水流強，適合看不適合游。",
+    "url": "https://dlnr.hawaii.gov/dsp/parks/maui/waianapanapa-state-park/",
+    "book": "must",
+    "note": "非居民須先預約，每人5美元、每車10美元；2026年11月起東側停車場封閉施工",
+    "sources": [
+     {
+      "title": "Hawaii State Parks: Waiʻānapanapa State Park",
+      "url": "https://dlnr.hawaii.gov/dsp/parks/maui/waianapanapa-state-park/"
+     },
+     {
+      "title": "Hawaii Guide: Waianapanapa State Park",
+      "url": "https://www.hawaii-guide.com/maui/sights/waianapanapa-state-park"
+     },
+     {
+      "title": "Hawaii State Parks: Important park notices",
+      "url": "https://dlnr.hawaii.gov/dsp/important-park-notices/"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "霍奧基帕海灘 Hoʻokipa Beach Park",
+    "lat": 20.93425,
+    "lon": -156.35608,
+    "kind": "beach",
+    "why": "散著黑岩的沙灘，從上方觀景台看風帆和衝浪手，綠蠵龜常上岸曬太陽；冬天浪高3到4.5公尺，水流強、入水處是岩石，不宜游泳。",
+    "note": "離海龜至少3公尺；停車免費",
+    "sources": [
+     {
+      "title": "Hawaii Guide: Hookipa Beach Park",
+      "url": "https://www.hawaii-guide.com/maui/beaches/hookipa_beach_park"
+     },
+     {
+      "title": "Safe Beach Day (Hawaii): Hoʻokipa Beach Park",
+      "url": "https://safebeachday.com/ho-okipa-beach-park/"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "大海灘 Big Beach (Oneloa)",
+    "lat": 20.63286,
+    "lon": -156.44861,
+    "kind": "beach",
+    "why": "約1公里長、30公尺寬的白沙灘，一頭是火山渣錐Puʻu Ōlaʻi，另一頭是熔岩；沙坡陡，岸邊碎浪很危險，平靜時才下水。",
+    "url": "https://dlnr.hawaii.gov/dsp/parks/maui/makena-state-park/",
+    "book": "none",
+    "note": "非居民每人5美元、每車10美元，現場付；沒有飲用水",
+    "sources": [
+     {
+      "title": "Hawaii State Parks: Mākena State Park",
+      "url": "https://dlnr.hawaii.gov/dsp/parks/maui/makena-state-park/"
+     },
+     {
+      "title": "Safe Beach Day (Hawaii): Mākena State Park",
+      "url": "https://safebeachday.com/makena-state-park/"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "卡瑪奧雷海灘公園 Kamaʻole Beach Parks I–III",
+    "lat": 20.71288,
+    "lon": -156.44608,
+    "kind": "beach",
+    "why": "基黑路邊三座相連的白沙灘，走路就能互通，每座都有救生站、淋浴、廁所和烤肉架；適合下水，但Kona風暴時碎浪和離岸流很強。",
+    "note": "I和III的停車場訪客每天10美元，II只有路邊停車",
+    "sources": [
+     {
+      "title": "Hawaii Guide: Kamaole Beach Park I, II and III",
+      "url": "https://www.hawaii-guide.com/maui/beaches/kamaole-beach-park-i-ii-and-iii"
+     },
+     {
+      "title": "Safe Beach Day (Hawaii): Kamaʻole",
+      "url": "https://safebeachday.com/kamaole/"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "卡阿納帕利海灘 Kāʻanapali Beach",
+    "lat": 20.91774,
+    "lon": -156.69673,
+    "kind": "beach",
+    "why": "約1.6公里的金色沙灘，飯店沿岸排開；北端是黑色火山岩Puʻu Kekaʻa，每天傍晚有人點火把、從岩上跳水，站在沙灘上就能免費看。",
+    "note": "Puʻu Kekaʻa周圍溺水多，別跟著跳；有救生員的是南端Hanakaʻōʻō",
+    "sources": [
+     {
+      "title": "Hawaii Guide: Kaanapali Beach",
+      "url": "https://www.hawaii-guide.com/maui/beaches/kaanapali-beach"
+     },
+     {
+      "title": "Maui Now: Recent drownings put spotlight on unguarded beaches",
+      "url": "https://mauinow.com/2025/06/08/recent-drownings-in-wailea-put-spotlight-on-mauis-longtime-issue-of-too-many-unguarded-beaches/"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "哈雷阿卡拉火山頂 Haleakalā Summit",
+    "lat": 20.70986,
+    "lon": -156.25253,
+    "kind": "nature",
+    "why": "開車直上3,055公尺，在火山渣荒漠裡俯瞰火山口，步道旁有銀劍草；氣溫常在-1到18°C，要帶外套。",
+    "url": "https://www.nps.gov/hale/index.htm",
+    "book": "advised",
+    "note": "03:00到07:00看日出必須預約，每車1美元；門票每車30美元、可用3天",
+    "sources": [
+     {
+      "title": "NPS Haleakalā: Current conditions",
+      "url": "https://www.nps.gov/hale/planyourvisit/conditions.htm"
+     },
+     {
+      "title": "NPS Haleakalā: Hiking",
+      "url": "https://www.nps.gov/hale/planyourvisit/hiking.htm"
+     },
+     {
+      "title": "Hawaii Guide: Haleakala National Park",
+      "url": "https://www.hawaii-guide.com/maui/sights/haleakala-national-park"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "基帕胡魯與皮皮懷步道 Kīpahulu & Pīpīwai Trail",
+    "lat": 20.66362,
+    "lon": -156.0429,
+    "kind": "nature",
+    "why": "Kūloa岬步道俯瞰海邊的ʻOheʻo水潭；Pīpīwai步道來回約6.4公里，穿過竹林到122公尺高的Waimoku瀑布。",
+    "url": "https://www.nps.gov/hale/planyourvisit/kipahulu.htm",
+    "note": "水潭禁止下水；過哈納還有19公里，園內沒有汽油和食物",
+    "sources": [
+     {
+      "title": "NPS Haleakalā: Kīpahulu District",
+      "url": "https://www.nps.gov/hale/planyourvisit/kipahulu.htm"
+     },
+     {
+      "title": "Hawaii Guide: Oheo Gulch, Kipahulu",
+      "url": "https://www.hawaii-guide.com/maui/sights/oheo-gulch-kipahulu"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "伊奧山谷 ʻĪao Valley State Monument",
+    "lat": 20.88088,
+    "lon": -156.54518,
+    "kind": "nature",
+    "why": "1公里鋪面步道走到觀景點，看一根長滿綠樹的岩峰從谷底拔起366公尺；旁邊的小植物園種著夏威夷人帶來的作物。",
+    "url": "https://dlnr.hawaii.gov/dsp/parks/maui/iao-valley-state-monument/",
+    "book": "must",
+    "note": "非居民的入場和停車都要先預約",
+    "sources": [
+     {
+      "title": "Hawaii State Parks: ʻĪao Valley State Monument",
+      "url": "https://dlnr.hawaii.gov/dsp/parks/maui/iao-valley-state-monument/"
+     },
+     {
+      "title": "Hawaii State Parks: Important park notices",
+      "url": "https://dlnr.hawaii.gov/dsp/important-park-notices/"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "茂宜海洋中心 Maui Ocean Center",
+    "lat": 20.79264,
+    "lon": -156.51435,
+    "kind": "family",
+    "why": "活珊瑚礁、鯊魚、魟魚和海龜的水族館，抽Māʻalaea灣的海水養；門票含3D球幕影片，實際大小的座頭鯨在四周游過。",
+    "url": "https://mauioceancenter.com/",
+    "sources": [
+     {
+      "title": "Maui Ocean Center",
+      "url": "https://mauioceancenter.com/"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "哈納公路 Hāna Highway",
+    "lat": 20.85467,
+    "lon": -156.16947,
+    "kind": "area",
+    "why": "約84公里的雨林海岸公路，620個彎、59座橋，其中46座只有一線道；沿路停瀑布、海崖和Keʻanae半島。",
+    "note": "Pāʻia到哈納之間沒有加油站；大雨時會因淹水、落石臨時封閉",
+    "sources": [
+     {
+      "title": "Hawaii Guide: Road to Hana",
+      "url": "https://www.hawaii-guide.com/maui/sights/road-to-hana"
+     },
+     {
+      "title": "Wikipedia: Hana Highway",
+      "url": "https://en.wikipedia.org/wiki/Hana_Highway"
+     }
+    ],
+    "checked": "2027-01-01"
+   }
+  ],
+  "kauai": [
+   {
+    "name": "凱埃海灘 Kēʻē Beach",
+    "lat": 22.22351,
+    "lon": -159.57984,
+    "kind": "beach",
+    "why": "公路盡頭的沙灘，礁石圍出一小片潟湖，水裡有礁魚，背後是青山和木麻黃；10月到4月海況較凶，先問救生員。",
+    "url": "https://dlnr.hawaii.gov/dsp/parks/kauai/haena-state-park/",
+    "book": "must",
+    "note": "非居民30天前起預約，每人5美元、停車10美元，也可從Waipā搭接駁車",
+    "sources": [
+     {
+      "title": "Hawaii State Parks: Hāʻena State Park",
+      "url": "https://dlnr.hawaii.gov/dsp/parks/kauai/haena-state-park/"
+     },
+     {
+      "title": "Safe Beach Day (Hawaii): Kēʻē Beach",
+      "url": "https://safebeachday.com/kee/"
+     },
+     {
+      "title": "Hawaii Guide: Kee Beach",
+      "url": "https://www.hawaii-guide.com/kauai/beaches/kee_beach"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "哈納雷灣 Hanalei Bay",
+    "lat": 22.20285,
+    "lon": -159.50467,
+    "kind": "beach",
+    "why": "全島最大的海灣，約3.2公里長的白沙灘彎成半圓，背後是青山，岸邊有一座碼頭；沙底緩緩變深，冬天有衝浪好手聚集。",
+    "sources": [
+     {
+      "title": "Safe Beach Day (Hawaii): Hanalei Bay",
+      "url": "https://safebeachday.com/hanalei/"
+     },
+     {
+      "title": "Hawaii Guide: Hanalei Beach Park",
+      "url": "https://www.hawaii-guide.com/kauai/beaches/hanalei-beach-park"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "波伊普海灘 Poʻipū Beach",
+    "lat": 21.87333,
+    "lon": -159.4542,
+    "kind": "beach",
+    "why": "南岸約335公尺長的白沙灘，石堤擋浪圍出一片游泳區，旁邊的沙洲連到一座小岩島；夏威夷僧海豹常上岸休息。",
+    "note": "離海豹至少15公尺；西端廁所2026年12月仍關閉",
+    "sources": [
+     {
+      "title": "Safe Beach Day (Hawaii): Poʻipū Beach Park",
+      "url": "https://safebeachday.com/poipu/"
+     },
+     {
+      "title": "Hawaii Guide: Poipu Beach",
+      "url": "https://www.hawaii-guide.com/kauai/beaches/poipu_beach"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "利德蓋特海灘公園 Lydgate Beach Park",
+    "lat": 22.02873,
+    "lon": -159.33823,
+    "kind": "beach",
+    "why": "石牆在海裡圍出擋浪的游泳區，有救生員；岸上有Kamalani兒童遊樂場。",
+    "note": "Morgan’s Pond清完漂流物，2026年11月24日重開",
+    "sources": [
+     {
+      "title": "Hawaii Guide: Lydgate Beach",
+      "url": "https://www.hawaii-guide.com/kauai/beaches/lydgate-beach"
+     },
+     {
+      "title": "Hawaii Department of Health: List of Lifeguarded Beaches",
+      "url": "https://oceansafety.hawaii.gov/list-of-lifeguarded-beaches/"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "威美亞峽谷 Waimea Canyon",
+    "lat": 22.07268,
+    "lon": -159.6656,
+    "kind": "view",
+    "why": "站在路邊觀景台看紅綠相間的峽谷壁、乾燥的山脊和瀑布；同一條路再往上就是Kōkeʻe的高山森林。",
+    "url": "https://dlnr.hawaii.gov/dsp/parks/kauai/waimea-canyon-state-park/",
+    "note": "只在白天開放；非居民每人5美元、每車10美元，Kōkeʻe通用",
+    "sources": [
+     {
+      "title": "Hawaii State Parks: Waimea Canyon State Park",
+      "url": "https://dlnr.hawaii.gov/dsp/parks/kauai/waimea-canyon-state-park/"
+     },
+     {
+      "title": "Hawaii Guide: Waimea Canyon",
+      "url": "https://www.hawaii-guide.com/kauai/sights/waimea-canyon"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "卡拉勞觀景台 Kalalau Lookout",
+    "lat": 22.15113,
+    "lon": -159.64596,
+    "kind": "view",
+    "why": "從約1,220公尺高往下看3.2公里寬的卡拉勞山谷，谷口就是太平洋；下午常有濃雲，11:00前看得最清楚。",
+    "url": "https://dlnr.hawaii.gov/dsp/parks/kauai/kokee-state-park/",
+    "note": "2026年11月7日颶風後重開，只在白天開放",
+    "sources": [
+     {
+      "title": "Hawaii State Parks: Kōkeʻe State Park",
+      "url": "https://dlnr.hawaii.gov/dsp/parks/kauai/kokee-state-park/"
+     },
+     {
+      "title": "Hawaii Guide: Kalalau Lookout",
+      "url": "https://www.hawaii-guide.com/kauai/sights/kalalau-lookout"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "納帕利海岸步道 Kalalau Trail",
+    "lat": 22.2206,
+    "lon": -159.5775,
+    "kind": "nature",
+    "why": "從Kēʻē沿納帕利懸崖走3.2公里到Hanakāpīʻai海灘，再3.2公里到山谷裡的瀑布；後段要露營許可。",
+    "url": "https://dlnr.hawaii.gov/dsp/hiking/kauai/kalalau-trail/",
+    "book": "must",
+    "note": "要先訂Hāʻena入園；Hanakāpīʻai離岸流危險，官方不建議游泳",
+    "sources": [
+     {
+      "title": "Hawaii State Parks: Kalalau Trail",
+      "url": "https://dlnr.hawaii.gov/dsp/hiking/kauai/kalalau-trail/"
+     },
+     {
+      "title": "Hawaii State Parks: Hāʻena State Park",
+      "url": "https://dlnr.hawaii.gov/dsp/parks/kauai/haena-state-park/"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "基拉韋厄角燈塔 Kīlauea Point",
+    "lat": 22.23162,
+    "lon": -159.40195,
+    "kind": "landmark",
+    "why": "1913年的燈塔立在夏威夷主要島嶼最北端的海崖上，四周是海鳥保護區，看得到紅腳鰹鳥和黑背信天翁；塔內目前不開放。",
+    "url": "https://www.fws.gov/refuge/kilauea-point",
+    "book": "must",
+    "note": "週三到週六10:00–16:00，16歲以上須預約，11美元",
+    "sources": [
+     {
+      "title": "U.S. Fish and Wildlife Service: Kīlauea Point",
+      "url": "https://www.fws.gov/refuge/kilauea-point"
+     },
+     {
+      "title": "Hawaii Guide: Kilauea Lighthouse",
+      "url": "https://www.hawaii-guide.com/kauai/sights/kilauea-lighthouse"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "懷盧阿瀑布 Wailua Falls",
+    "lat": 22.03457,
+    "lon": -159.3789,
+    "kind": "nature",
+    "why": "停車場旁就看得到的雙瀑布，約26公尺高；水量大時會併成一道，陽光角度對時水霧裡有彩虹。",
+    "note": "別走下瀑布底",
+    "sources": [
+     {
+      "title": "Hawaii Guide: Wailua Falls",
+      "url": "https://www.hawaii-guide.com/kauai/sights/wailua-falls"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "可愛島博物館 Kauaʻi Museum",
+    "lat": 21.97504,
+    "lon": -159.36825,
+    "kind": "museum",
+    "why": "利胡埃市中心兩棟相鄰的樓，一棟是1924年的希臘羅馬式樓房；展出夏威夷文物、藝術品和島上歷史。",
+    "url": "https://www.kauaimuseum.org/",
+    "note": "週一到週五09:00–16:00，週六到14:00，週日休",
+    "sources": [
+     {
+      "title": "Kauaʻi Museum",
+      "url": "https://www.kauaimuseum.org/"
+     },
+     {
+      "title": "Hawaii Guide: Kauai Museum",
+      "url": "https://www.hawaii-guide.com/kauai/sights/kauai-museum"
+     }
+    ],
+    "checked": "2027-01-01"
+   }
+  ],
+  "bigsur": [
+   {
+    "name": "菲佛海灘 Pfeiffer Beach",
+    "lat": 36.23861,
+    "lon": -121.8175,
+    "kind": "beach",
+    "why": "高崖下的沙灘，離岸大岩石被海浪打穿一個洞，12月和1月有幾天夕陽正好照進洞裡；沙裡有石榴石染出的紫色。水流危險，別游。",
+    "url": "https://www.campone.com/campgrounds/pfeiffer-beach-day-use-area/",
+    "note": "09:00–20:00，每車15美元；3.2公里窄路，拖車和大型車不宜",
+    "sources": [
+     {
+      "title": "Big Sur Chamber of Commerce: Beaches",
+      "url": "https://www.bigsurcalifornia.org/beaches.html"
+     },
+     {
+      "title": "Parks Management Company: Pfeiffer Beach Day Use Area",
+      "url": "https://www.campone.com/campgrounds/pfeiffer-beach-day-use-area/"
+     },
+     {
+      "title": "The Earnest Traveler: Is Big Sur Open? (checked December 31, 2026)",
+      "url": "https://theearnesttraveler.com/guides/big-sur-travel-guide.html"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "莫萊拉州立公園海灘 Andrew Molera State Park",
+    "lat": 36.28052,
+    "lon": -121.85996,
+    "kind": "beach",
+    "why": "順著Big Sur River走約1.6公里，穿過野花草地和懸鈴木林，走到河口的沙灘；北側高崖擋風，海裡看得到海獅和海獺。",
+    "note": "2026年底因暴風雨關閉；過河的季節性便橋2026年10月29日已拆",
+    "sources": [
+     {
+      "title": "Big Sur Chamber of Commerce: Beaches",
+      "url": "https://www.bigsurcalifornia.org/beaches.html"
+     },
+     {
+      "title": "The Earnest Traveler: Is Big Sur Open? (checked December 31, 2026)",
+      "url": "https://theearnesttraveler.com/guides/big-sur-travel-guide.html"
+     },
+     {
+      "title": "The Earnest Traveler: Big Sur itineraries",
+      "url": "https://theearnesttraveler.com/guides/big-sur/itineraries.html"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "沙元海灘 Sand Dollar Beach",
+    "lat": 35.92094,
+    "lon": -121.46681,
+    "kind": "beach",
+    "why": "大蘇爾最長最寬的沙灘，彎月形、約800公尺長，從停車場走階梯下到橘色高崖腳；退潮時兩端有潮池，南端有人衝浪。",
+    "url": "https://www.campone.com/campgrounds/sand-dollar-beach-day-use-area/",
+    "note": "每車10美元，10:00–18:00；在1號公路封閉段內，重開後才到得了",
+    "sources": [
+     {
+      "title": "Parks Management Company: Sand Dollar Beach Day Use Area",
+      "url": "https://www.campone.com/campgrounds/sand-dollar-beach-day-use-area/"
+     },
+     {
+      "title": "Hikespeak: Sand Dollar Beach",
+      "url": "https://www.hikespeak.com/trails/sand-dollar-beach-big-sur/"
+     },
+     {
+      "title": "The Earnest Traveler: Is Big Sur Open? (checked December 31, 2026)",
+      "url": "https://theearnesttraveler.com/guides/big-sur-travel-guide.html"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "卡梅爾海灘 Carmel Beach",
+    "lat": 36.55024,
+    "lon": -121.92912,
+    "kind": "beach",
+    "why": "小鎮腳下的白沙灘，崖頂有Scenic Pathway步道，9座階梯通到沙上；狗可以不牽繩跑。沒有救生員，底流強，看浪比游泳好。",
+    "url": "https://ci.carmel.ca.us/post/carmel-beach",
+    "note": "Scenic Road禁停高過2.3公尺或長過6.1公尺的車",
+    "sources": [
+     {
+      "title": "City of Carmel-by-the-Sea: Carmel Beach",
+      "url": "https://ci.carmel.ca.us/post/carmel-beach"
+     },
+     {
+      "title": "See Monterey: Beaches",
+      "url": "https://www.seemonterey.com/things-to-do/beaches/"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "情人角海灘 Lovers Point Beach",
+    "lat": 36.6262,
+    "lon": -121.91637,
+    "kind": "beach",
+    "why": "岩石間的小沙灘朝東，在西岸少見地能看太陽從海面升起；旁邊有大草坪、沙灘排球場和兒童泳池，當地人在這裡游泳、划船。",
+    "url": "https://www.cityofpacificgrove.gov/our_city/departments/recreation/parks_directory/lovers_point_park.php",
+    "sources": [
+     {
+      "title": "City of Pacific Grove: Lovers Point Park",
+      "url": "https://www.cityofpacificgrove.gov/our_city/departments/recreation/parks_directory/lovers_point_park.php"
+     },
+     {
+      "title": "See Monterey: Beaches",
+      "url": "https://www.seemonterey.com/things-to-do/beaches/"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "蘇爾角燈塔 Point Sur Lighthouse",
+    "lat": 36.30633,
+    "lon": -121.90149,
+    "kind": "landmark",
+    "why": "1889年的砂岩燈塔立在海邊巨岩上，跟著導覽走約800公尺、爬升110公尺上去，再登塔繞外廊一圈；守燈人家的舊屋都還在。",
+    "url": "https://www.bigsurcalifornia.org/pointsur.html",
+    "book": "none",
+    "note": "週六10:00、14:00，週日10:00，週三13:00；20美元，不能預約",
+    "sources": [
+     {
+      "title": "Big Sur Chamber of Commerce: Point Sur Lightstation",
+      "url": "https://www.bigsurcalifornia.org/pointsur.html"
+     },
+     {
+      "title": "The Earnest Traveler: Big Sur itineraries",
+      "url": "https://theearnesttraveler.com/guides/big-sur/itineraries.html"
+     },
+     {
+      "title": "Wikipedia: Point Sur Lighthouse",
+      "url": "https://en.wikipedia.org/wiki/Point_Sur_Lighthouse"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "麥克韋瀑布 McWay Falls",
+    "lat": 36.15781,
+    "lon": -121.67214,
+    "kind": "nature",
+    "why": "24公尺高的瀑布從崖上直落小海灣的沙灘，漲潮時直接落進海裡，全年有水；只能從崖上步道遠看，沙灘不開放。",
+    "note": "2027年1月4日起觀景點因橋梁工程關閉，重開日期未公布",
+    "sources": [
+     {
+      "title": "Wikipedia: McWay Falls",
+      "url": "https://en.wikipedia.org/wiki/McWay_Falls"
+     },
+     {
+      "title": "CA Parks guide: Julia Pfeiffer Burns State Park",
+      "url": "https://caparks.org/parks/julia-pfeiffer-burns-state-park"
+     },
+     {
+      "title": "The Earnest Traveler: Is Big Sur Open? (checked December 31, 2026)",
+      "url": "https://theearnesttraveler.com/guides/big-sur-travel-guide.html"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "帕廷頓灣 Partington Cove",
+    "lat": 36.177,
+    "lon": -121.6937,
+    "kind": "nature",
+    "why": "全程約2.4公里：從公路下坡到溪邊，過橋後穿過1880年代鑿的18公尺岩石隧道，走到崖間的小海灣；岔路通到礫石小灘。",
+    "note": "公園主入口關閉期間這條步道照常開放，但要等1號公路重開",
+    "sources": [
+     {
+      "title": "Hikespeak: Partington Cove Trail",
+      "url": "https://www.hikespeak.com/trails/partington-cove-big-sur/"
+     },
+     {
+      "title": "CA Parks guide: Julia Pfeiffer Burns State Park",
+      "url": "https://caparks.org/parks/julia-pfeiffer-burns-state-park"
+     },
+     {
+      "title": "The Earnest Traveler: Is Big Sur Open? (checked December 31, 2026)",
+      "url": "https://theearnesttraveler.com/guides/big-sur-travel-guide.html"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "涅潘西餐廳露台 Nepenthe",
+    "lat": 36.22178,
+    "lon": -121.75927,
+    "kind": "view",
+    "why": "1949年開業的懸崖餐廳，坐在露台上看腳下的太平洋和背後的Santa Lucia山；旁邊是咖啡館Café Kevah。",
+    "url": "https://www.nepenthe.com/",
+    "note": "每天11:30–22:00；公路封閉時先打電話",
+    "sources": [
+     {
+      "title": "Nepenthe",
+      "url": "https://www.nepenthe.com/"
+     },
+     {
+      "title": "The Earnest Traveler: Is Big Sur Open? (checked December 31, 2026)",
+      "url": "https://theearnesttraveler.com/guides/big-sur-travel-guide.html"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "海邊卡梅爾小鎮 Carmel-by-the-Sea",
+    "lat": 36.55439,
+    "lon": -121.92406,
+    "kind": "area",
+    "why": "沒有門牌和路燈的小鎮，1920年代的童話小屋有捲邊屋簷、圓門和不對稱的石煙囪；市中心有41條小通道和庭院，藏著畫廊和商店。",
+    "url": "https://www.carmelcalifornia.com/explore-the-village/",
+    "sources": [
+     {
+      "title": "Visit Carmel: Explore the Village",
+      "url": "https://www.carmelcalifornia.com/explore-the-village/"
+     },
+     {
+      "title": "Visit Carmel: Courtyards",
+      "url": "https://www.carmelcalifornia.com/courtyards-in-carmel/"
+     },
+     {
+      "title": "Visit Carmel: Fairytale Cottages",
+      "url": "https://www.carmelcalifornia.com/carmel-fairytale-cottages/"
+     }
+    ],
+    "checked": "2027-01-01"
+   }
+  ],
+  "cannonbeach": [
+   {
+    "name": "草堆岩 Haystack Rock",
+    "lat": 45.88444,
+    "lon": -123.96806,
+    "kind": "nature",
+    "why": "72公尺高的玄武岩立在沙灘邊，退潮時走到腳下看海星和綠色大海葵；春天到仲夏有簇羽海鸚在岩上築巢，是美西北最好觀察的一群。",
+    "url": "https://www.cannonbeach.org/things-to-do/beaches-and-parks/haystack-rock/",
+    "note": "低潮前1小時以上到；只踩沙和裸岩，不可爬上藤壺線以上",
+    "sources": [
+     {
+      "title": "Cannon Beach Chamber of Commerce: Haystack Rock",
+      "url": "https://www.cannonbeach.org/things-to-do/beaches-and-parks/haystack-rock/"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "伊科拉州立公園 Ecola State Park",
+    "lat": 45.92306,
+    "lon": -123.96777,
+    "kind": "view",
+    "why": "穿過雲杉林開到草坡，往南看一排海蝕岩和佳能海灘，外海有廢棄燈塔；Indian Beach是衝浪和看潮池的小灣。",
+    "url": "https://stateparks.oregon.gov/index.cfm?do=park.profile&parkId=136",
+    "note": "要買停車證；路窄彎多，露營車不宜，部分步道因坍方封閉",
+    "sources": [
+     {
+      "title": "Oregon State Parks: Ecola State Park",
+      "url": "https://stateparks.oregon.gov/index.cfm?do=park.profile&parkId=136"
+     },
+     {
+      "title": "Cannon Beach Chamber of Commerce: Beaches and Parks",
+      "url": "https://www.cannonbeach.org/things-to-do/beaches-and-parks/"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "擁抱角海灘 Hug Point",
+    "lat": 45.82533,
+    "lon": -123.96111,
+    "kind": "beach",
+    "why": "沙灣往北走，退潮時看得到季節性瀑布、砂岩洞穴和潮池，還能走上舊驛馬車道，岩面上留著車輪溝痕。",
+    "url": "https://stateparks.oregon.gov/park_191.php",
+    "note": "先查潮汐，漲潮會被困在岬角後面",
+    "sources": [
+     {
+      "title": "Oregon State Parks: Hug Point State Recreation Site",
+      "url": "https://stateparks.oregon.gov/park_191.php"
+     },
+     {
+      "title": "Cannon Beach Chamber of Commerce: Beaches and Parks",
+      "url": "https://www.cannonbeach.org/things-to-do/beaches-and-parks/"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "短沙海灘 Short Sand Beach",
+    "lat": 45.76983,
+    "lon": -123.95986,
+    "kind": "beach",
+    "why": "從停車場沿小溪穿過雨林走約800公尺，到森林和玄武岩崖圍住的小海灣；有遮擋，衝浪的人多，海灘上方有野餐區。",
+    "url": "https://stateparks.oregon.gov/park_195.php",
+    "note": "要買當日停車證；Necarney Creek吊橋已拆除",
+    "sources": [
+     {
+      "title": "Oregon State Parks: Oswald West State Park",
+      "url": "https://stateparks.oregon.gov/park_195.php"
+     },
+     {
+      "title": "Wikipedia: Oswald West State Park",
+      "url": "https://en.wikipedia.org/wiki/Oswald_West_State_Park"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "濱海鎮步道與海灘 Seaside Promenade",
+    "lat": 45.99318,
+    "lon": -123.93013,
+    "kind": "beach",
+    "why": "2.4公里長的鋪面步道夾在小鎮和寬沙灘之間，推車和輪椅都能走；中段有路易斯與克拉克銅像，北段的水族館有觸摸池。",
+    "url": "https://www.seasideor.com/",
+    "note": "陣亡將士紀念日週末到勞動節週末有救生員巡邏",
+    "sources": [
+     {
+      "title": "Visit Seaside: Exploring the Prom",
+      "url": "https://www.seasideor.com/stories/insider-tips-exploring-the-prom-like-a-local/"
+     },
+     {
+      "title": "Visit Seaside: Lifeguards keep Seaside beach safe",
+      "url": "https://www.seasideor.com/stories/lifeguards-keep-seaside-beach-safe/"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "史蒂文斯堡與沉船 Fort Stevens State Park",
+    "lat": 46.17836,
+    "lon": -123.981,
+    "kind": "landmark",
+    "why": "1906年擱淺的四桅帆船Peter Iredale，只剩生鏽的船頭和桅杆插在沙灘上；園內還有南北戰爭土堡、混凝土砲台和可游泳的湖。",
+    "url": "https://stateparks.oregon.gov/index.cfm?do=park.profile&parkId=129",
+    "note": "要買當日停車證，現場可買",
+    "sources": [
+     {
+      "title": "Oregon State Parks: Fort Stevens State Park",
+      "url": "https://stateparks.oregon.gov/index.cfm?do=park.profile&parkId=129"
+     },
+     {
+      "title": "Wikipedia: Peter Iredale",
+      "url": "https://en.wikipedia.org/wiki/Peter_Iredale"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "克拉特索普堡 Fort Clatsop",
+    "lat": 46.13361,
+    "lon": -123.88028,
+    "kind": "landmark",
+    "why": "路易斯與克拉克探險隊1805到1806年過冬的木堡，現在看到的是2006年重建的；河邊步道約2公里，跨過鮭魚休息的水灣。",
+    "url": "https://www.nps.gov/lewi/index.htm",
+    "note": "09:00–17:00，夏季到18:00；門票只收信用卡",
+    "sources": [
+     {
+      "title": "NPS: Lewis and Clark National Historical Park",
+      "url": "https://www.nps.gov/lewi/index.htm"
+     },
+     {
+      "title": "NPS: Hours",
+      "url": "https://www.nps.gov/lewi/planyourvisit/hours.htm"
+     },
+     {
+      "title": "Wikipedia: Fort Clatsop",
+      "url": "https://en.wikipedia.org/wiki/Fort_Clatsop"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "阿斯托里亞柱 Astoria Column",
+    "lat": 46.18139,
+    "lon": -123.8175,
+    "kind": "view",
+    "why": "38公尺高的柱子立在180公尺高的山丘上，外牆一圈圈刻畫著奧勒岡早期歷史；爬164級螺旋梯到頂，俯瞰哥倫比亞河口。",
+    "url": "https://astoriacolumn.org/",
+    "note": "登頂免費，停車每車10美元、1年內有效；感恩節和聖誕節休",
+    "sources": [
+     {
+      "title": "Astoria Column",
+      "url": "https://astoriacolumn.org/"
+     },
+     {
+      "title": "Wikipedia: Astoria Column",
+      "url": "https://en.wikipedia.org/wiki/Astoria_Column"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "哥倫比亞河海事博物館 Columbia River Maritime Museum",
+    "lat": 46.18991,
+    "lon": -123.8239,
+    "kind": "museum",
+    "why": "河口邊的船舶和航海文物，還有一艘可以登上去的燈船Columbia；3D電影另外收費。",
+    "url": "https://www.crmm.org/",
+    "note": "每天09:30–17:00，燈船11:00–15:00；成人20美元，6到17歲10美元",
+    "sources": [
+     {
+      "title": "Columbia River Maritime Museum",
+      "url": "https://www.crmm.org/"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "蒂拉穆克乳酪工廠 Tillamook Creamery",
+    "lat": 45.48412,
+    "lon": -123.84411,
+    "kind": "family",
+    "why": "免費自助參觀，從參觀走廊往下看切達乳酪生產線，再到試吃台嘗乳酪、吃冰淇淋，還能坐上Yum Bus的駕駛座拍照。",
+    "url": "https://www.tillamook.com/visit-us/creamery",
+    "book": "none",
+    "note": "每天10:00–18:00，聖誕節休",
+    "sources": [
+     {
+      "title": "Tillamook: The Creamery",
+      "url": "https://www.tillamook.com/visit-us/creamery"
+     }
+    ],
+    "checked": "2027-01-01"
+   }
+  ],
+  "tulum": [
+   {
+    "name": "圖盧姆遺址 Zona Arqueológica de Tulum",
+    "lat": 20.21472,
+    "lon": -87.42889,
+    "kind": "landmark",
+    "why": "12公尺高海崖上的馬雅城，三面有石牆圍住；城堡金字塔高7.5公尺，壁畫神殿的立面刻著頭下腳上的降神。",
+    "sources": [
+     {
+      "title": "Wikipedia: Tulum",
+      "url": "https://en.wikipedia.org/wiki/Tulum"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "天堂海灘 Playa Paraíso",
+    "lat": 20.20404,
+    "lon": -87.43127,
+    "kind": "beach",
+    "why": "細白沙又寬又軟，椰子樹給一點樹蔭，離遺址約1.5公里；水面常有小浪，泡水比浮潛適合。",
+    "note": "步行進Parque del Jaguar免費，開車要先訂園內的海灘俱樂部或餐廳",
+    "sources": [
+     {
+      "title": "22places: Tulum beaches",
+      "url": "https://www.22places.com/tulum-beaches/"
+     },
+     {
+      "title": "Lonely Planet: The best beaches in Tulum",
+      "url": "https://www.lonelyplanet.com/articles/best-beaches-tulum"
+     },
+     {
+      "title": "Around Us: Playa Paraíso",
+      "url": "https://aroundus.com/p/171413436-playa-paraiso-tulum"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "漁夫海灘 Playa Pescadores",
+    "lat": 20.20546,
+    "lon": -87.43092,
+    "kind": "beach",
+    "why": "紅白相間的漁船一排排停在沙灘上，早上看漁夫卸魚，遠處崖頂就是遺址；攤位賣出海浮潛行程。",
+    "note": "船隻進出頻繁，游泳避開船道",
+    "sources": [
+     {
+      "title": "Lonely Planet: The best beaches in Tulum",
+      "url": "https://www.lonelyplanet.com/articles/best-beaches-tulum"
+     },
+     {
+      "title": "Beach Atlas: Playa Pescadores",
+      "url": "https://www.beachatlas.com/pescadores-2"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "斯卡塞爾海灘 Playa Xcacel",
+    "lat": 20.33758,
+    "lon": -87.34836,
+    "kind": "beach",
+    "why": "受保護的海龜產卵沙灘，沒有飯店，只有厚厚的白沙；沿小路走進叢林，就到可以下水的Xcacelito天然井。",
+    "note": "5月1日到10月31日是龜季，別踩到埋蛋的沙堆",
+    "sources": [
+     {
+      "title": "México Desconocido: Xcacel",
+      "url": "https://www.mexicodesconocido.com.mx/turismo-xcacel-area-natural-protegida-estatal.html"
+     },
+     {
+      "title": "TravelYucatan: X'cacel",
+      "url": "https://travelyucatan.com/xcacel/"
+     },
+     {
+      "title": "Around Us: Xcacel Beach",
+      "url": "https://aroundus.com/p/171412766-xcacel-beach"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "阿庫馬爾灣 Playa Akumal",
+    "lat": 20.3962,
+    "lon": -87.31389,
+    "kind": "beach",
+    "why": "海龜在淺灣的海草床吃草，戴上面鏡就看得到；水清又平靜，岸邊有椰子樹，離海龜至少3公尺。",
+    "note": "別游出灣口，外面水深流強",
+    "sources": [
+     {
+      "title": "Centro Ecológico Akumal: Snorkeling guidelines",
+      "url": "https://ceakumal.org/snorkeling-guidelines-in-akumal-bay-traduccion-abajo/"
+     },
+     {
+      "title": "22places: Tulum beaches",
+      "url": "https://www.22places.com/tulum-beaches/"
+     },
+     {
+      "title": "Beach Atlas: Akumal beaches map",
+      "url": "https://www.beachatlas.com/akumal"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "大天然井 Gran Cenote",
+    "lat": 20.24656,
+    "lon": -87.4641,
+    "kind": "nature",
+    "why": "幾個天然井由木棧道和半淹水的洞穴相連，浮潛就能看到白色石筍、烏龜和倒掛在洞頂的蝙蝠。",
+    "note": "下水前要先沖澡；開門就到，人最少",
+    "sources": [
+     {
+      "title": "Showcaves: Gran Cenote",
+      "url": "https://showcaves.com/english/mx/karst/GranCenote.html"
+     },
+     {
+      "title": "Lonely Planet: The best cenotes near Tulum",
+      "url": "https://www.lonelyplanet.com/articles/best-cenotes-to-visit-in-tulum"
+     },
+     {
+      "title": "Programa Destinos México: Gran Cenote",
+      "url": "https://programadestinosmexico.com/que-ver/maravillas-naturales/gran-cenote-sac-aktun-quintana-roo.html"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "科巴遺址 Zona Arqueológica de Cobá",
+    "lat": 20.49,
+    "lon": -87.73194,
+    "kind": "landmark",
+    "why": "叢林裡的馬雅古城，42公尺高的Nohoch Mul金字塔在2025年12月裝上新階梯，可以再爬上去；園內可騎單車。",
+    "sources": [
+     {
+      "title": "INAH: Boletín 657, 7 de diciembre de 2025",
+      "url": "https://www.inah.gob.mx/images/boletines/2025/657/Boletin%20657.pdf"
+     },
+     {
+      "title": "Escapadas México Desconocido: Cobá",
+      "url": "https://escapadas.mexicodesconocido.com.mx/atractivos/zona-arqueologica-de-coba/"
+     },
+     {
+      "title": "Wikipedia: Coba",
+      "url": "https://en.wikipedia.org/wiki/Coba"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "東海岸地區博物館 Museo Regional de la Costa Oriental",
+    "lat": 20.22566,
+    "lon": -87.43766,
+    "kind": "museum",
+    "why": "三個展廳、359件展品，從更新世晚期講到今天的馬雅人，展出陶器、貝殼、金屬、灰泥文物，也有木雕和編籃。",
+    "url": "https://www.inah.gob.mx/museos/museo-regional-de-la-costa-oriental",
+    "book": "none",
+    "note": "週一休館，免費",
+    "sources": [
+     {
+      "title": "INAH: Museo Regional de la Costa Oriental",
+      "url": "https://www.inah.gob.mx/museos/museo-regional-de-la-costa-oriental"
+     },
+     {
+      "title": "INAH: Boletín 449, 11 de septiembre de 2025",
+      "url": "https://www.inah.gob.mx/images/boletines/2025/449/Boletin%20449.pdf"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "穆伊爾遺址與潟湖 Muyil y Sian Ka'an",
+    "lat": 20.07778,
+    "lon": -87.61528,
+    "kind": "nature",
+    "why": "陡峭的馬雅金字塔後面，木棧道穿過叢林通到潟湖，半路有瞭望塔；小船駛過兩座湖，再下水順著馬雅運河漂流。",
+    "url": "https://inah.gob.mx/zonas/zona-arqueologica-de-muyil",
+    "note": "遺址每日08:00到17:00，外籍150披索",
+    "sources": [
+     {
+      "title": "INAH: Zona Arqueológica de Muyil",
+      "url": "https://inah.gob.mx/zonas/zona-arqueologica-de-muyil"
+     },
+     {
+      "title": "Two Wandering Soles: Sian Ka'an",
+      "url": "https://www.twowanderingsoles.com/blog/sian-kaan-mexico"
+     },
+     {
+      "title": "Wikivoyage: Sian Ka'an Biosphere Reserve",
+      "url": "https://en.wikivoyage.org/wiki/Sian_Ka'an_Biosphere_Reserve"
+     }
+    ],
+    "checked": "2027-01-01"
+   }
+  ],
+  "puertoescondido": [
+   {
+    "name": "齊卡特拉海灘 Playa Zicatela",
+    "lat": 15.84566,
+    "lon": -97.05225,
+    "kind": "beach",
+    "why": "3公里長的金色沙灘，海底峽谷把湧浪擠成中空巨浪，可高過6公尺；清晨坐在沙灘咖啡座看高手衝浪。",
+    "note": "只看不下水，全年離岸流都強",
+    "sources": [
+     {
+      "title": "Lonely Planet: Top things to do in Puerto Escondido",
+      "url": "https://www.lonelyplanet.com/articles/top-things-to-do-in-puerto-escondido"
+     },
+     {
+      "title": "Escapadas México Desconocido: Playas de Oaxaca",
+      "url": "https://escapadas.mexicodesconocido.com.mx/playas-de-oaxaca/"
+     },
+     {
+      "title": "Beach Atlas: Playa Zicatela",
+      "url": "https://www.beachatlas.com/zicatela"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "卡里薩利略海灘 Playa Carrizalillo",
+    "lat": 15.85975,
+    "lon": -97.07868,
+    "kind": "beach",
+    "why": "懸崖包住的小海灣，走下160多級石階才到；水是藍綠色，浪小，適合游泳、浮潛和初學衝浪。",
+    "note": "沙灘上可租躺椅和衝浪板",
+    "sources": [
+     {
+      "title": "México Desconocido: Playa Carrizalillo",
+      "url": "https://www.mexicodesconocido.com.mx/playa-carrizalillo-oaxaca.html"
+     },
+     {
+      "title": "Lonely Planet: Best beaches on the Oaxaca coast",
+      "url": "https://www.lonelyplanet.com/articles/best-beaches-in-oaxaca-coast"
+     },
+     {
+      "title": "Beach Atlas: Playa Carrizalillo",
+      "url": "https://www.beachatlas.com/carrizalillo"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "曼薩尼約海灘 Playa Manzanillo",
+    "lat": 15.85807,
+    "lon": -97.07295,
+    "kind": "beach",
+    "why": "椰子樹圍著的淺灣，水清浪小，適合帶小孩；走十幾級階梯就到隔壁停滿小船的漁港灣Puerto Angelito。",
+    "note": "游泳時留意來往的小船",
+    "sources": [
+     {
+      "title": "Jonny Melon: Best Puerto Escondido beaches",
+      "url": "https://www.jonnymelon.com/puerto-escondido-beaches/"
+     },
+     {
+      "title": "A Taste for Travel: Puerto Escondido beaches",
+      "url": "https://www.atastefortravel.ca/2551-beginners-guide-to-puerto-escondido-beaches/"
+     },
+     {
+      "title": "Beachsearcher: Playa Manzanillo",
+      "url": "https://beaches-searcher.com/en/beach/484201777/playa-manzanillo"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "巴科喬海灘 Playa Bacocho",
+    "lat": 15.8657,
+    "lon": -97.09266,
+    "kind": "beach",
+    "why": "城西一條又寬又長的金沙灘，幾乎沒有建築；傍晚在Vive Mar海龜營，用葫蘆碗把剛孵化的小海龜放回海裡。",
+    "note": "放海龜每天約17:00；浪和海流常很強",
+    "sources": [
+     {
+      "title": "Lonely Planet: Top things to do in Puerto Escondido",
+      "url": "https://www.lonelyplanet.com/articles/top-things-to-do-in-puerto-escondido"
+     },
+     {
+      "title": "México Desconocido: Liberación de tortugas en Playa Bacocho",
+      "url": "https://www.mexicodesconocido.com.mx/liberacion-de-tortugas-recien-nacidas-en-puerto-escondido-una-experiencia-que-jamas-olvidaras.html"
+     },
+     {
+      "title": "Beach Atlas: Playa Bacocho",
+      "url": "https://www.beachatlas.com/bacocho"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "主海灘 Playa Principal",
+    "lat": 15.85904,
+    "lon": -97.06443,
+    "kind": "beach",
+    "why": "鎮中心的海灣，漁船在沙灘邊卸魚，當地家庭在旁邊泡水；清晨有船出海看海豚，11到3月也看得到座頭鯨。",
+    "note": "雨季形成的潟湖有時有鱷魚，別靠近",
+    "sources": [
+     {
+      "title": "Lonely Planet: Top things to do in Puerto Escondido",
+      "url": "https://www.lonelyplanet.com/articles/top-things-to-do-in-puerto-escondido"
+     },
+     {
+      "title": "A Taste for Travel: Puerto Escondido beaches",
+      "url": "https://www.atastefortravel.ca/2551-beginners-guide-to-puerto-escondido-beaches/"
+     },
+     {
+      "title": "Beach Atlas: Puerto Escondido",
+      "url": "https://www.beachatlas.com/puerto-escondido"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "蓬塔區 La Punta",
+    "lat": 15.82828,
+    "lon": -97.04883,
+    "kind": "area",
+    "why": "齊卡特拉海灘南端的沙土街區，有彩色青年旅館、手工藝小店和咖啡館；傍晚大家爬上岩石岬角看夕陽。",
+    "sources": [
+     {
+      "title": "Escapadas México Desconocido: Playas de Oaxaca",
+      "url": "https://escapadas.mexicodesconocido.com.mx/playas-de-oaxaca/"
+     },
+     {
+      "title": "A Taste for Travel: Puerto Escondido beaches",
+      "url": "https://www.atastefortravel.ca/2551-beginners-guide-to-puerto-escondido-beaches/"
+     },
+     {
+      "title": "SEMAR: Aviso náutico 425/2022, Baliza Punta Zicatela",
+      "url": "https://www.gob.mx/cms/uploads/attachment/file/754293/AN_No._425_BALIZA_PUNTA_ZICATELA.pdf"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "曼尼亞爾特佩克潟湖 Laguna de Manialtepec",
+    "lat": 15.94583,
+    "lon": -97.19444,
+    "kind": "nature",
+    "why": "坐小船或划獨木舟穿過高達15公尺的紅樹林，看鵜鶘、朱鷺和鷺鷥；有些夜裡手一划水就亮起藍光。",
+    "book": "advised",
+    "note": "看藍光選新月前後，滿月或大雨後看不太到",
+    "sources": [
+     {
+      "title": "México Desconocido: Laguna de Manialtepec",
+      "url": "https://www.mexicodesconocido.com.mx/laguna-de-manialtepec.html"
+     },
+     {
+      "title": "Lonely Planet: Top things to do in Puerto Escondido",
+      "url": "https://www.lonelyplanet.com/articles/top-things-to-do-in-puerto-escondido"
+     },
+     {
+      "title": "Wikipedia: Laguna de Manialtepec",
+      "url": "https://en.wikipedia.org/wiki/Laguna_de_Manialtepec"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "瓦比之家 Casa Wabi",
+    "lat": 15.94198,
+    "lon": -97.26859,
+    "kind": "museum",
+    "why": "安藤忠雄在太平洋邊設計的藝術村，一道312公尺長的清水混凝土牆貫穿全區，屋頂是棕櫚葉，戶外也有作品。",
+    "url": "https://casawabi.org/en/visits",
+    "book": "must",
+    "note": "只能跟導覽，要先預約，捐款600披索，到場付",
+    "sources": [
+     {
+      "title": "Casa Wabi: Visits",
+      "url": "https://casawabi.org/en/visits"
+     },
+     {
+      "title": "IGNANT: Casa Wabi",
+      "url": "https://www.ignant.com/?p=300178"
+     },
+     {
+      "title": "Boutique Homes: Casa Wabi",
+      "url": "https://boutique-homes.com/property/casa-wabi"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "彗星岬 Punta Cometa",
+    "lat": 15.65833,
+    "lon": -96.55611,
+    "kind": "view",
+    "why": "瓦哈卡州最南端的岩石岬角，從Mazunte走20到30分鐘；浪打在腳下的礁石上，太陽直接落進太平洋。",
+    "note": "步道沒有燈，看完夕陽要帶手電筒",
+    "sources": [
+     {
+      "title": "Lonely Planet: Punta Cometa",
+      "url": "https://www.lonelyplanet.com/points-of-interest/punta-cometa/1380891"
+     },
+     {
+      "title": "Atlas Obscura: Punta Cometa",
+      "url": "https://atlasobscura.com/places/punta-cometa"
+     },
+     {
+      "title": "Wikipedia: Punta Cometa Peninsula",
+      "url": "https://en.wikipedia.org/wiki/Punta_Cometa_Peninsula"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "馬順特海灘 Playa Mazunte",
+    "lat": 15.6643,
+    "lon": -96.55464,
+    "kind": "beach",
+    "why": "小鎮前的金色沙灘，海邊一排小餐館和旅店；浪中等，只有部分區域適合小心下水，走路就能到彗星岬。",
+    "note": "從埃斯孔迪多港開車一個多小時",
+    "sources": [
+     {
+      "title": "Escapadas México Desconocido: Playas de Oaxaca",
+      "url": "https://escapadas.mexicodesconocido.com.mx/playas-de-oaxaca/"
+     },
+     {
+      "title": "Beach Atlas: Mazunte beaches map",
+      "url": "https://www.beachatlas.com/mazunte"
+     }
+    ],
+    "checked": "2027-01-01"
+   }
+  ],
+  "komodo": [
+   {
+    "name": "帕達爾島觀景步道 Padar Viewpoint",
+    "lat": -8.67774,
+    "lon": 119.55522,
+    "kind": "view",
+    "why": "沿約1,000級陡階爬上山脊，腳下三個海灣分別是白沙、黑沙和粉紅沙灘；從海灘到山頂約20到45分鐘。",
+    "book": "must",
+    "note": "三個時段：05:00、08:00、15:00起，訂票時就要選",
+    "sources": [
+     {
+      "title": "Komodo Resort: Padar Island",
+      "url": "https://www.komodoresort.com/blog/padar-island/"
+     },
+     {
+      "title": "We Seek Travel: Padar Island hike",
+      "url": "https://www.weseektravel.com/padar-island-hike-komodo/"
+     },
+     {
+      "title": "Komoot: Padar viewpoint",
+      "url": "https://www.komoot.com/highlight/6408928"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "科莫多島巡護站 Loh Liang",
+    "lat": -8.56891,
+    "lon": 119.50123,
+    "kind": "nature",
+    "why": "公園護林員帶隊走進乾草原和羅望子林，在野外看2到3公尺長的科莫多龍；有短、中、長三條路線可選。",
+    "book": "must",
+    "note": "07:00到17:00開放，一早較涼",
+    "sources": [
+     {
+      "title": "Komodo Resort: Hiking in Komodo",
+      "url": "https://www.komodoresort.com/blog/hiking-trekking-komodo-island-guide/"
+     },
+     {
+      "title": "Komodo Resort: Rinca Island and Komodo dragons",
+      "url": "https://www.komodoresort.com/blog/rinca-island-komodo-dragon/"
+     },
+     {
+      "title": "Wikivoyage (de): Komodo",
+      "url": "https://de.wikivoyage.org/wiki/Komodo"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "林卡島 Loh Buaya",
+    "lat": -8.65337,
+    "lon": 119.71676,
+    "kind": "nature",
+    "why": "比科莫多島更靠近納閩巴霍的看龍地點，從碼頭沿高架木棧道走到展示館再折返，腳不踩地，輪椅也能走。",
+    "book": "must",
+    "note": "導覽說早上最容易看到龍，09:00後就少了",
+    "sources": [
+     {
+      "title": "Komodo Resort: Hiking in Komodo",
+      "url": "https://www.komodoresort.com/blog/hiking-trekking-komodo-island-guide/"
+     },
+     {
+      "title": "Komodo Resort: Rinca Island and Komodo dragons",
+      "url": "https://www.komodoresort.com/blog/rinca-island-komodo-dragon/"
+     },
+     {
+      "title": "Wikivoyage (de): Komodo",
+      "url": "https://de.wikivoyage.org/wiki/Komodo"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "粉紅沙灘 Pink Beach",
+    "lat": -8.60122,
+    "lon": 119.51968,
+    "kind": "beach",
+    "why": "紅色珊瑚碎屑混在白沙裡，水邊濕沙的粉紅色最明顯；珊瑚從淺水處就開始，離岸划幾下蛙鞋就看得到。",
+    "note": "只能坐船到；禁止帶走沙子和貝殼",
+    "sources": [
+     {
+      "title": "Komodo Resort: Pink Beach",
+      "url": "https://www.komodoresort.com/blog/pink-beach-komodo/"
+     },
+     {
+      "title": "Wonderful Indonesia: Pink Beach",
+      "url": "https://www.indonesia.travel/us/en/destination/bali-nusa-tenggara/east-nusa-tenggara/labuan-bajo---pink-beach"
+     },
+     {
+      "title": "Wikivoyage (de): Komodo",
+      "url": "https://de.wikivoyage.org/wiki/Komodo"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "卡納瓦島 Kanawa",
+    "lat": -8.49833,
+    "lon": 119.7575,
+    "kind": "beach",
+    "why": "白沙小島四周都是淺珊瑚礁，水流平緩，適合初學浮潛的人；島上有兩座小丘可以看海，在國家公園外。",
+    "note": "島上沒有商店，水要自己帶",
+    "sources": [
+     {
+      "title": "Komodo Resort: Kanawa Island",
+      "url": "https://www.komodoresort.com/blog/kanawa-island/"
+     },
+     {
+      "title": "Museum of Wander: Komodo snorkel trip",
+      "url": "https://museumofwander.com/?p=4284"
+     },
+     {
+      "title": "Wikimedia Commons: Kanawa Island from above",
+      "url": "https://commons.wikimedia.org/wiki/File:Kanawa_Island_from_Above.jpg"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "克洛島 Kelor",
+    "lat": -8.5475,
+    "lon": 119.8146,
+    "kind": "beach",
+    "why": "離鎮上約9公里的無人小島，15到30分鐘爬上陡坡，就能看白沙灘、停泊的船和整個納閩巴霍灣。",
+    "note": "山頂無遮蔭；島西側流強，浮潛要穿救生衣",
+    "sources": [
+     {
+      "title": "Komodo Resort: Kelor Island",
+      "url": "https://www.komodoresort.com/blog/kelor-island/"
+     },
+     {
+      "title": "Wikipedia (ceb): Pulau Kelor",
+      "url": "https://ceb.wikipedia.org/wiki/Pulau_Kelor"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "卡隆島狐蝠 Pulau Kalong",
+    "lat": -8.6115,
+    "lon": 119.773,
+    "kind": "nature",
+    "why": "紅樹林小島上住著成千上萬隻大狐蝠，翼展可達1.5公尺；日落時成群飛往弗洛勒斯島覓食，坐在船上就能看。",
+    "note": "約17:30到18:30飛出；12到4月數量較少",
+    "sources": [
+     {
+      "title": "Komodo Resort: Kalong Island",
+      "url": "https://www.komodoresort.com/blog/kalong-island/"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "鏡石洞 Gua Batu Cermin",
+    "lat": -8.47937,
+    "lon": 119.8992,
+    "kind": "family",
+    "why": "戴頭盔和頭燈鑽進石灰岩縫，岩壁上看得到珊瑚和海龜化石；晴天早上陽光從洞頂射入，照亮整面牆。",
+    "note": "光線約09:00到11:00最好；有幾段要蹲著走",
+    "sources": [
+     {
+      "title": "Komodo Resort: Batu Cermin cave",
+      "url": "https://www.komodoresort.com/blog/batu-cermin-cave/"
+     },
+     {
+      "title": "Showcaves: Batu Cermin",
+      "url": "https://showcaves.com/english/id/showcaves/BatuCermin.html"
+     },
+     {
+      "title": "Wonderful Indonesia: Batu Cermin",
+      "url": "https://www.indonesia.travel/gb/en/destination/bali-nusa-tenggara/east-nusa-tenggara/labuan-bajo---batu-cermin-cave"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "瓦林金丘 Puncak Waringin",
+    "lat": -8.49806,
+    "lon": 119.87583,
+    "kind": "view",
+    "why": "港口正後方的小山丘，木造平台往下看，是停滿帆船的海灣和外海群島；從碼頭走上來10到15分鐘。",
+    "note": "日落約18:00；旺季人多",
+    "sources": [
+     {
+      "title": "Komodo Resort: Things to do in Labuan Bajo",
+      "url": "https://www.komodoresort.com/blog/things-to-do-labuan-bajo/"
+     },
+     {
+      "title": "Wikipedia (id): Puncak Waringin",
+      "url": "https://id.wikipedia.org/wiki/Puncak_Waringin"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "海邊夜市 Kampung Ujung",
+    "lat": -8.48875,
+    "lon": 119.87586,
+    "kind": "market",
+    "why": "海濱路上一整排海鮮攤，自己從冰上挑魚、花枝或龍蝦，秤重後炭烤，或煮成酸魚湯kuah asam配飯。",
+    "note": "約17:00後熱鬧，下單前先講好總價",
+    "sources": [
+     {
+      "title": "Komodo Resort: Things to do in Labuan Bajo",
+      "url": "https://www.komodoresort.com/blog/things-to-do-labuan-bajo/"
+     },
+     {
+      "title": "Wikivoyage: Labuan Bajo",
+      "url": "https://en.wikivoyage.org/wiki/Labuan_Bajo"
+     }
+    ],
+    "checked": "2027-01-01"
+   }
+  ],
+  "palawan": [
+   {
+    "name": "大潟湖 Big Lagoon",
+    "lat": 11.15474,
+    "lon": 119.32026,
+    "kind": "nature",
+    "why": "Miniloc島上被石灰岩壁圍住的海水潟湖，機動船只能停在入口外，要划獨木舟或穿救生衣游進去。",
+    "book": "must",
+    "note": "業者要先登記時段，潟湖費200披索另計",
+    "sources": [
+     {
+      "title": "PalawanIsland.com: Big Lagoon",
+      "url": "https://palawanisland.com/big-lagoon-el-nido/"
+     },
+     {
+      "title": "ElNidoLagoonTour: Lagoon rules for 2026-27",
+      "url": "https://elnidolagoontour.com/blog/el-nido-lagoon-rules-2026-27/"
+     },
+     {
+      "title": "Around Us: Big Lagoon",
+      "url": "https://aroundus.com/p/172760340-big-lagoon"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "小潟湖 Small Lagoon",
+    "lat": 11.15636,
+    "lon": 119.32139,
+    "kind": "nature",
+    "why": "從約2公尺高的岩壁窄縫游泳或划獨木舟進去，裡面是外頭看不到的水池。多數業者排在Tour D，不在Tour A。",
+    "book": "must",
+    "note": "每小時限30人、15艘獨木舟，先問清楚行程",
+    "sources": [
+     {
+      "title": "PalawanIsland.com: Small Lagoon",
+      "url": "https://palawanisland.com/small-lagoon-el-nido/"
+     },
+     {
+      "title": "Suroy.ph: El Nido travel guide",
+      "url": "https://suroy.ph/el-nido-travel-guide/"
+     },
+     {
+      "title": "Around Us: Small Lagoon",
+      "url": "https://aroundus.com/p/172760346-small-lagoon"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "秘密潟湖 Secret Lagoon",
+    "lat": 11.14501,
+    "lon": 119.31242,
+    "kind": "nature",
+    "why": "鑽過岩壁上的小洞，裡面是被懸崖圍住的小水池，水深約到膝蓋。Tour A的一站，洞口常要排隊。",
+    "book": "advised",
+    "note": "漲潮時洞口會淹掉一部分，船家有時跳過",
+    "sources": [
+     {
+      "title": "PalawanIsland.com: Secret Lagoon",
+      "url": "https://palawanisland.com/secret-lagoon-el-nido/"
+     },
+     {
+      "title": "Journey Era: Things to do in El Nido",
+      "url": "https://www.journeyera.com/things-to-do-el-nido-palawan/"
+     },
+     {
+      "title": "Around Us: Secret Lagoon",
+      "url": "https://aroundus.com/p/172760331-secret-lagoon"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "隱藏海灘 Hidden Beach",
+    "lat": 11.18983,
+    "lon": 119.28234,
+    "kind": "beach",
+    "why": "躲在石灰岩壁後面的小海灣，船停在入口，要涉水或游泳約200公尺才進得去，是Tour C的一站。",
+    "book": "advised",
+    "note": "人常常很多，風浪大時Tour C比其他路線先停",
+    "sources": [
+     {
+      "title": "Journey Era: Tour C El Nido",
+      "url": "https://www.journeyera.com/tour-c-el-nido-island-hopping/"
+     },
+     {
+      "title": "Beach Verdict: Best beaches in El Nido",
+      "url": "https://beachverdict.com/guides/best-beaches-in-el-nido"
+     },
+     {
+      "title": "Around Us: Hidden Beach",
+      "url": "https://aroundus.com/p/172855147-hidden-beach"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "七突擊隊海灘 Seven Commandos Beach",
+    "lat": 11.17367,
+    "lon": 119.37884,
+    "kind": "beach",
+    "why": "椰子樹成排的白沙灘，在本島上卻沒有路，只能搭船或划獨木舟來。沙灘上有酒吧和排球網，Tour A會停。",
+    "book": "advised",
+    "note": "在巴奎特灣內，下水前先看有沒有禁泳告示",
+    "sources": [
+     {
+      "title": "PalawanIsland.com: Seven Commando Beach",
+      "url": "https://palawanisland.com/seven-commando-beach/"
+     },
+     {
+      "title": "Beach Atlas: Seven Commandos",
+      "url": "https://www.beachatlas.com/seven-commandos"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "納克潘海灘 Nacpan Beach",
+    "lat": 11.32119,
+    "lon": 119.42776,
+    "kind": "beach",
+    "why": "面向外海的金色沙灘，長3到4公里，從鎮上搭接駁車約45分鐘。往北走人少，南端隔著小丘就是Calitang海灘。",
+    "note": "沒有查到救生員，南端岬角的水流較強",
+    "sources": [
+     {
+      "title": "PalawanIsland.com: Nacpan Beach",
+      "url": "https://palawanisland.com/nacpan-beach/"
+     },
+     {
+      "title": "Lonely Planet: Nacpan Beach",
+      "url": "https://www.lonelyplanet.com/points-of-interest/nacpan-beach/1502048"
+     },
+     {
+      "title": "Beach Atlas: Nacpan",
+      "url": "https://www.beachatlas.com/nacpan"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "拉斯卡巴尼亞斯海灘 Las Cabañas Beach",
+    "lat": 11.1448,
+    "lon": 119.39446,
+    "kind": "beach",
+    "why": "鎮南約5公里、朝西看夕陽的海灘，有酒吧和餐廳。滑索從山丘滑到外海的Depeldet島，退潮時可以走回來。",
+    "note": "滑索開到17:30，坐姿單程500披索",
+    "sources": [
+     {
+      "title": "PalawanIsland.com: Las Cabanas Beach",
+      "url": "https://palawanisland.com/las-cabanas-beach/"
+     },
+     {
+      "title": "Rough Guides: Things to do in El Nido",
+      "url": "https://www.roughguides.com/philippines/things-to-do-el-nido/"
+     },
+     {
+      "title": "Beach Atlas: Las Cabañas",
+      "url": "https://www.beachatlas.com/las-cabanas"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "里歐海灘 Lio Beach",
+    "lat": 11.2087,
+    "lon": 119.41633,
+    "kind": "beach",
+    "why": "機場旁不用搭船的長沙灘，有椰子樹遮蔭，岸邊是餐廳和咖啡館。附近的Kalye Artisano聚集手工藝店和工作室。",
+    "note": "2024年9月採樣水質合格，有時浪大",
+    "sources": [
+     {
+      "title": "Beach Verdict: Best beaches in El Nido",
+      "url": "https://beachverdict.com/guides/best-beaches-in-el-nido"
+     },
+     {
+      "title": "Beach Atlas: Lio",
+      "url": "https://www.beachatlas.com/lio"
+     },
+     {
+      "title": "Rough Guides: Things to do in El Nido",
+      "url": "https://www.roughguides.com/philippines/things-to-do-el-nido/"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "納卡利特卡利特瀑布 Nagkalit-kalit Falls",
+    "lat": 11.2565,
+    "lon": 119.43721,
+    "kind": "nature",
+    "why": "在鎮北約14公里，從公路走20到45分鐘，穿過稻田、叢林和幾條淺溪，瀑布下有天然水池可以游泳。",
+    "note": "在步道口請嚮導，穿不怕濕的鞋",
+    "sources": [
+     {
+      "title": "Mad Monkey: Nacpan Beach guide",
+      "url": "https://madmonkeyhostels.com/blogs/nacpan-beach-el-nido-guide/"
+     },
+     {
+      "title": "elnidotourism.com: Hiking",
+      "url": "https://www.elnidotourism.com/hiking.html"
+     },
+     {
+      "title": "Around Us: Nagkalit-kalit Waterfalls",
+      "url": "https://aroundus.com/p/172760350-nagkalit-kalit-waterfalls"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "塔勞岩壁空中步道 Taraw Canopy Walk",
+    "lat": 11.17751,
+    "lon": 119.39027,
+    "kind": "view",
+    "why": "繫上安全吊帶，跟著嚮導走鋼梯和吊橋，上到鎮後方石灰岩壁的觀景台，俯瞰愛妮島鎮和海灣。",
+    "note": "08:00開，多數業者15:00停止入場，身高要91公分",
+    "sources": [
+     {
+      "title": "PalawanIsland.com: Taraw Cliff",
+      "url": "https://palawanisland.com/taraw-cliff/"
+     },
+     {
+      "title": "Wanderlog: El Nido Via Ferrata Canopy Walk",
+      "url": "https://wanderlog.com/place/details/452955"
      }
     ],
     "checked": "2027-01-01"
