@@ -3468,17 +3468,17 @@
      "name": "阿拉木圖山區救援",
      "tel": "109",
      "show": "109 / 112",
-     "note": "救援隊駐Shymbulak峽谷與大阿拉木圖湖，24小時",
+     "note": "救援隊駐 Shymbulak 峽谷與大阿拉木圖湖，24 小時",
      "url": "https://www.gov.uk/foreign-travel-advice/kazakhstan/safety-and-security",
      "title": "Safety and security - Kazakhstan travel advice - GOV.UK"
     }
    ],
    "tips": [
-    "112是緊急救援服務；當地SIM卡會收到112的哈薩克語和俄語通知。",
-    "英文道路封閉警報見QazAvtoJol網站；警察查驗身分要看證件正本。"
+    "112 是緊急救援服務；當地 SIM 卡會收到 112 的哈薩克語和俄語通知。",
+    "英文道路封閉警報見 QazAvtoJol 網站；警察查驗身分要看證件正本。"
    ],
    "highway": {
-    "how": "撥112（緊急救援）或102報警、103叫救護；依當地指示避開封閉道路，英文路況警報見QazAvtoJol網站。",
+    "how": "撥 112（緊急救援）或 102 報警、103 叫救護；依當地指示避開封閉道路，英文路況警報見 QazAvtoJol 網站。",
     "cost": "未找到官方拖車收費標準或免費拖吊；拖車由車主與民間拖車業者議價，租車先找租車公司。",
     "url": "https://www.gov.uk/foreign-travel-advice/kazakhstan/safety-and-security",
     "title": "Safety and security - Kazakhstan travel advice - GOV.UK",
@@ -4194,6 +4194,313 @@
     "title": "Safety and security - Zimbabwe travel advice - GOV.UK",
     "url2": "https://www.gov.uk/foreign-travel-advice/zimbabwe/getting-help",
     "title2": "Getting help - Zimbabwe travel advice - GOV.UK"
+   }
+  },
+  "AM": {
+   "lines": [],
+   "tips": [
+    "911 也能用，可要求會講英文的人接聽。",
+    "報警也可撥 102，救護車 103，消防 101。"
+   ],
+   "highway": {
+    "how": "事故或受困撥 112 或 911。租車故障打租車公司的道路救援，National 葉里溫是+37499376060，24 小時。",
+    "cost": "沒有找到官方的拖車價格，租車先問租車公司，自己的車先談好價錢。",
+    "url": "https://www.gov.uk/foreign-travel-advice/armenia/getting-help",
+    "title": "Getting help - Armenia travel advice - GOV.UK",
+    "url2": "https://nationalcar.ca/en/car-rental-locations/am/yerevan-z4na.html",
+    "title2": "National Car Rental: Yerevan"
+   }
+  },
+  "AZ": {
+   "lines": [],
+   "tips": [
+    "112 是緊急事故部的電話，發現地雷也可打。",
+    "有人自稱警察要錢，請他一起到警察局處理。"
+   ],
+   "highway": {
+    "how": "車禍撥 102 報警，有人受傷撥 103，困在雪裡或山上撥 112。租車先打租車公司的電話，等警察到場再移車。",
+    "cost": "沒有找到官方的拖車價格，租車先問租車公司，自己的車先談好價錢。",
+    "url": "https://www.gov.uk/foreign-travel-advice/azerbaijan/getting-help",
+    "title": "Getting help - Azerbaijan travel advice - GOV.UK",
+    "url2": "https://www.gov.uk/foreign-travel-advice/azerbaijan/safety-and-security",
+    "title2": "Safety and security - Azerbaijan travel advice - GOV.UK"
+   }
+  },
+  "CR": {
+   "lines": [
+    {
+     "kind": "police2",
+     "name": "交通警察",
+     "tel": "+50622229330",
+     "show": "2222 9330",
+     "note": "車禍後通知",
+     "url": "https://www.gov.uk/foreign-travel-advice/costa-rica/safety-and-security",
+     "title": "英國外交部：哥斯大黎加旅遊建議"
+    },
+    {
+     "kind": "road",
+     "name": "國家保險局 INS",
+     "tel": "8008008000",
+     "show": "800 800 8000",
+     "note": "派保險勘查員到現場",
+     "url": "https://www.gov.uk/foreign-travel-advice/costa-rica/safety-and-security",
+     "title": "英國外交部：哥斯大黎加旅遊建議"
+    }
+   ],
+   "tips": [
+    "任何緊急情況都撥 911。",
+    "車禍後不要移車，等交通警察到場。"
+   ],
+   "highway": {
+    "how": "車禍有人受傷或對方不認錯，警察到之前不可移車。撥 911 或交通警察 2222 9330，再打 INS 800 800 8000 請保險勘查員到場，也通知租車公司。",
+    "cost": "查不到官方拖車價格。租車的道路救援多半要另外加購。",
+    "url": "https://www.gov.uk/foreign-travel-advice/costa-rica/safety-and-security",
+    "title": "英國外交部：哥斯大黎加旅遊建議",
+    "url2": "https://budget.co.cr/en/coverages-extras",
+    "title2": "Budget 哥斯大黎加：加購項目"
+   }
+  },
+  "DO": {
+   "lines": [
+    {
+     "kind": "road",
+     "name": "道路救援",
+     "tel": "511",
+     "show": "511",
+     "note": "收費公路免費，24 小時",
+     "url": "https://elnuevodiario.com.do/rd-vial-lanza-el-511-como-nuevo-numero-de-asistencia-vial-en-todo-el-pais/",
+     "title": "El Nuevo Diario：511 道路救援專線"
+    },
+    {
+     "kind": "tourist",
+     "name": "觀光警察 CESTUR",
+     "tel": "+18092003500",
+     "show": "+1 809 200 3500",
+     "note": "911 打不通時可撥",
+     "url": "https://www.gov.uk/foreign-travel-advice/dominican-republic/safety-and-security",
+     "title": "英國外交部：多明尼加旅遊建議"
+    }
+   ],
+   "tips": [
+    "先撥 911，有些地方還沒有這項服務。",
+    "有人受傷時留在現場，等警察到。"
+   ],
+   "highway": {
+    "how": "在公路上拋錨撥 511，全天都有拖車和修理車。511 在 2025 年 8 月取代了 829-688-1000，打不通就撥舊號碼。",
+    "cost": "加拿大說主要收費公路上的救援免費。其他道路查不到官方價格。",
+    "url": "https://elnuevodiario.com.do/rd-vial-lanza-el-511-como-nuevo-numero-de-asistencia-vial-en-todo-el-pais/",
+    "title": "El Nuevo Diario：511 道路救援專線",
+    "url2": "https://travel.gc.ca/destinations/dominican-republic",
+    "title2": "加拿大政府：多明尼加旅遊建議"
+   }
+  },
+  "GE": {
+   "lines": [],
+   "tips": [
+    "112 也有手機 App「112 Georgia」，有英文。",
+    "國家公園和山區求救也撥 112。"
+   ],
+   "highway": {
+    "how": "事故、故障或山區受困都撥 112，租車另外打租車公司的 24 小時電話。別移車，先擺好三角警示牌，等警察到場。",
+    "cost": "沒有找到官方的拖車價格，租車先問租車公司，自己的車先談好價錢。",
+    "url": "https://wander-lush.org/driving-in-georgia-car-rental-tbilisi/",
+    "title": "Wander-Lush: driving in Georgia",
+    "url2": "https://www.gov.uk/foreign-travel-advice/georgia/getting-help",
+    "title2": "Getting help - Georgia travel advice - GOV.UK"
+   }
+  },
+  "GH": {
+   "lines": [],
+   "tips": [
+    "任何緊急情況都撥 112 或 999。",
+    "車禍後直接到最近的警察局報案，不要和圍觀的人爭執。"
+   ],
+   "highway": {
+    "how": "車子拋錨，市區 1 小時內、郊外 2 小時內要通知最近的警察局或叫拖車，並在車後放警示牌。有人受傷撥 112。租來的車先打給租車公司。",
+    "cost": "2027 年 1 月起車主必須有拖吊服務或附拖吊的保險。查不到官方拖車價格。",
+    "url": "https://www.graphic.com.gh/news/general-news/ghana-news-taming-road-vampires-vehicle-towing-policy-takes-off-jan-2027.html",
+    "title": "Graphic Online：2027 年 1 月起強制拖吊"
+   }
+  },
+  "KG": {
+   "lines": [
+    {
+     "kind": "tourist",
+     "name": "伊塞克湖旅遊警察",
+     "tel": "+996705009102",
+     "show": "+996 705 00 91 02",
+     "note": "英文、俄文，也可用 WhatsApp",
+     "url": "https://www.gov.uk/foreign-travel-advice/kyrgyzstan/getting-help",
+     "title": "Getting help - Kyrgyzstan travel advice - GOV.UK"
+    },
+    {
+     "kind": "mountain",
+     "name": "山區救援",
+     "tel": "+996312651404",
+     "show": "+996 312 651 404",
+     "note": "24 小時",
+     "url": "https://www.gov.uk/foreign-travel-advice/kyrgyzstan/safety-and-security",
+     "title": "Safety and security - Kyrgyzstan travel advice - GOV.UK"
+    }
+   ],
+   "tips": [
+    "112 是救援服務，困在雪裡或山上可以打。",
+    "護照或公證過的影本要隨身帶，警察會查。"
+   ],
+   "highway": {
+    "how": "車禍撥 102 報警，有人受傷撥 103，困在山上撥 112。別移車，先聯絡租車公司，駕駛本人要留在現場等警察。",
+    "cost": "沒有找到官方的拖車價格，租車先問租車公司，自己的車先談好價錢。",
+    "url": "https://www.gov.uk/foreign-travel-advice/kyrgyzstan/getting-help",
+    "title": "Getting help - Kyrgyzstan travel advice - GOV.UK",
+    "url2": "https://idrive4x4.com/wp-content/uploads/2026/07/Kyrgyzstan-iDrive-4x4-Rent-Conditions-July2026.docx.pdf",
+    "title2": "iDrive4x4: rental conditions Kyrgyzstan, July 2026"
+   }
+  },
+  "MN": {
+   "lines": [
+    {
+     "kind": "police2",
+     "name": "報警（外國手機撥打）",
+     "tel": "+976102",
+     "show": "+976 102",
+     "note": "通常有人會講英文",
+     "url": "https://www.gov.uk/foreign-travel-advice/mongolia/safety-and-security",
+     "title": "Safety and security - Mongolia travel advice - GOV.UK"
+    }
+   ],
+   "tips": [
+    "交通事故也打 102，交通警察同一支電話。",
+    "去偏遠地方帶衛星電話，行程先告訴別人。"
+   ],
+   "highway": {
+    "how": "車禍撥 102，有人受傷撥 103。別移車，等交通警察和保險人員到場，再聯絡租車公司。去偏遠地方先準備衛星電話。",
+    "cost": "沒有找到官方的拖車價格，租車先問租車公司，自己的車先談好價錢。",
+    "url": "https://www.gov.uk/foreign-travel-advice/mongolia/getting-help",
+    "title": "Getting help - Mongolia travel advice - GOV.UK",
+    "url2": "https://www.sixt.com/car-rental/mongolia",
+    "title2": "Sixt: car rental Mongolia, accidents"
+   }
+  },
+  "PA": {
+   "lines": [
+    {
+     "kind": "road",
+     "name": "ENA 道路救援",
+     "tel": "191",
+     "show": "191",
+     "note": "收費快速道路，24 小時",
+     "url": "https://www.ena.com.pa/",
+     "title": "ENA 收費高速公路公司"
+    },
+    {
+     "kind": "tourist",
+     "name": "觀光局",
+     "tel": "+50763302520",
+     "show": "+507 6330 2520",
+     "note": "旅客求助",
+     "url": "https://www.gov.uk/foreign-travel-advice/panama/getting-help",
+     "title": "英國外交部：在巴拿馬求助"
+    }
+   ],
+   "tips": [
+    "任何緊急情況都撥 911。",
+    "車禍後留在車內，等警察和保險公司。"
+   ],
+   "highway": {
+    "how": "在巴拿馬市的收費快速道路拋錨，撥 191，全天都有人接。其他道路撥 911，再打租車公司的救援電話。",
+    "cost": "查不到官方拖車價格。National 的道路救援要另外加購。",
+    "url": "https://www.ena.com.pa/",
+    "title": "ENA 收費高速公路公司",
+    "url2": "https://www.nationalcar.com/en/car-rental-locations/pa/panama-city-costa-del-este-k922.html",
+    "title2": "National 租車巴拿馬市門市條款"
+   }
+  },
+  "RW": {
+   "lines": [
+    {
+     "kind": "road",
+     "name": "交通事故專線",
+     "tel": "113",
+     "show": "113",
+     "url": "https://www.gov.rw/emergency",
+     "title": "盧安達政府：緊急電話"
+    },
+    {
+     "kind": "police2",
+     "name": "交通警察",
+     "tel": "118",
+     "show": "118",
+     "url": "https://www.gov.rw/emergency",
+     "title": "盧安達政府：緊急電話"
+    },
+    {
+     "kind": "medical",
+     "name": "衛生專線",
+     "tel": "114",
+     "show": "114",
+     "url": "https://www.gov.rw/emergency",
+     "title": "盧安達政府：緊急電話"
+    }
+   ],
+   "tips": [
+    "緊急情況撥 112，交通事故也可撥 113。",
+    "車禍後先別移車，等警察到場。"
+   ],
+   "highway": {
+    "how": "交通事故撥 113 或 112。除非擋路造成危險，警察到之前不要移車。記下對方的車牌和保險，並向警察要報案編號，保險理賠會用到。",
+    "cost": "查不到官方拖車價格。Europcar 條款寫明拖車費由租車人付。",
+    "url": "https://www.gov.rw/emergency",
+    "title": "盧安達政府：緊急電話",
+    "url2": "https://rentacarkigali.com/driving-in-rwanda-as-a-tourist/",
+    "title2": "Rent a Car Kigali：觀光客在盧安達開車"
+   }
+  },
+  "TN": {
+   "lines": [
+    {
+     "kind": "police2",
+     "name": "國家警衛隊",
+     "tel": "193",
+     "show": "193",
+     "note": "郊外和小村莊報警用",
+     "url": "https://www.gov.uk/foreign-travel-advice/tunisia/getting-help",
+     "title": "英國外交部：突尼西亞旅遊建議"
+    }
+   ],
+   "tips": [
+    "車禍和火警都撥 198，有人受傷再撥 190。",
+    "城裡報警撥 197，郊外撥 193。"
+   ],
+   "highway": {
+    "how": "車禍撥 198（民防，管火警和車禍），要警察在城裡撥 197、郊外撥 193。雙方填寫事故協議書，並在合約規定的時間內通知租車公司。",
+    "cost": "查不到高速公路公司的救援電話，也查不到官方拖車價格。",
+    "url": "https://www.gov.uk/foreign-travel-advice/tunisia/getting-help",
+    "title": "英國外交部：突尼西亞旅遊建議",
+    "url2": "https://www.diplomatie.gouv.fr/fr/information-par-pays/tunisie/conseils-aux-voyageurs-informations-utiles",
+    "title2": "法國外交部：突尼西亞實用資訊"
+   }
+  },
+  "UZ": {
+   "lines": [
+    {
+     "kind": "tourist",
+     "name": "安全旅遊客服中心",
+     "tel": "1173",
+     "show": "1173",
+     "note": "24 小時，可講英文",
+     "url": "https://www.gov.uk/foreign-travel-advice/uzbekistan/getting-help",
+     "title": "Getting help - Uzbekistan travel advice - GOV.UK"
+    }
+   ],
+   "tips": [
+    "舊號碼 101 消防、102 警察、103 救護車仍可用。",
+    "遇到警察刁難或語言不通，打 1173 找人翻譯。"
+   ],
+   "highway": {
+    "how": "車禍、火災或有人受傷都撥 112。需要英文協助撥 1173。租車先通知租車公司，等警察來之前別移車。",
+    "cost": "沒有找到官方的拖車價格，租車先問租車公司，自己的車先談好價錢。",
+    "url": "https://www.gov.uk/foreign-travel-advice/uzbekistan/getting-help",
+    "title": "Getting help - Uzbekistan travel advice - GOV.UK"
    }
   }
  },
@@ -6954,6 +7261,28 @@
    "name": {
     "zh": "新疆",
     "latin": "Xinjiang"
+   }
+  },
+  "US-PR": {
+   "name": "波多黎各",
+   "lines": [
+    {
+     "kind": "road",
+     "name": "Metropistas 道路救援",
+     "tel": "+17877058699",
+     "show": "787-705-8699",
+     "note": "收費公路免費，24 小時",
+     "url": "https://www.metropistas.com/asistencia-en-la-carretera/",
+     "title": "Metropistas：道路救援"
+    }
+   ],
+   "highway": {
+    "how": "在收費公路拋錨，撥 787-705-8699，全天有人巡邏，也會幫忙換輪胎或打氣。其他道路撥 911，再打租車公司的救援電話。",
+    "cost": "七條收費公路上的救援免費。其他道路查不到官方拖車價格。",
+    "url": "https://www.metropistas.com/asistencia-en-la-carretera/",
+    "title": "Metropistas：道路救援",
+    "url2": "https://www.sixt.com/magazine/tips/driving-tips-puerto-rico/",
+    "title2": "Sixt：在波多黎各開車（2026 年 12 月）"
    }
   }
  },

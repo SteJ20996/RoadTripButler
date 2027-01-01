@@ -8572,6 +8572,150 @@
    "max": 20,
    "basis": "estimate",
    "note": "市區一天，塗山半天；上吉婆島要另留兩天"
+  },
+  "tbilisi": {
+   "min": 16,
+   "max": 24,
+   "basis": "guide",
+   "note": "市區兩三天，姆茨赫塔再加半天",
+   "url": "https://madloba.info/en/faq/cities-and-regions/what-to-see-in-tbilisi/",
+   "title": "Madloba: What to see in Tbilisi (October 2026)",
+   "checked": "2027-01-01"
+  },
+  "yerevan": {
+   "min": 16,
+   "max": 24,
+   "basis": "guide",
+   "note": "市區兩天，第三天去加尼與格加爾德",
+   "url": "https://museumofwander.com/two-days-in-yerevan-a-perfect-itinerary/",
+   "title": "Museum of Wander: Two days in Yerevan",
+   "checked": "2027-01-01"
+  },
+  "baku": {
+   "min": 10,
+   "max": 24,
+   "basis": "guide",
+   "note": "市區一到兩天，戈布斯坦與火焰山再一到兩天",
+   "url": "https://eurasia.travel/azerbaijan/how-many-days/",
+   "title": "Eurasia Travel: How many days do you need in Azerbaijan?",
+   "checked": "2027-01-01"
+  },
+  "tashkent": {
+   "min": 8,
+   "max": 16,
+   "basis": "guide",
+   "note": "一天看老城、市集與地鐵，第二天留給文明中心和博物館",
+   "url": "https://oxusroad.com/en/destinations/tashkent/",
+   "title": "Oxus Road: Tashkent city guide (December 6, 2026)",
+   "checked": "2027-01-01"
+  },
+  "samarkand": {
+   "min": 16,
+   "max": 24,
+   "basis": "guide",
+   "note": "老城兩個整天，去沙赫里薩布茲再加一天",
+   "url": "https://oxusroad.com/en/destinations/samarkand/",
+   "title": "Oxus Road: Samarkand city guide (December 6, 2026)",
+   "checked": "2027-01-01"
+  },
+  "bukhara": {
+   "min": 16,
+   "max": 24,
+   "basis": "guide",
+   "note": "老城兩個整天，城外夏宮、墓園或保育區再加一天",
+   "url": "https://oxusroad.com/en/destinations/bukhara/",
+   "title": "Oxus Road: Bukhara city guide (December 6, 2026)",
+   "checked": "2027-01-01"
+  },
+  "almaty": {
+   "min": 16,
+   "max": 24,
+   "basis": "guide",
+   "note": "市區一到兩天，山上再一天",
+   "url": "https://appsavvytraveller.com/where-to-stay-in-almaty/",
+   "title": "App Savvy Traveller: Where to stay in Almaty",
+   "checked": "2027-01-01"
+  },
+  "bishkek": {
+   "min": 16,
+   "max": 24,
+   "basis": "guide",
+   "note": "市區一天，Ala-Archa 與布拉納塔各一天",
+   "url": "https://visitkyrgyzstan.org/where-to-stay-bishkek",
+   "title": "Visit Kyrgyzstan: Where to stay in Bishkek",
+   "checked": "2027-01-01"
+  },
+  "ulaanbaatar": {
+   "min": 16,
+   "max": 24,
+   "basis": "guide",
+   "note": "市內至少兩天，騎馬像和泰勒吉再加一天",
+   "url": "https://unveilmongolia.com/blogs/ulaanbaatar-travel-guide/",
+   "title": "Unveil Mongolia: Ulaanbaatar Travel Guide (March 9, 2026)",
+   "checked": "2027-01-01"
+  },
+  "tunis": {
+   "min": 14,
+   "max": 24,
+   "basis": "guide",
+   "note": "住兩晚緊湊，三晚剛好；杜加要另加一天",
+   "url": "https://generationvoyage.fr/loger-tunis/",
+   "title": "Generation Voyage: where to stay in Tunis (2026, in French)",
+   "checked": "2027-01-01"
+  },
+  "kigali": {
+   "min": 16,
+   "max": 24,
+   "basis": "guide",
+   "note": "市區兩天，Akagera 或 Nyamata 另加一天",
+   "url": "https://www.hostelworld.com/blog/africa/rwanda/kigali/",
+   "title": "Hostelworld: Kigali travel guide",
+   "checked": "2027-01-01"
+  },
+  "accra": {
+   "min": 16,
+   "max": 24,
+   "basis": "guide",
+   "note": "市區兩天，想上山或去大壩再加一天",
+   "url": "https://www.hostelworld.com/blog/africa/ghana/accra/",
+   "title": "Hostelworld: Accra travel guide",
+   "checked": "2027-01-01"
+  },
+  "panamacity": {
+   "min": 20,
+   "max": 24,
+   "basis": "guide",
+   "note": "三天：運河、老城，再加一處近郊",
+   "url": "https://www.hostelworld.com/blog/north-america/panama/panama-city/",
+   "title": "Hostelworld: Panama City travel guide",
+   "checked": "2027-01-01"
+  },
+  "sanjosecr": {
+   "min": 14,
+   "max": 20,
+   "basis": "guide",
+   "note": "市區一天，火山或卡塔哥再一天",
+   "url": "https://www.nomadicmatt.com/travel-guides/costa-rica-travel-tips/san-jose/",
+   "title": "Nomadic Matt: San José travel guide",
+   "checked": "2027-01-01"
+  },
+  "sanjuan": {
+   "min": 16,
+   "max": 24,
+   "basis": "guide",
+   "note": "舊城一天、海灘一天、郊外一天",
+   "url": "https://www.puertorico.com/san-juan/things-to-do",
+   "title": "PuertoRico.com: 35 things to do in San Juan (October 2026)",
+   "checked": "2027-01-01"
+  },
+  "santodomingo": {
+   "min": 16,
+   "max": 24,
+   "basis": "guide",
+   "note": "殖民區一天，洞穴與海堤一天，海灘一天",
+   "url": "https://drrevealed.com/blog/travel-guides/where-to-stay-in-santo-domingo-2026-best-areas-hotels-guide",
+   "title": "Dominican Republic Revealed: where to stay in Santo Domingo 2026 (May 2026)",
+   "checked": "2027-01-01"
   }
  },
  "sights": {

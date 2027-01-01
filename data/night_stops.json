@@ -1540,6 +1540,106 @@
     "url": "https://www.gov.za/sites/default/files/gcis_document/202602/54203gon7164.pdf",
     "date": "2026-02-23"
    }
+  },
+  "AM": {
+   "land": {
+    "can": "unclear",
+    "text": "偏遠地區野外露營大致被容忍，但沒有明文規定。避開私人土地，別留垃圾。",
+    "title": "World Travel Guide: Armenia, hotels and camping",
+    "url": "https://www.worldtravelguide.net/guides/europe/armenia/region-hotels"
+   }
+  },
+  "AZ": {
+   "land": {
+    "can": "unclear",
+    "text": "山區和鄉下野外露營大致被容忍，但沒找到官方規定。靠近村子先問一聲。",
+    "title": "Campcruisers: campervan hire in Azerbaijan",
+    "url": "https://www.campcruisers.com/en/rent-campervan/azerbaijan"
+   }
+  },
+  "CR": {
+   "land": {
+    "can": "limited",
+    "text": "國家公園只准住指定營地，像 Corcovado 的 Sirena 站要先預約。海灘看各市政府規定。",
+    "title": "El Financiero：在哥斯大黎加露營的規定",
+    "url": "https://www.elfinancierocr.com/lab-de-ideas/acampar-en-costa-rica-esta-guia-le-detalla-las/I7SKT3TKQRG6FO7AFBIHVNQDQU/story/"
+   }
+  },
+  "GE": {
+   "land": {
+    "can": "limited",
+    "text": "野外露營合法，私人土地要先徵得同意，國家公園內只能在指定露營區過夜。",
+    "title": "Georgian National Tourism Administration: Wild camping in Georgia",
+    "url": "https://georgia.travel/wild-camping-in-georgia"
+   }
+  },
+  "GH": {
+   "land": {
+    "can": "limited",
+    "text": "Mole 國家公園的公共營地可以過夜，每人每晚 100 塞地（2025 年）。其他地方查無官方說法。",
+    "title": "Mole 國家公園 2025 年門票與營地費",
+    "url": "https://mole.ghana-net.com/updated-2025-entrance-fees-mole-national-park",
+    "date": "2025"
+   }
+  },
+  "KG": {
+   "land": {
+    "can": "yes",
+    "text": "短期露營沒有禁止，但要遵守當地規定。離開前把火熄滅，垃圾帶走。",
+    "title": "AYDO: Is camping allowed in Kyrgyzstan?",
+    "url": "https://aydo.kg/blog/is-camping-allowed-in-kyrgyzstan"
+   }
+  },
+  "KZ": {
+   "land": {
+    "can": "limited",
+    "text": "國家公園只能在指定營地搭帳篷。公園外的草原查無官方規定，先問當地人。",
+    "title": "Charyn national park: rules for visitors",
+    "url": "https://charyn-park.kz/en/tour-order/"
+   }
+  },
+  "MN": {
+   "land": {
+    "can": "yes",
+    "text": "野營幾乎到處都可以，國家公園裡禁止生火，邊境和保護區另有限制。",
+    "title": "Escape to Mongolia: wild camping in Mongolia",
+    "url": "https://escapetomongolia.com/blog/camping-in-mongolia"
+   }
+  },
+  "US-PR": {
+   "land": {
+    "can": "limited",
+    "text": "州有林只准在指定露營區搭帳篷，要先拿到許可，中午 12 點到下午 5 點之間報到。",
+    "title": "自然資源局 DRNA：州有林露營申請表",
+    "url": "https://www.drna.pr.gov/wp-content/uploads/2015/07/APPLICATION-FOR-CAMPING-IN-STATE-FORESTS-AUGUST-2014.pdf",
+    "date": "2014-08"
+   }
+  },
+  "RW": {
+   "land": {
+    "can": "limited",
+    "text": "國家公園裡只能住指定營地，阿卡蓋拉每人每晚 25 美元。其他地方查無官方說法。",
+    "title": "African Parks：阿卡蓋拉國家公園 2025 年價目表",
+    "url": "https://www.africanparks.org/sites/default/files/Akagera%20NP%20Pricing%202025.pdf",
+    "date": "2025-01"
+   }
+  },
+  "TN": {
+   "land": {
+    "can": "no",
+    "text": "法國外交部說野外露營可能被起訴並驅逐出境。過夜請住營地或旅館。",
+    "title": "法國外交部：突尼西亞實用資訊",
+    "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/tunisie/conseils-aux-voyageurs-informations-utiles",
+    "date": "2026-12-01"
+   }
+  },
+  "UZ": {
+   "land": {
+    "can": "unclear",
+    "text": "鄉下野外露營大致被容忍，沒找到官方規定，但露營者要在 3 天內上 Emehmon 登記。",
+    "title": "World Travel Guide: Uzbekistan, hotels and camping",
+    "url": "https://www.worldtravelguide.net/guides/asia/uzbekistan/region-hotels"
+   }
   }
  },
  "cities": {
@@ -1593,6 +1693,15 @@
     "text": "市區路邊多半有限時，例如平日 08:00 到 18:00 限停 3 小時，各段規定看市府地圖。",
     "title": "Interactive parking map - City of Adelaide",
     "url": "https://www.cityofadelaide.com.au/transport-parking/parking/interactive-parking-map/"
+   }
+  },
+  "almaty": {
+   "park": {
+    "can": "yes",
+    "text": "市營路邊車位只收 8:00 到 19:00，晚上和半夜停車免費。",
+    "title": "Informburo: new paid parking rates in Almaty (October 2026)",
+    "url": "https://informburo.kz/cards/v-almaty-izmenili-tarify-na-platnuiu-parkovku-kto-mozet-ne-platit-i-kak-polucit-skidku",
+    "date": "2026-10"
    }
   },
   "amsterdam": {
@@ -1688,6 +1797,15 @@
     "date": "2023-12-08"
    }
   },
+  "baku": {
+   "park": {
+    "can": "yes",
+    "text": "計時格 22:00 到 7:00 免費，週日整天免費；早上 7:00 後要在 Azparking 重新開始計費，否則罰 20 馬納特。",
+    "title": "Modern.az: AYNA on Azparking and the 24-hour rule (January 2026)",
+    "url": "https://modern.az/en/country/557479/you-make-a-payment-but-a-fine-is-issued-azparkings-24-hour-absurd-rule/",
+    "date": "2026-01"
+   }
+  },
   "baltimore": {
    "park": {
     "can": "limited",
@@ -1777,6 +1895,15 @@
     "title": "BirminghamWatch: Homeless encampments targeted in new public camping law",
     "url": "https://birminghamwatch.org/2026/11/10/homeless-encampments-targeted-in-new-public-camping-law/",
     "date": "2026-11-10"
+   }
+  },
+  "bishkek": {
+   "park": {
+    "can": "yes",
+    "text": "市營車位只在平日 8:00 到 20:00 收費，晚上、週末與假日免費。",
+    "title": "24.kg: paying for city parking in the app (June 2026)",
+    "url": "https://24.kg/obschestvo/378764_vbishkeke_oplatit_parkovku_teper_mojno_cherez_prilojenie_moy_gorod/",
+    "date": "2026-06"
    }
   },
   "bogota": {
@@ -3172,6 +3299,24 @@
     "date": "2005-02-03"
    }
   },
+  "sanjosecr": {
+   "park": {
+    "can": "limited",
+    "text": "路邊計時格夜裡 19:00 到 7:00 不收費；Escalante、國家公園旁與 La California 收到凌晨 2:00。",
+    "title": "CRHoy: parking meters in San José (May 13, 2026)",
+    "url": "https://crhoy.com/nacionales/cobro-de-parquimetros-se-extendera-hasta-las-200-a-m-en-20-cuadras-de-san-jose/",
+    "date": "2026-05-13"
+   }
+  },
+  "sanjuan": {
+   "park": {
+    "can": "limited",
+    "text": "路邊無人看管超過 24 小時的車視為棄車，市警可拖走。夜裡停在沒有路燈的路上要開停車燈，否則罰 50 美元。",
+    "title": "Municipality of San Juan: traffic and parking code, Ordinance 5, Series 2021-2022",
+    "url": "https://www.lexjuris.com/ordenanzas/San%20Juan/2021-22/OM-05-2021-2022-Transito.pdf",
+    "date": "2021-07-28"
+   }
+  },
   "santafe": {
    "sleep": {
     "can": "limited",
@@ -3187,6 +3332,15 @@
     "title": "Santa Fe Police Department Directive 37.1",
     "url": "https://santafenm.gov/archive_center/document/20456",
     "date": "2019-02-12"
+   }
+  },
+  "santodomingo": {
+   "park": {
+    "can": "limited",
+    "text": "路邊可停，但停在人行道、轉角或擋到路會被拖走，連罰單付 5,000 披索（2025 年）。",
+    "title": "Diario Libre: towing and keeping a badly parked car costs RD$5,000 (July 25, 2025)",
+    "url": "https://www.diariolibre.com/actualidad/ciudad/2025/07/24/el-remolque-traslado-y-custodia-de-un-vehiculo-costara-rd5000/3193067",
+    "date": "2025-07-25"
    }
   },
   "saopaulo": {
@@ -3477,6 +3631,15 @@
     "url": "https://www.diplomatie.gouv.fr/files/files/pdf/cav/Maroc%20-%20Minist%C3%A8re%20de%20l%27Europe%20et%20des%20Affaires%20%C3%A9trang%C3%A8res.pdf"
    }
   },
+  "tbilisi": {
+   "park": {
+    "can": "limited",
+    "text": "一般格有市府一週 4 拉里的券就能停；計時格另按小時收 1 到 3 拉里，過夜可買一日券 20 拉里。",
+    "title": "Madloba: parking.tbilisi.gov.ge, permits and fines (12 December 2026)",
+    "url": "https://madloba.info/en/useful-sites-and-apps/government-services/parking-tbilisi-gov-ge/",
+    "date": "2026-12-12"
+   }
+  },
   "thehague": {
    "sleep": {
     "can": "no",
@@ -3639,6 +3802,15 @@
     "date": "2019"
    }
   },
+  "yerevan": {
+   "park": {
+    "can": "yes",
+    "text": "紅線格 22:00 到 9:00 免費，週日整天免費；白天每小時 200 到 300 德拉姆，早上 9:00 前開走或付費。",
+    "title": "Hartak, state services gateway: how to drive in Armenia",
+    "url": "https://english.hartak.am/guides/traffic",
+    "date": "2027-01-01"
+   }
+  },
   "yokohama": {
    "park": {
     "can": "no",
@@ -3714,6 +3886,20 @@
    "note": "在市區西北的機場，第 1 天後每多一天 500 列克。",
    "title": "Parking - Tirana International Airport",
    "url": "https://www.tirana-airport.com/en/transport-and-directions/11/Parking"
+  },
+  {
+   "name": "自由廣場地下停車場 Freedom Square",
+   "lat": 40.1853,
+   "lon": 44.5152,
+   "region": "AM",
+   "stop": "yerevan",
+   "kind": "lot",
+   "sleep": "unstated",
+   "price": "每小時 300 德拉姆，市府打算調到 600（2026 年報導）",
+   "note": "歌劇院旁，600 個車位，24 小時開放，離開時付費",
+   "title": "TakeCars: parking in Yerevan",
+   "url": "https://takecars.com/blog/yerevan-parking/",
+   "hearsay": true
   },
   {
    "name": "埃塞薩機場E1停車場 Ezeiza Airport E1 Media Estadía",
@@ -4354,6 +4540,19 @@
    "note": "小客車可到，只收帳篷與小型露營車，先到先住。",
    "title": "Shelley Beach Campground",
    "url": "https://exploreparks.dbca.wa.gov.au/site/shelley-beach-campground"
+  },
+  {
+   "name": "巴庫機場停車場 Heydar Aliyev Airport",
+   "lat": 40.4651,
+   "lon": 50.0504,
+   "region": "AZ",
+   "stop": "baku",
+   "kind": "lot",
+   "sleep": "unstated",
+   "price": "前 2 小時 1 馬納特，停 14 到 24 小時 15 馬納特",
+   "note": "24 小時開放；頁面只寫費率，沒寫能否睡車上",
+   "title": "Heydar Aliyev International Airport: parking",
+   "url": "https://airport.az/en/transport/parking"
   },
   {
    "name": "布雷德爾停車樓 Breidel",
@@ -5558,6 +5757,19 @@
    "url": "https://www.aarhus.dk/borger/trafik-og-parkering/parkering/parkering-i-aarhus/priser-og-betaling"
   },
   {
+   "name": "Plaza Zona Colonial停車場",
+   "lat": 18.47948,
+   "lon": -69.88526,
+   "region": "DO",
+   "stop": "santodomingo",
+   "kind": "lot",
+   "sleep": "unstated",
+   "price": "每小時 100 披索（2025 年）",
+   "note": "24 小時開、有人看守的停車樓；沒寫能不能睡車上",
+   "title": "Presidencia: the Plaza Zona Colonial car park opens (July 10, 2025)",
+   "url": "https://presidencia.gob.do/noticias/presidente-abinader-inaugura-parqueo-plaza-zona-colonial-infraestructura-moderna-que"
+  },
+  {
    "name": "塞維亞洛斯雷梅迪奧斯停車場 Los Remedios (Telpark)",
    "lat": 37.37981,
    "lon": -6.00057,
@@ -6326,6 +6538,19 @@
    "note": "A1(M) 旁，前 2 小時免費，付費可停到 24 小時。",
    "title": "Wetherby - Moto Motorway Services",
    "url": "https://moto-way.com/services/wetherby/"
+  },
+  {
+   "name": "提比里斯機場舊航廈停車場P4 Tbilisi Airport P4",
+   "lat": 41.6692,
+   "lon": 44.9547,
+   "region": "GE",
+   "stop": "tbilisi",
+   "kind": "lot",
+   "sleep": "unstated",
+   "price": "前 3 小時 2 拉里，之後每小時 1 拉里",
+   "note": "市區東南邊，付現或刷卡；頁面只寫收費，沒寫能否睡車上",
+   "title": "Tbilisi Airport: Parking",
+   "url": "https://tbilisiairport.com/en-EN/park/page/parking-subscriptions"
   },
   {
    "name": "塞薩洛尼基港 7 號門停車場 Port of Thessaloniki Gate 7 car park",
@@ -7739,6 +7964,19 @@
    "hearsay": true
   },
   {
+   "name": "勝利廣場旁市營停車場 Shopokov Street",
+   "lat": 42.879,
+   "lon": 74.615,
+   "region": "KG",
+   "stop": "bishkek",
+   "kind": "lot",
+   "sleep": "unstated",
+   "price": "前 2 小時 50 索姆，之後每小時 10 索姆（2026 年 6 月）",
+   "note": "全天營業，95 個車位；前 15 分鐘免費",
+   "title": "24.kg: hourly payment at a municipal parking lot (26 June 2026)",
+   "url": "https://24.kg/english/379704_Hourly_payment_system_introduced_at_municipal_parking_lot_in_Bishkek/"
+  },
+  {
    "name": "古沙浦露營場 고사포야영장",
    "lat": 35.66272,
    "lon": 126.51091,
@@ -7861,6 +8099,61 @@
    "note": "對面是鵝卵石海灘，B、C、D、F 區可車泊。週末 30,000 韓元。",
    "title": "국립공원공단 예약시스템",
    "url": "https://reservation.knps.or.kr/contents/usagePolicy.do"
+  },
+  {
+   "name": "Medeu纜車站停車場 Medeu Base Station",
+   "lat": 43.1604,
+   "lon": 77.0572,
+   "region": "KZ",
+   "stop": "almaty",
+   "kind": "lot",
+   "sleep": "unstated",
+   "price": "一天最多 4,500 堅戈（2026 年 9 月）",
+   "note": "前 15 分鐘免費；週末上午 10:00 前就停滿，過夜規定未寫",
+   "title": "Airpress: Medeu by car, bus and on foot in 2026",
+   "url": "https://airpress.kz/travel/kak-doehat-do-medeo-na-mashine-avtobuse-ili-peshkom/"
+  },
+  {
+   "name": "阿拉木圖機場停車場 Almaty Airport",
+   "lat": 43.3521,
+   "lon": 77.0405,
+   "region": "KZ",
+   "stop": "almaty",
+   "kind": "lot",
+   "sleep": "unstated",
+   "price": "12 到 24 小時 4,200 堅戈，之後每天 6,000 堅戈（2025 年起）",
+   "note": "停車可跨夜；航廈裡拉客的計程車不要理",
+   "title": "Zakon.kz: Almaty airport parking rates from 1 January 2025",
+   "url": "https://www.zakon.kz/obshestvo/6459692-aeroport-almaty-menyaet-tarify-na-parkovku.html"
+  },
+  {
+   "name": "Oasis旅館院子 Oasis Cafe & Guesthouse",
+   "lat": 47.91177,
+   "lon": 106.98095,
+   "region": "MN",
+   "stop": "ulaanbaatar",
+   "kind": "camp",
+   "sleep": "yes",
+   "price": "每車 40,000 圖格里克，含浴室（2018 年）",
+   "toilet": true,
+   "note": "在市區東邊；近況沒查到，出發前先聯絡確認有開",
+   "title": "Landcruising Adventure: Mongolia Travel Guide (trip of 2018, updated January 2024)",
+   "url": "https://landcruisingadventure.com/mongolia-travel-guide/",
+   "hearsay": true
+  },
+  {
+   "name": "成吉思汗國際機場停車場 UBN",
+   "lat": 47.65158,
+   "lon": 106.82177,
+   "region": "MN",
+   "stop": "ulaanbaatar",
+   "kind": "lot",
+   "sleep": "unstated",
+   "toilet": true,
+   "note": "另有暖氣車庫可過夜停放，限高 2.3 公尺，要先預約；價格沒查到",
+   "title": "Deep Arrival: Ulaanbaatar Airport guide, buses, taxis and parking",
+   "url": "https://deeparrival.com/airports/ulaanbaatar-chinggis-khaan-airport-ubn/",
+   "hearsay": true
   },
   {
    "name": "墨西哥城機場第一航廈停車場 AICM Terminal 1 Parking",
@@ -8410,6 +8703,31 @@
    "hearsay": true
   },
   {
+   "name": "Puerta Sur市營停車場 Puerta Sur",
+   "lat": 8.94942,
+   "lon": -79.53898,
+   "region": "PA",
+   "stop": "panamacity",
+   "kind": "lot",
+   "sleep": "unstated",
+   "price": "全天 24 小時 6.50 美元（2026 年十月）",
+   "note": "每天全天可停，只收電子付款；在 El Chorrillo 海邊，別在夜裡走進街區",
+   "title": "La Estrella de Panamá: parking at Puerta Sur, prices and fines (October 7, 2026)",
+   "url": "https://www.laestrella.com.pa/panama/nacional/estacionarse-en-puerta-sur-cinta-costera-iii-precios-y-multas-de-hasta-450-KH26305719"
+  },
+  {
+   "name": "The Overland Embassy停車與營地 Overland Embassy",
+   "lat": 9.0145,
+   "lon": -79.48686,
+   "region": "PA",
+   "stop": "panamacity",
+   "kind": "camp",
+   "sleep": "unstated",
+   "note": "有監視器的倉庫場地，可停一夜；辦公室週一到週五 8:00 到 17:30",
+   "title": "The Overland Embassy: services",
+   "url": "https://overlandembassy.com/"
+  },
+  {
    "name": "馬尼拉機場停車場 NAIA Overnight Parking",
    "lat": 14.52146,
    "lon": 121.01399,
@@ -8576,6 +8894,19 @@
    "url": "https://www.interparking.ro/ro/parcari/bucuresti/parcare-subterana-bucur-obor/"
   },
   {
+   "name": "盧安達藝術博物館花園 Rwanda Art Museum",
+   "lat": -1.9753,
+   "lon": 30.1731,
+   "region": "RW",
+   "stop": "kigali",
+   "kind": "camp",
+   "sleep": "unstated",
+   "price": "每人 5,000 盧安達法郎",
+   "note": "付費在花園露營；車能不能停進去，先打電話問",
+   "title": "Rwanda Cultural Heritage Academy: National museums, hours and fees",
+   "url": "https://www.rwandaheritage.gov.rw/en/visit-national-museums"
+  },
+  {
    "name": "哥特堡中央車站停車場 Göteborg Centralstation Park & Go",
    "lat": 57.71023,
    "lon": 11.97421,
@@ -8708,6 +9039,20 @@
    "note": "在大眾運輸中心旁，1,341 個車位，超過一天重新起算。座標是航廈。",
    "title": "Suvarnabhumi Airport (AOT), car park information and fees",
    "url": "https://suvarnabhumi.airportthai.co.th/service/way-to-airport/detail/753"
+  },
+  {
+   "name": "突尼斯機場停車場 Tunis-Carthage Airport",
+   "lat": 36.852,
+   "lon": 10.228,
+   "region": "TN",
+   "stop": "tunis",
+   "kind": "lot",
+   "sleep": "unstated",
+   "price": "每小時 1 第納爾（2026 年四月）",
+   "note": "有管制的停車場；沒寫能否睡車上，野營會被罰，別冒險",
+   "title": "Managers.tn: what ten days in the airport car park cost (in French)",
+   "url": "https://managers-tn.com/2026/04/02/parking-de-laeroport-tunis-carthage-combien-ca-coute-vraiment-dy-laisser-sa-voiture-10-jours/",
+   "hearsay": true
   },
   {
    "name": "Merinos室內停車場 Merinos Kapalı Otoparkı",
@@ -9853,6 +10198,20 @@
    "url": "https://philapark.org/airport-parking/"
   },
   {
+   "name": "Paseo Portuario車庫",
+   "lat": 18.4645,
+   "lon": -66.11359,
+   "region": "US-PR",
+   "stop": "sanjuan",
+   "kind": "lot",
+   "sleep": "unstated",
+   "price": "24 小時 63.26 美元（2027 年）",
+   "toilet": true,
+   "note": "有人看管的室內車庫，可進出；沒寫能不能睡車上",
+   "title": "Metropolis: Paseo Portuario Parking, 315 Calle Recinto Sur, rates",
+   "url": "https://go.metropolis.io/zone/315-c-recinto-sur-san-juan-pr"
+  },
+  {
    "name": "查爾斯頓機場經濟停車場 CHS Economy Lot",
    "lat": 32.88026,
    "lon": -80.03857,
@@ -10278,6 +10637,32 @@
    "note": "黃石只准在營地內汽車露營，營位全部要預訂，稅另計。",
    "title": "Camping - Yellowstone National Park (U.S. National Park Service)",
    "url": "https://www.nps.gov/yell/planyourvisit/campgrounds.htm"
+  },
+  {
+   "name": "亞克城堡後方停車場 Ark",
+   "lat": 39.77722,
+   "lon": 64.41215,
+   "region": "UZ",
+   "stop": "bukhara",
+   "kind": "lot",
+   "sleep": "unstated",
+   "note": "2020 年車友說觀光警察不趕過夜的人；遇上官方活動會清空",
+   "title": "Landcruising Adventure: Overland Camping in Uzbekistan (updated February 2024)",
+   "url": "https://landcruisingadventure.com/overland-camping-in-uzbekistan/",
+   "hearsay": true
+  },
+  {
+   "name": "撒馬爾罕機場停車場 Samarkand Airport",
+   "lat": 39.6966,
+   "lon": 66.9909,
+   "region": "UZ",
+   "stop": "samarkand",
+   "kind": "lot",
+   "sleep": "unstated",
+   "price": "一天 50,000 索姆，每小時 10,000 索姆（2027 年一月查閱）",
+   "note": "看車牌在機器繳費，照機場營運時間開放；在城北",
+   "title": "Samarkand International Airport: paid parking",
+   "url": "https://samarkandairport.com/ru/parking/"
   },
   {
    "name": "吉海纜車站停車場 Ga cáp treo Cát Hải",

@@ -94,6 +94,7 @@ const STRINGS = {
   areaM: ['美國中西部', 'U.S. Midwest', '미국 중서부', 'アメリカ中西部', 'Midwest des États-Unis', 'Medio Oeste de EE. UU.', 'Centro-Oeste dos EUA', 'الغرب الأوسط الأمريكي'],
   areaS: ['美國南部', 'U.S. South', '미국 남부', 'アメリカ南部', 'Sud des États-Unis', 'Sur de EE. UU.', 'Sul dos EUA', 'جنوب الولايات المتحدة'],
   areaN: ['美國東北部', 'U.S. Northeast', '미국 북동부', 'アメリカ北東部', 'Nord-Est des États-Unis', 'Noreste de EE. UU.', 'Nordeste dos EUA', 'شمال شرق الولايات المتحدة'],
+  areaC: ['中亞與蒙古', 'Central Asia and Mongolia', '중앙아시아와 몽골', '中央アジアとモンゴル', 'Asie centrale et Mongolie', 'Asia Central y Mongolia', 'Ásia Central e Mongólia', 'آسيا الوسطى ومنغوليا'],
   farTitle: ['{name}離目前的行程很遠', '{name} is far from your stops', '{name}: 현재 일정에서 멉니다', '{name}は今の行程から離れています', '{name} est loin de vos étapes', '{name} está lejos de tus paradas', '{name} fica longe das suas paradas', '{name}: مكان بعيد عن محطاتك'],
   farText: ['離最近的一站也有 {d}。', 'The nearest stop is {d} away.', '가장 가까운 곳도 {d} 떨어져 있습니다.', 'いちばん近い立ち寄り先でも {d} あります。', 'L’étape la plus proche est à {d}.', 'La parada más cercana está a {d}.', 'A parada mais próxima fica a {d}.', 'أقرب محطة على بُعد {d}.'],
   farNearby: ['改排附近的行程（{n} 站）', 'Plan a trip nearby ({n} stops)', '근처 일정으로 변경 ({n}곳)', '近くの行程に変える（{n} か所）', 'Planifier un trajet proche ({n} étapes)', 'Planear un viaje cercano ({n} paradas)', 'Planejar uma viagem por perto ({n} paradas)', 'تخطيط رحلة قريبة (المحطات: {n})'],
@@ -1202,7 +1203,7 @@ const STRINGS = {
 
   regNA: ['北美', 'North America', '북미', '北米', 'Amérique du Nord', 'Norteamérica', 'América do Norte', 'أمريكا الشمالية'],
   regEU: ['歐洲', 'Europe', '유럽', 'ヨーロッパ', 'Europe', 'Europa', 'Europa', 'أوروبا'],
-  regEA: ['東亞', 'East Asia', '동아시아', '東アジア', 'Asie de l’Est', 'Asia Oriental', 'Leste Asiático', 'شرق آسيا'],
+  regEA: ['東亞與中亞', 'East and Central Asia', '동아시아·중앙아시아', '東アジア・中央アジア', 'Asie de l’Est et centrale', 'Asia Oriental y Central', 'Leste Asiático e Ásia Central', 'شرق ووسط آسيا'],
   regOC: ['大洋洲', 'Oceania', '오세아니아', 'オセアニア', 'Océanie', 'Oceanía', 'Oceania', 'أوقيانوسيا'],
   regSEA: ['南亞與東南亞', 'South and Southeast Asia', '남아시아·동남아시아', '南アジア・東南アジア', 'Asie du Sud et du Sud-Est', 'Asia del Sur y Sudeste Asiático', 'Sul e Sudeste Asiático', 'جنوب وجنوب شرق آسيا'],
   regAN: ['南極洲', 'Antarctica', '남극', '南極', 'Antarctique', 'Antártida', 'Antártida', 'القارة القطبية الجنوبية'],

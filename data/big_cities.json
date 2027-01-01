@@ -23566,6 +23566,2675 @@
     ],
     "foods": []
    }
+  },
+  "tbilisi": {
+   "micro": {
+    "center": [
+     41.6934,
+     44.8015
+    ],
+    "zoom": 12,
+    "zones": [
+     {
+      "name": "索洛拉基老宅區 Sololaki",
+      "tier": "safe",
+      "score": 92,
+      "grade": "A+",
+      "note": "自由廣場旁的十九世紀大宅區，走路到老城，比澡堂那邊安靜；坡多",
+      "hotels": "Communal Hotel Sololaki / IOTA Hotel Tbilisi",
+      "coords": [
+       [
+        41.6935,
+        44.7945
+       ],
+       [
+        41.6935,
+        44.804
+       ],
+       [
+        41.6875,
+        44.804
+       ],
+       [
+        41.6875,
+        44.7945
+       ]
+      ],
+      "sources": [
+       {
+        "title": "My Tbilisi: Where to stay in Tbilisi",
+        "url": "https://mytbilisi.ge/where-to-stay"
+       },
+       {
+        "title": "Red Fedora Diary: Where to stay in Tbilisi (August 2026)",
+        "url": "https://www.redfedoradiary.com/where-to-stay-in-tbilisi/"
+       },
+       {
+        "title": "Advantour: Where to stay in Tbilisi",
+        "url": "https://www.advantour.com/georgia/tbilisi/where-to-stay.htm"
+       }
+      ],
+      "checked": "2027-01-01"
+     },
+     {
+      "name": "維拉區 Vera",
+      "tier": "safe",
+      "score": 90,
+      "grade": "A+",
+      "note": "魯斯塔維利大道上方的住宅區，咖啡館與小藝廊多，晚上安靜，離地鐵近",
+      "hotels": "Stamba Hotel / Rooms Hotel Tbilisi",
+      "coords": [
+       [
+        41.711,
+        44.777
+       ],
+       [
+        41.711,
+        44.792
+       ],
+       [
+        41.702,
+        44.792
+       ],
+       [
+        41.702,
+        44.777
+       ]
+      ],
+      "sources": [
+       {
+        "title": "My Tbilisi: Where to stay in Tbilisi",
+        "url": "https://mytbilisi.ge/where-to-stay"
+       },
+       {
+        "title": "Red Fedora Diary: Where to stay in Tbilisi (August 2026)",
+        "url": "https://www.redfedoradiary.com/where-to-stay-in-tbilisi/"
+       }
+      ],
+      "checked": "2027-01-01"
+     },
+     {
+      "name": "沙爾德尼街夜店 Shardeni Street nightclubs",
+      "tier": "warn",
+      "score": 60,
+      "grade": "C+",
+      "note": "2024 年 10 月警方突襲這條街 5 家夜店，抓 14 人：帳單被加一個零，不付就恐嚇",
+      "advice": "別跟剛認識的人去他挑的酒吧；先看價目再點，出事打 112",
+      "coords": [
+       [
+        41.6935,
+        44.8055
+       ],
+       [
+        41.6935,
+        44.8115
+       ],
+       [
+        41.6892,
+        44.8115
+       ],
+       [
+        41.6892,
+        44.8055
+       ]
+      ],
+      "sources": [
+       {
+        "title": "TbilisiFoodie: Tbilisi bar scam, how it works (2026)",
+        "url": "https://tbilisifoodie.ge/tbilisi-bar-scam"
+       },
+       {
+        "title": "OC Media: 14 people convicted over Tbilisi tourist bar scam",
+        "url": "https://oc-media.org/14-people-convicted-over-tbilisi-tourist-bar-scam"
+       },
+       {
+        "title": "Wikivoyage: Tbilisi",
+        "url": "https://en.wikivoyage.org/wiki/Tbilisi"
+       }
+      ],
+      "checked": "2027-01-01"
+     },
+     {
+      "name": "國會前大道 Parliament, Rustaveli Avenue",
+      "tier": "warn",
+      "score": 54,
+      "grade": "C",
+      "note": "英國外交部 2026 年 12 月：國會前夜夜有集會，曾演變成警民衝突，週六晚上最易擴大",
+      "advice": "看到人群就繞路，不要拍照或加入；參加者出境可能被查問",
+      "coords": [
+       [
+        41.6998,
+        44.795
+       ],
+       [
+        41.6998,
+        44.8012
+       ],
+       [
+        41.6948,
+        44.8012
+       ],
+       [
+        41.6948,
+        44.795
+       ]
+      ],
+      "sources": [
+       {
+        "title": "GOV.UK: Georgia travel advice, safety and security",
+        "url": "https://www.gov.uk/foreign-travel-advice/georgia/safety-and-security"
+       }
+      ],
+      "checked": "2027-01-01"
+     }
+    ],
+    "viral": [
+     {
+      "name": "梅特希教堂崖頂 Metekhi",
+      "lat": 41.6904,
+      "lon": 44.8117
+     },
+     {
+      "name": "喬治亞之母觀景台 Kartlis Deda",
+      "lat": 41.6873,
+      "lon": 44.804
+     }
+    ],
+    "foods": []
+   }
+  },
+  "yerevan": {
+   "micro": {
+    "center": [
+     40.1776,
+     44.5126
+    ],
+    "zoom": 12,
+    "zones": [
+     {
+      "name": "共和廣場一帶 Republic Square",
+      "tier": "safe",
+      "score": 92,
+      "grade": "A+",
+      "note": "第一次來最方便：博物館、市集與噴泉都走得到，也是一日遊集合點",
+      "hotels": "Armenia Marriott Hotel / Republica Hotel Yerevan",
+      "coords": [
+       [
+        40.1802,
+        44.5075
+       ],
+       [
+        40.1802,
+        44.5195
+       ],
+       [
+        40.1742,
+        44.5195
+       ],
+       [
+        40.1742,
+        44.5075
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Unusual Nomad: where to stay in Yerevan",
+        "url": "https://unusualnomad.com/where-to-stay-in-yerevan/"
+       },
+       {
+        "title": "Absolute Armenia: best hotels in Yerevan (March 2026)",
+        "url": "https://absolutearmenia.com/best-hotels-yerevan/"
+       },
+       {
+        "title": "Travelling King: where to stay in Yerevan (January 2026)",
+        "url": "https://www.travellingking.com/where-to-stay-in-yerevan/"
+       }
+      ],
+      "checked": "2027-01-01"
+     },
+     {
+      "name": "歌劇院與北方大道 Opera and Northern Avenue",
+      "tier": "safe",
+      "score": 90,
+      "grade": "A+",
+      "note": "步行街、餐廳與酒吧集中，晚上熱鬧；想睡得安靜就訂後面的巷子",
+      "hotels": "ibis Yerevan Center / Grand Hotel Yerevan",
+      "coords": [
+       [
+        40.1875,
+        44.5075
+       ],
+       [
+        40.1875,
+        44.5195
+       ],
+       [
+        40.1806,
+        44.5195
+       ],
+       [
+        40.1806,
+        44.5075
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Unusual Nomad: where to stay in Yerevan",
+        "url": "https://unusualnomad.com/where-to-stay-in-yerevan/"
+       },
+       {
+        "title": "Absolute Armenia: best hotels in Yerevan (March 2026)",
+        "url": "https://absolutearmenia.com/best-hotels-yerevan/"
+       },
+       {
+        "title": "Travelling King: where to stay in Yerevan (January 2026)",
+        "url": "https://www.travellingking.com/where-to-stay-in-yerevan/"
+       }
+      ],
+      "checked": "2027-01-01"
+     },
+     {
+      "name": "瀑布階梯旁 Cascade and Tamanyan Street",
+      "tier": "safe",
+      "score": 88,
+      "grade": "A",
+      "note": "雕塑花園兩側的咖啡街，比北方大道安靜，適合帶孩子；往上走坡陡",
+      "hotels": "Studio Boutique Hotel / Opera Suite Hotel",
+      "coords": [
+       [
+        40.1955,
+        44.509
+       ],
+       [
+        40.1955,
+        44.5195
+       ],
+       [
+        40.188,
+        44.5195
+       ],
+       [
+        40.188,
+        44.509
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Absolute Armenia: best hotels in Yerevan (March 2026)",
+        "url": "https://absolutearmenia.com/best-hotels-yerevan/"
+       },
+       {
+        "title": "Travelling King: where to stay in Yerevan (January 2026)",
+        "url": "https://www.travellingking.com/where-to-stay-in-yerevan/"
+       },
+       {
+        "title": "Unusual Nomad: where to stay in Yerevan",
+        "url": "https://unusualnomad.com/where-to-stay-in-yerevan/"
+       }
+      ],
+      "checked": "2027-01-01"
+     }
+    ],
+    "viral": [
+     {
+      "name": "瀑布階梯頂端平台",
+      "lat": 40.19529,
+      "lon": 44.51537
+     },
+     {
+      "name": "勝利公園亞美尼亞之母像 Mother Armenia",
+      "lat": 40.19525,
+      "lon": 44.52482
+     }
+    ],
+    "foods": []
+   }
+  },
+  "baku": {
+   "micro": {
+    "center": [
+     40.3667,
+     49.8352
+    ],
+    "zoom": 12,
+    "zones": [
+     {
+      "name": "老城宮殿周邊 Old City around the palace",
+      "tier": "safe",
+      "score": 92,
+      "grade": "A+",
+      "note": "城牆內的石板巷，小旅館多、車少，晚上安靜；行李要拖一段石板路",
+      "hotels": "Ganjali Plaza Hotel / Theatrum Hotel",
+      "coords": [
+       [
+        40.3688,
+        49.8302
+       ],
+       [
+        40.3688,
+        49.8362
+       ],
+       [
+        40.3637,
+        49.8362
+       ],
+       [
+        40.3637,
+        49.8302
+       ]
+      ],
+      "sources": [
+       {
+        "title": "The World Was Here First: Where to stay in Baku (March 2026)",
+        "url": "https://www.theworldwasherefirst.com/where-to-stay-in-baku-azerbaijan/"
+       },
+       {
+        "title": "Loudavým krokem: Where to stay in Baku, hotels and safe areas in 2026",
+        "url": "https://loudavymkrokem.cz/en/where-stay-baku-azerbaijan/"
+       },
+       {
+        "title": "Pegasus: Where to stay in Baku",
+        "url": "https://flypgs.com/en/city-guide/where-to-stay-in-baku"
+       }
+      ],
+      "checked": "2027-01-01"
+     },
+     {
+      "name": "火焰塔到巴伊爾海邊 Flame Towers and Bayil",
+      "tier": "safe",
+      "score": 90,
+      "grade": "A+",
+      "note": "山上是高塔與公園，山下是海邊飯店，視野最好；走下坡就到市中心，回程叫 Bolt",
+      "hotels": "Fairmont Baku Flame Towers / Sheraton Baku Intourist",
+      "coords": [
+       [
+        40.3625,
+        49.8225
+       ],
+       [
+        40.3625,
+        49.8405
+       ],
+       [
+        40.3515,
+        49.8405
+       ],
+       [
+        40.3515,
+        49.8225
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Loudavým krokem: Where to stay in Baku, hotels and safe areas in 2026",
+        "url": "https://loudavymkrokem.cz/en/where-stay-baku-azerbaijan/"
+       },
+       {
+        "title": "Pegasus: Where to stay in Baku",
+        "url": "https://flypgs.com/en/city-guide/where-to-stay-in-baku"
+       }
+      ],
+      "checked": "2027-01-01"
+     },
+     {
+      "name": "噴泉廣場與尼扎米街 Fountain Square and Nizami Street",
+      "tier": "warn",
+      "score": 60,
+      "grade": "C+",
+      "note": "英國外交部 2026 年 12 月：入夜後市中心搶包與搶劫風險較高；安全指南點名這一帶要防扒手與亂開價",
+      "advice": "別露出現金與手機，深夜不要一個人走，叫 Bolt 回去",
+      "coords": [
+       [
+        40.3758,
+        49.8325
+       ],
+       [
+        40.3758,
+        49.845
+       ],
+       [
+        40.3697,
+        49.845
+       ],
+       [
+        40.3697,
+        49.8325
+       ]
+      ],
+      "sources": [
+       {
+        "title": "GOV.UK: Azerbaijan travel advice, safety and security",
+        "url": "https://www.gov.uk/foreign-travel-advice/azerbaijan/safety-and-security"
+       },
+       {
+        "title": "Way4i: Is Baku safe for tourists? Official advice and areas to be careful",
+        "url": "https://way4i.com/tourist-safety-guides-2027/baku-azerbaijan-tourist-safety-2027/"
+       }
+      ],
+      "checked": "2027-01-01"
+     }
+    ],
+    "viral": [
+     {
+      "name": "高地公園觀景台 Highland Park",
+      "lat": 40.35833,
+      "lon": 49.82778
+     },
+     {
+      "name": "阿利耶夫中心草坪",
+      "lat": 40.3946,
+      "lon": 49.8677
+     }
+    ],
+    "foods": []
+   }
+  },
+  "tashkent": {
+   "micro": {
+    "center": [
+     41.3111,
+     69.2797
+    ],
+    "zoom": 12,
+    "zones": [
+     {
+      "name": "帖木兒廣場與納沃伊劇院 Amir Temur Square and Navoi Theatre",
+      "tier": "safe",
+      "score": 92,
+      "grade": "A+",
+      "note": "大飯店集中，博物館走路可到，兩條地鐵在此交會",
+      "hotels": "Hyatt Regency Tashkent / Wyndham Tashkent",
+      "coords": [
+       [
+        41.319,
+        69.265
+       ],
+       [
+        41.319,
+        69.287
+       ],
+       [
+        41.307,
+        69.287
+       ],
+       [
+        41.307,
+        69.265
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Visit Tashkent: Where to Stay in Tashkent (January 6, 2026)",
+        "url": "https://visittashkent.uz/where-to-stay-in-tashkent/"
+       },
+       {
+        "title": "In Between Travels: Where to Stay in Tashkent 2027 (December 27, 2026)",
+        "url": "https://inbetweentravels.com/where-to-stay-in-tashkent/"
+       },
+       {
+        "title": "Unusual Nomad: Where to Stay in Tashkent (November 25, 2026)",
+        "url": "https://unusualnomad.com/where-to-stay-in-tashkent/"
+       },
+       {
+        "title": "Oxus Road: Tashkent city guide (December 6, 2026)",
+        "url": "https://oxusroad.com/en/destinations/tashkent/"
+       }
+      ],
+      "checked": "2027-01-01"
+     },
+     {
+      "name": "米羅波德與奧伊別克 Mirobod and Oybek",
+      "tier": "safe",
+      "score": 90,
+      "grade": "A+",
+      "note": "餐館和咖啡店多的住宅街區，離機場和火車站近",
+      "hotels": "Sapiens Hotel / Ichan Qal'a",
+      "coords": [
+       [
+        41.302,
+        69.255
+       ],
+       [
+        41.302,
+        69.277
+       ],
+       [
+        41.289,
+        69.277
+       ],
+       [
+        41.289,
+        69.255
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Visit Tashkent: Where to Stay in Tashkent (January 6, 2026)",
+        "url": "https://visittashkent.uz/where-to-stay-in-tashkent/"
+       },
+       {
+        "title": "In Between Travels: Where to Stay in Tashkent 2027 (December 27, 2026)",
+        "url": "https://inbetweentravels.com/where-to-stay-in-tashkent/"
+       },
+       {
+        "title": "Unusual Nomad: Where to Stay in Tashkent (November 25, 2026)",
+        "url": "https://unusualnomad.com/where-to-stay-in-tashkent/"
+       }
+      ],
+      "checked": "2027-01-01"
+     },
+     {
+      "name": "塔什干機場入境大廳 Tashkent airport arrivals",
+      "tier": "warn",
+      "score": 60,
+      "grade": "C+",
+      "note": "南韓外交部 2026 年 4 月發簡訊警告：違規計程車司機亂喊高價、設局騙錢",
+      "advice": "不理拉客的人，到門外 1 號車道搭 Yandex Go，或找大廳派車櫃檯",
+      "coords": [
+       [
+        41.264,
+        69.274
+       ],
+       [
+        41.264,
+        69.288
+       ],
+       [
+        41.253,
+        69.288
+       ],
+       [
+        41.253,
+        69.274
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Gazeta Birzha: Seoul's foreign ministry warns of taxi drivers at Tashkent airport (April 27, 2026)",
+        "url": "https://www.gazetabirja.uz/81026-04-27-korea-taxi-incident.html"
+       },
+       {
+        "title": "UzDaily: Uzbekistan Airports on unregistered taxi drivers at Tashkent airport (September 15, 2022)",
+        "url": "https://www.uzdaily.uz/en/several-provocations-by-unregistered-taxi-drivers-were-committed-at-the-tashkent-international-airport/"
+       },
+       {
+        "title": "Oxus Road: Tashkent city guide (December 6, 2026)",
+        "url": "https://oxusroad.com/en/destinations/tashkent/"
+       }
+      ],
+      "checked": "2027-01-01"
+     }
+    ],
+    "viral": [
+     {
+      "name": "喬爾蘇市集台階 Chorsu",
+      "lat": 41.3264,
+      "lon": 69.2352
+     },
+     {
+      "name": "帖木兒廣場 Amir Temur xiyoboni",
+      "lat": 41.31114,
+      "lon": 69.27959
+     }
+    ],
+    "foods": []
+   }
+  },
+  "samarkand": {
+   "micro": {
+    "center": [
+     39.6547,
+     66.9758
+    ],
+    "zoom": 12,
+    "zones": [
+     {
+      "name": "雷吉斯坦與比比哈努姆 Registan and Bibi-Khanym",
+      "tier": "safe",
+      "score": 92,
+      "grade": "A+",
+      "note": "主要古蹟都走得到，院子小旅館多；旺季晚上人潮多",
+      "hotels": "Hotel Minor / Bibikhanum Hotel",
+      "coords": [
+       [
+        39.6635,
+        66.972
+       ],
+       [
+        39.6635,
+        66.984
+       ],
+       [
+        39.6515,
+        66.984
+       ],
+       [
+        39.6515,
+        66.972
+       ]
+      ],
+      "sources": [
+       {
+        "title": "App Savvy Traveller: Where to Stay in Samarkand (December 27, 2026)",
+        "url": "https://appsavvytraveller.com/where-to-stay-in-samarkand/"
+       },
+       {
+        "title": "Unusual Nomad: Where to Stay in Samarkand (November 25, 2026)",
+        "url": "https://unusualnomad.com/where-to-stay-in-samarkand/"
+       },
+       {
+        "title": "Avygeo: Where to stay in Samarkand, neighborhoods for 2027 (December 27, 2026)",
+        "url": "https://www.avygeo.com/en/guide/asia/uzbekistan/16700-samarkand/where-to-stay"
+       },
+       {
+        "title": "Oxus Road: Samarkand city guide (December 6, 2026)",
+        "url": "https://oxusroad.com/en/destinations/samarkand/"
+       }
+      ],
+      "checked": "2027-01-01"
+     },
+     {
+      "name": "大學大道與中央公園 University Boulevard and Central Park",
+      "tier": "safe",
+      "score": 90,
+      "grade": "A+",
+      "note": "街道寬、樹多，開車好進出，餐廳大多在這一帶",
+      "hotels": "Mövenpick Samarkand / Zarafshon Parkside",
+      "coords": [
+       [
+        39.656,
+        66.953
+       ],
+       [
+        39.656,
+        66.9705
+       ],
+       [
+        39.644,
+        66.9705
+       ],
+       [
+        39.644,
+        66.953
+       ]
+      ],
+      "sources": [
+       {
+        "title": "App Savvy Traveller: Where to Stay in Samarkand (December 27, 2026)",
+        "url": "https://appsavvytraveller.com/where-to-stay-in-samarkand/"
+       },
+       {
+        "title": "Unusual Nomad: Where to Stay in Samarkand (November 25, 2026)",
+        "url": "https://unusualnomad.com/where-to-stay-in-samarkand/"
+       },
+       {
+        "title": "Oxus Road: Samarkand city guide (December 6, 2026)",
+        "url": "https://oxusroad.com/en/destinations/samarkand/"
+       }
+      ],
+      "checked": "2027-01-01"
+     },
+     {
+      "name": "絲路撒馬爾罕度假區 Silk Road Samarkand resort",
+      "tier": "safe",
+      "score": 88,
+      "grade": "A",
+      "note": "城東划船運河旁的新度假區，離老城約 10 公里",
+      "hotels": "Hilton Samarkand Regency / Hilton Garden Inn Samarkand",
+      "coords": [
+       [
+        39.664,
+        67.05
+       ],
+       [
+        39.664,
+        67.07
+       ],
+       [
+        39.649,
+        67.07
+       ],
+       [
+        39.649,
+        67.05
+       ]
+      ],
+      "sources": [
+       {
+        "title": "App Savvy Traveller: Where to Stay in Samarkand (December 27, 2026)",
+        "url": "https://appsavvytraveller.com/where-to-stay-in-samarkand/"
+       },
+       {
+        "title": "Oxus Road: Samarkand city guide (December 6, 2026)",
+        "url": "https://oxusroad.com/en/destinations/samarkand/"
+       }
+      ],
+      "checked": "2027-01-01"
+     }
+    ],
+    "viral": [
+     {
+      "name": "雷吉斯坦南側台階 Registon",
+      "lat": 39.6538,
+      "lon": 66.9757
+     },
+     {
+      "name": "帖木兒陵大門前 Goʻri Amir",
+      "lat": 39.6491,
+      "lon": 66.9692
+     }
+    ],
+    "foods": []
+   }
+  },
+  "bukhara": {
+   "micro": {
+    "center": [
+     39.7757,
+     64.415
+    ],
+    "zoom": 12,
+    "zones": [
+     {
+      "name": "利亞比哈烏茲與猶太老區 Lyabi-Hauz and the Jewish quarter",
+      "tier": "safe",
+      "score": 92,
+      "grade": "A+",
+      "note": "餐館多、晚上熱鬧，旅館多由老宅改成，車停外圍",
+      "hotels": "Lyabi House / Amulet Hotel",
+      "coords": [
+       [
+        39.7757,
+        64.4176
+       ],
+       [
+        39.7757,
+        64.428
+       ],
+       [
+        39.7685,
+        64.428
+       ],
+       [
+        39.7685,
+        64.4176
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Unusual Nomad: Where to Stay in Bukhara (November 24, 2026)",
+        "url": "https://unusualnomad.com/where-to-stay-in-bukhara/"
+       },
+       {
+        "title": "Oxus Road: Bukhara city guide (December 6, 2026)",
+        "url": "https://oxusroad.com/en/destinations/bukhara/"
+       },
+       {
+        "title": "Beyond Our Footprints: Where to Stay in Bukhara (December 16, 2026)",
+        "url": "https://beyondourfootprints.com/where-to-stay-in-bukhara/"
+       },
+       {
+        "title": "Hostelworld: Bukhara Travel Guide (October 26, 2026)",
+        "url": "https://www.hostelworld.com/blog/asia/uzbekistan/bukhara/"
+       }
+      ],
+      "checked": "2027-01-01"
+     },
+     {
+      "name": "卡揚廣場與亞克城堡 Poi-Kalyan and the Ark",
+      "tier": "safe",
+      "score": 90,
+      "grade": "A+",
+      "note": "晚上安靜，清早看古蹟最方便；城堡旁的路車開得到",
+      "hotels": "Zargaron Boutique / Shom Hotel",
+      "coords": [
+       [
+        39.7812,
+        64.406
+       ],
+       [
+        39.7812,
+        64.417
+       ],
+       [
+        39.7732,
+        64.417
+       ],
+       [
+        39.7732,
+        64.406
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Unusual Nomad: Where to Stay in Bukhara (November 24, 2026)",
+        "url": "https://unusualnomad.com/where-to-stay-in-bukhara/"
+       },
+       {
+        "title": "Oxus Road: Bukhara city guide (December 6, 2026)",
+        "url": "https://oxusroad.com/en/destinations/bukhara/"
+       }
+      ],
+      "checked": "2027-01-01"
+     },
+     {
+      "name": "納沃伊路新城區 New town around Navoi Street",
+      "tier": "safe",
+      "score": 88,
+      "grade": "A",
+      "note": "現代大旅館，有電梯和車位，到老城走路約 15 分鐘",
+      "hotels": "Wyndham Bukhara / Sahid Zarafshon",
+      "coords": [
+       [
+        39.7672,
+        64.416
+       ],
+       [
+        39.7672,
+        64.431
+       ],
+       [
+        39.7588,
+        64.431
+       ],
+       [
+        39.7588,
+        64.416
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Oxus Road: Bukhara city guide (December 6, 2026)",
+        "url": "https://oxusroad.com/en/destinations/bukhara/"
+       },
+       {
+        "title": "Unusual Nomad: Where to Stay in Bukhara (November 24, 2026)",
+        "url": "https://unusualnomad.com/where-to-stay-in-bukhara/"
+       },
+       {
+        "title": "Hostelworld: Sahid Zarafshon, Bukhara",
+        "url": "https://www.hostelworld.com/hotels/p/308687/sahid-zarafshon/"
+       }
+      ],
+      "checked": "2027-01-01"
+     }
+    ],
+    "viral": [
+     {
+      "name": "卡揚廣場 Poi-Kalyan",
+      "lat": 39.7759,
+      "lon": 64.4147
+     },
+     {
+      "name": "博洛哈烏茲水池 Bolo-Hauz",
+      "lat": 39.7778,
+      "lon": 64.4077
+     }
+    ],
+    "foods": []
+   }
+  },
+  "almaty": {
+   "micro": {
+    "center": [
+     43.2585,
+     76.9453
+    ],
+    "zoom": 12,
+    "zones": [
+     {
+      "name": "潘菲洛夫公園與阿爾巴特 Panfilov Park and Arbat",
+      "tier": "safe",
+      "score": 92,
+      "grade": "A+",
+      "note": "教堂、市場、步行街都走得到；市場裡注意扒手",
+      "hotels": "Renion Park Hotel / Grand Tien Shan Hotel",
+      "coords": [
+       [
+        43.267,
+        76.938
+       ],
+       [
+        43.267,
+        76.96
+       ],
+       [
+        43.2495,
+        76.96
+       ],
+       [
+        43.2495,
+        76.938
+       ]
+      ],
+      "sources": [
+       {
+        "title": "App Savvy Traveller: Where to stay in Almaty",
+        "url": "https://appsavvytraveller.com/where-to-stay-in-almaty/"
+       },
+       {
+        "title": "Hostelworld: Meridian Hostel Almaty",
+        "url": "https://www.hostelworld.com/hostels/p/338064/meridian/"
+       },
+       {
+        "title": "Wikivoyage: Almaty",
+        "url": "https://en.wikivoyage.org/wiki/Almaty"
+       }
+      ],
+      "checked": "2027-01-01"
+     },
+     {
+      "name": "多斯特克大道 Dostyk Avenue",
+      "tier": "safe",
+      "score": 90,
+      "grade": "A+",
+      "note": "往山上和 Kök-Töbe 纜車最方便，地鐵 Abay 站在旁邊",
+      "hotels": "Kazakhstan Hotel / The Dostyk Hotel",
+      "coords": [
+       [
+        43.2485,
+        76.9485
+       ],
+       [
+        43.2485,
+        76.966
+       ],
+       [
+        43.232,
+        76.966
+       ],
+       [
+        43.232,
+        76.9485
+       ]
+      ],
+      "sources": [
+       {
+        "title": "App Savvy Traveller: Where to stay in Almaty",
+        "url": "https://appsavvytraveller.com/where-to-stay-in-almaty/"
+       },
+       {
+        "title": "Must See Spots: Where to stay in Almaty",
+        "url": "https://www.mustseespots.com/kazakhstan/articles/where-to-stay-in-almaty-top-neighborhoods-accommodation-guide/"
+       }
+      ],
+      "checked": "2027-01-01"
+     },
+     {
+      "name": "阿拉木圖機場入境大廳 Almaty Airport arrivals",
+      "tier": "warn",
+      "score": 60,
+      "grade": "C+",
+      "note": "警方通報：2026 年計程車向兩名印度旅客收 150 美元，2023 年有人被收 800 美元",
+      "advice": "用 App 叫車，或先對照航廈裡的計程車價目牌",
+      "coords": [
+       [
+        43.362,
+        77.004
+       ],
+       [
+        43.362,
+        77.046
+       ],
+       [
+        43.342,
+        77.046
+       ],
+       [
+        43.342,
+        77.004
+       ]
+      ],
+      "sources": [
+       {
+        "title": "24KZ: Almaty taxi driver charged tourists 150 dollars (2026)",
+        "url": "https://24.kz/ru/news/incidents/777615-150-dollarov-za-poezdku-v-almaty-taksist-obmanul-inostrannykh-turistov"
+       },
+       {
+        "title": "Kazakhstanskaya Pravda: taxi driver took 800 dollars from tourists (25 May 2023)",
+        "url": "https://kazpravda.kz/n/800-dollarov-vymanil-za-poezdku-u-inostrannyh-turistov-taksist-v-almaty/"
+       },
+       {
+        "title": "Zakon.kz: tourism office on airport taxis (28 February 2024)",
+        "url": "https://www.zakon.kz/obshestvo/6425912-kak-v-almaty-reshili-spasat-inostrantsev-ot-poezdok-iz-aeroporta-za-40-tys-tenge.html"
+       }
+      ],
+      "checked": "2027-01-01"
+     }
+    ],
+    "viral": [
+     {
+      "name": "科克托別山纜車上站 Kök-Töbe",
+      "lat": 43.231,
+      "lon": 76.9762
+     },
+     {
+      "name": "彩色木教堂正面 Zenkov Cathedral",
+      "lat": 43.2583,
+      "lon": 76.9536
+     }
+    ],
+    "foods": []
+   }
+  },
+  "bishkek": {
+   "micro": {
+    "center": [
+     42.8762,
+     74.6037
+    ],
+    "zoom": 12,
+    "zones": [
+     {
+      "name": "阿拉套廣場與歌劇院 Ala-Too Square and the Opera",
+      "tier": "safe",
+      "score": 92,
+      "grade": "A+",
+      "note": "廣場、博物館、公園都走得到，第一次來住這裡",
+      "hotels": "Hyatt Regency Bishkek / Park Hotel Bishkek",
+      "coords": [
+       [
+        42.884,
+        74.597
+       ],
+       [
+        42.884,
+        74.617
+       ],
+       [
+        42.8745,
+        74.617
+       ],
+       [
+        42.8745,
+        74.597
+       ]
+      ],
+      "sources": [
+       {
+        "title": "App Savvy Traveller: Where to stay in Bishkek",
+        "url": "https://appsavvytraveller.com/where-to-stay-in-bishkek/"
+       },
+       {
+        "title": "avygeo: Where to stay in Bishkek",
+        "url": "https://www.avygeo.com/en/guide/asia/kyrgyzstan/776-bishkek/where-to-stay"
+       },
+       {
+        "title": "Visit Kyrgyzstan: Where to stay in Bishkek",
+        "url": "https://visitkyrgyzstan.org/where-to-stay-bishkek"
+       }
+      ],
+      "checked": "2027-01-01"
+     },
+     {
+      "name": "自由大道與火車站 Erkindik Boulevard and the station",
+      "tier": "safe",
+      "score": 90,
+      "grade": "A+",
+      "note": "綠樹步道，咖啡館多，晚上比較安靜；走到廣場約 25 分鐘",
+      "hotels": "Orion Hotel Bishkek / Ambassador Hotel",
+      "coords": [
+       [
+        42.874,
+        74.598
+       ],
+       [
+        42.874,
+        74.617
+       ],
+       [
+        42.862,
+        74.617
+       ],
+       [
+        42.862,
+        74.598
+       ]
+      ],
+      "sources": [
+       {
+        "title": "App Savvy Traveller: Where to stay in Bishkek",
+        "url": "https://appsavvytraveller.com/where-to-stay-in-bishkek/"
+       },
+       {
+        "title": "Visit Kyrgyzstan: Where to stay in Bishkek",
+        "url": "https://visitkyrgyzstan.org/where-to-stay-bishkek"
+       }
+      ],
+      "checked": "2027-01-01"
+     },
+     {
+      "name": "奧什市集 Osh Bazaar",
+      "tier": "warn",
+      "score": 60,
+      "grade": "C+",
+      "note": "英國外交部點名：扒手專挑遊客；警方 2025 年在這裡查獲一百多支贓物手機",
+      "advice": "背包背前面，手機別放外套口袋，只帶少量現金",
+      "coords": [
+       [
+        42.8795,
+        74.5625
+       ],
+       [
+        42.8795,
+        74.577
+       ],
+       [
+        42.87,
+        74.577
+       ],
+       [
+        42.87,
+        74.5625
+       ]
+      ],
+      "sources": [
+       {
+        "title": "GOV.UK: Kyrgyzstan, safety and security",
+        "url": "https://www.gov.uk/foreign-travel-advice/kyrgyzstan/safety-and-security"
+       },
+       {
+        "title": "24.kg: more than a hundred stolen phones seized at Osh Bazaar (September 2025)",
+        "url": "https://24.kg/proisshestvija/344417_bolee_sotni_kradenyih_telefonov_izyyali_naoshskom_bazare_vbishkeke_/"
+       },
+       {
+        "title": "Wikivoyage: Bishkek",
+        "url": "https://en.wikivoyage.org/wiki/Bishkek"
+       }
+      ],
+      "checked": "2027-01-01"
+     }
+    ],
+    "viral": [
+     {
+      "name": "瑪納斯像與雪山 Ala-Too Square",
+      "lat": 42.8764,
+      "lon": 74.6039
+     },
+     {
+      "name": "勝利廣場的氈帳拱架 Victory Square",
+      "lat": 42.8793,
+      "lon": 74.6161
+     }
+    ],
+    "foods": []
+   }
+  },
+  "ulaanbaatar": {
+   "micro": {
+    "center": [
+     47.9187,
+     106.9176
+    ],
+    "zoom": 12,
+    "zones": [
+     {
+      "name": "和平大道南側 South of Peace Avenue",
+      "tier": "safe",
+      "score": 92,
+      "grade": "A+",
+      "note": "新式大樓、購物中心和餐館集中，走路可到廣場",
+      "hotels": "Shangri-La Ulaanbaatar / Bayangol Hotel",
+      "coords": [
+       [
+        47.916,
+        106.911
+       ],
+       [
+        47.916,
+        106.928
+       ],
+       [
+        47.9095,
+        106.928
+       ],
+       [
+        47.9095,
+        106.911
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Meanwhile in Mongolia: The Best Hotels in Ulaanbaatar (October 19, 2026)",
+        "url": "https://meanwhileinmongolia.com/best-hotels-ulaanbaatar/"
+       },
+       {
+        "title": "Unusual Nomad: Where to Stay in Ulaanbaatar (November 10, 2026)",
+        "url": "https://unusualnomad.com/where-to-stay-in-ulaanbaatar/"
+       },
+       {
+        "title": "Wikivoyage: Ulaanbaatar",
+        "url": "https://en.wikivoyage.org/wiki/Ulaanbaatar"
+       }
+      ],
+      "checked": "2027-01-01"
+     },
+     {
+      "name": "甘丹寺與巴彥郭勒 Gandan and Bayangol",
+      "tier": "safe",
+      "score": 90,
+      "grade": "A+",
+      "note": "較在地、較便宜的住宅區，離火車站也近",
+      "hotels": "Ramada Citycenter / Town Yard Hostel",
+      "coords": [
+       [
+        47.9265,
+        106.888
+       ],
+       [
+        47.9265,
+        106.903
+       ],
+       [
+        47.9145,
+        106.903
+       ],
+       [
+        47.9145,
+        106.888
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Meanwhile in Mongolia: The Best Hotels in Ulaanbaatar (October 19, 2026)",
+        "url": "https://meanwhileinmongolia.com/best-hotels-ulaanbaatar/"
+       },
+       {
+        "title": "Unusual Nomad: Where to Stay in Ulaanbaatar (November 10, 2026)",
+        "url": "https://unusualnomad.com/where-to-stay-in-ulaanbaatar/"
+       },
+       {
+        "title": "Wikivoyage: Ulaanbaatar",
+        "url": "https://en.wikivoyage.org/wiki/Ulaanbaatar"
+       }
+      ],
+      "checked": "2027-01-01"
+     },
+     {
+      "name": "蘇赫巴托廣場與國營百貨 Sükhbaatar Square and Department Store",
+      "tier": "warn",
+      "score": 60,
+      "grade": "C+",
+      "note": "加拿大政府點名：百貨公司有扒手，廣場一帶有人假扮警察搶外國人",
+      "advice": "有人自稱警察就請他出示證件，或提議一起去派出所",
+      "coords": [
+       [
+        47.9235,
+        106.9045
+       ],
+       [
+        47.9235,
+        106.921
+       ],
+       [
+        47.9166,
+        106.921
+       ],
+       [
+        47.9166,
+        106.9045
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Government of Canada: Mongolia travel advice",
+        "url": "https://travel.gc.ca/destinations/mongolia"
+       },
+       {
+        "title": "GOV.UK: Mongolia travel advice",
+        "url": "https://www.gov.uk/foreign-travel-advice/mongolia"
+       }
+      ],
+      "checked": "2027-01-01"
+     },
+     {
+      "name": "納蘭圖勒市場 Naran Tuul market",
+      "tier": "warn",
+      "score": 60,
+      "grade": "C+",
+      "note": "全城最大的露天市場，英國和加拿大政府都提醒市場裡有扒手",
+      "advice": "背包背前面，現金分開放，中午去，天黑前離開",
+      "coords": [
+       [
+        47.9125,
+        106.941
+       ],
+       [
+        47.9125,
+        106.953
+       ],
+       [
+        47.9045,
+        106.953
+       ],
+       [
+        47.9045,
+        106.941
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Government of Canada: Mongolia travel advice",
+        "url": "https://travel.gc.ca/destinations/mongolia"
+       },
+       {
+        "title": "GOV.UK: Mongolia travel advice",
+        "url": "https://www.gov.uk/foreign-travel-advice/mongolia"
+       },
+       {
+        "title": "Meanwhile in Mongolia: How to Safely Visit Ulaanbaatar's Black Market (May 16, 2026)",
+        "url": "https://meanwhileinmongolia.com/black-market-naran-tuul/"
+       }
+      ],
+      "checked": "2027-01-01"
+     }
+    ],
+    "viral": [
+     {
+      "name": "宰桑山頂 Zaisan",
+      "lat": 47.8843,
+      "lon": 106.9155
+     },
+     {
+      "name": "政府宮前廣場 Sükhbaatar",
+      "lat": 47.9196,
+      "lon": 106.9175
+     }
+    ],
+    "foods": []
+   }
+  },
+  "tunis": {
+   "micro": {
+    "center": [
+     36.7992,
+     10.17
+    ],
+    "zoom": 12,
+    "zones": [
+     {
+      "name": "拉馬爾薩海邊 La Marsa seafront",
+      "tier": "safe",
+      "score": 92,
+      "grade": "A+",
+      "note": "安靜的海邊住宅區，晚上能散步；火車到市區，停車比市中心容易",
+      "hotels": "Villa Edo / Dar Corniche La Marsa",
+      "coords": [
+       [
+        36.893,
+        10.318
+       ],
+       [
+        36.893,
+        10.344
+       ],
+       [
+        36.874,
+        10.344
+       ],
+       [
+        36.874,
+        10.318
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Miss Tourist: Where to stay in Tunis, best areas in 2026",
+        "url": "https://misstourist.com/where-to-stay-in-tunis-tunisia/"
+       },
+       {
+        "title": "Travel Safe Abroad: Is Tunis safe?",
+        "url": "https://www.travelsafe-abroad.com/tunisia/tunis/"
+       },
+       {
+        "title": "OpenShores: safety in Tunis by district (in French)",
+        "url": "https://www.openshores.co/blog/tunisie/tunis/securite-a-tunis"
+       }
+      ],
+      "checked": "2027-01-01"
+     },
+     {
+      "name": "湖濱新區 Les Berges du Lac",
+      "tier": "safe",
+      "score": 90,
+      "grade": "A+",
+      "note": "湖邊的使館與商務區，街道新、好停車，離機場近；沒有老城氣氛",
+      "hotels": "Mövenpick Hotel du Lac Tunis / ADAM Hotel Suites",
+      "coords": [
+       [
+        36.856,
+        10.234
+       ],
+       [
+        36.856,
+        10.272
+       ],
+       [
+        36.828,
+        10.272
+       ],
+       [
+        36.828,
+        10.234
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Miss Tourist: Where to stay in Tunis, best areas in 2026",
+        "url": "https://misstourist.com/where-to-stay-in-tunis-tunisia/"
+       },
+       {
+        "title": "Travel Safe Abroad: Is Tunis safe?",
+        "url": "https://www.travelsafe-abroad.com/tunisia/tunis/"
+       },
+       {
+        "title": "OpenShores: safety in Tunis by district (in French)",
+        "url": "https://www.openshores.co/blog/tunisie/tunis/securite-a-tunis"
+       }
+      ],
+      "checked": "2027-01-01"
+     },
+     {
+      "name": "麥地那與蘇伊卡門市集 Medina and Bab Souika markets",
+      "tier": "warn",
+      "score": 60,
+      "grade": "C+",
+      "note": "警方 2026 年 8 月破獲專偷市集與老城遊客手機的集團；四月一晚在老城逮捕 11 人",
+      "advice": "手機收進內袋，主動帶路的人別跟，天黑前離開小巷",
+      "coords": [
+       [
+        36.8085,
+        10.164
+       ],
+       [
+        36.8085,
+        10.1745
+       ],
+       [
+        36.792,
+        10.1745
+       ],
+       [
+        36.792,
+        10.164
+       ]
+      ],
+      "sources": [
+       {
+        "title": "La Presse: phone theft ring broken up in Bab Souika (August 2026, in French)",
+        "url": "https://www.lapresse.tn/2026/08/29/tunis-un-reseau-specialise-dans-le-vol-de-telephones-demantele-a-bab-souika/"
+       },
+       {
+        "title": "allAfrica: 11 arrests in one night in the Medina (April 2026, in French)",
+        "url": "https://fr.allafrica.com/stories/202604130534.html"
+       },
+       {
+        "title": "Travel Safe Abroad: Is Tunis safe?",
+        "url": "https://www.travelsafe-abroad.com/tunisia/tunis/"
+       }
+      ],
+      "checked": "2027-01-01"
+     },
+     {
+      "name": "綠門到海門一帶 Bab El Khadra to Bab Bhar",
+      "tier": "warn",
+      "score": 48,
+      "grade": "C-",
+      "note": "2026 年 5 月警方在這裡破獲兩個搶劫集團，一個持刀搶路人，一個專搶電車乘客",
+      "advice": "晚上別走這段路，也別在綠門站等車，改搭計程車",
+      "coords": [
+       [
+        36.8105,
+        10.1755
+       ],
+       [
+        36.8105,
+        10.1835
+       ],
+       [
+        36.7985,
+        10.1835
+       ],
+       [
+        36.7985,
+        10.1755
+       ]
+      ],
+      "sources": [
+       {
+        "title": "allAfrica: robberies between Bab El Khadra and Bab Bhar (May 2026, in French)",
+        "url": "https://fr.allafrica.com/stories/202605040496.html"
+       },
+       {
+        "title": "allAfrica: gang robbing tram passengers at Bab El Khadra (May 2026, in French)",
+        "url": "https://fr.allafrica.com/stories/202605300081.html"
+       }
+      ],
+      "checked": "2027-01-01"
+     }
+    ],
+    "viral": [
+     {
+      "name": "西迪布賽懸崖咖啡館 Café des Délices",
+      "lat": 36.87011,
+      "lon": 10.35112
+     },
+     {
+      "name": "迦太基浴場海邊步道",
+      "lat": 36.8541,
+      "lon": 10.3358
+     }
+    ],
+    "foods": []
+   }
+  },
+  "kigali": {
+   "micro": {
+    "center": [
+     -1.9441,
+     30.0619
+    ],
+    "zoom": 12,
+    "zones": [
+     {
+      "name": "基尤武 Kiyovu",
+      "tier": "safe",
+      "score": 92,
+      "grade": "A+",
+      "note": "綠樹山坡，使館與飯店區，走得到市中心",
+      "hotels": "Kigali Serena Hotel / Hôtel des Mille Collines",
+      "coords": [
+       [
+        -1.945,
+        30.059
+       ],
+       [
+        -1.945,
+        30.0715
+       ],
+       [
+        -1.9605,
+        30.0715
+       ],
+       [
+        -1.9605,
+        30.059
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Hostelworld: Kigali travel guide",
+        "url": "https://www.hostelworld.com/blog/africa/rwanda/kigali/"
+       },
+       {
+        "title": "The Broke Backpacker: Where to stay in Kigali",
+        "url": "https://www.thebrokebackpacker.com/where-to-stay-in-kigali-rwanda"
+       },
+       {
+        "title": "Living in Kigali: Neighborhoods (2026 update)",
+        "url": "https://livinginkigali.com/top-10-best-neighborhoods-to-live-in-rwanda-as-a-foreigner-2026-update/"
+       }
+      ],
+      "checked": "2027-01-01"
+     },
+     {
+      "name": "基米胡魯拉與會議中心 Kimihurura and the Convention Centre",
+      "tier": "safe",
+      "score": 90,
+      "grade": "A+",
+      "note": "餐廳、咖啡館和酒吧最多，第一次來最方便",
+      "hotels": "Radisson Blu Hotel Kigali / Lemigo Hotel",
+      "coords": [
+       [
+        -1.948,
+        30.0765
+       ],
+       [
+        -1.948,
+        30.0995
+       ],
+       [
+        -1.961,
+        30.0995
+       ],
+       [
+        -1.961,
+        30.0765
+       ]
+      ],
+      "sources": [
+       {
+        "title": "The Broke Backpacker: Where to stay in Kigali",
+        "url": "https://www.thebrokebackpacker.com/where-to-stay-in-kigali-rwanda"
+       },
+       {
+        "title": "Hostelworld: Kigali travel guide",
+        "url": "https://www.hostelworld.com/blog/africa/rwanda/kigali/"
+       },
+       {
+        "title": "Living in Kigali: Neighborhoods (2026 update)",
+        "url": "https://livinginkigali.com/top-10-best-neighborhoods-to-live-in-rwanda-as-a-foreigner-2026-update/"
+       }
+      ],
+      "checked": "2027-01-01"
+     },
+     {
+      "name": "尼亞布戈戈巴士站周邊 Around Nyabugogo bus station",
+      "tier": "warn",
+      "score": 54,
+      "grade": "C",
+      "note": "2026 年 4 月警方在此抓了 11 名竊嫌，9 月沿線又抓 16 名搶劫嫌犯，多在夜裡和清晨犯案",
+      "advice": "天黑後別在這裡走路或等車，手機和包包收好",
+      "coords": [
+       [
+        -1.9375,
+        30.04
+       ],
+       [
+        -1.9375,
+        30.049
+       ],
+       [
+        -1.9445,
+        30.049
+       ],
+       [
+        -1.9445,
+        30.04
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Umunota: Police arrest 11 in Nyabugogo theft crackdown (1 April 2026)",
+        "url": "https://umunota.com/en/police-arrest-11-in-nyabugogo-theft-crackdown/"
+       },
+       {
+        "title": "Umunota: Police arrest 16 over street robberies (10 September 2026)",
+        "url": "https://umunota.com/en/nyarugenge-police-arrest-16-over-alleged-street-robberies-and-house-break-ins/"
+       },
+       {
+        "title": "GOV.UK: Rwanda, safety and security",
+        "url": "https://www.gov.uk/foreign-travel-advice/rwanda/safety-and-security"
+       }
+      ],
+      "checked": "2027-01-01"
+     }
+    ],
+    "viral": [
+     {
+      "name": "吉佳利山望向市區 Mount Kigali",
+      "lat": -1.9858,
+      "lon": 30.0286
+     },
+     {
+      "name": "會議中心彩色圓頂 Kigali Convention Centre",
+      "lat": -1.9546,
+      "lon": 30.0939
+     }
+    ],
+    "foods": []
+   }
+  },
+  "accra": {
+   "micro": {
+    "center": [
+     5.548,
+     -0.192
+    ],
+    "zoom": 12,
+    "zones": [
+     {
+      "name": "奧蘇 Osu",
+      "tier": "safe",
+      "score": 92,
+      "grade": "A+",
+      "note": "牛津街一帶餐廳和夜生活最多，第一次來最方便",
+      "hotels": "Number One Oxford Street / La Villa Boutique Hotel",
+      "coords": [
+       [
+        5.569,
+        -0.19
+       ],
+       [
+        5.569,
+        -0.1775
+       ],
+       [
+        5.551,
+        -0.1775
+       ],
+       [
+        5.551,
+        -0.19
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Hostelworld: Accra travel guide",
+        "url": "https://www.hostelworld.com/blog/africa/ghana/accra/"
+       },
+       {
+        "title": "The Broke Backpacker: Where to stay in Accra",
+        "url": "https://www.thebrokebackpacker.com/where-to-stay-in-accra-ghana/"
+       },
+       {
+        "title": "Girl on a Zebra: Where to stay in Accra",
+        "url": "https://girlonazebra.com/where-to-stay-in-accra/"
+       },
+       {
+        "title": "GoTripzi: Where to stay in Accra 2027",
+        "url": "https://www.gotripzi.com/destinations/accra-gh/where-to-stay"
+       }
+      ],
+      "checked": "2027-01-01"
+     },
+     {
+      "name": "拉波內 Labone",
+      "tier": "safe",
+      "score": 90,
+      "grade": "A+",
+      "note": "安靜的住宅區，咖啡館多，離奧蘇只有幾分鐘",
+      "hotels": "The Alima Suites / ESP Hotel",
+      "coords": [
+       [
+        5.573,
+        -0.1755
+       ],
+       [
+        5.573,
+        -0.164
+       ],
+       [
+        5.56,
+        -0.164
+       ],
+       [
+        5.56,
+        -0.1755
+       ]
+      ],
+      "sources": [
+       {
+        "title": "The Broke Backpacker: Where to stay in Accra",
+        "url": "https://www.thebrokebackpacker.com/where-to-stay-in-accra-ghana/"
+       },
+       {
+        "title": "Hostelworld: Accra travel guide",
+        "url": "https://www.hostelworld.com/blog/africa/ghana/accra/"
+       },
+       {
+        "title": "GoTripzi: Where to stay in Accra 2027",
+        "url": "https://www.gotripzi.com/destinations/accra-gh/where-to-stay"
+       }
+      ],
+      "checked": "2027-01-01"
+     },
+     {
+      "name": "機場入境大廳外 Outside airport arrivals",
+      "tier": "warn",
+      "score": 60,
+      "grade": "C+",
+      "note": "有人假冒接機司機搶劫，英國外交部點名",
+      "advice": "先看接機司機的證件，行李別離手",
+      "coords": [
+       [
+        5.6085,
+        -0.1775
+       ],
+       [
+        5.6085,
+        -0.1655
+       ],
+       [
+        5.5985,
+        -0.1655
+       ],
+       [
+        5.5985,
+        -0.1775
+       ]
+      ],
+      "sources": [
+       {
+        "title": "GOV.UK: Ghana, safety and security",
+        "url": "https://www.gov.uk/foreign-travel-advice/ghana/safety-and-security"
+       },
+       {
+        "title": "Hostelworld: Accra travel guide",
+        "url": "https://www.hostelworld.com/blog/africa/ghana/accra/"
+       },
+       {
+        "title": "Ghana Airports Company: Parkings",
+        "url": "https://www.gacl.com.gh/parkings/"
+       }
+      ],
+      "checked": "2027-01-01"
+     },
+     {
+      "name": "拉巴迪海灘一帶 Labadi Beach area",
+      "tier": "warn",
+      "score": 48,
+      "grade": "C-",
+      "note": "英國外交部點名常有車輛遭攻擊，海灘也有竊案",
+      "advice": "鎖好車門車窗，天黑前離開；有離岸流",
+      "coords": [
+       [
+        5.567,
+        -0.15
+       ],
+       [
+        5.567,
+        -0.128
+       ],
+       [
+        5.553,
+        -0.128
+       ],
+       [
+        5.553,
+        -0.15
+       ]
+      ],
+      "sources": [
+       {
+        "title": "GOV.UK: Ghana, safety and security",
+        "url": "https://www.gov.uk/foreign-travel-advice/ghana/safety-and-security"
+       },
+       {
+        "title": "GOV.UK: Ghana travel advice",
+        "url": "https://www.gov.uk/foreign-travel-advice/ghana"
+       }
+      ],
+      "checked": "2027-01-01"
+     }
+    ],
+    "viral": [
+     {
+      "name": "黑星門 Black Star Gate",
+      "lat": 5.548938,
+      "lon": -0.192842
+     },
+     {
+      "name": "詹姆斯敦燈塔 Jamestown Lighthouse",
+      "lat": 5.533109,
+      "lon": -0.212108
+     }
+    ],
+    "foods": []
+   }
+  },
+  "panamacity": {
+   "micro": {
+    "center": [
+     8.9526,
+     -79.5347
+    ],
+    "zoom": 12,
+    "zones": [
+     {
+      "name": "奧巴里奧與馬貝拉 Obarrio and Marbella",
+      "tier": "safe",
+      "score": 92,
+      "grade": "A+",
+      "note": "金融區，飯店和餐廳多，離 Corredor Sur 近；步道不平，晚上叫車",
+      "hotels": "Sortis Hotel & Casino / Marinn Place",
+      "coords": [
+       [
+        8.983,
+        -79.5255
+       ],
+       [
+        8.983,
+        -79.5165
+       ],
+       [
+        8.9745,
+        -79.5165
+       ],
+       [
+        8.9745,
+        -79.5255
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Treksplorer: where to stay in Panama City (May 2026)",
+        "url": "https://www.treksplorer.com/where-to-stay-in-panama-city/"
+       },
+       {
+        "title": "Miss Tourist: where to stay in Panama City (October 2026)",
+        "url": "https://misstourist.com/where-to-stay-in-panama-city-panama/"
+       },
+       {
+        "title": "Lonely Planet: things to know before traveling to Panama City",
+        "url": "https://www.lonelyplanet.com/articles/things-to-know-before-traveling-to-panama-city-panama"
+       }
+      ],
+      "checked": "2027-01-01"
+     },
+     {
+      "name": "太平洋角與聖法蘭西斯科 Punta Pacífica and San Francisco",
+      "tier": "safe",
+      "score": 90,
+      "grade": "A+",
+      "note": "海邊高樓、購物中心和好餐廳；去老城要開車或叫車",
+      "hotels": "JW Marriott Panama / Sheraton Panama",
+      "coords": [
+       [
+        8.9935,
+        -79.513
+       ],
+       [
+        8.9935,
+        -79.495
+       ],
+       [
+        8.974,
+        -79.495
+       ],
+       [
+        8.974,
+        -79.513
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Lonely Planet: the best neighborhoods in Panama City",
+        "url": "https://www.lonelyplanet.com/articles/best-neighborhoods-in-panama-city"
+       },
+       {
+        "title": "Miss Tourist: where to stay in Panama City (October 2026)",
+        "url": "https://misstourist.com/where-to-stay-in-panama-city-panama/"
+       }
+      ],
+      "checked": "2027-01-01"
+     },
+     {
+      "name": "巴拿馬老城 Casco Antiguo (Casco Viejo)",
+      "tier": "warn",
+      "score": 60,
+      "grade": "C+",
+      "note": "英國外交部提醒當心搶劫；2026 年 3 月店家說扒手變多",
+      "advice": "白天逛沒問題；手機別拿在手上，夜裡直接叫車離開",
+      "coords": [
+       [
+        8.9555,
+        -79.5375
+       ],
+       [
+        8.9555,
+        -79.5305
+       ],
+       [
+        8.949,
+        -79.5305
+       ],
+       [
+        8.949,
+        -79.5375
+       ]
+      ],
+      "sources": [
+       {
+        "title": "GOV.UK: Panama, safety and security",
+        "url": "https://www.gov.uk/foreign-travel-advice/panama/safety-and-security"
+       },
+       {
+        "title": "TVN: Casco Antiguo merchants warn of thefts (March 11, 2026)",
+        "url": "https://www.tvn-2.com/nacionales/comerciantes-casco-antiguo-alertan-hurtos_1_2231221.html"
+       }
+      ],
+      "checked": "2027-01-01"
+     },
+     {
+      "name": "中央大道與卡利多尼亞 Avenida Central and Calidonia",
+      "tier": "warn",
+      "score": 60,
+      "grade": "C+",
+      "note": "英國外交部點名；2026 年 5 月攤商說竊盜增加，夜裡更多",
+      "advice": "白天帶少量現金去逛，領錢到銀行或商場裡",
+      "coords": [
+       [
+        8.9655,
+        -79.5435
+       ],
+       [
+        8.9655,
+        -79.5355
+       ],
+       [
+        8.9558,
+        -79.5355
+       ],
+       [
+        8.9558,
+        -79.5435
+       ]
+      ],
+      "sources": [
+       {
+        "title": "GOV.UK: Panama, safety and security",
+        "url": "https://www.gov.uk/foreign-travel-advice/panama/safety-and-security"
+       },
+       {
+        "title": "TVN: merchants report more crime on Avenida Central (May 5, 2026)",
+        "url": "https://www.tvn-2.com/nacionales/comerciantes-denuncian-aumento-inseguridad-avenida_1_2239619.html"
+       }
+      ],
+      "checked": "2027-01-01"
+     },
+     {
+      "name": "埃爾喬里約 El Chorrillo",
+      "tier": "danger",
+      "score": 34,
+      "grade": "D-",
+      "note": "2026 年 4 月一名警察在此中槍身亡，十二月又有兩起槍擊共 3 人死亡",
+      "advice": "別走進街區；從 Puerta Sur 停車場沿海邊步道去老城",
+      "coords": [
+       [
+        8.9545,
+        -79.5475
+       ],
+       [
+        8.9545,
+        -79.5405
+       ],
+       [
+        8.9475,
+        -79.5405
+       ],
+       [
+        8.9475,
+        -79.5475
+       ]
+      ],
+      "sources": [
+       {
+        "title": "GOV.UK: Panama, safety and security",
+        "url": "https://www.gov.uk/foreign-travel-advice/panama/safety-and-security"
+       },
+       {
+        "title": "Infobae: shootout in El Chorrillo (December 26, 2026)",
+        "url": "https://www.infobae.com/panama/2026/12/26/un-muerto-y-dos-policias-heridos-saldo-de-un-intercambio-de-disparos-en-el-chorrillo-panama/"
+       },
+       {
+        "title": "La Estrella de Panamá: police officer killed in El Chorrillo (April 2026)",
+        "url": "https://www.laestrella.com.pa/panama/nacional/policia-muere-en-tiroteo-en-el-chorrillo-responsables-siguen-profugos-MF21539984"
+       }
+      ],
+      "checked": "2027-01-01"
+     }
+    ],
+    "viral": [
+     {
+      "name": "老城牆步道看天際線 Paseo Esteban Huertas",
+      "lat": 8.94959,
+      "lon": -79.53185
+     },
+     {
+      "name": "安孔山頂看老城 Cerro Ancón",
+      "lat": 8.9596,
+      "lon": -79.5477
+     }
+    ],
+    "foods": []
+   }
+  },
+  "sanjosecr": {
+   "micro": {
+    "center": [
+     9.9333,
+     -84.0773
+    ],
+    "zoom": 12,
+    "zones": [
+     {
+      "name": "拉薩巴納公園周邊 Around La Sabana Park",
+      "tier": "safe",
+      "score": 92,
+      "grade": "A+",
+      "note": "大公園旁的安靜住宅區，往機場與火山都順；夜裡別走公園",
+      "hotels": "La Sabana Hotel Suites / Hotel Grano de Oro",
+      "coords": [
+       [
+        9.944,
+        -84.113
+       ],
+       [
+        9.944,
+        -84.0905
+       ],
+       [
+        9.9285,
+        -84.0905
+       ],
+       [
+        9.9285,
+        -84.113
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Lonely Planet: the best neighborhoods in San José (January 2026)",
+        "url": "https://www.lonelyplanet.com/articles/best-neighborhoods-in-san-jose-costa-rica"
+       },
+       {
+        "title": "Miss Tourist: where to stay in San José, Costa Rica (October 2026)",
+        "url": "https://misstourist.com/where-to-stay-in-san-jose-costa-rica/"
+       },
+       {
+        "title": "Costa Rica Vibes: San José safety, areas to visit and avoid (November 2026)",
+        "url": "https://www.costaricavibes.com/san-jose-safety/"
+       }
+      ],
+      "checked": "2027-01-01"
+     },
+     {
+      "name": "埃斯卡蘇 Escazú (San Rafael)",
+      "tier": "safe",
+      "score": 90,
+      "grade": "A+",
+      "note": "購物中心與飯店集中的郊區，在限行環線外，離市中心約 8 公里",
+      "hotels": "AC Hotel San José Escazú / Hyatt Centric San José Escazú",
+      "coords": [
+       [
+        9.952,
+        -84.163
+       ],
+       [
+        9.952,
+        -84.14
+       ],
+       [
+        9.933,
+        -84.14
+       ],
+       [
+        9.933,
+        -84.163
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Miss Tourist: where to stay in San José, Costa Rica (October 2026)",
+        "url": "https://misstourist.com/where-to-stay-in-san-jose-costa-rica/"
+       },
+       {
+        "title": "Costa Rica Vibes: San José safety, areas to visit and avoid (November 2026)",
+        "url": "https://www.costaricavibes.com/san-jose-safety/"
+       }
+      ],
+      "checked": "2027-01-01"
+     },
+     {
+      "name": "市中心 Downtown",
+      "tier": "warn",
+      "score": 60,
+      "grade": "C+",
+      "note": "加拿大外交部列為竊盜高風險區；警方稱全市一天約 14 起搶案",
+      "advice": "白天逛博物館沒問題；手機別拿在手上，天黑後叫車",
+      "coords": [
+       [
+        9.9357,
+        -84.083
+       ],
+       [
+        9.9357,
+        -84.071
+       ],
+       [
+        9.9265,
+        -84.071
+       ],
+       [
+        9.9265,
+        -84.083
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Government of Canada: travel advice for Costa Rica (December 23, 2026)",
+        "url": "https://travel.gc.ca/destinations/costa-rica"
+       },
+       {
+        "title": "Teletica: over 14 robberies a day in San José (December 2026)",
+        "url": "https://www.teletica.com/nacional/mas-de-14-asaltos-al-dia-el-temor-que-acompana-a-quienes-recorren-san-jose_423054"
+       },
+       {
+        "title": "Diario Extra: the four districts with most robberies of tourists (March 2025)",
+        "url": "https://www.diarioextra.com/noticia/los-4-distritos-de-san-jose-que-reportan-mas-asaltos-a-turistas/"
+       }
+      ],
+      "checked": "2027-01-01"
+     },
+     {
+      "name": "可口可樂巴士站一帶 Coca-Cola bus terminal",
+      "tier": "danger",
+      "score": 34,
+      "grade": "D-",
+      "note": "加拿大點名的高風險區；警方也說這裡常有暴力搶劫",
+      "advice": "不要步行進去，也別把車停在這裡；搭車就直接到門口",
+      "coords": [
+       [
+        9.94,
+        -84.0895
+       ],
+       [
+        9.94,
+        -84.0832
+       ],
+       [
+        9.933,
+        -84.0832
+       ],
+       [
+        9.933,
+        -84.0895
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Government of Canada: travel advice for Costa Rica (December 23, 2026)",
+        "url": "https://travel.gc.ca/destinations/costa-rica"
+       },
+       {
+        "title": "Teletica: the five most dangerous places to walk in San José (July 2022)",
+        "url": "https://www.teletica.com/sucesos/estos-son-los-cinco-lugares-mas-peligrosos-para-caminar-en-san-jose_314988"
+       },
+       {
+        "title": "Diario Extra: the four districts with most robberies of tourists (March 2025)",
+        "url": "https://www.diarioextra.com/noticia/los-4-distritos-de-san-jose-que-reportan-mas-asaltos-a-turistas/"
+       }
+      ],
+      "checked": "2027-01-01"
+     }
+    ],
+    "viral": [
+     {
+      "name": "國家劇院與文化廣場 Plaza de la Cultura",
+      "lat": 9.93354,
+      "lon": -84.077
+     },
+     {
+      "name": "摩拉桑公園的音樂亭 Templo de la Música",
+      "lat": 9.93552,
+      "lon": -84.0755
+     }
+    ],
+    "foods": []
+   }
+  },
+  "sanjuan": {
+   "micro": {
+    "center": [
+     18.4655,
+     -66.1167
+    ],
+    "zoom": 12,
+    "zones": [
+     {
+      "name": "康達多海灘 Condado",
+      "tier": "safe",
+      "score": 92,
+      "grade": "A+",
+      "note": "飯店、餐廳與沙灘都在 Ashford 大道上，離舊城約 5 公里；海浪大，看旗號",
+      "hotels": "Condado Vanderbilt Hotel / AC Hotel San Juan Condado",
+      "coords": [
+       [
+        18.461,
+        -66.0825
+       ],
+       [
+        18.461,
+        -66.066
+       ],
+       [
+        18.4545,
+        -66.066
+       ],
+       [
+        18.4545,
+        -66.0825
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Lonely Planet: the best neighborhoods in San Juan",
+        "url": "https://www.lonelyplanet.com/articles/best-neighborhoods-in-san-juan"
+       },
+       {
+        "title": "Miss Tourist: where to stay in San Juan (October 2026)",
+        "url": "https://misstourist.com/where-to-stay-in-san-juan-puerto-rico-usa/"
+       },
+       {
+        "title": "PuertoRico.com: where to stay in San Juan",
+        "url": "https://www.puertorico.com/san-juan/where-to-stay"
+       }
+      ],
+      "checked": "2027-01-01"
+     },
+     {
+      "name": "維德島海灘 Isla Verde",
+      "tier": "safe",
+      "score": 90,
+      "grade": "A+",
+      "note": "寬闊沙灘旁的飯店帶，離機場約 5 到 10 分鐘，適合頭尾一晚",
+      "hotels": "Royal Sonesta San Juan / Fairmont El San Juan Hotel",
+      "coords": [
+       [
+        18.4475,
+        -66.0285
+       ],
+       [
+        18.4475,
+        -66.011
+       ],
+       [
+        18.4395,
+        -66.011
+       ],
+       [
+        18.4395,
+        -66.0285
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Lonely Planet: the best neighborhoods in San Juan",
+        "url": "https://www.lonelyplanet.com/articles/best-neighborhoods-in-san-juan"
+       },
+       {
+        "title": "Miss Tourist: where to stay in San Juan (October 2026)",
+        "url": "https://misstourist.com/where-to-stay-in-san-juan-puerto-rico-usa/"
+       },
+       {
+        "title": "PuertoRico.com: where to stay in San Juan",
+        "url": "https://www.puertorico.com/san-juan/where-to-stay"
+       }
+      ],
+      "checked": "2027-01-01"
+     },
+     {
+      "name": "桑圖爾塞夜市廣場 La Placita de Santurce at night",
+      "tier": "warn",
+      "score": 54,
+      "grade": "C",
+      "note": "2026 年 2 月有遊客在附近遭搶殺；十二月又有人走路離開時遭持槍搶劫",
+      "advice": "白天逛市場沒問題；夜裡在店門口叫車，不要走去停車",
+      "coords": [
+       [
+        18.4535,
+        -66.0775
+       ],
+       [
+        18.4535,
+        -66.065
+       ],
+       [
+        18.4445,
+        -66.065
+       ],
+       [
+        18.4445,
+        -66.0775
+       ]
+      ],
+      "sources": [
+       {
+        "title": "El Nuevo Día: a visitor is robbed in Santurce (December 27, 2026)",
+        "url": "https://www.elnuevodia.com/noticias/seguridad/notas/asaltan-a-una-turista-en-santurce/"
+       },
+       {
+        "title": "Primera Hora: visitor killed during a robbery in Santurce (February 3, 2026)",
+        "url": "https://www.primerahora.com/noticias/policia-tribunales/notas/identifican-turista-asesinado-durante-un-asalto-en-santurce/"
+       },
+       {
+        "title": "Primera Hora: more municipal police at La Placita (March 13, 2026)",
+        "url": "https://www.primerahora.com/noticias/policia-tribunales/notas/policia-municipal-de-san-juan-reforzara-vigilancia-tras-pelea-de-mujeres-en-la-placita-de-santurce/"
+       }
+      ],
+      "checked": "2027-01-01"
+     },
+     {
+      "name": "珍珠區 La Perla",
+      "tier": "danger",
+      "score": 34,
+      "grade": "D-",
+      "note": "城牆外的住宅區；2025 年 8 月遊客遭槍殺，2026 年 4 月又有三名遊客報案遭毆",
+      "advice": "晚上不要去。白天想看就跟社區導遊走，拍人先問",
+      "coords": [
+       [
+        18.4717,
+        -66.1185
+       ],
+       [
+        18.4717,
+        -66.1122
+       ],
+       [
+        18.4675,
+        -66.1122
+       ],
+       [
+        18.4675,
+        -66.1185
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Primera Hora: shooting in La Perla kills a visitor (August 10, 2025)",
+        "url": "https://www.primerahora.com/noticias/policia-tribunales/notas/balacera-deja-un-turista-muerto-y-dos-hermanos-heridos-en-negocio-de-la-perla/"
+       },
+       {
+        "title": "El Nuevo Día: three female tourists report assault at La Perla (April 5, 2026)",
+        "url": "https://www.elnuevodia.com/english/news/story/three-female-tourists-report-assault-at-la-perla-in-old-san-juan"
+       },
+       {
+        "title": "PuertoRico.com: La Perla, with the advice of Discover Puerto Rico (December 2026)",
+        "url": "https://www.puertorico.com/la-perla"
+       }
+      ],
+      "checked": "2027-01-01"
+     }
+    ],
+    "viral": [
+     {
+      "name": "莫羅堡前的大草坪 El Morro",
+      "lat": 18.4688,
+      "lon": -66.1213
+     },
+     {
+      "name": "聖胡安城門 Puerta de San Juan",
+      "lat": 18.46513,
+      "lon": -66.11953
+     }
+    ],
+    "foods": []
+   }
+  },
+  "santodomingo": {
+   "micro": {
+    "center": [
+     18.4735,
+     -69.884
+    ],
+    "zoom": 12,
+    "zones": [
+     {
+      "name": "殖民區 Zona Colonial",
+      "tier": "safe",
+      "score": 92,
+      "grade": "A+",
+      "note": "景點和餐廳走路就到，適合第一次來；夜裡走主要街道，手機收好",
+      "hotels": "Casas del XVI / El Beaterio Casa Museo",
+      "coords": [
+       [
+        18.4785,
+        -69.8905
+       ],
+       [
+        18.4785,
+        -69.8815
+       ],
+       [
+        18.469,
+        -69.8815
+       ],
+       [
+        18.469,
+        -69.8905
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Avygeo: where to stay in Santo Domingo, the 4 neighborhoods to know in 2027 (December 24, 2026)",
+        "url": "https://www.avygeo.com/en/guide/americas/dominican-republic/2260-santo-domingo/where-to-stay"
+       },
+       {
+        "title": "Dominican Republic Revealed: where to stay in Santo Domingo 2026 (May 2026)",
+        "url": "https://drrevealed.com/blog/travel-guides/where-to-stay-in-santo-domingo-2026-best-areas-hotels-guide"
+       },
+       {
+        "title": "GoTripzi: where to stay in Santo Domingo 2027",
+        "url": "https://www.gotripzi.com/destinations/santo-domingo-do/where-to-stay"
+       }
+      ],
+      "checked": "2027-01-01"
+     },
+     {
+      "name": "皮安蒂尼 Piantini",
+      "tier": "safe",
+      "score": 90,
+      "grade": "A+",
+      "note": "高樓、商場與好餐廳，路燈亮、巡邏多；到殖民區開車約 15 分鐘",
+      "hotels": "JW Marriott Hotel Santo Domingo / Aloft Santo Domingo Piantini",
+      "coords": [
+       [
+        18.4845,
+        -69.945
+       ],
+       [
+        18.4845,
+        -69.9325
+       ],
+       [
+        18.4665,
+        -69.9325
+       ],
+       [
+        18.4665,
+        -69.945
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Avygeo: where to stay in Santo Domingo, the 4 neighborhoods to know in 2027 (December 24, 2026)",
+        "url": "https://www.avygeo.com/en/guide/americas/dominican-republic/2260-santo-domingo/where-to-stay"
+       },
+       {
+        "title": "GoTripzi: where to stay in Santo Domingo 2027",
+        "url": "https://www.gotripzi.com/destinations/santo-domingo-do/where-to-stay"
+       },
+       {
+        "title": "Dominican Republic Revealed: where to stay in Santo Domingo 2026 (May 2026)",
+        "url": "https://drrevealed.com/blog/travel-guides/where-to-stay-in-santo-domingo-2026-best-areas-hotels-guide"
+       }
+      ],
+      "checked": "2027-01-01"
+     },
+     {
+      "name": "克里斯托雷伊區 Cristo Rey",
+      "tier": "warn",
+      "score": 48,
+      "grade": "C-",
+      "note": "日本外交部點名搶案多的區；2026 年 4 月警察與居民在這裡起衝突、有人開槍",
+      "advice": "就在動物園南邊。去動物園走 Arroyo Hondo 那側的路，別穿過這一區",
+      "coords": [
+       [
+        18.5065,
+        -69.932
+       ],
+       [
+        18.5065,
+        -69.915
+       ],
+       [
+        18.4935,
+        -69.915
+       ],
+       [
+        18.4935,
+        -69.932
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Ministry of Foreign Affairs of Japan: risk information for the Dominican Republic (December 25, 2026)",
+        "url": "https://www.anzen.mofa.go.jp/info/pchazardspecificinfo_2026T107.html"
+       },
+       {
+        "title": "La 91 FM: shots between police and a young man in Cristo Rey (April 22, 2026)",
+        "url": "https://la91fm.com/noticia/muere-vivi-en-tiroteo-con-policia-en-cristo-rey-dn"
+       },
+       {
+        "title": "CDN: police on the operation in Cristo Rey (April 22, 2026)",
+        "url": "https://cdn.com.do/nacionales/policia-aclara-operativo-en-cristo-rey-sin-muertos/"
+       }
+      ],
+      "checked": "2027-01-01"
+     },
+     {
+      "name": "瓜丘皮塔與瓜萊 Guachupita and Gualey",
+      "tier": "danger",
+      "score": 34,
+      "grade": "D-",
+      "note": "杜阿爾特橋北邊的河岸區。日本外交部點名常有持槍搶劫；2026 年 5 月又有人中槍",
+      "advice": "白天晚上都不要進去。過橋時留在大路上，導航抄近路也別跟",
+      "coords": [
+       [
+        18.512,
+        -69.892
+       ],
+       [
+        18.512,
+        -69.8765
+       ],
+       [
+        18.4905,
+        -69.8765
+       ],
+       [
+        18.4905,
+        -69.892
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Ministry of Foreign Affairs of Japan: risk information for the Dominican Republic (December 25, 2026)",
+        "url": "https://www.anzen.mofa.go.jp/info/pchazardspecificinfo_2026T107.html"
+       },
+       {
+        "title": "Diario Libre: police break up a gang after a robbery in Guachupita (May 27, 2026)",
+        "url": "https://www.diariolibre.com/actualidad/nacional/2026/05/27/policia-desmantela-banda-vinculada-a-asalto-en-guachupita/3548109"
+       }
+      ],
+      "checked": "2027-01-01"
+     }
+    ],
+    "viral": [
+     {
+      "name": "西班牙廣場看哥倫布宮 Plaza de España",
+      "lat": 18.47706,
+      "lon": -69.88324
+     },
+     {
+      "name": "海堤上的方尖碑 Obelisco",
+      "lat": 18.464595,
+      "lon": -69.893926
+     }
+    ],
+    "foods": []
+   }
   }
  }
 }

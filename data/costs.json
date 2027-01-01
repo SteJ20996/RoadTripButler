@@ -738,6 +738,10 @@
     "Hawaii": {
      "petrol": 1.457,
      "diesel": 1.893
+    },
+    "Puerto Rico": {
+     "petrol": 0.877,
+     "diesel": 1.077
     }
    }
   },
@@ -1003,6 +1007,123 @@
    "title": "Voice of Nigeria: Zimbabwe cuts petrol, diesel prices (quoting ZERA)",
    "url": "https://von.gov.ng/zimbabwe-cuts-petrol-diesel-prices/",
    "unsure": "Petrol is the E20 ethanol blend (the only regular petrol); ZERA's own notice not opened (Herald refused automated access, figures match its search snippet)."
+  },
+  "AM": {
+   "cur": "AMD",
+   "petrol": 610,
+   "diesel": 710,
+   "asOf": "2026-12-28",
+   "raw": "Armenia, 28-Dec-2026: gasoline AMD 610 per liter, diesel AMD 710 per liter",
+   "title": "GlobalPetrolPrices: Armenia, gasoline prices, 28 Dec 2026",
+   "url": "https://www.globalpetrolprices.com/Armenia/gasoline_prices/",
+   "unsure": "Diesel from https://www.globalpetrolprices.com/Armenia/diesel_prices/ . tolls.eu on 31 Dec 2026 also gives 610 for gasoline."
+  },
+  "AZ": {
+   "cur": "AZN",
+   "petrol": 1.6,
+   "diesel": 1.1,
+   "asOf": "2027-01-01",
+   "raw": "AI-92 1.15 AZN, AI-95 1.60 AZN, AI-98 2.30 AZN, diesel 1.10 AZN, LPG 0.70 AZN per liter, updated 01.01.2027",
+   "title": "Karavan: fuel prices in Azerbaijan, updated 1 Jan 2027",
+   "url": "https://karavan.az/blog-eng/how-much-does-fuel-cost-in-azerbaijan-baku-in-2026/",
+   "unsure": "State-set prices for AI-92 and diesel, unchanged since 1 Jan 2026. AI-92 at 1.15 is what many cars use; AI-95 is given here."
+  },
+  "CR": {
+   "cur": "CRC",
+   "petrol": 777,
+   "diesel": 798,
+   "asOf": "2026-12-09",
+   "raw": "Aresep, approved 2026-12-03: súper CRC 777, regular CRC 704, diesel CRC 798 per liter.",
+   "title": "La Nación: Aresep aprueba rebaja",
+   "url": "https://www.nacion.com/el-pais/aresep-aprueba-rebaja-de-hasta-103-por-litro-en/FSAUNYAYMRCLNNQZWF4JLLHQ7A/story/",
+   "unsure": "A new price for January (proposal súper 697, regular 707, diesel 705) was not approved yet when this was written."
+  },
+  "DO": {
+   "cur": "DOP",
+   "petrol": 83.88,
+   "diesel": 71.54,
+   "asOf": "2026-12-26",
+   "raw": "Official prices for 2026-12-26 to 2027-01-01 per gallon: premium gasoline DOP 362.10, regular gasoline 317.50, regular diesel 270.80, optimal diesel 322.10. Divided by 3.785: premium 95.66, regular 83.88, regular diesel 71.54, optimal diesel 85.09 per liter.",
+   "title": "CDN: government freezes fuel prices",
+   "url": "https://cdn.com.do/nacionales/gobierno-destina-rd291-millones-a-congelar-combustibles/"
+  },
+  "GE": {
+   "cur": "GEL",
+   "petrol": 4.06,
+   "diesel": 4.64,
+   "asOf": "2026-12-28",
+   "raw": "Georgia, 28-Dec-2026: octane-95 gasoline GEL 4.06 per liter, diesel GEL 4.64 per liter",
+   "title": "GlobalPetrolPrices: Georgia, gasoline prices, 28 Dec 2026",
+   "url": "https://www.globalpetrolprices.com/Georgia/gasoline_prices/",
+   "unsure": "Diesel from https://www.globalpetrolprices.com/Georgia/diesel_prices/ . worldauto.ge on 1 Jan 2027: Premium 95 4.07, Regular 92 3.85, diesel 4.67, Super 98 4.49."
+  },
+  "GH": {
+   "cur": "GHS",
+   "petrol": 12.77,
+   "diesel": 16.77,
+   "asOf": "2026-12-31",
+   "raw": "Market scan by YEN at the end of December 2026: petrol about GHS 12.77, diesel GHS 16.77 per liter. Minimum prices of the regulator NPA from 2027-01-01 to 01-15: petrol 12.24, diesel 15.14.",
+   "title": "YEN.com.gh: fuel prices January 2027",
+   "url": "https://yen.com.gh/business-economy/318179-npa-cuts-diesel-price-floor-by-83-pesewas-petrol-drops-20-pesewas-january-1-15/",
+   "unsure": "GlobalPetrolPrices shows GHS 19.19 for gasoline and 17.13 for diesel on 2026-12-28. The gasoline figure may be for a higher octane. The NPA floors fit the press figure."
+  },
+  "KG": {
+   "cur": "KGS",
+   "petrol": 114.43,
+   "diesel": 100.65,
+   "asOf": "2026-12-28",
+   "raw": "Kyrgyzstan, 28-Dec-2026: octane-95 gasoline KGS 114.43 per liter, diesel KGS 100.65 per liter",
+   "title": "GlobalPetrolPrices: Kyrgyzstan, gasoline prices, 28 Dec 2026",
+   "url": "https://www.globalpetrolprices.com/Kyrgyzstan/gasoline_prices/",
+   "unsure": "Statistics committee quoted by Akchabar at the end of December 2026: AI-92 89.11, AI-95 113.66, diesel 100.66. Many rental cars run on AI-92, which costs about a fifth less. Germany (22 Dec 2026): AI-95 and partly diesel are short, partly rationed."
+  },
+  "MN": {
+   "cur": "MNT",
+   "petrol": 5540,
+   "diesel": 5263,
+   "asOf": "2026-12-28",
+   "raw": "Mongolia, 28-Dec-2026: octane-95 gasoline MNT 5,540 per liter, diesel MNT 5,263 per liter",
+   "title": "GlobalPetrolPrices: Mongolia, gasoline prices, 28 Dec 2026",
+   "url": "https://www.globalpetrolprices.com/Mongolia/gasoline_prices/",
+   "unsure": "AI-92, which most people buy, is much cheaper: MNT 2,850 in Ulaanbaatar from 7 December 2026, Euro-5 92 octane 3,950 (Montsame, https://montsame.mn/mn/article/ai-92-shatakhuuny-une-litr-tutamdaa-600-tugruguur-buurlaa). Diesel fell by MNT 400 on 15 December. The countryside costs more. 97 percent of fuel is imported and prices moved every month in 2026."
+  },
+  "PA": {
+   "cur": "USD",
+   "petrol": 1.123,
+   "diesel": 1.086,
+   "asOf": "2026-12-25",
+   "raw": "Maximum prices for Panama City and Colón from 2026-12-25 to 2027-01-08: 95 octane B/.1.123, 91 octane B/.1.009, low-sulfur diesel B/.1.086 per liter.",
+   "title": "La Estrella de Panamá: fuel prices from 25 December",
+   "url": "https://www.laestrella.com.pa/panama/nacional/combustibles-bajan-de-precio-en-panama-asi-quedaran-la-gasolina-y-el-diesel-desde-el-25-de-diciembre-CO28155623",
+   "unsure": "Prices are higher in some provinces, for example 1.173 for 95 octane in Changuinola."
+  },
+  "RW": {
+   "cur": "RWF",
+   "petrol": 2938,
+   "diesel": 2927,
+   "asOf": "2026-12-28",
+   "raw": "RURA maximum pump price since 2026-06-06: petrol RWF 2,938, diesel RWF 2,927 per liter. GlobalPetrolPrices still shows RWF 2,938 for 95 octane on 2026-12-28.",
+   "title": "GlobalPetrolPrices: Rwanda (source RURA)",
+   "url": "https://www.globalpetrolprices.com/Rwanda/gasoline_prices/"
+  },
+  "TN": {
+   "cur": "TND",
+   "petrol": 2.525,
+   "diesel": 2.205,
+   "asOf": "2026-12-28",
+   "raw": "Essence sans plomb 2.525 DT, gasoil sans soufre 2.205 DT, gasoil ordinaire 1.985 DT, unchanged since 2022-11-24. GlobalPetrolPrices 2026-12-28: 2.53 and 2.21.",
+   "title": "GlobalPetrolPrices: Tunisia",
+   "url": "https://www.globalpetrolprices.com/Tunisia/gasoline_prices/"
+  },
+  "UZ": {
+   "cur": "UZS",
+   "petrol": 18802,
+   "diesel": 17279,
+   "asOf": "2026-12-28",
+   "raw": "Uzbekistan, 28-Dec-2026: octane-95 gasoline 18,802.4 UZS per liter, diesel 17,279.2 UZS per liter",
+   "title": "GlobalPetrolPrices: Uzbekistan, gasoline prices, 28 Dec 2026",
+   "url": "https://www.globalpetrolprices.com/Uzbekistan/gasoline_prices/",
+   "unsure": "Tashkent pumps on 14 Dec 2026 (Kursiv, quoted by open.kg): local AI-92 12,900, imported AI-92 16,500, AI-95 17,200, diesel 17,150. Local AI-92 is scarce at times and many local cars run on CNG."
   }
  },
  "tolls": {
@@ -1639,6 +1760,85 @@
    "unsure": "Flat ZINARA toll per plaza for light vehicles (US$3, US$4 on premium roads), not distance-based",
    "title": "Pindula: ZINARA toll fee increase effective 5 January 2024",
    "url": "https://pindula.co.zw/2024/01/04/zinara-has-announced-an-increase-in-toll-fees-effective-5-january-2024"
+  },
+  "AZ": {
+   "cur": "AZN",
+   "perKm": 0.09,
+   "share": 0.1,
+   "basis": "share 0.1 is an estimate, not from a source: only two roads are tolled, M-1 Baku-Guba-northern border (129 km tolled, AZN 12 = 0.093 per km) and Ahmadbayli-Fuzuli-Shusha (81.3 km, AZN 6.99 = 0.086 per km). Average 0.09. The usual trip Baku-Shamakhi-Sheki and Baku-Ganja-Red Bridge has no toll.",
+   "title": "Trend: toll on the Baku-Guba-Russian border road",
+   "url": "https://www.trend.az/azerbaijan/business/3813186.html",
+   "year": 2026,
+   "unsure": "The M-1 tariff dates from 2023 and is still shown in 2026 by TollGuru. Baku-Guba alone is about AZN 10; the Shusha road AZN 6.99 since 2 June 2026."
+  },
+  "CR": {
+   "cur": "CRC",
+   "perKm": 30,
+   "share": 0.05,
+   "basis": "Own calculation: Route 27 San José to Caldera CRC 2,310 for 76.8 km. Share is an own estimate, since only Route 27 and one booth each on Routes 32 and 2 charge.",
+   "title": "Delfino: Route 27 tolls from 2027-01-01",
+   "url": "https://delfino.cr/2026/12/peajes-de-la-ruta-27-tendran-ajuste-tarifario-a-partir-del-1-de-enero-de-2027",
+   "year": 2027
+  },
+  "DO": {
+   "cur": "DOP",
+   "perKm": 2,
+   "share": 0.3,
+   "basis": "Own estimate: Santo Domingo to Santiago DOP 100 for 155 km, Santo Domingo to Samaná DOP 900 to the last booth at km 225. That is 0.6 and 4 per km, so about 2 on average. Share is an own estimate too.",
+   "title": "Revista Mercado: toll prices, 2026-12-23",
+   "url": "https://revistamercado.do/money-invest/daily-news/peajes-gratis-24-y-31-de-diciembre-rd-horario-cuanto-ahorras/",
+   "year": 2026,
+   "unsure": "The road to Samaná costs about twice this figure, Santiago much less."
+  },
+  "KG": {
+   "cur": "KGS",
+   "perKm": 0.1,
+   "share": 1,
+   "basis": "Flat tunnel fees, turned into an average per km: Too-Ashuu KGS 50 on the 650 km Bishkek-Osh = 0.08 per km, Kok-Art KGS 100 on the north-south road. Share 1 with 0.1 per km is an estimate for whole drives, not from a source; foreign plates pay KGS 200 per tunnel.",
+   "title": "Economist.kg: tolls for the tunnels",
+   "url": "https://economist.kg/transport/2026/03/10/utvierzhdieny-tarify-za-proiezd-chieriez-tonnieli-skolko-budut-platit-voditieli-na-trassakh-bishkiek-osh-i-sievier-iugh/",
+   "year": 2026,
+   "unsure": "Trips around Issyk-Kul and Naryn pay nothing. The Uzgen bypass toll was not read."
+  },
+  "MN": {
+   "cur": "MNT",
+   "perKm": 23,
+   "share": 0.6,
+   "basis": "MNT 5,000 per booth for a car, one booth about every 220 km (33 booths, seen in a search excerpt) = 23 per km. Share 0.6 is an estimate: paved national roads are tolled, dirt tracks and city streets are not.",
+   "title": "MongolBeat: road tolls rise up to fivefold",
+   "url": "https://mongolbeat.com/en/daily/mongolia-daily-fuel-cap-may-rise-search-continues-for-missing-child-road-repairs-planned/",
+   "year": 2026,
+   "unsure": "Distance between booths is an average from a search excerpt, not from an official list."
+  },
+  "PA": {
+   "cur": "USD",
+   "perKm": 0.14,
+   "share": 0.03,
+   "basis": "Own calculation: Corredor Sur, main points Atlapa $1.40 and Ciudad Radial $1.25, together $2.65 for about 19 km. Share is an own estimate, since only the corridors around Panama City and the road to Colón charge. The Pan-American Highway in the interior is free.",
+   "title": "TollGuru: Panama toll roads 2026",
+   "url": "https://tollguru.com/panama-toll",
+   "year": 2026,
+   "unsure": "Length of Corredor Sur from Wikipedia (https://es.wikipedia.org/wiki/Corredor_Sur). Prices not confirmed on an official table, since the ENA tariff page was not reachable."
+  },
+  "TN": {
+   "cur": "TND",
+   "perKm": 0.027,
+   "share": 0.2,
+   "basis": "Own calculation: Tunis to Sousse TND 3.900 for 145 km. Msaken to Gabès Nord TND 6.800 gives about the same. Share is an own estimate.",
+   "title": "Rencaro: carburant et péages (tariffs of Tunisie Autoroutes checked 2026-09-23)",
+   "url": "https://rencaro.com/fr/guide-tunisie/carburant-et-peages",
+   "year": 2026,
+   "unsure": "Prices read on a rental portal, not on the operator's own site, which was down."
+  },
+  "UZ": {
+   "cur": "UZS",
+   "perKm": 503,
+   "share": 0.02,
+   "basis": "Only one toll road: Urgench-Khiva, 35 km, UZS 17,600 for cars = 503 per km (4% of the base unit of UZS 440,000). Share 0.02 is an estimate, not from a source: no other road in the country is tolled, so most trips pay nothing.",
+   "title": "Spot.uz: toll on the new Urgench-Khiva road",
+   "url": "https://spot.uz/ru/2026/10/03/khorezm-toll-road",
+   "year": 2026,
+   "unsure": "The operator may charge less than this ceiling. Further toll roads (Tashkent-Andijan) are planned, not built."
   }
  },
  "areas": {
@@ -1704,7 +1904,8 @@
   "CA-AB": "AB",
   "CA-BC": "BC",
   "CA-YT": "YT",
-  "CA-NT": "NT"
+  "CA-NT": "NT",
+  "PR": "Puerto Rico"
  },
  "crossings": [
   {

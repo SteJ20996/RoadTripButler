@@ -55,8 +55,8 @@ const FRESH = { tripDays: 0, reverse: false, timed: false, planned: false, via: 
 // The part of the world the clock is set to, only to decide what the map and the lists open on.
 function homeGroup() {
   const zone = Intl.DateTimeFormat().resolvedOptions().timeZone || '';
-  if (/^(Europe|Atlantic\/(Reykjavik|Canary|Madeira|Azores|Faroe))/.test(zone)) return 'EU';
-  if (/^Asia\/(Shanghai|Chongqing|Urumqi|Hong_Kong|Macau|Taipei|Tokyo|Seoul|Pyongyang)/.test(zone)) return 'EA';
+  if (/^(Europe|Atlantic\/(Reykjavik|Canary|Madeira|Azores|Faroe)|Asia\/(Tbilisi|Yerevan|Baku))/.test(zone)) return 'EU';
+  if (/^Asia\/(Shanghai|Chongqing|Urumqi|Hong_Kong|Macau|Taipei|Tokyo|Seoul|Pyongyang|Ulaanbaatar|Hovd|Almaty|Qyzylorda|Qostanay|Aqtobe|Aqtau|Atyrau|Oral|Tashkent|Samarkand|Bishkek|Dushanbe|Ashgabat)/.test(zone)) return 'EA';
   if (/^(Australia|Pacific\/(Auckland|Chatham))/.test(zone)) return 'OC';
   if (/^(Africa|Asia\/(Dubai|Riyadh|Qatar|Istanbul|Jerusalem|Amman|Beirut|Kuwait|Baghdad|Tehran))/.test(zone)) return 'MEA';
   if (/^(Asia|Indian)/.test(zone)) return 'SEA';
@@ -1510,7 +1510,7 @@ function renderOrigin() {
   const sections = {};
   Object.keys(inGroup).forEach(s => {
     const iso = listLand(core.countryOf(inGroup[s][0]));
-    (sections[iso !== 'CN' && group !== 'NA' && !inGroup[s][0].area ? '' : iso === 'US' ? t('area' + STATES[s].area) : countryName(iso)] ||= []).push(s);
+    (sections[iso !== 'CN' && group !== 'NA' && !inGroup[s][0].area ? ['KZ', 'KG', 'UZ', 'MN'].includes(iso) ? t('areaC') : '' : iso === 'US' ? t('area' + STATES[s].area) : countryName(iso)] ||= []).push(s);
   });
   const rank = title => ['areaW', 'areaM', 'areaS', 'areaN'].findIndex(k => t(k) === title) + 1 || (title ? 9 : 0);
   // Regions keep the order of the file, which goes across the country; the country with the most places comes first.

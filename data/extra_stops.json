@@ -1,6 +1,6 @@
 {
- "note": "Stops asked for one at a time after the four batches: Long Island, New York; and the Alaska Highway, the Yukon, the Lynn Canal, El Paso, Ciudad Juárez and Thunder Bay, for the year-long loop of North America; five stops on the G318, for the road from Chengdu to Lhasa; four sights people looked for in vain: Stonehenge, Ephesus, Pamukkale and Boracay. The pins of those four stand where the car or the boat stops, from Wikivoyage and English Heritage; and sixteen large cities, from Frankfurt to São Paulo, whose pins stand in the old or central quarter; sixteen more, from San Antonio to Surabaya, sixteen more, from Raleigh to Bandung, sixteen more, from Buffalo to Nha Trang, and sixteen more, from Jacksonville to Haiphong, are placed the same way. Positions come from Wikidata (CC0); the safety score is worked out in tools/add_stops.mjs. See README.",
- "checked": "2026-12-31",
+ "note": "Stops asked for one at a time after the four batches: Long Island, New York; and the Alaska Highway, the Yukon, the Lynn Canal, El Paso, Ciudad Juárez and Thunder Bay, for the year-long loop of North America; five stops on the G318, for the road from Chengdu to Lhasa; four sights people looked for in vain: Stonehenge, Ephesus, Pamukkale and Boracay. The pins of those four stand where the car or the boat stops, from Wikivoyage and English Heritage; and sixteen large cities, from Frankfurt to São Paulo, whose pins stand in the old or central quarter; sixteen more, from San Antonio to Surabaya, sixteen more, from Raleigh to Bandung, sixteen more, from Buffalo to Nha Trang, sixteen more, from Jacksonville to Haiphong, and sixteen more, from Tbilisi to Santo Domingo, are placed the same way. Positions come from Wikidata (CC0); the safety score is worked out in tools/add_stops.mjs. See README.",
+ "checked": "2027-01-01",
  "overviews": {
   "all50": [],
   "all_na": [
@@ -10,9 +10,16 @@
   ],
   "alaska": [],
   "ea_all": [],
-  "eu_all": [],
+  "eu_all": [
+   "EU-GE",
+   "EU-AM",
+   "EU-AZ"
+  ],
   "mea_all": [
-   "MEA-QA"
+   "MEA-QA",
+   "MEA-TN",
+   "MEA-RW",
+   "MEA-GH"
   ],
   "sea_all": [],
   "sas_all": [],
@@ -86,7 +93,22 @@
   "bursa",
   "kolkata",
   "ahmedabad",
-  "haiphong"
+  "haiphong",
+  "tbilisi",
+  "yerevan",
+  "baku",
+  "tashkent",
+  "samarkand",
+  "bukhara",
+  "almaty",
+  "bishkek",
+  "ulaanbaatar",
+  "tunis",
+  "kigali",
+  "accra",
+  "panamacity",
+  "sanjosecr",
+  "santodomingo"
  ],
  "stops": {
   "huntington": {
@@ -6061,6 +6083,876 @@
     {
      "title": "Việt Map Travel: Du lịch Đồ Sơn",
      "url": "https://vietmaptravel.vn/du-lich-do-son.html"
+    }
+   ]
+  },
+  "tbilisi": {
+   "name": "提比里斯 Tbilisi",
+   "state": "EU-GE",
+   "type": "city",
+   "lat": 41.6934,
+   "lon": 44.8015,
+   "summary": "河谷裡的喬治亞首都：冒硫磺熱氣的磚圓頂澡堂、雕花木陽台老街、山脊上的納里卡拉城堡，再搭纜索鐵路上姆塔茨明達山看夜景",
+   "hours": "國家博物館週二到週日 10:00 到 18:00，最後入場 17:30；週一與國定假日休",
+   "cutoff": "靠右開車。老城窄又陡，車停好改走路或搭地鐵。國會前常有集會，尤其週六晚上，別把車開進魯斯塔維利大道；市府接著要整修共和廣場",
+   "reserve": "澡堂包廂傍晚與週末要先訂，其他免預約",
+   "resUrl": "https://georgia.travel/cities-towns/tbilisi",
+   "truth": {
+    "badge": "城堡牆內不開放",
+    "fact": "納里卡拉城堡從 2024 年起整修，城牆裡面進不去，到 2026 年 12 月仍沒有重開日期；纜車、山脊步道與喬治亞之母像照常開放"
+   },
+   "i18n": {
+    "ko": "트빌리시",
+    "ja": "トビリシ",
+    "fr": "Tbilissi",
+    "es": "Tiflis"
+   },
+   "sources": [
+    {
+     "title": "Georgian National Museum: opening hours (in Georgian)",
+     "url": "https://museum.ge/index.php?m=318"
+    },
+    {
+     "title": "My Tbilisi: Narikala Fortress, is it open? (September 2026)",
+     "url": "https://mytbilisi.ge/places/narikala"
+    },
+    {
+     "title": "Madloba: Narikala Fortress, restoration in progress (December 2026)",
+     "url": "https://madloba.info/en/tbilisi/castles/narikala-fortress/"
+    },
+    {
+     "title": "GOV.UK: Georgia travel advice, safety and security",
+     "url": "https://www.gov.uk/foreign-travel-advice/georgia/safety-and-security"
+    },
+    {
+     "title": "au.ge: Rustaveli Avenue reopens after full rehabilitation (December 2026)",
+     "url": "https://au.ge/en/articles/society-culture/rustaveli-avenue-reopens-after-rehabilitation/"
+    },
+    {
+     "title": "Madloba: Tbilisi sulfur baths",
+     "url": "https://madloba.info/en/faq/nightlife-and-baths/tbilisi-sulfur-baths/"
+    },
+    {
+     "title": "Wikivoyage: Tbilisi",
+     "url": "https://en.wikivoyage.org/wiki/Tbilisi"
+    }
+   ],
+   "advisory": {
+    "level": "parts",
+    "text": "英國外交部勸阻前往南奧塞提亞、阿布哈茲與兩地邊界線旁，提比里斯不在內",
+    "url": "https://www.gov.uk/foreign-travel-advice/georgia",
+    "updated": "2026-12-21",
+    "far": true
+   }
+  },
+  "yerevan": {
+   "name": "葉里溫 Yerevan",
+   "state": "EU-AM",
+   "type": "city",
+   "lat": 40.1776,
+   "lon": 44.5126,
+   "summary": "粉紅色火山石蓋成的亞美尼亞首都：音樂噴泉廣場、572 級瀑布階梯、彩繪手抄本寶庫，天氣好時街尾就是亞拉拉特雪山，一小時內到神殿與修道院",
+   "hours": "歷史博物館週二到週六 11:00 到 18:00，週日到 17:00，週一休；瀑布階梯的電扶梯每天 8:00 到 20:00",
+   "cutoff": "靠右開車，要帶國際駕照。土耳其與亞塞拜然邊界都不開放，開車從喬治亞進來。11 月 15 日到 3 月 31 日小客車必須裝冬季胎",
+   "reserve": "白蘭地酒廠導覽要先訂，其他免預約",
+   "resUrl": "https://visityerevan.am/",
+   "truth": {
+    "badge": "晚上停車免費",
+    "fact": "埃奇米亞津主教座堂從四世紀初就在這裡，是世上最早的基督教大教堂之一；關閉整修六年後，2024 年 9 月重新開放"
+   },
+   "i18n": {
+    "ko": "예레반",
+    "ja": "エレバン",
+    "fr": "Erevan",
+    "es": "Ereván"
+   },
+   "sources": [
+    {
+     "title": "History Museum of Armenia: hours and admission",
+     "url": "https://historymuseum.am/en/hours-and-admission/"
+    },
+    {
+     "title": "Cafesjian Center for the Arts: visit",
+     "url": "https://cmf.am/en/visit-cca"
+    },
+    {
+     "title": "Hartak, state services gateway: how to drive in Armenia",
+     "url": "https://english.hartak.am/guides/traffic"
+    },
+    {
+     "title": "GOV.UK: Armenia travel advice",
+     "url": "https://www.gov.uk/foreign-travel-advice/armenia"
+    },
+    {
+     "title": "Absolute Armenia: things to do in Yerevan (December 2026)",
+     "url": "https://absolutearmenia.com/things-to-do-in-yerevan/"
+    },
+    {
+     "title": "JAMnews: Etchmiadzin Cathedral reopens after six-year restoration",
+     "url": "https://jam-news.net/etchmiadzin-cathedral-reopens-in-armenia"
+    },
+    {
+     "title": "Wikivoyage: Yerevan",
+     "url": "https://en.wikivoyage.org/wiki/Yerevan"
+    }
+   ],
+   "advisory": {
+    "level": "parts",
+    "text": "英國外交部勸阻前往東部與亞塞拜然邊界 5 公里內，葉里溫不在內",
+    "url": "https://www.gov.uk/foreign-travel-advice/armenia",
+    "updated": "2026-03-01",
+    "far": true
+   }
+  },
+  "baku": {
+   "name": "巴庫 Baku",
+   "state": "EU-AZ",
+   "type": "city",
+   "lat": 40.3667,
+   "lon": 49.8352,
+   "summary": "裏海邊的風之城：十二世紀城牆圍住的老城、三座火焰造型高塔、札哈設計的白色曲面建築，城外還有岩畫、泥火山與燒了不知多久的火焰山坡",
+   "hours": "少女塔與希爾凡沙宮每天 10:00 到 19:00；地毯博物館與阿利耶夫中心週一休",
+   "cutoff": "靠右開車，右駕車不准上路，要帶國際駕照。自己的車只能海運到巴庫再清關，多數人飛來租車。軍事設施不能拍，烈士巷要肅靜",
+   "reserve": "一般景點現場買票",
+   "resUrl": "https://azerbaijan.travel/trip-to-baku",
+   "truth": {
+    "badge": "陸路不能入境",
+    "fact": "外國旅客不能開車或搭船進亞塞拜然，只能搭飛機入境；這項規定延到 2027 年 7 月。出境就可以走陸路，只有通往亞美尼亞的邊界不開"
+   },
+   "i18n": {
+    "ko": "바쿠",
+    "ja": "バクー",
+    "fr": "Bakou",
+    "es": "Bakú"
+   },
+   "sources": [
+    {
+     "title": "Icherisheher Reserve: museums and opening hours",
+     "url": "https://icherisheher.gov.az/en/activity/historical-reference"
+    },
+    {
+     "title": "GOV.UK: Azerbaijan travel advice, entry requirements",
+     "url": "https://www.gov.uk/foreign-travel-advice/azerbaijan/entry-requirements"
+    },
+    {
+     "title": "Kommersant: Azerbaijan extends the special quarantine regime to July 2027 (in Russian)",
+     "url": "https://www.kommersant.ru/doc/9226316"
+    },
+    {
+     "title": "GOV.UK: Azerbaijan travel advice, safety and security",
+     "url": "https://www.gov.uk/foreign-travel-advice/azerbaijan/safety-and-security"
+    },
+    {
+     "title": "Azercell: AzParking service, zones and rates",
+     "url": "https://www.azercell.com/en/personal/digital-solutions/azparking"
+    },
+    {
+     "title": "Azerbaijan Travel (tourist board): Explore Baku's Old City",
+     "url": "https://azerbaijan.travel/explore-bakus-old-city"
+    },
+    {
+     "title": "Wikivoyage: Baku",
+     "url": "https://en.wikivoyage.org/wiki/Baku"
+    }
+   ],
+   "advisory": {
+    "level": "parts",
+    "text": "英國外交部勸阻前往亞美尼亞邊界 5 公里內與西南部衝突地區，並提醒可能有恐怖攻擊；巴庫不在內",
+    "url": "https://www.gov.uk/foreign-travel-advice/azerbaijan",
+    "updated": "2026-12-22",
+    "far": true
+   }
+  },
+  "tashkent": {
+   "name": "塔什干 Tashkent",
+   "state": "EA-UZ",
+   "type": "city",
+   "lat": 41.3111,
+   "lon": 69.2797,
+   "summary": "1966 年地震後重建的首都：藍色大圓頂的喬爾蘇市集、哈茲拉提伊瑪目廣場、2026 年開幕的伊斯蘭文明中心，還有大理石與陶瓷裝飾的地鐵站",
+   "hours": "國立歷史博物館週二到週日 10:00 到 18:00；伊斯蘭文明中心每天 9:00 到 22:00",
+   "cutoff": "靠右行駛。市內景點搭地鐵或叫車比開車省事，車停旅館就好。2026 年 12 月部分加油站一度缺 AI-92 汽油，離城前先把油箱加滿",
+   "reserve": "伊斯蘭文明中心先訂時段；睡帳篷或睡車上的旅客，三個工作天內要到旅客中心或附近旅館登記",
+   "resUrl": "https://iccu.uz/en",
+   "truth": {
+    "badge": "古蘭經移到新館",
+    "fact": "7 世紀的鄂圖曼古蘭經 2026 年搬進伊斯蘭文明中心，哈茲拉提伊瑪目廣場的小博物館現在只展複本。國立藝術博物館暫停開放，重開日期沒查到"
+   },
+   "i18n": {
+    "ko": "타슈켄트",
+    "ja": "タシュケント",
+    "fr": "Tachkent",
+    "es": "Taskent"
+   },
+   "sources": [
+    {
+     "title": "Oxus Road: Tashkent city guide (December 6, 2026)",
+     "url": "https://oxusroad.com/en/destinations/tashkent/"
+    },
+    {
+     "title": "Islamic Civilization Center in Uzbekistan: official site",
+     "url": "https://iccu.uz/en"
+    },
+    {
+     "title": "Afisha.uz: organized street parking in Tashkent (June 17, 2026)",
+     "url": "https://www.afisha.uz/ru/gorod/2026/06/17/organized-parking"
+    },
+    {
+     "title": "UzDaily: new rules for registering foreigners (December 3, 2026)",
+     "url": "https://www.uzdaily.uz/en/uzbekistan-approves-new-rules-for-registering-foreigners/"
+    },
+    {
+     "title": "UzDaily: AI-92 deliveries restored to several Tashkent stations (December 18, 2026)",
+     "url": "https://www.uzdaily.uz/ru/v-tashkente-vosstanovili-postavki-ai-92-na-neskolko-azs/"
+    },
+    {
+     "title": "Wikivoyage: Tashkent",
+     "url": "https://en.wikivoyage.org/wiki/Tashkent"
+    },
+    {
+     "title": "GOV.UK: Uzbekistan travel advice",
+     "url": "https://www.gov.uk/foreign-travel-advice/uzbekistan"
+    }
+   ]
+  },
+  "samarkand": {
+   "name": "撒馬爾罕 Samarkand",
+   "state": "EA-UZ",
+   "type": "city",
+   "lat": 39.6547,
+   "lon": 66.9758,
+   "summary": "帖木兒的都城：三座彩磚經學院圍成的雷吉斯坦廣場、肋紋藍圓頂下的帖木兒陵、沿山坡排開的夏伊辛達陵墓巷，市集裡堆滿厚圓饢",
+   "hours": "雷吉斯坦廣場 2 月 20 日到 11 月 20 日 7:00 到 24:00，冬季 8:00 到 20:00",
+   "cutoff": "靠右行駛。雷吉斯坦到夏伊辛達的老城大街不開放車輛，車留在旅館再走路。南下沙赫里薩布茲的山口冬天會因雪封閉，前一晚先問路況",
+   "reserve": "不用預約；雷吉斯坦現場與網路同價，夏伊辛達只收現金",
+   "resUrl": "https://tickets.registon.uz/",
+   "truth": {
+    "badge": "出場要重買票",
+    "fact": "雷吉斯坦的門票只能進場一次，出了閘門想回來看夜景得再買一張。燈光投影秀從 2025 年 11 月起停演，重開日期沒有公布"
+   },
+   "i18n": {
+    "ko": "사마르칸트",
+    "ja": "サマルカンド",
+    "fr": "Samarcande",
+    "es": "Samarcanda"
+   },
+   "sources": [
+    {
+     "title": "Oxus Road: Samarkand city guide (December 6, 2026)",
+     "url": "https://oxusroad.com/en/destinations/samarkand/"
+    },
+    {
+     "title": "Registon.uz: official site of the Registan (ticket days and prices, October 2, 2025)",
+     "url": "https://registon.uz/ru/media-center/mass-media/item/252-kakoj-den-registan-besplatnyj"
+    },
+    {
+     "title": "Wikivoyage: Samarkand",
+     "url": "https://en.wikivoyage.org/wiki/Samarkand"
+    },
+    {
+     "title": "Kursiv Media Uzbekistan: streets without cars (November 21, 2025)",
+     "url": "https://uz.kursiv.media/2025-11-21/peshehodam-zelenyj-svei-uliczy-bez-mashin-otkryvayut-v-uzbekistane/"
+    },
+    {
+     "title": "App Savvy Traveller: Where to Stay in Samarkand (December 27, 2026)",
+     "url": "https://appsavvytraveller.com/where-to-stay-in-samarkand/"
+    },
+    {
+     "title": "GOV.UK: Uzbekistan travel advice",
+     "url": "https://www.gov.uk/foreign-travel-advice/uzbekistan"
+    }
+   ]
+  },
+  "bukhara": {
+   "name": "布哈拉 Bukhara",
+   "state": "EA-UZ",
+   "type": "city",
+   "lat": 39.7757,
+   "lon": 64.415,
+   "summary": "走路就能逛完的絲路老城：45.6 公尺高的卡揚宣禮塔、埃米爾住過的亞克城堡、老桑樹圍著的水池，還有三座賣銀飾與絲綢的圓頂市場",
+   "hours": "博物館每天 9:00 到 18:00，週二、三、日提早到 17:00 關，旺季延長",
+   "cutoff": "靠右行駛。老城巷子窄，車常常開不到旅館門口，訂房時先問可以停在哪裡、行李要拖多遠。夏天中午很熱，2026 年 7 月到過攝氏 46.9 度，戶外景點排在早晚",
+   "reserve": "Doston House 的家庭晚餐要先訂；清真寺、王陵門口只收索姆現金；睡車上的旅客三個工作天內要登記",
+   "resUrl": "https://oxusroad.com/en/destinations/bukhara/",
+   "truth": {
+    "badge": "沒有聯票",
+    "fact": "每個博物館在自己門口賣票，沒有一張票走遍全城；想拍館內展品，每館再加 30,000 索姆（2026 年 11 月）。卡揚宣禮塔不開放登塔"
+   },
+   "i18n": {
+    "ko": "부하라",
+    "ja": "ブハラ",
+    "fr": "Boukhara",
+    "es": "Bujará"
+   },
+   "sources": [
+    {
+     "title": "Oxus Road: Bukhara city guide (December 6, 2026)",
+     "url": "https://oxusroad.com/en/destinations/bukhara/"
+    },
+    {
+     "title": "Wikivoyage: Bukhara",
+     "url": "https://en.wikivoyage.org/wiki/Bukhara"
+    },
+    {
+     "title": "Unusual Nomad: Where to Stay in Bukhara (November 24, 2026)",
+     "url": "https://unusualnomad.com/where-to-stay-in-bukhara/"
+    },
+    {
+     "title": "Spot.uz: scooter and e-scooter ban in the historic center of Bukhara (September 22, 2026)",
+     "url": "https://www.spot.uz/ru/2026/09/22/bukhara-scooters/"
+    },
+    {
+     "title": "UzDaily: new rules for registering foreigners (December 3, 2026)",
+     "url": "https://www.uzdaily.uz/en/uzbekistan-approves-new-rules-for-registering-foreigners/"
+    },
+    {
+     "title": "GOV.UK: Uzbekistan travel advice",
+     "url": "https://www.gov.uk/foreign-travel-advice/uzbekistan"
+    }
+   ]
+  },
+  "almaty": {
+   "name": "阿拉木圖 Almaty",
+   "state": "EA-KZ",
+   "type": "city",
+   "lat": 43.2585,
+   "lon": 76.9453,
+   "summary": "雪山腳下的綠蔭大城：不用鐵釘蓋的彩色木造大教堂、賣馬肉香腸的綠色市場，纜車一路上到 3,200 公尺的 Shymbulak",
+   "hours": "中央國立博物館 9:00 到 18:00，週二休；阿拉木圖藝術博物館 11:00 到 20:00，週一休",
+   "cutoff": "靠右開車。12 月到 2 月四個輪子都要換冬胎，沒換罰 23,465 堅戈（2027 年）。環城公路 BAKAD 用電子收費，2027 年小客車每小時約 657 堅戈，7 個工作天內付清只要一半",
+   "reserve": "阿拉木圖藝術博物館分時段入場，先在官網買票；其他景點不用預約",
+   "resUrl": "https://www.almaty.art/visit-and-tickets",
+   "truth": {
+    "badge": "Medeu 冰場整修中",
+    "fact": "有名的高山溜冰場 Medeu 正在整修，市府 2026 年 10 月的說法是 2028 年底才完工；山谷步道、攔砂壩和往 Shymbulak 的纜車照常開放"
+   },
+   "i18n": {
+    "ko": "알마티",
+    "ja": "アルマトイ",
+    "fr": "Almaty",
+    "es": "Almaty"
+   },
+   "sources": [
+    {
+     "title": "Central State Museum of Kazakhstan: contacts and hours",
+     "url": "https://csmrk.kz/category/contacts"
+    },
+    {
+     "title": "Almaty Museum of Arts: visit and tickets",
+     "url": "https://www.almaty.art/visit-and-tickets"
+    },
+    {
+     "title": "Airpress: Medeu by car, bus and on foot in 2026",
+     "url": "https://airpress.kz/travel/kak-doehat-do-medeo-na-mashine-avtobuse-ili-peshkom/"
+    },
+    {
+     "title": "Kazinform: new BAKAD tolls from 1 January 2027",
+     "url": "https://www.inform.kz/ru/novie-tarifi-vvedut-nabakad-syanvarya-2027-goda-15bdb2a8"
+    },
+    {
+     "title": "Digital Business: winter tires from 1 December (30 November 2026)",
+     "url": "https://digitalbusiness.kz/2026-11-30/kazahstantsev-kotorie-proignoriruyut-eti-plani-na-vihodnie-oshtrafuyut-1-dekabrya/"
+    },
+    {
+     "title": "The Astana Times: visitor's guide to Shymbulak (November 2026)",
+     "url": "https://astanatimes.com/2026/11/first-time-in-almatys-mountains-visitors-guide-to-shymbulak/"
+    },
+    {
+     "title": "Wikivoyage: Almaty",
+     "url": "https://en.wikivoyage.org/wiki/Almaty"
+    }
+   ]
+  },
+  "bishkek": {
+   "name": "比斯凱克 Bishkek",
+   "state": "EA-KG",
+   "type": "city",
+   "lat": 42.8762,
+   "lon": 74.6037,
+   "summary": "雪山下的蘇聯花園城市：瑪納斯騎馬像與衛兵交接的阿拉套廣場、滿是石雕的橡樹公園，開車不到一小時就進 Ala-Archa 冰河峽谷",
+   "hours": "國立歷史博物館 9:00 到 18:00，17:30 停止售票；週一與每月最後一個週五休館",
+   "cutoff": "靠右開車。市外的路冬天常被雪封住，城裡城外都走大路，夜路暗、坑洞多半沒標示。從阿拉木圖開來約 3.5 小時，遇上塞車和邊境排隊會拖到 5.5 小時",
+   "reserve": "市區景點不用預約，帶小鈔現金就好",
+   "resUrl": "https://historymuseum.kg/",
+   "truth": {
+    "badge": "奧什市集要搬家",
+    "fact": "城西的奧什市集預定 2027 年 3 月到 4 月搬到往機場路上的新市場，原址改成綠地（2026 年 10 月總統的說法）；日期改過幾次，去之前先查"
+   },
+   "i18n": {
+    "ko": "비슈케크",
+    "ja": "ビシュケク",
+    "fr": "Bichkek",
+    "es": "Biskek"
+   },
+   "sources": [
+    {
+     "title": "National Historical Museum of the Kyrgyz Republic",
+     "url": "https://historymuseum.kg/"
+    },
+    {
+     "title": "Economist.kg: Osh Bazaar move postponed to spring 2027 (26 October 2026)",
+     "url": "https://economist.kg/biznes/2026/10/26/oshskoy-rynok-pereezd-vesna-2027/"
+    },
+    {
+     "title": "24.kg: Ala-Archa park, entry fees and car rules (autumn 2026)",
+     "url": "https://24.kg/article/ala-archa-mesto-gde-gory-vstrechayutsya-s-bolshim-turizmom"
+    },
+    {
+     "title": "GOV.UK: Kyrgyzstan, safety and security",
+     "url": "https://www.gov.uk/foreign-travel-advice/kyrgyzstan/safety-and-security"
+    },
+    {
+     "title": "Wikivoyage: Bishkek",
+     "url": "https://en.wikivoyage.org/wiki/Bishkek"
+    },
+    {
+     "title": "Advantour: Things to do in Bishkek",
+     "url": "https://www.advantour.com/kyrgyzstan/bishkek/things-to-do.htm"
+    }
+   ]
+  },
+  "ulaanbaatar": {
+   "name": "烏蘭巴托 Ulaanbaatar",
+   "state": "EA-MN",
+   "type": "city",
+   "lat": 47.9187,
+   "lon": 106.9176,
+   "summary": "圖拉河谷裡的首都，佛寺、蘇聯式廣場和玻璃高樓擠在一起：成吉思汗國家博物館、甘丹寺、宰桑紀念碑的全城景色，城外有 40 公尺高的騎馬像",
+   "hours": "成吉思汗國家博物館 9:00 到 17:00，週二休館；五月中到九月中每天開，到 20:00",
+   "cutoff": "靠右行駛。平日依車牌尾數輪流禁止進市中心，租車時先看號碼。一、二月夜裡約零下 15 到 30 度，十一月到三月初燒煤的霧霾從傍晚留到早上，呼吸道不好的人要戴口罩",
+   "reserve": "成吉思汗國家博物館可以先在網上買票；館內拍照另付 50,000 圖格里克",
+   "resUrl": "https://chinggismuseum.com/en/visit",
+   "truth": {
+    "badge": "看到油先加滿",
+    "fact": "2026 年 12 月 23 日，蒙古通訊社說部分加油站買一般 AI-92 汽油要排隊，沒提到限量；加拿大政府仍警告可能按車牌限購"
+   },
+   "i18n": {
+    "ko": "울란바토르",
+    "ja": "ウランバートル",
+    "fr": "Oulan-Bator",
+    "es": "Ulán Bator"
+   },
+   "sources": [
+    {
+     "title": "Wikivoyage: Ulaanbaatar",
+     "url": "https://en.wikivoyage.org/wiki/Ulaanbaatar"
+    },
+    {
+     "title": "Chinggis Khaan National Museum: Visit",
+     "url": "https://chinggismuseum.com/en/visit"
+    },
+    {
+     "title": "Montsame: 7,800 tonnes of AI-92 gasoline on the way (December 23, 2026)",
+     "url": "https://montsame.mn/mn/article/unuudur-margaash-niit-7800-tonn-ai-92-shatakhuun-niiluulne"
+    },
+    {
+     "title": "Ikon.mn: last-digit plate limit applies again in its zone (September 10, 2026)",
+     "url": "https://ikon.mn/n/3q78"
+    },
+    {
+     "title": "GOV.UK: Mongolia travel advice",
+     "url": "https://www.gov.uk/foreign-travel-advice/mongolia"
+    },
+    {
+     "title": "Government of Canada: Mongolia travel advice",
+     "url": "https://travel.gc.ca/destinations/mongolia"
+    },
+    {
+     "title": "Unveil Mongolia: Ulaanbaatar Travel Guide (March 9, 2026)",
+     "url": "https://unveilmongolia.com/blogs/ulaanbaatar-travel-guide/"
+    }
+   ]
+  },
+  "tunis": {
+   "name": "突尼斯 Tunis",
+   "state": "MEA-TN",
+   "type": "city",
+   "lat": 36.7992,
+   "lon": 10.17,
+   "summary": "地中海邊的北非首都：走得進去、開不進去的世界遺產老城、全世界數一數二的羅馬馬賽克、迦太基遺址，還有懸崖上的藍白小鎮",
+   "hours": "巴爾杜週一休，冬天 9:30 到 16:30、夏天 9:00 到 17:00；迦太基冬天 8:30 到 17:00",
+   "cutoff": "靠右開車，高速公路限速 110 公里、一般道路 90 公里。鄉下夜裡有不開燈的車和牲口，天黑前到。別拍政府與軍事建築。超市週五不賣酒",
+   "reserve": "景點現場買票，老城名店晚餐先訂位",
+   "resUrl": "https://www.patrimoinedetunisie.com.tn/en/home/",
+   "truth": {
+    "badge": "門票剛漲價",
+    "fact": "2027 年 1 月起外國旅客票價調漲：巴爾杜 45 第納爾，迦太基 30 第納爾，兩處聯票 70 第納爾。迦太基國家博物館還在整修，沒有開放"
+   },
+   "i18n": {
+    "ko": "튀니스",
+    "ja": "チュニス",
+    "fr": "Tunis",
+    "es": "Túnez"
+   },
+   "sources": [
+    {
+     "title": "AMVPPC (heritage agency): The National Bardo Museum",
+     "url": "https://patrimoinedetunisie.com.tn/en/museums/the-national-bardo-museum/overview/"
+    },
+    {
+     "title": "AMVPPC (heritage agency): The Antoninian Baths",
+     "url": "https://patrimoinedetunisie.com.tn/en/monuments/the-antoninian-baths/overview/"
+    },
+    {
+     "title": "La Presse de Tunisie: new museum and site fees from 1 January 2027 (in French)",
+     "url": "https://www.lapresse.tn/2026/12/28/musees-et-sites-archeologiques-en-tunisie-ce-qui-change-des-le-1er-janvier-2027/"
+    },
+    {
+     "title": "allAfrica / La Presse: works at Byrsa and the closed National Museum of Carthage (June 2026, in French)",
+     "url": "https://fr.allafrica.com/stories/202606120360.html"
+    },
+    {
+     "title": "GOV.UK: Tunisia travel advice, safety and security",
+     "url": "https://www.gov.uk/foreign-travel-advice/tunisia/safety-and-security"
+    },
+    {
+     "title": "French foreign ministry: Tunisia, practical information (in French)",
+     "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/tunisie/conseils-aux-voyageurs-informations-utiles"
+    },
+    {
+     "title": "Wikivoyage: Tunis",
+     "url": "https://en.wikivoyage.org/wiki/Tunis"
+    }
+   ],
+   "advisory": {
+    "level": "parts",
+    "text": "英國外交部勸阻前往利比亞與阿爾及利亞邊境、西部卡塞林山區，並提醒可能有恐怖攻擊；突尼斯不在勸阻區內",
+    "url": "https://www.gov.uk/foreign-travel-advice/tunisia",
+    "updated": "2026-07-24",
+    "far": true
+   }
+  },
+  "kigali": {
+   "name": "吉佳利 Kigali",
+   "state": "MEA-RW",
+   "type": "city",
+   "lat": -1.9441,
+   "lon": 30.0619,
+   "summary": "山丘上的整潔首都：可以安靜追思的大屠殺紀念館、Inema 的彩色畫廊、尼亞米蘭博的牛奶吧和市集，開車兩小時多就能看獅子與犀牛",
+   "hours": "大屠殺紀念館每天 9:00 到 17:00，16:00 最後入場；每月最後一個週六 13:00 才開",
+   "cutoff": "靠右開車，住宅區多半限速 40 公里、大路 60 公里，到處有測速照相。每月第一和第三個週日 7:00 到 10:00，市區大路封街不讓車走。兩個雨季約從 2 月和 9 月開始",
+   "reserve": "紀念館建議先上網預約；Akagera 國家公園只收刷卡或行動支付",
+   "resUrl": "https://kgm.rw/visit/know-before-you-go/",
+   "truth": {
+    "badge": "不能帶塑膠袋",
+    "fact": "塑膠袋在盧安達是違禁品，在機場就會被沒收，買菜和打包行李都改用布袋；電子煙也禁止，被查到會沒收，還可能罰款"
+   },
+   "i18n": {
+    "ko": "키갈리",
+    "ja": "キガリ",
+    "fr": "Kigali",
+    "es": "Kigali"
+   },
+   "sources": [
+    {
+     "title": "Kigali Genocide Memorial: Know before you go",
+     "url": "https://kgm.rw/visit/know-before-you-go/"
+    },
+    {
+     "title": "Rwanda Cultural Heritage Academy: National museums, hours and fees",
+     "url": "https://www.rwandaheritage.gov.rw/en/visit-national-museums"
+    },
+    {
+     "title": "Dutch government: Travel advice Rwanda (valid on 1 January 2027)",
+     "url": "https://www.nederlandwereldwijd.nl/reisadvies/rwanda"
+    },
+    {
+     "title": "GOV.UK: Rwanda, safety and security",
+     "url": "https://www.gov.uk/foreign-travel-advice/rwanda/safety-and-security"
+    },
+    {
+     "title": "Rwanda National Police: How speed enforcement cameras work",
+     "url": "https://police.gov.rw/media/news-detail/news/how-speed-enforcement-cameras-work/"
+    },
+    {
+     "title": "Wikivoyage: Kigali",
+     "url": "https://en.wikivoyage.org/wiki/Kigali"
+    }
+   ],
+   "advisory": {
+    "level": "parts",
+    "text": "英國只建議避開西南部 Rusizi 縣靠剛果民主共和國 10 公里內，不含吉佳利。因鄰國伊波拉疫情，機場做健康篩檢，邊界受管制。",
+    "url": "https://www.gov.uk/foreign-travel-advice/rwanda",
+    "updated": "2026-09-04",
+    "far": true
+   }
+  },
+  "accra": {
+   "name": "阿克拉 Accra",
+   "state": "MEA-GH",
+   "type": "city",
+   "lat": 5.548,
+   "lon": -0.192,
+   "summary": "幾內亞灣邊的迦納首都：黑星廣場、恩克魯瑪陵園、詹姆斯敦的燈塔與漁船、馬科拉的蠟染布，往北一小時就上山看棕櫚大道",
+   "hours": "國家博物館和奧蘇城堡每天 9:00 到 16:30；恩克魯瑪紀念園到 19:00，週日 10:00 才開",
+   "cutoff": "靠右開車，市區限速 50 公里。6:30 到 9:30、16:30 到 19:00 最塞，行程排在中午前後。大雨時幹道會淹水，2026 年 6 月就癱瘓過；天黑後別開出城，車停著也鎖好門窗",
+   "reserve": "景點多半現場買票，帶現金；大壩要先到阿科松博鎮上買票、找導覽員",
+   "resUrl": "https://knmp.gov.gh/visiting-hours-rates/",
+   "truth": {
+    "badge": "別穿迷彩服",
+    "fact": "在迦納穿軍服或迷彩花樣的衣服是違法的，行李裡別帶。軍事設施和機場附近也不准拍照，有警衛站崗的建築要先問過再拍"
+   },
+   "i18n": {
+    "ko": "아크라",
+    "ja": "アクラ",
+    "fr": "Accra",
+    "es": "Acra"
+   },
+   "sources": [
+    {
+     "title": "GOV.UK: Ghana, safety and security",
+     "url": "https://www.gov.uk/foreign-travel-advice/ghana/safety-and-security"
+    },
+    {
+     "title": "Kwame Nkrumah Memorial Park: Visiting hours and rates",
+     "url": "https://knmp.gov.gh/visiting-hours-rates/"
+    },
+    {
+     "title": "Ghana Museums and Monuments Board: The National Museum, Accra",
+     "url": "https://gmmb.gov.gh/the-national-museum-accra-1957/"
+    },
+    {
+     "title": "Ghana Museums and Monuments Board: Christiansborg Castle, Accra (1661)",
+     "url": "https://gmmb.gov.gh/christiansborg-castle-accra-1661/"
+    },
+    {
+     "title": "Greenviews Residential: How to avoid traffic in Accra",
+     "url": "https://greenviewsresidential.com/how-to-avoid-traffic-in-accra"
+    },
+    {
+     "title": "Modern Ghana: Accra floods paralyse major roads (June 2026)",
+     "url": "https://www.modernghana.com/news/1506300/accra-floods-paralyse-major-roads-as-authorities.html"
+    },
+    {
+     "title": "Wikivoyage: Accra",
+     "url": "https://en.wikivoyage.org/wiki/Accra"
+    }
+   ],
+   "advisory": {
+    "level": "parts",
+    "text": "英國只建議非必要不去東北部上東區的 Bawku 市，阿克拉不在範圍內。",
+    "url": "https://www.gov.uk/foreign-travel-advice/ghana",
+    "updated": "2026-12-08",
+    "far": true
+   }
+  },
+  "panamacity": {
+   "name": "巴拿馬城 Panama City",
+   "state": "NA-PA",
+   "type": "city",
+   "lat": 8.9526,
+   "lon": -79.5347,
+   "summary": "巴拿馬運河的船閘看大船升降，半島上的殖民老城 Casco Antiguo，海灣對岸整排玻璃高樓，還有蓋瑞設計的彩色屋頂生物博物館",
+   "hours": "米拉弗洛雷斯船閘遊客中心每天 8:00 到 18:00；運河博物館週二到週日 9:00 到 18:00，週一休",
+   "cutoff": "靠右開車，市區常塞。Corredor Norte 與 Sur 兩條快速路只收 Panapass 電子過路費，餘額不足每次罰 10 美元；租車時問清楚車上有沒有感應卡、怎麼算錢。五月到十一月是雨季",
+   "reserve": "無需預約，門票現場買；熱門餐廳先訂位",
+   "resUrl": "https://visitcanaldepanama.com/",
+   "truth": {
+    "badge": "看船先查時刻",
+    "fact": "船閘中午常常沒有船：2026 年 12 月 31 日那天，米拉弗洛雷斯早上的船只到 8:45，下午要等 13:50 以後。運河觀光網站首頁每天公布當天時間"
+   },
+   "i18n": {
+    "ko": "파나마시티",
+    "ja": "パナマシティ",
+    "fr": "Panama",
+    "es": "Ciudad de Panamá"
+   },
+   "sources": [
+    {
+     "title": "Visita Canal de Panamá: opening hours and ship times",
+     "url": "https://visitcanaldepanama.com/"
+    },
+    {
+     "title": "Visita Canal de Panamá: Centro de Visitantes de Miraflores",
+     "url": "https://visitcanaldepanama.com/es/sitios-de-interes/centro-de-visitantes-de-miraflores/"
+    },
+    {
+     "title": "Museo del Canal: hours and prices",
+     "url": "https://museodelcanal.com/"
+    },
+    {
+     "title": "ExpatDen: driving in Panama (December 2026)",
+     "url": "https://www.expatden.com/es/panama-es/conducir-en-panama/"
+    },
+    {
+     "title": "GOV.UK: Panama, safety and security",
+     "url": "https://www.gov.uk/foreign-travel-advice/panama/safety-and-security"
+    },
+    {
+     "title": "Wikipedia: Panama City",
+     "url": "https://en.wikipedia.org/wiki/Panama_City"
+    },
+    {
+     "title": "La Estrella de Panamá: no vehicle entry to Casco Antiguo from Avenida Eloy Alfaro (July 3, 2026)",
+     "url": "https://www.laestrella.com.pa/panama/informacion-util/prohibido-el-ingreso-vehicular-al-casco-antiguo-estas-son-las-nuevas-rutas-CJ23801355"
+    }
+   ]
+  },
+  "sanjosecr": {
+   "name": "聖荷西（哥斯大黎加） San José CR",
+   "state": "NA-CR",
+   "type": "city",
+   "lat": 9.9333,
+   "lon": -84.0773,
+   "summary": "火山環繞的高原首都：黃金與玉器博物館、大理石樓梯的國家劇院、攤位擠滿走道的中央市場，開車可到波阿斯與伊拉蘇兩座火山口",
+   "hours": "國家博物館週二到週六 8:30 到 16:30、週日 9:00 起，週一休；玉器博物館每天 8:00 到 17:00",
+   "cutoff": "波阿斯火山的門票只在 SINAC 網站賣，要先選日期與時段，現場買不到。2026 年 8 月噴發後規定戴安全帽，火山口最多看 20 分鐘，活動增強時會臨時關閉",
+   "reserve": "火山先在 SINAC 網站買票；市區博物館現場買",
+   "resUrl": "https://serviciosenlinea.sinac.go.cr/",
+   "truth": {
+    "badge": "平日限車牌",
+    "fact": "國家博物館的四角碉樓原是軍營：1948 年 12 月 1 日哥斯大黎加在這裡宣布廢除軍隊，兩年後博物館搬了進來"
+   },
+   "i18n": {
+    "ko": "산호세",
+    "ja": "サンホセ",
+    "fr": "San José",
+    "es": "San José"
+   },
+   "sources": [
+    {
+     "title": "Delfino.cr: number-plate restriction in San José (September 11, 2026)",
+     "url": "https://delfino.cr/2026/09/restriccion-vehicular-por-placas-no-aplicara-este-martes-en-san-jose"
+    },
+    {
+     "title": "Delfino.cr: fewer visitors and helmets at Poás (August 27, 2026)",
+     "url": "https://delfino.cr/2026/08/reducen-aforo-del-parque-nacional-volcan-poas-y-establecen-uso-de-cascos-por-aumento-de-actividad"
+    },
+    {
+     "title": "Costa Rica Day Trip: rules at Poás volcano (October 27, 2026)",
+     "url": "https://www.costaricadaytrip.com/guides/es-cr/reglas-volcan-poas"
+    },
+    {
+     "title": "Museo Nacional de Costa Rica: hours and prices 2026",
+     "url": "https://www.museocostarica.go.cr/"
+    },
+    {
+     "title": "Museo del Jade: information, hours and prices",
+     "url": "https://museodeljade.grupoins.com/informacion/"
+    },
+    {
+     "title": "Wikipedia: San José (Costa Rica)",
+     "url": "https://es.wikipedia.org/wiki/San_Jos%C3%A9_(Costa_Rica)"
+    },
+    {
+     "title": "Wikipedia: Museo Nacional de Costa Rica",
+     "url": "https://es.wikipedia.org/wiki/Museo_Nacional_de_Costa_Rica"
+    }
+   ]
+  },
+  "sanjuan": {
+   "name": "聖胡安 San Juan",
+   "state": "PR",
+   "type": "city",
+   "lat": 18.4655,
+   "lon": -66.1167,
+   "summary": "五百年的城牆舊城：莫羅堡與聖克里斯托巴堡兩座海岬要塞、藍灰色石磚街、總督府，往東開車可到熱帶雨林 El Yunque 與夜裡發光的潟湖",
+   "hours": "兩座要塞每天 9:00 到 17:00，感恩節、聖誕節與元旦休；藝術博物館週一、週二休",
+   "cutoff": "靠右行駛，速限用英里、距離用公里。早上 6:00 到 9:00 進城、下午 16:00 到 19:00 出城最塞。舊城街道又窄又陡，路邊多是居民或卸貨車位，直接停進車庫再走路逛",
+   "reserve": "發光潟湖的夜間團要先訂；要塞與 El Yunque 不用預約",
+   "resUrl": "https://www.nps.gov/saju/planyourvisit/fees.htm",
+   "truth": {
+    "badge": "要塞不收現金",
+    "fact": "一張 10 美元的票 24 小時內可進兩座要塞，但售票處只收信用卡或手機感應支付，不收現金；15 歲以下免費"
+   },
+   "i18n": {
+    "ko": "산후안",
+    "ja": "サンフアン",
+    "fr": "San Juan",
+    "es": "San Juan"
+   },
+   "sources": [
+    {
+     "title": "National Park Service: fees at San Juan National Historic Site",
+     "url": "https://www.nps.gov/saju/planyourvisit/fees.htm"
+    },
+    {
+     "title": "National Park Service: plan your visit, San Juan National Historic Site (August 2026)",
+     "url": "https://www.nps.gov/saju/planyourvisit/index.htm"
+    },
+    {
+     "title": "National Park Service: hours and lawn work at El Morro (April 2026)",
+     "url": "https://www.nps.gov/saju/learn/news/sodreplacement2026.htm"
+    },
+    {
+     "title": "PuertoRico.com: Old San Juan (December 2026)",
+     "url": "https://www.puertorico.com/old-san-juan"
+    },
+    {
+     "title": "Puerto Rico Day Trips: driving in Puerto Rico (October 2026)",
+     "url": "https://www.puertoricodaytrips.com/driving-in-puerto-rico/"
+    },
+    {
+     "title": "PuertoRico.com: El Yunque, fees, hours and open trails (December 2026)",
+     "url": "https://www.puertorico.com/el-yunque-national-forest/"
+    },
+    {
+     "title": "PuertoRico.com: Laguna Grande bio bay (December 2026)",
+     "url": "https://www.puertorico.com/laguna-grande-bioluminescent-bay"
+    },
+    {
+     "title": "Wikipedia: San Juan (Puerto Rico)",
+     "url": "https://es.wikipedia.org/wiki/San_Juan_(Puerto_Rico)"
+    }
+   ]
+  },
+  "santodomingo": {
+   "name": "聖多明哥 Santo Domingo",
+   "state": "NA-DO",
+   "type": "city",
+   "lat": 18.4735,
+   "lon": -69.884,
+   "summary": "歐洲人在美洲的第一座長住城市：河邊的石造舊城有美洲首座大教堂、哥倫布兒子的宮殿與要塞，剛整修完。往東是地下湖洞穴三眼洞與淺水海灘",
+   "hours": "哥倫布宮 10:00 到 18:00，要塞 10:00 到 21:00，兩處都是週二到週日開，週一休",
+   "cutoff": "靠右行駛，用公里。早上 7:00 到 8:00、下午 16:00 到 19:00 最塞。幾條主要大道的路口不准左轉，看標誌走下一個路口。出城公路多半每站收 100 披索，要準備現金",
+   "reserve": "博物館不用預約，到門口買票就好",
+   "resUrl": "https://dgm.gob.do/todos-los-servicios/visita-a-museo-virreinal-diego-colon/",
+   "truth": {
+    "badge": "博物館週一休",
+    "fact": "哥倫布宮 2026 年 9 月整修完重新開放。外國遊客門票 10 美元，7 到 18 歲 5 美元；居民付披索，便宜一半"
+   },
+   "i18n": {
+    "ko": "산토도밍고",
+    "ja": "サントドミンゴ",
+    "fr": "Saint-Domingue",
+    "es": "Santo Domingo"
+   },
+   "sources": [
+    {
+     "title": "Dirección General de Museos: visit to the Alcázar de Colón, hours and prices",
+     "url": "https://dgm.gob.do/todos-los-servicios/visita-a-museo-virreinal-diego-colon/"
+    },
+    {
+     "title": "Presidencia: the rebuilt Alcázar de Colón museum opens (September 28, 2026)",
+     "url": "https://presidencia.gob.do/noticias/presidente-luis-abinader-inaugura-la-reconstruccion-del-museo-alcazar-de-colon-y-fortalece"
+    },
+    {
+     "title": "Museos RD: Museo Fortaleza de Santo Domingo, hours and prices (November 2026)",
+     "url": "https://museosrd.gob.do/museos/museo-fortaleza-de-santo-domingo/"
+    },
+    {
+     "title": "Diario Libre: the street works in the Ciudad Colonial are finished (December 15, 2026)",
+     "url": "https://www.diariolibre.com/actualidad/ciudad/2026/12/15/turismo-concluye-remozamiento-de-calles-en-ciudda-colonial/3749246"
+    },
+    {
+     "title": "Listín Diario: rush hours and left-turn bans in Santo Domingo (June 26, 2025)",
+     "url": "https://listindiario.com/la-republica/ciudad/20250626/prohibicion-giro-izquierda-evita-accidentes-transito_863485.html"
+    },
+    {
+     "title": "Intrant: left turns restricted on John F. Kennedy and 27 de Febrero (August 22, 2025)",
+     "url": "https://intrant.gob.do/noticias/gabinete-de-transporte-implementara-la-cuarta-fase-de-restriccion-de-giros-a-la-izquierda-en-la-john-f-kennedy-y-la-27-de-febrero/"
+    },
+    {
+     "title": "Revista Mercado: toll prices (December 23, 2026)",
+     "url": "https://revistamercado.do/money-invest/daily-news/peajes-gratis-24-y-31-de-diciembre-rd-horario-cuanto-ahorras/"
+    },
+    {
+     "title": "Revista Mercado: hours and prices of museums and parks in Santo Domingo (December 26, 2026)",
+     "url": "https://revistamercado.do/turismo/que-hacer-con-ninos-santo-domingo-santiago-navidad-gratis-precios/"
+    },
+    {
+     "title": "Wikipedia: Santo Domingo",
+     "url": "https://es.wikipedia.org/wiki/Santo_Domingo"
     }
    ]
   }

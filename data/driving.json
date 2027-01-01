@@ -6925,6 +6925,928 @@
     "ZINARA toll rates for 2026 not confirmed; 2024 USD rates assumed still valid (NewsDay Jul 2026 says toll fees remain).",
     "Triangle/reflector rules come from police checklists reported by news (2017) and a 2026 fine report; reflective-jacket rule disputed."
    ]
+  },
+  "AM": {
+   "side": "R",
+   "warn": {
+    "level": "parts",
+    "updated": "2026-03-01",
+    "url": "https://www.gov.uk/foreign-travel-advice/armenia"
+   },
+   "emergency": {
+    "all": "112",
+    "police": null,
+    "ambulance": null,
+    "fire": null
+   },
+   "alcohol": {
+    "limit": 0.02,
+    "novice": null,
+    "note": "德國和加拿大外交部都寫零酒精，開車前別喝。"
+   },
+   "speed": {
+    "unit": "km/h",
+    "town": 60,
+    "road": 90,
+    "motorway": 110,
+    "note": "住宅區限速 20。"
+   },
+   "toll": {
+    "kinds": [
+     "none"
+    ],
+    "text": "亞美尼亞目前沒有收費公路，也不用買通行貼紙。",
+    "url": "https://tollguru.com/armenia-toll",
+    "site": "TollGuru"
+   },
+   "rules": [
+    {
+     "text": "前座必須繫安全帶，12 歲以下兒童不能坐前座。",
+     "url": "https://english.hartak.am/guides/traffic"
+    },
+    {
+     "text": "開車時不能抽菸，也不能手持手機通話。",
+     "url": "https://english.hartak.am/guides/traffic"
+    },
+    {
+     "text": "車上必須有三角警示牌。",
+     "url": "https://www.rac.co.uk/drive/travel/country/armenia/"
+    }
+   ],
+   "sources": [
+    {
+     "title": "hartak.am (government portal, with the Road Police): driving rules",
+     "url": "https://english.hartak.am/guides/traffic"
+    },
+    {
+     "title": "Code on Administrative Offences of Armenia, article 126",
+     "url": "https://www.arlis.am/en/acts/216352"
+    },
+    {
+     "title": "GOV.UK: Armenia, safety and security",
+     "url": "https://www.gov.uk/foreign-travel-advice/armenia/safety-and-security"
+    },
+    {
+     "title": "RAC: driving in Armenia",
+     "url": "https://www.rac.co.uk/drive/travel/country/armenia/"
+    },
+    {
+     "title": "German foreign office: Armenia",
+     "url": "https://www.auswaertiges-amt.de/opendata/travelwarning/201872"
+    },
+    {
+     "title": "TollGuru: toll roads in Armenia",
+     "url": "https://tollguru.com/armenia-toll"
+    }
+   ],
+   "why": "Emergency: Germany gives 112 for the whole country and Canada lists it too; the Interior Ministry runs a 112 operations center. GOV.UK gives 911, which also works; 102 police, 103 ambulance, 101 fire. Alcohol: article 126(9) of the Code on Administrative Offences counts a driver as intoxicated above 0.2 g per liter of blood, so 0.02; RAC, Germany and Canada say zero. Speeds: hartak.am gives 20-60 in towns and 90-110 outside; RAC gives 60 / 90 / 110 and 20 in residential zones. Tolls: none (TollGuru).",
+   "unsure": [
+    "Zero (RAC, Germany, Canada) or 0.2 per mille (law): the note tells people not to drink.",
+    "No government page says that there are no tolls; parts of the North-South road may be tolled once finished."
+   ]
+  },
+  "AZ": {
+   "side": "R",
+   "warn": {
+    "level": "parts",
+    "updated": "2026-12-22",
+    "url": "https://www.gov.uk/foreign-travel-advice/azerbaijan"
+   },
+   "emergency": {
+    "all": null,
+    "police": "102",
+    "ambulance": "103",
+    "fire": "101"
+   },
+   "alcohol": {
+    "limit": 0,
+    "novice": null,
+    "note": "驗出任何酒精都可能重罰，甚至坐牢。"
+   },
+   "speed": {
+    "unit": "km/h",
+    "town": 60,
+    "road": 90,
+    "motorway": 110,
+    "note": "住宅區限速 20。"
+   },
+   "toll": {
+    "kinds": [
+     "booths"
+    ],
+    "text": "巴庫往北到古巴的 M1 公路全程 12 馬納特，往舒沙的新公路全程 6.99 馬納特。在收費站的 MilliÖN 機台付現金或刷卡，旁邊有免費的舊路。租車請先問租車公司。",
+    "url": "https://tollguru.com/azerbaijan-toll",
+    "site": "AAYDA"
+   },
+   "rules": [
+    {
+     "text": "右駕車不能在亞塞拜然上路。",
+     "url": "https://www.gov.uk/foreign-travel-advice/azerbaijan/safety-and-security"
+    },
+    {
+     "text": "全車都要繫安全帶，沒繫罰 40 馬納特。",
+     "url": "https://www.localrent.com/en/journal/azerbaijan/articles/traffic-rules/"
+    },
+    {
+     "text": "車上必須有三角警示牌，測速雷達偵測器不合法。",
+     "url": "https://www.rac.co.uk/drive/travel/country/azerbaijan/"
+    }
+   ],
+   "sources": [
+    {
+     "title": "GOV.UK: Azerbaijan, safety and security",
+     "url": "https://www.gov.uk/foreign-travel-advice/azerbaijan/safety-and-security"
+    },
+    {
+     "title": "RAC: driving in Azerbaijan",
+     "url": "https://www.rac.co.uk/drive/travel/country/azerbaijan/"
+    },
+    {
+     "title": "Localrent: traffic rules and fines in Azerbaijan",
+     "url": "https://www.localrent.com/en/journal/azerbaijan/articles/traffic-rules/"
+    },
+    {
+     "title": "Trend: toll on the Baku-Guba-Russian border road",
+     "url": "https://www.trend.az/azerbaijan/business/3813186.html"
+    },
+    {
+     "title": "Operativ: toll on the Ahmadbayli-Fuzuli-Shusha highway",
+     "url": "https://operativmm.az/en/post/toll-fees-set-for-ahmadbayli-fuzuli-shusha-highway/72902"
+    },
+    {
+     "title": "TollGuru: toll roads in Azerbaijan",
+     "url": "https://tollguru.com/azerbaijan-toll"
+    }
+   ],
+   "why": "Emergency: GOV.UK lists 103, 101 and 102; 112 is the hotline of the Ministry of Emergency Situations (GOV.UK names it for mines), so 'all' stays null. Alcohol: GOV.UK, RAC, Canada and Germany say zero; Localrent writes that 0.3 per mille is the point where the fine (at least AZN 500) or suspension starts. Speeds from RAC and Localrent. Tolls: M-1 129 km tolled, AZN 0.093 per km, AZN 12 in full for cars up to 3.5 t (Trend); Ahmadbayli-Fuzuli-Shusha 81.3 km, AZN 0.086 per km, AZN 6.99, from 2 June 2026 (Operativ).",
+   "unsure": [
+    "The M-1 tariff is the one of 2023; TollGuru still shows it in 2026.",
+    "How rental cars are billed was not found."
+   ]
+  },
+  "CR": {
+   "side": "R",
+   "emergency": {
+    "all": "911",
+    "police": null,
+    "ambulance": null,
+    "fire": null
+   },
+   "alcohol": {
+    "limit": 0.05,
+    "novice": 0.02,
+    "note": "駕照未滿 3 年的人上限較低。超過 0.075% 是犯罪。"
+   },
+   "speed": {
+    "unit": "km/h",
+    "town": 50,
+    "road": 60,
+    "motorway": 100,
+    "note": "沒有標示時城外 60、市區 50。學校旁 25，圓環內 30。"
+   },
+   "toll": {
+    "kinds": [
+     "booths"
+    ],
+    "text": "27 號公路（聖荷西到 Caldera）小客車全程單趟 2,310 科朗（2027 年 1 月起），收現金和信用卡。32 號和 2 號公路各有一處州營收費站，請備科朗現金。",
+    "url": "https://delfino.cr/2026/12/peajes-de-la-ruta-27-tendran-ajuste-tarifario-a-partir-del-1-de-enero-de-2027",
+    "site": "Globalvia Ruta 27"
+   },
+   "rules": [
+    {
+     "text": "全車都要繫安全帶，開車只能用免持通話。",
+     "url": "https://bufetedecostarica.com/wp-content/uploads/2026/12/ley-de-transito-por-vias-publicas-terrestres-y-seguridad-vial_9078_v4.pdf"
+    },
+    {
+     "text": "未滿 12 歲的兒童不可坐前座。",
+     "url": "https://www.tcs.ch/fr/camping-voyages/informations-touristiques/infos-destinations/costa-rica.php"
+    },
+    {
+     "text": "不可把車開上沙灘或停在沙灘，罰 61,000 科朗。",
+     "url": "https://ticotimes.net/2026/07/05/costa-rica-beach-driving-fine"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Ley de Tránsito 9078 with changes to 2026 (text)",
+     "url": "https://bufetedecostarica.com/wp-content/uploads/2026/12/ley-de-transito-por-vias-publicas-terrestres-y-seguridad-vial_9078_v4.pdf"
+    },
+    {
+     "title": "Licencia de Conducir CR: alcohol limits 2026",
+     "url": "https://conducircr.com/licencia-cr/alcohol-al-volante-limites-multa-costa-rica/"
+    },
+    {
+     "title": "Delfino: Route 27 tolls from 2027-01-01",
+     "url": "https://delfino.cr/2026/12/peajes-de-la-ruta-27-tendran-ajuste-tarifario-a-partir-del-1-de-enero-de-2027"
+    },
+    {
+     "title": "Teletica: state tolls only on Routes 32 and 2 (2026-06-30)",
+     "url": "https://www.teletica.com/amp/nacional/nuevas-tarifas-de-peajes-entran-en-vigencia-este-miercoles_412670"
+    },
+    {
+     "title": "TollGuru: Costa Rica",
+     "url": "https://tollguru.com/costa-rica-toll"
+    },
+    {
+     "title": "La Nación: fines for 2027",
+     "url": "https://www.nacion.com/el-pais/estos-seran-los-nuevos-montos-de-las-multas-de/2N25ADIJXFH35JRCETLZKXWMZE/story/"
+    },
+    {
+     "title": "GOV.UK: Costa Rica, safety and security",
+     "url": "https://www.gov.uk/foreign-travel-advice/costa-rica/safety-and-security"
+    },
+    {
+     "title": "TCS: Costa Rica",
+     "url": "https://www.tcs.ch/fr/camping-voyages/informations-touristiques/infos-destinations/costa-rica.php"
+    }
+   ],
+   "why": "Alcohol: article 143 of Law 9078 fines more than 0.50 g per liter of blood for everybody and more than 0.20 for professional drivers and licenses issued less than 3 years ago. Law 10860 rewrites the article from 2027-03-28 and keeps the thresholds. Speeds: article 98 sets 60 where nothing is marked, 50 in dense urban areas, 25 at schools. Article 106 sets 30 in traffic circles. 100 on highways comes from TCS, and driving above 120 is a top fine of CRC 362,839. Tolls: Route 27 by Delfino, state booths by Teletica. The booths on Route 1 (General Cañas, Bernardo Soto) no longer collect.",
+   "unsure": [
+    "The price at the Zurquí booth on Route 32 for cars (CRC 250 according to TollGuru) was not confirmed by an official table."
+   ]
+  },
+  "DO": {
+   "side": "R",
+   "emergency": {
+    "all": "911",
+    "police": null,
+    "ambulance": null,
+    "fire": null
+   },
+   "alcohol": {
+    "limit": 0.05,
+    "novice": null,
+    "note": "騎機車上限 0.02%。營業駕駛和學習駕照要 0。"
+   },
+   "speed": {
+    "unit": "km/h",
+    "town": 60,
+    "road": 60,
+    "motorway": 120,
+    "note": "住宅區 30，學校旁 20。公路看標誌，最高不超過 120。"
+   },
+   "toll": {
+    "kinds": [
+     "booths"
+    ],
+    "text": "小客車多數收費站 100 披索。聖多明哥到 Punta Cana 共 400 披索，到 Samaná 500 或 900 披索。請備披索現金，Paso Rápido 車道要有感應器。",
+    "url": "https://revistamercado.do/money-invest/daily-news/peajes-gratis-24-y-31-de-diciembre-rd-horario-cuanto-ahorras/",
+    "site": "RD Vial"
+   },
+   "rules": [
+    {
+     "text": "全車都要繫安全帶。",
+     "url": "https://www.dgii.gov.do/legislacion/leyesTributarias/Documents/Otras%20Leyes%20de%20Inter%C3%A9s/63-17.pdf"
+    },
+    {
+     "text": "開車只能用免持通話。",
+     "url": "https://www.dgii.gov.do/legislacion/leyesTributarias/Documents/Otras%20Leyes%20de%20Inter%C3%A9s/63-17.pdf"
+    },
+    {
+     "text": "過收費站時速不可超過 10 公里。",
+     "url": "https://www.dgii.gov.do/legislacion/leyesTributarias/Documents/Otras%20Leyes%20de%20Inter%C3%A9s/63-17.pdf"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Ley 63-17 de Movilidad, Transporte Terrestre, Tránsito y Seguridad Vial",
+     "url": "https://www.dgii.gov.do/legislacion/leyesTributarias/Documents/Otras%20Leyes%20de%20Inter%C3%A9s/63-17.pdf"
+    },
+    {
+     "title": "Revista Mercado: toll prices and free days, 2026-12-23",
+     "url": "https://revistamercado.do/money-invest/daily-news/peajes-gratis-24-y-31-de-diciembre-rd-horario-cuanto-ahorras/"
+    },
+    {
+     "title": "TollGuru: Dominican Republic",
+     "url": "https://tollguru.com/dominican-republic-toll"
+    },
+    {
+     "title": "GOV.UK: Dominican Republic, safety and security",
+     "url": "https://www.gov.uk/foreign-travel-advice/dominican-republic/safety-and-security"
+    },
+    {
+     "title": "TCS: République dominicaine",
+     "url": "https://www.tcs.ch/fr/camping-voyages/informations-touristiques/infos-destinations/republique-dominicaine.php"
+    }
+   ],
+   "why": "Ley 63-17: article 258 sets 0.5 g per liter of blood, 0.2 for motorcycles and 0 for public transport, freight and learners. Article 268 gives the limits where no sign stands: 30 in residential streets, 60 on avenues, 60 in rural zones, 20 at schools, and up to 120 on highways as signed by the ministry. Article 231 covers belts, 221 phones. Tolls: list of Revista Mercado of 2026-12-23, which agrees with TollGuru. Booths were free on 24 and 31 December. The 6 de Noviembre booth charges in both directions since 2026-12-20 (Diario Libre).",
+   "unsure": [
+    "TCS gives 35 in towns, 60 on roads and 100 on motorways, which is lower than the law. Posted limits on most autopistas may be below 120.",
+    "Sixt still names an alcohol limit of 0.10, which is older than the law."
+   ]
+  },
+  "GE": {
+   "side": "R",
+   "warn": {
+    "level": "parts",
+    "updated": "2026-12-21",
+    "url": "https://www.gov.uk/foreign-travel-advice/georgia"
+   },
+   "emergency": {
+    "all": "112",
+    "police": null,
+    "ambulance": null,
+    "fire": null
+   },
+   "alcohol": {
+    "limit": 0.03,
+    "novice": null,
+    "note": "德國與加拿大外交部都寫零酒精，開車前別喝。"
+   },
+   "speed": {
+    "unit": "km/h",
+    "town": 60,
+    "road": 90,
+    "motorway": 110,
+    "note": "住宅區限速 20。"
+   },
+   "toll": {
+    "kinds": [
+     "none"
+    ],
+    "text": "喬治亞沒有收費公路，公路和隧道目前都不收費。",
+    "url": "https://wander-lush.org/driving-in-georgia-car-rental-tbilisi/",
+    "site": "Wander-Lush"
+   },
+   "rules": [
+    {
+     "text": "全車都要繫安全帶，12 歲以下兒童坐後座。",
+     "url": "https://www.rac.co.uk/drive/travel/country/georgia/"
+    },
+    {
+     "text": "車上必須有三角警示牌。",
+     "url": "https://www.rac.co.uk/drive/travel/country/georgia/"
+    },
+    {
+     "text": "開車時不能手持手機。",
+     "url": "https://pbservices.ge/blog/driving-car-in-georgia/"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Law of Georgia on Road Traffic (English consolidated text)",
+     "url": "https://matsne.gov.ge/en/document/view/2169396"
+    },
+    {
+     "title": "Order on winter tires, Annex 2 (Georgian)",
+     "url": "https://matsne.gov.ge/ka/document/view/6040563"
+    },
+    {
+     "title": "GOV.UK: Georgia, safety and security",
+     "url": "https://www.gov.uk/foreign-travel-advice/georgia/safety-and-security"
+    },
+    {
+     "title": "RAC: driving in Georgia",
+     "url": "https://www.rac.co.uk/drive/travel/country/georgia/"
+    },
+    {
+     "title": "PB Services: driving in Georgia (22 Dec 2026)",
+     "url": "https://pbservices.ge/blog/driving-car-in-georgia/"
+    },
+    {
+     "title": "German foreign office: Georgia",
+     "url": "https://www.auswaertiges-amt.de/opendata/travelwarning/201918"
+    }
+   ],
+   "why": "112 reaches every service (GOV.UK, Canada). Speeds 60 / 90 / 110 and 20 in residential zones are in the Law on Road Traffic (the English text read is an older consolidated version) and in Localrent and Wander-Lush; RAC writes 80 for main roads. Alcohol: PB Services (updated 22 Dec 2026), Localrent and Madloba put the threshold at 0.3 per mille (0.3-0.7: license suspended 6 months, above 0.7 or refusing the test: 1 year); Germany, Canada and RAC say zero. No tolls: Wander-Lush and RAC.",
+   "unsure": [
+    "0.3 per mille is the threshold for a penalty in local sources; three foreign advice pages say zero. The note tells people not to drink.",
+    "The English text of the traffic law that could be read is from about 2019-2020.",
+    "RAC gives 80 km/h outside towns, the law and three other pages 90."
+   ]
+  },
+  "GH": {
+   "side": "R",
+   "warn": {
+    "level": "parts",
+    "updated": "2026-12-08",
+    "url": "https://www.gov.uk/foreign-travel-advice/ghana"
+   },
+   "emergency": {
+    "all": "112",
+    "police": "191",
+    "ambulance": "193",
+    "fire": "192"
+   },
+   "alcohol": {
+    "limit": 0.05,
+    "novice": null,
+    "note": "2026 年起從 0.08% 降為 0.05%。"
+   },
+   "speed": {
+    "unit": "km/h",
+    "town": 50,
+    "road": 90,
+    "motorway": 100,
+    "note": "學校、醫院和商業區附近 30。沒有路標也照樣開罰。"
+   },
+   "toll": {
+    "kinds": [
+     "none"
+    ],
+    "text": "目前沒有在收過路費。國會 2026 年通過改用電子收費，預計 66 個收費點，建置期 3 年，還沒公布費率和開始日期。",
+    "url": "https://www.modernghana.com/news/1515227/parliament-approves-20-year-concession-for-nationw.html",
+    "site": "ModernGhana"
+   },
+   "rules": [
+    {
+     "text": "車上要有滅火器、急救包和三角警示牌。",
+     "url": "https://www.graphic.com.gh/news/general-news/new-road-traffic-regulations-2026-the-full-list-of-offences-fines-and-penalties.html"
+    },
+    {
+     "text": "未滿 5 歲的兒童不可坐前座。",
+     "url": "https://www.tcs.ch/fr/camping-voyages/informations-touristiques/infos-destinations/ghana.php"
+    },
+    {
+     "text": "要繫安全帶，開車不可用手機。",
+     "url": "https://www.graphic.com.gh/news/general-news/new-road-traffic-regulations-2026-the-full-list-of-offences-fines-and-penalties.html"
+    }
+   ],
+   "sources": [
+    {
+     "title": "WHO: Ghana's new road traffic law (2026-04-30)",
+     "url": "https://www.who.int/news/item/30-04-2026-ghana-s-new-road-traffic-law-and-safety-standards-will-save-lives"
+    },
+    {
+     "title": "Graphic Online: Road Traffic Regulations 2026 (L.I. 2519), full list of offences",
+     "url": "https://www.graphic.com.gh/news/general-news/new-road-traffic-regulations-2026-the-full-list-of-offences-fines-and-penalties.html"
+    },
+    {
+     "title": "Rainbow Radio: police on speed limits under L.I. 2519",
+     "url": "https://rainbowradioonline.com/2026/11/02/traffitech-cameras-has-captured-motorists-driving-over-130-km-h-in-50-60-km-h-speed-limit-zones-with-signs-acp-obeng/"
+    },
+    {
+     "title": "GOV.UK: Ghana, safety and security",
+     "url": "https://www.gov.uk/foreign-travel-advice/ghana/safety-and-security"
+    },
+    {
+     "title": "Government of Canada: Ghana",
+     "url": "https://travel.gc.ca/destinations/ghana"
+    },
+    {
+     "title": "ModernGhana: Parliament approves electronic tolls",
+     "url": "https://www.modernghana.com/news/1515227/parliament-approves-20-year-concession-for-nationw.html"
+    }
+   ],
+   "why": "Emergency: GOV.UK gives 999 or 112 for every service. Canada gives 112, police 191, ambulance 193, fire 192. Alcohol: WHO (2026-04-30) says the limit went from 0.08 to 0.05 g/dl. TCS still lists 0.8 per mille. Speeds: a senior police officer quoted on 2026-11-02 for L.I. 2519: 30 near schools, health and commercial zones, 50 in built-up areas, 90 on highways, 100 on motorways. TCS still has 80 on rural roads. Seat belt, phone, extinguisher, first-aid kit and triangle are offences in Graphic's list of L.I. 2519. Tolls: suspended since late 2021, electronic concession approved by Parliament on 2026-07-30.",
+   "unsure": [
+    "The text of L.I. 2519 itself could not be read (robots rules), only press reports.",
+    "The start date of the electronic tolls is open."
+   ]
+  },
+  "KG": {
+   "side": "R",
+   "emergency": {
+    "all": null,
+    "police": "102",
+    "ambulance": "103",
+    "fire": "101"
+   },
+   "alcohol": {
+    "limit": 0,
+    "novice": null,
+    "note": "酒後開車罰 30,000 索姆並吊照 2 年，拒絕酒測罰 100,000 索姆。"
+   },
+   "speed": {
+    "unit": "km/h",
+    "town": 60,
+    "road": 90,
+    "motorway": 110,
+    "note": "只有標示路段可到 110。"
+   },
+   "toll": {
+    "kinds": [
+     "some"
+    ],
+    "text": "收費的主要是隧道：比什凱克到奧什的 Too-Ashuu 隧道小客車 50 索姆，南北替代公路的 Kok-Art 隧道 100 索姆。外國車牌兩處都是 200 索姆，Kok-Art 只收刷卡等電子支付。",
+    "url": "https://economist.kg/transport/2026/03/10/utvierzhdieny-tarify-za-proiezd-chieriez-tonnieli-skolko-budut-platit-voditieli-na-trassakh-bishkiek-osh-i-sievier-iugh/",
+    "site": "Economist.kg"
+   },
+   "rules": [
+    {
+     "text": "在公路上白天也要開頭燈。",
+     "url": "https://aydo.kg/driving-in-kyrgyzstan"
+    },
+    {
+     "text": "全車都要繫安全帶，開車不能用手機。",
+     "url": "https://www.gov.uk/foreign-travel-advice/kyrgyzstan/safety-and-security"
+    },
+    {
+     "text": "一定要有強制第三責任險，沒有罰 3,000 索姆。",
+     "url": "https://economist.kg/transport/2026/06/10/new-road-rules-drivers-kyrgyzstan-2026/"
+    }
+   ],
+   "sources": [
+    {
+     "title": "GOV.UK: Kyrgyzstan, safety and security",
+     "url": "https://www.gov.uk/foreign-travel-advice/kyrgyzstan/safety-and-security"
+    },
+    {
+     "title": "AYDO: driving in Kyrgyzstan",
+     "url": "https://aydo.kg/driving-in-kyrgyzstan"
+    },
+    {
+     "title": "24.kg: 110 km/h allowed on some roads",
+     "url": "https://24.kg/english/134637_Kyrgyzstan_allows_driving_at_110_kilometers_per_hour"
+    },
+    {
+     "title": "Economist.kg: new road rules of June 2026",
+     "url": "https://economist.kg/transport/2026/06/10/new-road-rules-drivers-kyrgyzstan-2026/"
+    },
+    {
+     "title": "Economist.kg: tunnel tolls, order 134 of 25 February 2026",
+     "url": "https://economist.kg/transport/2026/03/10/utvierzhdieny-tarify-za-proiezd-chieriez-tonnieli-skolko-budut-platit-voditieli-na-trassakh-bishkiek-osh-i-sievier-iugh/"
+    },
+    {
+     "title": "Economist.kg: Kok-Art tunnel toll",
+     "url": "https://economist.kg/transport/2026/07/09/kok-art-tonnel-tarify-proezd-sever-yug/"
+    }
+   ],
+   "why": "Emergency: GOV.UK lists 102, 103 and 101; 112 is the rescue service. Alcohol: any alcohol in the system brings a fine and the loss of the license (GOV.UK, which still says 1 year); law 81 of 5 June 2026 sets KGS 30,000 and 2 years (Economist.kg); no threshold is named. Speeds: 60 in towns, 90 on highways (AYDO), up to 110 on some sections (24.kg, amendment of the traffic rules). Tunnel tolls: order 134 of 25 February 2026: Too-Ashuu KGS 50, Kok-Art KGS 100, foreign and transit cars KGS 200; Kok-Art collects since July 2026, no cash.",
+   "unsure": [
+    "Whether the KGS 200 for foreign plates applies at Too-Ashuu as well as at Kok-Art is how the article reads ('the same for both directions').",
+    "The Uzgen bypass is a toll road opened in December 2024; its tariff was not read.",
+    "Which highway sections are signed 110 was not found."
+   ]
+  },
+  "MN": {
+   "side": "R",
+   "emergency": {
+    "all": null,
+    "police": "102",
+    "ambulance": "103",
+    "fire": "101"
+   },
+   "alcohol": {
+    "limit": 0.02,
+    "novice": null,
+    "note": "呼氣測到 0.02% 就算，血液是 0.05%。規則寫酒後不能開車，最好一滴不沾。"
+   },
+   "speed": {
+    "unit": "km/h",
+    "town": 60,
+    "road": 80,
+    "motorway": 100,
+    "note": "只有標成幹線公路的路段可到 100。"
+   },
+   "toll": {
+    "kinds": [
+     "booths"
+    ],
+    "text": "烏蘭巴托通往各省和省與省之間的柏油路設收費站，2026 年 8 月 1 日起小客車每次從 1,000 漲到 5,000 圖格里克。沒鋪柏油的路不在收費範圍內。",
+    "url": "https://mongolbeat.com/en/daily/mongolia-daily-fuel-cap-may-rise-search-continues-for-missing-child-road-repairs-planned/",
+    "site": "MongolBeat"
+   },
+   "rules": [
+    {
+     "text": "出事故後別移車，等交通警察和保險人員到場。",
+     "url": "https://www.sixt.com/car-rental/mongolia"
+    },
+    {
+     "text": "每個座位都要繫安全帶，開車不能拿手機。",
+     "url": "https://legalinfo.mn/mn/detail?lawId=208663"
+    },
+    {
+     "text": "租來的車不能開上草原、沙丘，也不能涉水過河。",
+     "url": "https://www.sixt.com/car-rental/mongolia"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Legalinfo.mn: traffic rules of Mongolia",
+     "url": "https://legalinfo.mn/mn/detail?lawId=208663"
+    },
+    {
+     "title": "GOV.UK: Mongolia, safety and security",
+     "url": "https://www.gov.uk/foreign-travel-advice/mongolia/safety-and-security"
+    },
+    {
+     "title": "Auswärtiges Amt: Mongolei",
+     "url": "https://www.auswaertiges-amt.de/opendata/travelwarning/222842"
+    },
+    {
+     "title": "MongolBeat, 8 August 2026: road tolls rise",
+     "url": "https://mongolbeat.com/en/daily/mongolia-daily-fuel-cap-may-rise-search-continues-for-missing-child-road-repairs-planned/"
+    },
+    {
+     "title": "Sixt: car rental Mongolia",
+     "url": "https://www.sixt.com/car-rental/mongolia"
+    }
+   ],
+   "why": "Emergency: GOV.UK lists 101, 102, 103; no single number. Speeds: traffic rules 12.4: 60 in settlements, 80 outside, 100 on roads signed as highways. Alcohol: the traffic rules forbid driving after drinking; Germany gives 0.2 per mille by breath and 0.5 per mille in blood; the stricter figure is used here. Tolls: government resolution of 1 July 2026, in force 1 August 2026, cars MNT 1,000 to 5,000 on the Altanbulag-Ulaanbaatar-Zamyn-Uud highway, roads to provinces and paved national roads between them. Belts and phones: traffic rules 3.4.",
+   "unsure": [
+    "The fine or ban for drunk driving was not read.",
+    "Winter tires: no Mongolian law or official page with a date was found, only tire websites that contradict each other.",
+    "Number of toll booths (about 33, one per 220 km or so) was seen in a search excerpt only. Whether booths take foreign cards was not found."
+   ]
+  },
+  "PA": {
+   "side": "R",
+   "emergency": {
+    "all": "911",
+    "police": "104",
+    "ambulance": "103",
+    "fire": "103"
+   },
+   "alcohol": {
+    "limit": 0.05,
+    "novice": null,
+    "note": "0.01% 到 0.05% 會被警告。英國說測到任何酒精都可能受罰，開車前別喝。"
+   },
+   "speed": {
+    "unit": "km/h",
+    "town": 40,
+    "road": 100,
+    "motorway": 120,
+    "note": "住宅區 40，市區大道 60，學校旁 30。標誌常更低。"
+   },
+   "toll": {
+    "kinds": [
+     "electronic"
+    ],
+    "text": "巴拿馬市的 Corredor Sur、Norte 和 Este 只收 PanaPass 感應貼紙，不收現金，小客車每個收費點 0.25 到 2.50 美元。往科隆的 Madden 路段另收現金 4.50 美元。",
+    "url": "https://tollguru.com/panama-toll",
+    "site": "ENA Corredores"
+   },
+   "rules": [
+    {
+     "text": "全車都要繫安全帶，沒繫罰 75 美元。",
+     "url": "https://monitoreo.antai.gob.pa/api/submissions/370064/files/87249/download"
+    },
+    {
+     "text": "未滿 5 歲的兒童不可坐前座，要坐後座的安全座椅。",
+     "url": "https://www.gov.uk/foreign-travel-advice/panama/safety-and-security"
+    },
+    {
+     "text": "傍晚 6 點起要開大燈。",
+     "url": "https://monitoreo.antai.gob.pa/api/submissions/370064/files/87249/download"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Decreto Ejecutivo 640, traffic rules with changes to 2022",
+     "url": "https://monitoreo.antai.gob.pa/api/submissions/370064/files/87249/download"
+    },
+    {
+     "title": "TollGuru: Panama toll roads 2026",
+     "url": "https://tollguru.com/panama-toll"
+    },
+    {
+     "title": "ENA, operator of the corredores",
+     "url": "https://www.ena.com.pa/"
+    },
+    {
+     "title": "GOV.UK: Panama, safety and security",
+     "url": "https://www.gov.uk/foreign-travel-advice/panama/safety-and-security"
+    },
+    {
+     "title": "TCS: Panama",
+     "url": "https://www.tcs.ch/fr/camping-voyages/informations-touristiques/infos-destinations/panama.php"
+    }
+   ],
+   "why": "Speeds and alcohol come from the text of Decreto 640 as amended up to 2022: 40 in residential streets, 60 on avenues, 100 on carreteras, 120 on autopistas, 30 at schools. Alcohol 10 to 50 mg/dl brings a warning, 51 to 85 a fine, 86 or more counts as drunk and the car is held (article 141). GOV.UK says any alcohol in your system can lead to a fine, a revoked license and an impounded car. Tolls by point come from TollGuru, which quotes ENA.",
+   "unsure": [
+    "TCS gives 50, 80 and 100 km/h and zero alcohol, which differs from the decree text we read.",
+    "Any change to the decree after 2022 was not found.",
+    "TollGuru calls the Madden to Colón section separate from ENA and cash only."
+   ]
+  },
+  "RW": {
+   "side": "R",
+   "warn": {
+    "level": "parts",
+    "updated": "2026-09-04",
+    "url": "https://www.gov.uk/foreign-travel-advice/rwanda"
+   },
+   "emergency": {
+    "all": null,
+    "police": "112",
+    "ambulance": "912",
+    "fire": "111"
+   },
+   "alcohol": {
+    "limit": 0.08,
+    "novice": null,
+    "note": "2026 年的新交通法沒有改上限，但罰得更重。"
+   },
+   "speed": {
+    "unit": "km/h",
+    "town": 40,
+    "road": 80,
+    "motorway": null,
+    "note": "城裡大路多為 60。瑞士 TCS 寫城外也是 60，以路標為準。"
+   },
+   "toll": {
+    "kinds": [
+     "none"
+    ],
+    "text": "收費整理網站 TollGuru 列為沒有收費道路。查不到盧安達官方的說法。",
+    "url": "https://tollguru.com/tanzania-tolls",
+    "site": "TollGuru"
+   },
+   "rules": [
+    {
+     "text": "全車都要繫安全帶，開車只能用免持通話。",
+     "url": "https://rentacarkigali.com/driving-in-rwanda-as-a-tourist/"
+    },
+    {
+     "text": "到檢查站一定要停，就算看起來沒人也一樣。",
+     "url": "https://travel.gc.ca/destinations/rwanda"
+    },
+    {
+     "text": "遇到官方車隊，靠右停下，等整隊通過再走。",
+     "url": "https://www.auswaertiges-amt.de/de/service/laender/ruanda-node/ruandasicherheit-212026"
+    }
+   ],
+   "sources": [
+    {
+     "title": "GOV.UK: Rwanda, safety and security",
+     "url": "https://www.gov.uk/foreign-travel-advice/rwanda/safety-and-security"
+    },
+    {
+     "title": "German Foreign Office: Rwanda",
+     "url": "https://www.auswaertiges-amt.de/de/service/laender/ruanda-node/ruandasicherheit-212026"
+    },
+    {
+     "title": "Government of Canada: Rwanda",
+     "url": "https://travel.gc.ca/destinations/rwanda"
+    },
+    {
+     "title": "Government of Rwanda: emergency numbers",
+     "url": "https://www.gov.rw/emergency"
+    },
+    {
+     "title": "Rwanda National Police: how speed cameras work",
+     "url": "https://police.gov.rw/media/news-detail/news/how-speed-enforcement-cameras-work/"
+    },
+    {
+     "title": "The New Times via allAfrica: new traffic law",
+     "url": "https://allafrica.com/stories/202601120189.html"
+    },
+    {
+     "title": "TCS: Rwanda",
+     "url": "https://www.tcs.ch/fr/camping-voyages/informations-touristiques/infos-destinations/rwanda.php"
+    }
+   ],
+   "why": "Emergency: gov.rw lists 112 emergency, 912 ambulance, 113 traffic accidents, 118 traffic police. GOV.UK gives 112 for police and ambulance and 111 for fire. Canada gives 912 for medical help. Alcohol 0.8 g per liter stays under Law 014/2026 of 6 March 2026 (press of January 2026 on the bill, TCS 0.8 per mille). Speeds: the police page names signed limits of 40, 60 and 80 km/h. A Kigali rental firm explains 40 in residential areas, 60 on urban main roads, 80 on rural highways. TCS lists 40 and 60. AutoMag says 30 in residential zones. Tolls: only TollGuru says plainly that there are none.",
+   "unsure": [
+    "No official page on tolls was found. Trucks pay a road toll at the border, cars are not mentioned.",
+    "A ministerial order under the new law may set a lower alcohol limit. None was found."
+   ]
+  },
+  "TN": {
+   "side": "R",
+   "warn": {
+    "level": "parts",
+    "updated": "2026-07-24",
+    "url": "https://www.gov.uk/foreign-travel-advice/tunisia"
+   },
+   "emergency": {
+    "all": null,
+    "police": "197",
+    "ambulance": "190",
+    "fire": "198"
+   },
+   "alcohol": {
+    "limit": 0.03,
+    "novice": 0,
+    "note": "瑞士汽車俱樂部寫的是零容忍，最好滴酒不沾。"
+   },
+   "speed": {
+    "unit": "km/h",
+    "town": 50,
+    "road": 90,
+    "motorway": 110,
+    "note": "傑爾巴島城外 70；高速公路下雨時 90。"
+   },
+   "toll": {
+    "kinds": [
+     "booths"
+    ],
+    "text": "從突尼斯出發的三條高速公路設收費站，小客車到蘇塞 3.9 第納爾（2026 年）。請備現金，不是每站都收卡。一般國道免費。",
+    "url": "https://rencaro.com/fr/guide-tunisie/carburant-et-peages",
+    "site": "Tunisie Autoroutes"
+   },
+   "rules": [
+    {
+     "text": "前後座都要繫安全帶，開車不可手持手機。",
+     "url": "https://rencaro.com/fr/guide-tunisie/conduire-en-tunisie"
+    },
+    {
+     "text": "未滿 10 歲的兒童不可坐前座。",
+     "url": "https://www.tcs.ch/fr/camping-voyages/informations-touristiques/infos-destinations/tunisie.php"
+    },
+    {
+     "text": "到檢查站要放慢，沒有示意不可通過。",
+     "url": "https://www.gov.uk/foreign-travel-advice/tunisia/safety-and-security"
+    }
+   ],
+   "sources": [
+    {
+     "title": "GOV.UK: Tunisia, safety and security",
+     "url": "https://www.gov.uk/foreign-travel-advice/tunisia/safety-and-security"
+    },
+    {
+     "title": "German Foreign Office: Tunisia",
+     "url": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/tunesiensicherheit-219024"
+    },
+    {
+     "title": "French Foreign Ministry: Tunisia",
+     "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/tunisie/conseils-aux-voyageurs-informations-utiles"
+    },
+    {
+     "title": "TCS: Tunisie",
+     "url": "https://www.tcs.ch/fr/camping-voyages/informations-touristiques/infos-destinations/tunisie.php"
+    },
+    {
+     "title": "Rencaro: conduire en Tunisie (2026-12-10)",
+     "url": "https://rencaro.com/fr/guide-tunisie/conduire-en-tunisie"
+    },
+    {
+     "title": "Rencaro: carburant et péages",
+     "url": "https://rencaro.com/fr/guide-tunisie/carburant-et-peages"
+    }
+   ],
+   "why": "Emergency numbers from GOV.UK: 190 ambulance, 197 police in towns, 193 National Guard in rural areas, 198 fire and car accidents. Alcohol: the German Foreign Office (2027-01-01) says 0.3 per mille and zero for novices and drivers in tourism, the rental portal Rencaro says 0.3 g/L since 2016. TCS and ACE list 0.0. Speeds: France (110 / 90, Djerba 70), Rencaro (50 in towns, 90 on highways in rain), TCS the same with 30 to 50 in towns. Tolls: list of Tunisie Autoroutes as copied by Rencaro on 2026-09-23 (the operator's own site answered 503).",
+   "unsure": [
+    "A list of higher fines (TND 500 for a phone) said to start on 2027-01-01 circulates online. La Presse wrote on 2026-11-20 that no official text confirms it.",
+    "Electronic toll badges exist, but nothing was found on badges in rental cars."
+   ]
+  },
+  "UZ": {
+   "side": "R",
+   "emergency": {
+    "all": "112",
+    "police": null,
+    "ambulance": null,
+    "fire": null
+   },
+   "alcohol": {
+    "limit": 0,
+    "novice": null,
+    "note": "酒後開車罰 17,600,000 索姆，並吊照 3 年。"
+   },
+   "speed": {
+    "unit": "km/h",
+    "town": 60,
+    "road": 90,
+    "motorway": 100,
+    "note": "Kamchik 山口小客車 80，學校附近更低。"
+   },
+   "toll": {
+    "kinds": [
+     "some"
+    ],
+    "text": "全國只有 Urgench 到 Khiva 的新公路收費，35 公里，小客車 17,600 索姆，旁邊有免費道路。可在收費站付，沒當場付會收到通知，5 個工作天內要繳。",
+    "url": "https://spot.uz/ru/2026/10/03/khorezm-toll-road",
+    "site": "Spot.uz"
+   },
+   "rules": [
+    {
+     "text": "全車繫安全帶，沒繫罰 220,000 索姆。",
+     "url": "https://uz.kursiv.media/2026-08-21/voditelyam-prigotovitsya-s-1-sentyabrya-razmery-shtrafov/"
+    },
+    {
+     "text": "開車不能手持手機，罰 1,300,000 索姆。",
+     "url": "https://uz.kursiv.media/2026-08-21/voditelyam-prigotovitsya-s-1-sentyabrya-razmery-shtrafov/"
+    },
+    {
+     "text": "車上要有急救箱、滅火器、三角警示牌和反光背心。",
+     "url": "https://lex.uz/ru/docs/5953883"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Traffic rules of Uzbekistan, Cabinet resolution 172 of 12 April 2022 (lex.uz)",
+     "url": "https://lex.uz/ru/docs/5953883"
+    },
+    {
+     "title": "OsonPrava: speed limits in Uzbekistan",
+     "url": "https://osonprava.uz/ru/blog/ogranicheniya-skorosti"
+    },
+    {
+     "title": "Kursiv Uzbekistan: fines from 1 September 2026",
+     "url": "https://uz.kursiv.media/2026-08-21/voditelyam-prigotovitsya-s-1-sentyabrya-razmery-shtrafov/"
+    },
+    {
+     "title": "Vzglyad.uz: 80 km/h on the Kamchik Pass",
+     "url": "https://vzglyad.uz/2026/07/08/na-perevale-kamchik-izmenili-maksimalno-razreshennuyu-skorost-dlya-avtomobilej/"
+    },
+    {
+     "title": "UzDaily: rules and tariffs of the Urgench-Khiva toll road",
+     "url": "https://uzdaily.uz/ru/utverzhdeny-pravila-i-tarify-platnoi-dorogi-urgench-khiva"
+    },
+    {
+     "title": "GOV.UK: Uzbekistan",
+     "url": "https://www.gov.uk/foreign-travel-advice/uzbekistan/safety-and-security"
+    }
+   ],
+   "why": "112 has been the single number for all services since 2024, 101/102/103 still work (GOV.UK). Towns 60: cut from 70 on 1 April 2023 in Tashkent, Nukus and all regional and district centers (UzDaily, Kun.uz); the text of the rules still shows 70 for other settlements. 90 on ordinary roads, 100 on motorways (OsonPrava). Kamchik Pass 80 for cars since July 2026. Alcohol: no threshold is named in the code or in the 2026 fine tables, and a WHO country profile gives 0; some travel sites write 0.03. Fines with the base unit of UZS 440,000 from 1 September 2026 (Kursiv). Toll: order no. 1 of the transport ministry of 28 September 2026.",
+   "unsure": [
+    "No official text with an alcohol threshold was found, so 0 is used.",
+    "Whether the Urgench-Khiva road already charges was not confirmed by a page of December 2026; the rules are in force since October 2026.",
+    "A new law raising fines for speeding above 40 km/h over the limit was approved by the Senate; its start date was not found."
+   ]
   }
  }
 }
