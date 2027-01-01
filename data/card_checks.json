@@ -643,12 +643,16 @@
   },
   "bigsur": {
    "fix": {
-    "hours": "CA-1 於 2026/1/14 全線重開，但仍有單線管制與臨時封閉；赫斯特城堡導覽 09:00 起（感恩/聖誕/元旦閉館）",
-    "cutoff": "2027 年 1 月 4 日起 Julia Pfeiffer Burns 州立公園主入口因橋梁緊急加固關閉，車和人都不能進，看不到 McWay 瀑布的觀景點，重開日期未公布。赫斯特城堡須提前 20 分鐘到，遲到不退費；CA-1 不建議夜駕，出發前先查 Caltrans 封路",
+    "hours": "CA-1 於 2026/1/14 全線重開，遇暴風雨仍常封閉；赫斯特城堡導覽 09:00 起（感恩/聖誕/元旦閉館）",
+    "cutoff": "1 號公路大蘇爾段有 49 英里（Fernwood 到 Ragged Point）因 2026 年底的暴風雨全封，到 12 月 31 日還沒重開，請改走 US-101。2027 年 1 月 4 日起 Julia Pfeiffer Burns 州立公園主入口因橋梁緊急加固關閉，車和人都不能進，看不到 McWay 瀑布的觀景點，重開日期未公布。赫斯特城堡須提前 20 分鐘到，遲到不退費；CA-1 不建議夜駕，出發前先查 Caltrans 封路",
     "reserve": "赫斯特城堡強烈建議預約"
    },
-   "why": "hours: CA-1 \"all day\" -> reopened end to end 14 Jan 2026, but Caltrans lists one-way controls and night closures in Dec 2026. cutoff: \"night driving forbidden\" is not a rule -> advice only. reserve: \"must book\" -> strongly recommended, tickets are sold on arrival if any are left. cutoff (2026-12-28): notice of December 18, 2026; the page still lists Partington Cove, Tan Bark and Tin House as open",
+   "why": "hours: CA-1 \"all day\" -> reopened end to end 14 Jan 2026, but Caltrans lists one-way controls and night closures in Dec 2026. cutoff: \"night driving forbidden\" is not a rule -> advice only. reserve: \"must book\" -> strongly recommended, tickets are sold on arrival if any are left. cutoff (2027-01-01): the 49-mile storm closure is from the county tourism office's alert of December 31, 2026, 2 p.m. cutoff (2026-12-28): notice of December 18, 2026; the page still lists Partington Cove, Tan Bark and Tin House as open",
    "sources": [
+    {
+     "title": "See Monterey (county tourism): travel alerts",
+     "url": "https://www.seemonterey.com/plan-your-visit/travel-alert/"
+    },
     {
      "title": "Caltrans District 5, 14 Jan 2026",
      "url": "https://dot.ca.gov/caltrans-near-me/district-5/d5-news/d5-news-1-14-26"
@@ -2913,13 +2917,13 @@
   "montstmichel": {
    "fix": {
     "hours": "修道院 5–8 月 09:00–19:00、9–4 月 09:30–18:00（1/1、5/1、12/25 休）；接駁車免費，冬季約 08:30–22:00，其他月份至少到 23:00",
-    "resUrl": "https://www.ot-montsaintmichel.com/en/"
+    "resUrl": "https://montsaintmichel.gouv.fr/l-abbaye/en-abbey-of-mont-saint-michel"
    },
-   "why": "hours: abbey closing days added (official page); shuttle 07:30-24:00 all year -> seasonal hours of the tourist office (low season 08:30-22:00, July-August 07:00-01:00) resUrl: old address gone (2026-12-30).",
+   "why": "hours: abbey closing days added (official page); shuttle 07:30-24:00 all year -> seasonal hours of the tourist office (low season 08:30-22:00, July-August 07:00-01:00) resUrl: the site of the body that has run the abbey since January 1, 2027.",
    "sources": [
     {
      "title": "Abbaye du Mont-Saint-Michel practical information",
-     "url": "https://abbaye-mont-saint-michel.monuments-nationaux.fr/en/visit/practical-information"
+     "url": "https://montsaintmichel.gouv.fr/l-abbaye/en-abbey-of-mont-saint-michel"
     },
     {
      "title": "Car park and shuttle bus, tourist office",
