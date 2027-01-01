@@ -662,6 +662,7 @@ test('browser', opts, async s => {
       await box.locator('summary').first().click();
       const all = await box.innerText();
       assert.match(all, /911\s*警察、救護、消防/);
+      assert.equal(await box.locator('.sos-nums').evaluate(x => getComputedStyle(x).display), 'flex', 'several numbers stand side by side, not one under the other');
       assert.match(all, /紐約市：高速公路上出事[^]*DARP[^]*\$125[^]*紐約州：高速公路上出事[^]*Thruway[^]*美國：高速公路上出事/);
       assert.ok(await box.locator('a[href="tel:18008422233"]').count(), 'the Thruway line can be dialled');
       assert.ok(await box.locator('.src a[href^="https://www.nyc.gov/"]').count());

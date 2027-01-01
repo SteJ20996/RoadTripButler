@@ -199,7 +199,7 @@ npm run test:e2e
 | `data/names_pt_ar.txt` | 葡萄牙文和阿拉伯文的名稱：1,290 站與港口、270 所大學、134 個州省與地區、205 條推薦路線、7 處收費橋隧。漏了任何一個，`node build.mjs` 就會停下來 |
 | `data/t2s_chars.json` | 繁轉簡字表（後來補的） |
 | `data/find_words.txt` | 搜尋用的別名：大家會打的字，和資料裡的寫法 |
-| `data/cn_words.txt` | 台灣用詞和大陸用詞的對照，743 組，一行一組；只有一個詞的那行是例外，照原樣不改 |
+| `data/cn_words.txt` | 台灣用詞和大陸用詞的對照，746 組，一行一組；只有一個詞的那行是例外，照原樣不改 |
 | `src/core.js` | 座標轉換、跨海判斷、排程，不碰畫面；其中的中國大陸範圍用 `tools/china_outline.py` 產生 |
 | `src/i18n.js` | 九種語言的介面文字 |
 | `src/simplified.js` | 繁體轉簡體：先換字，再換成大陸用詞。介面、語言頁、路線頁都用這一份 |
