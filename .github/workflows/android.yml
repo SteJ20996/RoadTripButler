@@ -10,7 +10,6 @@ jobs:
   app:
     runs-on: ubuntu-24.04
     timeout-minutes: 40
-    continue-on-error: true # only while the trial is being put right, so that it sends no mail; to go before the pull request
     steps:
       - uses: actions/checkout@v7
       - name: Build
