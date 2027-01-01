@@ -1575,6 +1575,7 @@ function leaveTap(chosen) {
 function renderTap() {
   const el = $('pickPlace');
   el.hidden = !tap;
+  backCloses('tap', !!tap, () => leaveTap());
   $('stage').classList.toggle('tapping', !!tap);
   engine().drawSpots();
   if (!tap) return;
@@ -4602,6 +4603,14 @@ function renderCard() {
   if (held) el.querySelector(held)?.focus({ preventScroll: true });
   el.querySelector('.body').scrollTop = top;
 }
+// On Android, Back closes what lies over the map, the last one opened first, and only then leaves the site. Windows (<dialog>) do so by themselves.
+// Elsewhere this would take over Esc, which has its own rules further down.
+const BACK = window.CloseWatcher && /Android/.test(navigator.userAgent), backs = {};
+function backCloses(what, open, close) {
+  if (!BACK || open === !!backs[what]) return;
+  if (!open) { backs[what].destroy(); delete backs[what]; return; }
+  (backs[what] = new CloseWatcher()).onclose = () => { delete backs[what]; close(); };
+}
 let cardOpener = null;
 function openCard(id, sight = null, line = null, ride = null, hop = null, ice = null) {
   endTap();
@@ -4612,6 +4621,7 @@ function openCard(id, sight = null, line = null, ride = null, hop = null, ice = 
     id = at;
   }
   state.card = { id, sight, line, ride, hop, ice };
+  backCloses('card', true, closeCard);
   seeTo(true);
   if (!ice) loadLive(id);
   if (!ice) loadWeather(id);
@@ -4625,6 +4635,7 @@ function openCard(id, sight = null, line = null, ride = null, hop = null, ice = 
 }
 function closeCard() {
   state.card = null;
+  backCloses('card', false);
   renderCard();
   onlyWays();
   showCrossing();
@@ -5527,7 +5538,11 @@ function openEngineDialog() {
 }
 
 // ===================================================================== phone sheet
-function openSheet(open) { $('panel').classList.toggle('open', open); if (open) seeToday(); }
+function openSheet(open) {
+  $('panel').classList.toggle('open', open);
+  backCloses('sheet', open, () => openSheet(false));
+  if (open) seeToday();
+}
 
 // ===================================================================== events
 const on = (id, type, fn) => $(id).addEventListener(type, fn);
@@ -5936,6 +5951,7 @@ on('zoomOut', 'click', () => engine().zoomBy(-1));
 const baseBox = document.querySelector('.base'), phone = matchMedia('(max-width: 860px)');
 function openLayers(open) {
   $('labelDock').classList.toggle('open', open);
+  backCloses('layers', open, () => openLayers(false));
   $('layersBtn').setAttribute('aria-expanded', open);
 }
 const placeBase = () => { phone.matches ? $('labelDock').prepend(baseBox) : document.querySelector('.map-bottom').append(baseBox); openLayers(false); };

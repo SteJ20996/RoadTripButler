@@ -1,0 +1,50 @@
+# Builds the Android app in android/ and tries it on an emulated phone. Nothing here is signed for a store: the key for that is the owner's alone.
+name: Android app
+on:
+  push:
+    paths: ['android/**', '.github/workflows/android.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  app:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v7
+      - name: Build
+        run: |
+          export JAVA_HOME=$JAVA_HOME_21_X64
+          gradle -p android --no-daemon lintRelease assembleRelease bundleRelease assembleDebug
+      - uses: actions/upload-artifact@v7
+        with:
+          name: app
+          path: |
+            android/app/build/outputs/apk/*/*.apk
+            android/app/build/outputs/bundle/release/*.aab
+      - name: Start a phone with Android 16
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules && sudo udevadm trigger --name-match=kvm
+          echo "$ANDROID_HOME/platform-tools" >> "$GITHUB_PATH"
+          TOOLS=$ANDROID_HOME/cmdline-tools/latest/bin IMAGE='system-images;android-36;google_apis;x86_64'
+          export ANDROID_AVD_HOME=$HOME/.android/avd # else the two tools below look for the phone in different folders
+          mkdir -p "$ANDROID_AVD_HOME"
+          "$TOOLS/sdkmanager" --install emulator "$IMAGE" < /dev/null | tail -n 1
+          echo no | "$TOOLS/avdmanager" create avd -n phone -k "$IMAGE" -d pixel_7
+          nohup "$ANDROID_HOME/emulator/emulator" -avd phone -no-window -no-audio -no-boot-anim -no-snapshot -gpu swiftshader > emulator.log 2>&1 &
+          PHONE=$!
+          for i in $(seq 240); do
+            if ! kill -0 "$PHONE" 2> /dev/null; then echo 'The emulator stopped.'; break; fi
+            if [ "$("$ANDROID_HOME/platform-tools/adb" shell getprop sys.boot_completed 2> /dev/null | tr -d '\r')" = 1 ]; then echo "Ready after $((i * 2)) s"; exit 0; fi
+            sleep 2
+          done
+          tail -n 60 emulator.log
+          exit 1
+      - name: Try the app
+        run: node android/try.mjs android/app/build/outputs/apk/debug/app-debug.apk screens
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: screens
+          path: screens

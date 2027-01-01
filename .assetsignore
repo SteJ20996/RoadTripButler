@@ -40,3 +40,6 @@
 !photos/*.webp
 !anime/
 !anime/*.webp
+# Says that the Android app in android/ belongs to the site: Chrome and Android ask for it.
+!.well-known/
+!.well-known/assetlinks.json

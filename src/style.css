@@ -387,7 +387,7 @@ legend { font-weight: 700; font-size: 16px; padding: 0; margin-bottom: 8px; }
 .zones div button { flex: 1; text-align: start; color: var(--act); font-weight: 650; }
 .zones div button:hover { text-decoration: underline; text-underline-offset: 3px; }
 .zones small { display: block; color: var(--muted); font-size: 13px; }
-.sos-nums { display: flex; flex-wrap: wrap; gap: 8px; }
+.guide details > .sos-nums { display: flex; flex-wrap: wrap; gap: 8px; }
 .sos-nums a { flex: 1 1 76px; display: flex; flex-direction: column; align-items: center; min-width: 76px; padding: 8px 10px; border-radius: 10px; background: color-mix(in srgb, #f43f5e 12%, var(--sunk)); color: inherit; text-decoration: none; }
 .sos-nums b { font-size: 20px; }
 .sos-nums small { color: var(--muted); font-size: 12px; text-align: center; }
