@@ -1213,6 +1213,22 @@ stop|aarhus||آرهوس
 stop|tangier|Tânger|طنجة
 stop|konya||قونية
 stop|nhatrang||نها ترانغ
+stop|jacksonville||جاكسونفيل
+stop|birminghamal|Birmingham (Alabama)|برمنغهام (ألاباما)
+stop|tulsa||تولسا
+stop|rochester||روتشستر
+stop|leonmx||ليون (المكسيك)
+stop|brasilia||برازيليا
+stop|portoalegre||بورتو أليغري
+stop|hanover|Hanôver|هانوفر
+stop|poznan||بوزنان
+stop|catania|Catânia|كاتانيا
+stop|lille||ليل
+stop|leeds||ليدز
+stop|bursa||بورصة
+stop|kolkata|Calcutá|كولكاتا
+stop|ahmedabad||أحمد آباد
+stop|haiphong|Haiphong|هايفونغ
 uni|u_49108|Instituto de Tecnologia de Massachusetts|معهد ماساتشوستس للتقانة
 uni|u_189022||كلية لندن الإمبراطورية
 uni|u_41506|Universidade Stanford|جامعة ستانفورد
@@ -1626,6 +1642,7 @@ tour|it_northwest|Noroeste da Itália: Turim, Cinque Terre e Lago de Como|شما
 tour|eu_riviera|Riviera: Nice, Gênova e Cinque Terre|ساحل الريفييرا: نيس وجنوة وتشينكوي تيري
 tour|it_tuscany|Toscana e Cinque Terre|توسكانا وتشينكوي تيري
 tour|it_south|Sul da Itália: de Nápoles à Puglia|جنوب إيطاليا: من نابولي إلى بوليا
+tour|it_sicily|Sicília: Palermo, monte Etna e Catânia|صقلية: باليرمو وجبل إتنا وكاتانيا
 tour|fr_normandy|Normandia e castelos do Loire|نورماندي وقلاع اللوار
 tour|fr_alsace|Champagne e vinhos da Alsácia|شامبانيا وكروم الألزاس
 tour|eu_upperrhine|Alto Reno: Basileia, Colmar, Estrasburgo e a Floresta Negra|الراين الأعلى: بازل وكولمار وستراسبورغ والغابة السوداء
@@ -1639,11 +1656,13 @@ tour|gb_highlands|Terras Altas da Escócia e Skye|مرتفعات اسكتلند�
 tour|gb_southwest|Stonehenge, Cotswolds, Bath e Cornualha|ستونهنج وكوتسوولدز وباث وكورنوال
 tour|gb_heart|Coração da Inglaterra: Cotswolds, Birmingham e Peak District|وسط إنجلترا: كوتسوولدز وبرمنغهام وبيك ديستريكت
 tour|gb_northeast|York, Newcastle e Edimburgo|يورك ونيوكاسل وإدنبرة
+tour|gb_north|Liverpool, Manchester, Leeds e York|ليفربول ومانشستر وليدز ويورك
 tour|gb_parks|Parques nacionais da Inglaterra e do País de Gales|المتنزهات الوطنية في إنجلترا وويلز
 tour|gb_wales|País de Gales de norte a sul: Liverpool, Snowdonia e Cardiff|عبر ويلز: ليفربول وسنودونيا وكارديف
 tour|de_romantic|Rota Romântica e Baviera|الطريق الرومانسي وبافاريا
 tour|de_rhine|Reno, Mosela e Floresta Negra|الراين وموزيل والغابة السوداء
 tour|de_saxony|Berlim, Leipzig e Dresden|برلين ولايبزيغ ودريسدن
+tour|de_north|Hamburgo, Hanôver, Leipzig e Berlim|هامبورغ وهانوفر ولايبزيغ وبرلين
 tour|ch_grand|Volta pela Suíça|جولة في سويسرا
 tour|at_alps|Áustria: de Viena aos Alpes|النمسا: من فيينا إلى جبال الألب
 tour|at_styria|Viena, Graz, Liubliana e o lago Bled|فيينا وغراتس وليوبليانا وبحيرة بليد
@@ -1661,6 +1680,7 @@ tour|bg_loop|Volta pela Bulgária|جولة في بلغاريا
 tour|cz_loop|Praga e Boêmia|براغ وبوهيميا
 tour|cz_moravia|Praga, Kutná Hora, Brno e Viena|براغ وكوتنا هورا وبرنو وفيينا
 tour|be_flanders|Cidades históricas de Flandres|مدن فلاندرز التاريخية
+tour|eu_northsea|Paris, Lille, Bruges e Bruxelas|باريس وليل وبروج وبروكسل
 tour|si_loop|Eslovênia: dos lagos à costa|سلوفينيا: من البحيرات إلى الساحل
 tour|al_south|Albânia: de Tirana ao litoral sul|ألبانيا: من تيرانا إلى الساحل الجنوبي
 tour|th_north|Volta pelo norte da Tailândia|جولة في شمال تايلاند
@@ -1675,7 +1695,9 @@ tour|kh_south|Camboja: de Angkor a Kampot|كمبوديا: من أنغكور إل
 tour|np_loop|Triângulo do Nepal|مثلث نيبال
 tour|la_north|Laos: de Vienciana a Luang Prabang|لاوس: من فيينتيان إلى لوانغ برابانغ
 tour|in_rajasthan|Triângulo Dourado e Rajastão|المثلث الذهبي وراجستان
+tour|in_gujarat|Udaipur, Ahmedabad e Mumbai|أودايبور وأحمد آباد ومومباي
 tour|in_south|Sul da Índia: Chennai, Hampi e Hyderabad|جنوب الهند: تشيناي وهامبي وحيدر أباد
+tour|in_ganges|Grand Trunk Road: Délhi, Agra, Varanasi e Calcutá|طريق غراند ترانك: دلهي وأغرا وفاراناسي وكولكاتا
 tour|za_garden|Garden Route da África do Sul|طريق الحدائق في جنوب أفريقيا
 tour|za_kruger|Kruger e Drakensberg|كروغر ودراكنزبرغ
 tour|ma_loop|Volta pelo Marrocos|جولة في المغرب
@@ -1684,6 +1706,7 @@ tour|tz_north|Safári no norte da Tanzânia|سفاري شمال تنزانيا
 tour|na_loop|Volta pela Namíbia|جولة في ناميبيا
 tour|tr_loop|Turquia: Éfeso, Pamukkale e Capadócia|تركيا: أفسس وباموق قلعة وكابادوكيا
 tour|tr_coast|Sudoeste da Turquia: de Izmir a Antália|جنوب غرب تركيا: من إزمير إلى أنطاليا
+tour|tr_aegean|Istambul, Bursa, Esmirna e Éfeso|إسطنبول وبورصة وإزمير وأفسس
 tour|jo_south|Jordânia: do Mar Morto a Petra|الأردن: من البحر الميت إلى البتراء
 tour|eg_nile|Egito: do Cairo a Assuã|مصر: من القاهرة إلى أسوان
 tour|pe_south|Sul do Peru: de Lima a Cusco|جنوب بيرو: من ليما إلى كوسكو
@@ -1692,8 +1715,9 @@ tour|cl_elqui|Valparaíso e Vale do Elqui|فالبارايسو ووادي إلك
 tour|ar_ruta40|Ruta 40 da Argentina|الطريق 40 في الأرجنتين
 tour|ar_center|Buenos Aires, Córdoba e Mendoza|بوينس آيرس وقرطبة ومندوزا
 tour|br_gold|Rio, Paraty e Ouro Preto|ريو وباراتي وأورو بريتو
+tour|br_planalto|Rio, Ouro Preto e Brasília|ريو وأورو بريتو وبرازيليا
 tour|br_coast|São Paulo, Paraty e Rio: a Costa Verde|ساو باولو وباراتي وريو: الساحل الأخضر في البرازيل
-tour|br_south|Sul do Brasil: São Paulo, Curitiba e Florianópolis|جنوب البرازيل: ساو باولو وكوريتيبا وفلوريانوبوليس
+tour|br_south|Sul do Brasil: de São Paulo a Porto Alegre|جنوب البرازيل: من ساو باولو إلى بورتو أليغري
 tour|ec_andes|Avenida dos Vulcões no Equador|شارع البراكين في الإكوادور
 tour|co_coffee|Região cafeeira da Colômbia|منطقة البن في كولومبيا
 tour|au_ocean|Great Ocean Road até Adelaide|طريق المحيط العظيم إلى أديلايد
@@ -1720,6 +1744,7 @@ tour|us_ut5|Os cinco parques nacionais de Utah|متنزهات يوتا الوط�
 tour|us_circle|Grand Circle a partir de Las Vegas|الدائرة الكبرى من لاس فيغاس
 tour|us_co|Volta pelo Colorado|جولة في كولورادو
 tour|us_nm|Volta pelo Novo México|جولة في نيو مكسيكو
+tour|us_route66|Coração da Rota 66: St. Louis, Tulsa e Albuquerque|قلب الطريق 66: سانت لويس وتولسا وألباكركي
 tour|us_tx|Volta pelo Texas|جولة في تكساس
 tour|us_or|Oregon: cachoeiras, Crater Lake e costa|أوريغون: الشلالات وبحيرة كريتر والساحل
 tour|us_wa|Os três parques nacionais de Washington|متنزهات واشنطن الوطنية الثلاثة
@@ -1734,6 +1759,7 @@ tour|us_oh|Ohio: Cuyahoga Valley e Hocking Hills|أوهايو: وادي كايا
 tour|us_ky|Kentucky: Mammoth Cave e Red River Gorge|كنتاكي: كهف الماموث وريد ريفر غورج
 tour|us_blueridge|Blue Ridge Parkway|طريق بلو ريدج باركواي
 tour|us_lowcountry|Charleston e a costa da Geórgia|تشارلستون وساحل جورجيا
+tour|us_a1a|Savannah, Jacksonville e Miami|سافانا وجاكسونفيل وميامي
 tour|us_fl|Volta pela Flórida|جولة في فلوريدا
 tour|us_newengland|Nova Inglaterra no outono|نيو إنغلاند في الخريف
 tour|us_ny|Volta pelo estado de Nova York|جولة في ولاية نيويورك
@@ -1784,6 +1810,7 @@ tour|vn_north|Norte do Vietnã: Ha Long, Ninh Binh e Sapa|شمال فيتنام:
 tour|us_nv|Nevada: Great Basin e Lago Tahoe|نيفادا: غريت بيسن وبحيرة تاهو
 tour|us_tn|Tennessee: de Nashville às Smokies|تينيسي: من ناشفيل إلى سموكي ماونتنز
 tour|us_music|Rota da música: Nashville, Memphis e Nova Orleans|رحلة الموسيقى الأمريكية: ناشفيل وممفيس ونيو أورلينز
+tour|us_rights|Rota dos direitos civis: Atlanta, Montgomery, Birmingham e Memphis|درب الحقوق المدنية: أتلانتا ومونتغمري وبرمنغهام وممفيس
 tour|us_nc|Carolina do Norte: das montanhas aos Outer Banks|كارولاينا الشمالية: من الجبال إلى أوتر بانكس
 tour|us_tidewater|Washington, Richmond, Outer Banks e Raleigh|واشنطن وريتشموند وأوتر بانكس ورالي
 tour|cn_hulun|Hulunbuir, Mohe e Arxan|هولونبوير وموهي وأرشان

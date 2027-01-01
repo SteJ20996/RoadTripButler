@@ -34085,6 +34085,547 @@
      "url": "https://crystalbay.com/en/58-from-beaches-to-mountains-the-most-beautiful-places-to-camp-in-nha-trang-n62254.html"
     }
    ]
+  },
+  "jacksonville": {
+   "checked": "2026-12-31",
+   "camps": [
+    {
+     "name": "Kathryn Abbey Hanna Park Campground",
+     "lat": 30.3639,
+     "lon": -81.40221,
+     "rv": true,
+     "tent": true,
+     "hookups": true,
+     "dump": true,
+     "water": true,
+     "showers": true,
+     "price": "露營車 30 美元、帳篷 18 美元，另加稅（2026 年）",
+     "reserve": "市政府線上預訂；300 個營位在海邊樹林裡，離市中心約 25 公里",
+     "url": "https://www.jacksonville.gov/departments/parks-and-recreation/jaxparks/oceanfront-parks/kathryn-abbey-hanna-park/camping-at-hanna-park"
+    },
+    {
+     "name": "Little Talbot Island State Park Campground",
+     "lat": 30.45541,
+     "lon": -81.41508,
+     "rv": true,
+     "tent": true,
+     "hookups": true,
+     "reserve": "佛州州立公園系統預訂；沙灘島上，離市中心約 27 公里",
+     "url": "https://www.nps.gov/timu/planyourvisit/campgrounds.htm"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "City of Jacksonville: Camping at Hanna Park",
+     "url": "https://www.jacksonville.gov/departments/parks-and-recreation/jaxparks/oceanfront-parks/kathryn-abbey-hanna-park/camping-at-hanna-park"
+    },
+    {
+     "title": "National Park Service: Timucuan Preserve, Campgrounds",
+     "url": "https://www.nps.gov/timu/planyourvisit/campgrounds.htm"
+    }
+   ]
+  },
+  "birminghamal": {
+   "checked": "2026-12-31",
+   "camps": [
+    {
+     "name": "Oak Mountain State Park Campground",
+     "lat": 33.36129,
+     "lon": -86.70934,
+     "rv": true,
+     "tent": true,
+     "hookups": true,
+     "dump": true,
+     "water": true,
+     "showers": true,
+     "reserve": "州立公園網站或電話預訂，週末至少訂 2 晚；湖邊松林裡，離市中心約 20 公里",
+     "bookUrl": "https://reserve.alapark.com/",
+     "url": "https://alapark.com/parks/oak-mountain-state-park/camping"
+    },
+    {
+     "name": "Hoover Met Complex RV Park",
+     "lat": 33.33634,
+     "lon": -86.84537,
+     "rv": true,
+     "hookups": true,
+     "water": true,
+     "reserve": "打電話向營地預訂；170 個直進直出、水電汙水全接的車位，離市中心約 20 公里",
+     "url": "https://inbirmingham.com/stay/hoover-met-complex-rv-park/"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Alabama State Parks: Oak Mountain, Camping",
+     "url": "https://alapark.com/parks/oak-mountain-state-park/camping"
+    },
+    {
+     "title": "Greater Birmingham CVB: Hoover Met Complex RV Park",
+     "url": "https://inbirmingham.com/stay/hoover-met-complex-rv-park/"
+    }
+   ]
+  },
+  "tulsa": {
+   "checked": "2026-12-31",
+   "camps": [
+    {
+     "name": "Keystone State Park",
+     "lat": 36.14111,
+     "lon": -96.27079,
+     "rv": true,
+     "tent": true,
+     "hookups": true,
+     "dump": true,
+     "water": true,
+     "showers": true,
+     "reserve": "只能先在州立公園網站訂位；三個營區在湖邊，離市中心約 25 公里",
+     "url": "https://www.travelok.com/state-parks/keystone-state-park"
+    },
+    {
+     "name": "West Bend RV Outpost",
+     "lat": 36.14944,
+     "lon": -96.02841,
+     "rv": true,
+     "hookups": true,
+     "water": true,
+     "showers": true,
+     "reserve": "營地網站或電話訂；市中心西邊約 3 公里，有淋浴和洗衣房，每個車位只能多停一輛車",
+     "url": "https://vagabondrvparks.com/west-bend-rv-outpost/"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Oklahoma State Parks: Keystone State Park",
+     "url": "https://www.travelok.com/state-parks/keystone-state-park"
+    },
+    {
+     "title": "West Bend RV Outpost",
+     "url": "https://vagabondrvparks.com/west-bend-rv-outpost/"
+    }
+   ]
+  },
+  "rochester": {
+   "checked": "2026-12-31",
+   "camps": [
+    {
+     "name": "Canandaigua / Rochester KOA Holiday",
+     "lat": 42.94548,
+     "lon": -77.30918,
+     "rv": true,
+     "tent": true,
+     "hookups": true,
+     "water": true,
+     "showers": true,
+     "reserve": "KOA 網站訂；離市中心約 34 公里，有池塘、夏天的游泳池和迷你高爾夫",
+     "url": "https://koa.com/campgrounds/canandaigua/"
+    },
+    {
+     "name": "Genesee Country Campground",
+     "find": "Genesee Country Campground, 40 Flint Hill Road, Caledonia, NY 14423",
+     "rv": true,
+     "hookups": true,
+     "water": true,
+     "showers": true,
+     "season": "2026 年 5 月 1 日到 10 月 12 日",
+     "price": "水電車位每晚 48 美元起（2026 年）",
+     "reserve": "營地網站訂；在羅徹斯特西南的卡利多尼亞，靠近傑納西鄉村博物館",
+     "url": "https://www.geneseecountrycampground.com/rates/"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Canandaigua / Rochester KOA Holiday",
+     "url": "https://koa.com/campgrounds/canandaigua/"
+    },
+    {
+     "title": "Genesee Country Campground: Rates",
+     "url": "https://www.geneseecountrycampground.com/rates/"
+    }
+   ]
+  },
+  "leonmx": {
+   "checked": "2026-12-31",
+   "camps": [
+    {
+     "name": "Parque Metropolitano de León",
+     "lat": 21.17153,
+     "lon": -101.68653,
+     "tent": true,
+     "price": "入園 14 披索、停車 25 披索（官網無年份），露營費另問",
+     "reserve": "水庫邊的市立公園，離老城約 6 公里；有廁所與餐廳，先打電話問營位",
+     "url": "https://www.leon-mexico.com/centros-recreativos/parque-metropolitano-de-leon/"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Turismo León: Parque Metropolitano",
+     "url": "https://www.leon-mexico.com/centros-recreativos/parque-metropolitano-de-leon/"
+    }
+   ]
+  },
+  "brasilia": {
+   "checked": "2026-12-31",
+   "camps": [
+    {
+     "name": "CTG Jayme Caetano Braun",
+     "lat": -15.8175,
+     "lon": -47.84026,
+     "rv": true,
+     "hookups": true,
+     "dump": true,
+     "water": true,
+     "price": "每車 80 雷亞爾（2024 年住客回報）",
+     "reserve": "JK 橋旁的高卓人俱樂部，離市中心約 6 公里，只收先預約的露營車",
+     "hearsay": true,
+     "url": "https://guia.mycamp.com.br/guia/apoio-rv-ctg-jayme-caetano-braun-brasilia"
+    },
+    {
+     "name": "Sítio Titara Hotel Fazenda",
+     "lat": -15.49787,
+     "lon": -48.02356,
+     "rv": true,
+     "tent": true,
+     "hookups": true,
+     "showers": true,
+     "reserve": "離市中心約 48 公里的農莊，有瀑布與熱水淋浴，要先預約",
+     "hearsay": true,
+     "url": "https://guia.mycamp.com.br/guia/camping-sitio-titara-hotel-fazenda"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "MyCamp guide: RV Park CTG Jayme Caetano Braun",
+     "url": "https://guia.mycamp.com.br/guia/apoio-rv-ctg-jayme-caetano-braun-brasilia"
+    },
+    {
+     "title": "MyCamp guide: Sítio Titara Hotel Fazenda",
+     "url": "https://guia.mycamp.com.br/guia/camping-sitio-titara-hotel-fazenda"
+    }
+   ]
+  },
+  "portoalegre": {
+   "checked": "2026-12-31",
+   "camps": [
+    {
+     "name": "Marina das Flores Motorhome Park",
+     "lat": -29.98959,
+     "lon": -51.26616,
+     "rv": true,
+     "hookups": true,
+     "showers": true,
+     "reserve": "花島 Ilha das Flores 的河邊碼頭，離市中心約 10 分鐘車程，車長 8 公尺內可過一夜，先聯絡",
+     "url": "https://marinadasflores.com.br/conteudo.php?area=motorhomes"
+    },
+    {
+     "name": "Parador da Lagoa",
+     "find": "Parador da Lagoa, Itapuã, Viamão, Rio Grande do Sul",
+     "tent": true,
+     "reserve": "潟湖沙灘上的老營地，在南邊的 Viamão 市 Itapuã，有烤肉爐、小店與木屋",
+     "hearsay": true,
+     "url": "https://www.jornaldocomercio.com/ge2/noticias/2025/01/1188508-com-cabanas-tematicas-empreendedor-aposta-em-camping-as-margens-da-lagoa-dos-patos.html"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Marina das Flores: Motorhome Park",
+     "url": "https://marinadasflores.com.br/conteudo.php?area=motorhomes"
+    },
+    {
+     "title": "Jornal do Comércio: Parador da Lagoa (1/2025)",
+     "url": "https://www.jornaldocomercio.com/ge2/noticias/2025/01/1188508-com-cabanas-tematicas-empreendedor-aposta-em-camping-as-margens-da-lagoa-dos-patos.html"
+    }
+   ]
+  },
+  "hanover": {
+   "checked": "2026-12-31",
+   "camps": [
+    {
+     "name": "Campingplatz Blauer See",
+     "lat": 52.41905,
+     "lon": 9.54672,
+     "rv": true,
+     "tent": true,
+     "hookups": true,
+     "dump": true,
+     "water": true,
+     "showers": true,
+     "price": "含 1 人 1 車與電：露營車過境位 29 到 40 歐元，帳篷位 23 到 39 歐元（2027 年）",
+     "reserve": "可網路訂；湖邊營地，靠近 A2 公路，冬天辦公室每週只開 3 天",
+     "bookUrl": "https://blauersee-garbsen.de/camping/reservierung",
+     "url": "https://blauersee-garbsen.de/camping/preisliste_camping"
+    },
+    {
+     "name": "Wohnmobilstellplatz Hannover-Nord",
+     "lat": 52.40719,
+     "lon": 9.71194,
+     "rv": true,
+     "hookups": true,
+     "dump": true,
+     "water": true,
+     "price": "每晚 18 歐元，水電另計（2026 年）",
+     "reserve": "不能訂位，全年開放，25 個車位；沒有廁所與淋浴",
+     "hearsay": true,
+     "url": "https://www.promobil.de/stellplatz/wohnmobilstellplatz-hannover-nord-63cfc1b00616f90008810de2.html"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Blauer See Garbsen: Preisliste Camping",
+     "url": "https://blauersee-garbsen.de/camping/preisliste_camping"
+    },
+    {
+     "title": "promobil: Wohnmobilstellplatz Hannover-Nord",
+     "url": "https://www.promobil.de/stellplatz/wohnmobilstellplatz-hannover-nord-63cfc1b00616f90008810de2.html"
+    }
+   ]
+  },
+  "poznan": {
+   "checked": "2026-12-31",
+   "camps": [
+    {
+     "name": "Camping Malta",
+     "lat": 52.40348,
+     "lon": 16.98351,
+     "rv": true,
+     "tent": true,
+     "hookups": true,
+     "dump": true,
+     "water": true,
+     "showers": true,
+     "price": "露營車 130 茲羅提、帳篷 60 茲羅提，每人另加 50 茲羅提，含電（2026 年）",
+     "reserve": "市立營地，在馬爾他湖邊，8 號電車直達市中心；電話 61 876 62 03",
+     "url": "https://www.posir.poznan.pl/obiekty/malta/hotel-camping-malta/pole-campingowe"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "POSiR: Hotel Camping Malta, pole campingowe",
+     "url": "https://www.posir.poznan.pl/obiekty/malta/hotel-camping-malta/pole-campingowe"
+    }
+   ]
+  },
+  "catania": {
+   "checked": "2026-12-31",
+   "camps": [
+    {
+     "name": "Camping Jonio",
+     "lat": 37.53219,
+     "lon": 15.12018,
+     "rv": true,
+     "season": "全年",
+     "reserve": "寫信或打電話訂；Ognina 的熔岩海岸上，離火車站 3 公里",
+     "bookUrl": "https://campingjonio.com/en/",
+     "url": "https://campingjonio.com/en/"
+    },
+    {
+     "name": "Camping Almoetia",
+     "lat": 37.80482,
+     "lon": 15.24397,
+     "rv": true,
+     "tent": true,
+     "hookups": true,
+     "dump": true,
+     "water": true,
+     "showers": true,
+     "season": "全年",
+     "price": "兩人加露營車 27 到 34 歐元，每人 9 到 11 歐元（2026 年）",
+     "reserve": "網路預訂；離卵石海灘約 400 公尺，往北近陶爾米納",
+     "bookUrl": "https://campingalmoetia.it/sito/",
+     "url": "https://campingalmoetia.it/sito/"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Camping Jonio",
+     "url": "https://campingjonio.com/en/"
+    },
+    {
+     "title": "Camping Almoetia: Tariffe 2026",
+     "url": "https://campingalmoetia.it/sito/"
+    }
+   ]
+  },
+  "lille": {
+   "checked": "2026-12-31",
+   "camps": [
+    {
+     "name": "Camping les Alouettes et l'Image",
+     "lat": 50.688,
+     "lon": 2.93197,
+     "rv": true,
+     "tent": true,
+     "hookups": true,
+     "price": "2 人 1 車加帳篷或拖車 26.32 歐元起（2026 年）",
+     "reserve": "在烏普林，離市中心約 11 公里；頁面沒寫開放月份，先問",
+     "url": "https://en.lilletourism.com/getting-organized/lodgings/camping-les-alouettes-et-limage-houplines-en-4432225/"
+    },
+    {
+     "name": "Greenie Camp Herlies",
+     "lat": 50.57478,
+     "lon": 2.84993,
+     "rv": true,
+     "tent": true,
+     "hookups": true,
+     "water": true,
+     "season": "2026 年是 4 月 1 日到 10 月 31 日",
+     "price": "露營車每晚 20 歐元起（2026 年）",
+     "reserve": "在埃爾利，約 100 個位子，有小店；還不能排廢水",
+     "url": "https://en.lilletourism.com/getting-organized/lodgings/greenie-camp-herlies-en-4431564/"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Lille Tourism: Camping les Alouettes et l'Image",
+     "url": "https://en.lilletourism.com/getting-organized/lodgings/camping-les-alouettes-et-limage-houplines-en-4432225/"
+    },
+    {
+     "title": "Lille Tourism: Greenie Camp Herlies",
+     "url": "https://en.lilletourism.com/getting-organized/lodgings/greenie-camp-herlies-en-4431564/"
+    }
+   ]
+  },
+  "leeds": {
+   "checked": "2026-12-31",
+   "camps": [
+    {
+     "name": "St Helena's Caravan Park",
+     "lat": 53.87473,
+     "lon": -1.6356,
+     "rv": true,
+     "tent": true,
+     "hookups": true,
+     "water": true,
+     "showers": true,
+     "season": "硬地與加強草地全年；草地四月到十二月",
+     "price": "2 人 28.50 英鎊起",
+     "reserve": "在霍斯福斯，離市中心約 10 公里；主營區只收成人，帶小孩先問家庭區",
+     "hearsay": true,
+     "url": "https://www.campsites.co.uk/search/campsites-in-yorkshire/horsforth/st-helenas-caravan-park"
+    },
+    {
+     "name": "Ripley Caravan Park",
+     "lat": 54.03772,
+     "lon": -1.56067,
+     "rv": true,
+     "hookups": true,
+     "dump": true,
+     "water": true,
+     "showers": true,
+     "season": "2027 年 3 月 13 日開季",
+     "price": "露營車 2 人 28 英鎊起，旺季 36 英鎊起",
+     "reserve": "在哈羅蓋特北邊，去噴泉修道院順路；拖車與露營車位，有室內泳池",
+     "url": "https://www.ripleycaravanpark.com/touring"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Campsites.co.uk: St Helena's Caravan Park",
+     "url": "https://www.campsites.co.uk/search/campsites-in-yorkshire/horsforth/st-helenas-caravan-park"
+    },
+    {
+     "title": "Ripley Caravan Park: Touring",
+     "url": "https://www.ripleycaravanpark.com/touring"
+    }
+   ]
+  },
+  "bursa": {
+   "checked": "2026-12-31",
+   "camps": [
+    {
+     "name": "Sarıalan, Uludağ National Park",
+     "find": "Sarıalan Kamp Alanı, Uludağ Milli Parkı, Bursa",
+     "rv": true,
+     "tent": true,
+     "hookups": true,
+     "season": "夏季；短期露營 2026 年從 6 月 11 日開放登記",
+     "price": "露營車 725 里拉、帳篷 500 里拉一天，電費另計（2026 年）",
+     "reserve": "向國家公園管理處登記；海拔高，纜車中途站就在旁邊",
+     "url": "https://www.bursahakimiyet.com.tr/bursa/bursa-uludag-da-cadir-ve-karavan-sezonu-basliyor-2026-ucretleri-ve-basvuru-tarihleri-aciklandi-1622882"
+    },
+    {
+     "name": "İmaj Karavan Park",
+     "lat": 40.24364,
+     "lon": 29.04445,
+     "rv": true,
+     "hookups": true,
+     "dump": true,
+     "water": true,
+     "showers": true,
+     "reserve": "不收預約；市區北邊果園間，20 個車位，車長 8 公尺內",
+     "hearsay": true,
+     "url": "https://www.campercontact.com/en/turkey/bursa/osmangazi/162500/imaj-karavan-park"
+    },
+    {
+     "name": "Misi Kamp Karavan",
+     "lat": 40.18031,
+     "lon": 28.97512,
+     "rv": true,
+     "hookups": true,
+     "water": true,
+     "reserve": "先寫信問空位；市區西邊的 Misi，35 個車位有水與排水",
+     "hearsay": true,
+     "url": "https://www.pincamp.de/campingplaetze/misi-kamp-karavan"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Bursa Hakimiyet: Uludağ'da çadır ve karavan sezonu, 2026 ücretleri (7 Mayıs 2026)",
+     "url": "https://www.bursahakimiyet.com.tr/bursa/bursa-uludag-da-cadir-ve-karavan-sezonu-basliyor-2026-ucretleri-ve-basvuru-tarihleri-aciklandi-1622882"
+    },
+    {
+     "title": "Campercontact: İmaj Karavan Park",
+     "url": "https://www.campercontact.com/en/turkey/bursa/osmangazi/162500/imaj-karavan-park"
+    },
+    {
+     "title": "PiNCAMP by ADAC: Misi Kamp Karavan",
+     "url": "https://www.pincamp.de/campingplaetze/misi-kamp-karavan"
+    }
+   ]
+  },
+  "haiphong": {
+   "checked": "2026-12-31",
+   "camps": [
+    {
+     "name": "Sol Camping, Hòn Dấu Resort",
+     "lat": 20.6729104,
+     "lon": 106.8019468,
+     "tent": true,
+     "reserve": "塗山海邊度假村裡的帳篷區，租平台加帳篷過夜，不能升營火；週末較吵，先打電話",
+     "hearsay": true,
+     "url": "https://nghiencamtrai.com/sol-camping/"
+    },
+    {
+     "name": "Nhật Minh Coffee & Camping",
+     "find": "456 Phạm Văn Đồng, Dương Kinh, Hải Phòng",
+     "tent": true,
+     "reserve": "往塗山路上的咖啡館營地，每人約 150,000 越南盾起（約 2025 年）",
+     "hearsay": true,
+     "url": "https://nghiencamtrai.com/camping-hai-phong/"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Nghiện Cắm Trại: Sol Camping, Hòn Dấu Resort (2025)",
+     "url": "https://nghiencamtrai.com/sol-camping/"
+    },
+    {
+     "title": "Nghiện Cắm Trại: 13 khu camping Hải Phòng",
+     "url": "https://nghiencamtrai.com/camping-hai-phong/"
+    }
+   ]
   }
  }
 }

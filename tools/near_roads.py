@@ -298,8 +298,11 @@ def way(pair, wide=False):
         return None
     main = group == both[np.bincount(group[u], KM[pick], minlength=group.max() + 1)[both].argmax()]
     doors = []
-    for g in gaps:
+    for i, g in zip((a, b), gaps):
         near = np.flatnonzero(main & (g < g[main].min() + 1.5))
+        own = CODES[LAND[pick]] == STOPS[i]['c']  # from the Canadian falls the American bank is close, but no car starts there
+        there = np.isin(near, np.concatenate([u[own], v[own]]))
+        near = near[there] if there.any() else near
         doors.append((near, g[near]))
     U = np.concatenate([u, one, np.full(len(doors[0][0]), k), np.full(len(doors[1][0]), k + 1)])
     V = np.concatenate([v, two, doors[0][0], doors[1][0]])

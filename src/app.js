@@ -1014,6 +1014,7 @@ function nameRank(names, q) {
   const all = names.filter(Boolean).flatMap(n => [n, ...(n.match(NAME_SPLIT)?.slice(1) || [])]).flatMap(n => [n, toChars(n), toSimplified(n)]).map(n => plain(n).split(BREAKS));
   return Math.min(...ways(q).map(a => Math.min(...all.map(n => { const whole = n.join(''); return whole === a ? 0 : whole.startsWith(a) ? 1 : n.some((_, i) => i && n.slice(i).join('').startsWith(a)) ? 2 : 3; }))));
 }
+const stopNames = p => [p.name, nameOf(p), p.localName, p.latinName, ...Object.values(p.i18n || {})];
 const ranked = (list, names, q) => list.map(x => [nameRank(names(x), q), x]).sort((a, b) => a[0] - b[0]).map(([, x]) => x);
 
 // Continents, countries, and the states and provinces of the large ones. Each shows all its stops on the map.
@@ -1123,7 +1124,7 @@ function renderFind() {
     if (here(ROADS_TOO)) group('tour', t('tour'), tourHits(q), ({ x, via }) => ({ icon: 'hit-route', name: tourName(x), sub: `${dots(via && t('findVia', { name: nameOf(POIS[via]) }))}${tourTrips.has(tourKey(x)) ? tourLength(x, via) : `<span data-days="${x.id}"${via ? ' data-after' : ''}>&nbsp;</span>`}`, go: () => openTourPlan(x) }), ({ x }) => [tourName(x), ...(x.names || [])]);
     const regions = ranked(regionIndex().filter(r => has(r.words, q)), r => r.names, q);
     group('region', t('findAreas'), regions, r => ({ icon: 'hit-area', name: regionTitle(r), sub: dots(r.area && STATES[r.area] && regionTitle(r) !== countryName(listLand(r.iso)) ? countryName(listLand(r.iso)) : underOther(r.iso) && countryName(listLand(r.iso)), t('placesN', { n: regionStops(r).length })), go: () => seeRegion(r) }), r => r.names);
-    const stopNames = p => [p.name, nameOf(p), p.localName, p.latinName, ...Object.values(p.i18n || {})], stops = findPlaces(q, true), named = stops.filter(p => has(haystack().get(p.id), q));
+    const stops = findPlaces(q, true), named = stops.filter(p => has(haystack().get(p.id), q));
     group('stop', t('findStops'), [...ranked(named, stopNames, q), ...stops.slice(named.length)], p => stopRow(p), stopNames);
     const twice = new Set(), all = spotsNamed(q).filter(x => { const key = `${x.kind === 'camp' || x.kind === 'gate' ? x.kind : ''} ${x.kind === 'zone' ? x.id : `${x.a.lat},${x.a.lon}`} ${spotName(x)}`, first = !twice.has(key); twice.add(key); return first; });
     const spotRow = icon => x => ({ icon: `spot ${icon || x.kind}`, name: spotName(x), sub: dots(nameOf(POIS[x.id])), go: () => openSpot(x) }), names = spotNames;
@@ -1367,16 +1368,16 @@ function openOffered(n) {
   openRoute(x.r);
   toast(t('ofOpened', { route: routeTitle(thisRoute()) }));
 }
-// The routes with this name, then those through a stop of this name, then those in this state or country; the ones that keep most to it first.
+// The routes with this name, then those through a stop of this name, the nearest name first, then those in this state or country; the ones that keep most to it first.
 function tourHits(q) {
-  const named = [], through = [], near = [];
+  const named = [], through = [], near = [], ranks = new Map(), rank = id => { if (!ranks.has(id)) ranks.set(id, nameRank(stopNames(POIS[id]), q)); return ranks.get(id); };
   for (const x of core.TOURS) {
     const at = x.stops.filter(id => has(haystack().get(id), q));
     if (has(fold([tourName(x), bothSimplified(tourName(x)), x.names?.join('\n') || x.preset.label].join('\n')), q)) named.push({ x, share: 1 });
-    else if (at.length) through.push({ x, via: x.see.find(id => at.includes(id)) || at[0], share: at.length / x.stops.length });
+    else if (at.length) { const best = Math.min(...at.map(rank)), by = at.filter(id => rank(id) === best); through.push({ x, via: x.see.find(id => by.includes(id)) || by[0], rank: best, share: at.length / x.stops.length }); }
     else { const n = x.stops.filter(id => inArea(POIS[id], q)).length; if (n) near.push({ x, share: n / x.stops.length }); }
   }
-  return [named, through, near].flatMap(l => l.sort((a, b) => b.share - a.share));
+  return [named, through, near].flatMap(l => l.sort((a, b) => (a.rank - b.rank || 0) || b.share - a.share));
 }
 function renderTours(q) {
   loadOffered();

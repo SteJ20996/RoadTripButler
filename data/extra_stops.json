@@ -1,5 +1,5 @@
 {
- "note": "Stops asked for one at a time after the four batches: Long Island, New York; and the Alaska Highway, the Yukon, the Lynn Canal, El Paso, Ciudad Juárez and Thunder Bay, for the year-long loop of North America; five stops on the G318, for the road from Chengdu to Lhasa; four sights people looked for in vain: Stonehenge, Ephesus, Pamukkale and Boracay. The pins of those four stand where the car or the boat stops, from Wikivoyage and English Heritage; and sixteen large cities, from Frankfurt to São Paulo, whose pins stand in the old or central quarter; sixteen more, from San Antonio to Surabaya, sixteen more, from Raleigh to Bandung, and sixteen more, from Buffalo to Nha Trang, are placed the same way. Positions come from Wikidata (CC0); the safety score is worked out in tools/add_stops.mjs. See README.",
+ "note": "Stops asked for one at a time after the four batches: Long Island, New York; and the Alaska Highway, the Yukon, the Lynn Canal, El Paso, Ciudad Juárez and Thunder Bay, for the year-long loop of North America; five stops on the G318, for the road from Chengdu to Lhasa; four sights people looked for in vain: Stonehenge, Ephesus, Pamukkale and Boracay. The pins of those four stand where the car or the boat stops, from Wikivoyage and English Heritage; and sixteen large cities, from Frankfurt to São Paulo, whose pins stand in the old or central quarter; sixteen more, from San Antonio to Surabaya, sixteen more, from Raleigh to Bandung, sixteen more, from Buffalo to Nha Trang, and sixteen more, from Jacksonville to Haiphong, are placed the same way. Positions come from Wikidata (CC0); the safety score is worked out in tools/add_stops.mjs. See README.",
  "checked": "2026-12-31",
  "overviews": {
   "all50": [],
@@ -75,7 +75,18 @@
   "aarhus",
   "tangier",
   "konya",
-  "nhatrang"
+  "nhatrang",
+  "brasilia",
+  "portoalegre",
+  "hanover",
+  "poznan",
+  "catania",
+  "lille",
+  "leeds",
+  "bursa",
+  "kolkata",
+  "ahmedabad",
+  "haiphong"
  ],
  "stops": {
   "huntington": {
@@ -5138,6 +5149,918 @@
     {
      "title": "Local Vietnam: Best mud baths in Nha Trang",
      "url": "https://localvietnam.com/khanh-hoa/nha-trang/best-mud-bath-nha-trang/"
+    }
+   ]
+  },
+  "jacksonville": {
+   "name": "傑克森維爾 Jacksonville",
+   "state": "FL",
+   "type": "city",
+   "lat": 30.3255,
+   "lon": -81.6579,
+   "summary": "聖約翰河穿城而過：河邊的庫默美術館花園、南岸噴泉步道、兩百多歲的老橡樹與大西洋沙灘，往南約 60 公里是西班牙石堡",
+   "hours": "庫默美術館與當代美術館 MOCA 週一休；金斯利莊園只開週三到週日",
+   "cutoff": "靠右行駛。這是美國本土面積最大的城市，市中心到海灘直線約 26 公里，景點散得開，要開車。夏天午後常有雷雨，六到十一月是颶風季。梅波特渡輪小客車平日 7 美元、週末 8 美元",
+   "reserve": "無需預約；漢娜公園營位先上網訂",
+   "resUrl": "https://www.visitjacksonville.com/things-to-do/",
+   "truth": {
+    "badge": "科學館 MOSH 已關",
+    "fact": "南岸的科學與歷史博物館 MOSH 在 2025 年 9 月關閉，北岸新館最快約 2028 年才開，2027 年別白跑。MOCA 每週六免費入場"
+   },
+   "i18n": {
+    "ko": "잭슨빌",
+    "ja": "ジャクソンビル",
+    "fr": "Jacksonville",
+    "es": "Jacksonville"
+   },
+   "sources": [
+    {
+     "title": "Cummer Museum: Hours & Admission",
+     "url": "https://www.cummermuseum.org/visit"
+    },
+    {
+     "title": "MOCA Jacksonville: Visit",
+     "url": "https://mocajacksonville.unf.edu/visit/index.html"
+    },
+    {
+     "title": "National Park Service: Timucuan Preserve, Operating Hours & Seasons",
+     "url": "https://www.nps.gov/timu/planyourvisit/hours.htm"
+    },
+    {
+     "title": "Jacksonville Today: MOSH to close until new museum opens on Northbank",
+     "url": "https://jaxtoday.org/2025/05/02/mosh-to-close-for-years-until-new-northbank-museum-opens/"
+    },
+    {
+     "title": "JTA: St. Johns River Ferry",
+     "url": "https://jtafla.com/transit-services/st-johns-river-ferry/"
+    },
+    {
+     "title": "National Park Service: Castillo de San Marcos, Operating Hours & Seasons",
+     "url": "https://www.nps.gov/casa/planyourvisit/hours.htm"
+    },
+    {
+     "title": "Wikipedia: Jacksonville, Florida",
+     "url": "https://en.wikipedia.org/wiki/Jacksonville,_Florida"
+    }
+   ]
+  },
+  "birminghamal": {
+   "name": "伯明罕（阿拉巴馬） Birmingham AL",
+   "state": "AL",
+   "type": "city",
+   "lat": 33.5186,
+   "lon": -86.8104,
+   "summary": "靠煉鐵起家的阿拉巴馬州伯明罕：民權研究所與第十六街浸信會教堂、斯洛斯高爐、紅山上的火神鑄鐵像，還有巴伯復古賽車博物館",
+   "hours": "民權研究所週二到週六 10:00 到 17:00，最後入場 16:00，週日與週一休",
+   "cutoff": "靠右行駛。市中心的民權區用走的，火神像、煉鐵廠和郊外景點要開車。夏天悶熱，午後常有雷雨；春天和秋末冬初可能有強雷雨，偶爾有龍捲風，先看警報",
+   "reserve": "教堂導覽先上網訂；其他景點不必預約",
+   "resUrl": "https://16thstreetbaptist.org/tours/",
+   "truth": {
+    "badge": "週日週一休館",
+    "fact": "民權研究所與教堂導覽都是週日、週一休息，別只留這兩天。火神像的電梯正在更新，瞭望台只能爬樓梯，而且不定時開放（2026 年 12 月）"
+   },
+   "i18n": {
+    "ko": "버밍햄",
+    "ja": "バーミングハム",
+    "fr": "Birmingham",
+    "es": "Birmingham"
+   },
+   "sources": [
+    {
+     "title": "Birmingham Civil Rights Institute: Visit",
+     "url": "https://www.bcri.org/visit-us/"
+    },
+    {
+     "title": "16th Street Baptist Church: Tours",
+     "url": "https://16thstreetbaptist.org/tours/"
+    },
+    {
+     "title": "Vulcan Park & Museum",
+     "url": "https://visitvulcan.com/"
+    },
+    {
+     "title": "Sloss Furnaces: Visit",
+     "url": "https://www.slossfurnaces.org/visit"
+    },
+    {
+     "title": "Barber Vintage Motorsports Museum: Plan Your Visit",
+     "url": "https://www.barbermuseum.org/plan-a-visit/museum-hours/"
+    },
+    {
+     "title": "Wikipedia: Birmingham, Alabama",
+     "url": "https://en.wikipedia.org/wiki/Birmingham,_Alabama"
+    }
+   ]
+  },
+  "tulsa": {
+   "name": "土爾沙 Tulsa",
+   "state": "OK",
+   "type": "city",
+   "lat": 36.1555,
+   "lon": -95.9927,
+   "summary": "靠石油致富的土爾沙：裝飾藝術高樓與波士頓大道教堂、菲爾布魯克別墅美術館、巴布狄倫中心、格林伍德歷史館，還有 66 號公路的霓虹燈和巨人像",
+   "hours": "菲爾布魯克美術館只開週三、週四、週六、週日 9:00 到 17:00；巴布狄倫中心週三到週日 10:00 到 18:00",
+   "cutoff": "靠右行駛。市區好開車，景點分散，要開車。奧克拉荷馬的收費公路不收現金，拍車牌寄帳單給車主，租車先問清楚。春天到初夏有強雷雨、冰雹，偶爾有龍捲風；盛夏很熱",
+   "reserve": "格林伍德歷史館要買分時段票，先上網訂",
+   "resUrl": "https://www.visittulsa.com/",
+   "truth": {
+    "badge": "週一多休館",
+    "fact": "吉爾克里斯博物館從 2021 年 7 月關到現在，新館 2027 年 3 月才開放。菲爾布魯克美術館連週二、週五也休息，別只排這幾天"
+   },
+   "i18n": {
+    "ko": "털사",
+    "ja": "タルサ",
+    "fr": "Tulsa",
+    "es": "Tulsa"
+   },
+   "sources": [
+    {
+     "title": "Philbrook Museum of Art: Visit",
+     "url": "https://philbrook.org/visit/"
+    },
+    {
+     "title": "Tulsa Flyer: Gilcrease Museum sets opening date (9/2026)",
+     "url": "https://tulsaflyer.org/2026/09/28/culture/post/gilcrease-museum-sets-opening-date/"
+    },
+    {
+     "title": "Bob Dylan Center: Visit",
+     "url": "https://bobdylancenter.com/visit/"
+    },
+    {
+     "title": "Greenwood Rising: Visit",
+     "url": "https://www.greenwoodrising.org/visit"
+    },
+    {
+     "title": "Oklahoma Turnpike Authority: Open-road tolling rolls out (11/2024)",
+     "url": "https://oklahoma.gov/ota/media/newsroom/2024/november/open-road-tolling-rolls-out-with-a-fresh-new-look.html"
+    },
+    {
+     "title": "Visit Tulsa: 12 Must-See Tulsa Attractions",
+     "url": "https://www.visittulsa.com/blog/post/12-must-see-tulsa-attractions/"
+    },
+    {
+     "title": "Wikipedia: Tulsa, Oklahoma",
+     "url": "https://en.wikipedia.org/wiki/Tulsa,_Oklahoma"
+    }
+   ]
+  },
+  "rochester": {
+   "name": "羅徹斯特 Rochester",
+   "state": "NY",
+   "type": "city",
+   "lat": 43.1573,
+   "lon": -77.6152,
+   "summary": "柯達的故鄉：伊士曼攝影博物館、斯特朗玩具博物館、市中心的高瀑布、安東尼故居與高地公園的丁香，往北是安大略湖沙灘，往東南是伊利運河小鎮",
+   "hours": "斯特朗玩具博物館每天 10:00 到 17:00；伊士曼博物館週一休，紀念美術館週一、週二休",
+   "cutoff": "靠右行駛，市區好開車。紐約州高速公路不收現金，沒有 E-ZPass 就拍車牌、寄帳單給車主，租車先問清楚。冬天有大湖帶來的大雪，路邊停車要看單雙日換邊的牌子",
+   "reserve": "安東尼故居只有導覽，常客滿，先上網訂",
+   "resUrl": "https://www.visitrochester.com/",
+   "truth": {
+    "badge": "週一多休館",
+    "fact": "伊利運河早就不經過市中心，1918 年前已改道到城南。想看運河船和拖船步道，要開車去皮茨福德或費爾波特"
+   },
+   "i18n": {
+    "ko": "로체스터",
+    "ja": "ロチェスター",
+    "fr": "Rochester",
+    "es": "Rochester"
+   },
+   "sources": [
+    {
+     "title": "The Strong National Museum of Play: Hours and Admission",
+     "url": "https://www.museumofplay.org/visit/hours-and-admissions/"
+    },
+    {
+     "title": "George Eastman Museum: Tickets",
+     "url": "https://www.eastman.org/tickets"
+    },
+    {
+     "title": "Memorial Art Gallery: Visit",
+     "url": "https://mag.rochester.edu/visit/"
+    },
+    {
+     "title": "National Susan B. Anthony Museum & House: Tours",
+     "url": "https://susanb.org/tours/"
+    },
+    {
+     "title": "New York State Thruway Authority: What is Cashless Tolling",
+     "url": "https://thruway.ny.gov/cashless-tolling/about-cashless-tolling"
+    },
+    {
+     "title": "Visit Rochester: Canal Towns in Rochester, NY",
+     "url": "https://www.visitrochester.com/blog/post/canal-towns-in-rochester-ny/"
+    },
+    {
+     "title": "Wikipedia: Rochester, New York",
+     "url": "https://en.wikipedia.org/wiki/Rochester,_New_York"
+    }
+   ]
+  },
+  "leonmx": {
+   "name": "萊昂 León",
+   "state": "MX-GTO",
+   "type": "city",
+   "lat": 21.1221,
+   "lon": -101.6826,
+   "summary": "新哥德贖罪堂與地下墓室、頂著銅獅的凱旋門、4,500 家皮革鞋店的皮革區，還有科學館與水庫公園；瓜納華托在東南邊約 45 公里",
+   "hours": "贖罪堂每天 9:00 到 20:00；Explora 科學館週二到週五 9:00 到 18:00、週末 10:00 到 19:00，週一休",
+   "cutoff": "靠右行駛。老城把車停進停車樓再走路，城際路段走收費公路、白天開。五月底到十月多雷雨，常在傍晚；十一月中熱氣球節時旅館與公園最擠",
+   "reserve": "無需預約；十一月熱氣球節期間旅館要早訂",
+   "resUrl": "https://leon-mexico.com/",
+   "truth": {
+    "badge": "機場在勸阻區內",
+    "fact": "瓜納華托國際機場不在萊昂，而在錫勞；英國外交部把錫勞列進勸阻非必要前往的地區，保險可能失效，訂票前先問保險公司"
+   },
+   "i18n": {
+    "ko": "레온",
+    "ja": "レオン",
+    "fr": "León",
+    "es": "León de los Aldama"
+   },
+   "sources": [
+    {
+     "title": "Turismo León: ¿Es tu primera vez en León? (2026)",
+     "url": "https://leon-mexico.com/blog/lugares-que-conocer/es-tu-primera-vez-en-leon-guia-para-descubrir-la-ciudad-mas-alla-de-los-zapatos/"
+    },
+    {
+     "title": "Centro de Ciencias Explora: Información general (2027 prices)",
+     "url": "https://www.explora.edu.mx/informacion-general"
+    },
+    {
+     "title": "Guanajuato.mx: Templo Expiatorio",
+     "url": "https://guanajuato.mx/blog/imperdibles/templo-expiatorio-del-sagrado-corazon-de-jesus-un-tesoro-arquitectonico-en-leon/"
+    },
+    {
+     "title": "GOV.UK: Mexico travel advice, regional risks",
+     "url": "https://www.gov.uk/foreign-travel-advice/mexico/regional-risks"
+    },
+    {
+     "title": "GOV.UK: Mexico travel advice, safety and security",
+     "url": "https://www.gov.uk/foreign-travel-advice/mexico/safety-and-security"
+    },
+    {
+     "title": "Wikipedia: Del Bajío International Airport",
+     "url": "https://en.wikipedia.org/wiki/Del_Baj%C3%ADo_International_Airport"
+    },
+    {
+     "title": "Wikipedia: León, Guanajuato",
+     "url": "https://en.wikipedia.org/wiki/Le%C3%B3n,_Guanajuato"
+    },
+    {
+     "title": "Turismo León: Zona Piel",
+     "url": "https://zonapiel.leon-mexico.com/"
+    },
+    {
+     "title": "Turismo León: Festival Internacional del Globo 2026",
+     "url": "https://leon-mexico.com/blog/actividades-en-leon/noviembre-en-leon-eventos-conciertos-y-experiencias-para-disfrutar-la-ciudad/"
+    }
+   ],
+   "advisory": {
+    "level": "parts",
+    "text": "英國勸阻非必要前往瓜納華托州 45D 公路西南側，點名隔壁的錫勞與聖弗朗西斯科；萊昂沒被點名",
+    "url": "https://www.gov.uk/foreign-travel-advice/mexico/regional-risks",
+    "updated": "2026-11-24"
+   }
+  },
+  "brasilia": {
+   "name": "巴西利亞 Brasília",
+   "state": "SA-BR",
+   "type": "city",
+   "lat": -15.7942,
+   "lon": -47.8825,
+   "summary": "尼邁耶的大教堂、國會雙塔與外交部拱廊，藍色彩窗滿牆的鮑思高聖殿，湖畔看夕陽；一座 1960 年才啟用的飛機形首都",
+   "hours": "大教堂週二到週五 8:00 到 16:45、週日 9:00 到 17:30，週一不開；國會週二、週三不開放",
+   "cutoff": "靠右行駛。景點沿中央大道排開，彼此很遠，開車或叫車比走路實際。週日與假日 6:00 到 18:00，南北向的 Eixão 大道封給行人。十月到四月午後多雨",
+   "reserve": "國會與外交部要先上網預約，外交部最晚 24 小時前",
+   "resUrl": "https://www2.congressonacional.leg.br/visite",
+   "truth": {
+    "badge": "電視塔觀景台關閉",
+    "fact": "電視塔的免費觀景台因為換電梯關閉，到 2026 年底還沒有重開日期；想看全景改去湖對岸的鮑思高小堂"
+   },
+   "i18n": {
+    "ko": "브라질리아",
+    "ja": "ブラジリア",
+    "fr": "Brasilia",
+    "es": "Brasilia"
+   },
+   "sources": [
+    {
+     "title": "Sou Brasília: Pontos turísticos de Brasília (checked 11/2026)",
+     "url": "https://soubrasilia.com/brasilia/pontos-turisticos/"
+    },
+    {
+     "title": "Congresso Nacional: Visite",
+     "url": "https://www2.congressonacional.leg.br/visite"
+    },
+    {
+     "title": "Catedral Metropolitana de Brasília",
+     "url": "https://catedral.org.br/"
+    },
+    {
+     "title": "Wikipedia: Brasília",
+     "url": "https://en.wikipedia.org/wiki/Bras%C3%ADlia"
+    },
+    {
+     "title": "Sou Brasília: O que fazer em Brasília hoje (12/2026)",
+     "url": "https://soubrasilia.com/brasilia/o-que-fazer-em-brasilia-hoje/"
+    },
+    {
+     "title": "Sou Brasília: Ermida Dom Bosco",
+     "url": "https://soubrasilia.com/brasilia/ermida-dom-bosco/"
+    },
+    {
+     "title": "Viaje na Viagem: Brasília dicas",
+     "url": "https://www.viajenaviagem.com/destino/brasilia/brasilia-dicas-10-passeios/"
+    }
+   ]
+  },
+  "portoalegre": {
+   "name": "阿雷格里港 Porto Alegre",
+   "state": "SA-BR",
+   "type": "city",
+   "lat": -30.0318,
+   "lon": -51.2287,
+   "summary": "瓜伊巴湖畔看夕陽，粉紅色飯店改成的詩人文化館，1869 年的黃色市場，西薩設計的白色美術館，往北還有山城與酒莊",
+   "hours": "藝術博物館 MARGS 與昆塔納文化館週一休；伊貝雷美術館只開週四到週日 14:00 到 18:30",
+   "cutoff": "靠右行駛。湖濱大道週末與假日封出城方向。往北部山區有無閘門電子收費，30 天內要自己上網付。2027 年初南部可能有暴雨與淹水",
+   "reserve": "多數景點無需預約；六月底到七月中有女足世界盃，旅館早訂",
+   "resUrl": "https://destinopoa.com.br/",
+   "truth": {
+    "badge": "煙囪大樓不開放",
+    "fact": "湖邊的地標老發電廠 Usina do Gasômetro 從 2017 年關到現在；2026 年底才簽約，兩年內分階段重開，目前只能看外觀"
+   },
+   "i18n": {
+    "ko": "포르투알레그리",
+    "ja": "ポルト・アレグレ",
+    "fr": "Porto Alegre",
+    "es": "Porto Alegre"
+   },
+   "sources": [
+    {
+     "title": "Casa de Cultura Mario Quintana",
+     "url": "https://www.ccmq.com.br/"
+    },
+    {
+     "title": "Fundação Iberê",
+     "url": "https://iberecamargo.org.br/"
+    },
+    {
+     "title": "Revista News: Feira do Livro transforma Centro de Porto Alegre (30/10/2026)",
+     "url": "https://revistanews.com.br/2026/10/30/feira-do-livro-porto-alegre-2026/"
+    },
+    {
+     "title": "Prefeitura de Porto Alegre: Fechamento da Edvaldo Pereira Paiva para rua de lazer (12/4/2025)",
+     "url": "https://prefeitura.poa.br/eptc/noticias/fechamento-da-edvaldo-pereira-paiva-para-rua-de-lazer-tem-alteracao-partir-deste"
+    },
+    {
+     "title": "Sem Parar: Pedágio Free Flow no RS (11/2026)",
+     "url": "https://blog.semparar.com.br/pedagio-free-flow-no-rs-979-mil-tarifas-em-aberto-e-o-que-muda-a-partir-de-17-de-novembro/"
+    },
+    {
+     "title": "Prefeitura de Porto Alegre: Assinatura da PPP da Usina do Gasômetro (12/2026)",
+     "url": "https://prefeitura.poa.br/gp/noticias/assinatura-da-ppp-da-usina-do-gasometro-marca-nova-etapa-de-gestao-do-centro-cultural"
+    },
+    {
+     "title": "Jornal MPV: Usina do Gasômetro, fechada desde 2017 (11/2026)",
+     "url": "https://jornalmpv.com.br/usina-do-gasometro-contagem-regressiva-para-reabertura/"
+    },
+    {
+     "title": "GOV.UK: Brazil, safety and security",
+     "url": "https://www.gov.uk/foreign-travel-advice/brazil/safety-and-security"
+    },
+    {
+     "title": "Prefeitura de Porto Alegre: sete jogos da Copa Feminina 2027",
+     "url": "https://prefeitura.poa.br/secopa2027/noticias/porto-alegre-tera-sete-jogos-da-copa-do-mundo-feminina-de-2027"
+    },
+    {
+     "title": "360meridianos: O que fazer em Porto Alegre",
+     "url": "https://www.360meridianos.com/o-que-fazer-em-porto-alegre/"
+    }
+   ]
+  },
+  "hanover": {
+   "name": "漢諾威 Hannover",
+   "state": "EU-DE",
+   "type": "city",
+   "lat": 52.3719,
+   "lon": 9.7358,
+   "summary": "像宮殿的新市政廳與傾斜上升的圓頂電梯、海恩豪森的巴洛克花園、河邊的彩色娜娜雕像、市集教堂旁的老街，還有市中心南邊的馬斯湖",
+   "hours": "斯普倫格爾美術館週一休、週二開到 20:00；市政廳圓頂電梯四月到十一月每天 10:00 到 17:30，冬天停駛",
+   "cutoff": "靠右行駛。環保區 2024 年 2 月已取消，進城不必貼綠色貼紙；漢諾威工業展 2027 年 4 月 5 日到 8 日、農機展 11 月 14 日到 20 日，旅館很快客滿，避開或早訂",
+   "reserve": "多半不必訂；展覽期間的旅館要早訂",
+   "resUrl": "https://www.visit-hannover.com/en/",
+   "truth": {
+    "badge": "瑪麗恩堡整修中",
+    "fact": "城南的瑪麗恩堡是影集 Maxton Hall 的取景地，因為大規模整修，城堡目前不開放一般參觀，別專程開去。同樣的王室時代，改看海恩豪森花園"
+   },
+   "i18n": {
+    "ko": "하노버",
+    "ja": "ハノーファー",
+    "fr": "Hanovre",
+    "es": "Hannover"
+   },
+   "sources": [
+    {
+     "title": "Neues Rathaus: Broschüre 2026",
+     "url": "https://www.visit-hannover.com/content/download/416900/file/WEB-Brosch%C3%BCre-NeuesRathaus-2026-8Seiten_v01-06-Lektoriert.pdf"
+    },
+    {
+     "title": "Herrenhäuser Gärten: Imageflyer 2026",
+     "url": "https://herrenhaeuser-gaerten.hannover.de/content/download/1062553/file/Imageflyer-2026-dt.pdf"
+    },
+    {
+     "title": "Sprengel Museum Hannover: Besuch",
+     "url": "https://www.sprengel-museum.de/besuch"
+    },
+    {
+     "title": "Hannover.de: Umweltzone in Hannover ist aufgehoben",
+     "url": "https://www.hannover.de/Leben-in-der-Region-Hannover/Verwaltungen-Kommunen/Die-Verwaltung-der-Landeshauptstadt-Hannover/Dezernate-und-Fachbereiche-der-LHH/Finanzen,-Wirtschaft-und-Umwelt/Fachbereich-Umwelt-und-Stadtgrün/Aktuelle-Informationen-aus-dem-Fachbereich/Umweltzone-in-Hannover-ist-aufgehoben"
+    },
+    {
+     "title": "Hannover.de: Schloss Marienburg",
+     "url": "https://www.hannover.de/view/content/827174/full/1/1011484"
+    },
+    {
+     "title": "HANNOVER MESSE: Opening hours",
+     "url": "https://www.hannovermesse.de/en/services/dates-opening-hours/"
+    },
+    {
+     "title": "AGRITECHNICA 2027",
+     "url": "https://www.agritechnica.com/en/"
+    },
+    {
+     "title": "Landesmuseum Hannover",
+     "url": "https://www.landesmuseum-hannover.de/"
+    },
+    {
+     "title": "Wikipedia: Hanover",
+     "url": "https://en.wikipedia.org/wiki/Hanover"
+    }
+   ]
+  },
+  "poznan": {
+   "name": "波茲南 Poznań",
+   "state": "EU-PL",
+   "type": "city",
+   "lat": 52.4083,
+   "lon": 16.934,
+   "summary": "廣場上會頂角的機械山羊、埋著波蘭最早君主的教堂島、德國皇帝的城堡、破解恩尼格瑪密碼的故事與聖馬丁可頌，城外還有科爾尼克城堡與千年古都",
+   "hours": "皇家城堡每天 12:00 到 19:00；恩尼格瑪中心與 Brama Poznania 週一休，平日 9:00 到 18:00",
+   "cutoff": "靠右行駛。A2 公路在新托梅希爾到科寧之間要付過路費；2027 年 4 月 22 日到 25 日是波茲南車展，展場就在車站旁，旅館與停車位都緊，提早訂",
+   "reserve": "恩尼格瑪中心要選入場時段；可頌博物館先訂英文場",
+   "resUrl": "https://visitpoznan.pl/en",
+   "truth": {
+    "badge": "市政廳內部整修",
+    "fact": "市政廳博物館從 2026 年 7 月起整修關閉，預計 2027 年底才重開；山羊照樣在 12:00 與 15:00 出來。棕櫚溫室也從九月起關閉，別專程去"
+   },
+   "i18n": {
+    "ko": "포즈난",
+    "ja": "ポズナン",
+    "fr": "Poznań",
+    "es": "Poznań"
+   },
+   "sources": [
+    {
+     "title": "Muzeum Narodowe w Poznaniu: Ratusz zamknięty od 1 lipca",
+     "url": "https://mnp.art.pl/galeria-malarstwa-i-rzezby/ratusz-muzeum-poznania-od-1-lipca-zamkniete-dla-zwiedzajacych"
+    },
+    {
+     "title": "Visit Poznań: Old Market Square and Billy Goats",
+     "url": "https://visitpoznan.pl/en/old-market-square-and-billy-goats"
+    },
+    {
+     "title": "Enigma Cipher Centre: Plan your visit",
+     "url": "https://csenigma.pl/en/plan-your-visit/"
+    },
+    {
+     "title": "Centrum Kultury ZAMEK: Zwiedzanie Zamku",
+     "url": "https://ckzamek.pl/podstrony/6071-zwiedzanie-zamku/"
+    },
+    {
+     "title": "Brama Poznania",
+     "url": "https://bramapoznania.pl/en"
+    },
+    {
+     "title": "Poznań Motor Show 2027",
+     "url": "https://motorshow.pl/en/"
+    },
+    {
+     "title": "GeekWeek Interia: Palmiarnia Poznańska zamknięta",
+     "url": "https://geekweek.interia.pl/lifestyle/news-ponad-100-lat-i-tysiac-roslin-wielkie-zmiany-w-palmiarni-poz,nId,23536597"
+    },
+    {
+     "title": "Visit Poznań: Poznań Top 10",
+     "url": "https://visitpoznan.pl/en/poznan-top-10"
+    },
+    {
+     "title": "Autostrada Wielkopolska: FAQ",
+     "url": "https://www.autostrada-a2.pl/en/faq"
+    }
+   ]
+  },
+  "catania": {
+   "name": "卡塔尼亞 Catania",
+   "state": "EU-IT",
+   "type": "city",
+   "lat": 37.5025,
+   "lon": 15.0873,
+   "summary": "黑色熔岩配白石的巴洛克城：大象噴泉與主教座堂、本篤會修道院、古羅馬劇場、聖亞加大修女院的穹頂步道，北邊就是埃特納火山",
+   "hours": "古羅馬劇場全年每天 9:00 到 19:00；本篤會修道院導覽每天 10:00 到 17:00（最後一場）",
+   "cutoff": "靠右開車。老城的限行區與行人區全天有攝影機拍車牌，把車停在港邊或外圍再走進去；埃特納噴發時班機可能停飛，出發前先查機場公告",
+   "reserve": "本篤會修道院導覽要先在網上買票選時段",
+   "resUrl": "https://www.monasterodeibenedettini.it/percorsi-guidati/visita-il-monastero-dei-benedettini/",
+   "truth": {
+    "badge": "古堡整修中",
+    "fact": "熔岩古堡 Castello Ursino 從 2025 年 2 月起整修關閉，當地報導預計 2027 年初才重開；貝里尼歌劇院的導覽也從 2026 年 5 月 10 日起暫停"
+   },
+   "i18n": {
+    "ko": "카타니아",
+    "ja": "カターニア",
+    "fr": "Catane",
+    "es": "Catania"
+   },
+   "sources": [
+    {
+     "title": "Monastero dei Benedettini: Visita guidata",
+     "url": "https://www.monasterodeibenedettini.it/percorsi-guidati/visita-il-monastero-dei-benedettini/"
+    },
+    {
+     "title": "La Sicilia: Parco archeologico, orari e biglietti dal 1 giugno 2026",
+     "url": "https://www.lasicilia.it/news/cultura-e-spettacoli/3044566/parco-archeologico-dal-1-giugno-a-pagamento-le-terme-e-altri-due-siti-finalmente-disponibili-i-biglietti-anche-online.html"
+    },
+    {
+     "title": "La Sicilia: il Castello Ursino dovrebbe riaprire nel 2027 (16 maggio 2026)",
+     "url": "https://www.lasicilia.it/news/cultura-e-spettacoli/3040586/siti-culturali-di-catania-l-obiettivo-e-1-milione-di-incassi-e-il-castello-ursino-dovrebbe-riaprire-il-2027.html"
+    },
+    {
+     "title": "Teatro Massimo Bellini: Visite guidate",
+     "url": "https://www.teatromassimobellini.it/visite-guidate/"
+    },
+    {
+     "title": "Comune di Catania and AMTS: Rules for the restricted and pedestrian zones",
+     "url": "https://www.amts.ct.it/wp-content/uploads/Sostare/Provvedimento%20n_05_168.pdf"
+    },
+    {
+     "title": "GOV.UK: Italy travel advice, safety and security",
+     "url": "https://www.gov.uk/foreign-travel-advice/italy/safety-and-security"
+    },
+    {
+     "title": "Italia.it: Catania, what to see in the city of the elephant",
+     "url": "https://www.italia.it/en/sicily/catania/guide-history-facts"
+    },
+    {
+     "title": "LiveUnict: Castello Ursino chiude per restauro (6 febbraio 2025)",
+     "url": "https://catania.liveuniversity.it/2025/02/06/castello-ursino-riqualificazione/"
+    }
+   ]
+  },
+  "lille": {
+   "name": "里爾 Lille",
+   "state": "EU-FR",
+   "type": "city",
+   "lat": 50.637,
+   "lon": 3.0633,
+   "summary": "滿是金色雕飾的舊交易所、紅磚老街與小酒館、沃邦的星形要塞、藏畫豐富的美術宮，再加上魯貝那座由裝飾藝術泳池改成的美術館與朗斯的羅浮宮分館",
+   "hours": "美術宮週二休、週一 14:00 才開；羅浮宮朗斯分館週二休，魯貝泳池美術館週一休",
+   "cutoff": "靠右行駛。進里爾都會區的車都要貼 Crit'Air 貼紙，出發前先上網訂；2027 年 9 月 4 日到 5 日是里爾大跳蚤市集，市中心擺滿攤位，旅館也滿，開車避開",
+   "reserve": "市政廳鐘樓要訂時段；要塞導覽向旅遊局報名",
+   "resUrl": "https://en.lilletourism.com/",
+   "truth": {
+    "badge": "美術宮部分開放",
+    "fact": "美術宮整修中，一樓的繪畫展廳只開放一部分，北方畫派與 19 世紀的廳還關著，預計 2027 到 2028 年冬天全部重開；印象派、西班牙與荷蘭的畫現在看得到"
+   },
+   "i18n": {
+    "ko": "릴",
+    "ja": "リール",
+    "fr": "Lille",
+    "es": "Lille"
+   },
+   "sources": [
+    {
+     "title": "Métropole Européenne de Lille: ZFE",
+     "url": "https://www.lillemetropole.fr/zfe"
+    },
+    {
+     "title": "Palais des Beaux-Arts de Lille: Information",
+     "url": "https://pba.lille.fr/en/Information"
+    },
+    {
+     "title": "Palais des Beaux-Arts de Lille",
+     "url": "https://pba.lille.fr/"
+    },
+    {
+     "title": "Louvre-Lens: Plan your visit",
+     "url": "https://www.louvrelens.fr/en/informations-pratiques-2/"
+    },
+    {
+     "title": "Petit Futé: La Piscine de Roubaix",
+     "url": "https://www.petitfute.com/v26426-roubaix-59100/actualite/m17-top-10-insolites-voyage/a50792-visiter-le-musee-la-piscine-de-roubaix-tarifs-horaires-et-incontournables.html"
+    },
+    {
+     "title": "Lille City Pass: Belfry of the town hall",
+     "url": "https://citypass.lillemetropole.fr/en/prestation/22-visit-of-the-belfry-of-the-lille-town-hall"
+    },
+    {
+     "title": "Lille Tourism: Braderie de Lille",
+     "url": "https://en.lilletourism.com/explore/hello-culture/major-events/lille-flea-market/"
+    },
+    {
+     "title": "iCalendrier: Braderie de Lille 2026, 2027 et 2028",
+     "url": "https://icalendrier.fr/evenements/braderie-lille"
+    },
+    {
+     "title": "Lille Tourism: Architecture and heritage",
+     "url": "https://en.lilletourism.com/explore/hello-architecture-and-heritage/"
+    }
+   ]
+  },
+  "leeds": {
+   "name": "里茲 Leeds",
+   "state": "EU-UK",
+   "type": "city",
+   "lat": 53.7976,
+   "lon": -1.5418,
+   "summary": "維多利亞時代的玻璃拱廊與市集、五層樓的皇家軍械博物館、河邊的修道院廢墟；開車一小時內還有勃朗特姊妹的荒原村、索爾特的紡織村與哈伍德莊園",
+   "hours": "美術館與修道院週一休，軍械博物館學期間週一也休；索爾特紡織廠與勃朗特故居週一、二休",
+   "cutoff": "靠左行駛。市中心有只准公車走的路口，攝影機會開罰，照停車場路標繞外圈走；2027 年 8 月 26 日到 29 日里茲音樂節在城東北 A1(M)旁的布拉姆公園，那幾天會塞車",
+   "reserve": "大多不用訂；皇家軍械博物館先上網領免費票",
+   "resUrl": "https://royalarmouries.org/leeds",
+   "truth": {
+    "badge": "汽車免空污費",
+    "fact": "里茲的清潔空氣區 2020 年就取消了，開車進城不收費。隔壁布拉德福有一區，索爾泰爾也在裡面：自用汽車免費，排放不合格的露營車每天至少 9 英鎊"
+   },
+   "i18n": {
+    "ko": "리즈",
+    "ja": "リーズ",
+    "fr": "Leeds",
+    "es": "Leeds"
+   },
+   "sources": [
+    {
+     "title": "Leeds City Council: Parking prices",
+     "url": "https://www.leeds.gov.uk/parking-roads-and-travel/parking/parking-prices"
+    },
+    {
+     "title": "Leeds City Council: Clean Air Zone is no longer required",
+     "url": "https://news.leeds.gov.uk/news/leeds-clean-air-zone-has-achieved-its-aims-early-and-is-no-longer-required-joint-review-finds"
+    },
+    {
+     "title": "Bradford Council: Clean Air Zone FAQ",
+     "url": "https://www.bradford.gov.uk/clean-air-zone/clean-air-zone-information/frequently-asked-questions"
+    },
+    {
+     "title": "Royal Armouries Museum Leeds",
+     "url": "https://royalarmouries.org/leeds"
+    },
+    {
+     "title": "Art Fund: Leeds Art Gallery, visitor information",
+     "url": "https://www.artfund.org/explore/museums-and-galleries/leeds-art-gallery/visitor-information"
+    },
+    {
+     "title": "Salts Mill",
+     "url": "https://saltsmill.org.uk/"
+    },
+    {
+     "title": "Visit Bradford: Brontë Parsonage Museum",
+     "url": "https://www.visitbradford.com/things-to-do/bronte-parsonage-museum-p1620681"
+    },
+    {
+     "title": "Leeds Festival: Info",
+     "url": "https://www.leedsfestival.com/info"
+    }
+   ]
+  },
+  "bursa": {
+   "name": "布爾薩 Bursa",
+   "state": "MEA-TR",
+   "type": "city",
+   "lat": 40.1839,
+   "lon": 29.062,
+   "summary": "鄂圖曼帝國的第一座首都，靠在烏魯達山腳下：二十座圓頂的大清真寺、鋪滿彩磚的綠陵、絲綢商館，纜車可以一路搭上雪山",
+   "hours": "全景 1326 征服博物館週二到週日 9:00 到 17:30；冬季纜車 10:00 到 18:00",
+   "cutoff": "靠右開車，高速公路與海灣大橋只收電子過路費 HGS。冬天自己開車上烏魯達山，雪胎和雪鏈都要有，少一樣就會在國家公園入口被請回",
+   "reserve": "市區景點不用預約；滑雪季週末纜車要排 1 小時以上，一早就去",
+   "resUrl": "https://teleferik.com.tr/",
+   "truth": {
+    "badge": "上山要雪鏈",
+    "fact": "城牆邊的Üftade 聖者墓因隔壁建築拆除，從 2026 年 12 月 24 日的報導起暫停開放，重開日期未定；其他主要清真寺與商館沒查到關閉公告"
+   },
+   "i18n": {
+    "ko": "부르사",
+    "ja": "ブルサ",
+    "fr": "Bursa",
+    "es": "Bursa"
+   },
+   "sources": [
+    {
+     "title": "Panorama 1326 Bursa Conquest Museum: FAQ",
+     "url": "https://panorama1326.osmangazi.bel.tr/en/faq"
+    },
+    {
+     "title": "Milli Gazete: Bursa Teleferik 2026 bilet fiyatları (8 Aralık 2026)",
+     "url": "https://www.milligazete.com.tr/bursa-teleferik-2026-bilet-fiyatlari-kac-tl-tam-bilet-ne-kadar-ogrenci-indirimi-var-mi-ucretsiz-binis-kimlere"
+    },
+    {
+     "title": "Bursa Hakimiyet: Uludağ yolunda zincirsiz araçlar geri çevriliyor (13 Aralık 2026)",
+     "url": "https://www.bursahakimiyet.com.tr/bursa/bursali-suruculer-dikkat-uludag-yolunda-zincirsiz-araclar-geri-cevriliyor-1772501"
+    },
+    {
+     "title": "Haber Kenti: Uludağ kış lastiği denetimi (27 Aralık 2026)",
+     "url": "https://www.haberkenti.com/uludag-kis-lastigi-denetiminde-hazirliksiz-suruculer-geri-dondu"
+    },
+    {
+     "title": "Bursa Hakimiyet: Üftade Türbesi ziyarete kapatıldı (24 Aralık 2026)",
+     "url": "https://www.bursahakimiyet.com.tr/bursa/bursa-da-yikim-nedeniyle-uftade-turbesi-ziyarete-kapatildi-1780580"
+    },
+    {
+     "title": "Wikivoyage: Bursa",
+     "url": "https://en.wikivoyage.org/wiki/Bursa"
+    },
+    {
+     "title": "GOV.UK: Turkey travel advice",
+     "url": "https://www.gov.uk/foreign-travel-advice/turkey"
+    }
+   ]
+  },
+  "kolkata": {
+   "name": "加爾各答 Kolkata",
+   "state": "SEA-IN",
+   "type": "city",
+   "lat": 22.5626,
+   "lon": 88.351,
+   "summary": "恆河支流旁的舊英屬印度首都：白色大理石的維多利亞紀念堂、豪拉大橋下的花市、陶匠街的泥塑神像，還有泰戈爾出生的老宅",
+   "hours": "維多利亞紀念堂和印度博物館週一休館，其他天 10:00 開門",
+   "cutoff": "靠左開車，外國人要帶國際駕照。國道收費站 2026 年 4 月起不收現金，沒有 FASTag 就用 UPI 付 1.25 倍；市區塞車又單行，多數人租車連司機",
+   "reserve": "大理石宮要先辦免費參觀許可，至少提前一天",
+   "resUrl": "https://incredibleindia.gov.in/en/west-bengal/kolkata",
+   "truth": {
+    "badge": "週一多休館",
+    "fact": "印度唯一還在跑的路面電車就在這裡，也是亞洲最老的電車網，只剩少數路線；艾斯普拉納德還有一節退役電車改成的小博物館"
+   },
+   "i18n": {
+    "ko": "콜카타",
+    "ja": "コルカタ",
+    "fr": "Calcutta",
+    "es": "Calcuta"
+   },
+   "sources": [
+    {
+     "title": "Incredible India: Victoria Memorial",
+     "url": "https://incredibleindia.gov.in/en/west-bengal/kolkata/victoria-memorial"
+    },
+    {
+     "title": "Wikivoyage: Kolkata, Esplanade",
+     "url": "https://en.wikivoyage.org/wiki/Kolkata/Esplanade"
+    },
+    {
+     "title": "Business Today: FASTag and UPI, no cash at tolls (11 April 2026)",
+     "url": "https://www.businesstoday.in/latest/trends/story/fastag-upi-toll-cash-payment-india-2026-new-rules-525077-2026-04-11"
+    },
+    {
+     "title": "Incredible India: Essential traveler information",
+     "url": "https://incredibleindia.gov.in/en/faqs"
+    },
+    {
+     "title": "GOV.UK: India travel advice",
+     "url": "https://www.gov.uk/foreign-travel-advice/india"
+    },
+    {
+     "title": "Trawell: Marble Palace, Kolkata",
+     "url": "https://trawell.in/west-bengal/kolkata/marble-palace-mansion"
+    },
+    {
+     "title": "Wikivoyage: Kolkata",
+     "url": "https://en.wikivoyage.org/wiki/Kolkata"
+    }
+   ]
+  },
+  "ahmedabad": {
+   "name": "亞美達巴德 Ahmedabad",
+   "state": "SEA-IN",
+   "type": "city",
+   "lat": 23.0243,
+   "lon": 72.588,
+   "summary": "1411 年建的蘇丹王城，城牆裡是木雕老宅圍成的窄巷，河對岸有甘地住過的修行院；北郊的階梯井往地下挖了 5 層，刻滿花紋",
+   "hours": "卡利科紡織博物館、坎卡里亞湖週一休；甘地修行院每天開",
+   "cutoff": "靠左開車，外國人要帶國際駕照。國道收費站不收現金，沒有 FASTag 就用 UPI 付 1.25 倍；逆向、超速、闖紅燈，警察 2026 年 12 月起又會當場開單",
+   "reserve": "卡利科博物館免費，但只收線上登記的導覽團，90 天前開放，每場 20 人",
+   "resUrl": "https://calicomuseum.org/",
+   "truth": {
+    "badge": "全邦禁酒",
+    "fact": "全邦禁酒，沒許可喝酒或帶酒會被逮捕。外國遊客先上網辦許可，抵達 4 天內帶護照到飯店酒鋪核對，才買得到"
+   },
+   "i18n": {
+    "ko": "아마다바드",
+    "ja": "アフマダーバード",
+    "fr": "Ahmedabad",
+    "es": "Ahmedabad"
+   },
+   "sources": [
+    {
+     "title": "Sabarmati Ashram: visitor information",
+     "url": "https://gandhiashramsabarmati.org/en/visitor-information.html"
+    },
+    {
+     "title": "Ashaval: Calico Museum of Textiles (checked 22 December 2026)",
+     "url": "https://ashaval.com/calico-museum-of-textiles-ahmedabad/"
+    },
+    {
+     "title": "Ashaval: Kankaria Lake (checked 22 December 2026)",
+     "url": "https://ashaval.com/kankaria-lake/"
+    },
+    {
+     "title": "Ashaval: Liquor permit in Gujarat (checked 28 December 2026)",
+     "url": "https://ashaval.com/liquor-permit-in-gujarat/"
+    },
+    {
+     "title": "GOV.UK: India travel advice",
+     "url": "https://www.gov.uk/foreign-travel-advice/india"
+    },
+    {
+     "title": "DeshGujarat: on-the-spot fines are back (3 December 2026)",
+     "url": "https://deshgujarat.com/2026/12/03/ahmedabad-traffic-police-brings-back-on-the-spot-fines/"
+    },
+    {
+     "title": "Business Today: FASTag and UPI, no cash at tolls (11 April 2026)",
+     "url": "https://www.businesstoday.in/latest/trends/story/fastag-upi-toll-cash-payment-india-2026-new-rules-525077-2026-04-11"
+    },
+    {
+     "title": "Incredible India: Essential traveler information",
+     "url": "https://incredibleindia.gov.in/en/faqs"
+    },
+    {
+     "title": "Ashaval: Heritage Walk Ahmedabad (checked 22 December 2026)",
+     "url": "https://ashaval.com/heritage-walk-ahmedabad/"
+    }
+   ],
+   "advisory": {
+    "level": "parts",
+    "text": "英國外交部：勿前往印巴邊界 10 公里內。古吉拉特有些邊界沒有標示；市區不在範圍內",
+    "url": "https://www.gov.uk/foreign-travel-advice/india",
+    "updated": "2026-10-07"
+   }
+  },
+  "haiphong": {
+   "name": "海防 Hải Phòng",
+   "state": "SEA-VN",
+   "type": "city",
+   "lat": 20.859,
+   "lon": 106.6822,
+   "summary": "法國殖民時期的黃色歌劇院與湖邊花亭，雕滿龍的老鄉亭，海邊的保大皇帝別墅，再搭車渡輪上吉婆島登山，坐船遊拉哈灣",
+   "hours": "市立博物館週一休，中午也關門；往吉婆島的纜車多半說週二停，出發前先查官網",
+   "cutoff": "靠右行駛。上吉婆島走Đồng Bài 車渡輪，2026 年底只開到傍晚；2026 年夏季週末 9:00 到 13:00 不載上島汽車，2027 年先查。五月到十一月有颱風",
+   "reserve": "市區景點不用預約；拉哈灣船遊先訂，夏季週末與九月上旬塗山鬥牛節前後，旅館早訂",
+   "resUrl": "https://vietnam.travel/place-to-go/red-river-delta/hai-phong/",
+   "truth": {
+    "badge": "上島搭車渡輪",
+    "fact": "2025 年年中海防與海陽省合併，舊地址裡的「郡」都取消了；本地人叫它紅鳳凰花城，五、六月整排行道樹開滿火紅的花"
+   },
+   "i18n": {
+    "ko": "하이퐁",
+    "ja": "ハイフォン",
+    "fr": "Haïphong",
+    "es": "Hải Phòng"
+   },
+   "sources": [
+    {
+     "title": "Vietnam.travel: Hai Phong",
+     "url": "https://vietnam.travel/place-to-go/red-river-delta/hai-phong/"
+    },
+    {
+     "title": "Origin Vietnam: Hai Phong Travel Guide",
+     "url": "https://www.originvietnam.com/destinations/hai-phong/"
+    },
+    {
+     "title": "Local Vietnam: Hai Phong Travel Guide & 8 Things To Do",
+     "url": "https://localvietnam.com/hai-phong/travel-guide-hai-phong-things-to-do/"
+    },
+    {
+     "title": "GoAsia: Hai Phong Travel Guide (10/2026)",
+     "url": "https://goasia.cc/en/vietnam/hai-phong"
+    },
+    {
+     "title": "Hai Phong Tours: Travel Guide for First-Time Visitors",
+     "url": "https://haiphongtours.com/quick-guide-to-hai-phong/"
+    },
+    {
+     "title": "Báo Hải Phòng: Phà Đồng Bài - Cái Viềng giảm chuyến từ tháng 9 (3/9/2026)",
+     "url": "https://baohaiphong.vn/pha-dong-bai-cai-vieng-giam-chuyen-tu-thang-9-552306.html"
+    },
+    {
+     "title": "Flamingo Cát Bà: Du lịch Cát Bà 2027 (12/2026)",
+     "url": "https://www.flamingo-catba.com/cam-nang/du-lich-cat-ba/"
+    },
+    {
+     "title": "Travelcar: Cáp treo Cát Bà, giá vé và giờ chạy (2026)",
+     "url": "https://travelcar.vn/blog/cap-treo-cat-ba-11271.html"
+    },
+    {
+     "title": "GOV.UK: Vietnam travel advice (11/12/2026)",
+     "url": "https://www.gov.uk/foreign-travel-advice/vietnam"
+    },
+    {
+     "title": "Việt Map Travel: Du lịch Đồ Sơn",
+     "url": "https://vietmaptravel.vn/du-lich-do-son.html"
     }
    ]
   }
