@@ -15,7 +15,7 @@ from shapely.geometry import Polygon, box
 LAND, SEA = 0.02, 0.08  # degrees the line may be off
 # Water that is not the mainland's, and islands too small for Natural Earth.
 NOT_OURS = [(113.52, 22.08, 113.63, 22.22), (118.205, 24.36, 118.55, 24.55), (118.14, 24.36, 118.205, 24.41), (119.88, 25.9, 120.6, 26.45)]  # Macau, Kinmen, its islets off Xiamen, Matsu
-ISLANDS = [(109.0, 20.85, 109.3, 21.4), (122.3, 30.05, 122.87, 30.3), (122.35, 30.6, 122.95, 30.9)]  # Weizhou and Xieyang, with the water to Beihai; the islands of Dongji and Shengsi, east of Zhoushan
+ISLANDS = [(109.0, 20.85, 109.3, 21.4), (122.3, 30.05, 122.87, 30.3), (122.35, 30.6, 122.95, 30.9), (120.6, 27.38, 121.2, 27.55)]  # Weizhou and Xieyang, with the water to Beihai; the islands of Dongji and Shengsi, east of Zhoushan; Nanji, with the water to Pingyang
 # Sights on a border river or fence, where the map's border runs a little to one side of them: lat, lon, degrees around it.
 ON_THE_BORDER = [(42.58163, 101.27821, 0.06), (40.4283, 124.83175, 0.04), (40.09404, 124.36725, 0.04), (53.476, 122.356, 0.04), (53.50212, 123.06579, 0.03), (48.3, 134.6, 0.04)]
 # Ceke port, Hekou and Moon Island on the Yalu, Beiji and Beihong villages, Heixiazi

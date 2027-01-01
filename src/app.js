@@ -2663,7 +2663,7 @@ function passHtml(id) {
   return `<h3>${esc(t('passes'))}</h3>${p.atb ? `<p><b class="atb ${p.atb}">${esc(t('atb_' + p.atb))}</b></p>` : ''}
     ${lines.length ? `<ul class="lines">${lines.map(x => `<li>${esc(x)}</li>`).join('')}</ul>` : ''}${p.note ? `<p>${esc(content(p.note))}</p>` : ''}
     ${others.length ? `<ul class="passes">${others.map(o => `<li><b>${outLink(o.url, content(o.name))}</b><span>${esc(content(o.price))}</span><span>${esc(content(o.covers))}</span>${unreadNote(o)}</li>`).join('')}</ul>` : ''}
-    ${p.atb === 'yes' ? `<p class="hint">${esc(t('passCovers'))}</p>` : ''}${unreadNote(p)}${sourceHtml({ checked: PASSES.checked, sources: [{ title: p.title || t('officialSite'), url: p.url }, ...(p.more || []).map(url => ({ title: new URL(url).hostname.replace(/^www\./, ''), url }))] })}`;
+    ${p.atb === 'yes' ? `<p class="hint">${esc(t('passCovers'))}</p>` : ''}${unreadNote(p)}${sourceHtml({ checked: p.checked || PASSES.checked, sources: [{ title: p.title || t('officialSite'), url: p.url }, ...(p.more || []).map(url => ({ title: new URL(url).hostname.replace(/^www\./, ''), url }))] })}`;
 }
 // Adds up what one car would pay on this trip, and sets it against the price of the pass.
 function passDeal() {
@@ -4305,8 +4305,8 @@ function cardCrossing() {
   const own = plan.days.some(d => d.legs.some(x => l ? x.way?.some(w => !w.road && ours(w.from.port, w.to.port)) : x.sea && !x.way && (([hop, more]) => hop && !more && ours(hop.from, hop.to))(crossing(x.from, x.to))));
   return { ends, own, lines: core.seaArcs(...ends).map((pts, n) => ({ pts, color: CROSSING, sea: true, again: n > 0 })) };
 }
-// The name of the southern end stands below it, so that the two do not cover each other.
-const crossingItems = x => x.ends.map((e, i) => ({ lat: e.lat, lon: e.lon, z: 9000, title: state.labelMode === 'none' ? '' : e.name, open: fitCrossing, html: `<div class="item dot quay"></div>${label(e.lat < x.ends[1 - i].lat ? 'near under' : 'near', e.name, 3)}` }));
+// The name of the southern end stands below it, so that the two do not cover each other. Both come before the names of green and yellow zones, and after the red ones.
+const crossingItems = x => x.ends.map((e, i) => ({ lat: e.lat, lon: e.lon, z: 9000, title: state.labelMode === 'none' ? '' : e.name, open: fitCrossing, html: `<div class="item dot quay"></div>${label(e.lat < x.ends[1 - i].lat ? 'near under' : 'near', e.name, 1.5)}` }));
 function fitCrossing() {
   const { ends, lines } = cardCrossing(), name = e => state.labelMode !== 'none' && e.name;
   engine().fit([...ends.map(e => [e.lat, e.lon, name(e)]), ...lines[0].pts], 14);

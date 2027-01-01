@@ -395,8 +395,8 @@ test('browser', opts, async s => {
     s.test('researched cities show zones, sights, sources and the date checked', async t => {
       const p = await open(t);
       await p.click('#findBtn');
-      assert.equal(await p.locator('#findBody [data-city]').count(), 305);
-      assert.match(await text(p, '#findBody h3'), /305/);
+      assert.equal(await p.locator('#findBody [data-city]').count(), 321);
+      assert.match(await text(p, '#findBody h3'), /321/);
       await p.keyboard.press('Escape');
       await fly(p, 'berlin');
       assert.ok(await p.locator('#leafletMap .leaflet-zones-pane path').count() >= 4);
@@ -1128,7 +1128,7 @@ test('browser', opts, async s => {
       for (const g of ['NA', 'EU', 'EA', 'OC', 'SEA', 'MEA', 'SA']) { await p.click(`#originRegions [data-region=${g}]`); const list = await rows(); assert.ok(list.length, g); all = all.concat(list); }
       assert.deepEqual([...all].sort(), Object.keys(trips).sort());
       await p.click('#originRegions [data-region=NA]');
-      assert.deepEqual(await p.$$eval('#originBody h3', l => l.map(h => h.textContent)), ['跨國路線', '美國', '加拿大', '墨西哥']);
+      assert.deepEqual(await p.$$eval('#originBody h3', l => l.map(h => h.textContent)), ['跨國路線', '美國', '加拿大', '墨西哥', '哥斯大黎加']);
       assert.equal(await p.locator('#tourArea').count(), 0);
       await p.selectOption('#tourLand', 'US');
       await p.selectOption('#tourArea', 'UT');
@@ -3192,7 +3192,7 @@ test('browser', opts, async s => {
       // the first press on × empties the box, the second puts it away
       await p.click('#findClear');
       assert.equal(await p.inputValue('#findBox'), '');
-      assert.equal(await p.locator('#findBody [data-city]').count(), 305);
+      assert.equal(await p.locator('#findBody [data-city]').count(), 321);
       await p.click('#findClear');
       assert.equal(await p.locator('#findDialog').isVisible(), false);
     }),

@@ -88,6 +88,7 @@ okc | gsa | 121 | Oklahoma City
 omaha | gsa | 128 | Omaha
 orlando | gsa | 145;1-3:178 | Orlando
 pismobeach | gsa | 170;6-7:213 | San Luis Obispo
+staugustine | gsa | 157;12-3:178 | St. Augustine
 tampa | gsa | 155;2-4:212 | Tampa / St. Petersburg
 palmsprings | gsa | 141;10-1:186;2-4:192 | Palm Springs
 parkcity | gsa | 227;12-3:499 | Park City
@@ -95,6 +96,7 @@ mackinac | gsa | 123;6-8:230;9-10:179 | Petoskey
 philadelphia | gsa | 185;7-8:174;9-11:227 | Philadelphia
 raleigh | gsa | 142 | Raleigh
 richmond | gsa | 161 | Richmond
+capemay | gsa | 169;6-8:217 | Toms River（清單沒有開普梅，用同一段海岸的海洋郡）
 virginiabeach | gsa | 129;6-8:212 | Virginia Beach
 birminghamal | gsa | 135 | Birmingham (Alabama)
 rochester | gsa | 136 | Rochester (New York)
@@ -284,7 +286,7 @@ ES-C | ine | 76.9 | 加利西亞
 ES-HU,ES-TE,ES-Z | ine | 79.1 | 亞拉岡
 ES-O | ine | 83.2 | 阿斯圖里亞斯
 ES-PM | ine | 158 | 巴利亞利群島
-ES-TF | ine | 142 | 加那利群島
+ES-GC,ES-TF | ine | 142 | 加那利群島
 ES-SG | ine | 72.1 | 卡斯提亞—萊昂
 ES-TO | ine | 73 | 卡斯提亞—拉曼查
 ES-A,ES-V | ine | 105 | 瓦倫西亞
@@ -449,7 +451,7 @@ IN-DL | hvs_in | 9600 | 德里
 IN-MH | hvs_in | 11000 | 孟買
 @kf_th | THB | 1 | 2025-12-31 | Bangkok and Phuket hotel market, 2H 2025 (Knight Frank) | https://content.knightfrank.com/research/2972/documents/en/bangkok-phuket-hotel-market-2h-2025-12677.pdf | 2025 年旅館抽樣的平均房價
 bangkok | kf_th | 4182 | 曼谷
-phuket,krabi,kohsamui | kf_th | 5788 | 普吉；喀比和蘇美島用同一個
+phuket,krabi,kohsamui,khaolak | kf_th | 5788 | 普吉；喀比、蘇美島和考叻用同一個
 @dnsw | AUD | 1.1 | 2026-09-30 | Australia’s leading hotel market (Destination NSW, CBRE) | https://www.destinationnsw.com.au/newsroom/australias-leading-hotel-market | 雪梨到 2026 年 9 月止一年的平均房價，未含稅，所以乘一成消費稅
 sydney,port_sydney | dnsw | 346 | 雪梨
 @pca_qld | AUD | 1.1 | 2026-03-31 | 2026 Queensland Hotels Outlook (Property Council, CBRE) | https://www.propertycouncil.com.au/wp-content/uploads/2026/05/2026-Queensland-Hotels-Outlook_PCA-1.pdf | 到 2026 年 3 月止一年的平均房價，未含稅，所以乘一成消費稅

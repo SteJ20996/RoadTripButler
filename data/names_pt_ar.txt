@@ -1676,6 +1676,7 @@ tour|es_andalusia|Andaluzia e as aldeias brancas|الأندلس والقرى ا�
 tour|es_north|Costa verde do norte da Espanha|الساحل الأخضر في شمال إسبانيا
 tour|es_ebro|Madri, Saragoça e Barcelona|مدريد وسرقسطة وبرشلونة
 tour|es_levante|Costa mediterrânea da Espanha: Barcelona, Valência, Alicante e Málaga|ساحل إسبانيا على المتوسط: برشلونة وفالنسيا وأليكانتي ومالقة
+tour|es_canaries|Ilhas Canárias: Tenerife, Gran Canaria e Lanzarote|جزر الكناري: تينيريفي وغران كناريا ولانزاروت
 tour|gb_highlands|Terras Altas da Escócia e Skye|مرتفعات اسكتلندا وجزيرة سكاي
 tour|gb_southwest|Stonehenge, Cotswolds, Bath e Cornualha|ستونهنج وكوتسوولدز وباث وكورنوال
 tour|gb_south|Costa sul da Inglaterra: Londres, Brighton, Bournemouth, Stonehenge e Bath|الساحل الجنوبي لإنجلترا: لندن وبرايتون وبورنموث وستونهنج وباث
@@ -1688,12 +1689,13 @@ tour|gb_wales|País de Gales de norte a sul: Liverpool, Snowdonia e Cardiff|عب
 tour|de_romantic|Rota Romântica e Baviera|الطريق الرومانسي وبافاريا
 tour|de_rhine|Reno, Mosela e Floresta Negra|الراين وموزيل والغابة السوداء
 tour|de_saxony|Berlim, Leipzig e Dresden|برلين ولايبزيغ ودريسدن
-tour|de_north|Norte da Alemanha: Hamburgo, Bremen, Leipzig, Berlim e Lübeck|شمال ألمانيا: هامبورغ وبريمن ولايبزيغ وبرلين ولوبيك
+tour|de_north|Norte da Alemanha: Hamburgo, Bremen, Leipzig, Berlim, Rügen e Lübeck|شمال ألمانيا: هامبورغ وبريمن ولايبزيغ وبرلين وروغن ولوبيك
 tour|ch_grand|Volta pela Suíça|جولة في سويسرا
 tour|at_alps|Áustria: de Viena aos Alpes|النمسا: من فيينا إلى جبال الألب
 tour|at_styria|Viena, Graz, Liubliana e o lago Bled|فيينا وغراتس وليوبليانا وبحيرة بليد
 tour|pt_all|Portugal de norte a sul|البرتغال من الشمال إلى الجنوب
 tour|gr_mainland|Grécia continental|البر اليوناني
+tour|gr_west|Oeste da Grécia: Atenas, Nafplio, Zaquintos e Delfos|غرب اليونان: أثينا ونافبليو وزاكينثوس ودلفي
 tour|gr_islands|Ilhas gregas: Atenas, Mykonos, Santorini e Creta|جزر اليونان: أثينا وميكونوس وسانتوريني وكريت
 tour|hr_coast|Costa da Croácia|ساحل كرواتيا
 tour|no_fjords|Fiordes da Noruega|مضايق النرويج البحرية
@@ -1715,8 +1717,10 @@ tour|al_south|Albânia: de Tirana ao litoral sul|ألبانيا: من تيران
 tour|th_north|Volta pelo norte da Tailândia|جولة في شمال تايلاند
 tour|th_central|Arredores de Bangcoc|حول بانكوك
 tour|th_gulf|Bangkok, Hua Hin e Kanchanaburi|بانكوك وهوا هين وكانشانابوري
+tour|th_andaman|Costa de Andamão: Phuket, Khao Lak e Krabi|ساحل أندامان: بوكيت وخاو لاك وكرابي
 tour|th_east|Bangcoc, Pattaya, Khao Yai e Ayutthaya|بانكوك وباتايا وخاو ياي وأيوتايا
 tour|vn_central|Centro do Vietnã|وسط فيتنام
+tour|vn_coast|Costa do Vietnã: Da Nang, Hội An, Quy Nhơn, Nha Trang, Mũi Né e Cidade de Ho Chi Minh|ساحل فيتنام: دا نانغ وهوي آن وكوي نهون ونها ترانغ وموي ني ومدينة هو تشي منه
 tour|vn_south|Circuito do sul do Vietnã: Cidade de Ho Chi Minh, Mui Ne, Nha Trang e Da Lat|جولة جنوب فيتنام: مدينة هو تشي منه وموي ني ونها ترانغ ودا لات
 tour|vn_mekong|Do delta do Mekong ao mar: Cidade de Ho Chi Minh, Cần Thơ e Phú Quốc|من دلتا الميكونغ إلى البحر: مدينة هو تشي منه وكان ثو وفو كوك
 tour|my_west|Costa oeste da Malásia|ساحل ماليزيا الغربي
@@ -1739,7 +1743,7 @@ tour|ma_north|Norte do Marrocos: Tânger, Chefchaouen, Fez e Rabat|شمال ال
 tour|tz_north|Safári no norte da Tanzânia|سفاري شمال تنزانيا
 tour|na_loop|Volta pela Namíbia|جولة في ناميبيا
 tour|tr_loop|Turquia: Éfeso, Pamukkale e Capadócia|تركيا: أفسس وباموق قلعة وكابادوكيا
-tour|tr_coast|Sudoeste da Turquia: de Izmir a Antália|جنوب غرب تركيا: من إزمير إلى أنطاليا
+tour|tr_coast|Sudoeste da Turquia: de Izmir a Alanya|جنوب غرب تركيا: من إزمير إلى ألانيا
 tour|tr_aegean|Istambul, Bursa, Esmirna e Éfeso|إسطنبول وبورصة وإزمير وأفسس
 tour|jo_south|Jordânia: do Mar Morto a Petra|الأردن: من البحر الميت إلى البتراء
 tour|eg_nile|Egito: do Cairo a Assuã|مصر: من القاهرة إلى أسوان
@@ -1752,6 +1756,7 @@ tour|ar_center|Buenos Aires, Córdoba e Mendoza|بوينس آيرس وقرطبة
 tour|br_gold|Rio, Paraty e Ouro Preto|ريو وباراتي وأورو بريتو
 tour|br_planalto|Rio, Ouro Preto e Brasília|ريو وأورو بريتو وبرازيليا
 tour|br_coast|Costa do Brasil: São Paulo, Paraty, Rio e Búzios|ساحل البرازيل: ساو باولو وباراتي وريو وبوزيوس
+tour|br_northeast|Nordeste do Brasil: Salvador, Maceió e Recife|شمال شرق البرازيل: سلفادور وماسايو وريسيفي
 tour|uy_coast|Costa do Uruguai: Colônia, Montevidéu e Punta del Este|ساحل الأوروغواي: كولونيا ومونتيفيديو وبونتا ديل إستي
 tour|br_south|Sul do Brasil: de São Paulo a Porto Alegre|جنوب البرازيل: من ساو باولو إلى بورتو أليغري
 tour|ec_andes|Avenida dos Vulcões no Equador|شارع البراكين في الإكوادور
@@ -1772,6 +1777,7 @@ tour|ca_maritimes|Províncias Marítimas do Canadá|المقاطعات البح�
 tour|mx_yucatan|Península de Yucatán|شبه جزيرة يوكاتان
 tour|mx_bajio|México colonial|قلب المكسيك الاستعماري
 tour|mx_oaxaca|Cidade do México, Puebla e Oaxaca|مكسيكو سيتي وبويبلا وأواكساكا
+tour|cr_pacific|Costa do Pacífico da Costa Rica: San José, Manuel Antonio e Tamarindo|ساحل المحيط الهادئ في كوستاريكا: سان خوسيه ومانويل أنطونيو وتاماريندو
 tour|us_ca1|Highway 1 da Califórnia|الطريق السريع 1 في كاليفورنيا
 tour|us_norcal|Norte da Califórnia: Napa, Sacramento, Tahoe e Yosemite|شمال كاليفورنيا: نابا وساكرامنتو وتاهو ويوسمايت
 tour|us_caparks|Sequoia, Kings Canyon e Yosemite|سيكويا وكينغز كانيون ويوسمايت
@@ -1796,12 +1802,13 @@ tour|us_ky|Kentucky: Mammoth Cave e Red River Gorge|كنتاكي: كهف الم�
 tour|us_blueridge|Blue Ridge Parkway|طريق بلو ريدج باركواي
 tour|us_lowcountry|Charleston e a costa da Geórgia|تشارلستون وساحل جورجيا
 tour|us_beaches|Praias do Atlântico: Virginia Beach, Outer Banks, Myrtle Beach e Savannah|شواطئ الأطلسي: فرجينيا بيتش وأوتر بانكس وميرتل بيتش وسافانا
-tour|us_a1a|Savannah, Jacksonville e Miami|سافانا وجاكسونفيل وميامي
+tour|us_a1a|Savannah, Saint Augustine e Miami|سافانا وسانت أوغسطين وميامي
 tour|us_gulf|Costa do Golfo: Nova Orleans, Gulf Islands e Destin|ساحل الخليج: نيو أورلينز وجزر الخليج وديستين
 tour|us_fl|Volta pela Flórida|جولة في فلوريدا
 tour|us_newengland|Nova Inglaterra no outono|نيو إنغلاند في الخريف
 tour|us_ny|Volta pelo estado de Nova York|جولة في ولاية نيويورك
 tour|us_pa|Volta pela Pensilvânia|جولة في بنسلفانيا
+tour|us_delmarva|Filadélfia, Cape May, Assateague e Virginia Beach|فيلادلفيا وكيب ماي وأساتيغ وفيرجينيا بيتش
 tour|us_wv|Montanhas da Virgínia Ocidental|جبال ويست فرجينيا
 tour|cn_huadong|Volta pelo sudeste da China: Xangai, Huangshan e Fujian|جولة جنوب شرق الصين: شانغهاي وهوانغشان وفوجيان
 tour|cn_zhongyuan|Volta pelo centro da China: Xi’an, Três Gargantas e Wuhan|جولة وسط الصين: شيآن والخوانق الثلاثة وووهان
@@ -1933,3 +1940,19 @@ stop|coffsharbour||كوفس هاربور
 stop|coromandel|Península de Coromandel|شبه جزيرة كورومانديل
 stop|dongshan|Ilha de Dongshan|جزيرة دونغشان
 stop|rizhao||ريتشاو
+stop|staugustine||سانت أوغستين
+stop|capemay|Cape May e Atlantic City|كيب ماي وأتلانتيك سيتي
+stop|corpuschristi||كوربوس كريستي
+stop|manuelantonio||مانويل أنطونيو
+stop|maceio||ماسيو
+stop|lanzarote||لانزاروت
+stop|ruegen|Ilha de Rügen|جزيرة روغن
+stop|klaipeda|Klaipėda e Istmo da Curlândia|كلايبيدا والبرزخ الكوروني
+stop|zakynthos|Zaquintos|زاكينثوس
+stop|alanya||ألانيا
+stop|quynhon||كوي نهون
+stop|khaolak||خاو لاك
+stop|puducherry|Pondicherry|بودوتشيري
+stop|tauranga|Tauranga e Mount Maunganui|تاورانغا وماونت مونغانوي
+stop|dongtou|Dongtou (Wenzhou)|دونغتو (ونتشو)
+stop|shanwei||شانوي
