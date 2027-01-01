@@ -8467,6 +8467,111 @@
    "url": "https://localvietnam.com/khanh-hoa/nha-trang/nha-trang-best-things-to-do-travel-guide/",
    "title": "Local Vietnam: Nha Trang travel guide",
    "checked": "2026-12-31"
+  },
+  "jacksonville": {
+   "min": 8,
+   "max": 16,
+   "basis": "official",
+   "note": "旅遊局行程排一天，可延長到 48 小時",
+   "url": "https://www.visitjacksonville.com/blog/24-hours-in-jax/",
+   "title": "Visit Jacksonville: 24/48 Hours in Jax",
+   "checked": "2026-12-31"
+  },
+  "birminghamal": {
+   "min": 8,
+   "max": 16,
+   "basis": "estimate",
+   "note": "民權區、火神像與高爐一天，郊外再一天"
+  },
+  "tulsa": {
+   "min": 8,
+   "max": 16,
+   "basis": "estimate",
+   "note": "市區博物館與 66 號公路一天，郊外再一天"
+  },
+  "rochester": {
+   "min": 8,
+   "max": 16,
+   "basis": "estimate",
+   "note": "市區博物館與瀑布一天，湖邊和運河小鎮再一天"
+  },
+  "leonmx": {
+   "min": 10,
+   "max": 16,
+   "basis": "estimate",
+   "note": "老城與凱旋門 1 天，加半天逛皮革區與公園"
+  },
+  "brasilia": {
+   "min": 12,
+   "max": 18,
+   "basis": "guide",
+   "note": "一個週末看完主要建築，入內參觀要更久",
+   "url": "https://www.viajenaviagem.com/destino/brasilia/brasilia-dicas-10-passeios/",
+   "title": "Viaje na Viagem: Brasília dicas",
+   "checked": "2026-12-31"
+  },
+  "portoalegre": {
+   "min": 10,
+   "max": 18,
+   "basis": "estimate",
+   "note": "市區一天半，山城或酒莊各另加一天"
+  },
+  "hanover": {
+   "min": 10,
+   "max": 18,
+   "basis": "estimate",
+   "note": "市區一天，花園半天，近郊古城再加一天"
+  },
+  "poznan": {
+   "min": 10,
+   "max": 18,
+   "basis": "estimate",
+   "note": "市區一天，城堡、宮殿與格涅茲諾再加一天"
+  },
+  "catania": {
+   "min": 12,
+   "max": 20,
+   "basis": "estimate",
+   "note": "老城一天半，敘拉古或諾托另加一天"
+  },
+  "lille": {
+   "min": 9,
+   "max": 18,
+   "basis": "estimate",
+   "note": "市區一天，魯貝與朗斯再加一天"
+  },
+  "leeds": {
+   "min": 8,
+   "max": 20,
+   "basis": "estimate",
+   "note": "市區一天，周邊莊園與村子再加一天"
+  },
+  "bursa": {
+   "min": 20,
+   "max": 36,
+   "basis": "guide",
+   "note": "老城一整天，烏魯達山或湖邊古鎮再一天",
+   "url": "https://www.hostelworld.com/blog/europe/turkey/bursa/",
+   "title": "Hostelworld: Bursa travel guide",
+   "checked": "2026-12-31"
+  },
+  "kolkata": {
+   "min": 24,
+   "max": 48,
+   "basis": "estimate",
+   "note": "市中心一天，北邊老宅、陶匠街與河邊寺廟再一天"
+  },
+  "ahmedabad": {
+   "min": 24,
+   "max": 48,
+   "basis": "estimate",
+   "note": "老城、修行院和博物館一天，階梯井加莫德拉再一天"
+  },
+  "haiphong": {
+   "min": 8,
+   "max": 20,
+   "basis": "estimate",
+   "note": "市區一天，塗山半天；上吉婆島要另留兩天"
   }
  },
  "sights": {

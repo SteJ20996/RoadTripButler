@@ -6,8 +6,7 @@
 import { readFileSync, writeFileSync } from 'node:fs';
 import { pageData } from './english.mjs';
 const read = p => readFileSync(new URL('../' + p, import.meta.url), 'utf8');
-const page = read('index.html'), store = part => pageData(page, [part]);
-const data = () => ({ ...store('places'), ...store('routes') });
+const page = read('index.html'), data = () => pageData(page, ['places', 'routes']);
 const D = data(), createCore = new Function(read('src/core.js') + ';return createCore')(), now = createCore(data());
 // Without what the last run added.
 if (D.ROAD_LINES.near && process.argv[3] !== 'now') {

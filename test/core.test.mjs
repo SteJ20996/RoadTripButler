@@ -128,6 +128,8 @@ const THIRD_NA = ['raleigh', 'richmond', 'puebla'];
 const THIRD = { sa_all: ['belohorizonte'], eu_all: ['liverpool', 'cardiff', 'antwerp', 'gothenburg', 'bern', 'genoa', 'bari', 'zaragoza', 'tirana'], mea_all: ['alexandria', 'rabat'], sea_all: ['bandung'] };
 // the fourth batch of sixteen cities (2026-12-31)
 const FOURTH_NA = ['buffalony', 'virginiabeach', 'spokane', 'queretaro'];
+const FIFTH_NA = ['jacksonville', 'birminghamal', 'tulsa', 'rochester', 'leonmx'];
+const FIFTH = { sa_all: ['brasilia', 'portoalegre'], eu_all: ['hanover', 'poznan', 'catania', 'lille', 'leeds'], mea_all: ['bursa'], sas_all: ['kolkata', 'ahmedabad'], sea_all: ['haiphong'] };
 const FOURTH = { sa_all: ['cordobaar'], eu_all: ['thehague', 'newcastle', 'nantes', 'montpellier', 'basel', 'graz', 'brno', 'aarhus'], mea_all: ['tangier', 'konya'], sea_all: ['nhatrang'] };
 test('the stops added one by one are complete, sourced and joined to the roads', () => {
   assert.match(EXTRA.checked, /^\d{4}-\d\d-\d\d$/);
@@ -136,12 +138,12 @@ test('the stops added one by one are complete, sourced and joined to the roads',
   const g318 = ['litang', 'markam', 'baxoi', 'ranwu', 'bomi'], famous = { stonehenge: 'eu_all', ephesus: 'mea_all', pamukkale: 'mea_all', boracay: 'sea_all' };
   for (const [r, l] of Object.entries(LARGE)) for (const id of l) famous[id] = r;
   const first = Object.keys(famous);
-  for (const [r, l] of [...Object.entries(LARGER), ...Object.entries(THIRD), ...Object.entries(FOURTH)]) for (const id of l) famous[id] = r;
-  assert.deepEqual(ids, [...island, ...north, 'elpaso', 'ciudadjuarez', 'thunderbay', ...g318, ...first, ...LARGE_NA, ...Object.values(LARGER).flat(), ...THIRD_NA, ...Object.values(THIRD).flat(), ...FOURTH_NA, ...Object.values(FOURTH).flat()]);
+  for (const [r, l] of [...Object.entries(LARGER), ...Object.entries(THIRD), ...Object.entries(FOURTH), ...Object.entries(FIFTH)]) for (const id of l) famous[id] = r;
+  assert.deepEqual(ids, [...island, ...north, 'elpaso', 'ciudadjuarez', 'thunderbay', ...g318, ...first, ...LARGE_NA, ...Object.values(LARGER).flat(), ...THIRD_NA, ...Object.values(THIRD).flat(), ...FOURTH_NA, ...Object.values(FOURTH).flat(), ...FIFTH_NA, ...Object.values(FIFTH).flat()]);
   for (const id of ids) {
     const p = all.POIS[id];
     for (const k of ['name', 'summary', 'hours', 'cutoff', 'reserve']) assert.ok(p[k]?.length > 1, `${id} ${k}`);
-    assert.match(p.name, /^[\p{Script=Han}—]+ [\p{Script=Latin} .&–]+$/u);
+    assert.match(p.name, /^[\p{Script=Han}—（）]+ [\p{Script=Latin} .&–]+$/u);
     for (const l of ['ko', 'ja', 'fr', 'es', 'pt', 'ar']) assert.ok(p.i18n[l] || l === 'pt', `${id} ${l}`);
     assert.ok(p.truth.badge && p.truth.fact && /^https:/.test(p.resUrl), id);
     assert.ok(p.sources.length >= 5 && p.sources.every(s => s.title && /^https?:/.test(s.url)), id); // two of Tibet's news sites only answer on http
@@ -212,7 +214,7 @@ test('sixteen more large cities: quarters, food, parking and toilets, real roads
     if (rv[id]) assert.ok(rv[id].camps.length, id);
   }
   // the new routes follow roads that were traced, from the first stop to the last
-  const routes = { us_music: ['nashville', 'neworleans'], us_norcal: ['sf', 'sf'], ca_alberta: ['edmonton', 'edmonton'], de_saxony: ['berlin', 'berlin'], gb_heart: ['london', 'manchester'], it_northwest: ['turin', 'turin'], br_south: ['saopaulo', 'florianopolis'], lk_south: ['colombo', 'colombo'] };
+  const routes = { us_music: ['nashville', 'neworleans'], us_norcal: ['sf', 'sf'], ca_alberta: ['edmonton', 'edmonton'], de_saxony: ['berlin', 'berlin'], gb_heart: ['london', 'manchester'], it_northwest: ['turin', 'turin'], br_south: ['saopaulo', 'portoalegre'], lk_south: ['colombo', 'colombo'] };
   for (const [id, [from, to]] of Object.entries(routes)) {
     const x = app.tour(id), way = [x.origin, ...x.stops.filter(s => s !== x.origin && s !== x.end), x.end || x.origin]; assert.deepEqual([way[0], way.at(-1)], [from, to], id);
     for (let i = 1; i < way.length; i++) { const leg = app.legInfo(way[i - 1], way[i]); assert.ok(!leg.sea && app.roadBetween(way[i - 1], way[i]).pts().length > 8, `${id} ${way[i - 1]} ${way[i]}`); }
@@ -262,6 +264,31 @@ test('a fourth sixteen: the same for each, new routes on roads that were traced,
   // two cities share a name: each keeps its own country, and both answer to either way of writing it
   assert.deepEqual(['cordoba_es', 'cordobaar'].map(id => app.countryAt(all.POIS[id])), ['ES', 'AR']);
   assert.notEqual(all.POIS.cordoba_es.name, all.POIS.cordobaar.name);
+});
+
+test('a fifth sixteen: the same for each, a night in the car looked up for all of them, and two Birminghams told apart', () => {
+  const all = pageData(read('index.html')), app = createCore(all), rv = JSON.parse(read('data/rv_cities.json')).cities, ids = [...FIFTH_NA, ...Object.values(FIFTH).flat()];
+  const wc = JSON.parse(read('data/toilets.json')).cities, nights = JSON.parse(read('data/night_stops.json'));
+  assert.equal(ids.length, 16);
+  for (const id of ids) {
+    const m = all.CITY_MICRO[id], tiers = m.zones.map(z => z.tier);
+    assert.ok(tiers.filter(t => t === 'safe').length > 1 && tiers.length >= 3 && m.foods.length === 5 && m.viral.length === 2, id);
+    assert.ok(SEE.cities[id].length >= 10 && all.PARKING.stops[id] && all.INTROS[id].text.length > 70, id);
+    // no public toilet is on the map around the centre of León
+    assert.equal(!!wc[id], id !== 'leonmx', id);
+    if (rv[id]) assert.ok(rv[id].camps.length, id);
+    assert.ok(nights.cities[id] || nights.places.some(p => p.stop === id), `${id}: neither a rule nor a place for the night`);
+  }
+  const routes = { us_rights: ['atlanta', 'memphis'], us_route66: ['stlouis', 'abq'], us_a1a: ['savannah', 'miami'], br_planalto: ['rio', 'brasilia'], de_north: ['hamburg', 'hamburg'], it_sicily: ['palermo', 'catania'], eu_northsea: ['paris', 'brussels'], gb_north: ['liverpool', 'york'], tr_aegean: ['istanbul', 'ephesus'], in_ganges: ['delhi', 'kolkata'], in_gujarat: ['udaipur', 'mumbai'] };
+  for (const [id, [from, to]] of Object.entries(routes)) {
+    const x = app.tour(id), way = [x.origin, ...x.stops.filter(s => s !== x.origin && s !== x.end), x.end || x.origin]; assert.deepEqual([way[0], way.at(-1)], [from, to], id);
+    for (let i = 1; i < way.length; i++) { const leg = app.legInfo(way[i - 1], way[i]); assert.ok(!leg.sea && app.roadBetween(way[i - 1], way[i]).pts().length > 8, `${id} ${way[i - 1]} ${way[i]}`); }
+  }
+  for (const [id, city] of Object.entries({ us_ny: 'rochester', pl_loop: 'poznan', vn_north: 'haiphong', br_south: 'portoalegre' })) assert.ok([app.tour(id).origin, ...app.tour(id).stops, app.tour(id).end].includes(city), id);
+  // the UK advises against part of the state around León: no suggested route goes there
+  assert.ok(Object.keys(all.TOURS.trips).every(id => ![app.tour(id).origin, ...app.tour(id).stops, app.tour(id).end].includes('leonmx')));
+  assert.deepEqual(['birmingham', 'birminghamal'].map(id => app.countryAt(all.POIS[id])), ['GB', 'US']);
+  assert.notEqual(all.POIS.birmingham.name, all.POIS.birminghamal.name);
 });
 
 test('the third batch is complete and sourced, its safety no higher than its country and the UK Foreign Office allow', () => {
@@ -2856,7 +2883,7 @@ test('outside Asia every stop names a campsite, and the few without one are know
   const { parks } = JSON.parse(read('data/parks.json')), us = JSON.parse(read('data/campgrounds_us.json')).parks, own = id => [...camps(id), ...(parks[id]?.camps || []), ...(us[id] || [])];
   const north = P.filter(p => core.continentOf(p) === 'NA' && !['campus', 'port', 'cruise'].includes(p.type)).map(p => p.id);
   assert.deepEqual(north.filter(id => !own(id).length).sort(), []);
-  assert.deepEqual(north.filter(id => !own(id).some(c => c.rv)).sort(), ['bacalar', 'biscayne', 'canaveral', 'congaree', 'cumberlandgap', 'cumberlandisland', 'drytortugas', 'glacierbay', 'guanajuato', 'haleakala', 'hawaiivolcanoes', 'honolulu', 'isleroyale', 'kauai', 'kenaifjords', 'maui', 'monterrey', 'puebla', 'puertoescondido', 'queretaro', 'saguaro', 'whitesands']); // tents only, or an island without a road
+  assert.deepEqual(north.filter(id => !own(id).some(c => c.rv)).sort(), ['bacalar', 'biscayne', 'canaveral', 'congaree', 'cumberlandgap', 'cumberlandisland', 'drytortugas', 'glacierbay', 'guanajuato', 'haleakala', 'hawaiivolcanoes', 'honolulu', 'isleroyale', 'kauai', 'kenaifjords', 'leonmx', 'maui', 'monterrey', 'puebla', 'puertoescondido', 'queretaro', 'saguaro', 'whitesands']); // tents only, or an island without a road
   // Narok County lets nobody drive their own car through the reserve. Both places that speak of cars there have to say so.
   assert.match(D.POIS.maasaimara.cutoff, /禁止私人車輛獵遊/);
   assert.match(JSON.parse(read('data/city_limits.json')).stops.maasaimara.text, /禁止私人車輛獵遊/);
@@ -2916,7 +2943,7 @@ test('every photo is sharp, free to use and says where it comes from', () => {
     'www.doc.govt.nz': [/^(DOC( \/ [A-Z][\p{L}. ]+)?|[A-Z]\p{L}+( [A-Z]\p{L}+){1,2})$/u, /^\/parks-and-recreation\/places-to-go\/[\w/-]+\/$/, /^https:\/\/www\.doc\.govt\.nz\/(contentassets|globalassets)\/[\w/.-]+$/, ['by2', 'by4']],
     'www.argentina.gob.ar': [/^Parques Nacionales Argentina$/, /^\/parquesnacionales\/[\w/-]+$/, /^https:\/\/www\.argentina\.gob\.ar\/sites\/default\/files\/[\w.-]+$/, ['by4']],
     // Each has a licence of its own there.
-    'commons.wikimedia.org': [/^[^<>\n]{2,70}$/, /^\/wiki\/File:[^ ]+\.jpe?g$/i, /^https:\/\/(upload\.wikimedia\.org\/wikipedia\/commons\/[0-9a-f]\/[0-9a-f]{2}\/[^/ ]+|thumb\.wikimedia\.org\/wikipedia\/commons\/thumb\/[0-9a-f]\/[0-9a-f]{2}\/[^/ ]+\/(1920|1280)px-[^/ ]+)$/, ['by2', 'by25', 'by3', 'by4', 'sa2', 'sa25', 'sa3', 'sa4', 'pd', 'cc0']],
+    'commons.wikimedia.org': [/^[^<>\n]{2,70}$/, /^\/wiki\/File:[^ ]+\.jpe?g$/i, /^https:\/\/(upload\.wikimedia\.org\/wikipedia\/commons\/[0-9a-f]\/[0-9a-f]{2}\/[^/ ]+|thumb\.wikimedia\.org\/wikipedia\/commons\/thumb\/[0-9a-f]\/[0-9a-f]{2}\/[^/ ]+\/(3840|1920|1280)px-[^/ ]+)$/, ['by2', 'by25', 'by3', 'by4', 'sa2', 'sa25', 'sa3', 'sa4', 'pd', 'cc0']],
   };
   assert.deepEqual(Object.keys(sites).sort(), Object.keys(FROM).sort());
   assert.deepEqual(page.PHOTO_SITES, Object.fromEntries(Object.entries(sites).map(([host, x]) => [host, x.name])));
