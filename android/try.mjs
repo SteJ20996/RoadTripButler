@@ -2,6 +2,7 @@
 // Needs adb and openssl, and an Android system that reads Chrome's flags from a file, as the "google_apis" images do.
 import assert from 'node:assert/strict';
 import { execFileSync } from 'node:child_process';
+import { createHash, X509Certificate } from 'node:crypto';
 import { createReadStream, existsSync, mkdirSync, mkdtempSync, readFileSync, statSync, writeFileSync } from 'node:fs';
 import { createServer } from 'node:https';
 import { tmpdir } from 'node:os';
@@ -33,7 +34,9 @@ const server = createServer({ key: readFileSync(pem('key')), cert: readFileSync(
 }).listen(8443);
 
 // Chrome: no welcome of its own, this computer for the site, and its word taken for the link between site and app, which Google's servers cannot see here.
-const FLAGS = ['--disable-fre', '--no-first-run', '--ignore-certificate-errors', '--host-resolver-rules="MAP roadtripbutler.com:443 10.0.2.2:8443"', `--disable-digital-asset-link-verification-for-url="${SITE}"`];
+// The certificate is trusted by its key: a page that is merely let through counts as dangerous, and Chrome then keeps its address bar over it.
+const KEY = createHash('sha256').update(new X509Certificate(readFileSync(pem('cert'))).publicKey.export({ type: 'spki', format: 'der' })).digest('base64');
+const FLAGS = ['--disable-fre', '--no-first-run', `--ignore-certificate-errors-spki-list=${KEY}`, '--ignore-certificate-errors', '--host-resolver-rules="MAP roadtripbutler.com:443 10.0.2.2:8443"', `--disable-digital-asset-link-verification-for-url="${SITE}"`];
 writeFileSync(pem('flags'), `chrome ${FLAGS.join(' ')}\n`);
 adb('push', pem('flags'), '/data/local/tmp/chrome-command-line');
 shell('am set-debug-app --persistent com.android.chrome');
@@ -66,21 +69,24 @@ shell(`am start -W -n ${OPENS}`);
 await wait(2500);
 shot('opening');
 await full();
-await wait(3000);
-console.log(front(), '| shown as', await page(`['standalone','minimal-ui','browser','fullscreen'].find(m=>matchMedia('(display-mode: '+m+')').matches)`), '|', await page('innerWidth+"x"+innerHeight'));
+await wait(5000);
+// What the page does not get of the screen: the system's own two bars take about 75, an address bar would take 56 more.
+const taken = await page('screen.height-innerHeight');
+console.log(front(), '| shown as', await page(`['standalone','minimal-ui','browser','fullscreen'].find(m=>matchMedia('(display-mode: '+m+')').matches)`), '|', await page('innerWidth+"x"+innerHeight'), '| taken', taken);
 shot('first-visit');
 assert.equal(await over(), 'window');
 await back();
 assert.ok(shown(), `Back left the app: ${front()}`);
 assert.equal(await over(), '', 'Back closes the welcome');
 shot('map');
+await back();
+assert.match(front(), /launcher/i, 'with nothing open, Back leaves the app');
 
-shell('input keyevent KEYCODE_HOME');
 shell(`am start -W -n ${OPENS} -a android.intent.action.VIEW -d '${SITE}/#trip?o=la&s=la.lv.zion.bryce.gc'`);
 await until('the trip of the link', 60, () => page(`!!document.querySelector('#dayList [data-open=zion]')`));
 await full();
 await page(`document.querySelector('dialog[open]')?.close(); document.querySelector('#panel').classList.contains('open') || document.querySelector('#sheetHandle').click()`);
-await wait(1500);
+await wait(5000);
 shot('trip');
 await page(`document.querySelector('#dayList [data-open=zion]').click()`);
 await wait(4000);
@@ -89,6 +95,7 @@ assert.equal(await over(), 'card,sheet');
 for (const left of ['sheet', '']) { await back(); assert.ok(shown(), `Back left the app: ${front()}`); assert.equal(await over(), left); }
 shot('back-at-the-map');
 await back();
-console.log('then Back leads to', front());
+assert.match(front(), /launcher/i, 'with nothing open, Back leaves the app');
+assert.ok(taken < 110, `an address bar over the app: ${taken}`);
 server.close();
 server.closeAllConnections();
