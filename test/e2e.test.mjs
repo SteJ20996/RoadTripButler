@@ -1313,6 +1313,44 @@ test('browser', opts, async s => {
       const p = await open(t, { state: { tripDays: 9, planned: true } });
       assert.equal(await p.locator('#dayJump').count(), 0);
     }),
+    s.test('Back on Android closes what lies over the map, one after another, before it leaves the site', async t => {
+      const p = await open(t, { phone: true });
+      const as = ua => p.addInitScript(x => Object.defineProperty(Navigator.prototype, 'userAgent', { get: () => x }), ua).then(() => p.reload());
+      // Chromium asks the same of a page for Back on a phone and for Esc here. The page itself must not see the key, as its own rules for Esc would answer.
+      await p.addInitScript(() => addEventListener('keydown', e => e.stopImmediatePropagation(), true));
+      const open_ = () => p.evaluate(() => [['dialog[open]', 'window'], ['#card:not([hidden])', 'card'], ['#labelDock.open', 'layers'], ['#pickPlace:not([hidden])', 'pick'], ['#panel.open', 'sheet']].filter(([q]) => document.querySelector(q)).map(x => x[1]));
+      const back = () => p.keyboard.press('Escape');
+      await as('Mozilla/5.0 (Linux; Android 16; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Mobile Safari/537.36');
+      await p.tap('#sheetHandle');
+      await p.locator('#dayList [data-open=zion]').first().tap();
+      assert.deepEqual(await open_(), ['card', 'sheet']);
+      await p.tap('#card .photo button');
+      assert.deepEqual(await open_(), ['window', 'card', 'sheet']);
+      for (const left of [['card', 'sheet'], ['sheet'], []]) { await back(); assert.deepEqual(await open_(), left); }
+      await p.tap('#layersBtn');
+      assert.deepEqual(await open_(), ['layers']);
+      await back();
+      assert.deepEqual(await open_(), []);
+      // closed by its own button, a card leaves nothing behind for Back to close
+      await p.tap('#sheetHandle');
+      await p.locator('#dayList [data-open=zion]').first().tap();
+      await p.tap('#card .x');
+      await back();
+      assert.deepEqual(await open_(), []);
+      // the point picked on the map leads back to the planner
+      await p.evaluate(() => document.querySelector('[data-tool=plan]').click());
+      await p.click('[data-again]');
+      await p.click('[data-field=planOrigin]');
+      await p.click('#originDialog [data-from=map]');
+      assert.deepEqual(await open_(), ['pick']);
+      await back();
+      assert.deepEqual(await open_(), ['window']);
+      // on a computer Back means nothing of the sort, and Esc keeps its own rules
+      await as('Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36');
+      await p.tap('#sheetHandle');
+      await back();
+      assert.deepEqual(await open_(), ['sheet']);
+    }),
     s.test('the days of a trip are typed, picked or moved by one', async t => {
       const p = await open(t, { phone: true });
       await p.evaluate(() => document.querySelector('[data-tool=plan]').click());

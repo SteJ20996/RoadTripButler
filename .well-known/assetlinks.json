@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.roadtripbutler.app",
+      "sha256_cert_fingerprints": [
+        "F0:3F:FB:3B:92:D2:84:1B:FA:F4:62:42:AE:8F:C1:DD:09:8D:84:FA:FF:34:ED:25:68:B4:DB:24:84:E5:5A:57"
+      ]
+    }
+  }
+]

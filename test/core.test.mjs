@@ -2776,7 +2776,7 @@ test('each language has a page of its own for search engines, and they all point
   assert.deepEqual([...read('sitemap.xml').matchAll(/<loc>([^<]+)</g)].map(m => m[1]), [`${SITE}/`, ...PAGES.map(p => `${SITE}/${p.path}`), ...ROUTE_PAGES.flatMap(p => core.TOURS.map(x => `${SITE}/${p.path}/${slugOf(x.id)}`))]);
   assert.ok(read('robots.txt').includes(`Sitemap: ${SITE}/sitemap.xml`) && !read('robots.txt').includes('Disallow'));
   assert.deepEqual(Object.keys(TEXTS).sort(), Object.keys(text.LANG_COL).sort());
-  assert.deepEqual(open.filter(f => !/^(share|en|zh-hans|zh-hant)\//.test(f)).sort(), ['index.html', 'version.txt', 'sw.js', 'manifest.webmanifest', 'icon-512.png', 'icon-mask-512.png', 'sitemap.xml', 'robots.txt', 'favicon.png', 'favicon.ico', 'parts/', 'parts/*/', 'parts/*/*.json', 'photos/', 'photos/*.webp', 'anime/', 'anime/*.webp', ...PAGES.map(p => `${p.path}.html`)].sort(), 'nothing else is published');
+  assert.deepEqual(open.filter(f => !/^(share|en|zh-hans|zh-hant)\//.test(f)).sort(), ['index.html', 'version.txt', 'sw.js', 'manifest.webmanifest', 'icon-512.png', 'icon-mask-512.png', 'sitemap.xml', 'robots.txt', 'favicon.png', 'favicon.ico', 'parts/', 'parts/*/', 'parts/*/*.json', 'photos/', 'photos/*.webp', 'anime/', 'anime/*.webp', '.well-known/', '.well-known/assetlinks.json', ...PAGES.map(p => `${p.path}.html`)].sort(), 'nothing else is published');
 });
 
 test('the same logo stands on every page, and is there for browsers and search engines', () => {
@@ -3425,4 +3425,18 @@ test('the QR code and the PDF of a shared trip are made to their standards', asy
   rows.forEach((at, i) => assert.ok(file.startsWith(`${i + 1} 0 obj\n`, at), `object ${i + 1}`));
   assert.match(file, /\/Title <FEFF6771 ?4eac/i);
   assert.ok(file.includes('/URI (https://roadtripbutler.com/#trip?o=a\\(b\\))'));
+});
+
+test('the Android app and the site name each other, and the app wears the mark of the site', () => {
+  const res = 'android/app/src/main/res', [one, ...more] = JSON.parse(read('.well-known/assetlinks.json')), { target } = one;
+  assert.deepEqual([more.length, one.relation, target.namespace], [0, ['delegate_permission/common.handle_all_urls'], 'android_app']);
+  assert.equal(target.package_name, /applicationId = "(.+?)"/.exec(read('android/app/build.gradle.kts'))[1]);
+  assert.ok(target.sha256_cert_fingerprints.length && target.sha256_cert_fingerprints.every(x => /^([0-9A-F]{2}:){31}[0-9A-F]{2}$/.test(x)));
+  assert.match(read('.assetsignore'), /^!\.well-known\/\n!\.well-known\/assetlinks\.json$/m);
+  const words = read(`${res}/values/strings.xml`), word = name => new RegExp(`name="${name}"[^>]*>(.*?)</string>`).exec(words)[1].replaceAll('\\"', '"');
+  assert.deepEqual([word('site'), `https://${word('host')}`, JSON.parse(word('asset_statements'))[0].target.site], [`${SITE}/`, SITE, SITE]);
+  const logo = read('tools/logo.mjs'), line = name => new RegExp(`const ${name} = '(.+?)'`).exec(logo)[1];
+  for (const f of ['mark', 'splash']) for (const part of ['PIN', 'TIE']) assert.ok(read(`${res}/drawable/${f}.xml`).includes(line(part)), `${f}: ${part}`);
+  // The key that signs the app is the owner's alone.
+  assert.deepEqual(readdirSync(new URL('../android', import.meta.url), { recursive: true }).filter(f => /\.(jks|keystore|p12|pfx|pem)$/.test(f)), []);
 });

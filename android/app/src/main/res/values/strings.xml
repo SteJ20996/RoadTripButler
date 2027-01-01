@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">RoadTrip Butler</string>
+    <string name="host" translatable="false">roadtripbutler.com</string>
+    <string name="site" translatable="false">https://roadtripbutler.com/</string>
+    <string name="asset_statements" translatable="false">[{\"relation\": [\"delegate_permission/common.handle_all_urls\"], \"target\": {\"namespace\": \"web\", \"site\": \"https://roadtripbutler.com\"}}]</string>
+</resources>

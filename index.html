@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="version" content="5fa76af2c068">
+<meta name="version" content="7a25f4946f8c">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>RoadTrip Butler: Free Road Trip Planner and Map</title>
 <meta name="description" content="Free road trip planner: choose a start, an end, and the number of days to get each day’s route, driving time, and overnight stop. 236 suggested trips worldwide, RV campgrounds, park entrances, and city safety zones.">
@@ -7168,6 +7168,7 @@ function leaveTap(chosen) {
 function renderTap() {
   const el = $('pickPlace');
   el.hidden = !tap;
+  backCloses('tap', !!tap, () => leaveTap());
   $('stage').classList.toggle('tapping', !!tap);
   engine().drawSpots();
   if (!tap) return;
@@ -9959,6 +9960,12 @@ function renderCard() {
   if (held) el.querySelector(held)?.focus({ preventScroll: true });
   el.querySelector('.body').scrollTop = top;
 }
+const BACK = window.CloseWatcher && /Android/.test(navigator.userAgent), backs = {};
+function backCloses(what, open, close) {
+  if (!BACK || open === !!backs[what]) return;
+  if (!open) { backs[what].destroy(); delete backs[what]; return; }
+  (backs[what] = new CloseWatcher()).onclose = () => { delete backs[what]; close(); };
+}
 let cardOpener = null;
 function openCard(id, sight = null, line = null, ride = null, hop = null, ice = null) {
   endTap();
@@ -9969,6 +9976,7 @@ function openCard(id, sight = null, line = null, ride = null, hop = null, ice = 
     id = at;
   }
   state.card = { id, sight, line, ride, hop, ice };
+  backCloses('card', true, closeCard);
   seeTo(true);
   if (!ice) loadLive(id);
   if (!ice) loadWeather(id);
@@ -9982,6 +9990,7 @@ function openCard(id, sight = null, line = null, ride = null, hop = null, ice = 
 }
 function closeCard() {
   state.card = null;
+  backCloses('card', false);
   renderCard();
   onlyWays();
   showCrossing();
@@ -10822,7 +10831,11 @@ function openEngineDialog() {
   $('engineDialog').showModal();
 }
 
-function openSheet(open) { $('panel').classList.toggle('open', open); if (open) seeToday(); }
+function openSheet(open) {
+  $('panel').classList.toggle('open', open);
+  backCloses('sheet', open, () => openSheet(false));
+  if (open) seeToday();
+}
 
 const on = (id, type, fn) => $(id).addEventListener(type, fn);
 const pickFrom = (id, field, fn) => on(id, 'click', e => { const b = e.target.closest(`[data-${field}]`); if (b) fn(b.dataset[field]); });
@@ -11213,6 +11226,7 @@ on('zoomOut', 'click', () => engine().zoomBy(-1));
 const baseBox = document.querySelector('.base'), phone = matchMedia('(max-width: 860px)');
 function openLayers(open) {
   $('labelDock').classList.toggle('open', open);
+  backCloses('layers', open, () => openLayers(false));
   $('layersBtn').setAttribute('aria-expanded', open);
 }
 const placeBase = () => { phone.matches ? $('labelDock').prepend(baseBox) : document.querySelector('.map-bottom').append(baseBox); openLayers(false); };
