@@ -740,6 +740,22 @@ test('browser', opts, async s => {
       assert.match(await note('mtfuji', { ...japan, startDate: '2027-08-03' }), /限制車輛/);
       assert.doesNotMatch(await note('mtfuji', { ...japan, startDate: '2027-11-03' }), /限制車輛/);
     }),
+    s.test('by the sea: the water in the month of the visit, the lifeguards, the flags and the number to call, with where each comes from', async t => {
+      const sea = JSON.parse(readFileSync(new URL('../data/sea.json', import.meta.url), 'utf8')).stops, trip = { origin: 'sydney', selected: ['sydney', 'byronbay'], states: [], group: 'OC', startDate: '2027-02-10' };
+      const card = async (state, id, more) => { const q = await open(t, { state: { ...trip, ...state }, ...more }); await q.locator(`#dayList [data-open=${id}]`).first().click(); return q; };
+      const p = await card({}, 'byronbay'), said = await text(p, '#card .body');
+      assert.match(said, /2月海面水溫平均 \d\d°C[^]*救生員全年值勤/);
+      assert.ok(said.includes(sea.byronbay.text) && !said.includes('1月1日到12月31日'), 'guarded all year, not from a day to a day');
+      assert.equal(await p.locator('#card details.year thead th').count(), 5, 'the sea has a column of its own');
+      for (const s of sea.byronbay.sources) assert.ok(await p.locator(`#card .body a[href="${s.url}"]`).count(), s.url);
+      // a season, and the number of the coast guard, in English
+      const q = await card({ lang: 'en', origin: 'rome', selected: ['rome', 'bari'], group: 'EU' }, 'bari'), en = await text(q, '#card .body');
+      assert.match(en, /By the sea[^]*Lifeguards on duty: [A-Z][a-z]+ \d+ to [A-Z][a-z]+ \d+/);
+      assert.ok(await q.locator(`#card .body a[href="tel:${sea.bari.number.tel.replace(/[^+\d]/g, '')}"]`).count());
+      // where nothing was found about the place itself, the general warning stands
+      const bare = await text(await card({ selected: ['sydney', 'brisbane'] }, 'brisbane'), '#card .body');
+      assert.ok(!sea.brisbane && /海邊[^]*選有救生員的海灘下水/.test(bare) && !bare.includes('救生員全年值勤'), bare.slice(0, 300));
+    }),
     s.test('Oceania: whose licence is good, and road works that are told until their last day', async t => {
       const { countries, licences } = JSON.parse(readFileSync(new URL('../data/drive_tips.json', import.meta.url), 'utf8')), { stops } = JSON.parse(readFileSync(new URL('../data/city_limits.json', import.meta.url), 'utf8'));
       const works = stops.auckland, trip = { origin: 'rotorua', selected: ['rotorua', 'auckland'], states: [], group: 'OC' }, note = async p => (await p.locator('#dayList .tip [data-open=auckland]').allTextContents()).join();

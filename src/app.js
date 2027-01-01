@@ -3713,7 +3713,7 @@ const COLD_SEA = 'https://www.weather.gov/safety/coldwater', RIP_CURRENT = 'http
 function seaLines(id, m) {
   const c = CLIMATE[id]?.sea, x = DATA.SEA.stops[id], best = c && c.t.indexOf(Math.max(...c.t)), dayIn = s => roadDay(Date.parse(`2027-${s}`));
   return [c && t(Math.round(c.t[m]) >= Math.round(c.t[best]) ? 'seaBest' : 'seaUsual', { m: longMonth(m), c: degrees(c.t[m], id), b: longMonth(best), h: degrees(c.t[best], id) }),
-    x?.guards && t('seaGuards', { a: dayIn(x.guards.from), b: dayIn(x.guards.to) }) + (x.guards.hours ? ` ${digits(x.guards.hours)}` : '')].filter(Boolean);
+    x?.guards && (x.guards.from === '01-01' && x.guards.to === '12-31' ? t('seaGuarded') : t('seaGuards', { a: dayIn(x.guards.from), b: dayIn(x.guards.to) })) + (x.guards.hours ? ` ${digits(x.guards.hours)}` : '')].filter(Boolean);
 }
 function seaHtml(id) {
   const c = CLIMATE[id]?.sea, x = DATA.SEA.stops[id];
