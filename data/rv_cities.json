@@ -35635,6 +35635,726 @@
      "url": "https://gulfnews.com/living-in-uae/ask-us/how-to-get-a-free-caravan-camping-permit-in-dubai-1.500447403"
     }
    ]
+  },
+  "monaco": {
+   "checked": "2027-01-01",
+   "camps": [
+    {
+     "name": "Camping Le Parc Saint-Michel, Menton",
+     "lat": 43.77914,
+     "lon": 7.49779,
+     "rv": true,
+     "tent": true,
+     "rvMaxM": 7,
+     "hookups": true,
+     "dump": true,
+     "water": true,
+     "showers": true,
+     "price": "一晚約 36 歐元起（2026 年）",
+     "reserve": "官網可訂，五月到 9 月 20 日至少 3 晚；上坡路窄又陡，離摩納哥約 10 公里",
+     "bookUrl": "https://www.campingscotedazur.com/",
+     "url": "https://www.campingscotedazur.com/"
+    },
+    {
+     "name": "Camping Roma, Ventimiglia (Italy)",
+     "lat": 43.79406,
+     "lon": 7.6017,
+     "rv": true,
+     "tent": true,
+     "hookups": true,
+     "dump": true,
+     "water": true,
+     "showers": true,
+     "season": "二月初到十月底",
+     "price": "露營車 2 人約 35 歐元（2026 年）",
+     "reserve": "在義大利邊境小城文蒂米利亞，過夏天要先訂；熱水淋浴要投卡",
+     "hearsay": true,
+     "url": "https://www.campercontact.com/en/italy/liguria/ventimiglia/67940/camping-roma"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Camping Le Parc Saint-Michel",
+     "url": "https://www.campingscotedazur.com/"
+    },
+    {
+     "title": "Campercontact: Camping Roma",
+     "url": "https://www.campercontact.com/en/italy/liguria/ventimiglia/67940/camping-roma"
+    }
+   ]
+  },
+  "sanmarino": {
+   "checked": "2027-01-01",
+   "camps": [
+    {
+     "name": "Centro Vacanze San Marino, Cailungo",
+     "lat": 43.95954,
+     "lon": 12.46125,
+     "rv": true,
+     "tent": true,
+     "showers": true,
+     "season": "全年",
+     "reserve": "官網可訂；四星級營地，離老城約 3 公里",
+     "bookUrl": "https://www.centrovacanzesanmarino.com/",
+     "url": "https://www.centrovacanzesanmarino.com/"
+    },
+    {
+     "name": "Parcheggio P10, Via Napoleone Bonaparte",
+     "lat": 43.93537,
+     "lon": 12.44422,
+     "rv": true,
+     "hookups": true,
+     "water": true,
+     "season": "全年",
+     "price": "露營車一天 13 歐元，4 月到 9 月 15 歐元（2026 年）",
+     "reserve": "不用預約，旁邊有電梯上老城；沒有廁所",
+     "hearsay": true,
+     "url": "https://www.campercontact.com/it/san-marino/-/citta-di-san-marino/6365/parcheggio-p10"
+    },
+    {
+     "name": "Area camper Baldasserona (P13), Borgo Maggiore",
+     "lat": 43.94079,
+     "lon": 12.44209,
+     "rv": true,
+     "dump": true,
+     "water": true,
+     "season": "全年",
+     "price": "免費（2026 年）",
+     "reserve": "不用預約，只收露營車；有廁所，走路到纜車站",
+     "url": "https://www.sanmarinosite.com/en/hospitality/camping/"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Centro Vacanze San Marino",
+     "url": "https://www.centrovacanzesanmarino.com/"
+    },
+    {
+     "title": "Campercontact: Parcheggio P10",
+     "url": "https://www.campercontact.com/it/san-marino/-/citta-di-san-marino/6365/parcheggio-p10"
+    },
+    {
+     "title": "San Marino Site: Camping",
+     "url": "https://www.sanmarinosite.com/en/hospitality/camping/"
+    }
+   ]
+  },
+  "andorra": {
+   "checked": "2027-01-01",
+   "camps": [
+    {
+     "name": "Camping Valira, Andorra la Vella",
+     "lat": 42.50198,
+     "lon": 1.51533,
+     "rv": true,
+     "tent": true,
+     "hookups": true,
+     "dump": true,
+     "water": true,
+     "showers": true,
+     "price": "車加帳篷 19.10 歐元，每人另加 8.55 歐元（2026 年）",
+     "reserve": "全年開，走路約 15 分鐘到市中心，有溫水泳池；午夜到早上 7 點車子不能進出",
+     "bookUrl": "https://www.campingvalira.com/en/reserves",
+     "url": "https://www.campingvalira.com/en/prices"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Camping Valira: Prices 2026",
+     "url": "https://www.campingvalira.com/en/prices"
+    }
+   ]
+  },
+  "vaduz": {
+   "checked": "2027-01-01",
+   "camps": [
+    {
+     "name": "Camping Mittagsspitze, Triesen",
+     "lat": 47.08639,
+     "lon": 9.52705,
+     "rv": true,
+     "tent": true,
+     "rvMaxM": 9,
+     "hookups": true,
+     "water": true,
+     "showers": true,
+     "season": "2027 年 3 月 2 日起；冬天休到 3 月 1 日",
+     "price": "2 人約 37 瑞士法郎（2026 年）",
+     "reserve": "官網可訂；全國唯一營地，離瓦杜茲 7 公里，有泳池",
+     "bookUrl": "https://www.campingtriesen.li/",
+     "url": "https://www.campingtriesen.li/"
+    },
+    {
+     "name": "Parkplatz 2, Malbun",
+     "lat": 47.10556,
+     "lon": 9.60577,
+     "rv": true,
+     "rvMaxM": 8,
+     "hookups": true,
+     "dump": true,
+     "water": true,
+     "season": "全年",
+     "price": "露營車 2 人 18 瑞士法郎（2026 年）",
+     "reserve": "不能預約，12 個位子，掃 QR 碼付款；滑雪纜椅旁，有廁所",
+     "hearsay": true,
+     "url": "https://www.campercontact.com/de/md/60425"
+    },
+    {
+     "name": "Parkplatz Rheinpark Stadion, Vaduz",
+     "lat": 47.13725,
+     "lon": 9.51093,
+     "rv": true,
+     "dump": true,
+     "water": true,
+     "season": "全年",
+     "price": "一天 5 瑞士法郎（2026 年）",
+     "reserve": "不用預約，最多 24 小時；走到市中心約 15 分鐘，有比賽時會滿",
+     "hearsay": true,
+     "url": "https://www.campercontact.com/de/liechtenstein/oberland/vaduz/12638/parking-rheinparkstadion"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Camping Mittagsspitze",
+     "url": "https://www.campingtriesen.li/"
+    },
+    {
+     "title": "Campercontact: Parkplatz 2, Malbun",
+     "url": "https://www.campercontact.com/de/md/60425"
+    },
+    {
+     "title": "Campercontact: Parking Rheinparkstadion",
+     "url": "https://www.campercontact.com/de/liechtenstein/oberland/vaduz/12638/parking-rheinparkstadion"
+    }
+   ]
+  },
+  "cagliari": {
+   "checked": "2027-01-01",
+   "camps": [
+    {
+     "name": "Camper Cagliari Park",
+     "lat": 39.21026,
+     "lon": 9.12781,
+     "rv": true,
+     "hookups": true,
+     "dump": true,
+     "water": true,
+     "showers": true,
+     "season": "全年",
+     "price": "露營車一晚 25 歐元起（2026 年）",
+     "reserve": "50 個位子，走路可到老城；要接電另外加錢",
+     "hearsay": true,
+     "url": "https://www.campercontact.com/it/md/7541"
+    },
+    {
+     "name": "Camping Flumendosa, Pula",
+     "lat": 38.96715,
+     "lon": 8.97812,
+     "rv": true,
+     "tent": true,
+     "hookups": true,
+     "dump": true,
+     "water": true,
+     "showers": true,
+     "season": "3 月到 12 月初",
+     "price": "2 人一晚 40 歐元起（2026 年）",
+     "reserve": "離海約 100 公尺，有泳池；往諾拉古城很近",
+     "hearsay": true,
+     "url": "https://www.campercontact.com/en/italy/sardinia/pula/50687/camping-flumendosa"
+    },
+    {
+     "name": "Camping Cala d'Ostia, Pula",
+     "lat": 38.95748,
+     "lon": 8.96972,
+     "rv": true,
+     "tent": true,
+     "hookups": true,
+     "water": true,
+     "showers": true,
+     "season": "4 月 1 日到 10 月 20 日",
+     "price": "2 人一晚 36 歐元起（2026 年）",
+     "reserve": "直接通海灘，樹蔭多；沒有泳池",
+     "hearsay": true,
+     "url": "https://www.campercontact.com/en/italy/sardinia/pula/61539/camping-cala-dostia"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Campercontact: Camper Cagliari Park",
+     "url": "https://www.campercontact.com/it/md/7541"
+    },
+    {
+     "title": "Campercontact: Camping Flumendosa",
+     "url": "https://www.campercontact.com/en/italy/sardinia/pula/50687/camping-flumendosa"
+    },
+    {
+     "title": "Campercontact: Camping Cala d'Ostia",
+     "url": "https://www.campercontact.com/en/italy/sardinia/pula/61539/camping-cala-dostia"
+    }
+   ]
+  },
+  "coimbra": {
+   "checked": "2027-01-01",
+   "camps": [
+    {
+     "name": "Coimbra Camping & Bungalows",
+     "lat": 40.18889,
+     "lon": -8.39944,
+     "rv": true,
+     "tent": true,
+     "hookups": true,
+     "dump": true,
+     "showers": true,
+     "season": "全年",
+     "price": "露營車 8.25 到 10.6 歐元＋每位成人 5.3 到 6.8 歐元（2026 年）",
+     "reserve": "網站或電話預約；市區東南約 3 公里，有泳池、餐廳，電另計 7.1 歐元",
+     "bookUrl": "https://coimbracamping.com/reservas/",
+     "url": "https://coimbracamping.com/precario/"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Coimbra Camping & Bungalows: prices 2026 (in Portuguese)",
+     "url": "https://coimbracamping.com/precario/"
+    }
+   ]
+  },
+  "alicante": {
+   "checked": "2027-01-01",
+   "camps": [
+    {
+     "name": "Camping El Jardín, El Campello",
+     "lat": 38.3921,
+     "lon": -0.41583,
+     "rv": true,
+     "tent": true,
+     "hookups": true,
+     "water": true,
+     "season": "全年",
+     "price": "露營車位 26 到 34 歐元，含 2 人和 4 度電（2026 年）",
+     "reserve": "官網填單詢價；帳篷位另外計價，有泳池",
+     "bookUrl": "https://campingeljardin.com/",
+     "url": "https://campingeljardin.com/area-camper/"
+    },
+    {
+     "name": "Camping Costa Blanca, El Campello",
+     "lat": 38.43611,
+     "lon": -0.38806,
+     "rv": true,
+     "tent": true,
+     "hookups": true,
+     "dump": true,
+     "showers": true,
+     "season": "全年",
+     "price": "兩人一車帶帳篷 21.80 到 32.40 歐元，電 4 歐元（2026 年）",
+     "reserve": "離海灘 800 公尺，有泳池和熱水淋浴",
+     "hearsay": true,
+     "url": "https://www.buscatucamping.com/en/campsite/spain/valencian-community/alicante/camping-costa-blanca"
+    },
+    {
+     "name": "Camper Park Alicante, El Campello",
+     "lat": 38.39495,
+     "lon": -0.40976,
+     "rv": true,
+     "hookups": true,
+     "dump": true,
+     "water": true,
+     "showers": true,
+     "season": "全年",
+     "price": "住 1 到 3 晚每天 16 到 20 歐元，電 5 歐元（2027 年 1 月）",
+     "reserve": "只收露營車，官網可訂；離海灘 200 公尺",
+     "bookUrl": "https://www.camperparkalicante.com/",
+     "url": "https://www.camperparkalicante.com/tarifas-area-camper-alicante/"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Camping El Jardín: Área Camper",
+     "url": "https://campingeljardin.com/area-camper/"
+    },
+    {
+     "title": "BuscaTuCamping: Camping Costa Blanca",
+     "url": "https://www.buscatucamping.com/en/campsite/spain/valencian-community/alicante/camping-costa-blanca"
+    },
+    {
+     "title": "Camper Park Alicante: Tarifas",
+     "url": "https://www.camperparkalicante.com/tarifas-area-camper-alicante/"
+    }
+   ]
+  },
+  "batumi": {
+   "checked": "2027-01-01",
+   "camps": [
+    {
+     "name": "Camping Geocamp, Kobuleti",
+     "lat": 41.78514,
+     "lon": 41.76301,
+     "rv": true,
+     "tent": true,
+     "hookups": true,
+     "water": true,
+     "season": "全年",
+     "price": "每晚約 20 拉里（2026 年，兩人）",
+     "reserve": "先打電話；就在黑海邊，設備很簡單，離巴統約 26 公里",
+     "hearsay": true,
+     "url": "https://www.campercontact.com/en/georgia/autonomous-republic-of-adjara/kobuleti/82296/camping-geocamp"
+    },
+    {
+     "name": "Batumi Botanical Garden",
+     "lat": 41.69477,
+     "lon": 41.70743,
+     "tent": true,
+     "price": "搭帳篷 20 到 50 拉里（各處說法不同）",
+     "reserve": "先打電話給植物園；只能傍晚 6 點到早上 10 點在指定區域搭，離市區 9 公里",
+     "hearsay": true,
+     "url": "https://wander-lush.org/batumi-botanical-garden/"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Campercontact: Camping Geocamp",
+     "url": "https://www.campercontact.com/en/georgia/autonomous-republic-of-adjara/kobuleti/82296/camping-geocamp"
+    },
+    {
+     "title": "Wander-Lush: visiting Batumi Botanical Garden (February 2026)",
+     "url": "https://wander-lush.org/batumi-botanical-garden/"
+    }
+   ]
+  },
+  "acoruna": {
+   "checked": "2027-01-01",
+   "camps": [
+    {
+     "name": "Camping Los Manzanos",
+     "lat": 43.34786,
+     "lon": -8.33546,
+     "rv": true,
+     "tent": true,
+     "hookups": true,
+     "dump": true,
+     "showers": true,
+     "season": "三月底到十一月初",
+     "price": "每晚約 30.15 歐元起（2026 年）",
+     "reserve": "夏天先訂；在奧萊羅斯，開車到市區約 15 分鐘，有餐廳和泳池",
+     "hearsay": true,
+     "url": "https://www.campercontact.com/en/spain/galicia/oleiros/66213/camping-los-manzanos"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Campercontact: Camping Los Manzanos",
+     "url": "https://www.campercontact.com/en/spain/galicia/oleiros/66213/camping-los-manzanos"
+    }
+   ]
+  },
+  "cadiz": {
+   "checked": "2027-01-01",
+   "camps": [
+    {
+     "name": "Taïga Puerto de Santa María (Las Dunas)",
+     "lat": 36.58726,
+     "lon": -6.24073,
+     "rv": true,
+     "tent": true,
+     "hookups": true,
+     "dump": true,
+     "showers": true,
+     "season": "全年",
+     "price": "兩人淡季每晚約 40 歐元起，旺季約 62 歐元起（2026 年）",
+     "reserve": "夏天先訂；在埃爾普埃爾托海邊，營地車高限 3.3 公尺，可搭渡輪去加的斯",
+     "hearsay": true,
+     "url": "https://www.pincamp.de/campingplaetze/puerto-santa-maria"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "PiNCAMP (ADAC): TAIGA Puerto Santa María (in German)",
+     "url": "https://www.pincamp.de/campingplaetze/puerto-santa-maria"
+    }
+   ]
+  },
+  "dijon": {
+   "checked": "2027-01-01",
+   "camps": [
+    {
+     "name": "Camping du Lac Kir, Dijon",
+     "lat": 47.3213,
+     "lon": 5.01092,
+     "rv": true,
+     "tent": true,
+     "hookups": true,
+     "dump": true,
+     "water": true,
+     "showers": true,
+     "season": "4 月 1 日到 10 月底",
+     "price": "帶電營位 10.92 歐元起，每人另加 3.59 歐元起（2027 年 1 月）",
+     "reserve": "官網可訂；離市中心約 3 公里，可搭 3 路公車或走河邊步道",
+     "bookUrl": "https://www.camping-du-lac-dijon.com/",
+     "url": "https://www.destinationdijon.com/en/stay/accommodation/campsites/camping-du-lac-kir-dijon-en-6022219/"
+    },
+    {
+     "name": "Aire de camping-car, Lac Kir",
+     "lat": 47.33061,
+     "lon": 4.98842,
+     "rv": true,
+     "price": "無電營位 12.50 歐元起（2027 年 1 月）",
+     "reserve": "只收露營車，要用 Pass Étapes 卡；離老城約 3 公里",
+     "url": "https://www.destinationdijon.com/en/stay/accommodation/campsites/aire-de-camping-car-de-dijon-plombieres-les-dijon-dijon-en-6322053/"
+    },
+    {
+     "name": "Camping Les Premières Vignes, Savigny-lès-Beaune",
+     "lat": 47.06833,
+     "lon": 4.80343,
+     "rv": true,
+     "tent": true,
+     "rvMaxM": 7,
+     "hookups": true,
+     "dump": true,
+     "water": true,
+     "showers": true,
+     "season": "2027 年 4 月 2 日到 11 月 1 日",
+     "price": "兩人一車 12 歐元，7、8 月 17 歐元，電 6 歐元（2026 年）",
+     "reserve": "官網可訂；葡萄園村裡的河邊營地，開車 5 到 10 分鐘到博恩",
+     "bookUrl": "https://www.camping-les-premieres-vignes.fr/",
+     "url": "https://camping-les-premieres-vignes.fr/emplacements/"
+    },
+    {
+     "name": "Huttopia Meursault",
+     "lat": 46.98566,
+     "lon": 4.76846,
+     "rv": true,
+     "tent": true,
+     "hookups": true,
+     "water": true,
+     "showers": true,
+     "season": "2027 年 3 月 25 日到 11 月 7 日",
+     "reserve": "官網可訂；梯田營地看得到葡萄園，有戶外泳池",
+     "bookUrl": "https://europe.huttopia.com/en/site/meursault/",
+     "url": "https://europe.huttopia.com/en/site/meursault/"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Destination Dijon: Camping du Lac Kir",
+     "url": "https://www.destinationdijon.com/en/stay/accommodation/campsites/camping-du-lac-kir-dijon-en-6022219/"
+    },
+    {
+     "title": "Destination Dijon: Aire de camping-car",
+     "url": "https://www.destinationdijon.com/en/stay/accommodation/campsites/aire-de-camping-car-de-dijon-plombieres-les-dijon-dijon-en-6322053/"
+    },
+    {
+     "title": "Les Premières Vignes: Emplacements",
+     "url": "https://camping-les-premieres-vignes.fr/emplacements/"
+    },
+    {
+     "title": "Huttopia Meursault",
+     "url": "https://europe.huttopia.com/en/site/meursault/"
+    }
+   ]
+  },
+  "luebeck": {
+   "checked": "2027-01-01",
+   "camps": [
+    {
+     "name": "Campingplatz Ivendorf, Travemünde",
+     "lat": 53.94194,
+     "lon": 10.84391,
+     "rv": true,
+     "tent": true,
+     "hookups": true,
+     "dump": true,
+     "showers": true,
+     "season": "全年",
+     "price": "旺季 2 人一車 38 歐元，帳篷 28 歐元（2026 年）",
+     "reserve": "約 200 個位子，離特拉沃明德海邊不遠；電和淋浴已含",
+     "hearsay": true,
+     "url": "https://www.promobil.de/stellplatz/campingplatz-ivendorf-5a54b7a6e5e4351422e5e45e.html"
+    },
+    {
+     "name": "Campingplatz Lübeck-Schönböcken",
+     "lat": 53.86981,
+     "lon": 10.63071,
+     "rv": true,
+     "tent": true,
+     "rvMaxM": 10,
+     "hookups": true,
+     "dump": true,
+     "water": true,
+     "showers": true,
+     "price": "2 人一車 34 歐元起（2026 年）",
+     "reserve": "75 個車位、12 個帳篷位；離老城約 4 公里，現場付錢",
+     "hearsay": true,
+     "url": "https://www.promobil.de/stellplatz/campingplatz-luebeck-schoenboecken-62bbff48fedd8d6e1041cfe6.html"
+    },
+    {
+     "name": "Wohnmobiltreff Lübeck",
+     "lat": 53.89546,
+     "lon": 10.71168,
+     "rv": true,
+     "hookups": true,
+     "dump": true,
+     "water": true,
+     "showers": true,
+     "price": "露營車一晚 18 歐元起（2026 年）",
+     "reserve": "45 個位子，16:00 起入場，最多住一天；在餐館付錢",
+     "hearsay": true,
+     "url": "https://www.promobil.de/stellplatz/wohnmobiltreff-luebeck-588f2068721d54a528162459.html"
+    },
+    {
+     "name": "Lastadie P2",
+     "lat": 53.87192,
+     "lon": 10.6802,
+     "rv": true,
+     "price": "20 歐元起（2026 年）",
+     "reserve": "露營車位，走路到老城；最多一天，沒有水電",
+     "hearsay": true,
+     "url": "https://www.promobil.de/stellplatz/lastadie-p2-6653601716c87a000892ac58.html"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "promobil: Campingplatz Ivendorf",
+     "url": "https://www.promobil.de/stellplatz/campingplatz-ivendorf-5a54b7a6e5e4351422e5e45e.html"
+    },
+    {
+     "title": "promobil: Campingplatz Lübeck-Schönböcken",
+     "url": "https://www.promobil.de/stellplatz/campingplatz-luebeck-schoenboecken-62bbff48fedd8d6e1041cfe6.html"
+    },
+    {
+     "title": "promobil: Wohnmobiltreff Lübeck",
+     "url": "https://www.promobil.de/stellplatz/wohnmobiltreff-luebeck-588f2068721d54a528162459.html"
+    },
+    {
+     "title": "promobil: Lastadie P2",
+     "url": "https://www.promobil.de/stellplatz/lastadie-p2-6653601716c87a000892ac58.html"
+    }
+   ]
+  },
+  "heraklion": {
+   "checked": "2027-01-01",
+   "camps": [
+    {
+     "name": "Creta Camping, Kato Gouves",
+     "lat": 35.33365,
+     "lon": 25.29201,
+     "rv": true,
+     "tent": true,
+     "hookups": true,
+     "water": true,
+     "season": "名錄寫全年",
+     "price": "約 20.5 歐元（2026 年，兩人，電費另計）",
+     "reserve": "先打電話；就在海邊，往東約 15 公里，近期評價說廁所很髒",
+     "hearsay": true,
+     "url": "https://www.campercontact.com/en/greece/region-of-crete/gouves-municipal-unit/74233/creta-camping"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Campercontact: Creta Camping",
+     "url": "https://www.campercontact.com/en/greece/region-of-crete/gouves-municipal-unit/74233/creta-camping"
+    }
+   ]
+  },
+  "agadir": {
+   "checked": "2027-01-01",
+   "camps": [
+    {
+     "name": "Camping Aourir",
+     "lat": 30.49475,
+     "lon": -9.62374,
+     "rv": true,
+     "hookups": true,
+     "dump": true,
+     "water": true,
+     "showers": true,
+     "season": "全年",
+     "price": "兩人每晚約 120 迪拉姆，電費另計（2026 年）",
+     "reserve": "在往天堂谷的路上，離市區約 15 公里；有泳池、餐廳和小店，現場登記",
+     "hearsay": true,
+     "url": "https://www.campercontact.com/en/morocco/souss-massa/aourir/20816/camping-aourir"
+    },
+    {
+     "name": "Camping Atlantica d'Imourane",
+     "lat": 30.51109,
+     "lon": -9.68122,
+     "rv": true,
+     "hookups": true,
+     "dump": true,
+     "water": true,
+     "showers": true,
+     "season": "全年",
+     "price": "兩人每晚約 140 迪拉姆，電費另計（2026 年）",
+     "reserve": "就在衝浪海灘對面，位子多但評價不一；冬天先訂",
+     "hearsay": true,
+     "url": "https://www.campercontact.com/en/md/20056"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Campercontact: Camping Aourir",
+     "url": "https://www.campercontact.com/en/morocco/souss-massa/aourir/20816/camping-aourir"
+    },
+    {
+     "title": "Campercontact: Camping Atlantica d'Imourane",
+     "url": "https://www.campercontact.com/en/md/20056"
+    }
+   ]
+  },
+  "burlington": {
+   "checked": "2027-01-01",
+   "camps": [
+    {
+     "name": "North Beach Campground, Burlington",
+     "lat": 44.49478,
+     "lon": -73.23585,
+     "rv": true,
+     "tent": true,
+     "hookups": true,
+     "water": true,
+     "showers": true,
+     "season": "5 月 15 日開到 10 月 15 日",
+     "price": "帳篷 45 美元，水電 54 美元，全接駁 60 美元（官網，2027 年 1 月查）",
+     "reserve": "只能網路訂，2027 年 1 月 6 日開放；就在湖邊沙灘，腳踏車道通市中心",
+     "bookUrl": "https://app.fireflyreservations.com/reserveexternal/reserveamerica/fe2a2baa-7fd6-4a8c-902e-a29998cff751",
+     "url": "https://www.burlingtonvt.gov/964/North-Beach-Campground"
+    },
+    {
+     "name": "Lone Pine Campsites, Colchester",
+     "lat": 44.55532,
+     "lon": -73.18533,
+     "rv": true,
+     "tent": true,
+     "season": "2027 年 4 月 30 日開季",
+     "reserve": "2027 年已可訂；265 個草地車位，有兩座泳池，離市中心 15 分鐘車程",
+     "bookUrl": "https://www.lonepinecampsites.com/",
+     "url": "https://www.lonepinecampsites.com/"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "City of Burlington: North Beach Campground",
+     "url": "https://www.burlingtonvt.gov/964/North-Beach-Campground"
+    },
+    {
+     "title": "Lone Pine Campsites",
+     "url": "https://www.lonepinecampsites.com/"
+    }
+   ]
   }
  }
 }

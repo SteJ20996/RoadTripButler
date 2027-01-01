@@ -1,5 +1,5 @@
 {
- "note": "Stops asked for one at a time after the four batches: Long Island, New York; and the Alaska Highway, the Yukon, the Lynn Canal, El Paso, Ciudad Juárez and Thunder Bay, for the year-long loop of North America; five stops on the G318, for the road from Chengdu to Lhasa; four sights people looked for in vain: Stonehenge, Ephesus, Pamukkale and Boracay. The pins of those four stand where the car or the boat stops, from Wikivoyage and English Heritage; and sixteen large cities, from Frankfurt to São Paulo, whose pins stand in the old or central quarter; sixteen more, from San Antonio to Surabaya, sixteen more, from Raleigh to Bandung, sixteen more, from Buffalo to Nha Trang, sixteen more, from Jacksonville to Haiphong, sixteen more, from Tbilisi to Santo Domingo, and sixteen more, from Skopje to Little Rock, are placed the same way. Positions come from Wikidata (CC0); the safety score is worked out in tools/add_stops.mjs. See README.",
+ "note": "Stops asked for one at a time after the four batches: Long Island, New York; and the Alaska Highway, the Yukon, the Lynn Canal, El Paso, Ciudad Juárez and Thunder Bay, for the year-long loop of North America; five stops on the G318, for the road from Chengdu to Lhasa; four sights people looked for in vain: Stonehenge, Ephesus, Pamukkale and Boracay. The pins of those four stand where the car or the boat stops, from Wikivoyage and English Heritage; and sixteen large cities, from Frankfurt to São Paulo, whose pins stand in the old or central quarter; sixteen more, from San Antonio to Surabaya, sixteen more, from Raleigh to Bandung, sixteen more, from Buffalo to Nha Trang, sixteen more, from Jacksonville to Haiphong, sixteen more, from Tbilisi to Santo Domingo, sixteen more, from Skopje to Little Rock, and sixteen more, from Monaco to Mysore, are placed the same way. Positions come from Wikidata (CC0); the safety score is worked out in tools/add_stops.mjs. See README.",
  "checked": "2027-01-01",
  "overviews": {
   "all50": [],
@@ -13,7 +13,11 @@
   "eu_all": [
    "EU-GE",
    "EU-AM",
-   "EU-AZ"
+   "EU-AZ",
+   "EU-MC",
+   "EU-SM",
+   "EU-AD",
+   "EU-LI"
   ],
   "mea_all": [
    "MEA-QA",
@@ -125,7 +129,22 @@
   "pattaya",
   "pune",
   "asuncion",
-  "salvador"
+  "salvador",
+  "monaco",
+  "sanmarino",
+  "andorra",
+  "vaduz",
+  "cagliari",
+  "coimbra",
+  "alicante",
+  "batumi",
+  "acoruna",
+  "cadiz",
+  "dijon",
+  "luebeck",
+  "heraklion",
+  "agadir",
+  "mysore"
  ],
  "stops": {
   "huntington": {
@@ -7974,6 +7993,913 @@
     {
      "title": "Touropia: Things to do in Little Rock (5/2026)",
      "url": "https://www.touropia.com/things-to-do-in-little-rock-arkansas/"
+    }
+   ]
+  },
+  "monaco": {
+   "name": "摩納哥 Monaco",
+   "state": "EU-MC",
+   "type": "city",
+   "lat": 43.7314,
+   "lon": 7.4197,
+   "summary": "岩山老城上的親王宮和海洋博物館、停滿遊艇的海克力士港、蒙地卡羅賭場、填海新區的海邊步道，往山上開還有羅馬皇帝的勝利紀念碑",
+   "hours": "親王宮 2027 年只在 3 月 26 日到 10 月 8 日開放，每天 10:00 起；圖爾比的紀念碑週一休",
+   "cutoff": "靠右行駛。外地車不能開上岩山老城，車停地下停車場，再走路或搭公車。2027 年 5 月 1 日到 2 日電動車賽、6 月 3 日到 6 日 F1 封街；2026 年港邊有一條路從 2 月封到 7 月",
+   "reserve": "親王宮可以先上網買票；想看 F1 要早早訂房訂票",
+   "resUrl": "https://www.visitmonaco.com/en",
+   "truth": {
+    "badge": "水族館關了一部分",
+    "fact": "海洋博物館的地中海水族區從 2026 年 9 月 1 日起關閉施工，預計約兩年；其他水族箱和展廳照常開，成人票 22.50 歐元"
+   },
+   "i18n": {
+    "ko": "모나코",
+    "ja": "モナコ",
+    "fr": "Monaco",
+    "es": "Mónaco"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia: Monaco",
+     "url": "https://en.wikipedia.org/wiki/Monaco"
+    },
+    {
+     "title": "Visit Monaco: Prince's Palace",
+     "url": "https://www.visitmonaco.com/en/explore/monaco-s-12-must-see-attractions/prince-s-palace"
+    },
+    {
+     "title": "Visit Monaco: Oceanographic Museum",
+     "url": "https://www.visitmonaco.com/en/explore/monaco-s-12-must-see-attractions/oceanographic-museum"
+    },
+    {
+     "title": "Belgian Foreign Ministry: Transport à Monaco",
+     "url": "https://diplomatie.belgium.be/fr/pays/monaco/voyager-monaco-conseils-aux-voyageurs/transport-monaco"
+    },
+    {
+     "title": "Automobile Club de Monaco: Grand Prix and E-Prix 2027",
+     "url": "https://acm.mc/en/category/edition-en/formula-1-grand-prix-de-monaco-en/"
+    },
+    {
+     "title": "Monte-Carlo SBM: Schedule Monaco Grand Prix 2027",
+     "url": "https://www.montecarlosbm.com/en/editorial/schedule-monaco-grand-prix-2027"
+    },
+    {
+     "title": "Gouvernement Princier: Motor racing events 2026, circuit build-up",
+     "url": "https://www.gouv.mc/en/news/motor-racing-events-2026-circuit-build-up-and-dismantling-works"
+    },
+    {
+     "title": "Trophée d'Auguste à La Turbie",
+     "url": "https://www.trophee-auguste.fr/"
+    }
+   ]
+  },
+  "sanmarino": {
+   "name": "聖馬利諾 San Marino",
+   "state": "EU-SM",
+   "type": "city",
+   "lat": 43.9364,
+   "lon": 12.4467,
+   "summary": "山頂老城連著三座中世紀塔樓，沿稜線的步道看得到海，廣場上有公共宮；附近還有聖萊奧要塞和里米尼的羅馬石橋",
+   "hours": "塔樓和國立博物館每天開，10 月到 3 月 9:00 到 16:50，夏天更晚（2026 年）；元旦和聖誕節休",
+   "cutoff": "靠右行駛，用歐元。從里米尼走 SS72 上山，邊界沒有檢查，護照還是要帶。老城圍牆內外來車不能進，車停牆外，旺季 10:00 前到才好找位子",
+   "reserve": "門票不用預約；想蓋觀光簽證章，帶護照到遊客中心",
+   "resUrl": "https://www.museidistato.sm/",
+   "truth": {
+    "badge": "纜車冬末停駛",
+    "fact": "從 Borgo Maggiore 上山的纜車每年冬末停駛檢修：2026 年從 2 月 23 日停到 3 月 27 日，改開接駁巴士。2027 年的日期還沒公布"
+   },
+   "i18n": {
+    "ko": "산마리노",
+    "ja": "サンマリノ",
+    "fr": "Saint-Marin",
+    "es": "San Marino"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia: City of San Marino",
+     "url": "https://en.wikipedia.org/wiki/City_of_San_Marino"
+    },
+    {
+     "title": "San Marino Site: Parking",
+     "url": "https://www.sanmarinosite.com/en/how-to-reach/parking/"
+    },
+    {
+     "title": "San Marino Site: Museums",
+     "url": "https://www.sanmarinosite.com/en/things-to-see/discover-museums/"
+    },
+    {
+     "title": "Solivaga: Borgo Maggiore cable car",
+     "url": "https://solivaga.it/en/san-marino/san-marino/funivia-borgo-maggiore/"
+    },
+    {
+     "title": "Solivaga: The Three Towers trail",
+     "url": "https://solivaga.it/en/san-marino/san-marino/sentiero-delle-tre-torri/"
+    },
+    {
+     "title": "San Marino RTV: A.A.S.S. chiusura del servizio funivia per revisione",
+     "url": "https://www.sanmarinortv.sm/news/comunicati-c9/a-a-s-s-chiusura-del-servizio-funivia-per-revisione-decennale-dal-23-febbraio-al-27-marzo-2026-a287011"
+    }
+   ]
+  },
+  "andorra": {
+   "name": "安道爾城 Andorra la Vella",
+   "state": "EU-AD",
+   "type": "city",
+   "lat": 42.5069,
+   "lon": 1.5212,
+   "summary": "庇里牛斯山谷裡的小國首都：老國會 Casa de la Vall、Caldea 溫泉、一整條免稅購物街，山上有懸空觀景台和 603 公尺長的吊橋",
+   "hours": "老國會和多數博物館十月到五月週日、週一休；Caldea 溫泉除了聖誕節當天和停修期，天天開",
+   "cutoff": "靠右行駛，只能從法國或西班牙開進來。週末和滑雪假期兩邊邊界常塞車。法國 RN20 公路 2027 年夏末到聖誕預計封路數週，從土魯斯來要先查路況",
+   "reserve": "Caldea 溫泉和 603 公尺吊橋要先上網選時段買票",
+   "resUrl": "https://visitandorra.com/en/",
+   "truth": {
+    "badge": "溫泉春天停修一部分",
+    "fact": "Caldea 最大的 Classic 池區春天會停修，官網寫 4 月 5 日到 5 月 28 日，這段期間只剩滿 16 歲能進的成人區；帶孩子的請避開"
+   },
+   "i18n": {
+    "ko": "안도라라벨랴",
+    "ja": "アンドラ・ラ・ベリャ",
+    "fr": "Andorre-la-Vieille",
+    "es": "Andorra la Vieja"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia: Andorra la Vella",
+     "url": "https://en.wikipedia.org/wiki/Andorra_la_Vella"
+    },
+    {
+     "title": "Museus d'Andorra: Casa de la Vall",
+     "url": "https://museus.ad/en/monumentos/casa-de-la-vall2"
+    },
+    {
+     "title": "Caldea: Timetable",
+     "url": "https://www.caldea.com/en/timetable"
+    },
+    {
+     "title": "Caldea: Essential spring admission, closure of Classic",
+     "url": "https://www.caldea.com/en/essential/3h-admission-techincal-stop"
+    },
+    {
+     "title": "Pont Tibetà de Canillo",
+     "url": "https://www.ponttibetacanillo.com/en/"
+    },
+    {
+     "title": "Alto: RN20 closures in 2027",
+     "url": "https://www.alto.ad/transport/2026/10/rn20-road-reinforcement-andorra-landslide"
+    },
+    {
+     "title": "Andorra Insiders: traffic and borders",
+     "url": "https://andorrainsiders.com/en/vehicle-entry-andorra-2026/"
+    }
+   ]
+  },
+  "vaduz": {
+   "name": "瓦杜茲 Vaduz",
+   "state": "EU-LI",
+   "type": "city",
+   "lat": 47.1393,
+   "lon": 9.5228,
+   "summary": "山壁上的王室城堡、黑色方塊美術館、收著王冠珍寶和月球石的寶藏室，還有萊茵河老木橋；上山是瓦爾瑟人的村子和馬爾本",
+   "hours": "寶藏室和郵政博物館每天 10:00 到 17:00；美術館和國立博物館週一休",
+   "cutoff": "靠右行駛，付瑞士法郎。列支敦斯登的路不收費，但對岸瑞士的 A13 要貼年票，2027 年 40 瑞士法郎。往瑞士沒有邊境檢查，往奧地利可能抽查",
+   "reserve": "只有古騰堡城堡內部要 14 天前約團",
+   "resUrl": "https://www.landesmuseum.li/en/visit",
+   "truth": {
+    "badge": "城堡不開放參觀",
+    "fact": "瓦杜茲城堡是王室的家，裡面從不開放，只能沿山路走到外牆邊看。想進城堡院子，去南邊的古騰堡，外院全年免費"
+   },
+   "i18n": {
+    "ko": "파두츠",
+    "ja": "ファドゥーツ",
+    "fr": "Vaduz",
+    "es": "Vaduz"
+   },
+   "sources": [
+    {
+     "title": "Wikivoyage: Vaduz",
+     "url": "https://en.wikivoyage.org/wiki/Vaduz"
+    },
+    {
+     "title": "Wikivoyage: Liechtenstein",
+     "url": "https://en.wikivoyage.org/wiki/Liechtenstein"
+    },
+    {
+     "title": "Gemeinde Vaduz: Vaduz Castle",
+     "url": "https://vaduz.li/en/living-environment/living-building/listed-buildings/schloss-vaduz"
+    },
+    {
+     "title": "Alpen-Guide: Schloss Vaduz",
+     "url": "https://www.alpen-guide.de/reisefuehrer/poi/schloss-vaduz"
+    },
+    {
+     "title": "Liechtenstein NationalMuseum: Visit",
+     "url": "https://www.landesmuseum.li/en/visit"
+    },
+    {
+     "title": "Kunstmuseum Liechtenstein: Plan your visit",
+     "url": "https://www.kunstmuseum.li/en/your-visit/plan-your-visit"
+    },
+    {
+     "title": "BAZG: Schweizer Autobahnvignette",
+     "url": "https://www.bazg.admin.ch/de/schweizer-autobahnvignette-gebuehr-zwei-arten"
+    }
+   ]
+  },
+  "cagliari": {
+   "name": "卡利亞里 Cagliari",
+   "state": "EU-IT",
+   "type": "city",
+   "lat": 39.2175,
+   "lon": 9.1164,
+   "summary": "山丘上的白色老城、沿海 8 公里的沙灘、城邊鹽湖裡的紅鶴；開車一小時內有羅馬海邊古城諾拉和石塔村落",
+   "hours": "考古博物館 8:30 到 19:30，週二休；臨時市場早上開，週日休",
+   "cutoff": "老城四區都有攝影機限行區，時段各不同，晚上尤其多，罰款 83 歐元起。薩丁尼亞全島沒有收費公路，從義大利本土坐渡輪到卡利亞里約 13 小時",
+   "reserve": "夏天的 Tuerredda 海灘要先上網訂；蘇努拉吉不用",
+   "resUrl": "https://cagliariturismo.comune.cagliari.it/",
+   "truth": {
+    "badge": "老城四區限行",
+    "fact": "大象塔 1307 年蓋好，2024 年 8 月起關閉整修，還沒有重開日期。聖貝內德托市場也在翻修，攤販都搬到 Piazza Nazzari 的臨時市場"
+   },
+   "i18n": {
+    "ko": "칼리아리",
+    "ja": "カリャリ",
+    "fr": "Cagliari",
+    "es": "Cagliari"
+   },
+   "sources": [
+    {
+     "title": "Wikivoyage: Cagliari",
+     "url": "https://en.wikivoyage.org/wiki/Cagliari"
+    },
+    {
+     "title": "Italia.it: Cagliari",
+     "url": "https://www.italia.it/en/sardinia/cagliari"
+    },
+    {
+     "title": "Noleggio Auto Aeroporto Cagliari: Guidare a Cagliari, ZTL e parcheggi",
+     "url": "https://www.noleggioautoaeroportocagliari.com/guidare-a-cagliari-ztl-parcheggi/"
+    },
+    {
+     "title": "RAC: Driving in Sardinia",
+     "url": "https://www.rac.co.uk/drive/travel/european-road-trips/driving-in-sardinia-tips-and-advice"
+    },
+    {
+     "title": "Ferryhopper: Ferries to Cagliari",
+     "url": "https://www.ferryhopper.com/en/ferries/italy/cagliari"
+    },
+    {
+     "title": "Musei Nazionali di Cagliari: Hours and tickets",
+     "url": "https://museinazionalicagliari.cultura.gov.it/en/visita/orari-e-biglietteria/"
+    },
+    {
+     "title": "Cagliari Turismo: Elephant Tower",
+     "url": "https://cagliariturismo.comune.cagliari.it/en/vivicagliari/elephant-tower"
+    },
+    {
+     "title": "Cagliaripad: Mercato di San Benedetto",
+     "url": "https://www.cagliaripad.it/679822/"
+    }
+   ]
+  },
+  "coimbra": {
+   "name": "科英布拉 Coimbra",
+   "state": "EU-PT",
+   "type": "city",
+   "lat": 40.2089,
+   "lon": -8.4274,
+   "summary": "山頂的古老大學與金漆雕花的若昂圖書館、像碉堡的舊主教座堂、兩位開國國王長眠的聖十字修道院；近郊有科寧布里加羅馬城、布薩科森林與洛桑片岩村",
+   "hours": "大學每天 9:00 到 13:00、14:00 到 17:00（冬季），圖書館最後入場 16:40；舊主教座堂週日 11:00 才開",
+   "cutoff": "靠右開車。老城是陡坡窄巷，車停河邊或山下再走上去。A1 在收費站付現金或刷卡，A17 這類無人收費路段，外國車牌要先登記付款。四到十月林火風險高，山路可能封閉",
+   "reserve": "若昂圖書館要先買指定時段的票，其他免預約",
+   "resUrl": "https://visit.uc.pt/en/program-list",
+   "truth": {
+    "badge": "博物館分階段重開",
+    "fact": "馬沙多·德·卡斯楚博物館 2026 年 11 月起分階段重開，預計 2027 年 3 月底前全開；舊聖克拉拉修道院 2025 年 10 月起整修關閉，沒有公布重開日"
+   },
+   "i18n": {
+    "ko": "코임브라",
+    "ja": "コインブラ",
+    "fr": "Coimbra",
+    "es": "Coímbra"
+   },
+   "sources": [
+    {
+     "title": "University of Coimbra: prepare your visit",
+     "url": "https://visit.uc.pt/en/info"
+    },
+    {
+     "title": "University of Coimbra: programs and tickets",
+     "url": "https://visit.uc.pt/en/program-list"
+    },
+    {
+     "title": "Diário de Coimbra: Machado de Castro museum reopens fully in early 2027 (November 2026, in Portuguese)",
+     "url": "https://www.diariocoimbra.pt/2026/11/13/museu-machado-de-castro-em-coimbra-com-reabertura-total-no-inicio-de-2027/"
+    },
+    {
+     "title": "Coimbra Unlocked: Santa Clara-a-Velha (September 2026)",
+     "url": "https://coimbraunlocked.com/monument/santa-clara-a-velha/"
+    },
+    {
+     "title": "Coimbra Unlocked: Sé Velha, the Old Cathedral (September 2026)",
+     "url": "https://coimbraunlocked.com/monument/se-velha-old-cathedral/"
+    },
+    {
+     "title": "SMTUC (city transport and parking): car parks and meters (in Portuguese)",
+     "url": "https://www.smtuc.pt/estacionamentos/"
+    },
+    {
+     "title": "Portugal Tolls: foreign-registered vehicles",
+     "url": "https://www.pttolls.com/en"
+    },
+    {
+     "title": "GOV.UK: Portugal travel advice, safety and security",
+     "url": "https://www.gov.uk/foreign-travel-advice/portugal/safety-and-security"
+    }
+   ]
+  },
+  "alicante": {
+   "name": "阿利坎特 Alicante",
+   "state": "EU-ES",
+   "type": "city",
+   "lat": 38.3452,
+   "lon": -0.4815,
+   "summary": "地中海邊的港城：山頂城堡、白牆小巷、波浪花紋的棕櫚大道和城裡的沙灘；開車可到溶洞、椰棗林和山崖上的村子",
+   "hours": "城堡 10:00 開門，冬天 18:00 關、春秋 20:00 關、夏天 23:00 關；考古博物館週一休",
+   "cutoff": "靠右行駛。繞過城市的 AP-7 外環段免費，A-70 塞車時改走這條；往南到卡塔赫納的 AP-7 仍收費。每年 6 月 20 到 24 日火把節前後，市中心封街",
+   "reserve": "Canelobre 溶洞只能跟導覽進，每 40 分鐘一場，先上網選時間",
+   "resUrl": "https://turismobusot.com/que-ver/las-cuevas-del-canelobre/",
+   "truth": {
+    "badge": "城堡免費",
+    "fact": "城堡免費，從沙灘對面搭山裡的電梯上去才收 2.70 歐元，65 歲以上免費；車開得到城堡門口，但只能放人下車，不能停"
+   },
+   "i18n": {
+    "ko": "알리칸테",
+    "ja": "アリカンテ",
+    "fr": "Alicante",
+    "es": "Alicante"
+   },
+   "sources": [
+    {
+     "title": "Castillo de Santa Bárbara: Castle information",
+     "url": "https://castillodesantabarbara.com/en/castle-information/"
+    },
+    {
+     "title": "MARQ: Organiza tu visita",
+     "url": "https://www.marqalicante.com/es/organiza-tu-visita-4964/"
+    },
+    {
+     "title": "BOE-A-2025-25961: AP-7 Circunvalación de Alicante",
+     "url": "https://www.boe.es/boe/dias/2025/12/18/pdfs/BOE-A-2025-25961.pdf"
+    },
+    {
+     "title": "Onda Vasca: Peajes de las autopistas estatales en 2027",
+     "url": "https://www.ondavasca.com/los-peajes-de-las-autopistas-estatales-subiran-hasta-un-567-en-2027-al-desaparecer-las-subvenciones/"
+    },
+    {
+     "title": "Alicante City & Beach: Hogueras de San Juan",
+     "url": "https://alicanteturismo.com/en/fiestas/hogueras-de-san-juan/"
+    },
+    {
+     "title": "Turismo Busot: Las Cuevas del Canelobre",
+     "url": "https://turismobusot.com/que-ver/las-cuevas-del-canelobre/"
+    },
+    {
+     "title": "Alicante City & Beach: Monuments and historical heritage",
+     "url": "https://alicanteturismo.com/en/monuments-and-historical-heritage/"
+    }
+   ]
+  },
+  "batumi": {
+   "name": "巴統 Batumi",
+   "state": "EU-GE",
+   "type": "city",
+   "lat": 41.651,
+   "lon": 41.636,
+   "summary": "喬治亞的黑海港都：7 公里海濱大道、會走近又穿過彼此的阿里與妮諾雕像、老城廣場、阿爾戈纜車與植物園，城南有羅馬要塞，山裡有瀑布",
+   "hours": "戈尼奧與佩特拉兩座要塞 10:00 到 17:00，阿爾戈纜車 11:00 到 20:00（2026 年底），強風停駛",
+   "cutoff": "靠右開車。從提比里斯約 380 公里，走新公路約 5 小時。冬天別走戈德茲山口，2026 年 12 月大雪封路。這裡多暴雨，2026 年 9 月一天下了 275 毫米，街道淹水，下大雨時別開進山區",
+   "reserve": "景點無需預約；夏天的旅館與酒莊餐廳先訂",
+   "resUrl": "https://visitajara.com/en",
+   "truth": {
+    "badge": "入境要有保險",
+    "fact": "2026 年起遊客入境喬治亞必須帶醫療與意外保險，保額至少 30,000 拉里，保單要用英文或喬治亞文，紙本或電子檔都行，從土耳其開車進來也一樣"
+   },
+   "i18n": {
+    "ko": "바투미",
+    "ja": "バトゥミ",
+    "fr": "Batoumi",
+    "es": "Batumi"
+   },
+   "sources": [
+    {
+     "title": "Visit Ajara (official tourist guide): Gonio Apsaros Fortress",
+     "url": "https://visitajara.com/en/sights/189"
+    },
+    {
+     "title": "Visit Ajara (official tourist guide): Petra Castle",
+     "url": "https://visitajara.com/en/sights/45"
+    },
+    {
+     "title": "Argo Cable Car: FAQ with hours and prices",
+     "url": "https://argo-batumi.ge/en/faq"
+    },
+    {
+     "title": "Sakhva Travel: Batumi from Tbilisi (17 September 2026)",
+     "url": "https://sakhva-travel.com/en/blog/batumi-from-tbilisi/"
+    },
+    {
+     "title": "Asian Development Bank: Batumi Bypass Road (12 December 2025)",
+     "url": "https://www.adb.org/news/videos/batumi-bypass-road-improving-georgia-s-connectivity"
+    },
+    {
+     "title": "SOVA: traffic restrictions after snowfall (12 December 2026)",
+     "url": "https://sovanews.tv/en/2026/12/12/frost-and-heavy-snowfall-prompt-traffic-restrictions-on-several-roads-in-georgia/"
+    },
+    {
+     "title": "Caliber: Batumi records unprecedented September rainfall (20 September 2026)",
+     "url": "https://caliber.az/en/post/georgia-s-batumi-records-unprecedented-september-rainfall"
+    },
+    {
+     "title": "Embassy of Georgia in Switzerland: mandatory insurance for tourists (15 January 2026)",
+     "url": "https://switzerland.mfa.gov.ge/en/news/370174-saqartveloshi-mogzaurobis-msurvelta-sakuradghebod"
+    },
+    {
+     "title": "Loudavym krokem: Batumi, 22 things to see and do in 2026",
+     "url": "https://loudavymkrokem.cz/en/batumi-georgia-things-to-do/"
+    }
+   ],
+   "advisory": {
+    "level": "parts",
+    "text": "英國建議勿去阿布哈茲與南奧塞提亞，界線旁也非必要不去；巴統不在範圍內。",
+    "url": "https://www.gov.uk/foreign-travel-advice/georgia",
+    "updated": "2026-12-21",
+    "far": true
+   }
+  },
+  "acoruna": {
+   "name": "拉科魯尼亞 A Coruña",
+   "state": "EU-ES",
+   "type": "city",
+   "lat": 43.3709,
+   "lon": -8.3959,
+   "summary": "港邊整排白框玻璃陽台、迴廊圍起的瑪麗亞皮塔廣場、聖安東城堡與大西洋邊的里亞索爾海灘；近郊有石頭老鎮貝坦索斯和埃烏梅河谷的森林",
+   "hours": "聖安東城堡週一休，週日到 14:30；科學館每天開，一月二月平日到 18:00，三月起到 19:00",
+   "cutoff": "靠右開車。老城和海濱大道只准住戶車，車停外圍地下停車場再走路。AP-9 要收費，到聖地牙哥 9.3 歐元（2027 年）。進城的 AC-11 還在施工，上下班時間常塞",
+   "reserve": "無需預約，門票都在現場買",
+   "resUrl": "https://www.coruna.gal/tourism/en",
+   "truth": {
+    "badge": "山頂玻璃球電梯停駛",
+    "fact": "聖佩德羅山的玻璃球電梯停了四年，市長 2026 年 7 月宣布不再載客，要改成觀景台；要上山請開車或搭公車。水族館的 Nautilus 大廳也因風暴受損關閉"
+   },
+   "i18n": {
+    "ko": "아코루냐",
+    "ja": "ア・コルーニャ",
+    "fr": "La Corogne",
+    "es": "La Coruña"
+   },
+   "sources": [
+    {
+     "title": "Museums of Galicia: Archaeological and History Museum, San Antón castle",
+     "url": "https://museos.xunta.gal/en/museos/archaeological-and-history-museum-coruna"
+    },
+    {
+     "title": "City science museums: Casa das Ciencias (in Galician)",
+     "url": "https://www.coruna.gal/mc2/gl/casa-das-ciencias"
+    },
+    {
+     "title": "City science museums: Aquarium Finisterrae (in Galician)",
+     "url": "https://www.coruna.gal/mc2/gl/aquarium-finisterrae"
+    },
+    {
+     "title": "El Español / Quincemil: the San Pedro lift will not run again (July 2026, in Spanish)",
+     "url": "https://www.elespanol.com/quincemil/a-coruna/20260730/adios-ascensor-monte-san-pedro-coruna-uso/1003744339286_0.html"
+    },
+    {
+     "title": "A Coruña Tourist Board: getting around",
+     "url": "https://www.coruna.gal/tourism/en/plan-your-trip/getting-around"
+    },
+    {
+     "title": "Demócrata: tolls from January 1, 2027 (in Spanish)",
+     "url": "https://www.democrata.es/actualidad/peajes-autopistas-2027-precios-subida-enero/"
+    },
+    {
+     "title": "El Español / Quincemil: works in A Coruña in 2027 (January 2027, in Spanish)",
+     "url": "https://www.elespanol.com/quincemil/a-coruna/20270101/coruna-proyectos-obras-espera-ver-terminadas-avanzadas/1003744505735_0.html"
+    },
+    {
+     "title": "A Coruña Tourist Board: A Coruña in 3 days",
+     "url": "https://www.coruna.gal/tourism/en/what-to-do-in-a-coruna/a-coruna-in-3-days"
+    }
+   ]
+  },
+  "cadiz": {
+   "name": "加的斯 Cádiz",
+   "state": "EU-ES",
+   "type": "city",
+   "lat": 36.5297,
+   "lon": -6.2947,
+   "summary": "三面環海的舊港城：金圓頂大教堂、看得見整片屋頂的塔維拉塔、拉卡萊塔小海灣和熱鬧市場；近郊是雪莉酒之鄉赫雷斯、白色山城貝赫爾與海邊羅馬古城",
+   "hours": "大教堂 10:00 到 19:00，週日 13:30 開；博物館週一休；羅馬劇場冬季到 16:30，每月第一個週一休",
+   "cutoff": "靠右開車。從塞維亞來的 AP-4 已經免費，夏天和週末常塞。進城只有兩座跨海大橋和南邊的 CA-33。老城裡面是低排放區，外地車別開進去；車停外圍環路的停車場，再走路進城",
+   "reserve": "塔維拉塔要先上網訂時段；赫雷斯馬術表演也先訂",
+   "resUrl": "https://torretavira.com/en/horarios-tarifas-y-localizacion",
+   "truth": {
+    "badge": "海上城堡關閉中",
+    "fact": "聖塞巴斯提安城堡 2026 年 11 月起關閉，沒說何時重開。羅馬劇場正在擴建，遺址進不去，只開展覽館，從館內看得到劇場"
+   },
+   "i18n": {
+    "ko": "카디스",
+    "ja": "カディス",
+    "fr": "Cadix",
+    "es": "Cádiz"
+   },
+   "sources": [
+    {
+     "title": "Cádiz Cathedral: hours and prices (in Spanish)",
+     "url": "https://catedraldecadiz.com/horarios-visita-turistica/"
+    },
+    {
+     "title": "Torre Tavira: opening hours, prices, and location",
+     "url": "https://torretavira.com/en/horarios-tarifas-y-localizacion"
+    },
+    {
+     "title": "Junta de Andalucía: Roman theatre of Cádiz (in Spanish)",
+     "url": "https://www.juntadeandalucia.es/aaiicc/enclaves/enclave-arqueologico-teatro-romano-de-cadiz"
+    },
+    {
+     "title": "Junta de Andalucía: Museo de Cádiz (in Spanish)",
+     "url": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/espacios/museo-de-cadiz"
+    },
+    {
+     "title": "vivirEdiciones: San Sebastián castle closed as a precaution (November 2026, in Spanish)",
+     "url": "https://vivirediciones.es/castillo-san-sebastian-cierre-preventivo-cadiz/"
+    },
+    {
+     "title": "RACE: Seville to Cádiz by car, no toll (in Spanish)",
+     "url": "https://www.race.es/mapa-de-carreteras-espana/ir-de-sevilla-cadiz-en-coche"
+    },
+    {
+     "title": "OCU: traffic jams on the AP-4 (July 2025, in Spanish)",
+     "url": "https://www.ocu.org/organizacion/prensa/notas-de-prensa/2025/ap4300725"
+    },
+    {
+     "title": "Ecomovilidad: low-emission zone of Cádiz (in Spanish)",
+     "url": "https://ecomovilidad.es/zonas-de-bajas-emisiones/cadiz/cadiz/"
+    }
+   ]
+  },
+  "dijon": {
+   "name": "第戎 Dijon",
+   "state": "EU-FR",
+   "type": "city",
+   "lat": 47.3216,
+   "lon": 5.0415,
+   "summary": "勃艮第公爵的舊都：公爵宮裡免費的美術館、可爬的高塔、跟著貓頭鷹銅牌走的木構老街、美食城，往南就是特級葡萄園公路",
+   "hours": "美術館和其他市立博物館週二休；美食城的展覽也在週一休，五月到十月 9:30 開門",
+   "cutoff": "靠右行駛。老城幾乎整片是行人區，車停在外圍再走進去；市區停車場和 P+R 限高約 1.9 公尺，露營車改停郊外。火車站旁 Arquebuse 街的鐵路橋太低，露營車過不去",
+   "reserve": "菲利普好人塔只能跟導覽上去，摩西井也有導覽，都要先訂",
+   "resUrl": "https://booking.destinationdijon.com/tours-and-activities-dijon.html",
+   "truth": {
+    "badge": "博物館免費",
+    "fact": "市立博物館的常設展全部不收門票，連公爵陵墓所在的美術館也一樣，但都在週二休館；只有臨時特展要另外買票"
+   },
+   "i18n": {
+    "ko": "디종",
+    "ja": "ディジョン",
+    "fr": "Dijon",
+    "es": "Dijon"
+   },
+   "sources": [
+    {
+     "title": "Musées de Dijon: Infos pratiques",
+     "url": "https://musees.dijon.fr/infos-pratiques-2/"
+    },
+    {
+     "title": "Cité internationale de la gastronomie et du vin: Préparer ma visite",
+     "url": "https://www.citedelagastronomie-dijon.fr/infos-pratiques/preparer-ma-visite/"
+    },
+    {
+     "title": "Destination Dijon: The Tower of Philip the Good",
+     "url": "https://www.destinationdijon.com/en/destination-dijon-metropole/the-must-haves/the-tower-of-philip-the-good/"
+    },
+    {
+     "title": "Destination Dijon: Moses' Well",
+     "url": "https://www.destinationdijon.com/en/destination-dijon-metropole/the-must-haves/moses-well/"
+    },
+    {
+     "title": "Destination Dijon: Travelling by motorhome",
+     "url": "https://www.destinationdijon.com/en/practice/practical-information/travelling-to-dijon-by-motorhome/"
+    },
+    {
+     "title": "DiviaMobilités: Parkings relais",
+     "url": "https://information.divia.fr/sinformer/voiture/parkings-relais"
+    },
+    {
+     "title": "Destination Dijon: Dijon, capital of Burgundy",
+     "url": "https://www.destinationdijon.com/en/destination-dijon-metropole/dijon-capital-of-burgundy/"
+    }
+   ]
+  },
+  "luebeck": {
+   "name": "呂貝克 Lübeck",
+   "state": "EU-DE",
+   "type": "city",
+   "lat": 53.8664,
+   "lon": 10.6847,
+   "summary": "河水圍起的紅磚老城，雙塔城門霍爾斯滕門、漢薩博物館和後院小巷；開車 17 公里到波羅的海的特拉沃明德海灘",
+   "hours": "霍爾斯滕門和漢薩博物館每天 10:00 到 18:00；貝恩之家美術館週一休",
+   "cutoff": "車停島外或停車樓，再走進老城。去海邊的 B75 要過收費隧道，轎車現金 2.30 歐元，前軸處超過 1.30 公尺高的兩軸車 4.30 歐元；走 A1 接 A226 就不用付",
+   "reserve": "漢薩博物館分時段入場，建議先上網買票",
+   "resUrl": "https://www.hansemuseum.eu/besuch/",
+   "truth": {
+    "badge": "兩處名勝關閉",
+    "fact": "作家湯瑪斯．曼的布登勃洛克之家在改建，預計 2030 年才重開。聖瑪利亞教堂中殿 2026 年 11 月起也關約一年，塔和拱頂導覽照常"
+   },
+   "i18n": {
+    "ko": "뤼베크",
+    "ja": "リューベック",
+    "fr": "Lübeck",
+    "es": "Lübeck"
+   },
+   "sources": [
+    {
+     "title": "Wikivoyage: Lübeck",
+     "url": "https://en.wikivoyage.org/wiki/L%C3%BCbeck"
+    },
+    {
+     "title": "Visit Lübeck: Old Town",
+     "url": "https://www.visit-luebeck.com/old-town"
+    },
+    {
+     "title": "Museum Holstentor: Öffnungszeiten",
+     "url": "https://museum-holstentor.de/oeffnungszeiten"
+    },
+    {
+     "title": "Europäisches Hansemuseum: Besuch",
+     "url": "https://www.hansemuseum.eu/besuch/"
+    },
+    {
+     "title": "Museum Behnhaus Drägerhaus: Öffnungszeiten",
+     "url": "https://museum-behnhaus-draegerhaus.de/oeffnungszeiten"
+    },
+    {
+     "title": "Buddenbrookhaus: Umbau",
+     "url": "https://buddenbrookhaus.de/buddenbrookhaus-2018"
+    },
+    {
+     "title": "St. Marien zu Lübeck: Visit",
+     "url": "https://st-marien-luebeck.de/en/visit"
+    },
+    {
+     "title": "Herrentunnel: Gebührentabelle",
+     "url": "https://www.herrentunnel.de/index.php/maut-tarife/maut-tarife-2.html"
+    },
+    {
+     "title": "Herrentunnel: Zahlungsmöglichkeiten",
+     "url": "https://www.herrentunnel.de/index.php/maut-tarife/zahlungs-moeglichkeiten.html"
+    },
+    {
+     "title": "Wikipedia (de): Lübeck",
+     "url": "https://de.wikipedia.org/wiki/L%C3%BCbeck"
+    },
+    {
+     "title": "Avygeo: Wo in Lübeck übernachten",
+     "url": "https://www.avygeo.com/de/guide/europa/deutschland/9233-luebeck/wo-uebernachten"
+    }
+   ]
+  },
+  "heraklion": {
+   "name": "伊拉克利翁 Heraklion",
+   "state": "EU-GR",
+   "type": "city",
+   "lat": 35.339,
+   "lon": 25.1332,
+   "summary": "克里特島首府與大港：米諾斯王的克諾索斯宮殿、全球最重要的米諾斯文物館、威尼斯海堡與 3 公里城牆，往南往東可接費斯托斯、馬塔拉與斯皮納龍加島",
+   "hours": "克諾索斯 11 到 3 月 08:00 到 17:00，4 到 8 月到 20:00；考古博物館 11 到 3 月多到 15:30",
+   "cutoff": "靠右開車。老城路窄難停，車放港口停車場再走路。熱浪時克諾索斯會在 12:00 到 17:00 關閉，2026 年 7 月和 8 月都關過，所以夏天一早就去。租來的車要上渡輪，先拿到車行書面同意",
+   "reserve": "克諾索斯夏天先在官網訂票選時段；博物館與海堡可現場買",
+   "resUrl": "https://www.hh.gr/en/destinations/knossos/",
+   "truth": {
+    "badge": "克諾索斯趁早去",
+    "fact": "考古博物館與克諾索斯各 20 歐元，沒有省錢的聯票。11 月到 3 月每月第一和第三個週日，兩處和多數國家遺址都免費，只是下午關得早"
+   },
+   "i18n": {
+    "ko": "이라클리오",
+    "ja": "イラクリオン",
+    "fr": "Héraklion",
+    "es": "Heraclión"
+   },
+   "sources": [
+    {
+     "title": "Hellenic Heritage (Ministry of Culture tickets): Knossos",
+     "url": "https://www.hh.gr/en/destinations/knossos/"
+    },
+    {
+     "title": "Hellenic Heritage (Ministry of Culture tickets): Archaeological Museum of Heraklion",
+     "url": "https://www.hh.gr/en/destinations/heraklion-museum/"
+    },
+    {
+     "title": "Hellenic Heritage (Ministry of Culture tickets): Koules Fortress",
+     "url": "https://www.hh.gr/en/destinations/koules-fortress/"
+    },
+    {
+     "title": "Argophilia: Knossos closed at midday in the heat (August 2026)",
+     "url": "https://www.argophilia.com/news/knossos-temporarily-closed-heatwave/251341/"
+    },
+    {
+     "title": "Heraklion Port Authority: parking areas and prices",
+     "url": "https://portheraklion.gr/index.php/en/organization/parking-zone"
+    },
+    {
+     "title": "Visit Heraklion (city): history",
+     "url": "https://visitheraklion.eu/en/homepageen/heraklion/history/"
+    },
+    {
+     "title": "Visit Heraklion (city): walk around the Venetian walls",
+     "url": "https://visitheraklion.eu/en/walk-around-the-venetian-fort-walls/"
+    }
+   ]
+  },
+  "agadir": {
+   "name": "阿加迪爾 Agadir",
+   "state": "MEA-MA",
+   "type": "city",
+   "lat": 30.4202,
+   "lon": -9.5982,
+   "summary": "山頂的烏菲拉古城堡看得到整個海灣，底下是長長的沙灘和大市集；近郊有衝浪村塔加祖特和棕櫚溪谷，再遠一點是圍著紅土城牆的塔魯丹特",
+   "hours": "城堡每天 10:00 到 19:00，夏天到 20:00；艾爾哈德市集週一打掃休市；兩座博物館週二休",
+   "cutoff": "靠右開車。從馬拉喀什走 A3 高速公路，小客車共 79 迪拉姆，現金和信用卡都收。17:00 到 19:00 別走南邊的 Inezgane 和 Aït Melloul，最塞。市區有公車專用道，別開進去。冬天大雨後山谷會突然漲水",
+   "reserve": "城堡門票可以上網買；蘇斯馬薩國家公園的羚羊區要先約",
+   "resUrl": "https://www.agadir-oufella.ma/en/useful-information/",
+   "truth": {
+    "badge": "纜車票不含城堡",
+    "fact": "纜車來回 140 迪拉姆，山頂城堡的門票 90 迪拉姆要另外買。市中心的鳥谷公園從 2023 年開始大整修，重開的日子一延再延，去之前先確認"
+   },
+   "i18n": {
+    "ko": "아가디르",
+    "ja": "アガディール",
+    "fr": "Agadir",
+    "es": "Agadir"
+   },
+   "sources": [
+    {
+     "title": "Kasbah Agadir Oufella: opening hours and tickets",
+     "url": "https://www.agadir-oufella.ma/en/useful-information/"
+    },
+    {
+     "title": "Danialand Agadir: cable car hours and prices (in French)",
+     "url": "https://danialand.com/le-telepherique/"
+    },
+    {
+     "title": "City Voyager Hub: Agadir Oufella, cable car and kasbah visit (November 2026, in French)",
+     "url": "https://cityvoyagerhub.com/fr/culture-locale/agadir-oufella-telepherique-visite-kasbah/"
+    },
+    {
+     "title": "ADM, the motorway company: toll table (in French)",
+     "url": "https://www.adm.co.ma/fr/grille-tarifaire-sur-le-reseau"
+    },
+    {
+     "title": "ADM, the motorway company: ways to pay the toll (in French)",
+     "url": "https://www.adm.co.ma/fr/regler-votre-passage"
+    },
+    {
+     "title": "Le Jardin aux Étoiles: Souk El Had",
+     "url": "https://www.lejardinauxetoiles.net/en/o%C3%B9-acheter-alimentation-et-boissons/souk-el-had-agadir"
+    },
+    {
+     "title": "Le Jardin aux Étoiles: driving around Agadir",
+     "url": "https://www.lejardinauxetoiles.net/en/circulation"
+    },
+    {
+     "title": "Lonely Planet: 12 best things to do in Agadir (November 2026)",
+     "url": "https://www.lonelyplanet.com/articles/top-things-to-do-in-agadir"
+    },
+    {
+     "title": "Le360: first bus rapid transit line in Agadir (May 2026, in French)",
+     "url": "https://fr.le360.ma/societe/agadir-lancement-de-la-premiere-ligne-du-bus-a-haut-niveau-de-service_6VWZM2J3WJHVJJK7ADJYG3YY3Y/"
+    },
+    {
+     "title": "GOV.UK: travel advice for Morocco",
+     "url": "https://www.gov.uk/foreign-travel-advice/morocco/safety-and-security"
+    },
+    {
+     "title": "Le Jardin aux Étoiles: works at the Valley of the Birds (in French)",
+     "url": "https://www.lejardinauxetoiles.net/post/nouvelle-vall%C3%A9e-des-oiseaux-d-agadir-en-travaux-la-magie-se-pr%C3%A9cise"
+    }
+   ]
+  },
+  "mysore": {
+   "name": "邁索爾 Mysore",
+   "state": "SEA-IN",
+   "type": "city",
+   "lat": 12.3052,
+   "lon": 76.6552,
+   "summary": "瓦迪亞王朝的舊都：週日亮起近十萬顆燈的王宮、百年花果市場、查蒙迪山女神廟，城外有蒂普蘇丹的夏宮和候鳥島",
+   "hours": "王宮 10:00 到 17:30，週日和國定假日 19:00 到 20:00 亮燈；動物園和鐵道博物館週二休",
+   "cutoff": "往烏提和喀拉拉邦的路穿過老虎保護區：班迪普爾約 20:30 到 6:00 封路，納加拉霍雷的 Kutta 路 18:00 就封，白天過。國道收費站不收現金，外國旅客多半包車附司機",
+   "reserve": "十勝節旅館要提早數月訂；2027 年約 9 月 30 日到 10 月 10 日",
+   "resUrl": "https://karnatakatourism.org/en/attractions/mysuru-palace/",
+   "truth": {
+    "badge": "週日王宮亮燈",
+    "fact": "王宮或動物園外有人說「今天關門」，多半是想帶你去絲綢店抽佣金。王宮在售票口用廣播提醒：照常開放"
+   },
+   "i18n": {
+    "ko": "마이소르",
+    "ja": "マイスール",
+    "fr": "Mysore",
+    "es": "Mysore"
+   },
+   "sources": [
+    {
+     "title": "Karnataka Tourism: Mysuru Palace",
+     "url": "https://karnatakatourism.org/en/attractions/mysuru-palace/"
+    },
+    {
+     "title": "News Karnataka: Mysuru tourists misled by touts over closures (23 August 2026)",
+     "url": "https://newskarnataka.com/mysuru/mysuru-tourists-allegedly-misled-by-touts-over-attraction-closures/23082026/"
+    },
+    {
+     "title": "Mysuru Zoo",
+     "url": "https://mysuruzoo.info/"
+    },
+    {
+     "title": "Onmanorama: night traffic ban in Bandipur (30 January 2026)",
+     "url": "https://www.onmanorama.com/news/kerala/2026/01/30/wayanad-bandipur-mega-tunnel-road.amp.html"
+    },
+    {
+     "title": "Star of Mysore: Nagarahole night ban and the Kutta road (August 2019)",
+     "url": "https://starofmysore.com/anechowkur-gate-area-classified-as-tiger-zone/"
+    },
+    {
+     "title": "Business Today: FASTag, UPI and the end of cash at toll plazas (11 April 2026)",
+     "url": "https://www.businesstoday.in/latest/trends/story/fastag-upi-toll-cash-payment-india-2026-new-rules-525077-2026-04-11"
+    },
+    {
+     "title": "Drik Panchang: 2027 Mysore Dasara calendar",
+     "url": "https://www.drikpanchang.com/dasara/mysore/mysore-dasara-calendar.html?year=2027"
+    },
+    {
+     "title": "Avygeo: Where to stay in Mysore",
+     "url": "https://www.avygeo.com/en/guide/asia/india/7471-mysore/where-to-stay"
+    },
+    {
+     "title": "GOV.UK: India travel advice",
+     "url": "https://www.gov.uk/foreign-travel-advice/india"
+    }
+   ]
+  },
+  "burlington": {
+   "name": "伯靈頓（佛蒙特） Burlington VT",
+   "state": "VT",
+   "type": "city",
+   "lat": 44.4765,
+   "lon": -73.2124,
+   "summary": "尚普蘭湖畔的佛蒙特最大城：禁車的教堂街、湖濱步道與水族科學館，往南是謝爾本博物館和農場，往東上曼斯菲爾德山、走私者隘口與班傑利冰淇淋工廠",
+   "hours": "ECHO 科學館幾乎每天 10:00 到 17:00；謝爾本博物館開放季每天 10:00 到 17:00（2026 年是 5 月 9 日到 10 月 25 日）",
+   "cutoff": "靠右開車，市中心停好車用走的。下大雪的晚上路邊全面禁停，看路口警示燈。走私者隘口的 108 號公路冬天封閉，春末才開。往紐約州可在格蘭德艾爾開車上渡輪，車加駕駛 12.25 美元",
+   "reserve": "北海灘露營地只能網路訂；班傑利工廠導覽兩週前開賣",
+   "resUrl": "https://www.helloburlingtonvt.com/",
+   "truth": {
+    "badge": "夏秋兩季最好玩",
+    "fact": "謝爾本博物館和曼斯菲爾德山的收費道大約春末到 10 月才開，走私者隘口的公路冬天也封閉。想全部玩到，就排夏天或賞楓季"
+   },
+   "i18n": {
+    "ko": "벌링턴 (버몬트주)",
+    "ja": "バーリントン (バーモント州)",
+    "fr": "Burlington (Vermont)",
+    "es": "Burlington (Vermont)"
+   },
+   "sources": [
+    {
+     "title": "Shelburne Museum: plan your visit",
+     "url": "https://shelburnemuseum.org/visit/"
+    },
+    {
+     "title": "City of Burlington: winter parking and snow bans",
+     "url": "https://www.burlingtonvt.gov/628/Winter-Parking"
+    },
+    {
+     "title": "City of Burlington: parking rates",
+     "url": "https://www.burlingtonvt.gov/865/Parking-Rates"
+    },
+    {
+     "title": "Vermont Business Magazine: Smugglers' Notch open for 2026 season",
+     "url": "https://vermontbiz.com/news/2026/may/04/vt-108-smugglers-notch-open-2026-season"
+    },
+    {
+     "title": "Go Stowe: Auto Toll Road",
+     "url": "https://gostowe.com/things-to-do/auto-toll-road"
+    },
+    {
+     "title": "Lake Champlain Ferries: Grand Isle to Plattsburgh rates",
+     "url": "https://ferries.com/vt-ny-ferry-routes/grand-isle-vt-to-plattsburgh-ny/rates-restrictions/"
+    },
+    {
+     "title": "City of Burlington: North Beach Campground",
+     "url": "https://www.burlingtonvt.gov/964/North-Beach-Campground"
+    },
+    {
+     "title": "Go Stowe: Ben & Jerry's Factory Tours",
+     "url": "https://gostowe.com/listing/ben-jerrys/"
     }
    ]
   }

@@ -1724,6 +1724,33 @@
   "LI": {
    "lines": [
     {
+     "kind": "road",
+     "name": "TCS 道路救援",
+     "tel": "0800140140",
+     "show": "0800 140 140",
+     "note": "24 小時，非會員也會來，現場收費",
+     "url": "https://www.tcs.ch/de/mitgliedschaft-vorteile/mitgliedschaften/pannenhilfe-schweiz.php",
+     "title": "TCS: breakdown help"
+    },
+    {
+     "kind": "mountain",
+     "name": "Rega 直升機救援",
+     "tel": "1414",
+     "show": "14 14",
+     "note": "山區救援，TCS 列出的號碼",
+     "url": "https://www.tcs.ch/de/camping-reisen/reiseinformationen/laenderinfos/liechtenstein.php",
+     "title": "TCS: Liechtenstein"
+    },
+    {
+     "kind": "police2",
+     "name": "列支敦斯登警察總機",
+     "tel": "+4232367111",
+     "show": "+423 236 71 11",
+     "note": "非緊急事項",
+     "url": "https://www.landespolizei.li/ueber-uns/haeufige-fragen-faq",
+     "title": "Landespolizei: questions and answers"
+    },
+    {
      "kind": "poison",
      "name": "中毒急救 Tox Info",
      "tel": "145",
@@ -1731,43 +1758,19 @@
      "note": "與瑞士共用；國外撥 +41 44 251 51 51",
      "url": "https://toxinfo.ch/notruf-145_en",
      "title": "24h Emergency Number 145 – Tox Info Suisse"
-    },
-    {
-     "kind": "mountain",
-     "name": "直升機救援 Rega",
-     "tel": "1414",
-     "show": "1414",
-     "url": "https://www.landespolizei.li/en/addresses/rescue-and-aid-organizations",
-     "title": "Rescue and aid Organizations – National Police Liechtenstein"
-    },
-    {
-     "kind": "police2",
-     "name": "國家警察總機",
-     "tel": "+4232367111",
-     "show": "+423 236 71 11",
-     "url": "https://www.landespolizei.li/en/addresses/rescue-and-aid-organizations",
-     "title": "Rescue and aid Organizations – National Police Liechtenstein"
-    },
-    {
-     "kind": "crisis",
-     "name": "心理支持專線 Dargebotene Hand",
-     "tel": "143",
-     "show": "143",
-     "url": "https://www.berec.europa.eu/en/emergency-means",
-     "title": "Access to Emergency Services – BEREC"
     }
    ],
    "tips": [
-    "列支敦斯登與瑞士相同：報警 117、救護 144、消防 118，也可撥 112。",
-    "國家警察的「Polizei FL」App 可直接撥打 112、117、118、144。"
+    "先開警示燈，再放三角牌。",
+    "有人受傷打 144，不確定就打 112。"
    ],
    "highway": {
-    "how": "路上拋錨或事故時開警示燈，撥 117 報警或 112，救護車 144。前往列支敦斯登走的瑞士 A13 高速公路依瑞士規定：用橘色緊急電話，在護欄後等候。",
-    "cost": "官方未訂拖車價格，由民間拖車業者收費，費用與業者議定；租車先打租車公司的道路救援電話。",
-    "url": "https://www.landespolizei.li/en/addresses/rescue-and-aid-organizations",
-    "title": "Rescue and aid Organizations – National Police Liechtenstein",
-    "url2": "https://www.ch.ch/de/verkehrsunfall/",
-    "title2": "Notfälle und Gefahren – ch.ch"
+    "how": "列支敦斯登沒有高速公路。車壞了打租車公司的救援電話，或打 TCS 的 0800 140 140，全年 24 小時。有人受傷一定要報警。",
+    "cost": "TCS 會員免費，非會員在現場收費，官網沒列價格。",
+    "url": "https://www.tcs.ch/de/mitgliedschaft-vorteile/mitgliedschaften/pannenhilfe-schweiz.php",
+    "title": "TCS: breakdown help",
+    "url2": "https://www.tcs.ch/de/camping-reisen/reiseinformationen/laenderinfos/liechtenstein.php",
+    "title2": "TCS: Liechtenstein"
    }
   },
   "LT": {
@@ -4590,6 +4593,124 @@
     "cost": "查不到官方拖車價格。租來的車先打給租車公司。",
     "url": "https://autoroutesdusenegal.sn/assistance/",
     "title": "Autoroutes du Sénégal：救援"
+   }
+  },
+  "AD": {
+   "lines": [
+    {
+     "kind": "roads",
+     "name": "安道爾路況中心",
+     "tel": "+37618021802",
+     "show": "+376 1802 1802",
+     "note": "境內直撥 1802 1802，問封路和雪況",
+     "url": "https://www.mobilitat.ad/telefons-dinteres",
+     "title": "Mobilitat Andorra: useful numbers"
+    },
+    {
+     "kind": "road",
+     "name": "安道爾汽車俱樂部 ACA",
+     "tel": "+376821666",
+     "show": "+376 821 666",
+     "note": "24 小時道路救援，以會員為主",
+     "url": "https://aca.ad/en/pagines/assistance-for-vehicles",
+     "title": "Automòbil Club d'Andorra: assistance for vehicles"
+    },
+    {
+     "kind": "police2",
+     "name": "安道爾警察總機",
+     "tel": "+376872000",
+     "show": "+376 872 000",
+     "note": "非緊急事項",
+     "url": "https://www.policia.ad/ca/",
+     "title": "Policia d'Andorra"
+    }
+   ],
+   "tips": [
+    "先開警示燈、穿反光背心，再放三角牌。",
+    "有人受傷打 112，只叫警察打 110。"
+   ],
+   "highway": {
+    "how": "安道爾沒有高速公路。車壞在山路上就靠邊、放三角牌，先打租車公司的救援電話，再不行打 ACA 的+376 821 666。封路或下雪可問 1802 1802。",
+    "cost": "ACA 會員免費，非會員查無公告價格，請先問清楚。",
+    "url": "https://aca.ad/en/pagines/assistance-for-vehicles",
+    "title": "Automòbil Club d'Andorra: assistance for vehicles",
+    "url2": "https://www.mobilitat.ad/telefons-dinteres",
+    "title2": "Mobilitat Andorra: useful numbers"
+   }
+  },
+  "MC": {
+   "lines": [
+    {
+     "kind": "police2",
+     "name": "摩納哥警察總局",
+     "tel": "+37793153015",
+     "show": "+377 93 15 30 15",
+     "note": "非緊急事項、車被拖走時",
+     "url": "https://monservicepublic.gouv.mc/en/thematiques/transports-et-mobilite/acces-circulation-et-stationnement/circulation/obtenir-un-macaron-d-acces-a-monaco-ville",
+     "title": "Monaco government: access permit for Monaco-Ville, police contact"
+    },
+    {
+     "kind": "medical",
+     "name": "葛麗絲王妃醫院急診",
+     "tel": "+37797989769",
+     "show": "+377 97 98 97 69",
+     "note": "摩納哥的公立醫院",
+     "url": "https://monservicepublic.gouv.mc/en/thematiques/social-sante-et-famille/sante-publique/informations-utiles/les-numeros-d-urgence",
+     "title": "Monaco government: emergency numbers"
+    },
+    {
+     "kind": "poison",
+     "name": "馬賽毒物中心",
+     "tel": "+33491752525",
+     "show": "+33 4 91 75 25 25",
+     "note": "在法國，摩納哥政府列出的號碼",
+     "url": "https://monservicepublic.gouv.mc/en/thematiques/social-sante-et-famille/sante-publique/informations-utiles/les-numeros-d-urgence",
+     "title": "Monaco government: emergency numbers"
+    }
+   ],
+   "tips": [
+    "先開警示燈、穿反光背心，再下車。",
+    "有人受傷打 112，再聯絡租車公司。"
+   ],
+   "highway": {
+    "how": "摩納哥沒有高速公路，車壞了先打租車公司或保險公司的救援電話。在旁邊的法國 A8 高速公路出事，打 112 求助。",
+    "cost": "查無摩納哥拖車的官方價格，叫車前先問清楚。",
+    "url": "https://rac.co.uk/drive/travel/country/monaco",
+    "title": "RAC: driving in Monaco"
+   }
+  },
+  "SM": {
+   "lines": [
+    {
+     "kind": "police2",
+     "name": "軍警聯合勤務中心",
+     "tel": "+3780549887777",
+     "show": "+378 0549 88 77 77",
+     "note": "市話，緊急時打 112",
+     "url": "https://gov.sm/pub1/GovSM/dam/jcr:400e13d4-5bb2-4f23-8776-826b5d5f1096/20260509%20CARTA%20SERVIZI%20POLIZIA%20CIVILE.pdf",
+     "title": "San Marino government: Polizia Civile service charter"
+    },
+    {
+     "kind": "road",
+     "name": "義大利 ACI 道路救援",
+     "tel": "803116",
+     "show": "803 116",
+     "note": "在義大利境內 24 小時，聖馬利諾能否撥通未證實",
+     "url": "https://www.italia.it/it/italia/informazioni/numeri-emergenza-e-assistenza",
+     "title": "Italia.it: emergency and assistance numbers"
+    }
+   ],
+   "tips": [
+    "先開警示燈、穿反光背心，再放三角牌。",
+    "有人受傷打 118，找警察打 112。"
+   ],
+   "highway": {
+    "how": "聖馬利諾沒有高速公路。車壞了靠邊停，夜間下車要穿反光背心，先打租車公司的救援電話。有人受傷打 118，要警察打 112。",
+    "cost": "查無聖馬利諾拖車的官方價格，叫車前先問清楚。",
+    "url": "https://rac.co.uk/drive/travel/country/san-marino",
+    "title": "RAC: driving in San Marino",
+    "url2": "https://www.tcs.ch/de/camping-reisen/reiseinformationen/laenderinfos/san-marino.php",
+    "title2": "TCS: San Marino"
    }
   }
  },

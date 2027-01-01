@@ -70,6 +70,7 @@ arches,canyonlands | gsa | 113;3-6:212;7-8:165;9-10:223 | Moab
 port_mobile | gsa | 126 | Mobile
 pinnacles,bigsur,monterey | gsa | 196;2-6:209;7-8:293 | Monterey
 montpelier | gsa | 167;6-7:209;8-10:227 | Montpelier
+burlington | gsa | 202;8-10:214;11-4:131 | Burlington
 blackcanyon | gsa | 143;6-10:194 | Montrose
 napa | gsa | 266;12-3:194 | Napa
 nashville | gsa | 230 | Nashville
@@ -273,7 +274,7 @@ stjohns | cbre | 185 | 聖約翰斯
 ES | ine | 128 | 全國
 ES-B | ine | 133 | 加泰隆尼亞
 ES-M | ine | 148 | 馬德里
-ES-CO,ES-GR,ES-MA,ES-SE | ine | 122 | 安達魯西亞
+ES-CA,ES-CO,ES-GR,ES-MA,ES-SE | ine | 122 | 安達魯西亞
 ES-BI,ES-SS | ine | 122 | 巴斯克
 ES-C | ine | 76.9 | 加利西亞
 ES-HU,ES-TE,ES-Z | ine | 79.1 | 亞拉岡
@@ -282,7 +283,7 @@ ES-PM | ine | 158 | 巴利亞利群島
 ES-TF | ine | 142 | 加那利群島
 ES-SG | ine | 72.1 | 卡斯提亞—萊昂
 ES-TO | ine | 73 | 卡斯提亞—拉曼查
-ES-V | ine | 105 | 瓦倫西亞
+ES-A,ES-V | ine | 105 | 瓦倫西亞
 @extenso | EUR | 1.1 | 2025-12-31 | Année 2025 : bilan de l'hôtellerie française (In Extenso, HR-Infos) | https://hr-infos.fr/annee-2025-solide-pour-lhotellerie-francaise-et-optimisme-prudent-pour-2026-in-extenso-tch/ | 2025 年法國旅館的實際平均房價，未含一成增值稅，所以乘 1.1
 FR | extenso | 133 | 全國
 FR-75 | extenso | 239 | 巴黎
@@ -344,6 +345,7 @@ DE | iha | 109 | 全國
 NL | hosta | 155 | 全國；阿姆斯特丹更貴，但沒有公開的數字
 @bfs | CHF | 1.8 | 2025-12-31 | Beherbergungsertrag 2025 (Bundesamt für Statistik, SWI swissinfo) | https://www.swissinfo.ch/eng/tourism-trends/swiss-hotel-industry-increases-turnover-last-year/91341136 | 瑞士統計局：每位客人每晚的住宿收入。一間房平均不到兩人住，乘 1.8 換成一間房；與業界引用的平均房價 270 歐元相近
 CH | bfs | 139.8 | 全國
+LI | bfs | 139.8 | 列支敦斯登沒有公布房價，用瑞士全國的
 CH-GE,CH-ZH | bfs | 152 | 大城市
 bern | bfs | 152 | 大城市
 basel | bfs | 152 | 大城市
@@ -364,6 +366,8 @@ warsaw | horwath_pl | 434 | 華沙
 krakow | horwath_pl | 426 | 克拉科夫
 @exa | EUR | 1 | 2025-07-31 | Athens hotels, January to July 2025 (EXA, INSETE) | https://www.iefimerida.gr/english/greek-tourism-arrivals-and-revenues-pressure-athens-hotels | 雅典旅館公會：2025 年 1–7 月的平均房價
 GR-A1 | exa | 176.18 | 雅典
+@dtc_mc | EUR | 1.1 | 2025-12-31 | « L’idée n’est pas de faire venir plus de monde à Monaco » (Monaco Hebdo) | https://monaco-hebdo.com/economie/lidee-nest-pas-de-faire-venir-plus-de-monde-a-monaco/ | 摩納哥旅遊局：2025 年實際平均房價，未含稅，所以乘一成加值稅；被頂級旅館拉高，較平價的大約 250 歐元。這篇只讀到搜尋摘要
+MC | dtc_mc | 561 | 全國
 @mhra | EUR | 1 | 2025-12-31 | Malta hotel survey 2025 (MHRA, Deloitte) | https://maltainvest.mt/average-daily-rate-for-maltese-five-star-hotels-rises-to-e219/ | 馬爾他旅館公會：2025 年四星旅館的平均房價
 MT | mhra | 115.2 | 全國
 @ey_ua | USD | 1 | 2025-03-31 | Hotel market in Q1 2025 (EY Ukraine, Interfax-Ukraine) | https://en.interfax.com.ua/news/economic/1095018.html | 2025 年第一季利維夫的平均房價，西部其他城市用同一個數字
@@ -496,6 +500,8 @@ CZ | jpeu | 19000 | 日本財務省的標準（日圓）
 RO | jpeu | 17000 | 日本財務省的標準（日圓）
 bucharest | jpeu | 26000 | 日本財務省的標準（日圓）
 IT | jpeu | 24000 | 日本財務省的標準（日圓）
+SM | jpeu | 23000 | 日本財務省標準裡「歐洲其他國家」的金額（日圓）
+AD | jpeu | 23000 | 日本財務省標準裡「歐洲其他國家」的金額（日圓）
 GR | jpeu | 27000 | 日本財務省的標準（日圓）
 HU | jpeu | 20000 | 日本財務省的標準（日圓）
 barcelona,port_barcelona | jpeu | 34000 | 日本財務省的標準（日圓）

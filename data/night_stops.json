@@ -643,11 +643,11 @@
   },
   "GR": {
    "street": {
-    "can": "no",
-    "text": "丹麥汽車協會 2017 年的表列為不可在街上或停車場過夜，一晚也不行。睡營地或旅館。",
-    "title": "FDM: Regler for campering uden for campingpladser i udlandet",
-    "url": "https://cdn.sanity.io/files/cgnmnbqj/fdm-prd/94ad6c14f64df526d77c06aa22e49a7d5d608159.pdf",
-    "date": "2017"
+    "can": "limited",
+    "text": "警方總部 2026 年 7 月回函：車合法停好、東西沒擺出車外，人留在車上過夜不算露營。",
+    "title": "Promobil: Polizei präzisiert Regeln für Wohnmobile in Griechenland",
+    "url": "https://www.promobil.de/weitere-ratgeber/griechenland-polizei-praezisiert-regeln-fuer-wohnmobile/",
+    "date": "2026-11-03"
    },
    "land": {
     "can": "no",
@@ -826,6 +826,15 @@
     "title": "Lettland: Tempolimits und besondere Verkehrsregeln",
     "url": "https://www.adac.de/reise-freizeit/reiseplanung/reiseziele/lettland/fahrzeug/",
     "date": "2026-05-21"
+   }
+  },
+  "MA": {
+   "land": {
+    "can": "limited",
+    "text": "沿海只能在劃定的營地露營或停露營車，沙灘和沙丘禁止停車，罰 1,200 到 10,000 迪拉姆。內陸查無官方說法。",
+    "title": "Loi n° 81-12 relative au littoral (Ministère de la Justice)",
+    "url": "https://adala.justice.gov.ma/api/uploads/2024/03/25/Littoral-1711362209289.pdf",
+    "date": "2015-10-15"
    }
   },
   "ME": {
@@ -1648,6 +1657,52 @@
     "title": "Zebrabar：露營與住宿價目",
     "url": "https://en.zebrabar.net/bungalows-mit-oeffentlichem-badezmm"
    }
+  },
+  "AD": {
+   "street": {
+    "can": "no",
+    "text": "不能在路邊或停車場的車上過夜，違者罰 600 歐元，不繳會被扣車。",
+    "title": "Visit Andorra: Andorra by motorhome",
+    "url": "https://visitandorra.com/en/visitor-information/accommodations/discover-andorra-by-motorhome"
+   },
+   "land": {
+    "can": "no",
+    "text": "野外也不能露營過夜，只能住營地、露營區或露營車專用區。",
+    "title": "Visit Andorra: Andorra by motorhome",
+    "url": "https://visitandorra.com/en/visitor-information/accommodations/discover-andorra-by-motorhome"
+   }
+  },
+  "LI": {
+   "street": {
+    "can": "limited",
+    "text": "露營車停公共停車場過夜多半被容忍，不是法定權利，要看當地標示。",
+    "title": "PiNCAMP (ADAC): camping in Liechtenstein",
+    "url": "https://www.pincamp.de/magazin/inspiration/geheimtipp-liechtenstein-camping-alpen"
+   },
+   "land": {
+    "can": "no",
+    "text": "森林裡禁止露營和停放露營拖車，汽車也不能開上林道。全國只有一座營地，離瓦杜茲約 10 分鐘車程。",
+    "title": "gesetze.li: Waldgesetz, art. 15 and 16",
+    "url": "https://www.gesetze.li/konso/pdf/1991042000",
+    "date": "2027-01-01"
+   }
+  },
+  "MC": {
+   "street": {
+    "can": "no",
+    "text": "停車場和路邊都不能睡車上，露營車也一樣，過夜請到法國的營地。",
+    "title": "OpenVan, after Nice-Matin: motorhome rules in Monaco",
+    "url": "https://openvan.camp/fr/news/law/visit-monaco-camper-van-heres-need-know-nicematin",
+    "date": "2026-10-22"
+   }
+  },
+  "SM": {
+   "street": {
+    "can": "limited",
+    "text": "露營車可在 P10 或免費的 P13 過夜，但不能擺桌椅露營。其他路邊能否睡車上，查無官方規定。",
+    "title": "Campercontact: Parcheggio P10, San Marino",
+    "url": "https://www.campercontact.com/en/san-marino/-/city-of-san-marino/6365/parcheggio-p10"
+   }
   }
  },
  "cities": {
@@ -1688,6 +1743,22 @@
     "url": "https://admobility.gov.ae/en/mawaqif-public-parking-types"
    }
   },
+  "acoruna": {
+   "sleep": {
+    "can": "unclear",
+    "text": "市條例准露營車照一般車停路邊，但不能架支腳、放桌椅或遮陽棚，沒提在車內睡覺。",
+    "title": "City of A Coruña: Ordinance on Sustainable Mobility (in Spanish)",
+    "url": "https://www.coruna.gal/descarga/1453902501202/Ordenanza-de-Movilidad-Sostenible-del-Concello-da-Coruna_castellano.pdf",
+    "date": "2025-09-29"
+   },
+   "park": {
+    "can": "limited",
+    "text": "藍線格平日 10:00 到 14:00、16:00 到 20:00 和週六上午收費限時，其他時間自由停；綠線格給住戶。",
+    "title": "City of A Coruña: Ordinance on Sustainable Mobility (in Spanish)",
+    "url": "https://www.coruna.gal/descarga/1453902501202/Ordenanza-de-Movilidad-Sostenible-del-Concello-da-Coruna_castellano.pdf",
+    "date": "2025-09-29"
+   }
+  },
   "adelaide": {
    "sleep": {
     "can": "no",
@@ -1701,6 +1772,38 @@
     "text": "市區路邊多半有限時，例如平日 08:00 到 18:00 限停 3 小時，各段規定看市府地圖。",
     "title": "Interactive parking map - City of Adelaide",
     "url": "https://www.cityofadelaide.com.au/transport-parking/parking/interactive-parking-map/"
+   }
+  },
+  "agadir": {
+   "sleep": {
+    "can": "unclear",
+    "text": "省政府 2025 年下令，海邊不准隨意露營，也限制露營車亂停；能不能睡在市區路邊的車裡沒有寫。",
+    "title": "La Vie éco: new rules for the beaches of Agadir (July 2025, in French)",
+    "url": "https://www.lavieeco.com/videos/agadir-le-wali-amzazi-recadre-la-gestion-des-plages/",
+    "date": "2025-07-14"
+   },
+   "park": {
+    "can": "limited",
+    "text": "路邊停車仍免費；海濱和市集旁的收費停車場，一張票最長停 8 小時，五到九月 5 小時。",
+    "title": "La Vie éco: Agadir changes how its car parks are run (December 31, 2026, in French)",
+    "url": "https://www.lavieeco.com/au-royaume/scans/mobilite-urbaine-agadir-revoit-la-gestion-de-ses-parkings/",
+    "date": "2026-12-31"
+   }
+  },
+  "alicante": {
+   "sleep": {
+    "can": "no",
+    "text": "街道和公共空間禁止露營，車輛和露營車也算；白天夜裡都不准睡在那裡，最高罰 750 歐元。",
+    "title": "Ordenanza de convivencia cívica de Alicante, art. 22 bis",
+    "url": "https://www.alicante.es/sites/default/files/documentos/202204/ordenanza-convivencia-civica.pdf",
+    "date": "2022-04"
+   },
+   "park": {
+    "can": "limited",
+    "text": "藍線格晚上 8 點到早上 9 點、週日和假日不限時也不收費；平日白天多半最多停 2 小時。",
+    "title": "Ordenanza reguladora del estacionamiento (ORA) de Alicante",
+    "url": "https://www.alicante.es/sites/default/files/documentos/normativa-municipal/ordenanza-reguladora-limitaciones-al-uso-del-estacionamiento-vias-publicas/ord-ora.pdf",
+    "date": "2012"
    }
   },
   "almaty": {
@@ -1732,6 +1835,22 @@
     "text": "車在街上無人看管超過 72 小時就算棄置車，依法不得棄置（市法 15.20.030 條）。清雪路段看路牌上的禁停時段。",
     "title": "Anchorage Municipal Code 15.20.010 and 15.20.030, snow: 9.30.130 (eLaws copy)",
     "url": "http://www.anchorage-ak.elaws.us/code/coor_title15_ch15.20_sec15.20.010"
+   }
+  },
+  "andorra": {
+   "sleep": {
+    "can": "limited",
+    "text": "露營車和可睡人的廂型車只能在營地或指定停車區過夜，其他地方罰 600 歐元，當場繳 300 歐元。",
+    "title": "Visit Andorra: Discover Andorra by motorhome",
+    "url": "https://visitandorra.com/nl/bezoekersinformatie/accommodaties/discover-andorra-by-motorhome/",
+    "date": "2027-01-01"
+   },
+   "park": {
+    "can": "limited",
+    "text": "市立停車場可以停過夜，晚上 8 點到早上 8 點 12.30 歐元，24 小時 28 歐元（2027 年）。",
+    "title": "Comú d'Andorra la Vella: Aparcaments",
+    "url": "https://www.andorralavella.ad/comu/?q=comu/aparcaments",
+    "date": "2027-01-01"
    }
   },
   "antalya": {
@@ -1873,6 +1992,15 @@
     "text": "巴塞爾城市州不准在停車場或路邊的車上過夜，違停會被拖走；露營車可停市府指定的免費車位，最多 24 小時。",
     "title": "TCS: Wildcampen in der Schweiz, Kanton Basel-Stadt",
     "url": "https://www.tcs.ch/de/camping-reisen/camping-insider/ratgeber/reisevorbereitung/wild-campen-in-der-schweiz.php"
+   }
+  },
+  "batumi": {
+   "park": {
+    "can": "yes",
+    "text": "買了 1 日或 7 日停車證，車子就可以停在路邊公有車位過夜；沒有證罰 50 拉里。",
+    "title": "Madloba: parking in Georgia, fees and fines (checked 23 December 2026)",
+    "url": "https://madloba.info/blog/transport-in-georgia/parking-traps-in-georgia-how-not-to-get-in-trouble/",
+    "date": "2026-12-23"
    }
   },
   "beijing": {
@@ -2081,6 +2209,22 @@
     "url": "https://ecode360.com/11767374"
    }
   },
+  "burlington": {
+   "sleep": {
+    "can": "limited",
+    "text": "市立公園與湖濱公園不准露營，車停著當睡覺處也算，只有北海灘露營地可以。",
+    "title": "City of Burlington: park rules",
+    "url": "https://www.burlingtonvt.gov/942/Rules-Regulations",
+    "date": "2027-01-01"
+   },
+   "park": {
+    "can": "limited",
+    "text": "大雪禁停夜 22:00 到 07:00 全市路邊要清空。露天市立停車場 12 月 1 日到 3 月 15 日 02:30 到 06:00 禁停。",
+    "title": "City of Burlington: winter parking and snow bans",
+    "url": "https://www.burlingtonvt.gov/628/Winter-Parking",
+    "date": "2027-01-01"
+   }
+  },
   "bursa": {
    "park": {
     "can": "limited",
@@ -2098,6 +2242,30 @@
     "url": "https://www.busan.com/view/busan/view.php?code=2026061810235597440",
     "date": "2026-06-18",
     "part": true
+   }
+  },
+  "cadiz": {
+   "sleep": {
+    "can": "unclear",
+    "text": "市府規定海灘不准露營，未獲許可的車也不能開上去；能不能睡在路邊車裡沒有寫。",
+    "title": "Cádiz city tourism: beach rules (in Spanish)",
+    "url": "https://turismo.cadiz.es/es/rutas-y-visitas-en-cadiz/normativa-playas"
+   },
+   "park": {
+    "can": "limited",
+    "text": "藍線格平日 9:00 到 14:00、17:00 到 20:00 和週六上午收費，其他時間和週日免費；綠線格全天只給住戶。",
+    "title": "EMASA Cádiz: pay-by-time parking, zones and hours (in Spanish)",
+    "url": "https://emasacadiz.es/zona-azul-naranja-verde/usuario-tique-por-tiempo/",
+    "date": "2027-01-01"
+   }
+  },
+  "cagliari": {
+   "sleep": {
+    "can": "no",
+    "text": "薩丁尼亞大區法律禁止在營地以外的地方露營，把露營車或類似車輛當住處也算。",
+    "title": "Corpo forestale e di vigilanza ambientale: Campeggio",
+    "url": "https://www.sardegnaambiente.it/index.php?xsl=612&s=423926&v=2&c=4507&t=1",
+    "date": "2027-01-01"
    }
   },
   "calgary": {
@@ -2234,6 +2402,15 @@
     "url": "https://www.cincinnati-oh.gov/police/department-references/police-department-procedure-manual/12215/"
    }
   },
+  "coimbra": {
+   "park": {
+    "can": "limited",
+    "text": "計時格平日 8:00 到 19:00、週六 10:00 到 14:00 才收費計時，晚上和週日不收。",
+    "title": "SMTUC (city transport and parking): car parks and meters (in Portuguese)",
+    "url": "https://www.smtuc.pt/estacionamentos/",
+    "date": "2026-12-23"
+   }
+  },
   "cologne": {
    "sleep": {
     "can": "unclear",
@@ -2367,6 +2544,15 @@
     "title": "FOX 2 Detroit (local news quoting the Municipal Parking Department)",
     "url": "https://fox2detroit.com/news/detroit-residents-voice-issues-with-citys-new-parking-rules-near-little-caesars-arena",
     "date": "2023-12-22"
+   }
+  },
+  "dijon": {
+   "park": {
+    "can": "limited",
+    "text": "Divia 停車場整天開放，晚上 7 點到早上 7:30 每小時 0.30 歐元，24 小時最多 11.10 歐元（2027 年）。",
+    "title": "DiviaMobilités: Tarifs horaires parkings",
+    "url": "https://information.divia.fr/titres-et-tarifs/ou-acheter-mon-titre/stationnement-parking-et-voirie/tarifs-horaires-parkings",
+    "date": "2027-01-01"
    }
   },
   "doha": {
@@ -2630,6 +2816,22 @@
     "title": "City of Helsinki, Parking areas, prices and payment methods",
     "url": "https://www.hel.fi/en/urban-environment-and-traffic/parking/parking-areas-prices-and-payment-methods",
     "date": "2026-08-25"
+   }
+  },
+  "heraklion": {
+   "sleep": {
+    "can": "limited",
+    "text": "合法停好、車外不擺東西，人睡車裡不算露營（2026 年 7 月警方函）。海灘、森林、古蹟旁禁止，罰 300 歐元。",
+    "title": "Promobil: Greek police clarify the rules for motorhomes (in German)",
+    "url": "https://www.promobil.de/weitere-ratgeber/griechenland-polizei-praezisiert-regeln-fuer-wohnmobile/",
+    "date": "2026-07"
+   },
+   "park": {
+    "can": "yes",
+    "text": "港務局停車場可以連放幾天：兩天 15 歐元、三天 21 歐元，之後每天 5 歐元（2026 年底）。",
+    "title": "Heraklion Port Authority: parking areas and prices",
+    "url": "https://portheraklion.gr/index.php/en/organization/parking-zone",
+    "date": "2027-01-01"
    }
   },
   "hongkong": {
@@ -2935,6 +3137,15 @@
     "part": true
    }
   },
+  "luebeck": {
+   "sleep": {
+    "can": "limited",
+    "text": "州法禁止在公共停車場把露營車當住處用；開車途中為恢復精神而睡一下可以。",
+    "title": "ADAC: Übernachten auf öffentlichem Parkplatz",
+    "url": "https://www.adac.de/news/uebernachten-auf-oeffentlichem-parkplatz-wohnmobil/",
+    "date": "2020-07-09"
+   }
+  },
   "lv": {
    "sleep": {
     "can": "limited",
@@ -3086,6 +3297,15 @@
     "title": "Strisce blu Milano 2027: orari, tariffe, tolleranza e multe (SicurAUTO.it, guide)",
     "url": "https://www.sicurauto.it/news/traffico-e-viabilita/strisce-blu-milano-2026-orari-tariffe-e-norme/",
     "date": "2026-12-17"
+   }
+  },
+  "monaco": {
+   "park": {
+    "can": "limited",
+    "text": "公共停車場可以停過夜，24 小時最多 25 歐元；晚上 8 點到早上 7 點每 15 分鐘 0.20 歐元（2027 年）。",
+    "title": "Journal de Monaco: Arrêté Ministériel n° 2026-679",
+    "url": "https://journaldemonaco.gouv.mc/Journaux/2026/Journal-8829/Arrete-Ministeriel-n-2026-679-du-3-decembre-2026-fixant-les-tarifs-des-parkings-publics-pour-l-annee-2027-ainsi-que-les-tarifs-autocars-pour-l-annee-2028",
+    "date": "2026-12-11"
    }
   },
   "montpellier": {
@@ -3620,6 +3840,15 @@
     "date": "2021-07-28"
    }
   },
+  "sanmarino": {
+   "park": {
+    "can": "limited",
+    "text": "牆外的公共停車場夜裡可停，20:00（夏天 24:00）到 8:00 免費；P9 整天收費，P5 最多停 2 小時。",
+    "title": "San Marino Site: Parking",
+    "url": "https://www.sanmarinosite.com/en/how-to-reach/parking/",
+    "date": "2026-11-19"
+   }
+  },
   "santafe": {
    "sleep": {
     "can": "limited",
@@ -4084,6 +4313,15 @@
     "date": "2027-01-01"
    }
   },
+  "vaduz": {
+   "park": {
+    "can": "limited",
+    "text": "Rheinpark Stadion 停車場不限停車時間，每小時 0.50 瑞士法郎；市中心的車位最多停 3 小時。",
+    "title": "Gemeinde Vaduz: Parken und Ladestationen",
+    "url": "https://www.vaduz.li/wohnen-umwelt/umwelt-mobilitaet/parken-ladestationen",
+    "date": "2027-01-01"
+   }
+  },
   "valencia": {
    "sleep": {
     "can": "unclear",
@@ -4233,6 +4471,32 @@
   }
  },
  "places": [
+  {
+   "name": "城邊營地 Camping Valira",
+   "lat": 42.50198,
+   "lon": 1.51533,
+   "region": "AD",
+   "stop": "andorra",
+   "kind": "camp",
+   "sleep": "unstated",
+   "price": "車加帳篷 19.10 歐元，每人加 8.55 歐元（2026 年）",
+   "note": "全年開；只睡車裡不搭帳篷的話先問櫃台",
+   "title": "Camping Valira: Prices 2026",
+   "url": "https://www.campingvalira.com/en/prices"
+  },
+  {
+   "name": "市中心停車場 Centre Ciutat",
+   "lat": 42.50671,
+   "lon": 1.52306,
+   "region": "AD",
+   "stop": "andorra",
+   "kind": "lot",
+   "sleep": "unstated",
+   "price": "24 小時 28 歐元（2027 年）",
+   "note": "整天有人；高過 1.8 公尺的車較貴，先問能不能進",
+   "title": "Comú d'Andorra la Vella: Aparcaments",
+   "url": "https://www.andorralavella.ad/comu/?q=comu/aparcaments"
+  },
   {
    "name": "札耶德機場長期停車場 Zayed Airport Long Stay Car Park",
    "lat": 24.4511,
@@ -5979,6 +6243,20 @@
    "url": "https://parking.praha.eu/?p=4722"
   },
   {
+   "name": "停車樓 City Parkhaus Hüxstraße",
+   "lat": 53.86498,
+   "lon": 10.69645,
+   "region": "DE",
+   "stop": "luebeck",
+   "kind": "lot",
+   "sleep": "unstated",
+   "price": "一天最多 20 歐元（2026 年）",
+   "note": "車可停過夜，限高 2.00 公尺",
+   "title": "ParkingList: Parken in der Altstadt Lübeck",
+   "url": "https://www.parkinglist.de/parken/luebeck/altstadt-luebeck",
+   "hearsay": true
+  },
+  {
    "name": "內卡堡東休息站 Neckarburg Ost",
    "lat": 48.20648,
    "lon": 8.62656,
@@ -6293,6 +6571,21 @@
    "url": "https://presse.adac.de/meldungen/adac-ev/recht/uebernachten-im-camper-waehrend-corona.html"
   },
   {
+   "name": "營地 Campingplatz Ivendorf",
+   "lat": 53.94194,
+   "lon": 10.84391,
+   "region": "DE",
+   "stop": "luebeck",
+   "kind": "camp",
+   "sleep": "unstated",
+   "price": "38 歐元起（2026 年旺季）",
+   "toilet": true,
+   "note": "全年開；只睡車裡先打電話問",
+   "title": "promobil: Campingplatz Ivendorf",
+   "url": "https://www.promobil.de/stellplatz/campingplatz-ivendorf-5a54b7a6e5e4351422e5e45e.html",
+   "hearsay": true
+  },
+  {
    "name": "瑪麗瑙休息站 Marienau",
    "lat": 50.13247,
    "lon": 7.59141,
@@ -6563,6 +6856,45 @@
    "url": "https://presidencia.gob.do/noticias/presidente-abinader-inaugura-parqueo-plaza-zona-colonial-infraestructura-moderna-que"
   },
   {
+   "name": "Campo del Sur地下停車場",
+   "lat": 36.52897,
+   "lon": -6.29788,
+   "region": "ES",
+   "stop": "cadiz",
+   "kind": "lot",
+   "sleep": "unstated",
+   "price": "全天 17.6 歐元（2027 年）",
+   "note": "離大教堂幾步路，全天開放，限高 1.95 公尺",
+   "title": "EMASA Cádiz: Campo del Sur car park (in Spanish)",
+   "url": "https://emasacadiz.es/parkings/parkings-publicos/aparcamiento-campo-del-sur/"
+  },
+  {
+   "name": "Muelle Pesquero市營停車場",
+   "lat": 36.5302,
+   "lon": -6.2879,
+   "region": "ES",
+   "stop": "cadiz",
+   "kind": "lot",
+   "sleep": "unstated",
+   "price": "全天 10 歐元（2027 年）",
+   "note": "露天，全天開放，不限高，火車站和港口旁",
+   "title": "EMASA Cádiz: Muelle Pesquero car park (in Spanish)",
+   "url": "https://emasacadiz.es/parkings/parkings-publicos/muelle-pesquero/"
+  },
+  {
+   "name": "Saba蓬特韋德拉廣場停車場",
+   "lat": 43.36755,
+   "lon": -8.40781,
+   "region": "ES",
+   "stop": "acoruna",
+   "kind": "lot",
+   "sleep": "unstated",
+   "price": "每小時 2.35 歐元（2027 年）",
+   "note": "地下，全天開放，限高 1.9 公尺，離場前付款",
+   "title": "Saba: Plaza de Pontevedra car park, A Coruña",
+   "url": "https://saba.es/en/parking-a-coruna/parking-saba-plaza-pontevedra"
+  },
+  {
    "name": "塞維亞洛斯雷梅迪奧斯停車場 Los Remedios (Telpark)",
    "lat": 37.37981,
    "lon": -6.00057,
@@ -6603,6 +6935,19 @@
    "url": "https://www.comunitatvalenciana.com/en/valencia/valencia/accommodation/campsites/devesa-gardens-2"
   },
   {
+   "name": "港口西側停車場 Puerto Alicante Poniente",
+   "lat": 38.33787,
+   "lon": -0.48871,
+   "region": "ES",
+   "stop": "alicante",
+   "kind": "lot",
+   "sleep": "unstated",
+   "price": "24 小時 7.95 歐元（2027 年 1 月）",
+   "note": "整天開放，516 格，限高 2.05 公尺；走得到棕櫚大道",
+   "title": "Interparking: Puerto Alicante - Poniente",
+   "url": "https://www.interparking.es/en/parkings/alicante/puertoalicante-poniente"
+  },
+  {
    "name": "瓦倫西亞港停車場 Puerto de Valencia (Telpark)",
    "lat": 39.46029,
    "lon": -0.333,
@@ -6616,6 +6961,18 @@
    "note": "在港區，24 小時開放，有廁所，限高 220 公分。",
    "title": "Park at Puerto de Valencia parking Telpark - Valencia Car Park",
    "url": "https://www.telpark.com/en/cities/valencia/puerto-de-valencia-car-park/"
+  },
+  {
+   "name": "花園露營地 Camping El Jardín",
+   "lat": 38.3921,
+   "lon": -0.41583,
+   "region": "ES",
+   "stop": "alicante",
+   "kind": "camp",
+   "sleep": "unstated",
+   "note": "全年開放，營位價包含帳篷或露營車加一輛車",
+   "title": "Camping El Jardín: Parcelas",
+   "url": "https://campingeljardin.com/parcelas/"
   },
   {
    "name": "薩拉戈薩羅馬雷達停車場 Romareda (Telpark)",
@@ -7033,6 +7390,19 @@
    "note": "A85 往維耶宗。業者說露營車可停一晚，沒寫一般車。",
    "title": "Camping-cars : votre pause sur autoroute | VINCI Autoroutes",
    "url": "https://www.vinci-autoroutes.com/fr/conseils/securite/camping-cars-reussir-votre-pause-sur-autoroute/"
+  },
+  {
+   "name": "達西停車場 Parking Darcy-Liberté",
+   "lat": 47.32338,
+   "lon": 5.03434,
+   "region": "FR",
+   "stop": "dijon",
+   "kind": "lot",
+   "sleep": "unstated",
+   "price": "24 小時 11 歐元（2027 年）",
+   "note": "地下停車場，整天有人，限高 1.90 公尺",
+   "title": "DiviaMobilités: Parking Darcy-Liberté",
+   "url": "https://information.divia.fr/sinformer/voiture/parkings-en-ouvrage/darcy"
   },
   {
    "name": "雲雀營地 Les Alouettes et l'Image",
@@ -7469,6 +7839,19 @@
    "url": "https://moto-way.com/services/wetherby/"
   },
   {
+   "name": "巴統機場停車場 Batumi Airport",
+   "lat": 41.60722,
+   "lon": 41.61134,
+   "region": "GE",
+   "stop": "batumi",
+   "kind": "lot",
+   "sleep": "unstated",
+   "price": "12 到 24 小時 20 拉里（2026 年）",
+   "note": "160 個車位，有管理；離市中心約 5 公里",
+   "title": "Batumi Airport: parking",
+   "url": "https://batumiairport.com/en-EN/park/page/parking-subscriptions"
+  },
+  {
    "name": "提比里斯機場舊航廈停車場P4 Tbilisi Airport P4",
    "lat": 41.6692,
    "lon": 44.9547,
@@ -7507,6 +7890,19 @@
    "title": "Camping Nea Makri | ANWB Camping",
    "url": "https://www.anwbcamping.nl/campings/camping-nea-makri",
    "hearsay": true
+  },
+  {
+   "name": "港務局停車場 Port of Heraklion",
+   "lat": 35.34109,
+   "lon": 25.13871,
+   "region": "GR",
+   "stop": "heraklion",
+   "kind": "lot",
+   "sleep": "unstated",
+   "price": "一整天最多 10 歐元（2026 年底）",
+   "note": "渡輪碼頭旁，離老城近；沒寫能不能睡車上",
+   "title": "Heraklion Port Authority: parking areas and prices",
+   "url": "https://portheraklion.gr/index.php/en/organization/parking-zone"
   },
   {
    "name": "天星停車場 中環",
@@ -7977,6 +8373,21 @@
    "note": "在城東火車站旁，24 小時開放，99 個車位，可搭火車進城。",
    "title": "Genova Nervi | FS Park",
    "url": "https://www.fspark.it/it/parcheggi/nord-ovest-italia/genova-nervi.html"
+  },
+  {
+   "name": "營地 Camping Flumendosa",
+   "lat": 38.96715,
+   "lon": 8.97812,
+   "region": "IT",
+   "stop": "cagliari",
+   "kind": "camp",
+   "sleep": "unstated",
+   "price": "40 歐元起（2026 年）",
+   "toilet": true,
+   "note": "3 月開門；只睡車裡先打電話問",
+   "title": "Campercontact: Camping Flumendosa",
+   "url": "https://www.campercontact.com/en/italy/sardinia/pula/50687/camping-flumendosa",
+   "hearsay": true
   },
   {
    "name": "科斯坦扎別墅停車場 Villa Costanza",
@@ -9227,6 +9638,31 @@
    "url": "https://tengrinews.kz/my-country/novyie-tsenyi-parkovku-aeroportu-astanyi-nachnut-deystvovat-603093/"
   },
   {
+   "name": "營地 Camping Mittagsspitze",
+   "lat": 47.08639,
+   "lon": 9.52705,
+   "region": "LI",
+   "stop": "vaduz",
+   "kind": "camp",
+   "sleep": "unstated",
+   "note": "收帳篷；冬天休到 2027 年 3 月 1 日，只睡車裡先問",
+   "title": "Camping Mittagsspitze",
+   "url": "https://www.campingtriesen.li/"
+  },
+  {
+   "name": "體育場停車場 Rheinpark Stadion",
+   "lat": 47.13725,
+   "lon": 9.51093,
+   "region": "LI",
+   "stop": "vaduz",
+   "kind": "lot",
+   "sleep": "unstated",
+   "price": "每小時 0.50 瑞士法郎（2027 年）",
+   "note": "先付費，第一小時免費；官網只寫車可以停",
+   "title": "Gemeinde Vaduz: Parken und Ladestationen",
+   "url": "https://www.vaduz.li/wohnen-umwelt/umwelt-mobilitaet/parken-ladestationen"
+  },
+  {
    "name": "俄羅斯廣場地下停車場 Parking Place de Russie",
    "lat": 34.01936,
    "lon": -6.84976,
@@ -9266,6 +9702,31 @@
    "note": "超過 24 小時每小時加 1 迪拉姆；票掉了罰 40 迪拉姆起",
    "title": "Le Matin: le parking de la Ligue arabe entre en service",
    "url": "https://lematin.ma/regions/casablanca-le-parking-de-la-ligue-arabe-ouvert-les-tarifs-font-polemique/275181"
+  },
+  {
+   "name": "芒通營地 Camping Le Parc Saint-Michel",
+   "lat": 43.77914,
+   "lon": 7.49779,
+   "region": "MC",
+   "stop": "monaco",
+   "kind": "camp",
+   "sleep": "unstated",
+   "note": "收帳篷和廂型車；只睡車裡要先問，旺季至少 3 晚",
+   "title": "Camping Le Parc Saint-Michel",
+   "url": "https://www.campingscotedazur.com/"
+  },
+  {
+   "name": "薩利納入口停車場 Parking des Salines",
+   "lat": 43.73158,
+   "lon": 7.4129,
+   "region": "MC",
+   "stop": "monaco",
+   "kind": "lot",
+   "sleep": "unstated",
+   "price": "24 小時 25 歐元（2027 年）",
+   "note": "可先上網訂；附 10 趟市區公車，走到港口約 15 分鐘",
+   "title": "Journal de Monaco: Arrêté Ministériel n° 2026-679",
+   "url": "https://journaldemonaco.gouv.mc/Journaux/2026/Journal-8829/Arrete-Ministeriel-n-2026-679-du-3-decembre-2026-fixant-les-tarifs-des-parkings-publics-pour-l-annee-2027-ainsi-que-les-tarifs-autocars-pour-l-annee-2028"
   },
   {
    "name": "市營立體停車場 26 July",
@@ -10139,6 +10600,18 @@
    "url": "https://www.telpark.com/en/cities/porto/estacion-ferroviaria-de-campanha-car-park/"
   },
   {
+   "name": "營地 Coimbra Camping & Bungalows",
+   "lat": 40.18889,
+   "lon": -8.39944,
+   "region": "PT",
+   "stop": "coimbra",
+   "kind": "camp",
+   "sleep": "unstated",
+   "note": "收帳篷和露營車，全年開；只睡車裡先問",
+   "title": "Coimbra Camping & Bungalows: prices 2026 (in Portuguese)",
+   "url": "https://coimbracamping.com/precario/"
+  },
+  {
    "name": "里斯本東方車站停車場 Gare do Oriente",
    "lat": 38.76667,
    "lon": -9.09966,
@@ -10314,6 +10787,31 @@
    "note": "老城裡，全天可進出，限高 1.9 公尺。",
    "title": "Garáž Centrum | Best in Parking",
    "url": "https://www.bestinparking.com/en/sk/garage/garaz-centrum"
+  },
+  {
+   "name": "多層停車場 P9",
+   "lat": 43.93439,
+   "lon": 12.44524,
+   "region": "SM",
+   "stop": "sanmarino",
+   "kind": "lot",
+   "sleep": "unstated",
+   "price": "一天 8 歐元（2026 年）",
+   "note": "有屋頂和電梯，整天收費；只寫車可以停",
+   "title": "San Marino Site: Parking",
+   "url": "https://www.sanmarinosite.com/en/how-to-reach/parking/"
+  },
+  {
+   "name": "營地 Centro Vacanze San Marino",
+   "lat": 43.95954,
+   "lon": 12.46125,
+   "region": "SM",
+   "stop": "sanmarino",
+   "kind": "camp",
+   "sleep": "unstated",
+   "note": "全年開；有帳篷和小屋，只睡車裡先問",
+   "title": "Centro Vacanze San Marino",
+   "url": "https://www.centrovacanzesanmarino.com/"
   },
   {
    "name": "達喀爾機場停車場 SenPark AIBD",
@@ -12078,6 +12576,33 @@
    "note": "在 Ferncroft Road，免費接駁車整天有。",
    "title": "Richmond International Airport: Airport Parking",
    "url": "https://flyrichmond.com/airport-parking/"
+  },
+  {
+   "name": "伯靈頓機場停車場 BTV Airport",
+   "lat": 44.46917,
+   "lon": -73.15551,
+   "region": "US-VT",
+   "stop": "burlington",
+   "kind": "lot",
+   "sleep": "unstated",
+   "price": "滿 4 小時後每天 14 美元",
+   "note": "24 小時開放；高過 7 英尺的車停露天的 A 區",
+   "title": "Leahy BTV airport: parking",
+   "url": "https://www.btv.aero/parking"
+  },
+  {
+   "name": "市中心 Downtown Garage 停車場",
+   "lat": 44.47861,
+   "lon": -73.21736,
+   "region": "US-VT",
+   "stop": "burlington",
+   "kind": "lot",
+   "sleep": "unstated",
+   "hours": 336,
+   "price": "每 24 小時 12 美元",
+   "note": "車可連停兩週；手機或機器付費",
+   "title": "City of Burlington: parking rates",
+   "url": "https://www.burlingtonvt.gov/865/Parking-Rates"
   },
   {
    "name": "伊斯特蓋特轉乘停車場 Eastgate Park & Ride",

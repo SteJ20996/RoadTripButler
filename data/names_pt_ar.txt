@@ -1656,20 +1656,25 @@ tour|ca_yt|Círculo Dourado do Yukon: Kluane, Haines e Skagway|الدائرة ا
 tour|na_year|América do Norte em 365 dias|أمريكا الشمالية في 365 يومًا
 tour|it_lakes|Lagos italianos e Dolomitas|البحيرات الإيطالية والدولوميت
 tour|it_northwest|Noroeste da Itália: Turim, Cinque Terre e Lago de Como|شمال غرب إيطاليا: تورينو وتشينكوي تيري وبحيرة كومو
-tour|eu_riviera|Riviera: Nice, Gênova e Cinque Terre|ساحل الريفييرا: نيس وجنوة وتشينكوي تيري
+tour|eu_riviera|Riviera: Nice, Mônaco, Gênova e Cinque Terre|ساحل الريفييرا: نيس وموناكو وجنوة وتشينكوي تيري
+tour|eu_pyrenees|Toulouse, Carcassonne, Andorra e Barcelona|تولوز وكاركاسون وأندورا وبرشلونة
 tour|eu_istria|Veneza, Trieste, Piran e Rovinj|البندقية وتريستي وبيران وروفيني
+tour|it_sanmarino|Bolonha, San Marino, Val d’Orcia e Florença|بولونيا وسان مارينو ووادي أورتشا وفلورنسا
 tour|it_tuscany|Toscana e Cinque Terre|توسكانا وتشينكوي تيري
 tour|it_south|Sul da Itália: de Nápoles à Puglia|جنوب إيطاليا: من نابولي إلى بوليا
 tour|it_sicily|Sicília: Palermo, monte Etna e Catânia|صقلية: باليرمو وجبل إتنا وكاتانيا
 tour|fr_normandy|Normandia e castelos do Loire|نورماندي وقلاع اللوار
 tour|fr_alsace|Champagne e vinhos da Alsácia|شامبانيا وكروم الألزاس
+tour|fr_burgundy|Paris, Champagne, Dijon e Lyon|باريس وشامبانيا وديجون وليون
 tour|eu_upperrhine|Alto Reno: Basileia, Colmar, Estrasburgo e a Floresta Negra|الراين الأعلى: بازل وكولمار وستراسبورغ والغابة السوداء
+tour|eu_fourlands|Quatro países dos Alpes: Zurique, Vaduz, Innsbruck e Neuschwanstein|أربع دول في جبال الألب: زيورخ وفادوتس وإنسبروك ونويشفانشتاين
 tour|fr_provence|Provença e Riviera|بروفانس والريفييرا
 tour|fr_southwest|Bordeaux e o sudoeste|بوردو والجنوب الغربي
 tour|fr_sea2sea|Do Mediterrâneo ao Atlântico: Montpellier, Toulouse, Bordeaux e Nantes|من المتوسط إلى الأطلسي: مونبلييه وتولوز وبوردو ونانت
 tour|es_andalusia|Andaluzia e as aldeias brancas|الأندلس والقرى البيضاء
 tour|es_north|Costa verde do norte da Espanha|الساحل الأخضر في شمال إسبانيا
 tour|es_ebro|Madri, Saragoça e Barcelona|مدريد وسرقسطة وبرشلونة
+tour|es_levante|Costa mediterrânea da Espanha: Barcelona, Valência, Alicante e Málaga|ساحل إسبانيا على المتوسط: برشلونة وفالنسيا وأليكانتي ومالقة
 tour|gb_highlands|Terras Altas da Escócia e Skye|مرتفعات اسكتلندا وجزيرة سكاي
 tour|gb_southwest|Stonehenge, Cotswolds, Bath e Cornualha|ستونهنج وكوتسوولدز وباث وكورنوال
 tour|gb_west|Cambridge, Oxford, Cotswolds, Bath e Bristol|كامبريدج وأكسفورد وكوتسوولدز وباث وبريستول
@@ -1681,7 +1686,7 @@ tour|gb_wales|País de Gales de norte a sul: Liverpool, Snowdonia e Cardiff|عب
 tour|de_romantic|Rota Romântica e Baviera|الطريق الرومانسي وبافاريا
 tour|de_rhine|Reno, Mosela e Floresta Negra|الراين وموزيل والغابة السوداء
 tour|de_saxony|Berlim, Leipzig e Dresden|برلين ولايبزيغ ودريسدن
-tour|de_north|Hamburgo, Bremen, Hanôver, Leipzig e Berlim|هامبورغ وبريمن وهانوفر ولايبزيغ وبرلين
+tour|de_north|Norte da Alemanha: Hamburgo, Bremen, Leipzig, Berlim e Lübeck|شمال ألمانيا: هامبورغ وبريمن ولايبزيغ وبرلين ولوبيك
 tour|ch_grand|Volta pela Suíça|جولة في سويسرا
 tour|at_alps|Áustria: de Viena aos Alpes|النمسا: من فيينا إلى جبال الألب
 tour|at_styria|Viena, Graz, Liubliana e o lago Bled|فيينا وغراتس وليوبليانا وبحيرة بليد
@@ -1697,6 +1702,7 @@ tour|pl_loop|Volta pela Polônia|جولة في بولندا
 tour|ro_transylvania|Volta pela Transilvânia|جولة في ترانسيلفانيا
 tour|bg_loop|Volta pela Bulgária|جولة في بلغاريا
 tour|eu_vardar|Sófia, Escópia, Ohrid e Tirana|صوفيا وسكوبيه وأوهريد وتيرانا
+tour|eu_caucasus|Batumi, Tbilisi e Erevan|باتومي وتبليسي ويريفان
 tour|cz_loop|Praga e Boêmia|براغ وبوهيميا
 tour|cz_moravia|Praga, Kutná Hora, Brno e Viena|براغ وكوتنا هورا وبرنو وفيينا
 tour|be_flanders|Cidades históricas de Flandres|مدن فلاندرز التاريخية
@@ -1718,7 +1724,8 @@ tour|la_north|Laos: de Vienciana a Luang Prabang|لاوس: من فيينتيان
 tour|in_rajasthan|Triângulo Dourado e Rajastão|المثلث الذهبي وراجستان
 tour|in_gujarat|Udaipur, Ahmedabad e Mumbai|أودايبور وأحمد آباد ومومباي
 tour|in_west|Mumbai, Pune e Goa|مومباي وبونه وغوا
-tour|in_south|Sul da Índia: Chennai, Hampi e Hyderabad|جنوب الهند: تشيناي وهامبي وحيدر أباد
+tour|in_ghats|Bangalore, Mysore, Munnar e Kochi|بنغالور وميسور ومونار وكوتشي
+tour|in_south|Sul da Índia: Chennai, Mysore, Hampi e Hyderabad|جنوب الهند: تشيناي وميسور وهامبي وحيدر أباد
 tour|in_ganges|Grand Trunk Road: Délhi, Agra, Varanasi e Calcutá|طريق غراند ترانك: دلهي وأغرا وفاراناسي وكولكاتا
 tour|za_garden|Garden Route da África do Sul|طريق الحدائق في جنوب أفريقيا
 tour|za_kruger|Kruger e Drakensberg|كروغر ودراكنزبرغ
@@ -1868,3 +1875,19 @@ stop|asuncion|Assunção|أسونسيون
 stop|salvador||سالفادور (البرازيل)
 stop|portlandme|Portland (Maine)|بورتلاند (مين)
 stop|littlerock||ليتل روك
+stop|monaco|Mônaco|موناكو
+stop|sanmarino||سان مارينو
+stop|andorra|Andorra-a-Velha|أندورا لا فيلا
+stop|vaduz||فادوز
+stop|cagliari||كالياري
+stop|coimbra||قلمرية
+stop|alicante||أليكانتي
+stop|batumi||باتومي
+stop|acoruna|Corunha|لا كورونيا
+stop|cadiz|Cádis|قادس
+stop|dijon||ديجون
+stop|luebeck||لوبيك
+stop|heraklion|Heraclião|هيراكليون
+stop|burlington|Burlington (Vermont)|برلنغتون (فيرمونت)
+stop|agadir||أكادير
+stop|mysore||ميسور

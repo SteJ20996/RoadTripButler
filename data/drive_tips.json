@@ -980,6 +980,42 @@
    "quote": "You can drive in Senegal with a UK driving licence for up to 6 months. A 1968 international driving permit may be helpful in offering a translation for traffic officials.",
    "note": "Germany (page of 2027-01-01): international permit required, valid only with the national license. Spanish consulate in Dakar: national licenses are not recognized, an international permit is valid for 1 year. TCS: international permit obligatory. Taiwan: the MOFA/THB table for Asia and Africa (2024-03) has no row for Senegal.",
    "checked": "2027-01-01"
+  },
+  "AD": {
+   "text": "符合日內瓦或維也納公約格式的本國駕照有效。1949 年與 1968 年版國際駕照都承認，但要和本國駕照一起帶。台灣、中國大陸、香港、日本查無個別官方說法，請先問租車公司。",
+   "url": "https://www.consellgeneral.ad/ca/activitat-parlamentaria/lleis-aprovades/llei-12-2021-del-13-de-maig-del-codi-de-la-circulacio/at_download/PDF",
+   "title": "Consell General: Llei 12/2021, Codi de la circulació, art. 89",
+   "page_date": "2021-06-02",
+   "quote": "b) Els internacionals expedits de conformitat amb l'annex núm. 10 de la Convenció de Ginebra, del 19 de setembre de 1949, acompanyats del permís de conduir nacional del titular",
+   "note": "Permits after annex 7 of the Vienna convention of 1968 are in the same article. Taiwan's Foreign Ministry table for Europe has no row for Andorra. The way in is through France or Spain, so their rules apply on the road there. GOV.UK: a UK photocard licence is valid, a paper one may need a permit.",
+   "checked": "2027-01-01"
+  },
+  "LI": {
+   "text": "持有效本國駕照即可，但車種須用拉丁字母清楚標示，否則加帶國際駕照。1926、1949、1968 年版都承認，須和本國駕照一起帶，滿 18 歲。台灣查無個別說法，中文駕照請帶國際駕照。",
+   "url": "https://www.gesetze.li/konso/pdf/1978020000",
+   "title": "gesetze.li: Verkehrszulassungsverordnung (VZV), art. 39 and 40",
+   "page_date": "2027-01-01",
+   "quote": "einen gültigen internationalen Führerausweis nach einem der folgenden Abkommen besitzen und einen solchen zusammen mit dem entsprechenden nationalen Führerausweis vorweisen können",
+   "note": "People who have lived in Liechtenstein for 12 months need a local licence unless theirs is from the EEA. GOV.UK: a UK licence is enough, no IDP. Taiwan's Foreign Ministry table for Europe has no row for Liechtenstein, its row for Switzerland accepts the Taiwan permit with the licence for 12 months. Mainland China and Hong Kong are not named on any page that was read. The 1949 permit issued in Japan fits the list in the law.",
+   "checked": "2027-01-01"
+  },
+  "MC": {
+   "text": "依摩納哥法規，道路交通公約締約國及歐盟等國的有效駕照可直接使用，未提國際駕照。英國政府則要英國人加帶 1968 年版。台灣、中國大陸、香港、日本查無官方說法，請先問租車公司。",
+   "url": "https://legimonaco.mc/code/code-route",
+   "title": "Légimonaco: Code de la route, art. 116-1",
+   "page_date": "2026-07-04",
+   "quote": "Tout permis de conduire régulièrement délivré par : 1°) un État ayant ratifié la Convention internationale sur la circulation routière […] est reconnu comme valable en Principauté, à la condition qu'il soit en cours de validité",
+   "note": "GOV.UK (December 1, 2026): \"You'll need to have both the 1968 version of the international driving permit (IDP) and your UK driving licence with you in the car.\" Taiwan's Foreign Ministry table for Europe has no row for Monaco, but its rows for France and Italy accept the Taiwan permit together with the licence for 1 year, and every road to Monaco runs through France. Carrying both is the safe choice.",
+   "checked": "2027-01-01"
+  },
+  "SM": {
+   "text": "英國政府要求同時帶本國駕照和 1968 年版國際駕照。台灣、中國大陸、香港、日本查無聖馬利諾官方說法，請先問租車公司。進出都要經過義大利，也得符合義大利的規定。",
+   "url": "https://www.gov.uk/foreign-travel-advice/san-marino/safety-and-security",
+   "title": "GOV.UK: San Marino, safety and security",
+   "page_date": "2026-12-01",
+   "quote": "both the 1968 version of the IDP and your UK driving licence",
+   "note": "RAC lists only the UK licence, and TCS says the Swiss licence is recognised. Taiwan's Foreign Ministry table for Europe has no row for San Marino. Its row for Italy accepts the Taiwan international permit together with the national licence for 1 year.",
+   "checked": "2027-01-01"
   }
  },
  "countries": {
@@ -10291,6 +10327,369 @@
      "url": "https://travel.gc.ca/destinations/senegal",
      "title": "加拿大政府：塞內加爾旅遊建議",
      "page_date": "2026-10-15"
+    }
+   ]
+  },
+  "AD": {
+   "rent": [
+    {
+     "text": "在安道爾租車一般要滿 21 歲、有些公司要 25 歲，駕照至少 1 年。未滿 25 歲可能每天加收 10 歐元。",
+     "url": "https://all-andorra.com/rent-a-car/",
+     "title": "All Andorra: car rental in Andorra"
+    },
+    {
+     "text": "西班牙 OK Mobility 的車可開進安道爾和法國，但要加買國際附加險，車子和乘客出境後才有保障。",
+     "url": "https://okmobility.com/en/help/rent-a-car/requirements-and-limitations",
+     "title": "OK Mobility: requirements and limitations"
+    },
+    {
+     "text": "在巴塞隆納或土魯斯取車時，先問清楚有沒有冬季胎或雪鏈。一般的夏季胎在安道爾會被罰 180 歐元。",
+     "url": "https://www.alto.ad/transport/2026/01/spanish-cars-lead-fines-for-no-winter-gear",
+     "title": "alto.ad: fines for missing winter gear",
+     "page_date": "2026-01"
+    }
+   ],
+   "laws": [
+    {
+     "text": "罰單當場或 10 個工作天內繳清可減 50%，拖過期限就要付全額。",
+     "url": "https://www.consellgeneral.ad/ca/activitat-parlamentaria/lleis-aprovades/llei-12-2021-del-13-de-maig-del-codi-de-la-circulacio/at_download/PDF",
+     "title": "Consell General: Codi de la circulació, art. 124"
+    },
+    {
+     "text": "陡坡窄路會車時上坡車先走。在城外下車要穿反光背心。",
+     "url": "https://www.consellgeneral.ad/ca/activitat-parlamentaria/lleis-aprovades/llei-12-2021-del-13-de-maig-del-codi-de-la-circulacio/at_download/PDF",
+     "title": "Consell General: Codi de la circulació"
+    }
+   ],
+   "snow": [
+    {
+     "text": "下雪看路況顏色：黃色最高 60，橘色 50，紅色 30 且所有車都要上雪鏈，黑色則封路。",
+     "url": "https://visitandorra.com/content/dam/visitandorra/ca/assets/documents/el-temps/Mobilitat%20a%20l%27hivern%202025_cas.pdf",
+     "title": "Visit Andorra: winter driving leaflet"
+    }
+   ],
+   "fuel": [
+    {
+     "text": "汽油和柴油每公升便宜 15 分的措施延長到 2027 年 1 月 31 日，業者須把減稅全數反映在油價上。",
+     "url": "https://elperiodic.ad/societat/la-rebaixa-de-15-centims-per-litre-en-el-preu-de-la-gasolina-i-el-gasoil-es-mantindra-durant-tot-el-mes-de-gener/",
+     "title": "El Periòdic d'Andorra: fuel discount in January"
+    },
+    {
+     "text": "開回西班牙時，油箱加滿沒問題，另外最多再帶一桶 10 公升。",
+     "url": "https://sede.agenciatributaria.gob.es/static_files/Sede/Tema/Viajeros_Desplazados/Viajeros/TravAnd_ing.pdf",
+     "title": "Spanish Tax Agency: travelers from Andorra"
+    }
+   ],
+   "rv": [
+    {
+     "text": "露營車過夜限營地和指定停車區，例如 El Tarter 有 40 格，用 QR 碼預約。在外面過夜罰 600 歐元，當場繳 300 歐元。",
+     "url": "https://www.motorpasion.com/furgonetas-y-caravanas/600-euros-multa-dormir-fuera-zonas-habilitadas-asi-se-complica-ir-a-esquiar-a-andorra-autocaravana",
+     "title": "Motorpasión: fines for sleeping outside marked areas"
+    }
+   ],
+   "border": [
+    {
+     "text": "出境免稅額每人香菸 300 支、22 度以上烈酒 1.5 公升，滿 17 歲才有。其他商品以 900 歐元為限。",
+     "url": "https://sede.agenciatributaria.gob.es/static_files/Sede/Tema/Viajeros_Desplazados/Viajeros/TravAnd_ing.pdf",
+     "title": "Spanish Tax Agency: travelers from Andorra"
+    },
+    {
+     "text": "安道爾不在申根區，只能從法國或西班牙開進去。需要申根簽證的人要辦多次入境，才能再回去。",
+     "url": "https://www.gov.uk/foreign-travel-advice/andorra/entry-requirements",
+     "title": "GOV.UK: Andorra, entry requirements",
+     "page_date": "2026-12-01"
+    },
+    {
+     "text": "西班牙邊境 La Farga de Moles 週五 17:00 後、週六 9:00 至 13:30 進城易塞，週日 15:00 後出城易塞。",
+     "url": "https://andorrainsiders.com/en/vehicle-entry-andorra-2026/",
+     "title": "Andorra Insiders: traffic and borders",
+     "page_date": "2026-06"
+    }
+   ],
+   "mountain": [
+    {
+     "text": "冬天法國側的 RN22 封閉，車輛改走 RN320，目前有一段單線輪流通行。出發前先查路況。",
+     "url": "https://www.pas-de-la-case.fr/carte-circulation.html",
+     "title": "Pas de la Case: live traffic map",
+     "page_date": "2027-01-01"
+    }
+   ],
+   "busy": [
+    {
+     "text": "法國 RN20 公路預計 2027 年夏末到聖誕節間會全封數週整修，從土魯斯過來前先查路況。",
+     "url": "https://www.alto.ad/transport/2026/10/rn20-road-reinforcement-andorra-landslide",
+     "title": "alto.ad: RN20 works in 2027",
+     "page_date": "2026-10"
+    }
+   ]
+  },
+  "LI": {
+   "rent": [
+    {
+     "text": "Sixt 在特里森有自助取車點，24 小時開放，最低 19 歲，部分車型年齡要求更高。",
+     "url": "https://www.sixt.co.uk/car-hire/switzerland/triesen/triesen-liechtenstein/",
+     "title": "Sixt: car rental in Triesen"
+    },
+    {
+     "text": "在瑞士向 Enterprise 租的車可直接開進列支敦斯登，不另外收費，但罰單由駕駛自付。",
+     "url": "https://www.enterprise.ch/en/support/crossborder-liechtenstein-travel-requirements-",
+     "title": "Enterprise Switzerland: driving to Liechtenstein"
+    }
+   ],
+   "laws": [
+    {
+     "text": "市區超速 6 至 10 公里罰 80 瑞士法郎，14 至 16 公里罰 180 瑞士法郎。停車不熄火空轉也罰 80 瑞士法郎。",
+     "url": "https://www.gesetze.li/konso/pdf/1996154000",
+     "title": "gesetze.li: Ordnungsbussenverordnung",
+     "page_date": "2027-01-01"
+    },
+    {
+     "text": "未滿 14 歲且身高不到 150 公分的孩子要坐安全座椅，沒坐罰 50 瑞士法郎。",
+     "url": "https://www.landespolizei.li/praevention/verkehrssicherheit",
+     "title": "Landespolizei: road safety"
+    }
+   ],
+   "park": [
+    {
+     "text": "沙恩的公共停車場頭一小時免費，之後每小時 1.50 瑞士法郎。瓦杜茲的公共停車位大多要付費。",
+     "url": "https://www.schaan.li/application/files/5717/0124/1887/r_Parkieren_auf_oeffentlichem_Grund.pdf",
+     "title": "Gemeinde Schaan: parking rules"
+    }
+   ],
+   "snow": [
+    {
+     "text": "釘胎只准 11 月 1 日至 4 月 30 日使用，車尾要貼 80 標誌，最高時速 80 公里。",
+     "url": "https://www.gesetze.li/konso/pdf/1996143000",
+     "title": "gesetze.li: VTS, art. 62",
+     "page_date": "2026-11-01"
+    },
+    {
+     "text": "下雪時要有適合的冬季胎。看到藍底圓形的雪鏈標誌，就必須上雪鏈才能往前開。",
+     "url": "https://www.adac.de/reise-freizeit/reiseplanung/reiseziele/liechtenstein/fahrzeug/",
+     "title": "ADAC: driving in Liechtenstein"
+    }
+   ],
+   "mountain": [
+    {
+     "text": "焚風強時警方會先封山路，2027 年 1 月 1 日至 2 日就封了瓦杜茲到特里森貝格的路。上山前看警方網站。",
+     "url": "https://www.landespolizei.li/aktuelles/medienmitteilungen/meldung/vp/1709/vorsorgliche-strassensperrung-vaduz-triesenberg",
+     "title": "Landespolizei: precautionary road closure",
+     "page_date": "2026-12-31"
+    }
+   ],
+   "rv": [
+    {
+     "text": "3.5 公噸以上的露營車走瑞士道路不買年票，改在 Via 應用程式繳重車費，最少 25 瑞士法郎，可買 1 至 30 天。",
+     "url": "https://www.bazg.admin.ch/dam/de/sd-web/OeCLGLxjWhTI/15_94_merkblatt_zur-schweizerischen-pauschalen-schwerverkehrsabgabe.pdf",
+     "title": "Swiss customs office: flat-rate heavy vehicle charge"
+    },
+    {
+     "text": "瓦杜茲足球場旁的停車場有 30 個露營車位，可停 24 小時，標價 5 瑞士法郎，有水、廁所和排污。",
+     "url": "https://www.campercontact.com/de/liechtenstein/oberland/vaduz/12638/parking-rheinparkstadion",
+     "title": "Campercontact: Parking Rheinparkstadion"
+    }
+   ],
+   "border": [
+    {
+     "text": "從奧地利進來走費爾德基希到沙恩瓦爾德的 L191 公路，離瓦杜茲約 15 公里。護照或身分證要隨身帶。",
+     "url": "https://www.oeamtc.at/laenderinfo/liechtenstein/",
+     "title": "ÖAMTC: Liechtenstein"
+    },
+    {
+     "text": "海關和入境由瑞士負責，規定和瑞士相同。從奧地利帶東西進來，要照瑞士的免稅限額。",
+     "url": "https://www.gov.uk/foreign-travel-advice/liechtenstein/entry-requirements",
+     "title": "GOV.UK: Liechtenstein, entry requirements",
+     "page_date": "2026-12-18"
+    }
+   ],
+   "ev": [
+    {
+     "text": "沙恩有特斯拉超級充電站，10 個充電位、最高 125 千瓦。瓦杜茲有最高 360 千瓦的快充站。",
+     "url": "https://www.tcs.ch/de/camping-reisen/reiseinformationen/laenderinfos/liechtenstein.php",
+     "title": "TCS: Liechtenstein"
+    }
+   ]
+  },
+  "MC": {
+   "rent": [
+    {
+     "text": "Sixt 摩納哥店最低 18 歲、駕照須滿 2 年，年輕駕駛要加價，只收信用卡或簽帳金融卡，不收現金和預付卡。",
+     "url": "https://www.sixt.com/car-rental/monaco",
+     "title": "Sixt: car rental in Monaco"
+    },
+    {
+     "text": "在尼斯機場取車裝行李時要有人顧車，英國政府提醒停車場常有人趁這時偷東西。",
+     "url": "https://www.gov.uk/foreign-travel-advice/monaco/safety-and-security",
+     "title": "GOV.UK: Monaco, safety and security",
+     "page_date": "2026-12-01"
+    }
+   ],
+   "laws": [
+    {
+     "text": "多數違規可當場繳最高罰款的一半結案並拿收據。拒繳或不能當場結案時，警方可扣車，直到繳足最高額保證金。",
+     "url": "https://legimonaco.mc/code/code-route",
+     "title": "Légimonaco: Code de la route, art. 207",
+     "page_date": "2026-07-04"
+    },
+    {
+     "text": "未滿 10 歲的孩子不能坐前座。冬天也不准用釘胎。",
+     "url": "https://legimonaco.mc/code/code-route",
+     "title": "Légimonaco: Code de la route, art. 3 bis and 53",
+     "page_date": "2026-07-04"
+    }
+   ],
+   "park": [
+    {
+     "text": "2027 年公共停車場頭一小時免費，停 2 小時 7.50 歐元、4 小時 15.70 歐元，24 小時最多 25 歐元。",
+     "url": "https://legimonaco.mc/tnc/arrete-ministeriel/2026/12-03-2026-679",
+     "title": "Légimonaco: ministerial order 2026-679",
+     "page_date": "2026-12-03"
+    },
+    {
+     "text": "晚上 20:00 到早上 07:00 停車場每 15 分鐘只要 0.20 歐元，賭場停車場除外。",
+     "url": "https://legimonaco.mc/tnc/arrete-ministeriel/2026/12-03-2026-679",
+     "title": "Légimonaco: ministerial order 2026-679",
+     "page_date": "2026-12-03"
+    },
+    {
+     "text": "想逛老城可停 Pêcheurs 停車場，共 504 個車位。路邊停車每小時 2.60 歐元，最多停 2 小時。",
+     "url": "https://auto-jardim.com/parking/monaco/",
+     "title": "auto-jardim: parking in Monaco",
+     "page_date": "2026-12-27"
+    }
+   ],
+   "rv": [
+    {
+     "text": "露營車不能停路邊，請停豐維耶區的 Parking des Écoles，限 15 輛、車長 7 公尺內，或停老城山下的 Pêcheurs 停車場。",
+     "url": "https://openvan.camp/fr/news/law/visit-monaco-camper-van-heres-need-know-nicematin",
+     "title": "OpenVan, after Nice-Matin: motorhome rules in Monaco",
+     "page_date": "2026-10-22"
+    },
+    {
+     "text": "2027 年露營車停公共停車場前 30 分鐘免費，停滿 1 小時 11 歐元，之後每 15 分鐘 1.60 歐元，比小客車貴很多。",
+     "url": "https://legimonaco.mc/tnc/arrete-ministeriel/2026/12-03-2026-679",
+     "title": "Légimonaco: ministerial order 2026-679",
+     "page_date": "2026-12-03"
+    },
+    {
+     "text": "公共停車場禁止拖車進入，拖露營拖車的人請把拖車留在法國的營地。",
+     "url": "https://cdn.parkings.mc/forms/REGLEMENT_INTERIEUR.pdf",
+     "title": "Monaco Parkings: car park rules"
+    }
+   ],
+   "border": [
+    {
+     "text": "法國和摩納哥之間沒有邊境檢查，入境與海關由法國負責，適用申根規定，護照仍要隨身帶。",
+     "url": "https://www.oeamtc.at/laenderinfo/monaco/",
+     "title": "ÖAMTC: Monaco"
+    },
+    {
+     "text": "Sixt 摩納哥的車可以開到其他歐洲國家，但能去哪些國家要看車型，訂車前先問。",
+     "url": "https://www.sixt.com/car-rental/monaco",
+     "title": "Sixt: car rental in Monaco"
+    }
+   ],
+   "ev": [
+    {
+     "text": "多數公共停車場有電動車充電樁，充電免費，但停車費照算。",
+     "url": "https://auto-jardim.com/parking/monaco/",
+     "title": "auto-jardim: parking in Monaco",
+     "page_date": "2026-12-27"
+    }
+   ],
+   "busy": [
+    {
+     "text": "2027 年 1 月 21 至 24 日蒙地卡羅拉力賽、5 月 1 至 2 日電動方程式、6 月 3 至 6 日 F1 大獎賽，市區會封路，最好避開。",
+     "url": "https://acm.mc/en/",
+     "title": "Automobile Club de Monaco: events"
+    }
+   ]
+  },
+  "SM": {
+   "rent": [
+    {
+     "text": "多數人在里米尼取車。Sixt 里米尼店最低 18 歲，部分車型年齡要求更高。",
+     "url": "https://www.sixt.it/autonoleggio/italia/rimini/",
+     "title": "Sixt: car rental in Rimini"
+    },
+    {
+     "text": "Avis、Enterprise、Sixt 都把聖馬利諾列為可以開去的國家，但高級車款常被排除，簽約前先問。",
+     "url": "https://blog.autoslash.com/renting-a-vehicle-in-europe-those-open-borders-aren-t-so-open/",
+     "title": "AutoSlash: taking rental cars across borders in Europe",
+     "page_date": "2026-10-22"
+    }
+   ],
+   "park": [
+    {
+     "text": "老城城牆內限制車輛進入，但 P1 到 P13 停車場都在管制區外，不必申請許可。離老城近又好停的是 P6、P7、P9。",
+     "url": "https://www.castellidisanmarino.com/en/parking-in-san-marino/",
+     "title": "Castelli di San Marino: parking guide",
+     "page_date": "2026-04"
+    },
+    {
+     "text": "小客車停 1 小時 1.50 歐元、2 小時 3 歐元、3 至 5 小時 4.50 歐元，整天 8 歐元。10 月到 3 月晚上 20:00 後免費。",
+     "url": "https://www.castellidisanmarino.com/en/parking-in-san-marino/",
+     "title": "Castelli di San Marino: parking guide",
+     "page_date": "2026-04"
+    },
+    {
+     "text": "雨刷夾著粉紅單是沒繳停車費，通常補 8 歐元，到 P9 停車場 9 樓繳。黃單是警察開的罰單，照背面說明繳。",
+     "url": "https://www.castellidisanmarino.com/en/parking-in-san-marino/",
+     "title": "Castelli di San Marino: parking guide",
+     "page_date": "2026-04"
+    }
+   ],
+   "snow": [
+    {
+     "text": "離開聖馬利諾後，義大利里米尼省的省道冬季胎規定到 4 月 15 日，比聖馬利諾的 3 月 31 日晚。",
+     "url": "https://insider.sm/gomme-invernali-dal-15-novembre-sul-titano-e-nel-riminese/",
+     "title": "Insider.sm: winter tires from November 15"
+    }
+   ],
+   "fuel": [
+    {
+     "text": "用 SMaC 卡加油，自 2027 年 1 月 1 日起每公升回饋 15 分，原本是 20 分。沒有卡就付牌價。",
+     "url": "https://insider.sm/san-marino-tagliato-lo-sconto-smac-sui-carburanti-rete-un-regalo-di-natale-in-ritardo/",
+     "title": "Insider.sm: lower SMaC fuel discount",
+     "page_date": "2026-12"
+    }
+   ],
+   "rv": [
+    {
+     "text": "露營車可停 P10，2 小時 5 歐元，10 月到 3 月一天 13 歐元，4 月到 9 月一天 15 歐元，旁邊就有電梯上老城。",
+     "url": "https://www.castellidisanmarino.com/en/parking-in-san-marino/",
+     "title": "Castelli di San Marino: parking guide",
+     "page_date": "2026-04"
+    },
+    {
+     "text": "P13（Baldasserona）是免費的露營車停車場，有加水、排污和廁所，走約 300 公尺可搭纜車。",
+     "url": "https://www.castellidisanmarino.com/en/parking-in-san-marino/",
+     "title": "Castelli di San Marino: parking guide",
+     "page_date": "2026-04"
+    }
+   ],
+   "border": [
+    {
+     "text": "和義大利之間沒有邊境檢查，但護照上要有申根入境章。停留超過 30 天須向憲兵隊登記。",
+     "url": "https://www.gov.uk/foreign-travel-advice/san-marino/entry-requirements",
+     "title": "GOV.UK: San Marino, entry requirements",
+     "page_date": "2026-12-01"
+    }
+   ],
+   "ev": [
+    {
+     "text": "全國有 22 座充電站，用 ZapGrid 應用程式啟動和付款，P8、P9、P10 停車場都有。",
+     "url": "https://www.castellidisanmarino.com/en/electric-vehicle-charging-san-marino/",
+     "title": "Castelli di San Marino: EV charging",
+     "page_date": "2026-05-14"
+    }
+   ],
+   "busy": [
+    {
+     "text": "2027 年 9 月 3 日是國慶日。人多時車輛會被引導到較遠的 P12，接駁車每人 2 歐元。",
+     "url": "https://www.castellidisanmarino.com/en/parking-in-san-marino/",
+     "title": "Castelli di San Marino: parking guide",
+     "page_date": "2026-04"
     }
    ]
   }

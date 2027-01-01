@@ -416,14 +416,13 @@
   },
   "LI": {
    "cur": "CHF",
-   "petrol": 1.76,
-   "diesel": 2.12,
-   "asOf": "2026-12-17",
-   "raw": "Copied from Switzerland: Bleifrei 95 1.76, Diesel 2.12 CHF per litre",
-   "title": "TCS (Touring Club Schweiz), Swiss average used for Liechtenstein",
-   "url": "https://www.tcs.ch/de/camping-reisen/reiseinformationen/wissenswertes/fahrkosten-gebuehren/benzinpreise-schweiz.php",
-   "weak": true,
-   "unsure": "No December 2026 figure for Liechtenstein was found, so this is the Swiss average. Liechtenstein uses the franc and shares the Swiss customs and fuel tax area."
+   "petrol": 1.78,
+   "diesel": 2.08,
+   "asOf": "2026-12-28",
+   "raw": "Gasoline 95: CHF 1.78 per liter, diesel: CHF 2.08 per liter, 28-Dec-2026",
+   "title": "GlobalPetrolPrices: Liechtenstein gasoline and diesel prices",
+   "url": "https://www.globalpetrolprices.com/Liechtenstein/gasoline_prices/",
+   "unsure": "Only a comparison portal has a current price for Liechtenstein. ADAC shows the same source with CHF 1.92 and 2.18 from an earlier week."
   },
   "LT": {
    "cur": "EUR",
@@ -1144,6 +1143,36 @@
    "title": "Senego: prix du carburant au Sénégal",
    "url": "https://senego.com/services/prix-carburant",
    "unsure": "Transport to remote regions can cause shortages. No change was announced for January 2027 on the pages read."
+  },
+  "AD": {
+   "cur": "EUR",
+   "petrol": 1.31,
+   "diesel": 1.46,
+   "asOf": "2026-12-28",
+   "raw": "Gasoline 95: EUR 1.31 per liter, diesel: EUR 1.46 per liter, 28-Dec-2026, source given as Govern d'Andorra",
+   "title": "GlobalPetrolPrices: Andorra gasoline and diesel prices",
+   "url": "https://www.globalpetrolprices.com/Andorra/gasoline_prices/",
+   "unsure": "Read on a comparison portal that names the government as its source. The statistics office gave an average of EUR 1.437 for 95 in November 2026 (El Periodic), before the last fall in prices."
+  },
+  "MC": {
+   "cur": "EUR",
+   "petrol": 1.942,
+   "diesel": 2.009,
+   "asOf": "2026-12-28",
+   "raw": "Gasoline 95: EUR 1.942 per liter, diesel: EUR 2.009 per liter, 28-Dec-2026",
+   "title": "GlobalPetrolPrices: Monaco gasoline and diesel prices",
+   "url": "https://www.globalpetrolprices.com/Monaco/gasoline_prices/",
+   "unsure": "Only a comparison portal has a national price. OpenVan showed about EUR 2.02 for 95 and EUR 2.09 for diesel, and stations just across the line in France may be cheaper."
+  },
+  "SM": {
+   "cur": "EUR",
+   "petrol": 1.507,
+   "diesel": 1.858,
+   "asOf": "2026-12-28",
+   "raw": "Gasoline 95: EUR 1.507 per liter, diesel: EUR 1.858 per liter, 28-Dec-2026",
+   "title": "GlobalPetrolPrices: San Marino gasoline and diesel prices",
+   "url": "https://www.globalpetrolprices.com/San-Marino/gasoline_prices/",
+   "unsure": "Only a comparison portal has a December price. Euronews found EUR 1.74 for gasoline and EUR 1.99 for diesel at pumps in October 2026. It is not stated whether the SMaC card discount is included."
   }
  },
  "tolls": {

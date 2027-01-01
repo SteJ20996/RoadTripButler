@@ -15385,7 +15385,8 @@
      "ja": "モナコ市",
      "fr": "Monaco-Ville",
      "es": "Ciudad de Mónaco"
-    }
+    },
+    "gone": "2027-01-01 起移到摩納哥 Monaco站的景點裡"
    },
    {
     "name": "摩納哥海洋博物館 Musée océanographique",
@@ -15406,7 +15407,8 @@
      "ja": "モナコ海洋博物館",
      "fr": "musée océanographique de Monaco",
      "es": "Museo Oceanográfico de Mónaco"
-    }
+    },
+    "gone": "2027-01-01 起移到摩納哥 Monaco站的景點裡"
    },
    {
     "name": "摩納哥異國植物園 Jardin Exotique",
@@ -15430,7 +15432,8 @@
      "ja": "熱帯公園",
      "fr": "jardin exotique de Monaco",
      "es": "Jardín Exótico de Mónaco"
-    }
+    },
+    "gone": "2027-01-01 起移到摩納哥 Monaco站的景點裡"
    },
    {
     "name": "蒙地卡羅賭場 Casino de Monte-Carlo",
@@ -15450,7 +15453,8 @@
      "ja": "モンテ・カルロ国営賭博カジノ",
      "fr": "casino de Monte-Carlo",
      "es": "Casino de Montecarlo"
-    }
+    },
+    "gone": "2027-01-01 起移到摩納哥 Monaco站的景點裡"
    },
    {
     "name": "摩納哥親王汽車收藏館 Collection de Voitures de S.A.S. le Prince de Monaco",
@@ -15462,7 +15466,107 @@
     "i18n": {
      "fr": "musée de l'automobile de Monaco",
      "es": "Museo del Automóvil de Mónaco"
-    }
+    },
+    "gone": "2027-01-01 起移到摩納哥 Monaco站的景點裡"
+   },
+   {
+    "name": "尼斯城堡山 Colline du Château",
+    "lat": 43.69689,
+    "lon": 7.27956,
+    "kind": "view",
+    "why": "城堡在 1706 年被拆光，留下 19.3 公頃的公園：92 公尺高的平台一邊看天使灣和老城紅屋頂，一邊看利姆皮亞港，中間還有一座人造瀑布",
+    "url": "https://www.nice.fr/parcs-et-jardins/parc-de-la-colline-du-chateau/",
+    "book": "none",
+    "note": "免費；每天 8:30 到 18:00，四月到十月到 20:00",
+    "sources": [
+     {
+      "title": "Ville de Nice: Parc de la colline du Château",
+      "url": "https://www.nice.fr/parcs-et-jardins/parc-de-la-colline-du-chateau/"
+     },
+     {
+      "title": "Routard: Colline du Château",
+      "url": "https://www.routard.com/fr/guide/france/cote-d-azur/nice/colline-du-chateau"
+     },
+     {
+      "title": "Côte d'Azur France: Parc de la Colline du Château",
+      "url": "https://cotedazurfrance.fr/offres/parc-de-la-colline-du-chateau-nice-fr-3001521/"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "羅斯柴爾德別墅 Villa Ephrussi de Rothschild",
+    "lat": 43.69667,
+    "lon": 7.32847,
+    "kind": "landmark",
+    "why": "1907 年到 1912 年蓋的粉紅色別墅，站在費拉角上，屋裡擺滿塞夫爾瓷器和戈布蘭掛毯；外面九座不同主題的花園，兩側都看得到海",
+    "url": "https://www.villa-ephrussi.com/en",
+    "book": "advised",
+    "note": "18 歐元含語音導覽（2026 年）；每天 10:00 起",
+    "sources": [
+     {
+      "title": "Villa Ephrussi: Rates",
+      "url": "https://www.villa-ephrussi.com/en/prepare-your-visit/rates"
+     },
+     {
+      "title": "Wikipedia: Villa Ephrussi de Rothschild",
+      "url": "https://en.wikipedia.org/wiki/Villa_Ephrussi_de_Rothschild"
+     },
+     {
+      "title": "Côte d'Azur France: Villa et Jardins Ephrussi de Rothschild",
+      "url": "https://cotedazurfrance.fr/offres/villa-et-jardins-ephrussi-de-rothschild-saint-jean-cap-ferrat-fr-6107405/"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "埃茲村與異國花園 Èze",
+    "lat": 43.72791,
+    "lon": 7.36152,
+    "kind": "view",
+    "why": "懸崖上的石頭小村，巷子一路繞到 429 公尺高的山頂；中世紀城堡的廢墟裡種滿仙人掌，立著女神雕像，腳下就是地中海",
+    "book": "none",
+    "note": "花園約 10 歐元（2026 年），夏天 9:00 到 19:30",
+    "sources": [
+     {
+      "title": "Côte d'Azur France: Jardin Exotique d'Eze",
+      "url": "https://cotedazurfrance.fr/offres/jardin-exotique-deze-eze-fr-3001019/"
+     },
+     {
+      "title": "ProvenceWeb: The Exotic Garden of Èze",
+      "url": "https://www.provenceweb.fr/e/localite/exotic-garden-eze.htm"
+     },
+     {
+      "title": "Wikipedia: Èze",
+      "url": "https://en.wikipedia.org/wiki/%C3%88ze"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "瑪格基金會與聖保羅德旺斯 Fondation Maeght",
+    "lat": 43.70059,
+    "lon": 7.11509,
+    "kind": "museum",
+    "why": "1964 年開的現代美術館，院子裡站著賈科梅蒂的瘦長人像，還有米羅的迷宮；走路約 10 分鐘就到城牆圍住的聖保羅德旺斯石板老街",
+    "url": "https://www.fondation-maeght.com/visit/",
+    "book": "none",
+    "note": "18 歐元；每天 10:00 到 18:00，七八月到 19:00；停車免費",
+    "sources": [
+     {
+      "title": "Fondation Maeght: Visit",
+      "url": "https://www.fondation-maeght.com/visit/"
+     },
+     {
+      "title": "Wikipedia: Fondation Maeght",
+      "url": "https://en.wikipedia.org/wiki/Fondation_Maeght"
+     },
+     {
+      "title": "Saint-Paul de Vence: Histoire & Patrimoine",
+      "url": "https://www.saint-pauldevence.com/decouvrir/histoire-patrimoine/"
+     }
+    ],
+    "checked": "2027-01-01"
    }
   ],
   "rome": [
@@ -40870,7 +40974,8 @@
       "title": "Wikidata：Tower of Hercules",
       "url": "https://www.wikidata.org/wiki/Q245151"
      }
-    ]
+    ],
+    "gone": "2027-01-01 起移到拉科魯尼亞 A Coruña站的景點裡"
    }
   ],
   "algarve": [
@@ -128113,6 +128218,4044 @@
      {
       "title": "Little Rock CVB: Pinnacle Mountain State Park, free",
       "url": "https://www.littlerock.com/directory/pinnacle-mountain-state-park-free/"
+     }
+    ],
+    "checked": "2027-01-01"
+   }
+  ],
+  "monaco": [
+   {
+    "name": "摩納哥老城 Monaco-Ville",
+    "lat": 43.73102,
+    "lon": 7.4235,
+    "kind": "area",
+    "why": "建在岩岬上的中世紀老城，幾乎全是行人巷道，可走到親王宮前廣場俯瞰港口與蒙地卡羅。",
+    "note": "親王宮內部目前不開放，預定 2027 年春季重開",
+    "sources": [
+     {
+      "title": "Prince's Palace of Monaco",
+      "url": "https://www.palais.mc/en"
+     }
+    ],
+    "i18n": {
+     "ko": "모나코빌",
+     "ja": "モナコ市",
+     "fr": "Monaco-Ville",
+     "es": "Ciudad de Mónaco"
+    }
+   },
+   {
+    "name": "摩納哥海洋博物館 Musée océanographique",
+    "lat": 43.73081,
+    "lon": 7.42538,
+    "kind": "family",
+    "why": "高踞岩岬邊的水族館兼博物館，除了活體水族，也收藏大量海洋生物標本與骨架，適合帶孩子來。",
+    "url": "https://musee.oceano.org/en/",
+    "note": "12 月 25 日休館；地中海水族區整修到約 2028 年，其他照開",
+    "sources": [
+     {
+      "title": "Home - Musée Océanographique de Monaco",
+      "url": "https://musee.oceano.org/en/"
+     }
+    ],
+    "i18n": {
+     "ko": "모나코 해양박물관",
+     "ja": "モナコ海洋博物館",
+     "fr": "musée océanographique de Monaco",
+     "es": "Museo Oceanográfico de Mónaco"
+    }
+   },
+   {
+    "name": "摩納哥異國植物園 Jardin Exotique",
+    "lat": 43.73151,
+    "lon": 7.41378,
+    "kind": "view",
+    "why": "沿山壁種著數千株來自世界各地的珍奇植物，順著步道邊走邊看風景，園內還有一座岩洞可參觀。",
+    "url": "https://www.jardin-exotique.mc/",
+    "note": "整修六年後於 2026/3/30 重開；洞穴含在全票內",
+    "sources": [
+     {
+      "title": "Le Jardin Exotique de Monaco rouvre ses portes",
+      "url": "https://www.monaco-tribune.com/2026/03/le-jardin-exotique-de-monaco-rouvre-ses-portes-apres-six-ans-de-travaux/"
+     },
+     {
+      "title": "Jardin exotique - site officiel",
+      "url": "https://www.jardin-exotique.mc/"
+     }
+    ],
+    "i18n": {
+     "ja": "熱帯公園",
+     "fr": "jardin exotique de Monaco",
+     "es": "Jardín Exótico de Mónaco"
+    }
+   },
+   {
+    "name": "蒙地卡羅賭場 Casino de Monte-Carlo",
+    "lat": 43.73917,
+    "lon": 7.42796,
+    "kind": "landmark",
+    "why": "美好年代風格的賭場，與歌劇院同在一棟建築裡；上午可以純參觀華麗廳室，下午起才開放賭桌。",
+    "url": "https://www.montecarlosbm.com/en/casino-monaco/casino-monte-carlo",
+    "note": "參觀時段每日 10–13 時，賭廳 14 時起",
+    "sources": [
+     {
+      "title": "Casino de Monte-Carlo in Monaco",
+      "url": "https://www.montecarlosbm.com/en/casino-monaco/casino-monte-carlo"
+     }
+    ],
+    "i18n": {
+     "ja": "モンテ・カルロ国営賭博カジノ",
+     "fr": "casino de Monte-Carlo",
+     "es": "Casino de Montecarlo"
+    }
+   },
+   {
+    "name": "摩納哥親王汽車收藏館 Collection de Voitures de S.A.S. le Prince de Monaco",
+    "lat": 43.73089,
+    "lon": 7.41715,
+    "kind": "museum",
+    "why": "約百輛車一次看完，從馬車、老爺車到一級方程式賽車都有，適合喜歡車的人與孩子。",
+    "url": "https://www.collectionautomobiles.mc/en",
+    "i18n": {
+     "fr": "musée de l'automobile de Monaco",
+     "es": "Museo del Automóvil de Mónaco"
+    }
+   },
+   {
+    "name": "親王宮 Palais princier",
+    "lat": 43.73142,
+    "lon": 7.42028,
+    "kind": "landmark",
+    "why": "從 1215 年的熱那亞堡壘改成的王宮，看得到王座廳、鏡廳和重見天日的文藝復興壁畫；門口每天 11:55 換哨",
+    "url": "https://www.visitepalaisdemonaco.mc/",
+    "book": "advised",
+    "note": "2027 年 3 月 26 日到 10 月 8 日每天開，冬天關閉",
+    "sources": [
+     {
+      "title": "Visit Monaco: Prince's Palace",
+      "url": "https://www.visitmonaco.com/en/explore/monaco-s-12-must-see-attractions/prince-s-palace"
+     },
+     {
+      "title": "Visite Palais de Monaco",
+      "url": "https://www.visitepalaisdemonaco.mc/"
+     },
+     {
+      "title": "Wikipedia: Prince's Palace of Monaco",
+      "url": "https://en.wikipedia.org/wiki/Prince%27s_Palace_of_Monaco"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "摩納哥主教座堂 Cathédrale de Monaco",
+    "lat": 43.73021,
+    "lon": 7.42266,
+    "kind": "landmark",
+    "why": "1875 年到 1903 年蓋的教堂，主祭壇和主教座用白色卡拉拉大理石做成，翼廊旁有一幅 1500 年左右的祭壇畫；格里馬爾迪家族多葬在這裡",
+    "book": "none",
+    "sources": [
+     {
+      "title": "Wikipedia: Cathedral of Our Lady Immaculate",
+      "url": "https://en.wikipedia.org/wiki/Cathedral_of_Our_Lady_Immaculate"
+     },
+     {
+      "title": "Santorini Dave: Where to stay in Monaco",
+      "url": "https://santorinidave.com/best-places-monaco"
+     },
+     {
+      "title": "Visit Monaco: Monaco-Ville",
+      "url": "https://www.visitmonaco.com/en/explore/the-neighbourhoods-of-monaco/monaco-ville"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "拉爾沃托海灘與填海新區 Larvotto et Mareterra",
+    "lat": 43.74667,
+    "lon": 7.43333,
+    "kind": "beach",
+    "why": "公共海灘全年開放，步道由 Renzo Piano 重新設計；往賭場方向接 600 公尺的海邊散步道，水池邊立著考爾德的雕塑",
+    "url": "https://www.visitmonaco.com/en/explore/the-neighbourhoods-of-monaco/larvotto",
+    "book": "none",
+    "sources": [
+     {
+      "title": "Visit Monaco: Larvotto",
+      "url": "https://www.visitmonaco.com/en/explore/the-neighbourhoods-of-monaco/larvotto"
+     },
+     {
+      "title": "Visit Monaco: Mareterra",
+      "url": "https://www.visitmonaco.com/en/explore/the-neighbourhoods-of-monaco/mareterra"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "日本庭園 Jardin Japonais",
+    "lat": 43.74233,
+    "lon": 7.43098,
+    "kind": "nature",
+    "why": "高樓腳下 0.7 公頃的庭園，錦鯉在睡蓮間游，有瀑布、石橋和木橋、茶屋和枯山水；木料、石燈籠和屋瓦都從日本運來",
+    "url": "https://www.visitmonaco.com/en/enjoy/parks-and-gardens/japanese-garden",
+    "book": "none",
+    "note": "免費；每天 9:00 到 18:00，四月到十月到 19:00",
+    "sources": [
+     {
+      "title": "Visit Monaco: Japanese Garden",
+      "url": "https://www.visitmonaco.com/en/enjoy/parks-and-gardens/japanese-garden"
+     },
+     {
+      "title": "Wikipedia: Japanese Garden, Monaco",
+      "url": "https://en.wikipedia.org/wiki/Japanese_Garden,_Monaco"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "奧古斯都勝利紀念碑 Trophée d'Auguste",
+    "lat": 43.74478,
+    "lon": 7.4018,
+    "kind": "view",
+    "why": "羅馬元老院在西元前 7 到 6 年立的石碑，記下被征服的阿爾卑斯部族名字；平台腳下就是整個摩納哥，往東看得到義大利",
+    "url": "https://www.trophee-auguste.fr/",
+    "book": "none",
+    "note": "8 歐元；週一休，九月到四月中午休息",
+    "sources": [
+     {
+      "title": "Trophée d'Auguste à La Turbie",
+      "url": "https://www.trophee-auguste.fr/"
+     },
+     {
+      "title": "Côte d'Azur France: Trophée d'Auguste",
+      "url": "https://cotedazurfrance.fr/offres/trophee-dauguste-la-turbie-fr-3001357/"
+     },
+     {
+      "title": "Wikipedia: Tropaeum Alpium",
+      "url": "https://en.wikipedia.org/wiki/Tropaeum_Alpium"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "芒通老城 Menton",
+    "lat": 43.77691,
+    "lon": 7.50712,
+    "kind": "area",
+    "why": "海邊層層疊起的老城，中央是 1619 年動工的巴洛克大教堂和鐘樓；再往上爬到 63 公尺高的老墓園，一邊看義大利、一邊看馬丁岬",
+    "url": "https://www.menton-riviera-merveilles.fr/menton-et-le-littoral/menton-ville-dart-et-dhistoire/",
+    "book": "none",
+    "note": "教堂週一到週四 15:00 到 17:00（2026 年）；老城走路逛",
+    "sources": [
+     {
+      "title": "Côte d'Azur France: Basilique Saint-Michel Archange",
+      "url": "https://cotedazurfrance.fr/offres/basilique-saint-michel-archange-menton-fr-3001982/"
+     },
+     {
+      "title": "Côte d'Azur France: Cimetière du Vieux-Château",
+      "url": "https://cotedazurfrance.fr/offres/cimetiere-du-vieux-chateau-menton-fr-3822416/"
+     },
+     {
+      "title": "Wikipedia: Menton",
+      "url": "https://en.wikipedia.org/wiki/Menton"
+     }
+    ],
+    "checked": "2027-01-01"
+   }
+  ],
+  "sanmarino": [
+   {
+    "name": "三座塔樓 Guaita, Cesta e Montale",
+    "lat": 43.93547,
+    "lon": 12.44935,
+    "kind": "landmark",
+    "why": "沿著懸崖邊的步道走過三座塔樓：第一座當過監獄，第二座在 755 公尺的山頂，收著約 700 件古兵器，第三座只看外觀",
+    "url": "https://www.museidistato.sm/",
+    "book": "none",
+    "note": "前兩座用博物館聯票；夏天開到 19:45（2026 年）",
+    "sources": [
+     {
+      "title": "Solivaga: The Three Towers trail",
+      "url": "https://solivaga.it/en/san-marino/san-marino/sentiero-delle-tre-torri/"
+     },
+     {
+      "title": "San Marino Site: Museums",
+      "url": "https://www.sanmarinosite.com/en/things-to-see/discover-museums/"
+     },
+     {
+      "title": "Wikipedia: Three Towers of San Marino",
+      "url": "https://en.wikipedia.org/wiki/Three_Towers_of_San_Marino"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "公共宮與自由廣場 Palazzo Pubblico",
+    "lat": 43.9369,
+    "lon": 12.4466,
+    "kind": "landmark",
+    "why": "1894 年完工的議會大樓有城垛和鐘樓，面對看得到山谷的廣場；夏天門口有綠外套、紅長褲的衛兵交接",
+    "url": "https://www.museidistato.sm/",
+    "book": "none",
+    "note": "2026 年整修過，參觀前先問售票處；衛兵日期看官網",
+    "sources": [
+     {
+      "title": "Wikipedia: Palazzo Pubblico, San Marino",
+      "url": "https://www.sanmarinosite.com/en/things-to-see/monuments/public-palace/"
+     },
+     {
+      "title": "Solivaga: Changing of the guard at the Public Palace",
+      "url": "https://solivaga.it/en/san-marino/san-marino/cambio-della-guardia/"
+     },
+     {
+      "title": "San Marino Site: Public Palace",
+      "url": "https://www.sanmarinosite.com/en/things-to-see/monuments/public-palace/"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "聖馬利諾國立博物館 Museo di Stato",
+    "lat": 43.93596,
+    "lon": 12.44663,
+    "kind": "museum",
+    "why": "四層樓的老宅裡有本地出土的文物、哥德人的多馬尼亞諾寶藏、圭爾奇諾的油畫，還有聖馬利諾自己的錢幣",
+    "url": "https://www.museidistato.sm/",
+    "book": "none",
+    "note": "聯票 11 歐元；每天開，元旦和聖誕節休",
+    "sources": [
+     {
+      "title": "San Marino Site: Museums",
+      "url": "https://www.sanmarinosite.com/en/things-to-see/discover-museums/"
+     },
+     {
+      "title": "Musei di Stato: Museo di Stato",
+      "url": "https://www.museidistato.sm/museoStato.html"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "聖馬利諾聖殿 Basilica di San Marino",
+    "lat": 43.93694,
+    "lon": 12.44667,
+    "kind": "landmark",
+    "why": "1836 年動工的新古典教堂，門廊立著八根科林斯柱，裡面供奉建國者聖馬利諾的遺骨，半圓後殿繞著一圈柱廊",
+    "book": "none",
+    "sources": [
+     {
+      "title": "Wikipedia: Basilica di San Marino",
+      "url": "https://en.wikipedia.org/wiki/Basilica_di_San_Marino"
+     },
+     {
+      "title": "San Marino Site: Basilica",
+      "url": "https://www.sanmarinosite.com/en/things-to-see/monuments/basilica-of-saint/"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "弩手採石場 Cava dei Balestrieri",
+    "lat": 43.93755,
+    "lon": 12.44575,
+    "kind": "landmark",
+    "why": "19 世紀為公共宮採石留下的凹地，岩壁下是弩手隊的射箭場；9 月 3 日國慶和夏天的活動在這裡比弩",
+    "book": "none",
+    "sources": [
+     {
+      "title": "Castelli di San Marino: Crossbowmen's Quarry",
+      "url": "https://www.castellidisanmarino.com/en/crossbowmens-quarry/"
+     },
+     {
+      "title": "San Marino Site: Crossbowmen",
+      "url": "https://www.sanmarinosite.com/en/history/crossbowmen/"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "聖馬利諾纜車 Funivia di San Marino",
+    "lat": 43.94043,
+    "lon": 12.44543,
+    "kind": "view",
+    "why": "從 Borgo Maggiore 不到 2 分鐘升高 200 公尺，車廂裡看得到懸崖和往海邊展開的平原；每 15 分鐘一班",
+    "book": "none",
+    "note": "來回 7 歐元（2026 年）；冬末停駛檢修",
+    "sources": [
+     {
+      "title": "Solivaga: Borgo Maggiore cable car",
+      "url": "https://solivaga.it/en/san-marino/san-marino/funivia-borgo-maggiore/"
+     },
+     {
+      "title": "San Marino Site: Cableway",
+      "url": "https://www.sanmarinosite.com/en/how-to-reach/ropeway/"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "聖萊奧要塞 Forte di San Leo",
+    "lat": 43.8967,
+    "lon": 12.3442,
+    "kind": "landmark",
+    "why": "像擱淺的船一樣架在巨岩上的要塞，只有一條鑿進岩石的路上去；看得到關過冒險家卡廖斯特羅到死的小牢房",
+    "url": "https://www.san-leo.it/",
+    "book": "none",
+    "note": "11 歐元；冬天週二休",
+    "sources": [
+     {
+      "title": "Solivaga: Fortress of San Leo",
+      "url": "https://solivaga.it/en/emilia-romagna/san-leo/forte-di-san-leo/"
+     },
+     {
+      "title": "San Leo: Info, orari e tariffe",
+      "url": "https://www.san-leo.it/info-orari-tariffe/"
+     },
+     {
+      "title": "Italia.it: San Leo",
+      "url": "https://www.italia.it/en/emilia-romagna/san-leo"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "提比略橋與聖朱利亞諾村 Ponte di Tiberio",
+    "lat": 44.06364,
+    "lon": 12.56382,
+    "kind": "landmark",
+    "why": "里米尼用白色伊斯特里亞石砌的五拱羅馬橋，長約 62 公尺，旁邊的舊漁村牆上畫著費里尼電影的角色",
+    "book": "none",
+    "sources": [
+     {
+      "title": "Wikipedia: Ponte di Tiberio (Rimini)",
+      "url": "https://en.wikipedia.org/wiki/Ponte_di_Tiberio_(Rimini)"
+     },
+     {
+      "title": "Passaporte no Bolso: Rimini",
+      "url": "https://passaportenobolso.com/en/rimini-italy/"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "馬拉泰斯塔教堂 Tempio Malatestiano",
+    "lat": 44.05976,
+    "lon": 12.57022,
+    "kind": "landmark",
+    "why": "阿爾伯蒂用一排羅馬式拱門的白石外殼包住老教堂，裡面掛著喬托畫的十字架，還有皮耶羅 1451 年的濕壁畫",
+    "book": "none",
+    "note": "免費；中午休息到 15:30",
+    "sources": [
+     {
+      "title": "Italia.it: Malatesta Temple",
+      "url": "https://www.italia.it/en/emilia-romagna/rimini/malatesta-temple"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "烏爾比諾公爵宮 Palazzo Ducale di Urbino",
+    "lat": 43.72333,
+    "lon": 12.63778,
+    "kind": "museum",
+    "why": "山城裡的文藝復興宮殿，公爵的小書房四面牆全是細木鑲嵌，畫出書櫃、鸚鵡和盔甲；樓上是馬爾凱國家美術館",
+    "url": "https://gndm.it/",
+    "book": "none",
+    "note": "12 歐元；週二到週日 8:30 到 19:15，週一多半休",
+    "sources": [
+     {
+      "title": "Wikipedia: Ducal Palace, Urbino",
+      "url": "https://en.wikipedia.org/wiki/Ducal_Palace,_Urbino"
+     },
+     {
+      "title": "Galleria Nazionale delle Marche",
+      "url": "https://gndm.it/"
+     },
+     {
+      "title": "Italia.it: Urbino",
+      "url": "https://www.italia.it/en/marche/urbino"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "格拉達拉城堡 Rocca di Gradara",
+    "lat": 43.9394,
+    "lon": 12.7703,
+    "kind": "landmark",
+    "why": "傳說是但丁筆下保羅與法蘭西絲卡相戀的地方，看那間擺著書架的房間，再走約 700 公尺的城牆步道",
+    "url": "https://www.gradara.org/",
+    "book": "none",
+    "note": "10 歐元；週一只開到 13:15",
+    "sources": [
+     {
+      "title": "Solivaga: Gradara Castle and the walls",
+      "url": "https://solivaga.it/en/marche/gradara/castello-di-gradara/"
+     },
+     {
+      "title": "Gradara Innova",
+      "url": "https://www.gradara.org/"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "義大利小人國 Italia in Miniatura",
+    "lat": 44.09029,
+    "lon": 12.51366,
+    "kind": "family",
+    "why": "里米尼北邊的公園，縮小的米蘭大教堂和比薩斜塔排在 5,000 棵小樹之間，還能坐船穿過 1:5 的小威尼斯",
+    "url": "https://www.italiainminiatura.com/",
+    "book": "none",
+    "note": "冬天只開部分日子，先看官網日曆",
+    "sources": [
+     {
+      "title": "Emilia-Romagna Tourism: Italy in Miniature",
+      "url": "https://www.visitemiliaromagna.com/en/things-to-do/amusement-parks/italia-in-miniatura"
+     },
+     {
+      "title": "Italia in Miniatura: Orari e calendario",
+      "url": "https://www.italiainminiatura.com/info/orari-e-calendario"
+     }
+    ],
+    "checked": "2027-01-01"
+   }
+  ],
+  "andorra": [
+   {
+    "name": "老國會 Casa de la Vall",
+    "lat": 42.50667,
+    "lon": 1.52056,
+    "kind": "landmark",
+    "why": "16 世紀末的石頭大宅，帶小塔樓，1702 年到 2011 年是安道爾的國會；看得到 16 世紀壁畫和七把鑰匙才打得開的檔案櫃",
+    "url": "https://museus.ad/en/monumentos/casa-de-la-vall2",
+    "book": "advised",
+    "note": "5 歐元；十月到五月週日、週一休",
+    "sources": [
+     {
+      "title": "Museus d'Andorra: Casa de la Vall",
+      "url": "https://museus.ad/en/monumentos/casa-de-la-vall2"
+     },
+     {
+      "title": "Visit Andorra: Casa de la Vall",
+      "url": "https://visitandorra.com/en/points-of-interest/casa-de-la-vall-in-andorra-a-must-see-monument/"
+     },
+     {
+      "title": "Wikipedia: Casa de la Vall",
+      "url": "https://en.wikipedia.org/wiki/Casa_de_la_Vall"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "卡爾迪亞溫泉 Caldea",
+    "lat": 42.51169,
+    "lon": 1.53678,
+    "kind": "family",
+    "why": "山谷裡的玻璃尖塔，室內大水池和戶外池的溫泉水 34 到 37 度，泡著看四周的山；還有土耳其浴和北歐桑拿",
+    "url": "https://www.caldea.com/en",
+    "book": "must",
+    "note": "一場 3 小時，滿 5 歲可進；春天 Classic 池區停修",
+    "sources": [
+     {
+      "title": "Visit Andorra: Caldea",
+      "url": "https://visitandorra.com/en/activities/caldea/"
+     },
+     {
+      "title": "Caldea: Classic, afternoon",
+      "url": "https://www.caldea.com/en/classic/offer-entry-afternoon"
+     },
+     {
+      "title": "Caldea: Timetable",
+      "url": "https://www.caldea.com/en/timetable"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "聖科洛馬教堂與壁畫館 Santa Coloma",
+    "lat": 42.49414,
+    "lon": 1.49756,
+    "kind": "landmark",
+    "why": "很老的石頭教堂，12 世紀的圓鐘樓很少見；流落國外的壁畫 2007 年回來，掛在旁邊的壁畫館，教堂裡用投影重現原貌",
+    "url": "https://museus.ad/en/monumentos/santa-coloma",
+    "book": "none",
+    "note": "7 歐元，含壁畫館；十月到五月週日、週一休",
+    "sources": [
+     {
+      "title": "Museus d'Andorra: Santa Coloma",
+      "url": "https://museus.ad/en/monumentos/santa-coloma"
+     },
+     {
+      "title": "Museus d'Andorra: Espai Columba",
+      "url": "https://museus.ad/en/museums/espai-columba.-andorran-medieval-art"
+     },
+     {
+      "title": "Wikipedia: Santa Coloma d'Andorra",
+      "url": "https://en.wikipedia.org/wiki/Esgl%C3%A9sia_de_Santa_Coloma_d%27Andorra"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "梅里特謝爾聖殿 Santuari de Meritxell",
+    "lat": 42.55468,
+    "lon": 1.59072,
+    "kind": "landmark",
+    "why": "老教堂 1972 年燒掉，建築師 Ricardo Bofill 設計的新聖殿 1976 年落成；舊教堂也在旁邊重建，供奉安道爾的主保聖母",
+    "url": "https://museus.ad/en/monumentos/sanctuary-of-meritxell",
+    "book": "none",
+    "note": "免費；每天 9:00 到 20:00，做禮拜時可能改",
+    "sources": [
+     {
+      "title": "Museus d'Andorra: Sanctuary of Meritxell",
+      "url": "https://museus.ad/en/monumentos/sanctuary-of-meritxell"
+     },
+     {
+      "title": "Visit Andorra: Basilica Sanctuary of Meritxell",
+      "url": "https://visitandorra.com/en/points-of-interest/basilica-sanctuary-of-meritxell/"
+     },
+     {
+      "title": "Wikipedia: Our Lady of Meritxell",
+      "url": "https://en.wikipedia.org/wiki/Our_Lady_of_Meritxell"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "懸空觀景台 Mirador Roc del Quer",
+    "lat": 42.56728,
+    "lon": 1.591,
+    "kind": "view",
+    "why": "20 公尺長的走道有 12 公尺伸出懸崖，部分地面是玻璃；盡頭坐著一尊沉思的人像，腳下是卡尼略的山谷",
+    "url": "https://www.ponttibetacanillo.com/en/",
+    "book": "none",
+    "note": "6.50 歐元到 7 歐元（2027 年）；冬天 10:00 到 16:00，要自己開車去",
+    "sources": [
+     {
+      "title": "Visit Andorra: Roc del Quer viewpoint",
+      "url": "https://visitandorra.com/en/activities/roc-del-quer-viewpoint/"
+     },
+     {
+      "title": "Pont Tibetà: Rates 2027",
+      "url": "https://www.ponttibetacanillo.com/en/rates/"
+     },
+     {
+      "title": "Atlas Obscura: Mirador Roc del Quer",
+      "url": "https://atlasobscura.com/places/mirador-roc-del-quer"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "卡尼略吊橋 Pont Tibetà de Canillo",
+    "lat": 42.57657,
+    "lon": 1.6107,
+    "kind": "view",
+    "why": "603 公尺長、只有 1 公尺寬的人行吊橋，橫過 Vall del Riu 山谷，最高處離地 158 公尺；下車後還要走 900 公尺山路",
+    "url": "https://www.ponttibetacanillo.com/en/",
+    "book": "must",
+    "note": "只能搭專車去；冬天只開週末和假日，看天氣",
+    "sources": [
+     {
+      "title": "Pont Tibetà de Canillo",
+      "url": "https://www.ponttibetacanillo.com/en/"
+     },
+     {
+      "title": "Pont Tibetà: Bus schedules",
+      "url": "https://www.ponttibetacanillo.com/en/bus-schedules/"
+     },
+     {
+      "title": "Visit Andorra: Tibetan bridge at Canillo",
+      "url": "https://visitandorra.com/en/activities/tibetan-bridge-canillo/"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "奧爾迪諾老村與貴族宅 Ordino",
+    "lat": 42.55668,
+    "lon": 1.53399,
+    "kind": "museum",
+    "why": "石頭小村裡的 Casa d'Areny-Plandolit，是靠煉鐵和畜牧發家的男爵大宅，可看餐廳、音樂室、圖書室和小禮拜堂",
+    "url": "https://museus.ad/en/museums/casa-d-areny-plandolit-museum",
+    "book": "none",
+    "note": "7 歐元；十月到五月週日、週一休",
+    "sources": [
+     {
+      "title": "Museus d'Andorra: Casa d'Areny-Plandolit",
+      "url": "https://museus.ad/en/museums/casa-d-areny-plandolit-museum"
+     },
+     {
+      "title": "Visit Andorra: Casa d'Areny-Plandolit",
+      "url": "https://visitandorra.com/en/points-of-interest/casa-d-areny-plandolit-museum/"
+     },
+     {
+      "title": "Andorra Insiders: Museums in Andorra",
+      "url": "https://andorrainsiders.com/en/country-museum-20-museums/"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "森林樂園 Naturland",
+    "lat": 42.44202,
+    "lon": 1.50207,
+    "kind": "family",
+    "why": "在 La Rabassa 森林裡，雙人滑車 Tobotronc 沿 5.3 公里長的軌道衝下山，自己拉煞車；還有樹上步道、滑索，冬天能玩雪",
+    "url": "https://naturland.ad/en/",
+    "book": "advised",
+    "note": "有些日子只開部分區域，先查官網日曆",
+    "sources": [
+     {
+      "title": "Visit Andorra: Tobotronc at Naturland",
+      "url": "https://visitandorra.com/en/activities/tobotronc-at-naturland/"
+     },
+     {
+      "title": "Naturland: Activities",
+      "url": "https://web.naturland.ad/en/activities"
+     },
+     {
+      "title": "Visit Andorra: Summer at Naturland",
+      "url": "https://visitandorra.com/en/nature-sports/naturland-summer/"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "馬德留山谷 Vall del Madriu-Perafita-Claror",
+    "lat": 42.51754,
+    "lon": 1.57109,
+    "kind": "nature",
+    "why": "占全國約一成的冰川山谷，2004 年列入世界遺產；沒有車路，沿石板古道走過石牆、牧場和老牧人小屋",
+    "book": "none",
+    "note": "圖釘是 Engolasters 路邊的入口；積雪時別去",
+    "sources": [
+     {
+      "title": "Visit Andorra: Madriu-Perafita-Claror valley",
+      "url": "https://visitandorra.com/en/activities/madriu-perafita-claror-valley/"
+     },
+     {
+      "title": "Wikipedia: Madriu-Perafita-Claror Valley",
+      "url": "https://en.wikipedia.org/wiki/Madriu-Perafita-Claror_Valley"
+     }
+    ],
+    "checked": "2027-01-01"
+   }
+  ],
+  "vaduz": [
+   {
+    "name": "瓦杜茲城堡 Schloss Vaduz",
+    "lat": 47.13954,
+    "lon": 9.52435,
+    "kind": "landmark",
+    "why": "站在鎮上方 120 公尺岩台上的王室住所，1287 年的塔樓還在；沿山路往上走，從外牆邊俯瞰整個萊茵河谷",
+    "book": "none",
+    "note": "住著王室，內部不開放",
+    "sources": [
+     {
+      "title": "Gemeinde Vaduz: Vaduz Castle",
+      "url": "https://vaduz.li/en/living-environment/living-building/listed-buildings/schloss-vaduz"
+     },
+     {
+      "title": "Alpen-Guide: Schloss Vaduz",
+      "url": "https://www.alpen-guide.de/reisefuehrer/poi/schloss-vaduz"
+     },
+     {
+      "title": "Atlas Obscura: Schloss Vaduz",
+      "url": "https://atlasobscura.com/places/schloss-vaduz-castle-liechtenstein"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "列支敦斯登美術館 Kunstmuseum Liechtenstein",
+    "lat": 47.1395,
+    "lon": 9.5223,
+    "kind": "museum",
+    "why": "黑色混凝土和玄武岩磨成的方塊，表面像鏡子；裡面輪流展出現代和當代藝術，隔壁是喜利得藝術基金會的收藏",
+    "url": "https://kunstmuseum.li/",
+    "book": "none",
+    "note": "15 瑞士法郎，週三免費；週一休",
+    "sources": [
+     {
+      "title": "Kunstmuseum Liechtenstein: Plan your visit",
+      "url": "https://www.kunstmuseum.li/en/your-visit/plan-your-visit"
+     },
+     {
+      "title": "Lonely Planet: Liechtenstein",
+      "url": "https://www.lonelyplanet.com/articles/things-to-do-in-liechtenstein"
+     },
+     {
+      "title": "Hilti Art Foundation",
+      "url": "https://www.haf.li/"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "寶藏室與郵政博物館 SchatzKammer",
+    "lat": 47.13898,
+    "lon": 9.52274,
+    "kind": "museum",
+    "why": "小小的保險庫裡有王冠珍寶、法貝熱彩蛋、古兵器和月球石，還看得到國家第一張郵票；同一棟樓是免費的郵政博物館",
+    "url": "https://www.landesmuseum.li/en/visit",
+    "book": "none",
+    "note": "每天 10:00 到 17:00；寶藏室一次最多 12 人",
+    "sources": [
+     {
+      "title": "Liechtenstein NationalMuseum: Visit",
+      "url": "https://www.landesmuseum.li/en/visit"
+     },
+     {
+      "title": "Lonely Planet: Liechtenstein",
+      "url": "https://www.lonelyplanet.com/articles/things-to-do-in-liechtenstein"
+     },
+     {
+      "title": "Wikivoyage: Vaduz",
+      "url": "https://en.wikivoyage.org/wiki/Vaduz"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "列支敦斯登國立博物館 Landesmuseum",
+    "lat": 47.13867,
+    "lon": 9.52269,
+    "kind": "museum",
+    "why": "從恐龍骨頭、巨大的大齋期布幕講到現代工業，也說中世紀的女巫審判和這個小國怎麼變成假牙生產大國",
+    "url": "https://www.landesmuseum.li/en/our-museums/nationalmuseum",
+    "book": "none",
+    "note": "10 瑞士法郎；週三開到 20:00，週一休",
+    "sources": [
+     {
+      "title": "Liechtenstein NationalMuseum",
+      "url": "https://www.landesmuseum.li/en/our-museums/nationalmuseum"
+     },
+     {
+      "title": "Liechtenstein NationalMuseum: Visit",
+      "url": "https://www.landesmuseum.li/en/visit"
+     },
+     {
+      "title": "Lonely Planet: Liechtenstein",
+      "url": "https://www.lonelyplanet.com/articles/things-to-do-in-liechtenstein"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "老萊茵橋 Alte Rheinbrücke",
+    "lat": 47.13253,
+    "lon": 9.51193,
+    "kind": "landmark",
+    "why": "1901 年開通的有頂木橋，長 135 公尺，只給走路和騎車的人；走到一半腳下就跨過國界，到了瑞士的塞韋倫",
+    "book": "none",
+    "sources": [
+     {
+      "title": "Gemeinde Vaduz: Rhine bridge Vaduz-Sevelen",
+      "url": "https://www.vaduz.li/en/living-environment/living-building/listed-buildings/rheinbruecke-vaduz-sevelen"
+     },
+     {
+      "title": "Atlas Obscura: Alte Rheinbrücke",
+      "url": "https://www.atlasobscura.com/places/alte-rheinbrucke-rhine-bridge"
+     },
+     {
+      "title": "Wikivoyage: Vaduz",
+      "url": "https://en.wikivoyage.org/wiki/Vaduz"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "紅屋與葡萄園 Rotes Haus",
+    "lat": 47.14482,
+    "lon": 9.52171,
+    "kind": "view",
+    "why": "深紅色的階梯式山牆老屋立在葡萄園上方，從中心往北穿過 Mitteldorf 的老房子和玫瑰花園走上來，回頭看得到城堡",
+    "book": "none",
+    "note": "私人房屋，只看外觀",
+    "sources": [
+     {
+      "title": "Wikivoyage: Vaduz",
+      "url": "https://en.wikivoyage.org/wiki/Vaduz"
+     },
+     {
+      "title": "Lonely Planet: Liechtenstein",
+      "url": "https://www.lonelyplanet.com/articles/things-to-do-in-liechtenstein"
+     },
+     {
+      "title": "Lonely Planet: Mitteldorf",
+      "url": "https://www.lonelyplanet.com/points-of-interest/mitteldorf/1279455"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "古騰堡城堡 Burg Gutenberg",
+    "lat": 47.06564,
+    "lon": 9.50045,
+    "kind": "landmark",
+    "why": "站在巴爾采斯平地中間 70 公尺高岩丘上的中世紀城堡，走上去可以逛外院，五月到十月的週日還能進禮拜堂和玫瑰園",
+    "url": "https://www.burg-gutenberg.li/de/",
+    "book": "none",
+    "note": "外院全年免費；內部只接受預約團",
+    "sources": [
+     {
+      "title": "Gemeinde Balzers: Gutenberg Castle information",
+      "url": "https://www.balzers.li/Portal/UserFiles/files/Service/151_Gutenberg%20Castle_Information.pdf"
+     },
+     {
+      "title": "Burg Gutenberg",
+      "url": "https://www.burg-gutenberg.li/de/"
+     },
+     {
+      "title": "Tripomatic: Gutenberg Castle",
+      "url": "https://tripomatic.com/en/places/v6pA1TJLEOGu_M48"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "馬爾本 Malbun",
+    "lat": 47.102,
+    "lon": 9.608,
+    "kind": "nature",
+    "why": "公路盡頭約 1,600 公尺高的山村，冬天滑雪，夏天從村子走步道，或坐纜椅上 2,000 公尺的 Sareis 看雷蒂孔山脈",
+    "url": "https://www.bergbahnen.li/",
+    "book": "none",
+    "note": "滑雪到 2027 年 4 月 4 日；夏天纜椅約 6 月中開",
+    "sources": [
+     {
+      "title": "Lonely Planet: Liechtenstein",
+      "url": "https://www.lonelyplanet.com/articles/things-to-do-in-liechtenstein"
+     },
+     {
+      "title": "Bergbahnen Malbun",
+      "url": "https://www.bergbahnen.li/winter/oeffnungszeiten"
+     },
+     {
+      "title": "Hostelworld: Malbun travel guide",
+      "url": "https://www.hostelworld.com/blog/europe/liechtenstein/malbun/"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "瓦爾瑟博物館 Walsermuseum Triesenberg",
+    "lat": 47.11826,
+    "lon": 9.54275,
+    "kind": "museum",
+    "why": "13 世紀從瑞士瓦萊搬來的瓦爾瑟人在這裡留下高山小屋的內室、農具和木器，還有用扭曲樹幹刻成的木雕",
+    "url": "https://www.walsermuseum.li/",
+    "book": "none",
+    "note": "5 瑞士法郎；週日休，中午也休息",
+    "sources": [
+     {
+      "title": "museums.ch: Walsermuseum",
+      "url": "https://www.museums.ch/de/museumsbesuch/museen/museen/walsermuseum-2356.html"
+     },
+     {
+      "title": "Lonely Planet: Liechtenstein",
+      "url": "https://www.lonelyplanet.com/articles/things-to-do-in-liechtenstein"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "韋登貝格 Werdenberg",
+    "lat": 47.16827,
+    "lon": 9.46311,
+    "kind": "area",
+    "why": "瑞士對岸小湖邊的中世紀木屋小鎮，山丘上的城堡是博物館，蛇之屋裡講老房子和從前的生活",
+    "url": "https://schloss-werdenberg.ch/home",
+    "book": "none",
+    "note": "城堡 14 瑞士法郎；2027 年 3 月 28 日前冬休，週一休",
+    "sources": [
+     {
+      "title": "Schloss Werdenberg: Öffnungszeiten",
+      "url": "https://www.schloss-werdenberg.ch/service/besuch/oeffnungszeiten"
+     },
+     {
+      "title": "Wikivoyage (de): Werdenberg",
+      "url": "https://de.wikivoyage.org/wiki/Werdenberg"
+     },
+     {
+      "title": "museums.ch: Museen Werdenberg",
+      "url": "https://www.museums.ch/de/museumsbesuch/museen/museen/museen-werdenberg-2392.html"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "海蒂村 Heididorf Maienfeld",
+    "lat": 47.01701,
+    "lon": 9.54231,
+    "kind": "family",
+    "why": "小說《海蒂》的故事場景：300 年的老木屋布置成海蒂冬天的家，旁邊有爺爺的高山小屋、村學校和散步的山羊",
+    "url": "https://www.heididorf.ch/en/",
+    "book": "none",
+    "note": "14.90 瑞士法郎；春天到秋天每天開，冬天只開週末",
+    "sources": [
+     {
+      "title": "Heididorf: Welcome",
+      "url": "https://www.heididorf.ch/en/willkommen/"
+     },
+     {
+      "title": "Heididorf: Tickets and info",
+      "url": "https://www.heididorf.ch/en/tickets-info/"
+     },
+     {
+      "title": "Heididorf: Opening hours",
+      "url": "https://www.heididorf.ch/en/oeffnungszeiten/"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "夏登堡與費爾德基希老城 Schattenburg",
+    "lat": 47.23631,
+    "lon": 9.59951,
+    "kind": "landmark",
+    "why": "奧地利這邊的 13 世紀伯爵城堡，18 間展室裡有哥德式房間和老時鐘；下坡就是有拱廊市集街和五百年塔樓的老城",
+    "url": "https://www.schattenburg.at/",
+    "book": "none",
+    "note": "9 歐元；4 月到 10 月每天開，冬天週一休",
+    "sources": [
+     {
+      "title": "Schattenburg: Öffnungszeiten",
+      "url": "https://www.schattenburg.at/oeffnungszeiten"
+     },
+     {
+      "title": "Schattenburg: Eintrittspreise",
+      "url": "https://www.schattenburg.at/eintrittspreise"
+     },
+     {
+      "title": "Wikivoyage: Feldkirch",
+      "url": "https://en.wikivoyage.org/wiki/Feldkirch"
+     }
+    ],
+    "checked": "2027-01-01"
+   }
+  ],
+  "cagliari": [
+   {
+    "name": "聖雷米稜堡 Bastione di Saint Remy",
+    "lat": 39.21612,
+    "lon": 9.11655,
+    "kind": "view",
+    "why": "19 世紀末蓋在老城牆上的大露台，從 Piazza Costituzione 爬大階梯穿過拱門，上面看得到市區、港口和遠方的山",
+    "book": "none",
+    "note": "免費；大熱天電梯中午會停",
+    "sources": [
+     {
+      "title": "Wikivoyage: Cagliari",
+      "url": "https://en.wikivoyage.org/wiki/Cagliari"
+     },
+     {
+      "title": "Italia.it: Bastione di Saint Remy",
+      "url": "https://www.italia.it/it/sardegna/cagliari/bastione-saint-remy"
+     },
+     {
+      "title": "L'Unione Sarda: elevators in Castello",
+      "url": "https://www.unionesarda.it/en/sardinia/cagliari-elevators-in-castello-district-remain-closed-during-the-hottest-hours-ocxntk69"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "聖瑪利亞主教座堂 Cattedrale di Santa Maria",
+    "lat": 39.21873,
+    "lon": 9.117,
+    "kind": "landmark",
+    "why": "入口兩側的講道台原本是 12 世紀為比薩主教座堂刻的；階梯下到岩石裡鑿出的地下聖所，179 個壁龕收著殉道者遺骨",
+    "url": "https://www.duomodicagliari.it/",
+    "book": "none",
+    "sources": [
+     {
+      "title": "Cagliari Turismo: Crypt of the Cathedral",
+      "url": "https://cagliariturismo.comune.cagliari.it/en/vivicagliari/crypt-cathedral-santa-maria"
+     },
+     {
+      "title": "Museionline: Cattedrale di Santa Maria",
+      "url": "https://www.museionline.info/cagliari-musei-e-monumenti/cattedrale-di-santa-maria-cagliari"
+     },
+     {
+      "title": "Wikivoyage: Cagliari",
+      "url": "https://en.wikivoyage.org/wiki/Cagliari"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "國立考古博物館 Museo Archeologico",
+    "lat": 39.22235,
+    "lon": 9.11669,
+    "kind": "museum",
+    "why": "努拉吉時代的小青銅人像和諾拉出土的古物都在這裡，同一張票還能看隔壁國立畫廊的中世紀祭壇畫",
+    "url": "https://museinazionalicagliari.cultura.gov.it/en/",
+    "book": "none",
+    "note": "10 歐元；週二休，票口 18:45 關",
+    "sources": [
+     {
+      "title": "Musei Nazionali di Cagliari: Hours and tickets",
+      "url": "https://museinazionalicagliari.cultura.gov.it/en/visita/orari-e-biglietteria/"
+     },
+     {
+      "title": "Ministero della cultura: Museo archeologico nazionale di Cagliari",
+      "url": "https://cultura.gov.it/luogo/museo-archeologico-nazionale-di-cagliari-1"
+     },
+     {
+      "title": "Wikivoyage: Cagliari",
+      "url": "https://en.wikivoyage.org/wiki/Cagliari"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "大象塔 Torre dell'Elefante",
+    "lat": 39.2178,
+    "lon": 9.115,
+    "kind": "landmark",
+    "why": "1307 年完工的石灰岩高塔，三十多公尺高，門面上有一隻小小的大理石象；當過火藥庫和監獄，現在仍是進城堡區的通道",
+    "book": "none",
+    "note": "整修中，只能看外觀",
+    "sources": [
+     {
+      "title": "Cagliari Turismo: Elephant Tower",
+      "url": "https://cagliariturismo.comune.cagliari.it/en/vivicagliari/elephant-tower"
+     },
+     {
+      "title": "Wikivoyage: Cagliari",
+      "url": "https://en.wikivoyage.org/wiki/Cagliari"
+     },
+     {
+      "title": "Cagliari News: Torre dell'Elefante",
+      "url": "https://cagliarinews.it/cagliari/finanziamento-restauro-torre-elefante-cagliari-28-marzo-2026/"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "羅馬圓形劇場 Anfiteatro Romano",
+    "lat": 39.22398,
+    "lon": 9.11296,
+    "kind": "landmark",
+    "why": "看台大半直接從山坡岩石鑿出，能坐 10,000 人，當年演角鬥和猛獸；整修期間從 80 公尺長的步道近看",
+    "url": "https://cagliariturismo.comune.cagliari.it/en/vivicagliari/roman-amphitheatre",
+    "book": "none",
+    "note": "3 歐元；場地中央和地下還不能進",
+    "sources": [
+     {
+      "title": "Cagliari Turismo: Roman Amphitheatre",
+      "url": "https://cagliariturismo.comune.cagliari.it/en/vivicagliari/roman-amphitheatre"
+     },
+     {
+      "title": "Wikivoyage: Cagliari",
+      "url": "https://en.wikivoyage.org/wiki/Cagliari"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "聖貝內德托臨時市場 Mercato San Benedetto",
+    "lat": 39.22608,
+    "lon": 9.12169,
+    "kind": "market",
+    "why": "薩丁尼亞最有名的市場暫時搬到劇院對面的大棚，約 170 個攤位賣鮪魚、淡菜、羊奶起司、香腸和 Carasau 薄餅",
+    "url": "https://cagliariturismo.comune.cagliari.it/en/vivicagliari/san-benedetto-municipal-market-piazza-nazzari",
+    "book": "none",
+    "note": "7:00 到 14:00，週六到 15:00，週日休",
+    "sources": [
+     {
+      "title": "Cagliari Turismo: San Benedetto Market, piazza Nazzari",
+      "url": "https://cagliariturismo.comune.cagliari.it/en/vivicagliari/san-benedetto-municipal-market-piazza-nazzari"
+     },
+     {
+      "title": "Sardinia Turismo: Mercato di San Benedetto",
+      "url": "https://www.sardiniaturismo.eu/2026/03/18/mercato-di-san-benedetto-cagliari/"
+     },
+     {
+      "title": "Cagliaripad: riapertura nel 2028",
+      "url": "https://www.cagliaripad.it/679822/"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "莫倫塔朱斯鹽湖 Parco di Molentargius",
+    "lat": 39.2054,
+    "lon": 9.14671,
+    "kind": "nature",
+    "why": "1985 年停產的鹽田變成自然公園，紅鶴全年都在，還在這裡築巢；停好車沿平坦步道走或騎車去找牠們",
+    "url": "https://www.italia.it/en/sardinia/cagliari/molentargius-salines-natural-park",
+    "book": "none",
+    "note": "免費；早上或傍晚去，帶望遠鏡",
+    "sources": [
+     {
+      "title": "Italia.it: Molentargius-Saline Natural Park",
+      "url": "https://www.italia.it/en/sardinia/cagliari/molentargius-salines-natural-park"
+     },
+     {
+      "title": "L'Unione Sarda: Parco di Molentargius",
+      "url": "https://www.unionesarda.it/bella-sardegna/luoghi-da-visitare/parco-di-molentargius-storia-come-arrivare-e-cosa-vedere-d2uk2x7f"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "波埃托海灘 Spiaggia del Poetto",
+    "lat": 39.20472,
+    "lon": 9.16203,
+    "kind": "beach",
+    "why": "約 8 公里長的城市沙灘，從惡魔鞍岩角一路伸到鄰鎮，海水淺又清，旁邊有步道、自行車道和賣點心的小亭",
+    "book": "none",
+    "note": "車停收費停車場，包包別留在車上",
+    "sources": [
+     {
+      "title": "Spiagge.it: Poetto",
+      "url": "https://www.spiagge.it/magazine/poetto/"
+     },
+     {
+      "title": "Italia.it: Poetto beach",
+      "url": "https://www.italia.it/en/sardinia/cagliari/poetto-beach"
+     },
+     {
+      "title": "Voyage Tips: Where to stay in Cagliari",
+      "url": "https://www.voyagetips.com/en/where-to-stay-in-cagliari/"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "惡魔鞍步道 Sella del Diavolo",
+    "lat": 39.18851,
+    "lon": 9.16513,
+    "kind": "nature",
+    "why": "傳說路西法從馬上摔下，馬鞍化成岩角；從 Calamosca 爬上 135 公尺高的岬角，看整片沙灘、鹽湖和海灣",
+    "book": "none",
+    "note": "來回約一小時半，沒有遮蔭和水，穿好走的鞋",
+    "sources": [
+     {
+      "title": "Cagliari Turismo: Devil's Saddle",
+      "url": "https://cagliariturismo.comune.cagliari.it/en/vivicagliari/devils-saddle"
+     },
+     {
+      "title": "Komoot: Sella del Diavolo",
+      "url": "https://www.komoot.com/highlight/6602290"
+     },
+     {
+      "title": "Spiagge.it: Poetto",
+      "url": "https://www.spiagge.it/magazine/poetto/"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "諾拉古城 Nora",
+    "lat": 38.98432,
+    "lon": 9.01578,
+    "kind": "landmark",
+    "why": "腓尼基人在半島上建的城，後來歸羅馬；踩著石板路看公元前 1 世紀初的劇場、浴場和緊靠海邊的馬賽克",
+    "url": "https://www.fondazionepulacultura.it/show-item/nora-sito-archeologico/",
+    "book": "none",
+    "note": "10 歐元；9:00 開，冬天 17:00 關，夏天 20:00",
+    "sources": [
+     {
+      "title": "Fondazione Pula Cultura Diffusa: Nora",
+      "url": "https://www.fondazionepulacultura.it/show-item/nora-sito-archeologico/"
+     },
+     {
+      "title": "Ministero della Cultura: Area archeologica di Nora",
+      "url": "https://cultura.gov.it/luogo/area-archeologica-di-nora"
+     },
+     {
+      "title": "Italia.it: Molentargius and Nora",
+      "url": "https://www.italia.it/en/sardinia/cagliari/molentargius-salines-natural-park"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "蘇努拉吉 Su Nuraxi, Barumini",
+    "lat": 39.70611,
+    "lon": 8.99114,
+    "kind": "landmark",
+    "why": "青銅時代留下的玄武岩石塔群，外面圍著一圈圈圓形小屋，是世界遺產；導覽員帶你鑽窄道、爬石階進到塔中央",
+    "url": "https://www.fondazionebarumini.it/en/home-en/",
+    "book": "none",
+    "note": "16 歐元，只能跟導覽，約一小時；關門看季節",
+    "sources": [
+     {
+      "title": "Fondazione Barumini: Tickets and opening hours",
+      "url": "https://www.fondazionebarumini.it/en/tickets-and-opening-hours/"
+     },
+     {
+      "title": "Italia.it: Su Nuraxi",
+      "url": "https://italia.it/en/sardinia/villaggio-nuraghico-su-nuraxi"
+     },
+     {
+      "title": "Ministero della Cultura: Su Nuraxi",
+      "url": "https://cultura.gov.it/luogo/area-archeologica-su-nuraxi"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "維拉西米烏斯海岸 Villasimius",
+    "lat": 39.14578,
+    "lon": 9.51699,
+    "kind": "beach",
+    "why": "沿彎彎的海岸公路往東，到白沙的 Porto Giunco，沙灘背後的潟湖也有紅鶴；Capo Carbonara 海域適合浮潛",
+    "url": "https://www.italia.it/en/sardinia/villasimius",
+    "book": "none",
+    "note": "Punta Molentis 夏天限人數，先查當年規定",
+    "sources": [
+     {
+      "title": "Italia.it: Villasimius",
+      "url": "https://www.italia.it/en/sardinia/villasimius"
+     },
+     {
+      "title": "Sky TG24: Spiagge a numero chiuso",
+      "url": "https://tg24.sky.it/lifestyle/2026/07/02/spiagge-numero-chiuso-sardegna"
+     }
+    ],
+    "checked": "2027-01-01"
+   }
+  ],
+  "coimbra": [
+   {
+    "name": "科英布拉大學與若昂圖書館 Biblioteca Joanina",
+    "lat": 40.2071,
+    "lon": -8.4265,
+    "kind": "landmark",
+    "why": "三間相連的巴洛克大廳，黑、紅、綠底上描金漆，兩層橡木書架放滿十六到十八世紀的書；館裡的蝙蝠會吃蛀書的蟲",
+    "url": "https://visit.uc.pt/en/space-list/joanina",
+    "book": "must",
+    "note": "票上印入場時段，遲到不能進；主廳禁止拍照",
+    "sources": [
+     {
+      "title": "University of Coimbra: Joanina Library",
+      "url": "https://visit.uc.pt/en/space-list/joanina"
+     },
+     {
+      "title": "University of Coimbra: prepare your visit",
+      "url": "https://visit.uc.pt/en/info"
+     },
+     {
+      "title": "Coimbra Unlocked: visiting the university (September 2026)",
+      "url": "https://coimbraunlocked.com/discover/visiting-the-university/"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "舊主教座堂 Sé Velha",
+    "lat": 40.20856,
+    "lon": -8.42692,
+    "kind": "landmark",
+    "why": "1164 年動工，厚牆、小窗、鋸齒牆頭，看起來像碉堡；裡面好幾百個柱頭刻滿花草、繩結和動物，沒有一個人像",
+    "book": "none",
+    "note": "3 歐元；週日 11:00 才開",
+    "sources": [
+     {
+      "title": "Coimbra Unlocked: Sé Velha, the Old Cathedral (September 2026)",
+      "url": "https://coimbraunlocked.com/monument/se-velha-old-cathedral/"
+     },
+     {
+      "title": "Wikivoyage: Coimbra",
+      "url": "https://en.wikivoyage.org/wiki/Coimbra"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "聖十字修道院 Mosteiro de Santa Cruz",
+    "lat": 40.21094,
+    "lon": -8.42886,
+    "kind": "landmark",
+    "why": "葡萄牙頭兩位國王的石棺分立祭壇兩側，正殿免費；買票才看得到「靜默迴廊」，再上二樓唱詩席俯瞰整座教堂",
+    "book": "none",
+    "note": "票 5 歐元；週日 13:00 才開",
+    "sources": [
+     {
+      "title": "Coimbra Unlocked: Santa Cruz monastery (September 2026)",
+      "url": "https://coimbraunlocked.com/monument/santa-cruz-monastery/"
+     },
+     {
+      "title": "Coimbra Unlocked: practical information (September 2026)",
+      "url": "https://coimbraunlocked.com/plan/practical-info-coimbra/"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "馬沙多·德·卡斯楚博物館 Museu Nacional Machado de Castro",
+    "lat": 40.20879,
+    "lon": -8.42549,
+    "kind": "museum",
+    "why": "樓下是撐起羅馬廣場的拱形地下迴廊，建於一世紀中；樓上收修道院留下的石雕、木雕與金銀聖器",
+    "book": "none",
+    "note": "分階段重開，預計 2027 年 3 月底前全開",
+    "sources": [
+     {
+      "title": "Diário de Coimbra: Machado de Castro museum reopens fully in early 2027 (November 2026, in Portuguese)",
+      "url": "https://www.diariocoimbra.pt/2026/11/13/museu-machado-de-castro-em-coimbra-com-reabertura-total-no-inicio-de-2027/"
+     },
+     {
+      "title": "Coimbra Unlocked: Machado de Castro museum (September 2026)",
+      "url": "https://coimbraunlocked.com/museum/machado-de-castro-museum/"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "科英布拉大學植物園 Jardim Botânico",
+    "lat": 40.2058,
+    "lon": -8.4214,
+    "kind": "nature",
+    "why": "大學下方 13 公頃的花園，從整齊的花壇走進樹林；免費，走累了從山頂下來正好歇腳",
+    "url": "https://visit.uc.pt/en/info",
+    "book": "none",
+    "note": "四到九月 9:00 到 20:00，其他月份到 17:30",
+    "sources": [
+     {
+      "title": "University of Coimbra: prepare your visit",
+      "url": "https://visit.uc.pt/en/info"
+     },
+     {
+      "title": "Coimbra Unlocked: practical information (September 2026)",
+      "url": "https://coimbraunlocked.com/plan/practical-info-coimbra/"
+     },
+     {
+      "title": "Wikivoyage: Coimbra",
+      "url": "https://en.wikivoyage.org/wiki/Coimbra"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "新聖克拉拉修道院 Mosteiro de Santa Clara-a-Nova",
+    "lat": 40.2034,
+    "lon": -8.4362,
+    "kind": "view",
+    "why": "門前平台隔著河看整座大學山城；裡面王后伊莎貝爾有兩座墓，一座銀與水晶，一座 1330 年的哥德式石棺",
+    "book": "none",
+    "note": "門前看景免費，入內約 6 歐元",
+    "sources": [
+     {
+      "title": "Coimbra Unlocked: Santa Clara-a-Nova (September 2026)",
+      "url": "https://coimbraunlocked.com/monument/santa-clara-a-nova/"
+     },
+     {
+      "title": "Coimbra Unlocked: the Santa Clara quarter (September 2026)",
+      "url": "https://coimbraunlocked.com/neighborhood/santa-clara/"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "小人國公園 Portugal dos Pequenitos",
+    "lat": 40.2023,
+    "lon": -8.4344,
+    "kind": "family",
+    "why": "1940 年開幕的迷你葡萄牙：縮小的各地民宅和名勝，小孩可以鑽進門裡，大人得彎腰往窗內看",
+    "url": "https://portugaldospequenitos.pt/",
+    "book": "none",
+    "note": "3 月 1 日到 10 月 15 日 10:00 到 19:00，其他時候到 17:00",
+    "sources": [
+     {
+      "title": "Portugal dos Pequenitos: opening hours (in Portuguese)",
+      "url": "https://portugaldospequenitos.pt/horario/"
+     },
+     {
+      "title": "Coimbra Travel Guide: Portugal dos Pequenitos",
+      "url": "https://coimbratravelguide.com/attractions/portugal-dos-pequenitos/"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "科寧布里加羅馬遺址 Conímbriga",
+    "lat": 40.09944,
+    "lon": -8.49056,
+    "kind": "landmark",
+    "why": "馬賽克地板留在原地，走一圈等於走進羅馬人家；「噴泉之家」的庭院水池到現在還會噴水，出土物在旁邊的博物館",
+    "book": "none",
+    "note": "每天 10:00 到 18:00，售票到 17:15；10 歐元",
+    "sources": [
+     {
+      "title": "Coimbra Unlocked: Conímbriga (September 2026)",
+      "url": "https://coimbraunlocked.com/discover/conimbriga-roman-ruins/"
+     },
+     {
+      "title": "DECO PROteste: guide to Conímbriga (March 2026, in Portuguese)",
+      "url": "https://www.deco.proteste.pt/familia-consumo/ferias-lazer/noticias/conimbriga-guia-completo-visitar-ruinas-romanas-museu-buracas-casmilo-condeixa-nova"
+     },
+     {
+      "title": "Wikipedia: Conímbriga",
+      "url": "https://en.wikipedia.org/wiki/Con%C3%ADmbriga"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "布薩科森林與宮殿 Mata Nacional do Bussaco",
+    "lat": 40.37637,
+    "lon": -8.36558,
+    "kind": "nature",
+    "why": "修士圍牆裡種出來的森林，沿路有隱修小屋；林子中央是 1885 年為國王蓋的新曼努埃爾式宮殿，現在是飯店",
+    "url": "https://fmb.pt/a-mata/visitar/entradas/",
+    "book": "none",
+    "note": "走路免費；汽車 7 歐元、露營車 15 歐元",
+    "sources": [
+     {
+      "title": "Fundação Mata do Bussaco: entrance fees (in Portuguese)",
+      "url": "https://fmb.pt/a-mata/visitar/entradas/"
+     },
+     {
+      "title": "Fundação Mata do Bussaco: Convent of Santa Cruz (in Portuguese)",
+      "url": "https://fmb.pt/a-mata/sobre-a-mata/patrimonio-edificado/convento-de-sta-cruz/"
+     },
+     {
+      "title": "Coimbra Unlocked: Buçaco forest (September 2026)",
+      "url": "https://coimbraunlocked.com/discover/bucaco-forest/"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "塔拉斯納爾片岩村 Talasnal",
+    "lat": 40.0923,
+    "lon": -8.226,
+    "kind": "area",
+    "why": "洛桑山腰上的小村，房子、巷子、矮牆全用深色片岩疊成；1981 年只剩兩個居民，後來才一間間修回來",
+    "book": "none",
+    "note": "上山路很窄；夏天林火警戒時可能封路",
+    "sources": [
+     {
+      "title": "We Travel Portugal: Talasnal (2026)",
+      "url": "https://wetravelportugal.com/talasnal-portugal/"
+     },
+     {
+      "title": "Coimbra Unlocked: Lousã and the schist villages (September 2026)",
+      "url": "https://coimbraunlocked.com/discover/lousa-schist-villages/"
+     }
+    ],
+    "checked": "2027-01-01"
+   }
+  ],
+  "alicante": [
+   {
+    "name": "聖塔芭芭拉城堡 Castillo de Santa Bárbara",
+    "lat": 38.3489,
+    "lon": -0.4777,
+    "kind": "landmark",
+    "why": "貝納坎蒂爾山頂的要塞，走城牆、看塔樓和免費的城市博物館，港口、沙灘和整座城都在腳下",
+    "url": "https://castillodesantabarbara.com/en/",
+    "book": "none",
+    "note": "免費；電梯 2.70 歐元；關門前 30 分鐘停止進場",
+    "sources": [
+     {
+      "title": "Castillo de Santa Bárbara: Castle information",
+      "url": "https://castillodesantabarbara.com/en/castle-information/"
+     },
+     {
+      "title": "Alicante City & Beach: Santa Barbara Castle",
+      "url": "https://alicanteturismo.com/en/santa-barbara-castle/"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "聖十字區 Barrio de Santa Cruz",
+    "lat": 38.34765,
+    "lon": -0.48227,
+    "kind": "area",
+    "why": "城堡山坡上又窄又陡的階梯巷，白牆掛滿彩色花盆；爬到小教堂旁的觀景台看老城、港口和海",
+    "url": "https://alicanteturismo.com/en/monumentos/santa-cruz-neighborhood/",
+    "book": "none",
+    "note": "隨時可走；有人住，晚上放低聲音",
+    "sources": [
+     {
+      "title": "Alicante City & Beach: Barrio de Santa Cruz",
+      "url": "https://alicanteturismo.com/en/monumentos/santa-cruz-neighborhood/"
+     },
+     {
+      "title": "Alicante City & Beach: Monuments and historical heritage",
+      "url": "https://alicanteturismo.com/en/monuments-and-historical-heritage/"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "棕櫚海濱大道 Explanada de España",
+    "lat": 38.34322,
+    "lon": -0.48352,
+    "kind": "area",
+    "why": "紅、米、黑三色大理石小磚鋪出海浪，兩旁是四排高大的椰棗樹，一邊是遊艇碼頭，走到底就是市區沙灘",
+    "url": "https://alicanteturismo.com/en/monuments-and-historical-heritage/",
+    "book": "none",
+    "note": "約 600 公尺長，隨時可走",
+    "sources": [
+     {
+      "title": "Alicante City & Beach: Monuments and historical heritage",
+      "url": "https://alicanteturismo.com/en/monuments-and-historical-heritage/"
+     },
+     {
+      "title": "Allout: Alicante city guide",
+      "url": "https://allout.travel/blog/beyond-the-airport-is-alicante-actually-worth-visiting-my-city-guide/"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "考古博物館 MARQ",
+    "lat": 38.35401,
+    "lon": -0.47597,
+    "kind": "museum",
+    "why": "從史前、伊比利人、羅馬到中世紀和近代，一間一個時代，看阿利坎特各地挖出來的東西",
+    "url": "https://www.marqalicante.com/",
+    "book": "none",
+    "note": "6 歐元，週日和假日 3 歐元；週一休",
+    "sources": [
+     {
+      "title": "MARQ: Organiza tu visita",
+      "url": "https://www.marqalicante.com/es/organiza-tu-visita-4964/"
+     },
+     {
+      "title": "MARQ: Tarifas",
+      "url": "https://www.marqalicante.com/es/tarifas-34993/"
+     },
+     {
+      "title": "Alicante City & Beach: Museums",
+      "url": "https://alicanteturismo.com/en/museums-and-cultural-centers/"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "塔巴卡島 Isla de Tabarca",
+    "lat": 38.16608,
+    "lon": -0.48111,
+    "kind": "nature",
+    "why": "瓦倫西亞自治區唯一有人住的島，18 世紀城牆圍著小漁村，四周海水清澈，是海洋保護區，適合浮潛",
+    "url": "https://alicanteturismo.com/en/tabarca-island/",
+    "book": "advised",
+    "note": "船程約 1 小時，來回 24 歐元；冬天週四、五沒船",
+    "sources": [
+     {
+      "title": "Alicante City & Beach: Tabarca Island",
+      "url": "https://alicanteturismo.com/en/tabarca-island/"
+     },
+     {
+      "title": "Cruceros Kontiki: Horarios y precios",
+      "url": "https://cruceroskontiki.com/horarios-y-precios/"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "聖胡安海灘 Playa de San Juan",
+    "lat": 38.36839,
+    "lon": -0.40989,
+    "kind": "beach",
+    "why": "2,900 公尺長的金色細沙灘，有排球場和租船；岸邊餐廳專做各種米飯，適合玩水後吃午餐",
+    "url": "https://alicanteturismo.com/en/playas/san-juan-beach/",
+    "book": "none",
+    "note": "從市中心搭電車到得了；6 月到 9 月中有救生員",
+    "sources": [
+     {
+      "title": "Alicante City & Beach: San Juan Beach",
+      "url": "https://alicanteturismo.com/en/playas/san-juan-beach/"
+     },
+     {
+      "title": "Alicante City & Beach: Beaches",
+      "url": "https://alicanteturismo.com/en/beaches/"
+     },
+     {
+      "title": "Eighty Flavors: Best restaurants in Alicante",
+      "url": "https://eightyflavors.com/best-restaurants-in-alicante-spain/"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "卡內洛布雷溶洞 Cuevas del Canelobre",
+    "lat": 38.5104,
+    "lon": -0.41168,
+    "kind": "nature",
+    "why": "走過 45 公尺的隧道，進到高 70 公尺、像大教堂圓頂的洞廳；看一根 25 公尺以上的石柱，還有洞名由來的石筍 Canelobre",
+    "url": "https://turismobusot.com/que-ver/las-cuevas-del-canelobre/",
+    "book": "advised",
+    "note": "12 歐元，含音樂博物館；9 月到 6 月週一休",
+    "sources": [
+     {
+      "title": "Turismo Busot: Las Cuevas del Canelobre",
+      "url": "https://turismobusot.com/que-ver/las-cuevas-del-canelobre/"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "埃爾切椰棗林與神父花園 Huerto del Cura",
+    "lat": 38.264,
+    "lon": -0.69182,
+    "kind": "nature",
+    "why": "埃爾切城裡有 200,000 多棵棕櫚，是世界遺產；在這座老花園裡走小徑，看百年老棕櫚；花園 1943 年列為國家藝術花園",
+    "url": "https://www.comunitatvalenciana.com/en/alacant-alicante/elx-elche",
+    "book": "none",
+    "note": "每天 10:00 到日落；6.80 歐元（2027 年 1 月）",
+    "sources": [
+     {
+      "title": "Comunitat Valenciana: Visita al Jardín Huerto del Cura",
+      "url": "https://www.comunitatvalenciana.com/es/alacant-alicante/elx-elche/experiencias/visita-al-jardin-huerto-del-cura"
+     },
+     {
+      "title": "Comunitat Valenciana: Elche",
+      "url": "https://www.comunitatvalenciana.com/en/alacant-alicante/elx-elche"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "比利亞霍約薩彩色老城 Villajoyosa",
+    "lat": 38.50532,
+    "lon": -0.23193,
+    "kind": "area",
+    "why": "海邊一排漆成鮮豔顏色的漁夫屋，後面是文藝復興城牆和窄巷；城裡還有 Valor 巧克力博物館",
+    "url": "https://www.comunitatvalenciana.com/en/alacant-alicante/la-vila-joiosa-villajoyosa",
+    "book": "none",
+    "note": "巧克力博物館免費，只能跟導覽，週日休",
+    "sources": [
+     {
+      "title": "Comunitat Valenciana: Villajoyosa",
+      "url": "https://www.comunitatvalenciana.com/en/alacant-alicante/la-vila-joiosa-villajoyosa"
+     },
+     {
+      "title": "Barceló Guide: Valor Chocolate Museum",
+      "url": "https://www.barcelo.com/guia-turismo/en/spain/alicante/things-to-do/museo-chocolate-valor/"
+     },
+     {
+      "title": "Kidvoyage: Valor Chocolate Museum",
+      "url": "https://kidvoyage.com/things-to-do/spain/costa-blanca/valor-chocolate-museum"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "瓜達萊斯特 El Castell de Guadalest",
+    "lat": 38.67733,
+    "lon": -0.19798,
+    "kind": "area",
+    "why": "山崖頂上的小村，穿過岩石裡的通道進去；11 世紀城堡只剩殘牆，下面是碧綠色的水庫",
+    "url": "https://www.comunitatvalenciana.com/en/alacant-alicante/el-castell-de-guadalest",
+    "book": "none",
+    "note": "城堡和奧杜尼亞宅邸聯票 4 歐元，停車約 2 歐元（2026 年）",
+    "sources": [
+     {
+      "title": "Comunitat Valenciana: El Castell de Guadalest",
+      "url": "https://www.comunitatvalenciana.com/en/alacant-alicante/el-castell-de-guadalest"
+     },
+     {
+      "title": "TourismAttractions: Day trip to Guadalest (May 2026)",
+      "url": "https://tourismattractions.net/spain/day-trip-to-guadalest-from-alicante"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "阿爾特亞老城 Altea",
+    "lat": 38.59924,
+    "lon": -0.0513,
+    "kind": "area",
+    "why": "白房子沿山坡往上，走到鋪藍白瓷磚圓頂的教堂廣場，旁邊的觀景台看得到整段海岸",
+    "url": "https://www.comunitatvalenciana.com/en/alacant-alicante/altea",
+    "book": "none",
+    "note": "教堂免費進；車停山下再走上去",
+    "sources": [
+     {
+      "title": "Comunitat Valenciana: Altea",
+      "url": "https://www.comunitatvalenciana.com/en/alacant-alicante/altea"
+     },
+     {
+      "title": "Comunitat Valenciana: Nuestra Señora del Consuelo, Altea",
+      "url": "https://www.comunitatvalenciana.com/en/alacant-alicante/altea/monuments/iglesia-parroquial-de-nuestra-senora-del-consuelo"
+     }
+    ],
+    "checked": "2027-01-01"
+   }
+  ],
+  "batumi": [
+   {
+    "name": "巴統海濱大道 Batumi Boulevard",
+    "lat": 41.65379,
+    "lon": 41.63538,
+    "kind": "area",
+    "why": "1881 年開闢的海濱公園，如今長 7 公里：棕櫚樹下的步道與自行車道、雕塑、噴泉，外側就是鵝卵石海灘；夏夜新區的湖上有音樂水舞",
+    "url": "https://visitajara.com/en/sights/134",
+    "book": "none",
+    "note": "免費；有一小時 5 到 8 拉里的自行車可租",
+    "sources": [
+     {
+      "title": "Visit Ajara (official tourist guide): Batumi Boulevard",
+      "url": "https://visitajara.com/en/sights/134"
+     },
+     {
+      "title": "Visit Batumi: Batumi Boulevard",
+      "url": "https://visitbatumi.com/en/batumi-boulevard"
+     },
+     {
+      "title": "Loudavym krokem: Batumi, 22 things to see and do in 2026",
+      "url": "https://loudavymkrokem.cz/en/batumi-georgia-things-to-do/"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "阿里與妮諾雕像 Ali and Nino",
+    "lat": 41.65556,
+    "lon": 41.64303,
+    "kind": "landmark",
+    "why": "兩尊 8 公尺高的鋼圈人像慢慢走近、穿過彼此再分開，約 10 分鐘一輪，天黑後打燈；旁邊是 130 公尺高、纏著 33 個喬治亞字母的字母塔",
+    "url": "https://visitajara.com/en/sights/101",
+    "book": "none",
+    "note": "免費；字母塔觀景台另收 5 到 20 拉里",
+    "sources": [
+     {
+      "title": "Visit Ajara (official tourist guide): Sculpture Ali and Nino",
+      "url": "https://visitajara.com/en/sights/101"
+     },
+     {
+      "title": "Visit Ajara (official tourist guide): Alphabet Tower",
+      "url": "https://visitajara.com/en/sights/197"
+     },
+     {
+      "title": "Hostelworld: Batumi travel guide",
+      "url": "https://www.hostelworld.com/blog/europe/georgia/batumi/"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "巴統老城與歐洲廣場 Old Batumi",
+    "lat": 41.65104,
+    "lon": 41.63606,
+    "kind": "area",
+    "why": "石板窄街與雕花陽台之間，歐洲廣場立著高舉金羊毛的美狄亞像，旁邊的天文鐘顯示月相；往港口走是鋪滿大理石馬賽克的 Piazza 廣場",
+    "url": "https://visitajara.com/en/sights/222",
+    "book": "none",
+    "note": "免費；晚上 Piazza 廣場常有現場音樂",
+    "sources": [
+     {
+      "title": "Visit Batumi: Old Batumi",
+      "url": "https://visitbatumi.com/en/old-batumi"
+     },
+     {
+      "title": "Visit Ajara (official tourist guide): Old Batumi",
+      "url": "https://visitajara.com/en/sights/222"
+     },
+     {
+      "title": "Visit Ajara (official tourist guide): Piazza",
+      "url": "https://visitajara.com/en/sights/142"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "阿爾戈纜車 Argo Cable Car",
+    "lat": 41.64747,
+    "lon": 41.64548,
+    "kind": "view",
+    "why": "從港邊搭八人座車廂，約 15 分鐘升到海拔約 256 公尺的山頂，全長 2,586 公尺，從住家菜園上方滑過；山頂平台看得到港口、整條海岸與群山",
+    "url": "https://argo-batumi.ge/en",
+    "book": "none",
+    "note": "來回 39 拉里（2026 年），11:00 起；強風停駛",
+    "sources": [
+     {
+      "title": "Argo Cable Car: FAQ with hours and prices",
+      "url": "https://argo-batumi.ge/en/faq"
+     },
+     {
+      "title": "Visit Ajara (official tourist guide): Cable car Argo",
+      "url": "https://visitajara.com/en/entertainments/128"
+     },
+     {
+      "title": "Madloba: Argo cable car guide (June 2026)",
+      "url": "https://madloba.info/en/blog/sights-of-georgia/argo-cable-car-in-batumi/"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "巴統植物園 Batumi Botanical Garden",
+    "lat": 41.69477,
+    "lon": 41.70743,
+    "kind": "nature",
+    "why": "1912 年創立，沿海岬山坡分成九個植物區，從喜馬拉雅、澳洲走到墨西哥，約 1,800 種樹木與灌木；林間的觀景台可以看黑海與市區天際線",
+    "url": "https://visitajara.com/en/sights/3",
+    "book": "none",
+    "note": "外國人 25 拉里；路陡，園內有付費電動車",
+    "sources": [
+     {
+      "title": "Visit Ajara (official tourist guide): Batumi Botanical Garden",
+      "url": "https://visitajara.com/en/sights/3"
+     },
+     {
+      "title": "Wander-Lush: visiting Batumi Botanical Garden (February 2026)",
+      "url": "https://wander-lush.org/batumi-botanical-garden/"
+     },
+     {
+      "title": "Georgia Travel: Batumi Botanical Garden",
+      "url": "https://georgia.travel/batumi-botanical-garden"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "波爾賈洛民俗博物館 Borjgalo",
+    "lat": 41.60795,
+    "lon": 41.62491,
+    "kind": "family",
+    "why": "凱末爾·圖爾馬尼澤親手雕出整座園子：穿著工作服的木雕人偶重演阿札爾山村的農活與手藝，樹林裡還有一道 9 公尺高的瀑布",
+    "url": "https://visitajara.com/en/sights/53",
+    "book": "none",
+    "note": "成人 15 拉里，含導覽；每天 10:00 到 17:00",
+    "sources": [
+     {
+      "title": "Visit Ajara (official tourist guide): Kemal Turmanidze Ethnographic Museum",
+      "url": "https://visitajara.com/en/sights/53"
+     },
+     {
+      "title": "Wanderlog: sights in Batumi",
+      "url": "https://wanderlog.com/list/geoCategory/112188/"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "戈尼奧要塞 Gonio-Apsaros Fortress",
+    "lat": 41.57336,
+    "lon": 41.57254,
+    "kind": "landmark",
+    "why": "一世紀的羅馬要塞，石牆與 18 座塔樓圍出一大片草地，後來拜占庭與鄂圖曼也駐守過；裡面有小博物館，相傳使徒馬提亞葬在這裡",
+    "url": "https://visitajara.com/en/sights/189",
+    "book": "none",
+    "note": "外國人 15 拉里；10:00 到 17:00，離市區 12 公里",
+    "sources": [
+     {
+      "title": "Visit Ajara (official tourist guide): Gonio Apsaros Fortress",
+      "url": "https://visitajara.com/en/sights/189"
+     },
+     {
+      "title": "Loudavym krokem: Batumi, 22 things to see and do in 2026",
+      "url": "https://loudavymkrokem.cz/en/batumi-georgia-things-to-do/"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "佩特拉要塞 Petra Fortress",
+    "lat": 41.76825,
+    "lon": 41.75376,
+    "kind": "landmark",
+    "why": "六世紀查士丁尼皇帝下令在海邊岩丘上建的要塞城，留下教堂地基、宮殿與古浴場遺跡，站在上面就能俯看黑海",
+    "url": "https://visitajara.com/en/sights/45",
+    "book": "none",
+    "note": "外國人 15 拉里；10:00 到 17:00，離市區 17 公里",
+    "sources": [
+     {
+      "title": "Visit Ajara (official tourist guide): Petra Castle",
+      "url": "https://visitajara.com/en/sights/45"
+     },
+     {
+      "title": "Georgia Travel: Petra Fortress",
+      "url": "https://georgia.travel/petra-fortress"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "馬昆采提瀑布與石拱橋 Makhuntseti",
+    "lat": 41.57471,
+    "lon": 41.85846,
+    "kind": "nature",
+    "why": "約 50 公尺高的瀑布落進綠林裡的水潭；走幾分鐘就是 12 世紀的塔瑪女王橋，一道近 20 公尺長的石拱，中間沒有橋墩",
+    "url": "https://visitbatumi.com/en/301632-waterfalls/makhuntseti-waterfall",
+    "book": "none",
+    "note": "免費；離市區約 30 公里，夏天水量較小",
+    "sources": [
+     {
+      "title": "Visit Batumi: Makhuntseti Waterfall",
+      "url": "https://visitbatumi.com/en/301632-waterfalls/makhuntseti-waterfall"
+     },
+     {
+      "title": "Visit Ajara (official tourist guide): Makhuntseti Arch Bridge",
+      "url": "https://visitajara.com/en/sights/67"
+     },
+     {
+      "title": "Madloba: Makhuntseti waterfall (3 October 2026)",
+      "url": "https://madloba.info/en/faq/sights-and-tours/makhuntseti-waterfall/"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "姆提拉拉國家公園 Mtirala National Park",
+    "lat": 41.66167,
+    "lon": 41.87791,
+    "kind": "nature",
+    "why": "「哭泣的山」全年多雨多霧，古老的科爾基斯森林列入世界遺產：栗樹、山毛櫸與常綠杜鵑之間有步道、瀑布，還有 220 公尺長的高空滑索",
+    "url": "https://nationalparks.ge/en/site/mtiralanp",
+    "book": "none",
+    "note": "滑索 20 拉里，冬天不開；離市區約 25 公里",
+    "sources": [
+     {
+      "title": "Visit Ajara (official tourist guide): Mtirala National Park",
+      "url": "https://visitajara.com/en/sights/77"
+     },
+     {
+      "title": "National Parks of Georgia: Mtirala",
+      "url": "https://nationalparks.ge/en/site/mtiralanp"
+     },
+     {
+      "title": "Georgia Travel: Mtirala National Park",
+      "url": "https://georgia.travel/mtirala-national-park"
+     }
+    ],
+    "checked": "2027-01-01"
+   }
+  ],
+  "acoruna": [
+   {
+    "name": "海克力士塔 Torre de Hércules",
+    "lat": 43.38583,
+    "lon": -8.40639,
+    "kind": "landmark",
+    "why": "拉科魯尼亞海邊的羅馬時代燈塔，是世界遺產，周圍草坡可以散步看海。",
+    "q": "Q245151",
+    "url": "https://www.coruna.gal/the-tower/en",
+    "note": "官網 2026/12 寫電力工程、暫停登塔，重開日未定",
+    "sources": [
+     {
+      "title": "Tower of Hercules: closed until further notice",
+      "url": "https://www.coruna.gal/the-tower/en"
+     },
+     {
+      "title": "Torre de Hércules: prices and opening times",
+      "url": "https://www.coruna.gal/the-tower/en/visit/prices-and-opening-times"
+     },
+     {
+      "title": "Wikidata：Tower of Hercules",
+      "url": "https://www.wikidata.org/wiki/Q245151"
+     }
+    ]
+   },
+   {
+    "name": "瑪麗亞皮塔廣場 Praza de María Pita",
+    "lat": 43.3709,
+    "lon": -8.3961,
+    "kind": "landmark",
+    "why": "寬闊的長方形廣場，一面是市政廳，三面是拱廊和玻璃陽台；中間的銅像是率眾守城的瑪麗亞皮塔",
+    "book": "none",
+    "note": "拱廊下整排餐館",
+    "sources": [
+     {
+      "title": "A Coruña Tourist Board: A Coruña in 3 days",
+      "url": "https://www.coruna.gal/tourism/en/what-to-do-in-a-coruna/a-coruna-in-3-days"
+     },
+     {
+      "title": "Wikipedia: Plaza de María Pita (in Spanish)",
+      "url": "https://es.wikipedia.org/wiki/Plaza_de_Mar%C3%ADa_Pita"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "海濱玻璃陽台 Galerías da Mariña",
+    "lat": 43.3693,
+    "lon": -8.3975,
+    "kind": "area",
+    "why": "1870 到 1884 年間蓋的港邊樓房，整面牆都是白木框玻璃窗；下午太陽照過來，一整排像鏡子一樣亮",
+    "book": "none",
+    "note": "從對面遊艇碼頭看得最完整",
+    "sources": [
+     {
+      "title": "A Coruña Tourist Board: Avenida de la Marina",
+      "url": "https://www.coruna.gal/tourism/en/what-to-do-in-a-coruna/the-essentials/avenida-de-la-marina"
+     },
+     {
+      "title": "El Español / Quincemil: history of the Marina galleries (in Spanish)",
+      "url": "https://elespanol.com/quincemil/cultura/conoce-tu-ciudad/20191211/galerias-marina-coruna-diente-oro-historia-icono/451206695_0.html"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "聖安東城堡 Castelo de San Antón",
+    "lat": 43.36581,
+    "lon": -8.38828,
+    "kind": "museum",
+    "why": "十六世紀守港口的城堡，從前是座小島；裡面是考古博物館，有鑿在岩石裡的蓄水池和一艘鐵器時代船的複製品",
+    "url": "https://museos.xunta.gal/en/museos/archaeological-and-history-museum-coruna",
+    "book": "none",
+    "note": "週一休；冬季到 19:30，七八月到 21:00",
+    "sources": [
+     {
+      "title": "Museums of Galicia: Archaeological and History Museum, San Antón castle",
+      "url": "https://museos.xunta.gal/en/museos/archaeological-and-history-museum-coruna"
+     },
+     {
+      "title": "A Coruña Tourist Board: A Coruña in 3 days",
+      "url": "https://www.coruna.gal/tourism/en/what-to-do-in-a-coruna/a-coruna-in-3-days"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "人類之家 Domus",
+    "lat": 43.37758,
+    "lon": -8.40639,
+    "kind": "museum",
+    "why": "磯崎新設計的弧形建築立在海邊，150 多個動手玩的裝置全在講人體：大腦、基因、感官和演化",
+    "url": "https://www.coruna.gal/mc2/gl/domus",
+    "book": "none",
+    "note": "2 歐元；六歲以下有專屬遊戲區",
+    "sources": [
+     {
+      "title": "City science museums: Domus (in Galician)",
+      "url": "https://www.coruna.gal/mc2/gl/domus"
+     },
+     {
+      "title": "A Coruña Tourist Board: A Coruña in 3 days",
+      "url": "https://www.coruna.gal/tourism/en/what-to-do-in-a-coruna/a-coruna-in-3-days"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "菲尼斯特雷水族館 Aquarium Finisterrae",
+    "lat": 43.3837,
+    "lon": -8.4096,
+    "kind": "family",
+    "why": "海克力士塔下的海洋館，養著 300 多種生物，戶外池裡有海豹，旁邊就是大西洋的礁岩",
+    "url": "https://www.coruna.gal/mc2/gl/aquarium-finisterrae",
+    "book": "none",
+    "note": "水下大廳 Nautilus 整修中，票價暫降為 4 歐元",
+    "sources": [
+     {
+      "title": "City science museums: Aquarium Finisterrae (in Galician)",
+      "url": "https://www.coruna.gal/mc2/gl/aquarium-finisterrae"
+     },
+     {
+      "title": "A Coruña Tourist Board: A Coruña in 3 days",
+      "url": "https://www.coruna.gal/tourism/en/what-to-do-in-a-coruna/a-coruna-in-3-days"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "里亞索爾與奧桑海灘 Praias de Riazor e Orzán",
+    "lat": 43.36894,
+    "lon": -8.40899,
+    "kind": "beach",
+    "why": "市中心背後的兩段沙灘，合起來超過一公里；風大浪多，衝浪的人整年都在，傍晚坐在海堤上看夕陽",
+    "book": "none",
+    "note": "有救生員和淋浴；浪大時別下水",
+    "sources": [
+     {
+      "title": "A Coruña Tourist Board: Riazor beach (in Spanish)",
+      "url": "https://www.coruna.gal/tourism/en/place/riazor-beach/entidad/1161698911578"
+     },
+     {
+      "title": "A Coruña Tourist Board: Orzán beach (in Spanish)",
+      "url": "https://www.coruna.gal/tourism/en/place/orzan-beach/entidad/1161698914926"
+     },
+     {
+      "title": "A Coruña Tourist Board: A Coruña in 3 days",
+      "url": "https://www.coruna.gal/tourism/en/what-to-do-in-a-coruna/a-coruna-in-3-days"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "聖佩德羅山公園 Monte de San Pedro",
+    "lat": 43.3777,
+    "lon": -8.43659,
+    "kind": "view",
+    "why": "從前的海岸砲台，兩門 1933 年架設的巨砲還對著大海；草坡上看得到整個半島和海克力士塔",
+    "book": "none",
+    "note": "免費；玻璃球電梯已停用，開車上山",
+    "sources": [
+     {
+      "title": "El Español / Quincemil: the San Pedro lift will not run again (July 2026, in Spanish)",
+      "url": "https://www.elespanol.com/quincemil/a-coruna/20260730/adios-ascensor-monte-san-pedro-coruna-uso/1003744339286_0.html"
+     },
+     {
+      "title": "Eixo Atlántico: Monte de San Pedro Park",
+      "url": "https://vive.eixoatlantico.com/en/recurso/monte-de-san-pedro-park/"
+     },
+     {
+      "title": "A Coruña Tourist Board: A Coruña in 3 days",
+      "url": "https://www.coruna.gal/tourism/en/what-to-do-in-a-coruna/a-coruna-in-3-days"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "國立科學技術博物館 MUNCYT",
+    "lat": 43.3732,
+    "lon": -8.4204,
+    "kind": "museum",
+    "why": "從十六世紀的儀器看到今天的機器，最受歡迎的是一架波音 747 的整個機頭，可以看到駕駛艙",
+    "url": "https://www.muncyt.es/",
+    "book": "none",
+    "note": "免費；週一休，週日到 15:00",
+    "sources": [
+     {
+      "title": "A Coruña Tourist Board: MUNCYT",
+      "url": "https://www.coruna.gal/tourism/en/place/museo-nacional-de-ciencia-y-tecnologia-muncyt/entidad/1335921103516"
+     },
+     {
+      "title": "Wikivoyage: A Coruña",
+      "url": "https://en.wikivoyage.org/wiki/A_Coru%C3%B1a"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "貝坦索斯老鎮 Betanzos",
+    "lat": 43.28233,
+    "lon": -8.21152,
+    "kind": "area",
+    "why": "兩河之間的中世紀小鎮，石頭城門、玻璃陽台和三座哥德式教堂擠在坡上；騎士石棺由一隻熊和一頭野豬馱著",
+    "book": "none",
+    "note": "開車約 25 分鐘；中午順便吃蛋餅",
+    "sources": [
+     {
+      "title": "El Español / Quincemil: what to see in Betanzos (2025, in Spanish)",
+      "url": "https://elespanol.com/quincemil/vivir/escapadas/20250215/mejores-planes-cosas-ver-betanzos-visita/924157966_0.html"
+     },
+     {
+      "title": "Vivecamino: what to see in Betanzos (in Spanish)",
+      "url": "https://vivecamino.com/betanzos/que-ver/"
+     },
+     {
+      "title": "Pilgrim: Betanzos",
+      "url": "https://www.pilgrim.es/en/english-way/betanzos/"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "埃烏梅森林與卡韋羅修道院 Fragas do Eume",
+    "lat": 43.4175,
+    "lon": -8.06833,
+    "kind": "nature",
+    "why": "河谷裡的大西洋闊葉林，沿河步道單程 5.5 公里，走過吊橋，到建在岩丘上的卡韋羅修道院，它始於十世紀",
+    "book": "none",
+    "note": "復活節和夏天，私家車不能開到修道院",
+    "sources": [
+     {
+      "title": "Picuco: Fragas do Eume by kayak and on foot (May 2026, updated, in Spanish)",
+      "url": "https://www.picuco.com/es-es/blog/fragas-del-eume-en-kayak-y-a-pie-el-bosque-atlantico-que"
+     },
+     {
+      "title": "Galipedia: Mosteiro de San Xoán de Caaveiro (in Galician)",
+      "url": "https://gl.wikipedia.org/wiki/Mosteiro_de_San_Xo%C3%A1n_de_Caaveiro"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "維蘭角燈塔 Faro de Cabo Vilán",
+    "lat": 43.1596,
+    "lon": -9.21056,
+    "kind": "landmark",
+    "why": "死亡海岸上的八角石塔，1896 年點亮，是西班牙第一座用電的燈塔；塔下的展館講附近海域的沉船",
+    "book": "none",
+    "note": "展館復活節到十一月開，週一休；塔不能上",
+    "sources": [
+     {
+      "title": "Páxinas Galegas: Faro de Cabo Vilán (in Spanish)",
+      "url": "https://www.paxinasgalegas.es/fiestas/faro-de-cabo-vilan-camari%c3%b1as-4798.html"
+     }
+    ],
+    "checked": "2027-01-01"
+   }
+  ],
+  "cadiz": [
+   {
+    "name": "加的斯大教堂與鐘塔 Catedral de Cádiz",
+    "lat": 36.52892,
+    "lon": -6.29531,
+    "kind": "landmark",
+    "why": "金黃色圓頂立在海堤邊，從海上就看得到；沿斜坡走上鐘塔，整座白色老城和大西洋都在腳下",
+    "url": "https://catedraldecadiz.com/horarios-visita-turistica/",
+    "book": "none",
+    "note": "12 歐元含鐘塔；週日下午 13:30 才開",
+    "sources": [
+     {
+      "title": "Cádiz Cathedral: hours and prices (in Spanish)",
+      "url": "https://catedraldecadiz.com/horarios-visita-turistica/"
+     },
+     {
+      "title": "Wikivoyage: Cádiz (in Spanish)",
+      "url": "https://es.wikivoyage.org/wiki/C%C3%A1diz"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "塔維拉塔 Torre Tavira",
+    "lat": 36.532,
+    "lon": -6.2984,
+    "kind": "view",
+    "why": "老商人瞭望塔改成的觀景台；暗房裡用鏡子和透鏡，把城裡走動的人和船即時投影在桌面上",
+    "url": "https://torretavira.com/en/horarios-tarifas-y-localizacion",
+    "book": "must",
+    "note": "8 歐元；要先訂時段，參觀 45 分鐘",
+    "sources": [
+     {
+      "title": "Torre Tavira: opening hours, prices, and location",
+      "url": "https://torretavira.com/en/horarios-tarifas-y-localizacion"
+     },
+     {
+      "title": "Torre Tavira: history",
+      "url": "https://torretavira.com/en/"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "羅馬劇場展覽館 Teatro Romano",
+    "lat": 36.52823,
+    "lon": -6.29365,
+    "kind": "museum",
+    "why": "西元前一世紀的石階劇場，1980 年代施工時才被挖出來；展覽館講它的來歷，隔著窗看得到座位",
+    "url": "https://www.juntadeandalucia.es/aaiicc/enclaves/enclave-arqueologico-teatro-romano-de-cadiz",
+    "book": "none",
+    "note": "免費；擴建中，遺址暫不開放",
+    "sources": [
+     {
+      "title": "Junta de Andalucía: Roman theatre of Cádiz (in Spanish)",
+      "url": "https://www.juntadeandalucia.es/aaiicc/enclaves/enclave-arqueologico-teatro-romano-de-cadiz"
+     },
+     {
+      "title": "El Debate: works at the Roman theatre (December 2025, in Spanish)",
+      "url": "https://www.eldebate.com/espana/andalucia/cadiz/20251201/junta-impulsa-28-millones-rehabilitacion-teatro-romano-cadiz-sigue-record-visitas_360762.html"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "加的斯博物館 Museo de Cádiz",
+    "lat": 36.53511,
+    "lon": -6.29666,
+    "kind": "museum",
+    "why": "鎮館之寶是一對腓尼基人的人形石棺，一男一女，臉孔清楚；樓上有蘇巴朗畫的修士",
+    "url": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/espacios/museo-de-cadiz",
+    "book": "none",
+    "note": "週二到週六 9:00 到 21:00，週日到 15:00",
+    "sources": [
+     {
+      "title": "Junta de Andalucía: Museo de Cádiz (in Spanish)",
+      "url": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/espacios/museo-de-cadiz"
+     },
+     {
+      "title": "Wikivoyage: Cádiz (in Spanish)",
+      "url": "https://es.wikivoyage.org/wiki/C%C3%A1diz"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "拉卡萊塔海灣與聖卡塔利娜城堡 La Caleta",
+    "lat": 36.52988,
+    "lon": -6.30591,
+    "kind": "beach",
+    "why": "兩座海堡夾著的小海灣，腓尼基船停過的地方，漁船在沙灘前輕輕晃；傍晚全城的人都來看夕陽",
+    "book": "none",
+    "note": "星形的聖卡塔利娜城堡可免費進去，11:00 開",
+    "sources": [
+     {
+      "title": "Cádiz city tourism: La Caleta beach (in Spanish)",
+      "url": "https://turismo.cadiz.es/es/rutas-y-visitas-en-cadiz/playa-caleta"
+     },
+     {
+      "title": "Cádiz city tourism: Santa Catalina castle (in Spanish)",
+      "url": "https://turismo.cadiz.es/es/rutas-y-visitas-en-cadiz/castillo-de-santa-catalina"
+     },
+     {
+      "title": "vivirEdiciones: San Sebastián castle closed as a precaution (November 2026, in Spanish)",
+      "url": "https://vivirediciones.es/castillo-san-sebastian-cierre-preventivo-cadiz/"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "維多利亞海灘 Playa de la Victoria",
+    "lat": 36.5058,
+    "lon": -6.2791,
+    "kind": "beach",
+    "why": "新城旁將近三公里的寬闊細沙，有淋浴、救生員和藍旗標章；海濱步道上一家接一家的酒吧",
+    "book": "none",
+    "note": "海濱大道停車收費，先看格線顏色",
+    "sources": [
+     {
+      "title": "Cádiz city tourism: Victoria beach (in Spanish)",
+      "url": "https://turismo.cadiz.es/es/rutas-y-visitas-en-cadiz/playa-victoria"
+     },
+     {
+      "title": "22places: where to stay in Cádiz",
+      "url": "https://www.22places.com/where-to-stay-in-cadiz/"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "赫雷斯皇家馬術學校 Real Escuela Andaluza",
+    "lat": 36.6915,
+    "lon": -6.1391,
+    "kind": "family",
+    "why": "白色安達魯西亞馬隨著西班牙音樂踏步、跳躍，騎師穿十八世紀服裝；沒有表演的日子可看訓練和馬車館",
+    "url": "https://www.realescuela.org/en/main/",
+    "book": "advised",
+    "note": "表演中午 12:00，27 歐元起；日期先上網查",
+    "sources": [
+     {
+      "title": "Royal Andalusian School of Equestrian Art: shows and ticket rates",
+      "url": "https://www.realescuela.org/en/visits-shows/calendar-of-events/shows-calendar-2025/"
+     },
+     {
+      "title": "Wikivoyage: Jerez de la Frontera",
+      "url": "https://en.wikivoyage.org/wiki/Jerez_de_la_Frontera"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "赫雷斯雪莉酒莊與老城 Jerez de la Frontera",
+    "lat": 36.6806,
+    "lon": -6.14,
+    "kind": "area",
+    "why": "雪莉酒的名字就來自這座城；酒莊像教堂一樣高，橡木桶一層層疊著，旁邊有摩爾人的城堡和浴場",
+    "url": "https://lustau.es/en/visits/",
+    "book": "advised",
+    "note": "Lustau 酒莊導覽品酒 26 歐元；開車的人別喝",
+    "sources": [
+     {
+      "title": "Bodegas Lustau: visits",
+      "url": "https://lustau.es/en/visits/"
+     },
+     {
+      "title": "Wikivoyage: Jerez de la Frontera",
+      "url": "https://en.wikivoyage.org/wiki/Jerez_de_la_Frontera"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "梅迪納西多尼亞 Medina Sidonia",
+    "lat": 36.4569,
+    "lon": -5.9279,
+    "kind": "area",
+    "why": "平原中間突起的白色小鎮，地下藏著羅馬街道和下水道，山頂城堡遺跡往西望得到加的斯灣",
+    "url": "https://www.turismomedinasidonia.es/conjunto-arqueologico-romano",
+    "book": "none",
+    "note": "羅馬遺址 3.5 歐元，城堡 2 歐元；下午有休息",
+    "sources": [
+     {
+      "title": "Medina Sidonia tourism: Roman site (in Spanish)",
+      "url": "https://www.turismomedinasidonia.es/conjunto-arqueologico-romano"
+     },
+     {
+      "title": "Medina Sidonia tourism: castle (in Spanish)",
+      "url": "https://www.turismomedinasidonia.es/conjunto-arqueologico-del-castillo"
+     },
+     {
+      "title": "Barceló guide: Medina Sidonia",
+      "url": "https://www.barcelo.com/guia-turismo/en/spain/cadiz/things-to-do/things-to-see-in-medina-sidonia/"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "貝赫爾白色山城 Vejer de la Frontera",
+    "lat": 36.2528,
+    "lon": -5.96354,
+    "kind": "area",
+    "why": "海拔約 200 公尺的山頂小鎮，城牆裡全是白牆窄巷；從城堡和觀景台望得到平原，天晴時還有海",
+    "book": "none",
+    "note": "車停山坡下的 Los Remedios 停車場再走上去",
+    "sources": [
+     {
+      "title": "The Most Beautiful Villages of Spain: Vejer de la Frontera",
+      "url": "https://lospueblosmasbonitosdeespana.org/en/pueblos/vejer-de-la-frontera"
+     },
+     {
+      "title": "El Viaje de Sofi: Vejer de la Frontera (in Spanish)",
+      "url": "https://www.elviajedesofi.com/que-ver-en-vejer-de-la-frontera/"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "貝洛克勞迪亞與博洛尼亞沙丘 Baelo Claudia",
+    "lat": 36.0899,
+    "lon": -5.77131,
+    "kind": "landmark",
+    "why": "羅馬人做魚醬的海邊小城，廣場、劇場和醃魚池都還在；走幾步就是博洛尼亞海灘和大沙丘",
+    "book": "none",
+    "note": "週一休，9:00 開，週日到 15:00；夏天關門時間會變",
+    "sources": [
+     {
+      "title": "El Español: the Roman city of Baelo Claudia (April 2026, in Spanish)",
+      "url": "https://www.elespanol.com/viajes/grandes-viajes/20260419/ciudad-romana-espana-puedes-recorrer-pie-junto-mar-conserva-calles-templos-hace-anos/1003744204641_0.amp.html"
+     },
+     {
+      "title": "El Viaje de Sofi: Vejer de la Frontera (in Spanish)",
+      "url": "https://www.elviajedesofi.com/que-ver-en-vejer-de-la-frontera/"
+     }
+    ],
+    "checked": "2027-01-01"
+   }
+  ],
+  "dijon": [
+   {
+    "name": "第戎美術館與公爵宮 Musée des Beaux-Arts",
+    "lat": 47.32159,
+    "lon": 5.04274,
+    "kind": "museum",
+    "why": "在公爵宮裡，50 間展室約 1,500 件作品；陵墓廳躺著兩位公爵，四周圍著一圈哀悼的小雕像",
+    "url": "https://musees.dijon.fr",
+    "book": "none",
+    "note": "常設展免費；週二休",
+    "sources": [
+     {
+      "title": "Musées de Dijon: Infos pratiques",
+      "url": "https://musees.dijon.fr/infos-pratiques-2/"
+     },
+     {
+      "title": "Destination Dijon: Museum of Fine Arts",
+      "url": "https://www.destinationdijon.com/en/destination-dijon-metropole/the-must-haves/dijon-museum-of-fine-arts/"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "菲利普好人塔 Tour Philippe le Bon",
+    "lat": 47.3219,
+    "lon": 5.0417,
+    "kind": "view",
+    "why": "公爵宮上方 46 公尺高的 15 世紀石塔，爬 316 級階梯，看老城的彩色屋頂和一座座鐘樓",
+    "url": "https://www.destinationdijon.com/en/destination-dijon-metropole/the-must-haves/the-tower-of-philip-the-good/",
+    "book": "must",
+    "note": "只有導覽能上去，全年有場次，到旅遊局訂",
+    "sources": [
+     {
+      "title": "Destination Dijon: The Tower of Philip the Good",
+      "url": "https://www.destinationdijon.com/en/destination-dijon-metropole/the-must-haves/the-tower-of-philip-the-good/"
+     },
+     {
+      "title": "Burgundy Tourism: Tour Philippe le Bon",
+      "url": "https://www.burgundy-tourism.com/sit/tour-philippe-le-bon"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "貓頭鷹步道與聖母院 Parcours de la Chouette",
+    "lat": 47.32265,
+    "lon": 5.04162,
+    "kind": "area",
+    "why": "跟著地上的貓頭鷹銅牌走 22 站老街；聖母院正面三層拱廊、51 尊假滴水獸，側牆的石雕貓頭鷹要用左手摸",
+    "url": "https://www.destinationdijon.com/en/stay/weve-tested-it-for-you/the-owls-journey-in-dijon/",
+    "book": "none",
+    "note": "自己走約 1.5 到 2 小時；導覽手冊 4 歐元起",
+    "sources": [
+     {
+      "title": "Destination Dijon: The Owl's Journey",
+      "url": "https://www.destinationdijon.com/en/stay/weve-tested-it-for-you/the-owls-journey-in-dijon/"
+     },
+     {
+      "title": "French Moments: Guide to Dijon",
+      "url": "https://frenchmoments.eu/guide-to-dijon/"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "中央市場 Les Halles",
+    "lat": 47.32368,
+    "lon": 5.03986,
+    "kind": "market",
+    "why": "1873 到 1875 年蓋的鑄鐵玻璃市場，攤上有芥末、香料麵包、蝸牛、歐芹火腿和勃艮第起司，周圍街道也擺攤",
+    "book": "none",
+    "note": "週二、四、五、六上午；週日、週一不開",
+    "sources": [
+     {
+      "title": "Destination Dijon: Market day in Dijon",
+      "url": "https://www.destinationdijon.com/en/the-blog-news-and-updates/market-day-in-dijon/"
+     },
+     {
+      "title": "Le Bonbon: Histoire des Halles de Dijon",
+      "url": "https://lebonbon.fr/dijon/good-news/incroyable-histoire-halles-dijon/"
+     },
+     {
+      "title": "JDS: Marché des Halles",
+      "url": "https://www.jds.fr/dijon/marche/marche-des-halles-31730_L"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "美食與葡萄酒城 Cité de la Gastronomie et du Vin",
+    "lat": 47.31792,
+    "lon": 5.02993,
+    "kind": "museum",
+    "why": "老醫院改的園區，有法國人餐桌和廚房的互動展、投影講葡萄園的小禮拜堂，還有食品店、餐廳和電影院",
+    "url": "https://www.citedelagastronomie-dijon.fr/",
+    "book": "none",
+    "note": "園區免費進；展覽要票，週一休",
+    "sources": [
+     {
+      "title": "Cité internationale de la gastronomie et du vin: Préparer ma visite",
+      "url": "https://www.citedelagastronomie-dijon.fr/infos-pratiques/preparer-ma-visite/"
+     },
+     {
+      "title": "Cité: À la table des Français",
+      "url": "https://www.citedelagastronomie-dijon.fr/que-faire-a-la-cite/expositions/a-la-table-des-francais/"
+     },
+     {
+      "title": "Destination Dijon: International Centre for Gastronomy and Wine",
+      "url": "https://www.destinationdijon.com/en/stay/weve-tested-it-for-you/the-international-centre-for-gastronomy-and-wine/"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "摩西井 Puits de Moïse",
+    "lat": 47.32118,
+    "lon": 5.01671,
+    "kind": "landmark",
+    "why": "克勞斯·斯呂特 1396 到 1405 年雕的石柱座，摩西、大衛王和四位先知真人般站在四周，神情和衣褶都刻得清清楚楚",
+    "url": "https://www.destinationdijon.com/en/destination-dijon-metropole/the-must-haves/moses-well/",
+    "book": "must",
+    "note": "在 Chartreuse de Champmol 院區；導覽 12 歐元，只講法語",
+    "sources": [
+     {
+      "title": "Destination Dijon: Moses' Well",
+      "url": "https://www.destinationdijon.com/en/destination-dijon-metropole/the-must-haves/moses-well/"
+     },
+     {
+      "title": "French Moments: Guide to Dijon",
+      "url": "https://frenchmoments.eu/guide-to-dijon/"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "聖貝尼涅主教座堂 Cathédrale Saint-Bénigne",
+    "lat": 47.32164,
+    "lon": 5.03476,
+    "kind": "landmark",
+    "why": "哥德式主教座堂，地下留著舊修道院的圓形建築遺跡和地窖，整修多年後重新開放",
+    "url": "https://www.cathedrale-dijon.fr/",
+    "book": "none",
+    "note": "地下圓堂只有導覽：週三、六、日 15:00，5 歐元",
+    "sources": [
+     {
+      "title": "Cathédrale de Dijon: La rotonde",
+      "url": "https://www.cathedrale-dijon.fr/la-rotonde/"
+     },
+     {
+      "title": "French Moments: Guide to Dijon",
+      "url": "https://frenchmoments.eu/guide-to-dijon/"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "梧玖莊園與特級葡萄園公路 Clos de Vougeot",
+    "lat": 47.17486,
+    "lon": 4.95516,
+    "kind": "landmark",
+    "why": "熙篤會修士 12 世紀在葡萄園中蓋的酒莊，1551 年加了文藝復興樓房；就在第戎往博恩、桑特奈的葡萄園公路上",
+    "url": "https://www.closdevougeot.fr/en/",
+    "book": "advised",
+    "note": "英語導覽 11:30 和 15:30，15.50 歐元（2027 年 1 月）",
+    "sources": [
+     {
+      "title": "Château du Clos de Vougeot: Guided tour",
+      "url": "https://www.closdevougeot.fr/en/visites/53/guided-tour-of-the-chateauinformation-for-our-visitorsin-english-at-11-30-a-m-et-3-30-p-m-nbsp-in-french-at-10-30-a-m-and-2-30-p-m-guided-tour-rate-15-00-euros-per-person-by-reservation"
+     },
+     {
+      "title": "Beaune Tourism: The Route des Grands Crus",
+      "url": "https://www.beaune-tourism.com/explore/the-route-des-grands-crus/"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "博恩濟貧院 Hospices de Beaune",
+    "lat": 47.0221,
+    "lon": 4.8366,
+    "kind": "museum",
+    "why": "1443 年為窮人蓋的醫院，內院屋頂鋪滿彩色釉瓦；看大病房、小禮拜堂、老醫療器具和一幅多折祭壇畫",
+    "url": "https://booking-hoteldieu.hospices-de-beaune.com/",
+    "book": "advised",
+    "note": "12.50 歐元；每天開，冬天 12:30 到 14:00 午休",
+    "sources": [
+     {
+      "title": "Hôtel-Dieu: FAQ",
+      "url": "https://booking-hoteldieu.hospices-de-beaune.com/faq.html"
+     },
+     {
+      "title": "Beaune Tourism: Hôtel-Dieu Museum",
+      "url": "https://www.beaune-tourism.com/explore/discover-the-hospices-de-beaune/visit-the-hotel-dieu-museum-hospices-de-beaune/"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "豐特奈修道院 Abbaye de Fontenay",
+    "lat": 47.64,
+    "lon": 4.3895,
+    "kind": "landmark",
+    "why": "1118 年創立的熙篤會修道院，藏在保存完好的山谷裡；教堂、寢室、迴廊和鍛鐵工坊都還在，1981 年列入世界遺產",
+    "url": "https://www.abbayedefontenay.com/en/",
+    "book": "none",
+    "note": "11.50 歐元；冬季 12:00 到 14:00 午休",
+    "sources": [
+     {
+      "title": "Abbaye de Fontenay",
+      "url": "https://www.abbayedefontenay.com/en/"
+     },
+     {
+      "title": "Abbaye de Fontenay: Entrance fee",
+      "url": "https://www.abbayedefontenay.com/en/entrance-fee"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "阿萊西亞考古園區 MuséoParc Alésia",
+    "lat": 47.53502,
+    "lon": 4.469,
+    "kind": "family",
+    "why": "凱薩圍攻維欽托利的戰場，博物館有 600 多件出土物和互動展，還有高盧羅馬小鎮遺址和維欽托利的巨大雕像",
+    "url": "https://alesia.com/en/",
+    "book": "none",
+    "note": "13.50 歐元；12 月到 2 月初休館，遺址 4 月才開",
+    "sources": [
+     {
+      "title": "MuséoParc Alésia: Practical informations",
+      "url": "https://alesia.com/en/practical-informations/"
+     },
+     {
+      "title": "MuséoParc Alésia",
+      "url": "https://alesia.com/en/"
+     }
+    ],
+    "checked": "2027-01-01"
+   }
+  ],
+  "luebeck": [
+   {
+    "name": "霍爾斯滕門 Holstentor",
+    "lat": 53.8662,
+    "lon": 10.6797,
+    "kind": "landmark",
+    "why": "雙塔磚造城門，看得出有點歪；拱門上用金字寫著拉丁文的和平格言，兩隻和真獅一樣大的鐵獅守著台階，裡面是博物館",
+    "url": "https://museum-holstentor.de/",
+    "book": "none",
+    "note": "9 歐元，18 歲以下免費；每天 10:00 到 18:00",
+    "sources": [
+     {
+      "title": "Visit Lübeck: Holsten Gate",
+      "url": "https://www.visit-luebeck.com/old-town/holsten-gate"
+     },
+     {
+      "title": "Museum Holstentor: Öffnungszeiten",
+      "url": "https://museum-holstentor.de/oeffnungszeiten"
+     },
+     {
+      "title": "Wikivoyage: Lübeck",
+      "url": "https://en.wikivoyage.org/wiki/L%C3%BCbeck"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "歐洲漢薩博物館 Europäisches Hansemuseum",
+    "lat": 53.8736,
+    "lon": 10.689,
+    "kind": "museum",
+    "why": "從地下出土的水井和古牆開始，走進重建的諾夫哥羅德河岸、布魯日商館和倫敦商棧，票含旁邊的城堡修道院",
+    "url": "https://www.hansemuseum.eu/besuch/",
+    "book": "advised",
+    "note": "16 歐元；每天開，只有 12 月 24 日休",
+    "sources": [
+     {
+      "title": "European Hansemuseum: Exhibition",
+      "url": "https://www.hansemuseum.eu/en/exhibition/"
+     },
+     {
+      "title": "Europäisches Hansemuseum: Besuch",
+      "url": "https://www.hansemuseum.eu/besuch/"
+     },
+     {
+      "title": "Wikivoyage: Lübeck",
+      "url": "https://en.wikivoyage.org/wiki/L%C3%BCbeck"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "聖彼得教堂塔 St. Petri",
+    "lat": 53.86594,
+    "lon": 10.68296,
+    "kind": "view",
+    "why": "搭電梯到 50 公尺高的平台，看老城的山牆房屋、霍爾斯滕門和其他教堂尖塔，天氣好時看得到波羅的海邊的大旅館",
+    "url": "https://st-petri-luebeck.de/en/lookout-tower",
+    "book": "none",
+    "note": "5 歐元；3 月起 10:00 到 19:00，冬天到 16:00",
+    "sources": [
+     {
+      "title": "St. Petri zu Lübeck: Aussichtsturm",
+      "url": "https://st-petri-luebeck.de/en/lookout-tower"
+     },
+     {
+      "title": "Visit Lübeck: Viewing tower St. Petri",
+      "url": "https://www.visit-luebeck.com/package/viewing-tower-st-petri"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "市集廣場與市政廳 Rathaus",
+    "lat": 53.867,
+    "lon": 10.6855,
+    "kind": "landmark",
+    "why": "從 1226 年起陸續加蓋的磚造市政廳，高牆上開著擋風用的圓洞，還有砂岩拱廊和外樓梯；旁邊是聖瑪利亞教堂",
+    "url": "https://www.visit-luebeck.com/old-town/town-hall",
+    "book": "none",
+    "note": "教堂中殿封閉整修中，只能看外觀",
+    "sources": [
+     {
+      "title": "Visit Lübeck: Town Hall",
+      "url": "https://www.visit-luebeck.com/old-town/town-hall"
+     },
+     {
+      "title": "St. Marien zu Lübeck: Visit",
+      "url": "https://st-marien-luebeck.de/en/visit"
+     },
+     {
+      "title": "Wikivoyage: Lübeck",
+      "url": "https://en.wikivoyage.org/wiki/L%C3%BCbeck"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "小巷與院落 Gänge und Höfe",
+    "lat": 53.8695,
+    "lon": 10.6905,
+    "kind": "area",
+    "why": "鑽進低矮的門洞，後面是一排排小屋和花盆院子；原有 180 條巷院，現在剩約 80 處，1640 年的 Füchtingshof 最大",
+    "url": "https://www.visit-luebeck.com/old-town/alleys-courtyards",
+    "book": "none",
+    "note": "有人住，請小聲；有些晚上會鎖門",
+    "sources": [
+     {
+      "title": "Visit Lübeck: Alleys and courtyards",
+      "url": "https://www.visit-luebeck.com/old-town/alleys-courtyards"
+     },
+     {
+      "title": "Wikivoyage: Lübeck",
+      "url": "https://en.wikivoyage.org/wiki/L%C3%BCbeck"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "聖靈醫院 Heiligen-Geist-Hospital",
+    "lat": 53.87147,
+    "lon": 10.68986,
+    "kind": "landmark",
+    "why": "1286 年完工的濟貧醫院，正面三座山牆、四根細塔；前廳有哥德式壁畫，長屋隔成一間間 6 平方公尺的小房，用到 1960 年代",
+    "url": "https://www.visit-luebeck.com/old-town/hospital-of-the-holy-spirit",
+    "book": "none",
+    "note": "2027 年 2 月 2 日起再開放，週一可能休息",
+    "sources": [
+     {
+      "title": "Visit Lübeck: Holy Spirit Hospital",
+      "url": "https://www.visit-luebeck.com/old-town/poi/holy-spirit-hospital"
+     },
+     {
+      "title": "Visit Lübeck: Hospital of the Holy Spirit",
+      "url": "https://www.visit-luebeck.com/old-town/hospital-of-the-holy-spirit"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "貝恩之家美術館 Museum Behnhaus",
+    "lat": 53.8701,
+    "lon": 10.6896,
+    "kind": "museum",
+    "why": "剛整修好的商人大宅，掛著從弗里德里希到孟克的畫，還有離開近 90 年才回來的霍弗《窗邊的情侶》",
+    "url": "https://museum-behnhaus-draegerhaus.de/",
+    "book": "none",
+    "note": "9 歐元，週一休；隔壁 Drägerhaus 整修中",
+    "sources": [
+     {
+      "title": "Museum Behnhaus Drägerhaus",
+      "url": "https://museum-behnhaus-draegerhaus.de/"
+     },
+     {
+      "title": "Museum Behnhaus Drägerhaus: Öffnungszeiten",
+      "url": "https://museum-behnhaus-draegerhaus.de/oeffnungszeiten"
+     },
+     {
+      "title": "Museum Behnhaus Drägerhaus: Eintrittspreise",
+      "url": "https://museum-behnhaus-draegerhaus.de/eintrittspreise"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "特拉沃明德海灘 Travemünde",
+    "lat": 53.96063,
+    "lon": 10.87934,
+    "kind": "beach",
+    "why": "寬闊的白沙灘和三條散步道，往北接到 Brodten 的陡岸；德國最老的燈塔有 142 階，從 30 公尺高的平台看渡輪碼頭和海灣",
+    "url": "https://www.travemuende-tourismus.de/",
+    "book": "none",
+    "note": "燈塔 2027 年 4 月 1 日起每天 13:00 到 16:00",
+    "sources": [
+     {
+      "title": "Travemünde Tourismus: Alter Leuchtturm",
+      "url": "https://www.travemuende-tourismus.de/unser-seebad/alter-leuchtturm"
+     },
+     {
+      "title": "Travemünde Tourismus: Strand ist immer",
+      "url": "https://www.travemuende-tourismus.de/strand-ist-immer"
+     },
+     {
+      "title": "Ostsee.de: Travemünde",
+      "url": "https://www.ostsee.de/travemuende/"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "帕薩特號帆船 Viermastbark Passat",
+    "lat": 53.95802,
+    "lon": 10.88151,
+    "kind": "family",
+    "why": "1911 年下水的四桅大帆船，長 115 公尺，當年載貨繞過合恩角，1960 年起停在河口；可以上甲板參觀",
+    "url": "https://www.ostsee.de/travemuende/passat.php",
+    "book": "none",
+    "note": "3 月 20 日到 10 月 31 日開；轎車渡輪 5.30 歐元，人另計",
+    "sources": [
+     {
+      "title": "Ostsee.de: Viermastbark Passat",
+      "url": "https://www.ostsee.de/travemuende/passat.php"
+     },
+     {
+      "title": "Lübeckverliebt: Priwallfähren",
+      "url": "https://luebeck-verliebt.de/priwallfaehren/"
+     },
+     {
+      "title": "Komoot: Passat Museum Ship",
+      "url": "https://www.komoot.com/highlight/86332"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "蒂門多夫海灘 Timmendorfer Strand",
+    "lat": 54.00149,
+    "lon": 10.78387,
+    "kind": "beach",
+    "why": "約 3 公里長的沙灘，新棧橋伸進海裡 250 公尺，繞一圈 427 公尺，橋頭有木躺椅；海上還有一間茶屋餐廳",
+    "url": "https://www.timmendorfer-strand.de/",
+    "book": "none",
+    "sources": [
+     {
+      "title": "Ostsee.de: Maritim-Seebrücke",
+      "url": "https://www.ostsee.de/timmendorfer-strand/seebruecke-maritim.php"
+     },
+     {
+      "title": "Ostsee.de: Timmendorfer Strand",
+      "url": "https://www.ostsee.de/timmendorfer-strand/"
+     },
+     {
+      "title": "Timmendorfer Strand",
+      "url": "https://www.timmendorfer-strand.de/"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "拉策堡主教座堂 Ratzeburger Dom",
+    "lat": 53.70431,
+    "lon": 10.77537,
+    "kind": "landmark",
+    "why": "湖中島城上的羅馬式磚造教堂，1220 年完工；裡面有約 1260 年的十字架，修道院中庭立著巴拉赫的青銅乞丐",
+    "url": "https://www.herzogtum-lauenburg.de/en/poi/ratzeburger-dom",
+    "book": "none",
+    "note": "10 月到 4 月週一休，16:00 關；夏天到 18:00",
+    "sources": [
+     {
+      "title": "Herzogtum Lauenburg: Ratzeburger Dom",
+      "url": "https://www.herzogtum-lauenburg.de/en/poi/ratzeburger-dom"
+     },
+     {
+      "title": "Ratzeburg",
+      "url": "https://www.ratzeburg.de/"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "維斯馬老城 Wismar",
+    "lat": 53.891,
+    "lon": 11.465,
+    "kind": "area",
+    "why": "和施特拉爾松同列世界遺產的港口老城，大廣場上有圓頂水亭和磚造老屋，也找得到瑞典統治留下的痕跡",
+    "book": "none",
+    "note": "聖喬治教堂可搭電梯到 35 公尺高平台",
+    "sources": [
+     {
+      "title": "Viel unterwegs: Wismar Sehenswürdigkeiten",
+      "url": "https://viel-unterwegs.de/reiseziele/deutschland/wismar-sehenswuerdigkeiten/"
+     },
+     {
+      "title": "Ostsee.de: Wismar",
+      "url": "https://www.ostsee.de/wismar/"
+     },
+     {
+      "title": "Wanderlog: St.-Georgen-Kirche",
+      "url": "https://wanderlog.com/place/details/597210/st-georgen-kirche-mit-aussichtsplattform"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "什未林城堡 Schloss Schwerin",
+    "lat": 53.6246,
+    "lon": 11.4181,
+    "kind": "landmark",
+    "why": "湖中小島上的公爵宮殿，金色圓頂和尖塔林立，共 635 個房間；看王座廳、先祖畫廊、兵器和瓷器",
+    "url": "https://www.mv-schloesser.de/de/location/schloss-schwerin/",
+    "book": "none",
+    "note": "13 歐元，週一休；冬天 10:00 到 17:00",
+    "sources": [
+     {
+      "title": "Staatliche Schlösser M-V: Schloss Schwerin",
+      "url": "https://www.mv-schloesser.de/de/location/schloss-schwerin/"
+     },
+     {
+      "title": "Visit MV: Schwerin Castle Museum",
+      "url": "https://www.visit-mv.com/destinations/a-schwerin-castle-museum"
+     }
+    ],
+    "checked": "2027-01-01"
+   }
+  ],
+  "heraklion": [
+   {
+    "name": "克諾索斯宮殿 Knossos",
+    "lat": 35.29796,
+    "lon": 25.16278,
+    "kind": "landmark",
+    "why": "米諾斯王與迷宮傳說的地方：克里特最大的宮殿，圍著中央庭院的廳室像一座小鎮，紅柱與王座廳是 20 世紀初重建的樣子",
+    "url": "https://www.hh.gr/en/destinations/knossos/",
+    "book": "advised",
+    "note": "20 歐元（2026 年底）；門口有收費停車場，熱浪時中午關",
+    "sources": [
+     {
+      "title": "Hellenic Heritage (Ministry of Culture tickets): Knossos",
+      "url": "https://www.hh.gr/en/destinations/knossos/"
+     },
+     {
+      "title": "Argophilia: Knossos closed at midday in the heat (August 2026)",
+      "url": "https://www.argophilia.com/news/knossos-temporarily-closed-heatwave/251341/"
+     },
+     {
+      "title": "Crete Direct: Knossos palace guide 2026",
+      "url": "https://crete.direct/en/articles/knossos-palace-guide"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "伊拉克利翁考古博物館 Archaeological Museum",
+    "lat": 35.33898,
+    "lon": 25.13714,
+    "kind": "museum",
+    "why": "27 間展廳收著全球最重要的米諾斯文物：牛頭酒器、跳牛壁畫、蜜蜂金墜與費斯托斯圓盤，看完再去宮殿遺址更有感覺",
+    "url": "https://www.hh.gr/en/destinations/heraklion-museum/",
+    "book": "none",
+    "note": "20 歐元；4 到 10 月到 20:00，週三下午 1 點才開",
+    "sources": [
+     {
+      "title": "Hellenic Heritage (Ministry of Culture tickets): Archaeological Museum of Heraklion",
+      "url": "https://www.hh.gr/en/destinations/heraklion-museum/"
+     },
+     {
+      "title": "Wanderlog: attractions in Heraklion",
+      "url": "https://wanderlog.com/list/geoCategory/104822/"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "庫勒斯海堡與威尼斯港 Koules",
+    "lat": 35.34463,
+    "lon": 25.13686,
+    "kind": "landmark",
+    "why": "16 世紀威尼斯人沉下整船石頭，在浪裡蓋起這座要塞，門上還有聖馬可飛獅；旁邊的長堤適合傍晚散步，回頭看得到舊船塢",
+    "url": "https://www.hh.gr/en/destinations/koules-fortress/",
+    "book": "none",
+    "note": "10 歐元（2026 年底）；週二休，長堤隨時可走",
+    "sources": [
+     {
+      "title": "Hellenic Heritage (Ministry of Culture tickets): Koules Fortress",
+      "url": "https://www.hh.gr/en/destinations/koules-fortress/"
+     },
+     {
+      "title": "Visit Heraklion (city): Koules Fortress",
+      "url": "https://visitheraklion.eu/en/koules-fortress-the-fort-on-the-sea/"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "獅子噴泉與 1866 市場街 Lion Fountain",
+    "lat": 35.33914,
+    "lon": 25.13318,
+    "kind": "area",
+    "why": "四隻石獅馱著 17 世紀的噴泉，周圍全是咖啡座；往南走進 1866 街，攤子賣橄欖油、起司、蜂蜜與香草，往北是威尼斯涼廊",
+    "url": "https://visitheraklion.eu/en/homepageen/heraklion/strolling-around-the-city-s-neighborhoods/",
+    "book": "none",
+    "note": "免費；市場街中午最熱鬧，傍晚前陸續收攤",
+    "sources": [
+     {
+      "title": "Visit Heraklion (city): strolling around the neighborhoods",
+      "url": "https://visitheraklion.eu/en/homepageen/heraklion/strolling-around-the-city-s-neighborhoods/"
+     },
+     {
+      "title": "Greek Trip Planner: best restaurants in Heraklion (14 March 2026)",
+      "url": "https://greektriplanner.me/blog/best-restaurants-in-heraklion"
+     },
+     {
+      "title": "Wanderlog: attractions in Heraklion",
+      "url": "https://wanderlog.com/list/geoCategory/104822/"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "威尼斯城牆與卡山札基墓 Venetian Walls",
+    "lat": 35.33269,
+    "lon": 25.13076,
+    "kind": "view",
+    "why": "3 公里長的城牆有七座稜堡，可以走在牆頂；最高處葬著寫《希臘左巴》的卡山札基，墓碑刻著「我無所求，無所懼，我自由」",
+    "url": "https://visitheraklion.eu/en/walk-around-the-venetian-fort-walls/",
+    "book": "none",
+    "note": "免費；牆頂沒什麼遮蔭，傍晚來最好",
+    "sources": [
+     {
+      "title": "Visit Heraklion (city): walk around the Venetian walls",
+      "url": "https://visitheraklion.eu/en/walk-around-the-venetian-fort-walls/"
+     },
+     {
+      "title": "Wanderlog: attractions in Heraklion",
+      "url": "https://wanderlog.com/list/geoCategory/104822/"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "克里特歷史博物館 Historical Museum of Crete",
+    "lat": 35.3419,
+    "lon": 25.13092,
+    "kind": "museum",
+    "why": "接著考古博物館往下講：拜占庭、威尼斯、鄂圖曼到二戰的克里特，還有島上僅有的兩幅艾爾葛雷柯真跡",
+    "url": "https://www.historical-museum.gr/en/visit/wres-leitoirghias-eisitiria",
+    "book": "none",
+    "note": "8 歐元（2026 年底）；11 到 3 月週日休",
+    "sources": [
+     {
+      "title": "Historical Museum of Crete: hours and tickets",
+      "url": "https://www.historical-museum.gr/en/visit/wres-leitoirghias-eisitiria"
+     },
+     {
+      "title": "Historical Museum of Crete: homepage",
+      "url": "https://www.historical-museum.gr/en/"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "克里特自然史博物館 Natural History Museum",
+    "lat": 35.34192,
+    "lon": 25.12661,
+    "kind": "family",
+    "why": "海邊舊發電廠改成的博物館，立體場景重現克里特的山林與動物，地震模擬台會真的搖起來，帶孩子的雨天好去處",
+    "url": "https://www.nhmc.uoc.gr/en/exhibition/visiting-the-museum",
+    "book": "none",
+    "note": "全票 12 歐元（2026 年底）；平日冬天 15:00 就關",
+    "sources": [
+     {
+      "title": "Natural History Museum of Crete: visiting the museum",
+      "url": "https://www.nhmc.uoc.gr/en/exhibition/visiting-the-museum"
+     },
+     {
+      "title": "Wanderlog: attractions in Heraklion",
+      "url": "https://wanderlog.com/list/geoCategory/104822/"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "克里特水族館 CretAquarium",
+    "lat": 35.33236,
+    "lon": 25.28246,
+    "kind": "family",
+    "why": "海洋研究中心辦的水族館，專講地中海：大水槽裡有鯊魚巡游，大小水槽共養了兩百多種海洋生物",
+    "url": "https://cretaquarium.gr/opening-hours/",
+    "book": "none",
+    "note": "11 到 3 月 12 歐元，09:30 到 16:00",
+    "sources": [
+     {
+      "title": "CretAquarium: opening hours and fees",
+      "url": "https://cretaquarium.gr/opening-hours/"
+     },
+     {
+      "title": "Wanderlog: attractions in Heraklion",
+      "url": "https://wanderlog.com/list/geoCategory/104822/"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "費斯托斯宮殿 Phaistos",
+    "lat": 35.05129,
+    "lon": 24.81459,
+    "kind": "landmark",
+    "why": "米諾斯第二大宮殿，坐在山丘上俯瞰梅薩拉平原。這裡沒有重建，看到的石階與庭院都是原物，遊客也少得多",
+    "url": "https://www.hh.gr/en/destinations/phaistos/",
+    "book": "none",
+    "note": "15 歐元（2026 年底）；開車約 1 小時，有停車場",
+    "sources": [
+     {
+      "title": "Hellenic Heritage (Ministry of Culture tickets): Phaistos",
+      "url": "https://www.hh.gr/en/destinations/phaistos/"
+     },
+     {
+      "title": "Crete Direct: ancient sites beyond Knossos (July 2026)",
+      "url": "https://crete.direct/en/articles/ancient-sites-crete-beyond-knossos"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "戈提斯古城 Gortyna",
+    "lat": 35.06264,
+    "lon": 24.94701,
+    "kind": "landmark",
+    "why": "羅馬時代的克里特首府：劇場牆上刻著歐洲最古老的完整法典，旁邊是聖提圖斯教堂與傳說宙斯和歐羅巴相會的梧桐樹",
+    "url": "https://www.hh.gr/en/destinations/gortys/",
+    "book": "none",
+    "note": "10 歐元（2026 年底）；就在去費斯托斯的路上",
+    "sources": [
+     {
+      "title": "Hellenic Heritage (Ministry of Culture tickets): Gortys",
+      "url": "https://www.hh.gr/en/destinations/gortys/"
+     },
+     {
+      "title": "Wanderlog: Gortyna Archaeological Site",
+      "url": "https://wanderlog.com/place/details/768930/gortyna-archaeological-site"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "馬塔拉海灘與岩洞 Matala",
+    "lat": 34.99404,
+    "lon": 24.74973,
+    "kind": "beach",
+    "why": "南岸小灣，斜斜的岩壁上鑿滿古羅馬墓穴，1960 年代嬉皮住了進去；白天游泳，傍晚看太陽落進利比亞海",
+    "url": "https://www.hh.gr/en/destinations/matala/",
+    "book": "none",
+    "note": "沙灘免費，岩洞 5 歐元；開車約 1 小時 10 分",
+    "sources": [
+     {
+      "title": "Hellenic Heritage (Ministry of Culture tickets): Matala",
+      "url": "https://www.hh.gr/en/destinations/matala/"
+     },
+     {
+      "title": "We love Crete: where to stay in Heraklion",
+      "url": "https://we-love-crete.com/where-to-stay-in-heraklion-crete.html"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "斯皮納龍加島 Spinalonga",
+    "lat": 35.29801,
+    "lon": 25.7386,
+    "kind": "landmark",
+    "why": "海灣口的威尼斯要塞島，1903 年起成為痲瘋病患隔離地，小說《島》寫的就是這裡；走完街道與城牆約一小時",
+    "url": "https://www.hh.gr/en/destinations/spinalonga/",
+    "book": "none",
+    "note": "門票 20 歐元，Plaka 來回船另付 8 到 10 歐元",
+    "sources": [
+     {
+      "title": "Hellenic Heritage (Ministry of Culture tickets): Spinalonga",
+      "url": "https://www.hh.gr/en/destinations/spinalonga/"
+     },
+     {
+      "title": "Crete Direct: Spinalonga day trip 2026",
+      "url": "https://crete.direct/en/articles/spinalonga-island-day-trip"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "拉西提高原與宙斯洞 Lasithi, Psychro Cave",
+    "lat": 35.16361,
+    "lon": 25.44486,
+    "kind": "nature",
+    "why": "群山圍住的高原農田，散著老風車；山腰的洞穴相傳是宙斯出生地，走下去有小湖與鐘乳石，關了約 20 個月後 2026 年 5 月重開",
+    "url": "https://www.hh.gr/en/destinations/dictaean-cave/",
+    "book": "none",
+    "note": "15 歐元；週二休，15:30 關，上坡走 15 分鐘",
+    "sources": [
+     {
+      "title": "Hellenic Heritage (Ministry of Culture tickets): Dictaean (Psychro) Cave",
+      "url": "https://www.hh.gr/en/destinations/dictaean-cave/"
+     },
+     {
+      "title": "Argophilia: Psychro Cave after the reopening (2026)",
+      "url": "https://www.argophilia.com/news/psychro-cave-problems/251437/"
+     }
+    ],
+    "checked": "2027-01-01"
+   }
+  ],
+  "agadir": [
+   {
+    "name": "烏菲拉古城堡與纜車 Agadir Oufella",
+    "lat": 30.429313,
+    "lon": -9.625221,
+    "kind": "landmark",
+    "why": "16 世紀的山頂堡壘，1960 年地震後幾乎只剩外牆；修復後沿著舊街道鋪了木棧道，從城牆邊看得到整個海灣和港口",
+    "url": "https://www.agadir-oufella.ma/en/useful-information/",
+    "book": "none",
+    "note": "關門前 30 分鐘停止入場；開車、走路或搭纜車上去都行",
+    "sources": [
+     {
+      "title": "Kasbah Agadir Oufella: opening hours and tickets",
+      "url": "https://www.agadir-oufella.ma/en/useful-information/"
+     },
+     {
+      "title": "Danialand Agadir: cable car hours and prices (in French)",
+      "url": "https://danialand.com/le-telepherique/"
+     },
+     {
+      "title": "Lonely Planet: 12 best things to do in Agadir (November 2026)",
+      "url": "https://www.lonelyplanet.com/articles/top-things-to-do-in-agadir"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "阿加迪爾海灘與步道 Plage d'Agadir",
+    "lat": 30.4153,
+    "lon": -9.6059,
+    "kind": "beach",
+    "why": "金黃細沙沿著海灣彎成一道弧，旁邊的步道一路都是咖啡館和冰淇淋店；傍晚最多人出來散步",
+    "book": "none",
+    "note": "下午常起風，想玩水早上來",
+    "sources": [
+     {
+      "title": "Lonely Planet: 12 best things to do in Agadir (November 2026)",
+      "url": "https://www.lonelyplanet.com/articles/top-things-to-do-in-agadir"
+     },
+     {
+      "title": "Avygeo: where to stay in Agadir (December 2026)",
+      "url": "https://www.avygeo.com/en/guide/africa/morocco/39-agadir/where-to-stay"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "艾爾哈德市集 Souk El Had",
+    "lat": 30.412331,
+    "lon": -9.582363,
+    "kind": "market",
+    "why": "圍牆裡約 6,000 家店，一區一區賣香料、橄欖、陶器、地毯和皮件；有人當場磨堅果做成抹醬，邊看邊試吃",
+    "book": "none",
+    "note": "週一休；主動帶路的人多半要錢，可以婉拒",
+    "sources": [
+     {
+      "title": "Le Jardin aux Étoiles: Souk El Had",
+      "url": "https://www.lejardinauxetoiles.net/en/o%C3%B9-acheter-alimentation-et-boissons/souk-el-had-agadir"
+     },
+     {
+      "title": "Lonely Planet: 12 best things to do in Agadir (November 2026)",
+      "url": "https://www.lonelyplanet.com/articles/top-things-to-do-in-agadir"
+     },
+     {
+      "title": "Bladi: police checks on false guides in Agadir (June 2026, in French)",
+      "url": "https://www.bladi.net/faux-guides-prix-gonfles-cameras-agadir-veut-rassurer-touristes,121963.html"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "阿加迪爾藝術館 Agadir Musée d'Art",
+    "lat": 30.416068,
+    "lon": -9.597159,
+    "kind": "museum",
+    "why": "約 150 幅摩洛哥和外國畫家的作品分兩層樓展出，另有阿馬齊格人的首飾、地毯和陶器；旁邊是新的城市公園",
+    "book": "none",
+    "note": "10:00 到 18:00，週二休；前身是阿馬齊格博物館",
+    "sources": [
+     {
+      "title": "Le Jardin aux Étoiles: the art museum of Agadir",
+      "url": "https://www.lejardinauxetoiles.net/en/post/the-new-art-museum-of-agadir-opens-its-doors-to-the-public"
+     },
+     {
+      "title": "Le360: the municipal museum becomes an art museum (in French)",
+      "url": "https://fr.le360.ma/culture/agadir-le-musee-municipal-transforme-en-musee-dart-ouvre-bientot-ses-portes_QJO3AHBX4JGHXA454BPH5UPUGM/"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "重建博物館 Musée de la Reconstruction",
+    "lat": 30.4215,
+    "lon": -9.5995,
+    "kind": "museum",
+    "why": "在老銀行大樓裡重現 1960 年那場地震：環形影片播放時地板跟著晃動 12 秒，樓上用模型講城市怎麼重新蓋起來",
+    "book": "none",
+    "note": "9:00 到 17:00，週二休；在 Kettani 將軍大道",
+    "sources": [
+     {
+      "title": "Le Jardin aux Étoiles: the Reconstruction Museum",
+      "url": "https://www.lejardinauxetoiles.net/en/post/the-agadir-reconstruction-museum-finally-opens-and-what-a-scenography"
+     },
+     {
+      "title": "La Vie éco: the Reconstruction Museum (in French)",
+      "url": "https://www.lavieeco.com/videos/agadir-inauguration-du-musee-de-la-reconstruction/"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "波利齊手工藝城 Médina Coco Polizzi",
+    "lat": 30.378972,
+    "lon": -9.572278,
+    "kind": "area",
+    "why": "藝術家波利齊從 1992 年起用石頭和木頭蓋出的小城，拱門、馬賽克和小巷之間，工匠當場打銀、做陶、刻石",
+    "book": "none",
+    "note": "約 40 迪拉姆；週一開不開說法不一，先問",
+    "sources": [
+     {
+      "title": "Souss-Massa tourism: the Medina of Agadir and its craftsmen",
+      "url": "https://explore-agadirsoussmassa.com/en/the-medina-of-agadir-and-its-craftsmen/"
+     },
+     {
+      "title": "Lonely Planet: 12 best things to do in Agadir (November 2026)",
+      "url": "https://www.lonelyplanet.com/articles/top-things-to-do-in-agadir"
+     },
+     {
+      "title": "Routard: Medina of Agadir (in French)",
+      "url": "https://www.routard.com/fr/guide/afrique/maroc/cote-atlantique/agadir/medina-d-agadir"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "鱷魚公園 Crocoparc",
+    "lat": 30.38841,
+    "lon": -9.48368,
+    "kind": "family",
+    "why": "走在高架棧道上看超過 300 隻尼羅鱷曬太陽、泡水，旁邊有水池花園和仙人掌園",
+    "url": "https://www.crocoparc.com/crocoparc-agadir-infos-pratiques/",
+    "book": "none",
+    "note": "10:00 開，關門時間隨季節變；有停車場",
+    "sources": [
+     {
+      "title": "Crocoparc: practical information (in French)",
+      "url": "https://www.crocoparc.com/crocoparc-agadir-infos-pratiques/"
+     },
+     {
+      "title": "Lonely Planet: 12 best things to do in Agadir (November 2026)",
+      "url": "https://www.lonelyplanet.com/articles/top-things-to-do-in-agadir"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "天堂谷 Paradise Valley",
+    "lat": 30.589002,
+    "lon": -9.525032,
+    "kind": "nature",
+    "why": "高亞特拉斯山腳的峽谷，棕櫚間一池池清水；溪邊小店把桌子擺進水裡，泡著腳喝茶",
+    "book": "none",
+    "note": "停車場走 30 分鐘；夏末水少，大雨天別去",
+    "sources": [
+     {
+      "title": "Souss-Massa tourism: Paradise Valley",
+      "url": "https://explore-agadirsoussmassa.com/en/the-valley-of-paradise-at-the-gates-of-agadir/"
+     },
+     {
+      "title": "Le Jardin aux Étoiles: Paradise Valley",
+      "url": "https://www.lejardinauxetoiles.net/en/decouvertes/valle-du-paradis"
+     },
+     {
+      "title": "GOV.UK: travel advice for Morocco",
+      "url": "https://www.gov.uk/foreign-travel-advice/morocco/safety-and-security"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "塔加祖特衝浪村 Taghazout",
+    "lat": 30.5448,
+    "lon": -9.7105,
+    "kind": "beach",
+    "why": "漁船和衝浪板擠在同一片沙灘，小屋疊在坡上；北邊的 Anchor Point 是世界有名的長浪，站在岸上就能看",
+    "book": "none",
+    "note": "浪季從秋天到春天；多帶現金，很多店不收卡",
+    "sources": [
+     {
+      "title": "Souss-Massa tourism: Taghazout, Aourir and Tamraght",
+      "url": "https://explore-agadirsoussmassa.com/en/taghazout-aourir-tamraght/"
+     },
+     {
+      "title": "Charlie on Travel: where to stay in Taghazout (September 2026)",
+      "url": "https://charlieontravel.com/where-to-stay-taghazout/"
+     },
+     {
+      "title": "Avygeo: where to stay in Agadir (December 2026)",
+      "url": "https://www.avygeo.com/en/guide/africa/morocco/39-agadir/where-to-stay"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "蘇斯馬薩國家公園 Souss-Massa",
+    "lat": 30.057097,
+    "lon": -9.654601,
+    "kind": "nature",
+    "why": "馬薩河在沙丘間流進大西洋，冬天聚滿候鳥，也是稀有的隱䴉棲息的地方；園內保護區養著劍羚、瞪羚和鴕鳥",
+    "book": "advised",
+    "note": "羚羊區在 Rokein，要先約，直接去可能進不了",
+    "sources": [
+     {
+      "title": "Souss-Massa tourism: Sidi R'bat and Sidi Binzarne",
+      "url": "https://explore-agadirsoussmassa.com/en/sidi-rbat-sidi-binzarne/"
+     },
+     {
+      "title": "Lonely Planet: 12 best things to do in Agadir (November 2026)",
+      "url": "https://www.lonelyplanet.com/articles/top-things-to-do-in-agadir"
+     },
+     {
+      "title": "Le Jardin aux Étoiles: Souss-Massa animal reserve",
+      "url": "https://www.lejardinauxetoiles.net/en/decouvertes/parc-animalier-souss-massa"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "塔魯丹特紅牆古城 Taroudant",
+    "lat": 30.4706,
+    "lon": -8.877,
+    "kind": "area",
+    "why": "粉紅色夯土城牆繞著老城 6 到 7 公里，是薩阿德王朝在 16 世紀蓋的；牆裡有兩個小市集和熱鬧的廣場",
+    "book": "none",
+    "note": "城牆有幾段還在修；馬車先講好價錢再上",
+    "sources": [
+     {
+      "title": "Lonely Planet: 12 best things to do in Agadir (November 2026)",
+      "url": "https://www.lonelyplanet.com/articles/top-things-to-do-in-agadir"
+     },
+     {
+      "title": "Le Jardin aux Étoiles: the walls of Taroudant",
+      "url": "https://www.lejardinauxetoiles.net/en/decouvertes/taroudant-murailles"
+     },
+     {
+      "title": "Le360: repair of the walls of Taroudant (November 2026, in French)",
+      "url": "https://fr.le360.ma/societe/restauration-des-remparts-de-taroudant-controle-defaillant-et-chantiers-a-risque_GGZNA6QPPZEKRMQUR22GOPPQHI/"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "提茲尼特銀器城 Tiznit",
+    "lat": 29.69339,
+    "lon": -9.73216,
+    "kind": "area",
+    "why": "赭紅城牆高 8 公尺、有 56 座塔樓，牆內一家挨一家的銀飾鋪；走到老泉水池邊，旁邊是插滿木條的土塔",
+    "book": "none",
+    "note": "N1 公路在 2026 年底仍有工程，常塞",
+    "sources": [
+     {
+      "title": "Visit Agadir: medina of Tiznit (in French)",
+      "url": "https://visitagadir.com/destinations/medina-de-tiznit/"
+     },
+     {
+      "title": "Le360: works and jams on the N1 to Tiznit (December 2026, in French)",
+      "url": "https://fr.le360.ma/societe/rn1-agadir-tiznit-une-circulation-saturee-et-des-travaux-qui-compliquent-le-trafic_WY473XDM2ZFZPL6ARKJCFHCOYE/"
+     }
+    ],
+    "checked": "2027-01-01"
+   }
+  ],
+  "mysore": [
+   {
+    "name": "邁索爾王宮 Mysore Palace",
+    "lat": 12.30516,
+    "lon": 76.65517,
+    "kind": "landmark",
+    "why": "1897 年舊宮燒毀後花 15 年重建，灰花崗岩配粉紅大理石圓頂。八角婚禮廳有格拉斯哥燒製的孔雀彩繪玻璃，觀禮大廳一整排彩柱",
+    "url": "https://karnatakatourism.org/en/attractions/mysuru-palace/",
+    "book": "none",
+    "note": "10:00 到 17:30，17:00 最後入場；脫鞋，室內禁止拍照",
+    "sources": [
+     {
+      "title": "Karnataka Tourism: Mysuru Palace",
+      "url": "https://karnatakatourism.org/en/attractions/mysuru-palace/"
+     },
+     {
+      "title": "Star of Mysore: Shell out more to see Mysore Palace (October 2024)",
+      "url": "https://starofmysore.com/shell-out-more-to-see-mysore-palace/"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "查蒙迪山 Chamundi Hill",
+    "lat": 12.27251,
+    "lon": 76.67072,
+    "kind": "view",
+    "why": "城市東南邊的聖山，山頂女神廟是王室的守護神，旁邊立著彩色的牛魔王像；從山路上可以俯瞰整座城，也能走一千多級石階上山",
+    "note": "6 到 8 月的 Ashada 節，週五到週日私家車禁止上山，改搭接駁巴士",
+    "sources": [
+     {
+      "title": "Star of Mysore: Ashada at Chamundi Hill, no private vehicles (July 2026)",
+      "url": "https://starofmysore.com/only-rs-2000-darshan-ticket-during-ashada-atop-chamundi-hill/"
+     },
+     {
+      "title": "Avygeo: Where to stay in Mysore",
+      "url": "https://www.avygeo.com/en/guide/asia/india/7471-mysore/where-to-stay"
+     },
+     {
+      "title": "Star of Mysore: devotees climb Hill steps (July 2026)",
+      "url": "https://starofmysore.com/devotees-climb-hill-steps-on-second-ashada-friday/"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "德瓦拉賈市場 Devaraja Market",
+    "lat": 12.3104,
+    "lon": 76.65248,
+    "kind": "market",
+    "why": "百年老市場，長廊下堆著茉莉花串、香蕉、椰子和一座座彩色的硃砂粉。市府原想拆掉重蓋，最高法院 2026 年 5 月下令保留修復",
+    "note": "照常營業；修復日期還沒公布",
+    "sources": [
+     {
+      "title": "News Karnataka: Supreme Court relief for Mysuru heritage structures (9 May 2026)",
+      "url": "https://newskarnataka.com/mysuru/supreme-court-relief-for-mysuru-heritage-structures-welcomed/09052026/"
+     },
+     {
+      "title": "Star of Mysore: Devaraja Market tenants hail SC order",
+      "url": "https://starofmysore.com/devaraja-market-tenants-hail-sc-order/amp/"
+     },
+     {
+      "title": "Karnataka Tourism: Mysuru",
+      "url": "https://karnatakatourism.org/en/destinations/mysuru/"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "聖斐洛美娜主教座堂 St. Philomena's Cathedral",
+    "lat": 12.32188,
+    "lon": 76.65775,
+    "kind": "landmark",
+    "why": "印度少見的新哥德式大教堂，雙尖塔高 53 公尺，仿科隆大教堂。1933 年由印度教的大君奠基，地下墓室供奉聖女的聖髑",
+    "note": "免費；清晨和 16:00 有彌撒，穿著端莊",
+    "sources": [
+     {
+      "title": "Trawell: St. Philomena's Cathedral, Mysore",
+      "url": "https://www.trawell.in/karnataka/mysore/st-philomenas-cathedral"
+     },
+     {
+      "title": "Avygeo: Where to stay in Mysore",
+      "url": "https://www.avygeo.com/en/guide/asia/india/7471-mysore/where-to-stay"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "賈甘莫漢宮美術館 Jaganmohan Palace",
+    "lat": 12.30668,
+    "lon": 76.64978,
+    "kind": "museum",
+    "why": "1861 年的宮殿，王宮重建時王室就住這裡，1915 年起改為美術館：2,000 多件畫作，還有一座法國老音樂鐘，鐘上的小兵會敬禮、吹號",
+    "note": "約 10:00 到 17:00；各網站寫的休館日和票價不一",
+    "sources": [
+     {
+      "title": "Trawell: Jagan Mohan Palace, Jayachamarajendra Art Gallery",
+      "url": "https://www.trawell.in/karnataka/mysore/jagan-mohan-palace-jayachamarajendra-art-gallery"
+     },
+     {
+      "title": "Star of Mysore: 160-year-old French clock at the gallery",
+      "url": "https://starofmysore.com/come-see-ticking-and-chiming-160-year-old-french-clock/amp"
+     },
+     {
+      "title": "Karnataka Tourism: Jaganmohan Palace",
+      "url": "https://karnatakatourism.org/en/experiences/jaganmohan-palace-mysuru/"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "邁索爾鐵道博物館 Mysuru Rail Museum",
+    "lat": 12.31634,
+    "lon": 76.64332,
+    "kind": "family",
+    "why": "1979 年開的露天鐵道館，蒸汽火車頭可以爬上去看，還有邁索爾大君的專屬列車，王后車廂是 1899 年造的",
+    "note": "10:00 到 17:30，週二休；成人 50 盧比（2026 年）",
+    "sources": [
+     {
+      "title": "Star of Mysore: Rail Museum timings during Dasara (October 2026)",
+      "url": "https://starofmysore.com/mysuru-rail-museum-timings-extended-during-dasara/"
+     },
+     {
+      "title": "Trawell: Railway Museum, Mysore",
+      "url": "https://www.trawell.in/karnataka/mysore/railway-museum"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "邁索爾動物園 Mysuru Zoo",
+    "lat": 12.30241,
+    "lon": 76.66382,
+    "kind": "family",
+    "why": "1892 年由大君創辦，是印度最老的動物園之一。樹蔭多，動物隔著壕溝而不是鐵籠，看得到長頸鹿、大猩猩和紅毛猩猩",
+    "url": "https://mysuruzoo.info/",
+    "note": "8:30 到 17:30，週二休；門口說休園的別信",
+    "sources": [
+     {
+      "title": "Mysuru Zoo",
+      "url": "https://mysuruzoo.info/"
+     },
+     {
+      "title": "Karnataka Tourism: Mysuru Zoo",
+      "url": "https://karnatakatourism.org/en/attractions/sri-chamarajendra-zoological-gardens-mysuru-zoo/"
+     },
+     {
+      "title": "Mysuru Zoo: about the zoo",
+      "url": "https://mysuruzoo.info/aboutzoo"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "達麗亞道拉特夏宮 Daria Daulat Bagh",
+    "lat": 12.42004,
+    "lon": 76.69686,
+    "kind": "landmark",
+    "why": "蒂普蘇丹 1784 年的柚木夏宮，在斯里蘭加帕特納島上。整面外牆畫滿壁畫，最有名的是他擊敗英軍的波利盧爾戰役",
+    "url": "https://karnatakatourism.org/en/attractions/tipu-sultans-summer-palace/",
+    "note": "約 9:00 到 17:00；外國人約 300 盧比（2025 年）",
+    "sources": [
+     {
+      "title": "Karnataka Tourism: Tipu Sultan's Summer Palace",
+      "url": "https://karnatakatourism.org/en/attractions/tipu-sultans-summer-palace/"
+     },
+     {
+      "title": "Trawell: Daria Daulat Bagh",
+      "url": "https://trawell.in/karnataka/srirangapatna/daria-daulat-bagh-tipu-sultan-summer-palace"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "蘭加納蒂圖鳥類保護區 Ranganathittu",
+    "lat": 12.42436,
+    "lon": 76.65635,
+    "kind": "nature",
+    "why": "高韋里河上的六座小島，彩鸛、琵鷺和白鷺成群築巢。船伕划船帶你靠近，岩石上常有沼澤鱷曬太陽",
+    "note": "約 9:00 到 17:30；上游水庫放水時停船",
+    "sources": [
+     {
+      "title": "Trawell: Ranganathittu Bird Sanctuary",
+      "url": "https://www.trawell.in/karnataka/srirangapatna/ranganathittu-bird-sanctuary"
+     },
+     {
+      "title": "Wanderlog: Ranganathittu Bird Sanctuary",
+      "url": "https://wanderlog.com/place/details/735028/ranganathittu-bird-sanctuary"
+     },
+     {
+      "title": "Star of Mysore: reports on boating at Ranganathittu",
+      "url": "https://starofmysore.com/?s=Ranganathittu+entry+fee"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "索姆納特普爾神廟 Keshava Temple, Somanathapura",
+    "lat": 12.2758,
+    "lon": 76.88218,
+    "kind": "landmark",
+    "why": "1268 年完工的曷薩拉王朝神廟，蓋在星形平台上，外牆刻滿神祇、動物和史詩故事，雕刻超過 5,000 件，已列入世界遺產",
+    "book": "must",
+    "note": "約 9:00 到 17:30；只賣網路票，外國人約 250 盧比",
+    "sources": [
+     {
+      "title": "Atlas Obscura: Keshava Temple",
+      "url": "https://www.atlasobscura.com/places/keshava-temple-somanathapura-india"
+     },
+     {
+      "title": "Trawell: Somnathpur",
+      "url": "https://www.trawell.in/karnataka/somnathpur"
+     },
+     {
+      "title": "Incredible India: Keshava Temple",
+      "url": "https://www.incredibleindia.gov.in/en/karnataka/somnathpura/keshava-temple"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "布林達凡花園 Brindavan Gardens",
+    "lat": 12.42327,
+    "lon": 76.57451,
+    "kind": "show",
+    "why": "KRS 水壩腳下的階梯式花園，水道、草坪和步橋一路延伸。天黑後亮起彩燈，音樂噴泉跟著印度歌起舞，當地家庭最愛",
+    "url": "https://karnatakatourism.org/en/attractions/brindavan-gardens/",
+    "note": "噴泉秀 18:30 起約一小時；停車和過橋各收 100 盧比（2025 年）",
+    "sources": [
+     {
+      "title": "Karnataka Tourism: Brindavan Gardens",
+      "url": "https://karnatakatourism.org/en/attractions/brindavan-gardens/"
+     },
+     {
+      "title": "Star of Mysore: pay double for Brindavan Gardens, parking (May 2025)",
+      "url": "https://starofmysore.com/now-pay-double-for-entering-brindavan-gardens-parking/"
+     },
+     {
+      "title": "Trawell: Brindavan Gardens",
+      "url": "https://www.trawell.in/karnataka/mysore/brindavan-gardens"
+     }
+    ],
+    "checked": "2027-01-01"
+   }
+  ],
+  "burlington": [
+   {
+    "name": "教堂街步行街 Church Street Marketplace",
+    "lat": 44.47635,
+    "lon": -73.2129,
+    "kind": "area",
+    "why": "4 個街區不准車走，兩旁有 45 家以上的店和 30 多家餐廳，夏天的街頭藝人節也在這裡",
+    "url": "https://www.churchstmarketplace.com/",
+    "book": "none",
+    "sources": [
+     {
+      "title": "Church Street Marketplace",
+      "url": "https://www.churchstmarketplace.com/"
+     },
+     {
+      "title": "Mental Floss: 25 things about Burlington, Vermont",
+      "url": "https://www.mentalfloss.com/geography/cities/25-things-you-should-know-about-burlington-vermont"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "湖濱公園 Waterfront Park",
+    "lat": 44.47952,
+    "lon": -73.22195,
+    "kind": "view",
+    "why": "沿湖的木棧道、草地和長椅，對岸是紐約州的阿第倫達克山脈，傍晚看太陽落在山後",
+    "book": "none",
+    "sources": [
+     {
+      "title": "Vermont Vacation (state tourism): 72 hours in Greater Burlington",
+      "url": "https://vermontvacation.com/things-to-do/trip-ideas-itineraries/itineraries/72-hours-in-greater-burlington/"
+     },
+     {
+      "title": "Wanderlog: attractions in Burlington",
+      "url": "https://wanderlog.com/list/geoCategory/105610/"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "尚普蘭湖科學水族館 ECHO Leahy Center",
+    "lat": 44.47668,
+    "lon": -73.22087,
+    "kind": "family",
+    "why": "湖邊的科學館，有 70 種魚、兩棲和爬蟲類，還有 100 多個能動手的展品，講這座湖的生態",
+    "url": "https://www.echovermont.org/plan-your-visit/hours-admission/",
+    "note": "大致每天 10:00 到 17:00，少數日子休館，先看官網",
+    "sources": [
+     {
+      "title": "New York by Rail: ECHO Leahy Center",
+      "url": "https://newyorkbyrail.com/local-guide/echo-leahy-center"
+     },
+     {
+      "title": "Vermont Vacation (state tourism): 72 hours in Greater Burlington",
+      "url": "https://vermontvacation.com/things-to-do/trip-ideas-itineraries/itineraries/72-hours-in-greater-burlington/"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "謝爾本博物館 Shelburne Museum",
+    "lat": 44.37306,
+    "lon": -73.23187,
+    "kind": "museum",
+    "why": "45 英畝園區散著 39 棟建築，可走進圓形穀倉、雜貨店和 220 英尺長的明輪汽船，還有旋轉木馬",
+    "url": "https://shelburnemuseum.org/visit/",
+    "book": "none",
+    "note": "2027 年日期未公布；馬戲館整修到 2028 年",
+    "sources": [
+     {
+      "title": "Shelburne Museum: plan your visit",
+      "url": "https://shelburnemuseum.org/visit/"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "謝爾本農場 Shelburne Farms",
+    "lat": 44.39561,
+    "lon": -73.24728,
+    "kind": "nature",
+    "why": "湖邊的老莊園農場，走 10 英里以上的步道，看棕色乳牛、摸農場動物，再看師傅做切達起司",
+    "url": "https://shelburnefarms.org/visit-and-learn/day-visit-mid-may-mid-october",
+    "book": "none",
+    "note": "春末到 10 月中開放，入園隨喜捐；不能帶狗",
+    "sources": [
+     {
+      "title": "Shelburne Farms: day visit, mid-May to mid-October",
+      "url": "https://shelburnefarms.org/visit-and-learn/day-visit-mid-may-mid-october"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "伊森艾倫故居 Ethan Allen Homestead",
+    "lat": 44.50808,
+    "lon": -73.23157,
+    "kind": "museum",
+    "why": "1785 年的木屋，是佛蒙特民間英雄艾倫最後的家，旁邊重建了一座阿貝納基族村落",
+    "url": "https://ethanallenhomestead.org/visit-us/",
+    "book": "none",
+    "note": "5 月 1 日到 10 月 31 日 10:00 到 16:00，屋內只能跟導覽",
+    "sources": [
+     {
+      "title": "Ethan Allen Homestead Museum: visit",
+      "url": "https://ethanallenhomestead.org/visit-us/"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "湖上堤道自行車道 Island Line Trail",
+    "lat": 44.52913,
+    "lon": -73.27249,
+    "kind": "nature",
+    "why": "舊鐵路改的車道，最後 4 英里是伸進湖心的碎石堤，兩邊都是水；夏天有單車渡輪接到島上",
+    "book": "none",
+    "note": "市區湖濱可租單車；渡輪只在夏秋的部分日子開",
+    "sources": [
+     {
+      "title": "Vermont Vacation (state tourism): 72 hours in Greater Burlington",
+      "url": "https://vermontvacation.com/things-to-do/trip-ideas-itineraries/itineraries/72-hours-in-greater-burlington/"
+     },
+     {
+      "title": "Hello Burlington (tourist board): weekend getaway",
+      "url": "https://www.helloburlingtonvt.com/plan-your-visit/trip-ideas-itineraries/weekend-getaway/"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "曼斯菲爾德山收費道 Mount Mansfield Auto Toll Road",
+    "lat": 44.51049,
+    "lon": -72.76667,
+    "kind": "view",
+    "why": "4.5 英里碎石山路開約 20 分鐘，到 3,850 英尺的山脊停車，看尚普蘭湖、阿第倫達克山脈與綠山",
+    "url": "https://gostowe.com/things-to-do/auto-toll-road",
+    "book": "none",
+    "note": "約春末到 10 月中；每車 37 美元，乘客每人加 14 美元",
+    "sources": [
+     {
+      "title": "Go Stowe: Auto Toll Road",
+      "url": "https://gostowe.com/things-to-do/auto-toll-road"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "走私者隘口 Smugglers' Notch",
+    "lat": 44.55533,
+    "lon": -72.79568,
+    "kind": "nature",
+    "why": "108 號公路在大石頭之間左彎右拐，最窄的一段貼著石壁走，沿路有瀑布，秋天很多人專程來賞葉",
+    "book": "none",
+    "note": "冬天封路；單輛車超過 40 英尺、拖車組合超過 45 英尺禁行",
+    "sources": [
+     {
+      "title": "Vermont Business Magazine: Smugglers' Notch open for 2026 season",
+      "url": "https://vermontbiz.com/news/2026/may/04/vt-108-smugglers-notch-open-2026-season"
+     },
+     {
+      "title": "Vermont Statutes: 23 V.S.A. 1006b, Smugglers' Notch",
+      "url": "https://legislature.vermont.gov/statutes/section/23/013/01006b"
+     },
+     {
+      "title": "Wanderlog: attractions in Stowe",
+      "url": "https://wanderlog.com/list/geoCategory/105645/top-things-to-do-and-attractions-in-stowe"
+     }
+    ],
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "班傑利冰淇淋工廠 Ben & Jerry's Factory",
+    "lat": 44.35198,
+    "lon": -72.73979,
+    "kind": "family",
+    "why": "30 分鐘導覽從高處看生產線，最後試吃一種口味；外面山坡上有停售口味的「墓園」",
+    "url": "https://www.benjerry.com/about-us/factory-tours",
+    "book": "advised",
+    "note": "票只在兩週前開賣，先上網買；不一定看得到生產",
+    "sources": [
+     {
+      "title": "Go Stowe: Ben & Jerry's Factory Tours",
+      "url": "https://gostowe.com/listing/ben-jerrys/"
+     },
+     {
+      "title": "Vermont Vacation (state tourism): Ben & Jerry's Factory",
+      "url": "https://plan.vermontvacation.com/listings/808"
+     },
+     {
+      "title": "Wanderlog: Ben & Jerry's Factory",
+      "url": "https://wanderlog.com/place/details/34942/ben--jerrys"
      }
     ],
     "checked": "2027-01-01"

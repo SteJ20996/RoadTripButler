@@ -395,8 +395,8 @@ test('browser', opts, async s => {
     s.test('researched cities show zones, sights, sources and the date checked', async t => {
       const p = await open(t);
       await p.click('#findBtn');
-      assert.equal(await p.locator('#findBody [data-city]').count(), 257);
-      assert.match(await text(p, '#findBody h3'), /257/);
+      assert.equal(await p.locator('#findBody [data-city]').count(), 273);
+      assert.match(await text(p, '#findBody h3'), /273/);
       await p.keyboard.press('Escape');
       await fly(p, 'berlin');
       assert.ok(await p.locator('#leafletMap .leaflet-zones-pane path').count() >= 4);
@@ -1121,7 +1121,7 @@ test('browser', opts, async s => {
       assert.match(await text(p, '#originBody h3'), /跨國路線/);
       assert.ok(await p.$$eval('#originBody h3', l => l.length) >= 18, 'and a heading for each country');
       await p.selectOption('#tourLand', 'FR');
-      assert.deepEqual(await rows(), ['fr_normandy', 'fr_alsace', 'fr_provence', 'fr_southwest', 'fr_sea2sea', 'eu_upperrhine', 'eu_northsea', 'eu_riviera', 'eu_west']);
+      assert.deepEqual(await rows(), ['fr_normandy', 'fr_alsace', 'fr_burgundy', 'fr_provence', 'fr_southwest', 'fr_sea2sea', 'eu_pyrenees', 'eu_upperrhine', 'eu_northsea', 'eu_west', 'eu_riviera']);
       assert.deepEqual(await p.$$eval('#originBody h3', l => l.map(h => h.textContent)), ['法國', '跨國路線']);
       await p.fill('#originSearch', '青海湖');
       assert.deepEqual(await rows(), ['cn_qinggan']);
@@ -3137,7 +3137,7 @@ test('browser', opts, async s => {
       // the first press on × empties the box, the second puts it away
       await p.click('#findClear');
       assert.equal(await p.inputValue('#findBox'), '');
-      assert.equal(await p.locator('#findBody [data-city]').count(), 257);
+      assert.equal(await p.locator('#findBody [data-city]').count(), 273);
       await p.click('#findClear');
       assert.equal(await p.locator('#findDialog').isVisible(), false);
     }),

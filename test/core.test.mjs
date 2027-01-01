@@ -137,6 +137,9 @@ const AFAR = ['panamacity', 'sanjosecr', 'sanjuan', 'santodomingo'];
 // the seventh, between the cities that are there already, and two more countries: Senegal and Paraguay (2027-01-01)
 const SEVENTH = { eu_all: ['skopje', 'bremen', 'utrecht', 'bristol', 'oxford', 'cambridge', 'trieste', 'cork'], all_global: ['astana'], mea_all: ['dakar'], sea_all: ['pattaya'], sas_all: ['pune'], sa_all: ['asuncion', 'salvador'] };
 const SEVENTH_NA = ['portlandme', 'littlerock'];
+// the eighth, four small countries of Europe and cities that people travel to for themselves (2027-01-01)
+const EIGHTH = { eu_all: ['monaco', 'sanmarino', 'andorra', 'vaduz', 'cagliari', 'coimbra', 'alicante', 'batumi', 'acoruna', 'cadiz', 'dijon', 'luebeck', 'heraklion'], mea_all: ['agadir'], sas_all: ['mysore'] };
+const EIGHTH_NA = ['burlington'];
 const FOURTH = { sa_all: ['cordobaar'], eu_all: ['thehague', 'newcastle', 'nantes', 'montpellier', 'basel', 'graz', 'brno', 'aarhus'], mea_all: ['tangier', 'konya'], sea_all: ['nhatrang'] };
 test('the stops added one by one are complete, sourced and joined to the roads', () => {
   assert.match(EXTRA.checked, /^\d{4}-\d\d-\d\d$/);
@@ -145,8 +148,8 @@ test('the stops added one by one are complete, sourced and joined to the roads',
   const g318 = ['litang', 'markam', 'baxoi', 'ranwu', 'bomi'], famous = { stonehenge: 'eu_all', ephesus: 'mea_all', pamukkale: 'mea_all', boracay: 'sea_all' };
   for (const [r, l] of Object.entries(LARGE)) for (const id of l) famous[id] = r;
   const first = Object.keys(famous);
-  for (const [r, l] of [LARGER, THIRD, FOURTH, FIFTH, SIXTH, { all_global: AFAR }, SEVENTH].flatMap(Object.entries)) for (const id of l) famous[id] = r;
-  assert.deepEqual(ids, [...island, ...north, 'elpaso', 'ciudadjuarez', 'thunderbay', ...g318, ...first, ...LARGE_NA, ...Object.values(LARGER).flat(), ...THIRD_NA, ...Object.values(THIRD).flat(), ...FOURTH_NA, ...Object.values(FOURTH).flat(), ...FIFTH_NA, ...Object.values(FIFTH).flat(), ...Object.values(SIXTH).flat(), ...AFAR, ...Object.values(SEVENTH).flat(), ...SEVENTH_NA]);
+  for (const [r, l] of [LARGER, THIRD, FOURTH, FIFTH, SIXTH, { all_global: AFAR }, SEVENTH, EIGHTH].flatMap(Object.entries)) for (const id of l) famous[id] = r;
+  assert.deepEqual(ids, [...island, ...north, 'elpaso', 'ciudadjuarez', 'thunderbay', ...g318, ...first, ...LARGE_NA, ...Object.values(LARGER).flat(), ...THIRD_NA, ...Object.values(THIRD).flat(), ...FOURTH_NA, ...Object.values(FOURTH).flat(), ...FIFTH_NA, ...Object.values(FIFTH).flat(), ...Object.values(SIXTH).flat(), ...AFAR, ...Object.values(SEVENTH).flat(), ...SEVENTH_NA, ...Object.values(EIGHTH).flat(), ...EIGHTH_NA]);
   for (const id of ids) {
     const p = all.POIS[id];
     for (const k of ['name', 'summary', 'hours', 'cutoff', 'reserve']) assert.ok(p[k]?.length > 1, `${id} ${k}`);
@@ -352,6 +355,37 @@ test('a seventh sixteen: the same for each, most of them on a suggested route, a
   // three names that two places share: each says which one it is
   assert.match(all.POIS.salvador.name, /巴西/); assert.match(all.POIS.portlandme.name, /緬因/);
   assert.notEqual(all.POIS.portland.name, all.POIS.portlandme.name);
+});
+
+test('an eighth sixteen: the same for each, every one of them but an island on a suggested route, and the sights next door moved to their own city', () => {
+  const all = pageData(read('index.html')), app = createCore(all), rv = JSON.parse(read('data/rv_cities.json')).cities, ids = [...Object.values(EIGHTH).flat(), ...EIGHTH_NA];
+  const wc = JSON.parse(read('data/toilets.json')).cities, driving = JSON.parse(read('data/driving.json')).countries, costs = JSON.parse(read('data/costs.json')), help = JSON.parse(read('data/emergency.json')).countries;
+  const tips = JSON.parse(read('data/drive_tips.json')), rules = JSON.parse(read('data/night_stops.json')).rules;
+  assert.equal(ids.length, 16);
+  for (const id of ids) {
+    const m = all.CITY_MICRO[id], tiers = m.zones.map(z => z.tier), c = app.countryAt(all.POIS[id]);
+    assert.ok(tiers.filter(t => t === 'safe').length > 1 && tiers.length >= 3 && m.foods.length === 5 && m.viral.length === 2, id);
+    assert.ok(SEE.cities[id].length >= 9 && all.PARKING.stops[id] && all.INTROS[id].text.length > 70 && wc[id].list.length, id);
+    if (rv[id]) assert.ok(rv[id].camps.length, id);
+    assert.ok(driving[c] && costs.fuel[c] && help[c] && tips.licences[c] && (rules[c] || c === 'IN'), `${id}: what a driver has to know about ${c}`);
+  }
+  for (const [id, c] of [['monaco', 'MC'], ['sanmarino', 'SM'], ['andorra', 'AD'], ['vaduz', 'LI']]) assert.equal(app.countryAt(all.POIS[id]), c);
+  const routes = {
+    eu_pyrenees: ['toulouse', 'carcassonne', 'andorra', 'barcelona'], eu_fourlands: ['zurich', 'vaduz', 'innsbruck', 'neuschwanstein'], it_sanmarino: ['bologna', 'sanmarino', 'valdorcia', 'florence'],
+    fr_burgundy: ['paris', 'champagne', 'dijon', 'lyon'], es_levante: ['barcelona', 'valencia', 'alicante', 'granada', 'malaga'], eu_caucasus: ['batumi', 'tbilisi', 'yerevan'], in_ghats: ['bangalore', 'mysore', 'munnar', 'kochi_in']
+  };
+  for (const [id, want] of Object.entries(routes)) {
+    const x = app.tour(id), way = [x.origin, ...x.stops, x.end].filter((s, i, l) => s && (!i || s !== l[i - 1])); assert.deepEqual(way, want, id);
+    for (let i = 1; i < way.length; i++) { const leg = app.legInfo(way[i - 1], way[i]); assert.ok(!leg.sea && app.roadBetween(way[i - 1], way[i]).pts().length > 3, `${id} ${way[i - 1]} ${way[i]}`); }
+  }
+  for (const [id, city] of Object.entries({ eu_riviera: 'monaco', pt_all: 'coimbra', es_north: 'acoruna', es_andalusia: 'cadiz', ma_loop: 'agadir', us_newengland: 'burlington', de_north: 'luebeck', in_south: 'mysore' })) assert.ok(app.tour(id).stops.includes(city), id);
+  // Cagliari shares Sardinia and Heraklion shares Crete with the stop that was there; Santorini is a ship away, the mainland a flight
+  for (const [a, b] of [['cagliari', 'sardinia'], ['crete', 'heraklion']]) assert.ok(!app.legInfo(a, b).sea && app.roadBetween(a, b).pts().length > 3, `${a} ${b}`);
+  assert.deepEqual([['heraklion', 'santorini'], ['crete', 'santorini'], ['heraklion', 'athens'], ['cagliari', 'rome']].map(([a, b]) => app.legInfo(a, b).sea), ['ferry', 'ferry', 'flight', app.legInfo('sardinia', 'rome').sea]);
+  // the five sights of Monaco left the card of Nice, which got four of its own, and the Roman lighthouse left Santiago's
+  const shown = id => SEE.cities[id].filter(x => !x.gone).map(x => x.name).join(' ');
+  assert.ok(!/摩納哥|蒙地卡羅/.test(shown('nice')) && /海洋博物館/.test(shown('monaco')) && /蒙地卡羅賭場/.test(shown('monaco')) && /城堡山/.test(shown('nice')));
+  assert.ok(!/海克力士塔/.test(shown('santiago_es')) && /海克力士塔/.test(shown('acoruna')));
 });
 
 test('the third batch is complete and sourced, its safety no higher than its country and the UK Foreign Office allow', () => {
@@ -603,8 +637,8 @@ test('the note on foreign licences covers East Asia in every language', () => {
 test('new countries and islands: where there is a road, and where there is not', () => {
   for (const [kind, pairs] of Object.entries({
     null: 'rovaniemi|abisko rovaniemi|tromso tromso|lofoten helsinki|rovaniemi tallinn|vilnius stockholm|copenhagen copenhagen|hamburg dublin|giantscauseway skye|edinburgh palermo|naples hakodate|furano takamatsu|osaka kagoshima|fukuoka hobart|freycinet auckland|waitomo vik|reykjavik haikou|sanya kaohsiung|taipei incheon|seoul kotor|dubrovnik sapporo|wakkanai sanya|wuzhishan haikou|wanning osaka|awaji kumamoto|amakusa fuzhou|pingtan harbin|mohe kaohsiung|liuqiu tainan|liuqiu',
-    ferry: 'helsinki|tallinn helsinki|stockholm wakkanai|rishiri niigata|sado izumo|oki takamatsu|shodoshima nagasaki|goto fukuoka|tsushima kagoshima|tanegashima okinawa|zamami pohang|ulleungdo taitung|greenisland taitung|lanyu zhanjiang|haikou aomori|hakodate osorezan|hakodate xiamen|kinmen fuzhou|matsu tanegashima|yakushima busan|tsushima',
-    flight: 'abisko|stockholm helsinki|copenhagen riga|stockholm giantscauseway|edinburgh dublin|london crete|athens crete|santorini sanya|guangzhou hakodate|sendai yakushima|kagoshima ishigaki|okinawa freycinet|melbourne waitomo|christchurch vik|london penghu|tainan kinmen|taipei jeju|suncheon tokyo|rishiri okinawa|miyakojima kagoshima|amami taipei|matsu zhanjiang|taipei guangzhou|haikou'
+    ferry: 'helsinki|tallinn helsinki|stockholm wakkanai|rishiri niigata|sado izumo|oki takamatsu|shodoshima nagasaki|goto fukuoka|tsushima kagoshima|tanegashima okinawa|zamami pohang|ulleungdo taitung|greenisland taitung|lanyu zhanjiang|haikou crete|santorini heraklion|santorini aomori|hakodate osorezan|hakodate xiamen|kinmen fuzhou|matsu tanegashima|yakushima busan|tsushima',
+    flight: 'abisko|stockholm helsinki|copenhagen riga|stockholm giantscauseway|edinburgh dublin|london crete|athens sanya|guangzhou hakodate|sendai yakushima|kagoshima ishigaki|okinawa freycinet|melbourne waitomo|christchurch vik|london penghu|tainan kinmen|taipei jeju|suncheon tokyo|rishiri okinawa|miyakojima kagoshima|amami taipei|matsu zhanjiang|taipei guangzhou|haikou'
   })) for (const pair of pairs.split(' ')) {
     const [a, b] = pair.split('|');
     assert.equal(String(core.seaLegType(a, b)), kind, pair);
@@ -781,7 +815,7 @@ test('practical tips cover every region, each with its source, and the rules on 
   }
   // Every country of a finished region says whose licence is good there, and what a visitor at the wheel has to know. Asia also says what renting is like.
   const europe = new Set(P.filter(p => p.state.startsWith('EU-') && !['campus', 'port', 'cruise'].includes(p.type)).map(p => core.countryAt(p)));
-  assert.equal(europe.size, 40);
+  assert.equal(europe.size, 44);
   const ocean = new Set(P.filter(p => p.state.startsWith('OC-') && !['campus', 'port', 'cruise'].includes(p.type)).map(p => core.countryAt(p)));
   assert.deepEqual([...ocean].sort(), ['AU', 'CK', 'FJ', 'NC', 'NZ', 'PF', 'TO', 'VU', 'WS']);
   const africa = new Set(P.filter(p => p.state.startsWith('MEA-') && !['campus', 'port', 'cruise'].includes(p.type)).map(p => core.countryAt(p)));
@@ -2387,7 +2421,7 @@ test('every stop has a price for a night, plausible and sourced', () => {
   assert.deepEqual(['zagreb', 'naples', 'cancun', 'rome', 'paris', 'zion', 'beijing', 'tokyo'].map(rough), [true, true, true, false, false, false, false, false]);
   for (const p of P) {
     const [cur, price] = of(p.id, core.countryAt(p)), all = [price].flat().map(n => n / inUsd[cur]);
-    assert.ok(all.every(n => n >= 20 && n <= (p.id === 'borabora' ? 1300 : 560)), `${p.id}: ${Math.min(...all)} to ${Math.max(...all)} US$`);
+    assert.ok(all.every(n => n >= 20 && n <= ({ borabora: 1300, monaco: 700 }[p.id] || 560)), `${p.id}: ${Math.min(...all)} to ${Math.max(...all)} US$`);
   }
 });
 
@@ -3268,8 +3302,8 @@ test('which big cities still lack a rule or a place for a car at night is known,
   const night = JSON.parse(read('data/night_stops.json')), park = JSON.parse(read('data/parking.json')).stops, page = pageData(read('index.html')), big = Object.keys(page.CITY_MICRO), rad = Math.PI / 180;
   const km = (a, [lat, lon]) => 6371 * Math.hypot((lon - a.lon) * rad * Math.cos((a.lat + lat) / 2 * rad), (lat - a.lat) * rad);
   const spots = [...night.places.map(p => [p.lat, p.lon]), ...night.lists.flatMap(l => l.rows.map(r => r.slice(0, 2)))];
-  assert.deepEqual(big.filter(id => !spots.some(s => km(page.POIS[id], s) < 40)).sort(), ['accra', 'alexandria', 'bangalore', 'cairo', 'colombo', 'nhatrang', 'qingdao', 'tangier']);
-  assert.deepEqual(big.filter(id => !night.cities[id]).sort(), ['accra', 'ahmedabad', 'alexandria', 'ankara', 'astana', 'bali', 'bangalore', 'bodrum', 'bremen', 'bukhara', 'cairo', 'cancun', 'chennai', 'chiangmai', 'haiphong', 'hyderabad', 'johannesburg', 'kigali', 'mumbai', 'nairobi', 'pune', 'rabat', 'samarkand', 'surabaya', 'tunis', 'ulaanbaatar']);
+  assert.deepEqual(big.filter(id => !spots.some(s => km(page.POIS[id], s) < 40)).sort(), ['accra', 'agadir', 'alexandria', 'bangalore', 'cairo', 'colombo', 'mysore', 'nhatrang', 'qingdao', 'tangier']);
+  assert.deepEqual(big.filter(id => !night.cities[id]).sort(), ['accra', 'ahmedabad', 'alexandria', 'ankara', 'astana', 'bali', 'bangalore', 'bodrum', 'bremen', 'bukhara', 'cairo', 'cancun', 'chennai', 'chiangmai', 'haiphong', 'hyderabad', 'johannesburg', 'kigali', 'mumbai', 'mysore', 'nairobi', 'pune', 'rabat', 'samarkand', 'surabaya', 'tunis', 'ulaanbaatar']);
   // A tariff of a parking lot shows that a car may stand there for a night, not that someone may sleep in it.
   const lots = night.places.filter(p => p.kind === 'lot' && /機場停車場|機場長時停車區|火車站|捷運站/.test(p.name));
   assert.ok(lots.length >= 20);
