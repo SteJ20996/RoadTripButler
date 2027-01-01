@@ -217,10 +217,20 @@ for (const [id, opens, until, kind, months] of rows('data/visit_hours.txt')) {
   if (!data.POIS[id]) throw new Error(`visit_hours.txt: unknown stop ${id}`);
   (data.VISIT_HOURS[id] ||= []).push({ opens: hour(opens), until: hour(until), kind, ...(months && { months: months.split('-').map(Number) }) });
 }
-data.CLIMATE = Object.fromEntries(rows('data/climate.txt').map(([id, at, place, ...table]) => {
-  const [hi, lo, rain] = table.map(r => r.split(',').map(Number));
-  return [id, { at: at.split(',').map(Number), ...(place && { place }), hi, lo, rain }];
+data.CLIMATE = Object.fromEntries(rows('data/climate.txt').map(([id, at, place, hi, lo, rain, seen = '']) => {
+  const list = r => r.split(',').map(Number), [, station, years] = seen.match(/^\S+ (.+?)(?: \d+\.\d)? (\d{4}-\d{4})$/) || [];
+  return [id, { at: list(at), ...(place && { place }), hi: list(hi), lo: list(lo), rain: list(rain), ...(station && { station, years: years.replace('-', '–') }), ...(seen === 'usual' && { usual: 1 }) }];
 }));
+// The sea's own temperature for stops on the shore, and what to know before going in: who watches, which flags, which months to stay out.
+for (const [id, km, t] of rows('data/sea_temps.txt')) {
+  if (!data.CLIMATE[id]) throw new Error(`sea_temps.txt: unknown stop ${id}`);
+  data.CLIMATE[id].sea = { km: +km, t: t.split(',').map(Number) };
+}
+{
+  const { checked, stops } = JSON.parse(read('data/sea.json'));
+  for (const id of Object.keys(stops)) if (!data.POIS[id]) throw new Error(`sea.json: unknown stop ${id}`);
+  data.SEA = { checked, stops: Object.fromEntries(Object.entries(stops).map(([id, { sources, ...x }]) => [id, { ...x, sources: sources.map(({ title, url }) => ({ title, url })) }])) };
+}
 data.ZONES = Object.fromEntries(rows('data/timezones.txt').flatMap(([zone, ids]) => ids.split(',').map(id => [id, zone])));
 addCampuses(data, JSON.parse(read('data/universities.json')));
 addPorts(data, JSON.parse(read('data/cruise.json')), JSON.parse(read('data/port_roads.json')), JSON.parse(read('data/cruise_calls.json')), JSON.parse(read('data/road_times.json')));
@@ -269,16 +279,18 @@ const leafletCss = read('vendor/leaflet/leaflet.css').replace(/background-image:
 
 const json = v => JSON.stringify(v).replace(/</g, '\\u003c');
 const script = code => `<script>\n${code.replace(/<\/script/gi, '<\\/script')}\n</script>`;
+// Code without the lines that are nothing but a comment, which stay in src/. A line inside a text that runs over several lines is left as it is.
+const uncommented = code => { let inText = false; return code.split('\n').filter(l => { if (!inText && /^\s*\/\//.test(l)) return false; const shown = l.replace(/\\./g, ''); if (((inText || shown.includes('${') ? shown : shown.replace(/'[^']*'/g, '')).match(/`/g) || []).length % 2) inText = !inText; return true; }).join('\n'); };
 // The page itself holds the app and the places. The rest is in files of its own, see src/load.js: `roads` and `routes` are what a trip is worked out with, `common` what every
 // card may need, and what belongs to one stop stands on the shelf of its part of the world (data/shelves.txt). What is still to come leaves empty lists behind, for the app to begin with.
 const CARD_ONLY = ['sources', 'truth', 'cutoff', 'summary', 'why', 'reserve', 'resUrl', 'hours', 'tour', 'url', 'checked', 'safetyCap', 'media', 'estimated'];
-const EMPTY = { INTROS: {}, CITY_ATTRACTIONS: {}, GUIDES: {}, PARK_ROADS: { parks: {} }, AIR: { rides: {}, places: {}, operators: {} }, US_CAMPS: { parks: {} }, DRIVING: { countries: {} }, TRANSIT: { cities: {} }, LIMITS: { stops: {} }, PARKING: { stops: {} },
+const EMPTY = { INTROS: {}, CITY_ATTRACTIONS: {}, GUIDES: {}, PARK_ROADS: { parks: {} }, AIR: { rides: {}, places: {}, operators: {} }, US_CAMPS: { parks: {} }, DRIVING: { countries: {} }, TRANSIT: { cities: {} }, LIMITS: { stops: {} }, PARKING: { stops: {} }, SEA: { stops: {} },
   CLIMATE: {}, UNI_LISTS: {}, SOS: { countries: {}, regions: {}, cities: {}, consular: [], at: {} }, CHECKS: { stops: {} }, NOTICES: {}, PHOTOS: {}, MORE_PHOTOS: {}, PHOTO_TERMS: {}, PHOTO_SITES: {}, OFFICIAL_PHOTOS: {}, TOILETS: { hours: [], cities: {} },
   NIGHTS: { rules: {}, cities: {}, at: {}, places: [], lists: [] }, ANIME: { works: {}, places: [] } };
 const ROUTING = { HWY_CORRIDORS: {}, ROAD_LINES: null, ROAD_COUNTRIES: null, PORT_ROADS: null, WINTER: null, LODGING: null, VISIT_HOURS: {}, STAYS: { stops: {}, sights: {} }, HOPS: { airports: {}, airlines: {}, routes: {}, eu: {} }, FERRIES: { ports: {}, firms: {}, lines: [] }, FERRY_WAYS: {},
   PASSES: { atb: {}, passes: {}, stops: {} }, COSTS: { fuel: {}, tolls: {}, tickets: {}, areas: {}, crossings: [] }, CRUISE: { lines: {}, ports: {} } };
 // What is known by stop, and where in the data it lies.
-const BY_STOP = { CITY_ATTRACTIONS: [], GUIDES: [], PARK_ROADS: ['parks'], AIR: ['rides', 'places'], US_CAMPS: ['parks'], TRANSIT: ['cities'], LIMITS: ['stops'], PARKING: ['stops'], CLIMATE: [], CHECKS: ['stops'], NOTICES: [], PHOTOS: [], MORE_PHOTOS: [], OFFICIAL_PHOTOS: [], TOILETS: ['cities'], INTROS: [] };
+const BY_STOP = { CITY_ATTRACTIONS: [], GUIDES: [], PARK_ROADS: ['parks'], AIR: ['rides', 'places'], US_CAMPS: ['parks'], TRANSIT: ['cities'], LIMITS: ['stops'], PARKING: ['stops'], SEA: ['stops'], CLIMATE: [], CHECKS: ['stops'], NOTICES: [], PHOTOS: [], MORE_PHOTOS: [], OFFICIAL_PHOTOS: [], TOILETS: ['cities'], INTROS: [] };
 const SHELVES = lines(read('data/shelves.txt')).map(([name, ...codes]) => [name, codes]), shelfAt = {};
 for (const p of Object.values(data.POIS)) {
   const code = p.area || p.state, at = states[code]?.area?.length === 1 ? `US-${states[code].area}` : code, fits = SHELVES.flatMap(([name, codes]) => codes.filter(c => at.startsWith(c)).map(c => [c.length, name])).sort((a, b) => b[0] - a[0])[0];
@@ -393,7 +405,7 @@ const page = read('src/index.html')
   .replace('<!-- build:head -->', () => `${headOf({ lang: 'en', tag: 'en', title: 'RoadTrip Butler: Free Road Trip Planner and Map' }, routes)}\n<link rel="manifest" href="manifest.webmanifest">\n${SITE_NAME}`)
   .replace('<!-- build:intro -->', () => `${introOf(routes)}\n${script(read('src/intro.js'))}`)
   .replace('<!-- build:styles -->', () => `<style>\n${leafletCss}\n${fonts}\n:root { --logo: ${LOGO_CSS}; }\n${logos}\n${style}</style>`)
-  .replace('<!-- build:scripts -->', () => `${script(read('vendor/leaflet/leaflet.js').replace(/\/\/# sourceMappingURL.*/, ''))}\n${store('files', FILES)}\n${store('places', parts.places)}\n${script(app)}`);
+  .replace('<!-- build:scripts -->', () => `${script(read('vendor/leaflet/leaflet.js').replace(/\/\/# sourceMappingURL.*/, ''))}\n${store('files', FILES)}\n${store('places', parts.places)}\n${script(uncommented(app))}`);
 // Which version this is, for sw.js to see that there is a new one without fetching it.
 const version = createHash('sha256').update(page).digest('hex').slice(0, 12), html = page.replace('<meta charset="UTF-8">\n', m => `${m}<meta name="version" content="${version}">\n`);
 writeFileSync(new URL('version.txt', import.meta.url), `${version}\n`);

@@ -1663,7 +1663,7 @@ tour|it_sanmarino|Bolonha, San Marino, Val d’Orcia e Florença|بولونيا 
 tour|it_tuscany|Toscana e Cinque Terre|توسكانا وتشينكوي تيري
 tour|it_south|Sul da Itália: de Nápoles à Puglia|جنوب إيطاليا: من نابولي إلى بوليا
 tour|it_sicily|Sicília: Palermo, monte Etna e Catânia|صقلية: باليرمو وجبل إتنا وكاتانيا
-tour|fr_normandy|Normandia e castelos do Loire|نورماندي وقلاع اللوار
+tour|fr_normandy|Normandia, Saint-Malo e castelos do Loire|نورماندي وسان مالو وقصور اللوار
 tour|fr_alsace|Champagne e vinhos da Alsácia|شامبانيا وكروم الألزاس
 tour|fr_burgundy|Paris, Champagne, Dijon e Lyon|باريس وشامبانيا وديجون وليون
 tour|eu_upperrhine|Alto Reno: Basileia, Colmar, Estrasburgo e a Floresta Negra|الراين الأعلى: بازل وكولمار وستراسبورغ والغابة السوداء
@@ -1677,6 +1677,7 @@ tour|es_ebro|Madri, Saragoça e Barcelona|مدريد وسرقسطة وبرشلو
 tour|es_levante|Costa mediterrânea da Espanha: Barcelona, Valência, Alicante e Málaga|ساحل إسبانيا على المتوسط: برشلونة وفالنسيا وأليكانتي ومالقة
 tour|gb_highlands|Terras Altas da Escócia e Skye|مرتفعات اسكتلندا وجزيرة سكاي
 tour|gb_southwest|Stonehenge, Cotswolds, Bath e Cornualha|ستونهنج وكوتسوولدز وباث وكورنوال
+tour|gb_south|Sul da Inglaterra: Londres, Brighton, Stonehenge e Bath|جنوب إنجلترا: لندن وبرايتون وستونهنج وباث
 tour|gb_west|Cambridge, Oxford, Cotswolds, Bath e Bristol|كامبريدج وأكسفورد وكوتسوولدز وباث وبريستول
 tour|gb_heart|Coração da Inglaterra: Cotswolds, Birmingham e Peak District|وسط إنجلترا: كوتسوولدز وبرمنغهام وبيك ديستريكت
 tour|gb_northeast|York, Newcastle e Edimburgo|يورك ونيوكاسل وإدنبرة
@@ -1711,9 +1712,10 @@ tour|si_loop|Eslovênia: dos lagos à costa|سلوفينيا: من البحير�
 tour|al_south|Albânia: de Tirana ao litoral sul|ألبانيا: من تيرانا إلى الساحل الجنوبي
 tour|th_north|Volta pelo norte da Tailândia|جولة في شمال تايلاند
 tour|th_central|Arredores de Bangcoc|حول بانكوك
+tour|th_gulf|Bangkok, Hua Hin e Kanchanaburi|بانكوك وهوا هين وكانشانابوري
 tour|th_east|Bangcoc, Pattaya, Khao Yai e Ayutthaya|بانكوك وباتايا وخاو ياي وأيوتايا
 tour|vn_central|Centro do Vietnã|وسط فيتنام
-tour|vn_south|Sul do Vietnã: Cidade de Ho Chi Minh, Da Lat e Nha Trang|جنوب فيتنام: مدينة هو تشي منه ودا لات ونها ترانغ
+tour|vn_south|Circuito do sul do Vietnã: Cidade de Ho Chi Minh, Mui Ne, Nha Trang e Da Lat|جولة جنوب فيتنام: مدينة هو تشي منه وموي ني ونها ترانغ ودا لات
 tour|my_west|Costa oeste da Malásia|ساحل ماليزيا الغربي
 tour|id_java|Java, Bali e Lombok|جاوة وبالي ولومبوك
 tour|id_westjava|Java Ocidental: Jacarta, Bandung e Yogyakarta|غرب جاوة: جاكرتا وباندونغ ويوجياكرتا
@@ -1738,6 +1740,7 @@ tour|tr_coast|Sudoeste da Turquia: de Izmir a Antália|جنوب غرب تركي�
 tour|tr_aegean|Istambul, Bursa, Esmirna e Éfeso|إسطنبول وبورصة وإزمير وأفسس
 tour|jo_south|Jordânia: do Mar Morto a Petra|الأردن: من البحر الميت إلى البتراء
 tour|eg_nile|Egito: do Cairo a Assuã|مصر: من القاهرة إلى أسوان
+tour|eg_redsea|Egito: Cairo, Hurghada no mar Vermelho e Luxor|مصر: القاهرة والغردقة على البحر الأحمر والأقصر
 tour|pe_south|Sul do Peru: de Lima a Cusco|جنوب بيرو: من ليما إلى كوسكو
 tour|cl_austral|Lagos do Chile e Carretera Austral|بحيرات تشيلي وكاريتيرا أوسترال
 tour|cl_elqui|Valparaíso e Vale do Elqui|فالبارايسو ووادي إلكي
@@ -1745,7 +1748,8 @@ tour|ar_ruta40|Ruta 40 da Argentina|الطريق 40 في الأرجنتين
 tour|ar_center|Buenos Aires, Córdoba e Mendoza|بوينس آيرس وقرطبة ومندوزا
 tour|br_gold|Rio, Paraty e Ouro Preto|ريو وباراتي وأورو بريتو
 tour|br_planalto|Rio, Ouro Preto e Brasília|ريو وأورو بريتو وبرازيليا
-tour|br_coast|São Paulo, Paraty e Rio: a Costa Verde|ساو باولو وباراتي وريو: الساحل الأخضر في البرازيل
+tour|br_coast|Costa do Brasil: São Paulo, Paraty, Rio e Búzios|ساحل البرازيل: ساو باولو وباراتي وريو وبوزيوس
+tour|uy_coast|Costa do Uruguai: Colônia, Montevidéu e Punta del Este|ساحل الأوروغواي: كولونيا ومونتيفيديو وبونتا ديل إستي
 tour|br_south|Sul do Brasil: de São Paulo a Porto Alegre|جنوب البرازيل: من ساو باولو إلى بورتو أليغري
 tour|ec_andes|Avenida dos Vulcões no Equador|شارع البراكين في الإكوادور
 tour|co_coffee|Região cafeeira da Colômbia|منطقة البن في كولومبيا
@@ -1788,6 +1792,7 @@ tour|us_oh|Ohio: Cuyahoga Valley e Hocking Hills|أوهايو: وادي كايا
 tour|us_ky|Kentucky: Mammoth Cave e Red River Gorge|كنتاكي: كهف الماموث وريد ريفر غورج
 tour|us_blueridge|Blue Ridge Parkway|طريق بلو ريدج باركواي
 tour|us_lowcountry|Charleston e a costa da Geórgia|تشارلستون وساحل جورجيا
+tour|us_beaches|Praias do Atlântico: Virginia Beach, Outer Banks, Myrtle Beach e Savannah|شواطئ الأطلسي: فرجينيا بيتش وأوتر بانكس وميرتل بيتش وسافانا
 tour|us_a1a|Savannah, Jacksonville e Miami|سافانا وجاكسونفيل وميامي
 tour|us_fl|Volta pela Flórida|جولة في فلوريدا
 tour|us_newengland|Nova Inglaterra no outono|نيو إنغلاند في الخريف
@@ -1891,3 +1896,19 @@ stop|heraklion|Heraclião|هيراكليون
 stop|burlington|Burlington (Vermont)|برلنغتون (فيرمونت)
 stop|agadir||أكادير
 stop|mysore||ميسور
+stop|puntadeleste||بونتا ديل إستي
+stop|mardelplata||مار ديل بلاتا
+stop|buzios||بوزيوس
+stop|puntacana||بونتا كانا
+stop|playadelcarmen||بلايا ديل كارمن
+stop|myrtlebeach||ميرتل بيتش
+stop|brighton||برايتون
+stop|saintmalo||سان مالو
+stop|ibiza||إيبيزا
+stop|varna||فارنا
+stop|fethiye||فتحية
+stop|hurghada||الغردقة
+stop|huahin||هوا هين
+stop|muine|Mui Ne e Phan Thiet|موي ني وفان ثيت
+stop|weihai||ويهاي
+stop|zhoushan||تشوشان

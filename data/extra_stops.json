@@ -1,5 +1,5 @@
 {
- "note": "Stops asked for one at a time after the four batches: Long Island, New York; and the Alaska Highway, the Yukon, the Lynn Canal, El Paso, Ciudad Juárez and Thunder Bay, for the year-long loop of North America; five stops on the G318, for the road from Chengdu to Lhasa; four sights people looked for in vain: Stonehenge, Ephesus, Pamukkale and Boracay. The pins of those four stand where the car or the boat stops, from Wikivoyage and English Heritage; and sixteen large cities, from Frankfurt to São Paulo, whose pins stand in the old or central quarter; sixteen more, from San Antonio to Surabaya, sixteen more, from Raleigh to Bandung, sixteen more, from Buffalo to Nha Trang, sixteen more, from Jacksonville to Haiphong, sixteen more, from Tbilisi to Santo Domingo, sixteen more, from Skopje to Little Rock, and sixteen more, from Monaco to Mysore, are placed the same way. Positions come from Wikidata (CC0); the safety score is worked out in tools/add_stops.mjs. See README.",
+ "note": "Stops asked for one at a time after the four batches: Long Island, New York; and the Alaska Highway, the Yukon, the Lynn Canal, El Paso, Ciudad Juárez and Thunder Bay, for the year-long loop of North America; five stops on the G318, for the road from Chengdu to Lhasa; four sights people looked for in vain: Stonehenge, Ephesus, Pamukkale and Boracay. The pins of those four stand where the car or the boat stops, from Wikivoyage and English Heritage; and sixteen large cities, from Frankfurt to São Paulo, whose pins stand in the old or central quarter; sixteen more, from San Antonio to Surabaya, sixteen more, from Raleigh to Bandung, sixteen more, from Buffalo to Nha Trang, sixteen more, from Jacksonville to Haiphong, sixteen more, from Tbilisi to Santo Domingo, sixteen more, from Skopje to Little Rock, sixteen more, from Monaco to Mysore, and sixteen seaside towns, from Punta del Este to Zhoushan, are placed the same way. Positions come from Wikidata (CC0); the safety score is worked out in tools/add_stops.mjs. See README.",
  "checked": "2027-01-01",
  "overviews": {
   "all50": [],
@@ -144,7 +144,22 @@
   "luebeck",
   "heraklion",
   "agadir",
-  "mysore"
+  "mysore",
+  "puntadeleste",
+  "mardelplata",
+  "buzios",
+  "puntacana",
+  "playadelcarmen",
+  "brighton",
+  "saintmalo",
+  "ibiza",
+  "varna",
+  "fethiye",
+  "hurghada",
+  "huahin",
+  "muine",
+  "weihai",
+  "zhoushan"
  ],
  "stops": {
   "huntington": {
@@ -8900,6 +8915,919 @@
     {
      "title": "Go Stowe: Ben & Jerry's Factory Tours",
      "url": "https://gostowe.com/listing/ben-jerrys/"
+    }
+   ]
+  },
+  "puntadeleste": {
+   "name": "埃斯特角 Punta del Este",
+   "state": "SA-UY",
+   "type": "city",
+   "lat": -34.9616,
+   "lon": -54.946,
+   "summary": "伸進海裡的度假半島：沙灘上的巨手、港口的海獅、兩側一靜一浪的海灘；開車可到白屋 Casapueblo、雕塑公園和 José Ignacio 漁村",
+   "hours": "白屋 Casapueblo 全年每天 10:00 開到日落；MACA 美術館每天 12:00 到 20:00，免費",
+   "cutoff": "靠右行駛，白天也要開近光燈，酒測標準是零。收費站不收現金：外國車牌可在收費站辦 15 天無限次通行，1,179 披索（2026 年 12 月）",
+   "reserve": "景點多半不用預訂；Casapueblo 可先在官網買票，日落前 40 分鐘到",
+   "resUrl": "https://casapueblo.com.uy/",
+   "truth": {
+    "badge": "外國卡免稅",
+    "fact": "外國遊客用國外發行的信用卡或簽帳卡付餐廳，帳單直接免掉 22% 增值稅，2027 年 4 月 30 日前有效；付現金就沒有"
+   },
+   "i18n": {
+    "ko": "푼타델에스테",
+    "ja": "プンタ・デル・エステ",
+    "fr": "Punta del Este",
+    "es": "Punta del Este"
+   },
+   "sources": [
+    {
+     "title": "Casapueblo: Museo Taller",
+     "url": "https://casapueblo.com.uy/"
+    },
+    {
+     "title": "MACA: Visitas",
+     "url": "https://macamuseo.org/visitas"
+    },
+    {
+     "title": "IMPO: Decreto 271/2026, IVA para turistas no residentes",
+     "url": "https://impo.com.uy/bases/decretos/271-2026"
+    },
+    {
+     "title": "IMPO: Decreto 279/2024, operaciones comprendidas",
+     "url": "https://impo.com.uy/bases/decretos/279-2024"
+    },
+    {
+     "title": "Intendencia de Maldonado: Información para el turista",
+     "url": "https://maldonado.gub.uy/descubre-maldonado/informacion-turista"
+    },
+    {
+     "title": "Sir Chandler: Usando el Telepeaje en Uruguay (December 2026)",
+     "url": "https://www.sirchandler.com.ar/2026/12/usando-el-telepeaje-en-uruguay-los-cargadores-de-autos-electricos/"
+    },
+    {
+     "title": "Ministerio de Transporte: Preguntas frecuentes sobre Abono Extranjero de peajes",
+     "url": "https://www.gub.uy/ministerio-transporte-obras-publicas/comunicacion/publicaciones/preguntas-frecuentes-sobre-abono-extranjero-peajes"
+    },
+    {
+     "title": "El Observador: La península de Punta del Este, el puerto, Gorlero y Los Dedos (January 2026)",
+     "url": "https://www.elobservador.com.uy/nacional/la-peninsula-punta-del-este-el-puerto-gorlero-y-los-dedos-los-pilares-una-identidad-mas-alla-la-playa-n6031525"
+    },
+    {
+     "title": "Intendencia de Maldonado: Guardavidas presentes en las playas hasta el 31 de marzo",
+     "url": "https://maldonado.gub.uy/noticias/guardavidas-presentes-las-playas-hasta-31-marzo"
+    }
+   ]
+  },
+  "mardelplata": {
+   "name": "馬德普拉塔 Mar del Plata",
+   "state": "SA-AR",
+   "type": "city",
+   "lat": -38.0005,
+   "lon": -57.543,
+   "summary": "阿根廷最主要的海濱度假城：石海獅和賭場前的長堤、港口的真海獅、可衝浪的 Varese 灣和 Playa Grande；開車可到山邊湖泊和方吉歐賽車博物館",
+   "hours": "Museo MAR 當代美術館免費，下午才開，週一休；Torre Tanque 觀景塔週日休，週三免費（2026 年夏天）",
+   "cutoff": "靠右行駛。從布宜諾斯艾利斯走 2 號公路約 5 小時，兩個收費站各 8,600 披索，還收現金（2026 年 12 月）；國道收費站 2027 年起不收現金。別把東西留在車裡",
+   "reserve": "溪上之屋 Casa sobre el Arroyo 的導覽要上網報名，每週五 12:00 開放下一週；其他多半不用預約",
+   "resUrl": "https://www.turismomardelplata.gob.ar/",
+   "truth": {
+    "badge": "海灘俱樂部禁菸",
+    "fact": "租陽傘帳篷的海灘俱樂部（balneario）整片禁菸，只能在標示的吸菸區抽，菸蒂丟在沙上也違規；2025 年的罰款最高約 509,000 披索"
+   },
+   "i18n": {
+    "ko": "마르델플라타",
+    "ja": "マル・デル・プラタ",
+    "fr": "Mar del Plata",
+    "es": "Mar del Plata"
+   },
+   "sources": [
+    {
+     "title": "Ente Municipal de Turismo: Paseos",
+     "url": "https://www.turismomardelplata.gob.ar/ASP/SP/paseos.htm"
+    },
+    {
+     "title": "Ente Municipal de Turismo: Cómo llegar",
+     "url": "https://www.turismomardelplata.gob.ar/ASP/SP/como-llegar.htm"
+    },
+    {
+     "title": "Infobae with the city tourist board: Mar del Plata, playa por playa (28 December 2026)",
+     "url": "https://www.infobae.com/inhouse/2026/12/28/mar-del-plata-playa-por-playa-que-ofrece-cada-rincon-de-su-costa/"
+    },
+    {
+     "title": "Ordenanza 25845: playas libres de humo de tabaco",
+     "url": "https://www.concejomdp.gov.ar/biblioteca/docs/o25845.pdf"
+    },
+    {
+     "title": "Infobae: Comienzan a regir las multas para quienes fumen en las playas (November 2025)",
+     "url": "https://www.infobae.com/sociedad/2025/11/23/temporada-de-verano-2026-comienzan-a-regir-las-multas-en-mar-del-plata-para-quienes-fumen-en-las-playas/"
+    },
+    {
+     "title": "iProfesional: Dónde se puede seguir pagando peajes en efectivo en enero (31 December 2026)",
+     "url": "https://www.iprofesional.com/actualidad/473688-cuales-son-las-unicas-rutas-en-las-que-se-podra-seguir-pagando-peajes-en-efectivo-en-enero"
+    },
+    {
+     "title": "La Capital: La Torre Tanque reabrirá este viernes (January 2026)",
+     "url": "https://www.lacapitalmdp.com/con-imagen-renovada-y-horario-extendido-la-torre-tanque-reabrira-este-viernes/"
+    },
+    {
+     "title": "Museo MAR: Para visitar el museo",
+     "url": "https://www.gba.gob.ar/museomar/para_visitar_el_museo"
+    },
+    {
+     "title": "Municipalidad: Museo Casa sobre el Arroyo, actividades durante enero (30 December 2026)",
+     "url": "https://www.mardelplata.gob.ar/Noticias/el-museo-casa-sobre-el-arroyo-presenta-su-programaci%C3%B3n-de-actividades-durante-enero"
+    },
+    {
+     "title": "GOV.UK: Argentina travel advice, safety and security",
+     "url": "https://www.gov.uk/foreign-travel-advice/argentina/safety-and-security"
+    }
+   ]
+  },
+  "buzios": {
+   "name": "布希奧斯 Búzios",
+   "state": "SA-BR",
+   "type": "city",
+   "lat": -22.7545,
+   "lon": -41.8862,
+   "summary": "一座小半島有 23 個海灘、石板街和海濱銅像；開車可到 Arraial do Cabo 的白沙灣和 Cabo Frio 的老砲台",
+   "hours": "Cabo Frio 的砲台每天 9:00 到 17:00，免費；金獅狨公園只開週四到週六",
+   "cutoff": "靠右行駛。里約過來約 170 公里，週末要 2.5 小時以上，ViaLagos 過路費可付現或刷感應卡。半島只有一條主幹道，有限速 40 公里的測速照相；老街多半不准外車進，停在外圍再走進去",
+   "reserve": "金獅狨公園要提早 48 小時預約；其他景點不用",
+   "resUrl": "https://micoleao.org.br/o-parque/",
+   "truth": {
+    "badge": "電子菸違法",
+    "fact": "巴西全國禁止電子菸，補充液和零件也算；海關有權檢查行李並沒收，託運和手提都一樣，出門前就別裝進行李"
+   },
+   "i18n": {
+    "ko": "부지오스",
+    "ja": "ブジオス",
+    "fr": "Búzios",
+    "es": "Búzios"
+   },
+   "sources": [
+    {
+     "title": "BúzioNews: Guia das 23 praias de Búzios",
+     "url": "https://buziosnews.com.br/2026/09/12/guia-das-23-praias-de-buzios-como-escolher-a-sua-em-cada-dia/"
+    },
+    {
+     "title": "BúzioNews: Guia de Búzios",
+     "url": "https://buziosnews.com.br/guia-de-buzios/"
+    },
+    {
+     "title": "BúzioNews: Circular e estacionar em Búzios",
+     "url": "https://buziosnews.com.br/2026/11/28/circular-e-estacionar-em-buzios-van-rotativo-taxi-e-as-regras-da-peninsula/"
+    },
+    {
+     "title": "Motiva ViaLagos: Calcular pedágio",
+     "url": "https://rodovias.motiva.com.br/vialagos/servicos/calcular-pedagio/"
+    },
+    {
+     "title": "Prefeitura de Cabo Frio: Forte São Mateus, diariamente das 9h às 17h",
+     "url": "https://noticias.cabofrio.rj.gov.br/projeto-musical-o-canto-do-forte-chega-a-mais-um-fim-de-semana/"
+    },
+    {
+     "title": "Associação Mico-Leão-Dourado: O Parque",
+     "url": "https://micoleao.org.br/o-parque/"
+    },
+    {
+     "title": "GOV.UK: Brazil travel advice, safety and security",
+     "url": "https://www.gov.uk/foreign-travel-advice/brazil/safety-and-security"
+    }
+   ]
+  },
+  "puntacana": {
+   "name": "蓬塔卡納 Punta Cana",
+   "state": "NA-DO",
+   "type": "city",
+   "lat": 18.684,
+   "lon": -68.419,
+   "summary": "50 多公里的白沙和椰林，全包式飯店一家接一家；開車可到衝浪的馬考海灘、藍色天然井和伊圭的大教堂",
+   "hours": "Scape Park 每天 9:00 到 17:00，藍色天然井 16:00 關；伊圭聖殿每天 7:00 到 19:00",
+   "cutoff": "靠右行駛。從聖多明哥機場過來約 165 公里、2 小時多，收費站只收披索現金或感應標籤。城外夜路暗，有動物和不開燈的車，天黑前到。警察開的罰單要上網繳，不必當場給錢",
+   "reserve": "Ojos Indígenas 只收導覽團，要先訂；Scape Park 提早 10 天上網買可省 10%",
+   "resUrl": "https://puntacana.org/en/tours",
+   "truth": {
+    "badge": "海灘全是公有的",
+    "fact": "山丘上的石村 Altos de Chavón 只讓 Casa de Campo 的住客、住戶和他們的訪客進去，有演唱會門票的人例外；有些指南還寫可以買票進"
+   },
+   "i18n": {
+    "ko": "푼타카나",
+    "ja": "プンタカナ",
+    "fr": "Punta Cana",
+    "es": "Punta Cana"
+   },
+   "sources": [
+    {
+     "title": "puntacana.travel: Best beaches in Punta Cana",
+     "url": "https://puntacana.travel/beaches/"
+    },
+    {
+     "title": "puntacana.travel: Car rental in Punta Cana",
+     "url": "https://puntacana.travel/car-rental/"
+    },
+    {
+     "title": "Scape Park: working hours",
+     "url": "https://scapepark.com/"
+    },
+    {
+     "title": "Basílica Nuestra Señora de la Altagracia: Preguntas frecuentes",
+     "url": "https://basilicaaltagracia.do/preguntas-frecuentes/"
+    },
+    {
+     "title": "Casa de Campo: Altos de Chavón",
+     "url": "https://www.casadecampo.com.do/altos-de-chavon/"
+    },
+    {
+     "title": "GOV.UK: Dominican Republic travel advice, safety and security",
+     "url": "https://www.gov.uk/foreign-travel-advice/dominican-republic/safety-and-security"
+    },
+    {
+     "title": "Visita República Dominicana: Punta Cana",
+     "url": "https://www.visitarepublicadominicana.org/punta-cana"
+    },
+    {
+     "title": "Fundación Grupo Puntacana: Tours",
+     "url": "https://puntacana.org/en/tours"
+    }
+   ]
+  },
+  "playadelcarmen": {
+   "name": "普拉亞德爾卡曼 Playa del Carmen",
+   "state": "MX-QROO",
+   "type": "city",
+   "lat": 20.62814,
+   "lon": -87.0755,
+   "summary": "墨西哥加勒比海岸的度假城：步行的第五大道、海邊的馬雅之門和地下河；開車可到烏龜海灣和科巴金字塔，對岸是科蘇梅爾島",
+   "hours": "San Gervasio 遺址每天 8:00 到 16:00；科蘇梅爾南端公園 9:00 到 16:00 進場，週日休",
+   "cutoff": "靠右行駛。第五大道只能走路。市中心碼頭的船只載人，要把車開去科蘇梅爾，到城南 Xcaret 旁的 Calica 碼頭搭渡輪。6 到 11 月是颶風季",
+   "reserve": "開車上渡輪，至少 24 小時前在 Transcaribe 網站訂位；Río Secreto 先訂導覽",
+   "resUrl": "https://transcaribe.net/tarifas/",
+   "truth": {
+    "badge": "遊客稅 Visitax",
+    "fact": "外國遊客不分年齡都要付一次州政府的 Visitax，約 283 披索，多半由旅館代收；收據要留著，離境前在機場得出示"
+   },
+   "i18n": {
+    "ko": "플라야델카르멘",
+    "ja": "プラヤ・デル・カルメン",
+    "fr": "Playa del Carmen",
+    "es": "Playa del Carmen"
+   },
+   "sources": [
+    {
+     "title": "Mexican Caribbean (state tourist board): Playa del Carmen",
+     "url": "https://mexicancaribbean.travel/destinations/playa-del-carmen"
+    },
+    {
+     "title": "Mexican Caribbean: Travel information (rain, Visitax)",
+     "url": "https://mexicancaribbean.travel/travel-information"
+    },
+    {
+     "title": "GOV.UK: Foreign travel advice, Mexico, entry requirements",
+     "url": "https://www.gov.uk/foreign-travel-advice/mexico/entry-requirements"
+    },
+    {
+     "title": "Transcaribe: Tarifas",
+     "url": "https://transcaribe.net/tarifas/"
+    },
+    {
+     "title": "Cozumel Parks: San Gervasio",
+     "url": "https://cozumelparks.com/san-gervasio-archaeological-site"
+    },
+    {
+     "title": "Cozumel Parks: Punta Sur",
+     "url": "https://cozumelparks.com/punta-sur-eco-park"
+    },
+    {
+     "title": "Wikipedia: Playa del Carmen",
+     "url": "https://en.wikipedia.org/wiki/Playa_del_Carmen"
+    }
+   ],
+   "advisory": {
+    "level": "parts",
+    "text": "英國外交部勸阻前往墨西哥部分地區，不包括這裡所在的金塔納羅奧州",
+    "url": "https://www.gov.uk/foreign-travel-advice/mexico",
+    "updated": "2026-12-15",
+    "far": true
+   }
+  },
+  "brighton": {
+   "name": "布萊頓 Brighton",
+   "state": "EU-UK",
+   "type": "city",
+   "lat": 50.8225,
+   "lon": -0.1395,
+   "summary": "倫敦南邊的鵝卵石海灘城：印度風圓頂的皇家閣、老遊樂碼頭、窄巷珠寶店和二手店街；開車可到白堊斷崖七姊妹和山丘",
+   "hours": "皇家閣每天開，4 到 9 月 9:30 到 17:45，10 到 3 月 10:00 到 17:15；布萊頓博物館週一休",
+   "cutoff": "靠左行駛。從 M25 開下來約 45 分鐘。市中心車位少又貴，觀光局建議停在外圍再走路或搭公車；London Road 和 Lewes Road 畫雙紅線，臨停也會被攝影機開罰",
+   "reserve": "無需預約；皇家閣上網買票便宜 5%",
+   "resUrl": "https://brightonmuseums.org.uk/visit/royal-pavilion-garden/plan-your-visit/",
+   "truth": {
+    "badge": "門票管一年",
+    "fact": "皇家閣和布萊頓博物館的標準票，從買的那天起一年內都能再進場，要帶證件；Booth 自然史博物館整修到 2027 年 2 月 13 日才重開"
+   },
+   "i18n": {
+    "ko": "브라이턴",
+    "ja": "ブライトン",
+    "fr": "Brighton",
+    "es": "Brighton"
+   },
+   "sources": [
+    {
+     "title": "Brighton & Hove Museums: Royal Pavilion, plan your visit",
+     "url": "https://brightonmuseums.org.uk/visit/royal-pavilion-garden/plan-your-visit/"
+    },
+    {
+     "title": "Brighton & Hove Museums: Brighton Museum, plan your visit",
+     "url": "https://brightonmuseums.org.uk/brighton-museum-art-gallery/plan-your-visit/"
+    },
+    {
+     "title": "Brighton & Hove Museums: Booth Museum",
+     "url": "https://brightonmuseums.org.uk/booth-museum-of-natural-history/"
+    },
+    {
+     "title": "VisitBrighton: Travel information",
+     "url": "https://www.visitbrighton.com/plan-your-visit/visitor-information/travel-information"
+    },
+    {
+     "title": "VisitBrighton: Parking",
+     "url": "https://www.visitbrighton.com/plan-your-visit/visitor-information/travel-information/parking"
+    },
+    {
+     "title": "Brighton and Hove News: Red routes go live (May 2024)",
+     "url": "https://www.brightonandhovenews.org/2024/05/29/red-routes-go-live-bays-extended-but-businesses-still-have-gripes/"
+    },
+    {
+     "title": "Wikipedia: Brighton",
+     "url": "https://en.wikipedia.org/wiki/Brighton"
+    }
+   ]
+  },
+  "saintmalo": {
+   "name": "聖馬洛 Saint-Malo",
+   "state": "EU-FR",
+   "type": "city",
+   "lat": 48.6493,
+   "lon": -2.0257,
+   "summary": "花崗岩城牆圍住的私掠船老城，旁邊是 3 公里長沙灘；退潮時走路到海上的島和堡壘，開車去康卡勒吃牡蠣、上弗雷埃勒岬看斷崖",
+   "hours": "國家堡大約 6 到 9 月開，時間跟著潮汐走，升起國旗就是開著；大水族館 7 月 10 日到 8 月 29 日 9:30 到 20:00",
+   "cutoff": "靠右行駛。從雷恩走 D137 約 45 分鐘，布列塔尼的公路不收過路費。城牆邊的車位貴，旺季一早就有人搶，車停外圍再搭公車；風暴遇上滿潮時，海邊的 Sillon 路會封",
+   "reserve": "大多無需預約；大水族館上網買指定日期的票較便宜",
+   "resUrl": "https://www.saint-malo-tourisme.com/",
+   "truth": {
+    "badge": "城堡不能參觀",
+    "fact": "城堡裡的歷史博物館和 Solidor 塔的博物館 2019 年起都關了，城堡現在是市政廳；新的海事博物館預計 2028 年完工，蓋在城牆內的舊航海學校"
+   },
+   "i18n": {
+    "ko": "생말로",
+    "ja": "サン・マロ",
+    "fr": "Saint-Malo",
+    "es": "Saint-Malo"
+   },
+   "sources": [
+    {
+     "title": "Saint-Malo tourist office: Fort National",
+     "url": "https://saint-malo-tourisme.co.uk/offers/fort-national-saint-malo-en-3646418"
+    },
+    {
+     "title": "Saint-Malo tourist office: Grand Aquarium",
+     "url": "https://www.saint-malo-tourisme.com/offres/grand-aquarium-saint-malo-saint-malo-fr-3646080/"
+    },
+    {
+     "title": "Saint-Malo tourist office: How to get here",
+     "url": "https://www.saint-malo-tourisme.com/poser-ses-valises/comment-venir/"
+    },
+    {
+     "title": "Brittany Tourism: By car",
+     "url": "https://www.brittanytourism.com/getting-here/getting-around-brittany/by-car"
+    },
+    {
+     "title": "City of Saint-Malo: Future maritime museum",
+     "url": "https://www.saint-malo.fr/accueil/sortir/musees/futur-musee-maritime/"
+    },
+    {
+     "title": "City of Saint-Malo: Storm alert, sea road closed (31 December 2026)",
+     "url": "https://www.saint-malo.fr/actualites/alerte-meteo-vigilance-orange-vents-violents-et-vigilance-jaune-vague-submersion/"
+    },
+    {
+     "title": "City of Saint-Malo: Parking",
+     "url": "https://www.saint-malo.fr/accueil/sortir/se-deplacer/stationnement/"
+    },
+    {
+     "title": "Avygeo: Where to stay in Saint-Malo (December 2026)",
+     "url": "https://www.avygeo.com/en/guide/europe/france/16487-saint-malo/where-to-stay"
+    },
+    {
+     "title": "DBpedia: Saint-Malo",
+     "url": "https://dbpedia.org/page/Saint-Malo"
+    }
+   ]
+  },
+  "ibiza": {
+   "name": "伊維薩 Ibiza",
+   "state": "EU-ES",
+   "type": "city",
+   "lat": 38.9081,
+   "lon": 1.4341,
+   "summary": "白色老城蓋在文藝復興城牆裡，港邊有船去福門特拉；開車到鹽田、松林小海灣、嬉皮市集和看得到 Es Vedrà巨岩的沙灘",
+   "hours": "當代藝術館和 Puig des Molins 古墓群週一休；老城的考古博物館整修關閉，沒有公布重開日",
+   "cutoff": "靠右行駛。車停城邊的免費停車場，走 7 分鐘進城；老城 Dalt Vila 和港邊 La Marina 在 2026 年裝了自動路障，遊客車進不去。6 月到 9 月，車輛上島有限額",
+   "reserve": "開露營車：先訂營地和來回船票，再申請上島；帶車去福門特拉要上網申請",
+   "resUrl": "https://ibizacircular.es/",
+   "truth": {
+    "badge": "觀景台封閉",
+    "fact": "網路上最紅的 Es Vedrà觀景台是私人土地，地主 2025 年起圍起來，走路也不准進。要看巨岩，改到下面的 Cala d'Hort 沙灘"
+   },
+   "i18n": {
+    "ko": "이비사",
+    "ja": "イビサ",
+    "fr": "Ibiza",
+    "es": "Ibiza"
+   },
+   "sources": [
+    {
+     "title": "Consell d'Eivissa: Ibiza Circular",
+     "url": "https://ibizacircular.es/"
+    },
+    {
+     "title": "Ayuntamiento de Eivissa: Donde aparcar en Ibiza ciudad",
+     "url": "https://www.eivissa.es/es/on-aparcar-a-eivissa-ciutat"
+    },
+    {
+     "title": "MACE: horarios",
+     "url": "https://mace.eivissa.es/contacta"
+    },
+    {
+     "title": "Turismo Eivissa: Museu Monogràfic i Necròpolis Púnica Puig des Molins",
+     "url": "https://turismo.eivissa.es/museos/-/asset_publisher/Fywya20rgswb/content/museu-monogr%C3%A0fic-i-necr%C3%B2polis-p%C3%BAnica-puig-des-molins"
+    },
+    {
+     "title": "Turismo Eivissa: Museu Arqueològic d'Eivissa i Formentera",
+     "url": "https://turismo.eivissa.es/museos"
+    },
+    {
+     "title": "Noudiari: barreras en Dalt Vila y La Marina (May 2026)",
+     "url": "https://www.noudiari.es/?p=546747"
+    },
+    {
+     "title": "Noudiari: Mirador de Es Vedrà (July 2026)",
+     "url": "https://www.noudiari.es/?p=549594"
+    },
+    {
+     "title": "Formentera.eco",
+     "url": "https://formentera.eco/en"
+    }
+   ]
+  },
+  "varna": {
+   "name": "瓦爾納 Varna",
+   "state": "EU-BG",
+   "type": "city",
+   "lat": 43.2042,
+   "lon": 27.9105,
+   "summary": "西元前 5 千年紀的墓葬黃金、羅馬浴場、海洋公園下的沙灘；開車到岩洞修道院、石柱林、巴爾奇克行宮和卡利亞克拉海角",
+   "hours": "考古博物館 10 月到 4 月的週日、週一休，夏季每天開；羅馬浴場 6 月到 9 月每天開，其他月份週日、週一休",
+   "cutoff": "靠右行駛。上高速公路和國道要先買電子通行證：1 天 5.30 歐元，週末 6.60 歐元，1 週 10 歐元（2026 年 8 月起）。海洋公園和徒步街不准開車，車停 Primorski 大道旁再走下去",
+   "reserve": "博物館只在現場賣票，無需預約；電子通行證上路前買好",
+   "resUrl": "https://visit.varna.bg/en/index.html",
+   "truth": {
+    "badge": "門票別上網買",
+    "fact": "考古博物館、羅馬浴場、岩洞修道院和石柱林的門票只在現場售票處賣，不在官網或別的平台賣。館方提醒：網路上看到的要當心是騙局"
+   },
+   "i18n": {
+    "ko": "바르나",
+    "ja": "ヴァルナ",
+    "fr": "Varna",
+    "es": "Varna"
+   },
+   "sources": [
+    {
+     "title": "Regional History Museum Varna: Prices and tickets",
+     "url": "https://www.museumvarna.com/en/prices-and-tickets/"
+    },
+    {
+     "title": "Visit Varna: Archaeological Museum",
+     "url": "https://visit.varna.bg/en/arhaeological_museum.html"
+    },
+    {
+     "title": "Visit Varna: Roman Thermae",
+     "url": "https://visit.varna.bg/en/roman_thermae.html"
+    },
+    {
+     "title": "Visit Varna: South Beach",
+     "url": "https://visit.varna.bg/en/south-beach-varna.html"
+    },
+    {
+     "title": "Sofia Globe: new vignette prices from August 2026",
+     "url": "https://sofiaglobe.com/?p=128494"
+    },
+    {
+     "title": "ADAC: Vignette Bulgarien",
+     "url": "https://www.adac.de/reise-freizeit/maut-vignette/bulgarien"
+    },
+    {
+     "title": "Wikivoyage: Varna",
+     "url": "https://en.wikivoyage.org/wiki/Varna"
+    }
+   ]
+  },
+  "fethiye": {
+   "name": "費特希耶 Fethiye",
+   "state": "MEA-TR",
+   "type": "city",
+   "lat": 36.6217,
+   "lon": 29.1164,
+   "summary": "利西亞海岸的港鎮：山壁上的岩墓、老市集，往南是厄呂代尼茲的藍色潟湖、飛行傘降落的沙灘和空無一人的石屋村卡亞柯伊",
+   "hours": "岩墓和卡亞柯伊天天 8:30 開，冬天岩墓 17:30 關、卡亞柯伊 18:00 關；費特希耶博物館關閉中（2027 年 1 月）",
+   "cutoff": "靠右行駛。從達拉曼機場過來要走格傑克隧道，汽車過一次 100 里拉（2027 年 1 月）。7、8 月往厄呂代尼茲的路會塞，海邊車位最難找，早上就到",
+   "reserve": "古蹟不必預約；巴巴達山纜車只在現場售票口賣票",
+   "resUrl": "https://muze.gov.tr/en/museums/fethiye-kayakoy-archaeological-site",
+   "truth": {
+    "badge": "夜裡禁入沙灘",
+    "fact": "海龜產卵的沙灘 5 月 1 日到 9 月底，晚上 20:00 到早上 8:00 不准進入，費特希耶、帕塔拉都在名單上；2026 年罰款 699,245 里拉"
+   },
+   "i18n": {
+    "ko": "페티예",
+    "ja": "フェトヒイェ",
+    "fr": "Fethiye",
+    "es": "Fethiye"
+   },
+   "sources": [
+    {
+     "title": "Turkish Museums: Aminthas Rock Tombs",
+     "url": "https://muze.gov.tr/en/museums/aminthas-rock-tombs"
+    },
+    {
+     "title": "Turkish Museums: Fethiye Kayaköy Archaeological Site",
+     "url": "https://muze.gov.tr/en/museums/fethiye-kayakoy-archaeological-site"
+    },
+    {
+     "title": "Turkish Museums: Fethiye Museum (closed)",
+     "url": "https://muze.gov.tr/en/museums/fethiye-museum"
+    },
+    {
+     "title": "ANKA: Göcek Tüneli geçiş ücreti 100 liraya yükseldi (January 2027)",
+     "url": "https://ankahaber.net/haber/gocek-tuneli-ne-zam-otomobil-gecis-ucreti-100-liraya-yukseldi-330e8e7c"
+    },
+    {
+     "title": "Habertürk: Kaplumbağaların yuvalama alanı sahillere gece girmenin cezası",
+     "url": "https://www.haberturk.com/eylul-sonuna-kadar-surecek-bu-sahillere-gece-girmenin-cezasi-699-bin-tl-3887967"
+    },
+    {
+     "title": "Fethiye Tours: Ölüdeniz and the Blue Lagoon",
+     "url": "https://www.fethiyetours.com/best-of-fethiye/oludeniz-blue-lagoon/"
+    },
+    {
+     "title": "Fethiye Tours: Babadağ cable car",
+     "url": "https://www.fethiyetours.com/best-of-fethiye/babadag-cable-car/"
+    }
+   ],
+   "advisory": {
+    "level": "parts",
+    "text": "英國外交部只勸阻前往敘利亞邊境 10 公里內，費特希耶離那裡很遠，不在範圍內",
+    "url": "https://www.gov.uk/foreign-travel-advice/turkey",
+    "updated": "2026-12-15",
+    "far": true
+   }
+  },
+  "hurghada": {
+   "name": "赫爾格達 Hurghada",
+   "state": "MEA-EG",
+   "type": "city",
+   "lat": 27.229,
+   "lon": 33.843,
+   "summary": "紅海邊的度假城，沿海岸拉長約 40 公里：老城市集、港口清真寺和遊艇碼頭在城裡，珊瑚礁和白沙島搭船就到，往北是潟湖小鎮古納",
+   "hours": "赫爾格達博物館每天 10:00 到 13:00、17:00 到 23:00，齋月較短；公共海灘夏天開到 24:00，天黑就不能下水",
+   "cutoff": "靠右行駛。到路克索約 290 公里，經薩法加和基納要 4 到 6 小時；到開羅約 450 公里，5 到 6 小時。沿路有檢查站，護照放手邊，天黑前一定要到",
+   "reserve": "離島船班前一天訂，先問清楚船公司和救生設備；博物館現場買票",
+   "resUrl": "https://egymonuments.gov.eg/en/museums/hurghada-museum",
+   "truth": {
+    "badge": "8 月 2 日是偏食",
+    "fact": "2027 年 8 月 2 日的日全食，在赫爾格達只是偏食，13:05 最多遮住約 98%。想看約 6 分鐘的全食要去路克索，前一晚就住在那裡"
+   },
+   "i18n": {
+    "ko": "후르가다",
+    "ja": "フルガダ",
+    "fr": "Hurghada",
+    "es": "Hurgada"
+   },
+   "sources": [
+    {
+     "title": "Egyptian Ministry of Tourism and Antiquities: Hurghada Museum",
+     "url": "https://egymonuments.gov.eg/en/museums/hurghada-museum"
+    },
+    {
+     "title": "timeanddate.com: August 2, 2027 solar eclipse in Hurghada",
+     "url": "https://www.timeanddate.com/eclipse/in/egypt/hurghada?iso=20270802"
+    },
+    {
+     "title": "The Hurghada Authority: Total solar eclipse 2 August 2027",
+     "url": "https://hurghadaauthority.com/en/articles/total-solar-eclipse-2-august-2027"
+    },
+    {
+     "title": "The Hurghada Authority: Hurghada to Luxor",
+     "url": "https://hurghadaauthority.com/en/articles/hurghada-to-luxor-transfer"
+    },
+    {
+     "title": "The Hurghada Authority: Hurghada to Cairo",
+     "url": "https://hurghadaauthority.com/en/articles/hurghada-to-cairo-bus"
+    },
+    {
+     "title": "GOV.UK: Foreign travel advice Egypt, Safety and security",
+     "url": "https://www.gov.uk/foreign-travel-advice/egypt/safety-and-security"
+    },
+    {
+     "title": "Telegraph Misr: public beaches of Hurghada (May 2026)",
+     "url": "https://www.egypttelegraph.com/article/240123/%D8%AA%D8%A8%D8%AF%D8%A3-%D9%85%D9%86-20-%D8%AC%D9%86%D9%8A%D9%87%D8%A7-%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D8%B4%D9%88%D8%A7%D8%B7%D8%A6-%D8%A7%D9%84%D8%B9%D8%A7%D9%85%D8%A9"
+    },
+    {
+     "title": "GoTripzi: Hurghada",
+     "url": "https://gotripzi.com/destinations/hurghada-eg"
+    }
+   ],
+   "advisory": {
+    "level": "parts",
+    "text": "英國外交部勸阻前往利比亞邊境、北西奈和西部沙漠等地，赫爾格達不在範圍內",
+    "url": "https://www.gov.uk/foreign-travel-advice/egypt",
+    "updated": "2026-12-04",
+    "far": true
+   }
+  },
+  "huahin": {
+   "name": "華欣 Hua Hin",
+   "state": "SEA-TH",
+   "type": "city",
+   "lat": 12.5684,
+   "lon": 99.9577,
+   "summary": "泰國王室避暑的海灘：木造老車站、筷子山的大佛、夜市和週末手作市集；開車可到洞裡的王亭、紅樹林棧道和碧武里的山頂宮殿",
+   "hours": "帕亞那空洞每天 8:00 到 15:30；碧武里考汪宮每天 8:30 到 16:30；蟬市集只開週五到週日 16:00 到 23:00",
+   "cutoff": "靠左行駛。從曼谷約 200 公里，平常 3 到 3.5 小時，連假要 4.5 到 5 小時。拉瑪二世路施工到 2027 年中，避開週五 14:00 到 20:00 出城和週日下午回程；M82 高架試營運免費",
+   "reserve": "國家公園和考汪宮都在現場買票；週末房價高，海邊旅館先訂",
+   "resUrl": "https://www.thainationalparks.com/khao-sam-roi-yot-national-park",
+   "truth": {
+    "badge": "柚木夏宮關閉",
+    "fact": "海邊的柚木夏宮「愛與希望之宮」從 2026 年 12 月 26 日起無限期關閉：房子朽壞，又沒有修繕經費；很多導覽還印著開放時間，別白跑"
+   },
+   "i18n": {
+    "ko": "후아힌",
+    "ja": "ホアヒン",
+    "fr": "Hua Hin",
+    "es": "Hua Hin"
+   },
+   "sources": [
+    {
+     "title": "Nation TV: พระราชนิเวศน์มฤคทายวัน ปิดไม่มีกำหนด (26 December 2026)",
+     "url": "https://www.nationtv.tv/news/current-issue/378988076"
+    },
+    {
+     "title": "MGR Online: มฤคทายวัน (25 December 2026)",
+     "url": "https://mgronline.com/travel/detail/9690000121035"
+    },
+    {
+     "title": "Thairath English: Phraya Nakhon Cave (9 April 2026)",
+     "url": "https://en.thairath.co.th/lifestyle/travel/2924474"
+    },
+    {
+     "title": "Thailand Holiday Guide: Phra Nakhon Khiri Historical Park",
+     "url": "https://www.thaiholidayguide.com/attraction/phra-nakhon-khiri-historical-park/"
+    },
+    {
+     "title": "Cicada Market",
+     "url": "https://cicadamarket.com/"
+    },
+    {
+     "title": "Hua Hin Taxis: Getting to Hua Hin (2026)",
+     "url": "https://www.huahintaxis.com/guide/getting-to-hua-hin"
+    },
+    {
+     "title": "Hua Hin Taxis: Eating, sleeping and practical (2026)",
+     "url": "https://www.huahintaxis.com/guide/hua-hin-food-stay-practical"
+    }
+   ]
+  },
+  "muine": {
+   "name": "美奈與藩切 Mũi Né",
+   "state": "SEA-VN",
+   "type": "city",
+   "lat": 10.933,
+   "lon": 108.2,
+   "summary": "越南最乾燥的海岸：湖邊的白沙丘、看日落的紅沙丘、赤腳走的仙女溪和清晨的圓竹船；藩切有磚造占婆塔和鯨魚廟，冬天吹風箏衝浪的風",
+   "hours": "占婆塔約 7:00 到 17:00；塔庫山纜車 8:00 到 16:00 最保險，各網站寫的時間不同；水上樂園每天 9:00 到 17:00",
+   "cutoff": "靠右行駛。從胡志明市約 200 到 220 公里，走高速公路 3 到 4 小時，週末 Ba Bàu 交流道常塞車。Dầu Giây 到藩切段只收電子收費，約 128,000 越南盾，租車先問有沒有貼標籤",
+   "reserve": "沙丘吉普車前一天訂，先講好價錢和時間；新年和春節的房間早點訂",
+   "resUrl": "https://vietnam.travel/places-to-go/southern-vietnam/mui-ne",
+   "truth": {
+    "badge": "沙灘不是處處有",
+    "fact": "叫「美奈」的海岸長約 20 公里，很多旅館前面只剩海堤和沙袋，滿潮時沒有沙灘。咸進西段的沙最寬，訂房前先要一張滿潮時的照片"
+   },
+   "i18n": {
+    "ko": "무이네",
+    "ja": "ムイネー",
+    "fr": "Mũi Né",
+    "es": "Mũi Né"
+   },
+   "sources": [
+    {
+     "title": "VnExpress International: Makeshift sea walls scar Mui Ne beach (23 August 2025)",
+     "url": "https://e.vnexpress.net/photo/environment/makeshift-sea-walls-scar-mui-ne-beach-mar-natural-charm-4928697.html"
+    },
+    {
+     "title": "Vietnamtourism.com: Where to stay in Mui Ne",
+     "url": "https://www.vietnamtourism.com/en/where-to-stay-in-mui-ne-ham-tien-the-resort-strip-or-phan"
+    },
+    {
+     "title": "Romana Resort journal: Where to stay in Mui Ne (December 2026)",
+     "url": "https://www.romanaresort.com.vn/en/journal/where-to-stay-in-mui-ne/"
+    },
+    {
+     "title": "Romana Resort journal: Ho Chi Minh City to Mui Ne by car (December 2026)",
+     "url": "https://www.romanaresort.com.vn/en/journal/ho-chi-minh-to-mui-ne-private-car/"
+    },
+    {
+     "title": "SGGP: expressway toll (2026)",
+     "url": "https://www.sggp.org.vn/tai-xe-tinh-toan-lai-lo-trinh-sau-khi-duong-cao-toc-thu-phi-post841223.html"
+    },
+    {
+     "title": "Vietnamtourism.com: Driving in Vietnam",
+     "url": "https://www.vietnamtourism.com/en/driving-in-vietnam-international-permits-rules-and-renting-a-motorbike-legally"
+    },
+    {
+     "title": "Vietnam.travel: Mui Ne",
+     "url": "https://vietnam.travel/places-to-go/southern-vietnam/mui-ne"
+    },
+    {
+     "title": "Romana Resort journal: Things to do in Mui Ne (2026)",
+     "url": "https://www.romanaresort.com.vn/en/journal/things-to-do-in-mui-ne/"
+    }
+   ]
+  },
+  "weihai": {
+   "name": "威海 Weihai",
+   "state": "EA-CN",
+   "type": "city",
+   "lat": 37.5016,
+   "lon": 122.1155,
+   "summary": "山東半島最東端的海邊城市：劉公島、國際海水浴場、火炬八街的下坡海景和環翠樓，再開車去成山頭看日出、天鵝湖看大天鵝",
+   "hours": "環翠樓 9:00 到 17:00，16:30 停止驗票；劉公島旺季 7:30、淡季 8:30 開放，末班船看碼頭公告",
+   "cutoff": "靠右行駛，要有中國駕照才能開車。假日的劉公島碼頭 9:00 到 11:30、火炬八街 10:00 到 17:00 最塞，早點到。五月到十一月是颱風季，出海前先看停航公告",
+   "reserve": "劉公島船票實名分時預約，外籍和港澳台旅客在碼頭窗口買",
+   "resUrl": "https://www.liugongdao.com.cn/",
+   "truth": {
+    "badge": "7 到 9 月才能游",
+    "fact": "海水浴場免費，但一年只開放 7 月到 9 月游泳，每天 9:00 到 18:00；其他月份沒有救援，市政府要求不要下水"
+   },
+   "i18n": {
+    "ko": "웨이하이",
+    "ja": "威海",
+    "fr": "Weihai",
+    "es": "Weihai"
+   },
+   "sources": [
+    {
+     "title": "威海市政府12345答覆：國際海水浴場游泳時間",
+     "url": "https://www.weihai.gov.cn/art/2026/4/24/art_59723_6309949.html"
+    },
+    {
+     "title": "威海市海水浴場管理辦法",
+     "url": "https://www.weihai.gov.cn/art/2015/1/13/art_103244_1728.html"
+    },
+    {
+     "title": "威海新聞網：環翠樓公園開放時間與預約",
+     "url": "https://www.whnews.cn/news/node/2024-05/06/content_7321362.htm"
+    },
+    {
+     "title": "劉公島博物館：參觀時間",
+     "url": "http://www.jiawuzhanzheng.org/?page_id=9"
+    },
+    {
+     "title": "威海市政府：春節假期易堵路段",
+     "url": "https://www.weihai.gov.cn/art/2026/2/2/art_58820_6127188.html"
+    },
+    {
+     "title": "劉公島門票價格公示",
+     "url": "https://qsyxxgk.weihai.gov.cn/art/2026/4/20/art_85585_2871057.html"
+    },
+    {
+     "title": "威海住宿推薦（The China Journey）",
+     "url": "https://www.thechinajourney.com/zh/%e5%a8%81%e6%b5%b7%e4%bd%8f%e5%ae%bf%e6%8e%a8%e8%96%a6/"
+    },
+    {
+     "title": "GOV.UK: China travel advice",
+     "url": "https://www.gov.uk/foreign-travel-advice/china/safety-and-security"
+    }
+   ]
+  },
+  "zhoushan": {
+   "name": "舟山 Zhoushan",
+   "state": "EA-CN",
+   "type": "city",
+   "lat": 29.9853,
+   "lon": 122.2072,
+   "summary": "東海上的千島之城：朱家尖的沙灘、沈家門漁港的海鮮夜排檔和定海古城，再搭船去東極島和嵊泗；普陀山就在朱家尖對面",
+   "hours": "舟山博物館 9:00 到 17:00，週一休；大青山 7 月起開到 20:30（2025 年）",
+   "cutoff": "靠右行駛，要有中國駕照才能開車。春節朱家尖大橋進島 9:00 到 11:00、出島 13:00 到 19:00 最塞。五月到十一月是颱風季，船可能全部停開，行程要留一天彈性",
+   "reserve": "去東極島和嵊山、枸杞的船票提前 7 天在網上開賣，旺季要早訂",
+   "resUrl": "https://news.qq.com/rain/a/20260413A076Q200",
+   "truth": {
+    "badge": "外島船票要先買",
+    "fact": "舟山有 2,085 座島，是中國最大的群島；從寧波開車過來要走 46 公里的跨海大橋，一路連過 5 座橋，更外面的島就只能搭船"
+   },
+   "i18n": {
+    "ko": "저우산",
+    "ja": "舟山",
+    "fr": "Zhoushan",
+    "es": "Zhoushan"
+   },
+   "sources": [
+    {
+     "title": "中國新聞網：人這一輩子，一定要去一趟舟山",
+     "url": "https://www.chinanews.com.cn/sh/2026/08-26/10684297.shtml"
+    },
+    {
+     "title": "維基百科：舟山市",
+     "url": "https://zh.wikipedia.org/wiki/%E8%88%9F%E5%B1%B1%E5%B8%82"
+    },
+    {
+     "title": "澎湃新聞：東極、嵊山船票提前7天可預訂",
+     "url": "https://www.thepaper.cn/newsDetail_forward_26843252"
+    },
+    {
+     "title": "中國新聞網：舟山跨海大橋通車15週年",
+     "url": "http://www.chinanews.com.cn/sh/2024/12-25/10342344.shtml"
+    },
+    {
+     "title": "普陀區委宣傳部：舟山交警春節出行提醒",
+     "url": "https://news.qq.com/rain/a/20260213A01DLT00"
+    },
+    {
+     "title": "舟山博物館參觀指南（憶起追跡）",
+     "url": "https://www.iwenbo.fun/museum/1819.html"
+    },
+    {
+     "title": "普陀新聞網：大青山沙灘狂歡夜",
+     "url": "http://ptnews.zjol.com.cn/putuo/system/2025/07/08/035001626.shtml"
+    },
+    {
+     "title": "普陀區委宣傳部：東極到嵊泗沈家灣新航線",
+     "url": "https://news.qq.com/rain/a/20260413A076Q200"
+    },
+    {
+     "title": "新華網：客運航線停航",
+     "url": "http://zj.news.cn/20260827/cabad97100c14c13af0dd3e0312db297/c.html"
+    },
+    {
+     "title": "GOV.UK: China travel advice",
+     "url": "https://www.gov.uk/foreign-travel-advice/china/safety-and-security"
+    }
+   ]
+  },
+  "myrtlebeach": {
+   "name": "默特爾比奇 Myrtle Beach",
+   "state": "SC",
+   "type": "city",
+   "lat": 33.69076,
+   "lon": -78.87989,
+   "summary": "長沙灘上的度假城：海濱木棧道、SkyWheel 摩天輪、湖邊商圈；南邊有布魯克格林雕塑花園和摩爾式的阿塔拉亞城堡",
+   "hours": "SkyWheel 全年 11:00 開門；默特爾比奇州立公園 3 到 11 月 6:00 到 22:00，冬天到 20:00",
+   "cutoff": "靠右行駛。陣亡將士紀念日長週末，Ocean Boulevard 改單行，US 17 往 Atlantic Beach 可能塞 4 小時。6 到 11 月是颶風季，下令撤離時沿 US 501 往內陸走",
+   "reserve": "州立公園的營位要先訂，最少 2 晚；景點多半不用預約",
+   "resUrl": "https://southcarolinaparks.com/myrtle-beach/camping",
+   "truth": {
+    "badge": "冬季停車免費",
+    "fact": "市中心 6th Avenue South 到 21st Avenue North 的市府計費車位，10 到 2 月免費；3 月 1 日起又要付到 24:00"
+   },
+   "i18n": {
+    "ko": "머틀비치",
+    "ja": "マートルビーチ",
+    "fr": "Myrtle Beach",
+    "es": "Myrtle Beach"
+   },
+   "sources": [
+    {
+     "title": "City of Myrtle Beach: Parking Meters",
+     "url": "https://cityofmyrtlebeach.com/services/parking_meters/"
+    },
+    {
+     "title": "SkyWheel Myrtle Beach: Frequently asked questions",
+     "url": "https://skywheelmb.com/skywheel-myrtle-beach/frequently-asked-questions/"
+    },
+    {
+     "title": "South Carolina State Parks: Myrtle Beach",
+     "url": "https://southcarolinaparks.com/myrtle-beach"
+    },
+    {
+     "title": "City of Myrtle Beach: Are you ready for a hurricane?",
+     "url": "https://cityofmyrtlebeach.com/news_detail_T6_R634.php"
+    },
+    {
+     "title": "MyrtleBeach.com: Guide to Atlantic Beach Bikefest 2026",
+     "url": "https://www.myrtlebeach.com/myrtle-beach-events/guide-to-atlantic-beach-bikefest"
+    },
+    {
+     "title": "WFXB Fox TV: Road closures during Memorial Day weekend (18 May 2026)",
+     "url": "https://www.wfxb.com/2026/05/18/several-roads-to-close-during-memorial-day-weekend/"
+    },
+    {
+     "title": "Wikipedia: Myrtle Beach, South Carolina",
+     "url": "https://en.wikipedia.org/wiki/Myrtle_Beach,_South_Carolina"
     }
    ]
   }
