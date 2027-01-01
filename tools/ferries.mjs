@@ -1,6 +1,7 @@
 // Reads data/ferries.json, the ferry lines between the stops: ports, companies, and one entry for each line, whoever sails it.
 //   ports: { key: { name, zh, ja, lat, lon, near, land, url } }     near: a stop on the same land, reached by road from the port;
 //     land: the country of the port where that is not the country of the stop
+//     roads: { stop: 'miles minutes line' } the roads to a quay far from every stop, traced by tools/near_roads.py, each from the stop to the quay
 //   firms: { key: { name, zh, ja, url, phone, limits, safety, safetyUrl } }     limits: what holds on all its ships; phone: with the
 //     country code, or as dialled at home where it only works there (0120, 0570, 1577, 400)
 //   lines: [{ a, b, car, rv, rail, min, wait, limits, rental, border, note, stopped, checked, firms: [{ code, often, season, months, price, fare, asOf, url, timetable, book }] }]
@@ -21,6 +22,7 @@ export function ferriesFor({ ports, firms, lines }, stops) {
     if (!p.name || !(Math.abs(p.lat) <= 90) || !(Math.abs(p.lon) <= 180) || !isUrl(p.url)) bad(`port ${key}`);
     if (!stops[p.near]) bad(`port ${key} is near no stop: ${p.near}`);
     if (!lines.some(l => l.a === key || l.b === key)) bad(`port ${key} has no line`);
+    for (const [id, row] of Object.entries(p.roads || {})) if (!stops[id] || !/^\d+(\.\d)? \d+ [?-~]{8,}$/.test(row)) bad(`the road from ${id} to port ${key}`);
   }
   for (const [key, c] of Object.entries(firms)) {
     if (!c.name || c.url && !isUrl(c.url) || c.safetyUrl && !isUrl(c.safetyUrl) || c.phone && !/^\+?[\d ]+$/.test(c.phone)) bad(`company ${key}`);
