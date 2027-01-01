@@ -153,6 +153,17 @@ for (const id of Object.keys(data.COSTS.tickets)) if (!data.POIS[id]) throw new 
   data.PHOTO_SITES = Object.fromEntries(Object.entries(sites).map(([host, { name }]) => [host, name]));
 }
 for (const id of Object.keys({ ...data.PHOTOS, ...data.MORE_PHOTOS, ...data.OFFICIAL_PHOTOS })) if (!data.POIS[id]) throw new Error(`photos.json: unknown stop ${id}`);
+// Real places of anime films and series: which works, what they have to do with the place, who says so, and the two pictures. Where the originals lie and how they were cut stays in the file.
+{
+  const { checked, works, places } = JSON.parse(read('data/anime.json')), mark = (...names) => createHash('sha256').update(Buffer.concat(names.map(n => readFileSync(new URL(`anime/${n}.webp`, import.meta.url))))).digest('hex').slice(0, 8);
+  data.ANIME = { checked, works, places: places.map(({ still, photo: p, ...x }) => {
+    if (!data.POIS[x.stop]) throw new Error(`anime.json: unknown stop ${x.stop}`);
+    for (const id of x.works) if (!works[id]) throw new Error(`anime.json: unknown work ${id}`);
+    const own = p?.of ? p.n ? data.MORE_PHOTOS[p.of][p.n - 1] : data.PHOTOS[p.of] : p; // the photo of a stop is told here once more: that of a part of the world still to come would be missing
+    return { ...x, ...(still && { still: mark(`${x.id}-a`) }), ...(p && { photo: { by: own.by, ...(own.author && { author: own.author }), ...(own.title && { title: own.title }), caption: own.caption, page: own.page, size: own.size, terms: own.terms,
+      v: mark(x.id), large: p.of ? `photos/${p.of}${p.n ? `-${p.n + 1}` : '-l'}.webp?v=${own.v}` : `anime/${x.id}-l.webp?v=${mark(`${x.id}-l`)}` } }) };
+  }) };
+}
 // What a stop looks like, in words of its own: on its card and in the journal, there with what one sees from its viewpoints. One line of sources for all of it.
 {
   const { checked, stops } = JSON.parse(read('data/intros.json'));
@@ -263,7 +274,7 @@ const script = code => `<script>\n${code.replace(/<\/script/gi, '<\\/script')}\n
 const CARD_ONLY = ['sources', 'truth', 'cutoff', 'summary', 'why', 'reserve', 'resUrl', 'hours', 'tour', 'url'];
 const EMPTY = { INTROS: {}, CITY_ATTRACTIONS: {}, GUIDES: {}, PARK_ROADS: { parks: {} }, AIR: { rides: {}, places: {}, operators: {} }, US_CAMPS: { parks: {} }, DRIVING: { countries: {} }, TRANSIT: { cities: {} }, LIMITS: { stops: {} }, PARKING: { stops: {} },
   CLIMATE: {}, UNI_LISTS: {}, SOS: { countries: {}, regions: {}, cities: {}, consular: [], at: {} }, CHECKS: { stops: {} }, NOTICES: {}, PHOTOS: {}, MORE_PHOTOS: {}, PHOTO_TERMS: {}, PHOTO_SITES: {}, OFFICIAL_PHOTOS: {}, TOILETS: { hours: [], cities: {} },
-  NIGHTS: { rules: {}, cities: {}, at: {}, places: [], lists: [] } };
+  NIGHTS: { rules: {}, cities: {}, at: {}, places: [], lists: [] }, ANIME: { works: {}, places: [] } };
 const ROUTING = { HWY_CORRIDORS: {}, ROAD_LINES: null, ROAD_COUNTRIES: null, PORT_ROADS: null, WINTER: null, LODGING: null, VISIT_HOURS: {}, STAYS: { stops: {}, sights: {} }, HOPS: { airports: {}, airlines: {}, routes: {}, eu: {} }, FERRIES: { ports: {}, firms: {}, lines: [] }, FERRY_WAYS: {},
   PASSES: { atb: {}, passes: {}, stops: {} }, COSTS: { fuel: {}, tolls: {}, tickets: {}, areas: {}, crossings: [] }, CRUISE: { lines: {}, ports: {} } };
 // What is known by stop, and where in the data it lies.

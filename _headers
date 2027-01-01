@@ -1,6 +1,8 @@
 # What browsers may keep, read by Cloudflare (https://developers.cloudflare.com/workers/static-assets/headers/). Without a line here a file is asked for again each time.
-# The folder of a data file and the ?v= behind a photo change with what is in them, so both may be kept for good.
+# The folder of a data file and the ?v= behind a picture change with what is in them, so both may be kept for good.
 /parts/*
   Cache-Control: public, max-age=31536000, immutable
 /photos/*
+  Cache-Control: public, max-age=31536000, immutable
+/anime/*
   Cache-Control: public, max-age=31536000, immutable

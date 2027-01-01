@@ -2596,7 +2596,7 @@ test('each language has a page of its own for search engines, and they all point
   assert.deepEqual([...read('sitemap.xml').matchAll(/<loc>([^<]+)</g)].map(m => m[1]), [`${SITE}/`, ...PAGES.map(p => `${SITE}/${p.path}`), ...ROUTE_PAGES.flatMap(p => core.TOURS.map(x => `${SITE}/${p.path}/${slugOf(x.id)}`))]);
   assert.ok(read('robots.txt').includes(`Sitemap: ${SITE}/sitemap.xml`) && !read('robots.txt').includes('Disallow'));
   assert.deepEqual(Object.keys(TEXTS).sort(), Object.keys(text.LANG_COL).sort());
-  assert.deepEqual(open.filter(f => !/^(share|en|zh-hans|zh-hant)\//.test(f)).sort(), ['index.html', 'version.txt', 'sw.js', 'manifest.webmanifest', 'icon-512.png', 'icon-mask-512.png', 'sitemap.xml', 'robots.txt', 'favicon.png', 'favicon.ico', 'parts/', 'parts/*/', 'parts/*/*.json', 'photos/', 'photos/*.webp', ...PAGES.map(p => `${p.path}.html`)].sort(), 'nothing else is published');
+  assert.deepEqual(open.filter(f => !/^(share|en|zh-hans|zh-hant)\//.test(f)).sort(), ['index.html', 'version.txt', 'sw.js', 'manifest.webmanifest', 'icon-512.png', 'icon-mask-512.png', 'sitemap.xml', 'robots.txt', 'favicon.png', 'favicon.ico', 'parts/', 'parts/*/', 'parts/*/*.json', 'photos/', 'photos/*.webp', 'anime/', 'anime/*.webp', ...PAGES.map(p => `${p.path}.html`)].sort(), 'nothing else is published');
 });
 
 test('the same logo stands on every page, and is there for browsers and search engines', () => {
@@ -2714,7 +2714,7 @@ test('the page brings the places, and the rest stands in files that are named af
     assert.ok(body.length < 2.3e6, `${f} is short enough to read in one go`);
   }
   // `_headers` lets browsers keep them for good, and the photos, whose address says which picture it is.
-  assert.deepEqual([...read('_headers').matchAll(/^(\/\S+)\n  Cache-Control: (.*)$/gm)].map(m => m.slice(1)), ['/parts/*', '/photos/*'].map(p => [p, 'public, max-age=31536000, immutable']));
+  assert.deepEqual([...read('_headers').matchAll(/^(\/\S+)\n  Cache-Control: (.*)$/gm)].map(m => m.slice(1)), ['/parts/*', '/photos/*', '/anime/*'].map(p => [p, 'public, max-age=31536000, immutable']));
   assert.deepEqual(Object.keys(places.POIS).sort(), Object.keys(cards.POIS).sort());
   assert.ok(Object.keys(D.POIS).every(id => id in places.POIS));
   assert.ok(routes.ROAD_LINES.roads.length > 900 && !places.ROAD_LINES, 'no figures without the roads');
@@ -3003,6 +3003,56 @@ test('every photo is sharp, free to use and says where it comes from', () => {
   assert.ok(ignore.includes('!photos/') && ignore.includes('!photos/*.webp'), 'published');
   // Fetched when a card opens, never with the page.
   assert.ok(!/photos\/[a-z_]+(-[l\d])?\.webp/.test(read('index.html')));
+});
+
+test('real places of anime: who says so, no pictures of a studio that has not given them, and both pictures of one size', () => {
+  const file = JSON.parse(read('data/anime.json')), page = pageData(read('index.html')), core = createCore(page), said = readEnglish(read('data/english.txt')), terms = JSON.parse(read('data/photos.json')).terms;
+  assert.match(file.checked, /^20\d\d-\d\d-\d\d$/);
+  const used = new Set(file.places.flatMap(a => a.works)), seen = new Set();
+  assert.deepEqual(Object.keys(file.works).sort(), [...used].sort(), 'no work without a place, and none unknown');
+  for (const [id, w] of Object.entries(file.works)) {
+    for (const k of ['zh', 'en', 'ja', 'ko']) assert.ok(w[k], `${id}: ${k}`);
+    assert.ok(w.year > 1960 && w.year < 2028, id);
+    assert.ok(!w.url || /^https?:\/\//.test(w.url), id);
+    // Grave of the Fireflies is theirs too, but its rights are not (https://www.ghibli.jp/copyright/): no line, and no still
+    assert.equal(Boolean(w.by), id !== 'hotaru' && /^https:\/\/www\.ghibli\.jp\/works\//.test(w.url || ''), `${id}: a line of rights goes with the works Studio Ghibli holds the rights of, and with no other`);
+    if (w.by) assert.match(w.by, /^© \d{4} .*(Ghibli|Nibariki|新潮社|Shinchosha)/, id);
+  }
+  assert.ok(file.places.length >= 60);
+  for (const a of file.places) {
+    const shown = page.ANIME.places.find(x => x.id === a.id), p = a.photo, pictures = [];
+    assert.ok(!seen.has(a.id) && page.POIS[a.stop], a.id);
+    seen.add(a.id);
+    assert.ok(core.straightMiles(page.POIS[a.stop], a) < 120, `${a.id}: far from its stop`);
+    assert.ok(['setting', 'model'].includes(a.tie) && (a.area === undefined || a.area === true), a.id);
+    assert.ok(a.ja && /[A-Za-z]/.test(a.name) && a.text.length <= 90 && said.has(a.text), a.id);
+    assert.ok(a.sources.length && a.sources.every(s => s.title && /^https?:\/\//.test(s.url)), a.id);
+    if (a.still) {
+      assert.ok(file.works[a.works[0]].by, `${a.id}: stills only of Studio Ghibli, which offers them itself`);
+      pictures.push([`${a.id}-a`, [640, 346], 9e4]);
+    }
+    if (p) {
+      pictures.push([a.id, [640, 346], 9e4]);
+      if (!p.of) {
+        assert.ok(p.by && p.title && terms[p.terms] && p.caption.length <= 40 && said.has(p.caption), a.id);
+        assert.match(p.page, /^https:\/\/commons\.wikimedia\.org\/wiki\/File:/, a.id);
+        assert.match(p.image, /^https:\/\/(thumb|upload)\.wikimedia\.org\/.*\/(3840|1920|1280)px-/, a.id);
+        assert.ok(Math.max(...p.size) >= 1280, `${a.id}: too small to be enlarged`);
+        pictures.push([`${a.id}-l`, p.size, 6e5]);
+      }
+      assert.ok(shown.photo.by && shown.photo.page && shown.photo.caption && terms[shown.photo.terms], a.id);
+      assert.ok(existsSync(new URL(`../${shown.photo.large.split('?')[0]}`, import.meta.url)), `${a.id}: ${shown.photo.large}`);
+    }
+    for (const [name, size, most] of pictures) {
+      const body = readFileSync(new URL(`../anime/${name}.webp`, import.meta.url));
+      assert.equal(body.toString('latin1', 8, 16), 'WEBPVP8 ', `${name}: a plain picture`);
+      assert.deepEqual([body.readUInt16LE(26) & 0x3fff, body.readUInt16LE(28) & 0x3fff], size, name);
+      assert.ok(body.length < most, `${name}: ${body.length}`);
+    }
+  }
+  assert.deepEqual(readdirSync(new URL('../anime/', import.meta.url)).sort(), file.places.flatMap(a => [a.still && `${a.id}-a.webp`, a.photo && `${a.id}.webp`, a.photo && !a.photo.of && `${a.id}-l.webp`]).filter(Boolean).sort());
+  assert.ok(!file.places.some(a => a.photo && a.id === 'sayama' && /クロスケ|Kurosuke/.test(JSON.stringify(a.photo))), 'the grounds of Kurosuke’s House: not for a commercial site');
+  assert.equal(pageData(read('index.html'), ['places']).ANIME.places.length, 0, 'they arrive with the cards, not with the map');
 });
 
 test('a sight, a quarter or a photo spot can be the start, a stop or the end of a trip', () => {

@@ -71,6 +71,7 @@ export function cardTexts(d) {
   for (const [code, r] of Object.entries(d.NIGHTS.rules)) add(`nights ${code}`, Object.entries(r).map(([k, x]) => [k, x.text]));
   for (const [id, r] of Object.entries(d.NIGHTS.cities)) for (const [k, x] of Object.entries(r)) add(`night rule ${id} ${k}`, [['rule', x.text]]);
   for (const x of [...d.NIGHTS.places, ...d.NIGHTS.lists]) add(`night at ${x.name || x.title}`, [['place', only(x.name)], ['price', x.price], ['season', x.open], ['note', x.note], ...Object.values(x.at || {}).map(y => ['note', y.note])]);
+  for (const x of d.ANIME.places) add(`anime ${x.id}`, [['place', only(x.name)], ['what it has to do with the anime', x.text], ['photo', x.photo?.caption]]);
   add('road numbers', Object.values(d.HWY_CORRIDORS).map(c => ['road', c.hwy]));
   return groups;
 }
