@@ -53,6 +53,8 @@ asheville|US-NC|North Carolina|
 aso|JP-43|Kumamoto Prefecture|
 aspen|US-CO|Colorado|
 assateague|US-MD|Maryland|
+astana|KZ-AST|Astana|
+asuncion|PY-ASU|Asunción|
 aswan|EG-ASN|Aswan|
 atacama|CL-AN|Antofagasta|
 athens|GR-A1|Attica|
@@ -134,8 +136,10 @@ bozeman|US-MT|Montana|
 bozhou|CN-AH|Anhui|
 brasilia|BR-DF|Federal|
 bratislava|SK-BL|Bratislava|
+bremen|DE-HB|Free Hanseatic Bremen|
 bright|AU-VIC|Victoria|
 brisbane|AU-QLD|Queensland|
+bristol|GB-BST|Bristol|England
 brno|CZ-JM|South Moravian|
 brokenhill|AU-NSW|New South Wales|
 bromo|ID-JI|East Java|
@@ -160,6 +164,7 @@ cairngorms|GB-HLD|Highland|Scotland
 cairns|AU-QLD|Queensland|
 cairo|EG-GZ|Giza|
 calgary|CA-AB|Alberta|
+cambridge|GB-CAM|Cambridgeshire|England
 cameron|MY-06|Pahang|
 canaveral|US-FL|Florida|
 canberra|AU-ACT|Australian Capital Territory|
@@ -233,6 +238,7 @@ copenhagen|DK-84|Denmark|
 cordoba_es|ES-CO|Córdoba|Andalucía
 cordobaar|AR-X|Córdoba|
 corfu|GR-F|Ionian Islands|
+cork|IE-CO|Cork|
 cornwall|GB-CON|Cornwall|England
 corsica|FR-2A|Corse-du-Sud|Corse
 cotopaxi|EC-X|Cotopaxi|
@@ -250,6 +256,7 @@ cusco|PE-CUS|Cusco Departament|
 daegu|KR-27|Daegu|
 daejeon|KR-30|Daejeon|
 daintree|AU-QLD|Queensland|
+dakar|SN-DK|Dakar|
 dalat|VN-35|Lâm Đồng|
 dalian|CN-LN|Liaoning|
 dali|CN-YN|Yunnan|
@@ -610,6 +617,7 @@ lisbon|PT-11|Lisbon|
 lishui|CN-ZJ|Zhejiang|
 litang|CN-SC|Sichuan|
 litchfield|AU-NT|Northern Territory|
+littlerock|US-AR|Arkansas|
 liuqiu|TW-PIF|Pingtung|
 liuzhou|CN-GX|Guangxi|
 liverpool|GB-LIV|Liverpool|England
@@ -776,6 +784,7 @@ otaru|JP-01|Hokkaidō|
 ottawa|CA-ON|Ontario|
 ouropreto|BR-MG|Minas Gerais|
 outerbanks|US-NC|North Carolina|
+oxford|GB-OXF|Oxfordshire|England
 oze|JP-10|Gunma Prefecture|
 pai|TH-58|Mae Hong Son|
 paju|KR-41|Gyeonggi|
@@ -792,6 +801,7 @@ paraty|BR-RJ|Rio de Janeiro|
 paris|FR-75|Paris|Île-de-France
 parkcity|US-UT|Utah|
 patagonia_cl|CL-MA|Magellan and the Chilean Antarctic|
+pattaya|TH-20|Chon Buri|
 peakdistrict|GB-DBY|Derbyshire|England
 pemberton|AU-WA|Western Australia|
 penang|MY-07|Penang|
@@ -868,6 +878,7 @@ port_warnemunde|DE-MV|Mecklenburg-Western Pomerania|
 port_whittier|US-AK|Alaska|
 port_yokohama|JP-14|Kanagawa Prefecture|
 portarthur|AU-TAS|Tasmania|
+portlandme|US-ME|Maine|
 portland|US-OR|Oregon|
 portlincoln|AU-SA|South Australia|
 portoalegre|BR-RS|Rio Grande do Sul|
@@ -887,6 +898,7 @@ puertomadryn|AR-U|Chubut|
 puertovallarta|MX-JAL|Jalisco|
 puertovaras|CL-LL|Los Lagos|
 punakaiki|NZ-WTC|West Coast|
+pune|IN-MH|Maharashtra|
 puno|PE-PUN|Puno|
 purnululu|AU-WA|Western Australia|
 puzhehei|CN-YN|Yunnan|
@@ -941,6 +953,7 @@ saguaro|US-AZ|Arizona|
 saihanba|CN-HE|Hebei|
 salento|CO-QUI|Quindío|
 salta|AR-A|Salta|
+salvador|BR-BA|Bahia|
 salzburg|AT-5|Salzburg|
 samarkand|UZ-SA|Samarqand|
 samcheok|KR-42|Gangwon|
@@ -1005,6 +1018,7 @@ sigulda|LV-091|Sigulda|
 siguniang|CN-SC|Sichuan|
 singapore|SG-03|North West|
 skagway|US-AK|Alaska|
+skopje|MK-79|Čair|
 skye|GB-HLD|Highland|Scotland
 slc|US-UT|Utah|
 sleepingbear|US-MI|Michigan|
@@ -1099,6 +1113,7 @@ townsville|AU-QLD|Queensland|
 toyako|JP-01|Hokkaidō|
 transfagarasan|RO-SB|Sibiu|
 transylvania|RO-BV|Brașov|
+trieste|IT-TS|Trieste|Friuli-Venezia Giulia
 tromso|NO-19|Troms|
 trondheim|NO-16|Sør-Trøndelag|
 tsuruga|JP-18|Fukui Prefecture|
@@ -1389,6 +1404,7 @@ ulsan|KR-31|Ulsan|
 uluru|AU-NT|Northern Territory|
 urumqi|CN-XJ|Xinjiang|
 ushuaia|AR-V|Tierra del Fuego|
+utrecht|NL-UT|Utrecht|
 uwajima|JP-38|Ehime Prefecture|
 uyuni|BO-P|Potosí|
 uzhhorod|UA-21|Zakarpattia|

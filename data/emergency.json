@@ -4502,6 +4502,95 @@
     "url": "https://www.gov.uk/foreign-travel-advice/uzbekistan/getting-help",
     "title": "Getting help - Uzbekistan travel advice - GOV.UK"
    }
+  },
+  "PY": {
+   "lines": [
+    {
+     "kind": "road",
+     "name": "巴拉圭汽車俱樂部救援",
+     "tel": "+595212170300",
+     "show": "+595 21 217 0300",
+     "note": "全國 24 小時拖吊，服務對象是會員",
+     "url": "https://www.tacpy.com.py/servicios/motor",
+     "title": "TACPy: Auxilio y remolque"
+    },
+    {
+     "kind": "tourist",
+     "name": "亞松森觀光警察",
+     "tel": "+59521446608",
+     "show": "+595 21 446 608",
+     "url": "https://www.gov.uk/foreign-travel-advice/paraguay/safety-and-security",
+     "title": "GOV.UK: Paraguay, safety and security"
+    },
+    {
+     "kind": "tourist",
+     "name": "東方市觀光警察",
+     "tel": "+59561502715",
+     "show": "+595 61 502 715",
+     "url": "https://www.gov.uk/foreign-travel-advice/paraguay/safety-and-security",
+     "title": "GOV.UK: Paraguay, safety and security"
+    },
+    {
+     "kind": "tourist",
+     "name": "Encarnación 觀光警察",
+     "tel": "+59571204102",
+     "show": "+595 71 204 102",
+     "url": "https://www.gov.uk/foreign-travel-advice/paraguay/safety-and-security",
+     "title": "GOV.UK: Paraguay, safety and security"
+    }
+   ],
+   "tips": [
+    "報警撥 911，救護車撥 141，火警撥 132。",
+    "租來的車出事，先報警，再打給租車公司。"
+   ],
+   "highway": {
+    "how": "大多數公路沒有路邊救援。先打給租車公司，或打汽車俱樂部 +595 21 217 0300，全國 24 小時有拖吊，但對象是會員。有人受傷撥 141，報警撥 911。",
+    "cost": "俱樂部會員在市區 15 公里內免費，超過按公里計費。查不到非會員的價格。",
+    "url": "https://www.tacpy.com.py/servicios/motor",
+    "title": "TACPy：拖吊與救援",
+    "url2": "https://travel.gc.ca/destinations/paraguay",
+    "title2": "加拿大政府：巴拉圭旅遊建議"
+   }
+  },
+  "SN": {
+   "lines": [
+    {
+     "kind": "road",
+     "name": "高速公路公司 ADS 救援",
+     "tel": "1077",
+     "show": "1077",
+     "note": "Mbour、Thiès、Touba、Kaolack 一帶的高速公路",
+     "url": "https://autoroutesdusenegal.sn/assistance/",
+     "title": "Autoroutes du Sénégal: Assistance"
+    },
+    {
+     "kind": "police2",
+     "name": "國家憲兵隊",
+     "tel": "123",
+     "show": "123",
+     "note": "城外的車禍和治安找憲兵，來得比警察快",
+     "url": "https://www.gov.uk/foreign-travel-advice/senegal/getting-help",
+     "title": "GOV.UK: Senegal, getting help"
+    },
+    {
+     "kind": "tourist",
+     "name": "達卡觀光警察",
+     "tel": "+221338603810",
+     "show": "+221 33 860 3810",
+     "url": "https://www.expat.com/en/guide/africa/senegal/37424-emergency-numbers-and-safety-in-senegal.html",
+     "title": "Expat.com: Emergency numbers in Senegal"
+    }
+   ],
+   "tips": [
+    "報警撥 17，城外撥 123，救護車撥 15。",
+    "車禍後不要移動車子，等警察同意。"
+   ],
+   "highway": {
+    "how": "在 Mbour、Thiès、Touba 和 Kaolack 一帶的高速公路撥 1077，會派人協助和拖車。把 2 個三角警示牌放在車後。有人受傷撥 15 或 18。",
+    "cost": "查不到官方拖車價格。租來的車先打給租車公司。",
+    "url": "https://autoroutesdusenegal.sn/assistance/",
+    "title": "Autoroutes du Sénégal：救援"
+   }
   }
  },
  "regions": {

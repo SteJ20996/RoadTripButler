@@ -1657,6 +1657,7 @@ tour|na_year|América do Norte em 365 dias|أمريكا الشمالية في 36
 tour|it_lakes|Lagos italianos e Dolomitas|البحيرات الإيطالية والدولوميت
 tour|it_northwest|Noroeste da Itália: Turim, Cinque Terre e Lago de Como|شمال غرب إيطاليا: تورينو وتشينكوي تيري وبحيرة كومو
 tour|eu_riviera|Riviera: Nice, Gênova e Cinque Terre|ساحل الريفييرا: نيس وجنوة وتشينكوي تيري
+tour|eu_istria|Veneza, Trieste, Piran e Rovinj|البندقية وتريستي وبيران وروفيني
 tour|it_tuscany|Toscana e Cinque Terre|توسكانا وتشينكوي تيري
 tour|it_south|Sul da Itália: de Nápoles à Puglia|جنوب إيطاليا: من نابولي إلى بوليا
 tour|it_sicily|Sicília: Palermo, monte Etna e Catânia|صقلية: باليرمو وجبل إتنا وكاتانيا
@@ -1671,6 +1672,7 @@ tour|es_north|Costa verde do norte da Espanha|الساحل الأخضر في ش�
 tour|es_ebro|Madri, Saragoça e Barcelona|مدريد وسرقسطة وبرشلونة
 tour|gb_highlands|Terras Altas da Escócia e Skye|مرتفعات اسكتلندا وجزيرة سكاي
 tour|gb_southwest|Stonehenge, Cotswolds, Bath e Cornualha|ستونهنج وكوتسوولدز وباث وكورنوال
+tour|gb_west|Cambridge, Oxford, Cotswolds, Bath e Bristol|كامبريدج وأكسفورد وكوتسوولدز وباث وبريستول
 tour|gb_heart|Coração da Inglaterra: Cotswolds, Birmingham e Peak District|وسط إنجلترا: كوتسوولدز وبرمنغهام وبيك ديستريكت
 tour|gb_northeast|York, Newcastle e Edimburgo|يورك ونيوكاسل وإدنبرة
 tour|gb_north|Liverpool, Manchester, Leeds e York|ليفربول ومانشستر وليدز ويورك
@@ -1679,7 +1681,7 @@ tour|gb_wales|País de Gales de norte a sul: Liverpool, Snowdonia e Cardiff|عب
 tour|de_romantic|Rota Romântica e Baviera|الطريق الرومانسي وبافاريا
 tour|de_rhine|Reno, Mosela e Floresta Negra|الراين وموزيل والغابة السوداء
 tour|de_saxony|Berlim, Leipzig e Dresden|برلين ولايبزيغ ودريسدن
-tour|de_north|Hamburgo, Hanôver, Leipzig e Berlim|هامبورغ وهانوفر ولايبزيغ وبرلين
+tour|de_north|Hamburgo, Bremen, Hanôver, Leipzig e Berlim|هامبورغ وبريمن وهانوفر ولايبزيغ وبرلين
 tour|ch_grand|Volta pela Suíça|جولة في سويسرا
 tour|at_alps|Áustria: de Viena aos Alpes|النمسا: من فيينا إلى جبال الألب
 tour|at_styria|Viena, Graz, Liubliana e o lago Bled|فيينا وغراتس وليوبليانا وبحيرة بليد
@@ -1694,6 +1696,7 @@ tour|is_ring|Ring Road da Islândia|الطريق الدائري في آيسلن�
 tour|pl_loop|Volta pela Polônia|جولة في بولندا
 tour|ro_transylvania|Volta pela Transilvânia|جولة في ترانسيلفانيا
 tour|bg_loop|Volta pela Bulgária|جولة في بلغاريا
+tour|eu_vardar|Sófia, Escópia, Ohrid e Tirana|صوفيا وسكوبيه وأوهريد وتيرانا
 tour|cz_loop|Praga e Boêmia|براغ وبوهيميا
 tour|cz_moravia|Praga, Kutná Hora, Brno e Viena|براغ وكوتنا هورا وبرنو وفيينا
 tour|be_flanders|Cidades históricas de Flandres|مدن فلاندرز التاريخية
@@ -1702,6 +1705,7 @@ tour|si_loop|Eslovênia: dos lagos à costa|سلوفينيا: من البحير�
 tour|al_south|Albânia: de Tirana ao litoral sul|ألبانيا: من تيرانا إلى الساحل الجنوبي
 tour|th_north|Volta pelo norte da Tailândia|جولة في شمال تايلاند
 tour|th_central|Arredores de Bangcoc|حول بانكوك
+tour|th_east|Bangcoc, Pattaya, Khao Yai e Ayutthaya|بانكوك وباتايا وخاو ياي وأيوتايا
 tour|vn_central|Centro do Vietnã|وسط فيتنام
 tour|vn_south|Sul do Vietnã: Cidade de Ho Chi Minh, Da Lat e Nha Trang|جنوب فيتنام: مدينة هو تشي منه ودا لات ونها ترانغ
 tour|my_west|Costa oeste da Malásia|ساحل ماليزيا الغربي
@@ -1713,6 +1717,7 @@ tour|np_loop|Triângulo do Nepal|مثلث نيبال
 tour|la_north|Laos: de Vienciana a Luang Prabang|لاوس: من فيينتيان إلى لوانغ برابانغ
 tour|in_rajasthan|Triângulo Dourado e Rajastão|المثلث الذهبي وراجستان
 tour|in_gujarat|Udaipur, Ahmedabad e Mumbai|أودايبور وأحمد آباد ومومباي
+tour|in_west|Mumbai, Pune e Goa|مومباي وبونه وغوا
 tour|in_south|Sul da Índia: Chennai, Hampi e Hyderabad|جنوب الهند: تشيناي وهامبي وحيدر أباد
 tour|in_ganges|Grand Trunk Road: Délhi, Agra, Varanasi e Calcutá|طريق غراند ترانك: دلهي وأغرا وفاراناسي وكولكاتا
 tour|za_garden|Garden Route da África do Sul|طريق الحدائق في جنوب أفريقيا
@@ -1822,11 +1827,12 @@ tour|ie_ring|Volta pela Irlanda|جولة في أيرلندا
 tour|eu_baltic|Os três países bálticos|دول البلطيق الثلاث
 tour|eu_danube|Praga, Viena e Budapeste|براغ وفيينا وبودابست
 tour|eu_benelux|Volta pelo Benelux|جولة في بنلوكس
-tour|nl_cities|Países Baixos: Amsterdã, Haia e Roterdã|هولندا: أمستردام ولاهاي وروتردام
+tour|nl_cities|Países Baixos: Amsterdã, Utrecht, Roterdã e Haia|هولندا: أمستردام وأوترخت وروتردام ولاهاي
 tour|vn_north|Norte do Vietnã: Ha Long, Ninh Binh e Sapa|شمال فيتنام: ها لونغ ونينه بينه وسا با
 tour|us_nv|Nevada: Great Basin e Lago Tahoe|نيفادا: غريت بيسن وبحيرة تاهو
 tour|us_tn|Tennessee: de Nashville às Smokies|تينيسي: من ناشفيل إلى سموكي ماونتنز
 tour|us_music|Rota da música: Nashville, Memphis e Nova Orleans|رحلة الموسيقى الأمريكية: ناشفيل وممفيس ونيو أورلينز
+tour|us_arkansas|Dallas, Hot Springs, Little Rock e Memphis|دالاس وهوت سبرينغز وليتل روك وممفيس
 tour|us_rights|Rota dos direitos civis: Atlanta, Montgomery, Birmingham e Memphis|درب الحقوق المدنية: أتلانتا ومونتغمري وبرمنغهام وممفيس
 tour|us_nc|Carolina do Norte: das montanhas aos Outer Banks|كارولاينا الشمالية: من الجبال إلى أوتر بانكس
 tour|us_tidewater|Washington, Richmond, Outer Banks e Raleigh|واشنطن وريتشموند وأوتر بانكس ورالي
@@ -1846,3 +1852,19 @@ crossing|3|Autoestrada Tauern|طريق تاورن السريع
 crossing|4|Túnel Karawanks|نفق كارافانكن
 crossing|5|Ponte Rio–Antirrio|جسر ريو–أنتيريو
 crossing|6|Ponte da Confederação|جسر الكونفدرالية
+stop|skopje|Escópia|سكوبيه
+stop|bremen||بريمن
+stop|utrecht||أوتريخت
+stop|bristol||بريستول
+stop|oxford||أكسفورد
+stop|cambridge||كامبريدج
+stop|trieste||ترييستي
+stop|cork||كورك
+stop|astana||أستانا
+stop|dakar||داكار
+stop|pattaya||باتايا
+stop|pune||بونه
+stop|asuncion|Assunção|أسونسيون
+stop|salvador||سالفادور (البرازيل)
+stop|portlandme|Portland (Maine)|بورتلاند (مين)
+stop|littlerock||ليتل روك

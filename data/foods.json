@@ -11687,6 +11687,989 @@
     "note": "Beach restaurants in August 2026: fish RD$1,100 to 1,350, plus 18% tax and 10% service. Some charge for the table below a minimum of RD$3,000.",
     "checked": "2027-01-01"
    }
+  ],
+  "skopje": [
+   {
+    "name": "🥩 Destan 百年烤肉腸老店",
+    "cuisine": "balkan",
+    "kind": "restaurant",
+    "why": "1913 年開的老店，只點烤肉腸 kebapi，配生洋蔥和熱餅",
+    "lat": 41.99974,
+    "lon": 21.43613,
+    "url": "https://macedoniaguidebook.com/food/where-to-eat-in-skopje/",
+    "title": "North Macedonia Guidebook: Where to eat in Skopje",
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "🫘 Kafana Debar Maalo 陶鍋烤豆",
+    "cuisine": "macedonian",
+    "kind": "restaurant",
+    "why": "點 tavče gravče，陶鍋烤白豆，是馬其頓的國民菜",
+    "lat": 42.0008,
+    "lon": 21.42013,
+    "url": "https://macedoniaguidebook.com/food/debar-maalo-restaurants/",
+    "title": "North Macedonia Guidebook: Debar Maalo restaurants",
+    "note": "Own menu checked by the guide on 2026-11-21: tavče gravče MKD 170, open 9:00-1:00.",
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "🍲 Skopski Merak 小酒館",
+    "cuisine": "macedonian",
+    "kind": "restaurant",
+    "why": "大盤慢烤肉和酥皮陶鍋，常有樂手現場演奏；週末先訂位",
+    "lat": 42.00107,
+    "lon": 21.41997,
+    "url": "https://macedoniaguidebook.com/food/debar-maalo-restaurants/",
+    "title": "North Macedonia Guidebook: Debar Maalo restaurants",
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "☕ Kapan An 商隊客棧裡的咖啡",
+    "cuisine": "cafe",
+    "kind": "area",
+    "why": "15 世紀客棧的院子，坐下喝土耳其咖啡或吃烤肉",
+    "lat": 42.00023,
+    "lon": 21.43681,
+    "url": "https://macedoniaguidebook.com/attractions/skopje-old-bazaar/",
+    "title": "North Macedonia Guidebook: Skopje Old Bazaar",
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "🧺 Bit Pazar 大市場",
+    "cuisine": "market",
+    "kind": "market",
+    "why": "全城最大的菜市場，買蜂蜜、白起司、乾辣椒和茶",
+    "lat": 42.00398,
+    "lon": 21.43954,
+    "url": "https://matkacanyon.com/nearby/skopje-old-bazaar/",
+    "title": "MatkaCanyon.com: Skopje Old Bazaar and Stone Bridge",
+    "checked": "2027-01-01"
+   }
+  ],
+  "bremen": [
+   {
+    "name": "🍷 Bremer Ratskeller 市政廳地窖酒窖餐廳",
+    "cuisine": "german",
+    "kind": "restaurant",
+    "why": "600 年的老酒窖，配德國葡萄酒吃水手燉鹹牛肉泥和烤香的 Knipp",
+    "lat": 53.07609,
+    "lon": 8.80731,
+    "url": "https://www.ratskeller-bremen.de/essen-trinken/speisekarte/",
+    "title": "Ratskeller Bremen: Speisekarte",
+    "note": "Labskaus EUR 19.50 on the menu read 2027-01-01, kitchen open from 12:00.",
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "🐟 Knurrhahn 全城最老的魚餐廳",
+    "cuisine": "seafood",
+    "kind": "restaurant",
+    "why": "老城裡的魚餐廳，招牌是炸魚，外帶櫃台有魚肉麵包和自製魚餅",
+    "lat": 53.07751,
+    "lon": 8.80911,
+    "url": "https://www.fischrestaurant-knurrhahn.de/",
+    "title": "Fischrestaurant Knurrhahn",
+    "note": "Schüsselkorb 32. Hours on its page: Mon-Wed 12-20, Thu-Sat 12-21, Sun 11:30-16.",
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "🍰 Konditorei Knigge 百年糕點咖啡館",
+    "cuisine": "cafe",
+    "kind": "restaurant",
+    "why": "1889 年的糕點店，買不來梅特產 Klaben 水果麵包，或坐下喝咖啡",
+    "lat": 53.07786,
+    "lon": 8.80783,
+    "url": "https://www.knigge.shop/",
+    "title": "Konditorei Knigge",
+    "note": "Sögestraße 42. cafe-knigge.de is a different family business in Bielefeld.",
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "🥘 Markthalle Acht 市中心室內美食市場",
+    "cuisine": "market",
+    "kind": "market",
+    "why": "大教堂廣場邊的市場，韓國、西班牙到義大利的小攤擺在一起",
+    "lat": 53.07596,
+    "lon": 8.81003,
+    "url": "https://www.markthalleacht.de/",
+    "title": "Markthalle Acht",
+    "note": "Tue-Wed 11-20, Thu-Sat 11-22, closed Sundays, Mondays and public holidays. Stand mix from bremen.eu.",
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "🌯 Sielwall 捲餅宵夜路口",
+    "cuisine": "middle_eastern",
+    "kind": "area",
+    "why": "夜貓子來這裡吃 Rollo，不來梅出名的捲餅，餡料和醬任選",
+    "lat": 53.07305,
+    "lon": 8.8245,
+    "url": "https://www.bremen.eu/tourism/activities/24-hours-in-bremen",
+    "title": "Bremen.eu: 24 Hours in Bremen",
+    "note": "The crossing lies inside the yellow zone (evening weapon ban, drug controls), advice there applies. Position is the tram stop Sielwall.",
+    "checked": "2027-01-01"
+   }
+  ],
+  "utrecht": [
+   {
+    "name": "🍺 Stadskasteel Oudaen 運河邊古堡釀酒餐館",
+    "cuisine": "dutch",
+    "kind": "restaurant",
+    "why": "城中塔樓裡自己釀啤酒，坐運河邊配小菜或正餐",
+    "lat": 52.09286,
+    "lon": 5.11685,
+    "url": "https://www.oudaen.nl/en/home-en/",
+    "title": "Stadskasteel Oudaen",
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "🥞 Theehuis Rhijnauwen 森林河邊鬆餅屋",
+    "cuisine": "dutch",
+    "kind": "restaurant",
+    "why": "騎車或開車到林間小河邊，坐在水邊露台吃荷蘭鬆餅",
+    "lat": 52.06993,
+    "lon": 5.17786,
+    "url": "https://www.theehuisrhijnauwen.nl/",
+    "title": "Theehuis Rhijnauwen",
+    "note": "Open daily from 10:00 all year.",
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "🧀 Vredenburgmarkt 車站旁露天市場",
+    "cuisine": "market",
+    "kind": "market",
+    "why": "糖漿鬆餅、鮮魚、起司和蔬果，週三、週五、週六擺攤",
+    "lat": 52.092,
+    "lon": 5.11465,
+    "url": "https://www.utrecht.nl/wonen-en-leven/vrije-tijd/markten/",
+    "title": "Gemeente Utrecht: Markten",
+    "note": "Wed and Fri 9-17, Sat 8-17 (city page). What is sold: discover-utrecht.com. The square lies inside the yellow zone; by day it is fine.",
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "🍪 Bond & Smolders 老城麵包糕點店",
+    "cuisine": "bakery",
+    "kind": "restaurant",
+    "why": "買一包鐘樓造型餅乾，再帶塊蛋糕和每天現做的麵包",
+    "lat": 52.09,
+    "lon": 5.12006,
+    "url": "https://www.bondsmolders.nl/",
+    "title": "Bond & Smolders",
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "☕ Graaf Floris 鐘樓下的運河咖啡館",
+    "cuisine": "cafe",
+    "kind": "restaurant",
+    "why": "開了 50 多年的咖啡館，早餐到晚餐都有，聽著教堂鐘聲吃",
+    "lat": 52.09104,
+    "lon": 5.12038,
+    "url": "https://www.graaffloris.nl/",
+    "title": "Graaf Floris",
+    "note": "Vismarkt 13, daily from 8:30.",
+    "checked": "2027-01-01"
+   }
+  ],
+  "bristol": [
+   {
+    "name": "🍛 St Nicholas Market 老城市場小吃",
+    "cuisine": "market",
+    "kind": "market",
+    "why": "玻璃拱廊裡各國小吃攤一字排開，中午去最熱鬧；週日休",
+    "lat": 51.45447,
+    "lon": -2.59257,
+    "url": "https://www.bristol.gov.uk/st-nicholas-markets",
+    "title": "Bristol City Council: St Nicholas Markets",
+    "note": "Hours Monday to Saturday 09:30 to 17:00.",
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "🍏 The Apple 駁船上的蘋果酒吧",
+    "cuisine": "british",
+    "kind": "restaurant",
+    "why": "老荷蘭駁船改成的酒吧，停在碼頭邊，喝本地蘋果酒",
+    "lat": 51.45127,
+    "lon": -2.59254,
+    "url": "https://misstourist.com/where-to-stay-in-bristol-england/",
+    "title": "Miss Tourist: Where to stay in Bristol (2027)",
+    "note": "Welsh Back. BS1 4SB, position of the postcode. The bar's own site is blocked for programs.",
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "🥘 Bravas 西班牙小盤",
+    "cuisine": "spanish",
+    "kind": "restaurant",
+    "why": "每年帶員工去西班牙取經的小店，馬鈴薯蛋餅與可樂餅；週日休",
+    "lat": 51.46427,
+    "lon": -2.60889,
+    "url": "https://timeout.com/bristol/restaurants/best-restaurants-in-bristol",
+    "title": "Time Out: The best restaurants in Bristol",
+    "note": "7 Cotham Hill, BS6 6LD, position of the postcode. Time Out guide of August 2025, site bravas.co.uk live on 2027-01-01.",
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "🧆 Souk Kitchen 中東小盤",
+    "cuisine": "middle_eastern",
+    "kind": "restaurant",
+    "why": "南城老字號中東小盤，烤哈羅米起司配西瓜；週日休",
+    "lat": 51.44222,
+    "lon": -2.61431,
+    "url": "https://timeout.com/bristol/restaurants/best-restaurants-in-bristol",
+    "title": "Time Out: The best restaurants in Bristol",
+    "note": "277 North Street, BS3 1JP, position of the postcode.",
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "🍽️ Wapping Wharf 貨櫃餐廳街",
+    "cuisine": "market",
+    "kind": "area",
+    "why": "M Shed 後面的貨櫃屋，蔬食小盤、海鮮、法國菜都有",
+    "lat": 51.44697,
+    "lon": -2.59912,
+    "url": "https://timeout.com/bristol/restaurants/best-restaurants-in-bristol",
+    "title": "Time Out: The best restaurants in Bristol",
+    "note": "Root, Gambas, Lapin and Ragu are named by Time Out. wappingwharf.co.uk says 45 independent shops, bars and eateries.",
+    "checked": "2027-01-01"
+   }
+  ],
+  "oxford": [
+   {
+    "name": "🧀 Covered Market 老市場小吃",
+    "cuisine": "market",
+    "kind": "market",
+    "why": "起司、三明治、咖啡與本地啤酒都在同一個屋頂下；週四到週六開到晚上",
+    "lat": 51.7527,
+    "lon": -1.2567,
+    "url": "https://oxford-coveredmarket.co.uk/",
+    "title": "The Covered Market, Oxford",
+    "note": "Monday to Wednesday 8:00 to 17:30, Thursday to Saturday to 22:00, Sunday 10:00 to 17:00. Single traders keep their own hours.",
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "🍺 Turf Tavern 小巷裡的老酒館",
+    "cuisine": "british",
+    "kind": "restaurant",
+    "why": "鑽進窄巷才找得到，靠著老城牆；吃酒館菜，喝艾爾啤酒",
+    "lat": 51.75477,
+    "lon": -1.253,
+    "url": "https://www.greeneking.co.uk/pubs/oxfordshire/turf-tavern",
+    "title": "Greene King: The Turf Tavern",
+    "note": "OX1 3SU, position of the postcode. The pub itself says it goes back to 1381. Run by the brewery Greene King, but a single historic pub.",
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "🍷 Arbequina 西班牙小盤",
+    "cuisine": "spanish",
+    "kind": "restaurant",
+    "why": "老藥房改的小店，必點半熟流心的馬鈴薯蛋餅；只開週四到週六",
+    "lat": 51.74873,
+    "lon": -1.24072,
+    "url": "https://www.timeout.com/england/restaurants/best-restaurants-in-oxford",
+    "title": "Time Out: The best restaurants in Oxford",
+    "note": "72-74 Cowley Road, OX4 1JB, position of the postcode. Hours from Time Out (October 2025 or later); the restaurant's own site answered 429. Also praised by the Good Food Guide.",
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "🧆 Al-Shami 黎巴嫩老餐館",
+    "cuisine": "middle_eastern",
+    "kind": "restaurant",
+    "why": "1988 年開到現在的黎巴嫩餐館，冷熱小盤一次點一桌；每天開",
+    "lat": 51.75744,
+    "lon": -1.26517,
+    "url": "https://alshamioxford.com/",
+    "title": "Al-Shami Oxford",
+    "note": "25 Walton Crescent, OX1 2JG, position of the postcode.",
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "🍜 Chiang Mai Kitchen 老木屋泰國菜",
+    "cuisine": "thai",
+    "kind": "restaurant",
+    "why": "藏在 High 街小巷裡的 1637 年老屋，在木樑下吃泰國菜",
+    "lat": 51.75203,
+    "lon": -1.2565,
+    "url": "https://www.timeout.com/england/restaurants/best-restaurants-in-oxford",
+    "title": "Time Out: The best restaurants in Oxford",
+    "note": "130A High Street, OX1 4DH, position of the postcode.",
+    "checked": "2027-01-01"
+   }
+  ],
+  "cambridge": [
+   {
+    "name": "🥐 Fitzbillies 葡萄乾肉桂捲老店",
+    "cuisine": "british",
+    "kind": "restaurant",
+    "why": "1920 年開到現在，黏黏的葡萄乾甜捲用同一份祕方",
+    "lat": 52.20246,
+    "lon": 0.11813,
+    "url": "https://www.nationalgeographic.com/travel/article/guide-to-cambridge-uk-best-museums-restaurants-hotels",
+    "title": "National Geographic: A guide to Cambridge",
+    "note": "Trumpington Street, position of postcode CB2 1RG. Three cafes in the center. Own site: closed only on Christmas Day, Boxing Day and New Year's Day.",
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "🍺 The Eagle 發現 DNA 的老酒館",
+    "cuisine": "british",
+    "kind": "restaurant",
+    "why": "克里克與華生在這裡宣布發現 DNA 雙螺旋；吃牛排、派與炸魚薯條",
+    "lat": 52.20412,
+    "lon": 0.11831,
+    "url": "https://www.greeneking.co.uk/pubs/cambridgeshire/eagle",
+    "title": "Greene King: The Eagle",
+    "note": "Benet Street, CB2 3QN, position of the postcode. A 17th-century building, run by the brewery Greene King but a single historic pub.",
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "🌮 Market Square 各國小吃攤",
+    "cuisine": "market",
+    "kind": "market",
+    "why": "每天 10:00 到 16:00，各國小吃與食材攤排在廣場上，適合當午餐",
+    "lat": 52.2053,
+    "lon": 0.1192,
+    "url": "https://www.cambridge.gov.uk/cambridge-market",
+    "title": "Cambridge City Council: Market Square market",
+    "note": "The city plans a rebuilding of the square (Cambridge Market Square project).",
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "🥟 Noodles Plus 上海小籠包",
+    "cuisine": "chinese",
+    "kind": "restaurant",
+    "why": "磨坊路口的小店，小籠包最有名，常要排隊；週一休，不接受訂位",
+    "lat": 52.20115,
+    "lon": 0.13381,
+    "url": "https://timeout.com/england/restaurants/best-restaurants-in-cambridge",
+    "title": "Time Out: The best restaurants in Cambridge",
+    "note": "28A Mill Road, CB1 2AD, position of the postcode.",
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "🍲 Bedouin 北非塔吉鍋",
+    "cuisine": "moroccan",
+    "kind": "restaurant",
+    "why": "坐在低矮靠墊上吃塔吉鍋與阿爾及利亞甜點；週二休",
+    "lat": 52.19965,
+    "lon": 0.13768,
+    "url": "https://timeout.com/england/restaurants/best-restaurants-in-cambridge",
+    "title": "Time Out: The best restaurants in Cambridge",
+    "note": "98-100 Mill Road, CB1 2BD, position of the postcode. Own site https://www.bedouin-cambridge.com/ live on 2027-01-01.",
+    "checked": "2027-01-01"
+   }
+  ],
+  "trieste": [
+   {
+    "name": "🥩 Buffet da Pepi 水煮豬肉拼盤老店",
+    "cuisine": "austrian",
+    "kind": "restaurant",
+    "why": "1897 年開的小店，熱騰騰的水煮豬肉配酸菜",
+    "lat": 45.65086,
+    "lon": 13.77032,
+    "url": "https://www.buffetdapepi1897.it/",
+    "title": "Buffet da Pepi",
+    "note": "Mon-Sat 8:30-22:00, Sun 10:00-16:00. No reservations.",
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "☕ Antico Caffè San Marco 書店咖啡館",
+    "cuisine": "cafe",
+    "kind": "restaurant",
+    "why": "1914 年的文人咖啡館，喝咖啡、吃飯、買書都行",
+    "lat": 45.65277,
+    "lon": 13.78035,
+    "url": "https://www.caffesanmarco.com/",
+    "title": "Antico Caffè San Marco",
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "🍷 Osmize 喀斯特農家酒肆",
+    "cuisine": "italian",
+    "kind": "area",
+    "why": "看到路邊掛樹枝就是開門，喝自釀酒配火腿、起司和蛋",
+    "lat": 45.72306,
+    "lon": 13.79276,
+    "url": "https://www.discover-trieste.it/live/food-and-wine/osmize",
+    "title": "Discover Trieste: Osmize",
+    "note": "About 50 farms, each open only some weeks a year: dates on osmize.com (site is current). Position: the osmiza 'Pri Branovih' in Rupingrande / Repen as an example.",
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "🍰 Pasticceria La Bomboniera 匈牙利式糕點",
+    "cuisine": "bakery",
+    "kind": "restaurant",
+    "why": "1836 年的老店，買 presnitz 堅果捲或 Dobos 蛋糕",
+    "lat": 45.65193,
+    "lon": 13.77455,
+    "url": "https://www.discover-trieste.it/discover/the-city-of-coffee/historical-cafes/pasticceria-la-bomboniera",
+    "title": "Discover Trieste: Pasticceria La Bomboniera",
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "🧺 Mercato Coperto 1936 年的室內市場",
+    "cuisine": "market",
+    "kind": "market",
+    "why": "大片玻璃窗下的兩層市場，樓下買水果、蔬菜和肉",
+    "lat": 45.64912,
+    "lon": 13.77855,
+    "url": "https://www.discover-trieste.it/vivi/shopping/il-mercato-coperto",
+    "title": "Discover Trieste: Il Mercato Coperto",
+    "checked": "2027-01-01"
+   }
+  ],
+  "cork": [
+   {
+    "name": "🍲 Farmgate Café 市場二樓家常菜",
+    "cuisine": "irish",
+    "kind": "restaurant",
+    "why": "在英格蘭市場樓上，用市場食材做早餐和午餐；週日休",
+    "lat": 51.8981,
+    "lon": -8.4741,
+    "url": "https://www.farmgatecork.ie/",
+    "title": "Farmgate Café",
+    "note": "Inside the English Market, position of the market. Site shows winter hours 2026-27 and Monday lunch since February 2026. Discover Ireland names it on its English Market page.",
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "🐟 Goldie 整條魚料理",
+    "cuisine": "seafood",
+    "kind": "restaurant",
+    "why": "看當天漁船捕到什麼就煮什麼，菜單每天換；先訂位",
+    "lat": 51.89847,
+    "lon": -8.46843,
+    "url": "https://www.goldie.ie/",
+    "title": "Goldie",
+    "note": "128 Oliver Plunkett Street. Annual break January 10 to 26, 2027, normal hours again from January 27. All the Food and the Irish Times also praise it.",
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "🍖 Market Lane 愛爾蘭家常館",
+    "cuisine": "irish",
+    "kind": "restaurant",
+    "why": "慢燉牛小排配薯泥，很多食材來自英格蘭市場；每天 12:00 開",
+    "lat": 51.8984,
+    "lon": -8.4679,
+    "url": "https://www.theirishroadtrip.com/cork-restaurants-guide/",
+    "title": "The Irish Road Trip: Cork restaurants guide",
+    "note": "5 and 6 Oliver Plunkett Street; own site https://marketlane.ie/ gives the hours. Position taken from the sister restaurant Elbow Lane next door.",
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "🥬 Paradiso 蔬食套餐",
+    "cuisine": "vegetarian",
+    "kind": "restaurant",
+    "why": "開了 30 多年的蔬食餐廳，六道菜 72 歐元；週二到週六晚上，要訂位",
+    "lat": 51.89707,
+    "lon": -8.48281,
+    "url": "https://paradiso.restaurant/",
+    "title": "Paradiso",
+    "note": "16 Lancaster Quay. 'Over 30 years': All the Food, https://www.allthefood.ie/single-post/8-unmissable-places-to-eat-in-cork-city",
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "🌮 Good Day Deli 花園早午餐",
+    "cuisine": "cafe",
+    "kind": "restaurant",
+    "why": "Nano Nagle Place 花園裡，魚肉塔可最有名；週一休",
+    "lat": 51.89381,
+    "lon": -8.47343,
+    "url": "https://www.purecork.ie/food-drink/good-day-deli",
+    "title": "Pure Cork: Good Day Deli",
+    "note": "Entrance on Douglas Street, Tuesday to Sunday 10:00 to 17:00. Fish tacos: All the Food, November 2024. The deli's own site answered 429.",
+    "checked": "2027-01-01"
+   }
+  ],
+  "astana": [
+   {
+    "name": "🍖 Sandyq 傳統哈薩克料理",
+    "cuisine": "kazakh",
+    "kind": "restaurant",
+    "why": "點 beshbarmak：寬麵片鋪上水煮羊肉或馬肉，大家分著吃",
+    "lat": 51.13255,
+    "lon": 71.43339,
+    "url": "https://visitastana.kz/en/about-city/where-to-eat/sandyq-/",
+    "title": "Visit Astana: Sandyq",
+    "note": "Also first in Digital Business's list of March 2026 (beshbarmak about KZT 7,990). Opening year not found.",
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "🐪 Qazaq Gourmet 新派哈薩克菜",
+    "cuisine": "kazakh",
+    "kind": "restaurant",
+    "why": "風乾 18 個月的駱駝肉火腿和馬肉，套餐共 11 道",
+    "lat": 51.10811,
+    "lon": 71.43043,
+    "url": "https://digitalbusiness.kz/2026-03-21/topovie-restorani-kazahskoy-kuhni-v-astane-gde-poprobovat-nastoyashchiy-beshbarmak-i-kazi/",
+    "title": "Digital Business: top Kazakh restaurants in Astana (21 March 2026)",
+    "note": "29 Mangilik El Avenue. Set menu of 11 courses: Visit Astana. Not checked whether it is 10 years old. Book ahead.",
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "🥟 Daredzhani 喬治亞菜",
+    "cuisine": "georgian",
+    "kind": "restaurant",
+    "why": "湯汁飽滿的 khinkali 大餃子和現烤起司餅 khachapuri",
+    "lat": 51.13016,
+    "lon": 71.41504,
+    "url": "https://visitastana.kz/en/about-city/where-to-eat/daredzhani/",
+    "title": "Visit Astana: Daredzhani",
+    "note": "Part of a small Georgian group with a house in Almaty too.",
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "🏰 Line Brew 右岸的城堡牛排館",
+    "cuisine": "steakhouse",
+    "kind": "restaurant",
+    "why": "2006 年開的老店，木頭與鐵件的城堡裡吃炭烤牛排",
+    "lat": 51.16366,
+    "lon": 71.41605,
+    "url": "https://visitastana.kz/en/about-city/where-to-eat/line-brew6199/",
+    "title": "Visit Astana: Line Brew",
+    "note": "Kenesary 20, daily 12:00 to 2:00. Opening year from an interview of 2019 (weproject.media, seen only in the search result).",
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "🍎 Artem 舊城的市場大樓",
+    "cuisine": "market",
+    "kind": "market",
+    "why": "一樓像市集：水果、果乾、堅果，旁邊賣肉和魚",
+    "lat": 51.17316,
+    "lon": 71.43643,
+    "url": "https://en.wikivoyage.org/wiki/Astana",
+    "title": "Wikivoyage: Astana",
+    "note": "Only Wikivoyage and an older Weproject article describe it. Hours not confirmed for 2026.",
+    "checked": "2027-01-01"
+   }
+  ],
+  "dakar": [
+   {
+    "name": "🍛 Chez Loutcha 國菜番茄魚飯",
+    "cuisine": "senegalese",
+    "kind": "restaurant",
+    "why": "點國菜 thieboudienne：魚、木薯和番茄飯一大盤",
+    "lat": 14.66867,
+    "lon": -17.43508,
+    "url": "https://www.saveur.com/culture/best-restaurants-dakar",
+    "title": "Saveur: Where to eat in Dakar",
+    "note": "101 Rue Moussé Diop, Plateau. Run by a family from Cape Verde.",
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "🐟 Sunu Makane 恩戈島海鮮",
+    "cuisine": "seafood",
+    "kind": "restaurant",
+    "why": "現捕的魚配 yassa 醬：洋蔥、檸檬和芥末慢煮",
+    "lat": 14.75593,
+    "lon": -17.51145,
+    "url": "https://www.saveur.com/culture/best-restaurants-dakar",
+    "title": "Saveur: Where to eat in Dakar",
+    "note": "Also called Chez Seck. Reached by the small boat from Ngor beach.",
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "🍢 Bantyii 炭烤羊肉串",
+    "cuisine": "grill",
+    "kind": "restaurant",
+    "why": "六七個烤攤擠在一起，羊肉串裹花生粉，配麵包洋蔥",
+    "lat": 14.67115,
+    "lon": -17.44057,
+    "url": "https://atlasobscura.com/places/bantyii-dakar",
+    "title": "Atlas Obscura: Bantyii",
+    "note": "On Avenue Jean Jaurès, open day and night. Take a taxi after dark.",
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "🔥 Soumbédioune 海灘烤魚",
+    "cuisine": "seafood",
+    "kind": "area",
+    "why": "日落後沙灘擺滿桌子，挑條魚現烤，旁邊有人打鼓唱歌",
+    "lat": 14.67897,
+    "lon": -17.46021,
+    "url": "https://lesoleil.sn/actualites/societe-fait-divers/plage-de-soumbediouneespace-de-detente-et-carrefour-des-noctambules/",
+    "title": "Le Soleil: Plage de Soumbédioune (September 2025)",
+    "note": "Agree the price of the fish first. Leave by taxi, do not walk the Corniche at night.",
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "🦐 Le Lagon 1 海上老餐廳",
+    "cuisine": "seafood",
+    "kind": "restaurant",
+    "why": "1956 年開在東濱海大道水邊的名店，吃烤旗魚和龍蝦義大利麵",
+    "lat": 14.66768,
+    "lon": -17.42853,
+    "url": "https://www.saveur.com/culture/best-restaurants-dakar",
+    "title": "Saveur: Where to eat in Dakar",
+    "note": "Route de la Corniche Est. More expensive than the others.",
+    "checked": "2027-01-01"
+   }
+  ],
+  "pattaya": [
+   {
+    "name": "🦐 Lan Pho 現買現煮海鮮市場",
+    "cuisine": "seafood",
+    "kind": "market",
+    "why": "在納克魯漁村挑蝦蟹貝，付點代煮費當場烤或蒸",
+    "lat": 12.97321,
+    "lon": 100.90618,
+    "url": "https://pattaya.guide/place/lan-pho-naklua-market",
+    "title": "Pattaya Guide: Lan Pho Na Kluea Market",
+    "note": "Daily 6:00 to 18:00. Cooking is charged by weight: DASTA (state agency) page smartdastaapp.dasta.or.th/place/16.",
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "🦀 Mum Aroi 納克魯海邊老牌海鮮",
+    "cuisine": "seafood",
+    "kind": "restaurant",
+    "why": "當地人最先提的海鮮店，坐在海邊；日落前到才有前排",
+    "lat": 12.97874,
+    "lon": 100.91143,
+    "url": "https://www.grab.com/th/blog/best-restaurants-in-pattaya/",
+    "title": "Grab Thailand: 20 best restaurants in Pattaya",
+    "note": "Already in the Bangkok Post in March 2016, so at least ten years old. Position from Wanderlog.",
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "🦞 Pupen Seafood 喬木提恩的螃蟹",
+    "cuisine": "seafood",
+    "kind": "restaurant",
+    "why": "海灘盡頭有大螃蟹雕像的老店，蒸螃蟹最有名",
+    "lat": 12.86144,
+    "lon": 100.89552,
+    "url": "https://www.visitthailandtoday.com/restaurants/pattaya/pupen-seafood",
+    "title": "Visit Thailand Today: Pupen Seafood",
+    "note": "Open since the 1980s according to two directories (1984 or 1986). Full on weekends.",
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "🌿 Cabbages & Condoms 花園裡的泰國菜",
+    "cuisine": "thai",
+    "kind": "restaurant",
+    "why": "經典泰國菜，盈餘捐給公共衛生團體，傍晚看海",
+    "lat": 12.91551,
+    "lon": 100.85728,
+    "url": "https://pattaya.guide/place/cabbages-and-condoms",
+    "title": "Pattaya Guide: Cabbages and Condoms",
+    "note": "Run by the PDA, also in Grab's list. On Pratumnak Hill, Soi Phra Tamnak 4.",
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "🍢 Thepprasit 夜市小吃",
+    "cuisine": "thai",
+    "kind": "market",
+    "why": "芭達雅最大的夜市，多數小吃不到 150 泰銖",
+    "lat": 12.90864,
+    "lon": 100.89309,
+    "url": "https://www.visitthailandtoday.com/guides/things-to-do-in-pattaya",
+    "title": "Visit Thailand Today: 15 best things to do in Pattaya (December 2026)",
+    "note": "Open every evening, all stalls only Friday to Sunday.",
+    "checked": "2027-01-01"
+   }
+  ],
+  "pune": [
+   {
+    "name": "☕ Cafe Goodluck 伊朗咖啡館",
+    "cuisine": "irani",
+    "kind": "restaurant",
+    "why": "1935 年開的老店，奶油麵包蘸熱奶茶，再點辣肉末 keema",
+    "lat": 18.51735,
+    "lon": 73.84155,
+    "url": "https://www.outlooktraveller.com/experiences/food-and-drink/head-to-iconic-eateries-in-pune-that-have-stood-the-test-of-time",
+    "title": "Outlook Traveller: iconic eateries in Pune",
+    "note": "Daily about 8:00 to 23:30 (Wanderlog). Cash is useful.",
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "🌶️ Bedekar 浦那式 misal",
+    "cuisine": "maharashtrian",
+    "kind": "restaurant",
+    "why": "1948 年起只做 misal：豆芽辣湯配脆餅和麵包，不太辣",
+    "lat": 18.51483,
+    "lon": 73.84981,
+    "url": "https://lbb.in/pune/iconic-restaurants-in-pune",
+    "title": "LBB: 24 legendary restaurants in Pune",
+    "note": "In Narayan Peth. Also in Pune Pulse's list of 15 eateries. Closes in the early evening, queues on Sundays.",
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "🍪 Kayani Bakery 奶油餅乾老鋪",
+    "cuisine": "bakery",
+    "kind": "restaurant",
+    "why": "1955 年的伊朗烘焙店，買 Shrewsbury 餅乾和 mawa 蛋糕",
+    "lat": 18.51453,
+    "lon": 73.88,
+    "url": "https://www.outlooktraveller.com/experiences/food-and-drink/head-to-iconic-eateries-in-pune-that-have-stood-the-test-of-time",
+    "title": "Outlook Traveller: iconic eateries in Pune",
+    "note": "Monday to Saturday 7:30 to 13:00 and 15:30 to 19:00, closed Sundays (Wanderlog).",
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "🥭 Sujata Mastani 芒果冰淇淋奶昔",
+    "cuisine": "dessert",
+    "kind": "restaurant",
+    "why": "浦那特產 mastani：濃奶昔上放一球冰淇淋，芒果季最香",
+    "lat": 18.51178,
+    "lon": 73.85204,
+    "url": "https://lbb.in/pune/iconic-restaurants-in-pune",
+    "title": "LBB: 24 legendary restaurants in Pune",
+    "note": "Sadashiv Peth branch. Open since 1967 (LBB).",
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "🍛 Shabree 馬哈拉施特拉定食",
+    "cuisine": "maharashtrian",
+    "kind": "restaurant",
+    "why": "一盤嘗遍家常菜：甜餡餅 puran poli、香料飯和鷹嘴豆糊 pithla",
+    "lat": 18.52448,
+    "lon": 73.84161,
+    "url": "https://lbb.in/pune/iconic-restaurants-in-pune",
+    "title": "LBB: 24 legendary restaurants in Pune",
+    "note": "On FC Road, also in Pune Pulse's list. About 11:30 to 15:30 and 19:30 to 23:00 (LBB).",
+    "checked": "2027-01-01"
+   }
+  ],
+  "asuncion": [
+   {
+    "name": "🐟 Lido Bar 魚湯與巴拉圭家常菜",
+    "cuisine": "paraguayan",
+    "kind": "restaurant",
+    "why": "1953 年開業，坐環形吧台喝魚湯 pira caldo，配玉米起司糕",
+    "lat": -25.28159,
+    "lon": -57.63319,
+    "url": "https://infonegocios.com.py/conosur/lido-bar-celebra-73-anos-y-prepara-su-desembarco-en-luque-con-una-nueva-sucursal",
+    "title": "InfoNegocios: Lido Bar celebra 73 años (29/7/2026)",
+    "note": "Opposite the cathedral. es.wikivoyage gives a slightly different position (-25.28111,-57.63385) and the year 1954.",
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "🥟 Bolsi 先賢祠對面的老餐館",
+    "cuisine": "paraguayan",
+    "kind": "restaurant",
+    "why": "1960 年的老店，點炸餃 empanada、雞肉 coxinha 或魚湯",
+    "lat": -25.28223,
+    "lon": -57.63613,
+    "url": "https://www.ultimahora.com/restaurante-paraguayo-trepa-al-top-20-de-restaurantes-mas-legendarios-del-mundo",
+    "title": "Última Hora: Restaurante paraguayo trepa al top 20 de TasteAtlas (23/12/2024)",
+    "note": "Open in 2026 per Wanderlog list; the article is from 2024.",
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "☕ El Café de Acá 巴拉圭式早餐與下午茶",
+    "cuisine": "paraguayan",
+    "kind": "restaurant",
+    "why": "喝焦糖馬黛 cocido quemado，配木薯起司餅 mbeju",
+    "lat": -25.28734,
+    "lon": -57.57589,
+    "url": "https://infonegocios.com.py/infogourmet/el-mariscal-recibe-a-el-cafe-de-aca-en-una-casona-patrimonial-que-vuelve-a-llenarse-de-vida",
+    "title": "InfoNegocios: El Café de Acá abre en Mariscal (11/11/2026)",
+    "note": "Since 2009 in Villa Morra (La Nación, 7 January 2023). A second branch opened at Mariscal in November 2026.",
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "🌽 Comedor del Mercado 4 市場熟食區",
+    "cuisine": "market",
+    "kind": "market",
+    "why": "共桌吃玉米丸湯 vori vori、肉末湯 soyo 和 mbeju，中午最熱鬧",
+    "lat": -25.2999,
+    "lon": -57.6224,
+    "url": "https://asunciontimes.com/asuncion-city-guides/how-the-big-mercado-4-changed-life-in-asuncion-for-asuncenos/",
+    "title": "The Asunción Times: Mercado 4 (26 January 2025)",
+    "note": "Position inside the market is estimated. The two Asunción Times pages disagree about weekends (closed on Sunday / open 8 to 11).",
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "🍲 Bar San Roque 1900 年的老餐館",
+    "cuisine": "paraguayan",
+    "kind": "restaurant",
+    "why": "木頭吧台、家族經營，吃燉肉 puchero 與炸餃，晚上搭車來回",
+    "lat": -25.28518,
+    "lon": -57.62805,
+    "url": "https://wanderlog.com/place/details/1168988/bar-san-roque",
+    "title": "Wanderlog: Bar San Roque",
+    "note": "At Tacuary and Eligio Ayala, near Plaza Uruguaya, inside the night warning box. Year from Wanderlog.",
+    "checked": "2027-01-01"
+   }
+  ],
+  "salvador": [
+   {
+    "name": "🧆 Largo de Santana 黑眼豆炸餅 acarajé攤",
+    "cuisine": "brazilian",
+    "kind": "area",
+    "why": "棕櫚油現炸的黑眼豆餅夾蝦，名攤 Dinha 與 Regina 都在這一帶",
+    "lat": -13.01335,
+    "lon": -38.48929,
+    "url": "https://www.viajenaviagem.com/destino/salvador/onde-comer/",
+    "title": "Viaje na Viagem: Onde comer em Salvador (18/11/2026)",
+    "note": "Position = center of Rio Vermelho (street level, estimated). Acarajé da Cira sells at Largo da Mariquita nearby, its Itapuã stand no longer belongs to the business (Correio, 21 May 2026).",
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "🍤 Dona Mariquita 非裔巴伊亞傳統菜",
+    "cuisine": "brazilian",
+    "kind": "restaurant",
+    "why": "把街頭和宗教節慶的老菜端上桌，也有自創的 moqueca 燉海鮮",
+    "lat": -13.01306,
+    "lon": -38.4866,
+    "url": "https://www.viajenaviagem.com/destino/salvador/onde-comer/",
+    "title": "Viaje na Viagem: Onde comer em Salvador (18/11/2026)",
+    "note": "R. do Meio 178, Rio Vermelho. Check opening days.",
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "🍲 Yemanjá 傳統 moqueca 燉海鮮",
+    "cuisine": "brazilian",
+    "kind": "restaurant",
+    "why": "開了五十多年的海濱餐廳，點傳統做法的 moqueca，椰奶與棕櫚油燉魚蝦",
+    "lat": -12.98754,
+    "lon": -38.4353,
+    "url": "https://www.viajenaviagem.com/destino/salvador/onde-comer/",
+    "title": "Viaje na Viagem: Onde comer em Salvador (18/11/2026)",
+    "note": "Av. Octávio Mangabeira 4461, Jardim Armação.",
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "🍛 Feira de São Joaquim 大市集與家常菜",
+    "cuisine": "market",
+    "kind": "market",
+    "why": "到 Sabores do Recôncavo 吃當日菜，先點 vatapá炸餃",
+    "lat": -12.95102,
+    "lon": -38.50167,
+    "url": "https://www.salvadordabahia.com/experiencias/sabores-do-reconcavo-cozinha-afro-baiana-da-chef-mannu-bombom-na-feira-de-sao-joaquim/",
+    "title": "Visit Salvador da Bahia: Sabores do Recôncavo na Feira de São Joaquim (25/10/2026)",
+    "note": "Go in the morning. The ferry terminal to Itaparica is next door. Ferry fares: small car BRL 64.70 on weekdays, BRL 91.70 on weekends and holidays, large car 82.70 and 116.90 (since 6 March 2026).",
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "🍨 Sorveteria da Ribeira 1931 年的冰淇淋店",
+    "cuisine": "dessert",
+    "kind": "restaurant",
+    "why": "海邊老店，熱帶水果口味最有名，總共六十多種，坐在外面看海",
+    "lat": -12.91271,
+    "lon": -38.49434,
+    "url": "https://www.salvadordabahia.com/en/experiences/sorveteria-da-ribeira-ribeiras-ice-cream/",
+    "title": "Visit Salvador da Bahia: Sorveteria da Ribeira",
+    "note": "Closing time differs between pages (22:00 or 23:00). Correio of May 2026 reports its tapioca flavor in a list of the world's 100 best ice creams.",
+    "checked": "2027-01-01"
+   }
+  ],
+  "portlandme": [
+   {
+    "name": "🦪 Eventide Oyster Co. 生蠔與焦香奶油龍蝦堡",
+    "cuisine": "seafood",
+    "kind": "restaurant",
+    "why": "花崗岩台上擺滿緬因生蠔，蒸麵包夾焦香奶油龍蝦是招牌",
+    "lat": 43.65939,
+    "lon": -70.25135,
+    "url": "https://maine.com/guides/best-restaurants-in-portland",
+    "title": "Maine.com: Best restaurants in Portland (12/2026)",
+    "note": "86 Middle St. Small and busy. Read on a guide only, its own site was not opened.",
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "🍳 Becky's Diner 碼頭老食堂",
+    "cuisine": "american",
+    "kind": "restaurant",
+    "why": "天沒亮就為漁民開門，吃蛋、馬鈴薯碎肉、炸魚和派",
+    "lat": 43.65064,
+    "lon": -70.25692,
+    "url": "https://maine.com/guides/lunch-portland",
+    "title": "Maine.com: Best lunches in Portland (9/2026)",
+    "note": "390 Commercial St. Over thirty years old according to Wanderlog.",
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "🍟 Duckfat 鴨油炸薯條小店",
+    "cuisine": "american",
+    "kind": "restaurant",
+    "why": "鴨油炸的比利時薯條、帕尼尼和奶昔；位子少，中午去",
+    "lat": 43.66023,
+    "lon": -70.2504,
+    "url": "https://maine.com/guides/lunch-portland",
+    "title": "Maine.com: Best lunches in Portland (9/2026)",
+    "note": "43 Middle St. Long waits at night.",
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "🦞 Lobster Shack at Two Lights 岩岸龍蝦小屋",
+    "cuisine": "seafood",
+    "kind": "restaurant",
+    "why": "窗口點餐，坐在海邊岩石上的野餐桌吃龍蝦；冬天不開",
+    "lat": 43.56411,
+    "lon": -70.19905,
+    "url": "https://maine.com/guides/portland-head-light",
+    "title": "Maine.com: Portland Head Light in Cape Elizabeth (8/2026)",
+    "note": "225 Two Lights Rd, Cape Elizabeth. Seasonal, the opening day of 2027 was not found.",
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "🥕 Portland Farmers' Market 農夫市集",
+    "cuisine": "market",
+    "kind": "market",
+    "why": "1768 年就有的市集，4 月中起每週三、六在 Deering Oaks",
+    "lat": 43.65849,
+    "lon": -70.27236,
+    "url": "https://www.portlandmainefarmersmarket.org/",
+    "title": "Portland Farmers' Market (dates for 2027)",
+    "note": "April 17 to November 24, 2027, 7:00 to 13:00. Until April 10, 2027 it is indoors on Saturday at 631 Stevens Avenue, 9:00 to 13:00.",
+    "checked": "2027-01-01"
+   }
+  ],
+  "littlerock": [
+   {
+    "name": "🍖 Sims Bar-B-Que 芥末醬烤肉老店",
+    "cuisine": "barbecue",
+    "kind": "restaurant",
+    "why": "1937 年開到現在，肋排和肉絲三明治淋芥末、醋和紅糖調的醬",
+    "lat": 34.72492,
+    "lon": -92.27781,
+    "url": "https://www.littlerock.com/directory/sims-bar-b-que-broadway/",
+    "title": "Little Rock CVB: Sims Bar-B-Que, Broadway",
+    "note": "2415 Broadway. Founding year and sauce: arkansas.com and the tourist board. Closed Sunday. Reviews up to August 2026 on Wanderlog, which shows it as operating. A second shop is on Geyer Springs Road. Mainly take-away.",
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "🥩 Doe's Eat Place 大牛排與墨西哥粽",
+    "cuisine": "american",
+    "kind": "restaurant",
+    "why": "1988 年開的樸素牛排館，1992 年柯林頓競選團隊常來",
+    "lat": 34.74945,
+    "lon": -92.28214,
+    "url": "https://onlyinark.com/food/does-eat-place-little-rock/",
+    "title": "Only in Arkansas: Doe's Eat Place, Little Rock",
+    "note": "1023 W Markham St. The name and menu come from the original in Greenville, Mississippi. Closed Sunday, Saturday only in the evening (Wanderlog, reviews up to September 2026).",
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "🧀 Heights Taco & Tamale 起司沾醬與塔可",
+    "cuisine": "mexican",
+    "kind": "restaurant",
+    "why": "小岩城人最愛的起司沾醬配玉米片，再點阿肯色式墨西哥菜",
+    "lat": 34.7701,
+    "lon": -92.33858,
+    "url": "https://www.littlerock.com/directory/heights-taco-tamale-co",
+    "title": "Little Rock CVB: Heights Taco & Tamale Co.",
+    "note": "5805 Kavanaugh Blvd, in the Heights. Open since 2015. The tourist board says cheese dip was invented in Little Rock in 1935, Arkansas Tourism points to Hot Springs, so the origin is left out.",
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "🍔 The Root Cafe 在地農場漢堡和早餐",
+    "cuisine": "southern",
+    "kind": "restaurant",
+    "why": "肉、蛋和麵包全來自阿肯色；點甜椒起司漢堡，週一休",
+    "lat": 34.73421,
+    "lon": -92.27352,
+    "url": "https://www.therootcafe.com/",
+    "title": "The Root Cafe",
+    "note": "1500 S Main St, in SoMa. Tuesday to Sunday 8:00 to 20:00 (own site). Opened in 2011. Burger: Chowhound. A second shop opened in Breckenridge Village in 2025.",
+    "checked": "2027-01-01"
+   },
+   {
+    "name": "🛍️ Ottenheimer Market Hall 室內美食市場",
+    "cuisine": "market",
+    "kind": "market",
+    "why": "1996 年開的市場大廳，烤肉、塔可、鍋貼、甜點攤；中午最熱鬧",
+    "lat": 34.74769,
+    "lon": -92.26612,
+    "url": "https://www.littlerock.com/river-market/about/",
+    "title": "River Market: About",
+    "note": "400 President Clinton Ave, inside the warn zone of weekend nights, lunch only. Stalls keep their own hours, Wanderlog shows Monday to Saturday 10:00 to 14:00. The farmers' market of 2026 is over and the outdoor pavilions are to be renovated, no dates for 2027 yet.",
+    "checked": "2027-01-01"
+   }
   ]
  }
 }

@@ -1,5 +1,5 @@
 {
- "note": "Stops asked for one at a time after the four batches: Long Island, New York; and the Alaska Highway, the Yukon, the Lynn Canal, El Paso, Ciudad Juárez and Thunder Bay, for the year-long loop of North America; five stops on the G318, for the road from Chengdu to Lhasa; four sights people looked for in vain: Stonehenge, Ephesus, Pamukkale and Boracay. The pins of those four stand where the car or the boat stops, from Wikivoyage and English Heritage; and sixteen large cities, from Frankfurt to São Paulo, whose pins stand in the old or central quarter; sixteen more, from San Antonio to Surabaya, sixteen more, from Raleigh to Bandung, sixteen more, from Buffalo to Nha Trang, sixteen more, from Jacksonville to Haiphong, and sixteen more, from Tbilisi to Santo Domingo, are placed the same way. Positions come from Wikidata (CC0); the safety score is worked out in tools/add_stops.mjs. See README.",
+ "note": "Stops asked for one at a time after the four batches: Long Island, New York; and the Alaska Highway, the Yukon, the Lynn Canal, El Paso, Ciudad Juárez and Thunder Bay, for the year-long loop of North America; five stops on the G318, for the road from Chengdu to Lhasa; four sights people looked for in vain: Stonehenge, Ephesus, Pamukkale and Boracay. The pins of those four stand where the car or the boat stops, from Wikivoyage and English Heritage; and sixteen large cities, from Frankfurt to São Paulo, whose pins stand in the old or central quarter; sixteen more, from San Antonio to Surabaya, sixteen more, from Raleigh to Bandung, sixteen more, from Buffalo to Nha Trang, sixteen more, from Jacksonville to Haiphong, sixteen more, from Tbilisi to Santo Domingo, and sixteen more, from Skopje to Little Rock, are placed the same way. Positions come from Wikidata (CC0); the safety score is worked out in tools/add_stops.mjs. See README.",
  "checked": "2027-01-01",
  "overviews": {
   "all50": [],
@@ -19,11 +19,14 @@
    "MEA-QA",
    "MEA-TN",
    "MEA-RW",
-   "MEA-GH"
+   "MEA-GH",
+   "MEA-SN"
   ],
   "sea_all": [],
   "sas_all": [],
-  "sa_all": []
+  "sa_all": [
+   "SA-PY"
+  ]
  },
  "capByCountry": [
   "stonehenge",
@@ -108,7 +111,21 @@
   "accra",
   "panamacity",
   "sanjosecr",
-  "santodomingo"
+  "santodomingo",
+  "skopje",
+  "bremen",
+  "utrecht",
+  "bristol",
+  "oxford",
+  "cambridge",
+  "trieste",
+  "cork",
+  "astana",
+  "dakar",
+  "pattaya",
+  "pune",
+  "asuncion",
+  "salvador"
  ],
  "stops": {
   "huntington": {
@@ -6953,6 +6970,1010 @@
     {
      "title": "Wikipedia: Santo Domingo",
      "url": "https://es.wikipedia.org/wiki/Santo_Domingo"
+    }
+   ]
+  },
+  "skopje": {
+   "name": "史高比耶 Skopje",
+   "state": "EU-MK",
+   "type": "city",
+   "lat": 41.9969,
+   "lon": 21.4331,
+   "summary": "一座石橋連起兩個城市：北岸是鄂圖曼老巴扎和山頂要塞，南岸是滿街雕像的新廣場；城外有馬特卡峽谷的綠湖，和立著大十字架的沃德諾山",
+   "hours": "考古博物館週二到週日 10:00 到 18:00；大屠殺紀念中心、當代藝術館、德蕾莎修女紀念館也都是週一休",
+   "cutoff": "靠右行駛，白天也要開近光燈。高速公路逐站收費，第納爾、歐元、刷卡都行。自己的車先確認保險涵蓋這裡，最好帶綠卡。11 月到 2 月常有濃霧和空污，車上別留行李",
+   "reserve": "無需預約；馬特卡峽谷的船在碼頭現場買票",
+   "resUrl": "https://amm.org.mk/",
+   "truth": {
+    "badge": "冬天多霧，空氣差",
+    "fact": "往奧赫里德的高速公路 2026 年 12 月又通一段，不用再翻山口；約 170 公里，現在抓 2.5 到 3 小時，最後一段預計 2027 年 5 月底完工"
+   },
+   "i18n": {
+    "ko": "스코페",
+    "ja": "スコピエ",
+    "fr": "Skopje",
+    "es": "Skopie"
+   },
+   "sources": [
+    {
+     "title": "Archaeological Museum of North Macedonia",
+     "url": "https://amm.org.mk/"
+    },
+    {
+     "title": "Holocaust Fund of the Jews from Macedonia",
+     "url": "https://holocaustfund.org.mk/"
+    },
+    {
+     "title": "Museum of Contemporary Art Skopje",
+     "url": "https://msu.mk/home/"
+    },
+    {
+     "title": "North Macedonia Guidebook: Mother Teresa Memorial House",
+     "url": "https://macedoniaguidebook.com/attractions/mother-teresa-memorial-house-skopje/"
+    },
+    {
+     "title": "GOV.UK: North Macedonia, safety and security",
+     "url": "https://www.gov.uk/foreign-travel-advice/north-macedonia/safety-and-security"
+    },
+    {
+     "title": "Public Enterprise for State Roads: how to pay tolls",
+     "url": "https://roads.org.mk/patarini/nachin-na-plakjanje/"
+    },
+    {
+     "title": "Public Enterprise for State Roads: Izvor-Vrbjani motorway opened, 2026-12-08",
+     "url": "https://roads.org.mk/en/2026/12/08/trajanovski-the-most-challenging-mountainous-terrain-has-been-overcome-we-officially-opened-new-11-5-kilometres-of-motorway-on-the-izvor-vrbjani-section-today/"
+    },
+    {
+     "title": "Republika: Ohrid-Kicevo highway will be finished by May",
+     "url": "https://english.republika.mk/macedonia/nikoloski-ohrid-kicevo-highway-will-be-finished-by-may/"
+    },
+    {
+     "title": "North Macedonia Guidebook: Ohrid day trip from Skopje",
+     "url": "https://macedoniaguidebook.com/attractions/ohrid-day-trip-from-skopje/"
+    },
+    {
+     "title": "ADAC: Mit dem Fahrzeug in Nordmazedonien",
+     "url": "https://www.adac.de/reise-freizeit/reiseplanung/reiseziele/nordmazedonien/fahrzeug"
+    },
+    {
+     "title": "North Macedonia Guidebook: Skopje in winter",
+     "url": "https://macedoniaguidebook.com/planning/skopje-in-winter/"
+    }
+   ]
+  },
+  "bremen": {
+   "name": "不來梅 Bremen",
+   "state": "EU-DE",
+   "type": "city",
+   "lat": 53.0758,
+   "lon": 8.8072,
+   "summary": "世界遺產市政廳與騎士羅蘭像、疊羅漢的城市樂手銅像、施諾爾區的窄巷小屋、紅磚箍桶匠街，還有威悉河岸與不來梅港的兩座大館",
+   "hours": "美術館、海外博物館和箍桶匠街的博物館週一休；美術館週二開到 21:00",
+   "cutoff": "靠右行駛。內城是環保區，外國車也要貼綠色貼紙。老城用走的就夠，車停外圍停車場；2027 年 10 月 15 日到 31 日自由市集，車站後的大停車場不能停，旅館也要早訂",
+   "reserve": "進市政廳要跟導覽，約一個月前才開放訂；其他多半不必",
+   "resUrl": "https://tourism.bremen.eu/bremen/experience/detail/Guided-tour-of-the-town-hall-DEU99999990083824262?lang=en",
+   "truth": {
+    "badge": "週一去不來梅港",
+    "fact": "週一市區的美術館和海外博物館都休館，但不來梅港的氣候館與移民博物館週一照常開門，往北約 60 公里，把週一留給那裡最划算"
+   },
+   "i18n": {
+    "ko": "브레멘",
+    "ja": "ブレーメン",
+    "fr": "Brême",
+    "es": "Bremen"
+   },
+   "sources": [
+    {
+     "title": "Bremen.eu: UNESCO World Heritage, Town Hall and Roland",
+     "url": "https://www.bremen.eu/tourism/sights/world-heritage-town-hall-and-roland"
+    },
+    {
+     "title": "Bremen Tourismus: Guided tour of the town hall",
+     "url": "https://tourism.bremen.eu/bremen/experience/detail/Guided-tour-of-the-town-hall-DEU99999990083824262?lang=en"
+    },
+    {
+     "title": "Museen in Bremen: Kunsthalle Bremen",
+     "url": "https://www.museeninbremen.de/kunsthalle-bremen"
+    },
+    {
+     "title": "Übersee-Museum Bremen: Eintritt und Öffnungszeiten",
+     "url": "https://www.uebersee-museum.de/eintrittspreise-oeffnungszeiten/planen/eintritt-und-oeffnungszeiten/"
+    },
+    {
+     "title": "Museen Böttcherstraße",
+     "url": "https://www.museen-boettcherstrasse.de/english/"
+    },
+    {
+     "title": "Klimahaus Bremerhaven: Öffnungszeiten und Preise",
+     "url": "https://www.klimahaus-bremerhaven.de/oeffnungszeiten-preise/"
+    },
+    {
+     "title": "Deutsches Auswandererhaus: Preise und Infos",
+     "url": "https://dah-bremerhaven.de/preise-und-infos/"
+    },
+    {
+     "title": "ADAC: Umweltzone Bremen",
+     "url": "https://www.adac.de/reise-freizeit/maut-vignette/deutschland"
+    },
+    {
+     "title": "Bremen.eu: Freimarkt Bremen",
+     "url": "https://www.bremen.eu/tourism/culture-and-events/freimarkt"
+    },
+    {
+     "title": "BREPARK: Parkplatz Bürgerweide",
+     "url": "https://www.brepark.de/auto-parken-bremen/parkplaetze/buergerweide"
+    },
+    {
+     "title": "Wikipedia: Bremen",
+     "url": "https://en.wikipedia.org/wiki/Bremen"
+    }
+   ]
+  },
+  "utrecht": {
+   "name": "烏特勒支 Utrecht",
+   "state": "EU-NL",
+   "type": "city",
+   "lat": 52.0907,
+   "lon": 5.1214,
+   "summary": "荷蘭最高的教堂鐘樓、有碼頭酒窖的雙層運河、里特費爾德的世界遺產住宅、米飛兔與鐵道博物館，近郊還有童話般的德哈爾城堡",
+   "hours": "多數博物館週一休，學校假期鐵道與音樂鐘博物館週一也開；植物園到 3 月 1 日才開",
+   "cutoff": "靠右行駛，老城多是單行窄路和自行車，轉彎先看右後方的車道。把車停在城南的 P+R，搭電車約 12 分鐘進城；市區路邊 2027 年起週日也收停車費",
+   "reserve": "里特費爾德住宅和米飛兔博物館只收預約；鐘樓、德哈爾城堡先訂時段",
+   "resUrl": "https://tickets.rietveldschroderhuis.nl/en/tickets",
+   "truth": {
+    "badge": "車停城南 P+R",
+    "fact": "老城路邊停車一小時 8.30 歐元，城南 P+R Westraven 停一天加電車來回只要 8.50 歐元，一張車票最多 5 個人用"
+   },
+   "i18n": {
+    "ko": "위트레흐트",
+    "ja": "ユトレヒト",
+    "fr": "Utrecht",
+    "es": "Utrecht"
+   },
+   "sources": [
+    {
+     "title": "Discover Utrecht: Top 10 sights in Utrecht",
+     "url": "https://www.discover-utrecht.com/news/top-10-sights-in-utrecht/"
+    },
+    {
+     "title": "Domtoren Utrecht",
+     "url": "https://www.domtoren.nl/"
+    },
+    {
+     "title": "Rietveld Schröder House: Tickets, opening hours and pricing",
+     "url": "https://www.rietveldschroderhuis.nl/en/visit/tickets-tijden-en-prijzen"
+    },
+    {
+     "title": "Nijntje museum: times and prices",
+     "url": "https://nijntjemuseum.nl/en/times-and-prices/"
+    },
+    {
+     "title": "The Railway Museum: Visitor information",
+     "url": "https://www.spoorwegmuseum.nl/en/visit/visitor-information/"
+    },
+    {
+     "title": "De Haar Castle: Admission prices",
+     "url": "https://www.kasteeldehaar.nl/en/plan-your-visit/practical-information/admission-prices-de-haar-castle/"
+    },
+    {
+     "title": "Gemeente Utrecht: Parkeerkosten 2027",
+     "url": "https://www.utrecht.nl/wonen-en-leven/parkeren/kosten"
+    },
+    {
+     "title": "P1: P+R Westraven",
+     "url": "https://www.p1.nl/parkeerplaats/pr-westraven/"
+    },
+    {
+     "title": "Gemeente Utrecht: Eisen personenauto voor milieuzone",
+     "url": "https://www.utrecht.nl/wonen-en-leven/gezonde-leefomgeving/luchtkwaliteit/milieuzone/eisen-personenauto-voor-milieuzone"
+    },
+    {
+     "title": "Utrecht University Botanic Gardens: Tickets and opening hours",
+     "url": "https://www.uu.nl/en/botanic-gardens/plan-your-visit/tickets-and-opening-hours"
+    },
+    {
+     "title": "Wikipedia: Utrecht",
+     "url": "https://en.wikipedia.org/wiki/Utrecht"
+    }
+   ]
+  },
+  "bristol": {
+   "name": "布里斯托 Bristol",
+   "state": "EU-UK",
+   "type": "city",
+   "lat": 51.453,
+   "lon": -2.5975,
+   "summary": "布魯內爾的鐵殼巨輪大不列顛號停在乾船塢裡，他設計的吊橋跨過深谷；舊碼頭改成免費博物館與貨櫃餐廳，街上找得到班克西",
+   "hours": "大不列顛號、市立美術館與 M Shed 都是週一休；大不列顛號與 M Shed 遇學校假期，週一照開",
+   "cutoff": "靠左行駛。老舊車進市中心一天 9 英鎊；克里夫頓吊橋過橋 1 英鎊，只收卡，限重 4 噸。2027 年 8 月 13 日到 15 日熱氣球節在城西的阿什頓莊園，那幾天避開",
+   "reserve": "免費博物館不用訂；大不列顛號上網買最多省 15%",
+   "resUrl": "https://visitbristol.co.uk/",
+   "truth": {
+    "badge": "老車進城要付費",
+    "fact": "清潔空氣費要自己記得付：沒有人會通知，進區後六天內上網付 9 英鎊，忘了就罰 120 英鎊再加原本的費用；車停在區內沒動的那天不收"
+   },
+   "i18n": {
+    "ko": "브리스틀",
+    "ja": "ブリストル",
+    "fr": "Bristol",
+    "es": "Bristol"
+   },
+   "sources": [
+    {
+     "title": "Bristol City Council: Pay the Clean Air Zone daily charge",
+     "url": "https://www.bristol.gov.uk/residents/streets-travel/bristols-caz/pay-the-bristol-clean-air-zone-daily-charge"
+    },
+    {
+     "title": "Bristol City Council: Clean Air Zone charges and vehicle checker",
+     "url": "https://www.bristol.gov.uk/residents/streets-travel/bristols-caz/charges-and-vehicle-checker"
+    },
+    {
+     "title": "SS Great Britain: Opening times",
+     "url": "https://www.bristoldockyards.org/visit"
+    },
+    {
+     "title": "Clifton Suspension Bridge: Crossing the bridge",
+     "url": "https://cliftonbridge.org.uk/crossing-the-bridge/"
+    },
+    {
+     "title": "Art Fund: Bristol Museum & Art Gallery",
+     "url": "https://www.artfund.org/explore/museums-and-galleries/bristol-museum-and-art-gallery"
+    },
+    {
+     "title": "Art Fund: M Shed",
+     "url": "https://www.artfund.org/explore/museums-and-galleries/m-shed"
+    },
+    {
+     "title": "Bristol Balloon Fiesta: Terms and conditions of entry",
+     "url": "https://www.bristolballoonfiesta.co.uk/terms-conditions-of-entry"
+    },
+    {
+     "title": "Visit Bristol: Banksy and other street art hotspots",
+     "url": "https://visitbristol.co.uk/blog/post/banksy-and-other-street-art-hotspots-in-bristol/"
+    },
+    {
+     "title": "Time Out: The best hotels in Bristol",
+     "url": "https://timeout.com/bristol/hotels/the-best-hotels-in-bristol"
+    }
+   ]
+  },
+  "oxford": {
+   "name": "牛津 Oxford",
+   "state": "EU-UK",
+   "type": "city",
+   "lat": 51.752,
+   "lon": -1.2577,
+   "summary": "博德利圖書館與圓頂的拉德克利夫圓樓、基督堂學院的大食堂、免費的艾許莫林博物館，河上有人撐篙；往北是邱吉爾出生的布倫海姆宮",
+   "hours": "艾許莫林博物館每天 10:00 到 17:00；皮特里弗斯博物館週一 12:00 才開；基督堂學院週日 14:00 才開",
+   "cutoff": "靠左行駛。別開車穿過市中心，管制點拍到一次罰 70 英鎊。車停環城公路旁的轉乘停車場，3 英鎊聯票含 5 人來回公車；真要進市中心，只走 Botley 路",
+   "reserve": "基督堂學院每週五放出下一週的票，上網早買；圖書館導覽也要先訂",
+   "resUrl": "https://www.experienceoxfordshire.org/",
+   "truth": {
+    "badge": "付錢也不能開過去",
+    "fact": "5 英鎊壅塞費在 2026 年 9 月 28 日取消，改成攝影機管制點：沒有許可的汽車，付錢也不能過。Botley 路已重新開通，從那裡進城不會碰到管制點"
+   },
+   "i18n": {
+    "ko": "옥스퍼드",
+    "ja": "オックスフォード",
+    "fr": "Oxford",
+    "es": "Oxford"
+   },
+   "sources": [
+    {
+     "title": "Oxfordshire County Council news: Traffic filter trial starts on 28 September",
+     "url": "https://news.oxfordshire.gov.uk/traffic-filter-trial-starts-in-oxford-on-monday-28-september/"
+    },
+    {
+     "title": "Oxfordshire County Council: Oxford traffic filters trial",
+     "url": "https://letstalk.oxfordshire.gov.uk/oxford_filters_etro2026"
+    },
+    {
+     "title": "Oxfordshire County Council news: Thames Street weekend changes",
+     "url": "https://news.oxfordshire.gov.uk/thames-street-traffic-filter-weekend-changes-start-this-saturday"
+    },
+    {
+     "title": "Oxford City Council: Redbridge park and ride",
+     "url": "https://www.oxford.gov.uk/directory-record/98/redbridge-park-and-ride"
+    },
+    {
+     "title": "Ashmolean Museum: Plan your visit",
+     "url": "https://www.ashmolean.org/plan-your-visit"
+    },
+    {
+     "title": "Pitt Rivers Museum: Visit us",
+     "url": "https://www.prm.ox.ac.uk/visit-us"
+    },
+    {
+     "title": "Christ Church: Daily multimedia tours",
+     "url": "https://www.chch.ox.ac.uk/visit/daily-multimedia-tours"
+    },
+    {
+     "title": "Bodleian Libraries: Tours",
+     "url": "https://visit.bodleian.ox.ac.uk/tours"
+    },
+    {
+     "title": "Blenheim Palace: Tickets",
+     "url": "https://www.blenheimpalace.com/tickets/"
+    },
+    {
+     "title": "Experience Oxfordshire: Blenheim Palace",
+     "url": "https://www.experienceoxfordshire.org/venue/blenheim-palace/"
+    }
+   ]
+  },
+  "cambridge": {
+   "name": "劍橋 Cambridge",
+   "state": "EU-UK",
+   "type": "city",
+   "lat": 52.2053,
+   "lon": 0.119,
+   "summary": "國王學院禮拜堂的扇形拱頂與彩繪玻璃、康河上撐篙看學院後園、免費的費茲威廉博物館與動物學博物館；城外有達克斯福德戰機與伊利大教堂",
+   "hours": "國王學院禮拜堂學期間週日不開放，最後入場約 15:00；費茲威廉博物館和凱特爾庭院都是週一休",
+   "cutoff": "靠左行駛。市中心的公車閘門全天有攝影機，開過去罰 70 英鎊，別開車穿城。車停郊外的轉乘停車場免費，成人來回公車 4.50 英鎊；沒有壅塞費",
+   "reserve": "國王學院禮拜堂上網先買較便宜；凱特爾庭院的老屋要訂時段",
+   "resUrl": "https://www.visitcambridge.org/",
+   "truth": {
+    "badge": "公車閘門全天抓拍",
+    "fact": "國王學院禮拜堂是學院自己的教堂：2027 年 2 月每個週日都不讓遊客進，有活動時也會整天關。出發前先看官網日曆，別只看營業時間"
+   },
+   "i18n": {
+    "ko": "케임브리지",
+    "ja": "ケンブリッジ",
+    "fr": "Cambridge",
+    "es": "Cambridge"
+   },
+   "sources": [
+    {
+     "title": "King's College: Opening times and tickets",
+     "url": "https://www.kings.cam.ac.uk/opening-times-and-tickets"
+    },
+    {
+     "title": "King's College: Your visit to King's",
+     "url": "https://www.kings.cam.ac.uk/your-visit-kings"
+    },
+    {
+     "title": "Fitzwilliam Museum: Plan your visit",
+     "url": "https://fitzmuseum.cam.ac.uk/plan-your-visit"
+    },
+    {
+     "title": "Kettle's Yard: Plan your visit",
+     "url": "https://www.kettlesyard.cam.ac.uk/plan-your-visit/"
+    },
+    {
+     "title": "Cambridgeshire County Council: Bus lane and bus gate enforcement",
+     "url": "https://www.cambridgeshire.gov.uk/residents/travel-roads-and-parking/parking-services/bus-lane-and-bus-gate-enforcement"
+    },
+    {
+     "title": "Cambridge Park & Ride: Prices",
+     "url": "https://www.cambridgeparkandride.info/pricing.shtml"
+    },
+    {
+     "title": "Cambridge City Council: Clean air zone",
+     "url": "https://cambridge.gov.uk/clean-air-zone"
+    },
+    {
+     "title": "University Museum of Zoology: Visit us",
+     "url": "https://www.museum.zoo.cam.ac.uk/visit-us"
+    },
+    {
+     "title": "Visit Cambridge: Imperial War Museum Duxford",
+     "url": "https://www.visitcambridge.org/place/imperial-war-museum-duxford/"
+    },
+    {
+     "title": "Ely Cathedral: Visitor opening times",
+     "url": "https://www.elycathedral.org/plan-your-visit/information-for-visitors/opening-times"
+    }
+   ]
+  },
+  "trieste": {
+   "name": "的里雅斯特 Trieste",
+   "state": "EU-IT",
+   "type": "city",
+   "lat": 45.6503,
+   "lon": 13.7677,
+   "summary": "面海的統一廣場、海岬上的白色米拉馬雷堡、奧匈帝國留下的咖啡館，往山上有巨大鐘乳石洞和百年電車，往西有羅馬時代的馬賽克地板",
+   "hours": "米拉馬雷堡每天 9:00 到 19:00；雷沃爾泰拉美術館週二休；巨人洞九月到二月週一休",
+   "cutoff": "靠右行駛。老城多是限行區和單行坡道，車停海邊或山洞停車場再走路。冬天布拉風的陣風可破 100 公里，開車門要抓緊。往返斯洛維尼亞帶好護照",
+   "reserve": "巨人洞一定要先電話或來信預約；米拉馬雷堡夏天先買票",
+   "resUrl": "https://www.grottagigante.it/en/how-to-book/",
+   "truth": {
+    "badge": "過邊界前先買通行證",
+    "fact": "隔壁斯洛維尼亞的高速公路沒有收費站，上路前要買電子通行證，小客車 7 天 16 歐元，沒買最少罰 300 歐元"
+   },
+   "i18n": {
+    "ko": "트리에스테",
+    "ja": "トリエステ",
+    "fr": "Trieste",
+    "es": "Trieste"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia: Trieste",
+     "url": "https://en.wikipedia.org/wiki/Trieste"
+    },
+    {
+     "title": "Ministero della Cultura: Museo storico e il Parco del Castello di Miramare",
+     "url": "https://cultura.gov.it/luogo/museo-storico-e-il-parco-del-castello-di-miramare"
+    },
+    {
+     "title": "Museo Revoltella",
+     "url": "https://museorevoltella.it/"
+    },
+    {
+     "title": "Grotta Gigante: Opening hours",
+     "url": "https://www.grottagigante.it/en/schedules/"
+    },
+    {
+     "title": "Grotta Gigante: Price list",
+     "url": "https://www.grottagigante.it/en/price-list/"
+    },
+    {
+     "title": "Il Nord Est: A Trieste raffiche di bora oltre i 100 km orari",
+     "url": "https://www.ilnordest.it/italia-ed-esteri/a-trieste-raffiche-di-bora-oltre-i-100-km-orari-vigili-del-fuoco-al-lavoro-ltognvzw"
+    },
+    {
+     "title": "Telepass: Electronic vignette Slovenia",
+     "url": "https://www.telepass.com/en/privati/servizi/vignetta-autostrada/slovenia"
+    },
+    {
+     "title": "fuel-prices.eu: Slovenia vignette",
+     "url": "https://www.fuel-prices.eu/vignette/slovenia/"
+    },
+    {
+     "title": "GOV.UK: Slovenia, safety and security",
+     "url": "https://www.gov.uk/foreign-travel-advice/slovenia/safety-and-security"
+    },
+    {
+     "title": "VisasUpdate: Italy extends Slovenia border controls through June 2027",
+     "url": "https://www.visasupdate.com/post/italy-confirms-extension-schengen-suspension-slovenia-land-frontier-2027"
+    }
+   ]
+  },
+  "cork": {
+   "name": "科克 Cork",
+   "state": "EU-IE",
+   "type": "city",
+   "lat": 51.8979,
+   "lon": -8.474,
+   "summary": "室內的英格蘭市場、可以自己敲鐘的香登鐘塔、聖芬巴爾主教座堂與城堡般的老監獄；近郊有布拉尼城堡、監獄島斯派克島、港鎮科夫和金塞爾的星形要塞",
+   "hours": "英格蘭市場週日和國定假日休息；斯派克島二月、三月只開週末。克勞福德美術館整修中，預計 2028 年底才重開",
+   "cutoff": "靠左行駛。N40 環城路和 Jack Lynch 隧道免費，往都柏林的 M8 收 2.40 歐元。市府的停車場和轉乘停車場都不能過夜，要在關門前開走",
+   "reserve": "斯派克島的船票含導覽，船位有限，先上網訂好日期和時間",
+   "resUrl": "https://spikeislandcork.digitickets.ie/tickets",
+   "truth": {
+    "badge": "漲潮時碼頭會淹",
+    "fact": "科克市中心在利河中間的島上，漲大潮又下大雨時，河水會漫上碼頭馬路。2026 年 2 月市府就封過 Wandesford 碼頭，還勸人別把車停河邊"
+   },
+   "i18n": {
+    "ko": "코크",
+    "ja": "コーク",
+    "fr": "Cork",
+    "es": "Cork"
+   },
+   "sources": [
+    {
+     "title": "English Market: FAQ's",
+     "url": "https://www.corkcity.ie/en/english-market/information/information/"
+    },
+    {
+     "title": "Spike Island: Visit us",
+     "url": "https://www.spikeislandcork.ie/visit-us/"
+    },
+    {
+     "title": "Crawford Art Gallery: Redevelopment",
+     "url": "https://crawfordartgallery.ie/redevelopment-main-page/"
+    },
+    {
+     "title": "Cork City Council: City centre car parks",
+     "url": "https://www.corkcity.ie/en/council-services/services/parking-services/i-need-a-city-centre-car-park/city-centre-car-parks/"
+    },
+    {
+     "title": "TII: N8 Rathcormac Fermoy Bypass, tolls 2027",
+     "url": "https://www.tii.ie/roads-tolling/tolling-information/toll-locations-and-charges/n8-rathcormac-fermoy-bypass/"
+    },
+    {
+     "title": "The Echo: Cork city centre quays to close to traffic as council warns of further flooding (February 2026)",
+     "url": "https://www.echolive.ie/corknews/arid-41787179.html"
+    },
+    {
+     "title": "Blarney Castle: Plan your visit",
+     "url": "https://blarneycastle.ie/plan-your-visit/"
+    },
+    {
+     "title": "Heritage Ireland: Charles Fort National Monument",
+     "url": "https://heritageireland.ie/places-to-visit/charles-fort-military-fortress/"
+    },
+    {
+     "title": "St Anne's Church Shandon: Shandon Tower and Bells",
+     "url": "https://www.corkcity.ie/en/things-to-do/attractions/shandon-tower-and-bells/"
+    },
+    {
+     "title": "The Broke Backpacker: Where to stay in Cork",
+     "url": "https://www.thebrokebackpacker.com/where-to-stay-in-cork-ireland"
+    }
+   ]
+  },
+  "astana": {
+   "name": "阿斯塔納 Astana",
+   "state": "EA-KZ",
+   "type": "city",
+   "lat": 51.1283,
+   "lon": 71.4305,
+   "summary": "草原上蓋出來的新首都：頂著金球的 Bayterek 塔、透明大帳篷 Khan Shatyr、玻璃金字塔，還有中亞最大的清真寺",
+   "hours": "國家博物館週二到週日 9:30 到 18:00，週一休，每月最後一個週二也休；Bayterek 每天開到 21:00",
+   "cutoff": "靠右開車。1 月平均零下 14.5 度，零下 30 度很常見，晚上找室內車庫。暴風雪會整段封閉往 Burabay 的 A1，出發前打 1403 或看 QazAvtoJol",
+   "reserve": "無需預約；alem.ai 和國家博物館可先在官網買票",
+   "resUrl": "https://visitastana.kz/en/",
+   "truth": {
+    "badge": "EXPO 球體已換館",
+    "fact": "EXPO 球體裡的未來能源博物館 2025 年已關門，改成 AI 中心 alem.ai；一樓的奇點博物館開放參觀，週二到週日 10:00 到 18:30"
+   },
+   "i18n": {
+    "ko": "아스타나",
+    "ja": "アスタナ",
+    "fr": "Astana",
+    "es": "Astaná"
+   },
+   "sources": [
+    {
+     "title": "National Museum of Kazakhstan: visitors",
+     "url": "https://nmrk.kz/ru/visitors/"
+    },
+    {
+     "title": "alem.ai: International Center for Artificial Intelligence, museum hours and tickets",
+     "url": "https://alem.ai/"
+    },
+    {
+     "title": "Welcome.kz: EXPO 2017 complex and the former Nur Alem museum (25 June 2026)",
+     "url": "https://welcome.kz/en/info-cities/astana/nur-alem-museum"
+    },
+    {
+     "title": "Informburo: Astana to Shchuchinsk road closed until 17 December 2025",
+     "url": "https://informburo.kz/novosti/trassu-astana-shhucinsk-zakryli-do-utra-17-dekabria"
+    },
+    {
+     "title": "Kazakhstanskaya Pravda: winter driving advice of the emergency ministry",
+     "url": "https://kazpravda.kz/n/kak-podgotovit-avtomobil-k-zime-rekomendatsii-mchs/"
+    },
+    {
+     "title": "GOV.UK: Kazakhstan travel advice",
+     "url": "https://www.gov.uk/foreign-travel-advice/kazakhstan/safety-and-security"
+    },
+    {
+     "title": "Wikipedia: Astana",
+     "url": "https://en.wikipedia.org/wiki/Astana"
+    },
+    {
+     "title": "Wikivoyage: Astana",
+     "url": "https://en.wikivoyage.org/wiki/Astana"
+    },
+    {
+     "title": "App Savvy Traveller: Where to stay in Astana (December 2026)",
+     "url": "https://appsavvytraveller.com/where-to-stay-in-astana/"
+    }
+   ]
+  },
+  "dakar": {
+   "name": "達喀爾 Dakar",
+   "state": "MEA-SN",
+   "type": "city",
+   "lat": 14.669,
+   "lon": -17.433,
+   "summary": "非洲大陸最西端的首都：搭船到戈雷島憑弔奴隸之家，登上 52 公尺高的銅像看海，吃番茄魚飯，城外有粉紅鹽湖和長頸鹿",
+   "hours": "奴隸之家和兩座博物館都是週一休；黑人文明博物館 10:00 到 19:00，非洲藝術博物館 9:00 到 17:00",
+   "cutoff": "靠右開車，塞起來幾公里要一小時，天黑別開遠路。機場、港口、軍警和政府建築不能拍。同性行為違法，可關 5 到 10 年。齋戒月約 2027 年 2 月 8 日到 3 月 9 日",
+   "reserve": "戈雷島船票可在 dakargoree.sn 網購，也可在碼頭買",
+   "resUrl": "https://dakargoree.sn/",
+   "truth": {
+    "badge": "戈雷島要帶護照",
+    "fact": "非洲以外的旅客搭船來回戈雷島 6,000 西非法郎，另付島稅 500（2026 年）；進碼頭一定要看護照正本，憲兵查得很嚴"
+   },
+   "i18n": {
+    "ko": "다카르",
+    "ja": "ダカール",
+    "fr": "Dakar",
+    "es": "Dakar"
+   },
+   "sources": [
+    {
+     "title": "GOV.UK: Senegal travel advice, safety and security",
+     "url": "https://www.gov.uk/foreign-travel-advice/senegal/safety-and-security"
+    },
+    {
+     "title": "Government of Canada: Senegal travel advice (15 October 2026)",
+     "url": "https://travel.gc.ca/destinations/senegal"
+    },
+    {
+     "title": "Au Senegal: Goree ferry times and fares",
+     "url": "https://au-senegal.com/chaloupe-de-goree,322.html"
+    },
+    {
+     "title": "Au Senegal: book the Goree ferry online (9 November 2026)",
+     "url": "https://au-senegal.com/goree-reservez-desormais-votre-billet-de-chaloupe-en-ligne,18591.html"
+    },
+    {
+     "title": "Scoot West Africa: visiting Goree Island",
+     "url": "https://scootwestafrica.com/goree-island-dakar-senegal/"
+    },
+    {
+     "title": "Au Senegal: driving in Senegal",
+     "url": "https://au-senegal.com/conduire-au-senegal-ce-qu-il-faut-vraiment-savoir-avant-de-prendre-la-route,18327.html"
+    },
+    {
+     "title": "timeanddate: Holidays in Senegal 2027",
+     "url": "https://www.timeanddate.com/holidays/senegal/2027"
+    },
+    {
+     "title": "Hostelworld: Dakar travel guide (October 2026)",
+     "url": "https://www.hostelworld.com/blog/africa/senegal/dakar/"
+    }
+   ]
+  },
+  "pattaya": {
+   "name": "芭達雅 Pattaya",
+   "state": "SEA-TH",
+   "type": "city",
+   "lat": 12.9276,
+   "lon": 100.8771,
+   "summary": "離曼谷兩小時的海濱城市：整座木雕的真理寺、搭渡輪去清澈的格蘭島、有恐龍谷的東芭花園，還有山壁上的金線大佛",
+   "hours": "真理寺每天 8:00 到 18:00，夜場到 20:30；往格蘭島渡輪約 7:00 到 18:30，回程末班約 18:00",
+   "cutoff": "靠左開車。海灘路單行向南，第二路單行向北；紅白、紅黃路緣不能停。電子菸帶進泰國就違法，商店只在 11:00 到 24:00 賣酒",
+   "reserve": "真理寺按時段售票，官網可先買；渡輪不用訂，現場付現",
+   "resUrl": "https://www.sanctuaryoftruthmuseum.com/",
+   "truth": {
+    "badge": "去離島車留岸上",
+    "fact": "渡輪不載車：把車停進 Bali Hai 碼頭的市府機械車庫，別理喊「已經滿了」、把你帶去私人停車場的人"
+   },
+   "i18n": {
+    "ko": "파타야",
+    "ja": "パタヤ",
+    "fr": "Pattaya",
+    "es": "Pattaya"
+   },
+   "sources": [
+    {
+     "title": "Visit Thailand Today: 15 best things to do in Pattaya (December 2026)",
+     "url": "https://www.visitthailandtoday.com/guides/things-to-do-in-pattaya"
+    },
+    {
+     "title": "Visit Thailand Today: Koh Larn travel guide",
+     "url": "https://www.visitthailandtoday.com/guides/koh-larn-travel-guide"
+    },
+    {
+     "title": "Visit Thailand Today: Is Pattaya safe",
+     "url": "https://www.visitthailandtoday.com/guides/is-pattaya-safe"
+    },
+    {
+     "title": "GOV.UK: Thailand travel advice",
+     "url": "https://www.gov.uk/foreign-travel-advice/thailand"
+    },
+    {
+     "title": "TAT Newsroom: alcohol sales rules updated (May 2026)",
+     "url": "https://www.tatnews.org/2026/05/alcohol-sales-and-consumption-rules-updated-in-thailand-what-tourists-need-to-know/"
+    },
+    {
+     "title": "Pattaya Mail: Beach Road parking blitz (August 2026)",
+     "url": "https://www.pattayamail.com/news/mayor-launches-beach-road-parking-blitz-across-pattaya-559633"
+    },
+    {
+     "title": "Pattaya Mail: parking touts are back at Bali Hai (August 2025)",
+     "url": "https://www.pattayamail.com/news/the-gang-is-back-at-bali-hai-pattaya-officials-turn-blind-eye-as-tourists-complain-of-parking-scams-513718"
+    },
+    {
+     "title": "Sanctuary of Truth Museum",
+     "url": "https://www.sanctuaryoftruthmuseum.com/"
+    },
+    {
+     "title": "Wikivoyage: Pattaya",
+     "url": "https://en.wikivoyage.org/wiki/Pattaya"
+    }
+   ]
+  },
+  "pune": {
+   "name": "浦那 Pune",
+   "state": "SEA-IN",
+   "type": "city",
+   "lat": 18.5195,
+   "lon": 73.8553,
+   "summary": "馬拉塔帝國的權力中心：佩什瓦城堡、甘地被軟禁的宮殿、黃金象神廟，城外有辛哈加德山城和古老的佛教石窟",
+   "hours": "城堡約 8:00 到 18:30，阿迦汗宮 9:00 到 17:30、中午休一小時，凱爾卡博物館 10:00 到 17:30",
+   "cutoff": "靠左開車，機車多又常逆向，舊城巷子窄，把車停在地鐵站再進去。別喝生水，2025 年初水污染曾引發 GBS。電子菸違法",
+   "reserve": "古蹟可先在 ASI 官網買票，比現場便宜；神廟免費",
+   "resUrl": "https://asi.paygov.org.in/asi-webapp/",
+   "truth": {
+    "badge": "象神節封老城",
+    "fact": "2027 年象神節從 9 月 4 日起約十天，老城的 Laxmi 路、Shivaji 路會封路，傍晚 5 點後更多；2026 年就是這樣"
+   },
+   "i18n": {
+    "ko": "푸네",
+    "ja": "プネー",
+    "fr": "Pune",
+    "es": "Pune"
+   },
+   "sources": [
+    {
+     "title": "Way to India: Pune travel guide",
+     "url": "https://www.waytoindia.com/travel-guide/maharashtra/pune"
+    },
+    {
+     "title": "Raja Dinkar Kelkar Museum: tickets",
+     "url": "https://rajakelkarmuseum.org/museum-tickets-2"
+    },
+    {
+     "title": "The Bridge Chronicle: Ganeshotsav road closures (18 September 2026)",
+     "url": "https://www.thebridgechronicle.com/pune/pune-traffic-road-closures-diversions-ganeshotsav-sept-18-25-2026-agn97"
+    },
+    {
+     "title": "timeanddate: Holidays in India 2027",
+     "url": "https://www.timeanddate.com/holidays/india/2027"
+    },
+    {
+     "title": "The Bridge Chronicle: Guillain-Barre cases and unsafe water on Sinhagad Road (January 2025)",
+     "url": "https://www.thebridgechronicle.com/news/guillain-barre-syndrome-cases-surge-in-sinhagad-road-area-due-to-unsafe-water"
+    },
+    {
+     "title": "Wikivoyage: Pune",
+     "url": "https://en.wikivoyage.org/wiki/Pune"
+    },
+    {
+     "title": "GOV.UK: India travel advice",
+     "url": "https://www.gov.uk/foreign-travel-advice/india"
+    }
+   ]
+  },
+  "asuncion": {
+   "name": "亞松森 Asunción",
+   "state": "SA-PY",
+   "type": "city",
+   "lat": -25.2815,
+   "lon": -57.635,
+   "summary": "河邊的總統府 López 宮、躺著無名戰士的英雄先賢祠、當年密謀獨立的老屋、彩色山丘 San Jerónimo，還有收藏原住民面具的泥土博物館",
+   "hours": "泥土博物館週二到週六 14:00 到 20:00，週日、週一休；獨立之家週日休",
+   "cutoff": "靠右行駛，開車前一滴酒都不能喝。大雨後街道會變急流（raudal），別涉水。2026 年 12 月河水破紀錄，濱河大道部分封閉。PY02 收費 15,000 瓜拉尼",
+   "reserve": "López 宮內部導覽免費但必須預約；南美足協博物館可在官網預約",
+   "resUrl": "https://senatur.gov.py/",
+   "truth": {
+    "badge": "植物園關閉中",
+    "fact": "植物園與動物園在 2026 年 12 月 8 日的風暴中倒了 500 多棵樹，9 日起關閉，還沒有重開日期，去之前先看市府公告"
+   },
+   "i18n": {
+    "ko": "아순시온",
+    "ja": "アスンシオン",
+    "fr": "Asuncion",
+    "es": "Asunción"
+   },
+   "sources": [
+    {
+     "title": "Museo del Barro",
+     "url": "https://museodelbarro.org/"
+    },
+    {
+     "title": "Noche de los Museos: horarios de museos de Asunción",
+     "url": "https://www.nochedemuseos.org.py/museos-info"
+    },
+    {
+     "title": "SENATUR: Guía de turismo del Paraguay (6/2024)",
+     "url": "https://senatur.gov.py/recursos/guia-turismo-paraguay.pdf"
+    },
+    {
+     "title": "ABC Color: El río Paraguay llega a 9,39 metros en Asunción (31/12/2026)",
+     "url": "https://www.abc.com.py/nacionales/2026/12/31/el-rio-paraguay-llega-a-939-metros-en-asuncion-en-el-amanecer-del-ultimo-dia-del-2026/"
+    },
+    {
+     "title": "Diario HOY: Nuevos cambios para entrar y salir del centro de Asunción (27/12/2026)",
+     "url": "https://www.hoy.com.py/nacionales/2026/12/27/nuevos-cambios-para-entrar-y-salir-del-centro-de-asuncion-ante-cierre-de-la-costanera"
+    },
+    {
+     "title": "Municipalidad de Asunción: Jardín Botánico y Zoológico tras el temporal (12/12/2026)",
+     "url": "https://www.asuncion.gov.py/jbza/mas-de-500-arboles-caidos-en-el-jardin-botanico-y-zoologico-priorizan-la-recuperacion-de-los-habitats-y-el-bienestar-de-los-animales"
+    },
+    {
+     "title": "GOV.UK: Paraguay, safety and security (17 December 2026)",
+     "url": "https://www.gov.uk/foreign-travel-advice/paraguay/safety-and-security"
+    },
+    {
+     "title": "TollGuru: Paraguay toll roads 2026 (17 August 2026)",
+     "url": "https://tollguru.com/paraguay-toll"
+    },
+    {
+     "title": "Última Hora: Secretos del Palacio, un recorrido histórico (7/3/2026)",
+     "url": "https://www.ultimahora.com/secretos-del-palacio-un-recorrido-historico"
+    },
+    {
+     "title": "Última Hora: Los tesoros de la Casa de la Independencia (14/5/2026)",
+     "url": "https://www.ultimahora.com/los-tesoros-que-se-resguardan-en-la-casa-de-la-independencia"
+    }
+   ]
+  },
+  "salvador": {
+   "name": "薩爾瓦多（巴西） Salvador",
+   "state": "SA-BR",
+   "type": "city",
+   "lat": -12.973,
+   "lon": -38.51,
+   "summary": "Pelourinho 的彩色老屋、連接上下城的 Lacerda 電梯、老市場 Mercado Modelo、繫滿許願帶的 Bonfim 教堂與 Barra 燈塔",
+   "hours": "Mercado Modelo 每天 9:00 開，週日 14:00 關；非裔巴西博物館週末不開；亞馬多故居週一休",
+   "cutoff": "靠右行駛，喝了酒就別開。別讓 GPS 帶你穿過 favela。BA-099 過路費 9.80 雷亞爾、假日 14.70 雷亞爾（2025 年）；渡輪載小車去 Itaparica 島平日 64.70 雷亞爾（2026 年）",
+   "reserve": "多數景點無需預約；現代美術館的爵士夜在 Sympla 買票",
+   "resUrl": "https://www.salvadordabahia.com/",
+   "truth": {
+    "badge": "黃金教堂關閉中",
+    "fact": "滿是金箔的聖方濟各教堂（São Francisco）2025 年 2 月天花板塌落，一名遊客死亡，之後一直關閉，文資單位預計 2029 年才重開"
+   },
+   "i18n": {
+    "ko": "사우바도르",
+    "ja": "サルヴァドール",
+    "fr": "Salvador de Bahia",
+    "es": "Salvador de Bahía"
+   },
+   "sources": [
+    {
+     "title": "Visit Salvador da Bahia (city tourism site)",
+     "url": "https://www.salvadordabahia.com/"
+    },
+    {
+     "title": "A Tarde: Roteiro de 2 dias em Salvador (28/11/2026)",
+     "url": "https://atarde.com.br/verao/roteiro-de-2-dias-em-salvador-o-que-nao-pode-faltar-na-sua-viagem-1410926"
+    },
+    {
+     "title": "Alô Alô Bahia: Igreja de São Francisco tem previsão de reabertura em 2029 (4/6/2026)",
+     "url": "https://aloalobahia.com/noticias/2026/06/04/apos-desabamento-igreja-de-sao-francisco-tem-previsao-de-reabertura-em-2029/"
+    },
+    {
+     "title": "Aconteceu Bahia: Igreja do São Francisco só deve reabrir em 2029 (3/6/2026)",
+     "url": "https://aconteceubahia.com.br/2026/06/03/apos-tragedia-que-matou-turista-igreja-do-sao-francisco-so-deve-reabrir-em-2029/"
+    },
+    {
+     "title": "A Tarde: Casa do Rio Vermelho, melhores dias, horários e o que ver (29/11/2026)",
+     "url": "https://atarde.com.br/verao/casa-do-rio-vermelho-melhores-dias-horarios-e-o-que-ver-no-memorial-de-jorge-amado-1410930"
+    },
+    {
+     "title": "Correio: Exposição no Mafro-UFBA, serviço e horários (10/11/2026)",
+     "url": "https://www.correio24horas.com.br/entretenimento/exposicao-destaca-ampla-contribuicao-negra-na-arquitetura-brasileira-1126"
+    },
+    {
+     "title": "A Tarde: Tarifas do pedágio da BA-099, novos valores (19/11/2025)",
+     "url": "https://atarde.com.br/bahia/tarifas-do-pedagio-da-ba-099-terao-aumento-confira-novos-valores-1369083"
+    },
+    {
+     "title": "Correio: Tarifa do ferryboat, novos valores (3/3/2026)",
+     "url": "https://www.correio24horas.com.br/salvador/tarifa-do-ferryboat-vai-ficar-mais-cara-a-partir-desta-sexta-feira-6-confira-os-novos-valores-0326"
+    },
+    {
+     "title": "GOV.UK: Brazil, safety and security (17 November 2026)",
+     "url": "https://www.gov.uk/foreign-travel-advice/brazil/safety-and-security"
+    }
+   ]
+  },
+  "portlandme": {
+   "name": "波特蘭（緬因） Portland ME",
+   "state": "ME",
+   "type": "city",
+   "lat": 43.6573,
+   "lon": -70.253,
+   "summary": "緬因州的海港城：白色的波特蘭頭燈塔、石板街的老港區、波特蘭美術館、維多利亞豪宅，還有開往皮克斯島的渡輪",
+   "hours": "波特蘭美術館週一休，其他日 10:00 到 18:00，週五到 20:00；維多利亞豪宅 1 月到 4 月不開",
+   "cutoff": "靠右行駛。Maine 收費公路只收現金或 E-ZPass，不寄帳單，從 York 到波特蘭 5 美元（2025 年）。盛夏燈塔停車場上午就滿，9:00 前或 16:00 後去。冬天下雪夜裡禁停",
+   "reserve": "美術館與燈塔公園無需預約；夏天的旅館和營地要早訂",
+   "resUrl": "https://www.visitportland.com/",
+   "truth": {
+    "badge": "燈塔不能登頂",
+    "fact": "波特蘭頭燈塔的塔樓每年只在 9 月開放日開一天，平時只能在外面看；能登高望海的波特蘭瞭望塔也關到 2027 年 5 月"
+   },
+   "i18n": {
+    "ko": "포틀랜드",
+    "ja": "ポートランド",
+    "fr": "Portland",
+    "es": "Portland"
+   },
+   "sources": [
+    {
+     "title": "Visit Portland (tourist board)",
+     "url": "https://www.visitportland.com/"
+    },
+    {
+     "title": "Portland Head Light and Fort Williams Park: Park information (12/2026)",
+     "url": "https://portlandheadlight.com/contact/"
+    },
+    {
+     "title": "Maine.com: Portland Head Light in Cape Elizabeth (8/2026)",
+     "url": "https://maine.com/guides/portland-head-light"
+    },
+    {
+     "title": "Portland Museum of Art: Plan your visit (12/2026)",
+     "url": "https://www.portlandmuseum.org/visit"
+    },
+    {
+     "title": "Victoria Mansion: Visit us",
+     "url": "https://victoriamansion.org/visit-us/"
+    },
+    {
+     "title": "Visit Portland: Victoria Mansion",
+     "url": "https://visitportland.com/listing/victoria-mansion"
+    },
+    {
+     "title": "Greater Portland Landmarks: Portland Observatory",
+     "url": "https://www.portlandlandmarks.org/portland-observatory"
+    },
+    {
+     "title": "Casco Bay Lines: Ferry passenger fares (10/2026)",
+     "url": "https://www.cascobaylines.com/portland-ferry-rates/passenger/"
+    },
+    {
+     "title": "Maine Turnpike Authority: Tolls",
+     "url": "https://www.maineturnpike.com/traveler-services/tolls"
+    },
+    {
+     "title": "The Maine Wire: Portland council installs new snow ban parking fee (11/2025)",
+     "url": "https://www.themainewire.com/2025/11/portland-council-installs-new-snow-ban-parking-enforcement-fee/"
+    },
+    {
+     "title": "Wikipedia: Portland, Maine",
+     "url": "https://en.wikipedia.org/wiki/Portland,_Maine"
+    }
+   ]
+  },
+  "littlerock": {
+   "name": "小岩城 Little Rock",
+   "state": "AR",
+   "type": "city",
+   "lat": 34.7466,
+   "lon": -92.268,
+   "summary": "阿肯色州首府：寫下民權史的中央高中、柯林頓總統圖書館、白柱的舊州議會大樓、河岸市場區、老磨坊和尖峰山",
+   "hours": "中央高中遊客中心週二到週六 10:00 到 16:00；柯林頓圖書館每天開，週日 13:00 起；美術館週一休",
+   "cutoff": "靠右行駛，景點分散，最好開車。市區路邊收費車位平日 8:00 到 18:00 多半限停 2 小時。夏天濕熱，7 月平均高溫 33°C，爬山趁早；春天常有雷雨和龍捲風，先看預報",
+   "reserve": "無需預約；想跟中央高中的巡守員導覽，要先打電話，最好提早 2 個月",
+   "resUrl": "https://www.littlerock.com/",
+   "truth": {
+    "badge": "校舍不能進",
+    "fact": "中央高中到今天還在上課，遊客不能進校舍，只能走到倒影池和正門台階；展覽都在旁邊的遊客中心，週日和週一不開"
+   },
+   "i18n": {
+    "ko": "리틀록",
+    "ja": "リトルロック",
+    "fr": "Little Rock",
+    "es": "Little Rock"
+   },
+   "sources": [
+    {
+     "title": "National Park Service: Little Rock Central High School, Basic information (9/2026)",
+     "url": "https://www.nps.gov/chsc/planyourvisit/basicinfo.htm"
+    },
+    {
+     "title": "National Park Service: Little Rock Central High School, Places to go",
+     "url": "https://www.nps.gov/chsc/planyourvisit/placestogo.htm"
+    },
+    {
+     "title": "National Park Service: Little Rock Central High School, Guided tours (12/2026)",
+     "url": "https://www.nps.gov/chsc/planyourvisit/guidedtours.htm"
+    },
+    {
+     "title": "Clinton Presidential Library: Hours and admission",
+     "url": "https://www.clintonlibrary.gov/about-us/hours-and-admission"
+    },
+    {
+     "title": "Arkansas Museum of Fine Arts: Hours and information",
+     "url": "https://arkmfa.org/visit/hours-information"
+    },
+    {
+     "title": "Old State House Museum",
+     "url": "https://www.arkansasheritage.com/old-state-house-museum"
+    },
+    {
+     "title": "Little Rock CVB: Weather and average temperatures",
+     "url": "https://www.littlerock.com/plan-your-trip/weather-average-temperatures/"
+    },
+    {
+     "title": "City of Little Rock: Parking",
+     "url": "https://littlerock.gov/government/city-departments/public-works/parking-enforcement/"
+    },
+    {
+     "title": "Arkansas Tourism: Little Rock",
+     "url": "https://www.arkansas.com/regions-cities/cities/little-rock"
+    },
+    {
+     "title": "Touropia: Things to do in Little Rock (5/2026)",
+     "url": "https://www.touropia.com/things-to-do-in-little-rock-arkansas/"
     }
    ]
   }
