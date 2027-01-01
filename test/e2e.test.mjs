@@ -189,7 +189,7 @@ test('browser', opts, async s => {
       assert.equal(Object.keys(res).length, 52);
       assert.equal(res.all_global, 317 + 39 + ADDED - ADVISED);
       assert.equal(res.ea_jp, 13, 'a classic loop stays one that can be driven');
-      assert.equal(res.all_na, 181 + 39 + BATCHES[3].filter(p => !/^(EA|EU|MEA|SEA|SA)-/.test(p.state)).length - 1); // and the stops added one by one there, without Ciudad Juárez
+      assert.equal(res.all_na, 181 + 39 + BATCHES[3].filter(p => !/^(EA|EU|MEA|SEA|SA|NA)-|^PR$/.test(p.state)).length - 1); // and the stops added one by one there, without Ciudad Juárez, Central America and the Caribbean
       assert.equal(res.sa_patagonia, 5);
     }),
     s.test('for a browser that does not say its language, the names take turns on the language menu until it is opened', async t => {
@@ -252,7 +252,7 @@ test('browser', opts, async s => {
       const p = await open(t, { state: { lang: 'zh-CN' } }), east = async (open, back) => { await p.click(open); if (back) await p.click(back); await p.click('#originRegions [data-region=EA]'); };
       const shut = () => p.click('#originDialog [data-close]');
       await east('#originBtn');
-      assert.deepEqual(await heads(p), ['中国', '日本', '韩国']);
+      assert.deepEqual(await heads(p), ['中国', '日本', '韩国', '中亚与蒙古']);
       const tiles = await p.$$eval('#originBody .tiles', l => [...l[0].querySelectorAll('b')].map(b => b.textContent));
       assert.deepEqual(tiles.slice(-6), ['香港, 澳门', '台湾北部', '台湾中部', '台湾南部', '台湾东部', '台湾离岛'], 'after the provinces, each with a name that says where it is');
       await p.click('#originBody [data-area=EA-TW-N]');
@@ -269,7 +269,8 @@ test('browser', opts, async s => {
       }
       await p.selectOption('#langSelect', 'zh-TW');
       await east('#originBtn');
-      assert.deepEqual(await heads(p), ['中國', '日本', '南韓', '台灣']);
+      assert.deepEqual(await heads(p), ['中國', '日本', '南韓', '台灣', '中亞與蒙古']);
+      assert.deepEqual(await p.$$eval('#originBody .tiles', l => [...[...l].at(-1).querySelectorAll('b')].map(b => b.textContent).sort()), ['吉爾吉斯', '哈薩克', '烏茲別克', '蒙古'].sort(), 'Hong Kong and Macau are not among them');
       await shut();
       await p.click('#tab-places');
       await east('#ferryBtn');
@@ -394,8 +395,8 @@ test('browser', opts, async s => {
     s.test('researched cities show zones, sights, sources and the date checked', async t => {
       const p = await open(t);
       await p.click('#findBtn');
-      assert.equal(await p.locator('#findBody [data-city]').count(), 225);
-      assert.match(await text(p, '#findBody h3'), /225/);
+      assert.equal(await p.locator('#findBody [data-city]').count(), 241);
+      assert.match(await text(p, '#findBody h3'), /241/);
       await p.keyboard.press('Escape');
       await fly(p, 'berlin');
       assert.ok(await p.locator('#leafletMap .leaflet-zones-pane path').count() >= 4);
@@ -3136,7 +3137,7 @@ test('browser', opts, async s => {
       // the first press on × empties the box, the second puts it away
       await p.click('#findClear');
       assert.equal(await p.inputValue('#findBox'), '');
-      assert.equal(await p.locator('#findBody [data-city]').count(), 225);
+      assert.equal(await p.locator('#findBody [data-city]').count(), 241);
       await p.click('#findClear');
       assert.equal(await p.locator('#findDialog').isVisible(), false);
     }),

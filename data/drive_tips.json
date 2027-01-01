@@ -769,6 +769,11 @@
      "url": "https://dmv.alaska.gov/general-information/visiting-or-new-to-alaska/",
      "seen": "search",
      "quote": "Visitors with a valid out-of-state or foreign driver license may drive in Alaska for up to 90 days."
+    },
+    "PR": {
+     "text": "外國旅客憑本國有效駕照可開 90 天，開車要帶著。駕照不是羅馬字母的，Sixt 要求附國際駕照。中國大陸、香港、台灣都查無給觀光客的官方說法，請先問租車公司。",
+     "url": "https://www.lexjuris.com/lexlex/leyes2022/lexl2022115.htm",
+     "quote": "en el caso de un residente de un país extranjero, esta exención solo tendrá vigencia durante los primeros noventa (90) días desde su llegada a Puerto Rico"
     }
    }
   },
@@ -842,6 +847,121 @@
    "quote": "you'll need to have both the 1968 version of the international driving permit (IDP) and your UK driving licence with you in the car",
    "note": "Germany: opendata/travelwarning/202280, 2026-10-29: German license up to seven days on a visit or tourist visa, International Driving Permit at most six months, a rental car needs the national license as well. Taiwan row read in the official table for the Middle East and Africa: permit usable for rental or private cars, not longer than 6 months, small cars. Enterprise Doha (2026-12-30) writes that customers may drive on the license of their home country for up to 6 months, which disagrees with the UK page. qatarliving.com refuses automated reading.",
    "checked": "2026-12-30"
+  },
+  "AM": {
+   "text": "英國外交部說要同時帶 1968 年國際駕照和本國駕照。政府網站說拉丁字母、有照片且合維也納公約的外國駕照可直接用。台灣官方表格沒列，中國大陸、香港、日本查無官方說法，請先問租車公司。",
+   "url": "https://www.gov.uk/foreign-travel-advice/armenia/safety-and-security",
+   "title": "英國外交部：亞美尼亞旅遊建議",
+   "page_date": "2026-12-15",
+   "quote": "You’ll need to have both a 1968 International Driving Permit (IDP) and your UK driving licence to drive in Armenia.",
+   "note": "hartak.am (https://english.hartak.am/guides/foreign-license): a foreign license is valid if it meets the Vienna Convention (Latin letters, categories, photo), otherwise only with an international permit that meets the Vienna Convention, both carried. Armenia is a party to the 1968 convention, not the 1949 one (armenian-lawyer.com), so permits from Japan, Hong Kong and Taiwan (1949 type) are doubtful. Germany: German license accepted, IDP recommended.",
+   "checked": "2027-01-01"
+  },
+  "AZ": {
+   "text": "英國外交部說要同時帶 1968 年國際駕照和本國駕照，停留超過 1 個月要換當地駕照，加拿大和德國也說要國際駕照。台灣官方表格沒列，中國大陸、香港、日本查無官方說法，請先問租車公司。",
+   "url": "https://www.gov.uk/foreign-travel-advice/azerbaijan/safety-and-security",
+   "title": "英國外交部：亞塞拜然旅遊建議",
+   "page_date": "2026-12-22",
+   "quote": "You’ll need to have both the 1968 version of the international driving permit (IDP) and your UK driving licence with you in the car. … After one month, you will need an Azerbaijani driving licence issued through the ASAN Service Offices.",
+   "note": "Canada and Germany: IDP required. Europcar Baku (DiscoverCars): IDP if the license is not in English. Permits of the 1949 type (Japan, Hong Kong, Taiwan) are not what GOV.UK describes.",
+   "checked": "2027-01-01"
+  },
+  "CR": {
+   "text": "英國和加拿大說憑本國駕照可開 180 天，或開到入境章准許停留的最後一天。駕照不是羅馬字母的，租車公司可能要求附國際駕照。台灣的對照表沒寫觀光客能不能用。中國大陸、香港和日本查無官方說法，請先問租車公司。",
+   "url": "https://travel.gc.ca/destinations/costa-rica",
+   "title": "加拿大政府：哥斯大黎加旅遊建議",
+   "page_date": "2026-12-23",
+   "quote": "You can drive with your valid Canadian driver’s licence in Costa Rica for up to 180 days, or the length of the stay granted on your entry stamp.",
+   "note": "TCS still says 3 months. Traffic Law 9078 was changed by Law 10591 of 2024-11-05 on foreign licenses. Taiwan: MOFA table for Latin America (2024-01-12) only lists exchange for residents. Roman letters: Two Weeks in Costa Rica.",
+   "checked": "2027-01-01"
+  },
+  "DO": {
+   "text": "英國說本國駕照可用 3 個月，加拿大說只有 30 天，還一定要帶國際駕照。最好兩張都帶。National 收經公證的中國大陸駕照。不是羅馬字母的，要附國際駕照或公證英譯本。台灣的對照表只寫居民換照，香港和日本查無官方說法，請先問租車公司。",
+   "url": "https://travel.gc.ca/destinations/dominican-republic",
+   "title": "加拿大政府：多明尼加旅遊建議",
+   "page_date": "2026-12-22",
+   "quote": "You can drive with your Canadian drivers’ licence for up to 30 days. You must carry an international driving permit.",
+   "note": "GOV.UK (2026-12-15): 'You can use a UK photocard driving licence to drive in the Dominican Republic for up to 3 months.' TCS says 90 days. Law 63-17 has no day limit for visitors in the articles we read. Notarized Chinese license: National Car Rental, Puerto Plata. Taiwan: MOFA table for Latin America, 2024-01-12.",
+   "checked": "2027-01-01"
+  },
+  "GE": {
+   "text": "英國外交部說英國駕照可用 1 年，租車可能要 1968 年國際駕照。租車公司 National 說美國駕照和非拉丁字母駕照要附國際駕照。台灣官方表格沒列喬治亞，中國大陸、香港、日本查無官方說法，請先問租車公司。",
+   "url": "https://www.gov.uk/foreign-travel-advice/georgia/safety-and-security",
+   "title": "英國外交部：喬治亞旅遊建議",
+   "page_date": "2026-12-21",
+   "quote": "You can drive in Georgia with a UK driving licence for up to one year. If you’re hiring a car, check with the car hire company before you travel whether they will accept the UK licence or whether you will need a 1968 international driving permit (IDP).",
+   "note": "Germany: EU license or international permit accepted. Canada recommends an IDP and a notarized Georgian translation. National/Enterprise Georgia: license held over 1 year, IDP for US citizens and for licenses not in Latin letters (read). Madloba: foreign license valid one year from the last entry. Taiwan: not in the official tables in ../eu/tw. Mainland China, Hong Kong, Japan: nothing official found.",
+   "checked": "2027-01-01"
+  },
+  "GH": {
+   "text": "英國和加拿大說要帶 1949 年版國際駕照，最長用 12 個月，之後要換迦納駕照。台灣官方的對照表說台灣的國際駕照可用 1 年，只帶本國駕照不行。香港和日本發的就是 1949 年版。中國大陸查無官方說法，請先問租車公司。",
+   "url": "https://www.gov.uk/foreign-travel-advice/ghana/safety-and-security",
+   "title": "英國外交部：迦納旅遊建議",
+   "page_date": "2026-12-08",
+   "quote": "You can drive in Ghana using the 1949 version of the international driving permit (IDP) or a Ghanaian driving licence.",
+   "note": "Taiwan: MOFA/THB table for Asia and Africa (2024-03), row Ghana: international permit usable for 1 year, national license no.",
+   "checked": "2027-01-01"
+  },
+  "KG": {
+   "text": "租車公司 AYDO 說要本國駕照正本，加上國際駕照或俄文翻譯，影本和手機上的都不收。英國外交部說英國駕照可用 30 天。台灣官方表格沒列，中國大陸、香港、日本查無官方說法，請先問租車公司。",
+   "url": "https://aydo.kg/blog/driving-license-for-car-rental-in-kyrgyzstan-and-central-asia",
+   "title": "AYDO：在吉爾吉斯租車的駕照要求",
+   "quote": "To drive in Kyrgyzstan with a foreign licence you need two documents: your original driving licence and either an International Driving Permit (IDP) or a translation of your licence into Russian or Kyrgyz.",
+   "note": "GOV.UK (2026-12-15): 'You can use a UK photocard driving licence to drive in Kyrgyzstan for up to 30 days. For stays longer than this, you’ll need to have both the 1968 version of the international driving permit (IDP) and your UK driving licence'. Germany (2026-12-22): in practice the police want a notarized Russian or Kyrgyz translation. AYDO makes the translation for EUR 30 in one business day, which helps holders from mainland China, where no IDP is issued. WeRent: licenses not in Latin or Cyrillic letters need a notarized translation or an IDP.",
+   "checked": "2027-01-01"
+  },
+  "KZ": {
+   "text": "要同時帶本國駕照，加上國際駕照或公證過的俄文、哈薩克文翻譯。英國外交部說國際駕照要 1968 年版。台灣官方表格沒列，中國大陸、香港、日本查無官方說法，請先問租車公司。",
+   "url": "https://www.gov.uk/foreign-travel-advice/kazakhstan/safety-and-security",
+   "title": "英國外交部：哈薩克旅遊建議",
+   "page_date": "2026-12-15",
+   "quote": "You need a 1968 international driving permit (IDP) as well as your UK licence to drive in Kazakhstan.",
+   "note": "Iron Horse Nomads (Almaty): 'Kazakh law and the road police require that you have either a notarized translation into Russian (or Kazakh) or an International Driving Permit (IDP). Both options require your national license'; the firm arranges the translation for USD 25, which helps holders from mainland China, where no IDP is issued. Germany (2026-11-05): IDP or a certified translation into Kazakh and Russian. Canada: IDP required.",
+   "checked": "2027-01-01"
+  },
+  "MN": {
+   "text": "英國外交部說要 1968 年版國際駕照，1949 年版不再承認。台灣官方表格寫明台灣的國際駕照和本國駕照都不能用。Sixt 規定中國、韓國、日本客人要訂附司機的方案。香港查無官方說法，請先問租車公司。",
+   "url": "https://www.gov.uk/foreign-travel-advice/mongolia/safety-and-security",
+   "title": "英國外交部：蒙古旅遊建議",
+   "page_date": "2026-12-30",
+   "quote": "You need a 1968 international driving permit (IDP) and a UK driving licence. The 1949 IDP is not accepted any more.",
+   "note": "Sixt: 'Many nationalities do not need an international driver's license (driving license issued by a Vienna Traffic Convention member country are accepted), while others, like Americans and Canadians, do. If you are from China, Korea or Japan, you will need to book our driver service.' Taiwan's Ministry of Foreign Affairs table: Mongolia 'no' for both the international permit and the license (https://ws.mofa.gov.tw/001/Upload/402/relfile/0/580/0c11f7b6-bebd-4f14-a534-c17cb9bac9ad.pdf). Germany: international permit with the national license, or an official Mongolian translation.",
+   "checked": "2027-01-01"
+  },
+  "PA": {
+   "text": "憑本國有效駕照最長可開 90 天，請帶護照入境章影本。National 收經公證的中國大陸駕照。駕照不是羅馬字母的，要附國際駕照或公證英譯本。台灣的對照表只寫居民換照，香港和日本查無官方說法，請先問租車公司。",
+   "url": "https://monitoreo.antai.gob.pa/api/submissions/370064/files/87249/download",
+   "title": "巴拿馬交通規則 Decreto 640 全文",
+   "quote": "solamente podrán conducir vehículos con licencia vigente de su país de origen por un periodo de noventa (90) días",
+   "note": "Article 110 of Decreto 640 on tourists. Canada (2026-12-21) says 90 days and that you should carry an international permit. GOV.UK (2026-12-16) says 3 months with a photocard. Notarized Chinese license and translation: National Car Rental, Panama City. Taiwan: MOFA table for Latin America, 2024-01-12.",
+   "checked": "2027-01-01"
+  },
+  "RW": {
+   "text": "英國說車上要有 1949 年版國際駕照和本國駕照，德國和加拿大也要求帶國際駕照。住滿 1 年後要換盧安達駕照。台灣官方的對照表沒有列盧安達。中國大陸查無官方說法，請先問租車公司。日本和香港發的是 1949 年版。",
+   "url": "https://www.gov.uk/foreign-travel-advice/rwanda/safety-and-security",
+   "title": "英國外交部：盧安達旅遊建議",
+   "page_date": "2026-12-15",
+   "quote": "You’ll need to have both the 1949 version of the international driving permit (IDP) and your UK driving licence with you in the car.",
+   "note": "Taiwan: MOFA/THB table for Asia and Africa (2024-03) has no row for Rwanda. A Kigali rental firm says all national licenses are accepted, with an international permit needed only if they are not in English or French. The foreign ministries are stricter.",
+   "checked": "2027-01-01"
+  },
+  "TN": {
+   "text": "英國說要帶 1968 年版國際駕照加本國駕照，最長用 1 年；德國說觀光客用德國駕照就行。台灣官方的對照表沒有列突尼西亞，中國大陸也查無官方說法，香港和日本發的是 1949 年版，請先問租車公司。",
+   "url": "https://www.gov.uk/foreign-travel-advice/tunisia/safety-and-security",
+   "title": "英國外交部：突尼西亞旅遊建議",
+   "page_date": "2026-12-15",
+   "quote": "You can drive in Tunisia for up to one year with a 1968 international driving permit (IDP) and your UK driving licence.",
+   "note": "Taiwan: MOFA/THB table for Asia and Africa (2024-03) has no row for Tunisia. TCS: Swiss license recognized, international permit strongly recommended.",
+   "checked": "2027-01-01"
+  },
+  "UZ": {
+   "text": "英國外交部說要同時帶 1968 年國際駕照和本國駕照，英國駕照可用 30 天，最好附俄文或烏茲別克文翻譯。加拿大也說要國際駕照。台灣官方表格沒列，中國大陸、香港、日本查無官方說法，請先問租車公司。",
+   "url": "https://www.gov.uk/foreign-travel-advice/uzbekistan/safety-and-security",
+   "title": "英國外交部：烏茲別克旅遊建議",
+   "page_date": "2026-12-15",
+   "quote": "You can drive in Uzbekistan with a valid UK driving licence for 30 days. You’ll need to have both the 1968 version of the international driving permit (IDP) and your UK driving licence with you in the car.",
+   "note": "Germany: a German license is enough for tourists. Sixt Uzbekistan: licenses from countries outside the Vienna Convention need an official translation. Japan, Hong Kong and Taiwan issue the 1949 type.",
+   "checked": "2027-01-01"
   }
  },
  "countries": {
@@ -8195,6 +8315,11 @@
      "text": "在美國租的 Enterprise 和 Hertz 不准開進墨西哥，Avis 只限美國居民用企業代碼並加買保險。去加拿大多半可以，取車時要說，並索取非居民保險卡（黃卡）。",
      "url": "https://www.avis.com/en/help/usa-faqs/driving-to-mexico-canada",
      "title": "Avis：在美國租車開往墨西哥或加拿大"
+    },
+    {
+     "text": "波多黎各的收費公路幾乎只收 AutoExpreso 感應扣款。取車時先問怎麼開通、一天多少錢。沒開通就走收費道，租車公司常每次多收 25 美元以上。",
+     "url": "https://tollguru.com/puerto-rico-toll-roads",
+     "title": "TollGuru：波多黎各過路費"
     }
    ],
    "laws": [
@@ -8214,6 +8339,11 @@
      "url": "https://www.cbp.gov/newsroom/local-media-release/know-you-go-cbp-offers-crucial-border-crossing-advice-ahead",
      "title": "美國海關（CBP）：感恩節前過境提醒",
      "page_date": "2026-11-20"
+    },
+    {
+     "text": "波多黎各半夜 12 點到清晨 5 點遇紅燈，先停下來，確認安全後可以通過。其他時間闖紅燈罰 500 美元。",
+     "url": "https://www.sixt.com/magazine/tips/driving-tips-puerto-rico/",
+     "title": "Sixt：在波多黎各開車（2026 年 12 月）"
     }
    ],
    "nav": [
@@ -8221,6 +8351,11 @@
      "text": "死亡谷等偏遠公園多數路段沒有手機訊號，汽車導航曾把遊客帶到死路或封閉道路。出發前下載離線地圖和公園 App，並帶紙本地圖。",
      "url": "https://www.nps.gov/deva/planyourvisit/directions.htm",
      "title": "美國國家公園局（NPS）：死亡谷國家公園交通"
+    },
+    {
+     "text": "波多黎各的速限牌用英里，距離牌用公里。「Ponce 50」是還有 50 公里，不是 50 英里。",
+     "url": "https://www.sixt.com/magazine/tips/driving-tips-puerto-rico/",
+     "title": "Sixt：在波多黎各開車（2026 年 12 月）"
     }
    ],
    "fuel": [
@@ -8233,6 +8368,11 @@
      "text": "猶他州 70 號州際公路 Green River 到 Salina 之間 110 英里（約 177 公里）沒有加油站，是全國州際公路最長的無服務路段。上路前先加滿。",
      "url": "https://historytogo.utah.gov/post/interstate-70/",
      "title": "猶他州歷史處：70 號州際公路"
+    },
+    {
+     "text": "波多黎各的汽油按公升賣。2026 年 12 月 29 日普通汽油每公升 0.85 到 0.91 美元，換算一加侖約 3.21 到 3.43 美元。",
+     "url": "https://www.daco.pr.gov/",
+     "title": "消費者事務局 DACO：油價"
     }
    ],
    "park": [
@@ -8253,6 +8393,11 @@
      "url": "https://www.capitol.hawaii.gov/hrscurrent/vol05_Ch0261-0319/HRS0291C/HRS_0291C-0112.htm",
      "title": "夏威夷州議會：州法 291C-112",
      "seen": "search"
+    },
+    {
+     "text": "在波多黎各的州有林露營，要先向自然資源局 DRNA 申請許可，帳篷只能搭在指定區。2014 年的表格寫每人每晚 4 美元，請先確認現在的價格。",
+     "url": "https://www.drna.pr.gov/wp-content/uploads/2015/07/APPLICATION-FOR-CAMPING-IN-STATE-FORESTS-AUGUST-2014.pdf",
+     "title": "自然資源局 DRNA：州有林露營申請表"
     }
    ],
    "rv": [
@@ -8305,6 +8450,13 @@
      "text": "2027 年連假：5 月 31 日陣亡將士紀念日、7 月 5 日國慶補假、9 月 6 日勞動節、11 月 25 日感恩節。營地和公園最早額滿，路上也最塞。",
      "url": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
      "title": "美國人事管理局（OPM）：2027 年聯邦假日"
+    }
+   ],
+   "border": [
+    {
+     "text": "波多黎各租的車不能上往 Vieques 和 Culebra 的渡輪，只有島上居民的車可以。把車停在 Ceiba，到島上再租。",
+     "url": "https://vieques.com/vieques-ferry/",
+     "title": "Vieques.com：往 Vieques 的渡輪"
     }
    ]
   },
@@ -8552,6 +8704,1317 @@
      "url": "https://www.gov.uk/foreign-travel-advice/qatar/safety-and-security",
      "title": "英國外交部：卡達安全須知",
      "page_date": "2026-11-18"
+    }
+   ]
+  },
+  "AM": {
+   "rent": [
+    {
+     "text": "National 在葉里溫的租車年齡是 21 至 79 歲，駕照要滿 1 年。押金 200,000 或 250,000 德拉姆，最久可能凍結 21 天。",
+     "url": "https://nationalcar.ca/en/car-rental-locations/am/yerevan-z4na.html",
+     "title": "National租車：葉里溫"
+    }
+   ],
+   "laws": [
+    {
+     "text": "超速、用手機、開車抽菸和沒繫安全帶都會罰款。違規後 15 天內繳清，罰款減 30%。",
+     "url": "https://english.hartak.am/guides/traffic",
+     "title": "亞美尼亞政府入口網站hartak.am：交通規則"
+    }
+   ],
+   "park": [
+    {
+     "text": "葉里溫的紅線車位要付費，A 區每小時 300 德拉姆，B 區 200 德拉姆，時間是 9:00 到 22:00，前 15 分鐘免費，沒付罰 5,000 德拉姆。",
+     "url": "https://www.localrent.com/en/journal/armenia/articles/parking/",
+     "title": "Localrent：在亞美尼亞停車"
+    }
+   ],
+   "fuel": [
+    {
+     "text": "山區的加油站比較稀疏，進山之前早點把油加滿，不要等到快沒油。",
+     "url": "https://www.triplinkhub.com/en/blog/driving-in-armenia",
+     "title": "TripLinkHub：在亞美尼亞開車",
+     "page_date": "2026-12-17"
+    }
+   ],
+   "sleep": [
+    {
+     "text": "偏遠地區野外露營大致被容忍，但沒有明文規定，要避開私人土地。正式營地不多，多在塞凡湖一帶。",
+     "url": "https://www.worldtravelguide.net/guides/europe/armenia/region-hotels",
+     "title": "World Travel Guide：亞美尼亞住宿"
+    }
+   ],
+   "night": [
+    {
+     "text": "英國外交部建議天黑後別在城外開車，路況差又沒有路燈，11 月到 2 月最糟。",
+     "url": "https://www.gov.uk/foreign-travel-advice/armenia/safety-and-security",
+     "title": "英國外交部：亞美尼亞旅遊建議",
+     "page_date": "2026-12-15"
+    }
+   ],
+   "snow": [
+    {
+     "text": "11 月 15 日到 3 月 31 日，小客車一律要裝冬胎，租來的車也一樣，取車時先看輪胎上有沒有雪花標誌。",
+     "url": "https://english.hartak.am/guides/traffic",
+     "title": "亞美尼亞政府入口網站hartak.am：交通規則"
+    }
+   ],
+   "mountain": [
+    {
+     "text": "出發前看救援署的每日路況。2026 年 12 月 31 日往 Amberd 城堡和 Kari 湖的路封閉，Selim 山口和 Dilijan 到 Vanadzor 難行。",
+     "url": "https://rescue.mia.gov.am/en/articles/news/some-roads-are-closed-and-difficult-to-pass-in-the-republic-of-armenia-36",
+     "title": "亞美尼亞救援署：道路狀況",
+     "page_date": "2026-12-31"
+    }
+   ],
+   "border": [
+    {
+     "text": "National 准許租車開去喬治亞，每次 35,000 德拉姆，取車前 48 至 72 小時把駕照和護照資料寄給他們，由公司辦公證授權書。",
+     "url": "https://nationalcar.ca/en/car-rental-locations/am/yerevan-z4na.html",
+     "title": "National租車：葉里溫"
+    },
+    {
+     "text": "過境到喬治亞時，在邊境買當地強制第三責任險，約 10 美元可用 10 至 15 天。沒買會被 National 罰 50,000 德拉姆。",
+     "url": "https://nationalcar.ca/en/car-rental-locations/am/yerevan-z4na.html",
+     "title": "National租車：葉里溫"
+    },
+    {
+     "text": "亞美尼亞和土耳其、亞塞拜然的陸路邊境都關閉，要去土耳其得繞道喬治亞或搭飛機。",
+     "url": "https://www.gov.uk/foreign-travel-advice/armenia/regional-risks",
+     "title": "英國外交部：亞美尼亞旅遊建議",
+     "page_date": "2026-12-15"
+    },
+    {
+     "text": "英國外交部建議不要走 Ijevan 到 Noyemberyan 的 M16/H26 公路，也別進入離亞塞拜然邊界 5 公里內。從喬治亞去 Dilijan 要改走 Vanadzor。",
+     "url": "https://www.gov.uk/foreign-travel-advice/armenia/regional-risks",
+     "title": "英國外交部：亞美尼亞旅遊建議",
+     "page_date": "2026-12-15"
+    },
+    {
+     "text": "自己的車不能用綠卡，要在邊境或網路買亞美尼亞強制險，至少買 10 天，沒有保險罰 100,000 德拉姆。",
+     "url": "https://www.triplinkhub.com/en/blog/driving-in-armenia",
+     "title": "TripLinkHub：在亞美尼亞開車",
+     "page_date": "2026-12-17"
+    }
+   ]
+  },
+  "AZ": {
+   "rent": [
+    {
+     "text": "Europcar 在巴庫的租車年齡是 20 至 75 歲，駕照要滿 2 年，要用主駕駛本人的信用卡。駕照不是英文就要附國際駕照。",
+     "url": "https://www.discovercars.com/partners/europcar-350735",
+     "title": "DiscoverCars：Europcar巴庫租車條件"
+    },
+    {
+     "text": "還車時若有超速照相罰單，租車公司會給你看簡訊並收款。欠著不繳，下次過邊境要連利息一起付。",
+     "url": "https://www.localrent.com/en/journal/azerbaijan/articles/traffic-rules/",
+     "title": "Localrent：亞塞拜然交通規則與罰款"
+    }
+   ],
+   "laws": [
+    {
+     "text": "超速 10 至 20 公里罰 10 馬納特，21 至 40 公里罰 50 馬納特，41 至 60 公里罰 250 馬納特，手持手機罰 50 馬納特。",
+     "url": "https://www.localrent.com/en/journal/azerbaijan/articles/traffic-rules/",
+     "title": "Localrent：亞塞拜然交通規則與罰款"
+    },
+    {
+     "text": "警察不能當場收現金。罰單到銀行、郵局或 MilliÖN 機台繳，隨身帶駕照、行照和租車合約。",
+     "url": "https://www.localrent.com/en/journal/azerbaijan/articles/traffic-rules/",
+     "title": "Localrent：亞塞拜然交通規則與罰款"
+    },
+    {
+     "text": "去舒沙、拉欽、阿格達姆、菲祖利要先在 yolumuzqarabaga.az 申請許可，效期 5 天。當地有地雷，只能走指定道路。",
+     "url": "https://azerbaijan.travel/press-media/press-releases/travel-opportunities-to-liberated-territories-expanded-for-foreign-citizens",
+     "title": "亞塞拜然旅遊局：外國人前往這些地區的規定",
+     "page_date": "2025-07"
+    }
+   ],
+   "park": [
+    {
+     "text": "巴庫路邊停車只能用 AzParking App 或簡訊付款，要有當地手機號碼，沒有就停有閘門的停車場。22:00 到 07:00 和星期日免費。",
+     "url": "https://www.localrent.com/en/journal/azerbaijan/articles/parking-azerbaijan/",
+     "title": "Localrent：在亞塞拜然停車"
+    }
+   ],
+   "fuel": [
+    {
+     "text": "主要公路和城市加油站多，SOCAR 和 Azpetrol 品質較穩。去偏遠山區前先加滿，並帶一些現金，外國卡有時刷不過。",
+     "url": "https://www.localrent.com/en/journal/azerbaijan/articles/gas-station/",
+     "title": "Localrent：在亞塞拜然加油"
+    }
+   ],
+   "sleep": [
+    {
+     "text": "除了少數觀光區，幾乎沒有正式營地。山區和鄉下野外露營大致被容忍，靠近村子時先問當地人。",
+     "url": "https://www.campcruisers.com/en/rent-campervan/azerbaijan",
+     "title": "Campcruisers：亞塞拜然露營車旅行"
+    }
+   ],
+   "night": [
+    {
+     "text": "夜間要小心，很多路又暗又爛，封路和改道常常沒有標示。深夜閃黃燈表示各方向都可慢速通過。",
+     "url": "https://www.gov.uk/foreign-travel-advice/azerbaijan/safety-and-security",
+     "title": "英國外交部：亞塞拜然旅遊建議",
+     "page_date": "2026-12-22"
+    }
+   ],
+   "snow": [
+    {
+     "text": "下雪或路滑時，交通警察要求用冬胎，不要用一般輪胎。出發前先檢查輪胎種類、胎紋和胎壓。",
+     "url": "https://modern.az/en/aktual/554309/the-traffic-police-to-drivers-appealed/",
+     "title": "Modern.az：交通警察提醒駕駛人",
+     "page_date": "2026-01"
+    },
+    {
+     "text": "冬天大雪常堵住山路，車上請備毯子、鏟子、手電筒和零食，萬一陷在雪裡才有辦法等救援。",
+     "url": "https://www.gov.uk/foreign-travel-advice/azerbaijan/safety-and-security",
+     "title": "英國外交部：亞塞拜然旅遊建議",
+     "page_date": "2026-12-22"
+    }
+   ],
+   "border": [
+    {
+     "text": "陸路邊境對入境旅客關到 2027 年 7 月 1 日上午 6:00，開車或走路都不能進來，只能搭飛機。離境可以走陸路去喬治亞。",
+     "url": "https://qazinform.com/news/azerbaijan-extends-special-quarantine-regime-until-july-2027-f8af72",
+     "title": "Qazinform：亞塞拜然延長特別防疫規定",
+     "page_date": "2026-12-29"
+    },
+    {
+     "text": "自己的車要先用船運到巴庫，再帶授權書到海關領車。從喬治亞開租來的車過來也行不通。",
+     "url": "https://www.gov.uk/foreign-travel-advice/azerbaijan/entry-requirements",
+     "title": "英國外交部：亞塞拜然旅遊建議",
+     "page_date": "2026-12-22"
+    },
+    {
+     "text": "巴庫租的車開出國要先問過租車公司並加錢，而且開出去就不能再從陸路開回來，所以請當作只能在國內開。",
+     "url": "https://www.discovercars.com/partners/europcar-350735",
+     "title": "DiscoverCars：Europcar巴庫租車條件"
+    }
+   ]
+  },
+  "CR": {
+   "rent": [
+    {
+     "text": "網站報價常漏掉法定的第三人責任險，到櫃檯才加收，每天約 13 到 25 美元。訂車前先要含保險的總價。",
+     "url": "https://www.twoweeksincostarica.com/renting-car-costa-rica-clearing-confusion/",
+     "title": "Two Weeks in Costa Rica：租車費用說明"
+    },
+    {
+     "text": "用信用卡的保險、不買 Europcar 的車損險，信用卡押金要 5,000 到 7,000 美元，不收現金和簽帳卡。",
+     "url": "https://www.Europcar.co.uk/files/live/sites/Europcar/files/Conf_email_attachment/CGL_EN_CR.pdf",
+     "title": "Europcar：哥斯大黎加租車條款"
+    },
+    {
+     "text": "開車過河，任何保險都不賠。碎石路多，去山區和偏遠海灘請租四輪驅動車。",
+     "url": "https://www.Europcar.co.uk/files/live/sites/Europcar/files/Conf_email_attachment/CGL_EN_CR.pdf",
+     "title": "Europcar：哥斯大黎加租車條款"
+    }
+   ],
+   "laws": [
+    {
+     "text": "開車要帶護照正本，影本不算。罰單不用當場付，之後到 COSEVI 或銀行繳。",
+     "url": "https://travel.gc.ca/destinations/costa-rica",
+     "title": "加拿大政府：哥斯大黎加旅遊建議",
+     "page_date": "2026-12-23"
+    },
+    {
+     "text": "聖荷西市區平日 6 點到 19 點按車牌尾數限行，週一是 1 和 2。2027 年 1 月 4 日起恢復。",
+     "url": "https://www.teletica.com/nacional/que-pasara-con-la-restriccion-vehicular-durante-las-vacaciones-de-fin-y-principio-de-ano_423379",
+     "title": "Teletica：年底年初的車牌限行",
+     "page_date": "2026-12"
+    },
+    {
+     "text": "發生有人受傷的車禍，案子結清前可能不准你出境，不管是誰的錯。",
+     "url": "https://travel.gc.ca/destinations/costa-rica",
+     "title": "加拿大政府：哥斯大黎加旅遊建議",
+     "page_date": "2026-12-23"
+    }
+   ],
+   "park": [
+    {
+     "text": "有人先刺破輪胎，再假裝幫忙換胎，同夥趁機偷車上的東西。過夜把車停在有人看管的停車場。",
+     "url": "https://www.gov.uk/foreign-travel-advice/costa-rica/safety-and-security",
+     "title": "英國外交部：哥斯大黎加旅遊建議",
+     "page_date": "2026-12-15"
+    }
+   ],
+   "fuel": [
+    {
+     "text": "油價由 Aresep 統一訂，全國一樣。2026 年 12 月高級汽油 777 科朗，普通 704，柴油 798。",
+     "url": "https://www.nacion.com/el-pais/aresep-aprueba-rebaja-de-hasta-103-por-litro-en/FSAUNYAYMRCLNNQZWF4JLLHQ7A/story/",
+     "title": "La Nación：Aresep 核准降價",
+     "page_date": "2026-12-03"
+    }
+   ],
+   "sleep": [
+    {
+     "text": "加拿大提醒不要在海灘露營或過夜。國家公園只能住指定營地，Manuel Antonio 完全禁止露營。",
+     "url": "https://www.elfinancierocr.com/lab-de-ideas/acampar-en-costa-rica-esta-guia-le-detalla-las/I7SKT3TKQRG6FO7AFBIHVNQDQU/story/",
+     "title": "El Financiero：在哥斯大黎加露營的規定"
+    }
+   ],
+   "night": [
+    {
+     "text": "加拿大建議晚上不要開車：常有人不開車燈，路又窄，很多還是沒鋪的碎石路。",
+     "url": "https://travel.gc.ca/destinations/costa-rica",
+     "title": "加拿大政府：哥斯大黎加旅遊建議",
+     "page_date": "2026-12-23"
+    }
+   ],
+   "mountain": [
+    {
+     "text": "過橋前先減速，很多橋會縮成一線道。大雨後山路常有坑洞和落石擋路。",
+     "url": "https://www.gov.uk/foreign-travel-advice/costa-rica/safety-and-security",
+     "title": "英國外交部：哥斯大黎加旅遊建議",
+     "page_date": "2026-12-15"
+    }
+   ],
+   "rain": [
+    {
+     "text": "雨季從五月中到 11 月底，大雨會造成淹水和山崩，道路可能無法通行，行程請留餘裕。",
+     "url": "https://travel.gc.ca/destinations/costa-rica",
+     "title": "加拿大政府：哥斯大黎加旅遊建議",
+     "page_date": "2026-12-23"
+    }
+   ],
+   "border": [
+    {
+     "text": "租來的車不能開去巴拿馬或尼加拉瓜，過去後要再租一輛。Europcar 可在邊界還車，尼加拉瓜邊界加 80 美元，巴拿馬邊界加 160 美元。",
+     "url": "https://www.Europcar.co.uk/files/live/sites/Europcar/files/Conf_email_attachment/CGL_EN_CR.pdf",
+     "title": "Europcar：哥斯大黎加租車條款"
+    },
+    {
+     "text": "外國車牌的車入境，要先買當地的強制險，海關才發通行許可。罰單沒繳清不能出境。",
+     "url": "https://bufetedecostarica.com/wp-content/uploads/2026/12/ley-de-transito-por-vias-publicas-terrestres-y-seguridad-vial_9078_v4.pdf",
+     "title": "哥斯大黎加交通法 9078 號"
+    }
+   ],
+   "ev": [
+    {
+     "text": "國營電力公司 ICE 在全國七省有 71 座快速充電樁（2026 年 10 月）。",
+     "url": "https://delfino.cr/2026/10/ice-inaugura-estacion-de-recarga-rapida-para-vehiculos-electricos-en-orotina",
+     "title": "Delfino：ICE 在 Orotina 啟用快速充電站",
+     "page_date": "2026-10"
+    }
+   ]
+  },
+  "DO": {
+   "rent": [
+    {
+     "text": "National 規定要買車損險和第三人責任險。信用卡附的責任險它不收，在旅遊網站買的也不收，比價時要算進去。",
+     "url": "https://www.nationalcar.com/es/oficinas-de-alquiler-de-autos/do/puerto-plata-centro-de-cruceros-amber-cove-lio2.html",
+     "title": "National 租車 Puerto Plata 門市條款"
+    },
+    {
+     "text": "Europcar 要求駕照滿 2 年，信用卡押金最高 3,500 美元。車子有任何損傷都要有警方報告。",
+     "url": "https://www.Europcar.co.uk/files/live/sites/Europcar/files/Conf_email_attachment/CGL_EN_DO.pdf",
+     "title": "Europcar：多明尼加租車條款"
+    }
+   ],
+   "laws": [
+    {
+     "text": "車禍有人重傷或死亡，警方會先拘留駕駛，就算不是你的錯。請警方聯絡你的大使館。",
+     "url": "https://www.gov.uk/foreign-travel-advice/dominican-republic/safety-and-security",
+     "title": "英國外交部：多明尼加旅遊建議",
+     "page_date": "2026-12-15"
+    },
+    {
+     "text": "罰單上網繳，警察不該當場收錢。",
+     "url": "https://www.gov.uk/foreign-travel-advice/dominican-republic/safety-and-security",
+     "title": "英國外交部：多明尼加旅遊建議",
+     "page_date": "2026-12-15"
+    }
+   ],
+   "park": [
+    {
+     "text": "停紅燈時關上車窗，包包不要放在看得到的地方。有機車搶匪會從車窗伸手進來搶。",
+     "url": "https://www.gov.uk/foreign-travel-advice/dominican-republic/safety-and-security",
+     "title": "英國外交部：多明尼加旅遊建議",
+     "page_date": "2026-12-15"
+    }
+   ],
+   "fuel": [
+    {
+     "text": "油價由政府每週公布，以加侖計。2026 年底高級汽油每加侖 362.10 披索，普通 317.50 披索。",
+     "url": "https://cdn.com.do/nacionales/gobierno-destina-rd291-millones-a-congelar-combustibles/",
+     "title": "CDN：12 月 26 日起一週的油價",
+     "page_date": "2026-12-24"
+    }
+   ],
+   "night": [
+    {
+     "text": "晚上不要開出大城市。路燈少，路上有行人和動物，有些車還不開大燈。",
+     "url": "https://www.gov.uk/foreign-travel-advice/dominican-republic/safety-and-security",
+     "title": "英國外交部：多明尼加旅遊建議",
+     "page_date": "2026-12-15"
+    }
+   ],
+   "animals": [
+    {
+     "text": "鄉間路上常有牛羊和動物，也有沒標示的減速丘和坑洞，看到村子就先減速。",
+     "url": "https://travel.gc.ca/destinations/dominican-republic",
+     "title": "加拿大政府：多明尼加旅遊建議",
+     "page_date": "2026-12-22"
+    }
+   ],
+   "rain": [
+    {
+     "text": "颶風季從 6 月到 11 月，會帶來淹水，北部和東部近年都受過影響。出發前查天氣警報。",
+     "url": "https://www.gov.uk/foreign-travel-advice/dominican-republic/safety-and-security",
+     "title": "英國外交部：多明尼加旅遊建議",
+     "page_date": "2026-12-15"
+    }
+   ],
+   "border": [
+    {
+     "text": "和海地的陸地和海上邊界都關閉。靠近邊界的路上有軍警路障，也發生過持槍搶劫。",
+     "url": "https://www.gov.uk/foreign-travel-advice/dominican-republic/safety-and-security",
+     "title": "英國外交部：多明尼加旅遊建議",
+     "page_date": "2026-12-15"
+    },
+    {
+     "text": "National 的車只能在多明尼加境內開。往波多黎各的渡輪也只讓車主本人帶車上船，租來的車不行。",
+     "url": "https://ferriesdelcaribe.com/tarifas.php",
+     "title": "Ferries del Caribe：票價和車輛規定"
+    }
+   ]
+  },
+  "GE": {
+   "rent": [
+    {
+     "text": "National 在第比利斯機場的租車年齡是 21 至 79 歲，駕照要滿 1 年，押金 500 美元起，只收信用卡。Omalo、Ushguli、Shatili 三地禁止開去。",
+     "url": "https://www.nationalcar.com/en/car-rental-locations/ge/tbilisi-international-airport-z3n1.html",
+     "title": "National租車：第比利斯機場"
+    },
+    {
+     "text": "多數租車合約只准開鋪裝路面，車上常裝 GPS。Juta、Truso、Tusheti、Shatili 和 Goderdzi 山口常在禁止名單上，導航卻會帶你走。",
+     "url": "https://www.localrent.com/en/journal/georgia/articles/prohibited-routes/",
+     "title": "Localrent：喬治亞租車禁行路線"
+    },
+    {
+     "text": "租來的車只要有擦撞，就算很小也要當場報警並通知租車公司，等警察來之前別移車，否則保險可能不賠。",
+     "url": "https://wander-lush.org/driving-in-georgia-car-rental-tbilisi/",
+     "title": "Wander-Lush：在喬治亞開車"
+    }
+   ],
+   "laws": [
+    {
+     "text": "測速和闖紅燈攝影機很多。超速 15 至 30 公里罰 50 拉里，30 至 50 公里罰 100 拉里，超過 50 公里罰 300 拉里。",
+     "url": "https://pbservices.ge/blog/driving-car-in-georgia/",
+     "title": "PB Services：在喬治亞開車",
+     "page_date": "2026-12-22"
+    },
+    {
+     "text": "罰單不能當場付給警察，掏現金會惹麻煩。用銀行或機台繳清，欠著罰款可能無法出境。",
+     "url": "https://wander-lush.org/driving-in-georgia-car-rental-tbilisi/",
+     "title": "Wander-Lush：在喬治亞開車"
+    }
+   ],
+   "park": [
+    {
+     "text": "第比利斯停車分 A、B、C 區，每小時 1、2、3 拉里，用路邊機台或停車 App 付款。其他劃線車位買每週 4 拉里的通行證。",
+     "url": "https://www.localrent.com/en/journal/georgia/articles/parking/",
+     "title": "Localrent：在喬治亞停車"
+    }
+   ],
+   "fuel": [
+    {
+     "text": "加油站多半有人幫你加油，跟他說 Premium 就是 95 汽油。進高加索山區前先在大城市的連鎖站加滿。",
+     "url": "https://wander-lush.org/driving-in-georgia-car-rental-tbilisi/",
+     "title": "Wander-Lush：在喬治亞開車"
+    }
+   ],
+   "sleep": [
+    {
+     "text": "野外露營合法，私人土地要先問地主。國家公園裡只能在指定的露營區搭帳篷。",
+     "url": "https://georgia.travel/wild-camping-in-georgia",
+     "title": "喬治亞國家旅遊局：野外露營"
+    }
+   ],
+   "snow": [
+    {
+     "text": "12 月 1 日到 3 月 1 日，通往 Stepantsminda 的軍事公路在 Mleta 到 Kobi 之間要用有雪花標誌的冬胎，胎紋至少 3 公釐，違規罰 100 拉里。",
+     "url": "https://madloba.info/en/faq/cars-and-driving/winter-tyres-and-chains-in-georgia/",
+     "title": "Madloba：喬治亞的冬胎與雪鏈",
+     "page_date": "2026-11-10"
+    },
+    {
+     "text": "往 Mestia、Bakuriani 和 Akhaltsikhe 到 Vale 等路段，同樣在 12 月 1 日到 3 月 1 日要用冬胎，警察也可能要求上雪鏈。",
+     "url": "https://madloba.info/en/faq/cars-and-driving/winter-tyres-and-chains-in-georgia/",
+     "title": "Madloba：喬治亞的冬胎與雪鏈",
+     "page_date": "2026-11-10"
+    }
+   ],
+   "mountain": [
+    {
+     "text": "Gudauri 到 Kobi 的山口因雪崩和大雪常常封路，2026 年 11 月 24 日到 12 月 27 日就關了 5 次，最久約 57 小時。去 Kazbegi 要留備用天數。",
+     "url": "https://thegeorgianguide.com/practical-info/georgia-border-crossings-guide/",
+     "title": "The Georgian Guide：喬治亞邊境與道路現況",
+     "page_date": "2026-12-27"
+    },
+    {
+     "text": "往 Tusheti 的 Abano 山口大約只在 6 月中到 9 月底能走，Shatili 和 Juta 的路冬天也封閉。",
+     "url": "https://wander-lush.org/driving-in-georgia-car-rental-tbilisi/",
+     "title": "Wander-Lush：在喬治亞開車"
+    }
+   ],
+   "animals": [
+    {
+     "text": "鄉間公路上常有牛站著不走，按喇叭也沒用。盡量別在夜裡開，很多路沒有燈。",
+     "url": "https://wander-lush.org/driving-in-georgia-car-rental-tbilisi/",
+     "title": "Wander-Lush：在喬治亞開車"
+    }
+   ],
+   "nav": [
+    {
+     "text": "Google 地圖估的山路時間太短，請多抓 20% 到 30%，也別走它建議的未鋪裝捷徑。",
+     "url": "https://wander-lush.org/driving-in-georgia-car-rental-tbilisi/",
+     "title": "Wander-Lush：在喬治亞開車"
+    }
+   ],
+   "border": [
+    {
+     "text": "National 准許租車開去亞美尼亞，要另外付費，並在取車前至少 48 小時申請文件，沒申請就過境會被罰款。",
+     "url": "https://www.nationalcar.com/en/car-rental-locations/ge/tbilisi-international-airport-z3n1.html",
+     "title": "National租車：第比利斯機場"
+    },
+    {
+     "text": "租來的車多半不准開去土耳其和亞塞拜然。亞塞拜然的陸路邊境關到 2027 年 7 月 1 日，只能搭飛機入境。",
+     "url": "https://www.madloba.info/en/blog/transport-in-georgia/rent-car-in-georgia/",
+     "title": "Madloba：在喬治亞租車",
+     "page_date": "2026-12-13"
+    },
+    {
+     "text": "開自己的車入境要買喬治亞強制第三責任險，可在邊境或上 tpl.ge 買。車最多停留 90 天，逾期每天罰 50 拉里。",
+     "url": "https://pbservices.ge/blog/driving-car-in-georgia/",
+     "title": "PB Services：在喬治亞開車",
+     "page_date": "2026-12-22"
+    },
+    {
+     "text": "2026 年起，外國旅客入境要有醫療與意外險，保額至少 30,000 拉里，過邊境時帶著英文保單。",
+     "url": "https://www.gov.uk/foreign-travel-advice/georgia/entry-requirements",
+     "title": "英國外交部：喬治亞旅遊建議",
+     "page_date": "2026-12-21"
+    }
+   ]
+  },
+  "GH": {
+   "rent": [
+    {
+     "text": "在迦納租車多半連司機一起。Avis 阿克拉站只租附司機的車，Europcar 司機每天另收約 15 到 40 美元，一天 12 小時。",
+     "url": "https://www.Europcar.co.uk/files/live/sites/Europcar/files/Conf_email_attachment/CGL_EN_GH.pdf",
+     "title": "Europcar：迦納租車條款"
+    },
+    {
+     "text": "想自己開，Europcar 要求滿 21 歲、駕照滿 3 年，未滿 25 歲要加價。越野和泡水造成的損壞不賠。",
+     "url": "https://www.Europcar.co.uk/files/live/sites/Europcar/files/Conf_email_attachment/CGL_EN_GH.pdf",
+     "title": "Europcar：迦納租車條款"
+    }
+   ],
+   "laws": [
+    {
+     "text": "2026 年 11 月起用照相機抓超速，罰單以簡訊通知，發訊者是 GPS-MTTD。租來的車會由租車公司轉告。",
+     "url": "https://rainbowradioonline.com/2026/11/02/traffitech-cameras-has-captured-motorists-driving-over-130-km-h-in-50-60-km-h-speed-limit-zones-with-signs-acp-obeng/",
+     "title": "Rainbow Radio：警方談測速照相機",
+     "page_date": "2026-11-02"
+    },
+    {
+     "text": "路上常有警察攔檢。隨身帶護照影本、國際駕照和行照，不要給警察現金，那會被當成賄賂。",
+     "url": "https://www.gov.uk/foreign-travel-advice/ghana/safety-and-security",
+     "title": "英國外交部：迦納旅遊建議",
+     "page_date": "2026-12-08"
+    }
+   ],
+   "park": [
+    {
+     "text": "並排停車、停在路口或彎道旁，可罰 10 到 25 個罰款單位，最重關 30 天（2026 年新規定）。",
+     "url": "https://www.graphic.com.gh/news/general-news/new-road-traffic-regulations-2026-the-full-list-of-offences-fines-and-penalties.html",
+     "title": "Graphic Online：2026 年道路交通規則罰則一覽"
+    }
+   ],
+   "fuel": [
+    {
+     "text": "油價每 2 週調整一次，各家加油站不同。2026 年 12 月底汽油約 12.77 塞地，柴油約 16.77 塞地。",
+     "url": "https://yen.com.gh/business-economy/318179-npa-cuts-diesel-price-floor-by-83-pesewas-petrol-drops-20-pesewas-january-1-15/",
+     "title": "YEN：2027 年 1 月上半月油價"
+    }
+   ],
+   "sleep": [
+    {
+     "text": "Mole 國家公園總部旁的公共營地有廁所和淋浴，每人每晚 100 塞地（2025 年價目）。",
+     "url": "https://mole.ghana-net.com/updated-2025-entrance-fees-mole-national-park",
+     "title": "Mole 國家公園 2025 年門票與營地費"
+    }
+   ],
+   "rv": [
+    {
+     "text": "自己帶進來、掛臨時車牌的車，晚上 6 點到早上 6 點全國不准上路，違規會扣車過夜並罰款。",
+     "url": "https://travel.gc.ca/destinations/ghana",
+     "title": "加拿大政府：迦納旅遊建議",
+     "page_date": "2026-12-01"
+    }
+   ],
+   "night": [
+    {
+     "text": "天黑後不要在城外開車：幾乎沒有路燈，車禍多，也有人攔車搶劫。有人在路邊招手也不要停。",
+     "url": "https://www.gov.uk/foreign-travel-advice/ghana/safety-and-security",
+     "title": "英國外交部：迦納旅遊建議",
+     "page_date": "2026-12-08"
+    },
+    {
+     "text": "看到路上撒了草或樹葉，代表前面有車禍或障礙，要立刻減速。",
+     "url": "https://www.gov.uk/foreign-travel-advice/ghana/safety-and-security",
+     "title": "英國外交部：迦納旅遊建議",
+     "page_date": "2026-12-08"
+    }
+   ],
+   "rain": [
+    {
+     "text": "雨季是 3 月到 11 月。北部常淹水，阿克拉和周邊大雨後也會，道路可能中斷。",
+     "url": "https://www.gov.uk/foreign-travel-advice/ghana/safety-and-security",
+     "title": "英國外交部：迦納旅遊建議",
+     "page_date": "2026-12-08"
+    }
+   ],
+   "border": [
+    {
+     "text": "租車前先問能不能去多哥或象牙海岸。Europcar 的合約寫的是在迦納境內使用。",
+     "url": "https://www.Europcar.co.uk/files/live/sites/Europcar/files/Conf_email_attachment/CGL_EN_GH.pdf",
+     "title": "Europcar：迦納租車條款"
+    },
+    {
+     "text": "英國勸阻前往 Bawku，德國警告不要去布吉納法索邊界一帶。走 Walewale 到 Bolgatanga 的路要先問當地警方。",
+     "url": "https://www.gov.uk/foreign-travel-advice/ghana/safety-and-security",
+     "title": "英國外交部：迦納旅遊建議",
+     "page_date": "2026-12-08"
+    }
+   ]
+  },
+  "KG": {
+   "rent": [
+    {
+     "text": "AYDO 的條件是 25 至 75 歲、駕照滿 5 年，押金 30,000 索姆只能刷實體信用卡。WeRent 是 21 歲、駕照滿 1 年，不收押金。",
+     "url": "https://aydo.kg/faq",
+     "title": "AYDO：租車常見問題"
+    },
+    {
+     "text": "Tosor、Arabel、Terek 等山口和 Altyn Arashan 谷地禁止租車開進去，車上有 GPS，違規要罰錢。地圖上有些路早就斷了。",
+     "url": "https://aydo.kg/forbidden-roads-for-driving-in-kyrgyzstan",
+     "title": "AYDO：禁止開車的道路"
+    }
+   ],
+   "laws": [
+    {
+     "text": "警察開單會給紙本，到街上的繳費機或銀行繳，不要直接把現金給警察。有些罰單早點繳可以少付一些。",
+     "url": "https://www.gov.uk/foreign-travel-advice/kyrgyzstan/safety-and-security",
+     "title": "英國外交部：吉爾吉斯旅遊建議",
+     "page_date": "2026-12-15"
+    },
+    {
+     "text": "出事故時別移車，馬上打 102 和租車公司。警方手續常要 1 到 2 天，保險公司沒有警方文件就不賠。",
+     "url": "https://idrive4x4.com/wp-content/uploads/2026/07/Kyrgyzstan-iDrive-4x4-Rent-Conditions-July2026.docx.pdf",
+     "title": "iDrive4x4：吉爾吉斯租車條件",
+     "page_date": "2026-07"
+    }
+   ],
+   "fuel": [
+    {
+     "text": "汽油寫АИ-92 或АИ-95，柴油寫ДТ，兩種油槍一樣粗，別插錯。通常先付錢再加油，鄉下只收現金。",
+     "url": "https://aydo.kg/blog/petrol-stations-in-kyrgyzstan-and-central-asia",
+     "title": "AYDO：吉爾吉斯的加油站"
+    },
+    {
+     "text": "2026 年 12 月城市裡 95 汽油和部分柴油也缺貨，有的站限量。取車時問清楚能不能加 92，看到有 95 就先加滿。",
+     "url": "https://www.auswaertiges-amt.de/opendata/travelwarning/206738",
+     "title": "德國外交部：吉爾吉斯旅遊與安全資訊",
+     "page_date": "2026-12-22"
+    },
+    {
+     "text": "頌湖和 Kel-Suu 湖邊沒有加油站，先在 Kochkor、Naryn 或 At-Bashy 加滿。山裡兩站之間可能超過 100 公里。",
+     "url": "https://aydo.kg/blog/petrol-stations-in-kyrgyzstan-and-central-asia",
+     "title": "AYDO：吉爾吉斯的加油站"
+    }
+   ],
+   "sleep": [
+    {
+     "text": "露營沒有禁止，湖邊和山谷常有人搭帳篷，蒙古包營地也能過夜。火要完全熄滅，垃圾帶走，靠近牧民營地比較安全。",
+     "url": "https://aydo.kg/blog/is-camping-allowed-in-kyrgyzstan",
+     "title": "AYDO：在吉爾吉斯可以露營嗎"
+    }
+   ],
+   "snow": [
+    {
+     "text": "12 月 1 日到 2 月底，小客車四個輪子都要用冬胎，晴天也一樣。取車時請先確認。",
+     "url": "https://ru.sputnik.kg/20261108/kogda-menyat-shiny-na-zimnie-v-kyrgyzstane-i-chto-proverit-pered-pokupkoy-1104694140.html",
+     "title": "Sputnik：吉爾吉斯冬胎規定",
+     "page_date": "2026-11-08"
+    }
+   ],
+   "mountain": [
+    {
+     "text": "比什凱克到奧什要過海拔 3,586 公尺的 Too-Ashuu 和 3,184 公尺的 Ala-Bel，兩處全年清雪，但大雪後還是會封一陣子，出發前先問路況。",
+     "url": "https://aydo.kg/blog/accessibility-of-mountain-passes-in-kyrgyzstan",
+     "title": "AYDO：吉爾吉斯山口開放時間"
+    },
+    {
+     "text": "往頌湖的 Kalmak-Ashuu 和 Moldo-Ashuu 山口大約只在 5 月 15 日到 10 月 15 日開放，冬天封閉。",
+     "url": "https://aydo.kg/blog/accessibility-of-mountain-passes-in-kyrgyzstan",
+     "title": "AYDO：吉爾吉斯山口開放時間"
+    }
+   ],
+   "animals": [
+    {
+     "text": "天黑後盡量別開車，鄉下的路沒有燈，常有牛馬、落石和沒標示的施工。",
+     "url": "https://www.auswaertiges-amt.de/opendata/travelwarning/206738",
+     "title": "德國外交部：吉爾吉斯旅遊與安全資訊",
+     "page_date": "2026-12-22"
+    }
+   ],
+   "border": [
+    {
+     "text": "WeRent 的車可開去哈薩克和烏茲別克，每次租車付 50 美元，取車前 3 個工作天申請，不用另外公證。",
+     "url": "https://werent.kg/cross-border",
+     "title": "WeRent：跨境租車"
+    },
+    {
+     "text": "iDrive4x4 也准去哈薩克南部和烏茲別克，每國 30 歐元，授權書要 5 個工作天，過境時另買當地保險約 50 至 60 歐元。AYDO 則完全不准出國。",
+     "url": "https://idrive4x4.com/wp-content/uploads/2026/07/Kyrgyzstan-iDrive-4x4-Rent-Conditions-July2026.docx.pdf",
+     "title": "iDrive4x4：吉爾吉斯租車條件",
+     "page_date": "2026-07"
+    },
+    {
+     "text": "往阿拉木圖的 Ak-Jol 和 Korday 口岸 24 小時開放，車子常要排好幾小時，週末和假日最久，走路過去快很多。",
+     "url": "https://werent.kg/blog/almaty-to-bishkek",
+     "title": "WeRent：阿拉木圖到比什凱克"
+    },
+    {
+     "text": "Kel-Suu、Enilchek 和列寧峰基地營在邊境管制區，每人都要辦許可，提早 14 天申請，沒有就會在檢查站被攔下。",
+     "url": "https://aydo.kg/border-permit",
+     "title": "AYDO：吉爾吉斯邊境許可"
+    },
+    {
+     "text": "自己的車最多停留 6 個月，車主不是本人就要帶授權書。離境滿 30 天，才能重新計算新的 6 個月。",
+     "url": "https://24.kg/article/inostrannye-nomera-i-pravyj-rul-v-kyrgyzstane-izmenili-pravila-vuezda-avto",
+     "title": "24.kg：外國車牌入境新規定",
+     "page_date": "2026-10"
+    }
+   ]
+  },
+  "KZ": {
+   "rent": [
+    {
+     "text": "阿拉木圖的 Iron Horse Nomads 要滿 21 歲，押金 500 美元只收現金，另留信用卡付違規罰單。公證翻譯駕照可代辦，25 美元。",
+     "url": "https://ironhorsenomads.com/rent-car/terms-and-conditions/",
+     "title": "Iron Horse Nomads：租車條款"
+    },
+    {
+     "text": "想單程開到比什凱克還車，Hertz 哈薩克可以從阿拉木圖出發，另收 170,000 堅戈。出發前再確認一次價格。",
+     "url": "https://hertz.com.kz/en/services/prokat-v-odnu-storonu",
+     "title": "Hertz哈薩克：異地還車"
+    }
+   ],
+   "laws": [
+    {
+     "text": "護照或駕照正本要隨身帶，警察不收影本。交通警察攔車開罰，應該會給正式單據。",
+     "url": "https://www.gov.uk/foreign-travel-advice/kazakhstan/safety-and-security",
+     "title": "英國外交部：哈薩克旅遊建議",
+     "page_date": "2026-12-15"
+    }
+   ],
+   "park": [
+    {
+     "text": "阿拉木圖路邊停車 8:00 到 19:00 收費，每小時 100、150 或 200 堅戈，晚上免費。停好就要先付，可掃牌子上的 QR 碼，沒付罰 4,325 堅戈。",
+     "url": "https://informburo.kz/cards/v-almaty-izmenili-tarify-na-platnuiu-parkovku-kto-mozet-ne-platit-i-kak-polucit-skidku",
+     "title": "Informburo：阿拉木圖停車費"
+    }
+   ],
+   "fuel": [
+    {
+     "text": "92 汽油到處都有，城市裡最高到 98。冬天零下 25 度以下，一般柴油會結凍，開柴油車要加北極柴油。",
+     "url": "https://www.auswaertiges-amt.de/opendata/travelwarning/206342",
+     "title": "德國外交部：哈薩克旅遊與安全資訊",
+     "page_date": "2026-11-05"
+    }
+   ],
+   "sleep": [
+    {
+     "text": "查林峽谷公園只能在指定地點搭帳篷，車也只能停在劃定的停車處，自己的車不准開下峽谷。",
+     "url": "https://charyn-park.kz/en/tour-order/",
+     "title": "查林國家公園：參觀規定"
+    }
+   ],
+   "snow": [
+    {
+     "text": "12 月 1 日到 2 月底，四個輪子都要用冬胎，沒有罰 21,625 堅戈，一年內再犯罰 86,500 堅戈。取車時先看胎側標記。",
+     "url": "https://newtimes.kz/obshchestvo/226351-kogda-meniat-rezinu-na-zimniuiu-v-2026-godu-chtoby-ne-poluchit-shtraf-86-tysiach-tenge",
+     "title": "NewTimes：哈薩克冬胎規定",
+     "page_date": "2026-11"
+    },
+    {
+     "text": "冬天的草原公路常因大雪和強風封閉。出發前查 QazAvtoJol 的英文封路消息，路封了就留在城裡等。",
+     "url": "https://travel.gc.ca/destinations/kazakhstan",
+     "title": "加拿大政府：哈薩克旅遊建議",
+     "page_date": "2026-11-19"
+    }
+   ],
+   "animals": [
+    {
+     "text": "鄉下路上常有牲畜，破損路段和施工多半沒標示。天氣不好時別開車。",
+     "url": "https://www.gov.uk/foreign-travel-advice/kazakhstan/safety-and-security",
+     "title": "英國外交部：哈薩克旅遊建議",
+     "page_date": "2026-12-15"
+    }
+   ],
+   "night": [
+    {
+     "text": "夜裡別開車。如果有人自稱警察要你付罰款，先請他出示證件，或提議一起去最近的警察局。",
+     "url": "https://travel.gc.ca/destinations/kazakhstan",
+     "title": "加拿大政府：哈薩克旅遊建議",
+     "page_date": "2026-11-19"
+    }
+   ],
+   "border": [
+    {
+     "text": "Iron Horse Nomads 的車可開去吉爾吉斯和烏茲別克，每國加 100 美元，過境文件由公司準備，訂車時就要說。去烏茲別克押金是 700 美元。",
+     "url": "https://ironhorsenomads.com/questions-and-answers/",
+     "title": "Iron Horse Nomads：哈薩克租車問答"
+    },
+    {
+     "text": "往比什凱克的 Korday 口岸 24 小時開放，開車常要排好幾小時，週末和假日最久。",
+     "url": "https://werent.kg/blog/almaty-to-bishkek",
+     "title": "WeRent：阿拉木圖到比什凱克"
+    },
+    {
+     "text": "往塔什干的 Zhibek Zholy 口岸在 2026 年 11 月 25 日重新開放，小客車和巴士都能過，但還是常要排隊，請多留時間。",
+     "url": "https://www.autostrada.uz/ne-proshlo-i-dvuh-let/amp/",
+     "title": "Autostrada：烏哈邊界口岸重新開放",
+     "page_date": "2026-11-25"
+    },
+    {
+     "text": "免簽旅客現在就該辦電子旅行許可，2027 年 7 月 1 日起沒辦就不能入境。出發前至少 72 小時在 QazETA 申請，免費，效期 180 天。",
+     "url": "https://www.gov.uk/foreign-travel-advice/kazakhstan/entry-requirements",
+     "title": "英國外交部：哈薩克旅遊建議",
+     "page_date": "2026-12-15"
+    }
+   ],
+   "ev": [
+    {
+     "text": "主要公路沿線只有 62 座充電站，阿斯塔納到阿拉木圖之間 13 座。開電動車要先查好每一站。",
+     "url": "https://www.inform.kz/ru/62-elektrozaryadnie-stantsii-rabotayut-vdol-avtodorog-kazahstana-730cc509",
+     "title": "Inform.kz：公路充電站",
+     "page_date": "2026"
+    }
+   ],
+   "busy": [
+    {
+     "text": "2027 年 3 月 20 日到 24 日是納吾肉孜節連假，5 月 1 日到 3 日、5 月 7 日到 10 日也連休，邊界排隊會更久。",
+     "url": "https://newtimes.kz/obshchestvo/227419-kalendar-prazdnikov-i-vykhodnykh-v-kazakhstane-na-2027-god-kogda-i-skolko-otdykhaem",
+     "title": "NewTimes：哈薩克2027年假期"
+    }
+   ]
+  },
+  "MN": {
+   "rent": [
+    {
+     "text": "Sixt 可以自己開，也可以加訂司機，一天最多 10 小時。滿 18 歲就能租，部分車要 23 歲，押金還車後 2 到 3 週才退。",
+     "url": "https://www.sixt.com/car-rental/mongolia",
+     "title": "Sixt：蒙古租車"
+    },
+    {
+     "text": "標準里程一天只有 150 公里，可加價升到 250 或 500 公里。除非整段都是柏油路，一天別排超過 300 公里。",
+     "url": "https://www.sixt.com/car-rental/mongolia",
+     "title": "Sixt：蒙古租車"
+    },
+    {
+     "text": "租車可以開國道上沒鋪柏油的路段，但要看車款。一離開道路開上草原或過河，保險全部失效。",
+     "url": "https://www.sixt.com/car-rental/mongolia",
+     "title": "Sixt：蒙古租車"
+    }
+   ],
+   "nav": [
+    {
+     "text": "首都以外只有約 10% 的道路鋪柏油，路牌很少。先問當地司機前面的路況，帶衛星電話，並把路線告訴別人。",
+     "url": "https://www.gov.uk/foreign-travel-advice/mongolia/safety-and-security",
+     "title": "英國外交部：蒙古旅遊建議",
+     "page_date": "2026-12-30"
+    },
+    {
+     "text": "從首都到各省會的主要公路大多鋪了柏油，再往下的地方道路多半是碎石或泥土，最好開四輪驅動車。",
+     "url": "https://travel.gc.ca/destinations/mongolia",
+     "title": "加拿大政府：蒙古旅遊建議",
+     "page_date": "2026-12-21"
+    }
+   ],
+   "fuel": [
+    {
+     "text": "缺油還沒完全過去，2026 年 12 月 22 日前後烏蘭巴托還有人排好幾小時買 92 汽油。看到有油就加滿，遠路別等到剩半箱。",
+     "url": "https://mongolbeat.com/en/daily/mongolia-daily-ai-92-queues-prompt-staged-restocking-oyu-tolgoi-bill-stalls-mers-alert/",
+     "title": "MongolBeat：加油站又大排長龍",
+     "page_date": "2026-12-23"
+    },
+    {
+     "text": "加拿大政府說各地仍可能限量，或按車牌號碼規定哪天能加油。出發前問租車公司，當天這輛車能不能加。",
+     "url": "https://travel.gc.ca/destinations/mongolia",
+     "title": "加拿大政府：蒙古旅遊建議",
+     "page_date": "2026-12-21"
+    }
+   ],
+   "sleep": [
+    {
+     "text": "帳篷幾乎到處都能搭，離河湖至少 100 公尺，也別搭在乾河床上，下雨會突然漲水。想睡床就找蒙古包營地。",
+     "url": "https://escapetomongolia.com/blog/camping-in-mongolia",
+     "title": "Escape to Mongolia：在蒙古野營"
+    }
+   ],
+   "night": [
+    {
+     "text": "夜裡絕對別開車，牛羊群會走上路面，坑洞也看不見。夏天晚上 9 點多才天黑，白天很夠用，清晨也盡量避開。",
+     "url": "https://meanwhileinmongolia.com/book-a-rental-car-mongolia/",
+     "title": "Meanwhile in Mongolia：在蒙古租車"
+    }
+   ],
+   "snow": [
+    {
+     "text": "冬天可到零下 40 度，大雪和暴風雪會讓鄉下道路不通。車上多帶水、食物和保暖衣物，出發前看天氣預報。",
+     "url": "https://www.gov.uk/foreign-travel-advice/mongolia/safety-and-security",
+     "title": "英國外交部：蒙古旅遊建議",
+     "page_date": "2026-12-30"
+    }
+   ],
+   "rain": [
+    {
+     "text": "雨季從 7 月中到 9 月中，常有水災警報，出發前先看天氣預報。",
+     "url": "https://www.auswaertiges-amt.de/opendata/travelwarning/222842",
+     "title": "德國外交部：蒙古旅遊與安全資訊"
+    },
+    {
+     "text": "下過雨，河水幾分鐘內就會變深，急流千萬別開進去。開自己的車要過河，先看深度，再等當地人的車先過。",
+     "url": "https://viewmongolia.com/mongolia-self-driving-car-rental.html",
+     "title": "View Mongolia：自駕注意事項"
+    }
+   ],
+   "animals": [
+    {
+     "text": "Khovd、Bayan-Ulgii、Govi-Altai 和 Selenge 省有口蹄疫，可能管制進出或要隔離。去之前看當地新聞，並照當局指示走。",
+     "url": "https://www.gov.uk/foreign-travel-advice/mongolia/entry-requirements",
+     "title": "英國外交部：蒙古旅遊建議",
+     "page_date": "2026-12-30"
+    }
+   ],
+   "border": [
+    {
+     "text": "Sixt 的車不能開出蒙古，過不了任何國界。",
+     "url": "https://www.sixt.com/car-rental/mongolia",
+     "title": "Sixt：蒙古租車"
+    },
+    {
+     "text": "離邊界 100 公里內都可能算邊境區，進去前要先向邊防單位申請許可。",
+     "url": "https://www.gov.uk/foreign-travel-advice/mongolia/entry-requirements",
+     "title": "英國外交部：蒙古旅遊建議",
+     "page_date": "2026-12-30"
+    },
+    {
+     "text": "開自己的車入境要填海關申報單，帶行照、保險和駕照。車子沒有跟你一起出境就要繳關稅，壞了也不能丟下。",
+     "url": "https://www.gov.uk/foreign-travel-advice/mongolia/entry-requirements",
+     "title": "英國外交部：蒙古旅遊建議",
+     "page_date": "2026-12-30"
+    }
+   ],
+   "busy": [
+    {
+     "text": "那達慕假期是 2027 年 7 月 11 日到 15 日，全國放假。車子和住處請提早訂。",
+     "url": "https://www.officeholidays.com/countries/mongolia/2027",
+     "title": "Office Holidays：2027年蒙古國定假日"
+    }
+   ]
+  },
+  "PA": {
+   "rent": [
+    {
+     "text": "National 規定一定要買第三人責任險。25 歲起可租，23 到 24 歲要加錢。信用卡押金至少 300 到 500 美元，不收現金和簽帳卡。",
+     "url": "https://www.nationalcar.com/en/car-rental-locations/pa/panama-city-costa-del-este-k922.html",
+     "title": "National 租車巴拿馬市門市條款"
+    },
+    {
+     "text": "取車時先問 PanaPass 怎麼算。多數租車已貼好感應貼紙，可選每天固定費，或按次付再加手續費。",
+     "url": "https://tollguru.com/panama-toll",
+     "title": "TollGuru：巴拿馬過路費"
+    }
+   ],
+   "laws": [
+    {
+     "text": "發生車禍後留在車裡，等保險公司的人和交通警察到場，不要和對方爭執。",
+     "url": "https://www.gov.uk/foreign-travel-advice/panama/safety-and-security",
+     "title": "英國外交部：巴拿馬旅遊建議",
+     "page_date": "2026-12-16"
+    }
+   ],
+   "fuel": [
+    {
+     "text": "政府每兩週公布最高油價。巴拿馬市到 2027 年 1 月 8 日，95 汽油每公升最多 1.123 美元，柴油 1.086 美元。",
+     "url": "https://www.laestrella.com.pa/panama/nacional/combustibles-bajan-de-precio-en-panama-asi-quedaran-la-gasolina-y-el-diesel-desde-el-25-de-diciembre-CO28155623",
+     "title": "La Estrella：12 月 25 日起的油價",
+     "page_date": "2026-12-24"
+    }
+   ],
+   "night": [
+    {
+     "text": "泛美公路晚上常施工，照明又差。加拿大提醒全國路況都不好，長途請白天開。",
+     "url": "https://travel.gc.ca/destinations/panama",
+     "title": "加拿大政府：巴拿馬旅遊建議",
+     "page_date": "2026-12-21"
+    }
+   ],
+   "rain": [
+    {
+     "text": "雨季從 4 月到 12 月，淹水可能讓道路中斷、橋梁受損。英國說 10 月和 11 月雨最大。",
+     "url": "https://travel.gc.ca/destinations/panama",
+     "title": "加拿大政府：巴拿馬旅遊建議",
+     "page_date": "2026-12-21"
+    }
+   ],
+   "border": [
+    {
+     "text": "National 的車只能在巴拿馬境內開，不能開去哥斯大黎加。",
+     "url": "https://www.nationalcar.com/en/car-rental-locations/pa/panama-city-costa-del-este-k922.html",
+     "title": "National 租車巴拿馬市門市條款"
+    },
+    {
+     "text": "巴拿馬和哥倫比亞之間沒有公路，泛美公路在達連地區中斷。要去南美洲，車子只能走海運。",
+     "url": "https://en.wikivoyage.org/wiki/Darien_Gap",
+     "title": "Wikivoyage：達連隘口"
+    },
+    {
+     "text": "外國車牌的車要先拿到交通局 ATTT 的通行許可，最多可以開 90 天。",
+     "url": "https://monitoreo.antai.gob.pa/api/submissions/370064/files/87249/download",
+     "title": "巴拿馬交通規則 Decreto 640 全文"
+    },
+    {
+     "text": "抗議的人常設路障，可能擋住往哥斯大黎加的 Paso Canoas 口岸，也可能擋住機場。出發前先查路況。",
+     "url": "https://www.gov.uk/foreign-travel-advice/panama/safety-and-security",
+     "title": "英國外交部：巴拿馬旅遊建議",
+     "page_date": "2026-12-16"
+    }
+   ],
+   "busy": [
+    {
+     "text": "不要去達連省 Metetí 以南到哥倫比亞邊界這一帶，加拿大說那裡暴力犯罪極多，路也很少。",
+     "url": "https://travel.gc.ca/destinations/panama",
+     "title": "加拿大政府：巴拿馬旅遊建議",
+     "page_date": "2026-12-21"
+    }
+   ]
+  },
+  "RW": {
+   "rent": [
+    {
+     "text": "Europcar 要求滿 23 歲、駕照滿 2 年，要有信用卡，另收 500 美元現金押金。每天限 150 公里。",
+     "url": "https://www.Europcar.co.uk/files/live/sites/Europcar/files/Conf_email_attachment/CGL_EN_RW.pdf",
+     "title": "Europcar：盧安達租車條款"
+    },
+    {
+     "text": "Europcar 的大型 SUV（如 Prado、V8）只租附司機的。只有 SUV 可以開進國家公園。",
+     "url": "https://www.Europcar.co.uk/files/live/sites/Europcar/files/Conf_email_attachment/CGL_EN_RW.pdf",
+     "title": "Europcar：盧安達租車條款"
+    }
+   ],
+   "laws": [
+    {
+     "text": "警察的測速照相機遍布各主要道路，超過速限 10% 就會拍：40 的路段 44 就拍，80 的路段 88 就拍。",
+     "url": "https://police.gov.rw/media/news-detail/news/how-speed-enforcement-cameras-work/",
+     "title": "盧安達國家警察：測速照相機怎麼運作"
+    },
+    {
+     "text": "市區外常有警察檢查站。停車、熄火，出示駕照、國際駕照和護照，通常 2 到 5 分鐘就好。",
+     "url": "https://rentacarkigali.com/driving-in-rwanda-as-a-tourist/",
+     "title": "Rent a Car Kigali：觀光客在盧安達開車"
+    }
+   ],
+   "park": [
+    {
+     "text": "吉佳利市中心是劃線的計費停車格，黃線不可停。飯店和購物中心多有停車場。",
+     "url": "https://rentacarkigali.com/driving-in-rwanda-as-a-tourist/",
+     "title": "Rent a Car Kigali：觀光客在盧安達開車"
+    }
+   ],
+   "fuel": [
+    {
+     "text": "油價由政府訂上限，全國差不多。偏遠地方加油站很少，出城前先加滿。",
+     "url": "https://automag.rw/2026/01/20/rwanda-road-safety-tips-new-drivers/",
+     "title": "AutoMag.RW：盧安達道路安全提示",
+     "page_date": "2026-01-20"
+    }
+   ],
+   "sleep": [
+    {
+     "text": "阿卡蓋拉國家公園的營地每人每晚 25 美元，Mihindi 營地含早餐 50 美元（2025 年價目）。",
+     "url": "https://www.africanparks.org/sites/default/files/Akagera%20NP%20Pricing%202025.pdf",
+     "title": "African Parks：阿卡蓋拉國家公園 2025 年價目表"
+    }
+   ],
+   "rv": [
+    {
+     "text": "瑞士汽車俱樂部說，自己的車要帶通關保證文件 CPD 才能暫時進口。",
+     "url": "https://www.tcs.ch/fr/camping-voyages/informations-touristiques/infos-destinations/rwanda.php",
+     "title": "瑞士汽車俱樂部 TCS：盧安達"
+    }
+   ],
+   "night": [
+    {
+     "text": "大城市以外的路晚上多半沒有燈，其他人開車也很隨便。請在天黑前到達。",
+     "url": "https://www.gov.uk/foreign-travel-advice/rwanda/safety-and-security",
+     "title": "英國外交部：盧安達旅遊建議",
+     "page_date": "2026-12-15"
+    }
+   ],
+   "rain": [
+    {
+     "text": "雨季是 2 月到五月和 9 月到 12 月，4 月雨最大。暴雨會引發山崩和淹水，山路可能中斷。",
+     "url": "https://www.gov.uk/foreign-travel-advice/rwanda/safety-and-security",
+     "title": "英國外交部：盧安達旅遊建議",
+     "page_date": "2026-12-15"
+    }
+   ],
+   "border": [
+    {
+     "text": "租車出國要在預訂時申請。Europcar 要你在 48 小時前辦好文件並買 COMESA 保險，3 到 4 天約 500 美元。",
+     "url": "https://www.Europcar.co.uk/files/live/sites/Europcar/files/Conf_email_attachment/CGL_EN_RW.pdf",
+     "title": "Europcar：盧安達租車條款"
+    },
+    {
+     "text": "蒲隆地從 2024 年 1 月起關閉邊界，車不能過。剛果民主共和國的口岸可能突然關閉，也有伊波拉疫情管制。",
+     "url": "https://www.gov.uk/foreign-travel-advice/rwanda/safety-and-security",
+     "title": "英國外交部：盧安達旅遊建議",
+     "page_date": "2026-12-15"
+    }
+   ],
+   "nav": [
+    {
+     "text": "導航在吉佳利很好用，鄉下常漏掉沒鋪的小路，訊號也不穩。出城前先下載離線地圖。",
+     "url": "https://automag.rw/2026/01/20/rwanda-road-safety-tips-new-drivers/",
+     "title": "AutoMag.RW：盧安達道路安全提示",
+     "page_date": "2026-01-20"
+    }
+   ],
+   "busy": [
+    {
+     "text": "每月最後一個星期六是社區勞動日 Umuganda，上午 7 點到 11 點多數店家不開。",
+     "url": "https://www.gov.uk/foreign-travel-advice/rwanda/safety-and-security",
+     "title": "英國外交部：盧安達旅遊建議",
+     "page_date": "2026-12-15"
+    },
+    {
+     "text": "吉佳利每月第 1 和第 3 個星期日上午 7 點到 10 點是無車時段，進出市區請避開。",
+     "url": "https://www.gov.uk/foreign-travel-advice/rwanda/safety-and-security",
+     "title": "英國外交部：盧安達旅遊建議",
+     "page_date": "2026-12-15"
+    }
+   ]
+  },
+  "TN": {
+   "rent": [
+    {
+     "text": "Europcar 最小車款滿 21 歲就能租，緊湊型到標準型要 25 歲，高級車要 30 歲，駕照都要滿 1 年。信用卡會預扣 3,000 到 10,000 第納爾。",
+     "url": "https://www.Europcar.co.uk/files/live/sites/Europcar/files/Conf_email_attachment/CGL_EN_TN.pdf",
+     "title": "Europcar：突尼西亞租車條款"
+    },
+    {
+     "text": "租車合約通常不准開沙地小路，車損要自己付。想進撒哈拉，請參加有嚮導的四輪驅動車行程。",
+     "url": "https://rencaro.com/fr/guide-tunisie/conduire-en-tunisie",
+     "title": "Rencaro：在突尼西亞開車",
+     "page_date": "2026-12-10"
+    }
+   ],
+   "laws": [
+    {
+     "text": "路上臨檢很頻繁。先減速，被攔下就留在車內，出示駕照、護照和租車合約。",
+     "url": "https://rencaro.com/fr/guide-tunisie/conduire-en-tunisie",
+     "title": "Rencaro：在突尼西亞開車",
+     "page_date": "2026-12-10"
+    },
+    {
+     "text": "網路流傳 2027 年 1 月 1 日起開車用手機罰 500 第納爾。《新聞報》2026 年 11 月說還沒有正式法令，以現場警察為準。",
+     "url": "https://fr.allafrica.com/stories/202611210127.html",
+     "title": "突尼西亞《新聞報》：交通法要走向零容忍？",
+     "page_date": "2026-11-20"
+    }
+   ],
+   "park": [
+    {
+     "text": "海灘本身免費，停車場則可能是市政府特許的收費場。沒有憑證卻來收錢的人是違法的，不必付。",
+     "url": "https://fr.allafrica.com/stories/202606240336.html",
+     "title": "allAfrica：今年夏天海灘停車還要付錢嗎",
+     "page_date": "2026-06-24"
+    }
+   ],
+   "fuel": [
+    {
+     "text": "全國油價統一，不必比價。進南部前先加滿，Kébili 到 Tozeur 約 90 公里幾乎沒有服務設施。",
+     "url": "https://rencaro.com/fr/guide-tunisie/conduire-en-tunisie",
+     "title": "Rencaro：在突尼西亞開車",
+     "page_date": "2026-12-10"
+    }
+   ],
+   "sleep": [
+    {
+     "text": "法國外交部提醒要先訂好住處，在野外露營可能被起訴並驅逐出境。",
+     "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/tunisie/conseils-aux-voyageurs-informations-utiles",
+     "title": "法國外交部：突尼西亞實用資訊",
+     "page_date": "2026-12-01"
+    }
+   ],
+   "rv": [
+    {
+     "text": "開自己的四輪驅動車或露營車入境，要先上海關網站申請通行許可，印出來給關員看。",
+     "url": "https://www.tcs.ch/fr/camping-voyages/informations-touristiques/infos-destinations/tunisie.php",
+     "title": "瑞士汽車俱樂部 TCS：突尼西亞"
+    }
+   ],
+   "night": [
+    {
+     "text": "城外晚上很危險：路沒有燈，有些車不開燈，路上還有牲口。去偏遠地方前，先問當地司機哪裡有加油站。",
+     "url": "https://www.gov.uk/foreign-travel-advice/tunisia/safety-and-security",
+     "title": "英國外交部：突尼西亞旅遊建議",
+     "page_date": "2026-12-15"
+    }
+   ],
+   "rain": [
+    {
+     "text": "北部雨季從 10 月到隔年五月，冬天的暴雨可能讓道路中斷。",
+     "url": "https://travel.gc.ca/destinations/tunisia",
+     "title": "加拿大政府：突尼西亞旅遊建議",
+     "page_date": "2026-05-26"
+    },
+    {
+     "text": "大雨後路面會出現大坑，很多村鎮的減速丘沒有標示，有些路段還會積沙。",
+     "url": "https://www.gov.uk/foreign-travel-advice/tunisia/safety-and-security",
+     "title": "英國外交部：突尼西亞旅遊建議",
+     "page_date": "2026-12-15"
+    }
+   ],
+   "border": [
+    {
+     "text": "Europcar 嚴禁把租來的車開出突尼西亞。英國勸阻前往利比亞邊界 20 公里內和阿爾及利亞邊界的部分地區。",
+     "url": "https://www.Europcar.co.uk/files/live/sites/Europcar/files/Conf_email_attachment/CGL_EN_TN.pdf",
+     "title": "Europcar：突尼西亞租車條款"
+    },
+    {
+     "text": "自己的車搭船入境，海關發 3 個月通行證並記在車主護照上。車報廢或失竊，要先辦完海關手續才能離境。",
+     "url": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/tunesiensicherheit-219024",
+     "title": "德國外交部：突尼西亞旅遊與安全資訊",
+     "page_date": "2027-01-01"
+    }
+   ],
+   "busy": [
+    {
+     "text": "暑假 7 月到 9 月中旬路上車最多，警察也常攔檢租來的車。",
+     "url": "https://travel.gc.ca/destinations/tunisia",
+     "title": "加拿大政府：突尼西亞旅遊建議",
+     "page_date": "2026-05-26"
+    },
+    {
+     "text": "2027 年齋戒月從 2 月開始。白天在外面吃喝或抽菸會冒犯當地人，到車上再喝水也請低調。",
+     "url": "https://www.gov.uk/foreign-travel-advice/tunisia/safety-and-security",
+     "title": "英國外交部：突尼西亞旅遊建議",
+     "page_date": "2026-12-15"
+    }
+   ]
+  },
+  "UZ": {
+   "rent": [
+    {
+     "text": "Sixt 規定最低 25 歲、駕照滿 2 年，租來的車不能開出國。要去吉爾吉斯或哈薩克，請在邊境換另一台車。",
+     "url": "https://www.sixt.com/car-rental/uzbekistan",
+     "title": "Sixt：烏茲別克租車"
+    }
+   ],
+   "laws": [
+    {
+     "text": "超速 20 公里以內罰 440,000 索姆，20 至 40 公里罰 2,200,000 索姆，40 公里以上罰 3,960,000 索姆，攝影機很多。",
+     "url": "https://uz.kursiv.media/2026-08-21/voditelyam-prigotovitsya-s-1-sentyabrya-razmery-shtrafov/",
+     "title": "Kursiv：9月1日起的交通罰款",
+     "page_date": "2026-08-21"
+    },
+    {
+     "text": "2027 年 1 月 6 日起警察不能收現金。罰單 30 天內繳只要付 70%，超過 60 天沒繳，車子可能被扣。",
+     "url": "https://uz.kursiv.media/2026-11-11/novye-pravila-shtrafov-dlya-voditelei/",
+     "title": "Kursiv：罰款新規定",
+     "page_date": "2026-11-11"
+    },
+    {
+     "text": "警察常臨檢，護照正本要隨身帶，這是法律規定。沒帶可能被罰款或拘留。",
+     "url": "https://www.gov.uk/foreign-travel-advice/uzbekistan/safety-and-security",
+     "title": "英國外交部：烏茲別克旅遊建議",
+     "page_date": "2026-12-15"
+    }
+   ],
+   "fuel": [
+    {
+     "text": "大城市外常買不到 95 汽油，只有 92 或天然氣站。跨沙漠去 Khiva 或 Nukus 前先加滿 95，取車時問清楚能不能加 92。",
+     "url": "https://www.auswaertiges-amt.de/opendata/travelwarning/206790",
+     "title": "德國外交部：烏茲別克旅遊與安全資訊"
+    }
+   ],
+   "sleep": [
+    {
+     "text": "開露營車或搭帳篷的人，要在入境 3 天內自己上 Emehmon 系統登記住宿，否則出境時可能被罰款。",
+     "url": "https://www.gov.uk/foreign-travel-advice/uzbekistan/entry-requirements",
+     "title": "英國外交部：烏茲別克旅遊建議",
+     "page_date": "2026-12-15"
+    },
+    {
+     "text": "正式營地很少，鄉下野外露營大致被容忍。先問當地人，避開私人土地，也別在邊境附近過夜。",
+     "url": "https://www.worldtravelguide.net/guides/asia/uzbekistan/region-hotels",
+     "title": "World Travel Guide：烏茲別克住宿"
+    }
+   ],
+   "mountain": [
+    {
+     "text": "塔什干到費爾干納只能走 Kamchik 山口，下雪或有雪崩危險就會封閉，2026 年 2 月 12 日就關過。冬天出發前先查路況。",
+     "url": "https://uz.kursiv.media/2026-02-12/pereval-kamchik-zakryli-iz-za-ugrozy-lavin/",
+     "title": "Kursiv：Kamchik山口因雪崩危險關閉",
+     "page_date": "2026-02-12"
+    }
+   ],
+   "snow": [
+    {
+     "text": "交通警察建議冬天四個輪子都換冬胎，胎紋至少 4 公釐。法規沒查到強制日期，但去山區請先確認租來的車有冬胎。",
+     "url": "https://podrobno.uz/cat/obchestvo/voditeley-prizvali-podgotovit-avtomobili-k-zime-i-zamenit-shiny/",
+     "title": "Podrobno.uz：交通警察提醒換冬胎",
+     "page_date": "2026-11-26"
+    }
+   ],
+   "animals": [
+    {
+     "text": "圓環裡的車要讓正要進來的車，和多數國家相反。進出圓環先放慢，看清楚再走。",
+     "url": "https://travel.gc.ca/destinations/uzbekistan",
+     "title": "加拿大政府：烏茲別克旅遊建議"
+    }
+   ],
+   "border": [
+    {
+     "text": "往哈薩克的主要口岸 Gisht Kuprik 在 2026 年 11 月 25 日重新開放，小客車和行人都能過，但排隊還是很久。",
+     "url": "https://www.autostrada.uz/ne-proshlo-i-dvuh-let/amp/",
+     "title": "Autostrada.uz：Chernyaevka口岸重新開放",
+     "page_date": "2026-11-25"
+    },
+    {
+     "text": "往吉爾吉斯的 Dustlik 口岸在安集延和奧什之間，自己的車可以過。口岸可能臨時關閉，出發前先查。",
+     "url": "https://www.orexca.com/uzbekistan/border-crossings.htm",
+     "title": "Orexca：烏茲別克邊境口岸"
+    },
+    {
+     "text": "自己的車入境時要申報，90 天內免稅。隨身帶行照和當地有效的保險，最晚在到期前開出去。",
+     "url": "https://www.gov.uk/foreign-travel-advice/uzbekistan/safety-and-security",
+     "title": "英國外交部：烏茲別克旅遊建議",
+     "page_date": "2026-12-15"
+    }
+   ],
+   "busy": [
+    {
+     "text": "2027 年 3 月 21 日是納吾肉孜節，22 日補假。開齋節約在 3 月 9 日或 10 日，宰牲節約在 5 月 16 日或 17 日，路上和口岸都會很擠。",
+     "url": "https://www.aviasales.uz/yolovchi/article/kak-otdyhaem-v-2027",
+     "title": "Aviasales：烏茲別克2027年假期"
     }
    ]
   }

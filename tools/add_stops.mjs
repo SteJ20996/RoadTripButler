@@ -35,13 +35,14 @@ export function addStops(data, more) {
     const near = scored.filter(p => p.type === type).sort((a, b) => apart(a, s) - apart(b, s)).slice(0, NEIGHBOURS);
     let safety = near.map(p => p.safety).sort((a, b) => a - b)[NEIGHBOURS >> 1];
     // From the third batch on (all of it, or the stops named), no higher than the lowest original score of its kind in the same country,
-    // and never above what a UK Foreign Office warning for its own area allows.
+    // and never above what a UK Foreign Office warning for its own area allows. `far`: the warning is about places well away from
+    // this stop and says so; the card still shows it, the score is left alone.
     let safetyCap;
     if (more.capByCountry === true || more.capByCountry?.includes(id)) {
       const same = scored.filter(p => p.type === type && landOf(p.state) === landOf(s.state)), low = Math.min(...same.map(p => p.safety));
       if (low < safety) [safety, safetyCap] = [low, 'country'];
     }
-    if (s.advisory && ADVISED[s.advisory.level] < safety) [safety, safetyCap] = [ADVISED[s.advisory.level], 'advisory'];
+    if (s.advisory && !s.advisory.far && ADVISED[s.advisory.level] < safety) [safety, safetyCap] = [ADVISED[s.advisory.level], 'advisory'];
     data.POIS[id] = { id, type, ...s, safety, estimated: true, ...(safetyCap && { safetyCap }) };
   }
   existing.push(...Object.keys(more.stops).map(id => data.POIS[id]));
