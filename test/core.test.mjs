@@ -3437,6 +3437,8 @@ test('the Android app and the site name each other, and the app wears the mark o
   assert.deepEqual([word('site'), `https://${word('host')}`, JSON.parse(word('asset_statements'))[0].target.site], [`${SITE}/`, SITE, SITE]);
   const logo = read('tools/logo.mjs'), line = name => new RegExp(`const ${name} = '(.+?)'`).exec(logo)[1];
   for (const f of ['mark', 'splash']) for (const part of ['PIN', 'TIE']) assert.ok(read(`${res}/drawable/${f}.xml`).includes(line(part)), `${f}: ${part}`);
+  // The launcher of the library switches this screen on, and the app ends at once if the manifest does not name it.
+  assert.ok(read('android/app/src/main/AndroidManifest.xml').includes('android:name="com.google.androidbrowserhelper.trusted.ManageDataLauncherActivity"'));
   // The key that signs the app is the owner's alone.
   assert.deepEqual(readdirSync(new URL('../android', import.meta.url), { recursive: true }).filter(f => /\.(jks|keystore|p12|pfx|pem)$/.test(f)), []);
 });
