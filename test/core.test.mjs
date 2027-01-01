@@ -134,6 +134,9 @@ const FIFTH = { sa_all: ['brasilia', 'portoalegre'], eu_all: ['hanover', 'poznan
 // overview of the whole world only: nobody drives there from the stops of East Asia or of North America.
 const SIXTH = { eu_all: ['tbilisi', 'yerevan', 'baku'], all_global: ['tashkent', 'samarkand', 'bukhara', 'almaty', 'bishkek', 'ulaanbaatar'], mea_all: ['tunis', 'kigali', 'accra'] };
 const AFAR = ['panamacity', 'sanjosecr', 'sanjuan', 'santodomingo'];
+// the seventh, between the cities that are there already, and two more countries: Senegal and Paraguay (2027-01-01)
+const SEVENTH = { eu_all: ['skopje', 'bremen', 'utrecht', 'bristol', 'oxford', 'cambridge', 'trieste', 'cork'], all_global: ['astana'], mea_all: ['dakar'], sea_all: ['pattaya'], sas_all: ['pune'], sa_all: ['asuncion', 'salvador'] };
+const SEVENTH_NA = ['portlandme', 'littlerock'];
 const FOURTH = { sa_all: ['cordobaar'], eu_all: ['thehague', 'newcastle', 'nantes', 'montpellier', 'basel', 'graz', 'brno', 'aarhus'], mea_all: ['tangier', 'konya'], sea_all: ['nhatrang'] };
 test('the stops added one by one are complete, sourced and joined to the roads', () => {
   assert.match(EXTRA.checked, /^\d{4}-\d\d-\d\d$/);
@@ -142,8 +145,8 @@ test('the stops added one by one are complete, sourced and joined to the roads',
   const g318 = ['litang', 'markam', 'baxoi', 'ranwu', 'bomi'], famous = { stonehenge: 'eu_all', ephesus: 'mea_all', pamukkale: 'mea_all', boracay: 'sea_all' };
   for (const [r, l] of Object.entries(LARGE)) for (const id of l) famous[id] = r;
   const first = Object.keys(famous);
-  for (const [r, l] of [LARGER, THIRD, FOURTH, FIFTH, SIXTH, { all_global: AFAR }].flatMap(Object.entries)) for (const id of l) famous[id] = r;
-  assert.deepEqual(ids, [...island, ...north, 'elpaso', 'ciudadjuarez', 'thunderbay', ...g318, ...first, ...LARGE_NA, ...Object.values(LARGER).flat(), ...THIRD_NA, ...Object.values(THIRD).flat(), ...FOURTH_NA, ...Object.values(FOURTH).flat(), ...FIFTH_NA, ...Object.values(FIFTH).flat(), ...Object.values(SIXTH).flat(), ...AFAR]);
+  for (const [r, l] of [LARGER, THIRD, FOURTH, FIFTH, SIXTH, { all_global: AFAR }, SEVENTH].flatMap(Object.entries)) for (const id of l) famous[id] = r;
+  assert.deepEqual(ids, [...island, ...north, 'elpaso', 'ciudadjuarez', 'thunderbay', ...g318, ...first, ...LARGE_NA, ...Object.values(LARGER).flat(), ...THIRD_NA, ...Object.values(THIRD).flat(), ...FOURTH_NA, ...Object.values(FOURTH).flat(), ...FIFTH_NA, ...Object.values(FIFTH).flat(), ...Object.values(SIXTH).flat(), ...AFAR, ...Object.values(SEVENTH).flat(), ...SEVENTH_NA]);
   for (const id of ids) {
     const p = all.POIS[id];
     for (const k of ['name', 'summary', 'hours', 'cutoff', 'reserve']) assert.ok(p[k]?.length > 1, `${id} ${k}`);
@@ -322,6 +325,35 @@ test('a sixth sixteen, most of them in new countries: the same for each, and no 
   assert.match(all.POIS.sanjosecr.name, /哥斯大黎加/);
 });
 
+test('a seventh sixteen: the same for each, most of them on a suggested route, and the two far ones by air only', () => {
+  const all = pageData(read('index.html')), app = createCore(all), rv = JSON.parse(read('data/rv_cities.json')).cities, ids = [...Object.values(SEVENTH).flat(), ...SEVENTH_NA];
+  const wc = JSON.parse(read('data/toilets.json')).cities, driving = JSON.parse(read('data/driving.json')).countries, costs = JSON.parse(read('data/costs.json')), help = JSON.parse(read('data/emergency.json')).countries;
+  assert.equal(ids.length, 16);
+  for (const id of ids) {
+    const m = all.CITY_MICRO[id], tiers = m.zones.map(z => z.tier), c = app.countryAt(all.POIS[id]);
+    assert.ok(tiers.filter(t => t === 'safe').length > 1 && tiers.length >= 3 && m.foods.length === 5 && m.viral.length === 2, id);
+    assert.ok(SEE.cities[id].length >= 10 && all.PARKING.stops[id] && all.INTROS[id].text.length > 70 && wc[id].list.length, id);
+    if (rv[id]) assert.ok(rv[id].camps.length, id);
+    assert.ok(driving[c] && costs.fuel[c] && help[c], `${id}: what a driver has to know about ${c}`);
+  }
+  const routes = {
+    gb_west: ['london', 'cambridge', 'oxford', 'cotswolds', 'bath', 'bristol'], eu_istria: ['venice', 'trieste', 'piran', 'rovinj'], eu_vardar: ['sofia', 'skopje', 'ohrid', 'tirana'],
+    th_east: ['bangkok', 'pattaya', 'khaoyai', 'ayutthaya'], in_west: ['mumbai', 'pune', 'goa'], us_arkansas: ['dallas', 'hotsprings', 'littlerock', 'memphis']
+  };
+  for (const [id, want] of Object.entries(routes)) {
+    const x = app.tour(id), way = [x.origin, ...x.stops, x.end].filter((s, i, l) => !i || s !== l[i - 1]); assert.deepEqual(way, want, id);
+    for (let i = 1; i < way.length; i++) { const leg = app.legInfo(way[i - 1], way[i]); assert.ok(!leg.sea && app.roadBetween(way[i - 1], way[i]).pts().length > 3, `${id} ${way[i - 1]} ${way[i]}`); }
+  }
+  for (const [id, city] of Object.entries({ nl_cities: 'utrecht', de_north: 'bremen', ie_ring: 'cork', us_newengland: 'portlandme' })) assert.ok(app.tour(id).stops.includes(city), id);
+  // joined by road, however long the way; Dakar is too far from the next stop, and its neighbors are left out
+  for (const [a, b] of [['almaty', 'astana'], ['asuncion', 'iguazu'], ['salvador', 'belohorizonte']]) assert.ok(!app.legInfo(a, b).sea && app.roadBetween(a, b).pts().length > 8, `${a} ${b}`);
+  for (const [a, b] of [['dakar', 'rabat'], ['dakar', 'accra'], ['astana', 'tashkent'], ['cork', 'bristol']]) assert.ok(app.legInfo(a, b).sea, `${a} ${b}`);
+  assert.equal(app.legInfo('dakar', 'casablanca').sea, 'flight');
+  // three names that two places share: each says which one it is
+  assert.match(all.POIS.salvador.name, /巴西/); assert.match(all.POIS.portlandme.name, /緬因/);
+  assert.notEqual(all.POIS.portland.name, all.POIS.portlandme.name);
+});
+
 test('the third batch is complete and sourced, its safety no higher than its country and the UK Foreign Office allow', () => {
   const added = P.filter(p => MORE.stops[p.id]), stays = JSON.parse(read('data/stays.json')).stops, scored = P.filter(p => !p.estimated);
   assert.ok(added.length >= 200, added.length);
@@ -472,7 +504,7 @@ test('the largest countries are split into regions, each with a name in every la
   addCampuses(data, UNI);
   const lines = read('data/areas.txt').trim().split('\n').filter(l => l[0] !== '#').map(l => l.split('|')), names = addAreas(data, lines);
   const all = Object.values(data.POIS), list = all.filter(p => p.type !== 'campus'), count = f => list.reduce((m, p) => (m[f(p)] = (m[f(p)] || 0) + 1, m), {});
-  for (const [code, n] of Object.entries(count(p => p.area || p.state))) assert.ok(n <= 24, `${code} lists ${n}`);
+  for (const [code, n] of Object.entries(count(p => p.area || p.state))) assert.ok(n <= 30, `${code} lists ${n}`); // 24 until Italy had 25
   for (const [code, { names: l }] of Object.entries(names)) assert.ok(l.length === 7 && l.every(x => x.length > 1), code);
   assert.deepEqual([...new Set(all.filter(p => p.area).map(p => p.state))].sort(), ['EA-CN', 'EA-JP', 'EA-KR', 'EA-TW', 'OC-AU', 'OC-NZ']);
   assert.ok(all.every(p => p.area || !['EA-CN', 'EA-JP', 'EA-KR', 'EA-TW', 'OC-AU', 'OC-NZ'].includes(p.state)));
@@ -753,9 +785,9 @@ test('practical tips cover every region, each with its source, and the rules on 
   const ocean = new Set(P.filter(p => p.state.startsWith('OC-') && !['campus', 'port', 'cruise'].includes(p.type)).map(p => core.countryAt(p)));
   assert.deepEqual([...ocean].sort(), ['AU', 'CK', 'FJ', 'NC', 'NZ', 'PF', 'TO', 'VU', 'WS']);
   const africa = new Set(P.filter(p => p.state.startsWith('MEA-') && !['campus', 'port', 'cruise'].includes(p.type)).map(p => core.countryAt(p)));
-  assert.deepEqual([...africa].sort(), ['AE', 'BW', 'EG', 'GH', 'IL', 'JO', 'KE', 'MA', 'MU', 'NA', 'QA', 'RE', 'RW', 'SZ', 'TN', 'TR', 'TZ', 'ZA', 'ZM']);
+  assert.deepEqual([...africa].sort(), ['AE', 'BW', 'EG', 'GH', 'IL', 'JO', 'KE', 'MA', 'MU', 'NA', 'QA', 'RE', 'RW', 'SN', 'SZ', 'TN', 'TR', 'TZ', 'ZA', 'ZM']);
   const south = new Set(P.filter(p => p.state.startsWith('SA-') && !['campus', 'port', 'cruise'].includes(p.type)).map(p => core.countryAt(p)));
-  assert.deepEqual([...south].sort(), ['AR', 'BO', 'BR', 'CL', 'CO', 'EC', 'PE', 'UY']);
+  assert.deepEqual([...south].sort(), ['AR', 'BO', 'BR', 'CL', 'CO', 'EC', 'PE', 'PY', 'UY']);
   const north = new Set(P.filter(p => core.continentOf(p) === 'NA' && !['campus', 'port', 'cruise'].includes(p.type)).map(p => core.countryAt(p)));
   assert.deepEqual([...north].sort(), ['CA', 'CR', 'DO', 'MX', 'PA', 'US']);
   const central = ['KG', 'KZ', 'MN', 'UZ'];
@@ -2907,7 +2939,7 @@ test('outside Asia every stop names a campsite, and the few without one are know
   const { cities } = JSON.parse(read('data/rv_cities.json')), stops = P.filter(p => /^(EU|OC|MEA|SA)-/.test(p.state) && !['campus', 'port', 'cruise'].includes(p.type)).map(p => p.id);
   const camps = id => cities[id]?.camps || [], rad = d => d * Math.PI / 180;
   const km = (a, b) => 12742 * Math.asin(Math.sqrt(Math.sin(rad(b.lat - a.lat) / 2) ** 2 + Math.cos(rad(a.lat)) * Math.cos(rad(b.lat)) * Math.sin(rad(b.lon - a.lon) / 2) ** 2));
-  assert.deepEqual(stops.filter(id => !camps(id).length).sort(), ['accra', 'alexandria', 'amman', 'apia', 'aswan', 'atacama', 'baku', 'borabora', 'buenosaires', 'cairo', 'cartagena', 'chernivtsi', 'coyhaique', 'deadsea_jo', 'doha', 'dubai', 'elqui', 'galapagos', 'huaraz', 'humahuaca', 'iguazu', 'luxor', 'lviv', 'mauritius', 'mendoza', 'nadi', 'nukualofa', 'petra', 'portvila', 'rarotonga', 'rhodes', 'suva', 'tanna', 'ternopil', 'tunis', 'uzhhorod', 'yaremche', 'zanzibar']);
+  assert.deepEqual(stops.filter(id => !camps(id).length).sort(), ['accra', 'alexandria', 'amman', 'apia', 'asuncion', 'aswan', 'atacama', 'baku', 'borabora', 'buenosaires', 'cairo', 'cartagena', 'chernivtsi', 'coyhaique', 'deadsea_jo', 'doha', 'dubai', 'elqui', 'galapagos', 'huaraz', 'humahuaca', 'iguazu', 'luxor', 'lviv', 'mauritius', 'mendoza', 'nadi', 'nukualofa', 'petra', 'portvila', 'rarotonga', 'rhodes', 'suva', 'tanna', 'ternopil', 'tunis', 'uzhhorod', 'yaremche', 'zanzibar']);
   assert.deepEqual(stops.filter(id => camps(id).length && !camps(id).some(c => c.rv)).sort(), ['arusha', 'eswatini', 'etosha', 'jerusalem', 'kigali', 'livingstone', 'maasaimara', 'madeira', 'mitzperamon', 'moorea', 'nairobi', 'noumea', 'okavango', 'rapanui', 'reunion', 'santiago', 'santorini', 'serengeti', 'sossusvlei', 'tarangire', 'valletta', 'valparaiso']); // tents only, or the campsite does not say
   for (const id of stops) for (const c of camps(id)) {
     assert.ok(c.lat ? km(c, D.POIS[id]) < 65 : c.find || c.url, `${id}: ${c.name}`);

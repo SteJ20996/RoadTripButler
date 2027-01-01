@@ -9,6 +9,7 @@
 near.json comes from tools/near_pairs.mjs. Natural Earth's road map lacks many roads, so a leg can go a long way round without anybody
 noticing. `fetch` reads the main roads between the neighbours from the open Overture Maps data (© OpenStreetMap contributors, Overture
 Maps Foundation, ODbL), as tools/road_times.py does; several parts may run side by side, and a broken run goes on where it stopped.
+Give every near.json an out folder of its own: what is there already is not fetched again, and holds only the roads near the pairs of its day.
 The folder above the out folder must hold matched.pickle from road_times.py, which gives the pace of each country. `trace` finds the
 quickest way for every pair with the speeds of road_times.py, keeps them all in near_found.pickle in the folder above, compares each
 with the way the page takes, and writes data/near_roads.json: the roads for the pairs that are a tenth and ten minutes or more off.

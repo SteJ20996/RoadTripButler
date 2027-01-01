@@ -1124,6 +1124,26 @@
    "title": "GlobalPetrolPrices: Uzbekistan, gasoline prices, 28 Dec 2026",
    "url": "https://www.globalpetrolprices.com/Uzbekistan/gasoline_prices/",
    "unsure": "Tashkent pumps on 14 Dec 2026 (Kursiv, quoted by open.kg): local AI-92 12,900, imported AI-92 16,500, AI-95 17,200, diesel 17,150. Local AI-92 is scarce at times and many local cars run on CNG."
+  },
+  "PY": {
+   "cur": "PYG",
+   "petrol": 7190,
+   "diesel": 8985,
+   "asOf": "2026-11-13",
+   "raw": "Petropar since 2026-11-13: Kape 88 6,690, Oikoite 93 7,190, Aratirí 97 8,690, Diésel Porã (regular) 8,985, Diésel Mbarete 11,395 per liter.",
+   "title": "Última Hora: Petropar reduce G. 300 por litro",
+   "url": "https://www.ultimahora.com/petropar-reduce-g-300-por-litro-el-precio-de-todos-sus-combustibles",
+   "unsure": "Gasoline is 93 octane because Petropar sells no 95. It promised these prices until mid or late January 2027. Other brands set their own prices."
+  },
+  "SN": {
+   "cur": "XOF",
+   "petrol": 990,
+   "diesel": 755,
+   "asOf": "2027-01-01",
+   "raw": "Official nationwide pump prices since 2026-08-15: supercarburant 990, gasoil 755 per liter. Shown as current on 2027-01-01.",
+   "title": "Senego: prix du carburant au Sénégal",
+   "url": "https://senego.com/services/prix-carburant",
+   "unsure": "Transport to remote regions can cause shortages. No change was announced for January 2027 on the pages read."
   }
  },
  "tolls": {
@@ -1839,6 +1859,26 @@
    "url": "https://spot.uz/ru/2026/10/03/khorezm-toll-road",
    "year": 2026,
    "unsure": "The operator may charge less than this ceiling. Further toll roads (Tashkent-Andijan) are planned, not built."
+  },
+  "PY": {
+   "cur": "PYG",
+   "perKm": 135,
+   "share": 0.6,
+   "basis": "Car: Asunción-Ciudad del Este 68,000 for 343 km plus Asunción-Encarnación 30,000 for 382 km, together 98,000 for 725 km. PY02 alone is about 198 per km, PY01 about 79. Share of main roads that is tolled: own estimate, as plazas stand on PY01 to PY03 and PY05 to PY10.",
+   "title": "TollGuru: Paraguay toll roads 2026",
+   "url": "https://tollguru.com/paraguay-toll",
+   "year": 2026,
+   "unsure": "Plaza prices rest on decisions of 2023 to 2025. No change in 2026 was found."
+  },
+  "SN": {
+   "cur": "XOF",
+   "perKm": 35,
+   "share": 0.1,
+   "basis": "XOF 6,500 for 184 km Dakar-Kaolack (car) is 35 per km. Mbour-Kaolack is 3,000 for 100 km. Share of main roads that is tolled: own estimate.",
+   "title": "Le Soleil: ADS on toll prices Dakar-Kaolack",
+   "url": "https://lesoleil.sn/actualites/economie/tarifs-peage-autoroute-dakar-kaolack-la-societe-nationale-autoroutes-du-senegal-dement-les-rumeurs-sur-les-reseaux-sociaux/",
+   "year": 2026,
+   "unsure": "Prices of August 2026. Dakar to the airport (about 2,000) costs more per km than the newer sections."
   }
  },
  "areas": {

@@ -962,6 +962,24 @@
    "quote": "You can drive in Uzbekistan with a valid UK driving licence for 30 days. You’ll need to have both the 1968 version of the international driving permit (IDP) and your UK driving licence with you in the car.",
    "note": "Germany: a German license is enough for tourists. Sixt Uzbekistan: licenses from countries outside the Vienna Convention need an official translation. Japan, Hong Kong and Taiwan issue the 1949 type.",
    "checked": "2027-01-01"
+  },
+  "PY": {
+   "text": "德國說國際駕照可用 90 天，要和本國駕照一起帶。英國的卡片式駕照可以直接開。National 亞松森站收公證過的中國駕照，非拉丁字母的駕照要附國際駕照或公證英譯。台灣、香港和日本查無官方說法，請先問租車公司。",
+   "url": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/paraguaysicherheit-224964",
+   "title": "德國外交部：巴拉圭旅遊建議",
+   "page_date": "2027-01-01",
+   "quote": "Der internationale Führerschein wird für die Dauer von 90 Tagen anerkannt und ist nur in Verbindung mit dem nationalen deutschen Führerschein gültig.",
+   "note": "GOV.UK (2026-12-17): a UK photocard license is enough, a paper license may need a permit. TCS and ÖAMTC call the international permit obligatory. National (airport branch page): notarized Chinese licenses accepted. Taiwan: the MOFA table for Latin America (2024-01-12) has no row for Paraguay, and BOCA's country page names no permit rule.",
+   "checked": "2027-01-01"
+  },
+  "SN": {
+   "text": "官方說法不一。英國說本國駕照可用 6 個月，德國和西班牙領事館說必須有國際駕照，所以兩本都帶，以 1968 年版最合適。台灣、香港、日本和中國大陸的證件查無官方說法，請先問租車公司。",
+   "url": "https://www.gov.uk/foreign-travel-advice/senegal/safety-and-security",
+   "title": "英國外交部：塞內加爾旅遊建議",
+   "page_date": "2026-10-15",
+   "quote": "You can drive in Senegal with a UK driving licence for up to 6 months. A 1968 international driving permit may be helpful in offering a translation for traffic officials.",
+   "note": "Germany (page of 2027-01-01): international permit required, valid only with the national license. Spanish consulate in Dakar: national licenses are not recognized, an international permit is valid for 1 year. TCS: international permit obligatory. Taiwan: the MOFA/THB table for Asia and Africa (2024-03) has no row for Senegal.",
+   "checked": "2027-01-01"
   }
  },
  "countries": {
@@ -10015,6 +10033,264 @@
      "text": "2027 年 3 月 21 日是納吾肉孜節，22 日補假。開齋節約在 3 月 9 日或 10 日，宰牲節約在 5 月 16 日或 17 日，路上和口岸都會很擠。",
      "url": "https://www.aviasales.uz/yolovchi/article/kak-otdyhaem-v-2027",
      "title": "Aviasales：烏茲別克2027年假期"
+    }
+   ]
+  },
+  "PY": {
+   "rent": [
+    {
+     "text": "National 亞松森機場站一般要滿 22 歲，20 和 21 歲可租小車，每天加 3 美元。信用卡會先凍結 700 到 1,000 美元。",
+     "url": "https://www.nationalcar.com/es/oficinas-de-alquiler-de-autos/py/aeropuerto-internacional-silvio-pettirossi-de-asuncion-kc03.html",
+     "title": "National：亞松森機場站租車條件"
+    },
+    {
+     "text": "向 National 租車，櫃台會要看護照、回程機票和本人的信用卡。買了碰撞險，自付額仍有 600 到 1,200 美元。",
+     "url": "https://www.nationalcar.com/es/oficinas-de-alquiler-de-autos/py/aeropuerto-internacional-silvio-pettirossi-de-asuncion-kc03.html",
+     "title": "National：亞松森機場站租車條件"
+    }
+   ],
+   "laws": [
+    {
+     "text": "全國常有警察攔檢和酒測。駕照、行照和蓋了入境章的護照都要放在車上。",
+     "url": "https://www.gov.uk/foreign-travel-advice/paraguay/safety-and-security",
+     "title": "英國外交部：巴拉圭旅遊建議",
+     "page_date": "2026-12-17"
+    },
+    {
+     "text": "罰款按每日最低工資計算，一份 117,077 瓜拉尼，最重 20 份，共 2,341,540 瓜拉尼。",
+     "url": "https://www.latribuna.com.py/nacionales/locales/2026/11/02/multas-de-la-caminera-por-operativo-verano-superan-los-2-millones-de-gs/",
+     "title": "La Tribuna：公路警察罰款",
+     "page_date": "2026-11-02"
+    },
+    {
+     "text": "有警察向開租車的遊客亂收「罰款」。拿不到收據就不要付，記下警察編號，有疑問打 911。",
+     "url": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/paraguaysicherheit-224964",
+     "title": "德國外交部：巴拉圭旅遊建議",
+     "page_date": "2027-01-01"
+    },
+    {
+     "text": "真的罰單由警察當場列印交給你。用簡訊、WhatsApp 或電子郵件催繳罰款的都是詐騙。",
+     "url": "https://www.ultimahora.com/intento-de-estafa-mopc-alerta-de-mensajes-falsos-sobre-supuestas-multas-de-la-patrulla-caminera",
+     "title": "Última Hora：假罰單詐騙警告"
+    }
+   ],
+   "fuel": [
+    {
+     "text": "國營 Petropar 賣 88、93 和 97 汽油，沒有 95。2026 年 11 月中起 93 每公升 7,190 瓜拉尼，一般柴油 8,985 瓜拉尼。",
+     "url": "https://www.ultimahora.com/petropar-reduce-g-300-por-litro-el-precio-de-todos-sus-combustibles",
+     "title": "Última Hora：Petropar 油價"
+    },
+    {
+     "text": "Chaco 地區加油站很少，也很少收卡。備好現金，帶足幾天份的油、水和食物。",
+     "url": "https://travel.gc.ca/destinations/paraguay",
+     "title": "加拿大政府：巴拉圭旅遊建議",
+     "page_date": "2026-12-09"
+    }
+   ],
+   "sleep": [
+    {
+     "text": "Hohenau 的 Parque Manantial 有露營區、烤肉架和泳池，也有旅館房間。查不到露營價格，先問清楚。",
+     "url": "https://infonegocios.com.py/infoviajes/desde-hohenau-nace-el-parque-manantial-hospedaje-gastronomia-y-naturaleza-en-su-justa-medida",
+     "title": "InfoNegocios：Hohenau 的 Parque Manantial"
+    }
+   ],
+   "rv": [
+    {
+     "text": "開自己的車入境，瑞士汽車俱樂部建議帶通關證（CPD）。規定常改，出發前再確認一次。",
+     "url": "https://www.tcs.ch/fr/camping-voyages/informations-touristiques/infos-destinations/paraguay.php",
+     "title": "TCS：巴拉圭旅遊資訊"
+    }
+   ],
+   "night": [
+    {
+     "text": "晚上不要開長途。有些車不開燈，路上坑洞大，也有流浪動物。",
+     "url": "https://travel.gc.ca/destinations/paraguay",
+     "title": "加拿大政府：巴拉圭旅遊建議",
+     "page_date": "2026-12-09"
+    }
+   ],
+   "rain": [
+    {
+     "text": "雨季約從 11 月到 4 月。幹道以外多半是泥土路，下雨就可能過不去，Chaco 最嚴重。",
+     "url": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/paraguaysicherheit-224964",
+     "title": "德國外交部：巴拉圭旅遊建議",
+     "page_date": "2027-01-01"
+    },
+    {
+     "text": "2026 年 12 月大水災，12 月 19 日有 21 座橋限行，其中 14 座全封，San Pedro 和 Concepción 受災較重。出發前先查公共工程部（MOPC）的路況。",
+     "url": "https://surtidoreslatam.com/inundaciones-paraguay-rutas-cortadas-estaciones-servicio-combustibles",
+     "title": "Surtidores LATAM：巴拉圭水災斷路"
+    }
+   ],
+   "border": [
+    {
+     "text": "National 規定租的車只能在巴拉圭境內開。Kayak 說 Hertz 可以去阿根廷和巴西，要提前 3 天申請並付費。",
+     "url": "https://www.es.kayak.com/Paraguay-Alquiler-de-autos.192.crc.html",
+     "title": "Kayak：巴拉圭租車說明"
+    },
+    {
+     "text": "去阿根廷的 Clorinda 口岸從 2026 年 12 月 21 日起因淹水關閉，還沒有重開日期。改走 Encarnación 到 Posadas，或 Ayolas 到 Ituzaingó。",
+     "url": "https://www.guauformosa.com.ar/noticias/2026/12/29/44184-clorinda-el-paso-internacional-a-paraguay-sigue-bajo-agua-y-no-hay-previsiones-de-apertura",
+     "title": "Guau Formosa：Clorinda 口岸仍關閉",
+     "page_date": "2026-12-29"
+    },
+    {
+     "text": "從巴西 Foz do Iguaçu 過友誼橋，通常沒人攔車，要自己停下來蓋入境章。沒蓋章，路檢或出境時約罰 600,000 瓜拉尼。",
+     "url": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/paraguaysicherheit-224964",
+     "title": "德國外交部：巴拉圭旅遊建議",
+     "page_date": "2027-01-01"
+    },
+    {
+     "text": "新的融合大橋只准附近 4 個城市的居民開車過，遊客要走友誼橋。",
+     "url": "https://noticde.com/flexibilizan-requisitos-puente-integracion/",
+     "title": "Noticde：融合大橋通行規定"
+    },
+    {
+     "text": "從阿根廷或巴西開車進巴拉圭，要有南方共同市場的第三人責任險，叫「綠卡」（Carta Verde），入境前先買好。",
+     "url": "https://www.portoseguro.com.br/faqs/o-que-e-a-carta-verde",
+     "title": "Porto Seguro：什麼是 Carta Verde"
+    },
+    {
+     "text": "德國勸阻非必要前往與巴西交界的 Amambay、Canindeyú 和 Alto Paraná 邊境，以及 San Pedro 北部和 Concepción 南部。",
+     "url": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/paraguaysicherheit-224964",
+     "title": "德國外交部：巴拉圭旅遊建議",
+     "page_date": "2027-01-01"
+    }
+   ],
+   "busy": [
+    {
+     "text": "12 月到 1 月的假期期間車禍比平常多，出發前多留時間。",
+     "url": "https://travel.gc.ca/destinations/paraguay",
+     "title": "加拿大政府：巴拉圭旅遊建議",
+     "page_date": "2026-12-09"
+    },
+    {
+     "text": "2027 年復活節是 3 月 28 日。2026 年復活節期間國營收費站依總統令停收，民營的照收，今年先查公告。",
+     "url": "https://tollguru.com/paraguay-toll",
+     "title": "TollGuru：巴拉圭過路費 2026"
+    }
+   ]
+  },
+  "SN": {
+   "rent": [
+    {
+     "text": "租車連司機一起很常見。市區小車一天約 20,000 到 35,000 西非法郎，休旅車約 40,000 到 80,000 西非法郎，先問押金和離開達卡的加價。",
+     "url": "https://au-senegal.com/louer-une-voiture-au-senegal-prix-conseils-et-erreurs-a-eviter,18326.html",
+     "title": "Au Sénégal：塞內加爾租車指南",
+     "page_date": "2026-05-05"
+    },
+    {
+     "text": "Avis 達卡站小型車要滿 23 歲，大型車滿 25 歲，23 到 24 歲每天加收 7,000 西非法郎，不收簽帳金融卡。",
+     "url": "https://www.avis.com/en/locations/af/sn/dakar/dak",
+     "title": "Avis：達卡機場站租車條件"
+    }
+   ],
+   "laws": [
+    {
+     "text": "路上常有警察和憲兵攔檢，駕照、行照和保險證明都要隨車帶。",
+     "url": "https://au-senegal.com/conduire-au-senegal-ce-qu-il-faut-vraiment-savoir-avant-de-prendre-la-route,18327.html",
+     "title": "Au Sénégal：在塞內加爾開車",
+     "page_date": "2026-05-07"
+    },
+    {
+     "text": "2025 年 5 月調高罰款：超速或沒繫安全帶罰 10,000 西非法郎，沒保險罰 20,000 西非法郎。",
+     "url": "https://www.expat.com/en/guide/africa/senegal/12213-driving-in-senegal.html",
+     "title": "Expat.com：在塞內加爾開車"
+    },
+    {
+     "text": "在當地沒有住所又不繳罰款的駕駛，車子可能被扣留，直到向國庫繳了保證金為止。",
+     "url": "https://www.vie-publique.sn/documents/7958/loi-n-2002-30-portant-code-de-la-route-partie-legislative-7958",
+     "title": "2002-30 號法律：塞內加爾道路法"
+    }
+   ],
+   "fuel": [
+    {
+     "text": "2026 年 8 月 15 日起全國統一價，高級汽油每公升 990 西非法郎，柴油 755 西非法郎，2027 年 1 月 1 日仍是這個價。",
+     "url": "https://senego.com/services/prix-carburant",
+     "title": "Senego：塞內加爾油價",
+     "page_date": "2027-01-01"
+    },
+    {
+     "text": "有些地區加油站很少，長途出發前先加滿。",
+     "url": "https://au-senegal.com/conduire-au-senegal-ce-qu-il-faut-vraiment-savoir-avant-de-prendre-la-route,18327.html",
+     "title": "Au Sénégal：在塞內加爾開車",
+     "page_date": "2026-05-07"
+    }
+   ],
+   "sleep": [
+    {
+     "text": "Saint-Louis 附近的 Zebrabar 全年開放露營，每人 6,000 西非法郎，2 到 15 歲 2,000 西非法郎。",
+     "url": "https://en.zebrabar.net/bungalows-mit-oeffentlichem-badezmm",
+     "title": "Zebrabar：露營與住宿價目"
+    }
+   ],
+   "rv": [
+    {
+     "text": "自己的車要帶通關證（CPD）。沒有的話，在 Rosso 或 Diama 只能拿到 4 到 8 天的臨時通行單，之後要辦海關手續。",
+     "url": "https://www.au-senegal.com/venir-au-senegal-par-la-route,3495.html?lang=fr",
+     "title": "Au Sénégal：開車進塞內加爾",
+     "page_date": "2025-04-06"
+    }
+   ],
+   "night": [
+    {
+     "text": "天黑後不要開城際公路。路燈少，很多車沒開大燈，行人和牲畜也在路上。",
+     "url": "https://travel.gc.ca/destinations/senegal",
+     "title": "加拿大政府：塞內加爾旅遊建議",
+     "page_date": "2026-10-15"
+    },
+    {
+     "text": "減速丘常常沒有標示，進村莊前先放慢。",
+     "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/senegal/conseils-aux-voyageurs-securite",
+     "title": "法國外交部：塞內加爾旅遊建議",
+     "page_date": "2026-11-25"
+    }
+   ],
+   "animals": [
+    {
+     "text": "馬車和牲畜跟汽車共用車道，出了城更常見，超車前先看清楚。",
+     "url": "https://www.expat.com/en/guide/africa/senegal/12213-driving-in-senegal.html",
+     "title": "Expat.com：在塞內加爾開車"
+    }
+   ],
+   "rain": [
+    {
+     "text": "雨季是 7 月到 10 月，會淹水，道路可能不通，這段時間不要走泥土路。",
+     "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/senegal/conseils-aux-voyageurs-securite",
+     "title": "法國外交部：塞內加爾旅遊建議",
+     "page_date": "2026-11-25"
+    }
+   ],
+   "border": [
+    {
+     "text": "租車去甘比亞要先問清楚。Budget 達卡站寫可以開去甘比亞，其他國家不行，Kayak 則說各家都不准出境。",
+     "url": "https://www.budget.com/en/locations/sn/dakar/dk1",
+     "title": "Budget：達卡站租車條件"
+    },
+    {
+     "text": "去 Casamance 經甘比亞約 450 公里，要 8 到 10 小時。過境和過橋約 10,000 到 12,000 西非法郎，邊界 7:00 到 20:00 開，保險要能用在甘比亞（2023 年資料）。",
+     "url": "https://au-senegal.com/comment-rallier-la-casamance-sans-prendre-le-bateau,16597.html",
+     "title": "Au Sénégal：陸路去 Casamance"
+    },
+    {
+     "text": "Casamance 有地雷，只走柏油幹道、只在白天開，不要進邊界一帶的樹林。",
+     "url": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/senegalsicherheit-208190",
+     "title": "德國外交部：塞內加爾旅遊建議",
+     "page_date": "2027-01-01"
+    },
+    {
+     "text": "德國和法國勸阻前往馬利邊界一帶和茅利塔尼亞邊界的 Matam 省，走那邊之前先看最新建議。",
+     "url": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/senegalsicherheit-208190",
+     "title": "德國外交部：塞內加爾旅遊建議",
+     "page_date": "2027-01-01"
+    }
+   ],
+   "busy": [
+    {
+     "text": "Touba 的大朝聖（Grand Magal）預計在 2027 年 7 月 23 日，前後幾天往 Touba 的路會很塞。",
+     "url": "https://travel.gc.ca/destinations/senegal",
+     "title": "加拿大政府：塞內加爾旅遊建議",
+     "page_date": "2026-10-15"
     }
    ]
   }
