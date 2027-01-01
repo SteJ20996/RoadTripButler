@@ -36991,6 +36991,686 @@
      "url": "https://www.oceanlakes.com/rates/"
     }
    ]
+  },
+  "tamarindo": {
+   "checked": "2027-01-01",
+   "camps": [
+    {
+     "name": "Playa Naranjo (Parque Nacional Santa Rosa)",
+     "lat": 10.78019,
+     "lon": -85.66363,
+     "tent": true,
+     "season": "車道每年 9 月到 12 月初封閉",
+     "reserve": "先上網預約，週三到週日可紮營；最後 12 公里碎石路只走高底盤 4x4，要自備水",
+     "url": "https://www.acguanacaste.ac.cr/turismo/sector-santa-rosa/playa-naranjo-sector-santa-rosa"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Área de Conservación Guanacaste: Playa Naranjo, Sector Santa Rosa (July 2026)",
+     "url": "https://www.acguanacaste.ac.cr/turismo/sector-santa-rosa/playa-naranjo-sector-santa-rosa"
+    }
+   ]
+  },
+  "bournemouth": {
+   "checked": "2027-01-01",
+   "camps": [
+    {
+     "name": "South Lytchett Manor",
+     "lat": 50.73963,
+     "lon": -2.05535,
+     "rv": true,
+     "tent": true,
+     "hookups": true,
+     "dump": true,
+     "water": true,
+     "showers": true,
+     "season": "2027 年 3 月初到 2028 年 1 月初",
+     "price": "每晚兩人 30 英鎊起，旺季最貴 57.50 英鎊（2027 年）",
+     "reserve": "官網訂位；離普爾約 5 公里，門口有公車，收車頂帳篷",
+     "bookUrl": "https://southlytchettmanor.co.uk/",
+     "url": "https://southlytchettmanor.co.uk/our-prices/"
+    },
+    {
+     "name": "Durdle Door Holiday Park",
+     "lat": 50.62932,
+     "lon": -2.26832,
+     "rv": true,
+     "tent": true,
+     "rvMaxM": 9,
+     "hookups": true,
+     "dump": true,
+     "water": true,
+     "season": "3 月 1 日到 1 月 2 日",
+     "reserve": "官網訂位；14:00 到 21:00 報到。走路就到杜德爾門，不准睡在轎車裡",
+     "bookUrl": "https://www.durdledoor.co.uk/touring-and-camping",
+     "url": "https://lulworth.com/stay/durdle-door-holiday-park/"
+    },
+    {
+     "name": "Norden Farm Campsite",
+     "lat": 50.6456,
+     "lon": -2.07328,
+     "rv": true,
+     "tent": true,
+     "season": "4 月 1 日到 10 月 31 日",
+     "reserve": "先向營地訂位；農場露營地，走 5 分鐘到蒸汽火車站，在科夫堡村外",
+     "url": "https://www.nordenfarm.com/"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "South Lytchett Manor: Our prices",
+     "url": "https://southlytchettmanor.co.uk/our-prices/"
+    },
+    {
+     "title": "Lulworth Estate: Durdle Door Holiday Park",
+     "url": "https://lulworth.com/stay/durdle-door-holiday-park/"
+    },
+    {
+     "title": "Norden Farm",
+     "url": "https://www.nordenfarm.com/"
+    }
+   ]
+  },
+  "larochelle": {
+   "checked": "2027-01-01",
+   "camps": [
+    {
+     "name": "Camping Le Soleil",
+     "lat": 46.148218,
+     "lon": -1.158472,
+     "rv": true,
+     "tent": true,
+     "season": "五月初到十月初",
+     "reserve": "向青年旅館協會訂位；離市中心 1 公里、離海 200 公尺，改裝車沒登記成露營車不收",
+     "url": "https://www.larochelle.fr/annuaires/lieux/annuaire/camping-le-soleil-1"
+    },
+    {
+     "name": "Aire de Port-Neuf",
+     "lat": 46.158056,
+     "lon": -1.187168,
+     "rv": true,
+     "hookups": true,
+     "season": "全年",
+     "price": "24 小時約 14.55 歐元，含或不含電同價（2025 年）",
+     "reserve": "自動閘門，刷卡入場，24 小時可進出；166 個車位，離海 800 公尺",
+     "url": "https://www.larochelle.fr/vie-quotidienne/stationnement/camping-cars"
+    },
+    {
+     "name": "Camping municipal des Remparts",
+     "lat": 46.199379,
+     "lon": -1.367433,
+     "rv": true,
+     "tent": true,
+     "dump": true,
+     "showers": true,
+     "season": "2027 年 2 月 6 日到 11 月 11 日",
+     "reserve": "電話或官網訂位；在雷島聖馬丹的沃邦城牆上，走到港口和商店，要過收費大橋",
+     "url": "https://www.iledere.com/sejourner/hebergement-au-meilleur-prix/campings/camping-municipal-des-remparts-saint-martin-de-re-fr-107395/"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Ville de La Rochelle: Camping Le Soleil",
+     "url": "https://www.larochelle.fr/annuaires/lieux/annuaire/camping-le-soleil-1"
+    },
+    {
+     "title": "Ville de La Rochelle: Stationner en camping-car",
+     "url": "https://www.larochelle.fr/vie-quotidienne/stationnement/camping-cars"
+    },
+    {
+     "title": "Destination Île de Ré: Camping municipal des Remparts",
+     "url": "https://www.iledere.com/sejourner/hebergement-au-meilleur-prix/campings/camping-municipal-des-remparts-saint-martin-de-re-fr-107395/"
+    }
+   ]
+  },
+  "grancanaria": {
+   "checked": "2027-01-01",
+   "camps": [
+    {
+     "name": "Camping Playa de Vargas, Agüimes",
+     "lat": 27.89207,
+     "lon": -15.39697,
+     "rv": true,
+     "tent": true,
+     "season": "全年",
+     "price": "露營車每晚約 10 歐元起（Campercontact，2027 年 1 月查）",
+     "reserve": "在首府南邊約 23 公里，離海灘幾百公尺；沒找到官網，先打電話問",
+     "hearsay": true,
+     "url": "https://www.campercontact.com/es/espana/las-palmas/aguimes/53419/camping-playa-de-vargas"
+    },
+    {
+     "name": "Zona de acampada Llanos de la Pez, Tejeda",
+     "lat": 27.95833,
+     "lon": -15.56111,
+     "tent": true,
+     "season": "全年，6 月到 9 月常因火險暫停",
+     "price": "免費（2026 年）",
+     "reserve": "一定要島政府許可：上個月 1 日起、最晚 3 天前上網申請；冬夜會結冰",
+     "bookUrl": "https://cabildo.grancanaria.com/zonas-de-acampada",
+     "url": "https://heymogan.com/en/guides/camping-in-gran-canaria"
+    },
+    {
+     "name": "Zona de acampada de Bailico, Tejeda",
+     "lat": 27.96051,
+     "lon": -15.58941,
+     "rv": true,
+     "tent": true,
+     "price": "免費（2026 年）",
+     "reserve": "一定要島政府許可，可停 12 輛露營車；沒有廁所和水，只有人巡邏",
+     "bookUrl": "https://cabildo.grancanaria.com/zonas-de-acampada",
+     "url": "https://cabildo.grancanaria.com/w/zona-de-acampada-de-bailico"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Campercontact: Camping Playa de Vargas",
+     "url": "https://www.campercontact.com/es/espana/las-palmas/aguimes/53419/camping-playa-de-vargas"
+    },
+    {
+     "title": "HeyMogan: Camping in Gran Canaria, permit and authorised zones",
+     "url": "https://heymogan.com/en/guides/camping-in-gran-canaria"
+    },
+    {
+     "title": "Cabildo de Gran Canaria: Zona de acampada de Bailico",
+     "url": "https://cabildo.grancanaria.com/w/zona-de-acampada-de-bailico"
+    }
+   ]
+  },
+  "mykonos": {
+   "checked": "2027-01-01",
+   "camps": [
+    {
+     "name": "Paraga Beach Hostel & Camping, Mykonos",
+     "lat": 37.4081,
+     "lon": 25.35095,
+     "tent": true,
+     "season": "夏天，各網站寫的月份不同",
+     "reserve": "南岸海灘上方，離老城約 5 公里，可自帶帳篷；有網站寫暫停營業，出發前先問清楚",
+     "hearsay": true,
+     "url": "https://www.campingmap.gr/en/Kyklades/Mykonos/Paraga_Beach_Hostel_and_Camping_266_58"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "CampingMap.gr: Paraga Beach Hostel & Camping",
+     "url": "https://www.campingmap.gr/en/Kyklades/Mykonos/Paraga_Beach_Hostel_and_Camping_266_58"
+    }
+   ]
+  },
+  "vlore": {
+   "checked": "2027-01-01",
+   "camps": [
+    {
+     "name": "Campania in Albania Camping, Orikum",
+     "lat": 40.24499,
+     "lon": 19.55589,
+     "rv": true,
+     "rvMaxM": 6,
+     "hookups": true,
+     "dump": true,
+     "water": true,
+     "showers": true,
+     "season": "全年",
+     "price": "2 人一晚約 1,700 列克（2026 年）",
+     "reserve": "山邊草地，20 個車位，車長 6 公尺以內；離 SH8 約 1 公里",
+     "hearsay": true,
+     "url": "https://www.campercontact.com/en/md/104738"
+    },
+    {
+     "name": "Camping Hamiti, Llogara",
+     "lat": 40.21026,
+     "lon": 19.57918,
+     "rv": true,
+     "hookups": true,
+     "water": true,
+     "showers": true,
+     "season": "全年",
+     "price": "2 人一晚約 1,000 列克（2025 年）",
+     "reserve": "山口旅館旁的大草地，沒有遮蔭，不能倒廢水",
+     "hearsay": true,
+     "url": "https://www.campercontact.com/en/md/100672"
+    },
+    {
+     "name": "Camping Kranea, Livadhi (Himarë)",
+     "lat": 40.10777,
+     "lon": 19.72661,
+     "rv": true,
+     "tent": true,
+     "rvMaxM": 8,
+     "hookups": true,
+     "water": true,
+     "showers": true,
+     "season": "4 月 1 日到 11 月 15 日",
+     "price": "2 人一晚約 2,500 列克（2026 年）",
+     "reserve": "就在利瓦迪海灘邊，25 個車位，車長 8 公尺以內；導覽寫至少住 3 晚",
+     "hearsay": true,
+     "url": "https://www.campercontact.com/en/md/30190"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Campercontact: Campania in Albania Camping",
+     "url": "https://www.campercontact.com/en/md/104738"
+    },
+    {
+     "title": "Campercontact: Camping Hamiti",
+     "url": "https://www.campercontact.com/en/md/100672"
+    },
+    {
+     "title": "Campercontact: Camping Kranea",
+     "url": "https://www.campercontact.com/en/md/30190"
+    }
+   ]
+  },
+  "hermanus": {
+   "checked": "2027-01-01",
+   "camps": [
+    {
+     "name": "Onrus Caravan Park",
+     "lat": -34.41463,
+     "lon": 19.17155,
+     "rv": true,
+     "tent": true,
+     "hookups": true,
+     "season": "全年",
+     "price": "12 到 1 月和復活節一晚 496 到 747 蘭特，其他月份 425 到 565 蘭特（2026 年 7 月起）",
+     "reserve": "市營，圍籬、24 小時保全，多數營位有電；電話 028 316 1210",
+     "url": "https://www.overstrand.gov.za/wp-content/uploads/2026/07/ONRUS-CARAVAN-PARK-Tariffs-2026-2027.pdf"
+    },
+    {
+     "name": "Palmiet Caravan Park, Kleinmond",
+     "lat": -34.34229,
+     "lon": 18.99764,
+     "rv": true,
+     "tent": true,
+     "hookups": true,
+     "season": "全年",
+     "price": "12 到 1 月和復活節一晚 463 到 648 蘭特，其他月份 282 到 358 蘭特（2026 年 7 月起）；園區頁面另寫用電加 25 蘭特",
+     "reserve": "市營，在帕爾米特河口海灘旁；訂位付一半訂金",
+     "bookUrl": "https://sa.cimsoweb.com/za/default/index/overstrand",
+     "url": "https://www.overstrand.gov.za/palmiet-caravan-park-tariffs-2026-2027/"
+    },
+    {
+     "name": "Gansbaai Caravan Park",
+     "lat": -34.58047,
+     "lon": 19.34542,
+     "rv": true,
+     "tent": true,
+     "hookups": true,
+     "water": true,
+     "showers": true,
+     "season": "全年",
+     "price": "12 月 1 日到 1 月 12 日和復活節一晚 328 到 458 蘭特，2 到 11 月 281 到 339 蘭特（2026 年 7 月起）",
+     "reserve": "海邊 60 個營位，各有電、水龍頭和烤肉區，有熱水淋浴",
+     "bookUrl": "https://sa.cimsoweb.com/za/default/index/overstrand",
+     "url": "https://www.overstrand.gov.za/gansbaai-caravan-park-tariffs-2026-2027/"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Overstrand Municipality: Onrus Caravan Park tariffs 2026/2027",
+     "url": "https://www.overstrand.gov.za/wp-content/uploads/2026/07/ONRUS-CARAVAN-PARK-Tariffs-2026-2027.pdf"
+    },
+    {
+     "title": "Overstrand Municipality: Palmiet Caravan Park tariffs 2026/2027",
+     "url": "https://www.overstrand.gov.za/palmiet-caravan-park-tariffs-2026-2027/"
+    },
+    {
+     "title": "Overstrand Municipality: Gansbaai Caravan Park tariffs 2026/2027",
+     "url": "https://www.overstrand.gov.za/gansbaai-caravan-park-tariffs-2026-2027/"
+    }
+   ]
+  },
+  "coffsharbour": {
+   "checked": "2027-01-01",
+   "camps": [
+    {
+     "name": "BIG4 Park Beach Holiday Park",
+     "lat": -30.29277,
+     "lon": 153.13585,
+     "rv": true,
+     "tent": true,
+     "hookups": true,
+     "reserve": "就在公園海灘旁，有水上樂園和露營廚房，不收寵物；離市中心直線約 2 公里",
+     "url": "https://www.big4.com.au/caravan-parks/nsw/north-coast/park-beach-holiday-park"
+    },
+    {
+     "name": "Reflections Coffs Harbour",
+     "lat": -30.29274,
+     "lon": 153.11821,
+     "rv": true,
+     "tent": true,
+     "hookups": true,
+     "reserve": "比海邊的營地更靠近市中心，11:00 起入營；全年收狗，有露營廚房和洗衣間",
+     "url": "https://reflectionsholidays.com.au/parks/coffs-harbour/accommodation/standard-powered-site/"
+    },
+    {
+     "name": "BIG4 Sawtell Beach Holiday Park",
+     "lat": -30.3718,
+     "lon": 153.09903,
+     "rv": true,
+     "tent": true,
+     "hookups": true,
+     "reserve": "走得到索特爾村和海水泳池，有無電草地營位，不收寵物；離科夫斯港約 15 分鐘車程",
+     "url": "https://www.coffscoastholidayparks.com.au/?p=7427"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "BIG4 Park Beach Holiday Park",
+     "url": "https://www.big4.com.au/caravan-parks/nsw/north-coast/park-beach-holiday-park"
+    },
+    {
+     "title": "Reflections Coffs Harbour: Standard powered campsite",
+     "url": "https://reflectionsholidays.com.au/parks/coffs-harbour/accommodation/standard-powered-site/"
+    },
+    {
+     "title": "Coffs Coast Holiday Parks: How to choose the right camp site",
+     "url": "https://www.coffscoastholidayparks.com.au/?p=7427"
+    }
+   ]
+  },
+  "coromandel": {
+   "checked": "2027-01-01",
+   "camps": [
+    {
+     "name": "Hot Water Beach TOP 10 Holiday Park",
+     "lat": -36.88998,
+     "lon": 175.81755,
+     "rv": true,
+     "tent": true,
+     "hookups": true,
+     "price": "每晚 48 紐元起（2027 年 1 月查）",
+     "reserve": "離熱水海灘 700 公尺，有電和無電營位都有，可租鏟子；夏天先訂",
+     "bookUrl": "https://www.hotwaterbeachtop10.co.nz/accommodation",
+     "url": "https://holidayparks.co.nz/park/hot-water-beach-top-10-holiday-park/"
+    },
+    {
+     "name": "Waikawau Bay Campsite (DOC)",
+     "lat": -36.60586,
+     "lon": 175.53702,
+     "rv": true,
+     "tent": true,
+     "hookups": true,
+     "season": "全年，有電營位要電檢合格證",
+     "price": "每晚大人 18 紐元，12 月 26 日到 2 月 8 日 20 紐元（2027 年）",
+     "reserve": "一定要先上網訂；白沙灘旁，在 Coromandel 鎮北方 42 公里，路窄多彎有碎石",
+     "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/coromandel/places/northern-coromandel/things-to-do/waikawau-bay-campsite/"
+    },
+    {
+     "name": "Broken Hills Campsite (DOC)",
+     "lat": -37.10548,
+     "lon": 175.73845,
+     "rv": true,
+     "tent": true,
+     "price": "每晚大人 18 紐元（2027 年）",
+     "reserve": "先上網訂；Tairua 河邊、舊金礦旁，離 SH25 公路 4 公里，不准生火",
+     "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/coromandel/places/coromandel-forest-park/things-to-do/campsites/broken-hills-campsite/"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Holiday Parks New Zealand: Hot Water Beach TOP 10 Holiday Park",
+     "url": "https://holidayparks.co.nz/park/hot-water-beach-top-10-holiday-park/"
+    },
+    {
+     "title": "Department of Conservation: Waikawau Bay Campsite",
+     "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/coromandel/places/northern-coromandel/things-to-do/waikawau-bay-campsite/"
+    },
+    {
+     "title": "Department of Conservation: Broken Hills Campsite",
+     "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/coromandel/places/coromandel-forest-park/things-to-do/campsites/broken-hills-campsite/"
+    }
+   ]
+  },
+  "dongshan": {
+   "checked": "2027-01-01",
+   "camps": [
+    {
+     "name": "星空灣房車營地 Xingkongwan RV Camp",
+     "lat": 23.77821,
+     "lon": 117.40855,
+     "rv": true,
+     "reserve": "在雲霄金湯灣海水溫泉，離東山縣城約 9 公里；30 個車位，先問收不收自己的車",
+     "hearsay": true,
+     "url": "https://view.inews.qq.com/a/20260220A03KRZ00"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "騰訊新聞：漳州露營地 (2026-02-20)",
+     "url": "https://view.inews.qq.com/a/20260220A03KRZ00"
+    }
+   ]
+  },
+  "rizhao": {
+   "checked": "2027-01-01",
+   "camps": [
+    {
+     "name": "陽光海岸露營公園 Sunshine Coast Camping Park",
+     "find": "日照陽光海岸露營公園",
+     "rv": true,
+     "tent": true,
+     "hookups": true,
+     "water": true,
+     "price": "有水電的房車位一晚 200 元，沒有水電的 100 元（2026 年 1 月）",
+     "reserve": "在陽光海岸綠道中段，緊鄰沙灘；有房車位、草坪露營和木屋，旺季先打電話訂",
+     "url": "http://www.xinhuanet.com/fortune/20260111/dae2e9c0c22649ccbd43dbb527d45e60/c.html"
+    },
+    {
+     "name": "金沙島海濱浴場露營基地 Jinshadao Beach Camp",
+     "find": "日照金沙島海濱浴場",
+     "tent": true,
+     "hookups": true,
+     "showers": true,
+     "reserve": "在市區南邊的濤雒鎮，車可開到沙灘上的帳篷旁；有水電、淋浴和超市（2025 年），先打電話問",
+     "url": "https://m.163.com/dy/article/JVMFE7KQ0553BGPW.html"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "新華網：房車旅行停哪裡 (2026-01-11)",
+     "url": "http://www.xinhuanet.com/fortune/20260111/dae2e9c0c22649ccbd43dbb527d45e60/c.html"
+    },
+    {
+     "title": "日照日報：金沙島海濱浴場 (2025-05-16)",
+     "url": "https://m.163.com/dy/article/JVMFE7KQ0553BGPW.html"
+    }
+   ]
+  },
+  "pismobeach": {
+   "checked": "2027-01-01",
+   "camps": [
+    {
+     "name": "Pismo Coast Village RV Resort",
+     "lat": 35.13424,
+     "lon": -120.63793,
+     "rv": true,
+     "rvMaxM": 13.7,
+     "hookups": true,
+     "water": true,
+     "showers": true,
+     "season": "全年",
+     "price": "每晚 111 美元起，旺季 126 美元起（2026/2027 年）",
+     "reserve": "官網訂位；緊鄰海灘，溪水高時要繞過潟湖；不收單獨的帳篷",
+     "bookUrl": "https://www.visitpcv.com/reservations/",
+     "url": "https://www.visitpcv.com/rates/"
+    },
+    {
+     "name": "Pismo State Beach, North Beach Campground",
+     "lat": 35.13054,
+     "lon": -120.63517,
+     "rv": true,
+     "tent": true,
+     "dump": true,
+     "price": "每晚約 25 美元，另加訂位費（2026 年，非官方頁面）",
+     "reserve": "州立公園，在 ReserveCalifornia 訂；斑蝶林旁邊，沒有水電接頭",
+     "hearsay": true,
+     "bookUrl": "https://www.reservecalifornia.com/",
+     "url": "https://www.experiencepismobeach.com/places-to-stay/camping/"
+    },
+    {
+     "name": "Oceano Dunes SVRA beach camping",
+     "lat": 35.1065,
+     "lon": -120.62603,
+     "rv": true,
+     "tent": true,
+     "price": "每晚 10 美元（2026 年）",
+     "reserve": "最早 6 個月前在 ReserveCalifornia 訂；直接睡沙灘，不分位",
+     "bookUrl": "https://www.reservecalifornia.com/",
+     "url": "https://www.explore.com/2194766/oceano-dunes-state-vehicular-recreation-area-california-only-vehicle-friendly-beach-state-park-reopened-off-roading-camping/"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Pismo Coast Village RV Resort: Rates",
+     "url": "https://www.visitpcv.com/rates/"
+    },
+    {
+     "title": "Experience Pismo Beach: RV parks and campgrounds",
+     "url": "https://www.experiencepismobeach.com/places-to-stay/camping/"
+    },
+    {
+     "title": "Explore: Oceano Dunes has reopened for off-roading and camping (2026)",
+     "url": "https://www.explore.com/2194766/oceano-dunes-state-vehicular-recreation-area-california-only-vehicle-friendly-beach-state-park-reopened-off-roading-camping/"
+    }
+   ]
+  },
+  "newportor": {
+   "checked": "2027-01-01",
+   "camps": [
+    {
+     "name": "Port of Newport Marina and RV Park",
+     "lat": 44.62119,
+     "lon": -124.04828,
+     "rv": true,
+     "hookups": true,
+     "dump": true,
+     "water": true,
+     "showers": true,
+     "season": "全年",
+     "price": "水電位每晚 60 美元到 81 美元，無水電位 30 美元到 38 美元，另加 13.5% 稅（2026 年 7 月起）",
+     "reserve": "港務局網站訂位；在橋南側碼頭邊，靠近水族館；大假日加價",
+     "bookUrl": "https://www.portofnewport.com/south-beach-rv-park",
+     "url": "https://www.portofnewport.com/south-beach-rv-park-rates-and-fees"
+    },
+    {
+     "name": "South Beach State Park",
+     "lat": 44.5991,
+     "lon": -124.0593,
+     "rv": true,
+     "tent": true,
+     "hookups": true,
+     "dump": true,
+     "water": true,
+     "showers": true,
+     "season": "全年",
+     "price": "水電位每晚 36 美元到 70 美元，帳篷 25 美元到 42 美元（外州居民，2026 年 5 月起）",
+     "reserve": "最早 6 個月前訂；有圓頂帳屋；走路到沙灘；夏天過後帳篷區關閉",
+     "bookUrl": "https://oregonstateparks.reserveamerica.com/",
+     "url": "https://stateparks.oregon.gov/index.cfm?do=park.profile&parkId=149"
+    },
+    {
+     "name": "Beverly Beach State Park",
+     "lat": 44.7255,
+     "lon": -124.0584,
+     "rv": true,
+     "tent": true,
+     "hookups": true,
+     "dump": true,
+     "water": true,
+     "showers": true,
+     "season": "全年",
+     "price": "全套水電位每晚 39 美元到 70 美元，帳篷 25 美元到 42 美元（外州居民，2026 年 5 月起）",
+     "reserve": "森林裡的大營地，走路底下過橋就到沙灘；D、E、G 區浴廁 2027 年春天重開",
+     "bookUrl": "https://oregonstateparks.reserveamerica.com/",
+     "url": "https://stateparks.oregon.gov/index.cfm?do=park.profile&parkId=164"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Port of Newport: South Beach RV Park rates and fees, effective July 1, 2026",
+     "url": "https://www.portofnewport.com/south-beach-rv-park-rates-and-fees"
+    },
+    {
+     "title": "Oregon State Parks: South Beach State Park",
+     "url": "https://stateparks.oregon.gov/index.cfm?do=park.profile&parkId=149"
+    },
+    {
+     "title": "Oregon State Parks: Beverly Beach State Park",
+     "url": "https://stateparks.oregon.gov/index.cfm?do=park.profile&parkId=164"
+    }
+   ]
+  },
+  "destin": {
+   "checked": "2027-01-01",
+   "camps": [
+    {
+     "name": "Henderson Beach State Park Campground",
+     "lat": 30.3851,
+     "lon": -86.4425,
+     "rv": true,
+     "tent": true,
+     "rvMaxM": 13.7,
+     "hookups": true,
+     "dump": true,
+     "showers": true,
+     "price": "每晚 30 美元加 7 美元水電，另加稅和訂位費（2026 年）",
+     "reserve": "60 個營位，外州人 10 個月前開放訂，很難訂到；步道通海灘，離港口約 5 公里",
+     "url": "https://www.floridarambler.com/florida-camping/henderson-beach-state-park/"
+    },
+    {
+     "name": "Topsail Hill Preserve State Park Campground",
+     "lat": 30.36694,
+     "lon": -86.29889,
+     "rv": true,
+     "tent": true,
+     "hookups": true,
+     "reserve": "156 個全套接頭營位和 22 個帳篷位；園內禁行汽車，有接駁車到海灘；離德斯廷直線約 19 公里",
+     "url": "https://www.floridarambler.com/panhandle-getaways/topsail-hill-state-park/"
+    },
+    {
+     "name": "Grayton Beach State Park Campground",
+     "lat": 30.33333,
+     "lon": -86.15833,
+     "rv": true,
+     "tent": true,
+     "hookups": true,
+     "showers": true,
+     "price": "每晚 30 美元，用水電加 7 美元，訂位費 6.70 美元，另加稅（2026 年）",
+     "reserve": "外州人 10 個月前開放訂；舊環線適合帳篷，新環線收大車；離德斯廷直線約 33 公里",
+     "url": "https://www.floridarambler.com/florida-camping/grayton-beach-state-park/"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Florida Rambler: Henderson Beach State Park (updated October 14, 2026)",
+     "url": "https://www.floridarambler.com/florida-camping/henderson-beach-state-park/"
+    },
+    {
+     "title": "Florida Rambler: Topsail Hill Preserve State Park (updated November 8, 2026)",
+     "url": "https://www.floridarambler.com/panhandle-getaways/topsail-hill-state-park/"
+    },
+    {
+     "title": "Florida Rambler: Grayton Beach State Park (updated October 24, 2026)",
+     "url": "https://www.floridarambler.com/florida-camping/grayton-beach-state-park/"
+    }
+   ]
   }
  }
 }

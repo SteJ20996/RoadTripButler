@@ -125,9 +125,9 @@ function createCore(DATA) {
   // Each rule names a landmass; a leg that has exactly one end on it must cross water.
   const FERRY_LANDMASS = [
     oneOf('victoria_bc', 'tofino'),                             // Vancouver Island
-    oneOf('mallorca'), oneOf('ibiza'), oneOf('corsica'), oneOf('sardinia', 'cagliari'), oneOf('hvar'), oneOf('corfu'), oneOf('valletta'), // car ferries in the Mediterranean
+    oneOf('mallorca'), oneOf('ibiza'), oneOf('corsica'), oneOf('sardinia', 'cagliari'), oneOf('hvar'), oneOf('corfu'), oneOf('mykonos'), oneOf('valletta'), // car ferries in the Mediterranean
     oneOf('bali'), oneOf('lombok'),                             // Java-Bali-Lombok, an hour or so each
-    oneOf('kohsamui'), oneOf('langkawi'), oneOf('kangarooisland'), oneOf('moorea'),
+    oneOf('kohsamui'), oneOf('phuquoc'), oneOf('langkawi'), oneOf('kangarooisland'), oneOf('moorea'),
     // Japan's, South Korea's and Taiwan's smaller islands; Rishiri also lies off Hokkaido and Zamami off Okinawa, see `isle`
     oneOf('rishiri'), oneOf('sado'), oneOf('oki'), oneOf('shodoshima'), oneOf('goto'), oneOf('tsushima'), oneOf('tanegashima'), oneOf('zamami'),
     oneOf('ulleungdo'), oneOf('greenisland'), oneOf('lanyu'),
@@ -160,7 +160,7 @@ function createCore(DATA) {
     oneOf('okinawa'), oneOf('yakushima'), oneOf('ishigaki'), oneOf('sapporo'), oneOf('jeju'), oneOf('penghu'), oneOf('kinmen'),
     oneOf('amami'), oneOf('miyakojima'), oneOf('matsu'), oneOf('santorini'), oneOf('crete', 'heraklion'), oneOf('sanya'), oneOf('glacierbay'), oneOf('juneau'),
     oneOf('komodo'), oneOf('palawan'), oneOf('galapagos'), oneOf('laketoba'), oneOf('bohol'), oneOf('cebu'), oneOf('boracay'), oneOf('kotakinabalu'), oneOf('kuching'), oneOf('brunei'), // Sumatra, Borneo: Malaysian rental cars may not enter Brunei, which lies between Sabah and Sarawak
-    oneOf('madeira'), oneOf('tenerife'), oneOf('rhodes'), oneOf('zanzibar'), oneOf('tanna'), oneOf('borabora'), oneOf('rapanui'),
+    oneOf('madeira'), oneOf('tenerife'), oneOf('grancanaria'), oneOf('rhodes'), oneOf('zanzibar'), oneOf('tanna'), oneOf('borabora'), oneOf('rapanui'),
     oneOf('honolulu'), oneOf('kauai'), oneOf('hawaiivolcanoes')
   ];
   // Car ferries between two places only: elsewhere people drive round, or fly.
@@ -174,7 +174,10 @@ function createCore(DATA) {
     [oneOf('haines', 'skagway'), oneOf('juneau')],              // the Alaska Marine Highway up Lynn Canal
     [oneOf('haines'), oneOf('skagway')],                        // the same, an hour instead of 350 miles by way of the Yukon
     [oneOf('cebu'), oneOf('bohol')],                            // the Cebu Strait: Cebu City to Tubigon
-    [oneOf('crete', 'heraklion'), oneOf('santorini')]           // the Cretan Sea: Heraklion to Santorini
+    [oneOf('crete', 'heraklion'), oneOf('santorini')],          // the Cretan Sea: Heraklion to Santorini
+    [oneOf('tenerife'), oneOf('grancanaria')],                  // the Canaries: Santa Cruz to Agaete or Las Palmas
+    [oneOf('mykonos'), oneOf('santorini')],                     // the Cyclades: fast ships that take cars, from spring to fall
+    [oneOf('mykonos'), oneOf('crete', 'heraklion')]             // the same, Mykonos to Heraklion
   ];
   // Boats for people without a car, where nobody flies: the hop between these places alone.
   const FOOT_FERRIES = [

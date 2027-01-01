@@ -60,7 +60,7 @@ function homeGroup() {
   if (/^(Australia|Pacific\/(Auckland|Chatham))/.test(zone)) return 'OC';
   if (/^(Africa|Asia\/(Dubai|Riyadh|Qatar|Istanbul|Jerusalem|Amman|Beirut|Kuwait|Baghdad|Tehran))/.test(zone)) return 'MEA';
   if (/^(Asia|Indian)/.test(zone)) return 'SEA';
-  if (/^America\/(Argentina|Sao_Paulo|Santiago|Lima|Bogota|La_Paz|Montevideo|Asuncion|Caracas|Guayaquil|Bahia|Fortaleza|Manaus|Punta_Arenas)/.test(zone)) return 'SA';
+  if (/^America\/(Argentina|Sao_Paulo|Santiago|Lima|Bogota|La_Paz|Montevideo|Asuncion|Caracas|Guayaquil|Bahia|Fortaleza|Recife|Manaus|Punta_Arenas)/.test(zone)) return 'SA';
   return 'NA';
 }
 // A sight, a quarter or a photo spot is a place of a trip like any stop, by an id of its own (src/core.js). What a card says about roads, weather,

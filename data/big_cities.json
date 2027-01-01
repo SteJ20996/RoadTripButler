@@ -33334,6 +33334,2359 @@
     ],
     "foods": []
    }
+  },
+  "recife": {
+   "micro": {
+    "center": [
+     -8.0631,
+     -34.8711
+    ],
+    "zoom": 12,
+    "zones": [
+     {
+      "name": "博阿維亞任海濱 Boa Viagem seafront",
+      "tier": "safe",
+      "score": 89,
+      "grade": "A",
+      "note": "飯店最多、離餐廳近；2026 年 9 月警方抓到專搶情侶首飾的慣犯，首飾別外露",
+      "hotels": "Radisson Recife / Atlante Plaza",
+      "coords": [
+       [
+        -8.105,
+        -34.9065
+       ],
+       [
+        -8.105,
+        -34.887
+       ],
+       [
+        -8.134,
+        -34.887
+       ],
+       [
+        -8.134,
+        -34.9065
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Viaje na Viagem: Onde ficar em Recife",
+        "url": "https://www.viajenaviagem.com/destino/recife/onde-ficar/"
+       },
+       {
+        "title": "Janelas Abertas: Where to stay in Recife and Olinda (updated March 2026)",
+        "url": "https://janelasabertas.com/2024/04/07/where-to-stay-in-recife-and-olinda/"
+       },
+       {
+        "title": "Diario de Pernambuco: Assaltante reincidente é preso em Boa Viagem (September 2026)",
+        "url": "https://www.diariodepernambuco.com.br/vida-urbana/2026/09/11724518-assaltante-reincidente-e-preso-pela-segunda-vez-em-uma-semana-em-boa-viagem.html"
+       }
+      ],
+      "checked": "2027-01-01"
+     },
+     {
+      "name": "奧林達老城 Olinda old town",
+      "tier": "safe",
+      "score": 87,
+      "grade": "A",
+      "note": "民宿開在山坡的老房子裡，走路就到教堂和餐廳；坡陡、路是石板",
+      "hotels": "Hotel 7 Colinas / Pousada dos Quatro Cantos",
+      "coords": [
+       [
+        -8.0095,
+        -34.856
+       ],
+       [
+        -8.0095,
+        -34.8455
+       ],
+       [
+        -8.019,
+        -34.8455
+       ],
+       [
+        -8.019,
+        -34.856
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Viaje na Viagem: Onde ficar em Recife",
+        "url": "https://www.viajenaviagem.com/destino/recife/onde-ficar/"
+       },
+       {
+        "title": "Janelas Abertas: Where to stay in Recife and Olinda (updated March 2026)",
+        "url": "https://janelasabertas.com/2024/04/07/where-to-stay-in-recife-and-olinda/"
+       }
+      ],
+      "checked": "2027-01-01"
+     },
+     {
+      "name": "聖安東尼奧區的橋和街 Santo Antônio bridges and streets",
+      "tier": "warn",
+      "score": 48,
+      "grade": "C-",
+      "note": "2025 年 4 到 7 月 Nassau 橋、Boa Vista 橋、Dantas Barreto 路有持刀搶劫",
+      "advice": "平日白天去看教堂，手機和項鍊收好；過橋搭車，清晨、晚上和週日別走",
+      "coords": [
+       [
+        -8.0605,
+        -34.884
+       ],
+       [
+        -8.0605,
+        -34.8745
+       ],
+       [
+        -8.0695,
+        -34.8745
+       ],
+       [
+        -8.0695,
+        -34.884
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Folha de Pernambuco: Jovem é assaltado e esfaqueado em ponte do Recife (April 2025)",
+        "url": "https://www.folhape.com.br/noticias/jovem-e-assaltado-e-esfaqueado-ponte-bairro-do-recife/404720/"
+       },
+       {
+        "title": "Portal de Prefeitura: Dois assaltos no mesmo dia em pontes no Centro do Recife (May 2025)",
+        "url": "https://portaldeprefeitura.com.br/cotidiano/2025/05/20/dois-assaltos-sao-registrados-no-mesmo-dia-em-pontes-no-centro-do-recife.html"
+       },
+       {
+        "title": "Portal de Prefeitura: Polícia prende suspeitos de assaltos na Dantas Barreto (July 2025)",
+        "url": "https://portaldeprefeitura.com.br/cotidiano/2025/07/14/centro-do-recife-policia-prende-suspeitos-de-cometer-assaltos-na-dantas-barreto.html"
+       },
+       {
+        "title": "Janelas Abertas: Where to stay in Recife and Olinda (updated March 2026)",
+        "url": "https://janelasabertas.com/2024/04/07/where-to-stay-in-recife-and-olinda/"
+       }
+      ],
+      "checked": "2027-01-01"
+     }
+    ],
+    "viral": [
+     {
+      "name": "零里程廣場的彩色字 Letreiro Recife",
+      "lat": -8.06315,
+      "lon": -34.87117
+     },
+     {
+      "name": "奧林達主教座堂前觀景台 Mirante do Alto da Sé",
+      "lat": -8.01396,
+      "lon": -34.84998
+     }
+    ],
+    "foods": []
+   }
+  },
+  "tamarindo": {
+   "micro": {
+    "center": [
+     10.2993,
+     -85.8371
+    ],
+    "zoom": 12,
+    "zones": [
+     {
+      "name": "塔馬林多鎮中心 Tamarindo center and beach",
+      "tier": "safe",
+      "score": 90,
+      "grade": "A+",
+      "note": "走路就到海灘和餐廳，但晚上吵；2025 年 7 月一名旅客在 Los Jobos 的租屋遇搶身亡",
+      "hotels": "Tamarindo Diria / Jardín del Edén",
+      "coords": [
+       [
+        10.3055,
+        -85.8445
+       ],
+       [
+        10.3055,
+        -85.8365
+       ],
+       [
+        10.2955,
+        -85.8365
+       ],
+       [
+        10.2955,
+        -85.8445
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Travelguidestip: Where to Stay in Tamarindo (November 2026)",
+        "url": "https://travelguidestip.com/where-to-stay-in-tamarindo/"
+       },
+       {
+        "title": "Wandertooth: Where to Stay in Tamarindo",
+        "url": "https://www.wandertooth.com/where-to-stay-tamarindo-costa-rica/"
+       },
+       {
+        "title": "Costa Rica Vibes: Best Hotels in Tamarindo",
+        "url": "https://www.costaricavibes.com/hotels-tamarindo/"
+       },
+       {
+        "title": "Tico Times: Canadian tourist killed during a robbery attempt (July 2025)",
+        "url": "https://ticotimes.net/2025/07/13/canadian-tourist-killed-in-costa-rica-during-a-robbery-attempt"
+       }
+      ],
+      "checked": "2027-01-01"
+     },
+     {
+      "name": "蘭戈斯塔 Playa Langosta",
+      "tier": "safe",
+      "score": 88,
+      "grade": "A",
+      "note": "安靜的住宅區，小旅館靠海；去鎮上吃飯要開車或搭計程車",
+      "hotels": "Cala Luna / Sueño del Mar",
+      "coords": [
+       [
+        10.2945,
+        -85.855
+       ],
+       [
+        10.2945,
+        -85.8465
+       ],
+       [
+        10.286,
+        -85.8465
+       ],
+       [
+        10.286,
+        -85.855
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Travelguidestip: Where to Stay in Tamarindo (November 2026)",
+        "url": "https://travelguidestip.com/where-to-stay-in-tamarindo/"
+       },
+       {
+        "title": "Costa Rica Vibes: Best Hotels in Tamarindo",
+        "url": "https://www.costaricavibes.com/hotels-tamarindo/"
+       },
+       {
+        "title": "Vamos Rent-A-Car: Tamarindo (December 2026)",
+        "url": "https://vamosrentacar.com/blog/ultimate-guide-to-tamarindo-costa-rica-surfing-hotels-restaurants-safety-tips/"
+       }
+      ],
+      "checked": "2027-01-01"
+     },
+     {
+      "name": "格蘭德海灘南段 Playa Grande, Palm Beach Estates",
+      "tier": "safe",
+      "score": 86,
+      "grade": "A",
+      "note": "河口對岸的小社區，晚上又暗又靜，餐廳不多，一定要有車",
+      "hotels": "Hotel Cantarana / The Grateful Hotel",
+      "coords": [
+       [
+        10.324,
+        -85.846
+       ],
+       [
+        10.324,
+        -85.834
+       ],
+       [
+        10.3125,
+        -85.834
+       ],
+       [
+        10.3125,
+        -85.846
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Travelguidestip: Where to Stay in Tamarindo (November 2026)",
+        "url": "https://travelguidestip.com/where-to-stay-in-tamarindo/"
+       },
+       {
+        "title": "Two Weeks in Costa Rica: Playa Grande",
+        "url": "https://www.twoweeksincostarica.com/playa-grande/"
+       },
+       {
+        "title": "Vamos Rent-A-Car: Playa Grande (November 2026)",
+        "url": "https://vamosrentacar.com/blog/playa-grande-costa-rica/"
+       }
+      ],
+      "checked": "2027-01-01"
+     }
+    ],
+    "viral": [
+     {
+      "name": "塔馬林多海灘日落 Playa Tamarindo",
+      "lat": 10.30186,
+      "lon": -85.84112
+     },
+     {
+      "name": "孔查爾海灘北端岩丘 Playa Conchal",
+      "lat": 10.40146,
+      "lon": -85.80563
+     }
+    ],
+    "foods": []
+   }
+  },
+  "bournemouth": {
+   "micro": {
+    "center": [
+     50.7163,
+     -1.8758
+    ],
+    "zoom": 12,
+    "zones": [
+     {
+      "name": "西伯恩與明礬谷 Westbourne and Alum Chine",
+      "tier": "safe",
+      "score": 90,
+      "grade": "A+",
+      "note": "獨立小店、餐館和老商場街，沿林蔭峽谷就走到海灘",
+      "hotels": "Riviera Hotel / Alum Chine Beach House",
+      "coords": [
+       [
+        50.725,
+        -1.908
+       ],
+       [
+        50.725,
+        -1.893
+       ],
+       [
+        50.712,
+        -1.893
+       ],
+       [
+        50.712,
+        -1.908
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Plum Guide: Where to stay in Bournemouth",
+        "url": "https://www.plumguide.com/journal/where-to-stay-in-bournemouth"
+       },
+       {
+        "title": "Visit Bournemouth: Westbourne",
+        "url": "https://www.visitbournemouth.com/westbourne"
+       }
+      ],
+      "checked": "2027-01-01"
+     },
+     {
+      "name": "普爾老城與碼頭 Poole Old Town and Quay",
+      "tier": "safe",
+      "score": 88,
+      "grade": "A",
+      "note": "喬治式老屋和小巷，碼頭邊吃海鮮；往布朗西島的船在這裡開",
+      "hotels": "Hotel du Vin Poole / Poole Quay Hotel",
+      "coords": [
+       [
+        50.717,
+        -1.993
+       ],
+       [
+        50.717,
+        -1.983
+       ],
+       [
+        50.71,
+        -1.983
+       ],
+       [
+        50.71,
+        -1.993
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Plum Guide: Where to stay in Bournemouth",
+        "url": "https://www.plumguide.com/journal/where-to-stay-in-bournemouth"
+       },
+       {
+        "title": "Visit Dorset: Poole",
+        "url": "https://www.visit-dorset.com/explore/areas-to-visit/poole/"
+       }
+      ],
+      "checked": "2027-01-01"
+     },
+     {
+      "name": "碼頭前與舊基督城路 Pier Approach, Old Christchurch Road",
+      "tier": "warn",
+      "score": 48,
+      "grade": "C-",
+      "note": "2026 年 7 月 7 日晚上碼頭前、8 月 16 日凌晨舊基督城路，各有一人被刺傷",
+      "advice": "白天照常逛；深夜別在這兩處逗留，看到人群起衝突就離開，急事打 999",
+      "coords": [
+       [
+        50.7235,
+        -1.8815
+       ],
+       [
+        50.7235,
+        -1.8715
+       ],
+       [
+        50.715,
+        -1.8715
+       ],
+       [
+        50.715,
+        -1.8815
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Dorset Police: Man charged following reported serious assault (July 2026)",
+        "url": "https://news.dorset.police.uk/news-article/5884bcd3-027b-f111-9d98-6045bdd24049"
+       },
+       {
+        "title": "Dorset Police: Witness appeal following alleged serious assault (August 2026)",
+        "url": "https://news.dorset.police.uk/news-article/1282f11e-90a0-f111-9d9d-6045bdd24049"
+       },
+       {
+        "title": "Dorset Police: Public order incident at Pier Approach (June 2025)",
+        "url": "https://news.dorset.police.uk/news-article/c32e4fed-f355-f011-9d7d-6045bdd24049"
+       }
+      ],
+      "checked": "2027-01-01"
+     }
+    ],
+    "viral": [
+     {
+      "name": "杜德爾門崖頂 Durdle Door",
+      "lat": 50.62114,
+      "lon": -2.27699
+     },
+     {
+      "name": "老哈利岩 Old Harry Rocks",
+      "lat": 50.6423,
+      "lon": -1.9236
+     }
+    ],
+    "foods": []
+   }
+  },
+  "larochelle": {
+   "micro": {
+    "center": [
+     46.1563,
+     -1.1536
+    ],
+    "zoom": 12,
+    "zones": [
+     {
+      "name": "舊港與老城 Old port and old town",
+      "tier": "safe",
+      "score": 89,
+      "grade": "A",
+      "note": "石塔、拱廊街、餐廳都走得到；碼頭邊晚上熱鬧，選後排房間",
+      "hotels": "Un Hôtel en Ville / Hôtel La Marine",
+      "coords": [
+       [
+        46.163,
+        -1.1582
+       ],
+       [
+        46.163,
+        -1.1505
+       ],
+       [
+        46.1553,
+        -1.1505
+       ],
+       [
+        46.1553,
+        -1.1582
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Avygeo: Where to stay in La Rochelle (2027)",
+        "url": "https://www.avygeo.com/en/guide/europe/france/1468-la-rochelle/where-to-stay"
+       },
+       {
+        "title": "easyJet Traveller: Where to stay in La Rochelle",
+        "url": "https://www.easyjet.com/en/traveller/where-to-stay/la-rochelle/"
+       }
+      ],
+      "checked": "2027-01-01"
+     },
+     {
+      "name": "密寧區與遊艇港 Les Minimes and the marina",
+      "tier": "safe",
+      "score": 87,
+      "grade": "A",
+      "note": "有沙灘、便宜又有廚房的公寓旅館；到舊港走 35 分鐘或搭船 20 分鐘",
+      "hotels": "Lagrange L'Escale Marine / Auberge de Jeunesse des Minimes",
+      "coords": [
+       [
+        46.1525,
+        -1.174
+       ],
+       [
+        46.1525,
+        -1.1535
+       ],
+       [
+        46.137,
+        -1.1535
+       ],
+       [
+        46.137,
+        -1.174
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Avygeo: Where to stay in La Rochelle (2027)",
+        "url": "https://www.avygeo.com/en/guide/europe/france/1468-la-rochelle/where-to-stay"
+       },
+       {
+        "title": "easyJet Traveller: Where to stay in La Rochelle",
+        "url": "https://www.easyjet.com/en/traveller/where-to-stay/la-rochelle/"
+       }
+      ],
+      "checked": "2027-01-01"
+     },
+     {
+      "name": "傑內特與夏呂耶公園 La Genette and Parc Charruyer",
+      "tier": "safe",
+      "score": 85,
+      "grade": "A",
+      "note": "安靜的住宅區，適合家庭；沿海邊或穿過公園約 20 分鐘到舊港",
+      "hotels": "Hôtel Les Brises / Best Western Plus Central Park",
+      "coords": [
+       [
+        46.163,
+        -1.179
+       ],
+       [
+        46.163,
+        -1.16
+       ],
+       [
+        46.1526,
+        -1.16
+       ],
+       [
+        46.1526,
+        -1.179
+       ]
+      ],
+      "sources": [
+       {
+        "title": "easyJet Traveller: Where to stay in La Rochelle",
+        "url": "https://www.easyjet.com/en/traveller/where-to-stay/la-rochelle/"
+       },
+       {
+        "title": "Avygeo: Where to stay in La Rochelle (2027)",
+        "url": "https://www.avygeo.com/en/guide/europe/france/1468-la-rochelle/where-to-stay"
+       }
+      ],
+      "checked": "2027-01-01"
+     }
+    ],
+    "viral": [
+     {
+      "name": "舊港女士步道 Cours des Dames",
+      "lat": 46.15717,
+      "lon": -1.15402
+     },
+     {
+      "name": "鯨魚燈塔 Phare des Baleines",
+      "lat": 46.24433,
+      "lon": -1.5613
+     }
+    ],
+    "foods": []
+   }
+  },
+  "grancanaria": {
+   "micro": {
+    "center": [
+     28.1008,
+     -15.415
+    ],
+    "zoom": 12,
+    "zones": [
+     {
+      "name": "坎特拉斯海灘前排 Las Canteras beachfront",
+      "tier": "safe",
+      "score": 87,
+      "grade": "A",
+      "note": "出門就是沙灘和步道，餐廳多；週末和酒吧旁會吵",
+      "hotels": "Hotel Cristina by Tigotan / Bull Reina Isabel & Spa",
+      "coords": [
+       [
+        28.148,
+        -15.448
+       ],
+       [
+        28.148,
+        -15.4335
+       ],
+       [
+        28.129,
+        -15.4335
+       ],
+       [
+        28.129,
+        -15.448
+       ]
+      ],
+      "sources": [
+       {
+        "title": "22places: Where to stay in Las Palmas",
+        "url": "https://www.22places.com/where-to-stay-in-las-palmas/"
+       },
+       {
+        "title": "Xixerone: Best areas to stay in Las Palmas (June 2026)",
+        "url": "https://xixerone.com/en/best-areas-to-stay-in-las-palmas-de-gran-canaria/"
+       },
+       {
+        "title": "Region Lovers: Where to stay in Las Palmas",
+        "url": "https://canarias-lovers.com/en/where-stay-las-palmas-gran-canaria-best-hotels-neighborhoods/"
+       }
+      ],
+      "checked": "2027-01-01"
+     },
+     {
+      "name": "韋蓋塔老城 Vegueta old town",
+      "tier": "safe",
+      "score": 85,
+      "grade": "A",
+      "note": "石板巷裡的老宅旅館，晚上安靜；人多的地方顧好包包，到海灘搭車約 20 分鐘",
+      "hotels": "Suites 1478 / Cordial Plaza Mayor de Santa Ana",
+      "coords": [
+       [
+        28.1062,
+        -15.4185
+       ],
+       [
+        28.1062,
+        -15.4115
+       ],
+       [
+        28.098,
+        -15.4115
+       ],
+       [
+        28.098,
+        -15.4185
+       ]
+      ],
+      "sources": [
+       {
+        "title": "22places: Where to stay in Las Palmas",
+        "url": "https://www.22places.com/where-to-stay-in-las-palmas/"
+       },
+       {
+        "title": "Xixerone: Best areas to stay in Las Palmas (June 2026)",
+        "url": "https://xixerone.com/en/best-areas-to-stay-in-las-palmas-de-gran-canaria/"
+       },
+       {
+        "title": "Canarian Weekly: Pickpocket alert by tourist guides (5 December 2025)",
+        "url": "https://www.canarianweekly.com/posts/Pickpocket-alert-in-Gran-Canaria-tourist-guides-warn-safety-image-is-worse-than-ever"
+       }
+      ],
+      "checked": "2027-01-01"
+     },
+     {
+      "name": "聖卡塔琳娜公園 Parque Santa Catalina",
+      "tier": "warn",
+      "score": 54,
+      "grade": "C",
+      "note": "2025 年 4 月和 5 月深夜，有兩名遊客在公園旁被圍毆搶劫，同時期公園裡也有人被刺",
+      "advice": "深夜別獨自穿過公園，回旅館搭計程車；手機錢包收好",
+      "coords": [
+       [
+        28.1434,
+        -15.4328
+       ],
+       [
+        28.1434,
+        -15.428
+       ],
+       [
+        28.139,
+        -15.428
+       ],
+       [
+        28.139,
+        -15.4328
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Maspalomas 24h: Robberies of tourists in the capital (13 May 2025)",
+        "url": "https://maspalomas24h.uk/Article/8344/Las-Palmas-de-Gran-Canaria-becomes-an-unsafe-area-for-tourists."
+       },
+       {
+        "title": "Maspalomas 24h: New attack on Calle Eduardo Benot (31 May 2025)",
+        "url": "https://maspalomas24h.uk/Article/8458/No-go-zones-for-tourism-in-Gran-Canaria.-A-new-attack-against-a-tourist-in-Las-Palmas-de-Gran-Canaria."
+       }
+      ],
+      "checked": "2027-01-01"
+     },
+     {
+      "name": "聖特爾莫公園與巴士站 Parque San Telmo and bus station",
+      "tier": "warn",
+      "score": 54,
+      "grade": "C",
+      "note": "2025 年 4 月和 5 月凌晨各有一起暴力搶劫，警方都抓到人，其中一人正要去搭機場巴士",
+      "advice": "凌晨趕車直接搭計程車到站門口，別在公園裡等",
+      "coords": [
+       [
+        28.1112,
+        -15.4195
+       ],
+       [
+        28.1112,
+        -15.4145
+       ],
+       [
+        28.1068,
+        -15.4145
+       ],
+       [
+        28.1068,
+        -15.4195
+       ]
+      ],
+      "sources": [
+       {
+        "title": "RTVC: Arrests for robbery in Parque San Telmo (23 May 2025)",
+        "url": "https://rtvc.es/detienen-cuatro-personas-san-telmo-lpgc-robo-desobediencia-23-mayo-2025/"
+       },
+       {
+        "title": "RTVC: Three arrested for robbery (22 April 2025)",
+        "url": "https://rtvc.es/detienen-tres-jovenes-robo-violencia-las-palmas-22abr-2025/"
+       }
+      ],
+      "checked": "2027-01-01"
+     }
+    ],
+    "viral": [
+     {
+      "name": "聖安娜廣場 Plaza de Santa Ana",
+      "lat": 28.10083,
+      "lon": -15.41472
+     },
+     {
+      "name": "雪井峰觀景台 Mirador del Pico de las Nieves",
+      "lat": 27.96194,
+      "lon": -15.57167
+     }
+    ],
+    "foods": []
+   }
+  },
+  "mykonos": {
+   "micro": {
+    "center": [
+     37.4467,
+     25.3289
+    ],
+    "zoom": 12,
+    "zones": [
+     {
+      "name": "米克諾斯老城 Mykonos Town (Chora)",
+      "tier": "safe",
+      "score": 90,
+      "grade": "A+",
+      "note": "餐廳、港口和公車站走路就到；半夜仍然吵，房價全島最高，車要停外圍",
+      "hotels": "Matina Hotel / Belvedere Hotel",
+      "coords": [
+       [
+        37.4505,
+        25.3245
+       ],
+       [
+        37.4505,
+        25.3325
+       ],
+       [
+        37.4425,
+        25.3325
+       ],
+       [
+        37.4425,
+        25.3245
+       ]
+      ],
+      "sources": [
+       {
+        "title": "TripsToU: Where to stay in Mykonos",
+        "url": "https://www.tripstou.com/mykonos-where-to-stay/"
+       },
+       {
+        "title": "Greek Trip Planner: Where to stay in Mykonos (December 2026)",
+        "url": "https://greektriplanner.me/blog/where-to-stay-in-mykonos"
+       },
+       {
+        "title": "Salty Sarah: Best area to stay in Mykonos (2026)",
+        "url": "https://saltysarah.com/best-area-to-stay-in-mykonos/"
+       }
+      ],
+      "checked": "2027-01-01"
+     },
+     {
+      "name": "奧爾諾斯海灣 Ornos Bay",
+      "tier": "safe",
+      "score": 88,
+      "grade": "A",
+      "note": "避風的淺水灣，適合帶小孩，晚上安靜；離老城約 3 公里，有公車",
+      "hotels": "Mykonos Blanc / Kensho Ornos",
+      "coords": [
+       [
+        37.427,
+        25.3175
+       ],
+       [
+        37.427,
+        25.3285
+       ],
+       [
+        37.418,
+        25.3285
+       ],
+       [
+        37.418,
+        25.3175
+       ]
+      ],
+      "sources": [
+       {
+        "title": "TripsToU: Where to stay in Mykonos",
+        "url": "https://www.tripstou.com/mykonos-where-to-stay/"
+       },
+       {
+        "title": "Greek Trip Planner: Where to stay in Mykonos (December 2026)",
+        "url": "https://greektriplanner.me/blog/where-to-stay-in-mykonos"
+       },
+       {
+        "title": "Santorini Dave: Best beaches in Mykonos (2027 guide)",
+        "url": "https://santorinidave.com/best-beaches-mykonos"
+       }
+      ],
+      "checked": "2027-01-01"
+     },
+     {
+      "name": "普拉提斯亞洛斯 Platis Gialos",
+      "tier": "safe",
+      "score": 86,
+      "grade": "A",
+      "note": "沙灘邊一整排旅館，晚上平靜；不開車也行，有公車和海上計程車",
+      "hotels": "Acrogiali Beach Hotel / Petinos Beach Hotel",
+      "coords": [
+       [
+        37.4185,
+        25.3395
+       ],
+       [
+        37.4185,
+        25.3505
+       ],
+       [
+        37.4105,
+        25.3505
+       ],
+       [
+        37.4105,
+        25.3395
+       ]
+      ],
+      "sources": [
+       {
+        "title": "TripsToU: Where to stay in Mykonos",
+        "url": "https://www.tripstou.com/mykonos-where-to-stay/"
+       },
+       {
+        "title": "Greek Trip Planner: Where to stay in Mykonos (December 2026)",
+        "url": "https://greektriplanner.me/blog/where-to-stay-in-mykonos"
+       },
+       {
+        "title": "Salty Sarah: Best area to stay in Mykonos (2026)",
+        "url": "https://saltysarah.com/best-area-to-stay-in-mykonos/"
+       }
+      ],
+      "checked": "2027-01-01"
+     }
+    ],
+    "viral": [
+     {
+      "name": "下磨坊風車丘 Kato Mili",
+      "lat": 37.4445,
+      "lon": 25.3256
+     },
+     {
+      "name": "帕拉波爾提亞尼教堂前 Panagia Paraportiani",
+      "lat": 37.44715,
+      "lon": 25.32581
+     }
+    ],
+    "foods": []
+   }
+  },
+  "vlore": {
+   "micro": {
+    "center": [
+     40.4661,
+     19.4914
+    ],
+    "zoom": 12,
+    "zones": [
+     {
+      "name": "濱海大道與新海灘 Lungomare and Plazhi i Ri",
+      "tier": "safe",
+      "score": 91,
+      "grade": "A+",
+      "note": "餐廳、散步道和沙灘都在門口；夏天週末擠，城市海灘的水常混濁",
+      "hotels": "Grand Mirage Hotel / Yacht Hotel",
+      "coords": [
+       [
+        40.4535,
+        19.483
+       ],
+       [
+        40.4535,
+        19.5
+       ],
+       [
+        40.4385,
+        19.5
+       ],
+       [
+        40.4385,
+        19.483
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Albanian Horizons: Where to stay in Vlorë (October 2026)",
+        "url": "https://albanianhorizons.com/guides/where-to-stay-in-vlore/"
+       },
+       {
+        "title": "Adventure Albania: Where to stay in Vlorë (updated December 2025)",
+        "url": "https://adventurealbania.com/where-to-stay-in-vlore/"
+       },
+       {
+        "title": "Nomads Travel Guide: Best things to do in Vlorë",
+        "url": "https://www.nomads-travel-guide.com/best-things-to-do-in-vlore-albania"
+       }
+      ],
+      "checked": "2027-01-01"
+     },
+     {
+      "name": "冷水崖岸 Uji i Ftohtë",
+      "tier": "safe",
+      "score": 89,
+      "grade": "A",
+      "note": "過隧道後的崖邊飯店區，還在市區裡，水比城市海灘清；晚上回城要搭計程車",
+      "hotels": "Hotel Liro / Valza Boutique Hotel",
+      "coords": [
+       [
+        40.436,
+        19.482
+       ],
+       [
+        40.436,
+        19.499
+       ],
+       [
+        40.415,
+        19.499
+       ],
+       [
+        40.415,
+        19.482
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Albanian Horizons: Where to stay in Vlorë (October 2026)",
+        "url": "https://albanianhorizons.com/guides/where-to-stay-in-vlore/"
+       },
+       {
+        "title": "Nomads Travel Guide: Best things to do in Vlorë",
+        "url": "https://www.nomads-travel-guide.com/best-things-to-do-in-vlore-albania"
+       }
+      ],
+      "checked": "2027-01-01"
+     },
+     {
+      "name": "拉迪梅海岸 Radhimë",
+      "tier": "safe",
+      "score": 87,
+      "grade": "A",
+      "note": "城南約 10 公里的小海灣，水清、安靜，適合開車的人；海灘短，房子蓋得密",
+      "hotels": "Mazarine Hotel / Dukes Albania",
+      "coords": [
+       [
+        40.396,
+        19.472
+       ],
+       [
+        40.396,
+        19.496
+       ],
+       [
+        40.368,
+        19.496
+       ],
+       [
+        40.368,
+        19.472
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Adventure Albania: Where to stay in Vlorë (updated December 2025)",
+        "url": "https://adventurealbania.com/where-to-stay-in-vlore/"
+       },
+       {
+        "title": "Albanian Horizons: Where to stay in Vlorë (October 2026)",
+        "url": "https://albanianhorizons.com/guides/where-to-stay-in-vlore/"
+       },
+       {
+        "title": "Nomads Travel Guide: Orikum Beach",
+        "url": "https://www.nomads-travel-guide.com/places/orikum-beach/"
+       }
+      ],
+      "checked": "2027-01-01"
+     }
+    ],
+    "viral": [
+     {
+      "name": "庫祖姆巴巴山丘觀景台 Kuzum Baba",
+      "lat": 40.4679,
+      "lon": 19.49321
+     },
+     {
+      "name": "洛加拉山口觀景台 Qafa e Llogarasë",
+      "lat": 40.2039,
+      "lon": 19.5947
+     }
+    ],
+    "foods": []
+   }
+  },
+  "hermanus": {
+   "micro": {
+    "center": [
+     -34.4187,
+     19.2345
+    ],
+    "zoom": 12,
+    "zones": [
+     {
+      "name": "市中心與舊港 Town center and Old Harbour",
+      "tier": "safe",
+      "score": 90,
+      "grade": "A+",
+      "note": "餐廳、博物館和懸崖步道都走得到，賞鯨季房間開窗就是海灣；夏天停車難",
+      "hotels": "The Marine / Windsor Hotel",
+      "coords": [
+       [
+        -34.4125,
+        19.232
+       ],
+       [
+        -34.4125,
+        19.252
+       ],
+       [
+        -34.4235,
+        19.252
+       ],
+       [
+        -34.4235,
+        19.232
+       ]
+      ],
+      "sources": [
+       {
+        "title": "VisitHermanus: where to stay",
+        "url": "https://visithermanus.org/where-to-stay/"
+       },
+       {
+        "title": "Hermanus.info: where to stay (September 2026)",
+        "url": "https://www.hermanus.info/en/accommodation/"
+       },
+       {
+        "title": "The Windsor Hotel: Hermanus travel guide (updated December 2026)",
+        "url": "https://windsorhotel.co.za/hermanus-travel-guide/"
+       }
+      ],
+      "checked": "2027-01-01"
+     },
+     {
+      "name": "東邊海灘住宅區 Voëlklip and Grotto Beach",
+      "tier": "safe",
+      "score": 88,
+      "grade": "A",
+      "note": "安靜的住宅區，離格羅托和沃爾克利普海灘很近；離市中心 3 到 5 公里，要開車",
+      "hotels": "Birkenhead House / Mosselberg on Grotto Beach",
+      "coords": [
+       [
+        -34.4025,
+        19.27
+       ],
+       [
+        -34.4025,
+        19.296
+       ],
+       [
+        -34.4165,
+        19.296
+       ],
+       [
+        -34.4165,
+        19.27
+       ]
+      ],
+      "sources": [
+       {
+        "title": "VisitHermanus: where to stay",
+        "url": "https://visithermanus.org/where-to-stay/"
+       },
+       {
+        "title": "Hermanus.info: where to stay (September 2026)",
+        "url": "https://www.hermanus.info/en/accommodation/"
+       },
+       {
+        "title": "The Windsor Hotel: Hermanus travel guide (updated December 2026)",
+        "url": "https://windsorhotel.co.za/hermanus-travel-guide/"
+       }
+      ],
+      "checked": "2027-01-01"
+     },
+     {
+      "name": "茲韋利勒小巴站一帶 Zwelihle minibus taxi rank",
+      "tier": "warn",
+      "score": 48,
+      "grade": "C-",
+      "note": "小巴業者衝突：2026 年 9 月 23 日車站槍擊，2 死 1 傷；6 月這區也有人在車內遭槍殺",
+      "advice": "走 R43 經過就好，別在小巴站一帶停車或搭車；晚上不要開進去",
+      "coords": [
+       [
+        -34.4215,
+        19.206
+       ],
+       [
+        -34.4215,
+        19.2205
+       ],
+       [
+        -34.4315,
+        19.2205
+       ],
+       [
+        -34.4315,
+        19.206
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Overstrand Municipality notice: closure of the taxi ranks (September 23, 2026)",
+        "url": "https://www.everythinghermanus.co.za/news/temporary-closure-of-hermanus-and-zwelihle-taxi-ranks"
+       },
+       {
+        "title": "Cape Town Etc: arrests in taxi violence cases (October 26, 2026)",
+        "url": "https://www.capetownetc.com/news/four-arrested-in-western-cape-taxi-violence-cases/"
+       },
+       {
+        "title": "NovaNews: taxi owner shot in Zwelihle (June 17, 2026)",
+        "url": "https://novanews.co.za/hermanustimes/alleged-taxi-owner-gunned-down-in-zwelihle-hermanus/"
+       }
+      ],
+      "checked": "2027-01-01"
+     }
+    ],
+    "viral": [
+     {
+      "name": "吉林角觀鯨台 Gearing's Point",
+      "lat": -34.42186,
+      "lon": 19.24367
+     },
+     {
+      "name": "新港碼頭 New Harbour",
+      "lat": -34.43272,
+      "lon": 19.22451
+     }
+    ],
+    "foods": []
+   }
+  },
+  "phuquoc": {
+   "micro": {
+    "center": [
+     10.2172,
+     103.9593
+    ],
+    "zoom": 12,
+    "zones": [
+     {
+      "name": "長灘北段與陳興道街 North Long Beach, Tran Hung Dao",
+      "tier": "safe",
+      "score": 92,
+      "grade": "A+",
+      "note": "第一次來最方便：走得到餐館，叫車到夜市很近，離機場約 12 分鐘；沙質每段不同",
+      "hotels": "Cassia Cottage / La Veranda Resort",
+      "coords": [
+       [
+        10.213,
+        103.9605
+       ],
+       [
+        10.213,
+        103.9705
+       ],
+       [
+        10.191,
+        103.9705
+       ],
+       [
+        10.191,
+        103.9605
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Phu Quoc Island Guide: Where to stay, areas compared",
+        "url": "https://phuquocislandguide.com/stay/where-to-stay/"
+       },
+       {
+        "title": "Destinationless Travel: Where to stay on Phu Quoc",
+        "url": "https://destinationlesstravel.com/where-to-stay-on-phu-quoc-vietnam/"
+       },
+       {
+        "title": "Local Vietnam: Where to stay in Phu Quoc",
+        "url": "https://localvietnam.com/phu-quoc/where-to-stay-in-phu-quoc/"
+       }
+      ],
+      "checked": "2027-01-01"
+     },
+     {
+      "name": "翁郎海灘 Ong Lang Beach",
+      "tier": "safe",
+      "score": 90,
+      "grade": "A+",
+      "note": "陽東北邊 15 到 20 分鐘，花園裡的低矮度假村，安靜看夕陽；晚上餐館少",
+      "hotels": "Mango Bay Resort / Camia Resort",
+      "coords": [
+       [
+        10.273,
+        103.9315
+       ],
+       [
+        10.273,
+        103.9455
+       ],
+       [
+        10.252,
+        103.9455
+       ],
+       [
+        10.252,
+        103.9315
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Phu Quoc Island Guide: Where to stay, areas compared",
+        "url": "https://phuquocislandguide.com/stay/where-to-stay/"
+       },
+       {
+        "title": "Destinationless Travel: Where to stay on Phu Quoc",
+        "url": "https://destinationlesstravel.com/where-to-stay-on-phu-quoc-vietnam/"
+       },
+       {
+        "title": "Local Vietnam: Where to stay in Phu Quoc",
+        "url": "https://localvietnam.com/phu-quoc/where-to-stay-in-phu-quoc/"
+       }
+      ],
+      "checked": "2027-01-01"
+     },
+     {
+      "name": "凱姆海灘 Khem Beach, southern tip",
+      "tier": "safe",
+      "score": 88,
+      "grade": "A",
+      "note": "白沙灣旁的大型度假村，離纜車和日落小鎮很近；到陽東要 40 分鐘以上",
+      "hotels": "JW Marriott Emerald Bay / New World Phu Quoc",
+      "coords": [
+       [
+        10.045,
+        104.0225
+       ],
+       [
+        10.045,
+        104.0345
+       ],
+       [
+        10.027,
+        104.0345
+       ],
+       [
+        10.027,
+        104.0225
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Phu Quoc Island Guide: Where to stay, areas compared",
+        "url": "https://phuquocislandguide.com/stay/where-to-stay/"
+       },
+       {
+        "title": "Destinationless Travel: Where to stay on Phu Quoc",
+        "url": "https://destinationlesstravel.com/where-to-stay-on-phu-quoc-vietnam/"
+       },
+       {
+        "title": "Local Vietnam: Where to stay in Phu Quoc",
+        "url": "https://localvietnam.com/phu-quoc/where-to-stay-in-phu-quoc/"
+       }
+      ],
+      "checked": "2027-01-01"
+     }
+    ],
+    "viral": [
+     {
+      "name": "日落小鎮海灘看吻橋 Sunset Beach",
+      "lat": 10.02897,
+      "lon": 104.00642
+     },
+     {
+      "name": "礁石廟的夕陽 Dinh Cậu",
+      "lat": 10.21721,
+      "lon": 103.95644
+     }
+    ],
+    "foods": []
+   }
+  },
+  "coffsharbour": {
+   "micro": {
+    "center": [
+     -30.2963,
+     153.1135
+    ],
+    "zoom": 12,
+    "zones": [
+     {
+      "name": "碼頭區 Jetty precinct",
+      "tier": "safe",
+      "score": 94,
+      "grade": "A+",
+      "note": "第一次來住這裡：走路就到海灘、餐廳街、週日市集和鳥島，火車站也在這",
+      "hotels": "Pacific Marina Apartments / Caribbean Motel",
+      "coords": [
+       [
+        -30.297,
+        153.131
+       ],
+       [
+        -30.297,
+        153.1465
+       ],
+       [
+        -30.309,
+        153.1465
+       ],
+       [
+        -30.309,
+        153.131
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Straya: Coffs Harbour",
+        "url": "https://www.straya.com/coffs-harbour/"
+       },
+       {
+        "title": "Coffs Harbour Tourism (independent guide): Where to stay",
+        "url": "https://www.coffsharbourtourism.com.au/guides/where-to-stay-coffs-harbour/"
+       },
+       {
+        "title": "Coffs Coast: Coffs Harbour accommodation guide",
+        "url": "https://www.coffscoast.com/article/coffs-harbour-accommodation-guide/"
+       }
+      ],
+      "checked": "2027-01-01"
+     },
+     {
+      "name": "公園海灘 Park Beach",
+      "tier": "safe",
+      "score": 92,
+      "grade": "A+",
+      "note": "汽車旅館和度假公寓多，對面就是全年有救生員的海灘，帶小孩方便",
+      "hotels": "BeachPark Apartments / Park Beach Hotel Motel",
+      "coords": [
+       [
+        -30.28,
+        153.13
+       ],
+       [
+        -30.28,
+        153.1425
+       ],
+       [
+        -30.296,
+        153.1425
+       ],
+       [
+        -30.296,
+        153.13
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Coffs Harbour Tourism (independent guide): Where to stay",
+        "url": "https://www.coffsharbourtourism.com.au/guides/where-to-stay-coffs-harbour/"
+       },
+       {
+        "title": "Straya: Coffs Harbour",
+        "url": "https://www.straya.com/coffs-harbour/"
+       },
+       {
+        "title": "Coffs Coast: Coffs Harbour accommodation guide",
+        "url": "https://www.coffscoast.com/article/coffs-harbour-accommodation-guide/"
+       },
+       {
+        "title": "Visit NSW: Park Beach",
+        "url": "https://www.visitnsw.com/destinations/north-coast/coffs-harbour-area/coffs-harbour/attractions/park-beach"
+       }
+      ],
+      "checked": "2027-01-01"
+     },
+     {
+      "name": "索特爾 Sawtell",
+      "tier": "safe",
+      "score": 90,
+      "grade": "A+",
+      "note": "往南約 15 分鐘的安靜海邊小村，餐廳、海灘和海水泳池都走得到",
+      "hotels": "BIG4 Sawtell Beach Holiday Park / Sawtell Hotel",
+      "coords": [
+       [
+        -30.36,
+        153.094
+       ],
+       [
+        -30.36,
+        153.107
+       ],
+       [
+        -30.3745,
+        153.107
+       ],
+       [
+        -30.3745,
+        153.094
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Coffs Harbour Tourism (independent guide): Where to stay",
+        "url": "https://www.coffsharbourtourism.com.au/guides/where-to-stay-coffs-harbour/"
+       },
+       {
+        "title": "Coffs Coast: Coffs Harbour accommodation guide",
+        "url": "https://www.coffscoast.com/article/coffs-harbour-accommodation-guide/"
+       },
+       {
+        "title": "Straya: Coffs Harbour",
+        "url": "https://www.straya.com/coffs-harbour/"
+       }
+      ],
+      "checked": "2027-01-01"
+     }
+    ],
+    "viral": [
+     {
+      "name": "大香蕉正面 The Big Banana",
+      "lat": -30.27476,
+      "lon": 153.1338
+     },
+     {
+      "name": "鳥島東側觀景台 Eastern Side lookout",
+      "lat": -30.30488,
+      "lon": 153.15414
+     }
+    ],
+    "foods": []
+   }
+  },
+  "coromandel": {
+   "micro": {
+    "center": [
+     -36.8333,
+     175.7
+    ],
+    "zoom": 12,
+    "zones": [
+     {
+      "name": "惠蒂昂加鎮與水牛海灘 Whitianga and Buffalo Beach",
+      "tier": "safe",
+      "score": 93,
+      "grade": "A+",
+      "note": "超市、餐廳和出海的船最多，走路就到；開車到熱水海灘約 30 分鐘，到 Hahei 約 35 分鐘",
+      "hotels": "Beachfront Resort / Crow's Nest Apartments",
+      "coords": [
+       [
+        -36.819,
+        175.696
+       ],
+       [
+        -36.819,
+        175.711
+       ],
+       [
+        -36.839,
+        175.711
+       ],
+       [
+        -36.839,
+        175.696
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Weekend Path: Where to stay in the Coromandel Peninsula (October 2026)",
+        "url": "https://weekendpath.com/where-to-stay-in-the-coromandel-peninsula/"
+       },
+       {
+        "title": "NZ Pocket Guide: 15 best hotels and resorts in the Coromandel (2026)",
+        "url": "https://nzpocketguide.com/9-best-hotels-in-the-coromandel/"
+       }
+      ],
+      "checked": "2027-01-01"
+     },
+     {
+      "name": "哈黑村 Hahei village",
+      "tier": "safe",
+      "score": 91,
+      "grade": "A+",
+      "note": "離大教堂灣和熱水海灘最近，走路到沙灘；房間少，只有小店，沒有超市",
+      "hotels": "Tatahi Lodge / Tasman Holiday Park",
+      "coords": [
+       [
+        -36.834,
+        175.796
+       ],
+       [
+        -36.834,
+        175.812
+       ],
+       [
+        -36.848,
+        175.812
+       ],
+       [
+        -36.848,
+        175.796
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Weekend Path: Where to stay in the Coromandel Peninsula (October 2026)",
+        "url": "https://weekendpath.com/where-to-stay-in-the-coromandel-peninsula/"
+       },
+       {
+        "title": "NZ Pocket Guide: 15 best hotels and resorts in the Coromandel (2026)",
+        "url": "https://nzpocketguide.com/9-best-hotels-in-the-coromandel/"
+       }
+      ],
+      "checked": "2027-01-01"
+     },
+     {
+      "name": "尖峰山步道口停車場 Kauaeranga Valley trail car parks",
+      "tier": "warn",
+      "score": 60,
+      "grade": "C+",
+      "note": "山谷裡的停車場很偏僻，自然保育部提醒這裡容易發生竊盜",
+      "advice": "車上不留貴重物品；遊客中心可以寄放行李",
+      "coords": [
+       [
+        -37.061,
+        175.661
+       ],
+       [
+        -37.061,
+        175.674
+       ],
+       [
+        -37.072,
+        175.674
+       ],
+       [
+        -37.072,
+        175.661
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Department of Conservation: Kauaeranga Valley",
+        "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/coromandel/places/coromandel-forest-park/kauaeranga-valley/"
+       },
+       {
+        "title": "GOV.UK: New Zealand, safety and security",
+        "url": "https://www.gov.uk/foreign-travel-advice/new-zealand/safety-and-security"
+       }
+      ],
+      "checked": "2027-01-01"
+     }
+    ],
+    "viral": [
+     {
+      "name": "莎士比亞崖觀景台 Shakespeare Cliff",
+      "lat": -36.82694,
+      "lon": 175.73081
+     },
+     {
+      "name": "大教堂灣的岩拱 Cathedral Cove",
+      "lat": -36.82871,
+      "lon": 175.79063
+     }
+    ],
+    "foods": []
+   }
+  },
+  "dongshan": {
+   "micro": {
+    "center": [
+     23.7013,
+     117.4299
+    ],
+    "zoom": 12,
+    "zones": [
+     {
+      "name": "南門灣與銅陵老街 Nanmen Bay and old Tongling",
+      "tier": "safe",
+      "score": 95,
+      "grade": "A+",
+      "note": "海景民宿、餐廳和夜市最集中，走路能到老街；暑假晚上熱鬧，會吵",
+      "hotels": "桔子酒店漳州東山南門灣店 / 華福酒店",
+      "coords": [
+       [
+        23.745,
+        117.511
+       ],
+       [
+        23.745,
+        117.53
+       ],
+       [
+        23.7285,
+        117.53
+       ],
+       [
+        23.7285,
+        117.511
+       ]
+      ],
+      "sources": [
+       {
+        "title": "HK01：福建東山島旅遊 (2026-09-27)",
+        "url": "https://global.hk01.com/%E6%97%85%E6%B8%B8/60393042/%E7%A6%8F%E5%BB%BA%E4%B8%9C%E5%B1%B1%E5%B2%9B%E6%97%85%E6%B8%B8-%E7%8E%A9%E8%BD%AC5%E5%A4%A7%E6%B5%B7%E6%BB%A9%E7%9C%8B%E7%BB%9D%E7%BE%8E%E5%BD%A9%E8%89%B2%E7%9B%90%E7%94%B0-%E9%99%846%E5%A4%A7%E8%B6%85%E5%87%BA%E7%89%87%E6%89%93%E5%8D%A1%E7%82%B9"
+       },
+       {
+        "title": "福建省人民政府：東山文旅經濟 (2026-04-16)",
+        "url": "https://www.fujian.gov.cn/zwgk/ztzl/sxzygwzxsgzx/sdjj/wvjj/202604/t20260416_7125221.htm"
+       },
+       {
+        "title": "東山縣人民政府：桔子酒店開業 (2024-12-31)",
+        "url": "http://www.dongshandao.gov.cn/cms/html/dsxrmzf/2024-12-31/202313668.html"
+       }
+      ],
+      "checked": "2027-01-01"
+     },
+     {
+      "name": "馬鑾灣 Maluan Bay",
+      "tier": "safe",
+      "score": 93,
+      "grade": "A+",
+      "note": "出門就是能游泳的沙灘，離南門灣開車很近，適合帶孩子",
+      "hotels": "東山悅華酒店 / 金沙大酒店",
+      "coords": [
+       [
+        23.727,
+        117.485
+       ],
+       [
+        23.727,
+        117.505
+       ],
+       [
+        23.709,
+        117.505
+       ],
+       [
+        23.709,
+        117.485
+       ]
+      ],
+      "sources": [
+       {
+        "title": "HK01：福建東山島旅遊 (2026-09-27)",
+        "url": "https://global.hk01.com/%E6%97%85%E6%B8%B8/60393042/%E7%A6%8F%E5%BB%BA%E4%B8%9C%E5%B1%B1%E5%B2%9B%E6%97%85%E6%B8%B8-%E7%8E%A9%E8%BD%AC5%E5%A4%A7%E6%B5%B7%E6%BB%A9%E7%9C%8B%E7%BB%9D%E7%BE%8E%E5%BD%A9%E8%89%B2%E7%9B%90%E7%94%B0-%E9%99%846%E5%A4%A7%E8%B6%85%E5%87%BA%E7%89%87%E6%89%93%E5%8D%A1%E7%82%B9"
+       },
+       {
+        "title": "福建旅遊：東山島旅遊7號專線 (2025-07-07)",
+        "url": "https://www.163.com/dy/article/K3SN8F4S05248K9Q.html"
+       },
+       {
+        "title": "福建省退役軍人事務廳：金沙大酒店 (2024-10-10)",
+        "url": "https://tyjrswt.fujian.gov.cn/xwzx/sxdt/202410/t20241010_6540978.htm"
+       }
+      ],
+      "checked": "2027-01-01"
+     },
+     {
+      "name": "金鑾灣 Jinluan Bay",
+      "tier": "safe",
+      "score": 91,
+      "grade": "A+",
+      "note": "大型度假酒店和民宿多，適合看日出；離南門灣的餐廳比較遠",
+      "hotels": "福萊喜酒店 / 海明威大酒店",
+      "coords": [
+       [
+        23.7065,
+        117.47
+       ],
+       [
+        23.7065,
+        117.49
+       ],
+       [
+        23.688,
+        117.49
+       ],
+       [
+        23.688,
+        117.47
+       ]
+      ],
+      "sources": [
+       {
+        "title": "HK01：福建東山島旅遊 (2026-09-27)",
+        "url": "https://global.hk01.com/%E6%97%85%E6%B8%B8/60393042/%E7%A6%8F%E5%BB%BA%E4%B8%9C%E5%B1%B1%E5%B2%9B%E6%97%85%E6%B8%B8-%E7%8E%A9%E8%BD%AC5%E5%A4%A7%E6%B5%B7%E6%BB%A9%E7%9C%8B%E7%BB%9D%E7%BE%8E%E5%BD%A9%E8%89%B2%E7%9B%90%E7%94%B0-%E9%99%846%E5%A4%A7%E8%B6%85%E5%87%BA%E7%89%87%E6%89%93%E5%8D%A1%E7%82%B9"
+       },
+       {
+        "title": "福建旅遊：東山島旅遊7號專線 (2025-07-07)",
+        "url": "https://www.163.com/dy/article/K3SN8F4S05248K9Q.html"
+       },
+       {
+        "title": "福建省人民政府：東山休閒農業與旅遊 (2024-12-05)",
+        "url": "https://www.fujian.gov.cn/zwgk/ztzl/sxzygwzxsgzx/sdjj/hyjj/202412/t20241205_6588354.htm"
+       }
+      ],
+      "checked": "2027-01-01"
+     }
+    ],
+    "viral": [
+     {
+      "name": "南望天台 Nanwang Terrace",
+      "lat": 23.7322,
+      "lon": 117.5224
+     },
+     {
+      "name": "南嶼燈塔與雙面海 Nanyu Lighthouse",
+      "lat": 23.72271,
+      "lon": 117.521
+     }
+    ],
+    "foods": []
+   }
+  },
+  "rizhao": {
+   "micro": {
+    "center": [
+     35.4164,
+     119.5269
+    ],
+    "zoom": 12,
+    "zones": [
+     {
+      "name": "石臼與日照燈塔 Shijiu and Rizhao Lighthouse",
+      "tier": "safe",
+      "score": 95,
+      "grade": "A+",
+      "note": "離海最近，清早走路就能看日出；石臼海鮮市場在這一區，南邊緊鄰港口",
+      "hotels": "日照燈塔海景公寓酒店 / 星程酒店",
+      "coords": [
+       [
+        35.4,
+        119.538
+       ],
+       [
+        35.4,
+        119.562
+       ],
+       [
+        35.386,
+        119.562
+       ],
+       [
+        35.386,
+        119.538
+       ]
+      ],
+      "sources": [
+       {
+        "title": "騰訊新聞：日照旅行指南 (2026-04-01)",
+        "url": "https://news.qq.com/rain/a/20260401A04WZQ00"
+       },
+       {
+        "title": "石臼街道：日照燈塔與海鮮豆腐湯 (2025-05-03)",
+        "url": "https://m.thepaper.cn/newsDetail_forward_30764344"
+       },
+       {
+        "title": "澎湃新聞：石臼海邊新酒店 (2024-05-01)",
+        "url": "https://m.thepaper.cn/newsDetail_forward_27239614"
+       }
+      ],
+      "checked": "2027-01-01"
+     },
+     {
+      "name": "喬家墩子與太公島 Qiaojiadunzi and Taigongdao",
+      "tier": "safe",
+      "score": 93,
+      "grade": "A+",
+      "note": "民宿聚集的街區，離海約 200 公尺，晚上有星光市集；往南開車不遠就是東夷小鎮",
+      "hotels": "日照嵐橋錦江大酒店 / 日照福朋喜來登酒店",
+      "coords": [
+       [
+        35.458,
+        119.546
+       ],
+       [
+        35.458,
+        119.58
+       ],
+       [
+        35.4395,
+        119.58
+       ],
+       [
+        35.4395,
+        119.546
+       ]
+      ],
+      "sources": [
+       {
+        "title": "新華網：山海天民宿 (2025-05-08)",
+        "url": "http://sd.news.cn/20250508/d927d31fafe44feab8ad1d644169a96f/c.html"
+       },
+       {
+        "title": "大眾網：山海天民宿片區 (2024-09-14)",
+        "url": "https://rizhao.dzwww.com/qx/sht/shhtyw/202409/t20240914_14804288.html"
+       },
+       {
+        "title": "大眾網：喬家墩子旅遊街區 (2024-12-11)",
+        "url": "https://rizhao.dzwww.com/qx/sht/shhtyw/202412/t20241211_15236236.html"
+       },
+       {
+        "title": "觀點網：日照福朋喜來登開業 (2025-06-03)",
+        "url": "https://news.qq.com/rain/a/20250603A066CV00"
+       }
+      ],
+      "checked": "2027-01-01"
+     },
+     {
+      "name": "萬平口入口一帶 Around the gates of Wanpingkou",
+      "tier": "warn",
+      "score": 60,
+      "grade": "C+",
+      "note": "招手、追車拉客的人，日照警方 2023 和 2024 年都有查處，2025 年又在這裡加強巡邏",
+      "advice": "有人攔車介紹海鮮店、住宿或車位就別理，吃飯先看標價",
+      "coords": [
+       [
+        35.415,
+        119.551
+       ],
+       [
+        35.415,
+        119.564
+       ],
+       [
+        35.404,
+        119.564
+       ],
+       [
+        35.404,
+        119.551
+       ]
+      ],
+      "sources": [
+       {
+        "title": "齊魯網：日照假期警務，萬平口整治非法攬客 (2025-05-06)",
+        "url": "https://www.163.com/dy/article/JUT49B4S0514CFC7.html"
+       },
+       {
+        "title": "齊魯網：日照公安整治追車攬客 (2023-08-15)",
+        "url": "https://news.iqilu.com/shandong/shandonggedi/20230815/5491294.shtml"
+       },
+       {
+        "title": "齊魯網：日照查處違法攬客20餘人 (2024-08-27)",
+        "url": "http://news.iqilu.com/yangmei/20240827/5706815.shtml"
+       }
+      ],
+      "checked": "2027-01-01"
+     }
+    ],
+    "viral": [
+     {
+      "name": "日照燈塔廣場 Rizhao Lighthouse Square",
+      "lat": 35.39441,
+      "lon": 119.55954
+     },
+     {
+      "name": "海龍灣燈塔棧橋 Hailong Bay Pier",
+      "lat": 35.38323,
+      "lon": 119.57023
+     }
+    ],
+    "foods": []
+   }
+  },
+  "pismobeach": {
+   "micro": {
+    "center": [
+     35.1428,
+     -120.6413
+    ],
+    "zoom": 12,
+    "zones": [
+     {
+      "name": "皮斯莫碼頭一帶 Downtown Pismo Beach by the pier",
+      "tier": "safe",
+      "score": 94,
+      "grade": "A+",
+      "note": "碼頭、沙灘和餐館都走路可到；夏天和連假很熱鬧，車位難找",
+      "hotels": "SeaVenture Beach Hotel / Inn at the Pier",
+      "coords": [
+       [
+        35.1455,
+        -120.6465
+       ],
+       [
+        35.1455,
+        -120.637
+       ],
+       [
+        35.1355,
+        -120.637
+       ],
+       [
+        35.1355,
+        -120.6465
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Experience Pismo Beach: Hotels",
+        "url": "https://www.experiencepismobeach.com/hotels/"
+       },
+       {
+        "title": "Visit California: Pismo Beach",
+        "url": "https://www.visitcalifornia.com/places-to-visit/pismo-beach/"
+       },
+       {
+        "title": "SLO CAL: Pismo Beach and Shell Beach",
+        "url": "https://www.slocal.com/explore-the-region/south-coast/pismo-beach-shell-beach/"
+       }
+      ],
+      "checked": "2027-01-01"
+     },
+     {
+      "name": "貝殼灘 Shell Beach",
+      "tier": "safe",
+      "score": 92,
+      "grade": "A+",
+      "note": "崖頂的住宅區和海景旅館，較安靜；到碼頭要開車約 5 公里",
+      "hotels": "The Cliffs Hotel and Spa / Dolphin Bay Resort & Spa",
+      "coords": [
+       [
+        35.168,
+        -120.692
+       ],
+       [
+        35.168,
+        -120.667
+       ],
+       [
+        35.1515,
+        -120.667
+       ],
+       [
+        35.1515,
+        -120.692
+       ]
+      ],
+      "sources": [
+       {
+        "title": "SLO CAL: Pismo Beach and Shell Beach",
+        "url": "https://www.slocal.com/explore-the-region/south-coast/pismo-beach-shell-beach/"
+       },
+       {
+        "title": "Experience Pismo Beach: Hotels",
+        "url": "https://www.experiencepismobeach.com/hotels/"
+       },
+       {
+        "title": "Visit California: Pismo Beach",
+        "url": "https://www.visitcalifornia.com/places-to-visit/pismo-beach/"
+       }
+      ],
+      "checked": "2027-01-01"
+     },
+     {
+      "name": "聖路易斯市區停車塔 Downtown San Luis Obispo garages",
+      "tier": "warn",
+      "score": 60,
+      "grade": "C+",
+      "note": "2026 年 12 月 9 日報導：警方說幾週內有三起砸車窗偷竊，都在市區停車塔",
+      "advice": "車裡不要留任何東西，停靠近出口、燈亮的地方；看到有人砸車打 911",
+      "coords": [
+       [
+        35.2845,
+        -120.667
+       ],
+       [
+        35.2845,
+        -120.6585
+       ],
+       [
+        35.2775,
+        -120.6585
+       ],
+       [
+        35.2775,
+        -120.667
+       ]
+      ],
+      "sources": [
+       {
+        "title": "KSBY: Police warn of car break-ins at downtown San Luis Obispo parking garages (December 9, 2026)",
+        "url": "https://www.ksby.com/san-luis-obispo/police-warn-of-car-break-ins-at-downtown-san-luis-obispo-parking-garages"
+       }
+      ],
+      "checked": "2027-01-01"
+     }
+    ],
+    "viral": [
+     {
+      "name": "碼頭廣場的 PISMO BEACH 大字 Pier Plaza",
+      "lat": 35.13917,
+      "lon": -120.64242
+     },
+     {
+      "name": "瑪歌多德公園崖頂 Margo Dodd Park",
+      "lat": 35.15284,
+      "lon": -120.66994
+     }
+    ],
+    "foods": []
+   }
+  },
+  "newportor": {
+   "micro": {
+    "center": [
+     44.6368,
+     -124.0535
+    ],
+    "zoom": 12,
+    "zones": [
+     {
+      "name": "奈伊海灘 Nye Beach",
+      "tier": "safe",
+      "score": 91,
+      "grade": "A+",
+      "note": "第一次來最方便：沙灘、餐館、咖啡館都走路可到；夏天較貴",
+      "hotels": "Inn at Nye Beach / Elizabeth Oceanfront Suites",
+      "coords": [
+       [
+        44.6435,
+        -124.0665
+       ],
+       [
+        44.6435,
+        -124.0575
+       ],
+       [
+        44.6325,
+        -124.0575
+       ],
+       [
+        44.6325,
+        -124.0665
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Worth the Trip: Where to stay in Newport, Oregon",
+        "url": "https://worththetrip.travel/where-to-stay-in-newport-oregon/"
+       },
+       {
+        "title": "Discover Newport: Nye Beach",
+        "url": "https://www.discovernewport.com/nye-beach"
+       },
+       {
+        "title": "Oregon Discovery: Nye Beach",
+        "url": "https://oregondiscovery.com/nye-beach"
+       }
+      ],
+      "checked": "2027-01-01"
+     },
+     {
+      "name": "灣岸區 Historic Bayfront",
+      "tier": "safe",
+      "score": 89,
+      "grade": "A",
+      "note": "漁港、海鮮館和海獅就在門外；夏天街上吵，離沙灘要開車",
+      "hotels": "Embarcadero Resort Hotel & Marina / The Landing at Newport",
+      "coords": [
+       [
+        44.6345,
+        -124.0565
+       ],
+       [
+        44.6345,
+        -124.035
+       ],
+       [
+        44.6275,
+        -124.035
+       ],
+       [
+        44.6275,
+        -124.0565
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Worth the Trip: Where to stay in Newport, Oregon",
+        "url": "https://worththetrip.travel/where-to-stay-in-newport-oregon/"
+       },
+       {
+        "title": "Discover Newport: Historic Bayfront",
+        "url": "https://www.discovernewport.com/bayfront"
+       }
+      ],
+      "checked": "2027-01-01"
+     },
+     {
+      "name": "瑪瑙海灘一帶 Agate Beach",
+      "tier": "safe",
+      "score": 87,
+      "grade": "A",
+      "note": "安靜的住宅區，旅館看得到海和燈塔；吃飯要開車進市區",
+      "hotels": "Best Western Plus Agate Beach Inn / Agate Beach Motel",
+      "coords": [
+       [
+        44.671,
+        -124.064
+       ],
+       [
+        44.671,
+        -124.048
+       ],
+       [
+        44.652,
+        -124.048
+       ],
+       [
+        44.652,
+        -124.064
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Worth the Trip: Where to stay in Newport, Oregon",
+        "url": "https://worththetrip.travel/where-to-stay-in-newport-oregon/"
+       },
+       {
+        "title": "Oregon Discovery: Agate Beach",
+        "url": "https://oregondiscovery.com/agate-beach"
+       },
+       {
+        "title": "Discover Newport: Lodging",
+        "url": "https://www.discovernewport.com/lodging"
+       }
+      ],
+      "checked": "2027-01-01"
+     }
+    ],
+    "viral": [
+     {
+      "name": "亞奎納岬燈塔 Yaquina Head",
+      "lat": 44.6752,
+      "lon": -124.07326
+     },
+     {
+      "name": "亞奎納灣大橋 Yaquina Bay Bridge",
+      "lat": 44.62642,
+      "lon": -124.06162
+     }
+    ],
+    "foods": []
+   }
+  },
+  "destin": {
+   "micro": {
+    "center": [
+     30.3935,
+     -86.4958
+    ],
+    "zoom": 12,
+    "zones": [
+     {
+      "name": "德斯廷港區 Destin Harbor and HarborWalk",
+      "tier": "safe",
+      "score": 87,
+      "grade": "A",
+      "note": "走路就到木棧道、遊船和餐廳，晚上最熱鬧；夏天和週末車多",
+      "hotels": "Village Inn Destin / Harbor Suites",
+      "coords": [
+       [
+        30.3985,
+        -86.516
+       ],
+       [
+        30.3985,
+        -86.484
+       ],
+       [
+        30.387,
+        -86.484
+       ],
+       [
+        30.387,
+        -86.516
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Destinationless Travel: Where to stay in Destin, Florida",
+        "url": "https://destinationlesstravel.com/where-to-stay-in-destin-florida/"
+       },
+       {
+        "title": "Treksplorer: Where to stay in Destin, FL",
+        "url": "https://www.treksplorer.com/where-to-stay-in-destin-fl-usa/"
+       },
+       {
+        "title": "Miss Tourist: Where to stay in Destin, Florida",
+        "url": "https://misstourist.com/where-to-stay-in-destin-florida-usa/"
+       }
+      ],
+      "checked": "2027-01-01"
+     },
+     {
+      "name": "水晶海灘 Crystal Beach and Henderson Beach",
+      "tier": "safe",
+      "score": 85,
+      "grade": "A",
+      "note": "獨棟度假屋多，過馬路就是白沙灘，比港區安靜，走得到餐廳",
+      "hotels": "The Henderson Beach Resort / Beachside Inn",
+      "coords": [
+       [
+        30.392,
+        -86.446
+       ],
+       [
+        30.392,
+        -86.412
+       ],
+       [
+        30.38,
+        -86.412
+       ],
+       [
+        30.38,
+        -86.446
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Destinationless Travel: Where to stay in Destin, Florida",
+        "url": "https://destinationlesstravel.com/where-to-stay-in-destin-florida/"
+       },
+       {
+        "title": "The Broke Backpacker: Where to stay in Destin, Florida",
+        "url": "https://thebrokebackpacker.com/where-to-stay-in-destin-florida"
+       },
+       {
+        "title": "Treksplorer: Where to stay in Destin, FL",
+        "url": "https://www.treksplorer.com/where-to-stay-in-destin-fl-usa/"
+       }
+      ],
+      "checked": "2027-01-01"
+     },
+     {
+      "name": "米拉馬海灘 Miramar Beach",
+      "tier": "safe",
+      "score": 83,
+      "grade": "B",
+      "note": "在德斯廷東邊，開車 10 到 15 分鐘；適合帶小孩，公共海灘有救生員",
+      "hotels": "Embassy Suites by Hilton Destin Miramar Beach / Hilton Garden Inn Destin Miramar Beach",
+      "coords": [
+       [
+        30.385,
+        -86.39
+       ],
+       [
+        30.385,
+        -86.354
+       ],
+       [
+        30.3725,
+        -86.354
+       ],
+       [
+        30.3725,
+        -86.39
+       ]
+      ],
+      "sources": [
+       {
+        "title": "The Broke Backpacker: Where to stay in Destin, Florida",
+        "url": "https://thebrokebackpacker.com/where-to-stay-in-destin-florida"
+       },
+       {
+        "title": "Destinationless Travel: Where to stay in Destin, Florida",
+        "url": "https://destinationlesstravel.com/where-to-stay-in-destin-florida/"
+       },
+       {
+        "title": "Miss Tourist: Where to stay in Destin, Florida",
+        "url": "https://misstourist.com/where-to-stay-in-destin-florida-usa/"
+       },
+       {
+        "title": "Visit South Walton: Beach safety",
+        "url": "https://www.visitsouthwalton.com/beach-safety/"
+       }
+      ],
+      "checked": "2027-01-01"
+     }
+    ],
+    "viral": [
+     {
+      "name": "HarborWalk 村港邊 HarborWalk Village",
+      "lat": 30.39387,
+      "lon": -86.5116
+     },
+     {
+      "name": "濱海鎮中央廣場 Seaside Central Square",
+      "lat": 30.3202,
+      "lon": -86.1379
+     }
+    ],
+    "foods": []
+   }
   }
  }
 }

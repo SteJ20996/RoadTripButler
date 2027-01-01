@@ -5,7 +5,7 @@ Africa/Casablanca|marrakech,chefchaouen,fes,merzouga,essaouira,aitbenhaddou,casa
 Africa/Dakar|dakar
 Africa/Dar_es_Salaam|serengeti,arusha,tarangire,zanzibar
 Africa/Gaborone|okavango,chobe
-Africa/Johannesburg|capetown,johannesburg,kruger,panorama,drakensberg,gardenroute,addo,stellenbosch
+Africa/Johannesburg|capetown,johannesburg,kruger,panorama,drakensberg,gardenroute,addo,stellenbosch,hermanus
 Africa/Kigali|kigali
 Africa/Lusaka|livingstone
 Africa/Mbabane|eswatini
@@ -27,9 +27,9 @@ America/Bogota|bogota,medellin,salento,cartagena
 America/Boise|boise,cratersmoon,shoshone
 America/Campo_Grande|bonito
 America/Cancun|cancun,tulum,bacalar,playadelcarmen
-America/Chicago|austin,houston,dallas,bigbend,okc,wichita,omaha,minneapolis,desmoines,stlouis,kansascity,chicago,milwaukee,hotsprings,neworleans,jackson_ms,montgomery,nashville,mammothcave,gulfislands,indianadunes,starvedrock,apostleislands,doorcounty,voyageurs,sanantonio,memphis,birminghamal,tulsa,littlerock
+America/Chicago|austin,houston,dallas,bigbend,okc,wichita,omaha,minneapolis,desmoines,stlouis,kansascity,chicago,milwaukee,hotsprings,neworleans,jackson_ms,montgomery,nashville,mammothcave,gulfislands,indianadunes,starvedrock,apostleislands,doorcounty,voyageurs,sanantonio,memphis,birminghamal,tulsa,littlerock,destin
 America/Ciudad_Juarez|ciudadjuarez
-America/Costa_Rica|sanjosecr
+America/Costa_Rica|sanjosecr,tamarindo
 America/Dawson_Creek|dawsoncreek
 America/Dawson|dawsoncity
 America/Denver|slc,parkcity,zion,bryce,arches,canyonlands,capitolreef,mv,fourcorners,bonn,glacier,bozeman,helena,yellowstone,grandteton,devilstower,denver,rmnp,mesaverde,greatsanddunes,blackcanyon,gardengods,santafe,abq,whitesands,carlsbad,badlands,windcave,theodoreroosevelt,jacksonhole,aspen,elpaso
@@ -44,7 +44,7 @@ America/Juneau|glacierbay,haines,skagway,juneau
 America/Kentucky/Louisville|louisville
 America/La_Paz|uyuni,lapaz_bo,sucre
 America/Lima|cusco,lima,sacredvalley,arequipa,colca,puno,nazca,paracas,huaraz
-America/Los_Angeles|la,lv,sf,sd,sb,reno,napa,vof,rrc,hoover,greatbasin,jt,dv,yose,seq,kings,pinnacles,bigsur,redwood,lassen,tahoe,portland,craterlake,cannonbeach,multnomah,seattle,olympic,rainier,northcascades,monterey,palmsprings,sacramento,spokane
+America/Los_Angeles|la,lv,sf,sd,sb,reno,napa,vof,rrc,hoover,greatbasin,jt,dv,yose,seq,kings,pinnacles,bigsur,redwood,lassen,tahoe,portland,craterlake,cannonbeach,multnomah,seattle,olympic,rainier,northcascades,monterey,palmsprings,sacramento,spokane,pismobeach,newportor
 America/Mazatlan|loscabos,lapaz
 America/Merida|chichenitza,merida
 America/Mexico_City|guadalajara,guanajuato,cdmx,teotihuacan,oaxaca,sanmiguel,puertovallarta,puertoescondido,puebla,queretaro,leonmx
@@ -56,6 +56,7 @@ America/Panama|panamacity
 America/Phoenix|ac,phx,sedona,flag,tucson,gc,hb,petrified,saguaro
 America/Puerto_Rico|sanjuan
 America/Punta_Arenas|patagonia_cl,coyhaique
+America/Recife|recife
 America/Regina|saskatoon,regina
 America/Santiago|atacama,santiago,valparaiso,pucon,puertovaras,elqui
 America/Santo_Domingo|santodomingo,puntacana
@@ -74,7 +75,7 @@ Asia/Bishkek|bishkek
 Asia/Brunei|brunei
 Asia/Colombo|sigiriya,kandy,ella,galle,yala,colombo
 Asia/Dubai|dubai,abudhabi
-Asia/Ho_Chi_Minh|danang,hcmc,hue,hoian,dalat,mekong,nhatrang,muine
+Asia/Ho_Chi_Minh|danang,hcmc,hue,hoian,dalat,mekong,nhatrang,muine,phuquoc
 Asia/Hong_Kong|hongkong
 Asia/Jakarta|yogyakarta,bromo,laketoba,jakarta,surabaya,bandung
 Asia/Jerusalem|jerusalem,telaviv,haifa,galilee,deadsea_il,mitzperamon,eilat
@@ -90,7 +91,7 @@ Asia/Phnom_Penh|siemreap,phnompenh,kampot
 Asia/Qatar|doha
 Asia/Samarkand|samarkand,bukhara
 Asia/Seoul|seoul,busan,gyeongju,jeju,sokcho,jeonju,gangneung,andong,suncheon,incheon,suwon,paju,chuncheon,danyang,daegu,tongyeong,gwangju,buyeo,jirisan,pohang,ulsan,daejeon,mokpo,boseong,haenam,namhae,pyeongchang,samcheok,taean,boryeong,mungyeong,yeongju,cheongju,byeonsan,cheorwon,ulleungdo
-Asia/Shanghai|beijing,shanghai,xian,chengdu,guilin,zhangjiajie,yunnan,dunhuang,hangzhou,huangshan,chongqing,lhasa,tianjin,chengde,datong,pingyao,taishan,qingdao,nanjing,suzhou,luoyang,songshan,wuhan,changsha,fenghuang,wuyuan,xiamen,wuyishan,guangzhou,kunming,shangrila,xishuangbanna,jiuzhaigou,leshan,huangguoshu,sanya,qinghailake,zhangye,harbin,changbaishan,dalian,shenzhen,kaiping,chaozhou,quanzhou,fuzhou,ningbo,shaoxing,yangzhou,wuxi,jiuhuashan,lushan,nanchang,sanqingshan,jinan,yantai,kaifeng,zhengzhou,yuntaishan,wudangshan,yichang,enshi,shennongjia,detian,beihai,haikou,libo,xijiang,fanjingshan,luguhu,daocheng,siguniang,huashan,hukou,wutaishan,yinchuan,lanzhou,maijishan,jiayuguan,hohhot,hulunbuir,shenyang,shanhaiguan,saihanba,shijiazhuang,taiyuan,qikou,yanmenguan,ordos,xilinhot,arxan,badainjaran,ejina,dandong,panjin,benxi,jilincity,changchun,jingpolake,xuexiang,wudalianchi,mohe,qiqihar,weifang,lianyungang,xuzhou,xitang,moganshan,qiandaohu,yandangshan,xianju,lishui,hengdian,tianzhushan,hefei,longhushan,wugongshan,jinggangshan,ganzhou,tulou,taining,pingtan,xiapu,anyang,laojunshan,jingzhou,xiangyang,hengshan,yueyang,chenzhou,langshan,zhuhai,danxiashan,zhaoqing,zhanjiang,yangjiang,nanning,liuzhou,sanjiang,huangyao,bama,wanning,wuzhishan,dali,yuanyang,jianshui,tengchong,meili,puzhehei,luoping,dongchuan,jingmaishan,guiyang,chishui,zhaoxing,zhijin,zunyi,langzhong,kangding,danba,hailuogou,zigong,shunan,xichang,ruoergai,wulong,jianmenguan,nyingchi,namtso,shigatse,everestbc,xining,chaka,daqaidam,xiahe,zhagana,shapotou,yanan,hanzhong,baoji,yulincity,xinyang,bozhou,nanyang,pingliang,guyuan,dongying,guangwushan,huizhou,ziquejie,dashanbao,huaian,yancheng,tiantangzhai,laoniuwan,baotou,hancheng,wushan,jianglangshan,baiyangdian,zhangjiakou,litang,markam,baxoi,ranwu,bomi,weihai,zhoushan
+Asia/Shanghai|beijing,shanghai,xian,chengdu,guilin,zhangjiajie,yunnan,dunhuang,hangzhou,huangshan,chongqing,lhasa,tianjin,chengde,datong,pingyao,taishan,qingdao,nanjing,suzhou,luoyang,songshan,wuhan,changsha,fenghuang,wuyuan,xiamen,wuyishan,guangzhou,kunming,shangrila,xishuangbanna,jiuzhaigou,leshan,huangguoshu,sanya,qinghailake,zhangye,harbin,changbaishan,dalian,shenzhen,kaiping,chaozhou,quanzhou,fuzhou,ningbo,shaoxing,yangzhou,wuxi,jiuhuashan,lushan,nanchang,sanqingshan,jinan,yantai,kaifeng,zhengzhou,yuntaishan,wudangshan,yichang,enshi,shennongjia,detian,beihai,haikou,libo,xijiang,fanjingshan,luguhu,daocheng,siguniang,huashan,hukou,wutaishan,yinchuan,lanzhou,maijishan,jiayuguan,hohhot,hulunbuir,shenyang,shanhaiguan,saihanba,shijiazhuang,taiyuan,qikou,yanmenguan,ordos,xilinhot,arxan,badainjaran,ejina,dandong,panjin,benxi,jilincity,changchun,jingpolake,xuexiang,wudalianchi,mohe,qiqihar,weifang,lianyungang,xuzhou,xitang,moganshan,qiandaohu,yandangshan,xianju,lishui,hengdian,tianzhushan,hefei,longhushan,wugongshan,jinggangshan,ganzhou,tulou,taining,pingtan,xiapu,anyang,laojunshan,jingzhou,xiangyang,hengshan,yueyang,chenzhou,langshan,zhuhai,danxiashan,zhaoqing,zhanjiang,yangjiang,nanning,liuzhou,sanjiang,huangyao,bama,wanning,wuzhishan,dali,yuanyang,jianshui,tengchong,meili,puzhehei,luoping,dongchuan,jingmaishan,guiyang,chishui,zhaoxing,zhijin,zunyi,langzhong,kangding,danba,hailuogou,zigong,shunan,xichang,ruoergai,wulong,jianmenguan,nyingchi,namtso,shigatse,everestbc,xining,chaka,daqaidam,xiahe,zhagana,shapotou,yanan,hanzhong,baoji,yulincity,xinyang,bozhou,nanyang,pingliang,guyuan,dongying,guangwushan,huizhou,ziquejie,dashanbao,huaian,yancheng,tiantangzhai,laoniuwan,baotou,hancheng,wushan,jianglangshan,baiyangdian,zhangjiakou,litang,markam,baxoi,ranwu,bomi,weihai,zhoushan,dongshan,rizhao
 Asia/Singapore|singapore
 Asia/Taipei|taipei,taroko,sunmoonlake,tainan,kenting,jiufen,taichung,kaohsiung,yilan,alishan,taitung,yangmingshan,hsinchu,miaoli,lukang,chiayi,penghu,kinmen,liuqiu,eastrift,greenisland,lanyu,matsu,wulingfarm,yushan,maolin,wutai,beigang,daxi
 Asia/Tashkent|tashkent
@@ -100,7 +101,7 @@ Asia/Ulaanbaatar|ulaanbaatar
 Asia/Urumqi|urumqi,kanas,turpan,sayram,kashgar,narati,bayanbulak,kuqa,taxkorgan,koktokay
 Asia/Vientiane|luangprabang,vangvieng,vientiane
 Asia/Yerevan|yerevan
-Atlantic/Canary|tenerife
+Atlantic/Canary|tenerife,grancanaria
 Atlantic/Madeira|madeira
 Atlantic/Reykjavik|reykjavik,vik,jokulsarlon,myvatn,snaefellsnes
 Australia/Adelaide|adelaide,cooberpedy,flinders,kangarooisland,barossa,portlincoln
@@ -110,10 +111,10 @@ Australia/Darwin|uluru,darwin,kakadu,alicesprings,kingscanyon,litchfield,katheri
 Australia/Hobart|hobart,cradlemountain,freycinet,launceston,strahan,portarthur,bayoffires
 Australia/Melbourne|melbourne,greatoceanroad,grampians,wilsonsprom,phillipisland,bright
 Australia/Perth|perth,margaretriver,ningaloo,esperance,albany_au,kalbarri,sharkbay,karijini,broome,nambung,kununurra,purnululu,pemberton
-Australia/Sydney|sydney,canberra,bluemountains,jervisbay,snowymountains,byronbay,huntervalley,portstephens
+Australia/Sydney|sydney,canberra,bluemountains,jervisbay,snowymountains,byronbay,huntervalley,portstephens,coffsharbour
 Europe/Amsterdam|amsterdam,rotterdam,thehague,utrecht
 Europe/Andorra|andorra
-Europe/Athens|athens,santorini,meteora,thessaloniki,nafplio,crete,delphi,zagori,corfu,rhodes,heraklion
+Europe/Athens|athens,santorini,meteora,thessaloniki,nafplio,crete,delphi,zagori,corfu,rhodes,heraklion,mykonos
 Europe/Belgrade|belgrade
 Europe/Berlin|munich,neuschwanstein,berlin,hamburg,cologne,rhinevalley,blackforest,rothenburg,dresden,berchtesgaden,heidelberg,nuremberg,cochem,frankfurt,dusseldorf,stuttgart,leipzig,hanover,bremen,luebeck
 Europe/Bratislava|tatras,bratislava
@@ -127,13 +128,13 @@ Europe/Istanbul|istanbul,cappadocia,ephesus,pamukkale,antalya,izmir,bodrum,ankar
 Europe/Kyiv|lviv,uzhhorod,yaremche,chernivtsi,ternopil
 Europe/Lisbon|lisbon,porto,algarve,evora,douro,coimbra
 Europe/Ljubljana|ljubljana,bled,piran
-Europe/London|london,edinburgh,york,bath,lakedistrict,snowdonia,cornwall,skye,glencoe,inverness,giantscauseway,cotswolds,peakdistrict,belfast,cairngorms,stonehenge,manchester,glasgow,birmingham,liverpool,cardiff,newcastle,leeds,bristol,oxford,cambridge,brighton
+Europe/London|london,edinburgh,york,bath,lakedistrict,snowdonia,cornwall,skye,glencoe,inverness,giantscauseway,cotswolds,peakdistrict,belfast,cairngorms,stonehenge,manchester,glasgow,birmingham,liverpool,cardiff,newcastle,leeds,bristol,oxford,cambridge,brighton,bournemouth
 Europe/Luxembourg|luxembourg
 Europe/Madrid|barcelona,madrid,granada,seville,bilbao,valencia,picosdeeuropa,ronda,cordoba_es,santiago_es,toledo,segovia,sansebastian,malaga,mallorca,zaragoza,alicante,acoruna,cadiz,ibiza
 Europe/Malta|valletta
 Europe/Monaco|monaco
 Europe/Oslo|oslo,bergen,lofoten,geiranger,preikestolen,tromso,trondheim,alesund,jotunheimen
-Europe/Paris|paris,nice,montstmichel,chamonix,provence,loire,bordeaux,lyon,strasbourg,carcassonne,verdon,normandy,marseille,dordogne,biarritz,corsica,champagne,colmar,annecy,toulouse,nantes,montpellier,lille,dijon,saintmalo
+Europe/Paris|paris,nice,montstmichel,chamonix,provence,loire,bordeaux,lyon,strasbourg,carcassonne,verdon,normandy,marseille,dordogne,biarritz,corsica,champagne,colmar,annecy,toulouse,nantes,montpellier,lille,dijon,saintmalo,larochelle
 Europe/Podgorica|kotor,durmitor
 Europe/Prague|prague,ceskykrumlov,kutnahora,brno
 Europe/Riga|riga,sigulda
@@ -144,7 +145,7 @@ Europe/Skopje|ohrid,skopje
 Europe/Sofia|sofia,plovdiv,velikotarnovo,rila,varna
 Europe/Stockholm|stockholm,abisko,gothenburg
 Europe/Tallinn|tallinn,lahemaa
-Europe/Tirane|berat,gjirokaster,ksamil,tirana
+Europe/Tirane|berat,gjirokaster,ksamil,tirana,vlore
 Europe/Vaduz|vaduz
 Europe/Vienna|vienna,hallstatt,salzburg,grossglockner,innsbruck,wachau,graz
 Europe/Vilnius|vilnius
@@ -154,7 +155,7 @@ Europe/Zurich|zurich,interlaken,zermatt,lucerne,geneva,engadin,lugano,bern,basel
 Indian/Mauritius|mauritius
 Indian/Reunion|reunion
 Pacific/Apia|apia
-Pacific/Auckland|auckland,rotorua,tongariro,wellington,abeltasman,christchurch,tekapo,mtcook,queenstown,milfordsound,bayofislands,waitomo,taranaki,napier,kaikoura,punakaiki,franzjosef,teanau,dunedin,catlins
+Pacific/Auckland|auckland,rotorua,tongariro,wellington,abeltasman,christchurch,tekapo,mtcook,queenstown,milfordsound,bayofislands,waitomo,taranaki,napier,kaikoura,punakaiki,franzjosef,teanau,dunedin,catlins,coromandel
 Pacific/Easter|rapanui
 Pacific/Efate|portvila,tanna
 Pacific/Fiji|nadi,suva
