@@ -1,0 +1,2557 @@
+{
+ "note": "Real places of anime films and series. tie: setting (the story is set there) or model (the pictures were drawn from it, or after it). area: only the area is named, not the spot. still: the name of the studio's own still (https://www.ghibli.jp/gallery/<still>.jpg), shown small only; of other studios no pictures without their leave. photo: of the place today, or \"of\": the one of a stop (n: its n-th further one). Made small by tools/anime.py.",
+ "checked": "2026-12-31",
+ "works": {
+  "totoro": {
+   "zh": "龍貓",
+   "en": "My Neighbor Totoro",
+   "ja": "となりのトトロ",
+   "ko": "이웃집 토토로",
+   "fr": "Mon voisin Totoro",
+   "es": "Mi vecino Totoro",
+   "pt": "Meu Amigo Totoro",
+   "year": 1988,
+   "by": "© 1988 Hayao Miyazaki/Studio Ghibli",
+   "url": "https://www.ghibli.jp/works/totoro/"
+  },
+  "majo": {
+   "zh": "魔女宅急便",
+   "en": "Kiki's Delivery Service",
+   "ja": "魔女の宅急便",
+   "ko": "마녀 배달부 키키",
+   "fr": "Kiki la petite sorcière",
+   "es": "Kiki: Entregas a domicilio",
+   "pt": "O Serviço de Entregas da Kiki",
+   "year": 1989,
+   "by": "© 1989 Eiko Kadono/Hayao Miyazaki/Studio Ghibli, N",
+   "url": "https://www.ghibli.jp/works/majo/"
+  },
+  "omoide": {
+   "zh": "兒時的點點滴滴",
+   "cn": "岁月的童话",
+   "en": "Only Yesterday",
+   "ja": "おもひでぽろぽろ",
+   "ko": "추억은 방울방울",
+   "fr": "Souvenirs goutte à goutte",
+   "es": "Recuerdos del ayer",
+   "pt": "Memórias de Ontem",
+   "year": 1991,
+   "by": "© 1991 Hotaru Okamoto, Yuko Tone/Isao Takahata/Studio Ghibli, NH",
+   "url": "https://www.ghibli.jp/works/omoide/"
+  },
+  "umi": {
+   "zh": "海潮之聲",
+   "cn": "听见涛声",
+   "en": "Ocean Waves",
+   "ja": "海がきこえる",
+   "ko": "바다가 들린다",
+   "fr": "Je peux entendre l'océan",
+   "es": "Puedo escuchar el mar",
+   "pt": "Eu Posso Ouvir o Oceano",
+   "year": 1993,
+   "by": "© 1993 Saeko Himuro/Keiko Niwa/Studio Ghibli, N",
+   "url": "https://www.ghibli.jp/works/umi/"
+  },
+  "tanuki": {
+   "zh": "平成狸合戰",
+   "cn": "百变狸猫",
+   "en": "Pom Poko",
+   "ja": "平成狸合戦ぽんぽこ",
+   "ko": "폼포코 너구리 대작전",
+   "fr": "Pompoko",
+   "es": "Pompoko",
+   "pt": "PomPoko: A Grande Batalha dos Guaxinins",
+   "year": 1994,
+   "by": "© 1994 Isao Takahata/Studio Ghibli, NH",
+   "url": "https://www.ghibli.jp/works/tanuki/"
+  },
+  "mimi": {
+   "zh": "心之谷",
+   "cn": "侧耳倾听",
+   "en": "Whisper of the Heart",
+   "ja": "耳をすませば",
+   "ko": "귀를 기울이면",
+   "fr": "Si tu tends l'oreille",
+   "es": "Susurros del corazón",
+   "pt": "Sussurros do Coração",
+   "year": 1995,
+   "by": "© 1995 Aoi Hiiragi, Shueisha/Hayao Miyazaki/Studio Ghibli, NH",
+   "url": "https://www.ghibli.jp/works/mimi/"
+  },
+  "mononoke": {
+   "zh": "魔法公主",
+   "cn": "幽灵公主",
+   "en": "Princess Mononoke",
+   "ja": "もののけ姫",
+   "ko": "모노노케 히메",
+   "fr": "Princesse Mononoké",
+   "es": "La princesa Mononoke",
+   "pt": "Princesa Mononoke",
+   "year": 1997,
+   "by": "© 1997 Hayao Miyazaki/Studio Ghibli, ND",
+   "url": "https://www.ghibli.jp/works/mononoke/"
+  },
+  "chihiro": {
+   "zh": "神隱少女",
+   "cn": "千与千寻",
+   "en": "Spirited Away",
+   "ja": "千と千尋の神隠し",
+   "ko": "센과 치히로의 행방불명",
+   "fr": "Le Voyage de Chihiro",
+   "es": "El viaje de Chihiro",
+   "pt": "A Viagem de Chihiro",
+   "year": 2001,
+   "by": "© 2001 Hayao Miyazaki/Studio Ghibli, NDDTM",
+   "url": "https://www.ghibli.jp/works/chihiro/"
+  },
+  "baron": {
+   "zh": "貓的報恩",
+   "cn": "猫的报恩",
+   "en": "The Cat Returns",
+   "ja": "猫の恩返し",
+   "ko": "고양이의 보은",
+   "fr": "Le Royaume des chats",
+   "es": "El regreso del gato",
+   "pt": "O Reino dos Gatos",
+   "year": 2002,
+   "by": "© 2002 Aoi Hiiragi/Reiko Yoshida/Studio Ghibli, NDHMT",
+   "url": "https://www.ghibli.jp/works/baron/"
+  },
+  "howl": {
+   "zh": "霍爾的移動城堡",
+   "cn": "哈尔的移动城堡",
+   "en": "Howl's Moving Castle",
+   "ja": "ハウルの動く城",
+   "ko": "하울의 움직이는 성",
+   "fr": "Le Château ambulant",
+   "es": "El increíble castillo vagabundo",
+   "pt": "O Castelo Animado",
+   "year": 2004,
+   "by": "© 2004 Diana Wynne Jones/Hayao Miyazaki/Studio Ghibli, NDDMT",
+   "url": "https://www.ghibli.jp/works/howl/"
+  },
+  "ponyo": {
+   "zh": "崖上的波妞",
+   "cn": "悬崖上的金鱼姬",
+   "en": "Ponyo",
+   "ja": "崖の上のポニョ",
+   "ko": "벼랑 위의 포뇨",
+   "fr": "Ponyo sur la falaise",
+   "es": "Ponyo y el secreto de la sirenita",
+   "pt": "Ponyo: Uma Amizade que Veio do Mar",
+   "year": 2008,
+   "by": "© 2008 Hayao Miyazaki/Studio Ghibli, NDHDMT",
+   "url": "https://www.ghibli.jp/works/ponyo/"
+  },
+  "karigurashi": {
+   "zh": "借物少女艾莉緹",
+   "cn": "借东西的小人阿莉埃蒂",
+   "en": "The Secret World of Arrietty",
+   "ja": "借りぐらしのアリエッティ",
+   "ko": "마루 밑 아리에티",
+   "fr": "Arrietty, le petit monde des chapardeurs",
+   "es": "El mundo secreto de Arrietty",
+   "pt": "O Mundo dos Pequeninos",
+   "year": 2010,
+   "by": "© 2010 Mary Norton/Keiko Niwa/Studio Ghibli, NDHDMTW",
+   "url": "https://www.ghibli.jp/works/karigurashi/"
+  },
+  "kokurikozaka": {
+   "zh": "來自紅花坂",
+   "cn": "虞美人盛开的山坡",
+   "en": "From Up on Poppy Hill",
+   "ja": "コクリコ坂から",
+   "ko": "코쿠리코 언덕에서",
+   "fr": "La Colline aux coquelicots",
+   "es": "La colina de las amapolas",
+   "pt": "Da Colina Kokuriko",
+   "year": 2011,
+   "by": "© 2011 Chizuru Takahashi, Tetsuro Sayama/Keiko Niwa/Studio Ghibli, NDHDMT",
+   "url": "https://www.ghibli.jp/works/kokurikozaka/"
+  },
+  "kazetachinu": {
+   "zh": "風起",
+   "cn": "起风了",
+   "en": "The Wind Rises",
+   "ja": "風立ちぬ",
+   "ko": "바람이 분다",
+   "fr": "Le vent se lève",
+   "es": "Se levanta el viento",
+   "pt": "Vidas ao Vento",
+   "year": 2013,
+   "by": "© 2013 Hayao Miyazaki/Studio Ghibli, NDHDMTK",
+   "url": "https://www.ghibli.jp/works/kazetachinu/"
+  },
+  "marnie": {
+   "zh": "回憶中的瑪妮",
+   "cn": "记忆中的玛妮",
+   "en": "When Marnie Was There",
+   "ja": "思い出のマーニー",
+   "ko": "추억의 마니",
+   "fr": "Souvenirs de Marnie",
+   "es": "El recuerdo de Marnie",
+   "pt": "As Memórias de Marnie",
+   "year": 2014,
+   "by": "© 2014 Joan G. Robinson/Keiko Niwa/Studio Ghibli, NDHDMTK",
+   "url": "https://www.ghibli.jp/works/marnie/"
+  },
+  "laputa": {
+   "zh": "天空之城",
+   "en": "Castle in the Sky",
+   "ja": "天空の城ラピュタ",
+   "ko": "천공의 성 라퓨타",
+   "fr": "Le Château dans le ciel",
+   "es": "El castillo en el cielo",
+   "pt": "O Castelo no Céu",
+   "year": 1986,
+   "by": "© 1986 Hayao Miyazaki/Studio Ghibli",
+   "url": "https://www.ghibli.jp/works/laputa/"
+  },
+  "hotaru": {
+   "zh": "螢火蟲之墓",
+   "en": "Grave of the Fireflies",
+   "ja": "火垂るの墓",
+   "ko": "반딧불이의 묘",
+   "fr": "Le Tombeau des lucioles",
+   "es": "La tumba de las luciérnagas",
+   "pt": "Túmulo dos Vagalumes",
+   "year": 1988,
+   "url": "https://www.ghibli.jp/works/hotarunohaka/"
+  },
+  "slamdunk": {
+   "zh": "灌籃高手",
+   "en": "Slam Dunk",
+   "ja": "SLAM DUNK",
+   "ko": "슬램덩크",
+   "year": 1993,
+   "url": "https://slamdunk-movie.jp/"
+  },
+  "kimi": {
+   "zh": "你的名字。",
+   "en": "Your Name.",
+   "ja": "君の名は。",
+   "ko": "너의 이름은.",
+   "year": 2016,
+   "url": "https://www.kiminona.com/"
+  },
+  "5cm": {
+   "zh": "秒速5公分",
+   "cn": "秒速5厘米",
+   "en": "5 Centimeters per Second",
+   "ja": "秒速5センチメートル",
+   "ko": "초속 5센티미터",
+   "year": 2007,
+   "url": "https://www.cwfilms.jp/5cm/"
+  },
+  "yurucamp": {
+   "zh": "搖曳露營△",
+   "en": "Laid-Back Camp",
+   "ja": "ゆるキャン△",
+   "ko": "유루캠△",
+   "year": 2018,
+   "url": "https://yurucamp.jp/"
+  },
+  "garupan": {
+   "zh": "少女與戰車",
+   "en": "Girls und Panzer",
+   "ja": "ガールズ&パンツァー",
+   "ko": "걸즈 앤 판처",
+   "year": 2012,
+   "url": "https://girls-und-panzer-finale.jp/"
+  },
+  "lovelive": {
+   "zh": "LoveLive! 學園偶像計畫",
+   "cn": "LoveLive! 学园偶像计划",
+   "en": "Love Live! School Idol Project",
+   "ja": "ラブライブ！",
+   "ko": "러브 라이브!",
+   "year": 2013,
+   "url": "https://www.lovelive-anime.jp/otonokizaka/"
+  },
+  "sunshine": {
+   "zh": "LoveLive! Sunshine!!",
+   "en": "Love Live! Sunshine!!",
+   "ja": "ラブライブ！サンシャイン!!",
+   "ko": "러브 라이브! 선샤인!!",
+   "year": 2016,
+   "url": "https://www.lovelive-anime.jp/uranohoshi/"
+  },
+  "eupho": {
+   "zh": "吹響吧！上低音號",
+   "cn": "吹响吧！上低音号",
+   "en": "Sound! Euphonium",
+   "ja": "響け！ユーフォニアム",
+   "ko": "울려라! 유포니엄",
+   "year": 2015,
+   "url": "https://anime-eupho.com/"
+  },
+  "keion": {
+   "zh": "K-ON！輕音部",
+   "cn": "轻音少女",
+   "en": "K-On!",
+   "ja": "けいおん！",
+   "ko": "케이온!",
+   "year": 2009,
+   "url": "https://www.kyotoanimation.co.jp/works/k-on/"
+  },
+  "hyouka": {
+   "zh": "冰菓",
+   "en": "Hyouka",
+   "ja": "氷菓",
+   "ko": "빙과",
+   "year": 2012,
+   "url": "https://www.kyotoanimation.co.jp/kotenbu/"
+  },
+  "anohana": {
+   "zh": "我們仍未知道那天所看見的花名。",
+   "cn": "我们仍未知道那天所看见的花的名字。",
+   "en": "Anohana: The Flower We Saw That Day",
+   "ja": "あの日見た花の名前を僕達はまだ知らない。",
+   "ko": "그날 본 꽃의 이름을 우리는 아직 모른다.",
+   "year": 2011,
+   "url": "https://www.anohana.jp/"
+  },
+  "natsume": {
+   "zh": "夏目友人帳",
+   "en": "Natsume's Book of Friends",
+   "ja": "夏目友人帳",
+   "ko": "나츠메 우인장",
+   "year": 2008,
+   "url": "https://www.natsume-anime.jp/"
+  },
+  "initiald": {
+   "zh": "頭文字D",
+   "en": "Initial D",
+   "ja": "頭文字D",
+   "ko": "이니셜 D",
+   "year": 1998,
+   "url": "https://lidenfilms.jp/works/initiald3/"
+  },
+  "eva": {
+   "zh": "新世紀福音戰士",
+   "cn": "新世纪福音战士",
+   "en": "Neon Genesis Evangelion",
+   "ja": "新世紀エヴァンゲリオン",
+   "ko": "신세기 에반게리온",
+   "year": 1995,
+   "url": "https://www.evangelion.jp/"
+  },
+  "konosekai": {
+   "zh": "謝謝你，在世界的角落找到我",
+   "cn": "在这世界的角落",
+   "en": "In This Corner of the World",
+   "ja": "この世界の片隅に",
+   "ko": "이 세상의 한구석에",
+   "year": 2016,
+   "url": "https://konosekai.jp/"
+  },
+  "free": {
+   "zh": "Free! 男子游泳部",
+   "cn": "Free!男子游泳部",
+   "en": "Free!",
+   "ja": "Free!",
+   "ko": "Free!",
+   "year": 2013,
+   "url": "https://iwatobi-sc.com/"
+  },
+  "hanairo": {
+   "zh": "花開物語",
+   "cn": "花开伊吕波",
+   "en": "Hanasaku Iroha: Blossoms for Tomorrow",
+   "ja": "花咲くいろは",
+   "ko": "꽃이 피는 첫걸음",
+   "year": 2011,
+   "url": "http://www.hanasakuiroha.jp/"
+  },
+  "haruhi": {
+   "zh": "涼宮春日的憂鬱",
+   "en": "The Melancholy of Haruhi Suzumiya",
+   "ja": "涼宮ハルヒの憂鬱",
+   "ko": "스즈미야 하루히의 우울",
+   "year": 2006,
+   "url": "https://www.kyotoanimation.co.jp/works/haruhi/"
+  },
+  "kamuy": {
+   "zh": "黃金神威",
+   "en": "Golden Kamuy",
+   "ja": "ゴールデンカムイ",
+   "ko": "골든 카무이",
+   "year": 2018,
+   "url": "https://www.kamuy-anime.com/"
+  },
+  "belle": {
+   "zh": "龍與雀斑公主",
+   "en": "Belle",
+   "ja": "竜とそばかすの姫",
+   "ko": "용과 주근깨 공주",
+   "year": 2021,
+   "url": "https://ryu-to-sobakasu-no-hime.jp/"
+  },
+  "wolf": {
+   "zh": "狼的孩子雨和雪",
+   "en": "Wolf Children",
+   "ja": "おおかみこどもの雨と雪",
+   "ko": "늑대아이",
+   "year": 2012,
+   "url": "http://www.ookamikodomo.jp/"
+  },
+  "summer": {
+   "zh": "夏日大作戰",
+   "en": "Summer Wars",
+   "ja": "サマーウォーズ",
+   "ko": "썸머 워즈",
+   "year": 2009,
+   "url": "https://s-wars.jp/"
+  },
+  "aobuta": {
+   "zh": "青春豬頭少年不會夢到兔女郎學姊",
+   "cn": "青春猪头少年不会梦到兔女郎学姐",
+   "en": "Rascal Does Not Dream of Bunny Girl Senpai",
+   "ja": "青春ブタ野郎はバニーガール先輩の夢を見ない",
+   "ko": "청춘 돼지는 바니걸 선배의 꿈을 꾸지 않는다",
+   "year": 2018,
+   "url": "https://ao-buta.com/"
+  },
+  "bocchi": {
+   "zh": "孤獨搖滾！",
+   "en": "Bocchi the Rock!",
+   "ja": "ぼっち・ざ・ろっく！",
+   "ko": "봇치 더 록!",
+   "year": 2022,
+   "url": "https://bocchi.rocks/"
+  },
+  "chihaya": {
+   "zh": "花牌情緣",
+   "en": "Chihayafuru",
+   "ja": "ちはやふる",
+   "ko": "치하야후루",
+   "year": 2011,
+   "url": "https://www.ntv.co.jp/chihayafuru/"
+  },
+  "yorimoi": {
+   "zh": "比宇宙更遠的地方",
+   "en": "A Place Further than the Universe",
+   "ja": "宇宙よりも遠い場所",
+   "ko": "우주보다 먼 곳",
+   "year": 2018,
+   "url": "http://yorimoi.com/"
+  },
+  "higurashi": {
+   "zh": "暮蟬悲鳴時",
+   "cn": "寒蝉鸣泣之时",
+   "en": "Higurashi: When They Cry",
+   "ja": "ひぐらしのなく頃に",
+   "ko": "쓰르라미 울 적에",
+   "year": 2006,
+   "url": "https://higurashianime.com/"
+  },
+  "lucky": {
+   "zh": "幸運☆星",
+   "en": "Lucky Star",
+   "ja": "らき☆すた",
+   "ko": "러키☆스타",
+   "year": 2007,
+   "url": "https://www.kyotoanimation.co.jp/works/luckystar/"
+  },
+  "iroduku": {
+   "zh": "來自多彩世界的明天",
+   "en": "Iroduku: The World in Colors",
+   "ja": "色づく世界の明日から",
+   "ko": "물드는 세계의 내일로부터",
+   "year": 2018,
+   "url": "https://www.infinitedayo.jp/archive/iroduku/"
+  },
+  "tamayura": {
+   "zh": "玉響～幸福的瞬間～",
+   "cn": "玉响",
+   "en": "Tamayura",
+   "ja": "たまゆら",
+   "ko": "타마유라",
+   "year": 2010
+  },
+  "takagi": {
+   "zh": "擅長捉弄人的高木同學",
+   "cn": "擅长捉弄人的高木同学",
+   "en": "Teasing Master Takagi-san",
+   "ja": "からかい上手の高木さん",
+   "ko": "장난을 잘 치는 타카기 양",
+   "year": 2018,
+   "url": "https://takagi3.me/"
+  },
+  "nonnon": {
+   "zh": "悠哉日常大王",
+   "en": "Non Non Biyori",
+   "ja": "のんのんびより",
+   "ko": "논논비요리",
+   "year": 2013,
+   "url": "https://nonnontv.com/movie/"
+  },
+  "angolmois": {
+   "zh": "元寇合戰記 Angolmois",
+   "cn": "元寇合战记",
+   "en": "Angolmois: Record of Mongol Invasion",
+   "ja": "アンゴルモア元寇合戦記",
+   "ko": "앙골모아 원구합전기",
+   "year": 2018,
+   "url": "https://angolmois-anime.jp/"
+  },
+  "supercub": {
+   "zh": "本田小狼與我",
+   "en": "Super Cub",
+   "ja": "スーパーカブ",
+   "ko": "슈퍼 커브",
+   "year": 2021,
+   "url": "https://supercub-anime.com/"
+  },
+  "aquatope": {
+   "zh": "白砂的水族館",
+   "cn": "白沙的水族馆",
+   "en": "The Aquatope on White Sand",
+   "ja": "白い砂のアクアトープ",
+   "ko": "하얀 모래의 아쿠아톱",
+   "year": 2021,
+   "url": "https://aquatope-anime.com/"
+  },
+  "oshi": {
+   "zh": "我推的孩子",
+   "en": "Oshi no Ko",
+   "ja": "【推しの子】",
+   "ko": "최애의 아이",
+   "year": 2023,
+   "url": "https://ichigoproduction.com/"
+  },
+  "koe": {
+   "zh": "聲之形",
+   "en": "A Silent Voice",
+   "ja": "聲の形",
+   "ko": "목소리의 형태",
+   "year": 2016,
+   "url": "https://www.kyotoanimation.co.jp/works/koe/"
+  },
+  "steins": {
+   "zh": "命運石之門",
+   "en": "Steins;Gate",
+   "ja": "STEINS;GATE",
+   "ko": "슈타인즈 게이트",
+   "year": 2011,
+   "url": "http://steinsgate.tv/"
+  },
+  "digimon": {
+   "zh": "數碼寶貝大冒險",
+   "cn": "数码宝贝大冒险",
+   "en": "Digimon Adventure",
+   "ja": "デジモンアドベンチャー",
+   "ko": "디지몬 어드벤처",
+   "year": 1999,
+   "url": "https://digimon.net/"
+  }
+ },
+ "places": [
+  {
+   "id": "sayama",
+   "stop": "kawagoe",
+   "name": "狹山丘陵龍貓森林 Totoro Forest, Sayama Hills",
+   "ja": "狭山丘陵・トトロの森",
+   "lat": 35.78073,
+   "lon": 139.41951,
+   "works": [
+    "totoro"
+   ],
+   "tie": "setting",
+   "text": "官方說舞台是所澤市近郊；保護「龍貓森林」的基金會說狹山丘陵是模型之一。圖釘在一號森林。基金會的黑助之家沒有停車場，請搭車去。",
+   "sources": [
+    {
+     "title": "吉卜力官方問答",
+     "url": "https://www.ghibli.jp/qa/"
+    },
+    {
+     "title": "龍貓故鄉基金會 龍貓森林介紹",
+     "url": "https://www.totoro.or.jp/intro/"
+    },
+    {
+     "title": "龍貓故鄉基金會 黑助之家",
+     "url": "https://www.totoro.or.jp/kurosuke/"
+    }
+   ],
+   "still": "totoro041",
+   "photo": {
+    "by": "DS80s",
+    "title": "Yamaguchi Reservoir No2",
+    "caption": "狹山丘陵裡的狹山湖，12月",
+    "page": "https://commons.wikimedia.org/wiki/File:Yamaguchi_Reservoir_No2.jpg",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Yamaguchi_Reservoir_No2.jpg/1920px-Yamaguchi_Reservoir_No2.jpg",
+    "terms": "sa3",
+    "from": 0.62,
+    "size": [
+     1600,
+     1200
+    ]
+   }
+  },
+  {
+   "id": "visby",
+   "stop": "stockholm",
+   "name": "維斯比舊城 Visby",
+   "ja": "ヴィスビー",
+   "lat": 57.64064,
+   "lon": 18.29117,
+   "works": [
+    "majo"
+   ],
+   "tie": "model",
+   "text": "官方說大量參考了哥特蘭島的維斯比。在島上，要搭船或搭飛機過去；當地觀光局列有琪琪主題的徒步導覽。",
+   "sources": [
+    {
+     "title": "吉卜力官方問答",
+     "url": "https://www.ghibli.jp/qa/"
+    },
+    {
+     "title": "哥特蘭觀光局 琪琪的維斯比導覽",
+     "url": "https://gotland.com/activities/kikis-tour-visby/"
+    }
+   ],
+   "still": "majo038",
+   "photo": {
+    "by": "Berit from Redhill/Surrey, UK",
+    "title": "Visby, Gotland, Sweden",
+    "caption": "維斯比的中世紀城牆",
+    "page": "https://commons.wikimedia.org/wiki/File:Visby,_Gotland,_Sweden_(6633333065).jpg",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Visby%2C_Gotland%2C_Sweden_%286633333065%29.jpg/1920px-Visby%2C_Gotland%2C_Sweden_%286633333065%29.jpg",
+    "terms": "by2",
+    "size": [
+     1600,
+     1071
+    ]
+   }
+  },
+  {
+   "id": "gamlastan",
+   "stop": "stockholm",
+   "name": "斯德哥爾摩舊城 Gamla Stan, Stockholm",
+   "ja": "ストックホルム旧市街",
+   "lat": 59.325,
+   "lon": 18.07056,
+   "works": [
+    "majo"
+   ],
+   "tie": "model",
+   "area": true,
+   "text": "官方只說參考了斯德哥爾摩，沒說是哪一處；圖釘放在舊城大廣場。",
+   "sources": [
+    {
+     "title": "吉卜力官方問答",
+     "url": "https://www.ghibli.jp/qa/"
+    }
+   ],
+   "still": "majo024",
+   "photo": {
+    "of": "stockholm"
+   }
+  },
+  {
+   "id": "takase",
+   "stop": "ginzan",
+   "name": "高瀨的紅花田 Takase Safflower Fields",
+   "ja": "高瀬地区の紅花畑",
+   "lat": 38.30156,
+   "lon": 140.39613,
+   "works": [
+    "omoide"
+   ],
+   "tie": "setting",
+   "text": "山形市高瀨地區。紅花七月初開，那時當地辦山形紅花祭；圖釘在仙山線高瀨站。",
+   "sources": [
+    {
+     "title": "吉卜力官方問答",
+     "url": "https://www.ghibli.jp/qa/"
+    },
+    {
+     "title": "山形市 高瀨社區中心",
+     "url": "https://www.city.yamagata-yamagata.lg.jp/kurashi/shiminkatsudo/1006603/community/1003726.html"
+    },
+    {
+     "title": "山形縣觀光 山形紅花祭",
+     "url": "https://yamagatakanko.com/festivals/detail_2897.html"
+    }
+   ],
+   "still": "omoide026",
+   "photo": {
+    "by": "Mister0124",
+    "title": "JR East Takase Station Platform, Yamagata Pref",
+    "caption": "高瀨站的月台",
+    "page": "https://commons.wikimedia.org/wiki/File:JR_East_Takase_Station_Platform,_Yamagata_Pref.jpg",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/JR_East_Takase_Station_Platform%2C_Yamagata_Pref.jpg/1920px-JR_East_Takase_Station_Platform%2C_Yamagata_Pref.jpg",
+    "terms": "sa4",
+    "from": 0.35,
+    "size": [
+     1600,
+     1067
+    ]
+   }
+  },
+  {
+   "id": "kochijo",
+   "stop": "kochi",
+   "name": "高知城 Kochi Castle",
+   "ja": "高知城",
+   "lat": 33.56111,
+   "lon": 133.53139,
+   "works": [
+    "umi"
+   ],
+   "tie": "setting",
+   "text": "官方說舞台是高知和吉祥寺等地。左邊的官方劇照裡，兩個男生身後就是高知城。",
+   "sources": [
+    {
+     "title": "吉卜力官方問答",
+     "url": "https://www.ghibli.jp/qa/"
+    }
+   ],
+   "still": "umi031",
+   "photo": {
+    "by": "663highland",
+    "title": "Kochi Castle03s3872",
+    "caption": "高知城的追手門和天守",
+    "page": "https://commons.wikimedia.org/wiki/File:Kochi_Castle03s3872.jpg",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Kochi_Castle03s3872.jpg/1920px-Kochi_Castle03s3872.jpg",
+    "terms": "sa3",
+    "from": 0.25,
+    "size": [
+     1600,
+     1071
+    ]
+   }
+  },
+  {
+   "id": "tamanewtown",
+   "stop": "tokyo",
+   "name": "多摩新市鎮 Tama New Town",
+   "ja": "多摩ニュータウン",
+   "lat": 35.62085,
+   "lon": 139.42595,
+   "works": [
+    "tanuki"
+   ],
+   "tie": "setting",
+   "text": "官方說舞台是多摩新市鎮，丘陵被開發成大片住宅。圖釘在多摩中心站旁的多摩中央公園。",
+   "sources": [
+    {
+     "title": "吉卜力官方問答",
+     "url": "https://www.ghibli.jp/qa/"
+    }
+   ],
+   "still": "tanuki004",
+   "photo": {
+    "by": "いろは団地",
+    "title": "多摩ニュータウンの中心「多摩センター」駅周辺の街並み（2021年3月26日撮影）",
+    "caption": "多摩中心站周圍的街區",
+    "page": "https://commons.wikimedia.org/wiki/File:多摩ニュータウンの中心「多摩センター」駅周辺の街並み（2021年3月26日撮影）.jpg",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/%E5%A4%9A%E6%91%A9%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%BF%E3%82%A6%E3%83%B3%E3%81%AE%E4%B8%AD%E5%BF%83%E3%80%8C%E5%A4%9A%E6%91%A9%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC%E3%80%8D%E9%A7%85%E5%91%A8%E8%BE%BA%E3%81%AE%E8%A1%97%E4%B8%A6%E3%81%BF%EF%BC%882021%E5%B9%B43%E6%9C%8826%E6%97%A5%E6%92%AE%E5%BD%B1%EF%BC%89.jpg/1920px-%E5%A4%9A%E6%91%A9%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%BF%E3%82%A6%E3%83%B3%E3%81%AE%E4%B8%AD%E5%BF%83%E3%80%8C%E5%A4%9A%E6%91%A9%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC%E3%80%8D%E9%A7%85%E5%91%A8%E8%BE%BA%E3%81%AE%E8%A1%97%E4%B8%A6%E3%81%BF%EF%BC%882021%E5%B9%B43%E6%9C%8826%E6%97%A5%E6%92%AE%E5%BD%B1%EF%BC%89.jpg",
+    "terms": "sa4",
+    "from": 0.6,
+    "size": [
+     1600,
+     900
+    ]
+   }
+  },
+  {
+   "id": "seiseki",
+   "stop": "tokyo",
+   "name": "聖蹟櫻丘 Seiseki-Sakuragaoka",
+   "ja": "聖蹟桜ヶ丘",
+   "lat": 35.65072,
+   "lon": 139.44716,
+   "works": [
+    "mimi"
+   ],
+   "tie": "model",
+   "text": "官方說大量參考了聖蹟櫻丘站周邊。山坡上都是住家，放低音量，別進私人土地。圖釘在車站。",
+   "sources": [
+    {
+     "title": "吉卜力官方問答",
+     "url": "https://www.ghibli.jp/qa/"
+    },
+    {
+     "title": "國土交通省 河川與城市介紹",
+     "url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kanto/832180.html"
+    }
+   ],
+   "still": "mimi048",
+   "photo": {
+    "by": "Konaine",
+    "title": "多摩市「いろは坂」の階段130806",
+    "caption": "聖蹟櫻丘的伊呂波坂",
+    "page": "https://commons.wikimedia.org/wiki/File:多摩市「いろは坂」の階段130806.jpg",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/%E5%A4%9A%E6%91%A9%E5%B8%82%E3%80%8C%E3%81%84%E3%82%8D%E3%81%AF%E5%9D%82%E3%80%8D%E3%81%AE%E9%9A%8E%E6%AE%B5130806.jpg/1920px-%E5%A4%9A%E6%91%A9%E5%B8%82%E3%80%8C%E3%81%84%E3%82%8D%E3%81%AF%E5%9D%82%E3%80%8D%E3%81%AE%E9%9A%8E%E6%AE%B5130806.jpg",
+    "terms": "sa3",
+    "cut": [
+     0,
+     0,
+     1,
+     0.62
+    ],
+    "across": 0.6,
+    "size": [
+     1600,
+     662
+    ]
+   }
+  },
+  {
+   "id": "shiratani",
+   "stop": "yakushima",
+   "name": "白谷雲水峽 Shiratani Unsuikyo",
+   "ja": "白谷雲水峡",
+   "lat": 30.38033,
+   "lon": 130.57319,
+   "works": [
+    "mononoke"
+   ],
+   "tie": "model",
+   "text": "官方說大量參考了屋久島。環境省說，這片滿是苔蘚的森林是片中舞台意象的來源。",
+   "sources": [
+    {
+     "title": "吉卜力官方問答",
+     "url": "https://www.ghibli.jp/qa/"
+    },
+    {
+     "title": "環境省 白谷雲水峽",
+     "url": "https://www.env.go.jp/nature/nationalparks/try/all/act1247.html"
+    }
+   ],
+   "still": "mononoke023",
+   "photo": {
+    "of": "yakushima"
+   }
+  },
+  {
+   "id": "dakedai",
+   "stop": "hirosaki",
+   "name": "岳岱的山毛櫸林 Dakedai Beech Forest",
+   "ja": "岳岱自然観察教育林",
+   "lat": 40.42474,
+   "lon": 140.2676,
+   "works": [
+    "mononoke"
+   ],
+   "tie": "model",
+   "text": "官方也列出白神山地；東北觀光機構說這片林子是視覺參考之一。步道一圈約1.7公里，4月到11月開放，從藤里町公所開車約50分鐘。",
+   "sources": [
+    {
+     "title": "吉卜力官方問答",
+     "url": "https://www.ghibli.jp/qa/"
+    },
+    {
+     "title": "東北觀光推進機構 岳岱",
+     "url": "https://www.tohokukanko.jp/attractions/detail_1007946.html"
+    },
+    {
+     "title": "林野廳 岳岱自然觀察教育林",
+     "url": "https://www.rinya.maff.go.jp/tohoku/syo/huzisato/230306.html"
+    }
+   ],
+   "still": "mononoke024",
+   "photo": {
+    "by": "らんで",
+    "title": "Dakedai 400 nen buna",
+    "caption": "岳岱的400年山毛櫸",
+    "page": "https://commons.wikimedia.org/wiki/File:Dakedai_400_nen_buna.jpg",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Dakedai_400_nen_buna.jpg/1920px-Dakedai_400_nen_buna.jpg",
+    "terms": "sa4",
+    "from": 0.5,
+    "size": [
+     1600,
+     1200
+    ]
+   }
+  },
+  {
+   "id": "tatemono",
+   "stop": "tokyo",
+   "name": "江戶東京建築園 Edo-Tokyo Open Air Architectural Museum",
+   "ja": "江戸東京たてもの園",
+   "lat": 35.71552,
+   "lon": 139.51242,
+   "works": [
+    "chihiro"
+   ],
+   "tie": "model",
+   "text": "官方說大量參考了這座露天建築博物館。",
+   "sources": [
+    {
+     "title": "吉卜力官方問答",
+     "url": "https://www.ghibli.jp/qa/"
+    }
+   ],
+   "still": "chihiro003",
+   "photo": {
+    "by": "Wiiii",
+    "title": "Kodakara-yu",
+    "caption": "江戶東京建築園裡的澡堂「子寶湯」",
+    "page": "https://commons.wikimedia.org/wiki/File:Kodakara-yu.jpg",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Kodakara-yu.jpg/1920px-Kodakara-yu.jpg",
+    "terms": "sa3",
+    "size": [
+     1600,
+     1131
+    ]
+   }
+  },
+  {
+   "id": "motomachi",
+   "stop": "yokohama",
+   "name": "橫濱元町 Motomachi, Yokohama",
+   "ja": "横浜元町",
+   "lat": 35.44043,
+   "lon": 139.64969,
+   "works": [
+    "baron"
+   ],
+   "tie": "model",
+   "text": "官方說大量參考了橫濱元町。",
+   "sources": [
+    {
+     "title": "吉卜力官方問答",
+     "url": "https://www.ghibli.jp/qa/"
+    }
+   ],
+   "still": "baron012",
+   "photo": {
+    "by": "Ymblanter",
+    "title": "Motomachi shopping street",
+    "caption": "橫濱元町的商店街",
+    "page": "https://commons.wikimedia.org/wiki/File:Motomachi_shopping_street.jpg",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Motomachi_shopping_street.jpg/1920px-Motomachi_shopping_street.jpg",
+    "terms": "sa4",
+    "cut": [
+     0,
+     0.03,
+     1,
+     0.47
+    ],
+    "from": 1,
+    "size": [
+     1600,
+     938
+    ]
+   }
+  },
+  {
+   "id": "colmar",
+   "stop": "colmar",
+   "name": "科爾馬舊城 Colmar Old Town",
+   "ja": "コルマール旧市街",
+   "lat": 48.07675,
+   "lon": 7.35815,
+   "works": [
+    "howl"
+   ],
+   "tie": "model",
+   "area": true,
+   "text": "官方只說參考了亞爾薩斯和中亞，沒有點名哪座城。科爾馬是亞爾薩斯的城市，圖釘放在它的舊城。",
+   "sources": [
+    {
+     "title": "吉卜力官方問答",
+     "url": "https://www.ghibli.jp/qa/"
+    }
+   ],
+   "still": "howl006",
+   "photo": {
+    "of": "colmar"
+   }
+  },
+  {
+   "id": "tomonoura",
+   "stop": "onomichi",
+   "name": "鞆之浦 Tomonoura",
+   "ja": "鞆の浦",
+   "lat": 34.38246,
+   "lon": 133.38081,
+   "works": [
+    "ponyo"
+   ],
+   "tie": "model",
+   "text": "官方說大量參考了福山市的鞆之浦，一座瀨戶內海的老港。",
+   "sources": [
+    {
+     "title": "吉卜力官方問答",
+     "url": "https://www.ghibli.jp/qa/"
+    }
+   ],
+   "still": "ponyo012",
+   "photo": {
+    "by": "Josep M. Gracia",
+    "title": "TMN - View over Tomonoura harbour, Japan, 2015",
+    "caption": "從高處看鞆之浦的老港",
+    "page": "https://commons.wikimedia.org/wiki/File:TMN_-_View_over_Tomonoura_harbour,_Japan,_2015.jpg",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/TMN_-_View_over_Tomonoura_harbour%2C_Japan%2C_2015.jpg/1920px-TMN_-_View_over_Tomonoura_harbour%2C_Japan%2C_2015.jpg",
+    "terms": "sa4",
+    "from": 0.9,
+    "size": [
+     1600,
+     1063
+    ]
+   }
+  },
+  {
+   "id": "seibien",
+   "stop": "hirosaki",
+   "name": "盛美園 Seibien Garden",
+   "ja": "盛美園",
+   "lat": 40.61668,
+   "lon": 140.56968,
+   "works": [
+    "karigurashi"
+   ],
+   "tie": "model",
+   "text": "官方說大量參考了盛美園。冬天開不開，各處寫的不一樣，去之前先打電話：0172-57-2020。",
+   "sources": [
+    {
+     "title": "吉卜力官方問答",
+     "url": "https://www.ghibli.jp/qa/"
+    },
+    {
+     "title": "東北觀光推進機構 盛美園",
+     "url": "https://www.tohokukanko.jp/attractions/detail_1003156.html"
+    }
+   ],
+   "still": "karigurashi002",
+   "photo": {
+    "by": "663highland",
+    "title": "Seibien Hirakawa Aomori pref Japan02s3",
+    "caption": "盛美園的盛美館",
+    "page": "https://commons.wikimedia.org/wiki/File:Seibien_Hirakawa_Aomori_pref_Japan02s3.jpg",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Seibien_Hirakawa_Aomori_pref_Japan02s3.jpg/1920px-Seibien_Hirakawa_Aomori_pref_Japan02s3.jpg",
+    "terms": "sa3",
+    "size": [
+     1600,
+     1067
+    ]
+   }
+  },
+  {
+   "id": "hake",
+   "stop": "tokyo",
+   "name": "小金井崖線小路 Hake no Komichi, Koganei",
+   "ja": "はけの小路",
+   "lat": 35.69454,
+   "lon": 139.513,
+   "works": [
+    "karigurashi"
+   ],
+   "tie": "model",
+   "text": "官方也列出這條小路、武藏野公園和野川。小路旁就是住家，放低音量。",
+   "sources": [
+    {
+     "title": "吉卜力官方問答",
+     "url": "https://www.ghibli.jp/qa/"
+    }
+   ],
+   "still": "karigurashi001",
+   "photo": {
+    "by": "Kznrhsd",
+    "title": "Cherry blossoms with Seibu Tamagawa Line at Nogawa",
+    "caption": "野川旁的櫻花和西武多摩川線電車",
+    "page": "https://commons.wikimedia.org/wiki/File:Cherry_blossoms_with_Seibu_Tamagawa_Line_at_Nogawa.jpg",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Cherry_blossoms_with_Seibu_Tamagawa_Line_at_Nogawa.jpg/1920px-Cherry_blossoms_with_Seibu_Tamagawa_Line_at_Nogawa.jpg",
+    "terms": "cc0",
+    "from": 0.8,
+    "size": [
+     1600,
+     1200
+    ]
+   }
+  },
+  {
+   "id": "hikawamaru",
+   "stop": "yokohama",
+   "name": "山下公園與冰川丸 Yamashita Park and Hikawa Maru",
+   "ja": "山下公園と氷川丸",
+   "lat": 35.44578,
+   "lon": 139.64975,
+   "works": [
+    "kokurikozaka"
+   ],
+   "tie": "setting",
+   "text": "官方說舞台是橫濱和新橋。左邊的官方劇照畫的就是停在公園邊的冰川丸。",
+   "sources": [
+    {
+     "title": "吉卜力官方問答",
+     "url": "https://www.ghibli.jp/qa/"
+    }
+   ],
+   "still": "kokurikozaka036",
+   "photo": {
+    "of": "yokohama"
+   }
+  },
+  {
+   "id": "kamikochi",
+   "stop": "takayama",
+   "name": "上高地 Kamikochi",
+   "ja": "上高地",
+   "lat": 36.2486,
+   "lon": 137.6379,
+   "works": [
+    "kazetachinu"
+   ],
+   "tie": "setting",
+   "text": "官方列出的舞台之一。自家車不能開進去，要在山下換公車或計程車。",
+   "sources": [
+    {
+     "title": "吉卜力官方問答",
+     "url": "https://www.ghibli.jp/qa/"
+    }
+   ],
+   "still": "kazetachinu028",
+   "photo": {
+    "of": "takayama"
+   }
+  },
+  {
+   "id": "karuizawa",
+   "stop": "karuizawa",
+   "name": "輕井澤 Karuizawa",
+   "ja": "軽井沢",
+   "lat": 36.34842,
+   "lon": 138.59703,
+   "works": [
+    "kazetachinu"
+   ],
+   "tie": "setting",
+   "area": true,
+   "text": "官方列出的舞台之一，沒說是哪一處；圖釘放在輕井澤站旁。",
+   "sources": [
+    {
+     "title": "吉卜力官方問答",
+     "url": "https://www.ghibli.jp/qa/"
+    }
+   ],
+   "still": "kazetachinu024",
+   "photo": {
+    "of": "karuizawa"
+   }
+  },
+  {
+   "id": "kushiro",
+   "stop": "akan",
+   "name": "釧路濕原 Kushiro Marsh",
+   "ja": "釧路湿原",
+   "lat": 43.09811,
+   "lon": 144.44933,
+   "works": [
+    "marnie"
+   ],
+   "tie": "setting",
+   "text": "官方說舞台是札幌和釧路濕原。圖釘在看得到濕原和釧路川的細岡展望台。",
+   "sources": [
+    {
+     "title": "吉卜力官方問答",
+     "url": "https://www.ghibli.jp/qa/"
+    }
+   ],
+   "still": "marnie010",
+   "photo": {
+    "of": "akan",
+    "n": 3
+   }
+  },
+  {
+   "id": "caerphilly",
+   "stop": "cardiff",
+   "name": "卡菲利城堡 Caerphilly Castle",
+   "ja": "ケアフィリ城",
+   "lat": 51.57608,
+   "lon": -3.22024,
+   "works": [
+    "laputa"
+   ],
+   "tie": "model",
+   "text": "官方只說大量參考了威爾斯。威爾斯官方網站說，宮崎駿看過卡菲利、卡納芬和波伊斯三座城堡。",
+   "sources": [
+    {
+     "title": "吉卜力官方問答",
+     "url": "https://www.ghibli.jp/qa/"
+    },
+    {
+     "title": "威爾斯官方網站 吉卜力與威爾斯",
+     "url": "https://wales.com/culture-and-sport/welsh-inspirations-behind-studio-ghiblis-most-beloved-work"
+    }
+   ],
+   "still": "laputa037",
+   "photo": {
+    "by": "DeFacto",
+    "title": "Caerphilly Castle south",
+    "caption": "護城河圍著的卡菲利城堡",
+    "page": "https://commons.wikimedia.org/wiki/File:Caerphilly_Castle_south.jpg",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Caerphilly_Castle_south.jpg/1920px-Caerphilly_Castle_south.jpg",
+    "terms": "sa4",
+    "from": 0.7,
+    "size": [
+     1600,
+     1111
+    ]
+   }
+  },
+  {
+   "id": "sannomiya",
+   "stop": "kobe",
+   "name": "三宮 Sannomiya",
+   "ja": "三宮",
+   "lat": 34.6937,
+   "lon": 135.195,
+   "works": [
+    "hotaru"
+   ],
+   "tie": "setting",
+   "area": true,
+   "text": "官方說舞台是兵庫縣的三宮。這部片的版權不在吉卜力，所以這裡不放劇照。",
+   "sources": [
+    {
+     "title": "吉卜力官方問答",
+     "url": "https://www.ghibli.jp/qa/"
+    }
+   ],
+   "photo": {
+    "by": "663highland",
+    "title": "151003 Sannomiya Kobe Japan01s3",
+    "caption": "三宮南邊的東遊園地一帶",
+    "page": "https://commons.wikimedia.org/wiki/File:151003_Sannomiya_Kobe_Japan01s3.jpg",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/151003_Sannomiya_Kobe_Japan01s3.jpg/1920px-151003_Sannomiya_Kobe_Japan01s3.jpg",
+    "terms": "sa3",
+    "from": 0.55,
+    "size": [
+     1600,
+     1067
+    ]
+   }
+  },
+  {
+   "id": "kokomae",
+   "stop": "kamakura",
+   "name": "鎌倉高校前平交道 Kamakurakokomae Crossing",
+   "ja": "鎌倉高校前の踏切",
+   "lat": 35.30667,
+   "lon": 139.50056,
+   "works": [
+    "slamdunk"
+   ],
+   "tie": "setting",
+   "text": "動畫裡的海邊平交道。市府請大家到腰越海獺公園的拍照區拍，不要站在馬路上拍，也不要把車停在路邊。",
+   "sources": [
+    {
+     "title": "Nippon.com 動漫聖地",
+     "url": "https://www.nippon.com/en/articles/-/14046/"
+    },
+    {
+     "title": "鎌倉市 鎌倉高校前站周邊的措施",
+     "url": "https://www.city.kamakura.kanagawa.jp/kankou/kamakou2025.html"
+    },
+    {
+     "title": "鎌倉市 2026年度仍有人員引導",
+     "url": "https://www.city.kamakura.kanagawa.jp/kankou/documents/aicamerareport.pdf"
+    }
+   ],
+   "photo": {
+    "by": "Quercus acuta",
+    "title": "Kamakura koukou mae Fumikiri - 02",
+    "caption": "從山坡上看鎌倉高校前平交道和海",
+    "page": "https://commons.wikimedia.org/wiki/File:Kamakura_koukou_mae_Fumikiri_-_02.jpg",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Kamakura_koukou_mae_Fumikiri_-_02.jpg/1920px-Kamakura_koukou_mae_Fumikiri_-_02.jpg",
+    "terms": "cc0",
+    "from": 0.55,
+    "size": [
+     1600,
+     1200
+    ]
+   }
+  },
+  {
+   "id": "suga",
+   "stop": "tokyo",
+   "name": "須賀神社石階 Suga Shrine Stairs",
+   "ja": "須賀神社の階段",
+   "lat": 35.68512,
+   "lon": 139.72339,
+   "works": [
+    "kimi"
+   ],
+   "tie": "setting",
+   "text": "片中那道石階就在這裡。四周都是住家，放低音量，不要擋住上下樓梯的人。",
+   "sources": [
+    {
+     "title": "Nippon.com 動漫聖地",
+     "url": "https://www.nippon.com/en/articles/-/14046/"
+    }
+   ],
+   "photo": {
+    "by": "Yuet Man Lee",
+    "title": "Suga Shrine staircase, 9 December 2024",
+    "caption": "須賀神社前的石階",
+    "page": "https://commons.wikimedia.org/wiki/File:Suga_Shrine_staircase,_9_December_2024.jpg",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Suga_Shrine_staircase%2C_9_December_2024.jpg/1920px-Suga_Shrine_staircase%2C_9_December_2024.jpg",
+    "terms": "sa4",
+    "from": 0.85,
+    "size": [
+     1600,
+     1200
+    ]
+   }
+  },
+  {
+   "id": "hidafurukawa",
+   "stop": "takayama",
+   "name": "飛驒古川站 Hida-Furukawa Station",
+   "ja": "飛騨古川駅",
+   "lat": 36.23698,
+   "lon": 137.18968,
+   "works": [
+    "kimi"
+   ],
+   "tie": "model",
+   "text": "飛驒市觀光協會排了一條步行路線：車站、圖書館、氣多若宮神社的石階。圖書館有免費停車場，週一和每月最後一個週五休館。",
+   "sources": [
+    {
+     "title": "飛驒市觀光協會 《你的名字。》路線",
+     "url": "https://www.hida-kankou.jp/courses/73"
+    }
+   ],
+   "photo": {
+    "by": "Asturio Cantabrio",
+    "title": "JR Hida-Furukawa Station ac (1)",
+    "caption": "飛驒古川站",
+    "page": "https://commons.wikimedia.org/wiki/File:JR_Hida-Furukawa_Station_ac_(1).jpg",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/JR_Hida-Furukawa_Station_ac_%281%29.jpg/1920px-JR_Hida-Furukawa_Station_ac_%281%29.jpg",
+    "terms": "sa4",
+    "from": 0.8,
+    "size": [
+     1600,
+     1064
+    ]
+   }
+  },
+  {
+   "id": "nakayama",
+   "stop": "tanegashima",
+   "name": "中山海岸 Nakayama Beach",
+   "ja": "中山海岸",
+   "lat": 30.52938,
+   "lon": 130.99236,
+   "works": [
+    "5cm"
+   ],
+   "tie": "setting",
+   "text": "第二話裡女主角天天練衝浪的海邊。有停車場、淋浴和廁所，手機收訊不太好。",
+   "sources": [
+    {
+     "title": "鹿兒島縣 熊毛地區景點介紹",
+     "url": "https://www.pref.kagoshima.jp/ap01/chiiki/kumage/chiiki/kankou/stampnakatane.html"
+    },
+    {
+     "title": "日本動畫觀光協會 動漫聖地88",
+     "url": "https://animetourism88.com/places/%e7%a7%92%e9%80%9f5%e3%82%bb%e3%83%b3%e3%83%81%e3%83%a1%e3%83%bc%e3%83%88%e3%83%ab-3/"
+    }
+   ],
+   "photo": {
+    "of": "tanegashima"
+   }
+  },
+  {
+   "id": "koan",
+   "stop": "mtfuji",
+   "name": "本栖湖浩庵營地 Koan Campground, Lake Motosu",
+   "ja": "本栖湖 浩庵キャンプ場",
+   "lat": 35.47324,
+   "lon": 138.5748,
+   "works": [
+    "yurucamp"
+   ],
+   "tie": "setting",
+   "text": "第一話撫子和凜相遇的湖畔營地，看得到富士山。湖邊只給登記過的客人進；從營地走到上方的展望台要20到30分鐘。",
+   "sources": [
+    {
+     "title": "山梨縣觀光 搖曳露營△第一話",
+     "url": "https://www.yamanashi-kankou.jp/special/sp_yurucamp/story1.html"
+    },
+    {
+     "title": "日本動畫觀光協會 動漫聖地88",
+     "url": "https://animetourism88.com/places/%e3%82%86%e3%82%8b%e3%82%ad%e3%83%a3%e3%83%b3-%e3%82%b7%e3%83%aa%e3%83%bc%e3%82%ba-3/"
+    }
+   ],
+   "photo": {
+    "by": "Alpsdake",
+    "title": "Mount Fuji from Lake Motosu",
+    "caption": "從本栖湖看富士山",
+    "page": "https://commons.wikimedia.org/wiki/File:Mount_Fuji_from_Lake_Motosu.jpg",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Mount_Fuji_from_Lake_Motosu.jpg/1920px-Mount_Fuji_from_Lake_Motosu.jpg",
+    "terms": "sa4",
+    "from": 0.15,
+    "size": [
+     1600,
+     1067
+    ]
+   }
+  },
+  {
+   "id": "okuoi",
+   "stop": "shizuoka",
+   "name": "奧大井湖上站 Okuoikojo Station",
+   "ja": "奥大井湖上駅",
+   "lat": 35.16792,
+   "lon": 138.18094,
+   "works": [
+    "yurucamp"
+   ],
+   "tie": "setting",
+   "text": "撫子去過的湖上小站，大井川鐵道井川線的一站。",
+   "sources": [
+    {
+     "title": "日本動畫觀光協會 動漫聖地88",
+     "url": "https://animetourism88.com/places/%e3%82%86%e3%82%8b%e3%82%ad%e3%83%a3%e3%83%b3%e3%82%b7%e3%83%aa%e3%83%bc%e3%82%ba-6/"
+    }
+   ],
+   "photo": {
+    "by": "Kami Yip",
+    "title": "Mavicair20190912-OkuoikojoSta",
+    "caption": "奧大井湖上站和紅色鐵橋",
+    "page": "https://commons.wikimedia.org/wiki/File:Mavicair20190912-OkuoikojoSta.png",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Mavicair20190912-OkuoikojoSta.png/1920px-Mavicair20190912-OkuoikojoSta.png",
+    "terms": "sa4",
+    "from": 0.6,
+    "size": [
+     1600,
+     800
+    ]
+   }
+  },
+  {
+   "id": "oarai",
+   "stop": "mito",
+   "name": "大洗磯前神社的海上鳥居 Oarai Isosaki Shrine, Torii in the Sea",
+   "ja": "大洗磯前神社 神磯の鳥居",
+   "lat": 36.31591,
+   "lon": 140.58722,
+   "works": [
+    "garupan"
+   ],
+   "tie": "setting",
+   "text": "舞台就是大洗町。這座站在礁石上的鳥居是鎮上的名景。",
+   "sources": [
+    {
+     "title": "日本動畫觀光協會 動漫聖地88",
+     "url": "https://animetourism88.com/places/%e3%82%ac%e3%83%bc%e3%83%ab%e3%82%ba%e3%83%91%e3%83%b3%e3%83%84%e3%82%a1%e3%83%bc-%e6%9c%80%e7%b5%82%e7%ab%a0/"
+    }
+   ],
+   "photo": {
+    "by": "Σ64",
+    "title": "Oarai Coast 20",
+    "caption": "大洗海岸礁石上的鳥居",
+    "page": "https://commons.wikimedia.org/wiki/File:Oarai_Coast_20.jpg",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Oarai_Coast_20.jpg/1920px-Oarai_Coast_20.jpg",
+    "terms": "by3",
+    "cut": [
+     0,
+     0.1,
+     1,
+     0.75
+    ],
+    "from": 0.1,
+    "size": [
+     1600,
+     693
+    ]
+   }
+  },
+  {
+   "id": "kandamyojin",
+   "stop": "tokyo",
+   "name": "神田明神 Kanda Myojin Shrine",
+   "ja": "神田明神",
+   "lat": 35.70194,
+   "lon": 139.76778,
+   "works": [
+    "lovelive"
+   ],
+   "tie": "setting",
+   "text": "希打工的神社。旁邊的明神男坂石階也是粉絲會去的地方。",
+   "sources": [
+    {
+     "title": "日本動畫觀光協會 動漫聖地88",
+     "url": "https://animetourism88.com/places/%e3%83%a9%e3%83%96%e3%83%a9%e3%82%a4%e3%83%96/"
+    }
+   ],
+   "photo": {
+    "by": "Ocdp",
+    "title": "Kanda-Myojin 2013 001",
+    "caption": "神田明神的隨神門",
+    "page": "https://commons.wikimedia.org/wiki/File:Kanda-Myojin_2013_001.jpg",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Kanda-Myojin_2013_001.jpg/1920px-Kanda-Myojin_2013_001.jpg",
+    "terms": "cc0",
+    "cut": [
+     0,
+     0,
+     1,
+     0.735
+    ],
+    "from": 1,
+    "size": [
+     1600,
+     781
+    ]
+   }
+  },
+  {
+   "id": "uchiura",
+   "stop": "izu",
+   "name": "沼津內浦 Uchiura Bay, Numazu",
+   "ja": "沼津市内浦",
+   "lat": 35.02302,
+   "lon": 138.89859,
+   "works": [
+    "sunshine"
+   ],
+   "tie": "setting",
+   "text": "舞台是沼津的內浦和三津一帶，天氣好時看得到淡島和富士山。",
+   "sources": [
+    {
+     "title": "日本動畫觀光協會 動漫聖地88",
+     "url": "https://animetourism88.com/places/%e3%83%a9%e3%83%96%e3%83%a9%e3%82%a4%e3%83%96%e3%82%b5%e3%83%b3%e3%82%b7%e3%83%a3%e3%82%a4%e3%83%b3-2/"
+    }
+   ],
+   "photo": {
+    "by": "Alpsdake",
+    "title": "Mount Fuji and Awa Island from Uchiura Bay",
+    "caption": "從內浦灣看富士山和淡島",
+    "page": "https://commons.wikimedia.org/wiki/File:Mount_Fuji_and_Awa_Island_from_Uchiura_Bay.jpg",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Mount_Fuji_and_Awa_Island_from_Uchiura_Bay.jpg/1920px-Mount_Fuji_and_Awa_Island_from_Uchiura_Bay.jpg",
+    "terms": "sa4",
+    "from": 0.55,
+    "size": [
+     1600,
+     1067
+    ]
+   }
+  },
+  {
+   "id": "ujibashi",
+   "stop": "kyoto",
+   "name": "宇治橋 Uji Bridge",
+   "ja": "宇治橋",
+   "lat": 34.89294,
+   "lon": 135.80626,
+   "works": [
+    "eupho"
+   ],
+   "tie": "setting",
+   "text": "舞台是宇治。京阪電鐵列出的場景有宇治橋和大吉山展望台；附近是住宅區，晚上請放低音量。",
+   "sources": [
+    {
+     "title": "京阪電鐵 吹響吧！上低音號",
+     "url": "https://www.keihan.co.jp/euphonium/index.php"
+    }
+   ],
+   "photo": {
+    "by": "京都東",
+    "title": "Uji-Bridge",
+    "caption": "從左岸看宇治川上的宇治橋",
+    "page": "https://commons.wikimedia.org/wiki/File:Uji-Bridge.jpg",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Uji-Bridge.jpg/1920px-Uji-Bridge.jpg",
+    "terms": "sa4",
+    "from": 0.35,
+    "size": [
+     1600,
+     1200
+    ]
+   }
+  },
+  {
+   "id": "toyosato",
+   "stop": "hikone",
+   "name": "豐鄉小學舊校舍 Old Toyosato Elementary School",
+   "ja": "豊郷小学校旧校舎群",
+   "lat": 35.20301,
+   "lon": 136.23369,
+   "works": [
+    "keion"
+   ],
+   "tie": "model",
+   "text": "片中校舍的模型。10:00到17:00開放，週一休（遇假日改週二），年底年初也休；約80個車位。",
+   "sources": [
+    {
+     "title": "滋賀縣觀光 豐鄉小學舊校舍",
+     "url": "https://ja.biwako-visitors.jp/spot/detail/228/"
+    },
+    {
+     "title": "豐鄉町觀光協會 舊校舍",
+     "url": "https://toyosato-kanko.jp/spot/toyosatoelementaryschool/"
+    }
+   ],
+   "photo": {
+    "by": "Tokumeigakarinoaoshima",
+    "title": "Toyosato Elementary School old building (school building)",
+    "caption": "豐鄉小學舊校舍正面",
+    "page": "https://commons.wikimedia.org/wiki/File:Toyosato_Elementary_School_old_building_(school_building).jpg",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Toyosato_Elementary_School_old_building_%28school_building%29.jpg/1920px-Toyosato_Elementary_School_old_building_%28school_building%29.jpg",
+    "terms": "sa4",
+    "cut": [
+     0.05,
+     0,
+     1,
+     1
+    ],
+    "from": 0.75,
+    "size": [
+     1600,
+     1263
+    ]
+   }
+  },
+  {
+   "id": "sanmachi",
+   "stop": "takayama",
+   "name": "高山老街 Takayama Old Town",
+   "ja": "高山の古い町並",
+   "lat": 36.14017,
+   "lon": 137.25946,
+   "works": [
+    "hyouka"
+   ],
+   "tie": "model",
+   "text": "片中的小城以高山市為模型；老街是聖地名單點名的地方。",
+   "sources": [
+    {
+     "title": "日本動畫觀光協會 動漫聖地88",
+     "url": "https://animetourism88.com/places/%e6%b0%b7%e8%8f%93/"
+    }
+   ],
+   "photo": {
+    "by": "663highland",
+    "title": "071124 Sanmachi Takayama Japan01s3",
+    "caption": "高山三町老街",
+    "page": "https://commons.wikimedia.org/wiki/File:071124_Sanmachi_Takayama_Japan01s3.jpg",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/071124_Sanmachi_Takayama_Japan01s3.jpg/1920px-071124_Sanmachi_Takayama_Japan01s3.jpg",
+    "terms": "sa4",
+    "from": 0.6,
+    "size": [
+     1600,
+     1071
+    ]
+   }
+  },
+  {
+   "id": "chichibubashi",
+   "stop": "chichibu",
+   "name": "舊秩父橋 Old Chichibu Bridge",
+   "ja": "旧秩父橋",
+   "lat": 36.01842,
+   "lon": 139.08698,
+   "works": [
+    "anohana"
+   ],
+   "tie": "setting",
+   "text": "出現在片中的橋，現在只給行人走；從大野原站走過去約10分鐘。",
+   "sources": [
+    {
+     "title": "日本動畫觀光協會 動漫聖地88",
+     "url": "https://animetourism88.com/places/%e3%81%82%e3%81%ae%e6%97%a5%e8%a6%8b%e3%81%9f%e8%8a%b1%e3%81%ae%e5%90%8d%e5%89%8d%e3%82%92%e5%83%95%e9%81%94%e3%81%af%e3%81%be%e3%81%a0%e7%9f%a5%e3%82%89%e3%81%aa%e3%81%84%e3%80%82/"
+    }
+   ],
+   "photo": {
+    "by": "I_LOVE_WIKI",
+    "title": "Anohana chichibubashi",
+    "caption": "從舊秩父橋看旁邊的新橋",
+    "page": "https://commons.wikimedia.org/wiki/File:Anohana_chichibubashi.jpg",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Anohana_chichibubashi.jpg/1920px-Anohana_chichibubashi.jpg",
+    "terms": "sa3",
+    "from": 0.5,
+    "size": [
+     1600,
+     1064
+    ]
+   }
+  },
+  {
+   "id": "haruna",
+   "stop": "ikaho",
+   "name": "榛名湖與榛名山 Lake Haruna and Mount Haruna",
+   "ja": "榛名湖・榛名山",
+   "lat": 36.47525,
+   "lon": 138.86695,
+   "works": [
+    "initiald"
+   ],
+   "tie": "model",
+   "text": "片中「秋名山」的模型。山路照速限開，冬天路面會結冰。",
+   "sources": [
+    {
+     "title": "日本動畫觀光協會 動漫聖地88",
+     "url": "https://animetourism88.com/places/%e9%a0%ad%e6%96%87%e5%ad%97%ef%bd%84/"
+    }
+   ],
+   "photo": {
+    "by": "puffyjet",
+    "title": "Lake Haruna in February (a)",
+    "caption": "2月結冰的榛名湖",
+    "page": "https://commons.wikimedia.org/wiki/File:Lake_Haruna_in_February_(a).jpg",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Lake_Haruna_in_February_%28a%29.jpg/1920px-Lake_Haruna_in_February_%28a%29.jpg",
+    "terms": "by2",
+    "from": 0.2,
+    "size": [
+     1600,
+     1071
+    ]
+   }
+  },
+  {
+   "id": "usui",
+   "stop": "karuizawa",
+   "name": "碓冰嶺眼鏡橋 Usui Pass and Megane Bridge",
+   "ja": "碓氷峠・めがね橋",
+   "lat": 36.35836,
+   "lon": 138.6981,
+   "works": [
+    "initiald"
+   ],
+   "tie": "setting",
+   "text": "碓冰嶺也是片中的山路。圖釘在路旁的紅磚老鐵路橋，當地叫眼鏡橋。",
+   "sources": [
+    {
+     "title": "日本動畫觀光協會 動漫聖地88",
+     "url": "https://animetourism88.com/places/%e9%a0%ad%e6%96%87%e5%ad%97%ef%bd%84/"
+    }
+   ],
+   "photo": {
+    "by": "Toshinori baba",
+    "title": "Usui no.3 bridge",
+    "caption": "碓冰第三橋梁，當地叫眼鏡橋",
+    "page": "https://commons.wikimedia.org/wiki/File:Usui_no.3_bridge.JPG",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Usui_no.3_bridge.JPG/1920px-Usui_no.3_bridge.JPG",
+    "terms": "sa4",
+    "from": 0.3,
+    "size": [
+     1600,
+     937
+    ]
+   }
+  },
+  {
+   "id": "ashinoko",
+   "stop": "mtfuji",
+   "name": "箱根蘆之湖 Lake Ashi, Hakone",
+   "ja": "箱根 芦ノ湖",
+   "lat": 35.2029,
+   "lon": 139.03062,
+   "works": [
+    "eva"
+   ],
+   "tie": "model",
+   "text": "片中「第3新東京市」的模型是箱根町。",
+   "sources": [
+    {
+     "title": "日本動畫觀光協會 動漫聖地88",
+     "url": "https://animetourism88.com/places/%e3%82%a8%e3%83%b4%e3%82%a1%e3%83%b3%e3%82%b2%e3%83%aa%e3%82%aa%e3%83%b3-%e3%82%b7%e3%83%aa%e3%83%bc%e3%82%ba/"
+    }
+   ],
+   "photo": {
+    "by": "Quercus acuta",
+    "title": "View of Mount Fuji from Lake Ashi",
+    "caption": "蘆之湖和富士山",
+    "page": "https://commons.wikimedia.org/wiki/File:View_of_Mount_Fuji_from_Lake_Ashi.jpg",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/View_of_Mount_Fuji_from_Lake_Ashi.jpg/1920px-View_of_Mount_Fuji_from_Lake_Ashi.jpg",
+    "terms": "cc0",
+    "from": 0.55,
+    "size": [
+     1600,
+     1067
+    ]
+   }
+  },
+  {
+   "id": "uradome",
+   "stop": "tottori",
+   "name": "岩美町浦富海岸 Uradome Coast, Iwami",
+   "ja": "岩美町 浦富海岸",
+   "lat": 35.59022,
+   "lon": 134.32823,
+   "works": [
+    "free"
+   ],
+   "tie": "model",
+   "text": "岩美町是作品參考的地方。町觀光協會印有聖地巡禮地圖，車站也出現在動畫裡。",
+   "sources": [
+    {
+     "title": "鳥取縣 岩美町觀光協會的動畫活動",
+     "url": "https://www.pref.tottori.lg.jp/secure/921919/iwamichoukankoukyoukai.pdf"
+    }
+   ],
+   "photo": {
+    "by": "Hashi photo",
+    "title": "Uradome Coast Sengan-Matsushima",
+    "caption": "浦富海岸的千貫松島",
+    "page": "https://commons.wikimedia.org/wiki/File:Uradome_Coast_Sengan-Matsushima.JPG",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Uradome_Coast_Sengan-Matsushima.JPG/1920px-Uradome_Coast_Sengan-Matsushima.JPG",
+    "terms": "by3",
+    "from": 0.55,
+    "size": [
+     1600,
+     1063
+    ]
+   }
+  },
+  {
+   "id": "yuwaku",
+   "stop": "kanazawa",
+   "name": "湯涌溫泉 Yuwaku Onsen",
+   "ja": "湯涌温泉",
+   "lat": 36.48808,
+   "lon": 136.756,
+   "works": [
+    "hanairo"
+   ],
+   "tie": "model",
+   "text": "片中「湯乃鷺溫泉」的模型。劇裡的雪洞祭從2011年起真的在這裡辦。",
+   "sources": [
+    {
+     "title": "日本動畫觀光協會 動漫聖地88",
+     "url": "https://animetourism88.com/places/%e8%8a%b1%e5%92%b2%e3%81%8f%e3%81%84%e3%82%8d%e3%81%af/"
+    }
+   ],
+   "photo": {
+    "by": "663highland",
+    "title": "131109 Yuwaku Onsen Kanazawa Ishikawa pref Japan05s5",
+    "caption": "湯涌溫泉",
+    "page": "https://commons.wikimedia.org/wiki/File:131109_Yuwaku_Onsen_Kanazawa_Ishikawa_pref_Japan05s5.jpg",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/131109_Yuwaku_Onsen_Kanazawa_Ishikawa_pref_Japan05s5.jpg/1920px-131109_Yuwaku_Onsen_Kanazawa_Ishikawa_pref_Japan05s5.jpg",
+    "terms": "sa3",
+    "from": 0.35,
+    "size": [
+     1600,
+     1067
+    ]
+   }
+  },
+  {
+   "id": "abashiri",
+   "stop": "abashiri",
+   "name": "博物館網走監獄 Abashiri Prison Museum",
+   "ja": "博物館 網走監獄",
+   "lat": 43.9957,
+   "lon": 144.2293,
+   "works": [
+    "kamuy"
+   ],
+   "tie": "setting",
+   "text": "網走監獄是故事的舞台之一。這座博物館保存了老監獄的建築。",
+   "sources": [
+    {
+     "title": "博物館網走監獄 官方部落格",
+     "url": "https://blog.kangoku.jp/2018/08/blog-post_19.html"
+    }
+   ],
+   "photo": {
+    "by": "663highland",
+    "title": "130713 Abashiri Prison Museum Abashiri Hokkaido Japan08n",
+    "caption": "博物館網走監獄的正門",
+    "page": "https://commons.wikimedia.org/wiki/File:130713_Abashiri_Prison_Museum_Abashiri_Hokkaido_Japan08n.jpg",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/130713_Abashiri_Prison_Museum_Abashiri_Hokkaido_Japan08n.jpg/1920px-130713_Abashiri_Prison_Museum_Abashiri_Hokkaido_Japan08n.jpg",
+    "terms": "sa3",
+    "from": 0.45,
+    "size": [
+     1600,
+     1063
+    ]
+   }
+  },
+  {
+   "id": "uedajo",
+   "stop": "karuizawa",
+   "name": "上田城 Ueda Castle",
+   "ja": "上田城",
+   "lat": 36.40369,
+   "lon": 138.24448,
+   "works": [
+    "summer"
+   ],
+   "tie": "model",
+   "text": "東虎口的櫓門是片中陣內家大門的模型，1994年重建。",
+   "sources": [
+    {
+     "title": "日本動畫觀光協會 動漫聖地88",
+     "url": "https://animetourism88.com/places/%e3%82%b5%e3%83%9e%e3%83%bc%e3%82%a6%e3%82%a9%e3%83%bc%e3%82%ba/"
+    }
+   ],
+   "photo": {
+    "by": "くろふね",
+    "title": "上田城 - panoramio",
+    "caption": "上田城",
+    "page": "https://commons.wikimedia.org/wiki/File:上田城_-_panoramio.jpg",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/%E4%B8%8A%E7%94%B0%E5%9F%8E_-_panoramio.jpg/1920px-%E4%B8%8A%E7%94%B0%E5%9F%8E_-_panoramio.jpg",
+    "terms": "by3",
+    "from": 0.75,
+    "size": [
+     1600,
+     1065
+    ]
+   }
+  },
+  {
+   "id": "enosui",
+   "stop": "kamakura",
+   "name": "新江之島水族館 Enoshima Aquarium",
+   "ja": "新江ノ島水族館",
+   "lat": 35.30967,
+   "lon": 139.4799,
+   "works": [
+    "aobuta"
+   ],
+   "tie": "setting",
+   "text": "作品的主視覺圖畫的就是這裡，在藤澤市的海邊。",
+   "sources": [
+    {
+     "title": "日本動畫觀光協會 動漫聖地88",
+     "url": "https://animetourism88.com/places/%e9%9d%92%e6%98%a5%e3%83%96%e3%82%bf%e9%87%8e%e9%83%8e%e3%81%af%e3%83%90%e3%83%8b%e3%83%bc%e3%82%ac%e3%83%bc%e3%83%ab%e5%85%88%e8%bc%a9%e3%81%ae%e5%a4%a2%e3%82%92%e8%a6%8b%e3%81%aa%e3%81%84/"
+    }
+   ],
+   "photo": {
+    "by": "saname777",
+    "title": "Shin-Enoshima Aquarium, Fujisawa City; August 2008",
+    "caption": "新江之島水族館的大水槽",
+    "page": "https://commons.wikimedia.org/wiki/File:Shin-Enoshima_Aquarium,_Fujisawa_City;_August_2008.jpg",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Shin-Enoshima_Aquarium%2C_Fujisawa_City%3B_August_2008.jpg/1920px-Shin-Enoshima_Aquarium%2C_Fujisawa_City%3B_August_2008.jpg",
+    "terms": "by2",
+    "from": 0.6,
+    "size": [
+     1600,
+     1063
+    ]
+   }
+  },
+  {
+   "id": "shimokita",
+   "stop": "tokyo",
+   "name": "下北澤 Shimokitazawa",
+   "ja": "下北沢",
+   "lat": 35.66088,
+   "lon": 139.66907,
+   "works": [
+    "bocchi"
+   ],
+   "tie": "setting",
+   "text": "舞台就是這一帶，街上有很多小型音樂展演空間。",
+   "sources": [
+    {
+     "title": "日本動畫觀光協會 動漫聖地88",
+     "url": "https://animetourism88.com/places/%e3%81%bc%e3%81%a3%e3%81%a1%e3%81%96%e3%82%8d%e3%81%a3%e3%81%8f/"
+    }
+   ],
+   "photo": {
+    "by": "Aw1805",
+    "title": "Shimokitazawa Street 2015",
+    "caption": "2015年2月的下北澤街道",
+    "page": "https://commons.wikimedia.org/wiki/File:Shimokitazawa_Street_2015.jpg",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Shimokitazawa_Street_2015.jpg/1920px-Shimokitazawa_Street_2015.jpg",
+    "terms": "sa4",
+    "cut": [
+     0,
+     0,
+     1,
+     0.65
+    ],
+    "from": 0.8,
+    "size": [
+     1600,
+     780
+    ]
+   }
+  },
+  {
+   "id": "omijingu",
+   "stop": "kyoto",
+   "name": "近江神宮 Omi Shrine",
+   "ja": "近江神宮",
+   "lat": 35.03201,
+   "lon": 135.85255,
+   "works": [
+    "chihaya"
+   ],
+   "tie": "setting",
+   "text": "歌牌全國大賽在這裡舉行，也出現在作品裡。",
+   "sources": [
+    {
+     "title": "國土交通省觀光解說 近江神宮",
+     "url": "https://www.mlit.go.jp/tagengo-db/R2-01375.html"
+    }
+   ],
+   "photo": {
+    "by": "663highland",
+    "title": "Omi-jingu02n4592",
+    "caption": "近江神宮",
+    "page": "https://commons.wikimedia.org/wiki/File:Omi-jingu02n4592.jpg",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Omi-jingu02n4592.jpg/1920px-Omi-jingu02n4592.jpg",
+    "terms": "sa3",
+    "from": 0.35,
+    "size": [
+     1600,
+     1067
+    ]
+   }
+  },
+  {
+   "id": "tsutsujigaoka",
+   "stop": "kawagoe",
+   "name": "杜鵑岡公園 Tsutsujigaoka Park, Tatebayashi",
+   "ja": "つつじが岡公園",
+   "lat": 36.24195,
+   "lon": 139.55182,
+   "works": [
+    "yorimoi"
+   ],
+   "tie": "setting",
+   "text": "女孩們決定去南極的公園，在館林市。四月初到五月初有杜鵑花祭。",
+   "sources": [
+    {
+     "title": "日本動畫觀光協會 動漫聖地88",
+     "url": "https://animetourism88.com/places/%e5%ae%87%e5%ae%99%e3%82%88%e3%82%8a%e3%82%82%e9%81%a0%e3%81%84%e5%a0%b4%e6%89%80/"
+    }
+   ],
+   "photo": {
+    "by": "Taketarou",
+    "title": "TsutsujiParkTatebayashi20100502",
+    "caption": "杜鵑花季的杜鵑岡公園",
+    "page": "https://commons.wikimedia.org/wiki/File:TsutsujiParkTatebayashi20100502.jpg",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/TsutsujiParkTatebayashi20100502.jpg/1920px-TsutsujiParkTatebayashi20100502.jpg",
+    "terms": "sa3",
+    "from": 0.6,
+    "size": [
+     1600,
+     1200
+    ]
+   }
+  },
+  {
+   "id": "ogimachi",
+   "stop": "kanazawa",
+   "name": "白川鄉荻町 Ogimachi, Shirakawa-go",
+   "ja": "白川郷 荻町",
+   "lat": 36.25991,
+   "lon": 136.90763,
+   "works": [
+    "higurashi"
+   ],
+   "tie": "model",
+   "text": "故事裡的村子「雛見澤」以這座合掌村為模型。村裡有人住，不要走進院子和田裡。",
+   "sources": [
+    {
+     "title": "日本動畫觀光協會 動漫聖地88",
+     "url": "https://animetourism88.com/places/%e3%81%b2%e3%81%90%e3%82%89%e3%81%97%e3%81%ae%e3%81%aa%e3%81%8f%e9%a0%83%e3%81%ab-%e6%a5%ad%e5%8d%92/"
+    }
+   ],
+   "photo": {
+    "by": "DimiTalen",
+    "title": "Overview of Ogimachi, Shirakawa, from the Ogimachi Castle observation point",
+    "caption": "從荻町城跡展望台看合掌村",
+    "page": "https://commons.wikimedia.org/wiki/File:Overview_of_Ogimachi,_Shirakawa,_from_the_Ogimachi_Castle_observation_point.jpg",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Overview_of_Ogimachi%2C_Shirakawa%2C_from_the_Ogimachi_Castle_observation_point.jpg/1920px-Overview_of_Ogimachi%2C_Shirakawa%2C_from_the_Ogimachi_Castle_observation_point.jpg",
+    "terms": "cc0",
+    "from": 0.55,
+    "size": [
+     1600,
+     1064
+    ]
+   }
+  },
+  {
+   "id": "washinomiya",
+   "stop": "kawagoe",
+   "name": "鷲宮神社 Washinomiya Shrine",
+   "ja": "鷲宮神社",
+   "lat": 36.10003,
+   "lon": 139.6561,
+   "works": [
+    "lucky"
+   ],
+   "tie": "model",
+   "text": "片中姊妹家的神社，以久喜市的這座神社為模型。",
+   "sources": [
+    {
+     "title": "日本動畫觀光協會 動漫聖地88",
+     "url": "https://animetourism88.com/places/%e3%82%89%e3%81%8d%e2%98%86%e3%81%99%e3%81%9f/"
+    }
+   ],
+   "photo": {
+    "by": "Ocdp",
+    "title": "Washimiyajinja haiden",
+    "caption": "鷲宮神社的拜殿",
+    "page": "https://commons.wikimedia.org/wiki/File:Washimiyajinja_haiden.jpg",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Washimiyajinja_haiden.jpg/1920px-Washimiyajinja_haiden.jpg",
+    "terms": "sa3",
+    "from": 0.75,
+    "size": [
+     1600,
+     1063
+    ]
+   }
+  },
+  {
+   "id": "meganebashi",
+   "stop": "nagasaki",
+   "name": "長崎眼鏡橋 Megane Bridge, Nagasaki",
+   "ja": "長崎 眼鏡橋",
+   "lat": 32.74721,
+   "lon": 129.88009,
+   "works": [
+    "iroduku"
+   ],
+   "tie": "setting",
+   "text": "舞台是長崎市；作品的主視覺圖畫了這座石拱橋。",
+   "sources": [
+    {
+     "title": "日本動畫觀光協會 動漫聖地88",
+     "url": "https://animetourism88.com/places/%e8%89%b2%e3%81%a5%e3%81%8f%e4%b8%96%e7%95%8c%e3%81%ae%e6%98%8e%e6%97%a5%e3%81%8b%e3%82%89/"
+    }
+   ],
+   "photo": {
+    "by": "Marine-Blue",
+    "title": "Megane Bridge 2021",
+    "caption": "中島川上的眼鏡橋",
+    "page": "https://commons.wikimedia.org/wiki/File:Megane_Bridge_2021.jpg",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Megane_Bridge_2021.jpg/1920px-Megane_Bridge_2021.jpg",
+    "terms": "sa4",
+    "from": 0.35,
+    "size": [
+     1600,
+     1065
+    ]
+   }
+  },
+  {
+   "id": "takehara",
+   "stop": "kure",
+   "name": "竹原老街 Takehara Historic District",
+   "ja": "竹原町並み保存地区",
+   "lat": 34.34719,
+   "lon": 132.90982,
+   "works": [
+    "tamayura"
+   ],
+   "tie": "setting",
+   "text": "舞台是竹原。老街上的日之丸寫真館是片中照相館的模型。",
+   "sources": [
+    {
+     "title": "日本動畫觀光協會 動漫聖地88",
+     "url": "https://animetourism88.com/places/%e3%81%9f%e3%81%be%e3%82%86%e3%82%89/"
+    }
+   ],
+   "photo": {
+    "by": "At by At",
+    "title": "Takehara Special District of Histric Building 2013-08A",
+    "caption": "竹原老街",
+    "page": "https://commons.wikimedia.org/wiki/File:Takehara_Special_District_of_Histric_Building_2013-08A.JPG",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Takehara_Special_District_of_Histric_Building_2013-08A.JPG/1920px-Takehara_Special_District_of_Histric_Building_2013-08A.JPG",
+    "terms": "sa3",
+    "from": 0.6,
+    "size": [
+     1600,
+     1064
+    ]
+   }
+  },
+  {
+   "id": "dofuchi",
+   "stop": "shodoshima",
+   "name": "土淵海峽 Dofuchi Strait",
+   "ja": "土渕海峡",
+   "lat": 34.4865,
+   "lon": 134.186,
+   "works": [
+    "takagi"
+   ],
+   "tie": "setting",
+   "text": "動畫裡出現過的海峽，很窄，金氏世界紀錄認定是世界最窄的。",
+   "sources": [
+    {
+     "title": "日本動畫觀光協會 動漫聖地88",
+     "url": "https://animetourism88.com/places/%e3%81%8b%e3%82%89%e3%81%8b%e3%81%84%e4%b8%8a%e6%89%8b%e3%81%ae%e9%ab%98%e6%9c%a8%e3%81%95%e3%82%93%ef%bc%93/"
+    }
+   ],
+   "photo": {
+    "by": "おにく",
+    "title": "Dofuchi-kaikyou Strait",
+    "caption": "土淵海峽",
+    "page": "https://commons.wikimedia.org/wiki/File:Dofuchi-kaikyou_Strait.jpg",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Dofuchi-kaikyou_Strait.jpg/1920px-Dofuchi-kaikyou_Strait.jpg",
+    "terms": "cc0",
+    "from": 0.55,
+    "size": [
+     1600,
+     1066
+    ]
+   }
+  },
+  {
+   "id": "nishisanbashi",
+   "stop": "ishigaki",
+   "name": "竹富島西棧橋 Nishi Pier, Taketomi Island",
+   "ja": "竹富島 西桟橋",
+   "lat": 24.33172,
+   "lon": 124.07986,
+   "works": [
+    "nonnon"
+   ],
+   "tie": "setting",
+   "text": "劇場版的主視覺圖畫了這座1938年建的棧橋，是看夕陽的地方。",
+   "sources": [
+    {
+     "title": "日本動畫觀光協會 動漫聖地88",
+     "url": "https://animetourism88.com/places/%e5%8a%87%e5%a0%b4%e7%89%88-%e3%81%ae%e3%82%93%e3%81%ae%e3%82%93%e3%81%b3%e3%82%88%e3%82%8a-%e3%81%b0%e3%81%91%e3%83%bc%e3%81%97%e3%82%87%e3%82%93/"
+    }
+   ],
+   "photo": {
+    "by": "松岡明芳",
+    "title": "2016-02-27 Nishi-sanbashi(West jetty) in Taketomi island 竹富島西桟橋 DSCF2935a",
+    "caption": "竹富島的西棧橋",
+    "page": "https://commons.wikimedia.org/wiki/File:2016-02-27_Nishi-sanbashi(West_jetty)_in_Taketomi_island_竹富島西桟橋_DSCF2935a.jpg",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/2016-02-27_Nishi-sanbashi%28West_jetty%29_in_Taketomi_island_%E7%AB%B9%E5%AF%8C%E5%B3%B6%E8%A5%BF%E6%A1%9F%E6%A9%8B_DSCF2935a.jpg/1920px-2016-02-27_Nishi-sanbashi%28West_jetty%29_in_Taketomi_island_%E7%AB%B9%E5%AF%8C%E5%B3%B6%E8%A5%BF%E6%A1%9F%E6%A9%8B_DSCF2935a.jpg",
+    "terms": "sa4",
+    "from": 0.1,
+    "size": [
+     1600,
+     1067
+    ]
+   }
+  },
+  {
+   "id": "kaneda",
+   "stop": "tsushima",
+   "name": "金田城跡 Kaneda Castle Ruins",
+   "ja": "金田城跡",
+   "lat": 34.29642,
+   "lon": 129.27222,
+   "works": [
+    "angolmois"
+   ],
+   "tie": "setting",
+   "text": "故事最後決戰的地方，古代山城的石牆還在。",
+   "sources": [
+    {
+     "title": "日本動畫觀光協會 動漫聖地88",
+     "url": "https://animetourism88.com/places/%e3%82%a2%e3%83%b3%e3%82%b4%e3%83%ab%e3%83%a2%e3%82%a2%e5%85%83%e5%af%87%e5%90%88%e6%88%a6%e8%a8%98/"
+    }
+   ],
+   "photo": {
+    "by": "Saigen Jiro",
+    "title": "Kanata Castle, nansei-sekirui",
+    "caption": "金田城西南側的石牆",
+    "page": "https://commons.wikimedia.org/wiki/File:Kanata_Castle,_nansei-sekirui.jpg",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Kanata_Castle%2C_nansei-sekirui.jpg/1920px-Kanata_Castle%2C_nansei-sekirui.jpg",
+    "terms": "cc0",
+    "from": 0.35,
+    "size": [
+     1600,
+     1064
+    ]
+   }
+  },
+  {
+   "id": "seisenryo",
+   "stop": "kiyosato",
+   "name": "清泉寮 Seisenryo",
+   "ja": "清泉寮",
+   "lat": 35.925,
+   "lon": 138.41972,
+   "works": [
+    "supercub"
+   ],
+   "tie": "setting",
+   "text": "舞台是北杜市武川町；清泉寮出現在作品的主視覺圖裡。",
+   "sources": [
+    {
+     "title": "日本動畫觀光協會 動漫聖地88",
+     "url": "https://animetourism88.com/places/%e3%82%b9%e3%83%bc%e3%83%91%e3%83%bc%e3%82%ab%e3%83%96/"
+    }
+   ],
+   "photo": {
+    "by": "663highland",
+    "title": "150719 Seisenryo Hokuto Yamanashi pref Japan01s3",
+    "caption": "清泉寮",
+    "page": "https://commons.wikimedia.org/wiki/File:150719_Seisenryo_Hokuto_Yamanashi_pref_Japan01s3.jpg",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/150719_Seisenryo_Hokuto_Yamanashi_pref_Japan01s3.jpg/1920px-150719_Seisenryo_Hokuto_Yamanashi_pref_Japan01s3.jpg",
+    "terms": "sa3",
+    "from": 0.35,
+    "size": [
+     1600,
+     1067
+    ]
+   }
+  },
+  {
+   "id": "chinen",
+   "stop": "okinawa",
+   "name": "知念岬公園 Cape Chinen Park",
+   "ja": "知念岬公園",
+   "lat": 26.16734,
+   "lon": 127.82891,
+   "works": [
+    "aquatope"
+   ],
+   "tie": "setting",
+   "text": "舞台是南城市，這座海岬公園看得到整片海。",
+   "sources": [
+    {
+     "title": "日本動畫觀光協會 動漫聖地88",
+     "url": "https://animetourism88.com/places/%e7%99%bd%e3%81%84%e7%a0%82%e3%81%ae%e3%82%a2%e3%82%af%e3%82%a2%e3%83%88%e3%83%bc%e3%83%97/"
+    }
+   ],
+   "photo": {
+    "by": "MaedaAkihiko",
+    "title": "Chinen-Misaki-Park",
+    "caption": "從知念岬公園看海，外海是久高島",
+    "page": "https://commons.wikimedia.org/wiki/File:Chinen-Misaki-Park.jpg",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Chinen-Misaki-Park.jpg/1920px-Chinen-Misaki-Park.jpg",
+    "terms": "cc0",
+    "from": 0.5,
+    "size": [
+     1600,
+     1067
+    ]
+   }
+  },
+  {
+   "id": "takachiho",
+   "stop": "aso",
+   "name": "高千穗峽 Takachiho Gorge",
+   "ja": "高千穂峡",
+   "lat": 32.70193,
+   "lon": 131.30058,
+   "works": [
+    "oshi"
+   ],
+   "tie": "model",
+   "text": "高千穗町是「私人篇」的舞台模型。峽谷是町和作品合作的語音導覽點之一（活動已結束）。",
+   "sources": [
+    {
+     "title": "Travel Watch 我推的孩子×高千穗町",
+     "url": "https://travel.watch.impress.co.jp/docs/news/1636343.html"
+    }
+   ],
+   "photo": {
+    "by": "The Modern Polymath",
+    "title": "Manai Falls at Takachiho Gorge",
+    "caption": "高千穗峽的真名井瀑布",
+    "page": "https://commons.wikimedia.org/wiki/File:Manai_Falls_at_Takachiho_Gorge.jpg",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Manai_Falls_at_Takachiho_Gorge.jpg/1920px-Manai_Falls_at_Takachiho_Gorge.jpg",
+    "terms": "sa4",
+    "from": 0.5,
+    "size": [
+     1600,
+     900
+    ]
+   }
+  },
+  {
+   "id": "akihabara",
+   "stop": "tokyo",
+   "name": "秋葉原 Akihabara",
+   "ja": "秋葉原",
+   "lat": 35.69872,
+   "lon": 139.77298,
+   "works": [
+    "steins"
+   ],
+   "tie": "setting",
+   "text": "舞台就是這片電器街。",
+   "sources": [
+    {
+     "title": "日本動畫觀光協會 動漫聖地88",
+     "url": "https://animetourism88.com/places/%e3%82%b7%e3%83%a5%e3%82%bf%e3%82%a4%e3%83%b3%e3%82%ba%e3%82%b2%e3%83%bc%e3%83%88/"
+    }
+   ],
+   "photo": {
+    "by": "Jmho",
+    "title": "Akiba denkigai",
+    "caption": "2007年3月的秋葉原電器街",
+    "page": "https://commons.wikimedia.org/wiki/File:Akiba_denkigai.jpg",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Akiba_denkigai.jpg/1920px-Akiba_denkigai.jpg",
+    "terms": "cc0",
+    "cut": [
+     0,
+     0,
+     1,
+     0.795
+    ],
+    "from": 0.9,
+    "size": [
+     1600,
+     812
+    ]
+   }
+  },
+  {
+   "id": "odaiba",
+   "stop": "tokyo",
+   "name": "台場海濱公園 Odaiba Seaside Park",
+   "ja": "お台場海浜公園",
+   "lat": 35.63079,
+   "lon": 139.77664,
+   "works": [
+    "digimon"
+   ],
+   "tie": "setting",
+   "text": "主角們住在台場一帶。",
+   "sources": [
+    {
+     "title": "日本動畫觀光協會 動漫聖地88",
+     "url": "https://animetourism88.com/places/%e3%83%87%e3%82%b8%e3%83%a2%e3%83%b3%e3%82%a2%e3%83%89%e3%83%99%e3%83%b3%e3%83%81%e3%83%a3%e3%83%bc/"
+    }
+   ],
+   "photo": {
+    "by": "Christophe95",
+    "title": "Views of Rainbow Bridge from Odaiba Marine Park",
+    "caption": "從台場海濱公園看彩虹大橋",
+    "page": "https://commons.wikimedia.org/wiki/File:Views_of_Rainbow_Bridge_from_Odaiba_Marine_Park.jpg",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Views_of_Rainbow_Bridge_from_Odaiba_Marine_Park.jpg/1920px-Views_of_Rainbow_Bridge_from_Odaiba_Marine_Park.jpg",
+    "terms": "sa4",
+    "from": 0.4,
+    "size": [
+     1600,
+     1200
+    ]
+   }
+  },
+  {
+   "id": "maedatei",
+   "stop": "kumamoto",
+   "name": "前田家別邸 Maeda Family Villa",
+   "ja": "前田家別邸",
+   "lat": 32.85121,
+   "lon": 130.58723,
+   "works": [
+    "kazetachinu"
+   ],
+   "tie": "setting",
+   "text": "官方列出的舞台之一，在熊本縣玉名市的小天溫泉。",
+   "sources": [
+    {
+     "title": "吉卜力官方問答",
+     "url": "https://www.ghibli.jp/qa/"
+    }
+   ],
+   "still": "kazetachinu042"
+  },
+  {
+   "id": "tengubashi",
+   "stop": "hitoyoshi",
+   "name": "人吉天狗橋 Tengu Bridge, Hitoyoshi",
+   "ja": "天狗橋",
+   "lat": 32.22576,
+   "lon": 130.71381,
+   "works": [
+    "natsume"
+   ],
+   "tie": "model",
+   "text": "舞台參考了人吉和球磨一帶，天狗橋是聖地名單點名的地方之一。",
+   "sources": [
+    {
+     "title": "日本動畫觀光協會 動漫聖地88",
+     "url": "https://animetourism88.com/places/%e5%a4%8f%e7%9b%ae%e5%8f%8b%e4%ba%ba%e5%b8%b3/"
+    }
+   ]
+  },
+  {
+   "id": "mitsukura",
+   "stop": "kure",
+   "name": "澤原家三藏 Mitsukura Storehouses, Kure",
+   "ja": "澤原家住宅 三ツ蔵",
+   "lat": 34.25259,
+   "lon": 132.57176,
+   "works": [
+    "konosekai"
+   ],
+   "tie": "setting",
+   "text": "片中好幾個場景的背景。屋主一家保有居住權，不要走進院子。",
+   "sources": [
+    {
+     "title": "國土交通省觀光解說 澤原家住宅",
+     "url": "https://www.mlit.go.jp/tagengo-db/R2-01751.html"
+    }
+   ]
+  },
+  {
+   "id": "haruhitokei",
+   "stop": "kobe",
+   "name": "西宮北口的大時鐘 Nishinomiya-Kitaguchi Clock",
+   "ja": "西宮北口駅前の時計",
+   "lat": 34.74637,
+   "lon": 135.35612,
+   "works": [
+    "haruhi"
+   ],
+   "tie": "setting",
+   "text": "主角們碰面的站前廣場，粉絲叫它「春日時鐘」。",
+   "sources": [
+    {
+     "title": "日本動畫觀光協會 動漫聖地88",
+     "url": "https://animetourism88.com/places/%e6%b6%bc%e5%ae%ae%e3%83%8f%e3%83%ab%e3%83%92%e3%81%ae%e6%86%82%e9%ac%b1-%e3%82%b7%e3%83%aa%e3%83%bc%e3%82%ba/"
+    }
+   ]
+  },
+  {
+   "id": "asao",
+   "stop": "kochi",
+   "name": "淺尾沉下橋 Asao Submersible Bridge",
+   "ja": "浅尾沈下橋",
+   "lat": 33.56802,
+   "lon": 133.25604,
+   "works": [
+    "belle"
+   ],
+   "tie": "setting",
+   "text": "主角鈴住的小鎮是越知町；這座沒有欄杆的橋長121公尺。",
+   "sources": [
+    {
+     "title": "日本動畫觀光協會 動漫聖地88",
+     "url": "https://animetourism88.com/places/%e7%ab%9c%e3%81%a8%e3%81%9d%e3%81%b0%e3%81%8b%e3%81%99%e3%81%ae%e5%a7%ab/"
+    }
+   ]
+  },
+  {
+   "id": "hananoie",
+   "stop": "tateyama",
+   "name": "花之家 Hana's House, Kamiichi",
+   "ja": "おおかみこどもの花の家",
+   "lat": 36.66,
+   "lon": 137.40576,
+   "works": [
+    "wolf"
+   ],
+   "tie": "model",
+   "text": "片中老農家的模型，屋齡約130年，在上市町開放參觀。去之前先問町觀光協會。",
+   "sources": [
+    {
+     "title": "日本動畫觀光協會 動漫聖地88",
+     "url": "https://animetourism88.com/places/%e3%81%8a%e3%81%8a%e3%81%8b%e3%81%bf%e3%81%93%e3%81%a9%e3%82%82%e3%81%ae%e9%9b%a8%e3%81%a8%e9%9b%aa/"
+    }
+   ]
+  },
+  {
+   "id": "midoribashi",
+   "stop": "nagoya",
+   "name": "大垣美登鯉橋 Midori Bridge, Ogaki",
+   "ja": "大垣 美登鯉橋",
+   "lat": 35.35789,
+   "lon": 136.61191,
+   "works": [
+    "koe"
+   ],
+   "tie": "model",
+   "text": "片中常出現的橋，跨過大垣市中心的水門川；旁邊的四季廣場也在片中。",
+   "sources": [
+    {
+     "title": "岐阜縣觀光聯盟 大垣的動畫場景",
+     "url": "https://www.kankou-gifu.jp/blog/detail_132.html"
+    }
+   ]
+  }
+ ]
+}

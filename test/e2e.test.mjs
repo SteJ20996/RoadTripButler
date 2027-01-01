@@ -49,7 +49,7 @@ async function open(t, { state = {}, phone, locale = 'en-US', google, roads = CL
     if (u.startsWith(`${PAGE}parts/`)) return r.fulfill({ contentType: 'application/json', body: partOf(new URL(u).pathname) });
     urls.push(u);
     if (+u.match(/arcgisonline.*\/tile\/(\d+)/)?.[1] > tilesUpTo) return r.fulfill({ status: 404 });
-    if (u.startsWith(`${PAGE}photos/`)) return more.photos?.off ? r.abort() : r.fulfill({ contentType: 'image/webp', body: readFileSync(new URL(`..${new URL(u).pathname}`, import.meta.url)) });
+    if (/^https:\/\/[^/]+\/(photos|anime)\//.test(u) && u.startsWith(PAGE)) return more.photos?.off ? r.abort() : r.fulfill({ contentType: 'image/webp', body: readFileSync(new URL(`..${new URL(u).pathname}`, import.meta.url)) });
     if (u.includes('arcgisonline')) return r.fulfill({ contentType: 'image/png', body: PNG });
     if (google && u.includes('maps.googleapis.com')) return r.fulfill({ contentType: 'text/javascript', body: FAKE });
     if (u.includes('services1.arcgis.com')) return r.fulfill({ json: u.includes('/query') ? roads || {} : { editingInfo: { lastEditDate: Date.now() } }, headers: { 'access-control-allow-origin': '*' } });
@@ -462,6 +462,78 @@ test('browser', opts, async s => {
       await p.uncheck('#nightToggle');
       assert.equal(await pins.count(), 0);
       assert.equal(await p.evaluate(() => JSON.parse(localStorage.sjrt01_state).nights), false);
+    }),
+    s.test('a real place of an anime: found by the work, the anime on the left and the place on the right, on the map until switched off', async t => {
+      const p = await open(t, { state: { lang: 'en', origin: 'tokyo', selected: ['tokyo', 'kamakura'], states: [], group: 'EA' } }), pins = p.locator('#leafletMap .spot.anime'), card = p.locator('#card'), pop = p.locator('.zone-pop.scene');
+      const sides = pair => pair.evaluate(e => [...e.querySelectorAll('.side')].map(x => [x.classList[1], x.querySelector('.frame').getBoundingClientRect()]).map(([side, b]) => ({ side, x: Math.round(b.x), w: Math.round(b.width), h: Math.round(b.height) })));
+      await p.click('#findBtn');
+      await p.fill('#findBox', 'poppy hill');
+      const hits = p.locator('#findBody [data-group=anime] button[data-hit]');
+      assert.match(await hits.first().innerText(), /Yamashita Park[^]*From Up on Poppy Hill/);
+      await hits.first().click();
+      await pop.waitFor();
+      assert.match(await pop.innerText(), /From Up on Poppy Hill \(2011\)[^]*Anime ©[^]*Official Studio Ghibli still[^]*Today /);
+      const even = ([left, right, more]) => {
+        assert.ok(left.side === 'drawn' && right.side === 'real' && !more && right.x > left.x + left.w, JSON.stringify([left, right]));
+        assert.ok(left.w === right.w && left.h === right.h && left.w > 120, 'the same size');
+      };
+      even(await sides(pop.locator('.pair')));
+      await p.waitForFunction(() => [...document.querySelectorAll('.zone-pop .pair img')].every(i => i.complete && i.naturalWidth === 640));
+      assert.match(await pop.locator('.drawn a.frame').getAttribute('href'), /^https:\/\/www\.ghibli\.jp\/works\//);
+      await pop.locator('[data-anime-photo]').click();
+      await p.waitForFunction(() => document.querySelector('#photoDialog img')?.naturalWidth >= 1280);
+      assert.ok(await p.locator('#photoDialog a[href^="https://"]').count() >= 1, 'who took it, and where it is from');
+      await p.keyboard.press('Escape');
+      // the same on the card of the stop it belongs to
+      await pop.locator('[data-inside]').click();
+      even(await sides(card.locator('.anime .pair').first()));
+      // on the map from a certain closeness on, and away when switched off
+      assert.ok(await p.isChecked('#animeToggle') && await pins.count() >= 2);
+      await p.uncheck('#animeToggle');
+      assert.equal(await pins.count(), 0);
+      assert.equal(await p.evaluate(() => JSON.parse(localStorage.sjrt01_state).anime), false);
+      // asked for again, it is switched on again
+      await card.locator('[data-anime]').first().click();
+      await pop.waitFor();
+      assert.ok(await p.isChecked('#animeToggle'));
+      // by what there is in a city, in the words people use
+      for (const [lang, words] of [['zh-CN', '东京动漫'], ['ja', '東京 アニメ']]) {
+        await p.evaluate(l => { const s = document.getElementById('langSelect') || document.querySelector('select[id*=lang i]'); s.value = l; s.dispatchEvent(new Event('change', { bubbles: true })); }, lang);
+        await p.click('#findBtn');
+        await p.fill('#findBox', words);
+        assert.ok(await hits.count() >= 3, words);
+        await p.fill('#findBox', '');
+        await p.keyboard.press('Escape');
+      }
+    }),
+    s.test('an anime of a studio that has not given its pictures out: a tile with its title and the way to its site, no still', async t => {
+      const p = await open(t, { state: { lang: 'ar', origin: 'tokyo', selected: ['tokyo'], states: [], group: 'EA' } }), pop = p.locator('.zone-pop.scene');
+      await p.click('#findBtn');
+      await p.fill('#findBox', 'laid-back camp');
+      await p.locator('#findBody [data-group=anime] button[data-hit]').first().click();
+      await pop.waitFor();
+      assert.equal(await pop.locator('.drawn img').count(), 0);
+      assert.match(await pop.locator('.drawn a.title').getAttribute('href'), /^https:\/\/yurucamp\.jp\//);
+      // Arabic turns the page round, and the two pictures keep their sides: the texts say "left"
+      const x = await pop.evaluate(e => ['.drawn', '.real'].map(s => e.querySelector(s)?.getBoundingClientRect().x));
+      assert.ok(x[1] === undefined || x[0] < x[1], x.join());
+    }),
+    s.test('a real place of an anime on small phones: the pictures stay open above their pin, clear of the buttons, the same margin on both sides', async t => {
+      const p = await open(t, { phone: true, state: { lang: 'zh-TW' } }), pop = p.locator('.zone-pop.scene');
+      for (const [width, height, words] of [[320, 568, '龍貓'], [375, 667, '鎌倉高校前'], [844, 390, '鎌倉高校前']]) {
+        await p.setViewportSize({ width, height });
+        await p.click('#findBtn');
+        await p.fill('#findBox', words); // the second is the name of a sight as well
+        await p.locator('#findBody [data-group=anime] button[data-hit]').first().click();
+        await pop.filter({ hasText: words }).waitFor();
+        await p.waitForFunction(() => { const y = document.querySelector('.zone-pop.scene')?.getBoundingClientRect().y, same = y > 0 && y === window.was; window.was = y; return same; }, null, { polling: 400 }); // the map has come to rest
+        const at = await p.evaluate(() => {
+          const box = s => { const b = document.querySelector(s).getBoundingClientRect(); return { left: b.left, right: b.right, top: b.top, bottom: b.bottom }; };
+          return { pop: box('.leaflet-popup-content-wrapper'), pair: box('.zone-pop .pair'), find: box('#findBtn'), side: box('#locateBtn'), map: box('#stage'), pins: document.querySelectorAll('#leafletMap .spot.anime').length };
+        }), said = `${width}: ${JSON.stringify(at)}`;
+        assert.ok(at.pins && at.pop.top >= at.find.bottom && at.pop.bottom < at.map.bottom - 10 && at.pop.left >= 0 && at.pop.right <= at.side.left + 1, said);
+        assert.ok(Math.abs((at.pair.left - at.pop.left) - (at.pop.right - at.pair.right)) < 2, said);
+      }
     }),
     s.test('public toilets are shown when asked for, with who may use them, and without the codes of shops', async t => {
       const p = await open(t, { state: { lang: 'en' } }), pins = p.locator('#leafletMap .spot.wc');

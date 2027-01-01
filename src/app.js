@@ -29,6 +29,7 @@ const DEFAULTS = {
   travel: 'car', rvType: 'motor', rvFt: 25, camps: false,
   wc: false, // whether public toilets are shown
   nights: false, // whether the places are shown where a car may stay the night
+  anime: true, // whether the real places of anime are shown
   group: 'NA', states: [], recent: [],
   end: '', // empty for a loop
   tripDays: 0, radius: 300, detour: 150, rangeSet: false, // rangeSet: the traveller chose the range, so it is not widened
@@ -756,22 +757,25 @@ function followJump(anew) {
 }
 // Puts the block of day i a little under the top of the list, or `gap` pixels from it. The browser only guesses how tall the days are
 // that it has not drawn yet, so the place is looked up again once they are.
-let bringing = 0;
+let bringing = 0, aim = null; // the day it is bringing up and where to, until the list has come to rest
 const underBar = () => document.querySelector('.panes').getBoundingClientRect().top + ($('dayJump')?.offsetHeight || 0);
 function bringUp(i, gap = 0, then) {
   const box = document.querySelector('.panes'), el = jumpBlock(i), run = ++bringing;
   let tries = 5;
+  aim = [i, gap];
   (function go() {
-    if (run !== bringing || !el?.isConnected) return;
+    if (run !== bringing) return;
+    if (!el?.isConnected) { aim = null; return; }
     box.scrollTop += Math.round(el.getBoundingClientRect().top - underBar() - gap);
     jumpedTo = box.scrollTop;
-    if (--tries) requestAnimationFrame(go); else then?.();
+    if (--tries) requestAnimationFrame(go); else { aim = null; then?.(); }
   })();
 }
 function jumpTo(i) { bringUp(i); showJump(i); }
 // The block at the top of the list and how far it is from there, to be put back when the list is drawn anew.
 function placeNow() {
   if (state.tab !== 'trip' || !$('dayList').querySelector('.day') || !document.querySelector('.panes').scrollTop) return null;
+  if (aim) return aim; // drawn twice in a row, what can be measured now is a place on the way
   const top = underBar(), el = [...$('dayList').querySelectorAll('.day')].find(el => el.getBoundingClientRect().bottom > top);
   return el && el.getBoundingClientRect().top <= top && [+el.dataset.first, el.getBoundingClientRect().top - top];
 }
@@ -973,10 +977,11 @@ const spotIndex = () => spots ||= [
   ...byStop(CITY_MICRO).filter(([, m]) => m.zones).flatMap(([id, m]) => [...m.zones.map(a => ({ kind: 'zone', id, a })), ...(m.viral || []).map(a => ({ kind: 'view', id, a })), ...(m.foods || []).map(a => ({ kind: 'food', id, a }))]),
   ...byStop(GUIDES).flatMap(([id, g]) => [...(g.viewpoints || []).map(a => ({ kind: 'scenic', id, a })), ...(g.entrances || []).map(a => ({ kind: 'gate', id, a }))]),
   ...parkIds.flatMap(id => campsOf(id).map(a => ({ kind: 'camp', id, a }))),
-  ...nightList().map(a => ({ kind: 'night', id: a.stop, a }))
+  ...nightList().map(a => ({ kind: 'night', id: a.stop, a })),
+  ...DATA.ANIME.places.map(a => ({ kind: 'anime', id: a.stop, a }))
 ];
 let wordsOf = new WeakMap(); // kept while more spots come in, and until the language changes
-const spotWords = x => { if (!wordsOf.has(x.a)) wordsOf.set(x.a, fold([x.a.name, bothSimplified(x.a.name), spotName(x), ...Object.values(x.a.i18n || {})].join('\n'))); return wordsOf.get(x.a); };
+const spotWords = x => { if (!wordsOf.has(x.a)) wordsOf.set(x.a, fold([x.a.name, bothSimplified(x.a.name), spotName(x), ...Object.values(x.a.i18n || {}), ...(x.kind === 'anime' ? animeWords(x.a) : [])].join('\n'))); return wordsOf.get(x.a); };
 const spotsNamed = q => spotIndex().filter(x => has(spotWords(x), q));
 // Long lists are read a slice at a time, so that a phone answers its owner between two of them.
 async function inSlices(list, fn) {
@@ -988,7 +993,7 @@ async function inSlices(list, fn) {
     from = performance.now();
   }
 }
-const spotName = ({ kind, a }) => kind === 'sight' ? sightName(a) : ['zone', 'view', 'food'].includes(kind) ? content(noEmoji(a.name)) : guideName(a.name);
+const spotName = ({ kind, a }) => kind === 'sight' ? sightName(a) : ['zone', 'view', 'food'].includes(kind) ? content(noEmoji(a.name)) : kind === 'anime' ? animeName(a) : guideName(a.name);
 // The sights, quarters and photo spots with this name, as places of a trip; the very name comes before those that only hold it.
 const INSIDE = ['sight', 'zone', 'view'], isInside = x => INSIDE.includes(x.kind);
 const insidePlace = ({ kind, id, a }) => placeAt(core.insideId(id, kind, a));
@@ -1076,6 +1081,7 @@ function openSpot(x) {
   }
   if (kind === 'camp' && !state.camps) { state.camps = true; save(); engine().drawMicro(); }
   if (kind === 'night' && !state.nights) { state.nights = true; save(); engine().drawMicro(); }
+  if (kind === 'anime' && !state.anime) { state.anime = true; save(); engine().drawMicro(); }
   if (state.card) closeCard();
   lookedAt = { lat: a.lat, lon: a.lon, name: spotName(x), until: performance.now() + 6000 };
   goToPoint(a.lat, a.lon, kind === 'food' ? 15 : 14);
@@ -1097,7 +1103,8 @@ const found = { hits: [], all: new Set() }; // what the rows on the screen lead 
 const tourLength = (x, after) => `${after ? '<i class="sep"></i>' : ''}${esc(t('tourAbout', { days: daysText(tourTrip(x).days.length) }))}`;
 const WC_WORDS = /[公]?[廁厕][所間间]?|洗手[間间]|[衛卫]生[間间]|化[妝妆]室|(public )?(toilets?|restrooms?|washrooms?|bathrooms?)|\bwc\b|공중화장실|화장실|公衆トイレ|トイレ|お?手洗い?|toilettes?( publiques?)?|baños?( p[úu]blicos?)?|sanitarios?|banheiros?( p[úu]blicos?)?|مراحيض( عامة)?|دورات? مياه|حمامات?/i;
 const NIGHT_WORDS = /(可以?)?(在?[車车]上)?[過过]夜的?(停[車车])?(地[方點点]|[點点處处場场])?|(在?[車车][上裡里内內]|露天)[睡住][覺觉]?|睡(在)?[車车][上裡里内內]?|[車车]中泊|休息[區区站]|道の駅|(overnight|night) (car )?(parking|stops?|stays?)|sleep(ing)? in (the |my |a )?(car|van)|car camping|rest (areas?|stops?)|차박|휴게소|차에서 (자기|잠)|車で寝る|aires? de (repos|service)|dormir dans (la|sa|ma) voiture|[áa]reas? de (descanso|descanso)|dormir en el (coche|auto|carro)|dormir no carro|pernoite|النوم في السيارة|المبيت في السيارة|استراحات?/i;
-const FIND_MOST = { night: 5, wc: 5, tour: 3, region: 3, stop: 5, sight: 6, gate: 3, camp: 3, ice: 4, text: 5 };
+const ANIME_WORDS = /(日本?|日系)?(動漫|动漫|動畫片?|动画片?|日漫)的?(場景|场景|聖地|圣地|取景地|景點|景点)?|[聖圣]地[巡廵][禮礼]|アニメの?(聖地|舞台)?(巡礼)?|聖地巡礼|anime( (places?|locations?|spots?|pilgrimage))?|애니(메이션)?( ?(성지|배경지))?|성지순례|(lieux|lugares) d['e] ?anime|أنمي|الأنمي/i;
+const FIND_MOST = { anime: 6, night: 5, wc: 5, tour: 3, region: 3, stop: 5, sight: 6, gate: 3, camp: 3, ice: 4, text: 5 };
 let findTimer = 0;
 function renderFind() {
   const typed = $('findBox').value.trim(), q = fold(typed), said = snug(typed), rows = [], body = $('findBody'), held = document.activeElement?.dataset.hit;
@@ -1126,12 +1133,20 @@ function renderFind() {
     group('region', t('findAreas'), regions, r => ({ icon: 'hit-area', name: regionTitle(r), sub: dots(r.area && STATES[r.area] && regionTitle(r) !== countryName(listLand(r.iso)) ? countryName(listLand(r.iso)) : underOther(r.iso) && countryName(listLand(r.iso)), t('placesN', { n: regionStops(r).length })), go: () => seeRegion(r) }), r => r.names);
     const stops = findPlaces(q, true), named = stops.filter(p => has(haystack().get(p.id), q));
     group('stop', t('findStops'), [...ranked(named, stopNames, q), ...stops.slice(named.length)], p => stopRow(p), stopNames);
-    const twice = new Set(), all = spotsNamed(q).filter(x => { const key = `${x.kind === 'camp' || x.kind === 'gate' ? x.kind : ''} ${x.kind === 'zone' ? x.id : `${x.a.lat},${x.a.lon}`} ${spotName(x)}`, first = !twice.has(key); twice.add(key); return first; });
+    const twice = new Set(), all = spotsNamed(q).filter(x => { const key = `${['camp', 'gate', 'anime'].includes(x.kind) ? x.kind : ''} ${x.kind === 'zone' ? x.id : `${x.a.lat},${x.a.lon}`} ${spotName(x)}`, first = !twice.has(key); twice.add(key); return first; });
     const spotRow = icon => x => ({ icon: `spot ${icon || x.kind}`, name: spotName(x), sub: dots(nameOf(POIS[x.id])), go: () => openSpot(x) }), names = spotNames;
-    const sights = ranked(all.filter(x => !['gate', 'camp', 'night'].includes(x.kind)), names, q);
+    const sights = ranked(all.filter(x => !['gate', 'camp', 'night', 'anime'].includes(x.kind)), names, q);
     group('sight', t('legSights'), sights, spotRow());
     group('gate', t('entrances'), ranked(all.filter(x => x.kind === 'gate'), names, q), spotRow());
     group('camp', t('camps'), ranked(all.filter(x => x.kind === 'camp'), names, q), spotRow());
+    // The name of a work, or of the place; 「東京 動漫」, "anime": those of the stop that answers to the rest of the words, or those closest to the middle of the map.
+    const animeRow = a => ({ icon: 'spot anime', name: animeName(a), sub: dots(a.works.map(workName).join(listSep()), nameOf(POIS[a.stop])), go: () => openAnime(a) }), animeNames = a => [a.name, a.ja, ...a.works.flatMap(w => Object.values(ANIME.works[w]).filter(s => typeof s === 'string'))];
+    const byWork = ranked(all.filter(x => x.kind === 'anime').map(x => x.a), animeNames, q);
+    if (!byWork.length && ANIME_WORDS.test(typed)) {
+      const rest = fold(typed.replace(ANIME_WORDS, ' ').trim()), of = rest && ranked(Object.values(POIS).filter(p => has(haystack().get(p.id), rest)), stopNames, rest)[0], at = of || engine().view();
+      const near = ANIME.places.map(a => [of && a.stop === of.id ? 0 : core.straightMiles(at, a), a]).filter(x => !of || x[0] <= NIGHT_FAR).sort((a, b) => a[0] - b[0]).map(x => x[1]);
+      if (!rest || of) group('anime', of ? `${t('an')} (${nameOf(of)})` : t('an'), near, animeRow, () => [typed]);
+    } else group('anime', t('an'), byWork, animeRow, animeNames);
     // 「鹽湖城 過夜停車」, "rest area": the places close to the stop that answers to the rest of the words, or to the middle of the map; else those of that name.
     const nightRow = d => a => ({ icon: `spot moon${a.sleep === 'yes' ? '' : ' maybe'}`, name: guideName(a.name), sub: dots(nameOf(POIS[a.stop]), d && distText(core.straightMiles(d, a)), t(NIGHT_SLEEP[a.sleep])), go: () => openNight(a) });
     if (NIGHT_WORDS.test(typed)) {
@@ -2110,7 +2125,7 @@ function showTab(name) {
     $('pane-' + b.dataset.tab).hidden = !on;
   });
   if (placesDue && name === 'places') renderPlaces();
-  bringing++;
+  bringing++, aim = null;
   document.querySelector('.panes').scrollTop = 0;
   seeToday();
 }
@@ -2597,6 +2612,44 @@ function showNights(id) {
   const zoom = Math.max(NIGHT_ZOOM, Math.min(13, Math.floor(Math.log2(EARTH_ROUND * Math.cos(p.lat * Math.PI / 180) * room / (256 * Math.max(far, 1) * 1609.344)))));
   if (isPhone()) goToPoint(p.lat, p.lon, zoom); else engine().setView(besideCard(p, zoom), true);
   engine().refreshMicro();
+}
+// ---------------------------------------------------------------- real places of anime
+// data/anime.json: the anime on the left, the place on the right. Of Studio Ghibli the still it offers itself, small and with its line; of all others the
+// title and the way to their own site, for they have not given their pictures out. `tie`: the story is set there, or the pictures were drawn from it.
+const { ANIME } = DATA;
+const ANIME_ZOOM = 7, ANIME_SHOWN = 2;
+const workTitle = w => { const x = ANIME.works[w]; return state.lang === 'zh-TW' ? apart(x.zh) : state.lang === 'zh-CN' ? x.cn || toSimplified(x.zh) : apart(x[I18N_FIELD[state.lang]] || x.en); };
+const workName = w => { const [a, b] = inChinese() ? ['《', '》'] : state.lang === 'ja' ? ['『', '』'] : state.lang === 'ko' ? ['〈', '〉'] : ['', '']; return `${a}${workTitle(w)}${b}`; };
+const workYear = w => inChinese() || state.lang === 'ja' ? `${workName(w)}（${ANIME.works[w].year}）` : `${workName(w)} (${ANIME.works[w].year})`;
+const animeName = a => state.lang === 'ja' ? a.ja : guideName(a.name), shortAnime = a => state.lang === 'ja' ? a.ja : shortPlace(a.name);
+const animeAt = id => ANIME.places.find(a => a.id === id), animeOf = id => ANIME.places.filter(a => a.stop === id);
+// Found by the name of a work in every language, and all of Ghibli's by the name of the studio.
+const animeWords = a => [a.ja, ...a.works.flatMap(w => { const x = ANIME.works[w]; return [x.zh, x.cn, bothSimplified(x.zh), x.en, x.ja, x.ko, x.fr, x.es, x.pt, x.by && `${x.by} 吉卜力 スタジオジブリ 지브리 غيبلي`]; })].filter(Boolean);
+const openAnime = a => openSpot({ kind: 'anime', id: a.stop, a });
+const openAnimePhoto = id => showPhoto(animeAt(id).photo, animeAt(id).photo.large, `[data-anime-photo="${id}"]`);
+function seeAnime(on) { state.anime = on; save(); engine().refreshMicro(); }
+function animeInView(center) {
+  if (!state.anime || !center || state.zoom < ANIME_ZOOM) return [];
+  return ANIME.places.filter(engine().sees());
+}
+function animePair(a) {
+  const w = a.works[0], x = ANIME.works[w], p = a.photo, side = (cls, top, name, told) => `<figure class="side ${cls}">${top}<figcaption><b>${esc(t(name))}</b> ${told}</figcaption></figure>`;
+  const link = (body, cls) => `<a class="${cls}" href="${esc(x.url)}" target="_blank" rel="noopener">${body}</a>`;
+  const left = a.still ? side('drawn', link(`<img src="anime/${a.id}-a.webp?v=${a.still}" width="640" height="346" loading="lazy" decoding="async" alt="${esc(`${workName(w)} ${t('anStill')}`)}">`, 'frame'), 'anDrawn', [esc(x.by), outLink(x.url, t('anStill'))].join('<i class="sep"></i>'))
+    : x.url && side('drawn', link(`<b>${esc(workName(w))}</b><small>${esc(t('anSite'))}</small>`, 'frame title'), 'anDrawn', esc(x.ja === workTitle(w) ? '' : x.ja));
+  const terms = p && DATA.PHOTO_TERMS[p.terms];
+  return !left && !p ? '' : `<div class="pair">${left || ''}${p ? side('real', `<button type="button" class="frame" data-anime-photo="${a.id}" aria-label="${esc(t('photoOpen', { what: content(p.caption) }))}"><img src="anime/${a.id}.webp?v=${p.v}" width="640" height="346" loading="lazy" decoding="async" alt=""></button>`, 'anReal',
+    [esc(p.title ? p.by : content(p.by)), terms.url && outLink(terms.url, terms.name), outLink(p.page, new URL(p.page).host.replace(/^www\./, ''))].filter(Boolean).join('<i class="sep"></i>')) : ''}</div>`;
+}
+const animeTold = a => `${animePair(a)}<p>${esc(content(a.text))}${a.area ? ` ${esc(t('anArea'))}` : ''}</p>`, animeWorks = a => a.works.map(workYear).join(listSep());
+const animeSources = a => sourceHtml({ checked: ANIME.checked, sources: a.sources });
+const animePopup = a => `<div class="zone-pop scene"><b>${esc(animeName(a))}</b><span class="works">${dots(animeWorks(a), t(a.tie === 'setting' ? 'anSetting' : 'anModel'))}</span>${animeTold(a)}<span class="acts">${directions(a)}<button type="button" class="link" data-inside="${a.stop}">${esc(nameOf(POIS[a.stop]))}</button></span>${animeSources(a)}</div>`;
+function animeHtml(id) {
+  const all = animeOf(id);
+  if (!all.length) return '';
+  const row = a => `<li><p><b>${esc(animeWorks(a))}</b><i class="sep"></i><small>${esc(t(a.tie === 'setting' ? 'anSetting' : 'anModel'))}</small><br><button type="button" class="link" data-anime="${a.id}">${esc(animeName(a))}</button></p>${animeTold(a)}${animeSources(a)}</li>`, rest = all.slice(ANIME_SHOWN);
+  return `<section class="anime"><h3>${esc(t('an'))}${all.length > 1 ? ` ${all.length}` : ''}</h3><ul>${all.slice(0, ANIME_SHOWN).map(row).join('')}</ul>
+    ${rest.length ? `<details data-section="anime"${openSections.has('anime') ? ' open' : ''}><summary>${esc(t('findMore', { n: rest.length }))}</summary><ul>${rest.map(row).join('')}</ul></details>` : ''}<p class="hint">${esc(t('anHint'))}</p></section>`;
 }
 
 // ---------------------------------------------------------------- entrance fees and annual passes
@@ -3140,6 +3193,8 @@ function telling(full) {
       if (p.tour) row(t('uniEnter'), say(p.tour, id));
       const sights = (CITY_ATTRACTIONS[id] || []).slice(0, FIRST_SIGHTS);
       if (sights.length) row(t('attractions'), sights.map(a => `${sightName(a)} (${stayText(DATA.STAYS.sights[a.id])})`).join(semi()));
+      const scenes = animeOf(id);
+      if (scenes.length) row(t('an'), scenes.map(a => `${animeName(a)} (${a.works.map(workName).join(listSep())}; ${place(a)})`).join(semi()));
       if (CITY_MICRO[id]?.foods?.length) row(t('foods'), CITY_MICRO[id].foods.map(f => content(noEmoji(f.name))).join(semi()));
       if (c) { const m = new Date(day).getUTCMonth(); row(t('weather'), t('wxUsual', { m: intl('DateTimeFormat', { month: 'long', timeZone: 'UTC' }).format(day), hi: degrees(c.hi[m], id), lo: degrees(c.lo[m], id), mm: rtl() ? rainText(c.rain[m], id) : `${c.rain[m]} mm` })); }
     }
@@ -3265,7 +3320,7 @@ function tripText(full = true, part = null) {
 // Places to steer to and a line for every day, in the positions all of these apps use (WGS 84). What the short file leaves out is what lies round a stop.
 const MAP_KINDS = { // name, colour on the map, and the sign GPS devices know it by
   stop: ['xpStops', '#2563eb', 'Flag, Blue'], quay: ['xpQuays', '#475569', 'Anchor'], camp: ['camps', '#8a5a2b', 'Campground'], gate: ['entrances', '#8a5a2b', 'Park'],
-  view: ['viewpoints', '#8a5a2b', 'Scenic Area'], lot: ['ride', '#475569', 'Parking Area'], sight: ['attractions', '#0369a1', 'Museum']
+  view: ['viewpoints', '#8a5a2b', 'Scenic Area'], lot: ['ride', '#475569', 'Parking Area'], sight: ['attractions', '#0369a1', 'Museum'], anime: ['an', '#0369a1', 'Movie Theater']
 };
 function tripMap(full, part) {
   const first = part ? part.i : 0, end = part ? part.i + part.n : plan.days.length, { and, say, facts, dayName } = telling(full);
@@ -3319,6 +3374,7 @@ function tripMap(full, part) {
     GUIDES[id]?.viewpoints?.forEach(v => put('view', v, guideName(v.name), [and(t(`reach_${v.reach}`), v.walk && content(v.walk), t(`rv_${v.rv}`), v.light && t(v.light)), content(v.note || '')]));
     TRANSIT.cities[id]?.park.forEach(x => put('lot', x, content(x.name), [say(x.ride, id), say(x.cost, id), content(x.tall || '')], x.url));
     if (state.camps || isRv()) campsOf(id).forEach(c => camp(c));
+    animeOf(id).forEach(a => put('anime', a, animeName(a), [and(t('an'), a.works.map(workName).join(listSep())), say(a.text, id)], ANIME.works[a.works[0]].url));
     (CITY_ATTRACTIONS[id] || []).forEach(a => visits.has(core.insideId(id, 'sight', a)) || put('sight', a, sightName(a), [and(a.kind && t(`kind_${a.kind}`), stayText(DATA.STAYS.sights[a.id]), a.book === 'must' && t('bookMust')), say(a.why, id), say(a.note, id)], a.url));
   }
   return {
@@ -3701,13 +3757,16 @@ function photoHtml(id) {
 // `n` is one of the further photos of the stop, which only the journal shows; without it, the one on its card.
 const photoOf = (id, n) => n ? DATA.MORE_PHOTOS[id][n - 1] : DATA.PHOTOS[id];
 const photoSrc = (id, n, large) => `photos/${id}${n ? `-${n + 1}` : large ? '-l' : ''}.webp?v=${photoOf(id, n).v}`;
-function openPhoto(id, n) {
-  const p = photoOf(id, n), [w, h] = p.size, box = $('photoDialog'), terms = DATA.PHOTO_TERMS[p.terms];
+const openPhoto = (id, n) => showPhoto(photoOf(id, n), photoSrc(id, n, true));
+let photoBack = '.photo button'; // where the focus goes when the photo closes
+function showPhoto(p, src, back = '.photo button') {
+  const [w, h] = p.size, box = $('photoDialog'), terms = DATA.PHOTO_TERMS[p.terms];
+  photoBack = back;
   const told = [...(p.title ? [esc(t('photoName', { name: p.title }))] : []), p.author ? outLink(p.author, photoBy(p)) : esc(photoBy(p)), ...photoFrom(p, host => DATA.PHOTO_SITES[host]),
     ...(terms.url ? [outLink(terms.url, t('photoTerms', { name: terms.name })), esc(t('photoCut')), ...(terms.alike ? [esc(t('photoAlike'))] : [])] : [esc(t(p.page ? 'photoFree' : 'photoOwn'))])];
   box.style.setProperty('--w', w);
   box.style.setProperty('--h', h);
-  box.innerHTML = `<div class="shown"><p role="status">${esc(t('loading'))}</p><img src="${photoSrc(id, n, true)}" width="${w}" height="${h}" alt=""></div><button type="button" class="x" data-close aria-label="${esc(t('close'))}">×</button>
+  box.innerHTML = `<div class="shown"><p role="status">${esc(t('loading'))}</p><img src="${src}" width="${w}" height="${h}" alt=""></div><button type="button" class="x" data-close aria-label="${esc(t('close'))}">×</button>
     <div class="told"><h2 id="photoTitle">${esc(content(p.caption))}</h2><p>${told.join('<i class="sep"></i>')}</p></div>`;
   box.showModal();
 }
@@ -3835,7 +3894,7 @@ function poiCard(id) {
   let body = photoHtml(id) + (warn ? `<div class="cut advised ${warn.level}"><h3>${esc(t(`warn_${warn.level}`))}</h3><p>${esc(content(warn.text))}</p>${sourceHtml({ checked: warn.updated, sources: [{ title: 'GOV.UK', url: warn.url }] })}</div>` : '');
   body += notice ? `<div class="cut"><h3>${esc(t('notice'))}</h3><p>${esc(content(notice.text))}</p>${sourceHtml(notice)}</div>` : '';
   const intro = DATA.INTROS[id];
-  body += `<p>${esc(content(p.summary))}</p>${intro?.text ? `<p>${esc(content(intro.text))}</p>${sourceHtml(intro)}` : ''}${limitHtml(id)}${parkingHtml(id)}${nightStopsHtml(id)}${stayHtml(DATA.STAYS.stops[id], id)}${sightsHtml(id)}${airHtml(id)}${ferriesHtml(id)}${hopsHtml(id)}${transitHtml(id)}${wcHtml(id)}${weatherHtml(id)}${passHtml(id)}${parkHtml(id)}`;
+  body += `<p>${esc(content(p.summary))}</p>${intro?.text ? `<p>${esc(content(intro.text))}</p>${sourceHtml(intro)}` : ''}${animeHtml(id)}${limitHtml(id)}${parkingHtml(id)}${nightStopsHtml(id)}${stayHtml(DATA.STAYS.stops[id], id)}${sightsHtml(id)}${airHtml(id)}${ferriesHtml(id)}${hopsHtml(id)}${transitHtml(id)}${wcHtml(id)}${weatherHtml(id)}${passHtml(id)}${parkHtml(id)}`;
   body += `<h3>${esc(t('truth'))}</h3><p><b>${esc(content(noEmoji(p.truth.badge)))}</b><br>${esc(content(p.truth.fact))}</p>${p.estimated ? `<p class="hint">${esc(t({ advisory: 'safetyAdvisedNote', country: 'safetyCountryNote' }[p.safetyCap] || 'safetyGuessNote'))}</p>` : ''}`;
   const check = DATA.CHECKS.stops[id];
   body += factsHtml(p) + (check ? sourceHtml({ checked: DATA.CHECKS.checked, sources: check.sources }) + (check.open ? `<p class="hint">${esc(t('cardOpen'))}</p>` : '') : '') + licenceHtml(p) + landHtml(p) + sosHtml(p);
@@ -4653,8 +4712,8 @@ function nearby(center) {
   const zones = cities.some(id => CITY_MICRO[id] && Math.abs(CITY_MICRO[id].center[0] - center[0]) < 0.5 && Math.abs(CITY_MICRO[id].center[1] - center[1]) < 0.8);
   const unis = center && isMicro() ? shownCampuses().filter(p => !order.has(p.id) && Math.abs(p.lat - center[0]) < 1 && Math.abs(p.lon - center[1]) < 1.5) : [];
   const ports = center && isMicro() && HERE.has('routes') ? PORTS.filter(p => isShown(p) && Math.abs(p.lat - center[0]) < 1 && Math.abs(p.lon - center[1]) < 1.5) : [];
-  const sights = sightsInView(), wcs = wcInView(center, cities), nights = nightsInView(center);
-  return { cities, parks, zones, unis, ports, sights, wcs, nights, key: `${wcs.map(w => w.key)}|${nights.map(x => x.key)}|${cities}|${parks}|${zones}|${unis.map(p => p.id)}|${ports.map(p => p.id)}|${sights.map(s => s.a.id)}|${parks.length && [state.camps, state.travel, state.rvType, state.rvFt, state.startDate, roadsVersion]}|${insideOnTrip()}` };
+  const sights = sightsInView(), wcs = wcInView(center, cities), nights = nightsInView(center), scenes = animeInView(center);
+  return { cities, parks, zones, unis, ports, sights, wcs, nights, scenes, key: `${wcs.map(w => w.key)}|${scenes.map(a => a.id)}|${nights.map(x => x.key)}|${cities}|${parks}|${zones}|${unis.map(p => p.id)}|${ports.map(p => p.id)}|${sights.map(s => s.a.id)}|${parks.length && [state.camps, state.travel, state.rvType, state.rvFt, state.startDate, roadsVersion]}|${insideOnTrip()}` };
 }
 function parkItems(parks) {
   const items = [], seen = new Set();
@@ -4699,10 +4758,11 @@ function zonePopup(z) {
 const ZONE_SPLIT = new RegExp(`^([${CJK}][${CJK}\\d·–-]*)\\s+[^${CJK}]+$`);
 const shortZone = z => content(state.lang.startsWith('zh') && z.name.match(ZONE_SPLIT)?.[1] || z.name);
 const shortSight = a => state.lang.startsWith('zh') ? content(a.name.match(NAME_SPLIT)?.[1] || a.name) : sightName(a);
-function microItems({ cities, unis, ports, sights, wcs, nights }) {
+function microItems({ cities, unis, ports, sights, wcs, nights, scenes }) {
   const items = sights.filter(({ id, a }) => !order.has(core.insideId(id, 'sight', a))).map(({ id, a }) => ({ lat: a.lat, lon: a.lon, z: 0, title: state.labelMode === 'none' ? '' : shortSight(a), open: () => { openCard(id, a.id); uncover(a); }, html: '<div class="item spot sight clear"></div>' }));
   for (const w of wcs) items.push({ lat: w.lat, lon: w.lon, z: 150, title: wcName(w), popup: wcPopup(w), html: `<div class="item spot wc${w.who > 1 ? ' ask' : ''}">WC</div>` });
   for (const x of nights) items.push({ lat: x.lat, lon: x.lon, z: 160, title: guideName(x.name), popup: nightPopup(x), html: `<div class="item spot moon${x.sleep === 'yes' ? '' : ' maybe'}"></div>${isMicro() ? label('near', shortPlace(x.name), 9) : ''}` });
+  for (const a of scenes) items.push({ lat: a.lat, lon: a.lon, z: 170, title: animeName(a), popup: animePopup(a), wide: true, html: `<div class="item spot anime${isMicro() ? '' : ' far'}"></div>${isMicro() ? label('near', shortAnime(a), 9) : ''}` });
   for (const p of unis) items.push({ lat: p.lat, lon: p.lon, z: 310, title: mapName(p), open: () => { openCard(p.id); uncover(p); }, html: `<div class="item dot campus"></div>${label('near', mapName(p), 9)}` });
   for (const p of ports) for (const x of CRUISE.ports[p.id].terminals) {
     const name = CRUISE.ports[p.id].terminals.length > 1 ? guideName(x.name) : mapName(p);
@@ -4971,7 +5031,10 @@ const leafletEngine = {
     const m = L.marker([it.lat, lon], { icon: L.divIcon({ className: '', html: it.html, iconSize: [0, 0] }), keyboard: false, interactive: !!(it.open || it.popup), zIndexOffset: it.z });
     if (it.title && !it.html.includes('"lbl poi')) m.bindTooltip(esc(it.title), { className: 'tip', direction: 'top', offset: [0, -8] });
     if (it.open) m.on('click', it.open);
-    if (it.popup) m.bindPopup(() => pricedPopup(it.popup, it.lat, it.lon), { maxWidth: 290 });
+    // one with pictures stays clear of the buttons on top, and on a phone of those down the side, which would lie on its closing sign; where it is higher than the
+    // map it scrolls, or the map would move on until the pin is out of sight, and the popup gone with it
+    const side = isPhone() ? 46 : 6, room = this.map.getSize();
+    if (it.popup) m.bindPopup(() => pricedPopup(it.popup, it.lat, it.lon), it.wide ? { maxWidth: Math.min(360, room.x - side - 44), maxHeight: Math.max(110, room.y - 130), offset: [0, -12], autoPanPaddingTopLeft: [rtl() ? side : 6, 62], autoPanPaddingBottomRight: [rtl() ? 6 : side, 6] } : { maxWidth: 290 });
     m.it = it;
     return m;
   },
@@ -5029,7 +5092,7 @@ const leafletEngine = {
   styleLines() { const s = lineStyle(); this.lines.forEach(l => l.layer.setStyle(hiddenWay(l.way) ? { ...s[l.kind], opacity: 0 } : s[l.kind])); },
   drawMicro() {
     const at = this.map.getCenter(), c = at.wrap(), by = Math.round(at.lng - c.lng), around = nearby([c.lat, c.lng]), { cities, parks } = around, key = `${around.key}|${by}`;
-    if (!isMicro() && !around.sights.length && !around.nights.length) { if (this.map.hasLayer(this.micro)) { this.micro.remove(); renderLegend(around); } return; }
+    if (!isMicro() && !around.sights.length && !around.nights.length && !around.scenes.length) { if (this.map.hasLayer(this.micro)) { this.micro.remove(); renderLegend(around); } return; }
     this.micro.addTo(this.map);
     if (key === this.cityKey) return;
     this.cityKey = key;
@@ -5359,13 +5422,14 @@ function renderLegend({ zones, parks, cities, unis, ports, sights }) {
     .map(([k, s, mark = '']) => `<li><i class="${k}">${mark}</i>${esc(t(s))}</li>`).join('');
   const wcRow = isMicro() && cities.some(id => DATA.TOILETS.cities[id]) ? `<li><label><input type="checkbox" id="wcToggle"${state.wc ? ' checked' : ''}><i class="spot wc">WC</i><span>${esc(t('wc'))}${state.wc && state.zoom < WC_ZOOM ? ` <small>${esc(t('wcZoom'))}</small>` : ''}</span></label></li>` : '';
   const nightRow = nightList().length ? `<li><label><input type="checkbox" id="nightToggle"${state.nights ? ' checked' : ''}><i class="spot moon"></i><span>${esc(t('ns'))}${state.nights && state.zoom < NIGHT_ZOOM ? ` <small>${esc(t('wcZoom'))}</small>` : ''}</span></label></li>` : '';
-  const sightList = `<ul>${spots}${wcRow}${nightRow}</ul>`, parkList = parks.length ? `<ul>${[['gate', 'entrances'], ['scenic', 'viewpoints']].map(([k, s]) => `<li><i class="spot ${k}"></i>${esc(t(s))}</li>`).join('')}
+  const animeRow = state.zoom >= ANIME_ZOOM && ANIME.places.some(engine().sees()) ? `<li><label><input type="checkbox" id="animeToggle"${state.anime ? ' checked' : ''}><i class="spot anime"></i><span>${esc(t('an'))}</span></label></li>` : '';
+  const sightList = `<ul>${spots}${animeRow}${wcRow}${nightRow}</ul>`, parkList = parks.length ? `<ul>${[['gate', 'entrances'], ['scenic', 'viewpoints']].map(([k, s]) => `<li><i class="spot ${k}"></i>${esc(t(s))}</li>`).join('')}
       ${parks.some(id => ROADS.parks[id]) ? `<li><i class="ln drive"></i>${esc(t('bestDrive'))}</li><li><i class="ln shut"></i>${esc(t('legShut'))}</li>` : ''}
       <li><label><input type="checkbox" id="campToggle"${state.camps ? ' checked' : ''}><i class="spot camp"></i>${esc(t('showCamps'))}</label></li></ul>` : '';
   const zoneList = zones || !parks.length && !spots ? `<ul>${[['safe', 'legSafe'], ['warn', 'legWarn'], ['danger', 'legDanger']].map(([k, s]) => `<li class="t-${k}"><i class="box"></i>${esc(t(s))}</li>`).join('')}</ul><p>${esc(t('legApprox'))}</p>` : '';
   // On a phone only the first list shows until the button is pressed: the safety colours in a city, the entrances in a park.
   $('legend').innerHTML = `<button type="button" class="leg-more" aria-expanded="${$('legend').classList.contains('open')}"><span class="sr">${esc(t('legAll'))}</span></button>` + (!isMicro()
-    ? `<ul><li><i class="ln"></i>${esc(t('legRoute'))}</li><li><i class="ln sea"></i>${esc(t('legSea'))}</li>${plan.voyage || iceNear() ? `<li><i class="ln sea"></i>${esc(t('crLegend'))}</li>` : ''}${plan.days.some(d => d.legs.some(l => l.parts > 1)) ? `<li><i class="bed"></i>${esc(t('overnight'))}</li>` : ''}${spots}</ul><p id="legHint">${hintText()}</p>${nightRow && `<ul>${nightRow}</ul>`}`
+    ? `<ul><li><i class="ln"></i>${esc(t('legRoute'))}</li><li><i class="ln sea"></i>${esc(t('legSea'))}</li>${plan.voyage || iceNear() ? `<li><i class="ln sea"></i>${esc(t('crLegend'))}</li>` : ''}${plan.days.some(d => d.legs.some(l => l.parts > 1)) ? `<li><i class="bed"></i>${esc(t('overnight'))}</li>` : ''}${spots}</ul><p id="legHint">${hintText()}</p>${(animeRow || nightRow) && `<ul>${animeRow}${nightRow}</ul>`}`
     : zoneList ? zoneList + sightList + parkList : parkList + sightList);
 }
 // How long a distance is on the screen. Both maps use Web Mercator on tiles of 256 pixels, on which a pixel is worth less
@@ -5681,7 +5745,7 @@ pickFrom('distUnit', 'dist', v => chooseUnit('distUnit', v));
 pickFrom('useUnit', 'use', v => chooseUnit('useUnit', v));
 on('dayList', 'change', e => { if (e.target.closest('#dayJump')) jumpTo(+e.target.value); });
 pickFrom('dayList', 'jump', by => { const pick = $('dayJump').querySelector('select'), to = pick.options[pick.selectedIndex + +by]; if (to) jumpTo(+to.value); });
-for (const type of ['pointerdown', 'wheel', 'keydown']) document.querySelector('.panes').addEventListener(type, () => { toToday = false; bringing++; }, { passive: true });
+for (const type of ['pointerdown', 'wheel', 'keydown']) document.querySelector('.panes').addEventListener(type, () => { toToday = false; bringing++; aim = null; }, { passive: true });
 $('panel').addEventListener('transitionend', e => { if (e.target === e.currentTarget) seeToday(); }); // the days are drawn once the sheet is up
 // A phone keeps the page open for days, so another day may have begun when it is looked at again.
 let lastSeen = today();
@@ -5729,10 +5793,12 @@ on('placeList', 'click', e => {
   if (b) openInside(b.dataset.see);
 });
 on('card', 'click', e => {
-  const b = e.target.closest('[data-card], [data-sight], [data-go], [data-open], [data-line], [data-ride], [data-hop], [data-ice], [data-ice-map], [data-night-at]');
+  const b = e.target.closest('[data-card], [data-sight], [data-go], [data-open], [data-line], [data-ride], [data-hop], [data-ice], [data-ice-map], [data-night-at], [data-anime], [data-anime-photo]');
   if (!b) return;
   const { id, sight } = state.card, own = sight ? `${id}~${sight}` : id;
   if (b.dataset.nightAt) return openNight(nightList()[b.dataset.nightAt]);
+  if (b.dataset.anime) return openAnime(animeAt(b.dataset.anime));
+  if (b.dataset.animePhoto) return openAnimePhoto(b.dataset.animePhoto);
   if (b.dataset.ice) return openIce(b.dataset.ice);
   if (b.dataset.iceMap) return showIce(b.dataset.iceMap, true);
   if (b.dataset.open) return openCard(b.dataset.open);
@@ -5750,18 +5816,20 @@ on('card', 'click', e => {
 });
 // In the small window of a quarter on the map. Leaflet keeps presses in there to itself, so listen on the way down.
 $('stage').addEventListener('click', e => {
-  const b = e.target.closest('[data-inside]');
+  const b = e.target.closest('[data-inside], [data-anime-photo]');
   if (!b) return;
+  if (b.dataset.animePhoto) return openAnimePhoto(b.dataset.animePhoto);
   leafletEngine.map?.closePopup();
   googleEngine.info?.close();
   openCard(b.dataset.inside);
   uncover(placeAt(b.dataset.inside));
 }, true);
 // Without a signal there is no photo: the card does without, the large one says so. Neither event bubbles, so listen on the way down.
-$('card').addEventListener('error', e => { if (e.target.closest?.('.photo')) e.target.closest('.photo').hidden = true; }, true);
+$('card').addEventListener('error', e => { if (e.target.closest?.('.photo')) e.target.closest('.photo').hidden = true; else e.target.closest?.('.side')?.classList.add('lost'); }, true);
+$('stage').addEventListener('error', e => e.target.closest?.('.side')?.classList.add('lost'), true);
 $('photoDialog').addEventListener('error', e => { if (e.target.matches?.('img')) { e.target.hidden = true; $('photoDialog').querySelector('[role=status]').textContent = t('photoFailed'); } }, true);
 on('photoDialog', 'click', e => { if (e.target === e.currentTarget || e.target.closest('[data-close]')) $('photoDialog').close(); });
-on('photoDialog', 'close', () => { $('photoDialog').textContent = ''; if (!$('journalDialog').open) $('card').querySelector('.photo button')?.focus({ preventScroll: true }); });
+on('photoDialog', 'close', () => { $('photoDialog').textContent = ''; if (!$('journalDialog').open) $('card').querySelector(photoBack)?.focus({ preventScroll: true }); });
 // Focus goes back to the photo in the journal by itself.
 on('journalDialog', 'click', e => {
   if (e.target === e.currentTarget || e.target.closest('[data-close]')) return $('journalDialog').close();
@@ -5782,6 +5850,7 @@ $('card').addEventListener('toggle', e => { // does not bubble, so listen on the
 }, true);
 on('legend', 'change', e => {
   if (e.target.id === 'nightToggle') { seeNights(e.target.checked); return $('nightToggle')?.focus(); }
+  if (e.target.id === 'animeToggle') { seeAnime(e.target.checked); return $('animeToggle')?.focus(); }
   if (e.target.id === 'wcToggle') { setWc(e.target.checked); return $('wcToggle')?.focus(); }
   if (e.target.id !== 'campToggle') return;
   state.camps = e.target.checked;
