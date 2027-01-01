@@ -189,7 +189,7 @@ test('browser', opts, async s => {
       assert.equal(Object.keys(res).length, 52);
       assert.equal(res.all_global, 317 + 39 + ADDED - ADVISED);
       assert.equal(res.ea_jp, 13, 'a classic loop stays one that can be driven');
-      assert.equal(res.all_na, 181 + 39 + BATCHES[3].filter(p => !/^(EA|EU|MEA|SEA|SA|NA)-|^PR$/.test(p.state)).length - 1); // and the stops added one by one there, without Ciudad Juárez, Central America and the Caribbean
+      assert.equal(res.all_na, 181 + 39 + BATCHES[3].filter(p => !/^(EA|EU|MEA|SEA|SA|NA|OC)-|^PR$/.test(p.state)).length - 1); // and the stops added one by one there, without Ciudad Juárez, Central America and the Caribbean
       assert.equal(res.sa_patagonia, 5);
     }),
     s.test('for a browser that does not say its language, the names take turns on the language menu until it is opened', async t => {
@@ -395,8 +395,8 @@ test('browser', opts, async s => {
     s.test('researched cities show zones, sights, sources and the date checked', async t => {
       const p = await open(t);
       await p.click('#findBtn');
-      assert.equal(await p.locator('#findBody [data-city]').count(), 289);
-      assert.match(await text(p, '#findBody h3'), /289/);
+      assert.equal(await p.locator('#findBody [data-city]').count(), 305);
+      assert.match(await text(p, '#findBody h3'), /305/);
       await p.keyboard.press('Escape');
       await fly(p, 'berlin');
       assert.ok(await p.locator('#leafletMap .leaflet-zones-pane path').count() >= 4);
@@ -617,10 +617,10 @@ test('browser', opts, async s => {
       const p = await open(t);
       const go = sel => p.click(`#originBody ${sel}`);
       await p.click('#originBtn');
-      assert.match(await text(p, '#originBody'), /美國西部[\s\S]*加州[\s\S]*17 站[\s\S]*美國東北部[\s\S]*加拿大[\s\S]*墨西哥/);
+      assert.match(await text(p, '#originBody'), /美國西部[\s\S]*加州[\s\S]*18 站[\s\S]*美國東北部[\s\S]*加拿大[\s\S]*墨西哥/);
       await go('[data-area=CA]');
       assert.equal(await text(p, '#originTitle'), '加州');
-      assert.equal(await p.locator('#originBody [data-origin]').count(), 21, 'its 17 stops and 4 cruise ports');
+      assert.equal(await p.locator('#originBody [data-origin]').count(), 22, 'its 18 stops and 4 cruise ports');
       assert.match(await text(p, '#originBody'), /郵輪港口[\s\S]*Port of Los Angeles|郵輪港口[\s\S]*洛杉磯/);
       await p.click('#originBack');
       await p.click('#originRegions [data-region=EA]');
@@ -1138,7 +1138,7 @@ test('browser', opts, async s => {
       assert.match(await text(p, '#originBody h3'), /跨國路線/);
       assert.ok(await p.$$eval('#originBody h3', l => l.length) >= 18, 'and a heading for each country');
       await p.selectOption('#tourLand', 'FR');
-      assert.deepEqual(await rows(), ['fr_normandy', 'fr_alsace', 'fr_burgundy', 'fr_provence', 'fr_southwest', 'fr_sea2sea', 'eu_pyrenees', 'eu_upperrhine', 'eu_northsea', 'eu_west', 'eu_riviera']);
+      assert.deepEqual(await rows(), ['fr_normandy', 'fr_alsace', 'fr_burgundy', 'fr_provence', 'fr_southwest', 'fr_atlantic', 'fr_sea2sea', 'eu_pyrenees', 'eu_upperrhine', 'eu_northsea', 'eu_west', 'eu_riviera']);
       assert.deepEqual(await p.$$eval('#originBody h3', l => l.map(h => h.textContent)), ['法國', '跨國路線']);
       await p.fill('#originSearch', '青海湖');
       assert.deepEqual(await rows(), ['cn_qinggan']);
@@ -1235,15 +1235,15 @@ test('browser', opts, async s => {
       assert.match(await text(p, '#planDaysCap'), /最多可排 30 天；總里程滿 3,000 英里可排到 45 天$/);
       // while a hand holds a slider only its number follows; letting go plans
       const held = await p.$eval('#planRadiusSlider', el => {
-        const now = document.querySelector('#planPreview').textContent;
+        const now = document.querySelector('#planPreview').firstElementChild;
         el.dispatchEvent(new PointerEvent('pointerdown', { bubbles: true }));
         el.value = 3000;
         el.dispatchEvent(new Event('input', { bubbles: true }));
-        return [document.querySelector('#planRadiusOut').textContent, document.querySelector('#planPreview').textContent === now];
+        return [document.querySelector('#planRadiusOut').textContent, document.querySelector('#planPreview').firstElementChild === now];
       });
       assert.match(held[0], /3,000 英里/);
       assert.ok(held[1]);
-      assert.ok(await p.evaluate(() => { const box = document.querySelector('#planPreview'), was = box.textContent; dispatchEvent(new PointerEvent('pointerup')); return box.textContent !== was; }));
+      assert.ok(await p.evaluate(() => { const box = document.querySelector('#planPreview'), was = box.firstElementChild; dispatchEvent(new PointerEvent('pointerup')); return !!was && box.firstElementChild !== was; }));
       await count(p, '#planDaysBox', 30);
       let [mi, most] = await cap();
       assert.ok(mi >= 3000, 'a month across the West is a long drive');
@@ -3192,7 +3192,7 @@ test('browser', opts, async s => {
       // the first press on × empties the box, the second puts it away
       await p.click('#findClear');
       assert.equal(await p.inputValue('#findBox'), '');
-      assert.equal(await p.locator('#findBody [data-city]').count(), 289);
+      assert.equal(await p.locator('#findBody [data-city]').count(), 305);
       await p.click('#findClear');
       assert.equal(await p.locator('#findDialog').isVisible(), false);
     }),

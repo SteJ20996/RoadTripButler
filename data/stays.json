@@ -9049,6 +9049,117 @@
    "max": 26,
    "basis": "estimate",
    "note": "一天給海灘、木棧道和商圈，一天去南邊的花園、城堡和鹽沼"
+  },
+  "recife": {
+   "min": 12,
+   "max": 16,
+   "basis": "guide",
+   "note": "導覽網站建議至少在城裡睡兩晚",
+   "url": "https://www.viajenaviagem.com/destino/recife/onde-ficar/",
+   "title": "Viaje na Viagem: Onde ficar em Recife",
+   "checked": "2027-01-01"
+  },
+  "tamarindo": {
+   "min": 16,
+   "max": 24,
+   "basis": "guide",
+   "note": "導覽網站建議第一次來住 3 到 4 晚",
+   "url": "https://travelguidestip.com/where-to-stay-in-tamarindo/",
+   "title": "Travelguidestip: Where to Stay in Tamarindo (November 2026)",
+   "checked": "2027-01-01"
+  },
+  "bournemouth": {
+   "min": 16,
+   "max": 30,
+   "basis": "estimate",
+   "note": "一天給沙灘、美術館和普爾，再一天給科夫堡、老哈利岩和杜德爾門"
+  },
+  "larochelle": {
+   "min": 16,
+   "max": 28,
+   "basis": "estimate",
+   "note": "一天看舊港、老城和水族館，再一天去雷島，有空加羅什福爾"
+  },
+  "grancanaria": {
+   "min": 20,
+   "max": 32,
+   "basis": "estimate",
+   "note": "首府和海灘一天，中央山區一天，南部沙丘和莫甘港一天"
+  },
+  "mykonos": {
+   "min": 20,
+   "max": 32,
+   "basis": "estimate",
+   "note": "老城和日落一天，提洛島半天，南岸沙灘和北岸各半天"
+  },
+  "vlore": {
+   "min": 16,
+   "max": 24,
+   "basis": "guide",
+   "note": "城裡和潟湖兩天，里維埃拉海灘再加一天",
+   "url": "https://albanianhorizons.com/guides/things-to-do-in-vlore/",
+   "title": "Albanian Horizons: Things to do in Vlorë (checked September 2026)",
+   "checked": "2027-01-01"
+  },
+  "hermanus": {
+   "min": 16,
+   "max": 32,
+   "basis": "guide",
+   "note": "步道、海灘和酒莊兩天，企鵝保護區和厄加勒斯角再各加一天",
+   "url": "https://windsorhotel.co.za/hermanus-travel-guide/",
+   "title": "The Windsor Hotel: Hermanus travel guide (updated December 2026)",
+   "checked": "2027-01-01"
+  },
+  "phuquoc": {
+   "min": 14,
+   "max": 24,
+   "basis": "estimate",
+   "note": "南端一天，西岸和陽東一天，北部海灘再加半天到一天"
+  },
+  "coffsharbour": {
+   "min": 14,
+   "max": 26,
+   "basis": "estimate",
+   "note": "一天給碼頭、鳥島、海灘和大香蕉，一天去貝林根和多里戈，往北的袋鼠岬角和錫克教廟再半天"
+  },
+  "coromandel": {
+   "min": 14,
+   "max": 24,
+   "basis": "guide",
+   "note": "觀光局建議至少住 2 晚；先看潮汐再排行程",
+   "url": "https://thecoromandel.nz/travel-planning/faq",
+   "title": "Destination Hauraki Coromandel: Frequently asked questions",
+   "checked": "2027-01-01"
+  },
+  "dongshan": {
+   "min": 12,
+   "max": 20,
+   "basis": "estimate",
+   "note": "一天看南門灣和北邊沙灘，一天走蘇峰山到南端漁村"
+  },
+  "rizhao": {
+   "min": 14,
+   "max": 24,
+   "basis": "estimate",
+   "note": "一天看燈塔和市區海灘，一天走北邊海岸，第三天進山"
+  },
+  "pismobeach": {
+   "min": 12,
+   "max": 24,
+   "basis": "estimate",
+   "note": "一天給碼頭、沙丘和聖路易斯奧比斯波，一天往北到赫斯特城堡"
+  },
+  "newportor": {
+   "min": 12,
+   "max": 24,
+   "basis": "estimate",
+   "note": "一天給市區、燈塔和水族館，一天往南到珀佩圖阿角和赫西塔角"
+  },
+  "destin": {
+   "min": 14,
+   "max": 24,
+   "basis": "estimate",
+   "note": "一天給港口、Crab Island 和海灘，一天沿 30A 往東，博物館再半天"
   }
  },
  "sights": {

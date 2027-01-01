@@ -1670,6 +1670,7 @@ tour|eu_upperrhine|Alto Reno: Basileia, Colmar, Estrasburgo e a Floresta Negra|�
 tour|eu_fourlands|Quatro países dos Alpes: Zurique, Vaduz, Innsbruck e Neuschwanstein|أربع دول في جبال الألب: زيورخ وفادوتس وإنسبروك ونويشفانشتاين
 tour|fr_provence|Provença e Riviera|بروفانس والريفييرا
 tour|fr_southwest|Bordeaux e o sudoeste|بوردو والجنوب الغربي
+tour|fr_atlantic|Costa atlântica da França: Nantes, La Rochelle, Bordeaux e Biarritz|الساحل الأطلسي لفرنسا: نانت ولا روشيل وبوردو وبياريتز
 tour|fr_sea2sea|Do Mediterrâneo ao Atlântico: Montpellier, Toulouse, Bordeaux e Nantes|من المتوسط إلى الأطلسي: مونبلييه وتولوز وبوردو ونانت
 tour|es_andalusia|Andaluzia e as aldeias brancas|الأندلس والقرى البيضاء
 tour|es_north|Costa verde do norte da Espanha|الساحل الأخضر في شمال إسبانيا
@@ -1677,7 +1678,7 @@ tour|es_ebro|Madri, Saragoça e Barcelona|مدريد وسرقسطة وبرشلو
 tour|es_levante|Costa mediterrânea da Espanha: Barcelona, Valência, Alicante e Málaga|ساحل إسبانيا على المتوسط: برشلونة وفالنسيا وأليكانتي ومالقة
 tour|gb_highlands|Terras Altas da Escócia e Skye|مرتفعات اسكتلندا وجزيرة سكاي
 tour|gb_southwest|Stonehenge, Cotswolds, Bath e Cornualha|ستونهنج وكوتسوولدز وباث وكورنوال
-tour|gb_south|Sul da Inglaterra: Londres, Brighton, Stonehenge e Bath|جنوب إنجلترا: لندن وبرايتون وستونهنج وباث
+tour|gb_south|Costa sul da Inglaterra: Londres, Brighton, Bournemouth, Stonehenge e Bath|الساحل الجنوبي لإنجلترا: لندن وبرايتون وبورنموث وستونهنج وباث
 tour|gb_west|Cambridge, Oxford, Cotswolds, Bath e Bristol|كامبريدج وأكسفورد وكوتسوولدز وباث وبريستول
 tour|gb_heart|Coração da Inglaterra: Cotswolds, Birmingham e Peak District|وسط إنجلترا: كوتسوولدز وبرمنغهام وبيك ديستريكت
 tour|gb_northeast|York, Newcastle e Edimburgo|يورك ونيوكاسل وإدنبرة
@@ -1693,6 +1694,7 @@ tour|at_alps|Áustria: de Viena aos Alpes|النمسا: من فيينا إلى �
 tour|at_styria|Viena, Graz, Liubliana e o lago Bled|فيينا وغراتس وليوبليانا وبحيرة بليد
 tour|pt_all|Portugal de norte a sul|البرتغال من الشمال إلى الجنوب
 tour|gr_mainland|Grécia continental|البر اليوناني
+tour|gr_islands|Ilhas gregas: Atenas, Mykonos, Santorini e Creta|جزر اليونان: أثينا وميكونوس وسانتوريني وكريت
 tour|hr_coast|Costa da Croácia|ساحل كرواتيا
 tour|no_fjords|Fiordes da Noruega|مضايق النرويج البحرية
 tour|eu_kattegat|Copenhague, Gotemburgo e Oslo|كوبنهاغن وغوتنبرغ وأوسلو
@@ -1716,6 +1718,7 @@ tour|th_gulf|Bangkok, Hua Hin e Kanchanaburi|بانكوك وهوا هين وكا
 tour|th_east|Bangcoc, Pattaya, Khao Yai e Ayutthaya|بانكوك وباتايا وخاو ياي وأيوتايا
 tour|vn_central|Centro do Vietnã|وسط فيتنام
 tour|vn_south|Circuito do sul do Vietnã: Cidade de Ho Chi Minh, Mui Ne, Nha Trang e Da Lat|جولة جنوب فيتنام: مدينة هو تشي منه وموي ني ونها ترانغ ودا لات
+tour|vn_mekong|Do delta do Mekong ao mar: Cidade de Ho Chi Minh, Cần Thơ e Phú Quốc|من دلتا الميكونغ إلى البحر: مدينة هو تشي منه وكان ثو وفو كوك
 tour|my_west|Costa oeste da Malásia|ساحل ماليزيا الغربي
 tour|id_java|Java, Bali e Lombok|جاوة وبالي ولومبوك
 tour|id_westjava|Java Ocidental: Jacarta, Bandung e Yogyakarta|غرب جاوة: جاكرتا وباندونغ ويوجياكرتا
@@ -1794,6 +1797,7 @@ tour|us_blueridge|Blue Ridge Parkway|طريق بلو ريدج باركواي
 tour|us_lowcountry|Charleston e a costa da Geórgia|تشارلستون وساحل جورجيا
 tour|us_beaches|Praias do Atlântico: Virginia Beach, Outer Banks, Myrtle Beach e Savannah|شواطئ الأطلسي: فرجينيا بيتش وأوتر بانكس وميرتل بيتش وسافانا
 tour|us_a1a|Savannah, Jacksonville e Miami|سافانا وجاكسونفيل وميامي
+tour|us_gulf|Costa do Golfo: Nova Orleans, Gulf Islands e Destin|ساحل الخليج: نيو أورلينز وجزر الخليج وديستين
 tour|us_fl|Volta pela Flórida|جولة في فلوريدا
 tour|us_newengland|Nova Inglaterra no outono|نيو إنغلاند في الخريف
 tour|us_ny|Volta pelo estado de Nova York|جولة في ولاية نيويورك
@@ -1825,6 +1829,7 @@ tour|cn_anhui|As três montanhas famosas de Anhui|جبال آنهوي الثلا
 tour|cn_zhejiang|Volta por Zhejiang|جولة في تشجيانغ
 tour|cn_jiangsu|Jiangsu: canais, zonas úmidas e jardins|جيانغسو: القنوات والأراضي الرطبة والحدائق
 tour|cn_guangdong|Volta por Guangdong|جولة في قوانغدونغ
+tour|cn_minnan|Do sul de Fujian a Chaozhou: Xiamen, tulou e ilha de Dongshan|من جنوب فوجيان إلى تشاوتشو: شيامن وتولو وجزيرة دونغشان
 tour|cn_guangxi|Volta por Guangxi|جولة في قوانغشي
 tour|cn_hainan|Volta por Hainan|جولة في هاينان
 tour|cn_sanxia|De Chongqing às Três Gargantas|من تشونغتشينغ إلى الممرات الثلاثة
@@ -1912,3 +1917,19 @@ stop|huahin||هوا هين
 stop|muine|Mui Ne e Phan Thiet|موي ني وفان ثيت
 stop|weihai||ويهاي
 stop|zhoushan||تشوشان
+stop|pismobeach||بيسمو بيتش
+stop|newportor|Newport (Oregon)|نيوبورت (أوريغون)
+stop|destin||ديستين
+stop|recife|Recife e Porto de Galinhas|ريسيفي
+stop|tamarindo||تاماريندو
+stop|bournemouth||بورنموث
+stop|larochelle||لا روشيل
+stop|grancanaria||غران كناريا
+stop|mykonos|Míconos|ميكونوس
+stop|vlore|Vlorë e Riviera Albanesa|فلورا والريفييرا الألبانية
+stop|hermanus||هيرمانوس
+stop|phuquoc||فو كوك
+stop|coffsharbour||كوفس هاربور
+stop|coromandel|Península de Coromandel|شبه جزيرة كورومانديل
+stop|dongshan|Ilha de Dongshan|جزيرة دونغشان
+stop|rizhao||ريتشاو

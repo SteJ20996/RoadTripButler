@@ -1,5 +1,5 @@
 {
- "note": "Stops asked for one at a time after the four batches: Long Island, New York; and the Alaska Highway, the Yukon, the Lynn Canal, El Paso, Ciudad Juárez and Thunder Bay, for the year-long loop of North America; five stops on the G318, for the road from Chengdu to Lhasa; four sights people looked for in vain: Stonehenge, Ephesus, Pamukkale and Boracay. The pins of those four stand where the car or the boat stops, from Wikivoyage and English Heritage; and sixteen large cities, from Frankfurt to São Paulo, whose pins stand in the old or central quarter; sixteen more, from San Antonio to Surabaya, sixteen more, from Raleigh to Bandung, sixteen more, from Buffalo to Nha Trang, sixteen more, from Jacksonville to Haiphong, sixteen more, from Tbilisi to Santo Domingo, sixteen more, from Skopje to Little Rock, sixteen more, from Monaco to Mysore, and sixteen seaside towns, from Punta del Este to Zhoushan, are placed the same way. Positions come from Wikidata (CC0); the safety score is worked out in tools/add_stops.mjs. See README.",
+ "note": "Stops asked for one at a time after the four batches: Long Island, New York; and the Alaska Highway, the Yukon, the Lynn Canal, El Paso, Ciudad Juárez and Thunder Bay, for the year-long loop of North America; five stops on the G318, for the road from Chengdu to Lhasa; four sights people looked for in vain: Stonehenge, Ephesus, Pamukkale and Boracay. The pins of those four stand where the car or the boat stops, from Wikivoyage and English Heritage; and sixteen large cities, from Frankfurt to São Paulo, whose pins stand in the old or central quarter; sixteen more, from San Antonio to Surabaya, sixteen more, from Raleigh to Bandung, sixteen more, from Buffalo to Nha Trang, sixteen more, from Jacksonville to Haiphong, sixteen more, from Tbilisi to Santo Domingo, sixteen more, from Skopje to Little Rock, sixteen more, from Monaco to Mysore, sixteen seaside towns, from Punta del Este to Zhoushan, and sixteen more of them, from Pismo Beach to Rizhao, are placed the same way. Positions come from Wikidata (CC0); the safety score is worked out in tools/add_stops.mjs. See README.",
  "checked": "2027-01-01",
  "overviews": {
   "all50": [],
@@ -30,7 +30,8 @@
   "sas_all": [],
   "sa_all": [
    "SA-PY"
-  ]
+  ],
+  "oc_all": []
  },
  "capByCountry": [
   "stonehenge",
@@ -159,7 +160,20 @@
   "huahin",
   "muine",
   "weihai",
-  "zhoushan"
+  "zhoushan",
+  "recife",
+  "tamarindo",
+  "bournemouth",
+  "larochelle",
+  "grancanaria",
+  "mykonos",
+  "vlore",
+  "hermanus",
+  "phuquoc",
+  "coffsharbour",
+  "coromandel",
+  "dongshan",
+  "rizhao"
  ],
  "stops": {
   "huntington": {
@@ -9828,6 +9842,935 @@
     {
      "title": "Wikipedia: Myrtle Beach, South Carolina",
      "url": "https://en.wikipedia.org/wiki/Myrtle_Beach,_South_Carolina"
+    }
+   ]
+  },
+  "recife": {
+   "name": "累西腓與加利納斯港 Recife",
+   "state": "SA-BR",
+   "type": "city",
+   "lat": -8.0631,
+   "lon": -34.8711,
+   "summary": "港邊舊城有美洲第一座猶太會堂和教人跳弗雷沃舞的博物館，隔壁奧林達是山坡上的彩色殖民老城；往南 1 小時到 Porto de Galinhas 的退潮礁池",
+   "hours": "Oficina Brennand 週二到週日 10:00 到 17:00，16:00 停止入場；里卡多布倫南德學院和弗雷沃博物館也都週一休",
+   "cutoff": "靠右行駛。海邊的 Boa Viagem 大道限速 50 公里，2027 年起照相開罰。去 Porto de Galinhas 走 PE-009，小客車過路費 R$12.20，收現金也刷卡。4 到 7 月雨多。天黑後別走路，叫計程車",
+   "reserve": "無需預約；礁池的木筏只在退潮時開，先查潮汐表",
+   "resUrl": "https://oficinafranciscobrennand.org.br/visite/",
+   "truth": {
+    "badge": "鯊魚海岸",
+    "fact": "海灘上的鯊魚警告牌是真的：南邊 Piedade 有 2.2 公里禁止下水。舊城的聖約瑟市場正在整修，工期延到 2027 年 12 月 23 日"
+   },
+   "i18n": {
+    "ko": "헤시피",
+    "ja": "レシフェ",
+    "fr": "Recife",
+    "es": "Recife"
+   },
+   "sources": [
+    {
+     "title": "Viaje na Viagem: O que fazer em Recife e Olinda",
+     "url": "https://www.viajenaviagem.com/destino/recife/o-que-fazer/"
+    },
+    {
+     "title": "Oficina Francisco Brennand: Visite",
+     "url": "https://oficinafranciscobrennand.org.br/visite/"
+    },
+    {
+     "title": "Melhores Destinos: Instituto Ricardo Brennand",
+     "url": "https://guia.melhoresdestinos.com.br/instituto-ricardo-brennand.html"
+    },
+    {
+     "title": "Diario de Pernambuco: Pedágio de acesso ao Litoral Sul (December 2026)",
+     "url": "https://www.diariodepernambuco.com.br/pernambuco/2026/12/11732390-pedagio-de-acesso-ao-litoral-sul-e-suape-tera-reajuste-de-517.html"
+    },
+    {
+     "title": "Folha de Pernambuco: Velocidade máxima da Avenida Boa Viagem é reduzida para 50 km/h (December 2026)",
+     "url": "https://www.folhape.com.br/noticias/velocidade-maxima-da-avenida-boa-viagem-sera-reduzida-para-50-kmh-a/531795/"
+    },
+    {
+     "title": "Folha de Pernambuco: Cemit estuda proibição de banho de mar na praia de Del Chifre (February 2026)",
+     "url": "https://www.folhape.com.br/noticias/cemit-estuda-proibicao-de-banho-de-mar-na-praia-de-del-chifre-em/465599/"
+    },
+    {
+     "title": "Atlas Público: Iphan e Recife prorrogam termo para o Mercado São José até 2027",
+     "url": "https://atlaspublico.com.br/noticias/iphan-e-recife-prorrogam-termo-de-parceria-para-255"
+    },
+    {
+     "title": "GOV.UK: Brazil travel advice, regional risks",
+     "url": "https://www.gov.uk/foreign-travel-advice/brazil/regional-risks"
+    },
+    {
+     "title": "Wikipedia: Recife",
+     "url": "https://en.wikipedia.org/wiki/Recife"
+    }
+   ]
+  },
+  "tamarindo": {
+   "name": "塔馬林多 Tamarindo",
+   "state": "NA-CR",
+   "type": "city",
+   "lat": 10.2993,
+   "lon": -85.8371,
+   "summary": "太平洋岸的衝浪小鎮，浪緩適合初學，北邊河口坐船看鱷魚和吼猴；往北有貝殼碎成的 Conchal 海灘，往內陸 2 小時到林孔火山的泥漿池",
+   "hours": "林孔火山 Las Pailas 區週二到週日 8:00 到 15:00，週一休；聖羅莎 8:00 開門，週二休",
+   "cutoff": "靠右行駛。從 Liberia 機場開來約 1.5 小時，全是柏油路。往南到 Avellanas 最後一段是土路，雨季大雨後要過河，得開 4x4。12 到 3 月鎮上車位難找",
+   "reserve": "林孔火山和聖羅莎要先上網買票；夜看革龜只能跟導遊去",
+   "resUrl": "https://www.acguanacaste.ac.cr/turismo",
+   "truth": {
+    "badge": "河口有鱷魚",
+    "fact": "去對岸的 Playa Grande 別涉水過河，河口有鱷魚，坐小船 1 到 3 美元。車上別留東西：2026 年到 11 月 9 日，塔馬林多這一區有 25 件停車遭竊案"
+   },
+   "i18n": {
+    "ko": "타마린도",
+    "ja": "タマリンド",
+    "fr": "Tamarindo",
+    "es": "Tamarindo"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia: Tamarindo, Costa Rica",
+     "url": "https://en.wikipedia.org/wiki/Tamarindo,_Costa_Rica"
+    },
+    {
+     "title": "Vamos Rent-A-Car: Tamarindo (December 2026)",
+     "url": "https://vamosrentacar.com/blog/ultimate-guide-to-tamarindo-costa-rica-surfing-hotels-restaurants-safety-tips/"
+    },
+    {
+     "title": "Área de Conservación Guanacaste: Turismo, tarifas y horarios",
+     "url": "https://www.acguanacaste.ac.cr/turismo"
+    },
+    {
+     "title": "Área de Conservación Guanacaste: Sitios turísticos, diciembre 2026 a enero 2027",
+     "url": "https://www.acguanacaste.ac.cr/noticias/noticias-programa-de-ecoturismo/6875-informacion-importante-sitios-turisticos-de-acg-diciembre-2024-enero-2027"
+    },
+    {
+     "title": "Visit Costa Rica: Discover Las Baulas National Marine Park",
+     "url": "https://visitcostarica.com/blog/discover-las-baulas-marine-national-park"
+    },
+    {
+     "title": "Vamos Rent-A-Car: Playa Grande (November 2026)",
+     "url": "https://vamosrentacar.com/blog/playa-grande-costa-rica/"
+    },
+    {
+     "title": "Tico Times: Santa Cruz leads Guanacaste in murders and car break-ins (November 2026)",
+     "url": "https://ticotimes.net/2026/11/11/santa-cruz-tamarindo-guanacaste-homicides-car-break-ins-2026"
+    },
+    {
+     "title": "Drink Tea & Travel: Playa Avellanas",
+     "url": "https://drinkteatravel.com/what-to-do-playa-avellanas/"
+    },
+    {
+     "title": "Drink Tea & Travel: Things to Do in Tamarindo",
+     "url": "https://drinkteatravel.com/guide-tamarindo-costa-rica/"
+    }
+   ]
+  },
+  "bournemouth": {
+   "name": "伯恩茅斯 Bournemouth",
+   "state": "EU-UK",
+   "type": "city",
+   "lat": 50.7163,
+   "lon": -1.8758,
+   "summary": "英格蘭南岸的沙灘城：11 公里金色沙灘、老碼頭和懸崖上的藝術之家；開車可到普爾港、科夫堡廢墟，和侏羅紀海岸的白堊海柱、石灰岩拱門",
+   "hours": "羅素科茨美術館週二到週日 10:00 到 17:00，週一休；碼頭每天 9:00 到 23:00",
+   "cutoff": "靠左行駛。去斯旺尼奇可從 Sandbanks 搭車渡輪，約 20 分鐘一班，小客車 6.26 英鎊（2026 年）；2026 年 7 月起改用攝影機認車牌，現場不收錢，要上網付",
+   "reserve": "羅素科茨美術館和碼頭都不用預約",
+   "resUrl": "https://russellcotes.com/visit/",
+   "truth": {
+    "badge": "東崖纜車停駛",
+    "fact": "從海灘上東崖的登崖纜車因崖壁滑動停駛，碼頭往西的海邊小火車也停開；往東到 Boscombe 的小火車復活節到 10 月照開"
+   },
+   "i18n": {
+    "ko": "본머스",
+    "ja": "ボーンマス",
+    "fr": "Bournemouth",
+    "es": "Bournemouth"
+   },
+   "sources": [
+    {
+     "title": "Russell-Cotes: Opening times",
+     "url": "https://russellcotes.com/opening-times/"
+    },
+    {
+     "title": "BCP Council: Visit Bournemouth Pier",
+     "url": "https://www.bcpcouncil.gov.uk/beaches-and-seafront/visit-bournemouth-pier"
+    },
+    {
+     "title": "BCP Council: Bournemouth cliff lifts",
+     "url": "https://www.bcpcouncil.gov.uk/beaches-and-seafront/bournemouth-cliff-lifts"
+    },
+    {
+     "title": "BCP Council: Bournemouth land trains",
+     "url": "https://www.bcpcouncil.gov.uk/beaches-and-seafront/bournemouth-land-trains"
+    },
+    {
+     "title": "Swanage News: Sandbanks Ferry to increase tolls and go cashless (2026)",
+     "url": "https://www.swanage.news/sandbanks-ferry-company-to-increase-tolls-and-go-cashless/"
+    },
+    {
+     "title": "Hits Radio Dorset: Sandbanks Ferry to bring in ANPR from July (2026)",
+     "url": "https://www.hellorayo.co.uk/hits-radio/dorset/news/sandbanks-ferry-to-bring-in-anpr-from-july"
+    },
+    {
+     "title": "VisitBritain: Bournemouth",
+     "url": "https://www.visitbritain.com/en/destinations/england/bournemouth"
+    },
+    {
+     "title": "Wikipedia: Bournemouth",
+     "url": "https://en.wikipedia.org/wiki/Bournemouth"
+    }
+   ]
+  },
+  "larochelle": {
+   "name": "拉羅謝爾 La Rochelle",
+   "state": "EU-FR",
+   "type": "city",
+   "lat": 46.1563,
+   "lon": -1.1536,
+   "summary": "法國大西洋岸的舊港城：中世紀石塔守著港口，後面是拱廊老街、水族館和海事博物館；開車過橋到雷島爬燈塔，往南看羅什福爾的皇家製繩廠",
+   "hours": "鎖鏈塔和燈籠塔 10 到 3 月 10:00 到 12:45、14:00 到 17:30，夏天較晚關；水族館天天開；海事博物館週一休",
+   "cutoff": "靠右行駛。老城是行人區，升降柱全天升起，車停外圍再走路。去雷島的大橋收來回通行費，6 月 15 日到 9 月 15 日小客車 16 歐元，其他季節 8 歐元或 4 歐元，在車道刷卡",
+   "reserve": "假日和週末去水族館，先上網買指定時段票",
+   "resUrl": "https://www.aquarium-larochelle.com/visiter/tarifs/",
+   "truth": {
+    "badge": "一座塔封閉施工",
+    "fact": "舊港的聖尼古拉塔 2026 年 7 月起加固施工，關閉到另行通知；另外兩座照開。仿古帆船赫敏號也不在羅什福爾，正在昂格萊的乾塢修理"
+   },
+   "i18n": {
+    "ko": "라로셸",
+    "ja": "ラ・ロシェル",
+    "fr": "La Rochelle",
+    "es": "La Rochelle"
+   },
+   "sources": [
+    {
+     "title": "Tours de La Rochelle: Informations pratiques",
+     "url": "https://www.tours-la-rochelle.fr/visiter/informations-pratiques"
+    },
+    {
+     "title": "Tours de La Rochelle: Travaux de la tour Saint-Nicolas",
+     "url": "https://www.tours-la-rochelle.fr/actualite-du-monument/travaux-de-consolidation-de-la-tour-saint-nicolas"
+    },
+    {
+     "title": "Aquarium La Rochelle: Horaires et accès",
+     "url": "https://www.aquarium-larochelle.com/visiter/horaires-et-acces/"
+    },
+    {
+     "title": "Musée Maritime: Accès, tarifs et horaires",
+     "url": "https://museemaritime.larochelle.fr/preparer-la-visite/acces-tarifs-et-horaires"
+    },
+    {
+     "title": "Ville de La Rochelle: Accéder au cœur de ville apaisé",
+     "url": "https://www.larochelle.fr/vie-quotidienne/stationnement/acces-aux-voies-pietonnes"
+    },
+    {
+     "title": "Pont de l'Île de Ré: Tarifs d'un aller/retour",
+     "url": "https://www.pont-iledere.fr/tarifs-et-abonnements/particuliers/tarifs-pont-ile-de-re/"
+    },
+    {
+     "title": "L'Hermione: Infos pratiques",
+     "url": "https://fregate-hermione.com/visiter-lhermione/infos-pratiques/"
+    }
+   ]
+  },
+  "grancanaria": {
+   "name": "大加那利島 Gran Canaria",
+   "state": "EU-ES",
+   "type": "city",
+   "lat": 28.1008,
+   "lon": -15.415,
+   "summary": "拉斯帕爾馬斯有韋蓋塔老城和坎特拉斯城市沙灘；開車可到馬斯帕洛馬斯沙丘、努布洛岩、阿加埃特海水池和運河小港莫甘港",
+   "hours": "哥倫布之家週二休，其他日 10:00 到 18:00；彩繪洞窟週一休，到 2027 年 5 月是週二到週六 10:00 到 18:00",
+   "cutoff": "靠右行駛。西班牙本土的韋爾瓦和加的斯有載車渡輪，約 32 到 38 小時；往特內里費的車渡輪從阿加埃特開，80 分鐘。許多租車公司不准把車開上船，先問清楚。山路彎多又慢",
+   "reserve": "白天從拉戈萊塔走努布洛岩步道要先上網預約，免費；彩繪洞窟建議先訂",
+   "resUrl": "https://www.reservasroquenublo.com/",
+   "truth": {
+    "badge": "努布洛岩要先預約",
+    "fact": "努布洛岩步道每天 9:00 起要預約，每小時限 60 人。登山口停車場不收一般車，把車停在 Cruz de los Llanos，再搭 18 路公車，1.40 歐元"
+   },
+   "i18n": {
+    "ko": "그란카나리아섬",
+    "ja": "グラン・カナリア島",
+    "fr": "Grande Canarie",
+    "es": "Gran Canaria"
+   },
+   "sources": [
+    {
+     "title": "Casa de Colón: Horario y precios",
+     "url": "https://casadecolon.grancanaria.com/horario-y-precios"
+    },
+    {
+     "title": "Museo y Parque Arqueológico Cueva Pintada: Horario y precios",
+     "url": "https://cuevapintada.grancanaria.com/horario-y-precios"
+    },
+    {
+     "title": "elDiario.es Canarias Ahora: Horario para subir al Roque Nublo",
+     "url": "https://www.eldiario.es/canariasahora/sociedad/horario-subir-roque-nublo-acceder-reservar-visita_1_13415122.html"
+    },
+    {
+     "title": "LPAVisit: How to get to Las Palmas de Gran Canaria",
+     "url": "https://lpavisit.com/en/plan-your-trip/how-to-get-there/"
+    },
+    {
+     "title": "Fred. Olsen Express: Gran Canaria to Tenerife",
+     "url": "https://www.fredolsen.es/en/fast-ferry-gran-canaria-tenerife-tenerife-gran-canaria"
+    },
+    {
+     "title": "Loudavym krokem: Roque Nublo (2026)",
+     "url": "https://loudavymkrokem.cz/en/roque-nublo-gran-canaria/"
+    },
+    {
+     "title": "RTVC: Roque Nublo access control after 18 months (20 August 2026)",
+     "url": "https://rtvc.es/sistema-control-acceso-roque-nublo-cumple-ano-medio-100-000-visitas-20-agosto-2026/"
+    },
+    {
+     "title": "Wikipedia: Gran Canaria",
+     "url": "https://en.wikipedia.org/wiki/Gran_Canaria"
+    }
+   ]
+  },
+  "mykonos": {
+   "name": "米克諾斯 Mykonos",
+   "state": "EU-GR",
+   "type": "city",
+   "lat": 37.4467,
+   "lon": 25.3289,
+   "summary": "白屋巷弄、海邊的小威尼斯和山丘上的風車都在老城裡；南岸是避風的沙灘，北岸風大人少，搭船可到古希臘聖地提洛島",
+   "hours": "提洛島 4 月到 8 月每天 8:00 到 20:00，之後逐月提早關，12 月到 3 月不開放；考古博物館週二休",
+   "cutoff": "靠右行駛。載車渡輪從雅典的比雷埃夫斯或拉斐納開到老城北邊的 Tourlos 新港，約 4 到 6 小時。租來的車要先有租車公司書面同意才能上船，也可到島上再租",
+   "reserve": "去提洛島的船看天氣開，風大會停，別排在最後一天；7 月和 8 月旅館要早訂",
+   "resUrl": "https://www.hh.gr/en/destinations/delos/",
+   "truth": {
+    "badge": "冬天提洛島不開放",
+    "fact": "提洛島現在週一也開，舊指南還寫週一休。船從老城小碼頭出發，成人來回 20 歐元，門票另外 20 歐元；島上不能過夜"
+   },
+   "i18n": {
+    "ko": "미코노스섬",
+    "ja": "ミコノス島",
+    "fr": "Mykonos",
+    "es": "Miconos"
+   },
+   "sources": [
+    {
+     "title": "Hellenic Heritage (ODAP): Delos, hours and tickets",
+     "url": "https://www.hh.gr/en/destinations/delos/"
+    },
+    {
+     "title": "Hellenic Heritage (ODAP): Archaeological Museum of Mykonos",
+     "url": "https://www.hh.gr/en/?p=12557"
+    },
+    {
+     "title": "Municipality of Mykonos: How to get there",
+     "url": "https://mykonos.gr/en/home-page-visitor-version-1-3d/how-to-get-there/"
+    },
+    {
+     "title": "Municipality of Mykonos: Information about the island",
+     "url": "https://mykonos.gr/en/home-page-visitor-version-1-3d/information-about-the-island/"
+    },
+    {
+     "title": "Santorini Dave: Athens to Mykonos ferry (2027)",
+     "url": "https://santorinidave.com/athens-to-mykonos"
+    },
+    {
+     "title": "Santorini Dave: Renting a car in Greece (2027)",
+     "url": "https://santorinidave.com/rent-car-greece"
+    },
+    {
+     "title": "Nomado: Getting around Mykonos",
+     "url": "https://www.nomadotravel.app/en/guides/getting-around-mykonos"
+    },
+    {
+     "title": "Visit Greece (national tourist board): Mykonos",
+     "url": "https://www.visitgreece.gr/islands/cyclades/mykonos/"
+    }
+   ]
+  },
+  "vlore": {
+   "name": "發羅拉與阿爾巴尼亞里維埃拉 Vlorë",
+   "state": "EU-AL",
+   "type": "city",
+   "lat": 40.4661,
+   "lon": 19.4914,
+   "summary": "1912 年宣布獨立的海灣城，有旗幟廣場、獨立博物館和潟湖小島修道院；往南翻過洛加拉山口，就是白卵石海灘和海邊的三角城堡",
+   "hours": "獨立博物館沒有官方時刻，導覽寫 4 到 9 月每天 9:00 到 17:00，10 到 3 月週一休；阿波羅尼亞遺址 11 到 2 月週一休",
+   "cutoff": "靠右行駛。從地拉那開來約 150 公里、2.5 到 3 小時。往希馬拉走隧道約 1.5 小時，翻山口約 2 小時，中間約 62 公里沒有加油站，先加滿油。7、8 月海灘停車場上午 10:00 左右就滿",
+   "reserve": "搭船去薩贊島要先訂，風浪大會取消；其他不用預約",
+   "resUrl": "https://apolloniaarchaeologicalpark.al/en/home/",
+   "truth": {
+    "badge": "城堡重開要確認",
+    "fact": "俯瞰海灣的卡尼納城堡從 2025 年 5 月起關閉整修，文化部長 2026 年 11 月宣布完工、可以參觀，但 12 月 25 日仍有媒體寫它沒開，上山前先確認"
+   },
+   "i18n": {
+    "ko": "블로러",
+    "ja": "ヴロラ",
+    "fr": "Vlora",
+    "es": "Vlorë"
+   },
+   "sources": [
+    {
+     "title": "Albanian Horizons: Things to do in Vlorë (checked September 2026)",
+     "url": "https://albanianhorizons.com/guides/things-to-do-in-vlore/"
+    },
+    {
+     "title": "Albanian Horizons: Vlorë",
+     "url": "https://albanianhorizons.com/destinations/vlore/"
+    },
+    {
+     "title": "Nomads Travel Guide: National Museum of Independence",
+     "url": "https://www.nomads-travel-guide.com/places/national-museum-of-independence-vlore/"
+    },
+    {
+     "title": "Apollonia and Byllis Archaeological Parks: hours and tickets",
+     "url": "https://apolloniaarchaeologicalpark.al/en/home/"
+    },
+    {
+     "title": "Gazeta Fjala: Kaninë Castle restoration finished (November 12, 2026)",
+     "url": "https://fjala.al/perfundon-restaurimi-kalaja-e-kanines-mirepret-tashme-vizitoret/"
+    },
+    {
+     "title": "Bold News: closed castles and museums in the 2026 season (December 25, 2026)",
+     "url": "https://boldnews.al/2026/12/25/sezoni-turistik-2026-kala-te-mbyllura-dhe-muze-te-rihapur-me-vonese/"
+    },
+    {
+     "title": "Himara.net: Llogara Pass drive (updated October 16, 2026)",
+     "url": "https://himara.net/blog/llogara-pass-drive"
+    },
+    {
+     "title": "Himara.net: Gjipe parking guide (updated May 2, 2026)",
+     "url": "https://himara.net/blog/gjipe-beach-parking-guide"
+    },
+    {
+     "title": "Wikipedia: Vlorë",
+     "url": "https://en.wikipedia.org/wiki/Vlor%C3%AB"
+    }
+   ]
+  },
+  "hermanus": {
+   "name": "赫曼努斯 Hermanus",
+   "state": "MEA-ZA",
+   "type": "city",
+   "lat": -34.4187,
+   "lon": 19.2345,
+   "summary": "沃克灣邊的賞鯨小鎮，6 到 11 月站在懸崖步道上就能看南露脊鯨；另有藍旗海灘和天地谷酒莊，開車可到企鵝保護區和非洲最南端",
+   "hours": "石角企鵝保護區每天 8:00 到 16:30，15:45 停止售票；舊港博物館官方沒公布時刻，出發前先確認",
+   "cutoff": "靠左行駛。從開普敦走 N2 轉 R43 約 115 公里，抓 1.5 到 2 小時；改走海岸的 R44 約多 30 分鐘，大雨後可能落石封路，出發前先查。聖誕新年期間 R43 進城方向常塞",
+   "reserve": "賞鯨船和鯊魚籠要先訂；賞鯨季和 12 月的住宿早點訂",
+   "resUrl": "https://www.southernrightcharters.co.za/",
+   "truth": {
+    "badge": "6 到 11 月看鯨",
+    "fact": "南露脊鯨每年約 6 月到 11 月才進沃克灣，2026 年的賞鯨船季已經結束，船家說 2027 年 6 月再開；夏天來看不到牠們，改去海灘、酒莊和企鵝保護區"
+   },
+   "i18n": {
+    "ko": "허머너스",
+    "ja": "ハーマナス",
+    "fr": "Hermanus",
+    "es": "Hermanus"
+   },
+   "sources": [
+    {
+     "title": "The Windsor Hotel: Hermanus travel guide (updated December 2026)",
+     "url": "https://windsorhotel.co.za/hermanus-travel-guide/"
+    },
+    {
+     "title": "Cape Whale Coast: whale watching",
+     "url": "https://whalecoast.info/attraction/whale-watching-on-the-cape-whale-coast/"
+    },
+    {
+     "title": "Southern Right Charters",
+     "url": "https://www.southernrightcharters.co.za/"
+    },
+    {
+     "title": "CapeNature: Stony Point Nature Reserve",
+     "url": "https://www.capenature.co.za/reserves/stony-point-nature-reserve"
+    },
+    {
+     "title": "Everything Hermanus: Old Harbour Museum",
+     "url": "https://www.everythinghermanus.co.za/listings/old-harbour-museum"
+    },
+    {
+     "title": "VisitHermanus: getting there",
+     "url": "https://visithermanus.org/getting-there/"
+    },
+    {
+     "title": "Overstrand Municipality: traffic delays in Hermanus (December 22, 2026)",
+     "url": "https://www.overstrand.gov.za/traffic-delays-in-hermanus/"
+    },
+    {
+     "title": "NovaNews: storm briefly shuts Clarence Drive (May 13, 2026)",
+     "url": "https://novanews.co.za/districtmailhelderberg/storm-briefly-shuts-clarence-drive-n2-remains-under-caution/"
+    }
+   ]
+  },
+  "phuquoc": {
+   "name": "富國島 Phú Quốc",
+   "state": "SEA-VN",
+   "type": "city",
+   "lat": 10.2172,
+   "lon": 103.9593,
+   "summary": "越南最大的島：西岸看夕陽，東南角是白沙的星星海灘；搭跨海纜車到香島，看戰俘營舊址、咸寧漁村的螃蟹和魚露木桶",
+   "hours": "跨海纜車 9:30 到 11:30、13:30 到 17:00，中午停駛（2026 年 10 月）；富國監獄免費，中午可能關門",
+   "cutoff": "靠右行駛，島南北長 50 公里。從陽東鎮開到南端約 30 到 40 分鐘。五月到十月是雨季，風浪大時渡輪停航。2027 年 11 月 APEC 領袖會議在島上開，南部施工到年中",
+   "reserve": "開車上島先訂渡輪車位；長假和春節的旅館要早訂",
+   "resUrl": "https://thanhthoi.vn/",
+   "truth": {
+    "badge": "吻橋日落不開",
+    "fact": "吻橋 17:30 到 20:15 關閉（2026 年 10 月的時間），想拍日落要站在岸邊。白藤街的老夜市 2026 年春天已拆，攤位現在在武氏六街和阮廌街一帶"
+   },
+   "i18n": {
+    "ko": "푸꾸옥",
+    "ja": "フーコック島",
+    "fr": "Phú Quốc",
+    "es": "Phú Quốc"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia: Phú Quốc",
+     "url": "https://en.wikipedia.org/wiki/Ph%C3%BA_Qu%E1%BB%91c"
+    },
+    {
+     "title": "Vietnam National Authority of Tourism: Phu Quoc",
+     "url": "https://www.vietnam.travel/places-to-go/southern-vietnam/phu-quoc"
+    },
+    {
+     "title": "Phà Thạnh Thới: timetable and fares (January 2027)",
+     "url": "https://thanhthoi.vn/"
+    },
+    {
+     "title": "Sun World Hon Thom: cable car hours (October 9, 2026)",
+     "url": "https://sunworld.vn/vi/hon-thom/cam-nang-du-lich/huong-dan-di-cap-treo-hon-thom-gio-it-dong-nhat-32206"
+    },
+    {
+     "title": "Sun World booking: Hon Thom round trip cable car",
+     "url": "https://booking.sunworld.vn/en/ticket-detail/1397122-hon-thom-round-trip-cable-car"
+    },
+    {
+     "title": "Phu Quoc Island Guide: Sunset Town",
+     "url": "https://phuquocislandguide.com/things-to-do/sunset-town/"
+    },
+    {
+     "title": "Phu Quoc Island Guide: Phu Quoc Prison",
+     "url": "https://phuquocislandguide.com/things-to-do/coconut-prison/"
+    },
+    {
+     "title": "Phu Quoc Island Guide: APEC 2027",
+     "url": "https://phuquocislandguide.com/plan/apec-2027/"
+    },
+    {
+     "title": "Phu Quoc Island Guide: Night market",
+     "url": "https://phuquocislandguide.com/things-to-do/night-market/"
+    },
+    {
+     "title": "DTiNews: Phu Quoc night market to be dismantled (March 12, 2026)",
+     "url": "https://dtinews.dantri.com.vn/lifestyle/phu-quoc-night-market-to-be-dismantled-after-lease-expiry-20260312111447091.htm"
+    },
+    {
+     "title": "Phu Quoc Island Guide: Ferries",
+     "url": "https://phuquocislandguide.com/plan/ferries/"
+    }
+   ]
+  },
+  "coffsharbour": {
+   "name": "科夫斯港 Coffs Harbour",
+   "state": "OC-AU",
+   "type": "city",
+   "lat": -30.2963,
+   "lon": 153.1135,
+   "summary": "新南威爾斯州中北岸的海灘城市：大香蕉樂園、木造老碼頭、走得到的鳥島和森林觀景台；往內陸約一小時是多里戈的世界遺產雨林",
+   "hours": "大香蕉每天 9:00 開門，只休聖誕節；多里戈遊客中心 9:00 到 16:30，6 到 8 月只到 15:30",
+   "cutoff": "靠左行駛。2026 年 12 月 17 日起太平洋公路改走新的繞城公路，進城從 Korora、Coramba Road 或 Englands Road 下。往多里戈的 Waterfall Way 修路到 2027 年 5 月，多留 15 分鐘",
+   "reserve": "學校假期、連假和夏天的住宿與營地很滿，要早訂",
+   "resUrl": "https://www.coffscoast.com/article/coffs-harbour-accommodation-guide/",
+   "truth": {
+    "badge": "雨林空橋重建中",
+    "fact": "多里戈國家公園的雨林空橋 Skywalk 在 2027 年 1 月中關閉拆除，新的要 2028 年才開。步道和瀑布照常開放，遊客中心暫時搬到 The Glade 野餐區"
+   },
+   "i18n": {
+    "ko": "코프스하버",
+    "ja": "コフスハーバー",
+    "fr": "Coffs Harbour",
+    "es": "Coffs Harbour"
+   },
+   "sources": [
+    {
+     "title": "NSW Environment: Dorrigo Great Walk project update, December 2026",
+     "url": "https://www.environment.nsw.gov.au/topics/parks-reserves-and-protected-areas/park-management/community-engagement/walking-tracks-and-trails-in-national-parks/dorrigo-great-walk/project-update-december-2026"
+    },
+    {
+     "title": "Deep Arrival: Is the Coffs Harbour Bypass open? (December 2026)",
+     "url": "https://deeparrival.com/news/coffs-harbour-bypass-open-pacific-highway-december-2026/"
+    },
+    {
+     "title": "Visit NSW: Coffs Harbour",
+     "url": "https://www.visitnsw.com/destinations/north-coast/coffs-harbour-area/coffs-harbour"
+    },
+    {
+     "title": "The Big Banana Fun Park: Frequently asked questions",
+     "url": "https://www.bigbanana.com/faqs/"
+    },
+    {
+     "title": "Coffs Coast: Coffs Harbour accommodation guide",
+     "url": "https://www.coffscoast.com/article/coffs-harbour-accommodation-guide/"
+    },
+    {
+     "title": "Coffs Harbour Tourism (independent guide): Getting to Coffs Harbour",
+     "url": "https://www.coffsharbourtourism.com.au/guides/getting-to-coffs-harbour/"
+    },
+    {
+     "title": "NSW National Parks: Crystal Shower Falls walk",
+     "url": "https://www.nationalparks.nsw.gov.au/things-to-do/walking-tracks/crystal-shower-falls-walk"
+    }
+   ]
+  },
+  "coromandel": {
+   "name": "科羅曼德半島 Coromandel",
+   "state": "OC-NZ",
+   "type": "city",
+   "lat": -36.8333,
+   "lon": 175.7,
+   "summary": "奧克蘭東邊的半島：退潮時在熱水海灘的沙裡挖自己的溫泉，走海岸步道到大教堂灣的岩拱；山裡有貝殼杉、舊金礦隧道和爬山小火車",
+   "hours": "熱水海灘只有退潮前後各 2 小時挖得到溫泉；水星灣博物館每天 10:00 到 15:00；山林小火車園區每天 9:00 到 16:30",
+   "cutoff": "靠左行駛。從奧克蘭開車約 2.5 小時，路窄又多彎，要多留時間。大雨常帶來山崩和淹水封路，2026 年 1 月惠蒂昂加（Whitianga）南北兩邊都斷過；出發前先查 NZTA 路況",
+   "reserve": "小火車先訂位；12 月到 2 月的旅館、營地和尖峰山小屋要早訂",
+   "resUrl": "https://drivingcreek.nz/activities/driving-creek-railway-tours/",
+   "truth": {
+    "badge": "先查潮汐",
+    "fact": "發布橘色或紅色天氣警報時，大教堂灣的步道會關、接駁車停駛，出發前先看官網。政府打算向外國遊客收費，法案到 2027 年 1 月還沒通過"
+   },
+   "i18n": {
+    "ko": "코로만델반도",
+    "ja": "コロマンデル半島",
+    "fr": "Péninsule de Coromandel",
+    "es": "Península de Coromandel"
+   },
+   "sources": [
+    {
+     "title": "Department of Conservation: Mautohe Cathedral Cove Track",
+     "url": "https://www.doc.govt.nz/cathedral-cove-walk"
+    },
+    {
+     "title": "Destination Hauraki Coromandel: Hot Water Beach",
+     "url": "https://thecoromandel.nz/explore/hot-water-beach"
+    },
+    {
+     "title": "Destination Hauraki Coromandel: Frequently asked questions",
+     "url": "https://thecoromandel.nz/travel-planning/faq"
+    },
+    {
+     "title": "Mercury Bay Museum",
+     "url": "https://www.mercurybaymuseum.co.nz/"
+    },
+    {
+     "title": "Driving Creek: Railway tours",
+     "url": "https://drivingcreek.nz/activities/driving-creek-railway-tours/"
+    },
+    {
+     "title": "Department of Conservation: International visitor access charges (2026)",
+     "url": "https://www.doc.govt.nz/get-involved/have-your-say/all-consultations/2026-consultations/international-visitor-access-charges/"
+    },
+    {
+     "title": "NZTA Journey Planner: Coromandel state highway network (January 23, 2026)",
+     "url": "https://www.journeys.nzta.govt.nz/traffic-bulletins/update-on-coromandel-state-highway-network"
+    },
+    {
+     "title": "All About Whitianga: State Highway 25 and 25A updates (NZTA, November 2026)",
+     "url": "https://allaboutwhitianga.co.nz/mercury-bay-news/community/state-highway-25a-roading-updates-news-and-announcements"
+    },
+    {
+     "title": "Department of Conservation: Pinnacles Hut",
+     "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/coromandel/places/coromandel-forest-park/things-to-do/pinnacles-hut/"
+    },
+    {
+     "title": "Wikivoyage: Coromandel Peninsula",
+     "url": "https://en.wikivoyage.org/wiki/Coromandel_Peninsula"
+    },
+    {
+     "title": "The Coromandel guide: Cathedral Cove in 2026",
+     "url": "https://thecoromandel.com/cathedral-cove/"
+    }
+   ],
+   "isle": "auckland"
+  },
+  "dongshan": {
+   "name": "東山島 Dongshan Island",
+   "state": "EA-CN",
+   "type": "city",
+   "lat": 23.7013,
+   "lon": 117.4299,
+   "summary": "福建最南邊有橋相連的海島：彩色民居圍著南門灣，退潮時露出海中沙路和鏡面沙灘，蘇峰山環島路貼著海走，南端是漁村和風車",
+   "hours": "海灣不收門票，風動石景區 45 元（2026 年 9 月）；南門灣夜市約 19:00 開始；雙面海的沙路只在退潮時露出",
+   "cutoff": "靠右行駛，要有中國駕照。從大陸過橋直接開上島，連假時東山連接線會塞。市區路邊停車白天每小時 3 元。蘇峰山環島路夏天有時因軍事訓練封閉，夏秋留意颱風",
+   "reserve": "海灣無需預約；暑假和連假住宿要早訂",
+   "resUrl": "https://www.fujian.gov.cn/zwgk/ztzl/sxzygwzxsgzx/sdjj/wvjj/202604/t20260416_7125221.htm",
+   "truth": {
+    "badge": "多數海灣不能游",
+    "fact": "縣政府 2024 年列出的非游泳區有南門灣、南嶼、金鑾灣、烏礁灣、澳角灣；想下水，就去馬鑾灣劃定的泳區，那裡有救生員"
+   },
+   "i18n": {
+    "ko": "둥산섬",
+    "ja": "東山島",
+    "fr": "Île de Dongshan",
+    "es": "Isla Dongshan"
+   },
+   "sources": [
+    {
+     "title": "福建省人民政府：東山文旅經濟 (2026-04-16)",
+     "url": "https://www.fujian.gov.cn/zwgk/ztzl/sxzygwzxsgzx/sdjj/wvjj/202604/t20260416_7125221.htm"
+    },
+    {
+     "title": "HK01：福建東山島旅遊 (2026-09-27)",
+     "url": "https://global.hk01.com/%E6%97%85%E6%B8%B8/60393042/%E7%A6%8F%E5%BB%BA%E4%B8%9C%E5%B1%B1%E5%B2%9B%E6%97%85%E6%B8%B8-%E7%8E%A9%E8%BD%AC5%E5%A4%A7%E6%B5%B7%E6%BB%A9%E7%9C%8B%E7%BB%9D%E7%BE%8E%E5%BD%A9%E8%89%B2%E7%9B%90%E7%94%B0-%E9%99%846%E5%A4%A7%E8%B6%85%E5%87%BA%E7%89%87%E6%89%93%E5%8D%A1%E7%82%B9"
+    },
+    {
+     "title": "東山縣人民政府：東山島夏季海濱旅遊安全注意事項 (2024-08-02)",
+     "url": "http://www.dongshandao.gov.cn/cms/html/dsxrmzf/2024-08-02/1894492136.html"
+    },
+    {
+     "title": "東南網：東山智慧停車收費規則 (2026-05-14)",
+     "url": "https://zzpd.fjsen.com/2026-05/14/content_32185341.htm"
+    },
+    {
+     "title": "福建省退役軍人事務廳：東山縣 (2024-08-07)",
+     "url": "https://tyjrswt.fujian.gov.cn/ztzl/fjsy/202408/t20240808_6499628.htm"
+    },
+    {
+     "title": "廈漳高速交警：中秋國慶出行提示 (2026-09-21)",
+     "url": "https://news.qq.com/rain/a/20260921A0789600"
+    },
+    {
+     "title": "GOV.UK: Foreign travel advice, China",
+     "url": "https://www.gov.uk/foreign-travel-advice/china/safety-and-security"
+    }
+   ]
+  },
+  "rizhao": {
+   "name": "日照 Rizhao",
+   "state": "EA-CN",
+   "type": "city",
+   "lat": 35.4164,
+   "lon": 119.5269,
+   "summary": "山東南部的黃海海濱城市：萬平口的長沙灘、1985 年的白燈塔、樹林外的 7 公里海灘，內陸有橫在水上的美術館和約 4,000 年的銀杏",
+   "hours": "海灘和森林公園不收門票；浮來山 8:00 到 17:30，17:00 停止入園（2026 年 11 月）；在水美術館週一休館（2024 年公告）",
+   "cutoff": "靠右行駛，要有中國駕照。連假時萬平口和森林公園一停滿，警方就在青島路、海曲路一帶把車分流，可改停外圍的日照國際博覽中心。海邊停車場一天最多約 30 元（2024 年）。夏秋留意颱風",
+   "reserve": "兩城鎮遺址博物館要先實名預約；暑假住宿要早訂",
+   "resUrl": "https://www.163.com/dy/article/LEDOFV350514CFC7.html",
+   "truth": {
+    "badge": "趕海先看潮汐",
+    "fact": "退潮時露出的礁石，漲潮後不到 1 小時就可能全部淹沒。2025 年有 5 名遊客趕海時被潮水困在礁石上，消防員開橡皮艇去救。先查潮汐，水一開始漲就往岸上走"
+   },
+   "i18n": {
+    "ko": "르자오",
+    "ja": "日照",
+    "fr": "Rizhao",
+    "es": "Rizhao"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia: Rizhao",
+     "url": "https://en.wikipedia.org/wiki/Rizhao"
+    },
+    {
+     "title": "光明日報：尋訪日照三座燈塔 (2025-10-31)",
+     "url": "https://epaper.gmw.cn/gmrb/html/2025-10/31/nw.D110000gmrb_20251031_2-14.htm"
+    },
+    {
+     "title": "澎湃新聞：浮來山門票與開放時間 (2026-11-02)",
+     "url": "https://www.thepaper.cn/newsDetail_forward_34386929"
+    },
+    {
+     "title": "光明網：漲潮與離岸流，消防部門提醒 (2025-05-30)",
+     "url": "https://m.gmw.cn/2025-05/30/content_1304048544.htm"
+    },
+    {
+     "title": "日照公安：國慶沿海景區交通管制 (2023-09-29)",
+     "url": "https://m.thepaper.cn/newsDetail_forward_24792276"
+    },
+    {
+     "title": "日照市發改委：沿海景區停車場收費 (2024-06-17)",
+     "url": "http://www.rizhao.gov.cn/art/2024/6/17/art_311651_10546608.html"
+    },
+    {
+     "title": "大眾網：白鷺灣開放時間 (2024-03-27)",
+     "url": "https://rizhao.dzwww.com/rzxw/202403/t20240327_13898054.html"
+    },
+    {
+     "title": "齊魯網：兩城鎮遺址博物館票價與預約 (2026-12-18)",
+     "url": "https://www.163.com/dy/article/LEDOFV350514CFC7.html"
+    },
+    {
+     "title": "GOV.UK: Foreign travel advice, China",
+     "url": "https://www.gov.uk/foreign-travel-advice/china/safety-and-security"
+    }
+   ]
+  },
+  "pismobeach": {
+   "name": "皮斯莫海灘 Pismo Beach",
+   "state": "CA",
+   "type": "city",
+   "lat": 35.1428,
+   "lon": -120.6413,
+   "summary": "加州中部的老派海灘小城：長碼頭、寬沙灘、可以開車上去的沙丘、冬天的帝王斑蝶；開車可到聖路易斯奧比斯波、莫羅岩和象鼻海豹海灘",
+   "hours": "傳教所博物館週三到週日 11:00 到 16:30；赫斯特城堡導覽多從 9:00 開始，感恩節、聖誕節和元旦休",
+   "cutoff": "從 US-101 直接下交流道。市區停車 10:00 到 18:00 收費。開上沙灘要走硬沙、趁退潮，最好開四輪驅動車。往北走 1 號公路過大蘇爾前，先查 Caltrans 的封路消息，冬天暴風雨時常關",
+   "reserve": "赫斯特城堡導覽和海灘營地要先訂，其他不用",
+   "resUrl": "https://hearstcastle.org/reserve/ticket-information/",
+   "truth": {
+    "badge": "沙灘能開車",
+    "fact": "碼頭前的市區沙灘不能開車，要從 Grand Avenue 或 Pier Avenue 進州立沙灘，每車一天 5 美元。帝王斑蝶只有 11 月下旬到 1 月最好看，3 月到 10 月看不到"
+   },
+   "i18n": {
+    "ko": "피스모 비치",
+    "ja": "ピズモビーチ",
+    "fr": "Pismo Beach",
+    "es": "Pismo Beach"
+   },
+   "sources": [
+    {
+     "title": "Experience Pismo Beach: FAQ",
+     "url": "https://www.experiencepismobeach.com/plan/faq/"
+    },
+    {
+     "title": "Experience Pismo Beach: Parking",
+     "url": "https://www.experiencepismobeach.com/plan/parking/"
+    },
+    {
+     "title": "Experience Pismo Beach: Monarch butterflies",
+     "url": "https://www.experiencepismobeach.com/stewardship/monarch-butterflies/"
+    },
+    {
+     "title": "Old Mission San Luis Obispo: Visit",
+     "url": "https://missionsanluisobispo.org/visit/"
+    },
+    {
+     "title": "Hearst Castle: Ticket information",
+     "url": "https://hearstcastle.org/reserve/ticket-information/"
+    },
+    {
+     "title": "California Beaches: Beaches you can drive on",
+     "url": "https://www.californiabeaches.com/california-beaches-you-can-drive-on/"
+    },
+    {
+     "title": "Big Sur Chamber of Commerce: Highway 1 conditions",
+     "url": "https://www.bigsurcalifornia.org/highway-1-conditions/"
+    },
+    {
+     "title": "Wikipedia: Pismo Beach, California",
+     "url": "https://en.wikipedia.org/wiki/Pismo_Beach,_California"
+    }
+   ]
+  },
+  "newportor": {
+   "name": "紐波特（奧勒岡） Newport OR",
+   "state": "OR",
+   "type": "city",
+   "lat": 44.6368,
+   "lon": -124.0535,
+   "summary": "奧勒岡中部海岸的漁港：碼頭上吼叫的海獅、兩座老燈塔、大水族館和可以撿瑪瑙的長沙灘；開車可到看鯨的迪波灣和海浪噴湧的珀佩圖阿角",
+   "hours": "水族館每天 10:00 到 17:00，夏天到 18:00，12 月 25 日休；亞奎納岬每天 8:00 到日落",
+   "cutoff": "US-101 是海岸唯一的幹道。往北過 Moolack Beach 的路段在滑坡上，2026 年 12 月又裂開，要放慢；OR-229 仍中斷，別照導航走。暴風雨的日子離沙灘和礁岩遠一點",
+   "reserve": "都不用預約，水族館門票可先在網上買",
+   "resUrl": "https://aquarium.org/visit/hours/",
+   "truth": {
+    "badge": "燈塔與海獅",
+    "fact": "碼頭的加州海獅全是公的，一年有 11 個月在這裡，7 月南下交配。這一帶的沙灘不准開車，和北邊的太平洋城不同"
+   },
+   "i18n": {
+    "ko": "뉴포트",
+    "ja": "ニューポート",
+    "fr": "Newport",
+    "es": "Newport"
+   },
+   "sources": [
+    {
+     "title": "Oregon Coast Aquarium: Hours and admission",
+     "url": "https://aquarium.org/visit/hours/"
+    },
+    {
+     "title": "BLM: Yaquina Head Outstanding Natural Area",
+     "url": "https://www.blm.gov/visit/yaquina-head-outstanding-natural-area"
+    },
+    {
+     "title": "Discover Newport: New sea lion docks",
+     "url": "https://www.discovernewport.com/post/come-celebrate-the-arrival-of-the-new-sea-lion-docks-in-newport"
+    },
+    {
+     "title": "Oregon Coast Beach Connection: Cracks on US-101 north of Newport (December 2026)",
+     "url": "https://www.beachconnection.net/news/cracked-portion-coast-highway-into-overdrive-shifts-inch-day.php"
+    },
+    {
+     "title": "ODOT: OR 229",
+     "url": "https://www.oregon.gov/odot/Regions/Pages/OR229.aspx"
+    },
+    {
+     "title": "OAR 736-024-0025: Lincoln County, vehicles on the ocean shore",
+     "url": "https://oregon.public.law/rules/oar_736-024-0025"
+    },
+    {
+     "title": "Oregon Encyclopedia: Newport",
+     "url": "https://www.oregonencyclopedia.org/articles/newport/"
+    }
+   ]
+  },
+  "destin": {
+   "name": "德斯廷 Destin",
+   "state": "FL",
+   "type": "city",
+   "lat": 30.3935,
+   "lon": -86.4958,
+   "summary": "佛羅里達西北部的白沙漁港：港邊木棧道、坐船才到得了的 Crab Island 淺灘、沙丘海灘公園；往東開 30A 到粉彩小鎮 Seaside",
+   "hours": "亨德森海灘州立公園每天 8:00 到日落；空軍武器博物館每天 9:00 到 17:00；漁業歷史博物館週日、週一休",
+   "cutoff": "主要幹道是 US 98，夏天和週末很塞，早點出門。從北邊走 Mid-Bay Bridge 過橋，沒有 SunPass 收 4 美元。颶風季是 6 到 11 月，2026 年 10 月 9 日 Isaias 在附近登陸",
+   "reserve": "亨德森海灘州立公園要上網訂入園券，最早 60 天前；露營也要早訂",
+   "resUrl": "https://www.cityofdestin.com/Facilities/Facility/Details/30",
+   "truth": {
+    "badge": "海灘公園要預約",
+    "fact": "2026 年 5 月 15 日起，進亨德森海灘州立公園人人都要先上網訂當日券，走路進去也一樣。30A 上的 Seaside 海灘只給住戶和住客，外人去旁邊的公共海灘"
+   },
+   "i18n": {
+    "ko": "데스틴",
+    "ja": "デスティン",
+    "fr": "Destin",
+    "es": "Destin"
+   },
+   "sources": [
+    {
+     "title": "City of Destin: Henderson Beach State Park",
+     "url": "https://www.cityofdestin.com/Facilities/Facility/Details/30"
+    },
+    {
+     "title": "Visit Florida: Welcome to Seaside",
+     "url": "https://www.visitflorida.com/travel-ideas/articles/welcome-to-seaside/"
+    },
+    {
+     "title": "Air Force Armament Museum",
+     "url": "https://www.afarmamentmuseum.com/"
+    },
+    {
+     "title": "Destin History & Fishing Museum",
+     "url": "https://www.destinhistoryandfishingmuseum.org/"
+    },
+    {
+     "title": "Mid-Bay Bridge Authority: Toll information",
+     "url": "https://mid-bay.com/?p=17055"
+    },
+    {
+     "title": "RV Roundup: Norriego Point (checked October 2026)",
+     "url": "https://rv-roundup.com/things-to-do/florida/destin/norriego-point/"
+    },
+    {
+     "title": "Get The Coast: Okaloosa officials give update after Hurricane Isaias (October 2026)",
+     "url": "https://getthecoast.com/desantis-okaloosa-officials-give-update-from-okaloosa-island-after-hurricane-isaias-landfall/"
+    },
+    {
+     "title": "Wikipedia: Destin, Florida",
+     "url": "https://en.wikipedia.org/wiki/Destin,_Florida"
+    },
+    {
+     "title": "Destinationless Travel: Where to stay in Destin, Florida",
+     "url": "https://destinationlesstravel.com/where-to-stay-in-destin-florida/"
+    },
+    {
+     "title": "GOV.UK: USA travel advice, safety and security",
+     "url": "https://www.gov.uk/foreign-travel-advice/usa/safety-and-security"
     }
    ]
   }

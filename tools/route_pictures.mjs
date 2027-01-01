@@ -38,10 +38,10 @@ export function routePictures({ core, data, read, toSimplified }) {
       const slug = slugOf(x.id), html = read(`${path}/${slug}.html`), days = x.trip.days, route = [...new Set(x.trip.route)];
       const [, name, facts] = list.match(new RegExp(`<li><a href="/${path}/${slug}">([^<]+)</a>.*\\n<small>.*\\n<small>(.*?)</small>`));
       const season = x.months ? plainText(facts.match(/<b>(.*?)<\/b>/)[1]) : '', told = html.match(/<meta name="description" content="([^"]*)"/)[1];
-      // The distance is the one the page of the route gives, by car: 28 miles on Hawaii, not the 713 with the flights between the islands.
-      const dist = told.match(/([\d,]+ ?(?:公里|英里|km|mi))(?:，[約约]| by car)/)[1].replace(/(\d)(\p{Script=Han})/u, '$1 $2');
+      // The distance is the one the page of the route gives, by car: 28 miles on Hawaii, not the 713 with the flights between the islands. A route from island to island by ferry alone has none.
+      const dist = told.match(/([\d,]+ ?(?:公里|英里|km|mi))(?:，[約约]| by car)/)?.[1].replace(/(\d)(\p{Script=Han})/u, '$1 $2');
       const [flights, ferries] = [/(?:搭機 |乘机 |flights: )(\d+)/, /(?:渡[輪轮] |ferries: )(\d+)/].map(r => +(told.match(r)?.[1] || 0));
-      const sum = [put(w.sum[0], { n: days.length }), flights || ferries ? put(w.sum[1], { dist }) : dist, ...[flights, ferries].map((n, i) => n && put(w.sum[i + 2], { n }).replace(/^1 (flight|ferr)(s|ies)/, (_, a) => a === 'ferr' ? '1 ferry' : `1 ${a}`))].filter(Boolean).join(' · ');
+      const sum = [put(w.sum[0], { n: days.length }), dist && (flights || ferries) ? put(w.sum[1], { dist }) : dist, ...[flights, ferries].map((n, i) => n && put(w.sum[i + 2], { n }).replace(/^1 (flight|ferr)(s|ies)/, (_, a) => a === 'ferr' ? '1 ferry' : `1 ${a}`))].filter(Boolean).join(' · ');
       const stop = Object.fromEntries([...html.matchAll(/<section class="stop" id="(\w+)">\n<h3>\d+\. (.*?)(?: <small>.*?<\/small>)?<\/h3>([\s\S]*?)<\/section>/g)].map(([, id, title, body]) => {
         const sights = [...body.matchAll(/<li><b>([\s\S]*?)<\/b>/g)].map(m => plainText(m[1])).map(s => zh ? (s.match(NAME)?.[1] || s).replace(/[與与]$/, '') : s); // "沙丘停車場與 Medano Creek"
         return [id, { id, name: plainText(title), sights: sights.length ? sights : named[id]?.[lang] || [] }];

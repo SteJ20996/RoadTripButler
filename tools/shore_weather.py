@@ -13,7 +13,8 @@ from 2.2 degrees down to 1.0, that of the lows from 1.4 to 1.2. The rain stays a
 Lines that end in one of these are done and are left alone, so new stops only need their line of tools/climate.py. Left alone as well: a
 stop whose weather is read at another place on purpose (the name in the third column), and one that lies at another height than the
 station (HEIGHT degrees over the whole day), such as Mount Teide above the beaches of Tenerife. The pins of BEACHES stand in the hills in the
-middle of an island, but people stay by the sea.
+middle of an island, but people stay by the sea. For those of INLAND the only station lies far from the water, where days are hotter and
+nights cooler: Liberia's airport, 45 km from the beach of Tamarindo.
 """
 import collections, concurrent.futures as cf, io, json, math, os, re, sys
 import numpy as np
@@ -24,6 +25,7 @@ NEAR, FAR, HIGH, LOOK, HEIGHT = 30, 50, 90, 6, 3
 ENOUGH = ((1991, 2020, 20, 10), (1981, 2026, 20, 10), (1981, 2026, 10, 5))  # from, to, days of a month, years of every month
 USUAL = (1.6, 1.8, 1.9, 2.3, 2.4, 2.2, 2.4, 2.4, 2.2, 2.0, 1.9, 1.6), (-1.1, -1.0, -0.9, -0.8, -0.8, -0.6, -0.5, -0.6, -1.0, -1.2, -1.3, -1.1)  # highs, lows
 BEACHES = 'bali maui'.split()
+INLAND = 'tamarindo'.split()
 BUCKET = 'https://noaa-ghcn-pds.s3.amazonaws.com/'
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'data')
 
@@ -108,7 +110,7 @@ def main(folder):
     grid = collections.defaultdict(list)
     for s in every:
         grid[int(s[1]), int(s[2])].append(s)
-    near = {k: sorted((round(d, 1), s) for i in (-1, 0, 1) for j in (-1, 0, 1) for s in grid[int(lat) + i, int(lon) + j] if (d := km(lat, lon, s[1], s[2])) <= FAR)[:LOOK] for k, (lat, lon, *_) in spots.items()}
+    near = {k: sorted((round(d, 1), s) for i in (-1, 0, 1) for j in (-1, 0, 1) for s in grid[int(lat) + i, int(lon) + j] if k not in INLAND and (d := km(lat, lon, s[1], s[2])) <= FAR)[:LOOK] for k, (lat, lon, *_) in spots.items()}
     wanted = sorted({s[0] for l in near.values() for _, s in l})
     print(len(spots), 'stops by the sea,', sum(map(bool, near.values())), 'with a station near,', len(wanted), 'stations to read', flush=True)
     with cf.ThreadPoolExecutor(8) as pool:
