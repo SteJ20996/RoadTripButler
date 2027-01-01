@@ -54,6 +54,7 @@ with ThreadPoolExecutor(12) as pool:
 with open(OUT, 'w') as f:
     f.write('# stop|lat,lon read|place read|average high by month, C|average low by month, C|rain and snow by month, mm\n')
     f.write('# CHELSA V2.1 climatologies 1981-2010, CC0, https://www.chelsa-climate.org/datasets/chelsa_climatologies\n')
+    f.write('# By the sea the temperatures are those of a weather station instead: run tools/shore_weather.py afterwards.\n')
     for k, (lat, lon, name) in spots.items():
         rows = [[got[kind, m][k] for m in range(1, 13)] for kind in ('tasmax', 'tasmin', 'pr')]
         if any(v is None for r in rows for v in r):

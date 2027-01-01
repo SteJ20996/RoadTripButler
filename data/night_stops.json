@@ -2121,6 +2121,22 @@
     "date": "2023-07-31"
    }
   },
+  "brighton": {
+   "sleep": {
+    "can": "unclear",
+    "text": "2026 年 9 月通過的禁令只寫露營車和改裝車不准在市有土地過夜，罰 100 英鎊；一般轎車沒寫明。",
+    "title": "Brighton & Hove City Council: Proposed new PSPOs, Appendix 3",
+    "url": "https://democracy.brighton-hove.gov.uk/documents/s215957/Public%20Space%20Protection%20Orders%20PSPO%20APX.%20n%203.pdf",
+    "date": "2026-06"
+   },
+   "park": {
+    "can": "limited",
+    "text": "多數住戶停車區 9:00 到 20:00 不能停住戶格；市營立體停車場可停滿 24 小時。",
+    "title": "VisitBrighton: Parking",
+    "url": "https://www.visitbrighton.com/plan-your-visit/visitor-information/travel-information/parking",
+    "date": "2027-01-01"
+   }
+  },
   "brisbane": {
    "sleep": {
     "can": "no",
@@ -2650,6 +2666,15 @@
     "url": "https://www.edmonton.ca/city_government/bylaws/parking-enforcement-services"
    }
   },
+  "fethiye": {
+   "sleep": {
+    "can": "unclear",
+    "text": "市府規章（2026 年）只禁止用露營車和帳篷在街道、海灘、公園過夜，沒有寫到一般汽車。",
+    "title": "Fethiye Belediyesi: Zabıta Emir ve Yasaklar Yönetmeliği, Art. 7",
+    "url": "https://www.fethiye.bel.tr/dosya/yonetmelik/Zabita-Mudurlugu-Emir-ve-Yasaklar-Uygulama-Yonetmeligi.pdf",
+    "date": "2026-02-02"
+   }
+  },
   "florence": {
    "sleep": {
     "can": "no",
@@ -2879,6 +2904,22 @@
     "title": "City of Houston ParkHouston, Large Vehicle Enforcement",
     "url": "https://www.houstontx.gov/parking/Large-Vehicle-Enforcement.pdf",
     "date": "2022"
+   }
+  },
+  "ibiza": {
+   "sleep": {
+    "can": "no",
+    "text": "市府的免費停車場禁止露營和在車上過夜，違者罰 750 歐元。",
+    "title": "Noudiari (local press, January 2025), quoting the city ordinance",
+    "url": "https://www.noudiari.es/?p=490119",
+    "date": "2025-01"
+   },
+   "park": {
+    "can": "limited",
+    "text": "車子在同一個地方最多停 72 小時，超過可能被開罰；免費停車場只收小客車。",
+    "title": "Noudiari (local press, January 2025), quoting the local police",
+    "url": "https://www.noudiari.es/?p=490119",
+    "date": "2025-01"
    }
   },
   "istanbul": {
@@ -3227,6 +3268,15 @@
     "date": "2025-09-17"
    }
   },
+  "mardelplata": {
+   "sleep": {
+    "can": "unclear",
+    "text": "露營車 22:00 到 8:00 不准停在街上，也不准把車當住處；一般轎車過夜沒有查到明文。",
+    "title": "0223: Motorhomes en Mar del Plata, aprobaron nuevas facilidades para estacionar y circular (30 November 2026)",
+    "url": "https://www.0223.com.ar/nota/2026-11-30-16-22-0-mar-del-plata-da-un-paso-clave-para-atraer-el-turismo-rodante-aprobaron-nuevas-facilidades-de-estacionamiento-y-circulacion",
+    "date": "2026-11-30"
+   }
+  },
   "marrakech": {
    "park": {
     "can": "limited",
@@ -3337,6 +3387,14 @@
     "text": "居民停車區的混合車位可付費久停，沒有時數上限，但每 24 小時要買一張新票。",
     "title": "Landeshauptstadt München, Parkraummanagement",
     "url": "https://stadt.muenchen.de/infos/parkraummanagement.html"
+   }
+  },
+  "myrtlebeach": {
+   "sleep": {
+    "can": "no",
+    "text": "市內天黑後在停著的車裡睡覺違法，北默特爾比奇也一樣；海灘上 21:00 到 8:00 不能睡。這是報紙轉述的市條例。",
+    "title": "The Sun News via AOL: Can you be arrested for DUI in SC if you are parked or sleeping in your vehicle?",
+    "url": "https://www.aol.com/arrested-dui-sc-parked-sleeping-100000109.html"
    }
   },
   "nagoya": {
@@ -3679,6 +3737,15 @@
     "date": "2025-04-03"
    }
   },
+  "puntadeleste": {
+   "sleep": {
+    "can": "unclear",
+    "text": "露營車、拖掛車和帳篷在市區、海邊過夜被禁止，只能去指定地點或營地；一般轎車沒有查到明文。",
+    "title": "Digesto Departamental de Maldonado, R.107 and R.108",
+    "url": "https://digesto.maldonado.gub.uy/descargar/12",
+    "date": "2016-03-01"
+   }
+  },
   "qingdao": {
    "sleep": {
     "can": "limited",
@@ -3788,6 +3855,15 @@
     "text": "街上停滿 72 小時的車可能被拖吊。",
     "title": "Sacramento City Attorney, FAQs: Persons Experiencing Homelessness",
     "url": "https://www.cityofsacramento.gov/content/dam/portal/attorney/FAQs-Persons-Experiencing-Homelessness.pdf"
+   }
+  },
+  "saintmalo": {
+   "park": {
+    "can": "limited",
+    "text": "城牆內的路邊最多停 24 小時，城牆邊的圍欄停車場最多 96 小時；Paul Féval 轉乘停車場全天可停。",
+    "title": "Saint-Malo parking guide (Effia for the city, October 2024)",
+    "url": "https://jemegare.fr/saint-malo/STM0100/Guide_de_stationnement_Saint-Malo.pdf",
+    "date": "2024-10"
    }
   },
   "salvador": {
@@ -4352,6 +4428,22 @@
     "url": "https://vancouver.ca/streets-transportation/large-vehicles.aspx"
    }
   },
+  "varna": {
+   "sleep": {
+    "can": "unclear",
+    "text": "沒有查到市府對在車上過夜的規定；海灘上野營、搭帳篷和生火違法，會受罰。",
+    "title": "Visit Varna: Varna beaches",
+    "url": "https://visit.varna.bg/en/beaches_varna_info.html",
+    "date": "2027-01-01"
+   },
+   "park": {
+    "can": "yes",
+    "text": "路邊車格夜間不收費：藍區 20:00 到 9:00，綠區 19:00 到 9:00，綠區週末全天也不收。",
+    "title": "Varna municipal parking: Blue and Green Zone",
+    "url": "https://varnaparking.bg/",
+    "date": "2027-01-01"
+   }
+  },
   "venice": {
    "park": {
     "can": "limited",
@@ -4391,6 +4483,15 @@
     "text": "市中心付費停車區只在平日 08:00 至 20:00 收費，第一小時 4.50 茲羅提。夜間和週末不收。",
     "title": "Miasto Stołeczne Warszawa, Warszawa 19115, Parkowanie w SPPN",
     "url": "https://warszawa19115.pl/en/-/parkowanie-w-sppn-informacja-zarzadu-drog-miejskich-w-warszawie-"
+   }
+  },
+  "weihai": {
+   "park": {
+    "can": "limited",
+    "text": "城區路邊只能停畫線的車位，每小時 2 元，晚上 7 點到早上 7 點不收費。這只管停車，沒寫能不能睡車上。",
+    "title": "威海市發改委等：機動車停放服務收費政策（威發改發〔2022〕189號）",
+    "url": "https://www.weihai.gov.cn/art/2022/8/1/art_103264_10400.html",
+    "date": "2022-08-01"
    }
   },
   "wuhan": {
@@ -4459,6 +4560,15 @@
     "title": "Ordenanza de Movilidad Urbana de Zaragoza. Normativa. Ayuntamiento de Zaragoza",
     "url": "https://zaragoza.es/sede/servicio/normativa/13296",
     "date": "2024-08-21"
+   }
+  },
+  "zhoushan": {
+   "park": {
+    "can": "limited",
+    "text": "市區路邊畫線車位晚上可以停，17:30 到隔天 8:00 整夜最多 5 元。這只管停車，沒寫能不能睡車上。",
+    "title": "舟山市機動車停放服務收費標準（舟發改價格〔2023〕27號）",
+    "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web2310/site/attach/0/69bdc5df6c6b4c6199fa88226ea071b3.pdf",
+    "date": "2023-11-01"
    }
   },
   "zurich": {
@@ -4566,6 +4676,34 @@
    "note": "停 2 至 6 天用，至少 24 小時前上網訂位付款，1,660 個車位。座標是機場。",
    "title": "Canal 26 (TV news), long-stay parking at Ezeiza and Aeroparque",
    "url": "https://www.canal26.com/general/2026/01/10/cuanto-sale-el-estacionamiento-de-larga-estadia-en-el-aeropuerto-de-ezeiza-o-aeroparque-y-como-conseguir-un-40-de-descuento/",
+   "hearsay": true
+  },
+  {
+   "name": "城南樹林營地 El Griego",
+   "lat": -38.09417,
+   "lon": -57.60421,
+   "region": "AR",
+   "stop": "mardelplata",
+   "kind": "camp",
+   "sleep": "unstated",
+   "price": "營位每天 30,000 披索起（2026 年 1 月）",
+   "note": "有衛浴、小店和電；只睡車裡要先問",
+   "title": "La Capital: La ocupación en los campings está cerca del 80% (January 2026)",
+   "url": "https://www.lacapitalmdp.com/la-ocupacion-en-los-campings-esta-cerca-del-80-con-estadias-cortas/",
+   "hearsay": true
+  },
+  {
+   "name": "燈塔旁的市立童軍營地 Centro Scout",
+   "lat": -38.09604,
+   "lon": -57.55233,
+   "region": "AR",
+   "stop": "mardelplata",
+   "kind": "camp",
+   "sleep": "unstated",
+   "price": "營位每天 18,400 披索起（2026 年 1 月）",
+   "note": "收帳篷、拖車和露營車；只睡車裡要先問",
+   "title": "La Capital: La ocupación en los campings está cerca del 80% (January 2026)",
+   "url": "https://www.lacapitalmdp.com/la-ocupacion-en-los-campings-esta-cerca-del-80-con-estadias-cortas/",
    "hearsay": true
   },
   {
@@ -5291,6 +5429,21 @@
    "url": "https://www.interparking.be/en/parkings/ghent/gent-zuid/"
   },
   {
+   "name": "什科爾皮洛夫齊露營地 Camping Shkorpilovtsi",
+   "lat": 42.95661,
+   "lon": 27.89618,
+   "region": "BG",
+   "stop": "varna",
+   "kind": "camp",
+   "sleep": "unstated",
+   "price": "2 人 30 歐元起，淡季 25 歐元起（2027 年參考價）",
+   "toilet": true,
+   "note": "收帳篷、拖車和露營車；睡在小客車裡要先問營地",
+   "title": "ANWB Camping: Camping Shkorpilovtsi",
+   "url": "https://www.anwbcamping.nl/campings/camping-shkorpilovtsi",
+   "hearsay": true
+  },
+  {
    "name": "Sítio Titara 農莊營地",
    "lat": -15.49787,
    "lon": -48.02356,
@@ -5361,6 +5514,19 @@
    "hearsay": true
   },
   {
+   "name": "海灘露營地 Camping Curió do Bico Doce",
+   "lat": -22.95082,
+   "lon": -42.03363,
+   "region": "BR",
+   "stop": "buzios",
+   "kind": "camp",
+   "sleep": "unstated",
+   "note": "場內可停車，車停在帳篷旁；離海灘 300 公尺",
+   "title": "MyCamp: Camping Curió do Bico Doce",
+   "url": "https://guia.mycamp.com.br/guia/camping-curio-do-bico-doce",
+   "hearsay": true
+  },
+  {
    "name": "湖畔音樂殼停車場 Concha Acústica",
    "lat": -15.78779,
    "lon": -47.83707,
@@ -5400,6 +5566,19 @@
    "note": "離航廈幾步路，24 小時監控；可在官網先訂位",
    "title": "Salvador Bahia Airport: Parking",
    "url": "https://www.salvador-airport.com.br/en/node/487"
+  },
+  {
+   "name": "運河邊露營地 Camping CCB RJ-01",
+   "lat": -22.86858,
+   "lon": -42.03004,
+   "region": "BR",
+   "stop": "buzios",
+   "kind": "camp",
+   "sleep": "unstated",
+   "note": "帳篷和露營車都收，車可停在旁邊；維護差",
+   "title": "MyCamp: Camping CCB Cabo Frio RJ-01",
+   "url": "https://guia.mycamp.com.br/guia/camping-ccb-cabo-frio-rj-01",
+   "hearsay": true
   },
   {
    "name": "森雅蒂營地 Senyati Safari Camp",
@@ -5920,6 +6099,19 @@
    "url": "https://portalinnova.cl/aeropuerto-santiago-de-chile-habilita-nuevo-estacionamiento-con-940-plazas-para-mediana-y-larga-estadia/"
   },
   {
+   "name": "劉公島客運中心停車場",
+   "lat": 37.49284,
+   "lon": 122.13613,
+   "region": "CN",
+   "stop": "weihai",
+   "kind": "lot",
+   "sleep": "unstated",
+   "price": "每小時 2 元，24 小時最多 25 元（2022 年起）",
+   "note": "約 2,600 格，出口掃碼付款；旺季位子緊",
+   "title": "劉公島景區：停車指南",
+   "url": "https://www.liugongdao.com.cn/index.php?m=content&c=index&a=show&catid=90&id=5826"
+  },
+  {
    "name": "咸陽國際機場停車場 Xi'an Xianyang Airport",
    "lat": 34.43982,
    "lon": 108.75935,
@@ -5961,6 +6153,19 @@
    "hearsay": true
   },
   {
+   "name": "威海機場停車場",
+   "lat": 37.18722,
+   "lon": 122.22889,
+   "region": "CN",
+   "stop": "weihai",
+   "kind": "lot",
+   "sleep": "unstated",
+   "price": "第 1 小時 4 元，之後每小時 2 元，24 小時最多 25 元（2022 年起）",
+   "note": "超過 24 小時後每 24 小時 25 元，機場在市區南邊",
+   "title": "威海市發改委等：機動車停放服務收費政策（威發改發〔2022〕189號）",
+   "url": "https://www.weihai.gov.cn/art/2022/8/1/art_103264_10400.html"
+  },
+  {
    "name": "廈門北站北廣場停車場 Xiamen North Station",
    "lat": 24.63815,
    "lon": 118.06946,
@@ -5974,6 +6179,32 @@
    "url": "https://m.thepaper.cn/newsDetail_forward_24865812"
   },
   {
+   "name": "慈航廣場停車場",
+   "lat": 29.9488,
+   "lon": 122.36461,
+   "region": "CN",
+   "stop": "zhoushan",
+   "kind": "lot",
+   "sleep": "unstated",
+   "price": "每小時 6 元，旺季 8 元，24 小時最多算 8 小時（2023 年起）",
+   "note": "走路就到去普陀山的碼頭，15 分鐘內免費",
+   "title": "舟山市機動車停放服務收費標準（舟發改價格〔2023〕27號）",
+   "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web2310/site/attach/0/69bdc5df6c6b4c6199fa88226ea071b3.pdf"
+  },
+  {
+   "name": "普陀山機場停車場",
+   "lat": 29.93392,
+   "lon": 122.35437,
+   "region": "CN",
+   "stop": "zhoushan",
+   "kind": "lot",
+   "sleep": "unstated",
+   "price": "2 小時內 10 元，之後每小時 4 元，24 小時最多 48 元（2023 年起）",
+   "note": "機場在朱家尖島上，30 分鐘內免費",
+   "title": "舟山市機動車停放服務收費標準（舟發改價格〔2023〕27號）",
+   "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web2310/site/attach/0/69bdc5df6c6b4c6199fa88226ea071b3.pdf"
+  },
+  {
    "name": "江北機場室外停車場 Chongqing Jiangbei Airport",
    "lat": 29.72101,
    "lon": 106.6334,
@@ -5985,6 +6216,19 @@
    "note": "只限航廈區的室外停車場",
    "title": "小车24小时最高不超50元！重庆江北国际机场停车收费标准出台（华龙网）",
    "url": "https://www.cqnews.net/1/detail/1293897893551431680/app/content_1293897893551431680.html"
+  },
+  {
+   "name": "沈家門夜排檔停車場",
+   "lat": 29.94562,
+   "lon": 122.31239,
+   "region": "CN",
+   "stop": "zhoushan",
+   "kind": "lot",
+   "sleep": "unstated",
+   "price": "每小時 3 元，24 小時最多算 8 小時（2023 年起）",
+   "note": "在寶龍廣場西側，有 290 格，30 分鐘內免費",
+   "title": "普陀區委宣傳部：沈家門夜排檔停車場開放",
+   "url": "https://news.qq.com/rain/a/20230809A0347500"
   },
   {
    "name": "浦東機場 P4 長時停車庫 Shanghai Pudong Airport P4",
@@ -6130,6 +6374,20 @@
    "note": "要停進長時區，計時區沒有上限；圖釘標在 2 號航站樓的停車樓，長時區看現場指標",
    "title": "春日出行！机场发布消费提示助您畅行无忧（北京市市场监督管理局）",
    "url": "https://scjgj.beijing.gov.cn/zwxx/scjgdt/202503/t20250310_4029970.html"
+  },
+  {
+   "name": "馬目風車營地",
+   "lat": 30.17233,
+   "lon": 121.97218,
+   "region": "CN",
+   "stop": "zhoushan",
+   "kind": "land",
+   "sleep": "unstated",
+   "price": "免費（2026 年）",
+   "toilet": true,
+   "note": "山頂草地可以搭帳篷過夜；山路彎多，風很大",
+   "title": "舟山晚報：支起天幕和帳篷，接住舟山的落日星光",
+   "url": "https://epaper.wifizs.cn/zswb/2026-07/03/content_99330785.html"
   },
   {
    "name": "何塞馬利亞科爾多瓦機場停車場 Parqueadero José María Córdova",
@@ -6856,6 +7114,33 @@
    "url": "https://presidencia.gob.do/noticias/presidente-abinader-inaugura-parqueo-plaza-zona-colonial-infraestructura-moderna-que"
   },
   {
+   "name": "蓬塔卡納機場長期停車場",
+   "lat": 18.5627,
+   "lon": -68.3637,
+   "region": "DO",
+   "stop": "puntacana",
+   "kind": "lot",
+   "sleep": "unstated",
+   "price": "每 24 小時 850 披索",
+   "note": "不用預約，進場取票，離開前在繳費機付款",
+   "title": "Punta Cana International Airport: Parking information",
+   "url": "https://www.puntacanainternationalairport.com/en/airport-services/item/parking-rates-3"
+  },
+  {
+   "name": "赫爾格達機場停車場 Hurghada International Airport",
+   "lat": 27.17806,
+   "lon": 33.79917,
+   "region": "EG",
+   "stop": "hurghada",
+   "kind": "lot",
+   "sleep": "unstated",
+   "price": "長時間停車一天 100 埃及鎊（約 2025 年的資料）",
+   "note": "資料只說車可以停過夜，沒提到能不能睡車上",
+   "title": "Trip.com: Hurghada International Airport guide (Arabic)",
+   "url": "https://sa.trip.com/guide/transport/hurghada-international-airport.html",
+   "hearsay": true
+  },
+  {
    "name": "Campo del Sur地下停車場",
    "lat": 36.52897,
    "lon": -6.29788,
@@ -6880,6 +7165,20 @@
    "note": "露天，全天開放，不限高，火車站和港口旁",
    "title": "EMASA Cádiz: Muelle Pesquero car park (in Spanish)",
    "url": "https://emasacadiz.es/parkings/parkings-publicos/muelle-pesquero/"
+  },
+  {
+   "name": "Sa Joveria和Cas Dominguets免費停車場",
+   "lat": 38.91649,
+   "lon": 1.42886,
+   "region": "ES",
+   "stop": "ibiza",
+   "kind": "lot",
+   "sleep": "no",
+   "hours": 72,
+   "price": "免費",
+   "note": "車可以放過夜，人不能睡在車上；走 7 分鐘到市中心",
+   "title": "Ayuntamiento de Eivissa: Donde aparcar en Ibiza ciudad",
+   "url": "https://www.eivissa.es/es/on-aparcar-a-eivissa-ciutat"
   },
   {
    "name": "Saba蓬特韋德拉廣場停車場",
@@ -6933,6 +7232,20 @@
    "note": "在城南 Albufera 湖邊，全年開放，有露營營位。",
    "title": "Samay Devesa Gardens | Campsite & Resort in València - Comunitat Valenciana",
    "url": "https://www.comunitatvalenciana.com/en/valencia/valencia/accommodation/campsites/devesa-gardens-2"
+  },
+  {
+   "name": "拉普拉亞露營地 Camping La Playa",
+   "lat": 38.99166,
+   "lon": 1.5758,
+   "region": "ES",
+   "stop": "ibiza",
+   "kind": "camp",
+   "sleep": "yes",
+   "price": "5 公尺內的車 47 歐元起（2027 年）",
+   "toilet": true,
+   "note": "5 月 1 日到 10 月 31 日開放，先上網訂；也有帳篷位",
+   "title": "Camping La Playa Ibiza: Alojamientos y parcelas",
+   "url": "https://www.campinglaplayaibiza.com/alojamientos/"
   },
   {
    "name": "港口西側停車場 Puerto Alicante Poniente",
@@ -7079,6 +7392,32 @@
    "note": "車可停過夜，最多 24 小時；在自動繳費機買 P+tram 套票",
    "title": "Ville de Montpellier: Accéder au centre-ville, l'offre P+tram (October 2026)",
    "url": "https://montpellier.fr/sites/default/files/2026-10/parkings%20centre%20ville%20-%20ligne%205.pdf"
+  },
+  {
+   "name": "Grand Domaine停車場",
+   "lat": 48.61705,
+   "lon": -2.0104,
+   "region": "FR",
+   "stop": "saintmalo",
+   "kind": "lot",
+   "sleep": "unstated",
+   "price": "免費",
+   "note": "城南往迪納爾的路邊，全年 24 小時開，沒有水電；觀光局列在露營類",
+   "title": "Saint-Malo tourist office: Parking du Grand Domaine",
+   "url": "https://www.saint-malo-tourisme.com/poser-ses-valises/ou-dormir/campings/parking-du-grand-domaine-saint-malo-fr-3711941/"
+  },
+  {
+   "name": "Paul Féval轉乘停車場",
+   "lat": 48.64272,
+   "lon": -1.99483,
+   "region": "FR",
+   "stop": "saintmalo",
+   "kind": "lot",
+   "sleep": "unstated",
+   "price": "24 小時 3.30 歐元",
+   "note": "在賽馬場後面，全天開；票根可讓 5 人搭公車到城牆",
+   "title": "City of Saint-Malo: Parking",
+   "url": "https://www.saint-malo.fr/accueil/sortir/se-deplacer/stationnement/"
   },
   {
    "name": "亞爾薩斯門北服務區 Aire de la Porte d’Alsace Nord",
@@ -7405,6 +7744,19 @@
    "url": "https://information.divia.fr/sinformer/voiture/parkings-en-ouvrage/darcy"
   },
   {
+   "name": "阿萊城營地",
+   "lat": 48.63521,
+   "lon": -2.02918,
+   "region": "FR",
+   "stop": "saintmalo",
+   "kind": "camp",
+   "sleep": "unstated",
+   "price": "2 人 21 歐元（2026 年）",
+   "note": "收帳篷、廂型車和露營車，3 月底到 9 月底開，先上網訂",
+   "title": "Camping de la Cité d'Aleth",
+   "url": "https://www.camping-saintmalo.fr/"
+  },
+  {
    "name": "雲雀營地 Les Alouettes et l'Image",
    "lat": 50.688,
    "lon": 2.93197,
@@ -7509,6 +7861,19 @@
    "note": "營主寫明睡什麼都歡迎；草地位按人頭算，先上網訂",
    "title": "Petruth Paddocks: Before you book",
    "url": "https://www.petruthpaddocks.co.uk/before-you-book/"
+  },
+  {
+   "name": "倫敦路停車場 London Road Car Park",
+   "lat": 50.83158,
+   "lon": -0.13798,
+   "region": "GB",
+   "stop": "brighton",
+   "kind": "lot",
+   "sleep": "unstated",
+   "price": "24 小時 24 英鎊；晚上進場最多停 10 小時，10 英鎊（2026/27 年度）",
+   "note": "晚上優惠要 18:00 到 22:00 進場；限高 2 公尺",
+   "title": "Brighton & Hove City Council: Fees and charges 2026/27, Appendix 4",
+   "url": "https://democracy.brighton-hove.gov.uk/documents/s212949/Appendix%204%20-%20Fees%20Charges%20202627.pdf"
   },
   {
    "name": "克萊克特巷服務區 Clacket Lane Services",
@@ -7652,6 +8017,18 @@
    "note": "前 2 小時免費，之後到 24 小時一口價；城南約 34 公里",
    "title": "Moto: Chieveley services",
    "url": "https://www.moto-way.com/services/chieveley/"
+  },
+  {
+   "name": "布萊頓俱樂部露營地 Brighton Club Campsite",
+   "lat": 50.82229,
+   "lon": -0.09737,
+   "region": "GB",
+   "stop": "brighton",
+   "kind": "camp",
+   "sleep": "unstated",
+   "note": "全年開放，13:00 起可入場，帳篷、拖車和露營車都收",
+   "title": "Caravan and Motorhome Club: Brighton Club Campsite",
+   "url": "https://caravanclub.co.uk/club-sites/england/south-east-england/east-sussex/brighton-caravan-club-site"
   },
   {
    "name": "希斯頓西向服務區 Heston Westbound Services",
@@ -9840,6 +10217,19 @@
    "hearsay": true
   },
   {
+   "name": "帕穆爾海灣露營地 Paamul",
+   "lat": 20.52313,
+   "lon": -87.19162,
+   "region": "MX",
+   "stop": "playadelcarmen",
+   "kind": "camp",
+   "sleep": "unstated",
+   "note": "海邊的老露營地，可搭帳篷；先打電話問有沒有位置",
+   "title": "Mexican Caribbean: The 7 best beaches in the Riviera Maya (checked 28 August 2026)",
+   "url": "https://mexicancaribbean.travel/news/the-7-best-beaches-in-the-riviera-maya-a-tropical-paradise-to-discover",
+   "hearsay": true
+  },
+  {
    "name": "拉巴雷塔森林公園 Joya La Barreta",
    "lat": 20.80898,
    "lon": -100.52865,
@@ -10867,6 +11257,34 @@
    "url": "https://www.pattayamail.com/news/pattaya-locals-urge-parking-hour-extensions-and-fair-enforcement-after-bali-hai-action-513898"
   },
   {
+   "name": "三帕亞海灘營地 Sam Phraya Beach",
+   "lat": 12.15362,
+   "lon": 99.98501,
+   "region": "TH",
+   "stop": "huahin",
+   "kind": "camp",
+   "sleep": "unstated",
+   "note": "國家公園裡的海灘，有餐廳，可租帳篷；睡車上先問",
+   "title": "Thai National Parks: Khao Sam Roi Yot National Park",
+   "url": "https://www.thainationalparks.com/khao-sam-roi-yot-national-park",
+   "hearsay": true
+  },
+  {
+   "name": "帕蘭武里森林公園海灘營地 Pran Buri",
+   "lat": 12.41666,
+   "lon": 99.98626,
+   "region": "TH",
+   "stop": "huahin",
+   "kind": "camp",
+   "sleep": "unstated",
+   "price": "自帶帳篷每晚 30 泰銖，外國成人入園 100 泰銖（2026 年 8 月）",
+   "toilet": true,
+   "note": "公園 17:00 關門，之前到；頁面只寫帳篷，睡車上先問",
+   "title": "Thai National Parks: Pran Buri Forest Park",
+   "url": "https://www.thainationalparks.com/pran-buri-forest-park",
+   "hearsay": true
+  },
+  {
    "name": "清邁機場停車樓 Chiang Mai Airport Car Park",
    "lat": 18.77182,
    "lon": 98.96885,
@@ -10878,6 +11296,21 @@
    "note": "10 層、1,317 個車位，24 小時有保全；現價看入口",
    "title": "Chiang Mai Mail: Chiang Mai International Airport opens new parking garage",
    "url": "https://www.pattayamail.com/thailandnews/chiang-mai-international-airport-opens-new-parking-garage-328312"
+  },
+  {
+   "name": "班格朗營地 Ban Krang Campsite",
+   "lat": 12.79902,
+   "lon": 99.45379,
+   "region": "TH",
+   "stop": "huahin",
+   "kind": "camp",
+   "sleep": "unstated",
+   "price": "自帶帳篷每晚 30 泰銖，外國成人入園 300 泰銖，汽車 30 泰銖（2026 年 11 月引用）",
+   "toilet": true,
+   "note": "15 公里柏油路進去，一般汽車可到；夜裡有野生動物",
+   "title": "Thai National Parks: Kaeng Krachan National Park",
+   "url": "https://www.thainationalparks.com/kaeng-krachan-national-park",
+   "hearsay": true
   },
   {
    "name": "蘇凡納布機場長期停車場 Suvarnabhumi Airport Long-Term Parking",
@@ -10948,6 +11381,19 @@
    "url": "https://www.yenibakishaber.com/izmir-adnan-menderes-havalimani-otopark-ucretlerine-zam-geldi"
   },
   {
+   "name": "卡亞柯伊露營地 Kayaköy Camp Caravan",
+   "lat": 36.58556,
+   "lon": 29.06791,
+   "region": "TR",
+   "stop": "fethiye",
+   "kind": "camp",
+   "sleep": "unstated",
+   "note": "價目含一輛車；收不收只睡車裡的人，先打電話問",
+   "title": "camping.info: Kayaköy Camp Caravan",
+   "url": "https://www.camping.info/en/campsite/kayakoy-camp-caravan",
+   "hearsay": true
+  },
+  {
    "name": "安卡拉埃森博阿機場停車場 Esenboğa Havalimanı Otoparkı",
    "lat": 40.1281,
    "lon": 32.995,
@@ -11013,6 +11459,19 @@
    "title": "BirGün (newspaper), Milas-Bodrum airport parking prices",
    "url": "https://www.birgun.net/haber/milas-bodrum-havalimani-otopark-ucretleri-2024-milas-bodrum-havalimani-saatlik-gunluk-haftalik-otopark-ucreti-532396",
    "hearsay": true
+  },
+  {
+   "name": "達拉曼機場停車場 Dalaman Havalimanı",
+   "lat": 36.71472,
+   "lon": 28.79278,
+   "region": "TR",
+   "stop": "fethiye",
+   "kind": "lot",
+   "sleep": "unstated",
+   "price": "12 到 24 小時 630 里拉（2027 年）",
+   "note": "前 15 分鐘免費；付款後 20 分鐘內要開出去",
+   "title": "DHMİ: 2027 KÖİ Projeleri Ücret Tarifeleri, Otopark Tarifesi",
+   "url": "https://dhmi.gov.tr/Lists/UcretTarifeleri/Attachments/139/2027%20K%C3%96%C4%B0%20Projeleri%20%C3%9Ccret%20Tarifeleri.pdf"
   },
   {
    "name": "合歡山鳶峰停車場 鳶峰遊客中心",
@@ -12239,6 +12698,45 @@
    "url": "https://www.iflychs.com/Parking"
   },
   {
+   "name": "機場經濟停車場 MYR Economy Lot",
+   "lat": 33.67972,
+   "lon": -78.92833,
+   "region": "US-SC",
+   "stop": "myrtlebeach",
+   "kind": "lot",
+   "sleep": "unstated",
+   "hours": 720,
+   "price": "每天 10 美元（2027 年 1 月）",
+   "note": "只收信用卡，有免費接駁；這是車子過夜的價，不是讓人睡",
+   "title": "Myrtle Beach International Airport: Parking",
+   "url": "https://www.flymyrtlebeach.com/parking-transportation/"
+  },
+  {
+   "name": "海洋湖營地 Ocean Lakes",
+   "lat": 33.62862,
+   "lon": -78.96204,
+   "region": "US-SC",
+   "stop": "myrtlebeach",
+   "kind": "camp",
+   "sleep": "unstated",
+   "note": "海邊的大營地，每個營位都准搭帳篷；人數和水電不另收費",
+   "title": "Ocean Lakes Family Campground: Campsites",
+   "url": "https://www.oceanlakes.com/lodging-2/campsites-2/"
+  },
+  {
+   "name": "默特爾比奇州立公園營地 State Park Campground",
+   "lat": 33.64825,
+   "lon": -78.9287,
+   "region": "US-SC",
+   "stop": "myrtlebeach",
+   "kind": "camp",
+   "sleep": "unstated",
+   "toilet": true,
+   "note": "收帳篷和小型營車，有熱水淋浴；最少 2 晚，先訂",
+   "title": "South Carolina State Parks: Myrtle Beach, Camping",
+   "url": "https://southcarolinaparks.com/myrtle-beach/camping"
+  },
+  {
    "name": "納許維爾機場經濟停車場 BNA Economy Lots B and C",
    "lat": 36.13921,
    "lon": -86.6694,
@@ -12743,6 +13241,32 @@
    "note": "黃石只准在營地內汽車露營，營位全部要預訂，稅另計。",
    "title": "Camping - Yellowstone National Park (U.S. National Park Service)",
    "url": "https://www.nps.gov/yell/planyourvisit/campgrounds.htm"
+  },
+  {
+   "name": "埃斯特角機場露天停車場 Parking Exterior",
+   "lat": -34.8575,
+   "lon": -55.0981,
+   "region": "UY",
+   "stop": "puntadeleste",
+   "kind": "lot",
+   "sleep": "unstated",
+   "price": "4 天以內 60 美元（2027 年 1 月）",
+   "note": "只能上網買，按日曆天算；在 Laguna del Sauce 機場",
+   "title": "Aeropuerto Punta del Este: Parking Exterior",
+   "url": "https://aeroshop.com.uy/punta-del-este/producto/parking-exterior/"
+  },
+  {
+   "name": "鯨魚角露營地 Camping Punta Ballena",
+   "lat": -34.88544,
+   "lon": -55.02208,
+   "region": "UY",
+   "stop": "puntadeleste",
+   "kind": "camp",
+   "sleep": "unstated",
+   "price": "旺季每人每天 550 披索（2027 年）",
+   "note": "營位和停車包含在內，24 小時警衛",
+   "title": "Camping Internacional Punta Ballena: Tarifas Temporada 2027",
+   "url": "https://www.campingpuntaballena.com/"
   },
   {
    "name": "亞克城堡後方停車場 Ark",

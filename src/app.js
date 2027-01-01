@@ -3178,6 +3178,7 @@ function telling(full) {
     }
     if (limitOf(id)) row(t('limits'), say(limitOf(id).text, id));
     if (DATA.PARKING.stops[id]) row(t('parkCar'), say(DATA.PARKING.stops[id].text, id));
+    { const x = DATA.SEA.stops[id], lines = [...(full ? seaLines(id, new Date(day).getUTCMonth()) : []), x && say(x.text, id), x?.number && pair(content(x.number.what), digits(x.number.tel))].filter(Boolean); if (lines.length) row(t('sea'), lines.join(state.lang.startsWith('zh') ? '；' : '; ')); }
     if (gate) row(t('bestGate'), `${guideName((g.entrances.find(e => e.lat === gate.lat && e.lon === gate.lon) || g.entrances[0]).name)} (${place(gate)})`);
     row(t('hours'), say(p.hours, id));
     row(t('cutoff'), say(p.cutoff, id));
@@ -3706,11 +3707,27 @@ function weatherOn(id, day) {
   const f = weather[id]?.days?.[day], c = CLIMATE[id], m = new Date(day).getUTCMonth();
   return f ? { ...f, forecast: true } : c && { hi: c.hi[m], lo: c.lo[m], rain: c.rain[m] };
 }
+// By the sea: how warm the water is in the month of the visit, and what the town or its lifeguards say about going in.
+const longMonth = i => intl('DateTimeFormat', { month: 'long', timeZone: 'UTC' }).format(Date.UTC(2027, i, 15));
+const COLD_SEA = 'https://www.weather.gov/safety/coldwater', RIP_CURRENT = 'https://www.weather.gov/mlb/ripcurrent_rules', SEA_TEMPS = 'https://www.ncei.noaa.gov/products/optimum-interpolation-sst';
+function seaLines(id, m) {
+  const c = CLIMATE[id]?.sea, x = DATA.SEA.stops[id], best = c && c.t.indexOf(Math.max(...c.t)), dayIn = s => roadDay(Date.parse(`2027-${s}`));
+  return [c && t(Math.round(c.t[m]) >= Math.round(c.t[best]) ? 'seaBest' : 'seaUsual', { m: longMonth(m), c: degrees(c.t[m], id), b: longMonth(best), h: degrees(c.t[best], id) }),
+    x?.guards && t('seaGuards', { a: dayIn(x.guards.from), b: dayIn(x.guards.to) }) + (x.guards.hours ? ` ${digits(x.guards.hours)}` : '')].filter(Boolean);
+}
+function seaHtml(id) {
+  const c = CLIMATE[id]?.sea, x = DATA.SEA.stops[id];
+  if (!c && !x) return '';
+  const m = new Date(parkDay(id)).getUTCMonth(), cold = c && c.t[m] < 15, n = x?.number, links = [...(c ? [[SEA_TEMPS, t('seaSource')]] : []), ...(cold ? [[COLD_SEA, 'National Weather Service']] : !x ? [[RIP_CURRENT, 'National Weather Service']] : [])];
+  return `<h3>${esc(t('sea'))}</h3>${seaLines(id, m).map(l => `<p>${esc(l)}</p>`).join('')}${cold ? `<p>${esc(t('seaCold'))}</p>` : ''}<p>${esc(x ? content(x.text) : t('seaRip'))}</p>` +
+    (n ? `<p>${esc(content(n.what))}${state.lang.startsWith('zh') ? '：' : ': '}${telLink(n.tel.replace(/[^+\d]/g, ''), digits(n.tel))}</p>` : '') + (x ? sourceHtml({ checked: x.checked || DATA.SEA.checked, sources: x.sources }) : '') +
+    (c ? `<p class="hint">${esc(t('seaNote', { d: distText(c.km / 1.609344, id) }))}</p>` : '') + `<small class="src">${esc(t('sources'))}: ${links.map(([url, name]) => `<a href="${esc(url)}" target="_blank" rel="noopener">${esc(name)}</a>`).join('<i class="sep"></i>')}</small>`;
+}
 function weatherHtml(id) {
   const c = CLIMATE[id];
   if (!c) return '';
   const day = parkDay(id), m = new Date(day).getUTCMonth(), w = weather[id] || {}, near = day - utcToday() < FORECAST_DAYS * 864e5;
-  const month = i => intl('DateTimeFormat', { month: 'long', timeZone: 'UTC' }).format(Date.UTC(2027, i, 15));
+  const month = longMonth, sea = c.sea?.t;
   let html = `<h3>${esc(t('weather'))}</h3>`;
   const alerts = day - utcToday() <= 2 * 864e5 ? w.alerts || [] : [];
   if (alerts.length) {
@@ -3723,9 +3740,10 @@ function weatherHtml(id) {
   html += `<p>${esc(t('wxUsual', { m: month(m), hi: degrees(c.hi[m], id), lo: degrees(c.lo[m], id), mm: rainText(c.rain[m], id) }))}</p>`;
   const tips = [c.hi[m] >= 35 && 'wxHot', c.lo[m] <= 0 && 'wxIce', c.rain[m] >= 200 && 'wxWet'].filter(Boolean);
   html += tips.map(k => `<p>${esc(t(k))}</p>`).join('');
-  html += `<details class="year"><summary>${esc(t('wxYear'))}</summary><table><thead><tr><th></th><th>${esc(t('wxHigh'))}</th><th>${esc(t('wxLow'))}</th><th>${esc(t('wxRainHead'))}</th></tr></thead><tbody>${c.hi.map((hi, i) => `<tr${i === m ? ' class="on"' : ''}><th>${esc(month(i))}</th><td>${degrees(hi, id)}</td><td>${degrees(c.lo[i], id)}</td><td>${rainText(c.rain[i], id)}</td></tr>`).join('')}</tbody></table></details>`;
+  html += `<details class="year"><summary>${esc(t('wxYear'))}</summary><table><thead><tr><th></th><th>${esc(t('wxHigh'))}</th><th>${esc(t('wxLow'))}</th><th>${esc(t('wxRainHead'))}</th>${sea ? `<th>${esc(t('seaHead'))}</th>` : ''}</tr></thead><tbody>${c.hi.map((hi, i) => `<tr${i === m ? ' class="on"' : ''}><th>${esc(month(i))}</th><td>${degrees(hi, id)}</td><td>${degrees(c.lo[i], id)}</td><td>${rainText(c.rain[i], id)}</td>${sea ? `<td>${degrees(sea[i], id)}</td>` : ''}</tr>`).join('')}</tbody></table></details>`;
   const us = core.countryOf(POIS[id]) === 'US';
-  const links = [['https://www.chelsa-climate.org/datasets/chelsa_climatologies', t('wxSourceUsual')], ...(days.length ? [['https://api.met.no/', t('wxSourceForecast')]] : []),
+  const links = [['https://www.chelsa-climate.org/datasets/chelsa_climatologies', t('wxSourceUsual')], ...(c.station || c.usual ? [['https://www.ncei.noaa.gov/products/land-based-station/global-historical-climatology-network-daily', c.usual ? t('wxShore') : t('wxStation', { name: c.station, y: digits(c.years) })]] : []),
+    ...(days.length ? [['https://api.met.no/', t('wxSourceForecast')]] : []),
     us ? [`https://forecast.weather.gov/MapClick.php?lat=${c.at[0]}&lon=${c.at[1]}`, 'National Weather Service'] : ['https://severeweather.wmo.int/', t('wxSourceWarn')]];
   return html + `${c.place ? `<p class="hint">${esc(t('wxPlace', { name: content(c.place) }))}</p>` : ''}<small class="src">${esc(t('sources'))}: ${links.map(([url, name]) => `<a href="${esc(url)}" target="_blank" rel="noopener">${esc(name)}</a>`).join('<i class="sep"></i>')}</small>`;
 }
@@ -3894,7 +3912,7 @@ function poiCard(id) {
   let body = photoHtml(id) + (warn ? `<div class="cut advised ${warn.level}"><h3>${esc(t(`warn_${warn.level}`))}</h3><p>${esc(content(warn.text))}</p>${sourceHtml({ checked: warn.updated, sources: [{ title: 'GOV.UK', url: warn.url }] })}</div>` : '');
   body += notice ? `<div class="cut"><h3>${esc(t('notice'))}</h3><p>${esc(content(notice.text))}</p>${sourceHtml(notice)}</div>` : '';
   const intro = DATA.INTROS[id];
-  body += `<p>${esc(content(p.summary))}</p>${intro?.text ? `<p>${esc(content(intro.text))}</p>${sourceHtml(intro)}` : ''}${animeHtml(id)}${limitHtml(id)}${parkingHtml(id)}${nightStopsHtml(id)}${stayHtml(DATA.STAYS.stops[id], id)}${sightsHtml(id)}${airHtml(id)}${ferriesHtml(id)}${hopsHtml(id)}${transitHtml(id)}${wcHtml(id)}${weatherHtml(id)}${passHtml(id)}${parkHtml(id)}`;
+  body += `<p>${esc(content(p.summary))}</p>${intro?.text ? `<p>${esc(content(intro.text))}</p>${sourceHtml(intro)}` : ''}${animeHtml(id)}${limitHtml(id)}${parkingHtml(id)}${nightStopsHtml(id)}${stayHtml(DATA.STAYS.stops[id], id)}${sightsHtml(id)}${seaHtml(id)}${airHtml(id)}${ferriesHtml(id)}${hopsHtml(id)}${transitHtml(id)}${wcHtml(id)}${weatherHtml(id)}${passHtml(id)}${parkHtml(id)}`;
   body += `<h3>${esc(t('truth'))}</h3><p><b>${esc(content(noEmoji(p.truth.badge)))}</b><br>${esc(content(p.truth.fact))}</p>${p.estimated ? `<p class="hint">${esc(t({ advisory: 'safetyAdvisedNote', country: 'safetyCountryNote' }[p.safetyCap] || 'safetyGuessNote'))}</p>` : ''}`;
   const check = DATA.CHECKS.stops[id];
   body += factsHtml(p) + (check ? sourceHtml({ checked: DATA.CHECKS.checked, sources: check.sources }) + (check.open ? `<p class="hint">${esc(t('cardOpen'))}</p>` : '') : '') + licenceHtml(p) + landHtml(p) + sosHtml(p);

@@ -39,7 +39,8 @@ export function addStops(data, more) {
     // this stop and says so; the card still shows it, the score is left alone.
     let safetyCap;
     if (more.capByCountry === true || more.capByCountry?.includes(id)) {
-      const same = scored.filter(p => p.type === type && landOf(p.state) === landOf(s.state)), low = Math.min(...same.map(p => p.safety));
+      const within = state => /^MX-/.test(state) ? state : landOf(state); // governments judge Mexico state by state, and Tijuana says nothing about the Caribbean
+      const same = scored.filter(p => p.type === type && within(p.state) === within(s.state)), low = Math.min(...same.map(p => p.safety));
       if (low < safety) [safety, safetyCap] = [low, 'country'];
     }
     if (s.advisory && !s.advisory.far && ADVISED[s.advisory.level] < safety) [safety, safetyCap] = [ADVISED[s.advisory.level], 'advisory'];
@@ -214,7 +215,7 @@ export function addRoads(data, east, gaps, times, near) {
 export function addSights(data, more) {
   for (const [id, list] of Object.entries(more.cities)) {
     if (!data.POIS[id]) throw new Error(`sights: unknown stop ${id}`);
-    const old = data.CITY_ATTRACTIONS[id] || [], from = old.filter(a => a.id.startsWith('see_')).length; // a later file goes on counting: trips people saved name sights by their id
+    const old = data.CITY_ATTRACTIONS[id] || [], from = Math.max(0, ...old.map(a => +a.id.match(/^see_.*_(\d+)$/)?.[1] || 0)); // a later file goes on counting: trips people saved name sights by their id
     data.CITY_ATTRACTIONS[id] = [...old, ...list.map((s, i) => ({ id: `see_${id}_${from + i + 1}`, brief: true, ...s, checked: s.checked || more.checked })).filter(s => !s.gone)]; // one that has shut stays in the file, or the numbers after it would move
   }
   // news about places the original data already lists
