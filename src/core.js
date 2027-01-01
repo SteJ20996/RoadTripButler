@@ -125,7 +125,7 @@ function createCore(DATA) {
   // Each rule names a landmass; a leg that has exactly one end on it must cross water.
   const FERRY_LANDMASS = [
     oneOf('victoria_bc', 'tofino'),                             // Vancouver Island
-    oneOf('mallorca'), oneOf('corsica'), oneOf('sardinia'), oneOf('hvar'), oneOf('corfu'), oneOf('valletta'), // car ferries in the Mediterranean
+    oneOf('mallorca'), oneOf('corsica'), oneOf('sardinia', 'cagliari'), oneOf('hvar'), oneOf('corfu'), oneOf('valletta'), // car ferries in the Mediterranean
     oneOf('bali'), oneOf('lombok'),                             // Java-Bali-Lombok, an hour or so each
     oneOf('kohsamui'), oneOf('langkawi'), oneOf('kangarooisland'), oneOf('moorea'),
     // Japan's, South Korea's and Taiwan's smaller islands; Rishiri also lies off Hokkaido and Zamami off Okinawa, see `isle`
@@ -158,7 +158,7 @@ function createCore(DATA) {
     oneOf('auckland', 'rotorua', 'tongariro', 'wellington'),    // Cook Strait
     oneOf('maui', 'haleakala'),                                 // the only two stops sharing a Hawaiian island
     oneOf('okinawa'), oneOf('yakushima'), oneOf('ishigaki'), oneOf('sapporo'), oneOf('jeju'), oneOf('penghu'), oneOf('kinmen'),
-    oneOf('amami'), oneOf('miyakojima'), oneOf('matsu'), oneOf('santorini'), oneOf('crete'), oneOf('sanya'), oneOf('glacierbay'), oneOf('juneau'),
+    oneOf('amami'), oneOf('miyakojima'), oneOf('matsu'), oneOf('santorini'), oneOf('crete', 'heraklion'), oneOf('sanya'), oneOf('glacierbay'), oneOf('juneau'),
     oneOf('komodo'), oneOf('palawan'), oneOf('galapagos'), oneOf('laketoba'), oneOf('bohol'), oneOf('cebu'), oneOf('boracay'), oneOf('kotakinabalu'), oneOf('kuching'), oneOf('brunei'), // Sumatra, Borneo: Malaysian rental cars may not enter Brunei, which lies between Sabah and Sarawak
     oneOf('madeira'), oneOf('tenerife'), oneOf('rhodes'), oneOf('zanzibar'), oneOf('tanna'), oneOf('borabora'), oneOf('rapanui'),
     oneOf('honolulu'), oneOf('kauai'), oneOf('hawaiivolcanoes')
@@ -173,7 +173,8 @@ function createCore(DATA) {
     [oneOf('aomori', 'osorezan'), oneOf('hakodate')],           // Tsugaru Strait: Aomori or Oma to Hakodate
     [oneOf('haines', 'skagway'), oneOf('juneau')],              // the Alaska Marine Highway up Lynn Canal
     [oneOf('haines'), oneOf('skagway')],                        // the same, an hour instead of 350 miles by way of the Yukon
-    [oneOf('cebu'), oneOf('bohol')]                             // the Cebu Strait: Cebu City to Tubigon
+    [oneOf('cebu'), oneOf('bohol')],                            // the Cebu Strait: Cebu City to Tubigon
+    [oneOf('crete', 'heraklion'), oneOf('santorini')]           // the Cretan Sea: Heraklion to Santorini
   ];
   // Boats for people without a car, where nobody flies: the hop between these places alone.
   const FOOT_FERRIES = [
@@ -1823,7 +1824,7 @@ function createCore(DATA) {
     IN: 'INR', NP: 'NPR', LK: 'LKR', LA: 'LAK', BN: 'BND', UA: 'UAH', IL: 'ILS', RS: 'RSD', AL: 'ALL', MK: 'MKD',
     NA: 'NAD', BW: 'BWP', ZM: 'ZMW', SZ: 'SZL', LS: 'LSL', MU: 'MUR', KE: 'KES', KZ: 'KZT', SA: 'SAR', QA: 'QAR',
     FJ: 'FJD', WS: 'WST', TO: 'TOP', VU: 'VUV', NC: 'XPF', PF: 'XPF', CK: 'NZD', UY: 'UYU', CO: 'COP',
-    GE: 'GEL', AM: 'AMD', AZ: 'AZN', UZ: 'UZS', KG: 'KGS', MN: 'MNT', TN: 'TND', RW: 'RWF', GH: 'GHS', PA: 'USD', CR: 'CRC', DO: 'DOP', SN: 'XOF', PY: 'PYG'
+    GE: 'GEL', AM: 'AMD', AZ: 'AZN', UZ: 'UZS', KG: 'KGS', MN: 'MNT', TN: 'TND', RW: 'RWF', GH: 'GHS', PA: 'USD', CR: 'CRC', DO: 'DOP', SN: 'XOF', PY: 'PYG', LI: 'CHF'
   };
   const currencyOf = p => (p.stop || p.id) === 'macau' ? 'MOP' : MONEY[countryOf(p)] || 'EUR'; // the other countries in the data all use the euro (Bulgaria since 2026, Réunion as part of France)
   // TOP, the Tongan pa'anga, is left out: it is also the English word in titles such as "TOP 3". Its prices are read from T$ or 潘加.

@@ -1,5 +1,5 @@
 {"checked":"2026-12-25",
-"source":"Natural Earth 1:10m roads (public domain), traced from each cruise port to its nearest stops by tools/road_lines.py",
+"source":"Natural Earth 1:10m roads (public domain), traced from each cruise port to its nearest stops by tools/road_lines.py; the two to Lübeck from Overture Maps (© OpenStreetMap contributors, Overture Maps Foundation), by tools/near_roads.py",
 "roads":["pj0 port_whittier 10.6 16 US - c{bd@ts|yA~CwUxLgZxAw^iAuR~Gqz@wAaJ",
 "pj1 pj2 5.7 5 US I-5 _bxSbmdgANqKpK_BtHa\\",
 "pj3 napa 43.3 43 US I-80 _aaVxjuiA{NyP{G{h@yg@bH}WbKoDu@qIhC}QoJwCiOcc@ce@cKdBgMnNcl@m@ee@pBuL~Fq\\vAj@tF",
@@ -166,7 +166,9 @@
 "port_piraeus pj94 6.4 8 GR - q|cVullMa@}Ssa@_[",
 "nafplio pj95 87.3 102 GR - su|U_i|LkL}IfG{Jt@mNkTawAgBkr@eGiRgN{JcRrCwUrZkLtFeHaB_QuSyMGyDbKi@~_@qDlViVrs@gOrRmIo]_Tw[pCceAw^kgAcGojB{DcJeRgPqDoJs@qu@",
 "delphi pj95 76.7 103 GR - krnVqnvLlFJd@gVmK{]pHqWS}c@pJyJYef@bL{q@wCk`At[uSzCcIvCk{@lUc}AH{l@x@uB~{@oAnf@mPtI_L|Eo`@nCkAjSnExFw@dMqh@tFiJ|K}F",
-"singapore port_singapore 7.9 15 SG - alYkvj~@fPcAg@iIdDcDdVpAlEoJ"],"ports":["port_seward port_whittier",
+"singapore port_singapore 7.9 15 SG - alYkvj~@fPcAg@iIdDcDdVpAlEoJ",
+"port_kiel luebeck 48.9 65 DE - q`d`@qdeEzKjLfFk@~NyLxZ|@`KuBnI{HpFcVvKNxRaHvYvAfn@aWnP`HfOwUfIkAmA}FfHsW`BiVcCygAzGwi@`FwGnCcg@bCqL`KyL@eE",
+"port_warnemunde luebeck 76.7 87 DE - _ba`@}ekFrFpMhLhDf`@gBjVnT~DqBbCeJbI[~Gn[~Ctg@hn@t~AlJpo@hQdl@wD~r@bA`PfLn]kC`r@jE~MzMjIrDlOqEvnA~FjbA{Fto@|KvrBoFxETxH}ExFo@|UmQzYi@rT"],"ports":["port_seward port_whittier",
 "port_longbeach port_losangeles port_sandiego",
 "port_sanfrancisco",
 "port_sanfrancisco",
@@ -332,4 +334,6 @@
 "port_piraeus",
 "port_piraeus",
 "port_piraeus",
-"port_singapore"]}
+"port_singapore",
+"port_kiel",
+"port_warnemunde"]}

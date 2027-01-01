@@ -4974,11 +4974,11 @@ neworleans|奧杜邦動物園 Audubon Zoo|2.5|4
 neworleans|紐奧良美術館 New Orleans Museum of Art|1.5|2.5
 nice|盎格魯街濱海大道 Promenade des Anglais|1|2
 nice|薩雷亞廣場市集 Cours Saleya|0.75|1.5
-nice|摩納哥老城 Monaco-Ville|1.5|2.5
-nice|摩納哥海洋博物館 Musée océanographique|2|3
-nice|摩納哥異國植物園 Jardin Exotique|1|2
-nice|蒙地卡羅賭場 Casino de Monte-Carlo|0.5|1
-nice|摩納哥親王汽車收藏館 Collection de Voitures de S.A.S. le Prince de Monaco|1|1.5
+monaco|摩納哥老城 Monaco-Ville|1.5|2.5
+monaco|摩納哥海洋博物館 Musée océanographique|2|3
+monaco|摩納哥異國植物園 Jardin Exotique|1|2
+monaco|蒙地卡羅賭場 Casino de Monte-Carlo|0.5|1
+monaco|摩納哥親王汽車收藏館 Collection de Voitures de S.A.S. le Prince de Monaco|1|1.5
 niigata|北方文化博物館 Northern Culture Museum|1.5|2.5
 niigata|舊齋藤家別邸 Former Saito Summer Villa|0.75|1
 niigata|萬代橋 Bandai Bridge|0.25|0.5
@@ -6045,7 +6045,7 @@ santiago_es|阿拉米達公園 Parque da Alameda|0.5|1
 santiago_es|加利西亞民俗博物館 Museo do Pobo Galego|1|1.5
 santiago_es|朝聖博物館 Museo das Peregrinacións|1|1.5
 santiago_es|菲斯特拉燈塔 Faro de Fisterra|0.75|1.5
-santiago_es|海克力士塔 Torre de Hércules|0.75|1.5
+acoruna|海克力士塔 Torre de Hércules|0.75|1.5
 sanya|蜈支洲島 Wuzhizhou Island|4|8
 sanya|南山文化旅遊區 Nanshan|3|4.5
 sanya|大東海 Dadonghai Beach|1|3
@@ -10149,3 +10149,181 @@ littlerock|河岸市場區 River Market District|1.5|3
 littlerock|大壩橋 Big Dam Bridge|0.75|1.5
 littlerock|老磨坊 The Old Mill|0.5|1
 littlerock|尖峰山州立公園 Pinnacle Mountain State Park|1.5|3.5|https://www.arkansas.com/state-parks/explore/trails/west-summit-trail|Arkansas State Parks: West Summit Trail|西線步道來回約 1.5 小時|2027-01-01
+monaco|親王宮 Palais princier|1|2
+monaco|摩納哥主教座堂 Cathédrale de Monaco|0.4|0.8
+monaco|拉爾沃托海灘與填海新區 Larvotto et Mareterra|1.5|3
+monaco|日本庭園 Jardin Japonais|0.5|1
+monaco|奧古斯都勝利紀念碑 Trophée d'Auguste|0.8|1.5
+monaco|芒通老城 Menton|2|4
+sanmarino|三座塔樓 Guaita, Cesta e Montale|2||https://solivaga.it/en/san-marino/san-marino/sentiero-delle-tre-torri/|Solivaga: The Three Towers trail|走完三塔步道|2027-01-01
+sanmarino|公共宮與自由廣場 Palazzo Pubblico|0.5|1
+sanmarino|聖馬利諾國立博物館 Museo di Stato|1|1.5
+sanmarino|聖馬利諾聖殿 Basilica di San Marino|0.5|0.75
+sanmarino|弩手採石場 Cava dei Balestrieri|0.3|0.5
+sanmarino|聖馬利諾纜車 Funivia di San Marino|0.3|0.7
+sanmarino|聖萊奧要塞 Forte di San Leo|1.5|3
+sanmarino|提比略橋與聖朱利亞諾村 Ponte di Tiberio|0.5|1.5
+sanmarino|馬拉泰斯塔教堂 Tempio Malatestiano|0.5|1
+sanmarino|烏爾比諾公爵宮 Palazzo Ducale di Urbino|2|3
+sanmarino|格拉達拉城堡 Rocca di Gradara|1.5||https://solivaga.it/en/marche/gradara/castello-di-gradara/|Solivaga: Gradara Castle and the walls|城堡和城牆|2027-01-01
+sanmarino|義大利小人國 Italia in Miniatura|3|5
+andorra|老國會 Casa de la Vall|0.8|1.5
+andorra|卡爾迪亞溫泉 Caldea|3||https://visitandorra.com/en/activities/caldea/|Visit Andorra: Caldea|一張票可待的時間|2027-01-01
+andorra|聖科洛馬教堂與壁畫館 Santa Coloma|0.8|1.5
+andorra|梅里特謝爾聖殿 Santuari de Meritxell|0.5|1
+andorra|懸空觀景台 Mirador Roc del Quer|0.8|1.5
+andorra|卡尼略吊橋 Pont Tibetà de Canillo|2|3
+andorra|奧爾迪諾老村與貴族宅 Ordino|1|2
+andorra|森林樂園 Naturland|3|6
+andorra|馬德留山谷 Vall del Madriu-Perafita-Claror|3|6
+vaduz|瓦杜茲城堡 Schloss Vaduz|0.7|1.2
+vaduz|列支敦斯登美術館 Kunstmuseum Liechtenstein|1|2
+vaduz|寶藏室與郵政博物館 SchatzKammer|0.5|1
+vaduz|列支敦斯登國立博物館 Landesmuseum|1|2
+vaduz|老萊茵橋 Alte Rheinbrücke|0.3|0.7
+vaduz|紅屋與葡萄園 Rotes Haus|0.5|1
+vaduz|古騰堡城堡 Burg Gutenberg|0.7|1.2
+vaduz|馬爾本 Malbun|2|5
+vaduz|瓦爾瑟博物館 Walsermuseum Triesenberg|0.7|1.2
+vaduz|韋登貝格 Werdenberg|1.5|2.5
+vaduz|海蒂村 Heididorf Maienfeld|1.5|3
+vaduz|夏登堡與費爾德基希老城 Schattenburg|1.5|3
+cagliari|聖雷米稜堡 Bastione di Saint Remy|0.4|0.8
+cagliari|聖瑪利亞主教座堂 Cattedrale di Santa Maria|0.5|1
+cagliari|國立考古博物館 Museo Archeologico|1.5|2.5
+cagliari|大象塔 Torre dell'Elefante|0.2|0.4
+cagliari|羅馬圓形劇場 Anfiteatro Romano|0.4|0.7
+cagliari|聖貝內德托臨時市場 Mercato San Benedetto|0.5|1.2
+cagliari|莫倫塔朱斯鹽湖 Parco di Molentargius|1|2
+cagliari|波埃托海灘 Spiaggia del Poetto|1.5|4
+cagliari|惡魔鞍步道 Sella del Diavolo|1.3|2
+cagliari|諾拉古城 Nora|1.5|2.5
+cagliari|蘇努拉吉 Su Nuraxi, Barumini|1.5|3
+cagliari|維拉西米烏斯海岸 Villasimius|3|6
+coimbra|科英布拉大學與若昂圖書館 Biblioteca Joanina|3||https://visit.uc.pt/en/program-list|University of Coimbra: programs and tickets|圖書館、王宮與科學博物館|2027-01-01
+coimbra|舊主教座堂 Sé Velha|0.5|1
+coimbra|聖十字修道院 Mosteiro de Santa Cruz|0.75||https://coimbraunlocked.com/monument/santa-cruz-monastery/|Coimbra Unlocked: Santa Cruz monastery (September 2026)|買票參觀|2027-01-01
+coimbra|馬沙多·德·卡斯楚博物館 Museu Nacional Machado de Castro|1|2
+coimbra|科英布拉大學植物園 Jardim Botânico|1|1.5
+coimbra|新聖克拉拉修道院 Mosteiro de Santa Clara-a-Nova|0.75|1.25
+coimbra|小人國公園 Portugal dos Pequenitos|1.5|2.5
+coimbra|科寧布里加羅馬遺址 Conímbriga|2.5|3|https://coimbraunlocked.com/discover/conimbriga-roman-ruins/|Coimbra Unlocked: Conímbriga (September 2026)|遺址與博物館|2027-01-01
+coimbra|布薩科森林與宮殿 Mata Nacional do Bussaco|2|4
+coimbra|塔拉斯納爾片岩村 Talasnal|1.5|3
+alicante|聖塔芭芭拉城堡 Castillo de Santa Bárbara|1|2
+alicante|聖十字區 Barrio de Santa Cruz|0.8|1.5
+alicante|棕櫚海濱大道 Explanada de España|0.5|1
+alicante|考古博物館 MARQ|1.5|2.5
+alicante|塔巴卡島 Isla de Tabarca|4|7
+alicante|聖胡安海灘 Playa de San Juan|1.5|4
+alicante|卡內洛布雷溶洞 Cuevas del Canelobre|0.8|1.5
+alicante|埃爾切椰棗林與神父花園 Huerto del Cura|0.5|0.8|https://www.comunitatvalenciana.com/es/alacant-alicante/elx-elche/experiencias/visita-al-jardin-huerto-del-cura|Comunitat Valenciana: Visita al Jardín Huerto del Cura|花園|2027-01-01
+alicante|比利亞霍約薩彩色老城 Villajoyosa|1|3
+alicante|瓜達萊斯特 El Castell de Guadalest|1.5|3
+alicante|阿爾特亞老城 Altea|1|2.5
+batumi|巴統海濱大道 Batumi Boulevard|2|3
+batumi|阿里與妮諾雕像 Ali and Nino|1|1.5
+batumi|巴統老城與歐洲廣場 Old Batumi|2|3
+batumi|阿爾戈纜車 Argo Cable Car|1.5|2
+batumi|巴統植物園 Batumi Botanical Garden|2|3|https://visitajara.com/en/sights/3|Visit Ajara (official tourist guide): Batumi Botanical Garden|走完整座花園|2027-01-01
+batumi|波爾賈洛民俗博物館 Borjgalo|1|1.5
+batumi|戈尼奧要塞 Gonio-Apsaros Fortress|1|1.5
+batumi|佩特拉要塞 Petra Fortress|1|1.5
+batumi|馬昆采提瀑布與石拱橋 Makhuntseti|1|2
+batumi|姆提拉拉國家公園 Mtirala National Park|3|5
+acoruna|瑪麗亞皮塔廣場 Praza de María Pita|0.5|1
+acoruna|海濱玻璃陽台 Galerías da Mariña|0.5|1
+acoruna|聖安東城堡 Castelo de San Antón|1|1.5
+acoruna|人類之家 Domus|1|2
+acoruna|菲尼斯特雷水族館 Aquarium Finisterrae|1|2
+acoruna|里亞索爾與奧桑海灘 Praias de Riazor e Orzán|1|2.5
+acoruna|聖佩德羅山公園 Monte de San Pedro|1|2
+acoruna|國立科學技術博物館 MUNCYT|1|2
+acoruna|貝坦索斯老鎮 Betanzos|2|3
+acoruna|埃烏梅森林與卡韋羅修道院 Fragas do Eume|4||https://www.picuco.com/es-es/blog/fragas-del-eume-en-kayak-y-a-pie-el-bosque-atlantico-que|Picuco: Fragas do Eume by kayak and on foot (May 2026, updated, in Spanish)|步道來回|2027-01-01
+acoruna|維蘭角燈塔 Faro de Cabo Vilán|1|1.5
+cadiz|加的斯大教堂與鐘塔 Catedral de Cádiz|1.5||https://catedraldecadiz.com/horarios-visita-turistica/|Cádiz Cathedral: hours and prices (in Spanish)||2027-01-01
+cadiz|塔維拉塔 Torre Tavira|0.8||https://torretavira.com/en/horarios-tarifas-y-localizacion|Torre Tavira: opening hours, prices, and location||2027-01-01
+cadiz|羅馬劇場展覽館 Teatro Romano|0.5|1
+cadiz|加的斯博物館 Museo de Cádiz|1|2
+cadiz|拉卡萊塔海灣與聖卡塔利娜城堡 La Caleta|1|2
+cadiz|維多利亞海灘 Playa de la Victoria|1.5|4
+cadiz|赫雷斯皇家馬術學校 Real Escuela Andaluza|1.5|3
+cadiz|赫雷斯雪莉酒莊與老城 Jerez de la Frontera|3|5
+cadiz|梅迪納西多尼亞 Medina Sidonia|1.5|3
+cadiz|貝赫爾白色山城 Vejer de la Frontera|2|4
+cadiz|貝洛克勞迪亞與博洛尼亞沙丘 Baelo Claudia|1.5|4
+dijon|第戎美術館與公爵宮 Musée des Beaux-Arts|1.5|3
+dijon|菲利普好人塔 Tour Philippe le Bon|0.8|1
+dijon|貓頭鷹步道與聖母院 Parcours de la Chouette|1.5|2|https://www.destinationdijon.com/en/stay/weve-tested-it-for-you/the-owls-journey-in-dijon/|Destination Dijon: The Owl's Journey|走完 22 站|2027-01-01
+dijon|中央市場 Les Halles|0.8|1.5
+dijon|美食與葡萄酒城 Cité de la Gastronomie et du Vin|1.5|3
+dijon|摩西井 Puits de Moïse|0.5|1
+dijon|聖貝尼涅主教座堂 Cathédrale Saint-Bénigne|0.5|1.3
+dijon|梧玖莊園與特級葡萄園公路 Clos de Vougeot|1|1.5
+dijon|博恩濟貧院 Hospices de Beaune|1.5||https://www.beaune-tourism.com/explore/discover-the-hospices-de-beaune/|Beaune Tourism: Discover the Hospices de Beaune|語音導覽參觀|2027-01-01
+dijon|豐特奈修道院 Abbaye de Fontenay|1|2
+dijon|阿萊西亞考古園區 MuséoParc Alésia|2|4
+luebeck|霍爾斯滕門 Holstentor|0.7|1.2
+luebeck|歐洲漢薩博物館 Europäisches Hansemuseum|2|3
+luebeck|聖彼得教堂塔 St. Petri|0.4|0.8
+luebeck|市集廣場與市政廳 Rathaus|0.5|1
+luebeck|小巷與院落 Gänge und Höfe|0.7|1.5
+luebeck|聖靈醫院 Heiligen-Geist-Hospital|0.4|0.8
+luebeck|貝恩之家美術館 Museum Behnhaus|1|1.5
+luebeck|特拉沃明德海灘 Travemünde|2|5
+luebeck|帕薩特號帆船 Viermastbark Passat|0.8|1.5
+luebeck|蒂門多夫海灘 Timmendorfer Strand|1.5|4
+luebeck|拉策堡主教座堂 Ratzeburger Dom|1|2
+luebeck|維斯馬老城 Wismar|2.5|5
+luebeck|什未林城堡 Schloss Schwerin|2|3
+heraklion|克諾索斯宮殿 Knossos|1.5|2.5
+heraklion|伊拉克利翁考古博物館 Archaeological Museum|2|3
+heraklion|庫勒斯海堡與威尼斯港 Koules|1|1.5
+heraklion|獅子噴泉與 1866 市場街 Lion Fountain|1.5|2
+heraklion|威尼斯城牆與卡山札基墓 Venetian Walls|1|2
+heraklion|克里特歷史博物館 Historical Museum of Crete|1|1.5
+heraklion|克里特自然史博物館 Natural History Museum|1.5|2
+heraklion|克里特水族館 CretAquarium|1.5|2
+heraklion|費斯托斯宮殿 Phaistos|1|1.5
+heraklion|戈提斯古城 Gortyna|0.75|1.25
+heraklion|馬塔拉海灘與岩洞 Matala|2|3.5
+heraklion|斯皮納龍加島 Spinalonga|1.5|2.5
+heraklion|拉西提高原與宙斯洞 Lasithi, Psychro Cave|1.5|2.5
+agadir|烏菲拉古城堡與纜車 Agadir Oufella|2|3|https://cityvoyagerhub.com/fr/culture-locale/agadir-oufella-telepherique-visite-kasbah/|City Voyager Hub: Agadir Oufella, cable car and kasbah visit (November 2026, in French)||2027-01-01
+agadir|阿加迪爾海灘與步道 Plage d'Agadir|1.5|4
+agadir|艾爾哈德市集 Souk El Had|1.5|3
+agadir|阿加迪爾藝術館 Agadir Musée d'Art|1|1.5
+agadir|重建博物館 Musée de la Reconstruction|0.8|1.5
+agadir|波利齊手工藝城 Médina Coco Polizzi|2||https://www.routard.com/fr/guide/afrique/maroc/cote-atlantique/agadir/medina-d-agadir|Routard: Medina of Agadir (in French)||2027-01-01
+agadir|鱷魚公園 Crocoparc|1.5|2.5
+agadir|天堂谷 Paradise Valley|2.5|4
+agadir|塔加祖特衝浪村 Taghazout|2|5
+agadir|蘇斯馬薩國家公園 Souss-Massa|3|5
+agadir|塔魯丹特紅牆古城 Taroudant|2|4
+agadir|提茲尼特銀器城 Tiznit|2|3
+mysore|邁索爾王宮 Mysore Palace|2|3|https://karnatakatourism.org/en/attractions/mysuru-palace/|Karnataka Tourism: Mysuru Palace|王宮、院內寺廟和花園|2027-01-01
+mysore|查蒙迪山 Chamundi Hill|1.5|2.5
+mysore|德瓦拉賈市場 Devaraja Market|0.75|1.5
+mysore|聖斐洛美娜主教座堂 St. Philomena's Cathedral|0.5|1
+mysore|賈甘莫漢宮美術館 Jaganmohan Palace|1|2|https://www.trawell.in/karnataka/mysore/jagan-mohan-palace-jayachamarajendra-art-gallery|Trawell: Jagan Mohan Palace|美術館，含路程|2027-01-01
+mysore|邁索爾鐵道博物館 Mysuru Rail Museum|1|1.5
+mysore|邁索爾動物園 Mysuru Zoo|2|3|https://karnatakatourism.org/en/attractions/sri-chamarajendra-zoological-gardens-mysuru-zoo/|Karnataka Tourism: Mysuru Zoo|逛完整個園區|2027-01-01
+mysore|達麗亞道拉特夏宮 Daria Daulat Bagh|1|1.5|https://karnatakatourism.org/en/attractions/tipu-sultans-summer-palace/|Karnataka Tourism: Tipu Sultan's Summer Palace|夏宮和博物館|2027-01-01
+mysore|蘭加納蒂圖鳥類保護區 Ranganathittu|1|2
+mysore|索姆納特普爾神廟 Keshava Temple, Somanathapura|1|1.5
+mysore|布林達凡花園 Brindavan Gardens|1.5|2.5
+burlington|教堂街步行街 Church Street Marketplace|1|2
+burlington|湖濱公園 Waterfront Park|0.5|1.5
+burlington|尚普蘭湖科學水族館 ECHO Leahy Center|1.5|3
+burlington|謝爾本博物館 Shelburne Museum|3|6
+burlington|謝爾本農場 Shelburne Farms|2|4
+burlington|伊森艾倫故居 Ethan Allen Homestead|1|1.5|https://ethanallenhomestead.org/visit-us/|Ethan Allen Homestead Museum: visit|導覽|2027-01-01
+burlington|湖上堤道自行車道 Island Line Trail|2|4
+burlington|曼斯菲爾德山收費道 Mount Mansfield Auto Toll Road|1.5|3
+burlington|走私者隘口 Smugglers' Notch|0.5|2
+burlington|班傑利冰淇淋工廠 Ben & Jerry's Factory|1|1.5
+nice|尼斯城堡山 Colline du Château|1|2
+nice|羅斯柴爾德別墅 Villa Ephrussi de Rothschild|1.5|3
+nice|埃茲村與異國花園 Èze|1.5|3
+nice|瑪格基金會與聖保羅德旺斯 Fondation Maeght|2|4

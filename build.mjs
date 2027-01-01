@@ -271,7 +271,7 @@ const json = v => JSON.stringify(v).replace(/</g, '\\u003c');
 const script = code => `<script>\n${code.replace(/<\/script/gi, '<\\/script')}\n</script>`;
 // The page itself holds the app and the places. The rest is in files of its own, see src/load.js: `roads` and `routes` are what a trip is worked out with, `common` what every
 // card may need, and what belongs to one stop stands on the shelf of its part of the world (data/shelves.txt). What is still to come leaves empty lists behind, for the app to begin with.
-const CARD_ONLY = ['sources', 'truth', 'cutoff', 'summary', 'why', 'reserve', 'resUrl', 'hours', 'tour', 'url', 'checked', 'safetyCap', 'media'];
+const CARD_ONLY = ['sources', 'truth', 'cutoff', 'summary', 'why', 'reserve', 'resUrl', 'hours', 'tour', 'url', 'checked', 'safetyCap', 'media', 'estimated'];
 const EMPTY = { INTROS: {}, CITY_ATTRACTIONS: {}, GUIDES: {}, PARK_ROADS: { parks: {} }, AIR: { rides: {}, places: {}, operators: {} }, US_CAMPS: { parks: {} }, DRIVING: { countries: {} }, TRANSIT: { cities: {} }, LIMITS: { stops: {} }, PARKING: { stops: {} },
   CLIMATE: {}, UNI_LISTS: {}, SOS: { countries: {}, regions: {}, cities: {}, consular: [], at: {} }, CHECKS: { stops: {} }, NOTICES: {}, PHOTOS: {}, MORE_PHOTOS: {}, PHOTO_TERMS: {}, PHOTO_SITES: {}, OFFICIAL_PHOTOS: {}, TOILETS: { hours: [], cities: {} },
   NIGHTS: { rules: {}, cities: {}, at: {}, places: [], lists: [] }, ANIME: { works: {}, places: [] } };

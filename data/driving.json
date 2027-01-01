@@ -2845,58 +2845,72 @@
    "alcohol": {
     "limit": 0.08,
     "novice": null,
-    "note": "鄰國瑞士和奧地利的上限較低，是 0.05"
+    "note": "學習駕駛、陪駕和職業司機 0.01；隔壁奧地利低於 0.05"
    },
    "speed": {
     "unit": "km/h",
     "town": 50,
     "road": 80,
     "motorway": null,
-    "note": "境內沒有高速公路"
+    "note": "沒有高速公路"
    },
    "toll": {
     "kinds": [
      "none"
     ],
-    "text": "境內沒有收費道路，也不用買通行證。從瑞士或奧地利的高速公路進出時，須先買該國的通行證，沒買會被當場重罰。",
-    "url": "https://www.gov.uk/foreign-travel-advice/liechtenstein/safety-and-security",
-    "site": "GOV.UK"
+    "text": "列支敦斯登沒有高速公路，也不收過路費。但隔壁瑞士的 A13 等高速公路要買瑞士年票，40 瑞士法郎，2027 年版從 2026 年 12 月 1 日用到 2028 年 1 月 31 日，沒買罰 200 瑞士法郎。",
+    "url": "https://www.ch.ch/de/reisen-und-auswandern/ferien-in-der-schweiz/autobahnvignette/",
+    "site": "ch.ch"
    },
    "rules": [
     {
-     "text": "全年白天也須開近光燈或日行燈。",
-     "url": "https://www.adac.de/reise-freizeit/reiseplanung/reiseziele/liechtenstein/fahrzeug/"
+     "text": "白天也要開日行燈或近光燈。",
+     "url": "https://www.gesetze.li/konso/pdf/1978019000"
     },
     {
-     "text": "路面有冰雪時須裝冬季輪胎。",
-     "url": "https://www.adac.de/reise-freizeit/reiseplanung/reiseziele/liechtenstein/fahrzeug/"
+     "text": "開車手持手機罰 80 瑞士法郎，闖紅燈罰 200 瑞士法郎。",
+     "url": "https://www.gesetze.li/konso/pdf/1996154000"
+    },
+    {
+     "text": "外國駕駛不當場繳罰款，就得先付同額保證金。",
+     "url": "https://www.gesetze.li/konso/pdf/1995179000"
     }
    ],
    "sources": [
     {
-     "title": "Verkehrsregelnverordnung (gesetze.li)",
-     "url": "https://gesetze.li/konso/pdf/1978019000?version=56"
+     "title": "gesetze.li: Verkehrsregelnverordnung (VRV), version of January 1, 2027",
+     "url": "https://www.gesetze.li/konso/pdf/1978019000"
     },
     {
-     "title": "Landespolizei: Notrufnummern",
-     "url": "https://www.landespolizei.li/kontakt/notrufnummern"
+     "title": "gesetze.li: Verkehrszulassungsverordnung (VZV), version of January 1, 2027",
+     "url": "https://www.gesetze.li/konso/pdf/1978020000"
     },
     {
-     "title": "Your Europe: road rules Liechtenstein",
-     "url": "https://europa.eu/youreurope/citizens/travel/driving-abroad/road-rules-and-safety/liechtenstein/index_de.htm"
+     "title": "gesetze.li: Ordnungsbussengesetz (OBG)",
+     "url": "https://www.gesetze.li/konso/pdf/1995179000"
     },
     {
-     "title": "ADAC: Verkehrsvorschriften Liechtenstein",
-     "url": "https://www.adac.de/reise-freizeit/reiseplanung/reiseziele/liechtenstein/fahrzeug/"
+     "title": "gesetze.li: Ordnungsbussenverordnung (OBV), version of January 1, 2027",
+     "url": "https://www.gesetze.li/konso/pdf/1996154000"
     },
     {
-     "title": "GOV.UK: Liechtenstein",
-     "url": "https://www.gov.uk/foreign-travel-advice/liechtenstein/safety-and-security"
+     "title": "Your Europe: road rules in Liechtenstein",
+     "url": "https://europa.eu/youreurope/citizens/travel/driving-abroad/road-rules-and-safety/liechtenstein/index_en.htm"
+    },
+    {
+     "title": "Landespolizei: emergency numbers",
+     "url": "https://www.landespolizei.li/ueber-uns/haeufige-fragen-faq"
+    },
+    {
+     "title": "ch.ch: Swiss motorway vignette",
+     "url": "https://www.ch.ch/de/reisen-und-auswandern/ferien-in-der-schweiz/autobahnvignette/"
     }
    ],
-   "why": "Emergency: GOV.UK has 117/144/118; the state police also list Euro-Notruf 112. Alcohol: Art. 2(2) of the traffic rules ordinance sets 0.8 per mille; 0.1 applies only to professional drivers, instructors, learners and accompanying persons, and Your Europe gives novices 0.8 as well, so novice is null. ADAC and TCS agree. This is higher than all neighbours. Speed 50/80 (ADAC). No motorway and no toll; the vignette remark is from GOV.UK.",
+   "why": "Everything legal comes from Liechtenstein's own law site, mostly in the version in force on January 1, 2027. The VRV sets 50 and 80 km/h, and it treats 0.8 per mille or more as proof of being unfit to drive. Your Europe, TCS and RAC also give 0.8. Some rental blogs write 0.5, which is the Swiss figure and was not used. The 0.10 per mille limit covers learners, people accompanying them, driving instructors and professional drivers. Your Europe says motorways and expressways do not exist here, so the 120 km/h on the RAC page does not apply. The police page gives 117, 118, 144 and 112. The red light fine of CHF 200 is from Your Europe.",
    "unsure": [
-    "That 112 itself connects to ambulance and fire: the police page lists it as the European emergency number without saying who answers."
+    "Whether winter tires are a duty: ADAC speaks of a duty when conditions call for it, while the law texts that were read only rule on studs and tread depth.",
+    "Liechtenstein applies the Swiss heavy vehicle charge in its own law according to a search excerpt of a government report, its text was not read.",
+    "No list of which foreign fines lead to the car being held was found, only the duty to leave a deposit."
    ]
   },
   "LT": {
@@ -8025,6 +8039,240 @@
     "A new traffic code (law of 2022, points license, camera fines) was still waiting for its decree in September 2026, so fines and limits may change in 2027.",
     "The town limit of 50 was not found in the decree itself.",
     "The Rapido tag named by some guides was not confirmed on a page that could be read."
+   ]
+  },
+  "AD": {
+   "side": "R",
+   "emergency": {
+    "all": "112",
+    "police": "110",
+    "ambulance": "116",
+    "fire": "118"
+   },
+   "alcohol": {
+    "limit": 0.05,
+    "novice": null,
+    "note": "超標罰 400 或 600 歐元，3.5 公噸以上車輛司機須為 0"
+   },
+   "speed": {
+    "unit": "km/h",
+    "town": 50,
+    "road": 90,
+    "motorway": null,
+    "note": "次要道路 60，市區也有 20 和 30 的路段，沒有高速公路"
+   },
+   "toll": {
+    "kinds": [
+     "some"
+    ],
+    "text": "道路都免費，只有恩瓦利拉隧道收費。2027 年高 2 公尺以內的小客車 8.40 歐元，2 至 3 公尺高的廂型車 14.80 歐元。想省錢可走恩瓦利拉山口。",
+    "url": "https://tuneldenvalira.com/en",
+    "site": "tuneldenvalira.com"
+   },
+   "rules": [
+    {
+     "text": "11 月 1 日至 5 月 15 日須有冬季胎或雪鏈，違者罰 180 歐元。",
+     "url": "https://www.alto.ad/transport/2026/01/spanish-cars-lead-fines-for-no-winter-gear"
+    },
+    {
+     "text": "外地駕駛須立刻繳罰款或押金，否則警方會扣車。",
+     "url": "https://www.consellgeneral.ad/ca/activitat-parlamentaria/lleis-aprovades/llei-12-2021-del-13-de-maig-del-codi-de-la-circulacio/at_download/PDF"
+    },
+    {
+     "text": "手持手機開車屬最重一級違規，罰 201 至 400 歐元。",
+     "url": "https://www.consellgeneral.ad/ca/activitat-parlamentaria/lleis-aprovades/llei-12-2021-del-13-de-maig-del-codi-de-la-circulacio/at_download/PDF"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Consell General: Llei 12/2021, Codi de la circulació",
+     "url": "https://www.consellgeneral.ad/ca/activitat-parlamentaria/lleis-aprovades/llei-12-2021-del-13-de-maig-del-codi-de-la-circulacio/at_download/PDF"
+    },
+    {
+     "title": "Túnel d'Envalira: 2027 rates",
+     "url": "https://tuneldenvalira.com/en"
+    },
+    {
+     "title": "Visit Andorra: winter driving leaflet",
+     "url": "https://visitandorra.com/content/dam/visitandorra/ca/assets/documents/el-temps/Mobilitat%20a%20l%27hivern%202025_cas.pdf"
+    },
+    {
+     "title": "Andorran police: emergency numbers",
+     "url": "https://www.policia.ad/ca/"
+    },
+    {
+     "title": "GOV.UK: Andorra, safety and security",
+     "url": "https://www.gov.uk/foreign-travel-advice/andorra/safety-and-security"
+    },
+    {
+     "title": "ÖAMTC: Andorra",
+     "url": "https://www.oeamtc.at/laenderinfo/andorra/"
+    },
+    {
+     "title": "RAC: driving in Andorra",
+     "url": "https://rac.co.uk/drive/travel/country/andorra"
+    }
+   ],
+   "why": "Speeds (art. 8), alcohol (art. 79), licences (art. 89), fine classes (art. 115) and the deposit for non-residents (art. 128) come from Andorra's traffic code, law 12/2021, read as first published and not as a consolidated text. OAMTC, ADAC and RAC agree on 50, 90 and 0.5 g/l. Winter dates are the same in the official leaflet and on GOV.UK. The EUR 180 fine is in the code and in the news of January 2026. The police page lists 112 as mountain rescue, RAC says 112 reaches every service. Tunnel prices are from the operator's 2027 table.",
+   "unsure": [
+    "The traffic code was read in its 2021 text, later changes may have moved single amounts.",
+    "No separate alcohol limit for new drivers was seen in the code.",
+    "No Andorran government page on licences from Taiwan, mainland China, Hong Kong or Japan was found."
+   ]
+  },
+  "MC": {
+   "side": "R",
+   "emergency": {
+    "all": "112",
+    "police": "17",
+    "ambulance": "15",
+    "fire": "18"
+   },
+   "alcohol": {
+    "limit": 0.05,
+    "novice": null,
+    "note": "RAC 另寫駕齡未滿 3 年是 0.02，摩納哥法條裡沒看到"
+   },
+   "speed": {
+    "unit": "km/h",
+    "town": 50,
+    "road": 50,
+    "motorway": null,
+    "note": "全境最高 50，部分路段標示 30 或 70，沒有高速公路"
+   },
+   "toll": {
+    "kinds": [
+     "none"
+    ],
+    "text": "摩納哥境內沒有收費道路，也不用買貼紙。從法國走 A8 高速公路過來要付法國的過路費，往摩納哥可走 56、57 號出口接 A500，或走 58 號出口。",
+    "url": "https://www.visitmonaco.com/en/plan-your-stay/access-and-transport/arriving-in-the-principality/access-via-the-road-network",
+    "site": "visitmonaco.com"
+   },
+   "rules": [
+    {
+     "text": "外地車牌不能開進老城 Monaco-Ville，請停山下停車場。",
+     "url": "https://diplomatie.belgium.be/fr/pays/monaco/voyager-monaco-conseils-aux-voyageurs/transport-monaco"
+    },
+    {
+     "text": "露營拖車（caravan）不准穿越摩納哥。",
+     "url": "https://diplomatie.belgium.be/fr/pays/monaco/voyager-monaco-conseils-aux-voyageurs/transport-monaco"
+    },
+    {
+     "text": "製造噪音或危險駕駛罰 1000 歐元，須當場向警方繳保證金。",
+     "url": "https://legimonaco.mc/code/code-route"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Légimonaco: Code de la route (last modified July 4, 2026)",
+     "url": "https://legimonaco.mc/code/code-route"
+    },
+    {
+     "title": "Légimonaco: Code pénal, art. 391-13 and 419",
+     "url": "https://legimonaco.mc/code/code-penal"
+    },
+    {
+     "title": "Légimonaco: ministerial order 2026-679, public car park rates",
+     "url": "https://legimonaco.mc/tnc/arrete-ministeriel/2026/12-03-2026-679"
+    },
+    {
+     "title": "VisitMonaco: access by road",
+     "url": "https://www.visitmonaco.com/en/plan-your-stay/access-and-transport/arriving-in-the-principality/access-via-the-road-network"
+    },
+    {
+     "title": "GOV.UK: Monaco, safety and security",
+     "url": "https://www.gov.uk/foreign-travel-advice/monaco/safety-and-security"
+    },
+    {
+     "title": "ÖAMTC: Monaco",
+     "url": "https://www.oeamtc.at/laenderinfo/monaco/"
+    },
+    {
+     "title": "Belgian Foreign Ministry: Monaco, safety",
+     "url": "https://diplomatie.belgium.be/fr/pays/monaco/voyager-monaco-conseils-aux-voyageurs/securite-generale-monaco"
+    }
+   ],
+   "why": "Speed, noise, licence and roadside payment rest on Monaco's own Code de la route (arts. 11, 62, 116-1, 207). Alcohol rests on the penal code: 0.5 g/l is an offence with a fine of EUR 200 to 600, from 0.8 g/l it means 1 month to 2 years in prison and/or EUR 2,250 to 9,000. Emergency numbers 112, 17, 18 and 15 agree on the Belgian ministry, TCS and OAMTC pages. Disagreements: GOV.UK says UK drivers need the 1968 IDP with their licence, while the June 2026 text of the code recognises valid licences of convention, EU and EEA states with no IDP mentioned. RAC gives on-the-spot fines of up to EUR 750, the code has EUR 1,000 for noise and reckless driving.",
+   "unsure": [
+    "0.02 for drivers with under 3 years of experience is only on the RAC page, not in the law that was read.",
+    "No rule by Euro class or low-emission zone was found for Monaco.",
+    "The municipal order that bans caravans was read only through auto-jardim, OAMTC and ADAC, not in its own text.",
+    "The A8 toll for the last stretch to Monaco was not found for 2026 or 2027."
+   ]
+  },
+  "SM": {
+   "side": "R",
+   "emergency": {
+    "all": null,
+    "police": "112",
+    "ambulance": "118",
+    "fire": "115"
+   },
+   "alcohol": {
+    "limit": 0.05,
+    "novice": 0,
+    "note": "駕照未滿 3 年的人完全不能有酒精"
+   },
+   "speed": {
+    "unit": "km/h",
+    "town": 50,
+    "road": 50,
+    "motorway": null,
+    "note": "幾乎全國都是 50，只有兩小段例外，沒有高速公路"
+   },
+   "toll": {
+    "kinds": [
+     "none"
+    ],
+    "text": "聖馬利諾沒有收費道路，也不用買貼紙。從義大利過來多半走 A14 高速公路到里米尼，那段要付義大利的過路費，再接快速道路上山。",
+    "url": "https://rac.co.uk/drive/travel/country/san-marino",
+    "site": "rac.co.uk"
+   },
+   "rules": [
+    {
+     "text": "11 月 15 日至 3 月 31 日須裝冬季胎，或隨車帶雪鏈。",
+     "url": "https://insider.sm/gomme-invernali-dal-15-novembre-sul-titano-e-nel-riminese/"
+    },
+    {
+     "text": "出城後白天也要開近光燈。",
+     "url": "https://rac.co.uk/drive/travel/country/san-marino"
+    },
+    {
+     "text": "車上帶測速雷達偵測器就違法，關掉也一樣。",
+     "url": "https://rac.co.uk/drive/travel/country/san-marino"
+    }
+   ],
+   "sources": [
+    {
+     "title": "RAC: driving in San Marino",
+     "url": "https://rac.co.uk/drive/travel/country/san-marino"
+    },
+    {
+     "title": "ÖAMTC: San Marino",
+     "url": "https://www.oeamtc.at/laenderinfo/san-marino/"
+    },
+    {
+     "title": "TCS: San Marino",
+     "url": "https://www.tcs.ch/de/camping-reisen/reiseinformationen/laenderinfos/san-marino.php"
+    },
+    {
+     "title": "San Marino RTV: winter tire order 2026",
+     "url": "https://sanmarinortv.sm/news/attualita-c4/maltempo-dal-15-novembre-obbligo-di-gomme-invernali-a-san-marino-e-nel-riminese-a298032"
+    },
+    {
+     "title": "Insider.sm: winter tires from November 15",
+     "url": "https://insider.sm/gomme-invernali-dal-15-novembre-sul-titano-e-nel-riminese/"
+    },
+    {
+     "title": "GOV.UK: San Marino, safety and security",
+     "url": "https://www.gov.uk/foreign-travel-advice/san-marino/safety-and-security"
+    }
+   ],
+   "why": "San Marino's own traffic code (Decreto Delegato 81/2008) sits on the parliament site, which does not let automated readers in, so the limits rest on automobile clubs. Speed: OAMTC says 50 km/h holds in the whole republic except two short stretches. RAC prints 110 and 130, which looks copied from Italy since San Marino has no motorway, so it was not used. Alcohol: RAC gives 0.05% and zero under 3 years of experience, and a search excerpt of San Marino Fixing (April 2026) gives the same from the amended code. Emergency numbers: GOV.UK, TCS and ANWB list 112 or 113 for police, 118 for ambulance and 115 for fire. The winter order is reported alike by San Marino RTV and Insider.sm for November 15, 2026 to March 31, 2027.",
+   "unsure": [
+    "The San Marino code itself was not read, only clubs and press about it.",
+    "A police charter seen in a search excerpt lists 112 and 115 as one joint operations center. No page says that 112 alone also sends an ambulance.",
+    "No official page was found on unpaid fines of foreign cars. RAC only says fines can be collected on the spot."
    ]
   }
  }

@@ -8824,6 +8824,120 @@
    "max": 16,
    "basis": "estimate",
    "note": "市區一天；加上老磨坊和登山再一天"
+  },
+  "monaco": {
+   "min": 8,
+   "max": 14,
+   "basis": "estimate",
+   "note": "一天看老城、港口和海邊，再半天上山或去芒通"
+  },
+  "sanmarino": {
+   "min": 5,
+   "max": 12,
+   "basis": "estimate",
+   "note": "老城和塔樓半天到一天，里米尼或聖萊奧再半天"
+  },
+  "andorra": {
+   "min": 8,
+   "max": 16,
+   "basis": "estimate",
+   "note": "一天看老城、教堂和溫泉，第二天上山看觀景台和奧爾迪諾"
+  },
+  "vaduz": {
+   "min": 6,
+   "max": 14,
+   "basis": "estimate",
+   "note": "瓦杜茲半天，山上或鄰國的城堡再一天"
+  },
+  "cagliari": {
+   "min": 14,
+   "max": 30,
+   "basis": "estimate",
+   "note": "老城和海灘一天，諾拉或石塔村落再一天"
+  },
+  "coimbra": {
+   "min": 10,
+   "max": 16,
+   "basis": "guide",
+   "note": "住兩晚：一天大學與老城，一天近郊",
+   "url": "https://coimbraunlocked.com/plan/where-to-stay-coimbra/",
+   "title": "Coimbra Unlocked: where to stay in Coimbra (September 2026)",
+   "checked": "2027-01-01"
+  },
+  "alicante": {
+   "min": 8,
+   "max": 20,
+   "basis": "estimate",
+   "note": "一天給城堡、老城和海灘，一天去溶洞或山村，再加半天給島"
+  },
+  "batumi": {
+   "min": 16,
+   "max": 24,
+   "basis": "guide",
+   "note": "市區兩到三天，其中一天留給山區與要塞",
+   "url": "https://loudavymkrokem.cz/en/batumi-georgia-things-to-do/",
+   "title": "Loudavym krokem: Batumi, 22 things to see and do in 2026",
+   "checked": "2027-01-01"
+  },
+  "acoruna": {
+   "min": 14,
+   "max": 24,
+   "basis": "official",
+   "note": "市觀光局排三天，走快一點兩天也夠",
+   "url": "https://www.coruna.gal/tourism/en/what-to-do-in-a-coruna/a-coruna-in-3-days",
+   "title": "A Coruña Tourist Board: A Coruña in 3 days",
+   "checked": "2027-01-01"
+  },
+  "cadiz": {
+   "min": 14,
+   "max": 24,
+   "basis": "estimate",
+   "note": "老城一整天，近郊小鎮再加一天"
+  },
+  "dijon": {
+   "min": 8,
+   "max": 16,
+   "basis": "estimate",
+   "note": "一天走老城和美術館，第二天開葡萄園公路到博恩"
+  },
+  "luebeck": {
+   "min": 10,
+   "max": 20,
+   "basis": "estimate",
+   "note": "老城一整天，特拉沃明德再半天到一天"
+  },
+  "heraklion": {
+   "min": 14,
+   "max": 20,
+   "basis": "guide",
+   "note": "兩天看城市、博物館與克諾索斯；南岸或斯皮納龍加再加一天",
+   "url": "https://www.davestravelpages.com/how-many-days-in-heraklion-do-you-need/",
+   "title": "Dave's Travel Pages: how many days in Heraklion",
+   "checked": "2027-01-01"
+  },
+  "agadir": {
+   "min": 14,
+   "max": 24,
+   "basis": "estimate",
+   "note": "城裡和海灘一天，海岸或山谷再加一到兩天"
+  },
+  "mysore": {
+   "min": 14,
+   "max": 24,
+   "basis": "guide",
+   "note": "市區一到兩天，最好碰上週日亮燈；斯里蘭加帕特納再加一天",
+   "url": "https://www.avygeo.com/en/guide/asia/india/7471-mysore/where-to-stay",
+   "title": "Avygeo: Where to stay in Mysore",
+   "checked": "2027-01-01"
+  },
+  "burlington": {
+   "min": 14,
+   "max": 24,
+   "basis": "guide",
+   "note": "兩天看市區與謝爾本，第三天開車上曼斯菲爾德山與斯托",
+   "url": "https://vermontvacation.com/things-to-do/trip-ideas-itineraries/itineraries/72-hours-in-greater-burlington/",
+   "title": "Vermont Vacation (state tourism): 72 hours in Greater Burlington",
+   "checked": "2027-01-01"
   }
  },
  "sights": {
