@@ -1,6 +1,6 @@
 {
  "note": "Where a car may stay the night. rules: by country (FR), state or province (US-TX, CA-BC) for rest areas, streets and open land. cities: what one city says itself, about sleeping in a car (sleep) and about a car left on the street overnight (park). places: named by whoever runs them, or by the source given. sleep: whether people may sleep in the car there (yes, no, unstated: only the car is spoken of). lists: long official lists, [north, east, name, state, stop, bits (1: toilet)].",
- "checked": "2026-12-31",
+ "checked": "2027-01-01",
  "rules": {
   "AE": {
    "land": {
@@ -1752,6 +1752,15 @@
     "date": "2021-09-20"
    }
   },
+  "asuncion": {
+   "park": {
+    "can": "limited",
+    "text": "路邊連停超過 8 天就視為棄置，市府會拖走並向車主收費（市交通規章第 154 條）。",
+    "title": "Municipalidad de Asunción: Ordenanza 479/2010, Reglamento General de Tránsito",
+    "url": "https://www.asuncion.gov.py/wp-content/uploads/2016/03/ord_0479_2010.pdf",
+    "date": "2010"
+   }
+  },
   "athens": {
    "park": {
     "can": "limited",
@@ -1820,6 +1829,24 @@
     "text": "市法規第 31 編 6-22 條：同一個位置最多連停 48 小時。住宅許可區看路牌。",
     "title": "Baltimore City Code, Article 31 § 6-22",
     "url": "https://codes.baltimorecity.gov/us/md/cities/baltimore/code/31/6-22"
+   }
+  },
+  "bandung": {
+   "park": {
+    "can": "limited",
+    "text": "2026 年市長令訂有停車場過夜價：車站等交通場所小客車一天 30,000 到 50,000 印尼盾。路邊過夜沒寫。",
+    "title": "detikJabar: mall parking rates in Bandung go up (Perwal 50/2026)",
+    "url": "https://www.detik.com/jabar/berita/d-8818344/tarif-parkir-mal-di-bandung-naik-motor-mulai-rp-3-ribu",
+    "date": "2026-12-29"
+   }
+  },
+  "bangkok": {
+   "park": {
+    "can": "limited",
+    "text": "蘇坤蔚路雙向 5:00 到 22:00 禁停（週日除外），2026 年 5 月起；阿索克路口到 23 巷出城側全天禁停。",
+    "title": "PPTV HD36: no parking on Sukhumvit Road 05.00 to 22.00 (traffic regulation in the Royal Gazette)",
+    "url": "https://www.pptvhd36.com/news/%E0%B8%AA%E0%B8%B1%E0%B8%87%E0%B8%84%E0%B8%A1/275366",
+    "date": "2026-05-12"
    }
   },
   "barcelona": {
@@ -1946,6 +1973,24 @@
     "title": "City of Boston Traffic Rules and Regulations, Article IV",
     "url": "https://www.boston.gov/sites/default/files/file/2025/01/City%20of%20Boston%20Traffic%20Rules%20and%20Regulations%203.1.2025.pdf",
     "date": "2025-03-01"
+   }
+  },
+  "brasilia": {
+   "park": {
+    "can": "limited",
+    "text": "路邊或免費公共停車場，同一處停滿 30 天算違規久停，可被拖走；看起來像棄置的車是 48 小時。",
+    "title": "NC News: Brasília retira 827 veículos abandonados das ruas",
+    "url": "https://ncnews.com.br/2026/12/15/brasilia-veiculos-abandonados-df/",
+    "date": "2026-12-15"
+   }
+  },
+  "bratislava": {
+   "park": {
+    "can": "limited",
+    "text": "老城計時區 8:00 到半夜收費，平日每小時 2 歐元，週末假日 1 歐元（2023 年公告）。各區時段不同，看牌子。",
+    "title": "TASR, Teraz.sk: Bratislava spustila novú zónu regulovaného parkovania",
+    "url": "https://www.teraz.sk/regiony/bratislava-spustila-novu-zonu-regulova/731589-clanok.html",
+    "date": "2023-07-31"
    }
   },
   "brisbane": {
@@ -2113,6 +2158,15 @@
     "part": true
    }
   },
+  "casablanca": {
+   "park": {
+    "can": "limited",
+    "text": "計時路邊格每小時 2 迪拉姆，其他區有人看守的車位一次 3 迪拉姆，市府說夜間可以加價（2020 年）。",
+    "title": "Bladi.net: Casablanca clarifies parking fees",
+    "url": "https://en.bladi.net/casablanca-clarifies-parking-fees-amid-concerns-over-attendant-practices,71250.html",
+    "date": "2020-07-08"
+   }
+  },
   "catania": {
    "park": {
     "can": "limited",
@@ -2195,6 +2249,15 @@
     "url": "https://www.stadt-koeln.de/leben-in-koeln/verkehr/parken/parken-rund-um-die-uhr"
    }
   },
+  "colombo": {
+   "park": {
+    "can": "yes",
+    "text": "2027 年起市區路邊格 6:00 到 24:00 收費，0:00 到 6:00 不收；國定假日全天免費。沒看到過夜禁令。",
+    "title": "Newswire: Colombo parking fees revised from January 1",
+    "url": "https://www.newswire.lk/2026/12/30/colombo-parking-fees-revised-from-january-1-new-rates-announced/",
+    "date": "2026-12-30"
+   }
+  },
   "copenhagen": {
    "sleep": {
     "can": "unclear",
@@ -2225,6 +2288,15 @@
     "title": "Cork City Council: Parking contacts and FAQs",
     "url": "https://www.corkcity.ie/en/council-services/services/parking-services/contacts-and-faqs/",
     "date": "2027-01-01"
+   }
+  },
+  "curitiba": {
+   "park": {
+    "can": "limited",
+    "text": "路邊 EstaR 格平日 09:00–19:00、週六到 14:00 收費，限停 1 或 2 小時，夜裡、週日和假日免費。",
+    "title": "Zul+: EstaR Curitiba, price, hours and fines (December 2026)",
+    "url": "https://www.zuldigital.com.br/blog/estar-curitiba-app/",
+    "date": "2026-12"
    }
   },
   "dakar": {
@@ -2262,6 +2334,15 @@
     "text": "住宅許可（RPP）街區的管制時段，沒有許可證最多停 2 小時，超過罰 $30。",
     "title": "DDOT: Parking Services",
     "url": "https://ddot.dc.gov/page/parking-services"
+   }
+  },
+  "delhi": {
+   "park": {
+    "can": "unclear",
+    "text": "新德里市議會（NDMC）提案：停超過 24 小時會通報警察並拖走（2026 年），是否實施沒查到。",
+    "title": "Business Today: park your car for 24 hours in Delhi? NDMC's new plan",
+    "url": "https://www.businesstoday.in/latest/photo/park-your-car-for-24-hours-in-delhi-ndmcs-new-plan-could-leave-you-with-a-hefty-bill-563999-2026-10-27",
+    "date": "2026-10-27"
    }
   },
   "denver": {
@@ -2424,6 +2505,15 @@
     "date": "2026-03-31"
    }
   },
+  "geneva": {
+   "park": {
+    "can": "limited",
+    "text": "蒙特勒路邊 12:00 到 13:30 和 19:00 後免費，市中心週日也收費（2023 年）。日內瓦市規定沒查到。",
+    "title": "Commune de Montreux: Adaptation des tarifs de stationnement",
+    "url": "https://www.montreux.ch/fileadmin/documents/commune-de-montreux.ch/images/News_Agenda/Juin_23/Mobilite_-_Adaptation_tarifs_de_stationnement_14.06.2023.pdf",
+    "date": "2023-06-14"
+   }
+  },
   "genoa": {
    "sleep": {
     "can": "no",
@@ -2479,6 +2569,15 @@
     "title": "广州市中心六区城市道路临时泊位使用费标准的通知",
     "url": "https://www.gz.gov.cn/gfxwj/sbmgfxwj/gzsfzhggwyh/content/post_10751931.html",
     "date": "2026-04"
+   }
+  },
+  "hamburg": {
+   "park": {
+    "can": "limited",
+    "text": "市營 P+R 可過夜：日票 2.50 歐元停 24 小時，多日票最多 15 天（2027 年）。須轉搭大眾運輸，露營車不行。",
+    "title": "P+R Hamburg: FAQ",
+    "url": "https://www.pr.hamburg/faq/",
+    "date": "2027-01-01"
    }
   },
   "hangzhou": {
@@ -2589,6 +2688,15 @@
     "date": "2025-09-05"
    }
   },
+  "izmir": {
+   "park": {
+    "can": "yes",
+    "text": "市營路邊格多半 7:00 到 21:00 或 22:00 營運，多數市營室內停車場全天開放，可停過夜（2022 年）。",
+    "title": "İzmir open data: İzelman otopark lokasyon, kapasite ve çalışma saati",
+    "url": "https://acikveri.bizizmir.com/en/dataset/izelman-otopark-lokasyon-kapasite-ve-calisma-saati-verisi",
+    "date": "2022-11-28"
+   }
+  },
   "jacksonville": {
    "sleep": {
     "can": "no",
@@ -2603,6 +2711,15 @@
     "title": "Downtown Vision: Parking in Downtown Jacksonville",
     "url": "https://dtjax.com/parking-and-transit/",
     "date": "2026-12-31"
+   }
+  },
+  "jaipur": {
+   "park": {
+    "can": "limited",
+    "text": "老城 Johari Bazaar 市集的路邊車位最多停 3 小時，超過罰 650 盧比（2020 年），別停過夜。",
+    "title": "The PinkCity Post: parking rates in Walled City markets",
+    "url": "https://www.pinkcitypost.com/?p=7817",
+    "date": "2020-01-25"
    }
   },
   "jakarta": {
@@ -2620,6 +2737,14 @@
     "text": "韓屋村第 1 停車場 24 小時開放，前 30 分鐘 1,200 韓元，一天最多 14,400 韓元。",
     "title": "주차안내｜전주한옥마을",
     "url": "https://hanok.jeonju.go.kr/contents/parking"
+   }
+  },
+  "jerusalem": {
+   "park": {
+    "can": "limited",
+    "text": "藍白路緣付費停，多半 18:00 或 20:00 後到隔天約 8:00 免費，時段看黃色告示牌；紅白路緣不能停。",
+    "title": "iTravelJerusalem (city tourism site): driving and parking",
+    "url": "https://itraveljerusalem.com/article/driving-in-israel"
    }
   },
   "kaohsiung": {
@@ -2654,6 +2779,15 @@
     "title": "Millennium Post: KMC and illegal night parking",
     "url": "https://www.millenniumpost.in/bengal/kmc-mulls-hefty-fines-for-illegal-night-parking-from-2024-541680",
     "date": "2023-11"
+   }
+  },
+  "konya": {
+   "park": {
+    "can": "yes",
+    "text": "市府資料：路邊收費格多半 8:00 到 19:00 營運，市中心幾座停車場全天開放，可停過夜（2022 年）。",
+    "title": "Konya Metropolitan Municipality open data: Otopark bilgileri",
+    "url": "https://acikveri.konya.bel.tr/dataset/otopark-bilgileri/resource/707d3cb9-1264-49dc-98a0-b9863766ab39",
+    "date": "2022-06-28"
    }
   },
   "krakow": {
@@ -2882,6 +3016,15 @@
     "date": "2025-09-17"
    }
   },
+  "marrakech": {
+   "park": {
+    "can": "limited",
+    "text": "市府在停車處立牌：小客車白天 2 迪拉姆，夜間加倍，停多久都一樣（2020 年）。有人多收時指牌子。",
+    "title": "Le360: des tarifs fixes de parking à Marrakech",
+    "url": "https://fr.le360.ma/societe/video-des-tarifs-fixes-de-parking-a-marrakech-colere-des-gardiens-soulagement-des-usagers-227678/",
+    "date": "2020-11-20"
+   }
+  },
   "marseille": {
    "park": {
     "can": "yes",
@@ -3086,6 +3229,15 @@
     "url": "https://www.orlando.gov/Parking-Transportation/Parking/On-Street-Parking"
    }
   },
+  "osaka": {
+   "park": {
+    "can": "no",
+    "text": "路邊票券車位一次最多停 1 小時，票 300 日圓，過了標示的時段不能再停（大阪府警）。",
+    "title": "パーキング・チケット発給設備（大阪府警察）",
+    "url": "https://www.police.pref.osaka.lg.jp/kotsu/tyusya/1/6028.html",
+    "date": "2027-01-01"
+   }
+  },
   "oslo": {
    "sleep": {
     "can": "no",
@@ -3140,6 +3292,15 @@
     "title": "Cartelli non aggiornati in centro, proteste a Sferracavallo: strisce blu nel caos a Palermo (Balarm, local news)",
     "url": "https://www.balarm.it/news/cartelli-non-aggiornati-in-centro-proteste-a-sferracavallo-strisce-blu-nel-caos-a-palermo-169643",
     "date": "2026-09-16"
+   }
+  },
+  "panamacity": {
+   "park": {
+    "can": "limited",
+    "text": "市營 Puerta Sur 停車場可 24 小時停，全天方案一天 6.50 美元，超時罰 35 美元（2026 年）。",
+    "title": "La Estrella de Panamá: Estacionarse en Puerta Sur, precios y multas",
+    "url": "https://www.laestrella.com.pa/panama/nacional/estacionarse-en-puerta-sur-cinta-costera-iii-precios-y-multas-de-hasta-450-KH26305719",
+    "date": "2026-10-07"
    }
   },
   "paris": {
@@ -3261,6 +3422,24 @@
     "title": "Estacionamento no Porto 2026: preços e onde estacionar (Auto Jardim, private guide citing the city table)",
     "url": "https://auto-jardim.com/pt/estacionamento-no-porto/",
     "date": "2026-12-28"
+   }
+  },
+  "portoalegre": {
+   "park": {
+    "can": "limited",
+    "text": "藍區平日 08:00–19:00（部分區到 20:00）、週六到 13:00 收費，限停 2 小時，夜裡不收費。",
+    "title": "Prefeitura de Porto Alegre: Estacionamento Rotativo Área Azul",
+    "url": "https://prefeitura.poa.br/eptc/estacionamento-rotativo-area-azul",
+    "date": "2027-01-01"
+   }
+  },
+  "poznan": {
+   "park": {
+    "can": "yes",
+    "text": "路邊紅區週一到週六、藍區週一到週五 8:00 到 20:00 收費，夜間和週日不收費。",
+    "title": "Visit Poznań: Parking in Poznań",
+    "url": "https://visitpoznan.pl/en/parking-in-poznan",
+    "date": "2027-01-01"
    }
   },
   "prague": {
@@ -3391,6 +3570,15 @@
     "url": "https://www.cityofsacramento.gov/content/dam/portal/attorney/FAQs-Persons-Experiencing-Homelessness.pdf"
    }
   },
+  "salvador": {
+   "park": {
+    "can": "limited",
+    "text": "藍區 Zona Azul 依路段在週一至六 07:00–19:00 或每天 07:00 到午夜收費，其他時間不收費。",
+    "title": "Correio: Salvador ganha novas vagas de estacionamento Zona Azul",
+    "url": "https://www.correio24horas.com.br/salvador/salvador-ganha-novas-vagas-de-estacionamento-zona-azul-veja-os-enderecos-0826",
+    "date": "2026-08-31"
+   }
+  },
   "salzburg": {
    "sleep": {
     "can": "unclear",
@@ -3447,6 +3635,15 @@
     "title": "Santa Fe Police Department Directive 37.1",
     "url": "https://santafenm.gov/archive_center/document/20456",
     "date": "2019-02-12"
+   }
+  },
+  "santiago": {
+   "park": {
+    "can": "limited",
+    "text": "Providencia 區收費路邊格依路段收到 18:00、20:00、24:00 或凌晨 02:00，之後到早上不收費。",
+    "title": "Municipalidad de Providencia: Horarios concesionados de Parquímetros",
+    "url": "https://providencia.cl/provi/site/docs/20260202/20260202202118/parquimetros.pdf",
+    "date": "2026-02-02"
    }
   },
   "santodomingo": {
@@ -3762,6 +3959,15 @@
     "url": "https://www.diplomatie.gouv.fr/files/files/pdf/cav/Maroc%20-%20Minist%C3%A8re%20de%20l%27Europe%20et%20des%20Affaires%20%C3%A9trang%C3%A8res.pdf"
    }
   },
+  "tashkent": {
+   "park": {
+    "can": "limited",
+    "text": "路邊收費格 20:00 到 8:00 只對領了居民許可的車免費（2026 年），外來車沒有這項優惠。",
+    "title": "Residential parking permit in Tashkent to cost $34 per year (Gazeta.uz)",
+    "url": "https://www.gazeta.uz/en/2025/12/25/resident-permit-parking-tashkent/",
+    "date": "2025-12-25"
+   }
+  },
   "tbilisi": {
    "park": {
     "can": "limited",
@@ -3826,6 +4032,15 @@
     "text": "路邊週一到週六 9 到 19 時收費，部分區域到 20 時。夜間、週日和假日免費（民間指南，以路牌為準）。",
     "title": "Stationnement Toulouse : règlements, tarifs et informations utiles (Zenpark, private guide)",
     "url": "https://zenpark.com/parking-toulouse/regles-de-stationnement/poi208434"
+   }
+  },
+  "trieste": {
+   "park": {
+    "can": "yes",
+    "text": "路邊收費格一般週一到週六 8:00 到 20:00 收費，夜間不收，週日和假日多半免費；少數街道不同，看牌子。",
+    "title": "Telepass: Strisce blu Trieste",
+    "url": "https://www.telepass.com/it/privati/servizi/strisce-blu/trieste",
+    "date": "2027-01-01"
    }
   },
   "tulsa": {
@@ -3899,6 +4114,15 @@
     "url": "https://vancouver.ca/streets-transportation/large-vehicles.aspx"
    }
   },
+  "venice": {
+   "park": {
+    "can": "limited",
+    "text": "Mestre 藍線 8:00 到 13:00、15:00 到 20:00 收費，晚上不收；羅馬廣場全天收，限停 1 小時。",
+    "title": "SicurAUTO: Strisce blu Venezia, mappa, orari e tariffe",
+    "url": "https://www.sicurauto.it/news/traffico-e-viabilita/strisce-blu-venezia-mappa-orari-e-tariffe/",
+    "date": "2026-03-25"
+   }
+  },
   "vienna": {
    "sleep": {
     "can": "limited",
@@ -3940,6 +4164,15 @@
     "date": "2026-02-12"
    }
   },
+  "xiamen": {
+   "park": {
+    "can": "yes",
+    "text": "全市路邊車位 22:00 到次日 7:30 免費，白天前 15 分鐘免費（2026 年）。",
+    "title": "厦门新增停车位超1.3万个（东南网）",
+    "url": "http://xm.fjsen.com/2026-06/24/content_32207189.htm",
+    "date": "2026-06-24"
+   }
+  },
   "xian": {
    "park": {
     "can": "yes",
@@ -3947,6 +4180,14 @@
     "title": "西安市城市道路和停车场机动车停车服务收费标准",
     "url": "http://www.xa.gov.cn/gk/zcfg/zfgb/2019ndsqa/gzgs/5dde3b1f2c2ad46009fe94fd.html",
     "date": "2019"
+   },
+   "sleep": {
+    "can": "limited",
+    "text": "繞城高速的曲江服務區劃出 40 多個車位給睡在車上的人，保全帶位（2026 年）。市區其他地方沒查到規定。",
+    "title": "当车变成“移动的家”：这种旅行方式火了（经济参考报、新华网）",
+    "url": "http://www.news.cn/20261013/bb44daa77788446a957c4edfbfc30635/c.html",
+    "date": "2026-10-13",
+    "part": true
    }
   },
   "yerevan": {
@@ -4061,6 +4302,19 @@
    "note": "停 2 至 6 天用，至少 24 小時前上網訂位付款，1,660 個車位。座標是機場。",
    "title": "Canal 26 (TV news), long-stay parking at Ezeiza and Aeroparque",
    "url": "https://www.canal26.com/general/2026/01/10/cuanto-sale-el-estacionamiento-de-larga-estadia-en-el-aeropuerto-de-ezeiza-o-aeroparque-y-como-conseguir-un-40-de-descuento/",
+   "hearsay": true
+  },
+  {
+   "name": "科爾多瓦機場停車場 Estacionamiento Aeropuerto Córdoba",
+   "lat": -31.31753,
+   "lon": -64.2147,
+   "region": "AR",
+   "stop": "cordobaar",
+   "kind": "lot",
+   "sleep": "unstated",
+   "note": "航廈前露天，可按 24 小時計價，金額沒查到先問",
+   "title": "Aeropuertos del Mundo: Córdoba (COR)",
+   "url": "https://www.aeropuertosdelmundo.net/aeropuerto-COR/",
    "hearsay": true
   },
   {
@@ -4314,6 +4568,21 @@
    "note": "可在車旁露營，71 個營位，有淋浴。",
    "title": "Bungonia campground | NSW National Parks",
    "url": "https://www.nationalparks.nsw.gov.au/camping-and-accommodation/campgrounds/bungonia-campground"
+  },
+  {
+   "name": "雪梨機場 Blu Emu 長停停車場 Blu Emu Car Park",
+   "lat": -33.94149,
+   "lon": 151.18672,
+   "region": "AU-NSW",
+   "stop": "sydney",
+   "kind": "lot",
+   "sleep": "unstated",
+   "price": "3 至 24 小時 44.30 澳元，2 天 84.40 澳元（2027 年初查）",
+   "open": "24 小時",
+   "book": true,
+   "note": "限高 3.5 公尺，免費接駁車到國內航廈",
+   "title": "Sydney Airport: Drive-up and overstay rates",
+   "url": "https://prebook.sydneyairport.com.au/en/parkinginformation/drive-up-rates/"
   },
   {
    "name": "南回歸線休息區 Tropic of Capricorn Rest Area",
@@ -4772,6 +5041,35 @@
    "hearsay": true
   },
   {
+   "name": "加利昂機場經濟停車場 Estacionamento RIOgaleão",
+   "lat": -22.81055,
+   "lon": -43.24762,
+   "region": "BR",
+   "stop": "rio",
+   "kind": "lot",
+   "sleep": "unstated",
+   "price": "一天 47 雷亞爾起，線上預訂價（2027 年初查）",
+   "open": "24 小時",
+   "book": true,
+   "note": "走路 6 分鐘到 2 號航廈，提早預訂有折扣",
+   "title": "Estapar Reserva: Aeroportos",
+   "url": "https://www.zuldigital.com.br/estapar-reserva/parceiros/livelo",
+   "hearsay": true
+  },
+  {
+   "name": "古里提巴長途車站停車場 Estacionamento da Rodoferroviária",
+   "lat": -25.43607,
+   "lon": -49.25528,
+   "region": "BR",
+   "stop": "curitiba",
+   "kind": "lot",
+   "sleep": "unstated",
+   "price": "一天 50 雷亞爾，1 小時 15 雷亞爾（2026 年底起）",
+   "note": "市屬公司經營，有監視器，離市中心近",
+   "title": "Band: Estacionamento da Rodoferroviária de Curitiba fica mais caro",
+   "url": "https://www.band.com.br/nacional/pr/estacionamento-da-rodoferroviaria-de-curitiba-fica-mais-caro-veja-valores"
+  },
+  {
    "name": "孔芬斯機場經濟停車場 BH Airport Econômico 3",
    "lat": -19.63002,
    "lon": -43.96334,
@@ -4810,6 +5108,20 @@
    "note": "露營車常駐的公共停車場，軍警會巡邏；廁所要請警衛開",
    "title": "Correio Braziliense: Os nômades e suas casas de quatro rodas (2 Nov 2025)",
    "url": "https://edicao.correiobraziliense.com.br/correiobraziliense/2025/11/02/195101/pdf/A18-CID-0211-DIG.pdf",
+   "hearsay": true
+  },
+  {
+   "name": "瓜魯柳斯機場標準停車場 Estacionamento Standard GRU",
+   "lat": -23.42357,
+   "lon": -46.48198,
+   "region": "BR",
+   "stop": "saopaulo",
+   "kind": "lot",
+   "sleep": "unstated",
+   "price": "一天 79 雷亞爾起（2026 年）",
+   "note": "機場內最便宜的露天區，走路到航廈，多日遞減",
+   "title": "Melhores Destinos: Estacionamento no Aeroporto de Guarulhos",
+   "url": "https://www.melhoresdestinos.com.br/estacionamento-aeroporto-guarulhos.html",
    "hearsay": true
   },
   {
@@ -5330,6 +5642,152 @@
    "hearsay": true
   },
   {
+   "name": "聖地牙哥機場 Maitén 長停停車場 Estacionamiento Maitén",
+   "lat": -33.40901,
+   "lon": -70.79376,
+   "region": "CL",
+   "stop": "santiago",
+   "kind": "lot",
+   "sleep": "unstated",
+   "price": "第 1 天最多 13,000 披索，第 2 到 5 天每天 12,500 披索（2026 年）",
+   "open": "24 小時",
+   "note": "2026 年底新開，940 格，免費接駁車全天到兩航廈",
+   "title": "Portal Innova: Aeropuerto Santiago de Chile habilita nuevo estacionamiento con 940 plazas",
+   "url": "https://portalinnova.cl/aeropuerto-santiago-de-chile-habilita-nuevo-estacionamiento-con-940-plazas-para-mediana-y-larga-estadia/"
+  },
+  {
+   "name": "咸陽國際機場停車場 Xi'an Xianyang Airport",
+   "lat": 34.43982,
+   "lon": 108.75935,
+   "region": "CN",
+   "stop": "xian",
+   "kind": "lot",
+   "sleep": "unstated",
+   "price": "依車型 24 小時最多 60 到 96 元（2025 年）",
+   "note": "省府定價，第 1 小時 6 到 12 元",
+   "title": "新版《陕西省政府定价的经营服务性收费目录清单》公布（西部网）",
+   "url": "http://m.cnwest.com/sxxw/a/2025/02/22/23003822.html"
+  },
+  {
+   "name": "天河國際機場停車場 Wuhan Tianhe Airport",
+   "lat": 30.77349,
+   "lon": 114.21206,
+   "region": "CN",
+   "stop": "wuhan",
+   "kind": "lot",
+   "sleep": "unstated",
+   "price": "24 小時最多 45 元或 60 元（2026 年，說法不一）",
+   "note": "不是機場公告，進場前看牌子",
+   "title": "武汉天河机场停车每天15元，天河机场停车省钱办法及停车收费标准（网易号）",
+   "url": "https://c.m.163.com/news/a/KKQESTT30556AR8C.html",
+   "hearsay": true
+  },
+  {
+   "name": "太平國際機場停車場 Harbin Taiping Airport",
+   "lat": 45.62155,
+   "lon": 126.23326,
+   "region": "CN",
+   "stop": "harbin",
+   "kind": "lot",
+   "sleep": "unstated",
+   "price": "地下停車場 24 小時最多 97 元（2025 年）",
+   "note": "不是機場公告，室外據說約半價",
+   "title": "哈尔滨太平机场停车收费标准解析（网易号）",
+   "url": "https://c.m.163.com/news/a/KDVG179E0556AR8C.html",
+   "hearsay": true
+  },
+  {
+   "name": "廈門北站北廣場停車場 Xiamen North Station",
+   "lat": 24.63815,
+   "lon": 118.06946,
+   "region": "CN",
+   "stop": "xiamen",
+   "kind": "lot",
+   "sleep": "unstated",
+   "price": "第一天最多 50 元，第二天最多 70 元（2023 年）",
+   "note": "434 格，停好搭地鐵進島；圖釘標在車站",
+   "title": "434个！停车更方便了！收费标准→（湖里头条）",
+   "url": "https://m.thepaper.cn/newsDetail_forward_24865812"
+  },
+  {
+   "name": "江北機場室外停車場 Chongqing Jiangbei Airport",
+   "lat": 29.72101,
+   "lon": 106.6334,
+   "region": "CN",
+   "stop": "chongqing",
+   "kind": "lot",
+   "sleep": "unstated",
+   "price": "24 小時最多 50 元（2024 年）",
+   "note": "只限航廈區的室外停車場",
+   "title": "小车24小时最高不超50元！重庆江北国际机场停车收费标准出台（华龙网）",
+   "url": "https://www.cqnews.net/1/detail/1293897893551431680/app/content_1293897893551431680.html"
+  },
+  {
+   "name": "浦東機場 P4 長時停車庫 Shanghai Pudong Airport P4",
+   "lat": 31.16383,
+   "lon": 121.79994,
+   "region": "CN",
+   "stop": "shanghai",
+   "kind": "lot",
+   "sleep": "unstated",
+   "price": "每個停車日最多 60 元（2026 年）",
+   "note": "免費接駁車全天開往航廈，離市中心約 33 公里",
+   "title": "上海机场国庆假日返程交通提示（上海市人民政府）",
+   "url": "https://www.shanghai.gov.cn/nw17239/20261007/09a2936df1a5475da9b8ecab2e38b251.html"
+  },
+  {
+   "name": "濱海機場過夜車輛停車區 Tianjin Binhai Airport",
+   "lat": 39.13285,
+   "lon": 117.35431,
+   "region": "CN",
+   "stop": "tianjin",
+   "kind": "lot",
+   "sleep": "unstated",
+   "price": "第一天 60 元，之後每天 50 元（2023 年）",
+   "note": "過夜一定要停標示的 E 區",
+   "title": "天津机场停车有新变化！收费标准公布",
+   "url": "https://news.qq.com/rain/a/20230606A07NFY00"
+  },
+  {
+   "name": "白雲國際機場停車場 Guangzhou Baiyun Airport",
+   "lat": 23.39053,
+   "lon": 113.29805,
+   "region": "CN",
+   "stop": "guangzhou",
+   "kind": "lot",
+   "sleep": "unstated",
+   "price": "停 14 到 24 小時 80 元（2024 年）",
+   "note": "超過 24 小時照同樣標準累計",
+   "title": "广州白云国际机场停车场收费标准调整（广州日报）",
+   "url": "https://news.qq.com/rain/a/20241107A055M300"
+  },
+  {
+   "name": "祿口國際機場 P1 停車場 Nanjing Lukou Airport P1",
+   "lat": 31.73677,
+   "lon": 118.86859,
+   "region": "CN",
+   "stop": "nanjing",
+   "kind": "lot",
+   "sleep": "unstated",
+   "price": "24 小時最多 60 元（2020 年起）",
+   "note": "其他停車場最多 80 元",
+   "title": "关于南京禄口国际机场停车场收费有关事项的通知（南京市发改委）",
+   "url": "https://fgw.nanjing.gov.cn/njsfzhggwyh/202309/t20230905_4003020.html"
+  },
+  {
+   "name": "膠東國際機場停車樓 Qingdao Jiaodong Airport",
+   "lat": 36.35905,
+   "lon": 120.08898,
+   "region": "CN",
+   "stop": "qingdao",
+   "kind": "lot",
+   "sleep": "unstated",
+   "price": "第一天最多 40 元，之後每天最多 60 元（2025 年）",
+   "note": "離市區約 42 公里",
+   "title": "青岛机场停车楼24小时内可享3次限时免费停放（半岛都市报）",
+   "url": "https://view.inews.qq.com/a/20250926A07DVU00"
+  },
+  {
    "name": "若爾蓋縣機關停車場 若尔盖县委县政府办公区",
    "lat": 33.57795,
    "lon": 102.96412,
@@ -5343,6 +5801,142 @@
    "note": "旺季免費停車並開放廁所，有遊客在此過夜。位置為縣城中心。",
    "title": "问政四川丨县委县政府办公区免费停车如厕还留灯！若尔盖县这惯例，让游客感叹“暖到了”|川观新闻",
    "url": "https://cbgc.scol.com.cn/news/7959690"
+  },
+  {
+   "name": "蕭山機場 P4 停車場 Hangzhou Xiaoshan Airport P4",
+   "lat": 30.22954,
+   "lon": 120.41578,
+   "region": "CN",
+   "stop": "hangzhou",
+   "kind": "lot",
+   "sleep": "unstated",
+   "price": "24 小時最多 50 元（2026 年）",
+   "note": "新開的露天停車場，過收費站後第一個",
+   "title": "杭州萧山国际机场新增P4停车场！",
+   "url": "https://news.qq.com/rain/a/20261124A06A2G00"
+  },
+  {
+   "name": "蘇州站南廣場地下停車場 Suzhou Station South",
+   "lat": 31.33148,
+   "lon": 120.60608,
+   "region": "CN",
+   "stop": "suzhou",
+   "kind": "lot",
+   "sleep": "unstated",
+   "price": "24 小時最多 45 元（2024 年）",
+   "note": "181 格，超過 24 小時重新計費",
+   "title": "苏州各火车站停车攻略！",
+   "url": "https://news.qq.com/rain/a/20241001A05GH100"
+  },
+  {
+   "name": "虹橋機場停車場 Shanghai Hongqiao Airport",
+   "lat": 31.19839,
+   "lon": 121.32517,
+   "region": "CN",
+   "stop": "shanghai",
+   "kind": "lot",
+   "sleep": "unstated",
+   "price": "第一個 24 小時最多 60 元，第二個最多 80 元（2026 年）",
+   "note": "P1 和 P5 到 P8 停車場都是這個價",
+   "title": "上海机场国庆假日返程交通提示（上海市人民政府）",
+   "url": "https://www.shanghai.gov.cn/nw17239/20261007/09a2936df1a5475da9b8ecab2e38b251.html"
+  },
+  {
+   "name": "長水國際機場室外停車場 Kunming Changshui Airport",
+   "lat": 25.09789,
+   "lon": 102.92545,
+   "region": "CN",
+   "stop": "kunming",
+   "kind": "lot",
+   "sleep": "unstated",
+   "price": "24 小時最多 40 元（2026 年）",
+   "note": "室內停車場 24 小時最多 60 元",
+   "title": "昆明长水国际机场有限责任公司涉企收费目录清单",
+   "url": "https://www.ynairport.com/u/cms/www/202601/12135242586v.pdf"
+  },
+  {
+   "name": "首都機場長時停車區 Beijing Capital Airport",
+   "lat": 40.07841,
+   "lon": 116.58612,
+   "region": "CN",
+   "stop": "beijing",
+   "kind": "lot",
+   "sleep": "unstated",
+   "price": "每天最多 100 元（2025 年）",
+   "note": "要停進長時區，計時區沒有上限；圖釘標在 2 號航站樓的停車樓，長時區看現場指標",
+   "title": "春日出行！机场发布消费提示助您畅行无忧（北京市市场监督管理局）",
+   "url": "https://scjgj.beijing.gov.cn/zwxx/scjgdt/202503/t20250310_4029970.html"
+  },
+  {
+   "name": "何塞馬利亞科爾多瓦機場停車場 Parqueadero José María Córdova",
+   "lat": 6.17136,
+   "lon": -75.4288,
+   "region": "CO",
+   "stop": "medellin",
+   "kind": "lot",
+   "sleep": "unstated",
+   "open": "24 小時",
+   "note": "露天，超過 1,000 格，有整天價但金額沒查到",
+   "title": "Aeropuertos del Mundo: Medellín José María Córdova (MDE)",
+   "url": "https://www.aeropuertosdelmundo.net/aeropuerto-MDE/",
+   "hearsay": true
+  },
+  {
+   "name": "卡塔赫納機場停車場 Parqueadero Aeropuerto Rafael Núñez",
+   "lat": 10.44614,
+   "lon": -75.51697,
+   "region": "CO",
+   "stop": "cartagena",
+   "kind": "lot",
+   "sleep": "unstated",
+   "open": "24 小時",
+   "note": "露天有人看守，約 238 格，24 小時一價，金額先問",
+   "title": "Aeropuertos del Mundo: Cartagena Rafael Núñez (CTG)",
+   "url": "https://www.aeropuertosdelmundo.net/aeropuerto-CTG-estacionamiento/",
+   "hearsay": true
+  },
+  {
+   "name": "奧拉亞埃雷拉機場停車場 Parqueadero Olaya Herrera",
+   "lat": 6.21803,
+   "lon": -75.58661,
+   "region": "CO",
+   "stop": "medellin",
+   "kind": "lot",
+   "sleep": "unstated",
+   "price": "8 至 24 小時 32,400 哥倫比亞披索（2026 年）",
+   "note": "在市區，航廈夜裡關門，先問停車場幾點關",
+   "title": "Aeropuertos del Mundo: Medellín Olaya Herrera (EOH)",
+   "url": "https://www.aeropuertosdelmundo.net/aeropuerto-EOH/",
+   "hearsay": true
+  },
+  {
+   "name": "黃金國機場北側長停停車場 Parqueadero Norte El Dorado",
+   "lat": 4.69512,
+   "lon": -74.13798,
+   "region": "CO",
+   "stop": "bogota",
+   "kind": "lot",
+   "sleep": "unstated",
+   "price": "24 小時約 44,400 哥倫比亞披索（2026 年）",
+   "open": "24 小時",
+   "note": "有人看守，超過一天另有較低的多日價",
+   "title": "Aeropuertos del Mundo: Bogotá El Dorado (BOG)",
+   "url": "https://www.aeropuertosdelmundo.net/aeropuerto-BOG/",
+   "hearsay": true
+  },
+  {
+   "name": "聖荷西機場停車場 Parqueo Aeropuerto Juan Santamaría",
+   "lat": 9.99864,
+   "lon": -84.20388,
+   "region": "CR",
+   "stop": "sanjosecr",
+   "kind": "lot",
+   "sleep": "unstated",
+   "price": "一天 35 美元，一週 200 美元（2026 年）",
+   "open": "24 小時",
+   "note": "主停車場和 2026 年底新開的 7 層停車樓同價，就在航廈旁",
+   "title": "CRHoy: Estas son las tarifas del nuevo parqueo del aeropuerto Juan Santamaría",
+   "url": "https://crhoy.com/nacionales/estas-son-las-tarifas-del-nuevo-parqueo-del-aeropuerto-juan-santamaria/"
   },
   {
    "name": "索科爾布拉格露營場 Camping Sokol Praha",
@@ -6562,6 +7156,20 @@
    "url": "https://www.roadchef.com/motorway-services/clacket-lane-eastbound"
   },
   {
+   "name": "克萊蒙路停車場 Claremont Road car park",
+   "lat": 54.98198,
+   "lon": -1.61762,
+   "region": "GB",
+   "stop": "newcastle",
+   "kind": "lot",
+   "sleep": "unstated",
+   "price": "週一到週六 8:00 到 18:00 每小時 1.90 英鎊，週日 3 英鎊，夜間免費（2027 年查）",
+   "open": "全天開放",
+   "note": "市立停車場，219 位，在市中心北側。刷卡或用 PayByPhone 付。",
+   "title": "Newcastle City Council: Claremont Road car park",
+   "url": "https://new.newcastle.gov.uk/parking/car-parks/find/claremont-road"
+  },
+  {
    "name": "切斯特服務區 Chester Services",
    "lat": 53.2684,
    "lon": -2.8032,
@@ -6688,6 +7296,20 @@
    "note": "M4 往西，前 2 小時免費，付費可停到 24 小時。",
    "title": "Heston Westbound - Moto Motorway Services",
    "url": "https://moto-way.com/services/heston-westbound/"
+  },
+  {
+   "name": "平轉橋停車場 Close Swing Bridge car park",
+   "lat": 54.96759,
+   "lon": -1.60989,
+   "region": "GB",
+   "stop": "newcastle",
+   "kind": "lot",
+   "sleep": "unstated",
+   "price": "每天 8:00 到 19:00 每小時 2 英鎊，夜間免費（2027 年查）",
+   "open": "全天開放",
+   "note": "市立停車場，在河邊，只有 38 位。早上 8:00 起重新收費。",
+   "title": "Newcastle City Council: Close Swing Bridge car park",
+   "url": "https://new.newcastle.gov.uk/parking/car-parks/find/close-swing-bridge"
   },
   {
    "name": "康瓦爾服務區 Cornwall Services",
@@ -6954,6 +7576,19 @@
    "hearsay": true
   },
   {
+   "name": "峇里島機場停車場 Parkir Bandara Ngurah Rai",
+   "lat": -8.74137,
+   "lon": 115.16642,
+   "region": "ID",
+   "stop": "bali",
+   "kind": "lot",
+   "sleep": "unstated",
+   "price": "第一小時 12,000 印尼盾，之後每小時 6,000（約 2024 年）",
+   "note": "沒有一天上限，24 小時後從頭計；只收電子支付",
+   "title": "detikBali: parking rates at Ngurah Rai airport go up",
+   "url": "https://www.detik.com/bali/bisnis/d-7532507/tarif-parkir-di-bandara-ngurah-rai-naik-berikut-rinciannya"
+  },
+  {
    "name": "泗水朱安達機場停車場 Juanda Airport Parkir Inap",
    "lat": -7.3798,
    "lon": 112.787,
@@ -6979,6 +7614,19 @@
    "title": "Bloomberg Technoz (news), overnight parking at Soekarno-Hatta",
    "url": "https://www.bloombergtechnoz.com/detail-news/131842/tarif-dan-lokasi-parkir-inap-bandara-soekarno-hatta-terbaru-2026/2",
    "hearsay": true
+  },
+  {
+   "name": "高鐵 Tegalluar 站停車場 Stasiun Whoosh Tegalluar",
+   "lat": -6.96423,
+   "lon": 107.71481,
+   "region": "ID",
+   "stop": "bandung",
+   "kind": "lot",
+   "sleep": "unstated",
+   "price": "一天最多 30,000 印尼盾（約 2025 年）",
+   "note": "每小時 3,000 印尼盾，95 個車位，可以停過夜",
+   "title": "detikFinance: parking prices at the high-speed rail stations (KCIC)",
+   "url": "https://finance.detik.com/berita-ekonomi-bisnis/d-7953171/daftar-biaya-parkir-mobil-motor-di-stasiun-kereta-cepat"
   },
   {
    "name": "Q-Park Carroll's Quay停車場",
@@ -7018,6 +7666,20 @@
    "url": "https://www.luas.ie/red-cow-park-and-ride/"
   },
   {
+   "name": "薩夫拉廣場停車場 Safra Parking",
+   "lat": 31.77961,
+   "lon": 35.22493,
+   "region": "IL",
+   "stop": "jerusalem",
+   "kind": "lot",
+   "sleep": "unstated",
+   "price": "一天 84 謝克爾（頁面無年份）",
+   "open": "24 小時，安息日除外",
+   "note": "市府停車場，16:05 到 6:00 較便宜；週五晚別把車留著",
+   "title": "iTravelJerusalem (city tourism site): driving and parking",
+   "url": "https://itraveljerusalem.com/article/driving-in-israel"
+  },
+  {
    "name": "亞美達巴德機場停車場 Ahmedabad Airport",
    "lat": 23.0764,
    "lon": 72.631,
@@ -7043,6 +7705,20 @@
    "note": "第 1 和第 2 航廈的一般停車場同價，可上網先訂。座標是機場。",
    "title": "Mumbai Airport (CSMIA), Parking",
    "url": "https://csmia-mumbai.adaniairports.com/en/airport-services/parking"
+  },
+  {
+   "name": "德里機場第 3 航廈停車樓 Delhi Airport T3 Park & Fly",
+   "lat": 28.55467,
+   "lon": 77.08819,
+   "region": "IN",
+   "stop": "delhi",
+   "kind": "lot",
+   "sleep": "unstated",
+   "price": "24 小時 600 盧比（約 2025 年）",
+   "book": true,
+   "note": "可線上預訂，付現多收 50 盧比；第 1 航廈也有長停區",
+   "title": "Delhi Airport: Park & Fly",
+   "url": "https://www.newdelhiairport.in/park-and-fly/"
   },
   {
    "name": "浦那機場停車樓 Pune Airport Aeromall",
@@ -8349,6 +9025,19 @@
    "url": "https://24.kg/english/379704_Hourly_payment_system_introduced_at_municipal_parking_lot_in_Bishkek/"
   },
   {
+   "name": "南部市場川邊停車場 Nambu Market Riverside",
+   "lat": 35.81162,
+   "lon": 127.14754,
+   "region": "KR",
+   "stop": "jeonju",
+   "kind": "lot",
+   "sleep": "unstated",
+   "price": "一天最多 5,000 韓元（2027 年）",
+   "note": "全天開，前 30 分鐘免費，就在南部市場旁",
+   "title": "주차 및 셔틀버스 안내 (전주시)",
+   "url": "https://hanok.jeonju.go.kr/contents/parking"
+  },
+  {
    "name": "古沙浦露營場 고사포야영장",
    "lat": 35.66272,
    "lon": 126.51091,
@@ -8431,6 +9120,19 @@
    "url": "https://reservation.knps.or.kr/contents/usagePolicy.do"
   },
   {
+   "name": "金海國際機場停車場 Gimhae International Airport",
+   "lat": 35.17864,
+   "lon": 128.95001,
+   "region": "KR",
+   "stop": "busan",
+   "kind": "lot",
+   "sleep": "unstated",
+   "price": "平日每天 10,000 韓元，週末假日 15,000 韓元（2026 年）",
+   "note": "不能預約，較遠的停車場便宜一些",
+   "title": "김해공항, 21일부터 공식 주차대행…\"1075면 확보 효과\" (뉴시스)",
+   "url": "https://mobile.newsis.com/view/NISX20261218_0003914665"
+  },
+  {
    "name": "開花站轉乘停車場 개화역 공영주차장",
    "lat": 37.5784,
    "lon": 126.797,
@@ -8443,6 +9145,19 @@
    "note": "9 號線終點站旁的市營停車場，483 格，靠近金浦機場。",
    "title": "이용요금｜서울시설공단 공영주차장",
    "url": "https://www.sisul.or.kr/open_content/parking/guidance/fee_dust2.jsp"
+  },
+  {
+   "name": "韓屋村第一公營停車場 Jeonju Hanok Village Lot 1",
+   "lat": 35.81886,
+   "lon": 127.1538,
+   "region": "KR",
+   "stop": "jeonju",
+   "kind": "lot",
+   "sleep": "unstated",
+   "price": "一天最多 14,400 韓元（2027 年）",
+   "note": "全天開，緊鄰韓屋村",
+   "title": "주차 및 셔틀버스 안내 (전주시)",
+   "url": "https://hanok.jeonju.go.kr/contents/parking"
   },
   {
    "name": "鶴岩浦汽車露營場 학암포자동차야영장",
@@ -8512,6 +9227,47 @@
    "url": "https://tengrinews.kz/my-country/novyie-tsenyi-parkovku-aeroportu-astanyi-nachnut-deystvovat-603093/"
   },
   {
+   "name": "俄羅斯廣場地下停車場 Parking Place de Russie",
+   "lat": 34.01936,
+   "lon": -6.84976,
+   "region": "MA",
+   "stop": "rabat",
+   "kind": "lot",
+   "sleep": "unstated",
+   "price": "每小時 5 迪拉姆（約 2025 年）",
+   "open": "24 小時",
+   "note": "142 個車位，文章沒提一天上限，過夜先問總價",
+   "title": "Le360: le nouveau parking souterrain au quartier de l'Océan",
+   "url": "https://fr.le360.ma/societe/rabat-voici-a-quoi-ressemble-le-nouveau-parking-souterrain-au-quartier-de-locean_HCXXDRDCU5CXBDYV5TIGZLGXXU/"
+  },
+  {
+   "name": "十一月十六日廣場地下停車場 Parking Place du 16 Novembre",
+   "lat": 31.63275,
+   "lon": -8.00816,
+   "region": "MA",
+   "stop": "marrakech",
+   "kind": "lot",
+   "sleep": "unstated",
+   "price": "24 小時 40 迪拉姆（2026 年）",
+   "open": "24 小時",
+   "note": "429 個車位、有監視器，入口在 Hassan II 大道",
+   "title": "Le360: Marrakech, un parking aux standards internationaux à Guéliz",
+   "url": "https://fr.le360.ma/societe/marrakech-un-parking-aux-standards-internationaux-a-gueliz-voici-les-tarifs_OLICGIZXQ5FEPFS52CH3XKSSYM/"
+  },
+  {
+   "name": "阿拉伯聯盟公園地下停車場 Parking Ligue Arabe",
+   "lat": 33.58701,
+   "lon": -7.62707,
+   "region": "MA",
+   "stop": "casablanca",
+   "kind": "lot",
+   "sleep": "unstated",
+   "price": "12 小時 30 迪拉姆（約 2025 年）",
+   "note": "超過 24 小時每小時加 1 迪拉姆；票掉了罰 40 迪拉姆起",
+   "title": "Le Matin: le parking de la Ligue arabe entre en service",
+   "url": "https://lematin.ma/regions/casablanca-le-parking-de-la-ligue-arabe-ouvert-les-tarifs-font-polemique/275181"
+  },
+  {
    "name": "市營立體停車場 26 July",
    "lat": 41.98953,
    "lon": 21.43202,
@@ -8567,6 +9323,47 @@
    "hearsay": true
   },
   {
+   "name": "港珠澳大橋東停車場 HZMB East Car Park",
+   "lat": 22.20174,
+   "lon": 113.57821,
+   "region": "MO",
+   "stop": "macau",
+   "kind": "lot",
+   "sleep": "unstated",
+   "hours": 192,
+   "price": "每連續 24 小時最多 120 澳門元（2027 年）",
+   "book": true,
+   "note": "餘位少於 600 個要先預約，最多停 8 天",
+   "title": "港珠澳東停車場泊車費5月1日起設每24小時收費上限機制（澳門特別行政區政府）",
+   "url": "https://www.gov.mo/zh-hant/news/1138508/"
+  },
+  {
+   "name": "科學館停車場 Centro de Ciência de Macau",
+   "lat": 22.18725,
+   "lon": 113.55658,
+   "region": "MO",
+   "stop": "macau",
+   "kind": "lot",
+   "sleep": "unstated",
+   "price": "連續 24 小時最多 75 澳門元（2027 年）",
+   "note": "公共停車場，白天每半小時 3 澳門元",
+   "title": "公共停車場收費（交通事務局）",
+   "url": "https://www.dsat.gov.mo/dsat/carpark_price.aspx"
+  },
+  {
+   "name": "坎昆機場停車場 Estacionamiento Aeropuerto de Cancún",
+   "lat": 21.03988,
+   "lon": -86.87318,
+   "region": "MX",
+   "stop": "cancun",
+   "kind": "lot",
+   "sleep": "unstated",
+   "price": "24 小時約 300 披索含稅（2026 年）",
+   "note": "官方費率公告的過夜價，2027 年費率還沒看到",
+   "title": "Diario Oficial de la Federación: Aeropuerto de Cancún, tarifas de estacionamiento 2026",
+   "url": "https://sidof.segob.gob.mx/notas/docFuente/5777457"
+  },
+  {
    "name": "墨西哥城機場第一航廈停車場 AICM Terminal 1 Parking",
    "lat": 19.43582,
    "lon": -99.07033,
@@ -8619,6 +9416,33 @@
    "note": "露營費含停車和烤肉亭，整天有警衛。上山柵門 19:00 關。",
    "title": "Centro Vacacional IMSS Malintzi",
    "url": "http://www.centrovacacionalmalintzi.com.mx/"
+  },
+  {
+   "name": "吉隆坡機場長期停車場 KLIA Long Term Car Park",
+   "lat": 2.76066,
+   "lon": 101.70092,
+   "region": "MY",
+   "stop": "kualalumpur",
+   "kind": "lot",
+   "sleep": "unstated",
+   "price": "一天最多 32 令吉（2026 年）",
+   "note": "離市區約 45 公里，24 小時免費接駁車到航廈",
+   "title": "RiseMalaysia: KLIA parking rate 2026",
+   "url": "https://newswav.com/article/klia-parking-rate-2026-the-cheapest-car-parks-at-t1-and-klia2-A2612_1SU0o1",
+   "hearsay": true
+  },
+  {
+   "name": "達曼美達捷運站轉乘停車場 MRT Taman Midah Park N Ride",
+   "lat": 3.10588,
+   "lon": 101.73062,
+   "region": "MY",
+   "stop": "kualalumpur",
+   "kind": "lot",
+   "sleep": "unstated",
+   "price": "過夜 11 令吉（2027 年查）",
+   "note": "過了 0:00 會在當天費用外再加過夜費，用 Touch ’n Go 卡付",
+   "title": "MRT Corp: Park N Ride, Taman Midah (undated, read 2027-01-01)",
+   "url": "https://www.mymrt.com.my/?p=398"
   },
   {
    "name": "哈拉利營地 Halali",
@@ -8742,6 +9566,19 @@
    "note": "一天最高價，日夜有人，限高 2 公尺，付完再開走。",
    "title": "ByGarasjen - Bergen Parkering",
    "url": "https://bergenparkering.no/anlegg/bygarasjen/"
+  },
+  {
+   "name": "奧斯陸機場 P3 停車場 Oslo lufthavn P3",
+   "lat": 60.18294,
+   "lon": 11.09531,
+   "region": "NO",
+   "stop": "oslo",
+   "kind": "lot",
+   "sleep": "unstated",
+   "toilet": true,
+   "note": "限高 2.4 公尺，有巡邏和廁所。票價浮動，先上 Avinor 網站查。",
+   "title": "Avinor: parkeringsområder ved Oslo lufthavn",
+   "url": "https://avinor.no/flyplass/oslo/parkering/p-omradene/p10-p-hus/"
   },
   {
    "name": "亞歷山大崖路保留地 Alexander Bluff Road Reserve",
@@ -9165,6 +10002,33 @@
    "url": "https://overlandembassy.com/"
   },
   {
+   "name": "利馬機場停車場 Estacionamiento Aeropuerto Jorge Chávez",
+   "lat": -12.03372,
+   "lon": -77.11368,
+   "region": "PE",
+   "stop": "lima",
+   "kind": "lot",
+   "sleep": "unstated",
+   "open": "24 小時",
+   "note": "長停區有日價但沒查到金額，進場前先問清楚",
+   "title": "Aeropuertos del Mundo: Lima (LIM)",
+   "url": "https://www.aeropuertosdelmundo.net/aeropuerto-LIM/",
+   "hearsay": true
+  },
+  {
+   "name": "宿霧機場停車場 Mactan-Cebu Airport Car Park",
+   "lat": 10.3142,
+   "lon": 123.97714,
+   "region": "PH",
+   "stop": "cebu",
+   "kind": "lot",
+   "sleep": "unstated",
+   "price": "過夜 250 披索（2027 年查，頁面無日期）",
+   "note": "在第 2 航廈旁，走得到第 1 航廈；第一小時 30 披索",
+   "title": "Mactan-Cebu International Airport: car park",
+   "url": "https://mactancebuairport.com/passengers/car-park"
+  },
+  {
    "name": "馬尼拉機場停車場 NAIA Overnight Parking",
    "lat": 14.52146,
    "lon": 121.01399,
@@ -9505,6 +10369,19 @@
    "url": "https://www.pattayamail.com/news/pattaya-locals-urge-parking-hour-extensions-and-fair-enforcement-after-bali-hai-action-513898"
   },
   {
+   "name": "清邁機場停車樓 Chiang Mai Airport Car Park",
+   "lat": 18.77182,
+   "lon": 98.96885,
+   "region": "TH",
+   "stop": "chiangmai",
+   "kind": "lot",
+   "sleep": "unstated",
+   "price": "24 小時 200 泰銖（約 2020 年）",
+   "note": "10 層、1,317 個車位，24 小時有保全；現價看入口",
+   "title": "Chiang Mai Mail: Chiang Mai International Airport opens new parking garage",
+   "url": "https://www.pattayamail.com/thailandnews/chiang-mai-international-airport-opens-new-parking-garage-328312"
+  },
+  {
    "name": "蘇凡納布機場長期停車場 Suvarnabhumi Airport Long-Term Parking",
    "lat": 13.70653,
    "lon": 100.7678,
@@ -9560,6 +10437,19 @@
    "hearsay": true
   },
   {
+   "name": "伊茲密爾機場停車場 İzmir Adnan Menderes Havalimanı Otoparkı",
+   "lat": 38.29158,
+   "lon": 27.14685,
+   "region": "TR",
+   "stop": "izmir",
+   "kind": "lot",
+   "sleep": "unstated",
+   "price": "停 12 到 24 小時：露天 640 里拉，室內 720 里拉（2027 年）",
+   "note": "分露天和室內兩區，適合先停車再搭飛機或進城。",
+   "title": "Yeni Bakış: İzmir Adnan Menderes Havalimanı otopark ücretlerine zam geldi",
+   "url": "https://www.yenibakishaber.com/izmir-adnan-menderes-havalimani-otopark-ucretlerine-zam-geldi"
+  },
+  {
    "name": "安卡拉埃森博阿機場停車場 Esenboğa Havalimanı Otoparkı",
    "lat": 40.1281,
    "lon": 32.995,
@@ -9585,6 +10475,32 @@
    "note": "露天比室內便宜，室內要 500 里拉。2026 年的價目沒有讀到。座標是國際航廈旁的停車場。",
    "title": "Antalya Airport, 2025 Car Park Tariff",
    "url": "https://www.antalya-airport.aero/files/otopark-ucret-tarifesi-2025-eng.pdf"
+  },
+  {
+   "name": "梅夫拉納市場立體停車場 Mevlana Çarşı Katlı Otoparkı",
+   "lat": 37.87,
+   "lon": 32.50304,
+   "region": "TR",
+   "stop": "konya",
+   "kind": "lot",
+   "sleep": "unstated",
+   "open": "全天開放（2022 年）",
+   "note": "市營，333 位，離梅夫拉納博物館很近。票價沒查到，進場前看告示。",
+   "title": "Konya Metropolitan Municipality open data: Otopark bilgileri",
+   "url": "https://acikveri.konya.bel.tr/dataset/otopark-bilgileri/resource/707d3cb9-1264-49dc-98a0-b9863766ab39"
+  },
+  {
+   "name": "科納克立體停車場 Konak Katlı Otoparkı",
+   "lat": 38.41563,
+   "lon": 27.1294,
+   "region": "TR",
+   "stop": "izmir",
+   "kind": "lot",
+   "sleep": "unstated",
+   "open": "全天開放（2022 年）",
+   "note": "市營，888 位，在科納克市中心。2026 年整天票價沒查到，看告示。",
+   "title": "İzmir open data: İzelman otopark lokasyon, kapasite ve çalışma saati",
+   "url": "https://acikveri.bizizmir.com/en/dataset/izelman-otopark-lokasyon-kapasite-ve-calisma-saati-verisi"
   },
   {
    "name": "米拉斯博德魯姆機場停車場 Milas-Bodrum Havalimanı Otoparkı",
@@ -9641,6 +10557,19 @@
    "url": "https://www.i-camping.com.tw/"
   },
   {
+   "name": "松山車站地下停車場 Songshan Station Garage",
+   "lat": 25.04848,
+   "lon": 121.5782,
+   "region": "TW",
+   "stop": "taipei",
+   "kind": "lot",
+   "sleep": "unstated",
+   "price": "當日最多 300 元（2027 年）",
+   "note": "市府停車場，全天開，430 格",
+   "title": "臺北市交通資訊無障礙網：松山車站地下停車場",
+   "url": "https://atis.taipei.gov.tw/aspx/park/parkF.aspx?lang=zh-Hant-TW&id=1461&sn=TPE0851"
+  },
+  {
    "name": "武嶺停車場 合歡山",
    "lat": 24.13689,
    "lon": 121.27711,
@@ -9692,6 +10621,19 @@
    "note": "B 區是碎石車泊區，共 10 帳，車長 6 公尺內，禁止生火。",
    "title": "蟬說：溪頭生態露營區 - 深入原始森林景觀，享受避暑露營勝地",
    "url": "https://www.chanshuo.tw/xitouecocamping/"
+  },
+  {
+   "name": "高雄國際航空站停車場 Kaohsiung International Airport",
+   "lat": 22.57127,
+   "lon": 120.3396,
+   "region": "TW",
+   "stop": "kaohsiung",
+   "kind": "lot",
+   "sleep": "unstated",
+   "price": "當日最多 240 元（2027 年）",
+   "note": "前 30 分鐘免費，隔天重新計算",
+   "title": "交通資訊（高雄國際航空站）",
+   "url": "https://www.kia.gov.tw/TRANS.html"
   },
   {
    "name": "安克拉治機場長期停車場 Ted Stevens Airport Long Term Parking",
@@ -9867,6 +10809,19 @@
    "hearsay": true
   },
   {
+   "name": "鳳凰城機場東經濟停車場 Sky Harbor East Economy Lot",
+   "lat": 33.43405,
+   "lon": -111.98578,
+   "region": "US-AZ",
+   "stop": "phx",
+   "kind": "lot",
+   "sleep": "unstated",
+   "price": "每天最高 16 美元（2027 年查）",
+   "note": "露天，搭 PHX Sky Train 到航廈，約 3 分鐘一班",
+   "title": "Parking Rates & Directions | Phoenix Sky Harbor International Airport",
+   "url": "https://www.skyharbor.com/parking/parking-rates-directions/"
+  },
+  {
    "name": "麥克道爾山公園營地 McDowell Mountain Regional Park Campground",
    "lat": 33.67149,
    "lon": -111.70332,
@@ -10018,6 +10973,20 @@
    "note": "峽谷棕櫚綠洲，9 個營位先到先占，兩輪驅動小客車可到。",
    "title": "Corn Springs Campground - California | Bureau of Land Management",
    "url": "https://www.blm.gov/visit/corn-springs-campground"
+  },
+  {
+   "name": "聖塔芭芭拉機場經濟停車場 SBA Economy Lot",
+   "lat": 34.43538,
+   "lon": -119.83401,
+   "region": "US-CA",
+   "stop": "sb",
+   "kind": "lot",
+   "sleep": "unstated",
+   "price": "每 24 小時最高 18 美元（2027 年查）",
+   "open": "24 小時",
+   "note": "接駁車每 15 分鐘一班，只收信用卡，不能預約",
+   "title": "Parking | Fly SBA",
+   "url": "https://santabarbaraca.gov/airport/parking"
   },
   {
    "name": "阿拉巴馬丘 Alabama Hills",
@@ -10358,6 +11327,19 @@
    "url": "https://www.mbta.com/stops/place-qamnl"
   },
   {
+   "name": "巴爾的摩華盛頓機場長期停車場 BWI Long Term Parking Lot A",
+   "lat": 39.19187,
+   "lon": -76.6583,
+   "region": "US-MD",
+   "stop": "baltimore",
+   "kind": "lot",
+   "sleep": "unstated",
+   "price": "每天 11 美元（2027 年查）",
+   "note": "接駁車班次多，要占超過 1 格的大型車不收",
+   "title": "Long Term Parking | BWI Airport",
+   "url": "https://www.bwiairport.com/to-from-bwi/parking/long-term-parking"
+  },
+  {
    "name": "格林貝爾特地鐵站停車場 Greenbelt Metro Station",
    "lat": 39.01107,
    "lon": -76.91101,
@@ -10528,6 +11510,20 @@
    "note": "管風琴山東側，55 個營位先到先占，按車收費。",
    "title": "Aguirre Spring Recreation Area and Campground | Bureau of Land Management",
    "url": "https://www.blm.gov/visit/aguirre-spring-campground"
+  },
+  {
+   "name": "阿爾伯克基機場停車樓 Albuquerque Sunport Parking Garage",
+   "lat": 35.05153,
+   "lon": -106.61715,
+   "region": "US-NM",
+   "stop": "abq",
+   "kind": "lot",
+   "sleep": "unstated",
+   "price": "每天最高 14 美元（2027 年查）",
+   "open": "24 小時",
+   "note": "東邊 Basic Economy 露天場每天 8 美元、不限高，從 Girard 進",
+   "title": "Parking Lots / Rates | Albuquerque International Sunport",
+   "url": "https://abqsunport.com/parking/"
   },
   {
    "name": "巨石灘營地 Boulder Beach Campground",
@@ -10772,6 +11768,19 @@
    "url": "https://parks.traviscountytx.gov/parks/pace-bend"
   },
   {
+   "name": "布希機場 ecopark 停車場 IAH ecopark (JFK Blvd)",
+   "lat": 29.95602,
+   "lon": -95.3278,
+   "region": "US-TX",
+   "stop": "houston",
+   "kind": "lot",
+   "sleep": "unstated",
+   "price": "露天每天 7.39 美元，未稅（2027 年查）",
+   "note": "露營車也收，限高 13 英尺 6 英寸，24 小時接駁車",
+   "title": "Affordable and Reliable Parking at IAH ecopark",
+   "url": "https://www.fly2houston.com/iah/parking/iah-ecopark/"
+  },
+  {
    "name": "春溪公園營地 Spring Creek Park Campground",
    "lat": 30.11441,
    "lon": -95.66091,
@@ -10811,6 +11820,34 @@
    "note": "DART 輕軌站，553 格，可以過夜或長停，風險自負。",
    "title": "DART, Parking (station list)",
    "url": "https://www.dart.org/parking"
+  },
+  {
+   "name": "聖安東尼奧機場經濟停車場 SAT Economy Lot",
+   "lat": 29.52307,
+   "lon": -98.4787,
+   "region": "US-TX",
+   "stop": "sanantonio",
+   "kind": "lot",
+   "sleep": "unstated",
+   "price": "每天約 10 美元（2026 年）",
+   "note": "機場最便宜的停車場，付費前再看現場價目",
+   "title": "San Antonio airport parking prices are going up in November",
+   "url": "https://sanantonioreport.org/parking-san-antonio-airport-more-expensive/",
+   "hearsay": true
+  },
+  {
+   "name": "霍比機場 ecopark 停車場 HOU ecopark",
+   "lat": 29.6556,
+   "lon": -95.27657,
+   "region": "US-TX",
+   "stop": "houston",
+   "kind": "lot",
+   "sleep": "unstated",
+   "price": "每天 9.24 美元，未稅（2027 年查）",
+   "book": true,
+   "note": "2027 年 2 月 1 日起要先上網預約，現場不收",
+   "title": "Affordable and Reliable Parking at IAH ecopark",
+   "url": "https://www.fly2houston.com/iah/parking/iah-ecopark/"
   },
   {
    "name": "孤岩沙灘 Lone Rock Beach",
@@ -10951,6 +11988,19 @@
    "url": "https://www.blm.gov/visit/goose-island-campground"
   },
   {
+   "name": "鹽湖城機場經濟停車場 SLC Airport Economy Parking Lot",
+   "lat": 40.77831,
+   "lon": -111.98597,
+   "region": "US-UT",
+   "stop": "slc",
+   "kind": "lot",
+   "sleep": "unstated",
+   "price": "每天最高 14 美元（2027 年查）",
+   "note": "機場長期停車場，24 小時有免費接駁車到航廈",
+   "title": "Economy Parking | Salt Lake City International Airport",
+   "url": "https://slcairport.com/parking-and-transportation/parking/economy-parking/"
+  },
+  {
    "name": "鹿溪營地 Deer Creek Campground",
    "lat": 37.85472,
    "lon": -111.35538,
@@ -11042,6 +12092,19 @@
    "note": "公車轉乘停車場，1614 格。最多停 72 小時，禁止在車裡露營。",
    "title": "King County Metro, Park-and-Ride regulations (position: Metro parking locations page)",
    "url": "https://kingcounty.gov/en/dept/metro/rider-tools/parking-locations/regulations"
+  },
+  {
+   "name": "斯波坎機場經濟停車場 GEG Economy Lot",
+   "lat": 47.63027,
+   "lon": -117.53927,
+   "region": "US-WA",
+   "stop": "spokane",
+   "kind": "lot",
+   "sleep": "unstated",
+   "price": "每天 8 美元（2026 年）",
+   "note": "有圍欄和巡邏，停超過 60 天要先聯絡，大型車要事先安排",
+   "title": "Parking at Spokane International Airport",
+   "url": "https://spokaneairports.net/parking-info/"
   },
   {
    "name": "美洲獅岩營地 Cougar Rock Campground",
@@ -11170,6 +12233,19 @@
    "hearsay": true
   },
   {
+   "name": "塔什干國際機場停車場 Islam Karimov Tashkent Airport",
+   "lat": 41.26331,
+   "lon": 69.26571,
+   "region": "UZ",
+   "stop": "tashkent",
+   "kind": "lot",
+   "sleep": "unstated",
+   "price": "近的每天 100,000 索姆，遠的 50,000 索姆（2022 年）",
+   "note": "2026 年招標換營運商，價格可能已變",
+   "title": "Три парковки у международного аэропорта Ташкента вновь открыты (Spot)",
+   "url": "https://www.spot.uz/ru/2022/09/12/parkings-reopened/"
+  },
+  {
    "name": "撒馬爾罕機場停車場 Samarkand Airport",
    "lat": 39.6966,
    "lon": 66.9909,
@@ -11195,6 +12271,33 @@
    "title": "VnExpress: Kinh nghiệm du lịch Cát Bà 2026",
    "url": "https://vnexpress.net/cam-nang-du-lich-cat-ba-4136515.html",
    "hearsay": true
+  },
+  {
+   "name": "新山一機場停車樓 TCP Park Tân Sơn Nhất",
+   "lat": 10.81338,
+   "lon": 106.66345,
+   "region": "VN",
+   "stop": "hcmc",
+   "kind": "lot",
+   "sleep": "unstated",
+   "price": "頭 90 分鐘 25,000 越南盾，之後每小時 10,000（約 2023 年）",
+   "note": "停超過 24 小時改算每 12 小時 75,000 越南盾，現價先問",
+   "title": "ACC Group: parking fees at Tan Son Nhat airport (undated)",
+   "url": "https://accgroup.vn/phi-do-xe-san-bay-tan-son-nhat",
+   "hearsay": true
+  },
+  {
+   "name": "坦博機場 MSP 2 停車樓 O.R. Tambo Multi Storey Parkade 2",
+   "lat": -26.13324,
+   "lon": 28.23102,
+   "region": "ZA",
+   "stop": "johannesburg",
+   "kind": "lot",
+   "sleep": "unstated",
+   "price": "24 小時 180 蘭特（2025 到 2026 年）",
+   "note": "提前 5 天預訂每 24 小時 72 蘭特；長停區在地下 1 樓",
+   "title": "Airports Company South Africa: parking tariffs 2025-2026",
+   "url": "https://www.airports.co.za/Documents/ParkingTariffs.pdf"
   },
   {
    "name": "赫魯特法德斯博斯營地 Grootvadersbosch",
@@ -11223,6 +12326,19 @@
    "title": "Time Out Cape Town (magazine), airport parking cost",
    "url": "https://www.timeout.com/cape-town/opinion-airport-parking-cost-cape-town",
    "hearsay": true
+  },
+  {
+   "name": "高鐵 Rosebank 站停車場 Gautrain Rosebank parking",
+   "lat": -26.14663,
+   "lon": 28.04478,
+   "region": "ZA",
+   "stop": "johannesburg",
+   "kind": "lot",
+   "sleep": "no",
+   "open": "約 5:00 到 21:00",
+   "note": "車可以放過夜，但關門後人進不去；價錢看現場",
+   "title": "Gautrain: general information, parking",
+   "url": "https://www.gautrain.co.za/commuter/generalinformation?tab=4"
   }
  ],
  "lists": [

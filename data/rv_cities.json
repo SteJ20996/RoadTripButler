@@ -35439,6 +35439,202 @@
      "url": "https://northlittlerock.org/places/downtown-riverside-rv-park/"
     }
    ]
+  },
+  "astana": {
+   "checked": "2027-01-01",
+   "camps": [
+    {
+     "name": "傑特蘇公園房車營地 Zhetysu Park Campsite",
+     "lat": 51.13599,
+     "lon": 71.43845,
+     "rv": true,
+     "tent": false,
+     "hookups": true,
+     "water": true,
+     "price": "開幕第一年免費（2026 年起）",
+     "reserve": "只收房車，禁帳篷、營火和烤肉，有水、電、廁所，就在市區公園內",
+     "url": "https://kz.kursiv.media/2026-04-27/cntr-v-astane-otkrylsya-pervyj-v-kazahstane-avtokemping/amp/"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "В Астане открыли первый автокемпинг в Казахстане (Kursiv, 2026-04-27)",
+     "url": "https://kz.kursiv.media/2026-04-27/cntr-v-astane-otkrylsya-pervyj-v-kazahstane-avtokemping/amp/"
+    }
+   ]
+  },
+  "shanghai": {
+   "checked": "2027-01-01",
+   "camps": [
+    {
+     "name": "房車中國上海露營地 RV China Shanghai Campground",
+     "lat": 31.28316,
+     "lon": 121.16901,
+     "rv": true,
+     "reserve": "先打電話 4001829788，在汽車博覽公園內，50 個房車位，離市中心約 30 公里",
+     "url": "https://www.thepaper.cn/newsDetail_forward_27109294",
+     "hearsay": true
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "松弛感满满！春日，一起去这些宝藏房车营地“野”一下（澎湃号·政务，2024-04-21）",
+     "url": "https://www.thepaper.cn/newsDetail_forward_27109294"
+    }
+   ]
+  },
+  "nanjing": {
+   "checked": "2027-01-01",
+   "camps": [
+    {
+     "name": "湯山溫泉房車營地 Tangshan Hot Spring RV Camp",
+     "lat": 32.06339,
+     "lon": 119.04694,
+     "rv": true,
+     "tent": true,
+     "reserve": "電話 025-84112266，80 個房車位，有帳篷區和溫泉，離市中心約 27 公里；圖釘標在地鐵猿人洞站，營地從那裡走 8 分鐘",
+     "url": "https://sports.nanjing.gov.cn/ztzl/njtyxfxcj/hwyd/202307/t20230725_3970411.html"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "南京汤山温泉房车营地（南京市体育局，2023-07-25）",
+     "url": "https://sports.nanjing.gov.cn/ztzl/njtyxfxcj/hwyd/202307/t20230725_3970411.html"
+    }
+   ]
+  },
+  "harbin": {
+   "checked": "2027-01-01",
+   "camps": [
+    {
+     "name": "冰雪大世界房車集散地 Harbin Ice and Snow World RV Area",
+     "lat": 45.77898,
+     "lon": 126.55671,
+     "rv": true,
+     "tent": true,
+     "hookups": true,
+     "water": true,
+     "showers": true,
+     "season": "夏天啤酒節期間",
+     "reserve": "每年公告才開放，每個車位有水電，有淋浴和洗衣房，離市中心約 7 公里",
+     "url": "http://epaper.hljnews.cn/hljrb/pc/con/202507/18/content_238720.html"
+    },
+    {
+     "name": "天鵝湖莊園營地 Swan Lake Manor",
+     "lat": 45.60844,
+     "lon": 126.30552,
+     "rv": true,
+     "season": "夏天和初秋",
+     "reserve": "先打聽電話，湖邊草地可停房車和自駕車，旺季一天上百台，水電沒寫明",
+     "url": "https://news.qq.com/rain/a/20260907A05I2400",
+     "hearsay": true
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "啤酒节自驾房车集散地全面开放（黑龙江日报，2025-07-18）",
+     "url": "http://epaper.hljnews.cn/hljrb/pc/con/202507/18/content_238720.html"
+    },
+    {
+     "title": "文旅聚焦｜北纬45度 龙江自驾营地串珠成链（黑龙江新闻网，2026-09-07）",
+     "url": "https://news.qq.com/rain/a/20260907A05I2400"
+    }
+   ]
+  },
+  "hongkong": {
+   "checked": "2027-01-01",
+   "camps": [
+    {
+     "name": "保良局大棠渡假村汽車露營 Tai Tong Holiday Camp",
+     "lat": 22.41145,
+     "lon": 114.03166,
+     "rv": false,
+     "tent": true,
+     "showers": true,
+     "price": "每車 550 港元（平日）、600 港元（假日），最多 4 人（2026 年）",
+     "reserve": "只收私家車，負責人須是香港居民，電話 2478 1332，一天 9 部，帳篷自備",
+     "bookUrl": "https://www.poleungkuk.org.hk/f/page/20210/28805/camp%20regulations.pdf",
+     "url": "https://www.poleungkuk.org.hk/f/page/25496/74373/TT%E6%94%B6%E8%B2%BB%E8%A1%A81.4.2026-31.3.2027%20(1).pdf"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "保良局賽馬會大棠渡假村營費表（1/4/2026 - 31/3/2027）",
+     "url": "https://www.poleungkuk.org.hk/f/page/25496/74373/TT%E6%94%B6%E8%B2%BB%E8%A1%A81.4.2026-31.3.2027%20(1).pdf"
+    }
+   ]
+  },
+  "buenosaires": {
+   "checked": "2027-01-01",
+   "camps": [
+    {
+     "name": "Complejo Ecológico Naturaleza Viva",
+     "lat": -34.89474,
+     "lon": -58.26773,
+     "rv": true,
+     "tent": true,
+     "water": true,
+     "reserve": "市區東南約 1 小時車程，有營區和小木屋，過夜價與露營車位先詢問",
+     "url": "https://bairessecreta.com/el-bosque-a-1-hora-de-caba-con-isla-propia-paseos-en-bote-tirolesa-camping-y-cabanas-para-un-dia-de-campo-o-fin-de-semana/",
+     "hearsay": true
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Buenos Aires Secreta: El bosque a 1 hora de CABA",
+     "url": "https://bairessecreta.com/el-bosque-a-1-hora-de-caba-con-isla-propia-paseos-en-bote-tirolesa-camping-y-cabanas-para-un-dia-de-campo-o-fin-de-semana/"
+    }
+   ]
+  },
+  "sanjosecr": {
+   "checked": "2027-01-01",
+   "camps": [
+    {
+     "name": "Camping Gosén",
+     "lat": 10.0555,
+     "lon": -84.10413,
+     "rv": false,
+     "tent": true,
+     "reserve": "線上預訂，離聖荷西約 45 分鐘，帳篷加 1 輛車，只收滿 18 歲的客人",
+     "bookUrl": "https://www.pitchup.com/campsites/costa_rica/heredia/barva/buena_vista/camping_gosen",
+     "url": "https://www.pitchup.com/campsites/costa_rica/heredia/barva/buena_vista/camping_gosen",
+     "hearsay": true
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Pitchup: Camping Gosén",
+     "url": "https://www.pitchup.com/campsites/costa_rica/heredia/barva/buena_vista/camping_gosen"
+    }
+   ]
+  },
+  "dubai": {
+   "checked": "2027-01-01",
+   "camps": [
+    {
+     "name": "傑貝阿里公共海灘露營車區 Jebel Ali Beach caravan area",
+     "lat": 24.98653,
+     "lon": 55.01909,
+     "rv": true,
+     "price": "免費（2026 年）",
+     "reserve": "只開放給阿聯公民和外籍居民，先在 DubaiNow 用 UAE Pass 申請，一次 30 天；離市區約 35 公里，水電沒查到",
+     "url": "https://gulfnews.com/living-in-uae/ask-us/how-to-get-a-free-caravan-camping-permit-in-dubai-1.500447403"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Gulf News: How to get a free caravan camping permit in Dubai",
+     "url": "https://gulfnews.com/living-in-uae/ask-us/how-to-get-a-free-caravan-camping-permit-in-dubai-1.500447403"
+    }
+   ]
   }
  }
 }
