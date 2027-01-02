@@ -2,8 +2,8 @@
 const RAD = Math.PI / 180;
 const apart = (a, b) => Math.hypot(a.lat - b.lat, (a.lon - b.lon) * Math.cos((a.lat + b.lat) / 2 * RAD));
 const NEIGHBOURS = 5;
-const landOf = state => !state.includes('-') ? 'US' : /^(CA|MX)-/.test(state) ? state.slice(0, 2) : state.split('-')[1];
-const ADVISED = { all: 10, essential: 25, parts: 60 }; // red for a warning on the area itself, yellow when it is near
+export const landOf = state => !state.includes('-') ? 'US' : /^(CA|MX)-/.test(state) ? state.slice(0, 2) : state.split('-')[1];
+export const ADVISED = { all: 10, essential: 25, parts: 60 }; // red for a warning on the area itself, yellow when it is near
 
 // The original safety scores come without a method, so a new stop cannot be scored the same way. It takes the middle
 // score of the five nearest original stops of its kind and is marked as an estimate wherever the score is explained.

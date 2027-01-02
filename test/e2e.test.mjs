@@ -31,7 +31,9 @@ const FORECAST = { properties: { timeseries: Array.from({ length: 96 }, (_, i) =
 
 const BATCHES = ['world_stops', 'more_stops', 'asia_stops', 'extra_stops'].map(f => Object.values(JSON.parse(readFileSync(new URL(`../data/${f}.json`, import.meta.url), 'utf8')).stops));
 const NAMES = Object.fromEntries(['asia_stops', 'world_stops'].flatMap(f => Object.entries(JSON.parse(readFileSync(new URL(`../data/${f}.json`, import.meta.url), 'utf8')).stops)).map(([id, s]) => [id, s.name.split(' ')[0]]));
-const ADDED = BATCHES.flat().length, ADVISED = BATCHES.flat().filter(p => p.advisory?.level === 'essential').length; // in no preset
+// A warning for a whole country (data/travel_warnings.json) takes its stops out of every preset and its routes out of the list.
+const WARNED = Object.keys(JSON.parse(readFileSync(new URL('../data/travel_warnings.json', import.meta.url), 'utf8')).countries), warned = p => WARNED.includes(p.state.split('-')[1]);
+const ADDED = BATCHES.flat().length, ADVISED = [...Object.values(D.POIS), ...BATCHES.flat()].filter(p => p.advisory?.level === 'essential' || warned(p)).length; // in no preset
 // Most tests begin with a trip. `state: null` is a first visit, which has none.
 // Without short links, which need the server: a test that is about them brings it.
 const TRIP = { hello: true, shortLink: false, lang: 'zh-TW', rangeSet: false, origin: 'la', selected: ['la', 'lv', 'vof', 'zion', 'bryce', 'hb', 'ac', 'mv', 'gc', 'sedona', 'phx', 'hoover'], states: ['CA', 'NV', 'UT', 'AZ'] };
@@ -1123,10 +1125,11 @@ test('browser', opts, async s => {
       await p.click('[data-ideas]');
       assert.deepEqual(await rows(), top);
       assert.match(await text(p, '#originBody'), /頂尖推薦[\s\S]*加西與洛磯山[\s\S]*約 \d+ 天[\s\S]*班夫[\s\S]*11 站[\s\S]*公里[\s\S]*開車約 \d+ 小時[\s\S]*渡輪 2 段/);
-      // every route is on exactly one continent, and only countries and states with a route are offered
+      // every route is on exactly one continent, only countries and states with a route are offered
       let all = [];
       for (const g of ['NA', 'EU', 'EA', 'OC', 'SEA', 'MEA', 'SA']) { await p.click(`#originRegions [data-region=${g}]`); const list = await rows(); assert.ok(list.length, g); all = all.concat(list); }
-      assert.deepEqual([...all].sort(), Object.keys(trips).sort());
+      // the route through Jordan is not among them while the warning for the country holds
+      assert.deepEqual([...all].sort(), Object.keys(trips).filter(id => id !== 'jo_south' || !WARNED.includes('JO')).sort());
       await p.click('#originRegions [data-region=NA]');
       assert.deepEqual(await p.$$eval('#originBody h3', l => l.map(h => h.textContent)), ['跨國路線', '美國', '加拿大', '墨西哥', '哥斯大黎加']);
       assert.equal(await p.locator('#tourArea').count(), 0);
