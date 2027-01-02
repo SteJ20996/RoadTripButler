@@ -1,6 +1,6 @@
 {
- "note": "Stops asked for one at a time after the four batches: Long Island, New York; and the Alaska Highway, the Yukon, the Lynn Canal, El Paso, Ciudad Juárez and Thunder Bay, for the year-long loop of North America; five stops on the G318, for the road from Chengdu to Lhasa; four sights people looked for in vain: Stonehenge, Ephesus, Pamukkale and Boracay. The pins of those four stand where the car or the boat stops, from Wikivoyage and English Heritage; and sixteen large cities, from Frankfurt to São Paulo, whose pins stand in the old or central quarter; sixteen more, from San Antonio to Surabaya, sixteen more, from Raleigh to Bandung, sixteen more, from Buffalo to Nha Trang, sixteen more, from Jacksonville to Haiphong, sixteen more, from Tbilisi to Santo Domingo, sixteen more, from Skopje to Little Rock, sixteen more, from Monaco to Mysore, sixteen seaside towns, from Punta del Este to Zhoushan, sixteen more of them, from Pismo Beach to Rizhao, and another sixteen, from St. Augustine to Shanwei, are placed the same way. Positions come from Wikidata (CC0); the safety score is worked out in tools/add_stops.mjs. See README.",
- "checked": "2027-01-01",
+ "note": "Stops asked for one at a time after the four batches: Long Island, New York; and the Alaska Highway, the Yukon, the Lynn Canal, El Paso, Ciudad Juárez and Thunder Bay, for the year-long loop of North America; five stops on the G318, for the road from Chengdu to Lhasa; four sights people looked for in vain: Stonehenge, Ephesus, Pamukkale and Boracay. The pins of those four stand where the car or the boat stops, from Wikivoyage and English Heritage; and sixteen large cities, from Frankfurt to São Paulo, whose pins stand in the old or central quarter; sixteen more, from San Antonio to Surabaya, sixteen more, from Raleigh to Bandung, sixteen more, from Buffalo to Nha Trang, sixteen more, from Jacksonville to Haiphong, sixteen more, from Tbilisi to Santo Domingo, sixteen more, from Skopje to Little Rock, sixteen more, from Monaco to Mysore, sixteen seaside towns, from Punta del Este to Zhoushan, sixteen more of them, from Pismo Beach to Rizhao, another sixteen, from St. Augustine to Shanwei, and the next sixteen, from Naples in Florida to Merimbula, are placed the same way. Positions come from Wikidata (CC0); the safety score is worked out in tools/add_stops.mjs. See README.",
+ "checked": "2027-01-02",
  "overviews": {
   "all50": [],
   "all_na": [
@@ -186,7 +186,21 @@
   "puducherry",
   "tauranga",
   "dongtou",
-  "shanwei"
+  "shanwei",
+  "puertoplata",
+  "portoseguro",
+  "torquay",
+  "sainttropez",
+  "menorca",
+  "gijon",
+  "tropea",
+  "kalamata",
+  "constanta",
+  "varkala",
+  "kuantan",
+  "putian",
+  "xingcheng",
+  "merimbula"
  ],
  "stops": {
   "huntington": {
@@ -11720,6 +11734,966 @@
     {
      "title": "Art Museum of South Texas: Visit",
      "url": "https://www.artmuseumofsouthtexas.org/plan-your-visit/"
+    }
+   ]
+  },
+  "puertoplata": {
+   "name": "普拉塔港 Puerto Plata",
+   "state": "NA-DO",
+   "type": "city",
+   "lat": 19.793,
+   "lon": -70.691,
+   "summary": "彩色維多利亞木屋老城和 1577 年的石堡；往東是索蘇阿海灣浮潛、卡巴雷特風箏衝浪，往西是達馬哈瓜 27 座瀑布。纜車停駛中",
+   "hours": "琥珀博物館週一到週五 9:00 到 17:00，週六 9:00 到 15:00，週日不固定。石堡時間沒有官方網頁，到當地再確認",
+   "cutoff": "靠右行駛。天黑後別開郊外公路：路燈少，路上有行人、牲口和沒開燈的車。等紅燈關好車窗，防機車搶包。從聖多明哥來，杜阿爾特高速收 100 披索",
+   "reserve": "27 座瀑布一定要跟導遊走，先訂行程最省事；老城無需預約",
+   "resUrl": "https://www.godominicanrepublic.com/destinations/puerto-plata",
+   "truth": {
+    "badge": "纜車停駛到 2028 年",
+    "fact": "上伊莎貝爾德托雷斯山的纜車 2024 年 6 月起停駛，正在重建，政府預計 2028 年第一季重開。索蘇阿的猶太博物館也關著等整修"
+   },
+   "i18n": {
+    "ko": "푸에르토플라타",
+    "ja": "プエルト・プラタ",
+    "fr": "Puerto Plata",
+    "es": "Puerto Plata"
+   },
+   "sources": [
+    {
+     "title": "Dominican Republic Ministry of Tourism: Puerto Plata",
+     "url": "https://www.godominicanrepublic.com/destinations/puerto-plata"
+    },
+    {
+     "title": "Museo del Ámbar: official site",
+     "url": "http://www.ambermuseum.com/"
+    },
+    {
+     "title": "GOV.UK: Dominican Republic travel advice, Safety and security",
+     "url": "https://www.gov.uk/foreign-travel-advice/dominican-republic/safety-and-security"
+    },
+    {
+     "title": "Presidencia: Gobierno inicia remozamiento integral del teleférico de Puerto Plata",
+     "url": "https://presidencia.gob.do/noticias/gobierno-inicia-remozamiento-integral-del-teleferico-de-puerto-plata"
+    },
+    {
+     "title": "El Dinero: El teleférico de Puerto Plata será reabierto en 2028 (October 2, 2026)",
+     "url": "https://eldinero.com.do/383449/el-teleferico-de-puerto-plata-sera-reabierto-en-2028/"
+    },
+    {
+     "title": "Revista Mercado: peajes, horarios y tarifas (December 23, 2026)",
+     "url": "https://revistamercado.do/money-invest/peajes-gratis-24-y-31-de-diciembre-rd-horario-cuanto-ahorras/"
+    },
+    {
+     "title": "Royal Caribbean: A Guide to the 27 Waterfalls of Damajagua (February 2026)",
+     "url": "https://royalcaribbean.com/guides/27-waterfalls-dominican-republic"
+    },
+    {
+     "title": "El Día: intervención integral del Museo Judío de Sosúa (January 2026)",
+     "url": "https://eldia.com.do/paliza-anuncia-intervencion-integral-y-puesta-en-valor-del-museo-judio-de-sosua/"
+    }
+   ]
+  },
+  "portoseguro": {
+   "name": "塞古魯港 Porto Seguro",
+   "state": "SA-BR",
+   "type": "city",
+   "lat": -16.4435,
+   "lon": -39.0643,
+   "summary": "葡萄牙船隊 1500 年抵達的海岸：崖頂老城、懸崖海灘和退潮才露出的潮池。過河是阿賴亞爾達茹達，再往南是特蘭科蘇的草地方場和不通車的卡拉伊瓦",
+   "hours": "發現史詩紀念館週一到週六 8:30 到 12:00、13:30 到 17:00，週日關。老城隨時能逛，館舍整修關閉中（2026 年 9 月）",
+   "cutoff": "靠右行駛。BR-367 海濱路在塔佩拉普昂和紅冠海灘常塞車。去特蘭科蘇走公路繞行，比排渡輪可靠。往鏡子海灘和卡拉伊瓦有 20 到 32 公里土路，天黑後別開，也別在夜裡停路肩",
+   "reserve": "外礁浮潛船看潮汐開，先訂；Jaqueira 保護村週末不開，先打電話",
+   "resUrl": "https://www.viajenaviagem.com/destino/porto-seguro/o-que-fazer/",
+   "truth": {
+    "badge": "外地車要付觀光費",
+    "fact": "2026 年 12 月起，外地車在市內超過 12 小時要付費，小客車一天 R$9.90，一個月最多收 10 天。攝影機拍車牌，自己上網繳。租來的外地牌車沒有這兩項寬限"
+   },
+   "i18n": {
+    "ko": "포르투세구루",
+    "ja": "ポルト・セグーロ",
+    "fr": "Porto Seguro",
+    "es": "Porto Seguro"
+   },
+   "sources": [
+    {
+     "title": "Viaje na Viagem: O que fazer em Porto Seguro (September 2026)",
+     "url": "https://www.viajenaviagem.com/destino/porto-seguro/o-que-fazer/"
+    },
+    {
+     "title": "Itatiaia: Porto Seguro, quanto custa a taxa de turismo (December 22, 2026)",
+     "url": "https://www.itatiaia.com.br/turismo/vai-viajar-para-porto-seguro-veja-quanto-custa-a-taxa-de-turismo/"
+    },
+    {
+     "title": "Viaje na Viagem: Como chegar a Porto Seguro (May 2026)",
+     "url": "https://www.viajenaviagem.com/destino/porto-seguro/como-chegar/"
+    },
+    {
+     "title": "Viaje na Viagem: Como chegar a Caraíva (April 2026)",
+     "url": "https://www.viajenaviagem.com/destino/caraiva/como-chegar/"
+    },
+    {
+     "title": "GOV.UK: Brazil travel advice, Safety and security",
+     "url": "https://www.gov.uk/foreign-travel-advice/brazil/safety-and-security"
+    },
+    {
+     "title": "UAI: onde foi celebrada a primeira missa do Brasil em 1500 (July 23, 2026)",
+     "url": "https://www.uai.com.br/cidades/2026/07/23/a-cidade-baiana-onde-foi-celebrada-a-primeira-missa-do-brasil-em-1500/"
+    }
+   ]
+  },
+  "torquay": {
+   "name": "托基 Torquay",
+   "state": "EU-UK",
+   "type": "city",
+   "lat": 50.4619,
+   "lon": -3.5253,
+   "summary": "德文郡的海灣度假城：托爾修道院、肯特洞穴、紅崖下的海灘和峭壁小鐵路；旁邊是布里克瑟姆漁港、達特河蒸汽火車和克莉絲蒂故居",
+   "hours": "托爾修道院週三到週日開，週一、週二休；肯特洞穴每天有導覽，場次隨季節變",
+   "cutoff": "靠左行駛。鄉間小路窄又彎，樹籬擋視線，會車要找避車處。去達特茅斯走 A379 接 Higher Ferry 渡輪，小客車單程 8.90 英鎊，只收卡，省下 25 英里繞路",
+   "reserve": "肯特洞穴導覽名額有限，建議先訂；開車去格林威莊園一定要先訂車位",
+   "resUrl": "https://www.kents-cavern.co.uk/explorers-tickets-prices",
+   "truth": {
+    "badge": "佩恩頓海堤施工",
+    "fact": "佩恩頓和普雷斯頓海邊在蓋防洪海堤，市府預計普雷斯頓 2027 年春天、佩恩頓 2027 年夏天完工；沙灘照開，但步道變窄，部分路邊停車格暫停"
+   },
+   "i18n": {
+    "ko": "토키",
+    "ja": "トーキー",
+    "fr": "Torquay",
+    "es": "Torquay"
+   },
+   "sources": [
+    {
+     "title": "Torre Abbey: Plan your visit",
+     "url": "https://torre-abbey.org.uk/plan-your-visit"
+    },
+    {
+     "title": "English Riviera (tourist board): Torre Abbey",
+     "url": "https://www.englishriviera.co.uk/things-to-do/torre-abbey-p599303"
+    },
+    {
+     "title": "Kents Cavern: Guided cave tour",
+     "url": "https://www.kents-cavern.co.uk/explorers-tickets-prices"
+    },
+    {
+     "title": "Dartmouth Higher Ferry: Pay on board",
+     "url": "https://dkfb.co.uk/tickets/pay-on-board/"
+    },
+    {
+     "title": "Torbay Council: Paignton and Preston Promenade coastal flood protection scheme",
+     "url": "https://www.torbay.gov.uk/paigntonseawall"
+    },
+    {
+     "title": "Torbay Council: Paignton and Preston Waterfront Scheme (August 5, 2026)",
+     "url": "https://www.torbay.gov.uk/news/pr9556/"
+    },
+    {
+     "title": "Visit South Devon: Slow driving in Devon (March 2026)",
+     "url": "https://www.visitsouthdevon.co.uk/blog/read/2026/03/why-slow-driving-is-the-secret-to-enjoying-devons-landscapes-b1011"
+    },
+    {
+     "title": "English Riviera (tourist board): Greenway",
+     "url": "https://www.englishriviera.co.uk/things-to-do/national-trust-greenway-p1205523"
+    },
+    {
+     "title": "Wikipedia: Torquay",
+     "url": "https://en.wikipedia.org/wiki/Torquay"
+    }
+   ]
+  },
+  "sainttropez": {
+   "name": "聖特羅佩 Saint-Tropez",
+   "state": "EU-FR",
+   "type": "city",
+   "lat": 43.2727,
+   "lon": 6.6387,
+   "summary": "蔚藍海岸的遊艇港小鎮：老港、17 世紀城塞和梧桐樹下的廣場市集；旁邊是龐佩洛訥長沙灘、運河城格里莫港和山城加桑",
+   "hours": "城塞和憲兵電影博物館幾乎天天開，10:00 起；廣場市集在週二和週六上午，8:00 到 13:00",
+   "cutoff": "夏天進鎮的路很塞，週二、週六市集早上最糟。清早或傍晚再開進來，或把車停在聖馬克西姆搭船，20 分鐘到港口，來回 16.30 歐元（2026 年）",
+   "reserve": "往聖馬克西姆和格里莫港的船票可在船公司官網先買；格里莫港的運河小船不用訂",
+   "resUrl": "https://www.bateauxverts.com/",
+   "truth": {
+    "badge": "美術館關到 2029",
+    "fact": "安農西亞德美術館因擴建關閉，市府預計 2029 年重開，這兩年看不到席涅克、馬諦斯那批畫。城塞和憲兵電影博物館照常開放"
+   },
+   "i18n": {
+    "ko": "생트로페",
+    "ja": "サントロペ",
+    "fr": "Saint-Tropez",
+    "es": "Saint-Tropez"
+   },
+   "sources": [
+    {
+     "title": "Ville de Saint-Tropez: Musée de l'Annonciade",
+     "url": "https://www.saint-tropez.fr/culture/musee-de-lannonciade/"
+    },
+    {
+     "title": "Ville de Saint-Tropez: Citadelle",
+     "url": "https://www.saint-tropez.fr/culture/citadelle/"
+    },
+    {
+     "title": "Golfe de Saint-Tropez: Musée de la Gendarmerie et du Cinéma",
+     "url": "https://www.golfe-saint-tropez-information.com/fr/loisirs/musee/saint-tropez/musee-de-la-gendarmerie-et-du-cinema-4082975"
+    },
+    {
+     "title": "Saint-Tropez Tourisme: Saint-Tropez provencal market",
+     "url": "https://www.sainttropeztourisme.com/en/fiche/saint-tropez-provencal-market-5578249/"
+    },
+    {
+     "title": "Saint-Tropez Tourisme: Les flux (traffic)",
+     "url": "https://www.sainttropeztourisme.com/fr/une-destination-eco-responsable/mobilite-durable-saint-tropez/trafic-saint-tropez/"
+    },
+    {
+     "title": "Bateaux Verts: Brochure 2026",
+     "url": "https://www.bateauxverts.com/wp-content/uploads/2026/02/brochure-2026-web.pdf"
+    },
+    {
+     "title": "Côte d'Azur France: Les Coches d'eau",
+     "url": "https://cotedazurfrance.fr/offres/les-coches-deau-grimaud-fr-6409464/"
+    },
+    {
+     "title": "Wikipedia: Saint-Tropez",
+     "url": "https://en.wikipedia.org/wiki/Saint-Tropez"
+    }
+   ]
+  },
+  "menorca": {
+   "name": "梅諾卡島 Menorca",
+   "state": "EU-ES",
+   "type": "city",
+   "lat": 39.8885,
+   "lon": 4.2658,
+   "summary": "白色小漁村、松林圍著的海灣和史前巨石遺址；馬翁在東、休塔德利亞在西，中間一條主路，最有名的幾個海灣夏天要改搭公車",
+   "hours": "La Mola 要塞 2、3 月 10:00 到 14:00，週一休，4 到 9 月到 20:00；Lithica 採石場 1 月休，2 月起 9:00 開",
+   "cutoff": "靠右行駛。休塔德利亞附近的海灣停車場夏天早上就滿。Es Castell 市區 6 月 15 日到 9 月 15 日 19:00 後只准居民停車。馬翁老城有只准登記車輛進入的路段，別跟著導航開進去",
+   "reserve": "Lithica 4 到 10 月上午只收網路票；去 Macarella 的公車夏天先訂位",
+   "resUrl": "https://lithica.es/visita/",
+   "truth": {
+    "badge": "2027 夏天限外地車",
+    "fact": "2026 年 12 月的新法准許島議會限制外地車進島，目標是 2027 年 6 月 1 日開始；到 2027 年 1 月 2 日為止沒查到名額、費用和申請辦法，渡輪票照常賣"
+   },
+   "i18n": {
+    "ko": "메노르카",
+    "ja": "メノルカ島",
+    "fr": "Minorque",
+    "es": "Menorca"
+   },
+   "sources": [
+    {
+     "title": "INAP: Ley 8/2026, límites de acceso de vehículos a Menorca",
+     "url": "https://laadministracionaldia.inap.es/noticia.asp?id=1272003"
+    },
+    {
+     "title": "ARA Balears: PP and PSOE agree to limit vehicle entry in 2027",
+     "url": "https://en.arabalears.cat/politics/the-pp-and-psoe-agree-against-the-clock-for-menorca-to-limit-vehicle-entry-in-2027_1_5838171.html"
+    },
+    {
+     "title": "mallorca.com: Límite de coches en Menorca",
+     "url": "https://www.mallorca.com/es/magazin/mallorca-noticias/limite-coches-menorca-pl-2026-12-22-18-37-38"
+    },
+    {
+     "title": "Fortalesa de la Mola: horarios",
+     "url": "https://www.fortalesalamola.com/"
+    },
+    {
+     "title": "Lithica: visita",
+     "url": "https://lithica.es/visita/"
+    },
+    {
+     "title": "BOIB: Ordenança d'aparcament des Castell (2026)",
+     "url": "https://intranet.caib.es/eboibfront/pdf/ca/2026/84/1223275"
+    },
+    {
+     "title": "menorca.cc: Beach access and parking",
+     "url": "https://www.menorca.cc/access/"
+    },
+    {
+     "title": "BOIB: Maó, zona restringida al tráfico",
+     "url": "https://intranet.caib.es/eboibfront/pdf/es/2026/61/1219097"
+    }
+   ]
+  },
+  "gijon": {
+   "name": "希洪 Gijón",
+   "state": "EU-ES",
+   "type": "city",
+   "lat": 43.5453,
+   "lon": -5.6619,
+   "summary": "坎塔布里亞海邊的港口城，大沙灘就在市中心，舊城山丘上立著奇伊達的巨型雕塑；南邊有奧維耶多的古教堂，西邊是庫迪列羅和盧阿爾卡漁村",
+   "hours": "羅馬浴場週一休，中午 14:00 到 17:00 關門；侏羅紀博物館 1 月整月不開；奧維耶多大教堂週日不開放參觀",
+   "cutoff": "靠右行駛。漲潮時 San Lorenzo 沙灘大半在水下，先查潮汐再去。2000 年前的汽油車和 2006 年前的柴油車不能開進奧維耶多老城",
+   "reserve": "蒂托·布斯蒂略洞窟每團最多 15 人，先上網買票",
+   "resUrl": "https://entradas.turismoasturias.es/es/centro-de-arte-rupestre-tito-bustillo/visita-a-la-cueva-de-tito-bustillo/",
+   "truth": {
+    "badge": "奧維耶多老城限舊車",
+    "fact": "希洪自己的低排放區只在西邊的 La Calzada，2029 年 1 月 1 日才開罰；奧維耶多老城 2026 年 1 月 1 日起已經實施，違規罰 200 歐元"
+   },
+   "i18n": {
+    "ko": "히혼",
+    "ja": "ヒホン",
+    "fr": "Gijón",
+    "es": "Gijón"
+   },
+   "sources": [
+    {
+     "title": "Visita Gijón: Playas",
+     "url": "https://www.visitagijon.es/playas/"
+    },
+    {
+     "title": "Gijón, arenales urbanos seguros (2020, beach areas at high and low tide)",
+     "url": "https://drupal.gijon.es/sites/default/files/2020-06/gijon%20playas%20seguras%20WEB2.pdf"
+    },
+    {
+     "title": "Telecable: Zona de Bajas Emisiones Oviedo 2026",
+     "url": "https://blog.telecable.es/zona-bajas-emisiones-oviedo/"
+    },
+    {
+     "title": "Merca2: ZBE Gijón, aprobada la ordenanza",
+     "url": "https://www.merca2.es/2026/06/10/zbe-gijon-2029-ordenanza-aprobada-2393795/"
+    },
+    {
+     "title": "Visita Gijón: Termas Romanas de Campo Valdés",
+     "url": "https://www.visitagijon.es/poi/museo-termas-romanas-de-campo-valdes/"
+    },
+    {
+     "title": "asturias.com: MUJA",
+     "url": "https://asturias.com/museo-del-jurasico-muja/"
+    },
+    {
+     "title": "Catedral de Oviedo: calendario de acceso",
+     "url": "https://catedraldeoviedo.com/visita-cultural/calendario-de-acceso-anual/"
+    },
+    {
+     "title": "asturias.com: Cueva de Tito Bustillo",
+     "url": "https://asturias.com/cueva-de-tito-bustillo/"
+    }
+   ]
+  },
+  "tropea": {
+   "name": "特羅佩亞 Tropea",
+   "state": "EU-IT",
+   "type": "city",
+   "lat": 38.6766,
+   "lon": 15.8984,
+   "summary": "海崖上的老城，石階通往白沙灘，巨岩上立著海島聖母聖所；南邊是瓦蒂卡諾角的花崗岩海灣，北邊是皮佐的岩洞教堂，晴天望見斯通波利火山",
+   "hours": "海島聖母聖所 4 月 1 日到 5 月 31 日和 10 月 9:30 到 17:30，6 到 9 月開到 20:00，12 到 3 月關閉",
+   "cutoff": "靠右行駛。老城是限行區，鏡頭拍車牌，車先停城外。A2 高速公路不收費，從 Pizzo 或 Rosarno 下來後是彎多路窄的海岸公路。7、8 月車位難找；冬天很多餐廳不開",
+   "reserve": "看斯通波利火山的夜船先向船公司訂位；7、8 月的旅館提早幾個月訂",
+   "resUrl": "https://calabriastraordinaria.it/en/destinations/tropea-the-pearl-of-the-tyrrhenian-sea",
+   "truth": {
+    "badge": "進城別穿泳裝",
+    "fact": "2026 年 7 月 2 日起市府禁止在市區打赤膊、穿泳裝或光腳走路，罰 125 到 500 歐元，沙灘上不受限；在沙灘找人按摩、編辮子，客人也一樣被罰"
+   },
+   "i18n": {
+    "ko": "트로페아",
+    "ja": "トロペーア",
+    "fr": "Tropea",
+    "es": "Tropea"
+   },
+   "sources": [
+    {
+     "title": "Santuario Santa Maria dell'Isola (official)",
+     "url": "https://santuariosantamariadellisolatropea.it/"
+    },
+    {
+     "title": "Comune di Tropea: Zona Traffico Limitato",
+     "url": "https://www.comune.tropea.vv.it/home/servizi/ZTL--Zona-Traffico-Limitato.html"
+    },
+    {
+     "title": "Associazione Albergatori di Tropea: Ordinanze estate 2026",
+     "url": "https://www.albergatoritropea.it/news/ordinanze-tropea-estate-2026/"
+    },
+    {
+     "title": "Open: Tropea, ordinanza su costumi e massaggi (July 3, 2026)",
+     "url": "https://www.open.online/2026/07/03/tropea-ordinanza-costumi-massaggi-treccine-multe-spiaggia/"
+    },
+    {
+     "title": "Telepass: A2 Salerno-Reggio Calabria",
+     "url": "https://www.telepass.com/it/privati/servizi/telepedaggio/a2-salerno-reggio-calabria"
+    },
+    {
+     "title": "Locauto: How to get to Tropea",
+     "url": "https://www.locautorent.com/en/blog/how-to-get-to-tropea-traffic-restricted-traffic-zone-and-parking/"
+    },
+    {
+     "title": "Destinationless Travel: Where to Stay in Tropea (2026)",
+     "url": "https://destinationlesstravel.com/where-to-stay-in-tropea-italy/"
+    },
+    {
+     "title": "Calabria Straordinaria (Region): Tropea",
+     "url": "https://calabriastraordinaria.it/en/destinations/tropea-the-pearl-of-the-tyrrhenian-sea"
+    },
+    {
+     "title": "Tripodi Navigazione: Stromboli by night",
+     "url": "https://www.tripodinavigazione.it/stromboli-by-night.php"
+    }
+   ]
+  },
+  "kalamata": {
+   "name": "卡拉馬塔 Kalamata",
+   "state": "EU-GR",
+   "type": "city",
+   "lat": 37.0389,
+   "lon": 22.1142,
+   "summary": "泰格特斯山下的海灣城市，13 世紀城堡俯看老城，市區就有長沙灘；往西是美塞尼古城和皮洛斯，往南是塔樓林立的馬尼半島",
+   "hours": "城堡 4 到 8 月 8:00 到 20:00，11 到 3 月 8:30 到 15:30，週二關；迪洛斯洞窟 4 到 10 月 9:00 到 17:00",
+   "cutoff": "靠右行駛。A7 高速從科林斯到這裡，小客車 2027 年共收 12.35 歐元。馬尼半島的路又窄又彎，白天開。往斯巴達的 EO82 山路 2026 年 2 月坍方後公告封閉，12 月才選定修復廠商，出發前先查",
+   "reserve": "迪洛斯洞窟到現場售票口買票；沃伊多基利亞海灘 7、8 月停車位會滿，早點到",
+   "resUrl": "https://www.visitgreece.gr/en/mainland/peloponnese/kalamata",
+   "truth": {
+    "badge": "週二別排城堡",
+    "fact": "卡拉馬塔、邁索尼和皮洛斯的城堡整年每逢週二關門，美塞尼古城和考古博物館只在 11 到 3 月的週二關；夏天的週二改去古城、海灘或迪洛斯洞窟"
+   },
+   "i18n": {
+    "ko": "칼라마타",
+    "ja": "カラマタ",
+    "fr": "Kalamata",
+    "es": "Kalamata"
+   },
+   "sources": [
+    {
+     "title": "Hellenic Heritage (Ministry of Culture): Kalamata Castle",
+     "url": "https://www.hh.gr/en/destinations/kalamata-castle/"
+    },
+    {
+     "title": "Hellenic Heritage (Ministry of Culture): Archaeological Museum of Messenia",
+     "url": "https://www.hh.gr/en/destinations/messinia-museum/"
+    },
+    {
+     "title": "Hellenic Heritage (Ministry of Culture): Ancient Messene",
+     "url": "https://www.hh.gr/en/destinations/ancient-messene/"
+    },
+    {
+     "title": "Hellenic Heritage (Ministry of Culture): Methoni Castle",
+     "url": "https://www.hh.gr/en/destinations/methoni-castle/"
+    },
+    {
+     "title": "Hellenic Heritage (Ministry of Culture): Castle of Pylos (Niokastro)",
+     "url": "https://www.hh.gr/en/destinations/pylos-castle/"
+    },
+    {
+     "title": "Diros Caves (official): Operating hours",
+     "url": "https://diros-caves.gr/operating-hours/?lang=en"
+    },
+    {
+     "title": "Greek City Times: Greek motorway tolls for 2027 (December 30, 2026)",
+     "url": "https://greekcitytimes.com/2026/12/30/greek-motorway-tolls/"
+    },
+    {
+     "title": "Kalimera Ellada: contractor for the Kalamata-Sparta road (December 28, 2026)",
+     "url": "https://www.kalimera-ellada.gr/taygetos-anadochos-katolisthiseis-kalamata-sparti-28-dekemvriou-2026/"
+    },
+    {
+     "title": "The Voyage: Kalamata (October 2026)",
+     "url": "https://thevoyage.gr/en/destinations/kalamata"
+    },
+    {
+     "title": "Greek Trip Planner: Kalamata travel guide (November 2026)",
+     "url": "https://greektriplanner.me/blog/kalamata-travel-guide"
+    },
+    {
+     "title": "Welcome Pickups: Voidokilia Beach guide (August 2026)",
+     "url": "https://www.welcomepickups.com/guides/voidokilia-beach-greece-how-to-visit-2026-guide/"
+    }
+   ]
+  },
+  "constanta": {
+   "name": "康斯坦察 Constanța",
+   "state": "EU-RO",
+   "type": "city",
+   "lat": 44.1733,
+   "lon": 28.6383,
+   "summary": "海邊的新藝術風格賭場 2025 年重新開放；奧維德廣場旁有羅馬馬賽克和清真寺尖塔，往北是馬馬亞長灘、希斯特里亞古城和多瑙河三角洲的門口圖爾恰",
+   "hours": "賭場 10:00 到 18:00，冬季週二休、2026 年夏季週一休；羅馬馬賽克館週三到週日 9:00 到 17:00",
+   "cutoff": "靠右行駛，喝了酒就不能開車。上國道和高速公路前要先買電子路票 rovinieta，多瑙河大橋的過橋費 2026 年 10 月 1 日起取消。老城半島多數街道只准有許可的車進入",
+   "reserve": "賭場可先上網買票、選入場時段；其他景點無需預約",
+   "resUrl": "https://cazinoul.com/vizitare/",
+   "truth": {
+    "badge": "歷史博物館整修中",
+    "fact": "奧維德廣場上的國家歷史與考古博物館整修中，暫停開放，官網沒寫重開日期；旁邊的羅馬馬賽克館和北邊的希斯特里亞古城照常開放"
+   },
+   "i18n": {
+    "ko": "콘스탄차",
+    "ja": "コンスタンツァ",
+    "fr": "Constanța",
+    "es": "Constanza"
+   },
+   "sources": [
+    {
+     "title": "Cazinoul Constanța: Vizitare",
+     "url": "https://cazinoul.com/vizitare/"
+    },
+    {
+     "title": "MINAC: Program și tarife",
+     "url": "https://minac.ro/program-tarife/"
+    },
+    {
+     "title": "Zile și Nopți: 7 obiective turistice de pe litoralul românesc (2026)",
+     "url": "https://zilesinopti.ro/2026/06/05/7-obiective-turistice-litoral/"
+    },
+    {
+     "title": "Digi24 Economic: Taxele de pod dispar de la 1 octombrie 2026",
+     "url": "https://www.digi24.ro/digieconomic/consumer/taxele-de-pod-de-pe-dunare-dispar-de-la-1-octombrie-romania-trece-la-noul-sistem-de-taxare-rutiera-119831"
+    },
+    {
+     "title": "TollRo: Informații generale rovinieta",
+     "url": "https://portal.etoll.ro/web/guest/informa%C8%9Bii-generale-rovinieta"
+    },
+    {
+     "title": "GOV.UK: Romania travel advice",
+     "url": "https://www.gov.uk/foreign-travel-advice/romania"
+    },
+    {
+     "title": "Puterea: Accesul în zona istorică a municipiului Constanța, restricționat (2021)",
+     "url": "https://www.puterea.ro/schimbari-de-la-1-noiembrie-accesul-in-zona-istorica-a-municipiului-constanta-restrictionat/"
+    },
+    {
+     "title": "RomaniaTourism.com: Constanța",
+     "url": "https://www.romaniatourism.com/constanta.html"
+    }
+   ]
+  },
+  "varkala": {
+   "name": "瓦爾卡拉 Varkala",
+   "state": "SEA-IN",
+   "type": "city",
+   "lat": 8.7379,
+   "lon": 76.7163,
+   "summary": "紅土懸崖直接落到沙灘上的小鎮，崖頂是一排咖啡館；往南開車能去特里凡得琅的神廟、科瓦蘭的燈塔海灘和波瓦的河口沙洲",
+   "hours": "科瓦蘭燈塔 10:00 到 12:30、14:00 到 17:00，週一休；特里凡得琅的納皮爾博物館也是週一休館",
+   "cutoff": "靠左行駛。往特里凡得琅的國道 66 號正在拓寬成六線道，政府估計 2027 年 5 月底完工，多留時間。國道收費站 2026 年 4 月起不收現金，租車先問車上有沒有 FASTag 電子標籤",
+   "reserve": "旺季是 11 月到 3 月；12 月 30 日到 1 月 1 日有希瓦吉里朝聖，房間和火車要先訂",
+   "resUrl": "https://www.keralatourism.org/destination/varkala-beach/328",
+   "truth": {
+    "badge": "懸崖邊會崩塌",
+    "fact": "喀拉拉邦每月 1 日是禁酒日，不賣酒，在公共場所喝酒也違法；電子菸在印度不能買，也不能帶進境"
+   },
+   "i18n": {
+    "ko": "바르칼라",
+    "ja": "ヴァルカラ",
+    "fr": "Varkala",
+    "es": "Varkala"
+   },
+   "sources": [
+    {
+     "title": "Kerala Tourism: Varkala Beach",
+     "url": "https://www.keralatourism.org/destination/varkala-beach/328"
+    },
+    {
+     "title": "Incredible India: Varkala",
+     "url": "https://www.incredibleindia.gov.in/en/kerala/varkala"
+    },
+    {
+     "title": "DGLL: List of lighthouses with visitor timing (PDF)",
+     "url": "https://lighthouse.nic.in/eticket/assets/pdf/List_of_Lighthouses_with_Visitor_Timing.pdf"
+    },
+    {
+     "title": "Kerala Legislative Assembly: answer on NH 66 works, June 29, 2026 (PDF)",
+     "url": "https://niyamasabha.org/codes/16kla/session_1/ans/s00111-290626-01-16.pdf"
+    },
+    {
+     "title": "Business Today: New toll rules explained (April 11, 2026)",
+     "url": "https://www.businesstoday.in/latest/trends/story/fastag-upi-toll-cash-payment-india-2026-new-rules-525077-2026-04-11"
+    },
+    {
+     "title": "Kerala Kaumudi: Cabinet approves liquor policy, dry days to continue (December 2026)",
+     "url": "https://www.keralakaumudi.com/en/kerala/general/cabinet-approves-udf%E2%80%99s-%C2%A0liquor-policy-dry-days-to-continue-no-new-three-star-bars-1839867"
+    },
+    {
+     "title": "GOV.UK: Foreign travel advice, India",
+     "url": "https://www.gov.uk/foreign-travel-advice/india"
+    },
+    {
+     "title": "Kerala Tourism: Sree Padmanabhaswamy Temple",
+     "url": "https://www.keralatourism.org/destination/padmanabha-swamy-temple-thiruvananthapuram/13/"
+    },
+    {
+     "title": "Deccan Chronicle: Rain triggers cliff collapse at Varkala beach",
+     "url": "https://www.deccanchronicle.com/southern-states/kerala/rain-triggers-cliff-collapse-at-keralas-varkala-beach-1968570"
+    },
+    {
+     "title": "FlightGPT: Varkala cliff guide (December 3, 2026)",
+     "url": "https://flightgpt.in/blog/varkala-cliff-stay-guide"
+    }
+   ]
+  },
+  "kuantan": {
+   "name": "關丹 Kuantan",
+   "state": "SEA-MY",
+   "type": "city",
+   "lat": 3.8077,
+   "lon": 103.326,
+   "summary": "彭亨州首府，河口邊有藍頂大清真寺和高塔，往東 5 公里就是沙灘；往北開到衝浪村珍拉丁看海龜和螢火蟲，往西到老錫礦鎮林明看日出雲海",
+   "hours": "林明博物館每天 9:00 到 17:00；珍拉丁海龜中心週一休；州清真寺在禮拜時間以外開放，避開週五中午",
+   "cutoff": "靠左行駛。高速公路不收現金，先買 Touch 'n Go 卡儲值。東北季風從 11 月吹到 3 月，11 月到 1 月豪雨最多；2026 年 12 月底關丹又淹水，開了 6 處避難所，出發前先查天氣和路況",
+   "reserve": "珍拉丁看螢火蟲要先向村裡的船家訂晚上的船，沒有月亮的晚上最好",
+   "resUrl": "https://www.pahangtourism.org.my/destination/islands-beaches/kuantan",
+   "truth": {
+    "badge": "林明礦坑整修中",
+    "fact": "林明的錫礦坑道關閉整修，還沒有公布重開日期；彭亨州宗教裁決禁用電子菸，州政府要求 2026 年初起全面停售"
+   },
+   "i18n": {
+    "ko": "쿠안탄",
+    "ja": "クアンタン",
+    "fr": "Kuantan",
+    "es": "Kuantan"
+   },
+   "sources": [
+    {
+     "title": "Tourism Pahang: Kuantan",
+     "url": "https://www.pahangtourism.org.my/destination/islands-beaches/kuantan"
+    },
+    {
+     "title": "Malay Mail: North-east monsoon begins October 27 (October 23, 2026)",
+     "url": "https://www.malaymail.com/news/malaysia/2026/10/23/ready-for-floods-and-extreme-heat-north-east-monsoon-begins-oct-27-metmalaysia-warns/240346"
+    },
+    {
+     "title": "Pahang Media: Tiga PPS di Kuantan ditutup (December 30, 2026)",
+     "url": "https://pahangmedia.my/archives/58162"
+    },
+    {
+     "title": "TollGuru: Malaysia toll roads guide 2026",
+     "url": "https://tollguru.com/malaysia-toll"
+    },
+    {
+     "title": "Kuantan City Council (MBK): Muzium Sungai Lembing",
+     "url": "https://mbk.gov.my/portal/en/berita_arkib/muzium-sungai-lembing-kini-dibuka/"
+    },
+    {
+     "title": "FMT: RM8mil project to repair historic tunnel (June 13, 2026)",
+     "url": "https://www.freemalaysiatoday.com/category/nation/2026/06/13/rm8mil-project-to-repair-historic-tunnel-at-former-tin-mining-town"
+    },
+    {
+     "title": "Pahang Media: Sembilan projek rancakkan pelancongan Sungai Lembing (November 26, 2026)",
+     "url": "https://pahangmedia.my/archives/57263"
+    },
+    {
+     "title": "The Star: Pahang to end vape sales by early 2026 (June 12, 2025)",
+     "url": "https://www.thestar.com.my/news/nation/2025/06/12/pahang-to-end-vape-sales-by-early-2026"
+    },
+    {
+     "title": "ECRL Malaysia guide (unofficial): Masjid Negeri Sultan Ahmad 1",
+     "url": "https://www.ecrlmalaysia.com/kotasas/travel/masjid-negeri-sultan-ahmad-1/"
+    },
+    {
+     "title": "Tanjung Inn: Cherating 2026, best things to do beyond the beach (August 2026)",
+     "url": "https://blog.tanjunginn.com/post/cherating-2026-best-things-to-do-beyond-the-beach"
+    }
+   ]
+  },
+  "putian": {
+   "name": "莆田與湄洲島 Putian",
+   "state": "EA-CN",
+   "type": "city",
+   "lat": 25.4541,
+   "lon": 119.0077,
+   "summary": "媽祖故里：搭船到湄洲島看 987 年始建的祖廟，在蓮池沙灘等日出；市區逛興化府古街、三清殿和廣化寺石塔，再看還在用的宋代水壩木蘭陂",
+   "hours": "莆田市博物館 9:00 到 16:30，週一白天休（2025 年 7 月公告）；湄洲媽祖祖廟 7:00 到 17:30",
+   "cutoff": "靠右行駛，要有中國駕照。颱風季是五月到十一月，風大時去湄洲島的渡輪就停，行程多留一天。離島的船 15:00 到 18:00 最擠",
+   "reserve": "湄洲島船票最早提前 15 天在微信「湄洲島輪渡」買；開車去南日島要先預約上船",
+   "resUrl": "https://m.thepaper.cn/newsDetail_forward_33653341",
+   "truth": {
+    "badge": "外地車不上島",
+    "fact": "外地自駕車不能上湄洲島。125 元的票已含來回船和入島費，要用本人證件買；拿護照或台胞證的人可以在碼頭窗口買"
+   },
+   "i18n": {
+    "ko": "푸톈",
+    "ja": "莆田",
+    "fr": "Putian",
+    "es": "Putian"
+   },
+   "sources": [
+    {
+     "title": "Putian city on The Paper: How to visit Meizhou Island (24 July 2026)",
+     "url": "https://m.thepaper.cn/newsDetail_forward_33653341"
+    },
+    {
+     "title": "Meizhou tourism office on Fjsen: May holiday guide to Meizhou (28 April 2026)",
+     "url": "http://pt.fjsen.com/xw/2026-04/28/content_32175867.htm"
+    },
+    {
+     "title": "Putian traffic police on Ifeng: Traffic control for National Day 2026 in Meizhou (27 September 2026)",
+     "url": "https://i.ifeng.com/c/8wlpmXnhyPF"
+    },
+    {
+     "title": "Putian News on QQ News: New opening hours of Putian Museum (26 July 2025)",
+     "url": "https://news.qq.com/rain/a/20250726A0363J00"
+    },
+    {
+     "title": "Fujian Provincial Government: Meizhou Island National Tourist Resort (7 January 2025)",
+     "url": "https://fujian.gov.cn/english/cultureandtravel/attractions/202501/t20250107_6619434.htm"
+    },
+    {
+     "title": "Fujian Daily on Fjsen: The Xinghua Fu historic quarter (19 May 2026)",
+     "url": "http://fjnews.fjsen.com/2026-05/19/content_32187086.htm"
+    },
+    {
+     "title": "Wikivoyage: Putian",
+     "url": "https://en.wikivoyage.org/wiki/Putian"
+    },
+    {
+     "title": "GOV.UK: China travel advice",
+     "url": "https://www.gov.uk/foreign-travel-advice/china"
+    },
+    {
+     "title": "NetEase: A May holiday trip to Meizhou, visitors' cars stay on the mainland (6 May 2026)",
+     "url": "https://m.163.com/dy/article/KS89KMF20545E1XB.html"
+    },
+    {
+     "title": "Guangming Online: 66 ferry lines in Fujian stopped for a typhoon (10 July 2026)",
+     "url": "https://m.gmw.cn/2026-07/10/content_1304528285.htm"
+    }
+   ]
+  },
+  "xingcheng": {
+   "name": "興城 Xingcheng",
+   "state": "EA-CN",
+   "type": "city",
+   "lat": 40.617,
+   "lon": 120.729,
+   "summary": "沿 1428 年建的方形城牆走一段，看石坊、鐘鼓樓和文廟；夏天在興城海濱和龍灣玩水，搭船去覺華島，再到東戴河看碣石宮遺址",
+   "hours": "城牆淡季 8:30 到 17:00（2026 年 3 月起）；城裡街道隨時可走；夜間演出約 19:00 開始，先查當天場次",
+   "cutoff": "靠右行駛，要有中國駕照。海水浴旺季是七月和八月，連假返程時 G1 京哈高速的塔山、興城服務區最擠。冬天海面會結冰，覺華島的船可能停航約一個月",
+   "reserve": "《就在寧遠》演出要提前購票；覺華島的船票在碼頭大廳現場買",
+   "resUrl": "https://whly.ln.gov.cn/whly/wlzt/sjly/ajjq/2025102015174545499/index.shtml",
+   "truth": {
+    "badge": "海灘不收門票",
+    "fact": "興城的海灘免費。2025 年 8 月有承包商向搭帳篷的遊客收錢，被主管機關處罰，景區也跟他解約。有人要收入場費時，先問清楚再付"
+   },
+   "i18n": {
+    "ko": "싱청",
+    "ja": "興城",
+    "fr": "Xingcheng",
+    "es": "Xingcheng"
+   },
+   "sources": [
+    {
+     "title": "QQ News: Visitors locked in on the city wall, Xingcheng changes its closing time (24 March 2026)",
+     "url": "https://news.qq.com/rain/a/20260324A06ID000"
+    },
+    {
+     "title": "China Daily on QQ News: Six hundred years of Xingcheng (28 June 2026)",
+     "url": "https://news.qq.com/rain/a/20260628A04X4200"
+    },
+    {
+     "title": "Liaoning Culture and Tourism Department: Xingcheng Seaside (20 October 2025)",
+     "url": "https://whly.ln.gov.cn/whly/wlzt/sjly/ajjq/2025102015174545499/index.shtml"
+    },
+    {
+     "title": "Liaoning Provincial Government: Summer on the Liaoning coast (14 July 2025)",
+     "url": "https://www.ln.gov.cn/web/ywdt/msrd/2025071409390976072/index.shtml"
+    },
+    {
+     "title": "The Paper: Xingcheng reports on tent fees on the beach (9 August 2025)",
+     "url": "https://www.thepaper.cn/newsDetail_forward_31351316"
+    },
+    {
+     "title": "Liaoning travel page on QQ News: Early autumn in Xingcheng, harbor and show (17 September 2026)",
+     "url": "https://news.qq.com/rain/a/20260917A0739V00"
+    },
+    {
+     "title": "China News Service: Boats to Juehua Island run again after a month of ice (11 February 2026)",
+     "url": "https://www.chinanews.com.cn/sh/2026/02-11/10570706.shtml"
+    },
+    {
+     "title": "NetEase: Return traffic in Liaoning, busy service areas (4 February 2025)",
+     "url": "https://m.163.com/dy/article/JNHLU7HA0517AQ8L.html"
+    },
+    {
+     "title": "China Travel Places: Huludao travel guide",
+     "url": "https://www.chinatravelplaces.com/huludao-travel-guide/"
+    },
+    {
+     "title": "Wikivoyage: Xingcheng",
+     "url": "https://en.wikivoyage.org/wiki/Xingcheng"
+    },
+    {
+     "title": "GOV.UK: China travel advice",
+     "url": "https://www.gov.uk/foreign-travel-advice/china"
+    }
+   ]
+  },
+  "merimbula": {
+   "name": "梅林布拉 Merimbula",
+   "state": "OC-AU",
+   "type": "city",
+   "lat": -36.8886,
+   "lon": 149.9094,
+   "summary": "兩座湖和長沙灘旁的小鎮，產雪梨岩蠔；往北是塔斯拉老木碼頭和貝爾馬吉藍池，往南是伊登殺人鯨博物館和格林角燈塔",
+   "hours": "殺人鯨博物館週一到六 9:15 到 15:45，週日 10:15 到 14:45；碼頭水族館約週三到週日 10:00 到 16:00",
+   "cutoff": "靠左行駛。清晨和黃昏袋鼠最常上公路，盡量白天開；遇到動物先煞車，不要急轉。10 月到 2 月野火風險較高，國家公園可能臨時關閉或禁火，出門前看 Hazards Near Me App",
+   "reserve": "格林角燈塔導覽、蒙塔古島的船和露營地都要先訂；其他景點無需預約",
+   "resUrl": "https://www.nationalparks.nsw.gov.au/things-to-do/guided-tours/green-cape-lighthouse-guided-tour",
+   "truth": {
+    "badge": "國家公園不收現金",
+    "fact": "梅林布拉北邊的邦達國家公園和伊登以南的比歐瓦國家公園，每車每天 8 澳元，不收現金，要用 Park'n'Pay App 付；伊登以北的尖峰石步道免費"
+   },
+   "i18n": {
+    "ko": "메림불라",
+    "ja": "メリンブラ",
+    "fr": "Merimbula",
+    "es": "Merimbula"
+   },
+   "sources": [
+    {
+     "title": "Visit NSW: Merimbula",
+     "url": "https://www.visitnsw.com/destinations/south-coast/merimbula-and-sapphire-coast/merimbula"
+    },
+    {
+     "title": "Visit NSW: Tathra",
+     "url": "https://www.visitnsw.com/destinations/south-coast/merimbula-and-sapphire-coast/tathra"
+    },
+    {
+     "title": "NSW National Parks: Beowa National Park",
+     "url": "https://www.nationalparks.nsw.gov.au/visit-a-park/parks/beowa-national-park"
+    },
+    {
+     "title": "NSW National Parks: Bournda National Park",
+     "url": "https://www.nationalparks.nsw.gov.au/visit-a-park/parks/bournda-national-park"
+    },
+    {
+     "title": "Eden Killer Whale Museum",
+     "url": "https://killerwhalemuseum.com.au/"
+    },
+    {
+     "title": "NSW National Parks: Green Cape Lighthouse guided tour",
+     "url": "https://www.nationalparks.nsw.gov.au/things-to-do/guided-tours/green-cape-lighthouse-guided-tour"
+    },
+    {
+     "title": "NSW Government: Stay alert to avoid a 'roo interruption (December 2023)",
+     "url": "https://www.nsw.gov.au/media-releases/stay-alert-to-avoid-a-roo-interruption"
+    },
+    {
+     "title": "National Tribune: NPWS fire bans across the South Coast (December 10, 2026)",
+     "url": "https://www.nationaltribune.com.au/national-parks-introduces-fire-bans-across-the-south-coast"
+    },
+    {
+     "title": "GOV.UK: Australia travel advice",
+     "url": "https://www.gov.uk/foreign-travel-advice/australia"
+    }
+   ]
+  },
+  "naplesfl": {
+   "name": "拿坡里（佛州） Naples FL",
+   "state": "FL",
+   "type": "city",
+   "lat": 26.142,
+   "lon": -81.7948,
+   "summary": "墨西哥灣邊的高級度假城：老城名店街、白沙灘和重建中的碼頭；北邊過收費橋到薩尼貝爾島撿貝殼，內陸有老柏樹沼澤",
+   "hours": "軟木塞沼澤 12 月 16 日到 4 月 30 日 8:00 到 15:00 入場；丁達林保護區的車道每週五關閉",
+   "cutoff": "靠右行駛。沙灘停車場在冬天的週末和假日會停滿，早點到，收費格 23:00 到 5:00 不准停。上薩尼貝爾島要過全電子收費橋，不收現金。6 到 11 月是颶風季",
+   "reserve": "軟木塞沼澤建議先上網買票；其他景點不用預約",
+   "resUrl": "https://www.audubon.org/corkscrew/visit",
+   "truth": {
+    "badge": "碼頭 2027 年 7 月開",
+    "fact": "拿坡里碼頭 2022 年被颶風伊恩毀掉，還在重建，市府預計 2027 年 7 月開放；邁爾斯堡海灘的碼頭也在重建，預計 2027 年夏末完工"
+   },
+   "i18n": {
+    "ko": "네이플스 (플로리다주)",
+    "ja": "ネイプルズ (フロリダ州)",
+    "fr": "Naples (Floride)",
+    "es": "Naples (Florida)"
+   },
+   "sources": [
+    {
+     "title": "City of Naples: Naples Pier Rebuild Project",
+     "url": "https://www.naplesgov.com/citymanager/page/naples-pier-rebuild-project"
+    },
+    {
+     "title": "WINK News: Naples Pier rebuild hits milestone with final concrete pour (December 2026)",
+     "url": "https://www.winknews.com/news/collier/naples-pier-rebuild-hits-milestone-with-final-concrete-pour/article_fe74f58a-b409-421e-be62-f4b35e53f690.html"
+    },
+    {
+     "title": "Lee County: Fort Myers Beach Pier FAQ (August 2026)",
+     "url": "https://gisftpdata.leegov.com/Apps/ParkProjects/FMB_Pier_FAQ_20260817.pdf"
+    },
+    {
+     "title": "U.S. Fish & Wildlife Service: J.N. \"Ding\" Darling National Wildlife Refuge",
+     "url": "https://www.fws.gov/locations/jn-ding-darling-national-wildlife-refuge"
+    },
+    {
+     "title": "Audubon: Visit Corkscrew Swamp Sanctuary",
+     "url": "https://www.audubon.org/corkscrew/visit"
+    },
+    {
+     "title": "City of Naples: Beach Parking Information",
+     "url": "https://www.naplesgov.com/finance/page/beach-parking-information"
+    },
+    {
+     "title": "Visit Florida: Lowdermilk Park, Naples",
+     "url": "https://www.visitflorida.com/travel-ideas/articles/beach-guide-lowdermilk-park-naples/"
+    },
+    {
+     "title": "Visit Florida: Naples",
+     "url": "https://www.visitflorida.com/places-to-go/southwest/naples/"
+    },
+    {
+     "title": "City of Sanibel: Beach Park Closures",
+     "url": "https://www.mysanibel.com/295/Sanibel-Island-Beach-Park-Closures"
+    }
+   ]
+  },
+  "southpadre": {
+   "name": "南帕德雷島 South Padre Island",
+   "state": "TX",
+   "type": "city",
+   "lat": 26.1118,
+   "lon": -97.1681,
+   "summary": "德州最南端的長沙洲：溫暖的白沙灘、海龜醫院和可以開車露營的野沙灘，隔著水道就是發射星艦的基地；對岸有老燈塔和邊境城市",
+   "hours": "海龜公司週二到週日 10:00 到 16:00，週一休館；伊斯拉布蘭卡公園每天 6:00 到 21:00 開門",
+   "cutoff": "靠右行駛。只有一座跨海大橋上島，春假和發射日會大塞車。往北到 Sarita 和 Falfurrias 附近有邊境巡邏檢查站，隨身帶護照和 I-94 紀錄",
+   "reserve": "景點都不用預約；春假的房間要早訂，郡立公園的營位在網站訂",
+   "resUrl": "https://www.cameroncountytx.gov/parks-home/parks-rv-reservations/",
+   "truth": {
+    "badge": "發射日會封路",
+    "fact": "肯氏龜每年 4 月起上岸產卵，6 到 8 月孵化；清晨 6:45 或 7:45 有時公開放小海龜，當天 5:00 到 7:00 在海龜公司的臉書公布"
+   },
+   "i18n": {
+    "ko": "사우스파드리아일랜드",
+    "ja": "サウスパドレ島",
+    "fr": "South Padre Island",
+    "es": "Isla del Padre Sur"
+   },
+   "sources": [
+    {
+     "title": "Sea Turtle Inc.: Plan your visit",
+     "url": "https://www.seaturtleinc.org/visit/"
+    },
+    {
+     "title": "Sea Turtle Inc.: Releases & Nesting Season",
+     "url": "https://seaturtleinc.org/sea-turtle-releases/"
+    },
+    {
+     "title": "Cameron County: Isla Blanca Park",
+     "url": "https://www.cameroncountytx.gov/parks-isla-blanca/"
+    },
+    {
+     "title": "KRGV: Cameron County raises daily beach access fee to $15 (August 6, 2026)",
+     "url": "https://www.krgv.com/news/cameron-county-raises-daily-beach-access-fee-to-15"
+    },
+    {
+     "title": "City of Starbase: Beach & Road Access",
+     "url": "https://starbase.texas.gov/beach-road-access"
+    },
+    {
+     "title": "Visit South Padre Island: Beaches",
+     "url": "https://visitsouthpadreisland.com/things-to-do/outdoors/beaches/"
+    },
+    {
+     "title": "Visit South Padre Island: FAQ",
+     "url": "https://visitsouthpadreisland.com/plan-your-trip/faq/"
+    },
+    {
+     "title": "City of South Padre Island: Spring Break safety tips (March 13, 2026)",
+     "url": "https://www.myspi.org/egov/documents/1773437004_80275.pdf"
+    },
+    {
+     "title": "USCIS: Alien Registration Requirement",
+     "url": "https://www.uscis.gov/alienregistration"
+    },
+    {
+     "title": "Texas Border Business: Checkpoint Agents Disrupt Smuggling Attempts",
+     "url": "https://texasborderbusiness.com/checkpoint-agents-disrupt-two-separate-smuggling-attempts"
     }
    ]
   }

@@ -9268,6 +9268,117 @@
    "max": 28,
    "basis": "estimate",
    "note": "一天看航母、水族館和海堤，再一兩天去帕德雷島和阿蘭瑟斯港的沙灘"
+  },
+  "puertoplata": {
+   "min": 16,
+   "max": 32,
+   "basis": "official",
+   "note": "旅遊部建議住 2 到 4 天，海灘和瀑布各留一天",
+   "url": "https://www.godominicanrepublic.com/destinations/puerto-plata",
+   "title": "Dominican Republic Ministry of Tourism: Puerto Plata",
+   "checked": "2027-01-02"
+  },
+  "portoseguro": {
+   "min": 24,
+   "max": 40,
+   "basis": "estimate",
+   "note": "老城和礁石、阿賴亞爾達茹達、特蘭科蘇各一天，卡拉伊瓦再加一天"
+  },
+  "torquay": {
+   "min": 14,
+   "max": 24,
+   "basis": "estimate",
+   "note": "托基一天，佩恩頓和達特河一天，再加半天到一天去達特穆爾"
+  },
+  "sainttropez": {
+   "min": 12,
+   "max": 22,
+   "basis": "estimate",
+   "note": "小鎮和海灘一天；再加半天到一天給格里莫港、加桑、雷約爾花園"
+  },
+  "menorca": {
+   "min": 14,
+   "max": 24,
+   "basis": "estimate",
+   "note": "一天馬翁和東岸，一天休塔德利亞和南岸海灣，再加半天北岸或巨石遺址"
+  },
+  "gijon": {
+   "min": 14,
+   "max": 28,
+   "basis": "estimate",
+   "note": "一天希洪市區和海灘，一天奧維耶多，再加半天西邊漁村或東邊的侏羅紀海岸"
+  },
+  "tropea": {
+   "min": 16,
+   "max": 28,
+   "basis": "estimate",
+   "note": "一天老城和海灘，一天瓦蒂卡諾角和皮佐；要搭船上火山島再加一天"
+  },
+  "kalamata": {
+   "min": 16,
+   "max": 28,
+   "basis": "guide",
+   "note": "一天老城、城堡和海灘，一天美塞尼古城，一天馬尼半島或皮洛斯",
+   "url": "https://greektriplanner.me/blog/kalamata-travel-guide",
+   "title": "Greek Trip Planner: Kalamata travel guide (November 2026)",
+   "checked": "2027-01-02"
+  },
+  "constanta": {
+   "min": 8,
+   "max": 16,
+   "basis": "estimate",
+   "note": "老城和賭場一天，海灘或希斯特里亞再加一天"
+  },
+  "varkala": {
+   "min": 20,
+   "max": 28,
+   "basis": "official",
+   "note": "印度觀光局建議瓦爾卡拉三天兩夜，其中一天可去特里凡得琅和科瓦蘭",
+   "url": "https://www.incredibleindia.gov.in/en/kerala/varkala/your-handy-guide-to-varkala-beaches",
+   "title": "Incredible India: Your handy guide to Varkala beaches",
+   "checked": "2027-01-02"
+  },
+  "kuantan": {
+   "min": 16,
+   "max": 24,
+   "basis": "estimate",
+   "note": "市區和海灘一天，珍拉丁或林明各再加一天"
+  },
+  "putian": {
+   "min": 16,
+   "max": 24,
+   "basis": "guide",
+   "note": "一天湄洲島、一天市區；加上九鯉湖是三天，南日島最好過夜",
+   "url": "https://www.chinatravelplaces.com/putian-travel-guide/",
+   "title": "China Travel Places: Putian travel guide",
+   "checked": "2027-01-02"
+  },
+  "xingcheng": {
+   "min": 14,
+   "max": 24,
+   "basis": "guide",
+   "note": "一天古城和海濱，一天覺華島；去東戴河和碣石宮遺址再加一天",
+   "url": "https://www.chinatravelplaces.com/huludao-travel-guide/",
+   "title": "China Travel Places: Huludao travel guide",
+   "checked": "2027-01-02"
+  },
+  "merimbula": {
+   "min": 10,
+   "max": 24,
+   "basis": "estimate",
+   "note": "鎮上海灘和碼頭一天，往北、往南的海岸各一天"
+  },
+  "naplesfl": {
+   "min": 14,
+   "max": 24,
+   "basis": "estimate",
+   "note": "一天老城和沙灘，一天薩尼貝爾島，一天沼澤和馬可島"
+  },
+  "southpadre": {
+   "min": 12,
+   "max": 24,
+   "basis": "estimate",
+   "note": "一天沙灘、海龜和鱷魚，一天燈塔、邊境城市和火箭基地"
   }
  },
  "sights": {

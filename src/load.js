@@ -5,7 +5,7 @@
 // has been brought up to date since the page was opened, or 'cut'.
 const take = part => { const el = document.getElementById(`data-${part}`), data = JSON.parse(el.textContent); el.remove(); return data; };
 const isMap = x => !!x && typeof x === 'object' && !Array.isArray(x);
-const fill = (into, from) => { for (const [k, v] of Object.entries(from)) if (isMap(into[k]) && isMap(v)) fill(into[k], v); else into[k] = v; };
+const fill = (into, from) => { for (const [k, v] of Object.entries(from)) if (isMap(into[k]) && isMap(v)) fill(into[k], v); else if (k.endsWith('+')) into[k.slice(0, -1)].push(...v); else into[k] = v; }; // `+`: the rest of a long list
 const FILES = take('files'), DATA = take('places'), HERE = new Set(), LOST = new Map(), jobs = new Map();
 let app = null, told = [];
 const pause = ms => new Promise(ok => setTimeout(ok, ms));

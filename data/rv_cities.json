@@ -38358,6 +38358,783 @@
      "url": "https://dlnr.hawaii.gov/dsp/parks/maui/waianapanapa-state-park/"
     }
    ]
+  },
+  "puertoplata": {
+   "checked": "2027-01-02",
+   "camps": [
+    {
+     "name": "Jamao Ecotours Camping",
+     "lat": 19.6535,
+     "lon": -70.45431,
+     "tent": true,
+     "reserve": "先問社區旅遊組織 Jamao Ecotours；帳篷營地在山區，亞西卡河和哈馬奧河的匯流處，價格沒公布",
+     "url": "https://jamaoecotours.com/alojamientos/camping/"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Jamao Ecotours: Camping",
+     "url": "https://jamaoecotours.com/alojamientos/camping/"
+    }
+   ]
+  },
+  "portoseguro": {
+   "checked": "2027-01-02",
+   "camps": [
+    {
+     "name": "Camping Mundaí",
+     "lat": -16.40847,
+     "lon": -39.04937,
+     "rv": true,
+     "tent": true,
+     "hookups": true,
+     "dump": true,
+     "showers": true,
+     "reserve": "WhatsApp 預訂；樹蔭營地，過馬路就是海灘，離市中心約 5 公里，有電、水和排水",
+     "url": "https://hotelmundai.com.br/camping/"
+    },
+    {
+     "name": "Camping Macacos d'Ajuda",
+     "lat": -16.47179,
+     "lon": -39.13312,
+     "rv": true,
+     "tent": true,
+     "hookups": true,
+     "showers": true,
+     "reserve": "寫信預訂；樹林裡的小營地，離阿賴亞爾達茹達中心 7 公里，離特蘭科蘇 16 公里",
+     "hearsay": true,
+     "url": "https://guia.mycamp.com.br/guia/camping-macacos-dajuda"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Hotel Mundaí Praia Camping: O camping",
+     "url": "https://hotelmundai.com.br/camping/"
+    },
+    {
+     "title": "Guia MaCamp: Camping Macacos D'Ajuda (updated December 2026)",
+     "url": "https://guia.mycamp.com.br/guia/camping-macacos-dajuda"
+    }
+   ]
+  },
+  "torquay": {
+   "checked": "2027-01-02",
+   "camps": [
+    {
+     "name": "Whitehill Country Park, Paignton",
+     "lat": 50.41757,
+     "lon": -3.60944,
+     "rv": true,
+     "tent": true,
+     "hookups": true,
+     "dump": true,
+     "water": true,
+     "showers": true,
+     "season": "約復活節到 10 月底",
+     "price": "每晚 16.50 英鎊起（2 人，觀光局頁面，2027 年 1 月查）",
+     "reserve": "官網訂位；Stoke Gabriel 村外的鄉間營地，有泳池，離托基約 8 公里",
+     "bookUrl": "https://whitehill-park.co.uk/accommodation/type/touring-camping",
+     "url": "https://whitehill-park.co.uk/accommodation/type/touring-camping"
+    },
+    {
+     "name": "Widdicombe Farm Touring Park, Marldon",
+     "lat": 50.4662,
+     "lon": -3.58673,
+     "rv": true,
+     "hookups": true,
+     "dump": true,
+     "water": true,
+     "showers": true,
+     "season": "3 月 10 日到 10 月 31 日（2027 年）",
+     "reserve": "只收成人；硬地車位，A380 旁好開進去，離托基約 5 公里",
+     "bookUrl": "https://widdicombefarm.co.uk/pitches/",
+     "url": "https://widdicombefarm.co.uk/pitches/"
+    },
+    {
+     "name": "Hillhead Brixham Club Campsite",
+     "lat": 50.369847,
+     "lon": -3.544771,
+     "rv": true,
+     "hookups": true,
+     "dump": true,
+     "showers": true,
+     "reserve": "俱樂部官網訂位；泳池到 2027 年 5 月底前不開",
+     "bookUrl": "https://www.caravanclub.co.uk/club-sites/england/devon-and-cornwall/devon/hillhead-brixham-club-campsite/",
+     "url": "https://www.caravanclub.co.uk/club-sites/england/devon-and-cornwall/devon/hillhead-brixham-club-campsite/"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Whitehill Country Park: Touring and camping",
+     "url": "https://whitehill-park.co.uk/accommodation/type/touring-camping"
+    },
+    {
+     "title": "Widdicombe Farm: Pitches",
+     "url": "https://widdicombefarm.co.uk/pitches/"
+    },
+    {
+     "title": "Caravan and Motorhome Club: Hillhead Brixham",
+     "url": "https://www.caravanclub.co.uk/club-sites/england/devon-and-cornwall/devon/hillhead-brixham-club-campsite/"
+    }
+   ]
+  },
+  "sainttropez": {
+   "checked": "2027-01-02",
+   "camps": [
+    {
+     "name": "Yelloh! Village Les Tournels, Ramatuelle",
+     "lat": 43.20496,
+     "lon": 6.65093,
+     "rv": true,
+     "tent": true,
+     "hookups": true,
+     "water": true,
+     "showers": true,
+     "season": "3 月 26 日到 11 月 1 日（2027 年）",
+     "price": "每晚 32 到 108 歐元，看季節和位置（2026 年）",
+     "reserve": "官網已開放訂 2027 年；松林山坡上，有水上樂園，離龐佩洛訥海灘 3 公里",
+     "bookUrl": "https://www.tournels.com/",
+     "url": "https://www.golfe-saint-tropez-information.com/fr/hebergement/camping/ramatuelle/camping-yelloh-village-les-tournels-4601107"
+    },
+    {
+     "name": "La Croix du Sud, Ramatuelle",
+     "lat": 43.214298,
+     "lon": 6.640885,
+     "rv": true,
+     "tent": true,
+     "hookups": true,
+     "showers": true,
+     "season": "4 月初到 10 月初",
+     "price": "1 到 2 人含電，每晚 50 到 75 歐元（2026 年）",
+     "reserve": "打電話或上官網訂；松林裡 106 個位子，離龐佩洛訥海灘 1.5 公里",
+     "url": "https://cotedazurfrance.fr/offres/camping-la-croix-du-sud-ramatuelle-fr-2911560/"
+    },
+    {
+     "name": "La Vigneraie, Ramatuelle",
+     "lat": 43.241315,
+     "lon": 6.660457,
+     "rv": true,
+     "tent": true,
+     "hookups": true,
+     "season": "4 月 1 日到 10 月 5 日（2026 年）",
+     "price": "6 月起車位 20 歐元，每人再加 15 歐元，電費 5 歐元（2026 年）",
+     "reserve": "打電話或上官網問；葡萄園裡的小營地，靠近龐佩洛訥海灘",
+     "url": "https://cotedazurfrance.fr/offres/la-vigneraie-ramatuelle-fr-2912223/"
+    },
+    {
+     "name": "拉馬蒂埃勒公營露營車場 Bonne Terrasse",
+     "lat": 43.2113,
+     "lon": 6.66239,
+     "rv": true,
+     "price": "4 月初到 10 月 4 日每晚 22 歐元，其餘 13 歐元",
+     "reserve": "只收露營車，112 格，離海灘不到 300 公尺，最多 4 天",
+     "url": "https://www.ramatuelle-tourisme.com/en/accommodation/camper-van-service-reception-area/ramatuelle/municipal-camper-parking-area-4601094"
+    },
+    {
+     "name": "聖馬克西姆露營車場 Aire de Sainte-Maxime",
+     "lat": 43.31726,
+     "lon": 6.63002,
+     "rv": true,
+     "price": "4 月到 9 月每天 12 歐元，10 月到 3 月 7 歐元",
+     "reserve": "只收露營車，最多 48 小時，可加水和排廢水",
+     "url": "https://cotedazurfrance.fr/offres/aire-de-camping-cars-de-sainte-maxime-sainte-maxime-fr-5414058/"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Golfe de Saint-Tropez: Camping Yelloh! Village Les Tournels",
+     "url": "https://www.golfe-saint-tropez-information.com/fr/hebergement/camping/ramatuelle/camping-yelloh-village-les-tournels-4601107"
+    },
+    {
+     "title": "Côte d'Azur France: Camping La Croix du Sud",
+     "url": "https://cotedazurfrance.fr/offres/camping-la-croix-du-sud-ramatuelle-fr-2911560/"
+    },
+    {
+     "title": "Côte d'Azur France: La Vigneraie",
+     "url": "https://cotedazurfrance.fr/offres/la-vigneraie-ramatuelle-fr-2912223/"
+    },
+    {
+     "title": "Ramatuelle tourist office: Municipal camper parking area",
+     "url": "https://www.ramatuelle-tourisme.com/en/accommodation/camper-van-service-reception-area/ramatuelle/municipal-camper-parking-area-4601094"
+    },
+    {
+     "title": "Côte d'Azur France: Aire de Camping-Cars de Sainte-Maxime",
+     "url": "https://cotedazurfrance.fr/offres/aire-de-camping-cars-de-sainte-maxime-sainte-maxime-fr-5414058/"
+    }
+   ]
+  },
+  "menorca": {
+   "checked": "2027-01-02",
+   "camps": [
+    {
+     "name": "宋布露營地 Camping Son Bou",
+     "lat": 39.91987,
+     "lon": 4.09179,
+     "rv": true,
+     "tent": true,
+     "hookups": true,
+     "season": "2027 年 4 月 29 日到 10 月 12 日",
+     "reserve": "官網先訂；離 Son Bou 沙灘 3 公里，有泳池和餐廳，帳篷和露營車都收，寵物不能帶",
+     "bookUrl": "https://www.campingsonbou.com/es/tarifas",
+     "url": "https://www.yellohvillage.es/camping/les_baleares_son_bou"
+    },
+    {
+     "name": "薩塔拉亞露營地 Camping S'Atalaia",
+     "lat": 39.95147,
+     "lon": 3.98721,
+     "rv": true,
+     "tent": true,
+     "hookups": true,
+     "season": "約 3 月底到 9 月底",
+     "price": "每人每天：帳篷 15 到 25 歐元，露營車 16 到 33 歐元；電 6.50 歐元（2027 年 1 月的價目表）",
+     "reserve": "官網訂，先付一半；在往 Cala Galdana 的路上 4.5 公里處，松林裡有泳池和餐廳",
+     "bookUrl": "https://www.campingsatalaia.com/",
+     "url": "https://campingsatalaia.com/tarifas-camping-satalaia-en-menorca/"
+    },
+    {
+     "name": "梅爾卡達爾露營車區 Àrea d'autocaravanes des Mercadal",
+     "lat": 39.98614,
+     "lon": 4.09143,
+     "rv": true,
+     "reserve": "只收露營車，在展覽場內，最多停 72 小時；先找鎮上警察登記付費",
+     "url": "https://intranet.caib.es/eboibfront/pdf/es/2015/176/936807"
+    },
+    {
+     "name": "Área de autocaravanas Punta Prima",
+     "find": "Parking Punta Prima, Sant Lluís, Menorca",
+     "rv": true,
+     "reserve": "只收露營車，2026 年改成付費，最多 72 小時，7、8 月 48 小時；價格沒查到",
+     "url": "https://www.menorca.info/menorca/local/2026/06/08/2645519/cobro-autocaravanas-punta-prima-reabre-debate-vivir-sobre-ruedas-por-voluntad-necesidad.html"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Yelloh! Village Les Baléares - Son Bou",
+     "url": "https://www.yellohvillage.es/camping/les_baleares_son_bou"
+    },
+    {
+     "title": "Camping S'Atalaia: tarifas",
+     "url": "https://campingsatalaia.com/tarifas-camping-satalaia-en-menorca/"
+    },
+    {
+     "title": "BOIB: Ordenanza del área de autocaravanas de Es Mercadal",
+     "url": "https://intranet.caib.es/eboibfront/pdf/es/2015/176/936807"
+    },
+    {
+     "title": "Menorca.info: cobro a las autocaravanas en Punta Prima (search excerpt)",
+     "url": "https://www.menorca.info/menorca/local/2026/06/08/2645519/cobro-autocaravanas-punta-prima-reabre-debate-vivir-sobre-ruedas-por-voluntad-necesidad.html"
+    }
+   ]
+  },
+  "gijon": {
+   "checked": "2027-01-02",
+   "camps": [
+    {
+     "name": "德瓦露營地 Camping Deva-Gijón",
+     "lat": 43.51345,
+     "lon": -5.59903,
+     "rv": true,
+     "tent": true,
+     "hookups": true,
+     "season": "全年",
+     "price": "2 人每晚約 29 歐元（名錄估價，2027 年 1 月查）",
+     "reserve": "電話+34 985 133 848；離市中心 9 公里，有泳池、熱水淋浴和餐廳，露營車限長 8 公尺",
+     "hearsay": true,
+     "url": "https://www.campercontact.com/en/spain/asturias/gijon/46685/camping-deva-gijon"
+    },
+    {
+     "name": "佩洛拉露營地 Camping Perlora",
+     "lat": 43.5834,
+     "lon": -5.75721,
+     "rv": true,
+     "hookups": true,
+     "season": "1 月 15 日到 12 月 15 日",
+     "price": "2 人每晚約 29.20 歐元（名錄估價，2027 年 1 月查）",
+     "reserve": "在海岬上，看得到海，走 10 分鐘到 Candás 鎮；最多住 7 天",
+     "hearsay": true,
+     "url": "https://www.campercontact.com/en/spain/asturias/carreno/64989/camping-perlora"
+    },
+    {
+     "name": "阿爾貝亞爾露營車區 Área de L'Arbeyal",
+     "lat": 43.5442,
+     "lon": -5.69572,
+     "rv": true,
+     "price": "免費",
+     "reserve": "只收露營車，18 個車位，靠海，可加水和排汙；最多停 48 小時，也有寫 72 小時的",
+     "url": "https://www.campercontact.com/it/spagna/asturie/gijon/19274/playa-del-arbeyal"
+    },
+    {
+     "name": "庫迪列羅 Avia 加油站 Área Avia-Cudillero",
+     "lat": 43.5547,
+     "lon": -6.1667,
+     "rv": true,
+     "price": "免費",
+     "reserve": "約 12 輛露營車可免費過夜，加油的客人免費加水和排汙",
+     "url": "https://lospueblosmasbonitosdeespana.org/en/pueblos/cudillero/autocaravanas"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Campercontact: Camping Deva-Gijon",
+     "url": "https://www.campercontact.com/en/spain/asturias/gijon/46685/camping-deva-gijon"
+    },
+    {
+     "title": "Campercontact: Camping Perlora",
+     "url": "https://www.campercontact.com/en/spain/asturias/carreno/64989/camping-perlora"
+    },
+    {
+     "title": "Campercontact: Playa del Arbeyal",
+     "url": "https://www.campercontact.com/it/spagna/asturie/gijon/19274/playa-del-arbeyal"
+    },
+    {
+     "title": "Los Pueblos Más Bonitos de España: Motorhomes in Cudillero",
+     "url": "https://lospueblosmasbonitosdeespana.org/en/pueblos/cudillero/autocaravanas"
+    }
+   ]
+  },
+  "tropea": {
+   "checked": "2027-01-02",
+   "camps": [
+    {
+     "name": "Camping Marina del Convento",
+     "lat": 38.67759,
+     "lon": 15.89398,
+     "rv": true,
+     "tent": true,
+     "rvMaxM": 12,
+     "hookups": true,
+     "water": true,
+     "showers": true,
+     "season": "2026 年是 6 月 1 日到 10 月 25 日",
+     "price": "每人 10 到 12 歐元，露營車 10 到 15 歐元，雙人帳篷 10 歐元（2026 年）",
+     "reserve": "不接受訂位，到場分配；13:30 到 16:00 不能進場；在老城崖下的海灘邊",
+     "url": "https://www.marinadelconvento.it/camping-tropea/"
+    },
+    {
+     "name": "Camping Marina dell'Isola",
+     "lat": 38.67874,
+     "lon": 15.89477,
+     "rv": true,
+     "tent": true,
+     "hookups": true,
+     "water": true,
+     "showers": true,
+     "season": "4 月 1 日到 10 月 31 日（2026 年目錄）",
+     "price": "兩人一車約 23 歐元起（2026 年目錄）",
+     "reserve": "營位擠；在海島聖母巨岩旁的海灘邊，走石階進老城",
+     "hearsay": true,
+     "url": "https://www.campercontact.com/en/italy/calabria/tropea/57766/camping-marina-dellisola"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Camping Marina del Convento: Camping a Tropea",
+     "url": "https://www.marinadelconvento.it/camping-tropea/"
+    },
+    {
+     "title": "Campercontact: Camping Marina dell'Isola",
+     "url": "https://www.campercontact.com/en/italy/calabria/tropea/57766/camping-marina-dellisola"
+    }
+   ]
+  },
+  "kalamata": {
+   "checked": "2027-01-02",
+   "camps": [
+    {
+     "name": "Camping Navarino Beach",
+     "lat": 36.94779,
+     "lon": 21.70642,
+     "rv": true,
+     "tent": true,
+     "hookups": true,
+     "dump": true,
+     "water": true,
+     "showers": true,
+     "season": "2027 年 4 月 1 日到 10 月 31 日",
+     "price": "每人 8 到 10 歐元，露營車 10 到 13 歐元，小帳篷 5 到 6 歐元，電 5 歐元（2027 年）",
+     "reserve": "在 Gialova 的海灘邊，離皮洛斯和沃伊多基利亞近；住滿 6 晚付現減 10%",
+     "url": "https://navarino-beach.gr/index.php?page=pricelist&language=english"
+    },
+    {
+     "name": "Camping Kalogria",
+     "lat": 36.84974,
+     "lon": 22.25878,
+     "rv": true,
+     "tent": true,
+     "rvMaxM": 12,
+     "hookups": true,
+     "dump": true,
+     "water": true,
+     "showers": true,
+     "season": "4 月 1 日開，關閉日各家寫的不同",
+     "price": "兩人一車 28.50 歐元（2026 年名錄）",
+     "reserve": "在馬尼半島的 Stoupa，卡洛格里亞海灘旁；設備舊但乾淨",
+     "hearsay": true,
+     "url": "https://www.campercontact.com/en/md/22578"
+    },
+    {
+     "name": "Camping Fare Kalamata",
+     "lat": 37.0209,
+     "lon": 22.14356,
+     "rv": true,
+     "tent": true,
+     "rvMaxM": 8,
+     "hookups": true,
+     "dump": true,
+     "water": true,
+     "showers": true,
+     "season": "全年（名錄）",
+     "price": "兩人一車約 18 歐元，電另計（2026 年名錄）",
+     "reserve": "就在市區海灘東段的 Navarinou 街 265 號，30 個位子，場地小又窄；冬天去先打電話確認",
+     "hearsay": true,
+     "url": "https://www.campercontact.com/en/greece/peloponnese-western-greece-and-the-ionian/municipality-of-kalamata/198092/camping-fare-kalamata.md"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Camping Navarino Beach: price list 2027",
+     "url": "https://navarino-beach.gr/index.php?page=pricelist&language=english"
+    },
+    {
+     "title": "Campercontact: Camping Kalogria",
+     "url": "https://www.campercontact.com/en/md/22578"
+    },
+    {
+     "title": "Campercontact: Camping Fare Kalamata",
+     "url": "https://www.campercontact.com/en/greece/peloponnese-western-greece-and-the-ionian/municipality-of-kalamata/198092/camping-fare-kalamata.md"
+    }
+   ]
+  },
+  "constanta": {
+   "checked": "2027-01-02",
+   "camps": [
+    {
+     "name": "Marina Park, Vama Veche",
+     "lat": 43.75428,
+     "lon": 28.56949,
+     "rv": true,
+     "tent": true,
+     "hookups": true,
+     "dump": true,
+     "water": true,
+     "showers": true,
+     "season": "4 月 16 日到 9 月 30 日",
+     "price": "2027 年每人每晚：自帶帳篷 40 到 55 列伊，露營車 55 到 70 列伊；電 20 列伊",
+     "reserve": "官網填表預訂；露營車至少 2 人住 2 晚。離沙灘 400 公尺，在保加利亞邊界旁",
+     "bookUrl": "https://marinapark.ro/rezervare-rulota/",
+     "url": "https://www.marinapark.ro/preturi-camping/"
+    },
+    {
+     "name": "Camping S, Năvodari",
+     "lat": 44.28446,
+     "lon": 28.62093,
+     "rv": true,
+     "hookups": true,
+     "season": "4 月中到 11 月中",
+     "price": "2026 年住客付過約 176 列伊含電",
+     "reserve": "海邊約 50 個車位，在馬馬亞北端；先聯絡營地",
+     "hearsay": true,
+     "url": "https://www.campercontact.com/en/md/54288"
+    },
+    {
+     "name": "Camping Malul Mării, Corbu",
+     "lat": 44.36476,
+     "lon": 28.70082,
+     "rv": true,
+     "season": "5 月 20 日到 9 月 15 日",
+     "price": "2026 年 2 人約 140 列伊",
+     "reserve": "懸崖上的營地，有小路下沙灘；最後一段路況差",
+     "hearsay": true,
+     "url": "https://www.campercontact.com/en/md/56819"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Marina Park: Prețuri camping 2027",
+     "url": "https://www.marinapark.ro/preturi-camping/"
+    },
+    {
+     "title": "Campercontact: Camping S",
+     "url": "https://www.campercontact.com/en/md/54288"
+    },
+    {
+     "title": "Campercontact: Camping Malul Mării",
+     "url": "https://www.campercontact.com/en/md/56819"
+    }
+   ]
+  },
+  "kuantan": {
+   "checked": "2027-01-02",
+   "camps": [
+    {
+     "name": "Seaside Campsite Cherating",
+     "lat": 4.14965,
+     "lon": 103.4085,
+     "rv": true,
+     "tent": true,
+     "water": true,
+     "price": "每格每晚 85 到 95 令吉，露營車另加 10 到 20 令吉（2027 年 1 月）",
+     "reserve": "在 Escabee 網站訂位；關丹北邊 47 公里，離珍拉丁村約 5 分鐘車程，車可開到海邊營位，有共用廁所",
+     "url": "https://escabee.com/campsites/seaside-campsite-cherating"
+    },
+    {
+     "name": "Pusat Rekreasi Air Balok",
+     "lat": 3.92696,
+     "lon": 103.37289,
+     "tent": true,
+     "reserve": "市政廳管的海邊營地，先打 09-544 8371；從市區往北開約 20 到 25 分鐘，有廁所，可以烤肉",
+     "hearsay": true,
+     "url": "https://www.tahanoutdoor.com/blogs/camping/tapak-perkhemahan-pusat-rekreasi-air-balok-review"
+    },
+    {
+     "name": "Balok Holiday Park",
+     "lat": 3.92905,
+     "lon": 103.3746,
+     "tent": true,
+     "reserve": "在 BookTapak 網站訂位；峇洛海邊的私人營地，帳篷直接搭在沙灘旁，也有現成的帳篷房",
+     "hearsay": true,
+     "url": "https://campertunity.com/listings/campgrounds/balok-holiday-park-kuantan-pahang-1"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Escabee: Seaside Campsite Cherating",
+     "url": "https://escabee.com/campsites/seaside-campsite-cherating"
+    },
+    {
+     "title": "TAHAN Outdoor: Pusat Rekreasi Air Balok (August 2026)",
+     "url": "https://www.tahanoutdoor.com/blogs/camping/tapak-perkhemahan-pusat-rekreasi-air-balok-review"
+    },
+    {
+     "title": "Campertunity: Balok Holiday Park (checked February 10, 2026)",
+     "url": "https://campertunity.com/listings/campgrounds/balok-holiday-park-kuantan-pahang-1"
+    }
+   ]
+  },
+  "putian": {
+   "checked": "2027-01-02",
+   "camps": [
+    {
+     "name": "吉光島 2035 帳篷營地 Jiguang Island 2035",
+     "find": "吉光岛2035 莆田市秀屿区山亭镇 湄洲妈祖城",
+     "tent": true,
+     "reserve": "在文甲碼頭旁的海邊樂園裡，有營火晚會；沒查到房車位、水電和價格，先問再去",
+     "url": "http://pt.fjsen.com/xw/2026-04/28/content_32175867.htm"
+    },
+    {
+     "name": "南日島福鮑沙灘露營 Fubao Beach",
+     "find": "福鲍沙滩 莆田市秀屿区南日镇",
+     "tent": true,
+     "reserve": "島上可租帳篷和裝備（2025 年資料），車子可搭渡輪；價格沒查到",
+     "hearsay": true,
+     "url": "https://news.qq.com/rain/a/20250429A04JXR00"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Meizhou tourism office on Fjsen: May holiday guide to Meizhou (28 April 2026)",
+     "url": "http://pt.fjsen.com/xw/2026-04/28/content_32175867.htm"
+    },
+    {
+     "title": "Strait Metropolis Daily on QQ News: Nanri Island for the May holiday (29 April 2025)",
+     "url": "https://news.qq.com/rain/a/20250429A04JXR00"
+    }
+   ]
+  },
+  "xingcheng": {
+   "checked": "2027-01-02",
+   "camps": [
+    {
+     "name": "龍灣海濱帳篷區 Longwan Beach tents",
+     "lat": 40.6795,
+     "lon": 120.8311,
+     "tent": true,
+     "reserve": "2025 年夏天沙灘上有帳篷露營和營火晚會；沒查到房車位、水電和價格，先問再去",
+     "url": "https://www.ln.gov.cn/web/ywdt/msrd/2025071409390976072/index.shtml"
+    },
+    {
+     "name": "興城海濱浴場露營區 Xingcheng Beach tents",
+     "lat": 40.60934,
+     "lon": 120.79374,
+     "tent": true,
+     "reserve": "遊客說沙灘有收費區和免費區，可以搭帳篷過夜，公廁晚上 10 點鎖門（2023 年）",
+     "hearsay": true,
+     "url": "https://live.16fan.com/info/351524.html"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Liaoning Provincial Government: Summer on the Liaoning coast (14 July 2025)",
+     "url": "https://www.ln.gov.cn/web/ywdt/msrd/2025071409390976072/index.shtml"
+    },
+    {
+     "title": "16fan: A visitor at Xingcheng Beach (1 July 2023)",
+     "url": "https://live.16fan.com/info/351524.html"
+    }
+   ]
+  },
+  "merimbula": {
+   "checked": "2027-01-02",
+   "camps": [
+    {
+     "name": "Hobart Beach campground, Bournda",
+     "lat": -36.79694,
+     "lon": 149.93998,
+     "rv": true,
+     "tent": true,
+     "showers": true,
+     "reserve": "官網訂位；在邦達國家公園湖邊，無電、沒有飲用水和手機訊號；2026 年整修過，先看公告",
+     "url": "https://www.nationalparks.nsw.gov.au/camping-and-accommodation/campgrounds/hobart-beach-campground"
+    },
+    {
+     "name": "NRMA Merimbula Beach Holiday Resort",
+     "lat": -36.88699,
+     "lon": 149.92973,
+     "rv": true,
+     "tent": true,
+     "hookups": true,
+     "reserve": "向園區訂位；在 Short Point 岬角上，有電、無電和附衛浴的營位，還有泳池和網球場",
+     "url": "https://www.visitnsw.com/destinations/south-coast/merimbula-and-sapphire-coast/merimbula/accommodation/nrma-merimbula-beach-holiday-resort"
+    },
+    {
+     "name": "Bega Showground Campground",
+     "lat": -36.67862,
+     "lon": 149.84785,
+     "rv": true,
+     "tent": true,
+     "hookups": true,
+     "reserve": "現場管理員安排位子；15 個有電的平坦大車位，走路到貝加鎮中心，有電動車充電樁",
+     "url": "https://www.visitnsw.com/destinations/south-coast/merimbula-and-sapphire-coast/bega/accommodation/bega-showground-campground"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "NSW National Parks: Hobart Beach campground",
+     "url": "https://www.nationalparks.nsw.gov.au/camping-and-accommodation/campgrounds/hobart-beach-campground"
+    },
+    {
+     "title": "Visit NSW: NRMA Merimbula Beach Holiday Resort",
+     "url": "https://www.visitnsw.com/destinations/south-coast/merimbula-and-sapphire-coast/merimbula/accommodation/nrma-merimbula-beach-holiday-resort"
+    },
+    {
+     "title": "Visit NSW: Bega Showground Campground",
+     "url": "https://www.visitnsw.com/destinations/south-coast/merimbula-and-sapphire-coast/bega/accommodation/bega-showground-campground"
+    }
+   ]
+  },
+  "naplesfl": {
+   "checked": "2027-01-02",
+   "camps": [
+    {
+     "name": "Naples / Marco Island KOA Holiday",
+     "lat": 26.05003,
+     "lon": -81.70921,
+     "rv": true,
+     "tent": true,
+     "hookups": true,
+     "reserve": "官網訂位；有泳池、帳篷平台和小木屋，開車到老城和馬可島都不到 30 分鐘",
+     "url": "https://koa.com/campgrounds/naples/"
+    },
+    {
+     "name": "Periwinkle Park, Sanibel",
+     "lat": 26.44399,
+     "lon": -82.0427,
+     "rv": true,
+     "tent": true,
+     "reserve": "打電話 239-472-1433 訂位；露營車和帳篷都收，離薩尼貝爾島的海灘約 800 公尺",
+     "url": "https://www.sanibelcamping.com/"
+    },
+    {
+     "name": "Koreshan State Park Campground",
+     "lat": 26.43632,
+     "lon": -81.81754,
+     "rv": true,
+     "tent": true,
+     "hookups": true,
+     "dump": true,
+     "water": true,
+     "reserve": "向佛州州立公園訂位，11 個月前開放；60 個營位，其中 12 個在河邊只收帳篷",
+     "url": "https://www.floridastateparks.org/parks-and-trails/koreshan-state-park"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "KOA: Naples / Marco Island KOA Holiday",
+     "url": "https://koa.com/campgrounds/naples/"
+    },
+    {
+     "title": "Periwinkle Park: Sanibel Island Camping",
+     "url": "https://www.sanibelcamping.com/"
+    },
+    {
+     "title": "Florida State Parks: Koreshan State Park",
+     "url": "https://www.floridastateparks.org/parks-and-trails/koreshan-state-park"
+    }
+   ]
+  },
+  "southpadre": {
+   "checked": "2027-01-02",
+   "camps": [
+    {
+     "name": "Isla Blanca Park",
+     "lat": 26.0806,
+     "lon": -97.15955,
+     "rv": true,
+     "tent": true,
+     "hookups": true,
+     "water": true,
+     "reserve": "郡公園網站訂位；600 多個全接頭營位，緊鄰沙灘",
+     "url": "https://www.cameroncountytx.gov/parks-home/parks-rv-reservations/"
+    },
+    {
+     "name": "South Padre Island KOA Holiday",
+     "lat": 26.079219,
+     "lon": -97.166637,
+     "rv": true,
+     "tent": true,
+     "hookups": true,
+     "reserve": "官網訂位；在瀉湖邊，有泳池、帳篷營位和小木屋",
+     "url": "https://koa.com/campgrounds/south-padre/"
+    },
+    {
+     "name": "Beach Access 5, E.K. Atwood Park",
+     "lat": 26.1654,
+     "lon": -97.1737,
+     "rv": true,
+     "tent": true,
+     "reserve": "不用訂，進場每車 15 美元，往北沿沙灘自己找地方；沒有水電，先查潮汐",
+     "url": "https://visitsouthpadreisland.com/plan-your-trip/faq/"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Cameron County: Online Parks Reservations",
+     "url": "https://www.cameroncountytx.gov/parks-home/parks-rv-reservations/"
+    },
+    {
+     "title": "KOA: South Padre Island KOA Holiday",
+     "url": "https://koa.com/campgrounds/south-padre/"
+    },
+    {
+     "title": "Visit South Padre Island: FAQ",
+     "url": "https://visitsouthpadreisland.com/plan-your-trip/faq/"
+    }
+   ]
   }
  }
 }
