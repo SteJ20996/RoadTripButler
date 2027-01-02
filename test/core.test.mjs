@@ -157,6 +157,9 @@ const BEACH_US = ['staugustine', 'capemay', 'corpuschristi'];
 // and a fourth sixteen (2027-01-02)
 const BAY = { all_global: ['puertoplata'], sa_all: ['portoseguro'], eu_all: ['torquay', 'sainttropez', 'menorca', 'gijon', 'tropea', 'kalamata', 'constanta'], sas_all: ['varkala'], sea_all: ['kuantan'], ea_all: ['putian', 'xingcheng'], oc_all: ['merimbula'] };
 const BAY_US = ['naplesfl', 'southpadre'];
+// nine ordinary towns and thirty-five parks of the American West: monuments, recreation areas, state parks and a national seashore (2027-01-02)
+const WEST_TOWNS = ['rapidcity', 'billings', 'grandjunction', 'stgeorge', 'amarillo', 'fresno', 'redding', 'bend', 'missoula'];
+const WEST_PARKS = ['custersp', 'scottsbluff', 'canyondechelly', 'littlebighorn', 'bighorncanyon', 'thermopolis', 'makoshika', 'coloradonm', 'dinosaurnm', 'flaminggorge', 'goblinvalley', 'escalante', 'cedarbreaks', 'deadhorse', 'naturalbridges', 'paloduro', 'guadalupemtns', 'bandelier', 'chaco', 'mammothlakes', 'monolake', 'mojave', 'anzaborrego', 'mtshasta', 'humboldtredwoods', 'pointreyes', 'channelislands', 'johnday', 'mtsthelens', 'palouse', 'silverfalls', 'sawtooth', 'cityofrocks', 'chiricahua', 'organpipe'];
 const FOURTH = { sa_all: ['cordobaar'], eu_all: ['thehague', 'newcastle', 'nantes', 'montpellier', 'basel', 'graz', 'brno', 'aarhus'], mea_all: ['tangier', 'konya'], sea_all: ['nhatrang'] };
 test('the stops added one by one are complete, sourced and joined to the roads', () => {
   assert.match(EXTRA.checked, /^\d{4}-\d\d-\d\d$/);
@@ -166,7 +169,7 @@ test('the stops added one by one are complete, sourced and joined to the roads',
   for (const [r, l] of Object.entries(LARGE)) for (const id of l) famous[id] = r;
   const first = Object.keys(famous);
   for (const [r, l] of [LARGER, THIRD, FOURTH, FIFTH, SIXTH, { all_global: AFAR }, SEVENTH, EIGHTH, SEASIDE, SHORE, BEACH, BAY].flatMap(Object.entries)) for (const id of l) famous[id] = r;
-  assert.deepEqual(ids, [...island, ...north, 'elpaso', 'ciudadjuarez', 'thunderbay', ...g318, ...first, ...LARGE_NA, ...Object.values(LARGER).flat(), ...THIRD_NA, ...Object.values(THIRD).flat(), ...FOURTH_NA, ...Object.values(FOURTH).flat(), ...FIFTH_NA, ...Object.values(FIFTH).flat(), ...Object.values(SIXTH).flat(), ...AFAR, ...Object.values(SEVENTH).flat(), ...SEVENTH_NA, ...Object.values(EIGHTH).flat(), ...EIGHTH_NA, ...Object.values(SEASIDE).flat(), ...SEASIDE_US, ...Object.values(SHORE).flat(), ...SHORE_US, ...Object.values(BEACH).flat(), ...BEACH_US, ...Object.values(BAY).flat(), ...BAY_US]);
+  assert.deepEqual(ids, [...island, ...north, 'elpaso', 'ciudadjuarez', 'thunderbay', ...g318, ...first, ...LARGE_NA, ...Object.values(LARGER).flat(), ...THIRD_NA, ...Object.values(THIRD).flat(), ...FOURTH_NA, ...Object.values(FOURTH).flat(), ...FIFTH_NA, ...Object.values(FIFTH).flat(), ...Object.values(SIXTH).flat(), ...AFAR, ...Object.values(SEVENTH).flat(), ...SEVENTH_NA, ...Object.values(EIGHTH).flat(), ...EIGHTH_NA, ...Object.values(SEASIDE).flat(), ...SEASIDE_US, ...Object.values(SHORE).flat(), ...SHORE_US, ...Object.values(BEACH).flat(), ...BEACH_US, ...Object.values(BAY).flat(), ...BAY_US, ...WEST_TOWNS, ...WEST_PARKS]);
   for (const id of ids) {
     const p = all.POIS[id];
     for (const k of ['name', 'summary', 'hours', 'cutoff', 'reserve']) assert.ok(p[k]?.length > 1, `${id} ${k}`);
@@ -174,7 +177,7 @@ test('the stops added one by one are complete, sourced and joined to the roads',
     for (const l of ['ko', 'ja', 'fr', 'es', 'pt', 'ar']) assert.ok(p.i18n[l] || l === 'pt', `${id} ${l}`);
     assert.ok(p.truth.badge && p.truth.fact && /^https:/.test(p.resUrl), id);
     assert.ok(p.sources.length >= 5 && p.sources.every(s => s.title && /^https?:/.test(s.url)), id); // two of Tibet's news sites only answer on http
-    assert.ok(SEE.cities[id].length >= 5, id);
+    assert.ok((SEE.cities[id] || []).length + (all.GUIDES[id]?.viewpoints?.length || 0) >= 5, id); // a park names its viewpoints in its guide
     for (const q of P) if (q.id !== id) if (![id, q.id].includes('ciudadjuarez')) assert.ok(core.straightMiles(p, q) > 4, `${id} sits on ${q.id}`); // Juárez faces El Paso across the river
     assert.ok(all.CLIMATE[id] && all.STAYS.stops[id].min >= 1, id);
     assert.ok(all.LODGING.stops[id] != null, id);
@@ -191,6 +194,49 @@ test('the stops added one by one are complete, sourced and joined to the roads',
     assert.ok(!leg.sea && Math.abs(leg.miles - miles) < miles * 0.06 && Math.abs(leg.hours - hours) < hours * 0.12, `${a} ${b}: ${leg.miles} miles, ${leg.hours} h`);
     assert.ok(app.roadBetween(a, b).pts().length > 10, `${a} ${b}`);
   }
+});
+
+test('nine towns and thirty-five parks of the American West: guides for the parks, quarters for the towns, real roads and routes of their own', () => {
+  const all = pageData(read('index.html')), app = createCore(all), rv = JSON.parse(read('data/rv_cities.json')).cities, wc = JSON.parse(read('data/toilets.json')).cities;
+  assert.deepEqual([WEST_TOWNS.length, WEST_PARKS.length], [9, 35]);
+  for (const id of WEST_TOWNS) {
+    const m = all.CITY_MICRO[id], tiers = m.zones.map(z => z.tier);
+    assert.ok(tiers.filter(t => t === 'safe').length > 1 && tiers.length >= 2 && m.foods.length === 5 && m.viral.length === 2, id);
+    assert.ok(SEE.cities[id].length >= 8 && all.PARKING.stops[id] && rv[id].camps.length && wc[id]?.list.length, id);
+  }
+  for (const id of WEST_PARKS) {
+    const g = all.GUIDES[id];
+    assert.ok(all.POIS[id].type === 'park' && g.viewpoints.length >= 5 && g.hazards.length && all.PARK_ROADS.parks[id] && !rv[id], id);
+    assert.ok(g.camps?.length || all.US_CAMPS.parks[id]?.length || [].includes(id), `${id}: a place to camp`);
+  }
+  for (const id of [...WEST_TOWNS, ...WEST_PARKS]) {
+    assert.ok(all.INTROS[id].text.length > 60 && (all.PASSES.stops[id] || WEST_TOWNS.includes(id)) && all.NIGHTS.cities[id], id);
+    assert.equal(app.countryOf(all.POIS[id]), 'US', id);
+  }
+  // every park that had only a list of camps or nothing at all has a guide now
+  for (const id of ['bigsur', 'blackcanyon', 'cannonbeach', 'carlsbad', 'cratersmoon', 'devilstower', 'gardengods', 'greatbasin', 'hb', 'hoover', 'multnomah', 'petrified', 'pinnacles', 'rrc', 'saguaro', 'shoshone', 'tahoe', 'vof', 'whitesands', 'windcave']) assert.ok(all.GUIDES[id].viewpoints.length >= 4 && all.GUIDES[id].entrances.length && all.PARK_ROADS.parks[id] && !rv[id], id);
+  const routes = {
+    us_blackhills: ['rapidcity', 'badlands', 'windcave', 'custersp', 'devilstower'],
+    us_plains: ['denver', 'scottsbluff', 'custersp', 'rapidcity', 'badlands', 'devilstower'],
+    us_bighorn: ['billings', 'littlebighorn', 'thermopolis', 'bighorncanyon'],
+    us_dinosaur: ['grandjunction', 'coloradonm', 'dinosaurnm', 'flaminggorge', 'goblinvalley', 'deadhorse'],
+    us_byway12: ['stgeorge', 'zion', 'cedarbreaks', 'bryce', 'escalante', 'capitolreef', 'goblinvalley', 'grandjunction'],
+    us_ancients: ['abq', 'canyondechelly', 'mv', 'naturalbridges', 'mesaverde', 'chaco'],
+    us_395: ['la', 'mammothlakes', 'monolake', 'tahoe', 'reno'],
+    us_deserts: ['sd', 'anzaborrego', 'palmsprings', 'jt', 'mojave', 'lv'],
+    us_redwoods: ['sf', 'pointreyes', 'humboldtredwoods', 'redwood', 'mtshasta', 'redding', 'lassen'],
+    us_johnday: ['portland', 'multnomah', 'johnday', 'bend', 'craterlake', 'silverfalls'],
+    us_volcanoes: ['seattle', 'rainier', 'mtsthelens', 'portland'],
+    us_sonora: ['tucson', 'chiricahua', 'saguaro', 'organpipe'],
+    us_guadalupe: ['elpaso', 'guadalupemtns', 'carlsbad', 'whitesands']
+  };
+  for (const [id, want] of Object.entries(routes)) {
+    const x = app.tour(id), way = [x.origin, ...x.stops, x.end].filter((s, i, l) => s && (!i || s !== l[i - 1])); assert.deepEqual(way, want, id);
+    for (let i = 1; i < way.length; i++) assert.ok(!app.legInfo(way[i - 1], way[i]).sea && app.roadBetween(way[i - 1], way[i]).pts().length > 5, `${id} ${way[i - 1]} ${way[i]}`);
+  }
+  for (const [id, stops] of Object.entries({ us_route66: ['amarillo', 'paloduro'], us_caparks: ['fresno'], us_ca1: ['channelislands'], us_nm: ['bandelier'], us_inlandnw: ['palouse', 'missoula'], us_id: ['sawtooth', 'cityofrocks'], us_or: ['silverfalls'], us_dakota: ['makoshika'] })) for (const s of stops) assert.ok(app.tour(id).stops.includes(s) || app.tour(id).end === s, `${id} by way of ${s}`);
+  // the islands and the canyon are reached on foot or by boat: the pin stands where the car stays
+  assert.match(all.PARKING.stops.channelislands.text + all.LIMITS.stops.channelislands?.text, /船|上島/);
 });
 
 test('Stonehenge, Ephesus, Pamukkale and Boracay: by the road that is there, with fees, camps and what may not be driven', () => {
@@ -450,7 +496,7 @@ test('sixteen more seaside towns: the same for each, real roads, ships to Mykono
     assert.ok(wc[id]?.list.length || ['dongshan', 'rizhao'].includes(id), `${id}: toilets`); // the open map knows one in Dongshan and none to speak of in Rizhao
   }
   const routes = {
-    us_or: ['portland', 'multnomah', 'craterlake', 'newportor', 'cannonbeach'], us_gulf: ['neworleans', 'gulfislands', 'destin'], fr_atlantic: ['nantes', 'larochelle', 'bordeaux', 'biarritz'],
+    us_or: ['portland', 'silverfalls', 'craterlake', 'newportor', 'cannonbeach', 'multnomah'], us_gulf: ['neworleans', 'gulfislands', 'destin'], fr_atlantic: ['nantes', 'larochelle', 'bordeaux', 'biarritz'],
     gr_islands: ['athens', 'mykonos', 'santorini', 'heraklion'], vn_mekong: ['hcmc', 'mekong', 'phuquoc'], cn_minnan: ['xiamen', 'tulou', 'dongshan', 'chaozhou']
   };
   for (const [id, want] of Object.entries(routes)) {
@@ -2347,7 +2393,7 @@ test('a cruise in the trip: the drive stops at the port, a day for each night on
   const last = check(sea.buildItinerary({ ...base, origin: 'lv', end: 'port_longbeach', selectedIds: ['sd'], voyage: lb }), lb, 'last');
   assert.ok(last.days.at(-1).cruise.ashore);
   // the days asked for are filled around the cruise, and every stop is still visited once
-  const want = sea.planTrip({ ...base, origin: 'la', via: '', days: 12, radius: 300, safetyWeight: 75, mixPct: 30, widest: 0, voyage: lb });
+  const want = sea.planTrip({ ...base, origin: 'la', via: '', days: 12, radius: 300, safetyWeight: 75, mixPct: 30, widest: 0, startDate: '2027-03-10', voyage: lb }); // with the roads that are shut then: without them the same stops take a day less
   check(want, lb, 'planned');
   assert.equal(want.days.length, 12);
   const stops = want.route.filter(id => withPorts.POIS[id].type !== 'port' && id !== 'la');
@@ -3221,7 +3267,7 @@ test('outside Asia every stop names a campsite, and the few without one are know
   const { parks } = JSON.parse(read('data/parks.json')), us = JSON.parse(read('data/campgrounds_us.json')).parks, own = id => [...camps(id), ...(parks[id]?.camps || []), ...(us[id] || [])];
   const north = P.filter(p => core.continentOf(p) === 'NA' && !['campus', 'port', 'cruise'].includes(p.type)).map(p => p.id);
   assert.deepEqual(north.filter(id => !own(id).length).sort(), ['santodomingo']);
-  assert.deepEqual(north.filter(id => !own(id).some(c => c.rv)).sort(), ['bacalar', 'biscayne', 'canaveral', 'congaree', 'cumberlandgap', 'cumberlandisland', 'drytortugas', 'glacierbay', 'guanajuato', 'haleakala', 'hawaiivolcanoes', 'honolulu', 'isleroyale', 'kauai', 'kenaifjords', 'leonmx', 'monterrey', 'puebla', 'puertoescondido', 'puertoplata', 'puntacana', 'queretaro', 'saguaro', 'sanjosecr', 'santodomingo', 'tamarindo', 'whitesands']); // tents only, or an island without a road
+  assert.deepEqual(north.filter(id => !own(id).some(c => c.rv)).sort(), ['bacalar', 'biscayne', 'canaveral', 'congaree', 'cumberlandgap', 'cumberlandisland', 'drytortugas', 'glacierbay', 'guanajuato', 'haleakala', 'hawaiivolcanoes', 'honolulu', 'isleroyale', 'kauai', 'kenaifjords', 'leonmx', 'monterrey', 'puebla', 'puertoescondido', 'puertoplata', 'puntacana', 'queretaro', 'sanjosecr', 'santodomingo', 'tamarindo']); // tents only, or an island without a road
   // Narok County lets nobody drive their own car through the reserve. Both places that speak of cars there have to say so.
   assert.match(D.POIS.maasaimara.cutoff, /禁止私人車輛獵遊/);
   assert.match(JSON.parse(read('data/city_limits.json')).stops.maasaimara.text, /禁止私人車輛獵遊/);
@@ -3238,7 +3284,7 @@ test('outside Asia every stop names a campsite, and the few without one are know
   // News of a closed road goes out of date: it has to end by itself.
   for (const id of ['nazca', 'banos', 'colonia']) assert.match(limits[id].ends, /^2027-03-/, id);
   // Two old addresses of campsites now belong to a casino and to an advertiser. The ticket site of the Peruvian parks and the site of a Greek campsite carry hidden links to casinos (January 2027). The last two sites tell city rules that contradict each other.
-  const sold = /camping-absalon\.dk|portonbiondirovinj\.com|hoianmemoriesland\.com|hamamatsu-navi\.jp|froggyland\.net|bomjesus\.org|vascoplanet\.com|campingzaragoza\.com|bozemanmt\.com|visitaareasnaturales\.sernanp|newtriton\.gr|gironde-tourisme\.com|cityrulelookup\.com|parksy\.com/;
+  const sold = /camping-absalon\.dk|portonbiondirovinj\.com|hoianmemoriesland\.com|hamamatsu-navi\.jp|froggyland\.net|bomjesus\.org|vascoplanet\.com|campingzaragoza\.com|bozemanmt\.com|visitaareasnaturales\.sernanp|newtriton\.gr|gironde-tourisme\.com|ajochamber\.com|piemontesdeli\.com|cityrulelookup\.com|parksy\.com/;
   for (const f of ['rv_cities', 'parking', 'city_limits', 'drive_tips', 'city_sights', 'asia_sights', 'world_stops', 'more_stops', 'asia_stops', 'extra_stops', 'card_checks', 'stays', 'universities', 'night_stops'])
     assert.ok(!sold.test(read(`data/${f}.json`)), f);
   assert.ok(!sold.test(read('index.html')));
@@ -3293,7 +3339,7 @@ test('every photo is sharp, free to use and says where it comes from', () => {
   // Places whose rules keep our photos off: the card links official pages that show them.
   assert.deepEqual(page.OFFICIAL_PHOTOS, elsewhere);
   for (const [id, why] of Object.entries(none)) assert.equal(Boolean(elsewhere[id]), /permit|charges/.test(why), id);
-  for (const [id, list] of Object.entries(elsewhere)) assert.ok(page.POIS[id] && list.length && list.every(x => x.title && /^https:\/\/(navajonationparks\.org|www\.visitutah\.com|(uluru|kakadu)\.gov\.au|www\.inah\.gob\.mx)\/./.test(x.url)), id);
+  for (const [id, list] of Object.entries(elsewhere)) assert.ok(page.POIS[id] && list.length && list.every(x => x.title && /^https:\/\/(navajonationparks\.org|www\.nps\.gov|www\.visitutah\.com|(uluru|kakadu)\.gov\.au|www\.inah\.gob\.mx)\/./.test(x.url)), id);
   // The one on the card and the further ones, which only the journal shows.
   const all = [...Object.entries(photos).map(([id, p]) => [id, p, page.PHOTOS[id]]), ...Object.entries(more).flatMap(([id, list]) => list.map((p, i) => [`${id}-${i + 2}`, p, page.MORE_PHOTOS[id][i]]))];
   for (const [id, p, shown] of all) {
@@ -3494,7 +3540,7 @@ test('where a car may stay the night: every rule and place names its page, and t
   // what a city says itself: about sleeping in the car, and about a car left on the street
   assert.ok(Object.keys(file.cities).length >= 170);
   for (const [id, topics] of Object.entries(file.cities)) {
-    assert.ok((page.CITY_MICRO[id] || page.SEA.stops[id] || page.CLIMATE[id].sea) && Object.keys(topics).length, id);
+    assert.ok((page.CITY_MICRO[id] || page.GUIDES[id] || page.SEA.stops[id] || page.CLIMATE[id].sea) && Object.keys(topics).length, id);
     for (const [topic, x] of Object.entries(topics)) {
       const to = `${id} ${topic}`;
       assert.ok(['sleep', 'park'].includes(topic) && ['yes', 'limited', 'no', 'unclear'].includes(x.can), to);

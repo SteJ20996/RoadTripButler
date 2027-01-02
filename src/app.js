@@ -894,9 +894,9 @@ const BREAKS = /[ \t\u00a0\u3000\-‐-―'’‘.,·・()（）]+/, EVERY_BREAK 
 // What is typed may be the mainland's name in Traditional characters, a spelling the texts do not use (data/tw_names.txt), or a sight known by another name (data/find_words.txt).
 // The words hold the names in Simplified characters too, so those are compared.
 const waysToSay = norm => {
-  const pairs = [...SPELLINGS, ...FIND_WORDS].map(l => l.map(s => norm(toChars(s))));
-  let last = null, ways = [];
+  let words, pairs, last = null, ways = [];
   return q => {
+    if (words !== DATA.FIND.words) { words = DATA.FIND.words; last = null; pairs = [...SPELLINGS, ...words].map(l => l.map(s => norm(toChars(s)))); } // the words come a little after the page
     if (last !== q) { const c = toChars(q); last = q; ways = [q, c, ...pairs.filter(([other]) => c.includes(other)).map(([other, used]) => c.replace(other, used))]; }
     return ways;
   };
@@ -999,7 +999,8 @@ const INSIDE = ['sight', 'zone', 'view'], isInside = x => INSIDE.includes(x.kind
 const insidePlace = ({ kind, id, a }) => placeAt(core.insideId(id, kind, a));
 const spotNames = x => [x.a.name, ...Object.values(x.a.i18n || {})].map(noEmoji);
 const insideNamed = (q, most) => q.length < 2 ? [] : ranked(spotsNamed(q).filter(isInside), spotNames, q).slice(0, most).map(insidePlace);
-const kindLine = p => t({ zone: 'zoneIn', view: 'viewIn' }[p.kind] || 'attractionIn', { city: nameOf(POIS[p.stop]) });
+const isPark = id => POIS[id].type === 'park';
+const kindLine = p => t({ zone: 'zoneIn', view: 'viewIn' }[p.kind] || (isPark(p.stop) ? 'parkSightOf' : 'attractionIn'), { city: nameOf(POIS[p.stop]) });
 function sightHits(q) {
   return insideNamed(q, 12).map(p => {
     const on = order.has(p.id), name = nameOf(p);
@@ -1135,7 +1136,9 @@ function renderFind() {
     group('stop', t('findStops'), [...ranked(named, stopNames, q), ...stops.slice(named.length)], p => stopRow(p), stopNames);
     const twice = new Set(), all = spotsNamed(q).filter(x => { const key = `${['camp', 'gate', 'anime'].includes(x.kind) ? x.kind : ''} ${x.kind === 'zone' ? x.id : `${x.a.lat},${x.a.lon}`} ${spotName(x)}`, first = !twice.has(key); twice.add(key); return first; });
     const spotRow = icon => x => ({ icon: `spot ${icon || x.kind}`, name: spotName(x), sub: dots(nameOf(POIS[x.id])), go: () => openSpot(x) }), names = spotNames;
-    const sights = ranked(all.filter(x => !['gate', 'camp', 'night', 'anime'].includes(x.kind)), names, q);
+    // of two names as near to what was typed, the one inside the stop that bears it comes first: the arches of Arches before those of other parks
+    const own = new Set(named.filter(p => nameRank(stopNames(p), q) < 2).map(p => p.id)), isOwn = x => own.has(x.id);
+    const sights = ranked(all.filter(x => !['gate', 'camp', 'night', 'anime'].includes(x.kind)).sort((a, b) => isOwn(b) - isOwn(a)), names, q);
     group('sight', t('legSights'), sights, spotRow());
     group('gate', t('entrances'), ranked(all.filter(x => x.kind === 'gate'), names, q), spotRow());
     group('camp', t('camps'), ranked(all.filter(x => x.kind === 'camp'), names, q), spotRow());
@@ -1343,13 +1346,13 @@ function tourRow(x) {
 // Why these months, where that comes from, and whether the dates chosen fall in them.
 function tourNote(x) {
   if (!x.months) return '';
-  const { sources } = DATA.TOURS.trips[x.id]; // these come with the roads
+  const { sources, note } = DATA.TOURS.trips[x.id]; // these come with the roads
   const months = new Set(), from = draft.prefs.startDate;
   if (from) for (let i = 0; i < (x.start ? 1 : draft.days); i++) months.add(new Date(Date.parse(from) + i * 864e5).getUTCMonth() + 1);
   const off = [...months].filter(m => !x.months.includes(m));
   return `<div class="tour-note"><p><b>${esc(tourWhen(x))}</b> ${esc(x.why.map(w => t(`why_${w}`)).join(' '))}${x.driver ? ` ${esc(t('tourDriver'))}` : ''}</p>
     ${off.length ? `<p class="off">${esc(t('tourOff', { m: monthsText(off) }))}</p>` : ''}
-    ${x.note ? `<p>${esc(state.lang.startsWith('zh') ? content(x.note[0]) : x.note[1])} ${outLink(x.note[3], pageName({ url: x.note[3], title: x.note[2] }))}</p>` : ''}
+    ${note ? `<p>${esc(state.lang.startsWith('zh') ? content(note[0]) : note[1])} ${outLink(note[3], pageName({ url: note[3], title: note[2] }))}</p>` : ''}
     ${sources ? `<p class="hint">${esc(t('tourFrom'))} ${sources.map(([title, url]) => `<a href="${esc(url)}" target="_blank" rel="noopener">${esc(pageName({ url, title }))}</a>`).join(listSep())}</p>` : ''}</div>`;
 }
 // ---- routes that visitors offered and the owner of the site has read (src/routes.js); they are asked for when the list is opened
@@ -2584,7 +2587,7 @@ function nightStopsHtml(id) {
   const rules = nightRules(id), topics = ['citySleep', 'cityPark', ...NIGHT_TOPICS].filter(k => rules[k]), near = nightsNear(id), row = ({ a, d }) => `<li><button type="button" class="link" data-night-at="${a.key}">${esc(guideName(a.name))}</button>${nightFacts(a, d)}</li>`;
   if (!topics.length && !near.length) return '';
   return `<div class="row-between" data-section="nights"><h3>${esc(t('ns'))}</h3>${near.length ? `<button type="button" class="link" data-card="nights">${esc(t('showPlace'))}</button>` : ''}</div>
-    ${topics.map(k => `<p class="gap"><b>${esc(t(`ns_on_${k}`))}${/^zh|^ja/.test(state.lang) ? '：' : ': '}${esc(t(NIGHT_CAN[rules[k].can]))}</b><br>${esc(content(rules[k].text))}</p>`).join('')}
+    ${topics.map(k => `<p class="gap"><b>${esc(t(`ns_on_${POIS[homeOf(id)].type === 'park' ? k.replace('city', 'park') : k}`))}${/^zh|^ja/.test(state.lang) ? '：' : ': '}${esc(t(NIGHT_CAN[rules[k].can]))}</b><br>${esc(content(rules[k].text))}</p>`).join('')}
     ${near.length ? `<ul class="lots sleeps">${near.slice(0, NIGHT_SHOWN).map(row).join('')}</ul>${near.length > NIGHT_SHOWN ? `<details class="tips"><summary>${esc(t('findMore', { n: near.length - NIGHT_SHOWN }))}</summary><ul class="lots sleeps">${near.slice(NIGHT_SHOWN, NIGHT_SHOWN + 25).map(row).join('')}</ul></details>` : ''}` : ''}
     <p class="hint">${esc(t('nsHint'))}</p>${sourceHtml({ checked: NIGHTS.checked, sources: [...new Map(topics.map(k => [rules[k].url, { title: rules[k].title, url: rules[k].url }])).values()] })}`;
 }
@@ -3195,7 +3198,7 @@ function telling(full) {
       if (p.truth?.fact) row(t('truth'), say(p.truth.fact, id));
       if (p.tour) row(t('uniEnter'), say(p.tour, id));
       const sights = (CITY_ATTRACTIONS[id] || []).slice(0, FIRST_SIGHTS);
-      if (sights.length) row(t('attractions'), sights.map(a => `${sightName(a)} (${stayText(DATA.STAYS.sights[a.id])})`).join(semi()));
+      if (sights.length) row(t(isPark(id) ? 'parkSights' : 'attractions'), sights.map(a => `${sightName(a)} (${stayText(DATA.STAYS.sights[a.id])})`).join(semi()));
       const scenes = animeOf(id);
       if (scenes.length) row(t('an'), scenes.map(a => `${animeName(a)} (${a.works.map(workName).join(listSep())}; ${place(a)})`).join(semi()));
       if (CITY_MICRO[id]?.foods?.length) row(t('foods'), CITY_MICRO[id].foods.map(f => content(noEmoji(f.name))).join(semi()));
@@ -3952,7 +3955,7 @@ function sightsHtml(id) {
   if (!all.length) return '';
   const row = a => `<li><button type="button" data-sight="${a.id}">${esc(sightName(a))}</button><small>${dots(a.kind && t(`kind_${a.kind}`), stayText(DATA.STAYS.sights[a.id]), a.book === 'must' && t('bookMust'))}</small></li>`;
   const rest = all.slice(FIRST_SIGHTS);
-  return `<div class="row-between"><h3>${esc(t('attractions'))} ${all.length}</h3><button type="button" class="link" data-card="sights">${esc(t('showPlace'))}</button></div>
+  return `<div class="row-between"><h3>${esc(t(isPark(id) ? 'parkSights' : 'attractions'))} ${all.length}</h3><button type="button" class="link" data-card="sights">${esc(t('showPlace'))}</button></div>
     <p class="hint">${esc(t('insideHint'))}</p>${sightsTime(all)}<ul class="links">${all.slice(0, FIRST_SIGHTS).map(row).join('')}</ul>${rest.length ? `<details data-section="sights"${openSections.has('sights') ? ' open' : ''}><summary>${esc(t('moreSights', { n: rest.length }))}</summary><ul class="links">${rest.map(row).join('')}</ul></details>` : ''}`;
 }
 // The Chinese part of a sight's name, or the name visitors with another language will find on signs.
@@ -3964,8 +3967,9 @@ const siteLink = url => url ? `<p><a href="${esc(url)}" target="_blank" rel="noo
 // Above what a card says of a place inside a stop: back to the stop, and where it is.
 const insideTop = city => `<p class="acts inside"><button type="button" class="link" data-card="back">${esc(t('back', { name: city }))}</button><button type="button" class="link" data-card="show">${esc(t('showPlace'))}</button></p>`;
 // Shorter entries: what is there, whether to book, and the official page for the hours of the day.
-function briefCard(a, city, foot) {
-  return cardHead(sightName(a), `<span>${esc(t('attractionIn', { city }))}</span><span>${esc(t(`kind_${a.kind}`))}</span>`) +
+function briefCard(p, city, foot) {
+  const a = p.of;
+  return cardHead(sightName(a), `<span>${esc(kindLine(p))}</span><span>${esc(t(`kind_${a.kind}`))}</span>`) +
     `<div class="body">${insideTop(city)}<p>${esc(content(a.why))}</p>${stayHtml(DATA.STAYS.sights[a.id])}
       ${a.book ? `<h3>${esc(t('booking'))}</h3><p>${esc(t({ must: 'bookMust', advised: 'bookAdvised', none: 'bookNone' }[a.book]))}</p>` : ''}
       ${a.note ? `<h3>${esc(t('beforeYouGo'))}</h3><p>${esc(content(a.note))}</p>` : ''}
@@ -4534,8 +4538,8 @@ function lineCard(portId, id) {
 function insideCard(cityId, key) {
   const p = placeAt(`${cityId}~${key}`), a = p.of, city = nameOf(POIS[cityId]), foot = tripFoot(p.id);
   if (p.kind !== 'sight') return (p.kind === 'zone' ? zoneCard : viewCard)(p, city, foot);
-  if (a.brief) return briefCard(a, city, foot);
-  return cardHead(sightName(a), esc(t('attractionIn', { city }))) +
+  if (a.brief) return briefCard(p, city, foot);
+  return cardHead(sightName(a), esc(kindLine(p))) +
     `<div class="body">${insideTop(city)}<p>${esc(content(a.review.replace(/^客觀真實評價：/, '')))}</p>${stayHtml(DATA.STAYS.sights[a.id])}${factsHtml(a)}${a.official === false ? `<p class="hint">${esc(t('unofficial'))}</p>` : ''}${sourceHtml(a)}${socialHtml(a.tags)}${noteHtml(a.sources)}</div>${foot}`;
 }
 // A stop too small for this zoom is on the map while its card is open.

@@ -1059,7 +1059,7 @@
     "pfeiffer_pmc"
    ],
    "unread": true,
-   "note": "州立公園每車 US$10，聯邦年票不適用；Pfeiffer Beach 民營，US$15，也不收",
+   "note": "州立公園每車 US$10，聯邦年票不適用；Pfeiffer Beach 是國家森林的地，由特許公司收 US$15，也不收",
    "url": "https://www.parks.ca.gov/?page_id=29838",
    "title": "FEES and INFORMATION for Big Sur State Parks | California State Parks",
    "more": [
@@ -1096,11 +1096,13 @@
    "passes": [
     "or_parking"
    ],
-   "note": "佳能海灘免費；北邊 Ecola 州立公園停車每車每日 US$12（奧勒岡居民 US$10），可用州立停車年證，不收聯邦年票",
+   "note": "佳能海灘免費；Ecola、Oswald West 和 Tolovana 三座州立公園停車每車每日 US$12（奧勒岡居民 US$10），可用州立停車年證，不收聯邦年票",
    "url": "https://stateparks.oregon.gov/index.cfm?do=visit.parking",
    "title": "Day-use Parking Permits - Oregon State Parks",
    "more": [
-    "https://stateparks.oregon.gov/index.cfm?do=park.profile&parkId=136"
+    "https://stateparks.oregon.gov/index.cfm?do=park.profile&parkId=136",
+    "https://stateparks.oregon.gov/index.cfm?do=park.profile&parkId=139",
+    "https://stateparks.oregon.gov/index.cfm?do=park.profile&parkId=141"
    ]
   },
   "shoshone": {
@@ -5393,6 +5395,333 @@
    "note": "海龜公司 15 美元、動物園 17 美元起、燈塔 5 美元、郡立沙灘每車 15 美元（2027 年 1 月）",
    "url": "https://www.seaturtleinc.org/visit/",
    "title": "Sea Turtle Inc.: Plan your visit",
+   "checked": "2027-01-02"
+  },
+  "rapidcity": {
+   "note": "總統山免門票，停車 10 美元；寶石洞一般導覽 6 美元到 16 美元（2027 年 1 月）；1880 火車來回 43 美元（2026 年）",
+   "url": "https://www.nps.gov/moru/planyourvisit/parking.htm",
+   "title": "NPS: Mount Rushmore, Parking",
+   "checked": "2027-01-02"
+  },
+  "billings": {
+   "note": "摩斯大宅 15 美元、兩座博物館各 8 美元、州立公園外州車 10 美元、龐培石柱每車 7 美元（2027 年 1 月）",
+   "url": "https://fwp.mt.gov/stateparks/fees-and-general-information",
+   "title": "Montana State Parks: Fees and General Information",
+   "checked": "2027-01-02"
+  },
+  "grandjunction": {
+   "note": "恐龍之旅博物館成人 11 美元、長者 9 美元、兒童 7 美元（2026 年）",
+   "url": "https://discovergrandjunction.org/dinosaurs/",
+   "title": "Discover Grand Junction: Dinosaurs",
+   "checked": "2027-01-02"
+  },
+  "stgeorge": {
+   "note": "外州車一天：雪峽谷 25 美元、沙谷 35 美元、紅崖 5 美元；恐龍館成人 10 美元（2027 年 1 月）",
+   "url": "https://stateparks.utah.gov/parks/snow-canyon/park-fees/",
+   "title": "Utah State Parks: Snow Canyon, Park Fees",
+   "checked": "2027-01-02"
+  },
+  "fresno": {
+   "note": "動物園 28.95 美元、Kearney 宅邸導覽 12 美元、日本庭園 5 美元，停車另計（2027 年 1 月）",
+   "url": "https://fcz.org/plan-your-visit/",
+   "title": "Fresno Chaffee Zoo: Plan Your Visit",
+   "checked": "2027-01-02"
+  },
+  "redding": {
+   "note": "日晷橋和水壩免費；威士忌鎮每輛車 25 美元；伯尼瀑布 10 美元，尖峰週末從 2027 年 2 月 1 日起 15 美元",
+   "url": "https://www.thewaterfallguides.com/waterfalls/burney-falls-california/",
+   "title": "The Waterfall Guide: Burney Falls",
+   "checked": "2027-01-02"
+  },
+  "bend": {
+   "note": "史密斯岩停車外州車 12 美元、居民 10 美元；圖馬洛瀑布和熔岩丘用西北森林通行證，每天 5 美元（2026 年）",
+   "url": "https://visitbend.com/journal/tumalo-falls/",
+   "title": "Visit Bend: Tumalo Falls",
+   "checked": "2027-01-02"
+  },
+  "missoula": {
+   "note": "野牛保護區每車 20 美元、加內特鬼鎮每人 10 美元、旅人歇腳處外州車 10 美元、旋轉木馬 2 美元（2027 年 1 月）",
+   "url": "https://bisonrange.org/faq/",
+   "title": "CSKT Bison Range: FAQ",
+   "checked": "2027-01-02"
+  },
+  "custersp": {
+   "atb": "no",
+   "note": "每車 25 美元、機車 20 美元，7 天有效；年票南達科他州民 40 美元，外州 60 美元（2027 年）",
+   "url": "https://gfp.sd.gov/parks/detail/custer-state-park/",
+   "title": "South Dakota Game, Fish and Parks: Custer State Park",
+   "checked": "2027-01-02"
+  },
+  "scottsbluff": {
+   "atb": "free",
+   "park": "scbl",
+   "note": "入園和崖頂公路都免費，不用任何通行證",
+   "url": "https://www.nps.gov/scbl/planyourvisit/fees.htm",
+   "title": "NPS: Scotts Bluff National Monument, Fees & Passes",
+   "checked": "2027-01-02"
+  },
+  "canyondechelly": {
+   "atb": "free",
+   "park": "cach",
+   "note": "谷底導覽另收費，每人每團再加 15 美元野外許可；國家公園年票在此不適用",
+   "url": "https://www.nps.gov/cach/planyourvisit/fees.htm",
+   "title": "NPS: Canyon de Chelly, Fees & Passes",
+   "checked": "2027-01-02"
+  },
+  "littlebighorn": {
+   "atb": "yes",
+   "park": "libi",
+   "car": 25,
+   "note": "7 天有效；機車 20 美元，步行或單車每人 15 美元，只收卡片和行動支付",
+   "url": "https://www.nps.gov/libi/planyourvisit/fees.htm",
+   "title": "NPS: Little Bighorn Battlefield, Fees & Passes",
+   "checked": "2027-01-02"
+  },
+  "bighorncanyon": {
+   "atb": "free",
+   "park": "bica",
+   "note": "不收入園費；露營另外付費，冬天營地免費但沒有水電",
+   "url": "https://www.nps.gov/bica/planyourvisit/fees.htm",
+   "title": "NPS: Bighorn Canyon, Fees & Passes",
+   "checked": "2027-01-02"
+  },
+  "thermopolis": {
+   "atb": "free",
+   "note": "入園免費，州立浴場也免費；租毛巾或泳衣另收一點錢",
+   "url": "https://wyoparks.wyo.gov/index.php/news-updates-general/2107-hot-springs-state-park-invites-visitors-to-explore-year-round-amenities-and-natural-wonders",
+   "title": "Wyoming State Parks: Hot Springs State Park Invites Visitors to Explore Year-Round Amenities",
+   "checked": "2027-01-02"
+  },
+  "makoshika": {
+   "atb": "no",
+   "note": "外州車每天 10 美元、7 天 50 美元、年票 70 美元，步行或單車每人 5 美元；蒙大拿州牌照免付（2027 年）",
+   "url": "https://fwp.mt.gov/binaries/content/assets/fwp/stateparks/fees-and-regulations/fwp-public-use-fee-schedule_final.pdf",
+   "title": "Montana FWP: Public Use Fee Schedule (adopted December 17, 2026)",
+   "checked": "2027-01-02"
+  },
+  "coloradonm": {
+   "atb": "yes",
+   "park": "colm",
+   "car": 25,
+   "own": 45,
+   "note": "每車 25 美元、機車 20 美元、步行或騎單車每人 15 美元，7 天有效（2026 年）",
+   "url": "https://www.nps.gov/colm/planyourvisit/fees.htm",
+   "title": "NPS: Fees & Passes",
+   "checked": "2027-01-02"
+  },
+  "dinosaurnm": {
+   "atb": "yes",
+   "park": "dino",
+   "car": 25,
+   "own": 45,
+   "note": "每車 25 美元、機車 20 美元、每人 15 美元，7 天有效（2026 年）；11 月中到 3 月中不收現金",
+   "url": "https://www.nps.gov/dino/planyourvisit/fees.htm",
+   "title": "NPS: Fees & Passes",
+   "checked": "2027-01-02"
+  },
+  "flaminggorge": {
+   "atb": "yes",
+   "note": "進園不收費；主要船坡道和小洞的使用通行證一天 5 美元、全年 35 美元（2027 年 1 月）",
+   "url": "https://www.visitutah.com/places-to-go/parks-outdoors/flaming-gorge/logistics",
+   "title": "Visit Utah: Flaming Gorge, Logistics",
+   "checked": "2027-01-02"
+  },
+  "goblinvalley": {
+   "atb": "no",
+   "note": "不住猶他州的人每車 25 美元，州民 20 美元，用到隔天 22:00（2027 年）",
+   "url": "https://stateparks.utah.gov/parks/goblin-valley/park-fees/",
+   "title": "Utah State Parks: Goblin Valley, Park Fees",
+   "checked": "2027-01-02"
+  },
+  "escalante": {
+   "atb": "free",
+   "note": "進去免費，只有卡夫溪每車 5 美元，有全國公園年票就免費",
+   "url": "https://www.blm.gov/visit/calf-creek-recreation-area-day-use-site",
+   "title": "BLM: Calf Creek Recreation Area Day Use Site",
+   "checked": "2027-01-02"
+  },
+  "cedarbreaks": {
+   "atb": "yes",
+   "park": "CEBR",
+   "car": 25,
+   "own": 45,
+   "note": "只收卡，票用 7 天；45 美元年票只賣美國居民，外國旅客的全國年票 250 美元（2026 年起）",
+   "url": "https://www.nps.gov/cebr/planyourvisit/fees.htm",
+   "title": "NPS: Cedar Breaks, Fees & Passes",
+   "checked": "2027-01-02"
+  },
+  "deadhorse": {
+   "atb": "no",
+   "car": 25,
+   "note": "州立公園，國家公園年票不能用；猶他州居民 20 美元，機車 10 美元（2027 年 1 月查）",
+   "url": "https://stateparks.utah.gov/parks/dead-horse-point/park-fees/",
+   "title": "Utah State Parks: Dead Horse Point, Park Fees",
+   "checked": "2027-01-02"
+  },
+  "naturalbridges": {
+   "atb": "yes",
+   "park": "nabr",
+   "car": 20,
+   "own": 55,
+   "note": "7 天有效；機車 15 美元、步行或騎車每人 10 美元；不收現金（2027 年 1 月查）",
+   "url": "https://www.nps.gov/nabr/planyourvisit/fees.htm",
+   "title": "NPS: Natural Bridges, Fees & Passes",
+   "checked": "2027-01-02"
+  },
+  "paloduro": {
+   "atb": "no",
+   "note": "13 歲以上每人每天 8 美元（2027 年 1 月），12 歲以下免費；露營另加營位費",
+   "url": "https://tpwd.texas.gov/state-parks/palo-duro-canyon/fees-facilities/entrance-fees",
+   "title": "Texas Parks and Wildlife: Palo Duro Canyon, Entrance Fees",
+   "checked": "2027-01-02"
+  },
+  "guadalupemtns": {
+   "atb": "yes",
+   "park": "gumo",
+   "own": 35,
+   "note": "每人 10 美元（16 歲以上，2026 年），7 天有效；在遊客中心或步道口繳",
+   "url": "https://www.nps.gov/gumo/planyourvisit/fees.htm",
+   "title": "NPS: Guadalupe Mountains, Fees & Passes",
+   "checked": "2027-01-02"
+  },
+  "bandelier": {
+   "atb": "yes",
+   "park": "band",
+   "car": 25,
+   "own": 45,
+   "note": "7 天有效，含桑卡維；機車 20 美元、步行或單車每人 15 美元；只收卡",
+   "url": "https://www.nps.gov/band/planyourvisit/fees.htm",
+   "title": "NPS: Bandelier, Fees & Passes",
+   "checked": "2027-01-02"
+  },
+  "chaco": {
+   "atb": "yes",
+   "park": "chcu",
+   "car": 25,
+   "note": "7 天有效；機車 20 美元、步行或騎車每人 15 美元；不收現金（2027 年 1 月查）",
+   "url": "https://www.nps.gov/chcu/planyourvisit/fees.htm",
+   "title": "NPS: Chaco, Fees & Passes",
+   "checked": "2027-01-02"
+  },
+  "mammothlakes": {
+   "atb": "free",
+   "note": "接駁車一日票成人 15 美元、3 到 15 歲 7 美元；可自行開車進谷時每車 10 美元，持國家公園年票免付（2026 年）",
+   "url": "https://www.nps.gov/depo/planyourvisit/fees.htm",
+   "title": "NPS: Devils Postpile, Fees & Passes",
+   "checked": "2027-01-02"
+  },
+  "monolake": {
+   "atb": "no",
+   "note": "南岸石灰華 16 歲以上每人 3 美元，國家公園年票可抵；博迪成人 8 美元，4 到 17 歲 5 美元（2026 年）",
+   "url": "https://www.monolake.org/visit/pointsofinterest",
+   "title": "Mono Lake Committee: Points of Interest",
+   "checked": "2027-01-02"
+  },
+  "mojave": {
+   "atb": "free",
+   "url": "https://www.nps.gov/moja/planyourvisit/fees.htm",
+   "title": "NPS: Mojave, Fees & Passes",
+   "checked": "2027-01-02"
+  },
+  "anzaborrego": {
+   "atb": "no",
+   "note": "州立公園，國家公園年票不能用；沒有入園費，五處停車場每車 10 美元（2026）",
+   "url": "https://www.parks.ca.gov/?page_id=638",
+   "title": "California State Parks: Anza-Borrego Desert State Park",
+   "checked": "2027-01-02"
+  },
+  "mtshasta": {
+   "atb": "yes",
+   "park": "labe",
+   "car": 25,
+   "own": 55,
+   "note": "門票只有熔岩床要收，只收卡；沙斯塔山不收門票，登上 3,048 公尺（10,000 英尺）以上每人 25 美元",
+   "url": "https://www.nps.gov/labe/planyourvisit/fees.htm",
+   "title": "NPS: Lava Beds fees and passes",
+   "checked": "2027-01-02"
+  },
+  "humboldtredwoods": {
+   "atb": "free",
+   "note": "公園和遊客中心免費；只有 Williams Grove 河邊日間區每輛車 8 美元",
+   "url": "https://humboldtredwoods.org/fees",
+   "title": "Humboldt Redwoods Interpretive Association: Fees",
+   "checked": "2027-01-02"
+  },
+  "pointreyes": {
+   "atb": "free",
+   "note": "不收門票也不收停車費；健行營地每個營位一晚 30 美元（1 到 6 人）",
+   "url": "https://www.nps.gov/pore/planyourvisit/fees.htm",
+   "title": "NPS: Point Reyes fees and passes",
+   "checked": "2027-01-02"
+  },
+  "channelislands": {
+   "atb": "free",
+   "park": "chis",
+   "note": "入園免費，不必買年票。船票另計，島上營位每晚 15 美元（2026）。",
+   "url": "https://www.nps.gov/chis/planyourvisit/fees.htm",
+   "title": "NPS: Channel Islands, Fees & Passes",
+   "checked": "2027-01-02"
+  },
+  "johnday": {
+   "atb": "free",
+   "note": "不收門票，也不收停車費",
+   "url": "https://www.nps.gov/joda/planyourvisit/fees.htm",
+   "title": "NPS: John Day Fossil Beds, Fees & Passes",
+   "checked": "2027-01-02"
+  },
+  "mtsthelens": {
+   "atb": "yes",
+   "car": 5,
+   "note": "沒有大門；區內多數停車場每日 5 美元或美國之美年票，銀湖遊客中心另收 5 美元",
+   "url": "https://www.mshinstitute.org/visit",
+   "title": "Mount St. Helens Institute: Plan a Visit",
+   "checked": "2027-01-02"
+  },
+  "palouse": {
+   "atb": "no",
+   "note": "停車要有 Discover Pass，一天 10 美元、一年 45 美元（2027 年 1 月）；卡米亞克孤峰免費",
+   "url": "https://parks.wa.gov/passes-permits/get-park-pass/discover-pass",
+   "title": "Washington State Parks: Discover Pass",
+   "checked": "2027-01-02"
+  },
+  "silverfalls": {
+   "atb": "no",
+   "note": "停車證外州車每天 12 美元，居民 10 美元；一年 75 美元，居民 60 美元（2027 年）",
+   "url": "https://stateparks.oregon.gov/index.cfm?do=visit.day-use",
+   "title": "Oregon State Parks: Day-use Parking Permits",
+   "checked": "2027-01-02"
+  },
+  "sawtooth": {
+   "atb": "free",
+   "note": "進休閒區不收費；少數湖邊日用區和船坡道另收，現場有標示",
+   "url": "https://www.fs.usda.gov/r04/sawtooth/about-area/faqs",
+   "title": "Sawtooth National Forest: FAQs",
+   "checked": "2027-01-02"
+  },
+  "cityofrocks": {
+   "atb": "free",
+   "park": "ciro",
+   "note": "岩石城免費；旁邊的城堡岩州立公園和煙山營地每車每天 7 美元（2027 年 1 月）",
+   "url": "https://www.nps.gov/ciro/planyourvisit/fees.htm",
+   "title": "NPS: City of Rocks, Fees & Passes",
+   "checked": "2027-01-02"
+  },
+  "chiricahua": {
+   "atb": "free",
+   "park": "chir",
+   "note": "入園與停車都免費，只有露營收費。",
+   "url": "https://www.nps.gov/chir/planyourvisit/fees.htm",
+   "title": "NPS: Chiricahua, Fees & Passes",
+   "checked": "2027-01-02"
+  },
+  "organpipe": {
+   "atb": "yes",
+   "park": "orpi",
+   "car": 25,
+   "own": 45,
+   "note": "每車 25 美元、機車 20 美元、步行或單車每人 15 美元，7 天有效；只收卡片，不收現金。",
+   "url": "https://www.nps.gov/orpi/planyourvisit/fees.htm",
+   "title": "NPS: Organ Pipe Cactus, Fees & Passes",
    "checked": "2027-01-02"
   }
  }

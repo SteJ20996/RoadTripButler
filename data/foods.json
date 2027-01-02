@@ -17629,6 +17629,559 @@
     "note": "Linear Park, E. 7th Street and Harrison. Undated page, position estimated.",
     "checked": "2027-01-02"
    }
+  ],
+  "rapidcity": [
+   {
+    "name": "🍺 Firehouse Brewing 老消防局啤酒館",
+    "cuisine": "american",
+    "kind": "restaurant",
+    "why": "南達科他州最老的啤酒廠，開在 1915 年的消防局裡；配野牛漢堡和自家煙燻肉",
+    "lat": 44.08116,
+    "lon": -103.22721,
+    "url": "https://www.firehousebrewing.com/about-us/",
+    "title": "Firehouse Brewing Co.: The History of Firehouse",
+    "note": "Brewing for over three decades according to its home page. Open from 11:00 on weekdays, from 7:00 on weekends. Bison burger: Visit Rapid City.",
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "🍳 Tally's Silver Spoon 市中心老餐館",
+    "cuisine": "breakfast",
+    "kind": "restaurant",
+    "why": "店名來自 1930 年代的老咖啡館，在地人吃早餐的地方，每天 7:00 開門",
+    "lat": 44.08071,
+    "lon": -103.22701,
+    "url": "https://www.tallyssilverspoon.com/",
+    "title": "Tally's Silver Spoon",
+    "note": "Breakfast to 14:00, dinner from 17:00. Also in Visit Rapid City's top 10 list.",
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "🍮 Colonial House 焦糖捲家庭餐廳",
+    "cuisine": "american",
+    "kind": "restaurant",
+    "why": "開了 40 年，招牌是現做的大焦糖捲，也吃得到本地的白眼魚",
+    "lat": 44.06318,
+    "lon": -103.2325,
+    "url": "https://www.visitrapidcity.com/things-to-do/top-10-lists/top-10-restaurants/",
+    "title": "Visit Rapid City: Top 10 Restaurants",
+    "note": "2315 Mount Rushmore Road. Caramel rolls and the year 1981: search excerpts only, its own site refuses programs. Walleye: Visit Rapid City, South Dakota foods.",
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "🥩 Delmonico Grill 乾式熟成牛排",
+    "cuisine": "steak",
+    "kind": "restaurant",
+    "why": "2007 年開業，自家乾式熟成的牛排用柴火烤，配法式洋蔥湯；先訂位",
+    "lat": 44.08105,
+    "lon": -103.22751,
+    "url": "https://www.delmonicogrill.com/",
+    "title": "Delmonico Grill",
+    "note": "609 Main Street. Dry aging, wood-fire grill and onion soup: Visit Rapid City top 10 list.",
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "🍦 Armadillos 排隊冰淇淋店",
+    "cuisine": "dessert",
+    "kind": "restaurant",
+    "why": "1996 年開到現在，夏天常排隊，每隔幾天換一種口味；3 月到 10 月營業",
+    "lat": 44.07994,
+    "lon": -103.2196,
+    "url": "https://armadillosicecreamshoppe.com/",
+    "title": "Armadillos Ice Cream Shoppe",
+    "note": "Open March 1 to October 31. Year and line: Visit Rapid City, Ice Cream Favorites (2023). Address at 2nd and Main from search excerpts (130 or 202 Main Street).",
+    "checked": "2027-01-02"
+   }
+  ],
+  "billings": [
+   {
+    "name": "🥞 Stella's Kitchen & Bakery 巨無霸肉桂捲早餐店",
+    "cuisine": "american",
+    "kind": "restaurant",
+    "why": "開了 40 多年，每天現做大肉桂捲，還有歐姆蛋和法式吐司",
+    "lat": 45.7838,
+    "lon": -108.5034,
+    "url": "https://www.visitbillings.com/directory/stellas-kitchen-bakery/",
+    "title": "Visit Billings: Stella's Kitchen & Bakery",
+    "note": "2525 1st Avenue N. Own site https://stellaskitchenandbakery.com/ (online orders and waitlist live in January 2027). Menu: https://ktvq.com/community/big-sky-blend/stellas-kitchen-bakery-still-dishing-out-stellar-breakfast-brunch-lunch",
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "🧇 Caramel Cookie Waffles 荷蘭焦糖煎餅店",
+    "cuisine": "bakery",
+    "kind": "restaurant",
+    "why": "1987 年荷蘭移民開的小店，用荷蘭鐵模烤焦糖煎餅，中午有湯和三明治",
+    "lat": 45.78716,
+    "lon": -108.55889,
+    "url": "https://www.ypradio.org/show/flavors-under-the-big-sky/2025-12-15/flavors-caramel-cookie-waffles",
+    "title": "Yellowstone Public Radio: Caramel Cookie Waffles (December 15, 2025)",
+    "note": "1707 17th Street W, closed Mondays and Sundays in the listings. New owners since about 2023. Listing updated in December 2026 (search excerpt). Position from the Census geocoder.",
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "🥩 Jake's Downtown 老牌牛排館",
+    "cuisine": "steakhouse",
+    "kind": "restaurant",
+    "why": "1979 年開到現在，在歷史建築裡吃牛排，另有兩個酒吧",
+    "lat": 45.78286,
+    "lon": -108.50497,
+    "url": "https://www.visitbillings.com/directory/jakes-downtown/",
+    "title": "Visit Billings: Jake's Downtown",
+    "note": "2701 1st Avenue N. Closed on Sundays according to https://downtownbillings.com/member/jakes-downtown. Own site: https://www.jakesbillings.com/",
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "🍔 The Burger Dive 得獎漢堡店",
+    "cuisine": "burgers",
+    "kind": "restaurant",
+    "why": "招牌「I'm Your Huckleberry」漢堡得過世界冠軍，薯條手切",
+    "lat": 45.78315,
+    "lon": -108.50527,
+    "url": "https://www.visitbillings.com/directory/the-burger-dive/",
+    "title": "Visit Billings: The Burger Dive",
+    "note": "114 N 27th Street, since 2010. A second branch opened on Grand Avenue, the downtown one stays open: https://www.ktvq.com/news/local-news/the-burger-dive-expands-with-second-billings-location",
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "🍺 Montana Brewing Company 自釀啤酒餐館",
+    "cuisine": "brewpub",
+    "kind": "restaurant",
+    "why": "1994 年開業，蒙大拿第一家自釀啤酒餐館，戶外座位也能用餐",
+    "lat": 45.7829,
+    "lon": -108.50589,
+    "url": "https://mtbrewingco.com/index.html",
+    "title": "Montana Brewing Company",
+    "note": "Food daily 11:00 to 23:00 according to its own site. Listed by Visit Billings in January 2027: https://www.visitbillings.com/directory/montana-brewing-company/",
+    "checked": "2027-01-02"
+   }
+  ],
+  "grandjunction": [
+   {
+    "name": "🍑 Palisade 桃子和路邊水果攤",
+    "cuisine": "fruit",
+    "kind": "area",
+    "why": "科羅拉多最有名的桃子，夏天路邊攤買得到，有些果園可以自己採",
+    "lat": 39.11418,
+    "lon": -108.34876,
+    "url": "https://www.visitgrandjunction.com/blog/post/palisade-peaches-in-grand-junction/",
+    "title": "Visit Grand Junction: Palisade Peaches in Grand Junction",
+    "note": "Pick your own at Pear Blossom Farms and Peachfork Orchards. Season depends on the year: a freeze made 2026 early and short. Nothing fresh in winter.",
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "🍬 Enstrom Candies 杏仁太妃糖老店",
+    "cuisine": "candy",
+    "kind": "restaurant",
+    "why": "1960 年起家的杏仁太妃糖和手工巧克力，店裡也有冰淇淋和咖啡",
+    "lat": 39.06566,
+    "lon": -108.56017,
+    "url": "https://enstrom.com/pages/our-story/",
+    "title": "Enstrom Candies: Our Story",
+    "note": "701 Colorado Avenue. Listing: https://www.visitgrandjunction.com/listing/enstrom-candies/149/",
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "🍽️ Bin 707 Foodbar 在地食材餐廳",
+    "cuisine": "american",
+    "kind": "restaurant",
+    "why": "2011 年起在市中心，用本地馬鹿肉、李子等食材；只做晚餐，先訂位",
+    "lat": 39.06743,
+    "lon": -108.56606,
+    "url": "https://diningout.com/denver/destination-spotlight-bin-707-grand-junction/",
+    "title": "DiningOut: Bin 707 Foodbar (March 2026)",
+    "note": "400 Main Street since March 2024, older listings still show 225 N 5th Street. Own site https://bin707.com/ names a 2026 James Beard nomination as Outstanding Chef. Mains are not cheap (ribeye $53 in 2026).",
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "🍕 Hot Tomato 單車手最愛的披薩店",
+    "cuisine": "pizza",
+    "kind": "restaurant",
+    "why": "在弗魯塔騎完單車的人愛來吃；週二到週六開，週日、週一休息",
+    "lat": 39.15935,
+    "lon": -108.73241,
+    "url": "https://www.hottomatopizza.com/",
+    "title": "Hot Tomato: official site",
+    "note": "124 N Mulberry Street, 11:00 to 21:00. Background: https://www.pmq.com/cycling-towards-success-the-hot-tomato-cafa/",
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "🍺 Rockslide Brew Pub 主街自釀酒館",
+    "cuisine": "brewpub",
+    "kind": "restaurant",
+    "why": "1994 年開的市區第一家自釀酒館，常備 7 種自家啤酒",
+    "lat": 39.067,
+    "lon": -108.56601,
+    "url": "https://www.visitgrandjunction.com/listing/the-rockslide-brew-pub/294/",
+    "title": "Visit Grand Junction: The Rockslide Brew Pub",
+    "note": "401 Main Street. The year 1994 comes from search excerpts, the listing says 'original Brew Pub featuring 7 everyday micro brews'.",
+    "checked": "2027-01-02"
+   }
+  ],
+  "stgeorge": [
+   {
+    "name": "🍦 Judd's Store 1911 年老雜貨冰店",
+    "cuisine": "ice cream and sandwiches",
+    "kind": "restaurant",
+    "why": "老木櫃台賣挖的冰淇淋、玻璃瓶汽水和蒜香起司麵包條；週日休息",
+    "lat": 37.10825,
+    "lon": -113.58461,
+    "url": "https://www.juddsstore.com/",
+    "title": "Thomas Judd's Store Co.",
+    "note": "62 W Tabernacle St. Monday to Saturday 9:30 to 17:30. Checked by St. George Word of Mouth in late 2026.",
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "🥞 Bear Paw Cafe 1995 年早餐老店",
+    "cuisine": "breakfast",
+    "kind": "restaurant",
+    "why": "招牌是夾餡的厚片法式吐司，鬆餅種類也多；每天 7:00 到 15:00",
+    "lat": 37.1094,
+    "lon": -113.58337,
+    "url": "https://www.bearpawcafe.com/",
+    "title": "Bear Paw Cafe",
+    "note": "75 N Main St. Open every day of the year, checked December 29, 2026 by St. George Word of Mouth.",
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "🌮 Irmita's Casita 墨西哥家庭菜",
+    "cuisine": "Mexican",
+    "kind": "restaurant",
+    "why": "1993 年開的家庭餐館，點莫雷醬或瑞士式捲餅；週日和週一休息",
+    "lat": 37.09628,
+    "lon": -113.58537,
+    "url": "https://sgwom.com/businesses/irmitas-casita/",
+    "title": "St. George Word of Mouth: Irmita's Casita",
+    "note": "95 W 700 S. Tuesday to Saturday 10:30 to 21:00, checked January 1, 2027. 700 South passes under I-15 and its bridge will be replaced during the works.",
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "🥩 Painted Pony 隨季節換菜的餐館",
+    "cuisine": "contemporary American",
+    "kind": "restaurant",
+    "why": "老廣場塔樓裡的小餐館，2001 年就在；羊排和烤鴨都拿手，晚餐先訂位",
+    "lat": 37.11001,
+    "lon": -113.58336,
+    "url": "https://www.painted-pony.com/",
+    "title": "Painted Pony Restaurant",
+    "note": "2 W St. George Blvd. Opening year: the chef joined it in 2001 (St. George City Lifestyle, October 2021). Open in October 2026 (St. George Word of Mouth).",
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "🥧 Croshaw's Gourmet Pies 手工派",
+    "cuisine": "pies",
+    "kind": "restaurant",
+    "why": "1991 年開店，每天現烤 34 種以上的派，也有鹹派；週日和週一休息",
+    "lat": 37.09262,
+    "lon": -113.58808,
+    "url": "https://sgwom.com/businesses/croshaws-gourmet-pies/",
+    "title": "St. George Word of Mouth: Croshaw's Gourmet Pies",
+    "note": "175 W 900 S. Tuesday to Saturday 11:00 to 18:00, checked November 12, 2026.",
+    "checked": "2027-01-02"
+   }
+  ],
+  "amarillo": [
+   {
+    "name": "🥩 Big Texan Steak Ranch 大牛排和西部老店",
+    "cuisine": "steak",
+    "kind": "restaurant",
+    "why": "1960 年開業的大牛排館，看別人挑戰 2 公斤牛排也有趣",
+    "lat": 35.19354,
+    "lon": -101.75507,
+    "url": "https://www.bigtexan.com/pages/faq",
+    "title": "The Big Texan Steak Ranch: FAQ",
+    "note": "10:00 到 22:30；只接受當天訂位",
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "🍔 GoldenLight Cafe 66 號公路老漢堡店",
+    "cuisine": "burgers",
+    "kind": "restaurant",
+    "why": "1946 年開到現在，市內最老的餐館：老派起司漢堡和青辣椒燉肉",
+    "lat": 35.21146,
+    "lon": -101.86917,
+    "url": "https://www.goldenlightcafe.com/",
+    "title": "GoldenLight Cafe and Cantina",
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "🌶️ Coyote Bluff Cafe 小木屋辣漢堡",
+    "cuisine": "burgers",
+    "kind": "restaurant",
+    "why": "12 張桌子的小屋，招牌是加新鮮辣椒和辣醬的「地獄漢堡」",
+    "lat": 35.18803,
+    "lon": -101.79494,
+    "url": "https://www.coyotebluffcafe.com/",
+    "title": "Coyote Bluff Cafe",
+    "note": "週二到週六 11:00 到 14:30 和 17:00 到 22:00",
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "🍖 Tyler's Barbeque 柴燻牛胸肉",
+    "cuisine": "barbecue",
+    "kind": "restaurant",
+    "why": "橡木燻 14 小時的牛胸肉和豬肋排，賣完就關門，早點去",
+    "lat": 35.1842,
+    "lon": -101.87603,
+    "url": "https://www.tylersbarbeque.com/",
+    "title": "Tyler's Barbeque",
+    "note": "週日、週一休",
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "🌮 El Tejavan 家庭墨西哥菜",
+    "cuisine": "Mexican",
+    "kind": "restaurant",
+    "why": "同一家人開了 30 多年，從雜貨店賣塔可起家，做瓜達拉哈拉家鄉菜",
+    "lat": 35.1926,
+    "lon": -101.87576,
+    "url": "https://www.eltejavanmexican.com/",
+    "title": "El Tejavan",
+    "checked": "2027-01-02"
+   }
+  ],
+  "fresno": [
+   {
+    "name": "🍖 Santa Fe Basque 巴斯克家庭餐",
+    "cuisine": "basque",
+    "kind": "restaurant",
+    "why": "1927 年從牧羊人的宿舍開始，湯、燉肉和炸雞一桌分著吃；週日休息",
+    "lat": 36.77869,
+    "lon": -119.79954,
+    "url": "https://www.visitfresnocounty.org/blog/post/historical-restaurants-in-fresno-county/",
+    "title": "Visit Fresno County: Historical Restaurants",
+    "note": "Closed on Sundays according to listings read in search excerpts. ABC30 ran a feature in 2026 (excerpt).",
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "🍡 Kogetsu-Do 百年麻糬店",
+    "cuisine": "japanese",
+    "kind": "restaurant",
+    "why": "1915 年開到現在，第三代照家傳做法做麻糬，有的包新鮮水果；上午去",
+    "lat": 36.72975,
+    "lon": -119.79403,
+    "url": "https://www.visitfresnocounty.org/blog/post/kogetsu-do-confectionary-visit-fresno-japanese-mochi-shop-thats-been-around-for-decades",
+    "title": "Visit Fresno County: Kogetsu-Do Confectionary",
+    "note": "Hours on that page: Friday to Tuesday 9:00 to 13:00. No news of 2026 found, the tourist board still lists the shop.",
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "🐟 Central Fish 日式超市熟食",
+    "cuisine": "japanese",
+    "kind": "market",
+    "why": "1950 年開的日式超市和魚攤，在店裡點炸魚、炸牡蠣和雞排飯",
+    "lat": 36.72999,
+    "lon": -119.79323,
+    "url": "https://www.downtownfresno.org/post/the-legacy-of-central-fish-company-in-fresnos-historic-japantown",
+    "title": "Downtown Fresno Partnership: The Legacy of Central Fish Company",
+    "note": "In business on December 29, 2026 (The Business Journal).",
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "🫓 Valley Lahvosh 亞美尼亞薄餅",
+    "cuisine": "armenian",
+    "kind": "market",
+    "why": "1922 年亞美尼亞麵包師傅開的老店，買一包脆薄餅帶上山吃",
+    "lat": 36.73123,
+    "lon": -119.78163,
+    "url": "https://www.valleylahvosh.com/",
+    "title": "Valley Lahvosh Baking Company",
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "🥪 Sam's Italian Deli 義式三明治",
+    "cuisine": "italian",
+    "kind": "market",
+    "why": "1980 年開的義大利雜貨店，現做潛艇堡、自製香腸；週日休息",
+    "lat": 36.77245,
+    "lon": -119.77259,
+    "url": "https://www.samsitaliandeli.com/",
+    "title": "Sam's Italian Deli & Market",
+    "checked": "2027-01-02"
+   }
+  ],
+  "redding": [
+   {
+    "name": "🥩 Jack's Grill 1938 年牛排老店",
+    "cuisine": "steakhouse",
+    "kind": "restaurant",
+    "why": "雷丁最老的餐廳，深色木頭和紅色卡座；不接受訂位，週日休息",
+    "lat": 40.58192,
+    "lon": -122.39137,
+    "url": "https://www.jacksgrillredding.com/",
+    "title": "Jack's Grill",
+    "note": "1743 California St. Position is that of 1700 California St, the same block, because the geocoder did not know number 1743. Open Monday to Saturday 16:00 to 22:00.",
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "🍔 Damburger 水壩工人漢堡",
+    "cuisine": "burgers",
+    "kind": "restaurant",
+    "why": "1938 年起賣給蓋水壩的工人，碎牛肉餅抹芥末、洋蔥和辣醬",
+    "lat": 40.5827,
+    "lon": -122.38904,
+    "url": "https://visitredding.com/redding-diners-and-dive-bars/",
+    "title": "Visit Redding: Diners and dive bars",
+    "note": "1320 Placer St. Tuesday to Saturday 10:00 to 19:45 and $5.95 for a burger according to its order page (excerpt, 2026).",
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "🍝 Nello's Place 義大利菜",
+    "cuisine": "italian",
+    "kind": "restaurant",
+    "why": "1980 年開到現在的義大利餐廳，招牌是黛安牛排；週日、週一休息",
+    "lat": 40.56271,
+    "lon": -122.36245,
+    "url": "https://visitredding.com/eat-drink/local-eats/",
+    "title": "Visit Redding: Local eats",
+    "note": "3055 Bechelli Ln. Dinner from 17:00.",
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "🍳 Deja Vu 老飯店裡的早餐",
+    "cuisine": "breakfast",
+    "kind": "restaurant",
+    "why": "1902 年 Lorenz 旅館樓下的早餐店，每天 7:00 到 14:00",
+    "lat": 40.5829,
+    "lon": -122.39183,
+    "url": "https://visitredding.com/eat-drink/local-eats/",
+    "title": "Visit Redding: Local eats",
+    "note": "1177 California St. Position is that of the Lorenz Hotel, 1509 Yuba St. Open since 1995 according to one listing (wanderlog excerpt).",
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "🍑 Redding Farmers Market 農夫市集",
+    "cuisine": "market",
+    "kind": "market",
+    "why": "週六早上 7:30 起在市政廳旁，買當地水果、蔬菜和麵包；冬天 8:30 起",
+    "lat": 40.57479,
+    "lon": -122.38206,
+    "url": "https://visitredding.com/events-in-redding-ca/saturday-redding-farmers-market/",
+    "title": "Visit Redding: Saturday Redding Farmers Market",
+    "note": "777 Cypress Ave. Dates listed through March 27, 2027.",
+    "checked": "2027-01-02"
+   }
+  ],
+  "bend": [
+   {
+    "name": "🥩 Pine Tavern 松樹穿屋頂的老餐廳",
+    "cuisine": "american",
+    "kind": "restaurant",
+    "why": "1936 年開業，本德最老的餐廳，在鏡池邊；必點司康配蜂蜜奶油，晚餐可訂位",
+    "lat": 44.05973,
+    "lon": -121.31431,
+    "url": "https://www.pinetavern.com/",
+    "title": "Pine Tavern",
+    "note": "Lunch is walk-in only, dinner reservations from 17:00. The Bulletin of December 2025 says closed on Mondays.",
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "🍺 Deschutes Brewery 精釀啤酒創始店",
+    "cuisine": "brewpub",
+    "kind": "restaurant",
+    "why": "1988 年的老店，本德啤酒從這裡開始；19 種生啤配漢堡和雞翅",
+    "lat": 44.0594,
+    "lon": -121.31172,
+    "url": "https://www.deschutesbrewery.com/pages/bend-public-house",
+    "title": "Deschutes Brewery: Bend Public House",
+    "note": "Monday to Thursday 11:00 to 21:00.",
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "🥐 The Sparrow Bakery 小豆蔻海洋捲",
+    "cuisine": "bakery",
+    "kind": "restaurant",
+    "why": "2006 年起的麵包店，招牌 Ocean Roll 是可頌麵團捲小豆蔻和香草",
+    "lat": 44.05893,
+    "lon": -121.35533,
+    "url": "https://www.wanderingincreativity.com/post/where-to-eat-bend-oregon-winter",
+    "title": "Wandering in Creativity: Where to Eat in Bend in Winter",
+    "note": "2748 NW Crossing Drive, weekdays 7:00 to 17:00, weekends to 15:00 (own site https://www.thesparrowbakery.net/).",
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "🍔 Dandy's Drive-In 溜冰送餐漢堡",
+    "cuisine": "burger",
+    "kind": "restaurant",
+    "why": "1968 年開到現在，坐在車裡點餐，店員穿溜冰鞋送來漢堡和洋蔥圈",
+    "lat": 44.06331,
+    "lon": -121.30243,
+    "url": "https://visitbend.com/journal/bucket-list-things-must-eat-drink-bend-oregon/",
+    "title": "Visit Bend: Top Things You Must Eat or Drink",
+    "note": "Opens at 10:30. Closed on Sundays and cash only according to an article of 2020, not confirmed for 2026.",
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "🌮 The Lot 餐車廣場",
+    "cuisine": "food carts",
+    "kind": "market",
+    "why": "本德第一個餐車廣場，2013 年開幕；5、6 輛餐車圍著有屋頂的座位和生啤吧",
+    "lat": 44.057,
+    "lon": -121.32673,
+    "url": "https://visitbend.com/journal/food-trucks-in-bend-oregon/",
+    "title": "Visit Bend: Food Trucks in Bend",
+    "checked": "2027-01-02"
+   }
+  ],
+  "missoula": [
+   {
+    "name": "🍳 The Oxford Saloon & Cafe 百年酒館餐廳",
+    "cuisine": "american",
+    "kind": "restaurant",
+    "why": "1883 年開到現在，24 小時營業，招牌是裹粉炸牛排",
+    "lat": 46.87315,
+    "lon": -113.99345,
+    "url": "https://the-oxford.com/",
+    "title": "The Oxford Saloon & Cafe",
+    "note": "337 N Higgins Ave",
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "🍦 Big Dipper Ice Cream 手工冰淇淋",
+    "cuisine": "ice_cream",
+    "kind": "restaurant",
+    "why": "1995 年開的本店，冰淇淋自己做，每天 11:30 到 22:00",
+    "lat": 46.8637,
+    "lon": -113.9976,
+    "url": "https://www.bigdippericecream.com/",
+    "title": "Big Dipper Ice Cream",
+    "note": "631 S Higgins Ave. A Montana family of shops now, also in Helena, Billings and Great Falls",
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "🥐 Bernice's Bakery 老牌麵包店",
+    "cuisine": "bakery",
+    "kind": "restaurant",
+    "why": "1978 年開到現在，週一到週六早上 6:00 開門，賣麵包、派和蛋糕",
+    "lat": 46.8671,
+    "lon": -113.9988,
+    "url": "https://bernicesbakerymt.com/",
+    "title": "Bernice's Bakery",
+    "note": "190 S 3rd St W, Sundays 8:00 to 16:00",
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "🥪 Worden's Market & Deli 熟食雜貨店",
+    "cuisine": "deli",
+    "kind": "restaurant",
+    "why": "密蘇拉最老的雜貨店，1987 年搬到現址；熟食櫃台最晚開到 16:00",
+    "lat": 46.8744,
+    "lon": -113.9926,
+    "url": "https://www.wordens.com/about-wordens/",
+    "title": "Worden's Market and Deli: About",
+    "note": "451 N Higgins Ave. Deli Monday to Saturday 8:00 to 16:00, Sunday 9:00 to 15:00",
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "🥕 Clark Fork River Market 河邊市集",
+    "cuisine": "local",
+    "kind": "market",
+    "why": "春末到 10 月中每週六 8:00 到 13:00，有農產、肉品、麵包和現做早餐",
+    "lat": 46.869,
+    "lon": -113.9951,
+    "url": "https://destinationmissoula.org/farmers-markets",
+    "title": "Destination Missoula: Farmers Markets",
+    "note": "Under the Higgins bridge, 225 S Pattee St. The Missoula Farmers Market at the north end of Higgins runs the same Saturdays 8:30 to 12:30",
+    "checked": "2027-01-02"
+   }
   ]
  }
 }

@@ -10,8 +10,8 @@ export function makeNames(list) {
   return text => text.replace(any, w => to[w]);
 }
 
-// The same for every text of a piece of data, in place. Tags are for sites in Simplified Chinese; `cn` and `i18n` are other languages.
-const OTHER = new Set(['tag', 'tags', 'cn', 'i18n']);
+// The same for every text of a piece of data, in place. Tags are for sites in Simplified Chinese; `cn` and `i18n` are other languages. FIND holds other names on purpose.
+const OTHER = new Set(['tag', 'tags', 'cn', 'i18n', 'FIND']);
 export function nameAll(data, names) {
   for (const [key, v] of Object.entries(data)) {
     if (OTHER.has(key)) continue;

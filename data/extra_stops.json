@@ -1,5 +1,5 @@
 {
- "note": "Stops asked for one at a time after the four batches: Long Island, New York; and the Alaska Highway, the Yukon, the Lynn Canal, El Paso, Ciudad Juárez and Thunder Bay, for the year-long loop of North America; five stops on the G318, for the road from Chengdu to Lhasa; four sights people looked for in vain: Stonehenge, Ephesus, Pamukkale and Boracay. The pins of those four stand where the car or the boat stops, from Wikivoyage and English Heritage; and sixteen large cities, from Frankfurt to São Paulo, whose pins stand in the old or central quarter; sixteen more, from San Antonio to Surabaya, sixteen more, from Raleigh to Bandung, sixteen more, from Buffalo to Nha Trang, sixteen more, from Jacksonville to Haiphong, sixteen more, from Tbilisi to Santo Domingo, sixteen more, from Skopje to Little Rock, sixteen more, from Monaco to Mysore, sixteen seaside towns, from Punta del Este to Zhoushan, sixteen more of them, from Pismo Beach to Rizhao, another sixteen, from St. Augustine to Shanwei, and the next sixteen, from Naples in Florida to Merimbula, are placed the same way. Positions come from Wikidata (CC0); the safety score is worked out in tools/add_stops.mjs. See README.",
+ "note": "Stops asked for one at a time after the four batches: Long Island, New York; and the Alaska Highway, the Yukon, the Lynn Canal, El Paso, Ciudad Juárez and Thunder Bay, for the year-long loop of North America; five stops on the G318, for the road from Chengdu to Lhasa; four sights people looked for in vain: Stonehenge, Ephesus, Pamukkale and Boracay. The pins of those four stand where the car or the boat stops, from Wikivoyage and English Heritage; and sixteen large cities, from Frankfurt to São Paulo, whose pins stand in the old or central quarter; sixteen more, from San Antonio to Surabaya, sixteen more, from Raleigh to Bandung, sixteen more, from Buffalo to Nha Trang, sixteen more, from Jacksonville to Haiphong, sixteen more, from Tbilisi to Santo Domingo, sixteen more, from Skopje to Little Rock, sixteen more, from Monaco to Mysore, sixteen seaside towns, from Punta del Este to Zhoushan, sixteen more of them, from Pismo Beach to Rizhao, another sixteen, from St. Augustine to Shanwei, and the next sixteen, from Naples in Florida to Merimbula, are placed the same way. The nine towns and 35 parks of the American West stand in the middle of the town, or where the park itself sends its visitors. Positions come from Wikidata (CC0); the safety score is worked out in tools/add_stops.mjs. See README.",
  "checked": "2027-01-02",
  "overviews": {
   "all50": [],
@@ -12694,6 +12694,2410 @@
     {
      "title": "Texas Border Business: Checkpoint Agents Disrupt Smuggling Attempts",
      "url": "https://texasborderbusiness.com/checkpoint-agents-disrupt-two-separate-smuggling-attempts"
+    }
+   ]
+  },
+  "rapidcity": {
+   "name": "拉皮德城 Rapid City",
+   "state": "SD",
+   "type": "city",
+   "lat": 44.0805,
+   "lon": -103.231,
+   "summary": "黑山的門戶城市：市中心街角站著歷任總統的銅像，山脊上有一隻綠色大恐龍；往山裡開，是總統山、瘋馬山雕像、寶石洞和淘金老鎮戴德伍德",
+   "hours": "總統山每天開放：3 月 10 日到 9 月 30 日 5:00 到 23:00，其他月份 6:00 到 21:00。瘋馬山雕像全年開放，冬天 9:00 到 16:30",
+   "cutoff": "8 月 6 日到 15 日是 Sturgis 摩托車大會，山路和旅館最擠，早點訂房或避開。從市區往總統山的 US 16 在 2027 年有工地，要多留時間。寶石洞和核彈基地的導覽名額少，到現場才買常常沒票",
+   "reserve": "寶石洞導覽夏天可提前 30 到 60 天訂，飛彈控制室提前 90 天；總統山不用預約",
+   "resUrl": "https://www.visitrapidcity.com/",
+   "truth": {
+    "badge": "8 月 6 日起摩托車大會",
+    "fact": "總統山的雕像全年每晚打燈，冬天亮到 21:00，3 月 10 日起亮到 23:00；有解說和影片的點燈活動只在夏天辦到 9 月底，從 10 月起沒有"
+   },
+   "i18n": {
+    "ko": "래피드시티",
+    "ja": "ラピッドシティ",
+    "fr": "Rapid City",
+    "es": "Rapid City"
+   },
+   "sources": [
+    {
+     "title": "Visit Rapid City (official tourism site)",
+     "url": "https://www.visitrapidcity.com/"
+    },
+    {
+     "title": "NPS: Mount Rushmore, Operating Hours and Evening Program",
+     "url": "https://www.nps.gov/moru/planyourvisit/hours.htm"
+    },
+    {
+     "title": "Crazy Horse Memorial: Hours and Schedule",
+     "url": "https://crazyhorsememorial.org/plan-your-visit/hours-and-schedule"
+    },
+    {
+     "title": "NPS: Jewel Cave, Guided Tours",
+     "url": "https://www.nps.gov/jeca/planyourvisit/guidedtours.htm"
+    },
+    {
+     "title": "SDDOT: U.S. Highway 16 Corridor",
+     "url": "https://dot.sd.gov/construction-projects/rapid-city-region/rapid-city-area/us-highway-16-corridor/"
+    },
+    {
+     "title": "Dakota News Now: 2027 Sturgis Motorcycle Rally",
+     "url": "https://www.dakotanewsnow.com/2026/12/23/alice-cooper-perform-2027-sturgis-motorcycle-rally/"
+    }
+   ]
+  },
+  "billings": {
+   "name": "比靈斯 Billings",
+   "state": "MT",
+   "type": "city",
+   "lat": 45.7833,
+   "lon": -108.5007,
+   "summary": "從岩壁頂上俯看黃石河谷和市區，到岩畫洞看 2,000 多年前的壁畫，爬上龐培石柱找探險家克拉克的簽名；夏天還能開熊牙公路翻上高山",
+   "hours": "岩畫洞夏季每天 9:00 到 19:00，冬季週三到週日 9:00 到 17:00；龐培石柱 2026 年開 5 月 1 日到 9 月 30 日，8:00 到 16:00，週二休息",
+   "cutoff": "靠右行駛。市區三座博物館週一都休息，週日只有摩斯大宅開門。熊牙公路冬天封閉，2027 年預定 5 月 28 日開、10 月 11 日關，夏天也會因下雪臨時封路",
+   "reserve": "景點大多不用預約；8 月 13 到 21 日有蒙大拿博覽會，那幾天早點訂房",
+   "resUrl": "https://www.visitbillings.com/",
+   "truth": {
+    "badge": "石柱關門也能走進去",
+    "fact": "龐培石柱的車道大門關著時（包括週二），白天可以把車停在門外走進去。在克拉克簽名的那塊岩石上，還有數百個別人刻的字和岩刻"
+   },
+   "i18n": {
+    "ko": "빌링스",
+    "ja": "ビリングス",
+    "fr": "Billings",
+    "es": "Billings"
+   },
+   "sources": [
+    {
+     "title": "Montana State Parks: Pictograph Cave State Park",
+     "url": "https://fwp.mt.gov/stateparks/pictograph-cave"
+    },
+    {
+     "title": "BLM: Pompeys Pillar National Monument",
+     "url": "https://www.blm.gov/visit/pompeys-pillar-national-monument"
+    },
+    {
+     "title": "NPS: Yellowstone, Hours (Beartooth Highway 2027)",
+     "url": "https://www.nps.gov/yell/planyourvisit/hours.htm"
+    },
+    {
+     "title": "Moss Mansion Museum: Tours",
+     "url": "https://mossmansion.com/visit/tours/"
+    },
+    {
+     "title": "Western Heritage Center: Visit Us",
+     "url": "https://www.ywhc.org/visit-us/"
+    },
+    {
+     "title": "Yellowstone Art Museum: Visit",
+     "url": "https://www.artmuseum.org/enjoy/visit/"
+    },
+    {
+     "title": "AXS: MetraPark Fairgrounds, MontanaFair 2027",
+     "url": "https://www.axs.com/venues/129041/metrapark-fairgrounds-billings-tickets"
+    }
+   ]
+  },
+  "grandjunction": {
+   "name": "大章克申 Grand Junction",
+   "state": "CO",
+   "type": "city",
+   "lat": 39.0677,
+   "lon": -108.5645,
+   "summary": "主街擺滿戶外雕塑，東邊帕利塞德有桃園和酒莊，西邊弗魯塔有恐龍化石博物館；住在這裡，去科羅拉多國家紀念區和格蘭德台地都方便",
+   "hours": "弗魯塔的恐龍之旅博物館夏季 10:00 到 17:00，勞動節後到 16:00；市區的西部博物館週二到週六 10:00 到 16:00，出發前先查",
+   "cutoff": "141 號公路進烏納威普峽谷，有長段沒有加油站和手機訊號，先在市區加滿。響尾蛇峽谷拱門的車道 2 月 15 日到 4 月 15 日禁止開車，其他時候也要高底盤車，下雨就不能走",
+   "reserve": "逛市區和博物館無需預約；營位和 Bin 707 的晚餐先訂",
+   "resUrl": "https://www.visitgrandjunction.com/",
+   "truth": {
+    "badge": "市區博物館要搬走",
+    "fact": "市區的西部博物館 2027 年起陸續搬到弗魯塔的恐龍之旅博物館，可能年底就關門；同一機構的 Cross Orchards 果園史蹟在 2027 年 1 月停止開放，舊導覽還寫著可以參觀"
+   },
+   "i18n": {
+    "ko": "그랜드정션",
+    "ja": "グランドジャンクション",
+    "fr": "Grand Junction",
+    "es": "Grand Junction"
+   },
+   "sources": [
+    {
+     "title": "Visit Grand Junction: Downtown Grand Junction",
+     "url": "https://www.visitgrandjunction.com/listing/downtown-grand-junction/1521/"
+    },
+    {
+     "title": "Discover Grand Junction: Dinosaurs",
+     "url": "https://discovergrandjunction.org/dinosaurs/"
+    },
+    {
+     "title": "KKCO 11 News: Museums of Western Colorado revitalization plan approved (August 2026)",
+     "url": "https://www.kkco11news.com/news/2026/08/05/museums-western-colorado-revitalization-plan-approved"
+    },
+    {
+     "title": "The Business Times: Museums of Western Colorado plan for combined natural history museum (August 2026)",
+     "url": "https://thebusinesstimes.com/museums-of-western-colorado-plan-for-combined-natural-history-museum/"
+    },
+    {
+     "title": "KKCO 11 News: Museums of Western Colorado seeks new operator for Cross Orchards Historic Site",
+     "url": "https://www.kkco11news.com/news/2026/08/28/museums-western-colorado-seeks-new-operator-cross-orchards-historic-site"
+    },
+    {
+     "title": "BLM: Rattlesnake/Mee Canyons",
+     "url": "https://www.blm.gov/visit/rattlesnakemee-canyons"
+    },
+    {
+     "title": "Colorado DOT: Unaweep-Tabeguache Scenic Byway",
+     "url": "https://www.codot.gov/travel/coloradobyways/southwest/unaweep-tabeguache"
+    }
+   ]
+  },
+  "stgeorge": {
+   "name": "聖喬治（猶他） St. George",
+   "state": "UT",
+   "type": "city",
+   "lat": 37.1086,
+   "lon": -113.5841,
+   "summary": "冬天也溫和的紅岩城市：雪峽谷的紅白砂岩和黑熔岩、侏羅紀早期的恐龍腳印、拓荒者蓋的老街，還有沙谷水庫的紅沙灘；往東開車就到錫安",
+   "hours": "雪峽谷州立公園每天 6:00 到 22:00；恐龍發現館每天 10:00 到 17:00，16:30 停止入場",
+   "cutoff": "夏天常超過 41°C（105°F），步道少有樹蔭，清晨走完，每人每小時約 1 公升水。沙谷州立公園 2027 年 3 月 4 到 7 日因越野賽全園關閉。7 到 9 月午後暴雨會讓乾溝突然漲水",
+   "reserve": "雪峽谷和沙谷的營地、圖阿坎和莎士比亞節的票先上網訂；白天逛公園不用預約",
+   "resUrl": "https://greaterzion.com/",
+   "truth": {
+    "badge": "I-15 施工到 2028 年",
+    "fact": "I-15 市區段（6 到 8 號出口）2027 年 1 月 4 日動工加寬，預計 2028 年完工；進城的 Bluff Street 也在翻修，多留一點時間"
+   },
+   "i18n": {
+    "ko": "세인트조지",
+    "ja": "セントジョージ",
+    "fr": "St. George",
+    "es": "St. George"
+   },
+   "sources": [
+    {
+     "title": "Utah State Parks: Snow Canyon",
+     "url": "https://stateparks.utah.gov/parks/snow-canyon/"
+    },
+    {
+     "title": "Utah State Parks: Snow Canyon, Park Fees",
+     "url": "https://stateparks.utah.gov/parks/snow-canyon/park-fees/"
+    },
+    {
+     "title": "St. George Dinosaur Discovery Site",
+     "url": "https://utahdinosaurs.org/visit-the-museum/"
+    },
+    {
+     "title": "Utah State Parks: Sand Hollow",
+     "url": "https://stateparks.utah.gov/parks/sand-hollow/"
+    },
+    {
+     "title": "UDOT: I-15, St. George Boulevard to Bluff Street",
+     "url": "https://udotinput.utah.gov/i15stgeorge"
+    },
+    {
+     "title": "KSL: Crews will begin widening I-15 in St. George in early January (December 31, 2026)",
+     "url": "https://www.ksl.com/article/51655673/crews-will-begin-widening-i-15-in-st-george-in-early-january"
+    },
+    {
+     "title": "UDOT: Bluff Street, St. George Blvd to Main Street",
+     "url": "https://udotinput.utah.gov/stgeorgedowntown"
+    },
+    {
+     "title": "Visit Utah: St. George",
+     "url": "https://www.visitutah.com/places-to-go/cities-and-towns/st-george"
+    }
+   ]
+  },
+  "amarillo": {
+   "name": "阿馬里洛 Amarillo",
+   "state": "TX",
+   "type": "city",
+   "lat": 35.208,
+   "lon": -101.834,
+   "summary": "德州狹長地帶的中心城，老 66 號公路穿過市區：倒插在田裡的 10 輛凱迪拉克、第六街的古董店和老酒館、夸特馬博物館，還有大塊牛排",
+   "hours": "凱迪拉克牧場全天開放、免費；探索中心週二到週六 9:30 到 16:30、週日 12:00 到 16:30；博物館多半週一休",
+   "cutoff": "旅遊書常推薦的狹長地帶平原歷史博物館從 2025 年 3 月起關閉，最快 2027 年夏天重開。露營車博物館冬天休到 3 月 18 日。冬天暴風雪時 I-40 可能封路，先查 drivetexas.org",
+   "reserve": "市區景點無需預約；阿利貝茲燧石採石場只能參加導覽，要先打電話訂",
+   "resUrl": "https://www.visitamarillo.com/",
+   "truth": {
+    "badge": "大歷史博物館關閉中",
+    "fact": "有名的免費 72 盎司（約 2 公斤）牛排是有條件的：牛排和所有配菜都要在 1 小時內吃完，沒吃完就要付 72 美元"
+   },
+   "i18n": {
+    "ko": "애머릴로",
+    "ja": "アマリロ",
+    "fr": "Amarillo",
+    "es": "Amarillo"
+   },
+   "sources": [
+    {
+     "title": "Visit Amarillo: Cadillac Ranch",
+     "url": "https://www.visitamarillo.com/listing/cadillac-ranch/625/"
+    },
+    {
+     "title": "The Big Texan Steak Ranch: FAQ",
+     "url": "https://www.bigtexan.com/pages/faq"
+    },
+    {
+     "title": "Don Harrington Discovery Center: Plan Your Visit",
+     "url": "https://discoverycentercollective.org/don-harrington-discovery-center/"
+    },
+    {
+     "title": "Jack Sisemore RV Museum",
+     "url": "https://www.rvmuseum.net/"
+    },
+    {
+     "title": "Deep Arrival: Panhandle Plains Museum Aims to Open Again in 2027",
+     "url": "https://deeparrival.com/news/panhandle-plains-historical-museum-canyon-texas-reopening-2027-fire-safety/"
+    },
+    {
+     "title": "NPS: Alibates Quarries Tours",
+     "url": "https://www.nps.gov/alfl/planyourvisit/guidedtours.htm"
+    }
+   ]
+  },
+  "fresno": {
+   "name": "弗雷斯諾 Fresno",
+   "state": "CA",
+   "type": "city",
+   "lat": 36.7378,
+   "lon": -119.7871,
+   "summary": "加州中央谷地的農業大城，三座國家公園都在 90 分鐘左右的車程內；果園圍著老城，吃得到巴斯克、亞美尼亞和日本移民開了幾十年的老店",
+   "hours": "動物園每天 9:00 到 16:00；地下花園 2027 年 3 月 19 日重新開放，冬天不開；Kearney 宅邸導覽只在週五到週日",
+   "cutoff": "果園花徑約 2 月中到 3 月中最好看，日期看天氣；冬天清晨 CA-99 常有濃霧，等霧散再上路；夏天常超過 38°C（100°F），戶外排在早上",
+   "reserve": "地下花園導覽名額有限，先上網訂；其他地方不用",
+   "resUrl": "https://undergroundgardens.com/",
+   "truth": {
+    "badge": "三座國家公園的基地",
+    "fact": "西西里移民 Forestiere 為了躲谷地的酷暑，只用鏟子和十字鎬挖了 40 年，挖出深到 7.6 公尺（25 英尺）的地下房間、走道和果園；有些果樹已經超過 90 歲，還長得很好"
+   },
+   "i18n": {
+    "ko": "프레즈노",
+    "ja": "フレズノ",
+    "fr": "Fresno",
+    "es": "Fresno"
+   },
+   "sources": [
+    {
+     "title": "Forestiere Underground Gardens",
+     "url": "https://undergroundgardens.com/"
+    },
+    {
+     "title": "Fresno Chaffee Zoo: Plan Your Visit",
+     "url": "https://fcz.org/plan-your-visit/"
+    },
+    {
+     "title": "Visit Fresno County: Blossom Trail",
+     "url": "https://www.visitfresnocounty.org/things-to-do/attractions/blossom-trail/"
+    },
+    {
+     "title": "Fresno City & County Historical Society: Kearney Mansion Museum",
+     "url": "https://www.valleyhistory.org/visitkmm"
+    },
+    {
+     "title": "Visit Fresno County",
+     "url": "https://www.visitfresnocounty.org/"
+    },
+    {
+     "title": "National Weather Service: Number of Days at Fresno (PDF)",
+     "url": "https://weather.gov/media/hnx/Number%20of%20Days%20at%20FresnoTemps.pdf"
+    }
+   ]
+  },
+  "redding": {
+   "name": "雷丁 Redding",
+   "state": "CA",
+   "type": "city",
+   "lat": 40.5865,
+   "lon": -122.3917,
+   "summary": "沙加緬度河邊的小城：走一座會報時的玻璃人行橋，看沙斯塔水壩、洞穴和淘金鎮遺跡，往西往東都有瀑布；也是去拉森火山和沙斯塔山前的補給站",
+   "hours": "日晷橋免費。沙斯塔水壩遊客中心週五到週二 8:00 到 16:00，週三、週四休息；威士忌鎮遊客中心冬天週一、週二也休息",
+   "cutoff": "夏天常超過 38°C（100°F），戶外排在早上，帶足水。水壩導覽每團只收 20 人，票在開始前 1 小時發，出發前先打 530-247-8500 問當天有沒有團",
+   "reserve": "水壩導覽和沙斯塔湖洞穴都不用預約，只有露營要先訂",
+   "resUrl": "https://visitredding.com/",
+   "truth": {
+    "badge": "水壩週三四休息",
+    "fact": "車可以開過沙斯塔水壩，但要出示駕照和行照，租車的人先把行照找出來；22:00 到 6:00 不放行"
+   },
+   "i18n": {
+    "ko": "레딩",
+    "ja": "レディング",
+    "fr": "Redding",
+    "es": "Redding"
+   },
+   "sources": [
+    {
+     "title": "Bureau of Reclamation: Shasta Dam Tours",
+     "url": "https://www.usbr.gov/mp/ncao/dam-tours.html"
+    },
+    {
+     "title": "Bureau of Reclamation: Shasta Dam access",
+     "url": "https://www.usbr.gov/mp/ncao/dam-access.html"
+    },
+    {
+     "title": "Turtle Bay: Sundial Bridge",
+     "url": "https://www.turtlebay.org/sundial-bridge"
+    },
+    {
+     "title": "NPS: Whiskeytown operating hours",
+     "url": "https://www.nps.gov/whis/planyourvisit/hours.htm"
+    },
+    {
+     "title": "Lake Shasta Caverns: FAQ",
+     "url": "https://www.lakeshastacaverns.com/frequently-asked-questions"
+    },
+    {
+     "title": "Visit Redding: FAQs",
+     "url": "https://visitredding.com/plan-your-trip/faqs/"
+    }
+   ]
+  },
+  "bend": {
+   "name": "本德 Bend",
+   "state": "OR",
+   "type": "city",
+   "lat": 44.0582,
+   "lon": -121.3153,
+   "summary": "德舒特河穿過的高地沙漠城市，西邊是雪山，南邊是火山。城裡看鏡池和老磨坊，近郊有高地沙漠博物館、熔岩丘、史密斯岩和圖馬洛瀑布",
+   "hours": "高地沙漠博物館 3 到 10 月每天 9:00 到 17:00，11 到 2 月 10:00 到 16:00。皮洛特丘的上山公路封到 2027 年 4 月 30 日",
+   "cutoff": "湖泊公路、寶琳娜湖公路和麥肯齊隘口冬天全封，要到五月底或 6 月才開。熔岩河洞穴往年只開五月中到 9 月中，2027 年的日期還沒公布。夜裡比白天冷很多，夏天也要帶外套",
+   "reserve": "夏天的旅館和營地要早訂；熔岩河洞穴要時段票，一週前和前一天 7:00 上網放票",
+   "resUrl": "https://visitbend.com/",
+   "truth": {
+    "badge": "瀑布不在同名公園裡",
+    "fact": "圖馬洛瀑布不在圖馬洛州立公園裡：州立公園在城北，瀑布在城西的山裡，兩地相距約 31 公里（19 英里）。導航要輸入 Tumalo Falls Day Use Area"
+   },
+   "i18n": {
+    "ko": "벤드",
+    "ja": "ベンド",
+    "fr": "Bend",
+    "es": "Bend"
+   },
+   "sources": [
+    {
+     "title": "Visit Bend: FAQs",
+     "url": "https://visitbend.com/faqs/"
+    },
+    {
+     "title": "High Desert Museum: Tickets",
+     "url": "https://www.highdesertmuseum.org/visit/visit-bend-oregon/"
+    },
+    {
+     "title": "Oregon State Parks: Pilot Butte",
+     "url": "https://stateparks.oregon.gov/index.cfm?do=park.profile&parkId=33"
+    },
+    {
+     "title": "Deschutes County Road Department: News and Closures",
+     "url": "https://www.deschutescounty.gov/1134/News-and-Closures"
+    },
+    {
+     "title": "Recreation.gov: Lava River Cave",
+     "url": "https://www.recreation.gov/timed-entry/10089508"
+    },
+    {
+     "title": "Visit Central Oregon: Guide to Volcanic Sites",
+     "url": "https://visitcentraloregon.com/articles/central-oregon-volcanic-sites-guide/"
+    }
+   ]
+  },
+  "missoula": {
+   "name": "密蘇拉 Missoula",
+   "state": "MT",
+   "type": "city",
+   "lat": 46.8721,
+   "lon": -113.994,
+   "summary": "克拉克福克河穿過市中心：看人在河浪上衝浪、騎手工旋轉木馬、爬到山腰的 M 字；野牛保護區、千佛花園和深山鬼鎮都能當天來回",
+   "hours": "旋轉木馬每天 11:00 到 18:00，2027 年 1 月 8 日到 17 日保養休息；野牛保護區夏季 7:00、冬季 8:00 開門，紅眠山路 11 月到 4 月關閉",
+   "cutoff": "野牛保護區的紅眠山路夏天最晚 18:00 進去，全程約 2 小時；拖車、機車和超過 9.1 公尺（30 英尺）的車不准開，國家公園年票也不能用。去加內特鬼鎮的路 1 到 4 月禁止汽車通行",
+   "reserve": "多數景點免預約；秋天到春天要看空降消防員基地，先打 406-329-4934 約時間",
+   "resUrl": "https://destinationmissoula.org/",
+   "truth": {
+    "badge": "睡車上要有許可",
+    "fact": "2024 年 12 月起，在密蘇拉街上睡車裡要有市府許可，而且許可是給無家可歸的人用的；過路旅客請住營地，或停 90 號州際公路的休息站，最多 12 小時"
+   },
+   "i18n": {
+    "ko": "미줄라",
+    "ja": "ミズーラ",
+    "fr": "Missoula",
+    "es": "Missoula"
+   },
+   "sources": [
+    {
+     "title": "A Carousel for Missoula",
+     "url": "https://www.missoulacarousel.org/"
+    },
+    {
+     "title": "CSKT Bison Range: Information and Hours",
+     "url": "https://bisonrange.org/bison-range-information-hours-of-operation"
+    },
+    {
+     "title": "CSKT Bison Range: FAQ",
+     "url": "https://bisonrange.org/faq/"
+    },
+    {
+     "title": "BLM: Garnet Ghost Town",
+     "url": "https://www.blm.gov/visit/garnet-ghost-town"
+    },
+    {
+     "title": "City of Missoula: Vehicle Permitting Program",
+     "url": "https://www.missoula.gov/3383/Vehicle-Permitting-Program"
+    },
+    {
+     "title": "City of Missoula: Ordinance 3763 (PDF)",
+     "url": "https://www.missoula.gov/DocumentCenter/View/74022/Ordinance-3763"
+    },
+    {
+     "title": "Montana DOT: Rest Areas",
+     "url": "https://www.mdt.mt.gov/travinfo/restarea.aspx"
+    },
+    {
+     "title": "Destination Missoula: Downtown Missoula",
+     "url": "https://destinationmissoula.org/downtown-missoula"
+    }
+   ]
+  },
+  "custersp": {
+   "name": "卡斯特州立公園 Custer State Park",
+   "state": "SD",
+   "type": "park",
+   "lat": 43.76902,
+   "lon": -103.39357,
+   "summary": "黑山南段的大型州立公園：約 1400 頭野牛在草原上自由走動，花崗岩尖峰夾著針峰公路，還有西爾文湖和看得到總統山的隧道",
+   "hours": "公園全年開放。遊客中心夏季 8:00 到 20:00，9 月 9:00 到 18:00，10 月到隔年陣亡將士紀念日 9:00 到 16:00；感恩節和聖誕節休息",
+   "cutoff": "針峰公路第一場雪就封，最早 4 月 1 日重開。最窄的針眼隧道只有寬 2.44 公尺（8 英尺）、高 2.97 公尺（9 英尺 9 英寸），大型露營車和拖車去西爾文湖，請從卡斯特鎮走 SD 89",
+   "reserve": "營地可提前 1 年訂，夏季週末通常開放後 1 週內就滿。入園不用預約",
+   "resUrl": "https://gfp.sd.gov/parks/detail/custer-state-park/",
+   "truth": {
+    "badge": "趕野牛 9 月 24 日",
+    "fact": "2027 年的趕野牛活動是 9 月 24 日星期五，觀眾要等野牛全進了圍欄才能離開看台區，通常到中午；停車場清晨就開，請提早到"
+   },
+   "i18n": {
+    "ko": "커스터 주립공원",
+    "ja": "カスター州立公園",
+    "fr": "Parc d'État de Custer",
+    "es": "Parque Estatal Custer"
+   },
+   "sources": [
+    {
+     "title": "South Dakota Game, Fish and Parks: Custer State Park",
+     "url": "https://gfp.sd.gov/parks/detail/custer-state-park/"
+    },
+    {
+     "title": "South Dakota Game, Fish and Parks: Custer State Park Scenic Drives",
+     "url": "https://gfp.sd.gov/csp-scenic-drives/"
+    },
+    {
+     "title": "South Dakota Game, Fish and Parks: Custer State Park Visitor Center",
+     "url": "https://gfp.sd.gov/csp-visitor-center/"
+    },
+    {
+     "title": "South Dakota Game, Fish and Parks: Camping in South Dakota",
+     "url": "https://gfp.sd.gov/camp/"
+    },
+    {
+     "title": "Custer State Park Resort: Buffalo Roundup (2027 date)",
+     "url": "https://custerresorts.com/activities/buffalo-roundup"
+    },
+    {
+     "title": "South Dakota Game, Fish and Parks: Buffalo Roundup",
+     "url": "https://gfp.sd.gov/buffalo-roundup/"
+    },
+    {
+     "title": "South Dakota Game, Fish and Parks: Custer State Park Sights",
+     "url": "https://gfp.sd.gov/csp-sights/"
+    },
+    {
+     "title": "South Dakota Game, Fish and Parks: Custer State Park Trail Mix (trail guide, 2026)",
+     "url": "https://gfp.sd.gov/userdocs/docs/csp_trail_guide.pdf"
+    }
+   ]
+  },
+  "scottsbluff": {
+   "name": "斯科茨崖國家紀念區 Scotts Bluff",
+   "state": "NE",
+   "type": "park",
+   "lat": 41.8285,
+   "lon": -103.708,
+   "summary": "奧勒岡小徑上的地標：北普拉特河旁拔起約 244 公尺（800 英尺）的砂岩崖，開車穿過三座隧道上崖頂，崖下是篷車走過的米切爾山口",
+   "hours": "步道日出到日落。崖頂路夏季 9:00 到 17:30、9 月 8 日到 5 月 22 日 9:00 到 16:00；遊客中心夏季 8:00 到 18:00、平時 8:30 到 16:30",
+   "cutoff": "崖頂公路不准拖車，車長超過 7.6 公尺（25 英尺）或高過 3.53 公尺（11 英尺 7 英寸）也不行。落石、下雪或雷雨時會臨時封路，出發前先打電話 308-436-9700 問",
+   "reserve": "無需預約，也不收門票",
+   "resUrl": "https://www.nps.gov/scbl/planyourvisit/conditions.htm",
+   "truth": {
+    "badge": "拖車不能上崖頂",
+    "fact": "崖頂公路比遊客中心早關，冬半年 16:00 就關閘；崖頂只有 26 個車位。感恩節、聖誕節和元旦公路和遊客中心都關，步道照開"
+   },
+   "i18n": {
+    "ko": "스코츠블러프 국립기념물",
+    "ja": "スコッツブラフ国定公園",
+    "fr": "Monument national de Scotts Bluff",
+    "es": "Monumento nacional Scotts Bluff"
+   },
+   "sources": [
+    {
+     "title": "NPS: Scotts Bluff National Monument, Operating Hours & Seasons",
+     "url": "https://www.nps.gov/scbl/planyourvisit/hours.htm"
+    },
+    {
+     "title": "NPS: Drive the Scotts Bluff Summit Road",
+     "url": "https://www.nps.gov/thingstodo/drive-summit-road.htm"
+    },
+    {
+     "title": "NPS: Scotts Bluff National Monument, Fees & Passes",
+     "url": "https://www.nps.gov/scbl/planyourvisit/fees.htm"
+    },
+    {
+     "title": "NPS: Scotts Bluff National Monument, Basic Information",
+     "url": "https://www.nps.gov/scbl/planyourvisit/basicinfo.htm"
+    },
+    {
+     "title": "NPS: Scotts Bluff National Monument, Superintendent's Compendium",
+     "url": "https://www.nps.gov/scbl/learn/management/superintendent-s-compendium.htm"
+    },
+    {
+     "title": "NPS: Hiking Scotts Bluff National Monument",
+     "url": "https://www.nps.gov/thingstodo/hiking.htm"
+    },
+    {
+     "title": "NPS: Scotts Bluff National Monument, Safety",
+     "url": "https://www.nps.gov/scbl/planyourvisit/safety.htm"
+    },
+    {
+     "title": "NPS: Saddle Rock Trail",
+     "url": "https://www.nps.gov/places/saddle-rock-trail.htm"
+    }
+   ]
+  },
+  "canyondechelly": {
+   "name": "謝伊峽谷 Canyon de Chelly",
+   "state": "AZ",
+   "type": "park",
+   "lat": 36.1533,
+   "lon": -109.539,
+   "summary": "從南緣、北緣兩條柏油路的 10 處觀景台看紅砂岩峽谷：雙塔般的蜘蛛岩、崖壁裡的白屋和木乃伊洞遺址。谷底有納瓦荷家庭種田居住，要跟嚮導才能進去",
+   "hours": "觀景台全年開放；歡迎中心和停車場每天 8:00 到 17:00，感恩節、聖誕節、元旦休息",
+   "cutoff": "納瓦荷保留區 3 月到 11 月用日光節約時間，比亞利桑那州其他地方快 1 小時，預約導覽別算錯。GPS 不可靠：從東邊的 Sawmill 走 7 號路進來是沒人維護的泥土路，請走 Chinle 或 Tsaile",
+   "reserve": "觀景台不用預約；進谷底的導覽直接向登記業者訂，3 月到 10 月先訂好",
+   "resUrl": "https://navajonationparks.org/guided-tour-operators/canyon-de-chelly-tour-operators/",
+   "truth": {
+    "badge": "時間快 1 小時",
+    "fact": "整座峽谷都在納瓦荷族的土地上，約 40 戶人家仍住在裡面。要拍納瓦荷人請先徵得同意，也不要走近他們的住家；保留區內禁酒，公園也禁飛空拍機"
+   },
+   "i18n": {
+    "ko": "캐니언 드 셰이 국립기념물",
+    "ja": "キャニオン・デ・シェイ国定公園",
+    "fr": "Monument national du canyon de Chelly",
+    "es": "Monumento nacional Cañón de Chelly"
+   },
+   "sources": [
+    {
+     "title": "NPS: Canyon de Chelly, Basic Information",
+     "url": "https://www.nps.gov/cach/planyourvisit/basicinfo.htm"
+    },
+    {
+     "title": "NPS: Canyon de Chelly, Operating Hours & Seasons",
+     "url": "https://www.nps.gov/cach/planyourvisit/hours.htm"
+    },
+    {
+     "title": "NPS: Canyon de Chelly, Directions",
+     "url": "https://www.nps.gov/cach/planyourvisit/directions.htm"
+    },
+    {
+     "title": "Navajo Nation Parks & Recreation: Rules & Regulations",
+     "url": "https://navajonationparks.org/rules-regulations/"
+    },
+    {
+     "title": "NPS: Canyon de Chelly, Tours of the Canyon",
+     "url": "https://www.nps.gov/cach/canyon-tours.htm"
+    },
+    {
+     "title": "NPS: Canyon de Chelly, Safety",
+     "url": "https://www.nps.gov/cach/planyourvisit/safety.htm"
+    },
+    {
+     "title": "The American Southwest: Overlooks of Canyon de Chelly",
+     "url": "https://www.americansouthwest.net/arizona/canyon_de_chelly/overlooks.html"
+    },
+    {
+     "title": "NPS: Canyon de Chelly National Monument",
+     "url": "https://www.nps.gov/articles/dechelly.htm"
+    }
+   ]
+  },
+  "littlebighorn": {
+   "name": "小大角戰場 Little Bighorn",
+   "state": "MT",
+   "type": "park",
+   "lat": 45.5703,
+   "lon": -107.4275,
+   "summary": "1876 年 6 月，拉科塔、北夏延和阿拉帕霍戰士在此擊敗卡斯特的第 7 騎兵團。看最後據點丘的白色石碑、印第安紀念碑，再開草原上的導覽路",
+   "hours": "勞動節隔天到陣亡將士紀念日 8:00 到 15:30，夏季 8:30 到 17:30，導覽路 17:00 關；感恩節、聖誕節和元旦休園",
+   "cutoff": "時間一到整個園區都不能進。想開完來回 14.5 公里（9 英里）的導覽路，冬季 14:00 前、夏季 16:00 前要到。夏天白天可能超過攝氏 38 度（華氏 100 度）；門票只能刷卡",
+   "reserve": "無需預約；夏天的克羅族導覽巴士只在當天現場賣票",
+   "resUrl": "https://www.nps.gov/libi/planyourvisit/hours.htm",
+   "truth": {
+    "badge": "新遊客中心未全開",
+    "fact": "新遊客中心目前只開詢問台和書店，其他部分還在施工，新展覽預計 2027 年秋天才安裝。所以參觀以戶外為主"
+   },
+   "i18n": {
+    "ko": "리틀 빅혼 전장 국립기념물",
+    "ja": "リトルビッグホーン古戦場国定公園",
+    "fr": "Champ de bataille de Little Bighorn",
+    "es": "Campo de batalla de Little Bighorn"
+   },
+   "sources": [
+    {
+     "title": "NPS: Little Bighorn Battlefield, Operating Hours & Seasons",
+     "url": "https://www.nps.gov/libi/planyourvisit/hours.htm"
+    },
+    {
+     "title": "NPS: Little Bighorn Battlefield, Visitor Center Construction Project (November 16, 2026)",
+     "url": "https://www.nps.gov/libi/planyourvisit/visitor-center-construction.htm"
+    },
+    {
+     "title": "NPS: Little Bighorn Battlefield, Fees & Passes",
+     "url": "https://www.nps.gov/libi/planyourvisit/fees.htm"
+    },
+    {
+     "title": "NPS: Little Bighorn Battlefield, Safety",
+     "url": "https://www.nps.gov/libi/planyourvisit/safety.htm"
+    },
+    {
+     "title": "NPS: Little Bighorn Battlefield, Guided Tours",
+     "url": "https://www.nps.gov/libi/planyourvisit/guidedtours.htm"
+    },
+    {
+     "title": "NPS: Little Bighorn Battlefield, Superintendent's Compendium",
+     "url": "https://www.nps.gov/libi/learn/management/superintendent-s-compendium.htm"
+    },
+    {
+     "title": "NPS: Little Bighorn Battlefield, Things To Do",
+     "url": "https://www.nps.gov/libi/planyourvisit/things2do.htm"
+    },
+    {
+     "title": "NPS: Indian Memorial",
+     "url": "https://www.nps.gov/libi/learn/historyculture/indian-memorial.htm"
+    }
+   ]
+  },
+  "bighorncanyon": {
+   "name": "大角峽谷 Bighorn Canyon",
+   "state": "WY",
+   "type": "park",
+   "lat": 44.8378,
+   "lon": -108.37728,
+   "summary": "大角河在石灰岩高地切出深谷，被水壩攔成細長的湖。從南區的惡魔峽谷觀景台往下看，沿路找普賴爾山野馬和大角羊，再走到荒廢的牧場",
+   "hours": "園區全年 24 小時開放。洛弗爾遊客中心冬季週二到週六 8:30 到 16:30，夏季每天；碼頭只在夏天營業",
+   "cutoff": "南北兩區在園內沒有路相通，換邊要開大約 3 小時。從洛弗爾往東翻大角山的 US-14A 冬天封閉，通常陣亡將士紀念日週末前才開。觀景台崖邊岩石鬆動，湖邊草叢有響尾蛇",
+   "reserve": "無需預約；馬蹄灣營地只有 10 個營位能訂，其餘先到先選",
+   "resUrl": "https://www.nps.gov/bica/planyourvisit/index.htm",
+   "truth": {
+    "badge": "南北兩區不相通",
+    "fact": "導航設「大角峽谷」前先選邊：看峽谷和野馬要到懷俄明州洛弗爾，往北的公園路到巴里登岸處就沒鋪面了；蒙大拿州史密斯堡那邊以釣魚和開船為主"
+   },
+   "i18n": {
+    "ko": "빅혼 캐니언 국립휴양지",
+    "ja": "ビッグホーンキャニオン国立レクリエーション地域",
+    "fr": "Zone récréative nationale de Bighorn Canyon",
+    "es": "Área recreativa nacional Bighorn Canyon"
+   },
+   "sources": [
+    {
+     "title": "NPS: Bighorn Canyon, Operating Hours & Seasons",
+     "url": "https://www.nps.gov/bica/planyourvisit/hours.htm"
+    },
+    {
+     "title": "NPS: Bighorn Canyon, Winter Services (November 24, 2026)",
+     "url": "https://www.nps.gov/bica/learn/news/2026-11-24-december-updates.htm"
+    },
+    {
+     "title": "NPS: Bighorn Canyon, Directions",
+     "url": "https://www.nps.gov/bica/planyourvisit/directions.htm"
+    },
+    {
+     "title": "NPS: Bighorn Canyon, Places To Go",
+     "url": "https://www.nps.gov/bica/planyourvisit/placestogo.htm"
+    },
+    {
+     "title": "Sheridan Media: US Highway 14A To Close For Winter 2026-27 Season",
+     "url": "https://sheridanmedia.com/news/258374/us-highway-14a-to-close-for-winter-2026-27-season/"
+    },
+    {
+     "title": "NPS: Bighorn Canyon, Superintendent's Compendium (revised May 1, 2026)",
+     "url": "https://www.nps.gov/bica/learn/management/superintendent-s-compendium.htm"
+    },
+    {
+     "title": "NPS: Bighorn Canyon, GPS Coordinates",
+     "url": "https://www.nps.gov/bica/planyourvisit/gps-coordinates.htm"
+    },
+    {
+     "title": "NPS: Bighorn Canyon, Hiking",
+     "url": "https://www.nps.gov/bica/planyourvisit/hiking.htm"
+    }
+   ]
+  },
+  "thermopolis": {
+   "name": "瑟莫波利斯溫泉州立公園 Hot Springs State Park",
+   "state": "WY",
+   "type": "park",
+   "lat": 43.654,
+   "lon": -108.196,
+   "summary": "礦泉從紅色山崖下湧出，流過彩虹般的石灰華階地，落進大角河。走新木棧道和吊橋看階地，開車找州立野牛群，再到免費的州立浴場泡湯",
+   "hours": "園區每天 6:00 到 22:00。州立浴場週一到週六 8:00 到 19:00，週日 12:00 起；冬天可能 17:30 就關，感恩節和聖誕節休息",
+   "cutoff": "浴場免費，但一次只能泡約 20 分鐘，關門前早點到。園內不能過夜。往南的風河峽谷在原住民保留地內，下車釣魚或健行要先買部落許可證；傳奇岩刻 10 月到 4 月大門上鎖，要先在鎮上拿鑰匙",
+   "reserve": "無需預約；州立浴場不收費，直接去就好",
+   "resUrl": "https://www.visitthermopolis.com/things-to-do/landmark/hot-springs-state-park/",
+   "truth": {
+    "badge": "免費泡湯限時",
+    "fact": "有滑水道的 Star Plunge 從 2025 年 1 月關到現在，2026 年檢查又查出漏氣和屋梁下沉，州政府還沒決定翻修還是重建；現在能泡的是免費的州立浴場和收費的 Tepee 泳池"
+   },
+   "i18n": {
+    "ko": "핫스프링스 주립공원 (와이오밍)",
+    "ja": "ホットスプリングス州立公園（ワイオミング州）",
+    "fr": "Parc d'État de Hot Springs (Wyoming)",
+    "es": "Parque Estatal Hot Springs (Wyoming)"
+   },
+   "sources": [
+    {
+     "title": "Hot Springs Wyoming Tourism: Hot Springs State Park",
+     "url": "https://www.visitthermopolis.com/things-to-do/landmark/hot-springs-state-park/"
+    },
+    {
+     "title": "Cowboy State Daily: New 400-Foot Boardwalk At Hot Springs State Park",
+     "url": "https://cowboystatedaily.com/2026/11/29/new-400-foot-boardwalk-at-hot-springs-state-park-gives-water-more-room-to-flow/"
+    },
+    {
+     "title": "WyoFile: Star Plunge future murky after inspectors find 'significant' concerns (September 9, 2026)",
+     "url": "https://wyofile.com/star-plunge-future-murky-after-inspectors-find-significant-concerns-at-thermopolis-water-park/"
+    },
+    {
+     "title": "Thermopolis Independent Record: Bath house hours extended",
+     "url": "https://www.thermopir.com/story/2025/02/27/news/bath-house-hours-extended/15584.html"
+    },
+    {
+     "title": "Thermopolis Independent Record: Hot Springs State Park boardwalk opens (November 19, 2026)",
+     "url": "https://www.thermopir.com/story/2026/11/19/news/hot-springs-state-park-boardwalk-opens/17700.html"
+    },
+    {
+     "title": "Wyoming State Parks: Hot Springs State Park",
+     "url": "https://wyoparks.wyo.gov/index.php/places-to-go/hot-springs"
+    },
+    {
+     "title": "Wyoming State Parks: About Hot Springs",
+     "url": "https://wyoparks.wyo.gov/index.php/about-hot-springs"
+    },
+    {
+     "title": "Cowboy State Daily: The Bulls That Lead Wyoming's Iconic State Bison Herd",
+     "url": "https://cowboystatedaily.com/2025/08/31/meet-thunder-lightning-the-bulls-that-lead-wyomings-iconic-state-bison-herd/"
+    }
+   ]
+  },
+  "makoshika": {
+   "name": "馬科希卡州立公園 Makoshika",
+   "state": "MT",
+   "type": "park",
+   "lat": 47.09,
+   "lon": -104.71,
+   "summary": "蒙大拿州最大的州立公園：彩色惡地、頂著石帽的岩柱，這裡挖出過十多種恐龍；遊客中心看得到三角龍頭骨，再開山路上去看全景",
+   "hours": "公園每天 7:00 到 22:00。遊客中心 5 月 1 日到 9 月 30 日每天 9:00 到 17:00，其餘月份週三到週日 10:00 到 16:00",
+   "cutoff": "主路過了 3.2 公里（2 英里）就是陡坡髮夾彎，拖車和大型露營車不准上去。冬天結冰後這段只能步行，上半部的步道和觀景台車都到不了。下雨後黏土路很滑",
+   "reserve": "營位可提前 6 個月訂，最晚 1 天前；入園不用預約",
+   "resUrl": "https://fwp.mt.gov/stateparks/makoshika",
+   "truth": {
+    "badge": "外州車每天 10 美元",
+    "fact": "2026 年 12 月通過的新價目表把外州車的入園費從 8 美元調到 10 美元，很多網頁還寫舊價；蒙大拿州牌照的車已隨牌照費付過，不用再付"
+   },
+   "i18n": {
+    "ko": "마코시카 주립공원",
+    "ja": "マコシカ州立公園",
+    "fr": "Parc d'État de Makoshika",
+    "es": "Parque Estatal Makoshika"
+   },
+   "sources": [
+    {
+     "title": "Montana State Parks (FWP): Makoshika State Park",
+     "url": "https://fwp.mt.gov/stateparks/makoshika"
+    },
+    {
+     "title": "Montana FWP: Public Use Fee Schedule (adopted December 17, 2026)",
+     "url": "https://fwp.mt.gov/binaries/content/assets/fwp/stateparks/fees-and-regulations/fwp-public-use-fee-schedule_final.pdf"
+    },
+    {
+     "title": "Montana State Parks: Fees and General Information",
+     "url": "https://fwp.mt.gov/stateparks/fees-and-general-information"
+    },
+    {
+     "title": "The Outdoor Wire: winter closure at Makoshika (November 25, 2025)",
+     "url": "https://theoutdoorwire.com/releases/e2dcdbe9-a88c-4417-a377-65b20498f9e8"
+    },
+    {
+     "title": "Billings Gazette: Makoshika RV sites and road limits (March 21, 2025)",
+     "url": "https://billingsgazette.com/outdoors/article_8265b929-ecf5-489c-8dca-0bd5173adcf2.html"
+    },
+    {
+     "title": "Montana State Parks: Makoshika trail and campground map (PDF)",
+     "url": "https://fwp.mt.gov/binaries/content/assets/fwp/stateparks/maps/makoshika-trail-and-campground-map.pdf"
+    },
+    {
+     "title": "Montana Dinosaur Trail: Makoshika State Park",
+     "url": "https://mtdinotrail.org/makoshika-state-park/"
+    },
+    {
+     "title": "Roaming Montana: Makoshika State Park guide",
+     "url": "https://roamingmontana.com/makoshika-state-park/"
+    }
+   ]
+  },
+  "coloradonm": {
+   "name": "科羅拉多國家紀念區 Colorado National Monument",
+   "state": "CO",
+   "type": "park",
+   "lat": 39.1019,
+   "lon": -108.7347,
+   "summary": "科羅拉多高原邊緣的紅色砂岩峽谷，獨立紀念岩和焦爐群從谷底站起來；開 37 公里（23 英里）的崖頂公路，19 處觀景點一路俯瞰大章克申所在的谷地",
+   "hours": "公園和崖頂公路全年 24 小時開放；遊客中心 4 到 9 月 9:00 到 17:00，冬季到 16:00，感恩節、聖誕節和元旦休息",
+   "cutoff": "崖頂公路窄、沒有路肩，旁邊就是懸崖；怕高就從西邊 Fruita 入口往東開，車比較靠內側。隧道要開頭燈。園內沒有加油站，步道上沒有水。7 到 9 月常有山洪",
+   "reserve": "白天入園無需預約；營位連當天入住都要先上 recreation.gov 訂，最早 6 個月前",
+   "resUrl": "https://www.nps.gov/colm/planyourvisit/index.htm",
+   "truth": {
+    "badge": "下大雪會封路",
+    "fact": "崖頂公路說是全年開放，但下大雪時，DS 路到獨立紀念岩觀景點的上段會放下閘門，雪停後 24 小時內才清好；冬天出發前先打(970) 858-3617 轉 350 問路況"
+   },
+   "i18n": {
+    "ko": "콜로라도 국립기념물",
+    "ja": "コロラド国定公園",
+    "fr": "Colorado National Monument",
+    "es": "Monumento nacional de Colorado"
+   },
+   "sources": [
+    {
+     "title": "NPS: Hours of Operation",
+     "url": "https://www.nps.gov/colm/planyourvisit/hours.htm"
+    },
+    {
+     "title": "NPS: Current Conditions",
+     "url": "https://www.nps.gov/colm/planyourvisit/conditions.htm"
+    },
+    {
+     "title": "NPS: Rim Rock Drive Road Information",
+     "url": "https://www.nps.gov/colm/planyourvisit/road-information.htm"
+    },
+    {
+     "title": "NPS: Scenic Rim Rock Drive",
+     "url": "https://www.nps.gov/colm/planyourvisit/scenic-rim-rock-drive.htm"
+    },
+    {
+     "title": "NPS: Your Safety",
+     "url": "https://www.nps.gov/colm/planyourvisit/safety.htm"
+    },
+    {
+     "title": "NPS: The Geology of Rim Rock Drive (PDF)",
+     "url": "https://www.nps.gov/colm/planyourvisit/upload/01294-Rim-Rock-Geo.PDF"
+    },
+    {
+     "title": "NPS: Bicycling",
+     "url": "https://www.nps.gov/colm/planyourvisit/bicycling.htm"
+    },
+    {
+     "title": "NPS: Directions",
+     "url": "https://www.nps.gov/colm/planyourvisit/directions.htm"
+    }
+   ]
+  },
+  "dinosaurnm": {
+   "name": "恐龍國家紀念區 Dinosaur",
+   "state": "UT",
+   "type": "park",
+   "lat": 40.4383,
+   "lon": -109.3072,
+   "summary": "一面岩壁上還嵌著約 1,500 塊恐龍骨，有幾塊可以摸；兩河切出的深峽谷在科羅拉多州那一邊，從哈珀角公路往下看綠河和揚帕河，路邊還有古代岩刻",
+   "hours": "恐龍化石館全年開放：春秋 9:00 到 17:00，5 月 17 日到 9 月 20 日 8:00 到 17:30，冬季 10:00 到 16:00；感恩節、聖誕節、元旦休息",
+   "cutoff": "看化石在猶他州 Jensen，看峽谷在科羅拉多州 Dinosaur，是兩個方向，一天排不完全部。哈珀角公路冬天到 4 月中封閉。園內沒有加油站，油箱保持半滿以上；土路淋濕後連四輪驅動也走不了",
+   "reserve": "參觀無需預約；綠河營地部分營位和團體營位可在 recreation.gov 先訂",
+   "resUrl": "https://www.nps.gov/dino/planyourvisit/index.htm",
+   "truth": {
+    "badge": "化石只在猶他州那邊",
+    "fact": "導航直接搜園名，常會帶到科羅拉多州的管理處，那一邊沒有恐龍化石。要看化石，請設猶他州 Jensen 附近的 Quarry Visitor Center"
+   },
+   "i18n": {
+    "ko": "다이너소어 국립기념물",
+    "ja": "ダイナソー国定公園",
+    "fr": "Monument national Dinosaur",
+    "es": "Monumento nacional Dinosaurio"
+   },
+   "sources": [
+    {
+     "title": "NPS: Quarry Exhibit Hall",
+     "url": "https://www.nps.gov/dino/planyourvisit/quarry-exhibit-hall.htm"
+    },
+    {
+     "title": "NPS: Visitor Centers",
+     "url": "https://www.nps.gov/dino/planyourvisit/visitorcenters.htm"
+    },
+    {
+     "title": "NPS: Directions",
+     "url": "https://www.nps.gov/dino/planyourvisit/directions.htm"
+    },
+    {
+     "title": "NPS: Current Conditions",
+     "url": "https://www.nps.gov/dino/planyourvisit/conditions.htm"
+    },
+    {
+     "title": "NPS: Safety",
+     "url": "https://www.nps.gov/dino/planyourvisit/safety.htm"
+    },
+    {
+     "title": "NPS: Places To Go",
+     "url": "https://www.nps.gov/dino/planyourvisit/placestogo.htm"
+    },
+    {
+     "title": "NPS: Drive the Harpers Corner Road",
+     "url": "https://www.nps.gov/thingstodo/harpers-corner-road.htm"
+    },
+    {
+     "title": "NPS: Hike to the Swelter Shelter Petroglyphs",
+     "url": "https://www.nps.gov/thingstodo/sweltersheltertrail.htm"
+    }
+   ]
+  },
+  "flaminggorge": {
+   "name": "火焰峽 Flaming Gorge",
+   "state": "UT",
+   "type": "park",
+   "lat": 40.914,
+   "lon": -109.421,
+   "summary": "紅色岩壁夾著 146 公里（91 英里）長的藍綠色水庫；從紅峽谷觀景台往下看落差 400 多公尺，再開羊溪峽谷環線看折彎直立的岩層和大角羊，壩下的綠河可以泛舟",
+   "hours": "公路和觀景台全年開放；水壩遊客中心 4 月 15 日到 10 月 15 日 9:00 到 17:00，紅峽谷遊客中心陣亡將士紀念日到勞動節 9:00 到 17:00",
+   "cutoff": "羊溪峽谷環線冬天封閉。水庫到 2027 年 4 月要放水支援鮑威爾湖，水位比平常低約 10.7 公尺（35 英尺），要下船請先查船坡道。園區很大，小鎮只有 Manila 和 Dutch John，油和食物先在弗納爾補齊",
+   "reserve": "參觀無需預約；夏天週末的營地先在 recreation.gov 訂",
+   "resUrl": "https://www.recreation.gov/gateways/1030",
+   "truth": {
+    "badge": "水壩已經沒有導覽",
+    "fact": "很多網站還寫可以參加水壩導覽，但墾務局說導覽已經不辦了；現在只能看遊客中心的展覽，再走一段壩頂步道看下游那一側"
+   },
+   "i18n": {
+    "ko": "플레이밍 고지 국립휴양지",
+    "ja": "フレイミング・ゴージ国立レクリエーション地域",
+    "fr": "Zone récréative nationale de Flaming Gorge",
+    "es": "Área recreativa nacional Flaming Gorge"
+   },
+   "sources": [
+    {
+     "title": "Visit Utah: Flaming Gorge, Logistics",
+     "url": "https://www.visitutah.com/places-to-go/parks-outdoors/flaming-gorge/logistics"
+    },
+    {
+     "title": "Bureau of Reclamation: Flaming Gorge Dam Visitor Center reopens",
+     "url": "https://www.usbr.gov/newsroom/news-release/5210"
+    },
+    {
+     "title": "KSL.com: More water being released from Flaming Gorge",
+     "url": "https://www.ksl.com/article/51621145/more-water-being-released-from-flaming-gorge-to-help-lake-powell"
+    },
+    {
+     "title": "Utah Geological Survey: Sheep Creek Canyon",
+     "url": "https://geology.utah.gov/map-pub/survey-notes/geosights/geosights-sheep-creek/"
+    },
+    {
+     "title": "Ashley National Forest: Red Canyon Visitor Center",
+     "url": "https://www.fs.usda.gov/r04/ashley/recreation/red-canyon-visitor-center"
+    },
+    {
+     "title": "Visit Utah: Flaming Gorge Driving Guide",
+     "url": "https://www.visitutah.com/places-to-go/parks-outdoors/flaming-gorge/scenic-driving"
+    },
+    {
+     "title": "Visit Utah: Canyon Rim Trail",
+     "url": "https://www.visitutah.com/articles/flaming-gorge-canyon-rim-trail"
+    },
+    {
+     "title": "Visit Utah: Must-Do at Flaming Gorge",
+     "url": "https://www.visitutah.com/places-to-go/parks-outdoors/flaming-gorge/must-do"
+    }
+   ]
+  },
+  "goblinvalley": {
+   "name": "哥布林谷州立公園 Goblin Valley",
+   "state": "UT",
+   "type": "park",
+   "lat": 38.5737,
+   "lon": -110.7071,
+   "summary": "谷底站著幾千座香菇形、小妖怪形的紅砂岩，沒有固定路線，走下樓梯就能在石頭間隨意繞；夜空是全世界數一數二的黑，隔壁還有小野馬窄縫峽谷",
+   "hours": "園區每天 6:00 到 22:00；遊客中心冬季週二到週日 9:00 到 16:00，到 3 月前週一休息",
+   "cutoff": "夏天會超過 38°C，谷裡幾乎沒有遮蔭，清晨或傍晚再走。預報有雨就別進任何窄峽谷。加油要到 Hanksville，開車約 36 分鐘。春秋週末可能客滿，要在門口等",
+   "reserve": "白天入園不用預約；營位和 2 座蒙古包可提前 4 個月訂",
+   "resUrl": "https://stateparks.utah.gov/parks/goblin-valley/",
+   "truth": {
+    "badge": "外州旅客票較貴",
+    "fact": "2027 年 1 月 1 日起，不住猶他州的人每車 25 美元，州民 20 美元；票用到隔天 22:00，所以傍晚進園看星星，隔天早上還能再來一次"
+   },
+   "i18n": {
+    "ko": "고블린 밸리 주립공원",
+    "ja": "ゴブリンバレー州立公園",
+    "fr": "Parc d'État de Goblin Valley",
+    "es": "Parque estatal Goblin Valley"
+   },
+   "sources": [
+    {
+     "title": "Utah State Parks: Goblin Valley State Park",
+     "url": "https://stateparks.utah.gov/parks/goblin-valley/"
+    },
+    {
+     "title": "Utah State Parks: Goblin Valley, Park Fees",
+     "url": "https://stateparks.utah.gov/parks/goblin-valley/park-fees/"
+    },
+    {
+     "title": "Utah State Parks: Goblin Valley, Current Conditions",
+     "url": "https://stateparks.utah.gov/parks/goblin-valley/current-conditions/"
+    },
+    {
+     "title": "Utah State Parks: Goblin Valley Brochure 2026 (PDF)",
+     "url": "https://stateparks.utah.gov/wp-content/uploads/Goblin-Valley-Brochure-2026-Web.pdf"
+    },
+    {
+     "title": "ReserveAmerica: Goblin Valley State Park",
+     "url": "https://utahstateparks.reserveamerica.com/camping/goblin-valley-state-park/r/campgroundDetails.do?contractCode=UT&parkId=344291"
+    },
+    {
+     "title": "Town of Hanksville: Attractions",
+     "url": "https://www.hanksvilleutah.gov/attractions"
+    },
+    {
+     "title": "Utah State Parks: Goblin Valley, Hiking and Rappelling",
+     "url": "https://stateparks.utah.gov/parks/goblin-valley/hiking-and-rappelling/"
+    },
+    {
+     "title": "Utah State Parks: Goblin Valley, Camping and Yurts",
+     "url": "https://stateparks.utah.gov/parks/goblin-valley/camping-yurts/"
+    }
+   ]
+  },
+  "escalante": {
+   "name": "大階梯埃斯卡蘭特 Grand Staircase-Escalante",
+   "state": "UT",
+   "type": "park",
+   "lat": 37.7745,
+   "lon": -111.614,
+   "summary": "沿 12 號公路開過成片白色和橘色的光滑砂岩，走到 38 公尺高的卡夫溪瀑布，再鑽進最窄只有 25 公分的 Spooky 狹縫峽谷；地方大、人少、路很野",
+   "hours": "全年開放。埃斯卡蘭特遊客中心冬季週一到週五 9:00 到 16:00，夏季週二到週六 9:00 到 16:00",
+   "cutoff": "主要步道口多在泥土路盡頭，下雨後連四輪驅動車都會陷住，出發前看土地管理局的每週路況。離開鎮上就沒有油、水和手機訊號。Cannonville 遊客中心關閉，何時重開未定",
+   "reserve": "白天不用預約；在車上或帳篷過夜要先拿免費過夜許可",
+   "resUrl": "https://www.blm.gov/programs/national-conservation-lands/utah/grand-staircase-escalante-national-monument/travel-info",
+   "truth": {
+    "badge": "紀念區縮小約九成",
+    "fact": "2026 年 7 月 13 日總統公告把紀念區縮到約 735 平方公里；魔鬼花園、Peek-a-Boo 和 Cottonwood 路已劃到界外，但仍是聯邦土地，照樣能去，訴訟還沒結束"
+   },
+   "i18n": {
+    "ko": "그랜드 스테어케이스-에스칼란테 국가기념물",
+    "ja": "グランド・ステアケース＝エスカランテ国定公園",
+    "fr": "Monument national de Grand Staircase-Escalante",
+    "es": "Monumento Nacional Grand Staircase-Escalante"
+   },
+   "sources": [
+    {
+     "title": "BLM: Grand Staircase-Escalante National Monument",
+     "url": "https://www.blm.gov/programs/national-conservation-lands/utah/grand-staircase-escalante-national-monument"
+    },
+    {
+     "title": "BLM: Grand Staircase-Escalante, Visitor Centers",
+     "url": "https://www.blm.gov/programs/national-conservation-lands/utah/grand-staircase-escalante-national-monument/visitor-centers"
+    },
+    {
+     "title": "BLM: Grand Staircase-Escalante, Current Travel Information",
+     "url": "https://www.blm.gov/programs/national-conservation-lands/utah/grand-staircase-escalante-national-monument/travel-info"
+    },
+    {
+     "title": "The White House: Modifying the Grand Staircase-Escalante National Monument (July 13, 2026)",
+     "url": "https://www.whitehouse.gov/presidential-actions/2026/07/modifying-the-grand-staircase-escalante-national-monument/"
+    },
+    {
+     "title": "KSL: Judge reopens lawsuits challenging cuts of Bears Ears, Grand Staircase-Escalante (October 2026)",
+     "url": "https://static.ksl.com/article/51637381/judge-reopens-lawsuits-challenging-cuts-of-bears-ears-grand-staircase-escalante"
+    },
+    {
+     "title": "BLM: Dry Fork Road (Peek-A-Boo and Spooky Gulch)",
+     "url": "https://www.blm.gov/visit/dry-fork-road-peek-boo-and-spooky-gulch"
+    },
+    {
+     "title": "BLM: Grand Staircase-Escalante, Safety and Conditions",
+     "url": "https://www.blm.gov/programs/national-conservation-lands/utah/grand-staircase-escalante-national-monument/safety-conditions"
+    },
+    {
+     "title": "BLM: Lower Calf Creek Falls Trail",
+     "url": "https://www.blm.gov/visit/lower-calf-creek-falls-trail"
+    }
+   ]
+  },
+  "cedarbreaks": {
+   "name": "雪松崩國家紀念區 Cedar Breaks",
+   "state": "UT",
+   "type": "park",
+   "lat": 37.612,
+   "lon": -112.837,
+   "summary": "海拔超過 3,000 公尺的巨大圓形岩谷，紅、橘、紫的岩壁和尖塔像更高、更安靜的布萊斯峽谷；7、8 月草原開滿野花，崖邊還有千年狐尾松",
+   "hours": "紀念區全年開放；遊客中心夏季每天 9:00 到 17:00，2026 年從 5 月 22 日開到 10 月 17 日",
+   "cutoff": "園路 UT-148 約 11 月中起封雪半年，冬天開不到主要觀景點。海拔高，容易喘和頭痛，午後常有雷雨，夏天也要帶外套。園裡沒有餐廳和加油站，先在 Cedar City 或 Panguitch 加油",
+   "reserve": "白天不用預約；營地只在夏天開，可提前 6 個月在 Recreation.gov 訂",
+   "resUrl": "https://www.nps.gov/cebr/planyourvisit/conditions.htm",
+   "truth": {
+    "badge": "比錫安冷得多",
+    "fact": "這裡比附近的公園低 10 到 30 華氏度（約 6 到 17°C），7 月也可能下冰珠；很多人穿短袖上來，冷到失溫，車上先放件厚外套"
+   },
+   "i18n": {
+    "ko": "시더 브레이크스 국가기념물",
+    "ja": "シダーブレイクス国定公園",
+    "fr": "Monument national de Cedar Breaks",
+    "es": "Monumento Nacional Cedar Breaks"
+   },
+   "sources": [
+    {
+     "title": "NPS: Cedar Breaks, Current Conditions",
+     "url": "https://www.nps.gov/cebr/planyourvisit/conditions.htm"
+    },
+    {
+     "title": "NPS: Cedar Breaks, State Route 148 opens for the season (May 13, 2026)",
+     "url": "https://www.nps.gov/cebr/learn/news/state-route-148-opens-for-the-season-at-cedar-breaks-national-monument.htm"
+    },
+    {
+     "title": "NPS: Cedar Breaks winds down summer operations (October 7, 2026)",
+     "url": "https://www.nps.gov/cebr/learn/news/cedar-breaks-national-monument-winds-down-summer-operations.htm"
+    },
+    {
+     "title": "NPS: Cedar Breaks, Safety",
+     "url": "https://www.nps.gov/cebr/planyourvisit/safety.htm"
+    },
+    {
+     "title": "NPS: Cedar Breaks, Campgrounds",
+     "url": "https://www.nps.gov/cebr/planyourvisit/campgrounds.htm"
+    },
+    {
+     "title": "NPS: Cedar Breaks brochure and map (PDF)",
+     "url": "https://npgallery.nps.gov/GetAsset/28481be5-15ef-40bc-b4a1-8d7355fd88aa/original.pdf"
+    },
+    {
+     "title": "NPS: Cedar Breaks, Hike a Trail",
+     "url": "https://www.nps.gov/cebr/planyourvisit/hike-a-trail.htm"
+    },
+    {
+     "title": "NPS: Cedar Breaks, Guided Snowshoe Tours",
+     "url": "https://www.nps.gov/cebr/planyourvisit/guided-snowshoe-tours.htm"
+    }
+   ]
+  },
+  "deadhorse": {
+   "name": "死馬點州立公園 Dead Horse Point",
+   "state": "UT",
+   "type": "park",
+   "lat": 38.488,
+   "lon": -109.736,
+   "summary": "站在台地尖端，往下約 610 公尺（2,000 英尺）看科羅拉多河繞成一個大彎。園區不大，開車就到主觀景台，日出、日落都值得等，可以和峽谷地排同一天",
+   "hours": "全年 6:00 到 22:00；遊客中心每天 7:00 到 17:00，感恩節、聖誕節、元旦休息",
+   "cutoff": "當日遊客 22:00 前要離開，想留下來看星星就要住園內營地或蒙古包。台地上的水每天用卡車運來，露營車不能加水；油和水先在 Moab 加滿",
+   "reserve": "進園不用預約；營位和蒙古包最早 4 個月前開放，3 月到 11 月幾乎天天客滿",
+   "resUrl": "https://utahstateparks.reserveamerica.com/camping/dead-horse-point-state-park/r/campgroundDetails.do?contractCode=UT&parkId=344161",
+   "truth": {
+    "badge": "國家公園年票不能用",
+    "fact": "傳說以前牛仔用樹枝封住只有 27 公尺（30 碼）寬的岩頸，把野馬圈在這塊岩台上，有一次馬群被忘在這裡渴死，才有這個名字。電影《末路狂花》的最後一幕也在這裡拍"
+   },
+   "i18n": {
+    "ko": "데드호스 포인트 주립공원",
+    "ja": "デッドホース・ポイント州立公園",
+    "fr": "Parc d'État de Dead Horse Point",
+    "es": "Parque Estatal Dead Horse Point"
+   },
+   "sources": [
+    {
+     "title": "Utah State Parks: Dead Horse Point",
+     "url": "https://stateparks.utah.gov/parks/dead-horse-point/"
+    },
+    {
+     "title": "Utah State Parks: Dead Horse Point, Park Fees",
+     "url": "https://stateparks.utah.gov/parks/dead-horse-point/park-fees/"
+    },
+    {
+     "title": "Utah State Parks: Dead Horse Point, History",
+     "url": "https://stateparks.utah.gov/parks/dead-horse-point/history/"
+    },
+    {
+     "title": "DarkSky International: Dead Horse Point State Park",
+     "url": "https://darksky.org/places/dead-horse-point-state-park-dark-sky-park/"
+    },
+    {
+     "title": "Utah State Parks: Dead Horse Point, Hiking",
+     "url": "https://stateparks.utah.gov/parks/dead-horse-point/hiking/"
+    },
+    {
+     "title": "Utah State Parks: Dead Horse Point, Mixed-Use Trails",
+     "url": "https://stateparks.utah.gov/parks/dead-horse-point/mixed-use-trails/"
+    },
+    {
+     "title": "Discover Moab: Dead Horse Mesa Scenic Byway U-313",
+     "url": "https://www.discovermoab.com/places-to-go/scenic-byways/scenic-byway-u-313/"
+    },
+    {
+     "title": "BLM: Moab Visitor Guide",
+     "url": "https://www.blm.gov/sites/default/files/docs/2025-03/FINAL_508%20Complaint_BLM%20Moab%20Visitor%20Guide%207.16.24.pdf"
+    }
+   ]
+  },
+  "naturalbridges": {
+   "name": "天然橋國家紀念區 Natural Bridges",
+   "state": "UT",
+   "type": "park",
+   "lat": 37.609,
+   "lon": -109.977,
+   "summary": "開 14.5 公里（9 英里）的單行環路，看溪流鑿穿砂岩留下的三座天然橋，每座都能走到橋下。入夜後星空很黑，是世界第一座國際暗空公園",
+   "hours": "園路和步道 24 小時全年開放；遊客中心 9:00 到 16:00，冬季週二到週四休息",
+   "cutoff": "這一帶沒有手機訊號、加油站和餐廳，可能要開 80 公里（50 英里）以上才找得到，先在 Blanding 加滿油、買好吃的。水只有遊客中心有，冬天它沒開門就裝不到",
+   "reserve": "進園不用預約；營地只有 13 個位子，全部要先在 Recreation.gov 訂",
+   "resUrl": "https://www.recreation.gov/camping/campgrounds/272257",
+   "truth": {
+    "badge": "沒有加油站",
+    "fact": "西帕普橋高 67 公尺（220 英尺）、跨度 82 公尺（268 英尺），三座裡最大；奧瓦喬莫橋最薄處只剩 3 公尺（9 英尺）。1908 年成立，是猶他州第一個國家公園管理局的園區"
+   },
+   "i18n": {
+    "ko": "내추럴 브리지스 국립기념물",
+    "ja": "ナチュラル・ブリッジズ国定公園",
+    "fr": "Monument national des Natural Bridges",
+    "es": "Monumento nacional Natural Bridges"
+   },
+   "sources": [
+    {
+     "title": "NPS: Natural Bridges, Basic Information",
+     "url": "https://www.nps.gov/nabr/planyourvisit/basicinfo.htm"
+    },
+    {
+     "title": "NPS: Natural Bridges, Operating Hours & Seasons",
+     "url": "https://www.nps.gov/nabr/planyourvisit/hours.htm"
+    },
+    {
+     "title": "NPS: Natural Bridges, Safety",
+     "url": "https://www.nps.gov/nabr/planyourvisit/safety.htm"
+    },
+    {
+     "title": "NPS: Weekend Getaway to Natural Bridges",
+     "url": "https://www.nps.gov/articles/getaway-nabr.htm"
+    },
+    {
+     "title": "NPS: Natural Bridges, Directions",
+     "url": "https://www.nps.gov/nabr/planyourvisit/directions.htm"
+    },
+    {
+     "title": "NPS: Natural Bridges, Visiting in Summer",
+     "url": "https://www.nps.gov/nabr/planyourvisit/summer.htm"
+    },
+    {
+     "title": "NPS: Natural Bridges, Animals",
+     "url": "https://www.nps.gov/nabr/learn/nature/animals.htm"
+    },
+    {
+     "title": "NPS: Natural Bridges, Hiking",
+     "url": "https://www.nps.gov/nabr/planyourvisit/hiking.htm"
+    }
+   ]
+  },
+  "paloduro": {
+   "name": "帕羅杜羅峽谷州立公園 Palo Duro Canyon",
+   "state": "TX",
+   "type": "park",
+   "lat": 34.985,
+   "lon": -101.702,
+   "summary": "平坦高原上突然裂開的紅色峽谷，被稱為德州的大峽谷；開車下到谷底，看一層層紅色岩壁、燈塔岩、長角牛和夏夜的露天歌舞劇",
+   "hours": "每天開放，大門 7:30 到 22:00，辦公室 7:30 到 17:30；12 月初的狩獵期，谷底大部分封閉",
+   "cutoff": "夏天谷底可能熱到 60°C（140°F），中暑和熱死意外多半發生在燈塔步道，7:30 開門就出發，每走 1.6 公里（1 英里）每人帶約 1 公升水。公園常額滿，先訂一日票。大雨時河水會淹過低窪路段",
+   "reserve": "一日票最早 1 個月前、營位最早 5 個月前在 texasstateparks.org 訂；夏天和週末務必先訂",
+   "resUrl": "https://tpwd.texas.gov/state-parks/palo-duro-canyon",
+   "truth": {
+    "badge": "國家公園年票不能用",
+    "fact": "這裡是州立公園，聯邦年票不能用，而且按人頭收費，不是按車。一年 70 美元的德州州立公園年票，連同行的客人都能進 80 多個公園"
+   },
+   "i18n": {
+    "ko": "팔로듀로 캐니언 주립공원",
+    "ja": "パロ・デューロ・キャニオン州立公園",
+    "fr": "Parc d'État de Palo Duro Canyon",
+    "es": "Parque Estatal Palo Duro Canyon"
+   },
+   "sources": [
+    {
+     "title": "Texas Parks and Wildlife: Palo Duro Canyon State Park",
+     "url": "https://tpwd.texas.gov/state-parks/palo-duro-canyon"
+    },
+    {
+     "title": "Texas Parks and Wildlife: Palo Duro Canyon, Trails Information",
+     "url": "https://tpwd.texas.gov/state-parks/palo-duro-canyon/trails-info"
+    },
+    {
+     "title": "Texas Parks and Wildlife: Palo Duro Canyon, Park Alert",
+     "url": "https://tpwd.texas.gov/state-parks/palo-duro-canyon/alert-1"
+    },
+    {
+     "title": "Partners in Palo Duro Canyon: FAQ",
+     "url": "https://palodurocanyon.com/faq/"
+    },
+    {
+     "title": "Texas Parks and Wildlife: Palo Duro Canyon Facility Map",
+     "url": "https://tpwd.texas.gov/publications/pwdpubs/media/park_maps/pwd_mp_p4506_007g.pdf"
+    },
+    {
+     "title": "Texas Parks and Wildlife: Palo Duro Canyon, Campsites",
+     "url": "https://tpwd.texas.gov/state-parks/palo-duro-canyon/fees-facilities/campsites"
+    },
+    {
+     "title": "TEXAS Outdoor Musical: FAQs",
+     "url": "https://www.texas-show.com/p/about/faqs"
+    },
+    {
+     "title": "24 Hours in the Canyon",
+     "url": "https://www.24hoursinthecanyon.org/"
+    }
+   ]
+  },
+  "guadalupemtns": {
+   "name": "瓜達盧佩山國家公園 Guadalupe Mountains",
+   "state": "TX",
+   "type": "park",
+   "lat": 31.8943,
+   "lon": -104.8217,
+   "summary": "德州最高的山：二疊紀海底礁岩隆起成埃爾卡皮坦峭壁，可以登上瓜達盧佩峰、走進麥基特里克峽谷看溪水和秋葉，西邊還有白色石膏沙丘",
+   "hours": "公園全年 24 小時開放；松泉遊客中心每天 8:00 到 16:00（山區時間），感恩節、聖誕節、元旦休息；麥基特里克峽谷 8:00 到 17:00",
+   "cutoff": "遊客中心往東西兩邊各約 56 公里（35 英里）都沒有加油站，園內沒有餐廳和旅館，步道上沒有水。春秋週末松泉停車場上午就滿。11 到 3 月常有時速 48 公里（30 英里）以上的大風",
+   "reserve": "兩個營地的營位都要在 recreation.gov 先訂，最早 6 個月前；白天入園無需預約",
+   "resUrl": "https://www.nps.gov/gumo/planyourvisit/index.htm",
+   "truth": {
+    "badge": "這裡用山區時間",
+    "fact": "公園用山區時間，德州大部分地方用中部時間，手機常抓錯。麥基特里克峽谷的公路閘門照山區時間 17:00 上鎖，要在那之前把車開出來"
+   },
+   "i18n": {
+    "ko": "과달루페 산맥 국립공원",
+    "ja": "グアダルーペ山脈国立公園",
+    "fr": "Parc national des Guadalupe Mountains",
+    "es": "Parque Nacional de las Montañas de Guadalupe"
+   },
+   "sources": [
+    {
+     "title": "NPS: Guadalupe Mountains, Operating Hours & Seasons",
+     "url": "https://www.nps.gov/gumo/planyourvisit/hours.htm"
+    },
+    {
+     "title": "NPS: Guadalupe Mountains, FAQs",
+     "url": "https://www.nps.gov/gumo/faqs.htm"
+    },
+    {
+     "title": "NPS: What Time Is It?",
+     "url": "https://www.nps.gov/thingstodo/gumo_whattimeisit.htm"
+    },
+    {
+     "title": "NPS: Planning A Visit When It's Busy",
+     "url": "https://www.nps.gov/gumo/planyourvisit/whenitsbusy.htm"
+    },
+    {
+     "title": "NPS: Geologic Formations",
+     "url": "https://www.nps.gov/gumo/learn/nature/geologicformations.htm"
+    },
+    {
+     "title": "NPS: Plan Your Visit",
+     "url": "https://www.nps.gov/gumo/planyourvisit/index.htm"
+    },
+    {
+     "title": "NPS: Superintendent's Compendium",
+     "url": "https://www.nps.gov/gumo/learn/management/superintendents_compendium.htm"
+    },
+    {
+     "title": "NPS: Parking",
+     "url": "https://www.nps.gov/gumo/planyourvisit/parking.htm"
+    }
+   ]
+  },
+  "bandelier": {
+   "name": "班德利爾國家紀念區 Bandelier",
+   "state": "NM",
+   "type": "park",
+   "lat": 35.7788,
+   "lon": -106.2708,
+   "summary": "弗里霍萊斯峽谷的凝灰岩崖壁上，有古代普韋布洛人挖出的洞室、圓形村落蒂奧尼，爬木梯進洞；還有高懸的壁龕之家和台地上的桑卡維",
+   "hours": "每天黎明到黃昏開放，聖誕節和大雪時關閉；遊客中心 9:00 到 17:00，陣亡將士紀念日到勞動節 8:00 到 18:00",
+   "cutoff": "峽谷停車場停滿時，車會在入口被請回去，春假和假日要在 9:00 前或 15:00 後到。入園費只收卡。峽谷裡幾乎沒有手機訊號，導航常把車帶到偏遠的步道口，照 NM-4 路標開",
+   "reserve": "入園無需預約；杜松營地 B、C 圈最早 6 個月前在 recreation.gov 訂",
+   "resUrl": "https://www.nps.gov/band/planyourvisit/index.htm",
+   "truth": {
+    "badge": "不再從白石鎮接駁",
+    "fact": "舊資料常說夏天要從白石鎮搭接駁車，2026 年起已經不是：自己開車進峽谷，接駁車只在園內停車場和遊客中心之間跑，而且只有部分日子有"
+   },
+   "i18n": {
+    "ko": "밴덜리어 국립기념물",
+    "ja": "バンデリア国定公園",
+    "fr": "Monument national de Bandelier",
+    "es": "Monumento Nacional Bandelier"
+   },
+   "sources": [
+    {
+     "title": "NPS: Bandelier, Operating Hours & Seasons",
+     "url": "https://www.nps.gov/band/planyourvisit/hours.htm"
+    },
+    {
+     "title": "NPS: Bandelier, Shuttle",
+     "url": "https://www.nps.gov/band/planyourvisit/shuttle.htm"
+    },
+    {
+     "title": "NPS: Bandelier, Fees & Passes",
+     "url": "https://www.nps.gov/band/planyourvisit/fees.htm"
+    },
+    {
+     "title": "NPS: Bandelier, Visiting in Winter",
+     "url": "https://www.nps.gov/band/planyourvisit/winter.htm"
+    },
+    {
+     "title": "NPS: Plan Your Visit",
+     "url": "https://www.nps.gov/band/planyourvisit/index.htm"
+    },
+    {
+     "title": "NPS: Superintendent's Compendium",
+     "url": "https://www.nps.gov/band/learn/management/superintendents-compendium.htm"
+    },
+    {
+     "title": "NPS: Pueblo Loop Trail",
+     "url": "https://www.nps.gov/band/planyourvisit/pueblo-loop-trail.htm"
+    },
+    {
+     "title": "NPS: Alcove House",
+     "url": "https://www.nps.gov/places/alcove-house.htm"
+    }
+   ]
+  },
+  "chaco": {
+   "name": "查科文化國家歷史公園 Chaco Culture",
+   "state": "NM",
+   "type": "park",
+   "lat": 36.0303,
+   "lon": -107.9106,
+   "summary": "沿 14.5 公里（9 英里）環園路看古普韋布洛人的石砌大屋：普韋布洛博尼托可走進房間，切特羅凱特有高起的廣場，卡薩林科納達是大型地穴；夜空極暗",
+   "hours": "環園路 7:00 開；11 月到 2 月 17:00、3 月到 4 月 19:00、其他月份 21:00 關，關前 30 分鐘停止進入；遊客中心每天 9:00 到 17:00",
+   "cutoff": "兩條路都有很長的泥土路：北邊 21 公里（13 英里），南邊 34 公里（21 英里），一濕就可能過不去，出發前先看路況或打電話。園內沒有油、食物、住宿，先在北邊的 US 550 路口加滿",
+   "reserve": "入園不用預約；加洛營地可在 3 個月前上 recreation.gov 訂，週末常滿",
+   "resUrl": "https://www.nps.gov/chcu/planyourvisit/conditions.htm",
+   "truth": {
+    "badge": "進園都有泥土路",
+    "fact": "園方提醒，有些地圖和 GPS 推薦的當地道路，汽車開會有危險，或者是私人道路。請照園方寫的路線走；沿途是私有的部落土地，遇到牲畜要禮讓"
+   },
+   "i18n": {
+    "ko": "차코 문화 국립역사공원",
+    "ja": "チャコ文化国立歴史公園",
+    "fr": "Parc historique national de la culture chaco",
+    "es": "Parque histórico nacional de la cultura Chaco"
+   },
+   "sources": [
+    {
+     "title": "NPS: Chaco, Alerts & Conditions",
+     "url": "https://www.nps.gov/chcu/planyourvisit/conditions.htm"
+    },
+    {
+     "title": "NPS: Chaco, Operating Hours & Seasons",
+     "url": "https://www.nps.gov/chcu/planyourvisit/hours.htm"
+    },
+    {
+     "title": "NPS: Chaco, Directions",
+     "url": "https://www.nps.gov/chcu/planyourvisit/directions.htm"
+    },
+    {
+     "title": "NPS: Chaco, Places To Go",
+     "url": "https://www.nps.gov/chcu/planyourvisit/placestogo.htm"
+    },
+    {
+     "title": "NPS: Chaco, Frequently Asked Questions",
+     "url": "https://www.nps.gov/chcu/faqs.htm"
+    },
+    {
+     "title": "NPS: Chaco, Superintendent's Compendium",
+     "url": "https://www.nps.gov/chcu/learn/management/chcu-superintendent-s-compendium.htm"
+    },
+    {
+     "title": "NPS: Chaco, Safety",
+     "url": "https://www.nps.gov/chcu/planyourvisit/safety.htm"
+    },
+    {
+     "title": "NPS: Chaco, History & Culture",
+     "url": "https://www.nps.gov/chcu/learn/historyculture/index.htm"
+    }
+   ]
+  },
+  "mammothlakes": {
+   "name": "馬麥斯湖與魔鬼柱 Mammoth Lakes & Devils Postpile",
+   "state": "CA",
+   "type": "park",
+   "lat": 37.6485,
+   "lon": -118.9721,
+   "summary": "加州內華達山脈東側的高山小鎮：魔鬼柱的六角玄武岩柱、31 公尺高的彩虹瀑布、尖峰下的一串高山湖和冒熱氣的溫泉溪；夏天健行，冬天滑雪",
+   "hours": "魔鬼柱約 6 月中到 10 月底開放，路通時全天可進；巡守站夏天 9:00 到 15:00 開。高山湖區的路春末才通車",
+   "cutoff": "11 月到 6 月中，進魔鬼柱和彩虹瀑布的唯一道路封閉，冬天看不到。夏天白天多半不能自己開進去，要到滑雪場主樓搭接駁車，最後一班出谷車 19:00。2027 年的開放日和修路收尾還沒公布，出發前先查",
+   "reserve": "接駁車票數有限，旺季先上網訂時段；營地夏天要提早訂",
+   "resUrl": "https://www.estransit.com/reds-meadow-shuttle",
+   "truth": {
+    "badge": "魔鬼柱冬天不開",
+    "fact": "溫泉溪 Hot Creek 看起來像天然浴池，其實嚴禁下水：泉眼的位置和水溫會突然改變，可能瞬間接近沸騰，曾有人無視圍欄而燙死燙傷。只能從步道上看"
+   },
+   "i18n": {
+    "ko": "매머드 레이크스와 데블스 포스트파일",
+    "ja": "マンモス・レイクスとデビルズ・ポストパイル",
+    "fr": "Mammoth Lakes et Devils Postpile",
+    "es": "Mammoth Lakes y Devils Postpile"
+   },
+   "sources": [
+    {
+     "title": "NPS: Devils Postpile, Operating Hours & Seasons",
+     "url": "https://www.nps.gov/depo/planyourvisit/hours.htm"
+    },
+    {
+     "title": "NPS: Devils Postpile, Fees & Passes",
+     "url": "https://www.nps.gov/depo/planyourvisit/fees.htm"
+    },
+    {
+     "title": "NPS: Devils Postpile, Alerts & Conditions",
+     "url": "https://www.nps.gov/depo/planyourvisit/conditions.htm"
+    },
+    {
+     "title": "Eastern Sierra Transit: Reds Meadow Shuttle",
+     "url": "https://www.estransit.com/reds-meadow-shuttle"
+    },
+    {
+     "title": "USGS: Boiling Water at Hot Creek",
+     "url": "https://pubs.usgs.gov/fs/2007/3045/"
+    },
+    {
+     "title": "Visit Mammoth: Hot Creek Geologic Site",
+     "url": "https://www.visitmammoth.com/trip-ideas/exploring-hot-creek-geologic-site/"
+    },
+    {
+     "title": "NPS: Devils Postpile, Places To Go",
+     "url": "https://www.nps.gov/depo/planyourvisit/placestogo.htm"
+    },
+    {
+     "title": "NPS: Superintendent's Compendium 2026",
+     "url": "https://www.nps.gov/depo/learn/management/upload/2026-06_DEPO_Compendium_508_signed.pdf"
+    }
+   ]
+  },
+  "monolake": {
+   "name": "莫諾湖與博迪鬼鎮 Mono Lake & Bodie",
+   "state": "CA",
+   "type": "park",
+   "lat": 37.966,
+   "lon": -119.121,
+   "summary": "內華達山脈腳下的古老鹹湖，灰白的石灰華塔從水裡和岸上冒出來；北邊山丘裡是 1870 年代的淘金鬼鎮博迪，木屋和屋裡的東西都還在",
+   "hours": "湖邊步道全年開放；李維寧鎮上的湖區服務中心每天 9:00 到 17:00。博迪夏天 9:00 到 18:00，冬天到 16:00，但雪季車子進不去",
+   "cutoff": "去博迪的 CA-270 約 11 月到 4 月因雪封閉；最後 5 公里（3 英里）是搓板土路，限速每小時 24 公里（15 英里）。博迪沒有油站和餐飲，先在李維寧加油。往優勝美地的提歐加埡口冬天也不通",
+   "reserve": "不用預約；南岸石灰華免費導覽建議先上網登記",
+   "resUrl": "https://www.monolake.org/visit/activities/freetours/",
+   "truth": {
+    "badge": "博迪冬天開不到",
+    "fact": "湖邊的石灰華塔全是在水底長成的：淡水泉的鈣遇上鹼性湖水，結成石灰岩。洛杉磯 1941 年起引走溪水，湖面降了約 14 公尺（45 英尺），塔才露出來。塔很脆，不要攀爬也不要撿"
+   },
+   "i18n": {
+    "ko": "모노 호수와 보디 유령 마을",
+    "ja": "モノ湖とボディ",
+    "fr": "Lac Mono et Bodie",
+    "es": "Lago Mono y Bodie"
+   },
+   "sources": [
+    {
+     "title": "Mono Lake Committee: Points of Interest",
+     "url": "https://www.monolake.org/visit/pointsofinterest"
+    },
+    {
+     "title": "Mono Lake Committee: Current Conditions",
+     "url": "https://www.monolake.org/visit/travelconditions/"
+    },
+    {
+     "title": "California State Parks: Bodie State Historic Park",
+     "url": "https://www.parks.ca.gov/?page_id=509"
+    },
+    {
+     "title": "Mono County Tourism: Bodie State Historic Park",
+     "url": "https://www.monocounty.org/places-to-go/bodie/"
+    },
+    {
+     "title": "Mono Lake Committee: Tufa",
+     "url": "https://www.monolake.org/learn/aboutmonolake/naturalhistory/tufa/"
+    },
+    {
+     "title": "Mono Lake Committee: State of the Lake",
+     "url": "https://www.monolake.org/learn/stateofthelake/"
+    },
+    {
+     "title": "California State Parks: Mono Lake Tufa State Natural Reserve",
+     "url": "https://www.parks.ca.gov/?page_id=514"
+    },
+    {
+     "title": "Mono Lake Committee: Island and Osprey closures",
+     "url": "https://www.monolake.org/today/annual-mono-lake-island-closure-and-osprey-closure-in-effect/"
+    }
+   ]
+  },
+  "mojave": {
+   "name": "莫哈維國家保護區 Mojave",
+   "state": "CA",
+   "type": "park",
+   "lat": 35.011,
+   "lon": -115.653,
+   "summary": "加州東南部的高地沙漠：岩壁之洞的火山岩峽谷、西馬圓頂的約書亞樹林、火山錐和黑色熔岩流，還有 1924 年的鐵路老車站；人少，夜裡滿天星",
+   "hours": "戶外全年 24 小時開放；岩壁之洞遊客中心週五到週一 10:00 到 16:00 開，凱爾索車站室內整修中，只開放戶外和廁所",
+   "cutoff": "Kelbaker 路南段（Kelso 到 I-40）2026 年 11 月 16 日起封 12 到 18 個月，凱爾索沙丘進不去。區內沒有加油站、餐廳和商店，手機多半沒訊號，進來前加滿油、帶足水；低處夏天常超過 38°C",
+   "reserve": "免門票；兩個營地只收預訂，米契爾洞穴導覽也要先上網訂",
+   "resUrl": "https://www.nps.gov/moja/planyourvisit/conditions.htm",
+   "truth": {
+    "badge": "凱爾索沙丘封閉中",
+    "fact": "導航常叫人從 I-40 走 Kelbaker 路直穿到 I-15，這條路南段正在封路施工。從南邊只能走鋪面的 Essex 路到岩壁之洞；凱爾索車站、西馬圓頂和熔岩流要從 I-15 進去"
+   },
+   "i18n": {
+    "ko": "모하비 국립 보호구역",
+    "ja": "モハーヴェ国立保護区",
+    "fr": "Réserve nationale de Mojave",
+    "es": "Reserva Nacional de Mojave"
+   },
+   "sources": [
+    {
+     "title": "NPS: Mojave, Alerts & Conditions",
+     "url": "https://www.nps.gov/moja/planyourvisit/conditions.htm"
+    },
+    {
+     "title": "NPS: Mojave National Preserve breaks ground on road project (November 16, 2026)",
+     "url": "https://www.nps.gov/moja/learn/news/newsrelease.htm"
+    },
+    {
+     "title": "NPS: Mojave, Fees & Passes",
+     "url": "https://www.nps.gov/moja/planyourvisit/fees.htm"
+    },
+    {
+     "title": "NPS: Mojave, Visitor Centers",
+     "url": "https://www.nps.gov/moja/planyourvisit/visitorcenters.htm"
+    },
+    {
+     "title": "NPS: Mojave, Gas and Charging Stations",
+     "url": "https://www.nps.gov/moja/planyourvisit/gas-charge-stations.htm"
+    },
+    {
+     "title": "NPS: Mojave, Places To Go",
+     "url": "https://www.nps.gov/moja/planyourvisit/placestogo.htm"
+    },
+    {
+     "title": "NPS: Mojave, Camping",
+     "url": "https://www.nps.gov/moja/planyourvisit/camping.htm"
+    },
+    {
+     "title": "NPS: Mojave, Lava Tube",
+     "url": "https://www.nps.gov/moja/planyourvisit/lava-tube.htm"
+    }
+   ]
+  },
+  "anzaborrego": {
+   "name": "安沙波利哥沙漠州立公園 Anza-Borrego",
+   "state": "CA",
+   "type": "park",
+   "lat": 33.2586,
+   "lon": -116.406,
+   "summary": "加州最大的州立公園。看惡地上的日出、鑽進狹窄的岩縫、走到棕櫚綠洲，雨水好的春天滿地野花，晚上滿天星星，鎮外還有 130 座鐵雕。",
+   "hours": "公園全年開放。遊客中心 10 月 1 日到 5 月 31 日每天 9:00 到 17:00，6 月 1 日到 9 月 30 日只開週末與假日。棕櫚峽谷步道日出到日落。",
+   "cutoff": "夏天可到攝氏 52 度（華氏 125 度），不要在白天健行。每人每天帶 3.8 公升（1 加侖）水，多數地方沒有手機訊號。步道口常常沒有水，出發前在鎮上加滿油和水。",
+   "reserve": "白天不用預約。營位在 ReserveCalifornia 訂，最早 6 個月前，2 月和 3 月的週末最搶手。",
+   "resUrl": "https://www.parks.ca.gov/?page_id=638",
+   "truth": {
+    "badge": "導航要設遊客中心",
+    "fact": "導航只輸入公園名稱，可能把你帶上要四輪驅動的土路。請輸入遊客中心全名：Anza Borrego Desert State Park Visitor Center。"
+   },
+   "i18n": {
+    "ko": "안자보레고 사막 주립공원",
+    "ja": "アンザ・ボレゴ砂漠州立公園",
+    "fr": "Parc d'État du désert d'Anza-Borrego",
+    "es": "Parque estatal del desierto de Anza-Borrego"
+   },
+   "sources": [
+    {
+     "title": "California State Parks: Anza-Borrego Desert State Park",
+     "url": "https://www.parks.ca.gov/?page_id=638"
+    },
+    {
+     "title": "Anza-Borrego visitor guide (independent): Hours & Fees",
+     "url": "https://www.anzaborregodesertstatepark.com/hours"
+    },
+    {
+     "title": "Anza-Borrego visitor guide (independent): Weather & Desert Safety",
+     "url": "https://www.anzaborregodesertstatepark.com/weather"
+    },
+    {
+     "title": "Anza-Borrego Foundation: Wildflowers",
+     "url": "https://www.theabf.org/wildflowers"
+    },
+    {
+     "title": "NPS: Anza-Borrego Desert State Park",
+     "url": "https://nps.gov/places/anza-borrego-desert-state-park.htm"
+    },
+    {
+     "title": "Anza-Borrego Desert Natural History Association: Hikes",
+     "url": "https://abdnha.org/hikes"
+    },
+    {
+     "title": "Anza-Borrego Desert Natural History Association: 4WD Tours",
+     "url": "https://abdnha.org/4wdtours"
+    },
+    {
+     "title": "Anza-Borrego Desert Natural History Association: Camping",
+     "url": "https://abdnha.org/camping"
+    }
+   ]
+  },
+  "mtshasta": {
+   "name": "沙斯塔山與熔岩床 Mount Shasta & Lava Beds",
+   "state": "CA",
+   "type": "park",
+   "lat": 41.31,
+   "lon": -122.311,
+   "summary": "沙斯塔山鎮後面就是 4,317 公尺的雪火山，旁邊有湖和三段瀑布；東北方直線 80 公里外的熔岩床，可以自己走進熔岩洞，也是莫多克戰爭的戰場",
+   "hours": "山區全年可去，兔子平台以上的路冬天封閉。熔岩床全天開放，遊客中心每天 9:30 到 16:30，12 月 25 日休息",
+   "cutoff": "熔岩床不在鎮上：從 Weed 走 US-97 要開 1.5 到 2 小時，園內沒有加油站。進任何洞穴前要先在遊客中心領免費許可。麥克勞德瀑布的路到 2027 年 5 月 1 日才開放汽車",
+   "reserve": "熔岩床營地先到先得；山下的湖邊營地和 Fowlers 營地夏天要先訂",
+   "resUrl": "https://www.nps.gov/labe/planyourvisit/conditions.htm",
+   "truth": {
+    "badge": "進洞先領免費許可",
+    "fact": "進過別的洞穴的衣服、鞋子和燈都不要帶來熔岩床：真菌引起的白鼻症會殺死蝙蝠，領洞穴許可時巡護員會先問你"
+   },
+   "i18n": {
+    "ko": "섀스타산·라바베즈",
+    "ja": "シャスタ山とラバベッズ",
+    "fr": "Mont Shasta et Lava Beds",
+    "es": "Monte Shasta y Lava Beds"
+   },
+   "sources": [
+    {
+     "title": "NPS: Lava Beds alerts and conditions",
+     "url": "https://www.nps.gov/labe/planyourvisit/conditions.htm"
+    },
+    {
+     "title": "NPS: Lava Beds operating hours",
+     "url": "https://www.nps.gov/labe/planyourvisit/hours.htm"
+    },
+    {
+     "title": "NPS: White-nose syndrome at Lava Beds",
+     "url": "https://www.nps.gov/labe/learn/nature/wns.htm"
+    },
+    {
+     "title": "USGS: Mount Shasta",
+     "url": "https://www.usgs.gov/volcanoes/mount-shasta"
+    },
+    {
+     "title": "The Waterfall Guide: McCloud Falls",
+     "url": "https://www.thewaterfallguides.com/waterfalls/mccloud-falls-california/"
+    },
+    {
+     "title": "NPS: Caving at Lava Beds",
+     "url": "https://www.nps.gov/labe/planyourvisit/caving.htm"
+    },
+    {
+     "title": "NPS: Hiking at Lava Beds",
+     "url": "https://www.nps.gov/labe/planyourvisit/hiking.htm"
+    },
+    {
+     "title": "NPS: The Modoc War",
+     "url": "https://www.nps.gov/labe/learn/historyculture/modoc-war.htm"
+    }
+   ]
+  },
+  "humboldtredwoods": {
+   "name": "洪堡紅杉州立公園 Humboldt Redwoods",
+   "state": "CA",
+   "type": "park",
+   "lat": 40.308,
+   "lon": -123.909,
+   "summary": "巨人大道（加州 254 號公路）在參天紅杉間繞行約 50 公里（31 英里）；下車走創始者林和洛克斐勒林，站在世界最大一片老紅杉林裡抬頭看",
+   "hours": "公園全年開放。遊客中心 5 月 1 日到 9 月 30 日 9:00 到 17:00，10 月 1 日到 4 月 30 日 10:00 到 16:00，感恩節、聖誕節休息",
+   "cutoff": "冬天大雨時 254 號公路會淹水封閉，要改走 US-101。過河的小橋只有夏天才架，其他季節很多環線走不完。風大時樹枝和整棵樹都會倒，暴風雨天別進林子",
+   "reserve": "看樹不用預約；夏天露營可以提早 6 個月在 ReserveCalifornia 訂",
+   "resUrl": "https://humboldtredwoods.org/reservations-and-information",
+   "truth": {
+    "badge": "不收門票",
+    "fact": "一直開 US-101 會錯過大樹：從 645 號或 674 號出口下來，改走平行的 254 號公路，比較慢，但一路都在林子裡，沿途小林都能停車走進去"
+   },
+   "i18n": {
+    "ko": "훔볼트 레드우드 주립공원",
+    "ja": "ハンボルト・レッドウッズ州立公園",
+    "fr": "Parc d'État Humboldt Redwoods",
+    "es": "Parque Estatal Humboldt Redwoods"
+   },
+   "sources": [
+    {
+     "title": "Humboldt Redwoods Interpretive Association",
+     "url": "https://humboldtredwoods.org/"
+    },
+    {
+     "title": "Humboldt Redwoods Interpretive Association: Visitor center",
+     "url": "https://humboldtredwoods.org/visitor-center"
+    },
+    {
+     "title": "Humboldt Redwoods Interpretive Association: Directions",
+     "url": "https://humboldtredwoods.org/directions"
+    },
+    {
+     "title": "Visit Redwoods: Tour the Avenue of the Giants",
+     "url": "https://www.visitredwoods.com/listing/tour-the-avenue-of-the-giants/486/"
+    },
+    {
+     "title": "Redheaded Blackbelt: Road information from Caltrans (January 1, 2027)",
+     "url": "https://kymkemp.com/2027/01/01/plan-ahead-with-road-information-from-caltrans/"
+    },
+    {
+     "title": "Visit Redwoods: Hikes and trails, Humboldt Redwoods",
+     "url": "https://www.visitredwoods.com/listing/hikes-%26-trails-humboldt-redwoods-sp/487/"
+    },
+    {
+     "title": "Visit Redwoods: Founder's Grove and the Dyerville Giant",
+     "url": "https://www.visitredwoods.com/listing/founders-grove-%26-the-dyerville-giant/521/"
+    },
+    {
+     "title": "Humboldt Redwoods Interpretive Association: Day use areas",
+     "url": "https://humboldtredwoods.org/day-use-areas"
+    }
+   ]
+  },
+  "pointreyes": {
+   "name": "雷斯岬國家海岸 Point Reyes",
+   "state": "CA",
+   "type": "park",
+   "lat": 38.041,
+   "lon": -122.799,
+   "summary": "被聖安地列斯斷層切開的三角形半島：懸崖下的老燈塔、象鼻海豹、圖利馬鹿、柏樹隧道，還有整片沒有店家的太平洋長灘",
+   "hours": "海岸全年開放。貝爾谷遊客中心每天 9:30 到 17:00；燈塔階梯和遊客中心週四到週一 10:00 到 16:00，風大就關；12 月 25 日遊客中心都休息",
+   "cutoff": "Inverness 以西沒有餐飲，唯一的加油站在 Point Reyes Station，離燈塔約 32 公里（20 英里），先加油。貝爾谷到燈塔要開 45 分鐘，停車場只有 38 格，下午常常停滿；手機幾乎沒訊號",
+   "reserve": "白天進園不用預約；走路才到得了的營地要先在 recreation.gov 訂位，最早 3 個月前開放",
+   "resUrl": "https://www.nps.gov/pore/planyourvisit/index.htm",
+   "truth": {
+    "badge": "燈塔接駁車已停駛",
+    "fact": "舊攻略常寫冬天週末要搭接駁車去燈塔。園方說接駁車已無限期停駛，去燈塔和煙囪岩的路每天 6:00 到 24:00 都可以自己開車進去"
+   },
+   "i18n": {
+    "ko": "포인트레이스 국립해안",
+    "ja": "ポイントレイズ国立海岸",
+    "fr": "Point Reyes",
+    "es": "Point Reyes"
+   },
+   "sources": [
+    {
+     "title": "NPS: Point Reyes Lighthouse",
+     "url": "https://www.nps.gov/pore/planyourvisit/lighthouse.htm"
+    },
+    {
+     "title": "NPS: Point Reyes shuttle bus system",
+     "url": "https://www.nps.gov/pore/planyourvisit/shuttle.htm"
+    },
+    {
+     "title": "NPS: Point Reyes fees and passes",
+     "url": "https://www.nps.gov/pore/planyourvisit/fees.htm"
+    },
+    {
+     "title": "West Marin Chamber of Commerce: Elephant Seals at Point Reyes National Seashore",
+     "url": "https://pointreyes.org/elephant-seals-at-point-reyes-national-seashore/"
+    },
+    {
+     "title": "NPS: Closures at Point Reyes",
+     "url": "https://www.nps.gov/pore/planyourvisit/closures.htm"
+    },
+    {
+     "title": "NPS: GPS coordinates and addresses",
+     "url": "https://www.nps.gov/pore/planyourvisit/directions_gps.htm"
+    },
+    {
+     "title": "NPS: Viewing Elephant Seals",
+     "url": "https://www.nps.gov/pore/planyourvisit/wildlife_viewing_elephantseals.htm"
+    },
+    {
+     "title": "NPS: Beach Safety",
+     "url": "https://www.nps.gov/pore/planyourvisit/safety_beaches.htm"
+    }
+   ]
+  },
+  "channelislands": {
+   "name": "海峽群島國家公園 Channel Islands",
+   "state": "CA",
+   "type": "park",
+   "lat": 34.2486,
+   "lon": -119.2665,
+   "summary": "五座沒有橋、不能開車上去的島，從文圖拉坐船到最近的約 1 小時。走聖克魯斯島的海崖，看阿納卡帕島的燈塔與拱岩，路上常遇見海豚和島嶼灰狐。",
+   "hours": "文圖拉遊客中心每天 8:30 到 17:00，感恩節與 12 月 25 日休息。船全年開往聖克魯斯與阿納卡帕兩島，較遠的島春天到秋天才有船。",
+   "cutoff": "島上沒有商店、食物、器材出租或交通工具，水也只有蠍子灣和聖羅莎島有，全部要自己帶去、垃圾帶回。日班船開船前 45 分鐘要報到，風浪大時船會取消，行程請留一天彈性。",
+   "reserve": "船票向 Island Packers 訂，越早越好；露營先確認有船，再到 recreation.gov 訂營位，最早 6 個月前。",
+   "resUrl": "https://www.nps.gov/chis/planyourvisit/basicinfo.htm",
+   "truth": {
+    "badge": "沒有橋，只能搭船去",
+    "fact": "文圖拉港的停車場不准停露營車。搭船去島上過夜的人，車子只能停在 Whale Lot，而且要先向船公司拿許可證。"
+   },
+   "i18n": {
+    "ko": "채널 제도 국립공원",
+    "ja": "チャネル諸島国立公園",
+    "fr": "Parc national des Channel Islands",
+    "es": "Parque nacional de las Islas del Canal"
+   },
+   "sources": [
+    {
+     "title": "NPS: Channel Islands National Park, Basic Information",
+     "url": "https://www.nps.gov/chis/planyourvisit/basicinfo.htm"
+    },
+    {
+     "title": "NPS: Things To Do, Santa Cruz Island",
+     "url": "https://www.nps.gov/chis/planyourvisit/santa-cruz-things-to-do.htm"
+    },
+    {
+     "title": "NPS: Things To Do, Anacapa Island",
+     "url": "https://www.nps.gov/chis/planyourvisit/anacapa-things-to-do.htm"
+    },
+    {
+     "title": "NPS: Channel Islands, Goods & Services",
+     "url": "https://www.nps.gov/chis/planyourvisit/goodsandservices.htm"
+    },
+    {
+     "title": "Ventura Port District: Parking & Directions",
+     "url": "https://venturaharbor.com/parking/"
+    },
+    {
+     "title": "NPS: Hiking Eastern Santa Cruz Island (PDF)",
+     "url": "https://www.nps.gov/chis/planyourvisit/upload/sci-hiking-2022-ADA.pdf"
+    },
+    {
+     "title": "NPS: Kayaking Eastern Santa Cruz Island",
+     "url": "https://www.nps.gov/chis/planyourvisit/kayak-scorpion.htm"
+    },
+    {
+     "title": "NPS: Channel Islands, Camping",
+     "url": "https://www.nps.gov/chis/planyourvisit/camping.htm"
+    }
+   ]
+  },
+  "johnday": {
+   "name": "約翰迪化石層 John Day Fossil Beds",
+   "state": "OR",
+   "type": "park",
+   "lat": 44.556,
+   "lon": -119.645,
+   "summary": "條紋紅丘「彩繪丘陵」、藍綠黏土的「藍盆地」和克拉諾火山泥流岩壁，三處各自分開；遊客中心陳列古代的馬、犀牛般的雷獸和植物化石",
+   "hours": "步道和觀景台全年 24 小時開放；湯瑪斯·康登遊客中心週四到週一 10:00 到 16:00，週二、週三、感恩節、聖誕節和元旦休息",
+   "cutoff": "三個單元之間各要開 1 小時到 1 小時 35 分，區內沒有手機訊號，加油只有周圍小鎮，夜間多半關門：夏天 19:00、冬天 18:00 以後還要趕路，先加滿。7、8 月常超過攝氏 38 度（華氏 100 度）",
+   "reserve": "無需預約，不收門票；區內沒有營地和餐廳，旺季先訂附近小鎮的住宿",
+   "resUrl": "https://www.nps.gov/joda/planyourvisit/basicinfo.htm",
+   "truth": {
+    "badge": "這裡沒有恐龍",
+    "fact": "這裡的化石是哺乳動物和植物，不是恐龍：恐龍時代這一帶還在太平洋底下。區內禁止撿拾和挖掘化石，想親手挖，可以去 Fossil 鎮的惠勒高中後山"
+   },
+   "i18n": {
+    "ko": "존 데이 화석층 국립기념물",
+    "ja": "ジョン・デイ化石層国定公園",
+    "fr": "Monument national de John Day Fossil Beds",
+    "es": "Monumento nacional John Day Fossil Beds"
+   },
+   "sources": [
+    {
+     "title": "NPS: John Day Fossil Beds, Basic Information",
+     "url": "https://www.nps.gov/joda/planyourvisit/basicinfo.htm"
+    },
+    {
+     "title": "NPS: John Day Fossil Beds, Operating Hours & Seasons",
+     "url": "https://www.nps.gov/joda/planyourvisit/hours.htm"
+    },
+    {
+     "title": "NPS: John Day Fossil Beds, Directions & Transportation",
+     "url": "https://www.nps.gov/joda/planyourvisit/directions.htm"
+    },
+    {
+     "title": "NPS: John Day Fossil Beds, Frequently Asked Questions",
+     "url": "https://www.nps.gov/joda/faqs.htm"
+    },
+    {
+     "title": "NPS: John Day Fossil Beds, Your Safety",
+     "url": "https://www.nps.gov/joda/planyourvisit/safety.htm"
+    },
+    {
+     "title": "NPS: Alerts & Conditions",
+     "url": "https://www.nps.gov/joda/planyourvisit/conditions.htm"
+    },
+    {
+     "title": "NPS: Painted Hills Unit Trails",
+     "url": "https://www.nps.gov/joda/planyourvisit/painted-hills-unit-trails.htm"
+    },
+    {
+     "title": "NPS: Sheep Rock Unit Trails",
+     "url": "https://www.nps.gov/joda/planyourvisit/sheep-rock-unit-trails.htm"
+    }
+   ]
+  },
+  "mtsthelens": {
+   "name": "聖海倫火山 Mount St. Helens",
+   "state": "WA",
+   "type": "park",
+   "lat": 46.294,
+   "lon": -122.821,
+   "summary": "1980 年大噴發削掉山頂，留下朝北的馬蹄形火山口。504 號公路上看得到火山口，冷水湖和土丘步道就在噴發的殘骸之間，南側還有猿洞熔岩管",
+   "hours": "504 號公路到土丘步道口全年通車。銀湖遊客中心 11 月到 2027 年 3 月週三到週日 10:00 到 16:00，旺季每天開；冷水科學學習中心冬天只開週末",
+   "cutoff": "504 號公路在 45.2 英里處封閉，約翰斯頓嶺觀景台過不去；橋預計 2027 年春天完工，之後才修觀景台。北、南、東三側不相通，互開要 2 到 4 小時。過了 Toutle 就沒有加油站和餐廳",
+   "reserve": "猿洞要買定時票：2027 年 5 月 28 日開放，4 月 1 日 7:00 開賣；登頂要許可，提前一個月搶",
+   "resUrl": "https://www.recreation.gov/timed-entry/10086990",
+   "truth": {
+    "badge": "三側互不相通",
+    "fact": "導航寫「聖海倫火山」不一定帶到你要的地方：看火山口走北側 504 號公路，猿洞和登山口在南側 Cougar 附近，溫蒂嶺要從東北的 Randle 進，山裡沒有路連接"
+   },
+   "i18n": {
+    "ko": "세인트헬렌스산",
+    "ja": "セント・ヘレンズ山",
+    "fr": "Mont Saint Helens",
+    "es": "Monte Santa Helena"
+   },
+   "sources": [
+    {
+     "title": "Mount St. Helens Institute: Plan a Visit",
+     "url": "https://www.mshinstitute.org/visit"
+    },
+    {
+     "title": "Mount St. Helens Institute: Current Conditions",
+     "url": "https://www.mshinstitute.org/current-conditions"
+    },
+    {
+     "title": "WSDOT: SR 504 Spirit Lake Outlet Bridge",
+     "url": "https://wsdot.wa.gov/construction-planning/search-projects/sr-504-south-coldwater-slide-spirit-lake-outlet-bridge-washout"
+    },
+    {
+     "title": "Washington State Parks: Mount St. Helens Visitor Center",
+     "url": "https://parks.wa.gov/mount-st-helens-visitor-center"
+    },
+    {
+     "title": "Recreation.gov: Ape Cave Interpretive Site Ticket",
+     "url": "https://www.recreation.gov/timed-entry/10086990"
+    },
+    {
+     "title": "WSDOT news 2026: SR 504 bridge replacement pause",
+     "url": "https://wsdot.wa.gov/about/news/2026/sr-504-bridge-replacement-pause-until-september"
+    },
+    {
+     "title": "Recreation.gov: Mount St. Helens Climbing Permit",
+     "url": "https://www.recreation.gov/permits/4675309"
+    },
+    {
+     "title": "Washington Trails Association: Windy Ridge",
+     "url": "https://www.wta.org/go-hiking/hikes/windy-ridge"
+    }
+   ]
+  },
+  "palouse": {
+   "name": "帕盧斯丘陵與瀑布 Palouse",
+   "state": "WA",
+   "type": "park",
+   "lat": 46.6637,
+   "lon": -118.227,
+   "summary": "密蘇拉洪水切出的玄武岩峽谷裡，帕盧斯瀑布直落約 61 公尺（200 英尺）；往東是一波波麥田丘陵，開上斯特普托孤峰頂可以俯瞰整片色塊",
+   "hours": "瀑布公園全年開放，夏季 6:30、冬季 8:00 到天黑；斯特普托孤峰全年 8:00 到天黑；里昂渡口公園 11 月 1 日到 3 月 31 日關閉",
+   "cutoff": "露營車和拖車不准進瀑布公園。停車場很小，週末假日要排隊等。園內暫時沒有飲用水，也沒有手機訊號，夏天可超過約 38°C（100°F），油和水先在外面備好",
+   "reserve": "無需預約；停車要有 Discover Pass，園內有自動繳費機",
+   "resUrl": "https://parks.wa.gov/find-parks/state-parks/palouse-falls-state-park-heritage-site",
+   "truth": {
+    "badge": "瀑布不准露營車進",
+    "fact": "下到峽谷和瀑布底的步道從 2022 年起永久封閉，瀑布下的水潭也不開放；這一帶落差可達約 91 公尺（300 英尺），出過人命，只能在三個觀景台看"
+   },
+   "i18n": {
+    "ko": "팔루스",
+    "ja": "パルース",
+    "fr": "Palouse",
+    "es": "Palouse"
+   },
+   "sources": [
+    {
+     "title": "Washington State Parks: Palouse Falls State Park Heritage Site",
+     "url": "https://parks.wa.gov/find-parks/state-parks/palouse-falls-state-park-heritage-site"
+    },
+    {
+     "title": "Washington State Parks: Steptoe Butte State Park Heritage Site",
+     "url": "https://parks.wa.gov/find-parks/state-parks/steptoe-butte-state-park-heritage-site"
+    },
+    {
+     "title": "Washington State Parks: Lyons Ferry State Park",
+     "url": "https://parks.wa.gov/find-parks/state-parks/lyons-ferry-state-park"
+    },
+    {
+     "title": "Washington State Parks: Make your trip to Palouse Falls unforgettable",
+     "url": "https://parks.wa.gov/about/news-center/field-guide-blog/make-your-trip-palouse-falls-unforgettable"
+    },
+    {
+     "title": "Washington Trails Association: Palouse Falls",
+     "url": "https://www.wta.org/go-hiking/hikes/palouse-falls"
+    },
+    {
+     "title": "Washington State Parks: Discover Pass",
+     "url": "https://parks.wa.gov/passes-permits/get-park-pass/discover-pass"
+    },
+    {
+     "title": "Whitman County: Kamiak Butte County Park",
+     "url": "https://www.whitmancounty.gov/Facilities/Facility/Details/Kamiak-Butte-County-Park-1"
+    },
+    {
+     "title": "The Palouse: photography notes and map",
+     "url": "https://thewave.info/PalouseCode/Map.html"
+    }
+   ]
+  },
+  "silverfalls": {
+   "name": "銀瀑布州立公園 Silver Falls",
+   "state": "OR",
+   "type": "park",
+   "lat": 44.879,
+   "lon": -122.655,
+   "summary": "玄武岩峽谷裡一條環形步道串起十道瀑布，其中四道可以從水幕後面走過。最有名的南瀑布高 54 公尺（177 英尺），冬春水最大，10 月楓葉變色",
+   "hours": "全年開放。南瀑布和北峽谷停車區的柵門 4 到 8 月 7:00 到 21:00，11 到 1 月 8:00 到 17:00，其他月份在兩者之間，逾時上鎖",
+   "cutoff": "全程環線要半天，冬天 17:00 就鎖柵門，中午以後別再走完整圈。冬天步道常結冰，暴風雨後部分路段會封閉數週。峽谷步道不准帶狗。夏天週末南瀑布停車場會滿，最好 9:00 前到",
+   "reserve": "入園不用預約，只要買停車證；營地和小木屋可提前 6 個月訂",
+   "resUrl": "https://stateparks.oregon.gov/index.cfm?do=park.profile&parkId=151",
+   "truth": {
+    "badge": "可走到瀑布後面",
+    "fact": "十瀑布步道的主線「峽谷步道」和它的三條連接步道全都不准帶狗，繫繩也不行；帶狗的人可以改走上北瀑布步道，那裡繫繩就可以"
+   },
+   "i18n": {
+    "ko": "실버 폴스 주립공원",
+    "ja": "シルバー・フォールズ州立公園",
+    "fr": "Parc d'État de Silver Falls",
+    "es": "Parque estatal Silver Falls"
+   },
+   "sources": [
+    {
+     "title": "Oregon State Parks: Silver Falls State Park",
+     "url": "https://stateparks.oregon.gov/index.cfm?do=park.profile&parkId=151"
+    },
+    {
+     "title": "Oregon State Parks: Day-use Parking Permits",
+     "url": "https://stateparks.oregon.gov/index.cfm?do=visit.day-use"
+    },
+    {
+     "title": "Willamette Valley Visitors Association: Trail of Ten Falls",
+     "url": "https://willamettevalley.org/state-and-local-parks/trail-of-ten-falls-faqs/"
+    },
+    {
+     "title": "Visit Oregon: Silver Falls State Park Guide",
+     "url": "https://www.visitoregon.com/silver-falls-guide/"
+    },
+    {
+     "title": "Oregon Parks and Recreation: Silver Falls North Gateway",
+     "url": "https://www.oregon.gov/oprd/PCB/Pages/PCB-GO-Bond-Silver-Falls.aspx"
+    }
+   ]
+  },
+  "sawtooth": {
+   "name": "鋸齒山與史丹利 Sawtooth & Stanley",
+   "state": "ID",
+   "type": "park",
+   "lat": 44.216,
+   "lon": -114.931,
+   "summary": "一排鋸齒般的花崗岩峰下有 300 多個冰河湖和鮭魚河源頭。來紅魚湖划船看山，到史丹利湖散步，泡河邊溫泉，晚上在全美少有的黑暗天空保護區看銀河",
+   "hours": "國家森林全天開放；湖邊設施和營地大約春末開到 9 月底，紅魚湖小屋開到 10 月中",
+   "cutoff": "冬天 ID-21 在格蘭金到班納山口之間會因雪崩危險臨時封閉，一封可能好幾天，往博伊西得改走太陽谷繞遠路。ID-75 加利納山口 2027 年夏秋可能有滑坡工程，每次要等 30 到 60 分鐘",
+   "reserve": "進湖區、停登山口都不用預約；紅魚湖的營位要先在 Recreation.gov 訂",
+   "resUrl": "https://www.recreation.gov/camping/campgrounds/232050",
+   "truth": {
+    "badge": "冬天 ID-21 常封",
+    "fact": "史丹利海拔約 1,890 公尺（6,200 英尺），1983 年 12 月冷到攝氏零下 48 度（華氏零下 54 度），常是本土 48 州最冷的地方，夏天早晚也要帶厚外套"
+   },
+   "i18n": {
+    "ko": "소투스 국립휴양지 · 스탠리",
+    "ja": "ソートゥース国立レクリエーション地域・スタンリー",
+    "fr": "Sawtooth et Stanley",
+    "es": "Sawtooth y Stanley"
+   },
+   "sources": [
+    {
+     "title": "Visit Sun Valley: Sawtooth National Recreation Area",
+     "url": "https://visitsunvalley.com/to-do/sawtooth-national-recreation-area/"
+    },
+    {
+     "title": "Stanley Chamber of Commerce: Travel to Stanley",
+     "url": "https://stanleycc.org/go"
+    },
+    {
+     "title": "Stanley Chamber of Commerce: Winter Guide",
+     "url": "https://stanleycc.org/blog/posts/winter-guide-top-things-to-do-in-stanley-idaho"
+    },
+    {
+     "title": "Redfish Lake Lodge: Marina",
+     "url": "https://redfishlake.com/marina/"
+    },
+    {
+     "title": "Stanley Chamber of Commerce: Camping near Stanley",
+     "url": "https://stanleycc.org/lodging/camping"
+    },
+    {
+     "title": "Idaho Transportation Department: SH-21 closed from Grandjean to Banner Summit after mudslide (July 2026)",
+     "url": "https://itd.idaho.gov/news/sh-21-closed-from-grandjean-to-banner-summit-after-mudslide/"
+    },
+    {
+     "title": "Idaho Transportation Department: SH-75 Galena Summit Slide",
+     "url": "https://itd.idaho.gov/project/sh-75-galena-summit-slide/"
+    },
+    {
+     "title": "Recreation.gov: Glacier View Campground",
+     "url": "https://www.recreation.gov/camping/campgrounds/232050"
+    }
+   ]
+  },
+  "cityofrocks": {
+   "name": "岩石城國家保護區 City of Rocks",
+   "state": "ID",
+   "type": "park",
+   "lat": 42.0994,
+   "lon": -113.6341,
+   "summary": "一大片花崗岩尖塔和巨石立在高原草坡上，加州之路的移民在岩壁上用車軸油簽名留念；來這裡健行、攀岩、看星空，浴盆岩和雙姊妹岩開車就到",
+   "hours": "保護區全年 24 小時開放；遊客中心 8:00 到 16:30，11 月到 4 月中只開週二到週六，2026 年盛夏週三休息",
+   "cutoff": "園內全是泥土碎石路，下雨就變泥濘。艾默里隘口和往奧克利的那一頭整個冬天多半不通，要從阿爾莫進出。阿爾莫的店關門後，最近的油和食物在 48 到 97 公里（30 到 60 英里）外",
+   "reserve": "入園無需預約；露營全年都要先訂，最早 9 個月前開放，當天也能訂",
+   "resUrl": "https://www.nps.gov/ciro/planyourvisit/permitsandreservations.htm",
+   "truth": {
+    "badge": "營位不收現場客",
+    "fact": "入園免費，但所有營位都要先訂，到了現場不能付錢入住；園內常沒訊號，可以在阿爾莫的遊客中心西側草坪連 24 小時開放的 WiFi 訂當天的位子"
+   },
+   "i18n": {
+    "ko": "시티 오브 록스 국립보호구역",
+    "ja": "シティ・オブ・ロックス国立保護区",
+    "fr": "City of Rocks National Reserve",
+    "es": "Reserva Nacional City of Rocks"
+   },
+   "sources": [
+    {
+     "title": "NPS: City of Rocks, Operating Hours & Seasons",
+     "url": "https://www.nps.gov/ciro/planyourvisit/hours.htm"
+    },
+    {
+     "title": "NPS: City of Rocks, Basic Information",
+     "url": "https://www.nps.gov/ciro/planyourvisit/basicinfo.htm"
+    },
+    {
+     "title": "NPS: City of Rocks, FAQ for Camping Reservations",
+     "url": "https://www.nps.gov/ciro/planyourvisit/faq-for-camping-reservations.htm"
+    },
+    {
+     "title": "NPS: City of Rocks, Alerts & Conditions",
+     "url": "https://www.nps.gov/ciro/planyourvisit/conditions.htm"
+    },
+    {
+     "title": "Idaho State Parks: City of Rocks National Reserve",
+     "url": "https://parksandrecreation.idaho.gov/state-park/city-of-rocks-national-reserve/"
+    },
+    {
+     "title": "NPS: City of Rocks, Frequently Asked Questions",
+     "url": "https://www.nps.gov/ciro/frequently-asked-questions.htm"
+    },
+    {
+     "title": "NPS: City of Rocks, Auto Touring",
+     "url": "https://www.nps.gov/ciro/planyourvisit/auto-touring.htm"
+    },
+    {
+     "title": "NPS: City of Rocks, Camping",
+     "url": "https://www.nps.gov/ciro/planyourvisit/camping.htm"
+    }
+   ]
+  },
+  "chiricahua": {
+   "name": "奇里卡瓦國家公園 Chiricahua",
+   "state": "AZ",
+   "type": "park",
+   "lat": 32.0057,
+   "lon": -109.3567,
+   "summary": "火山凝灰岩風化成的石柱擠滿整座峽谷。開車沿博尼塔峽谷車道上到馬薩伊點俯瞰，再走回聲峽谷或岩石之心，從平衡巨石之間穿過。",
+   "hours": "園區、道路與露營地全年 24 小時開放。遊客中心每天 8:30 到 16:30，感恩節、12 月 25 日與 1 月 1 日休息。",
+   "cutoff": "最近的加油、食物與充電在威爾科克斯和蘇尼佐納，離園區約 48 到 64 公里（30 到 40 英里），請加滿油再來。山上停車場很小，避開 9:00 到 15:00；連假塞車可達 2 小時。",
+   "reserve": "入園無需預約。露營只能在 recreation.gov 訂，最早 6 個月前開放，當天也可訂。",
+   "resUrl": "https://www.nps.gov/chir/planyourvisit/basicinfo.htm",
+   "truth": {
+    "badge": "2026 年升格國家公園",
+    "fact": "2026 年 10 月 20 日，奇里卡瓦由國家紀念區升格為國家公園。園區範圍和規定沒有改變，進園仍然免費。"
+   },
+   "i18n": {
+    "ko": "치리카후아 국립공원",
+    "ja": "チリカワ国立公園",
+    "fr": "Parc national de Chiricahua",
+    "es": "Parque nacional Chiricahua"
+   },
+   "sources": [
+    {
+     "title": "NPS: Chiricahua National Park, Basic Information",
+     "url": "https://www.nps.gov/chir/planyourvisit/basicinfo.htm"
+    },
+    {
+     "title": "NPS news release: Chiricahua National Monument Becomes America's Newest National Park",
+     "url": "https://www.nps.gov/chir/learn/news/chiricahua-national-monument-becomes-america-s-newest-national-park.htm"
+    },
+    {
+     "title": "NPS: Chiricahua, Laws & Policies (Superintendent's Compendium 2026)",
+     "url": "https://www.nps.gov/chir/learn/management/lawsandpolicies.htm"
+    },
+    {
+     "title": "KJZZ, Dec 30, 2026: Chiricahua National Park is seeing record crowds",
+     "url": "https://www.kjzz.org/fronteras-desk/2026-12-30/chiricahua-national-park-is-seeing-record-crowds-traffic-delays-of-up-to-2-hours"
+    },
+    {
+     "title": "NPS: Chiricahua Park Hiking Guide 2026 (PDF)",
+     "url": "https://www.nps.gov/chir/planyourvisit/upload/2026_Park_Hiking_Guide_8x14_Remediated.pdf"
+    },
+    {
+     "title": "NPS: Chiricahua, Scenic Drive",
+     "url": "https://www.nps.gov/chir/planyourvisit/scenic-drive.htm"
+    },
+    {
+     "title": "NPS: Chiricahua, Safety",
+     "url": "https://www.nps.gov/chir/planyourvisit/safety.htm"
+    },
+    {
+     "title": "NPS: Bonita Canyon Campground",
+     "url": "https://www.nps.gov/chir/planyourvisit/bonita-canyon-campground.htm"
+    }
+   ]
+  },
+  "organpipe": {
+   "name": "管風琴仙人掌國家紀念區 Organ Pipe Cactus",
+   "state": "AZ",
+   "type": "park",
+   "lat": 31.9548,
+   "lon": -112.801,
+   "summary": "全美國只有這裡看得到大片野生的管風琴仙人掌。沿阿霍山車道穿過成林的巨柱仙人掌，到岩壁上的雙拱門下散步，晚上在營地看星星。",
+   "hours": "保護區全年 24 小時開放。遊客中心 11 月 1 日到 4 月 30 日 9:00 到 17:00，5 月 1 日到 10 月 31 日 8:00 到 16:00，感恩節與聖誕節休息。",
+   "cutoff": "夏天常超過 38°C（100°F），每人每天至少帶 3.8 公升（1 加侖）水。阿霍山車道是單行土路，開進去就得走完 34 公里（21 英里）。往北最近的加油站在約 35 公里（22 英里）外的懷伊。",
+   "reserve": "入園無需預約。雙峰露營地在 recreation.gov 訂，最早 6 個月前；2027 年 4 月 1 日到 5 月 30 日換水管，暫停訂位。",
+   "resUrl": "https://www.nps.gov/orpi/planyourvisit/basicinfo.htm",
+   "truth": {
+    "badge": "2026 年認證暗空公園",
+    "fact": "管風琴仙人掌怕霜，只長在朝南的石坡上。枝條上一圈圈的凹痕，是寒流凍傷頂端之後重新長出來留下的記號。"
+   },
+   "i18n": {
+    "ko": "오르간 파이프 선인장 국가기념물",
+    "ja": "オルガンパイプ・カクタス国定公園",
+    "fr": "Monument national d'Organ Pipe Cactus",
+    "es": "Monumento nacional Organ Pipe Cactus"
+   },
+   "sources": [
+    {
+     "title": "NPS: Organ Pipe Cactus, Alerts & Conditions (closure order of Nov 18, 2026)",
+     "url": "https://www.nps.gov/orpi/planyourvisit/conditions.htm"
+    },
+    {
+     "title": "NPS: Drive the Ajo Mountain Loop",
+     "url": "https://www.nps.gov/thingstodo/ajomountaindrive.htm"
+    },
+    {
+     "title": "NPS: Organ Pipe Cactus (the plant)",
+     "url": "https://www.nps.gov/orpi/learn/nature/organ-pipe-cactus.htm"
+    },
+    {
+     "title": "DarkSky International: Organ Pipe Cactus National Monument",
+     "url": "https://darksky.org/places/organ-pipe-cactus-national-monument/"
+    },
+    {
+     "title": "NPS: Organ Pipe Cactus, Directions",
+     "url": "https://www.nps.gov/orpi/planyourvisit/directions.htm"
+    },
+    {
+     "title": "NPS: Organ Pipe Cactus, Driving and Biking",
+     "url": "https://www.nps.gov/orpi/planyourvisit/driving-and-biking.htm"
+    },
+    {
+     "title": "NPS: Organ Pipe Cactus, Safety",
+     "url": "https://www.nps.gov/orpi/planyourvisit/safety.htm"
+    },
+    {
+     "title": "NPS: Organ Pipe Cactus Superintendent's Compendium, January 2026 (PDF)",
+     "url": "https://www.nps.gov/orpi/learn/management/upload/Superintendent-s-Compendium-January-2026-Accessible-PDF.pdf"
     }
    ]
   }

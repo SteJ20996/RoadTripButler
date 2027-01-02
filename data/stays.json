@@ -9379,6 +9379,306 @@
    "max": 24,
    "basis": "estimate",
    "note": "一天沙灘、海龜和鱷魚，一天燈塔、邊境城市和火箭基地"
+  },
+  "rapidcity": {
+   "min": 12,
+   "max": 30,
+   "basis": "estimate",
+   "note": "半天總統山加市區，再一天走瘋馬山雕像和寶石洞，或往北去戴德伍德"
+  },
+  "billings": {
+   "min": 10,
+   "max": 20,
+   "basis": "estimate",
+   "note": "一天看岩壁、岩畫洞和市區，第二天去石柱或開熊牙公路"
+  },
+  "grandjunction": {
+   "min": 8,
+   "max": 18,
+   "basis": "estimate",
+   "note": "一天市區、弗魯塔和帕利塞德，第二天上格蘭德台地或進烏納威普峽谷"
+  },
+  "stgeorge": {
+   "min": 8,
+   "max": 18,
+   "basis": "estimate",
+   "note": "一天雪峽谷和市區，一天恐龍腳印、紅崖和沙谷；晚上看戲"
+  },
+  "amarillo": {
+   "min": 4,
+   "max": 9,
+   "basis": "estimate",
+   "note": "市區和凱迪拉克牧場半天，加阿利貝茲或湖區要一整天"
+  },
+  "fresno": {
+   "min": 4,
+   "max": 14,
+   "basis": "estimate",
+   "note": "市區半天；花徑、火車或山上的湖各再加半天到一天"
+  },
+  "redding": {
+   "min": 8,
+   "max": 14,
+   "basis": "estimate",
+   "note": "一天看橋、水壩和淘金鎮，另一天去洞穴或瀑布"
+  },
+  "bend": {
+   "min": 12,
+   "max": 24,
+   "basis": "estimate",
+   "note": "一天市區、博物館和熔岩丘，一天湖泊公路，半天到一天史密斯岩"
+  },
+  "missoula": {
+   "min": 6,
+   "max": 16,
+   "basis": "estimate",
+   "note": "半天走河岸、旋轉木馬和 M 字步道，再留一天去野牛保護區和千佛花園"
+  },
+  "custersp": {
+   "min": 5,
+   "max": 10,
+   "basis": "estimate",
+   "note": "三條景觀路官方估各要 1 到 1.5 小時以上，再加 1 條步道和湖邊"
+  },
+  "scottsbluff": {
+   "min": 2,
+   "max": 4,
+   "basis": "estimate",
+   "note": "開上崖頂走兩條短步道約 2 小時，從崖腳走上去要半天"
+  },
+  "canyondechelly": {
+   "min": 4,
+   "max": 8,
+   "basis": "official",
+   "note": "官方建議：10 處觀景台約半天，再加半日峽谷導覽就是一天",
+   "url": "https://www.nps.gov/cach/planyourvisit/basicinfo.htm",
+   "title": "NPS: Canyon de Chelly, Basic Information",
+   "checked": "2027-01-02"
+  },
+  "littlebighorn": {
+   "min": 2,
+   "max": 4,
+   "basis": "official",
+   "note": "1 到 2 小時走山丘加導覽路，4 小時可把步道都走完",
+   "url": "https://www.nps.gov/libi/planyourvisit/things2do.htm",
+   "title": "NPS: Little Bighorn Battlefield, Things To Do",
+   "checked": "2027-01-02"
+  },
+  "bighorncanyon": {
+   "min": 2,
+   "max": 8,
+   "basis": "official",
+   "note": "2 小時開到巴里登岸處，半天加步道和老牧場",
+   "url": "https://www.nps.gov/bica/planyourvisit/itineraries.htm",
+   "title": "NPS: Bighorn Canyon, Itineraries",
+   "checked": "2027-01-02"
+  },
+  "thermopolis": {
+   "min": 2,
+   "max": 5,
+   "basis": "estimate",
+   "note": "2 小時走階地、吊橋和泡湯，加恐龍中心要半天多"
+  },
+  "makoshika": {
+   "min": 2,
+   "max": 6,
+   "basis": "estimate",
+   "note": "遊客中心加山路和兩條短步道約 3 小時，冬天山路不通就 2 小時"
+  },
+  "coloradonm": {
+   "min": 2,
+   "max": 4,
+   "basis": "official",
+   "note": "開完崖頂公路、停觀景點加一條短步道",
+   "url": "https://www.nps.gov/thingstodo/travel-on-rim-rock-drive.htm",
+   "title": "NPS: Travel on Rim Rock Drive",
+   "checked": "2027-01-02"
+  },
+  "dinosaurnm": {
+   "min": 3,
+   "max": 10,
+   "basis": "estimate",
+   "note": "化石館和附近岩刻半天，哈珀角公路另排半天"
+  },
+  "flaminggorge": {
+   "min": 5,
+   "max": 10,
+   "basis": "guide",
+   "note": "從弗納爾來回約 240 公里（150 英里），至少 5 小時",
+   "url": "https://www.visitutah.com/places-to-go/parks-outdoors/flaming-gorge/scenic-driving",
+   "title": "Visit Utah: Flaming Gorge Driving Guide",
+   "checked": "2027-01-02"
+  },
+  "goblinvalley": {
+   "min": 3,
+   "max": 8,
+   "basis": "estimate",
+   "note": "石妖谷和短步道半天，加小野馬峽谷就是一整天"
+  },
+  "escalante": {
+   "min": 4,
+   "max": 16,
+   "basis": "estimate",
+   "note": "只走 12 號公路和瀑布要大半天，加狹縫峽谷要兩天"
+  },
+  "cedarbreaks": {
+   "min": 2,
+   "max": 5,
+   "basis": "estimate",
+   "note": "四個觀景點約 2 小時，再走一段步道就是半天"
+  },
+  "deadhorse": {
+   "min": 2,
+   "max": 4,
+   "basis": "guide",
+   "note": "Moab 旅遊局把開車加主觀景台排成半天；要走步道就排一整天",
+   "url": "https://www.discovermoab.com/places-to-go/state-parks/dead-horse-point-state-park/",
+   "title": "Discover Moab: Dead Horse Point State Park",
+   "checked": "2027-01-02"
+  },
+  "naturalbridges": {
+   "min": 2,
+   "max": 3,
+   "basis": "official",
+   "note": "官方說多數人至少停 2 到 3 小時；要走到三座橋下就多留一點",
+   "url": "https://www.nps.gov/nabr/planyourvisit/basicinfo.htm",
+   "title": "NPS: Natural Bridges, Basic Information",
+   "checked": "2027-01-02"
+  },
+  "paloduro": {
+   "min": 3,
+   "max": 8,
+   "basis": "estimate",
+   "note": "開車繞一圈加短步道約 3 小時，走燈塔步道要大半天"
+  },
+  "guadalupemtns": {
+   "min": 4,
+   "max": 10,
+   "basis": "official",
+   "note": "半天走一條短步道，登頂或走到石窟要一整天",
+   "url": "https://www.nps.gov/gumo/planyourvisit/things2do.htm",
+   "title": "NPS: Things To Do",
+   "checked": "2027-01-02"
+  },
+  "bandelier": {
+   "min": 3,
+   "max": 7,
+   "basis": "estimate",
+   "note": "主環線加壁龕之家約半天，加桑卡維或上瀑布要一天"
+  },
+  "chaco": {
+   "min": 4,
+   "max": 8,
+   "basis": "estimate",
+   "note": "6 處遺址各停 30 到 60 分鐘；加崖頂步道就要一整天"
+  },
+  "mammothlakes": {
+   "min": 6,
+   "max": 16,
+   "basis": "estimate",
+   "note": "魔鬼柱加彩虹瀑布半天到一天，湖區和瓊湖環路再一天"
+  },
+  "monolake": {
+   "min": 4,
+   "max": 9,
+   "basis": "estimate",
+   "note": "南岸石灰華約 1 到 2 小時，博迪含來回車程約半天"
+  },
+  "mojave": {
+   "min": 3,
+   "max": 6,
+   "basis": "official",
+   "note": "官方行程有 1 小時到 6 小時的走法；岩壁之洞一帶留 4 到 6 小時",
+   "url": "https://www.nps.gov/moja/planyourvisit/trip-ideas.htm",
+   "title": "NPS: Mojave, Trip Ideas",
+   "checked": "2027-01-02"
+  },
+  "anzaborrego": {
+   "min": 6,
+   "max": 14,
+   "basis": "estimate",
+   "note": "一天看峽谷、狹縫和鐵雕；有四輪驅動或遇上花季再多留一天"
+  },
+  "mtshasta": {
+   "min": 8,
+   "max": 16,
+   "basis": "estimate",
+   "note": "一天沙斯塔山、湖和瀑布，另一整天去熔岩床"
+  },
+  "humboldtredwoods": {
+   "min": 3,
+   "max": 8,
+   "basis": "estimate",
+   "note": "開完大道加走兩片林子半天，想多走步道排一天"
+  },
+  "pointreyes": {
+   "min": 7,
+   "max": 14,
+   "basis": "estimate",
+   "note": "一天走燈塔、海豹和柏樹隧道，多一天走托馬萊斯岬"
+  },
+  "channelislands": {
+   "min": 6,
+   "max": 16,
+   "basis": "official",
+   "note": "國家公園建議一座島排一整天；在島上露營至少兩天",
+   "url": "https://www.nps.gov/chis/planyourvisit/things2do.htm",
+   "title": "NPS: Channel Islands, Things To Do (suggested itineraries)",
+   "checked": "2027-01-02"
+  },
+  "johnday": {
+   "min": 6,
+   "max": 14,
+   "basis": "estimate",
+   "note": "彩繪丘陵加綿羊岩一天，再看克拉諾要多半天"
+  },
+  "mtsthelens": {
+   "min": 6,
+   "max": 16,
+   "basis": "estimate",
+   "note": "北側一天；猿洞或溫蒂嶺要再加一天"
+  },
+  "palouse": {
+   "min": 4,
+   "max": 12,
+   "basis": "estimate",
+   "note": "瀑布 1 到 2 小時；丘陵排一整天，留到日落"
+  },
+  "silverfalls": {
+   "min": 2,
+   "max": 6,
+   "basis": "guide",
+   "note": "只看南瀑布 1 小時內，走完全程環線要半天",
+   "url": "https://www.visitoregon.com/silver-falls-guide/",
+   "title": "Visit Oregon: Silver Falls State Park Guide",
+   "checked": "2027-01-02"
+  },
+  "sawtooth": {
+   "min": 5,
+   "max": 12,
+   "basis": "estimate",
+   "note": "紅魚湖和史丹利湖各半天，想健行就住一晚"
+  },
+  "cityofrocks": {
+   "min": 4,
+   "max": 10,
+   "basis": "estimate",
+   "note": "開車看主要岩石半天，加健行或攀岩一整天"
+  },
+  "chiricahua": {
+   "min": 4,
+   "max": 8,
+   "basis": "estimate",
+   "note": "開車上山加短步道約半天，走岩石之心要一整天"
+  },
+  "organpipe": {
+   "min": 3,
+   "max": 8,
+   "basis": "official",
+   "note": "阿霍山車道加短步道約 2 到 5 小時，想多走步道就留一天",
+   "url": "https://www.nps.gov/thingstodo/ajomountaindrive.htm",
+   "title": "NPS: Drive the Ajo Mountain Loop",
+   "checked": "2027-01-02"
   }
  },
  "sights": {

@@ -2,7 +2,10 @@
  "note": "NPS 介面沒有寫、或寫法會過期的營地公告，人工從公園的公告頁抄來；重新匯入 campgrounds_us.json 不會蓋掉。shut：官網沒有給重開日期，卡片寫明關閉，排行程時不推薦。off：每年關閉的月份（從、到，含頭尾），官網沒有給日期時用，只影響排行程時推不推薦。closed：官網有寫、但匯入時還沒有的關閉日期。都沒有的只是提醒。",
  "camps": [
   {
-   "stops": ["seq", "kings"],
+   "stops": [
+    "seq",
+    "kings"
+   ],
    "name": "Dorst Creek Campground",
    "shut": true,
    "text": "關閉中：2026 年整年沒開，暴風雨損壞還在修，官網說重開日期未定。",
@@ -11,7 +14,10 @@
    "checked": "2026-12-29"
   },
   {
-   "stops": ["seq", "kings"],
+   "stops": [
+    "seq",
+    "kings"
+   ],
    "name": "Buckeye Flat Campground",
    "text": "2026 年因冬季暴風雨損壞，整季沒開。",
    "url": "https://www.nps.gov/seki/planyourvisit/conditions.htm",
@@ -20,7 +26,9 @@
    "checked": "2026-12-29"
   },
   {
-   "stops": ["seq"],
+   "stops": [
+    "seq"
+   ],
    "name": "South Fork Campground",
    "shut": true,
    "text": "關閉到另行通知：營地和聯絡道路被洪水與山崩沖壞。",
@@ -29,7 +37,9 @@
    "checked": "2026-12-29"
   },
   {
-   "stops": ["lassen"],
+   "stops": [
+    "lassen"
+   ],
    "name": "Juniper Lake Campground",
    "shut": true,
    "text": "關閉中，重開工程還在進行，官網沒有給日期。",
@@ -38,7 +48,9 @@
    "checked": "2026-12-29"
   },
   {
-   "stops": ["yellowstone"],
+   "stops": [
+    "yellowstone"
+   ],
    "name": "Indian Creek Campground",
    "shut": true,
    "text": "關閉中：2027 年的開放日期，官網寫待定。",
@@ -47,7 +59,9 @@
    "checked": "2026-12-29"
   },
   {
-   "stops": ["yellowstone"],
+   "stops": [
+    "yellowstone"
+   ],
    "name": "Pebble Creek Campground",
    "shut": true,
    "text": "關閉到另行通知：2022 年洪水受損，還在修復。",
@@ -56,7 +70,9 @@
    "checked": "2026-12-29"
   },
   {
-   "stops": ["whitesands"],
+   "stops": [
+    "whitesands"
+   ],
    "name": "Backcountry Camping",
    "shut": true,
    "text": "關閉中：公園正在評估能不能安全露營，重開日期未定。目前園內不能過夜。",
@@ -65,7 +81,9 @@
    "checked": "2026-12-29"
   },
   {
-   "stops": ["sleepingbear"],
+   "stops": [
+    "sleepingbear"
+   ],
    "name": "Bay Campground - South Manitou Island",
    "shut": true,
    "text": "關閉中：島上碼頭和村落重建，2026 年渡輪停駛。官網說預計 2027 年重開，沒有給日期。",
@@ -74,7 +92,9 @@
    "checked": "2026-12-29"
   },
   {
-   "stops": ["sleepingbear"],
+   "stops": [
+    "sleepingbear"
+   ],
    "name": "Village Campground - North Manitou Island",
    "shut": true,
    "text": "關閉中：島上碼頭和村落重建，2026 年渡輪停駛。官網說預計 2027 年重開，沒有給日期。",
@@ -83,7 +103,9 @@
    "checked": "2026-12-29"
   },
   {
-   "stops": ["sleepingbear"],
+   "stops": [
+    "sleepingbear"
+   ],
    "name": "Weather Station Campground - South Manitou Island",
    "text": "島上碼頭重建，2026 年渡輪停駛，也沒有飲用水。官網說碼頭預計 2027 年重開，沒有給日期。",
    "url": "https://www.nps.gov/slbe/planyourvisit/smicamping.htm",
@@ -91,7 +113,9 @@
    "checked": "2026-12-29"
   },
   {
-   "stops": ["sleepingbear"],
+   "stops": [
+    "sleepingbear"
+   ],
    "name": "Popple Campground - South Manitou Island",
    "text": "島上碼頭重建，2026 年渡輪停駛，也沒有飲用水。官網說碼頭預計 2027 年重開，沒有給日期。",
    "url": "https://www.nps.gov/slbe/planyourvisit/smicamping.htm",
@@ -99,7 +123,9 @@
    "checked": "2026-12-29"
   },
   {
-   "stops": ["olympic"],
+   "stops": [
+    "olympic"
+   ],
    "name": "North Fork Campground",
    "text": "2026 年 12 月起，道路和營地因天氣臨時關閉，沒有給重開日期。冬天去之前先查公園路況。",
    "url": "https://www.nps.gov/olym/planyourvisit/conditions.htm",
@@ -108,7 +134,9 @@
    "checked": "2026-12-29"
   },
   {
-   "stops": ["hb"],
+   "stops": [
+    "hb"
+   ],
    "name": "Lees Ferry Campground",
    "text": "上環營區整修關閉，原訂做到 2026 年 9 月底；官網還掛著關閉公告，沒有說何時重開。下環開放。",
    "url": "https://www.nps.gov/glca/planyourvisit/lees-ferry.htm",
@@ -117,7 +145,9 @@
    "checked": "2026-12-29"
   },
   {
-   "stops": ["yellowstone"],
+   "stops": [
+    "yellowstone"
+   ],
    "name": "Norris Campground",
    "shut": true,
    "text": "關閉中：官網寫短期內不會重開，沒有給日期。",
@@ -126,7 +156,9 @@
    "checked": "2026-12-29"
   },
   {
-   "stops": ["dv"],
+   "stops": [
+    "dv"
+   ],
    "name": "Emigrant Campground",
    "shut": true,
    "text": "關閉中：供水系統被暴風雨損壞，官網寫無限期關閉。",
@@ -135,7 +167,9 @@
    "checked": "2026-12-29"
   },
   {
-   "stops": ["craterlake"],
+   "stops": [
+    "craterlake"
+   ],
    "name": "Lost Creek Campground",
    "shut": true,
    "text": "關閉中：2026 年整年沒開，2027 年的日期官網還沒寫。往年通常 7 月初到 10 月中開放。",
@@ -144,7 +178,9 @@
    "checked": "2026-12-29"
   },
   {
-   "stops": ["rmnp"],
+   "stops": [
+    "rmnp"
+   ],
    "name": "Longs Peak Campground",
    "shut": true,
    "text": "關閉中：2026 年整季沒開，2027 年的日期官網還沒寫。",
@@ -153,7 +189,9 @@
    "checked": "2026-12-29"
   },
   {
-   "stops": ["asheville"],
+   "stops": [
+    "asheville"
+   ],
    "name": "Crabtree Falls Campground",
    "shut": true,
    "text": "關閉中：颶風 Helene 造成損壞，2026 年不開放露營，官網沒有給重開日期。",
@@ -162,7 +200,9 @@
    "checked": "2026-12-29"
   },
   {
-   "stops": ["asheville"],
+   "stops": [
+    "asheville"
+   ],
    "name": "Linville Falls Campground",
    "shut": true,
    "text": "關閉中：颶風 Helene 造成損壞，2026 年不開放露營，官網沒有給重開日期。",
@@ -171,9 +211,14 @@
    "checked": "2026-12-29"
   },
   {
-   "stops": ["rmnp"],
+   "stops": [
+    "rmnp"
+   ],
    "name": "Glacier Basin Campground",
-   "off": [10, 5],
+   "off": [
+    10,
+    5
+   ],
    "text": "冬天關閉，2027 年夏天的開放日期還沒公布。冬天只有 Moraine Park 營地開放。",
    "url": "https://www.nps.gov/romo/planyourvisit/camping.htm",
    "quote": "During the winter camping season, Moraine Park Campground is the only campground open inside Rocky Mountain National Park.",
@@ -181,9 +226,14 @@
    "checked": "2026-12-29"
   },
   {
-   "stops": ["shenandoah"],
+   "stops": [
+    "shenandoah"
+   ],
    "name": "Loft Mountain Campground",
-   "off": [11, 4],
+   "off": [
+    11,
+    4
+   ],
    "text": "冬天關閉，春末到秋天開放，2027 年的日期還沒公布。2027 年的營位從 1 月 2 日開始預訂。",
    "url": "https://www.nps.gov/shen/planyourvisit/loft-mountain-campground.htm",
    "quote": "2026 Closing Date: November 1. Loft Mountain Campground is open during the late spring, summer, and fall.",
@@ -191,9 +241,14 @@
    "checked": "2026-12-29"
   },
   {
-   "stops": ["shenandoah"],
+   "stops": [
+    "shenandoah"
+   ],
    "name": "Mathews Arm Campground",
-   "off": [11, 3],
+   "off": [
+    11,
+    3
+   ],
    "text": "冬天關閉，春天到秋天開放，2027 年的日期還沒公布。2027 年的營位從 1 月 2 日開始預訂。",
    "url": "https://www.nps.gov/shen/planyourvisit/mathews-arm-campground.htm",
    "quote": "2026 Closing Date: November 1. Mathews Arm Campground is open during the spring, summer, and fall.",
@@ -201,9 +256,14 @@
    "checked": "2026-12-29"
   },
   {
-   "stops": ["olympic"],
+   "stops": [
+    "olympic"
+   ],
    "name": "Staircase Campground",
-   "off": [11, 4],
+   "off": [
+    11,
+    4
+   ],
    "text": "冬天關閉，入口道路也封到公園邊界，春天重開的日期還沒公布。",
    "url": "https://www.nps.gov/olym/planyourvisit/conditions.htm",
    "quote": "The Staircase road is closed at the park boundary for the season. The campground and ranger station are closed for the winter.",
@@ -211,61 +271,95 @@
    "checked": "2026-12-29"
   },
   {
-   "stops": ["lassen"],
+   "stops": [
+    "lassen"
+   ],
    "name": "Southwest Campground - Winter/Spring",
-   "off": [6, 10],
+   "off": [
+    6,
+    10
+   ],
    "text": "大約 11 月到 5 月有積雪時，只有自帶廁所和水的車可以在停車場過夜，搭帳篷的營位關閉。",
    "url": "https://www.nps.gov/lavo/planyourvisit/southwest-walk-in-campground.htm",
    "quote": "When snow is present, approximately November to May, overnight stays are only allowed in self-contained vehicles in the parking lot (walk-in tent sites are closed).",
    "checked": "2026-12-29"
   },
   {
-   "stops": ["lassen"],
+   "stops": [
+    "lassen"
+   ],
    "name": "Southwest Campground - Summer/Fall",
-   "off": [11, 5],
+   "off": [
+    11,
+    5
+   ],
    "text": "大約 6 月到 10 月沒有積雪時開放。",
    "url": "https://www.nps.gov/lavo/planyourvisit/southwest-walk-in-campground.htm",
    "quote": "Summer / Fall Season / No Snow – approximately June through October",
    "checked": "2026-12-29"
   },
   {
-   "stops": ["blackcanyon"],
+   "stops": [
+    "blackcanyon"
+   ],
    "name": "North Rim Campground",
-   "off": [12, 4],
+   "off": [
+    12,
+    4
+   ],
    "text": "冬天和早春封路時關閉，通常 4 月底或 5 月初開放。",
    "url": "https://www.nps.gov/blca/planyourvisit/camp_northrim.htm",
    "quote": "Closed in winter and early spring (when road closes). Condition-depending, usually opens in late April or early May.",
    "checked": "2026-12-29"
   },
   {
-   "stops": ["blackcanyon"],
+   "stops": [
+    "blackcanyon"
+   ],
    "name": "East Portal Campground",
-   "off": [11, 4],
+   "off": [
+    11,
+    4
+   ],
    "text": "通常 5 月到 10 月中開放。下層的步行營位被洪水和土石流損壞，還在修，上層已經重開。",
    "url": "https://www.nps.gov/blca/planyourvisit/camp_east_portal.htm",
    "quote": "The campground is typically open May to mid-October, weather permitting, and when the East Portal road is open.",
    "checked": "2026-12-29"
   },
   {
-   "stops": ["cratersmoon"],
+   "stops": [
+    "cratersmoon"
+   ],
    "name": "Lava Flow Campground",
-   "off": [12, 3],
+   "off": [
+    12,
+    3
+   ],
    "text": "冬天環園道路封閉，車子進不去，通常 4 月中重開，要看路況。",
    "url": "https://www.nps.gov/crmo/planyourvisit/camping.htm",
    "quote": "The Lava Flow Campground closes to vehicles when the Loop Road closes and typically reopens mid-April depending on conditions.",
    "checked": "2026-12-29"
   },
   {
-   "stops": ["glacier"],
+   "stops": [
+    "glacier"
+   ],
    "name": "St. Mary Campground",
-   "closed": [["2027-01-01", "2027-06-30"]],
+   "closed": [
+    [
+     "2027-01-01",
+     "2027-06-30"
+    ]
+   ],
    "text": "2027 年上半年因施工關閉。平常全年開放，冬天只開一部分營位。",
    "url": "https://www.nps.gov/glac/planyourvisit/reservation-campgrounds.htm",
    "quote": "All sites in St. Mary Campground will be closed to camping from January 1, 2027–June 30, 2027 due to construction.",
    "checked": "2026-12-29"
   },
   {
-   "stops": ["olympic"],
+   "stops": [
+    "olympic"
+   ],
    "name": "Ozette Campground",
    "text": "全年開放，但冬天常因湖水上漲臨時關閉，去之前先查公園路況。",
    "url": "https://www.nps.gov/olym/planyourvisit/conditions.htm",
@@ -273,7 +367,9 @@
    "checked": "2026-12-29"
   },
   {
-   "stops": ["northcascades"],
+   "stops": [
+    "northcascades"
+   ],
    "name": "Harlequin Campground",
    "text": "官網前後不一致：說明寫全年開放，營運時間卻標成關閉。去之前先問公園。",
    "url": "https://www.nps.gov/noca/planyourvisit/harlequin-campground.htm",
@@ -281,37 +377,62 @@
    "checked": "2026-12-29"
   },
   {
-   "stops": ["assateague"],
+   "stops": [
+    "assateague"
+   ],
    "name": "Oceanside Walk-in campground",
-   "off": [12, 2],
-   "closed": [["2026-11-16", "2027-03-14"]],
+   "off": [
+    12,
+    2
+   ],
+   "closed": [
+    [
+     "2026-11-16",
+     "2027-03-14"
+    ]
+   ],
    "text": "每年 3 月 15 日到 11 月 15 日開放。",
    "url": "https://www.nps.gov/asis/planyourvisit/oceanside-walk-in-campground-reservation.htm",
    "quote": "These sites are closed from November 16 through March 14.",
    "checked": "2026-12-29"
   },
   {
-   "stops": ["bigsouthfork"],
+   "stops": [
+    "bigsouthfork"
+   ],
    "name": "Station Camp Campground",
-   "off": [11, 3],
+   "off": [
+    11,
+    3
+   ],
    "text": "每年 4 月到 10 月開放。",
    "url": "https://www.nps.gov/biso/planyourvisit/horsecamps.htm",
    "quote": "Open April through October.",
    "checked": "2026-12-29"
   },
   {
-   "stops": ["bigsouthfork"],
+   "stops": [
+    "bigsouthfork"
+   ],
    "name": "Bear Creek Campground",
-   "off": [11, 3],
+   "off": [
+    11,
+    3
+   ],
    "text": "每年 4 月到 10 月開放。",
    "url": "https://www.nps.gov/biso/planyourvisit/horsecamps.htm",
    "quote": "Open April through October.",
    "checked": "2026-12-29"
   },
   {
-   "stops": ["greatsanddunes"],
+   "stops": [
+    "greatsanddunes"
+   ],
    "name": "Medano Pass Primitive Road Campsites",
-   "off": [12, 4],
+   "off": [
+    12,
+    4
+   ],
    "text": "冬天道路封閉，預計 2027 年春天重開，日期看天氣和路況。",
    "url": "https://www.nps.gov/grsa/planyourvisit/medano-pass-road.htm",
    "quote": "The Medano Pass Primitive Road will reopen in Spring of 2027 pending weather and road conditions.",
@@ -319,28 +440,71 @@
    "checked": "2026-12-29"
   },
   {
-   "stops": ["cumberlandisland"],
+   "stops": [
+    "cumberlandisland"
+   ],
    "name": "Hickory Hill Wilderness Campsite",
-   "closed": [["2027-01-04", "2027-01-06"], ["2027-01-25", "2027-01-27"]],
+   "closed": [
+    [
+     "2027-01-04",
+     "2027-01-06"
+    ],
+    [
+     "2027-01-25",
+     "2027-01-27"
+    ]
+   ],
    "url": "https://www.nps.gov/cuis/planyourvisit/hickoryhill.htm",
    "quote": "Managed Hunt January 4–January 6; January 25–January 27: Every Day: Closed. The wilderness campgrounds are closed during managed hunts.",
    "checked": "2026-12-29"
   },
   {
-   "stops": ["cumberlandisland"],
+   "stops": [
+    "cumberlandisland"
+   ],
    "name": "Yankee Paradise Wilderness Campsite",
-   "closed": [["2027-01-04", "2027-01-06"], ["2027-01-25", "2027-01-27"]],
+   "closed": [
+    [
+     "2027-01-04",
+     "2027-01-06"
+    ],
+    [
+     "2027-01-25",
+     "2027-01-27"
+    ]
+   ],
    "url": "https://www.nps.gov/cuis/planyourvisit/yankeeparadise.htm",
    "quote": "Managed Hunt January 4–January 6; January 25–January 27: Every Day: Closed. The wilderness campgrounds are closed during managed hunts.",
    "checked": "2026-12-29"
   },
   {
-   "stops": ["cumberlandisland"],
+   "stops": [
+    "cumberlandisland"
+   ],
    "name": "Brickhill Bluff Wilderness Campsite",
-   "closed": [["2027-01-04", "2027-01-06"], ["2027-01-25", "2027-01-27"]],
+   "closed": [
+    [
+     "2027-01-04",
+     "2027-01-06"
+    ],
+    [
+     "2027-01-25",
+     "2027-01-27"
+    ]
+   ],
    "url": "https://www.nps.gov/cuis/planyourvisit/brickhillbluff.htm",
    "quote": "Managed Hunt January 4–January 6; January 25–January 27: Every Day: Closed. The wilderness campgrounds are closed during managed hunts.",
    "checked": "2026-12-29"
+  },
+  {
+   "stops": [
+    "blackcanyon"
+   ],
+   "name": "South Rim Campground",
+   "text": "2025 年山火後只開 A 區一部分沒有電的營位，要先在 Recreation.gov 訂；有電的 B 區和 C 區關閉，重開日期未定。",
+   "url": "https://www.nps.gov/blca/planyourvisit/camping.htm",
+   "quote": "A limited number of sites in Loop A (all non-electric, generators prohibited) have reopened for camping. ... All sites in loops B and C remain closed until further notice.",
+   "checked": "2027-01-02"
   }
  ]
 }

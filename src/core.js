@@ -1687,8 +1687,8 @@ function createCore(DATA) {
     return (Math.atan2(x, y) / f + 360) % 360;
   }
   // From [way, plan] pairs those worth showing: the first trip, the one chosen, and then the others with the most new places,
-  // each with less than two thirds of its stops in common with any shown before it, or four fifths where that leaves next to
-  // no choice. The places next to the start, which every trip may take in on its way out, count for a third.
+  // each with less than two thirds of its stops in common with any shown before it, or four fifths where that leaves fewer
+  // than four. The places next to the start, which every trip may take in on its way out, count for a third.
   const SAME_TRIP = [0.66, 0.8];
   function otherWays(opts, tried, chosen = 0) {
     const first = tried.find(([way]) => !way)[1], home = POIS[opts.origin], weight = id => straightMiles(home, POIS[id]) < HOME_MILES ? 1 / 3 : 1;
@@ -1698,7 +1698,7 @@ function createCore(DATA) {
     const kept = tried.filter(([way]) => !way || way === chosen);
     const others = tried.filter(([way, plan]) => way && way !== chosen && plan.minDays <= opts.days && own(plan).length >= Math.min(2, own(first).length) && plan.driving >= first.driving / 2);
     others.sort((a, b) => fresh(b[1]) - fresh(a[1]));
-    for (const most of SAME_TRIP) if (most === SAME_TRIP[0] || kept.length < 3) for (const x of others) if (!kept.includes(x) && kept.every(y => common(x[1], y[1]) < most)) kept.push(x);
+    for (const most of SAME_TRIP) if (most === SAME_TRIP[0] || kept.length < 4) for (const x of others) if (!kept.includes(x) && kept.every(y => common(x[1], y[1]) < most)) kept.push(x);
     return kept.sort((a, b) => a[0] % 360 - b[0] % 360 || a[0] - b[0]);
   }
   function pickStops(opts) {

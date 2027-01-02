@@ -94,6 +94,8 @@ addWinter(data, JSON.parse(read('data/winter_roads.json')), JSON.parse(read('dat
 data.STAYS = JSON.parse(read('data/stays.json'));
 const { top, trips } = JSON.parse(read('data/tours.json'));
 data.TOURS = { top, trips };
+// Other names a sight is searched by: for the search only, so they come with what every card may need.
+data.FIND = { words: read('data/find_words.txt').split('\n').filter(l => l && l[0] !== '#').flatMap(l => { const [typed, used] = l.split(' = '); return typed.split(', ').map(x => [x, used]); }) };
 // Sightseeing helicopters, planes, seaplanes and balloons, by stop.
 {
   const { rides, places, operators } = JSON.parse(read('data/air_tours.json'));
@@ -291,7 +293,7 @@ const uncommented = code => { let inText = false; return code.split('\n').filter
 const CARD_ONLY = ['sources', 'truth', 'cutoff', 'summary', 'why', 'reserve', 'resUrl', 'hours', 'tour', 'url', 'checked', 'safetyCap', 'media', 'estimated'];
 const EMPTY = { INTROS: {}, CITY_ATTRACTIONS: {}, GUIDES: {}, PARK_ROADS: { parks: {} }, AIR: { rides: {}, places: {}, operators: {} }, US_CAMPS: { parks: {} }, DRIVING: { countries: {} }, TRANSIT: { cities: {} }, LIMITS: { stops: {} }, PARKING: { stops: {} }, SEA: { stops: {} },
   CLIMATE: {}, UNI_LISTS: {}, SOS: { countries: {}, regions: {}, cities: {}, consular: [], at: {} }, CHECKS: { stops: {} }, NOTICES: {}, PHOTOS: {}, MORE_PHOTOS: {}, PHOTO_TERMS: {}, PHOTO_SITES: {}, OFFICIAL_PHOTOS: {}, TOILETS: { hours: [], cities: {} },
-  NIGHTS: { rules: {}, cities: {}, at: {}, places: [], lists: [] }, ANIME: { works: {}, places: [] } };
+  NIGHTS: { rules: {}, cities: {}, at: {}, places: [], lists: [] }, ANIME: { works: {}, places: [] }, FIND: { words: [] } };
 const ROUTING = { HWY_CORRIDORS: {}, ROAD_LINES: null, ROAD_COUNTRIES: null, PORT_ROADS: null, WINTER: null, LODGING: null, VISIT_HOURS: {}, STAYS: { stops: {}, sights: {} }, HOPS: { airports: {}, airlines: {}, routes: {}, eu: {} }, FERRIES: { ports: {}, firms: {}, lines: [] }, FERRY_WAYS: {},
   PASSES: { atb: {}, passes: {}, stops: {} }, COSTS: { fuel: {}, tolls: {}, tickets: {}, areas: {}, crossings: [] }, CRUISE: { lines: {}, ports: {} } };
 // What is known by stop, and where in the data it lies.
@@ -332,9 +334,10 @@ for (const [key, value] of Object.entries(data)) {
     parts.routes.STAYS = rest;
     for (const [id, list] of Object.entries(data.CITY_ATTRACTIONS)) (parts[shelfOf(id)].STAYS ||= { sights: {} }) && list.forEach(a => { parts[shelfOf(id)].STAYS.sights[a.id] = sights[a.id]; });
   } else if (key === 'TOURS') {
-    // where the advice for a suggested route comes from is told with its days, which take the roads
-    parts.places.TOURS = { ...value, trips: Object.fromEntries(Object.entries(value.trips).map(([id, x]) => [id, without(x, ['sources'])])) };
-    parts.routes.TOURS = { trips: Object.fromEntries(Object.entries(value.trips).map(([id, { sources }]) => [id, { sources }])) };
+    // what a suggested route is advised for and where that comes from is told with its days, which take the roads
+    const LATER = ['sources', 'note', 'checked'];
+    parts.places.TOURS = { ...value, trips: Object.fromEntries(Object.entries(value.trips).map(([id, x]) => [id, without(x, LATER)])) };
+    parts.routes.TOURS = { trips: Object.fromEntries(Object.entries(value.trips).map(([id, x]) => [id, Object.fromEntries(LATER.filter(k => x[k]).map(k => [k, x[k]]))])) };
   } else if (key in BY_STOP) {
     const inside = BY_STOP[key];
     parts.places[key] = EMPTY[key];
@@ -412,8 +415,7 @@ for (const [name, value] of Object.entries(parts)) {
 for (const mark of readdirSync(folder)) if (!made.has(mark)) rmSync(new URL(mark, folder), { recursive: true }); // of an earlier build
 const store = (id, value) => `<script type="application/json" id="data-${id}">${json(value)}</script>`;
 const cnWords = readWords(read('data/cn_words.txt'));
-const findWords = read('data/find_words.txt').split('\n').filter(l => l && l[0] !== '#').flatMap(l => { const [typed, used] = l.split(' = '); return typed.split(', ').map(x => [x, used]); });
-const app = `(() => {\n'use strict';\nfunction startApp() {\nconst EXTRA_NAMES = ${json(names)};\nconst STATES = ${json(states)};\nconst T2S = ${read('data/t2s_chars.json').trim()};\nconst CN_WORDS = ${json(cnWords)};\nconst SPELLINGS = ${json(lines(read('data/tw_names.txt')).map(l => l.slice(0, 2)))};\nconst FIND_WORDS = ${json(findWords)};\n${read('src/simplified.js')}\n${read('src/core.js')}\n${read('src/i18n.js')}\n${read('src/share.js')}\n${read('src/app.js')}\n}\n${read('src/load.js')}\n})();`;
+const app = `(() => {\n'use strict';\nfunction startApp() {\nconst EXTRA_NAMES = ${json(names)};\nconst STATES = ${json(states)};\nconst T2S = ${read('data/t2s_chars.json').trim()};\nconst CN_WORDS = ${json(cnWords)};\nconst SPELLINGS = ${json(lines(read('data/tw_names.txt')).map(l => l.slice(0, 2)))};\n${read('src/simplified.js')}\n${read('src/core.js')}\n${read('src/i18n.js')}\n${read('src/share.js')}\n${read('src/app.js')}\n}\n${read('src/load.js')}\n})();`;
 
 const routes = Object.keys(trips).length;
 // The bow tie has the colour of the sign it stands on, also in the other colours to choose from.
