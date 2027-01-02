@@ -21,6 +21,7 @@ aizu|JP-07|Fukushima Prefecture|
 akan|JP-01|Hokkaidō|
 alanya|TR-07|Antalya|
 albany_au|AU-WA|Western Australia|
+albany|US-NY|New York State|
 alberobello|IT-BA|Bari|Apulia
 alesund|NO-15|Møre og Romsdal|
 alexandria|EG-ALX|Alexandria|
@@ -106,11 +107,13 @@ belfast|GB-BFS|Belfast|Northern Ireland
 belgrade|RS-00|Belgrade|
 belohorizonte|BR-MG|Minas Gerais|
 bend|US-OR|Oregon|
+bentonville|US-AR|Arkansas|
 benxi|CN-LN|Liaoning|
 beppu|JP-44|Ōita Prefecture|
 berat|AL-01|Berat|
 berchtesgaden|DE-BY|Bavaria|
 bergen|NO-12|Hordaland|
+berkshires|US-MA|Massachusetts|
 berlin|DE-BE|Berlin|
 bern|CH-BE|Bern|
 biarritz|FR-64|Pyrenees-Atlantics|Nouvelle-Aquitaine
@@ -118,6 +121,7 @@ bigbend|US-TX|Texas|
 bighorncanyon|US-WY|Wyoming|
 bigsouthfork|US-TN|Tennessee|
 bigsur|US-CA|California|
+bigthicket|US-TX|Texas|
 bilbao|ES-BI|Biscay|País Vasco
 billings|US-MT|Montana|
 birminghamal|US-AL|Alabama|
@@ -129,6 +133,7 @@ blackforest|DE-BW|Baden-Württemberg|
 blackwater|US-WV|West Virginia|
 bled|SI-003|Bled|
 bluemountains|AU-NSW|New South Wales|
+blueridge|US-NC|North Carolina|
 bodrum|TR-48|Muğla|
 bogota|CO-CUN|Bogotá|
 bohol|PH-BOH|Bohol|
@@ -167,6 +172,7 @@ bucharest|RO-B|Bucharest|
 budapest|HU-BU|Budapest|
 buenosaires|AR-C|Buenos Aires|
 buffalony|US-NY|New York|
+buffaloriver|US-AR|Arkansas|
 buffalo|US-NY|New York|
 bukhara|UZ-BU|Bukhara|
 burlington|US-VT|Vermont|
@@ -204,6 +210,7 @@ cartagena|CO-BOL|Bolívar|
 casablanca|MA-08|Grand Casablanca|
 catania|IT-CT|Catania|Sicily
 catlins|NZ-OTA|Otago|
+catskills|US-NY|New York State|
 cdmx|MX-DIF|Mexico|
 cebu|PH-CEB|Cebu|
 cedarbreaks|US-UT|Utah|
@@ -218,8 +225,10 @@ changsha|CN-HN|Hunan|
 channelislands|US-CA|California|
 chaozhou|CN-GD|Guangdong|
 charleston|US-SC|South Carolina|
+charlottesville|US-VA|Virginia|
 charlottetown|CA-PE|Prince Edward Island|
 charlotte|US-NC|North Carolina|
+chattanooga|US-TN|Tennessee|
 chefchaouen|MA-01|Tangier-Tetouan|
 chengde|CN-HE|Hebei|
 chengdu|CN-SC|Sichuan|
@@ -228,12 +237,15 @@ chenzhou|CN-HN|Hunan|
 cheongju|KR-43|North Chungcheong|
 cheorwon|KR-42|Gangwon|
 chernivtsi|UA-77|Chernivtsi|
+cherrysprings|US-PA|Pennsylvania|
 chiangmai|TH-50|Chiang Mai|
 chiangrai|TH-57|Chiang Rai|
 chiayi|TW-CYI|Chiayi|
 chicago|US-IL|Illinois|
 chichenitza|MX-YUC|Yucatán|
 chichibu|JP-11|Saitama Prefecture|
+chickasaw|US-OK|Oklahoma|
+chimneyrock|US-NC|North Carolina|
 chiricahua|US-AZ|Arizona|
 chishui|CN-GZ|Guizhou|
 chitwan|NP-NA|Narayani Zone|
@@ -248,6 +260,7 @@ cityofrocks|US-ID|Idaho|
 ciudadjuarez|MX-CHH|Chihuahua|
 cleveland|US-OH|Ohio|
 cliffsofmoher|IE-CE|Clare|
+cloudland|US-GA|Georgia|
 cochem|DE-RP|Rhineland-Palatinate|
 coffsharbour|AU-NSW|New South Wales|
 coimbra|PT-06|Coimbra|
@@ -279,6 +292,7 @@ cradlemountain|AU-TAS|Tasmania|
 craterlake|US-OR|Oregon|
 cratersmoon|US-ID|Idaho|
 crete|GR-M|Crete|
+crystalriver|US-FL|Florida|
 cuenca|EC-A|Azuay|
 cumberlandgap|US-KY|Kentucky|
 cumberlandisland|US-GA|Georgia|
@@ -319,6 +333,7 @@ desmoines|US-IA|Iowa|
 destin|US-FL|Florida|
 detian|CN-GX|Guangxi|
 detroit|US-MI|Michigan|
+devilslake|US-WI|Wisconsin|
 devilstower|US-WY|Wyoming|
 dewasanzan|JP-06|Yamagata Prefecture|
 dijon|FR-21|Côte-d’Or|Bourgogne-Franche-Comté
@@ -340,6 +355,7 @@ drytortugas|US-FL|Florida|
 dubai|AE-DU|Emirate of Dubai|
 dublin|IE-D|Dublin|
 dubrovnik|HR-19|Dubrovnik-Neretva|
+duluth|US-MN|Minnesota|
 dunedin|NZ-OTA|Otago|
 dunhuang|CN-GS|Gansu|
 durmitor|ME-21|Žabljak|
@@ -349,6 +365,7 @@ eastrift|TW-HUA|Hualien|
 echigoyuzawa|JP-15|Niigata Prefecture|
 edinburgh|GB-EDH|Edinburgh|Scotland
 edmonton|CA-AB|Alberta|
+effigymounds|US-IA|Iowa|
 eger|HU-EG|Eger|
 eilat|IL-D|Southern|
 ejina|CN-NM|Inner Mongolia|
@@ -356,6 +373,7 @@ elcalafate|AR-Z|Santa Cruz|
 ella|LK-81|Badulla|
 elpaso|US-TX|Texas|
 elqui|CL-CO|Coquimbo|
+enchantedrock|US-TX|Texas|
 engadin|CH-GR|Grisons|
 ensenada|MX-BCN|Baja California|
 enshi|CN-HB|Hubei|
@@ -371,7 +389,9 @@ everestbc|CN-XZ|Tibet|
 everglades|US-FL|Florida|
 evora|PT-07|Évora|
 fairbanks|US-AK|Alaska|
+fallcreekfalls|US-TN|Tennessee|
 fanjingshan|CN-GZ|Guizhou|
+fargo|US-ND|North Dakota|
 fenghuang|CN-HN|Hunan|
 fes|MA-05|Fès-méknas-boulmane|
 fethiye|TR-48|Muğla|
@@ -432,6 +452,7 @@ greatbasin|US-NV|Nevada|
 greatoceanroad|AU-VIC|Victoria|
 greatsanddunes|US-CO|Colorado|
 greenisland|TW-TTT|Taitung|
+greenvillesc|US-SC|South Carolina|
 grosmorne|CA-NL|Newfoundland and Labrador|
 grossglockner|AT-2|Carinthia|
 guadalajara|MX-JAL|Jalisco|
@@ -513,6 +534,7 @@ humahuaca|AR-Y|Jujuy|
 humboldtredwoods|US-CA|California|
 huntervalley|AU-NSW|New South Wales|
 huntington|US-NY|New York|
+huntsville|US-AL|Alabama|
 hurghada|EG-BA|Red Sea|
 hvar|HR-17|Split-Dalmatia|
 hyderabad|IN-TG|Telangana|
@@ -529,6 +551,8 @@ iseshima|JP-24|Mie Prefecture|
 ishigaki|JP-47|Okinawa Prefecture|
 isleroyale|US-MI|Michigan|
 istanbul|TR-34|Istanbul|
+itasca|US-MN|Minnesota|
+ithaca|US-NY|New York State|
 iwaki|JP-07|Fukushima Prefecture|
 iwamiginzan|JP-32|Shimane Prefecture|
 izmir|TR-35|İzmir|
@@ -613,6 +637,7 @@ kinosaki|JP-28|Hyōgo Prefecture|
 kiyosato|JP-19|Yamanashi Prefecture|
 klaipeda|LT-KL|Klaipėda|
 kluane|CA-YT|Yukon|
+knoxville|US-TN|Tennessee|
 kobe|JP-28|Hyōgo Prefecture|
 kochi_in|IN-KL|Kerala|
 kochi|JP-39|Kōchi Prefecture|
@@ -643,6 +668,7 @@ kure|JP-34|Hiroshima Prefecture|
 kusatsu|JP-10|Gunma Prefecture|
 kutnahora|CZ-ST|Central Bohemian|
 kyoto|JP-26|Kyōto Prefecture|
+lafayettela|US-LA|Louisiana|
 lahemaa|EE-59|Lääne-Viru|
 lakedistrict|GB-CMA|Cumbria|England
 laketoba|ID-SU|North Sumatra|
@@ -667,6 +693,7 @@ leipzig|DE-SN|Saxony|
 leonmx|MX-GUA|Guanajuato|
 leshan|CN-SC|Sichuan|
 letchworth|US-NY|New York|
+lexington|US-KY|Kentucky|
 lhasa|CN-XZ|Tibet|
 lianyungang|CN-JS|Jiangsu|
 liardhotsprings|CA-BC|British Columbia|
@@ -711,6 +738,7 @@ macau|MO-M|Macau|
 maceio|BR-AL|Alagoas|
 mackinac|US-MI|Michigan|
 madeira|PT-30|Madeira|
+madison|US-WI|Wisconsin|
 madrid|ES-M|Community of Madrid|Madrid
 maijishan|CN-GS|Gansu|
 makoshika|US-MT|Montana|
@@ -767,6 +795,7 @@ mokpo|KR-46|South Jeolla|
 monaco|MC-X01~|Monaco|
 monbetsu|JP-01|Hokkaidō|
 monolake|US-CA|California|
+monongahela|US-WV|West Virginia|
 montauk|US-NY|New York|
 monterey|US-CA|California|
 monterrey|MX-NLE|Nuevo León|
@@ -792,6 +821,7 @@ munich|DE-BY|Bavaria|
 munnar|IN-KL|Kerala|
 muroto|JP-39|Kōchi Prefecture|
 mv|US-AZ|Arizona|
+myakka|US-FL|Florida|
 mykonos|GR-L|South Aegean|
 myrtlebeach|US-SC|South Carolina|
 mysore|IN-KA|Karnataka|
@@ -819,7 +849,9 @@ nara|JP-29|Nara Prefecture|
 narita|JP-12|Chiba Prefecture|
 nashville|US-TN|Tennessee|
 nasu|JP-09|Tochigi Prefecture|
+natchez|US-MS|Mississippi|
 naturalbridges|US-UT|Utah|
+naturalbridgeva|US-VA|Virginia|
 nazca|PE-ICA|Ica|
 neuschwanstein|DE-BY|Bavaria|
 newcastle|GB-NET|Newcastle upon Tyne|England
@@ -838,6 +870,7 @@ niseko|JP-01|Hokkaidō|
 noosa|AU-QLD|Queensland|
 normandy|FR-76|Seine-Maritime|Normandie
 northcascades|US-WA|Washington|
+northshore|US-MN|Minnesota|
 noumea|NC-X02~|South|
 nozawa|JP-20|Nagano Prefecture|
 nukualofa|TO-04|Tongatapu|
@@ -846,6 +879,7 @@ nyc|US-NY|New York|
 nyingchi|CN-XZ|Tibet|
 oaxaca|MX-OAX|Oaxaca|
 obihiro|JP-01|Hokkaidō|
+ocmulgee|US-GA|Georgia|
 oga|JP-05|Akita Prefecture|
 ohrid|MK-58|Ohrid|
 okavango|BW-NW|North-West|
@@ -868,6 +902,7 @@ ottawa|CA-ON|Ontario|
 ouropreto|BR-MG|Minas Gerais|
 outerbanks|US-NC|North Carolina|
 oxford|GB-OXF|Oxfordshire|England
+ozarkriverways|US-MO|Missouri|
 oze|JP-10|Gunma Prefecture|
 pai|TH-58|Mae Hong Son|
 paju|KR-41|Gyeonggi|
@@ -892,6 +927,7 @@ pemberton|AU-WA|Western Australia|
 penang|MY-07|Penang|
 penghu|TW-PEN|Penghu|
 perth|AU-WA|Western Australia|
+petitjean|US-AR|Arkansas|
 petra|JO-MN|Ma'an|
 petrified|US-AZ|Arizona|
 philadelphia|US-PA|Pennsylvania|
@@ -916,6 +952,7 @@ plovdiv|BG-16|Plovdiv|
 pohang|KR-47|North Gyeongsang|
 pointreyes|US-CA|California|
 pokhara|NP-GA|Gandaki Zone|
+porcupine|US-MI|Michigan|
 port_amsterdam|NL-NH|North Holland|
 port_auckland|NZ-AUK|Auckland|
 port_baltimore|US-MD|Maryland|
@@ -1028,6 +1065,7 @@ reykjavik|IS-0|Reykjavík|
 rhinevalley|DE-RP|Rhineland-Palatinate|
 rhodes|GR-L|South Aegean|
 richmond|US-VA|Virginia|
+rickettsglen|US-PA|Pennsylvania|
 riga|LV-RIX|Riga|
 rila|BG-10|Kyustendil|
 rio|BR-RJ|Rio de Janeiro|
@@ -1036,6 +1074,7 @@ rishiri|JP-01|Hokkaidō|
 riverhead|US-NY|New York|
 rizhao|CN-SD|Shandong|
 rmnp|US-CO|Colorado|
+roanoke|US-VA|Virginia|
 rochester|US-NY|New York|
 rome|IT-RM|Rome|Lazio
 ronda|ES-MA|Málaga|Andalucía
@@ -1104,6 +1143,7 @@ shanwei|CN-GD|Guangdong|
 shaoxing|CN-ZJ|Zhejiang|
 shapotou|CN-NX|Ningxia|
 sharkbay|AU-WA|Western Australia|
+shawnee|US-IL|Illinois|
 shenandoah|US-VA|Virginia|
 shennongjia|CN-HB|Hubei|
 shenyang|CN-LN|Liaoning|
@@ -1125,6 +1165,7 @@ sigulda|LV-091|Sigulda|
 siguniang|CN-SC|Sichuan|
 silverfalls|US-OR|Oregon|
 singapore|SG-03|North West|
+siouxfalls|US-SD|South Dakota|
 skagway|US-AK|Alaska|
 skopje|MK-79|Čair|
 skye|GB-HLD|Highland|Scotland
@@ -1142,6 +1183,8 @@ sounkyo|JP-01|Hokkaidō|
 southpadre|US-TX|Texas|
 split|HR-17|Split-Dalmatia|
 spokane|US-WA|Washington|
+springfieldil|US-IL|Illinois|
+springfieldmo|US-MO|Missouri|
 starvedrock|US-IL|Illinois|
 staugustine|US-FL|Florida|
 stellenbosch|ZA-WC|Western Cape|
@@ -1168,6 +1211,7 @@ sydney|AU-NSW|New South Wales|
 taean|KR-44|South Chungcheong|
 tahiti|PF-X01~|Windward Islands|
 tahoe|US-CA|California|
+tahquamenon|US-MI|Michigan|
 taichung|TW-TXG|Taichung City|
 tainan|TW-TNN|Tainan|
 taining|CN-FJ|Fujian|
@@ -1177,6 +1221,7 @@ taitung|TW-TTT|Taitung|
 taiyuan|CN-SX|Shanxi|
 takamatsu|JP-37|Kagawa Prefecture|
 takayama|JP-21|Gifu Prefecture|
+tallgrass|US-KS|Kansas|
 tallinn|EE-37|Harju|
 tallulah|US-GA|Georgia|
 tamarindo|CR-G|Guanacaste|
@@ -1539,12 +1584,14 @@ velikotarnovo|BG-04|Veliko Tarnovo|
 venice|IT-VE|Venice|Veneto
 verdon|FR-04|Alpes-de-Haute-Provence|Provence-Alpes-Côte-d'Azur
 verona|IT-VR|Verona|Veneto
+vicksburg|US-MS|Mississippi|
 victoria_bc|CA-BC|British Columbia|
 vienna|AT-9|Vienna|
 vientiane|LA-VI|Vientiane Prefecture|
 vik|IS-8|Southern|
 vilnius|LT-VL|Vilnius|
 virginiabeach|US-VA|Virginia|
+virginislands|US-VI|U.S. Virgin Islands|
 vlore|AL-12|Vlorë|
 vof|US-NV|Nevada|
 voyageurs|US-MN|Minnesota|
@@ -1563,6 +1610,7 @@ whistler|CA-BC|British Columbia|
 whitehorse|CA-YT|Yukon|
 whitesands|US-NM|New Mexico|
 whitsundays|AU-QLD|Queensland|
+wichitamountains|US-OK|Oklahoma|
 wichita|US-KS|Kansas|
 wilsonsprom|AU-VIC|Victoria|
 windcave|US-SD|South Dakota|

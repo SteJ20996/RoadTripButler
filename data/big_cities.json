@@ -41534,6 +41534,2297 @@
     ],
     "foods": []
    }
+  },
+  "duluth": {
+   "micro": {
+    "center": [
+     46.7867,
+     -92.1005
+    ],
+    "zoom": 12,
+    "zones": [
+     {
+      "name": "運河公園 Canal Park",
+      "tier": "safe",
+      "score": 88,
+      "grade": "A",
+      "note": "升降橋、餐廳和湖邊都走得到，房間常能看船；夏天最貴也最先滿",
+      "hotels": "Canal Park Lodge / The Inn on Lake Superior",
+      "coords": [
+       [
+        46.7875,
+        -92.0978
+       ],
+       [
+        46.7875,
+        -92.0915
+       ],
+       [
+        46.779,
+        -92.0915
+       ],
+       [
+        46.779,
+        -92.0978
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Visit Duluth: Hotels and Resorts",
+        "url": "https://visitduluth.com/stay/hotels/"
+       },
+       {
+        "title": "Visit Duluth: Neighborhoods",
+        "url": "https://visitduluth.com/plan-my-trip/neighborhoods/"
+       }
+      ],
+      "checked": "2027-01-02"
+     },
+     {
+      "name": "市中心東側與倫敦路 East downtown and London Road",
+      "tier": "safe",
+      "score": 86,
+      "grade": "A",
+      "note": "老啤酒廠改的旅館和湖邊度假村，離玫瑰園和格倫希恩近",
+      "hotels": "Fitger's Inn / Beacon Pointe Resort",
+      "coords": [
+       [
+        46.806,
+        -92.0912
+       ],
+       [
+        46.806,
+        -92.062
+       ],
+       [
+        46.7895,
+        -92.062
+       ],
+       [
+        46.7895,
+        -92.0912
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Visit Duluth: Hotels and Resorts",
+        "url": "https://visitduluth.com/stay/hotels/"
+       }
+      ],
+      "checked": "2027-01-02"
+     },
+     {
+      "name": "米勒丘商場區 Miller Hill mall area",
+      "tier": "safe",
+      "score": 84,
+      "grade": "A",
+      "note": "山坡上的連鎖旅館和大賣場，停車方便，補貨最省事",
+      "hotels": "AmericInn by Wyndham Duluth / Fairfield by Marriott Duluth Miller Hill",
+      "coords": [
+       [
+        46.818,
+        -92.175
+       ],
+       [
+        46.818,
+        -92.144
+       ],
+       [
+        46.796,
+        -92.144
+       ],
+       [
+        46.796,
+        -92.175
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Visit Duluth: Hotels and Resorts",
+        "url": "https://visitduluth.com/stay/hotels/"
+       }
+      ],
+      "checked": "2027-01-02"
+     }
+    ],
+    "viral": [
+     {
+      "name": "運河北側堤道 Duluth Ship Canal pier",
+      "lat": 46.78,
+      "lon": -92.0905
+     },
+     {
+      "name": "恩格塔 Enger Tower",
+      "lat": 46.77611,
+      "lon": -92.12496
+     }
+    ],
+    "foods": []
+   }
+  },
+  "madison": {
+   "micro": {
+    "center": [
+     43.0747,
+     -89.3844
+    ],
+    "zoom": 12,
+    "zones": [
+     {
+      "name": "市中心州議會廣場 Downtown, Capitol Square",
+      "tier": "safe",
+      "score": 89,
+      "grade": "A",
+      "note": "市集、州議會、湖邊露台和餐廳都走得到；旅館停車另收費",
+      "hotels": "The Madison Concourse Hotel / Best Western Premier Park Hotel",
+      "coords": [
+       [
+        43.081,
+        -89.3882
+       ],
+       [
+        43.081,
+        -89.373
+       ],
+       [
+        43.0695,
+        -89.373
+       ],
+       [
+        43.0695,
+        -89.3882
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Destination Madison: Hotels Near the State Capitol",
+        "url": "https://www.visitmadison.com/hotels/near-state-capitol/"
+       },
+       {
+        "title": "UW-Madison: Madison Lodging Locations",
+        "url": "https://interpro.wisc.edu/about/madison-lodging-locations/"
+       }
+      ],
+      "checked": "2027-01-02"
+     },
+     {
+      "name": "米德爾頓購物區 Middleton, Greenway Station",
+      "tier": "safe",
+      "score": 87,
+      "grade": "A",
+      "note": "購物區旁的連鎖旅館，停車方便；進市中心不到 20 分鐘，往西也順路",
+      "hotels": "Hilton Garden Inn / Residence Inn",
+      "coords": [
+       [
+        43.101,
+        -89.533
+       ],
+       [
+        43.101,
+        -89.508
+       ],
+       [
+        43.085,
+        -89.508
+       ],
+       [
+        43.085,
+        -89.533
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Visit Middleton: Stay",
+        "url": "https://visitmiddleton.com/stay/"
+       },
+       {
+        "title": "Travel Wisconsin: Residence Inn Madison West/Middleton",
+        "url": "https://www.travelwisconsin.com/stay/hotels-motels/residence-inn-madison-west-middleton"
+       }
+      ],
+      "checked": "2027-01-02"
+     },
+     {
+      "name": "州街中段深夜 Middle of State Street, late at night",
+      "tier": "warn",
+      "score": 54,
+      "grade": "C",
+      "note": "白天和傍晚很好逛；2026 年 6 月到 10 月，警方在凌晨多次處理鬥毆和槍枝",
+      "advice": "晚餐、看戲沒問題，半夜過後別在酒吧門口逗留",
+      "coords": [
+       [
+        43.0772,
+        -89.3972
+       ],
+       [
+        43.0772,
+        -89.3895
+       ],
+       [
+        43.0728,
+        -89.3895
+       ],
+       [
+        43.0728,
+        -89.3972
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Madison Police: Shots fired, 400 block N Frances St, August 30, 2026",
+        "url": "https://www.cityofmadison.com/police/incident-reports/2026-08-30/shots-fired"
+       },
+       {
+        "title": "Madison Police: Firearm recovered following fight on State Street, October 11, 2026",
+        "url": "https://www.cityofmadison.com/police/incident-reports/2026-10-11/firearm-recovered-following-fight-on-state-street"
+       },
+       {
+        "title": "Madison Police: Downtown shooting, 200 block W Gilman St, June 13, 2026",
+        "url": "https://cityofmadison.com/police/incident-reports/2026-06-13/man-arrested-in-downtown-shooting-two-injured"
+       }
+      ],
+      "checked": "2027-01-02"
+     }
+    ],
+    "viral": [
+     {
+      "name": "奧林公園湖岸 Olin Park",
+      "lat": 43.05507,
+      "lon": -89.37635
+     },
+     {
+      "name": "州街看州議會 State Street",
+      "lat": 43.07499,
+      "lon": -89.3893
+     }
+    ],
+    "foods": []
+   }
+  },
+  "siouxfalls": {
+   "micro": {
+    "center": [
+     43.5473,
+     -96.7283
+    ],
+    "zoom": 12,
+    "zones": [
+     {
+      "name": "市中心與瀑布南側 Downtown, south of the falls",
+      "tier": "safe",
+      "score": 89,
+      "grade": "A",
+      "note": "瀑布、雕塑和餐廳都走得到；深夜停車樓偶有衝突，車子停飯店",
+      "hotels": "Hotel On Phillips / Hilton Garden Inn Downtown",
+      "coords": [
+       [
+        43.5565,
+        -96.733
+       ],
+       [
+        43.5565,
+        -96.72
+       ],
+       [
+        43.541,
+        -96.72
+       ],
+       [
+        43.541,
+        -96.733
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Experience Sioux Falls: Downtown Hotels",
+        "url": "https://www.experiencesiouxfalls.com/places-to-stay/downtown"
+       },
+       {
+        "title": "Experience Sioux Falls: Hotel On Phillips",
+        "url": "https://www.experiencesiouxfalls.com/listing/hotel-on-phillips"
+       }
+      ],
+      "checked": "2027-01-02"
+     },
+     {
+      "name": "購物中心區 Mall District by I-29",
+      "tier": "safe",
+      "score": 87,
+      "grade": "A",
+      "note": "29 號州際公路旁，帝國購物中心、連鎖旅館和餐廳集中，停車方便",
+      "hotels": "ClubHouse Hotel & Suites / Staybridge Suites",
+      "coords": [
+       [
+        43.5285,
+        -96.784
+       ],
+       [
+        43.5285,
+        -96.762
+       ],
+       [
+        43.5105,
+        -96.762
+       ],
+       [
+        43.5105,
+        -96.784
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Experience Sioux Falls: Places to Stay",
+        "url": "https://www.experiencesiouxfalls.com/places-to-stay/"
+       },
+       {
+        "title": "Experience Sioux Falls: ClubHouse Hotel & Suites",
+        "url": "https://www.experiencesiouxfalls.com/listing/clubhouse-hotel-suites"
+       },
+       {
+        "title": "Experience Sioux Falls: Staybridge Suites",
+        "url": "https://www.experiencesiouxfalls.com/listing/staybridge-suites"
+       }
+      ],
+      "checked": "2027-01-02"
+     },
+     {
+      "name": "會展中心與球場區 Sports & Entertainment District",
+      "tier": "safe",
+      "score": 85,
+      "grade": "A",
+      "note": "會展中心和機場旁，旅館多有室內泳池；有演唱會和球賽時先訂",
+      "hotels": "Sheraton Sioux Falls / Best Western Plus Ramkota",
+      "coords": [
+       [
+        43.579,
+        -96.775
+       ],
+       [
+        43.579,
+        -96.742
+       ],
+       [
+        43.56,
+        -96.742
+       ],
+       [
+        43.56,
+        -96.775
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Experience Sioux Falls: Places to Stay",
+        "url": "https://www.experiencesiouxfalls.com/places-to-stay/"
+       },
+       {
+        "title": "Experience Sioux Falls: Sheraton Sioux Falls",
+        "url": "https://www.experiencesiouxfalls.com/listing/sheraton-sioux-falls-hotel"
+       },
+       {
+        "title": "Experience Sioux Falls: Best Western Plus Ramkota",
+        "url": "https://www.experiencesiouxfalls.com/listing/best-western-plus-sioux-falls-ramkota-hotel-conference-center"
+       }
+      ],
+      "checked": "2027-01-02"
+     }
+    ],
+    "viral": [
+     {
+      "name": "瀑布與磨坊廢墟 Queen Bee Mill",
+      "lat": 43.55812,
+      "lon": -96.7235
+     },
+     {
+      "name": "河上的夢想之弧 Arc of Dreams",
+      "lat": 43.54993,
+      "lon": -96.72464
+     }
+    ],
+    "foods": []
+   }
+  },
+  "fargo": {
+   "micro": {
+    "center": [
+     46.8772,
+     -96.7898
+    ],
+    "zoom": 12,
+    "zones": [
+     {
+      "name": "法戈市中心 Downtown Fargo",
+      "tier": "safe",
+      "score": 90,
+      "grade": "A+",
+      "note": "戲院、美術館和餐廳都走得到，走過河就是維京船；街邊過夜停車有限制，先問旅館",
+      "hotels": "Hotel Donaldson / Jasper Hotel",
+      "coords": [
+       [
+        46.884,
+        -96.797
+       ],
+       [
+        46.884,
+        -96.78
+       ],
+       [
+        46.871,
+        -96.78
+       ],
+       [
+        46.871,
+        -96.797
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Visit Fargo-Moorhead: Hotel Donaldson",
+        "url": "https://www.fargomoorhead.org/listing/hotel-donaldson/36/"
+       },
+       {
+        "title": "Visit Fargo-Moorhead: Jasper Hotel",
+        "url": "https://www.fargomoorhead.org/listing/jasper-hotel/11776/"
+       },
+       {
+        "title": "Visit Fargo-Moorhead: Hotels & Motels",
+        "url": "https://www.fargomoorhead.org/stay/"
+       }
+      ],
+      "checked": "2027-01-02"
+     },
+     {
+      "name": "45 街與 94 號公路 45th Street and I-94",
+      "tier": "safe",
+      "score": 88,
+      "grade": "A",
+      "note": "碎木機遊客中心旁的連鎖旅館區，下交流道就到，停車方便，趕路住這裡",
+      "hotels": "C'mon Inn Fargo / Hilton Garden Inn Fargo",
+      "coords": [
+       [
+        46.858,
+        -96.873
+       ],
+       [
+        46.858,
+        -96.85
+       ],
+       [
+        46.842,
+        -96.85
+       ],
+       [
+        46.842,
+        -96.873
+       ]
+      ],
+      "sources": [
+       {
+        "title": "C'mon Inn Fargo",
+        "url": "https://www.cmoninn.com/fargo"
+       },
+       {
+        "title": "Hilton: Hotels in Fargo, North Dakota",
+        "url": "https://www.hilton.com/en/locations/usa/north-dakota/fargo/"
+       }
+      ],
+      "checked": "2027-01-02"
+     },
+     {
+      "name": "西法戈退伍軍人大道 West Fargo, Veterans Boulevard",
+      "tier": "safe",
+      "score": 86,
+      "grade": "A",
+      "note": "醫學中心旁的新旅館區，房間新、路好停，離先民村和動物園都近",
+      "hotels": "DoubleTree West Fargo / Homewood Suites West Fargo",
+      "coords": [
+       [
+        46.858,
+        -96.897
+       ],
+       [
+        46.858,
+        -96.875
+       ],
+       [
+        46.843,
+        -96.875
+       ],
+       [
+        46.843,
+        -96.897
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Hilton: Hotels in Fargo, North Dakota",
+        "url": "https://www.hilton.com/en/locations/usa/north-dakota/fargo/"
+       },
+       {
+        "title": "Visit Fargo-Moorhead: Hotels & Motels",
+        "url": "https://www.fargomoorhead.org/stay/"
+       }
+      ],
+      "checked": "2027-01-02"
+     }
+    ],
+    "viral": [
+     {
+      "name": "法戈戲院招牌 Fargo Theatre marquee",
+      "lat": 46.87965,
+      "lon": -96.78798
+     },
+     {
+      "name": "維京船公園河岸 Viking Ship Park",
+      "lat": 46.8786,
+      "lon": -96.77921
+     }
+    ],
+    "foods": []
+   }
+  },
+  "springfieldmo": {
+   "micro": {
+    "center": [
+     37.209,
+     -93.2923
+    ],
+    "zoom": 12,
+    "zones": [
+     {
+      "name": "核桃街東段 East Walnut Street",
+      "tier": "safe",
+      "score": 89,
+      "grade": "A",
+      "note": "老宅民宿和會議飯店，走路約 10 分鐘到市中心餐廳",
+      "hotels": "University Plaza Hotel / Walnut Street Inn",
+      "coords": [
+       [
+        37.211,
+        -93.287
+       ],
+       [
+        37.211,
+        -93.279
+       ],
+       [
+        37.204,
+        -93.279
+       ],
+       [
+        37.204,
+        -93.287
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Visit Springfield: Downtown Lodging",
+        "url": "https://www.springfieldmo.org/places-to-stay/downtown/"
+       },
+       {
+        "title": "Visit Springfield: Hotels",
+        "url": "https://www.springfieldmo.org/places-to-stay/hotels/"
+       }
+      ],
+      "checked": "2027-01-02"
+     },
+     {
+      "name": "南邊醫療區 Medical District in the south",
+      "tier": "safe",
+      "score": 87,
+      "grade": "A",
+      "note": "60 號公路旁的新連鎖飯店，停車免煩惱，去布蘭森最順路",
+      "hotels": "Residence Inn Springfield / Holiday Inn Express Medical District",
+      "coords": [
+       [
+        37.145,
+        -93.295
+       ],
+       [
+        37.145,
+        -93.27
+       ],
+       [
+        37.132,
+        -93.27
+       ],
+       [
+        37.132,
+        -93.295
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Visit Springfield: Hotels",
+        "url": "https://www.springfieldmo.org/places-to-stay/hotels/"
+       },
+       {
+        "title": "Expedia: Where to stay in Springfield",
+        "url": "https://www.expedia.com/Springfield.dx602962.Where-To-Stay"
+       }
+      ],
+      "checked": "2027-01-02"
+     },
+     {
+      "name": "市中心廣場深夜 Downtown square late at night",
+      "tier": "warn",
+      "score": 54,
+      "grade": "C",
+      "note": "白天照常逛；2026 年 2 月 27 日晚上和 9 月 19 日凌晨，這一帶各有一起槍擊",
+      "advice": "深夜別在酒吧外逗留，吃完飯直接上車或叫車回飯店",
+      "coords": [
+       [
+        37.211,
+        -93.2955
+       ],
+       [
+        37.211,
+        -93.2895
+       ],
+       [
+        37.206,
+        -93.2895
+       ],
+       [
+        37.206,
+        -93.2955
+       ]
+      ],
+      "sources": [
+       {
+        "title": "KY3: 3 hospitalized after downtown Springfield shooting",
+        "url": "https://www.ky3.com/2026/09/19/three-hospitalized-after-downtown-springfield-shooting/"
+       },
+       {
+        "title": "KY3: Man dies after shooting in downtown Springfield",
+        "url": "https://www.ky3.com/2026/02/28/1-with-life-threatening-injuries-after-shooting-downtown-springfield/"
+       }
+      ],
+      "checked": "2027-01-02"
+     }
+    ],
+    "viral": [
+     {
+      "name": "66 號公路誕生地廣場 Birthplace Plaza",
+      "lat": 37.20887,
+      "lon": -93.29099
+     },
+     {
+      "name": "66 號公路誕生地路邊公園",
+      "lat": 37.20843,
+      "lon": -93.30587
+     }
+    ],
+    "foods": []
+   }
+  },
+  "springfieldil": {
+   "micro": {
+    "center": [
+     39.799,
+     -89.644
+    ],
+    "zoom": 12,
+    "zones": [
+     {
+      "name": "市中心 Downtown",
+      "tier": "safe",
+      "score": 89,
+      "grade": "A",
+      "note": "林肯史蹟、餐廳和市集都走得到；晚上走人多的大街",
+      "hotels": "President Abraham Lincoln Springfield / State House Inn",
+      "coords": [
+       [
+        39.8065,
+        -89.658
+       ],
+       [
+        39.8065,
+        -89.641
+       ],
+       [
+        39.791,
+        -89.641
+       ],
+       [
+        39.791,
+        -89.658
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Visit Springfield: Downtown Hotels",
+        "url": "https://visitspringfieldillinois.com/LocationSearches/WhereToStay?id=Downtown"
+       },
+       {
+        "title": "Illinois Times: Capital City Visitor 2026/2027 (PDF)",
+        "url": "https://www.illinoistimes.com/wp-content/uploads/2026/04/visitor2026.pdf"
+       }
+      ],
+      "checked": "2027-01-02"
+     },
+     {
+      "name": "東南邊 55 號州際公路旁 South Dirksen Parkway by I-55",
+      "tier": "safe",
+      "score": 87,
+      "grade": "A",
+      "note": "94 號出口旁的連鎖旅館，停車方便，開車 10 分鐘到市中心",
+      "hotels": "Hilton Garden Inn / Holiday Inn Express & Suites",
+      "coords": [
+       [
+        39.773,
+        -89.6155
+       ],
+       [
+        39.773,
+        -89.6
+       ],
+       [
+        39.756,
+        -89.6
+       ],
+       [
+        39.756,
+        -89.6155
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Visit Springfield: Hotels",
+        "url": "https://visitspringfieldillinois.com/LocationSearches/WhereToStay?id=AllHotels"
+       },
+       {
+        "title": "Lincoln Memorial Garden: Visitor Information",
+        "url": "https://www.lincolnmemorialgarden.org/visit/visitor-information/"
+       }
+      ],
+      "checked": "2027-01-02"
+     },
+     {
+      "name": "西南邊購物區 Southwest shopping area",
+      "tier": "safe",
+      "score": 85,
+      "grade": "A",
+      "note": "購物中心、超市和餐廳集中，適合補給；到市中心約 12 分鐘",
+      "hotels": "Sleep Inn / Quality Inn & Suites",
+      "coords": [
+       [
+        39.758,
+        -89.722
+       ],
+       [
+        39.758,
+        -89.698
+       ],
+       [
+        39.742,
+        -89.698
+       ],
+       [
+        39.742,
+        -89.722
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Visit Springfield: Hotels",
+        "url": "https://visitspringfieldillinois.com/LocationSearches/WhereToStay?id=AllHotels"
+       },
+       {
+        "title": "Illinois Times: Capital City Visitor 2026/2027 (PDF)",
+        "url": "https://www.illinoistimes.com/wp-content/uploads/2026/04/visitor2026.pdf"
+       }
+      ],
+      "checked": "2027-01-02"
+     }
+    ],
+    "viral": [
+     {
+      "name": "舊州議會廣場 Old State Capitol Plaza",
+      "lat": 39.80059,
+      "lon": -89.64864
+     },
+     {
+      "name": "勞特巴赫巨人 Lauterbach Giant",
+      "lat": 39.76428,
+      "lon": -89.67999
+     }
+    ],
+    "foods": []
+   }
+  },
+  "bentonville": {
+   "micro": {
+    "center": [
+     36.3729,
+     -94.2088
+    ],
+    "zoom": 12,
+    "zones": [
+     {
+      "name": "市中心廣場 Downtown square",
+      "tier": "safe",
+      "score": 89,
+      "grade": "A",
+      "note": "走路到餐廳、市集和美術館步道，不開車也方便",
+      "hotels": "21c Museum Hotel / Motto by Hilton",
+      "coords": [
+       [
+        36.3765,
+        -94.213
+       ],
+       [
+        36.3765,
+        -94.203
+       ],
+       [
+        36.3675,
+        -94.203
+       ],
+       [
+        36.3675,
+        -94.213
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Visit Bentonville: Downtown Hotel Round Up",
+        "url": "https://www.visitbentonville.com/blog/stories/post/walkable_bikeable_downtown_hotel_round_up/"
+       },
+       {
+        "title": "21c Museum Hotel Bentonville",
+        "url": "https://www.21cmuseumhotels.com/bentonville/"
+       }
+      ],
+      "checked": "2027-01-02"
+     },
+     {
+      "name": "東南沃爾頓大道 SE Walton Boulevard near I-49",
+      "tier": "safe",
+      "score": 87,
+      "grade": "A",
+      "note": "49 號州際公路旁較便宜的旅館，停車方便，可以帶單車和狗",
+      "hotels": "The Block Hotel / Spark by Hilton",
+      "coords": [
+       [
+        36.343,
+        -94.213
+       ],
+       [
+        36.343,
+        -94.193
+       ],
+       [
+        36.328,
+        -94.193
+       ],
+       [
+        36.328,
+        -94.213
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Visit Bentonville: Budget Hotels in Bentonville",
+        "url": "https://www.visitbentonville.com/blog/stories/post/budget-hotels-in-bentonville-close-to-the-square-i-49-and-crystal-bridges/"
+       }
+      ],
+      "checked": "2027-01-02"
+     },
+     {
+      "name": "羅傑斯會議中心 Rogers, convention center area",
+      "tier": "safe",
+      "score": 85,
+      "grade": "A",
+      "note": "49 號州際公路旁的新商圈，連鎖飯店集中，往戰場和海狸湖都順路",
+      "hotels": "Embassy Suites / Aloft",
+      "coords": [
+       [
+        36.323,
+        -94.198
+       ],
+       [
+        36.323,
+        -94.178
+       ],
+       [
+        36.296,
+        -94.178
+       ],
+       [
+        36.296,
+        -94.198
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Arkansas Tourism: Rogers",
+        "url": "https://www.arkansas.com/regions-cities/cities/rogers"
+       }
+      ],
+      "checked": "2027-01-02"
+     }
+    ],
+    "viral": [
+     {
+      "name": "本頓維爾廣場 Bentonville Square",
+      "lat": 36.3722,
+      "lon": -94.2089
+     },
+     {
+      "name": "巨石小徑單車公園 Slaughter Pen",
+      "lat": 36.39538,
+      "lon": -94.2076
+     }
+    ],
+    "foods": []
+   }
+  },
+  "lexington": {
+   "micro": {
+    "center": [
+     38.0464,
+     -84.497
+    ],
+    "zoom": 12,
+    "zones": [
+     {
+      "name": "市中心 Downtown",
+      "tier": "safe",
+      "score": 89,
+      "grade": "A",
+      "note": "餐廳和酒吧集中，走得到林肯夫人故居，老酒廠區在西邊不遠",
+      "hotels": "21c Museum Hotel / Hilton Lexington Downtown",
+      "coords": [
+       [
+        38.0525,
+        -84.5045
+       ],
+       [
+        38.0525,
+        -84.4915
+       ],
+       [
+        38.045,
+        -84.4915
+       ],
+       [
+        38.045,
+        -84.5045
+       ]
+      ],
+      "sources": [
+       {
+        "title": "VisitLEX: Districts",
+        "url": "https://www.visitlex.com/plan-your-visit/districts/"
+       },
+       {
+        "title": "VisitLEX: Boutique Hotels",
+        "url": "https://www.visitlex.com/hotels/boutique/"
+       }
+      ],
+      "checked": "2027-01-02"
+     },
+     {
+      "name": "弗里茨農場購物區 The Summit at Fritz Farm",
+      "tier": "safe",
+      "score": 87,
+      "grade": "A",
+      "note": "南邊的購物街區，近 70 家店、25 家以上餐飲，住這裡逛街吃飯用走的",
+      "hotels": "Origin Lexington / SpringHill Suites Lexington Fritz Farm",
+      "coords": [
+       [
+        37.983,
+        -84.532
+       ],
+       [
+        37.983,
+        -84.52
+       ],
+       [
+        37.973,
+        -84.52
+       ],
+       [
+        37.973,
+        -84.532
+       ]
+      ],
+      "sources": [
+       {
+        "title": "VisitLEX: Districts",
+        "url": "https://www.visitlex.com/plan-your-visit/districts/"
+       }
+      ],
+      "checked": "2027-01-02"
+     },
+     {
+      "name": "南百老匯路坎貝爾會館一帶 South Broadway, Campbell House",
+      "tier": "safe",
+      "score": 85,
+      "grade": "A",
+      "note": "在市中心和基恩蘭之間，老飯店旁有公寓式飯店，開車去馬場近",
+      "hotels": "The Campbell House / Elwood Hotel & Suites",
+      "coords": [
+       [
+        38.0385,
+        -84.53
+       ],
+       [
+        38.0385,
+        -84.5185
+       ],
+       [
+        38.031,
+        -84.5185
+       ],
+       [
+        38.031,
+        -84.53
+       ]
+      ],
+      "sources": [
+       {
+        "title": "VisitLEX: Boutique Hotels",
+        "url": "https://www.visitlex.com/hotels/boutique/"
+       }
+      ],
+      "checked": "2027-01-02"
+     }
+    ],
+    "viral": [
+     {
+      "name": "純種馬公園 Thoroughbred Park",
+      "lat": 38.04171,
+      "lon": -84.49012
+     },
+     {
+      "name": "基恩蘭賽馬場的看台和跑道 Keeneland",
+      "lat": 38.04706,
+      "lon": -84.60587
+     }
+    ],
+    "foods": []
+   }
+  },
+  "chattanooga": {
+   "micro": {
+    "center": [
+     35.049,
+     -85.3097
+    ],
+    "zoom": 12,
+    "zones": [
+     {
+      "name": "河濱與崖頂藝術區 Riverfront and Bluff View",
+      "tier": "safe",
+      "score": 89,
+      "grade": "A",
+      "note": "水族館、核桃街橋和美術館都走得到，第一次來住這裡最方便",
+      "hotels": "The Edwin Hotel / Bluff View Inn",
+      "coords": [
+       [
+        35.0578,
+        -85.316
+       ],
+       [
+        35.0578,
+        -85.303
+       ],
+       [
+        35.0506,
+        -85.303
+       ],
+       [
+        35.0506,
+        -85.316
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Visit Chattanooga: Riverfront",
+        "url": "https://www.visitchattanooga.com/plan/neighborhoods/riverfront/"
+       },
+       {
+        "title": "Visit Chattanooga: Bluff View Art District",
+        "url": "https://www.visitchattanooga.com/plan/neighborhoods/bluff-view-art-district/"
+       }
+      ],
+      "checked": "2027-01-02"
+     },
+     {
+      "name": "市中心與西村 City Center and West Village",
+      "tier": "safe",
+      "score": 87,
+      "grade": "A",
+      "note": "老飯店和餐廳集中，走路或搭免費電動接駁車到河邊",
+      "hotels": "The Read House / The Westin Chattanooga",
+      "coords": [
+       [
+        35.05,
+        -85.317
+       ],
+       [
+        35.05,
+        -85.306
+       ],
+       [
+        35.043,
+        -85.306
+       ],
+       [
+        35.043,
+        -85.317
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Visit Chattanooga: City Center",
+        "url": "https://www.visitchattanooga.com/plan/neighborhoods/city-center/"
+       },
+       {
+        "title": "Visit Chattanooga: West Village",
+        "url": "https://www.visitchattanooga.com/plan/neighborhoods/west-village/"
+       }
+      ],
+      "checked": "2027-01-02"
+     },
+     {
+      "name": "南區 Southside",
+      "tier": "safe",
+      "score": 85,
+      "grade": "A",
+      "note": "老火車站一帶，烘焙坊、餐廳和現場音樂多，週末晚上熱鬧",
+      "hotels": "The Hotel Chalet at The Choo Choo / Moxy Chattanooga Downtown",
+      "coords": [
+       [
+        35.0405,
+        -85.3125
+       ],
+       [
+        35.0405,
+        -85.3
+       ],
+       [
+        35.031,
+        -85.3
+       ],
+       [
+        35.031,
+        -85.3125
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Visit Chattanooga: Southside",
+        "url": "https://www.visitchattanooga.com/plan/neighborhoods/southside/"
+       }
+      ],
+      "checked": "2027-01-02"
+     }
+    ],
+    "viral": [
+     {
+      "name": "柯立芝公園看核桃街橋 Coolidge Park",
+      "lat": 35.06077,
+      "lon": -85.30693
+     },
+     {
+      "name": "岬角公園看莫卡辛彎 Point Park Overlook",
+      "lat": 35.01139,
+      "lon": -85.34425
+     }
+    ],
+    "foods": []
+   }
+  },
+  "knoxville": {
+   "micro": {
+    "center": [
+     35.965,
+     -83.9193
+    ],
+    "zoom": 12,
+    "zones": [
+     {
+      "name": "市中心與市集廣場 Downtown and Market Square",
+      "tier": "safe",
+      "score": 89,
+      "grade": "A",
+      "note": "餐廳、劇院和太陽球都走得到；車裡別留東西，2026 年 1 月有車庫連續失竊",
+      "hotels": "The Oliver Hotel / Hyatt Place Knoxville Downtown",
+      "coords": [
+       [
+        35.9685,
+        -83.926
+       ],
+       [
+        35.9685,
+        -83.9145
+       ],
+       [
+        35.9585,
+        -83.9145
+       ],
+       [
+        35.9585,
+        -83.926
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Visit Knoxville: Downtown Hotels",
+        "url": "https://www.visitknoxville.com/places-to-stay/downtown/"
+       },
+       {
+        "title": "Visit Knoxville: Luxury and Boutique Hotels",
+        "url": "https://www.visitknoxville.com/places-to-stay/hotels/luxury-boutique/"
+       },
+       {
+        "title": "Knoxville Police, January 2026: downtown car burglaries",
+        "url": "https://knoxvilletnpolice.gov/2026/01/robert-brabson-jr-arrested-for-series-of-downtown-car-burglaries/"
+       }
+      ],
+      "checked": "2027-01-02"
+     },
+     {
+      "name": "貝爾登與造紙廠路 Bearden and Papermill Drive",
+      "tier": "safe",
+      "score": 87,
+      "grade": "A",
+      "note": "I-40 旁的連鎖飯店，到市中心約 10 分鐘，附近有藝廊和老餐館，停車免費",
+      "hotels": "Hampton Inn & Suites Papermill Drive / Courtyard Knoxville West/Bearden",
+      "coords": [
+       [
+        35.941,
+        -84.013
+       ],
+       [
+        35.941,
+        -83.995
+       ],
+       [
+        35.93,
+        -83.995
+       ],
+       [
+        35.93,
+        -84.013
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Visit Knoxville: West Knoxville Hotels",
+        "url": "https://www.visitknoxville.com/places-to-stay/find-by-region/west/"
+       },
+       {
+        "title": "Visit Knoxville: Neighborhoods",
+        "url": "https://www.visitknoxville.com/things-to-do/popular-spots/neighborhoods/"
+       }
+      ],
+      "checked": "2027-01-02"
+     },
+     {
+      "name": "火雞溪購物區 Turkey Creek",
+      "tier": "safe",
+      "score": 85,
+      "grade": "A",
+      "note": "西郊的大型購物區，飯店、超市和餐廳成片，停露營車最方便，進城約 25 分鐘",
+      "hotels": "Hampton Inn & Suites Turkey Creek / Homewood Suites Turkey Creek",
+      "coords": [
+       [
+        35.907,
+        -84.178
+       ],
+       [
+        35.907,
+        -84.145
+       ],
+       [
+        35.893,
+        -84.145
+       ],
+       [
+        35.893,
+        -84.178
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Visit Knoxville: West Knoxville Hotels",
+        "url": "https://www.visitknoxville.com/places-to-stay/find-by-region/west/"
+       },
+       {
+        "title": "KnoxBeat: West Knoxville and Turkey Creek",
+        "url": "https://knoxbeat.com/guides/west-knoxville-and-turkey-creek-guide/"
+       }
+      ],
+      "checked": "2027-01-02"
+     }
+    ],
+    "viral": [
+     {
+      "name": "世博公園看太陽球 World's Fair Park",
+      "lat": 35.96102,
+      "lon": -83.92387
+     },
+     {
+      "name": "蓋伊街橋 Gay Street Bridge",
+      "lat": 35.95864,
+      "lon": -83.91466
+     }
+    ],
+    "foods": []
+   }
+  },
+  "huntsville": {
+   "micro": {
+    "center": [
+     34.7304,
+     -86.5861
+    ],
+    "zoom": 12,
+    "zones": [
+     {
+      "name": "市中心 Downtown",
+      "tier": "safe",
+      "score": 87,
+      "grade": "A",
+      "note": "走路到大泉公園、美術館、餐廳和酒吧；市立停車樓一天最多 4 美元",
+      "hotels": "Embassy Suites by Hilton Huntsville / AC Hotel Huntsville Downtown",
+      "coords": [
+       [
+        34.736,
+        -86.596
+       ],
+       [
+        34.736,
+        -86.578
+       ],
+       [
+        34.7215,
+        -86.578
+       ],
+       [
+        34.7215,
+        -86.596
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Huntsville/Madison County CVB: Hotels & Lodging",
+        "url": "https://www.huntsville.org/hotels-lodging/"
+       },
+       {
+        "title": "Huntsville/Madison County CVB: Downtown",
+        "url": "https://www.huntsville.org/rocket-city/districts-neighborhoods/downtown/"
+       },
+       {
+        "title": "Huntsville/Madison County CVB: Embassy Suites",
+        "url": "https://www.huntsville.org/listing/embassy-suites-huntsville-downtown/46/"
+       }
+      ],
+      "checked": "2027-01-02"
+     },
+     {
+      "name": "太空與火箭中心旁 By the Space & Rocket Center",
+      "tier": "safe",
+      "score": 85,
+      "grade": "A",
+      "note": "565 號州際公路旁的連鎖飯店，開車幾分鐘就到火箭中心和植物園",
+      "hotels": "Drury Inn & Suites Huntsville at the Space & Rocket Center / Hilton Garden Inn Huntsville Space Center",
+      "coords": [
+       [
+        34.7205,
+        -86.658
+       ],
+       [
+        34.7205,
+        -86.634
+       ],
+       [
+        34.7065,
+        -86.634
+       ],
+       [
+        34.7065,
+        -86.658
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Drury Hotels: Huntsville at the Space & Rocket Center",
+        "url": "https://www.druryhotels.com/locations/huntsville-al/drury-inn-and-suites-huntsville-at-the-space-and-rocket-center"
+       },
+       {
+        "title": "U.S. Space & Rocket Center: Travel Information",
+        "url": "https://rocketcenter.com/travel/"
+       }
+      ],
+      "checked": "2027-01-02"
+     },
+     {
+      "name": "研究園區與橋街 Research Park and Bridge Street",
+      "tier": "safe",
+      "score": 83,
+      "grade": "B",
+      "note": "橋街購物中心有餐廳和電影院，周圍是 300 家公司的科技園區",
+      "hotels": "The Westin Huntsville / Home2 Suites by Hilton Huntsville Research Park Area",
+      "coords": [
+       [
+        34.7235,
+        -86.685
+       ],
+       [
+        34.7235,
+        -86.6645
+       ],
+       [
+        34.7065,
+        -86.6645
+       ],
+       [
+        34.7065,
+        -86.685
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Huntsville/Madison County CVB: Research Park",
+        "url": "https://www.huntsville.org/rocket-city/districts-neighborhoods/research-park/"
+       },
+       {
+        "title": "Huntsville/Madison County CVB: The Westin Huntsville",
+        "url": "https://www.huntsville.org/listing/the-westin-huntsville/39/"
+       },
+       {
+        "title": "Huntsville/Madison County CVB: Hotels & Lodging",
+        "url": "https://www.huntsville.org/hotels-lodging/"
+       }
+      ],
+      "checked": "2027-01-02"
+     }
+    ],
+    "viral": [
+     {
+      "name": "大泉公園的紅橋 Red Bridge",
+      "lat": 34.7282,
+      "lon": -86.5878
+     },
+     {
+      "name": "565 號公路旁的土星五號 Saturn V",
+      "lat": 34.7108,
+      "lon": -86.6561
+     }
+    ],
+    "foods": []
+   }
+  },
+  "greenvillesc": {
+   "micro": {
+    "center": [
+     34.8476,
+     -82.4005
+    ],
+    "zoom": 12,
+    "zones": [
+     {
+      "name": "市中心大街 Downtown Main Street",
+      "tier": "safe",
+      "score": 90,
+      "grade": "A+",
+      "note": "瀑布公園、餐廳和劇院都走得到，週末有免費電車；飯店停車多半另外收費",
+      "hotels": "The Westin Poinsett / Hyatt Regency Greenville",
+      "coords": [
+       [
+        34.857,
+        -82.408
+       ],
+       [
+        34.857,
+        -82.393
+       ],
+       [
+        34.841,
+        -82.393
+       ],
+       [
+        34.841,
+        -82.408
+       ]
+      ],
+      "sources": [
+       {
+        "title": "VisitGreenvilleSC: Downtown Hotels",
+        "url": "https://www.visitgreenvillesc.com/places-to-stay/downtown/"
+       },
+       {
+        "title": "City of Greenville: Explore Downtown",
+        "url": "https://www.greenvillesc.gov/explore-downtown"
+       }
+      ],
+      "checked": "2027-01-02"
+     },
+     {
+      "name": "伍德拉夫路 Woodruff Road by I-385 and I-85",
+      "tier": "safe",
+      "score": 88,
+      "grade": "A",
+      "note": "兩條州際公路交會處的連鎖飯店和大賣場，停車免費，尖峰時段很塞",
+      "hotels": "Drury Inn & Suites Greenville / Hilton Garden Inn Greenville",
+      "coords": [
+       [
+        34.834,
+        -82.315
+       ],
+       [
+        34.834,
+        -82.29
+       ],
+       [
+        34.82,
+        -82.29
+       ],
+       [
+        34.82,
+        -82.315
+       ]
+      ],
+      "sources": [
+       {
+        "title": "VisitGreenvilleSC: Places to Stay",
+        "url": "https://www.visitgreenvillesc.com/places-to-stay/"
+       },
+       {
+        "title": "VisitGreenvilleSC: Shopping",
+        "url": "https://www.visitgreenvillesc.com/things-to-do/shopping/"
+       }
+      ],
+      "checked": "2027-01-02"
+     },
+     {
+      "name": "北邊的旅人小鎮 Travelers Rest",
+      "tier": "safe",
+      "score": 86,
+      "grade": "A",
+      "note": "沼兔步道北端的小鎮，餐廳在步道旁，早上去凱薩岬和瓊斯谷最近",
+      "hotels": "Hampton Inn Travelers Rest / Swamp Rabbit Inn",
+      "coords": [
+       [
+        34.976,
+        -82.452
+       ],
+       [
+        34.976,
+        -82.434
+       ],
+       [
+        34.953,
+        -82.434
+       ],
+       [
+        34.953,
+        -82.452
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Visit Travelers Rest",
+        "url": "https://travelersrestsc.com/visit/"
+       },
+       {
+        "title": "VisitGreenvilleSC: Introduction to Travelers Rest",
+        "url": "https://www.visitgreenvillesc.com/blog/stories/post/introduction-to-travelers-rest/"
+       },
+       {
+        "title": "Swamp Rabbit Inn",
+        "url": "https://swamprabbitinn.com/"
+       }
+      ],
+      "checked": "2027-01-02"
+     }
+    ],
+    "viral": [
+     {
+      "name": "瀑布公園看自由橋 Falls Park",
+      "lat": 34.84502,
+      "lon": -82.4007
+     },
+     {
+      "name": "凱薩岬觀景台 Caesars Head Overlook",
+      "lat": 35.1057,
+      "lon": -82.62734
+     }
+    ],
+    "foods": []
+   }
+  },
+  "roanoke": {
+   "micro": {
+    "center": [
+     37.2716,
+     -79.939
+    ],
+    "zoom": 12,
+    "zones": [
+     {
+      "name": "市中心 Downtown",
+      "tier": "safe",
+      "score": 90,
+      "grade": "A+",
+      "note": "市集、博物館、餐廳都走得到，也有火車站；先問飯店停車怎麼算",
+      "hotels": "The Liberty Trust / The Hotel Roanoke & Conference Center",
+      "coords": [
+       [
+        37.2785,
+        -79.949
+       ],
+       [
+        37.2785,
+        -79.934
+       ],
+       [
+        37.2655,
+        -79.934
+       ],
+       [
+        37.2655,
+        -79.949
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Visit Virginia's Blue Ridge: Downtown Roanoke hotels",
+        "url": "https://www.visitroanokeva.com/region/roanoke/downtown/hotels-lodging/"
+       },
+       {
+        "title": "Virginia Tourism: Roanoke neighborhood guide",
+        "url": "https://www.virginia.org/blog/post/cool-things-to-do-in-roanoke-va-a-trendy-neighborhood-guide/"
+       }
+      ],
+      "checked": "2027-01-02"
+     },
+     {
+      "name": "機場與谷景商場 Airport and Valley View Mall",
+      "tier": "safe",
+      "score": 88,
+      "grade": "A",
+      "note": "連鎖旅館、餐廳和大賣場集中，開車到市中心約 10 分鐘，停車方便",
+      "hotels": "Hyatt Place Roanoke Airport / Courtyard by Marriott Roanoke Airport",
+      "coords": [
+       [
+        37.3145,
+        -79.983
+       ],
+       [
+        37.3145,
+        -79.957
+       ],
+       [
+        37.302,
+        -79.957
+       ],
+       [
+        37.302,
+        -79.983
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Visit Virginia's Blue Ridge: Airport and Valley View hotels",
+        "url": "https://www.visitroanokeva.com/hotels-lodging/airport-valley-view-mall/"
+       },
+       {
+        "title": "Visit Virginia's Blue Ridge: Hyatt Place",
+        "url": "https://www.visitroanokeva.com/directory/hyatt-place-roanoke-airport-valley-view-mall-hotels-lodging-usa-cycling-participating-hoteliers/"
+       }
+      ],
+      "checked": "2027-01-02"
+     },
+     {
+      "name": "塞勒姆（141 號出口） Salem at I-81 exit 141",
+      "tier": "safe",
+      "score": 86,
+      "grade": "A",
+      "note": "州際公路旁，只住一晚最方便；去麥卡菲岩最近",
+      "hotels": "Holiday Inn Express & Suites Salem / Fairfield Inn & Suites Roanoke Salem",
+      "coords": [
+       [
+        37.3245,
+        -80.0405
+       ],
+       [
+        37.3245,
+        -80.0235
+       ],
+       [
+        37.3135,
+        -80.0235
+       ],
+       [
+        37.3135,
+        -80.0405
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Visit Virginia's Blue Ridge: Hotels near I-81",
+        "url": "https://www.visitroanokeva.com/hotels-lodging/interstate-81/"
+       },
+       {
+        "title": "Visit Virginia's Blue Ridge: Salem",
+        "url": "https://www.visitroanokeva.com/region/salem/"
+       }
+      ],
+      "checked": "2027-01-02"
+     }
+    ],
+    "viral": [
+     {
+      "name": "米爾山觀景台 Mill Mountain Overlook",
+      "lat": 37.25108,
+      "lon": -79.93246
+     },
+     {
+      "name": "市集廣場 Market Square",
+      "lat": 37.2719,
+      "lon": -79.9389
+     }
+    ],
+    "foods": []
+   }
+  },
+  "charlottesville": {
+   "micro": {
+    "center": [
+     38.0303,
+     -78.4803
+    ],
+    "zoom": 12,
+    "zones": [
+     {
+      "name": "市中心徒步街 Downtown Mall",
+      "tier": "safe",
+      "score": 88,
+      "grade": "A",
+      "note": "晚餐、戲院都走路到，兩座停車樓在旁邊；先問飯店停車費",
+      "hotels": "Omni Charlottesville Hotel / Residence Inn by Marriott Charlottesville Downtown",
+      "coords": [
+       [
+        38.0345,
+        -78.4868
+       ],
+       [
+        38.0345,
+        -78.4745
+       ],
+       [
+        38.0265,
+        -78.4745
+       ],
+       [
+        38.0265,
+        -78.4868
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Visit Charlottesville: Hotels & Resorts",
+        "url": "https://www.visitcharlottesville.org/places-to-stay/hotels-resorts/"
+       },
+       {
+        "title": "Visit Charlottesville: Free Things to Do",
+        "url": "https://www.visitcharlottesville.org/blog/free-things-to-do-in-charlottesville-albemarle-county/"
+       }
+      ],
+      "checked": "2027-01-02"
+     },
+     {
+      "name": "大學與西大街 The Corner and West Main Street",
+      "tier": "safe",
+      "score": 86,
+      "grade": "A",
+      "note": "走路到圓廳和街角商圈；球賽和畢業典禮時很貴、很早滿",
+      "hotels": "Graduate by Hilton Charlottesville / The Draftsman",
+      "coords": [
+       [
+        38.0385,
+        -78.5085
+       ],
+       [
+        38.0385,
+        -78.4915
+       ],
+       [
+        38.0293,
+        -78.4915
+       ],
+       [
+        38.0293,
+        -78.5085
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Visit Charlottesville: Hotels & Resorts",
+        "url": "https://www.visitcharlottesville.org/places-to-stay/hotels-resorts/"
+       },
+       {
+        "title": "Virginia Tourism: Guide to Charlottesville",
+        "url": "https://www.virginia.org/blog/post/charlottesville-virginia-guide/"
+       }
+      ],
+      "checked": "2027-01-02"
+     },
+     {
+      "name": "29 號公路北段 US-29 north, Stonefield",
+      "tier": "safe",
+      "score": 84,
+      "grade": "A",
+      "note": "連鎖旅館、超市和購物中心集中，停車免費方便，開車到市中心約 10 分鐘",
+      "hotels": "Hyatt Place Charlottesville / Hampton Inn Charlottesville",
+      "coords": [
+       [
+        38.0705,
+        -78.5005
+       ],
+       [
+        38.0705,
+        -78.484
+       ],
+       [
+        38.058,
+        -78.484
+       ],
+       [
+        38.058,
+        -78.5005
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Visit Charlottesville: Hotels & Resorts",
+        "url": "https://www.visitcharlottesville.org/places-to-stay/hotels-resorts/"
+       },
+       {
+        "title": "Visit Charlottesville: Places to Stay",
+        "url": "https://www.visitcharlottesville.org/places-to-stay/"
+       }
+      ],
+      "checked": "2027-01-02"
+     }
+    ],
+    "viral": [
+     {
+      "name": "蒙蒂塞洛西側草坪 West Lawn",
+      "lat": 38.0091,
+      "lon": -78.4543
+     },
+     {
+      "name": "大草坪望圓廳 The Lawn",
+      "lat": 38.0344,
+      "lon": -78.504
+     }
+    ],
+    "foods": []
+   }
+  },
+  "lafayettela": {
+   "micro": {
+    "center": [
+     30.2241,
+     -92.0198
+    ],
+    "zoom": 12,
+    "zones": [
+     {
+      "name": "市中心 Downtown",
+      "tier": "safe",
+      "score": 86,
+      "grade": "A",
+      "note": "餐廳、酒吧、音樂節和大教堂都走得到；週末夜裡吵",
+      "hotels": "The Juliet Hotel / Blue Moon Guesthouse",
+      "coords": [
+       [
+        30.2295,
+        -92.026
+       ],
+       [
+        30.2295,
+        -92.0125
+       ],
+       [
+        30.2165,
+        -92.0125
+       ],
+       [
+        30.2165,
+        -92.026
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Lafayette Travel: Hotel Guide",
+        "url": "https://www.lafayettetravel.com/blog/stories/post/lafayette-hotel-guide/"
+       },
+       {
+        "title": "Lafayette Travel: Downtown in a Day",
+        "url": "https://www.lafayettetravel.com/blog/stories/post/downtown-in-a-day/"
+       }
+      ],
+      "checked": "2027-01-02"
+     },
+     {
+      "name": "River Ranch 新城 River Ranch",
+      "tier": "safe",
+      "score": 84,
+      "grade": "A",
+      "note": "規劃整齊的社區，店和餐廳走得到，停車方便",
+      "hotels": "Carriage House Hotel / SpringHill Suites Lafayette South at River Ranch",
+      "coords": [
+       [
+        30.179,
+        -92.047
+       ],
+       [
+        30.179,
+        -92.03
+       ],
+       [
+        30.163,
+        -92.03
+       ],
+       [
+        30.163,
+        -92.047
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Lafayette Travel: Top Sights in River Ranch",
+        "url": "https://www.lafayettetravel.com/blog/stories/post/top-sights-in-river-ranch/"
+       },
+       {
+        "title": "Lafayette Travel: Hotel Guide",
+        "url": "https://www.lafayettetravel.com/blog/stories/post/lafayette-hotel-guide/"
+       }
+      ],
+      "checked": "2027-01-02"
+     },
+     {
+      "name": "石油中心區 Oil Center and West Pinhook Road",
+      "tier": "safe",
+      "score": 82,
+      "grade": "B",
+      "note": "在大學和機場之間，吃飯逛街方便，旁邊是吉拉德公園",
+      "hotels": "DoubleTree by Hilton Lafayette / Comfort Suites Oil Center",
+      "coords": [
+       [
+        30.212,
+        -92.027
+       ],
+       [
+        30.212,
+        -92.0125
+       ],
+       [
+        30.1905,
+        -92.0125
+       ],
+       [
+        30.1905,
+        -92.027
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Lafayette Travel: Top Sights in the Oil Center",
+        "url": "https://www.lafayettetravel.com/blog/stories/post/top-sights-in-oil-center/"
+       }
+      ],
+      "checked": "2027-01-02"
+     }
+    ],
+    "viral": [
+     {
+      "name": "聖約翰大教堂 Cathedral of St. John",
+      "lat": 30.22305,
+      "lon": -92.02346
+     },
+     {
+      "name": "無憂公園的字母牌 Parc Sans Souci",
+      "lat": 30.22464,
+      "lon": -92.01737
+     }
+    ],
+    "foods": []
+   }
+  },
+  "ithaca": {
+   "micro": {
+    "center": [
+     42.4396,
+     -76.497
+    ],
+    "zoom": 12,
+    "zones": [
+     {
+      "name": "市中心廣場街一帶 Downtown and the Commons",
+      "tier": "safe",
+      "score": 91,
+      "grade": "A+",
+      "note": "走路就到餐廳、小店和卡斯卡迪拉峽谷口；過夜停停車樓，車上清空",
+      "hotels": "Canopy by Hilton Ithaca Downtown / Hilton Garden Inn Ithaca",
+      "coords": [
+       [
+        42.4447,
+        -76.5035
+       ],
+       [
+        42.4447,
+        -76.4905
+       ],
+       [
+        42.4345,
+        -76.4905
+       ],
+       [
+        42.4345,
+        -76.5035
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Visit Ithaca: Downtown Ithaca Commons",
+        "url": "https://www.visitithaca.com/things-to-do/attractions/downtown-ithaca-commons/"
+       },
+       {
+        "title": "Hilton: Hotels in Ithaca, NY",
+        "url": "https://www.hilton.com/en/locations/usa/new-york/ithaca/"
+       }
+      ],
+      "checked": "2027-01-02"
+     },
+     {
+      "name": "13 號公路南段 Route 13 South (Elmira Road)",
+      "tier": "safe",
+      "score": 89,
+      "grade": "A",
+      "note": "開車方便，附近有大賣場，離奶油牛奶瀑布約 1 公里，去崔曼公園也順路",
+      "hotels": "Hampton Inn Ithaca / Holiday Inn Express & Suites Ithaca",
+      "coords": [
+       [
+        42.4295,
+        -76.5235
+       ],
+       [
+        42.4295,
+        -76.508
+       ],
+       [
+        42.4188,
+        -76.508
+       ],
+       [
+        42.4188,
+        -76.5235
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Visit Ithaca: Hotels & Motels",
+        "url": "https://www.visitithaca.com/places-to-stay/hotels-motels/"
+       },
+       {
+        "title": "Hilton: Hotels in Ithaca, NY",
+        "url": "https://www.hilton.com/en/locations/usa/new-york/ithaca/"
+       },
+       {
+        "title": "Visit Ithaca: Buttermilk Falls State Park",
+        "url": "https://www.visitithaca.com/things-to-do/outdoor-recreation/buttermilk-falls-state-park/"
+       }
+      ],
+      "checked": "2027-01-02"
+     },
+     {
+      "name": "北邊蘭辛與機場 Lansing and the airport, north side",
+      "tier": "safe",
+      "score": 87,
+      "grade": "A",
+      "note": "連鎖旅館可免費停車，離機場、賞鳥森林和湖東岸近，進市中心開車約 5 公里",
+      "hotels": "Homewood Suites by Hilton Ithaca / Courtyard by Marriott Ithaca Airport/University",
+      "coords": [
+       [
+        42.488,
+        -76.493
+       ],
+       [
+        42.488,
+        -76.4605
+       ],
+       [
+        42.4755,
+        -76.4605
+       ],
+       [
+        42.4755,
+        -76.493
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Hilton: Hotels in Ithaca, NY",
+        "url": "https://www.hilton.com/en/locations/usa/new-york/ithaca/"
+       },
+       {
+        "title": "Marriott: Courtyard Ithaca Airport/University",
+        "url": "https://www.marriott.com/en-us/hotels/ithcy-courtyard-ithaca-airport-university/overview/"
+       }
+      ],
+      "checked": "2027-01-02"
+     }
+    ],
+    "viral": [
+     {
+      "name": "湖街看伊薩卡瀑布",
+      "lat": 42.4529,
+      "lon": -76.4926
+     },
+     {
+      "name": "秋溪峽谷吊橋",
+      "lat": 42.45203,
+      "lon": -76.48609
+     }
+    ],
+    "foods": []
+   }
+  },
+  "albany": {
+   "micro": {
+    "center": [
+     42.6526,
+     -73.7562
+    ],
+    "zoom": 12,
+    "zones": [
+     {
+      "name": "市中心 Downtown",
+      "tier": "safe",
+      "score": 91,
+      "grade": "A+",
+      "note": "走路到議會大廈、帝國廣場和劇院；平日晚上 17:00 後路邊格免費",
+      "hotels": "Renaissance Albany Hotel / Hilton Albany",
+      "coords": [
+       [
+        42.6575,
+        -73.764
+       ],
+       [
+        42.6575,
+        -73.7455
+       ],
+       [
+        42.644,
+        -73.7455
+       ],
+       [
+        42.644,
+        -73.764
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Discover Albany: Downtown Hotels",
+        "url": "https://www.albany.org/hotels/downtown/"
+       },
+       {
+        "title": "Downtown Albany: Parking",
+        "url": "https://www.downtownalbany.org/parking"
+       }
+      ],
+      "checked": "2027-01-02"
+     },
+     {
+      "name": "機場旁的沃爾夫路 Wolf Road by the airport",
+      "tier": "safe",
+      "score": 89,
+      "grade": "A",
+      "note": "連鎖飯店、餐廳和購物中心集中，上 87 號和 90 號公路最快",
+      "hotels": "Albany Marriott / Crowne Plaza Albany - The Desmond Hotel",
+      "coords": [
+       [
+        42.73,
+        -73.804
+       ],
+       [
+        42.73,
+        -73.7925
+       ],
+       [
+        42.715,
+        -73.7925
+       ],
+       [
+        42.715,
+        -73.804
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Discover Albany: Hotels Near the Airport",
+        "url": "https://www.albany.org/hotels/near-the-airport/"
+       }
+      ],
+      "checked": "2027-01-02"
+     },
+     {
+      "name": "州立大學旁 By the University at Albany",
+      "tier": "safe",
+      "score": 87,
+      "grade": "A",
+      "note": "大學旁的連鎖飯店，在市中心和機場之間，要開車",
+      "hotels": "Hilton Garden Inn Albany/SUNY Area / Courtyard by Marriott Albany",
+      "coords": [
+       [
+        42.693,
+        -73.8235
+       ],
+       [
+        42.693,
+        -73.812
+       ],
+       [
+        42.685,
+        -73.812
+       ],
+       [
+        42.685,
+        -73.8235
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Discover Albany: Hotels Near Universities",
+        "url": "https://www.albany.org/hotels/near-universities/"
+       }
+      ],
+      "checked": "2027-01-02"
+     }
+    ],
+    "viral": [
+     {
+      "name": "帝國廣場的倒影水池 Empire State Plaza",
+      "lat": 42.65112,
+      "lon": -73.75893
+     },
+     {
+      "name": "哈德遜河對岸的河濱步道 Rensselaer Esplanade",
+      "lat": 42.64708,
+      "lon": -73.74412
+     }
+    ],
+    "foods": []
+   }
   }
  }
 }

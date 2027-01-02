@@ -5122,93 +5122,6 @@
     }
    ]
   },
-  "wrangellstelias": {
-   "checked": "2026-12-27",
-   "camps": [
-    {
-     "name": "Dry Creek State Recreation Site",
-     "lat": 62.1566,
-     "lon": -145.481,
-     "rv": true,
-     "season": "通常 5 月中到 9 月中。",
-     "reserve": "不能預約，先到先用，每晚 20 美元。各種長度的露營車都停得下。",
-     "url": "https://dnr.alaska.gov/parks/aspunits/matsu/drycreeksrs.htm"
-    },
-    {
-     "name": "Squirrel Creek State Recreation Site",
-     "lat": 61.6635,
-     "lon": -145.169,
-     "rv": true,
-     "reserve": "不能預約，先到先用，每晚 25 美元。",
-     "url": "https://dnr.alaska.gov/parks/aspunits/matsu/squircksrs.htm"
-    },
-    {
-     "name": "Liberty Falls State Recreation Site",
-     "lat": 61.621,
-     "lon": -144.5485,
-     "rv": true,
-     "reserve": "不能預約，10 個位，每晚 25 美元。車重上限 8 噸，大型露營車不要進。",
-     "url": "https://dnr.alaska.gov/parks/aspunits/matsu/libertyflsrs.htm"
-    },
-    {
-     "name": "Kendesnii Campground",
-     "lat": 62.5298,
-     "lon": -143.2588,
-     "rv": true,
-     "hookups": false,
-     "season": "全年開放。",
-     "reserve": "公園唯一的公營營地，免費，不能預約，10 個位，適合中小型露營車。在 Nabesna Road 27.8 英里的碎石路上，沒有水和油。",
-     "url": "https://www.nps.gov/wrst/planyourvisit/camping-along-the-nabesna-road.htm"
-    }
-   ],
-   "rules": [
-    {
-     "name": "兩條碎石路和露營車",
-     "note": "公園處不建議露營車和大型車開 McCarthy Road 和 Nabesna Road。要帶全尺寸備胎和千斤頂。",
-     "url": "https://www.nps.gov/wrst/planyourvisit/driving-park-roads.htm"
-    },
-    {
-     "name": "租車限制",
-     "note": "多數大租車公司禁止開碎石路。Alaska Auto Rental 要租指定的碎石路車款才准走這兩條路，一般車開進去每天罰 300 美元，保險也失效。",
-     "url": "https://www.alaskaautorental.com/"
-    },
-    {
-     "name": "遊客中心不能過夜",
-     "note": "遊客中心停車場 17:00 鎖門，不能過夜。McCarthy Road 59 英里的資訊站也不能過夜。",
-     "url": "https://www.nps.gov/wrst/planyourvisit/wrangell-st-elias-visitor-center.htm"
-    }
-   ],
-   "sources": [
-    {
-     "title": "Dry Creek State Recreation Site",
-     "url": "https://dnr.alaska.gov/parks/aspunits/matsu/drycreeksrs.htm"
-    },
-    {
-     "title": "Squirrel Creek State Recreation Site",
-     "url": "https://dnr.alaska.gov/parks/aspunits/matsu/squircksrs.htm"
-    },
-    {
-     "title": "Liberty Falls State Recreation Site (Alaska State Parks)",
-     "url": "https://dnr.alaska.gov/parks/aspunits/matsu/libertyflsrs.htm"
-    },
-    {
-     "title": "Kendesnii Campground",
-     "url": "https://www.nps.gov/wrst/planyourvisit/camping-along-the-nabesna-road.htm"
-    },
-    {
-     "title": "Driving Park Roads (Wrangell-St. Elias National Park & Preserve)",
-     "url": "https://www.nps.gov/wrst/planyourvisit/driving-park-roads.htm"
-    },
-    {
-     "title": "alaskaautorental.com",
-     "url": "https://www.alaskaautorental.com/"
-    },
-    {
-     "title": "Wrangell-St. Elias Visitor Center (National Park Service)",
-     "url": "https://www.nps.gov/wrst/planyourvisit/wrangell-st-elias-visitor-center.htm"
-    }
-   ]
-  },
   "haines": {
    "checked": "2026-12-27",
    "camps": [
@@ -39186,6 +39099,899 @@
     {
      "title": "Montana State Parks: Beavertail Hill State Park",
      "url": "https://fwp.mt.gov/stateparks/beavertail-hill"
+    }
+   ]
+  },
+  "duluth": {
+   "checked": "2027-01-02",
+   "camps": [
+    {
+     "name": "Indian Point Campground",
+     "lat": 46.72175,
+     "lon": -92.18487,
+     "rv": true,
+     "tent": true,
+     "hookups": true,
+     "dump": true,
+     "water": true,
+     "showers": true,
+     "price": "全水電每晚 55 到 69 美元，帳篷 40 到 50 美元（2027 年 1 月）",
+     "reserve": "打電話 218-628-4977 訂位；聖路易斯河邊的樹林，每個營位限一輛車",
+     "url": "https://www.duluthindianpointcampground.com/"
+    },
+    {
+     "name": "Jay Cooke State Park",
+     "lat": 46.65684,
+     "lon": -92.37115,
+     "sites": 81,
+     "rv": true,
+     "tent": true,
+     "rvMaxM": 18,
+     "hookups": true,
+     "dump": true,
+     "water": true,
+     "showers": true,
+     "season": "全年；浴廁、水和倒污站關到 2027 年 5 月",
+     "price": "每晚 22 到 35 美元，有電多 10 美元，另需 7 美元入園證（2027 年 1 月）",
+     "reserve": "120 天前起可訂，線上加 8 美元；樹多彎緊，大型車不好進",
+     "bookUrl": "https://reservemn.usedirect.com/MinnesotaWeb/",
+     "url": "https://www.dnr.state.mn.us/state-parks/park.html?id=spk00187"
+    },
+    {
+     "name": "DECC RV Parking",
+     "lat": 46.7812,
+     "lon": -92.0995,
+     "rv": true,
+     "hookups": true,
+     "price": "有電每晚 80 美元（2027 年）",
+     "reserve": "不收預約，先到先停；就在運河公園隔壁，只有停車格，沒有倒污站",
+     "url": "https://decc.org/parking-directions/rv-parking-2/"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Duluth Indian Point Campground",
+     "url": "https://www.duluthindianpointcampground.com/"
+    },
+    {
+     "title": "Minnesota DNR: Jay Cooke State Park",
+     "url": "https://www.dnr.state.mn.us/state-parks/park.html?id=spk00187"
+    },
+    {
+     "title": "DECC: RV Parking",
+     "url": "https://decc.org/parking-directions/rv-parking-2/"
+    }
+   ]
+  },
+  "madison": {
+   "checked": "2027-01-02",
+   "camps": [
+    {
+     "name": "William G. Lunney Lake Farm County Park",
+     "lat": 43.02634,
+     "lon": -89.3437,
+     "rv": true,
+     "tent": true,
+     "hookups": true,
+     "dump": true,
+     "water": true,
+     "showers": true,
+     "season": "2027 年 4 月 15 日到 10 月 24 日",
+     "price": "有電每晚 38 美元，另加訂位費 10 美元（2027 年）",
+     "reserve": "一定要先訂，reservedane.com；離州議會約 8 公里，湖邊有自行車道進城",
+     "bookUrl": "https://www.reservedane.com/",
+     "url": "https://www.danecountyparks.com/about/Fees"
+    },
+    {
+     "name": "Mendota County Park",
+     "lat": 43.11113,
+     "lon": -89.46841,
+     "rv": true,
+     "tent": true,
+     "hookups": true,
+     "dump": true,
+     "water": true,
+     "showers": true,
+     "season": "2027 年 4 月 30 日到 10 月 10 日",
+     "price": "有電每晚 38 美元，另加訂位費 10 美元（2027 年）",
+     "reserve": "一定要先訂；在門多塔湖北岸，離州議會約 13 公里",
+     "bookUrl": "https://www.reservedane.com/",
+     "url": "https://www.danecountyparks.com/about/parks-opening-closing-schedule"
+    },
+    {
+     "name": "Blue Mound State Park",
+     "lat": 43.02829,
+     "lon": -89.84739,
+     "sites": 78,
+     "rv": true,
+     "tent": true,
+     "hookups": true,
+     "dump": true,
+     "water": true,
+     "showers": true,
+     "season": "全年，冬天只能走路進營位",
+     "price": "外州客每晚另加 15 美元，訂位費 9.30 美元，車輛每天 16 美元",
+     "reserve": "最早可提前 11 個月訂；往西約 38 公里，去塔里耶森和洞穴順路",
+     "bookUrl": "https://wisconsin.goingtocamp.com/",
+     "url": "https://dnr.wisconsin.gov/topic/parks/bluemound/recreation/camping"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Dane County Parks: 2027 Fees",
+     "url": "https://www.danecountyparks.com/about/Fees"
+    },
+    {
+     "title": "Dane County Parks: Opening & Closing Schedule 2027",
+     "url": "https://www.danecountyparks.com/about/parks-opening-closing-schedule"
+    },
+    {
+     "title": "Wisconsin DNR: Camping at Blue Mound State Park",
+     "url": "https://dnr.wisconsin.gov/topic/parks/bluemound/recreation/camping"
+    }
+   ]
+  },
+  "siouxfalls": {
+   "checked": "2027-01-02",
+   "camps": [
+    {
+     "name": "Palisades State Park",
+     "lat": 43.6736,
+     "lon": -96.5301,
+     "sites": 111,
+     "rv": true,
+     "tent": true,
+     "hookups": true,
+     "dump": true,
+     "showers": true,
+     "season": "全年；10 月到 4 月可能停水",
+     "price": "有電 30 美元、無電（限帳篷）16 美元，外州車另付一天 15 美元（2027 年 1 月）",
+     "reserve": "電話 1-800-710-2267 或州立公園網站；就在粉紅岩壁峽谷旁",
+     "bookUrl": "https://reservations.gooutdoorssouthdakota.com/",
+     "url": "https://gfp.sd.gov/parks/detail/palisades-state-park/"
+    },
+    {
+     "name": "Big Sioux Recreation Area",
+     "lat": 43.58357,
+     "lon": -96.60283,
+     "sites": 49,
+     "rv": true,
+     "tent": true,
+     "hookups": true,
+     "season": "全年；10 月到 4 月可能停水",
+     "price": "有電 30 美元、無電 16 美元，外州車另付一天 15 美元（2027 年 1 月）",
+     "reserve": "電話 1-800-710-2267 或州立公園網站；河邊，離市區最近的州營地",
+     "bookUrl": "https://reservations.gooutdoorssouthdakota.com/",
+     "url": "https://gfp.sd.gov/parks/detail/big-sioux-recreation-area/"
+    },
+    {
+     "name": "Sioux Falls KOA Journey",
+     "lat": 43.60691,
+     "lon": -96.70541,
+     "rv": true,
+     "tent": true,
+     "rvMaxM": 27,
+     "hookups": true,
+     "season": "5 月 1 日到 10 月 12 日",
+     "reserve": "官網訂位；90 號州際公路旁，到瀑布公園約 6 公里（4 英里），泳池夏天開",
+     "bookUrl": "https://koa.com/campgrounds/sioux-falls/",
+     "url": "https://koa.com/campgrounds/sioux-falls/"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "South Dakota Game, Fish and Parks: Palisades State Park",
+     "url": "https://gfp.sd.gov/parks/detail/palisades-state-park/"
+    },
+    {
+     "title": "South Dakota Game, Fish and Parks: Big Sioux Recreation Area",
+     "url": "https://gfp.sd.gov/parks/detail/big-sioux-recreation-area/"
+    },
+    {
+     "title": "KOA: Sioux Falls KOA Journey",
+     "url": "https://koa.com/campgrounds/sioux-falls/"
+    }
+   ]
+  },
+  "fargo": {
+   "checked": "2027-01-02",
+   "camps": [
+    {
+     "name": "Lindenwood Campground",
+     "lat": 46.85022,
+     "lon": -96.77782,
+     "rv": true,
+     "tent": true,
+     "hookups": true,
+     "dump": true,
+     "water": true,
+     "showers": true,
+     "price": "有水電每晚 38 美元（2026 年）",
+     "reserve": "1 月第一個上班日開放訂位，電話 701-232-3987；營區禁酒，最多住 14 天",
+     "url": "https://fargoparks.com/lindenwood-campground"
+    },
+    {
+     "name": "Buffalo River State Park",
+     "lat": 46.86362,
+     "lon": -96.46303,
+     "rv": true,
+     "tent": true,
+     "hookups": true,
+     "dump": true,
+     "water": true,
+     "showers": true,
+     "price": "每晚 22 到 35 美元，有電多 10 美元，另需入園證（2027 年 1 月）",
+     "reserve": "120 天前起可訂，44 格中 35 格有電，最長 18 公尺（60 英尺）；冬天關閉",
+     "url": "https://www.dnr.state.mn.us/state-parks/park.html?id=spk00124"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Fargo Parks: Lindenwood Campground",
+     "url": "https://fargoparks.com/lindenwood-campground"
+    },
+    {
+     "title": "Minnesota DNR: Buffalo River State Park",
+     "url": "https://www.dnr.state.mn.us/state-parks/park.html?id=spk00124"
+    }
+   ]
+  },
+  "springfieldmo": {
+   "checked": "2027-01-02",
+   "camps": [
+    {
+     "name": "Springfield / Route 66 KOA Holiday",
+     "lat": 37.19867,
+     "lon": -93.40251,
+     "rv": true,
+     "tent": true,
+     "hookups": true,
+     "season": "3 月 1 日到 12 月 31 日",
+     "reserve": "官網訂位；44 號州際公路 70 號出口附近，長車可直接開進開出",
+     "bookUrl": "https://koa.com/campgrounds/springfield-route-66/",
+     "url": "https://koa.com/campgrounds/springfield-route-66/"
+    },
+    {
+     "name": "Branson Lakeside RV Park",
+     "lat": 36.63645,
+     "lon": -93.21779,
+     "rv": true,
+     "hookups": true,
+     "price": "每晚 55 美元到 99 美元，另加稅（2027 年 1 月）",
+     "reserve": "布蘭森市府經營，在塔尼科莫湖邊，走路可到布蘭森市中心；每個營位都是全接管",
+     "url": "https://www.bransonmo.gov/950/RV-Site-Types-Rates"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "KOA: Springfield / Route 66 KOA Holiday",
+     "url": "https://koa.com/campgrounds/springfield-route-66/"
+    },
+    {
+     "title": "City of Branson: RV Site Types & Rates",
+     "url": "https://www.bransonmo.gov/950/RV-Site-Types-Rates"
+    }
+   ]
+  },
+  "springfieldil": {
+   "checked": "2027-01-02",
+   "camps": [
+    {
+     "name": "Illinois State Fairgrounds Campground",
+     "lat": 39.8385,
+     "lon": -89.6365,
+     "sites": 300,
+     "rv": true,
+     "tent": true,
+     "hookups": true,
+     "water": true,
+     "showers": true,
+     "season": "4 月 1 日到 10 月 31 日，8 月博覽會期間另計",
+     "price": "露營車每晚 35 美元，帳篷 25 美元（2027 年 1 月）",
+     "reserve": "不收預約，先到先得，只收信用卡；離市中心約 5 公里",
+     "url": "https://statefair.illinois.gov/non-fair-events/facilities/campgrounds.html"
+    },
+    {
+     "name": "Double J Campground",
+     "lat": 39.6579,
+     "lon": -89.64975,
+     "sites": 120,
+     "rv": true,
+     "tent": true,
+     "hookups": true,
+     "water": true,
+     "season": "全年，冬天只開 25 個營位",
+     "price": "露營車每晚 63 美元，帳篷 38 美元（2026 年）",
+     "reserve": "私人營地，水電排水全套；老 66 號公路旁，往市中心開車 15 分鐘",
+     "bookUrl": "https://www.doublejcampground.com/",
+     "url": "https://www.doublejcampground.com/"
+    },
+    {
+     "name": "Sangchris Lake State Park, Deer Run and Hickory Point",
+     "lat": 39.65298,
+     "lon": -89.46968,
+     "rv": true,
+     "tent": true,
+     "hookups": true,
+     "dump": true,
+     "water": true,
+     "showers": true,
+     "season": "全年，11 月下旬到 3 月底停水",
+     "price": "有電 28 美元，沒電 11 美元（2027 年）",
+     "reserve": "ExploreMoreIL 訂位，每次加 10 美元；湖邊，往東南約 22 公里",
+     "url": "https://dnr.illinois.gov/parks/camp/park.sangchrislake.html"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Illinois State Fairgrounds: Campgrounds",
+     "url": "https://statefair.illinois.gov/non-fair-events/facilities/campgrounds.html"
+    },
+    {
+     "title": "Double J Campground & RV Park",
+     "url": "https://www.doublejcampground.com/"
+    },
+    {
+     "title": "Illinois DNR: Camping at Sangchris Lake State Park",
+     "url": "https://dnr.illinois.gov/parks/camp/park.sangchrislake.html"
+    }
+   ]
+  },
+  "bentonville": {
+   "checked": "2027-01-02",
+   "camps": [
+    {
+     "name": "Coler Campground",
+     "lat": 36.39249,
+     "lon": -94.23977,
+     "sites": 21,
+     "tent": true,
+     "price": "帳篷位每晚 28 美元到 33 美元，廂型露營車位 38 美元（2027 年）",
+     "reserve": "官網訂位，週五和週六至少住 2 晚；在單車森林裡，行李用推車推進去",
+     "bookUrl": "https://peelcompton.org/coler-mountain-bike-preserve/coler-campground/",
+     "url": "https://peelcompton.org/coler-mountain-bike-preserve/coler-campground/"
+    },
+    {
+     "name": "Horseshoe Bend Campground, Beaver Lake",
+     "lat": 36.28185,
+     "lon": -94.03201,
+     "rv": true,
+     "tent": true,
+     "hookups": true,
+     "dump": true,
+     "water": true,
+     "showers": true,
+     "season": "全年；11 月到 3 月營位停水，淋浴也關",
+     "reserve": "在 Recreation.gov 訂；湖邊的有電營位，離本頓維爾約半小時",
+     "bookUrl": "https://www.recreation.gov/camping/campgrounds/232608",
+     "url": "https://www.recreation.gov/camping/campgrounds/232608"
+    },
+    {
+     "name": "Prairie Creek Campground, Beaver Lake",
+     "lat": 36.34889,
+     "lon": -94.05365,
+     "rv": true,
+     "tent": true,
+     "hookups": true,
+     "dump": true,
+     "water": true,
+     "showers": true,
+     "season": "全年；11 月到 3 月營位停水，淋浴也關",
+     "reserve": "在 Recreation.gov 訂；羅傑斯東邊的湖畔營地，每個營位最多停 2 輛車",
+     "bookUrl": "https://www.recreation.gov/camping/campgrounds/232680",
+     "url": "https://www.recreation.gov/camping/campgrounds/232680"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Peel Compton Foundation: Coler Campground",
+     "url": "https://peelcompton.org/coler-mountain-bike-preserve/coler-campground/"
+    },
+    {
+     "title": "Recreation.gov: Horseshoe Bend",
+     "url": "https://www.recreation.gov/camping/campgrounds/232608"
+    },
+    {
+     "title": "Recreation.gov: Prairie Creek (AR)",
+     "url": "https://www.recreation.gov/camping/campgrounds/232680"
+    }
+   ]
+  },
+  "lexington": {
+   "checked": "2027-01-02",
+   "camps": [
+    {
+     "name": "Kentucky Horse Park Campground",
+     "lat": 38.14795,
+     "lon": -84.50676,
+     "rv": true,
+     "tent": true,
+     "hookups": true,
+     "dump": true,
+     "water": true,
+     "showers": true,
+     "season": "全年",
+     "price": "硬地營位 4 月到 10 月每晚 40 美元，週五、週六 45 美元，冬天 35 美元；有電草地 31 美元，無水電 24 美元",
+     "reserve": "大型馬賽和假日要提早訂；11 月到 3 月營位停水，只在排污站取水",
+     "bookUrl": "https://kyhorsepark.com/campground/camping-and-rates/",
+     "url": "https://kyhorsepark.com/campground/camping-and-rates/"
+    },
+    {
+     "name": "Kentucky River Campground, Frankfort",
+     "lat": 38.28575,
+     "lon": -84.86879,
+     "rv": true,
+     "tent": true,
+     "hookups": true,
+     "price": "露營車位每晚 55 美元起，帳篷 30 美元起（2027 年 1 月）",
+     "reserve": "法蘭克福北邊的河岸營地，離水牛足跡酒廠近；502-227-2465",
+     "bookUrl": "https://www.campspot.com/park/kentucky-river-campground-frankfort-ky",
+     "url": "https://www.campspot.com/park/kentucky-river-campground-frankfort-ky"
+    },
+    {
+     "name": "Camp on the Kentucky, Versailles",
+     "lat": 37.89155,
+     "lon": -84.78035,
+     "rv": true,
+     "tent": true,
+     "hookups": true,
+     "price": "水電和下水都接的車位每晚 45 美元，只接水電 40 美元，帳篷 25 美元",
+     "reserve": "河邊小營地，離沙克村不遠；入營時間 15:00 到 20:00",
+     "bookUrl": "https://www.camponthekentucky.com/rates-and-reservations",
+     "url": "https://www.camponthekentucky.com/rates-and-reservations"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Kentucky Horse Park: Camping and Rates",
+     "url": "https://kyhorsepark.com/campground/camping-and-rates/"
+    },
+    {
+     "title": "Campspot: Kentucky River Campground",
+     "url": "https://www.campspot.com/park/kentucky-river-campground-frankfort-ky"
+    },
+    {
+     "title": "Camp on the Kentucky: Rates",
+     "url": "https://www.camponthekentucky.com/rates-and-reservations"
+    }
+   ]
+  },
+  "chattanooga": {
+   "checked": "2027-01-02",
+   "camps": [
+    {
+     "name": "Harrison Bay State Park",
+     "lat": 35.1689,
+     "lon": -85.1264,
+     "sites": 155,
+     "rv": true,
+     "tent": true,
+     "hookups": true,
+     "season": "全年",
+     "reserve": "最早 1 年前可訂；契卡毛加湖邊，離市區不到半小時",
+     "bookUrl": "https://reserve.tnstateparks.com/harrison-bay/camping",
+     "url": "https://reserve.tnstateparks.com/harrison-bay/camping"
+    },
+    {
+     "name": "Chester Frost Park",
+     "lat": 35.18318,
+     "lon": -85.13987,
+     "rv": true,
+     "tent": true,
+     "hookups": true,
+     "price": "外縣市客人每晚內側營位約 40 美元、湖邊約 45 美元，另加 2 美元訂位費（2026 年查到，頁面沒寫年份）",
+     "reserve": "郡立湖濱公園，有沙灘；官網訂位或打 423-209-6894",
+     "bookUrl": "https://parks.hamiltontn.gov/166/Chester-Frost-Park",
+     "url": "https://parks.hamiltontn.gov/166/Chester-Frost-Park"
+    },
+    {
+     "name": "Raccoon Mountain Campground",
+     "lat": 35.02061,
+     "lon": -85.40648,
+     "rv": true,
+     "tent": true,
+     "hookups": true,
+     "reserve": "離市區最近的大營地，24 號州際公路旁，也有洞窟導覽",
+     "bookUrl": "https://openroadresorts.com/raccoon-mountain-campground/",
+     "url": "https://www.visitchattanooga.com/blog/post/7-best-places-to-camp-in-chattanooga/"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Tennessee State Parks: Harrison Bay camping",
+     "url": "https://reserve.tnstateparks.com/harrison-bay/camping"
+    },
+    {
+     "title": "Hamilton County Parks: Chester Frost Park",
+     "url": "https://parks.hamiltontn.gov/166/Chester-Frost-Park"
+    },
+    {
+     "title": "Visit Chattanooga: 7 Best Places to Camp",
+     "url": "https://www.visitchattanooga.com/blog/post/7-best-places-to-camp-in-chattanooga/"
+    }
+   ]
+  },
+  "knoxville": {
+   "checked": "2027-01-02",
+   "camps": [
+    {
+     "name": "Southlake RV Park",
+     "lat": 35.87202,
+     "lon": -83.94169,
+     "rv": true,
+     "hookups": true,
+     "dump": true,
+     "water": true,
+     "showers": true,
+     "price": "每晚 45 美元到 55 美元，未稅（2026 年 12 月）",
+     "reserve": "電話訂位；市中心南邊的湖畔營地，30 和 50 安培電，園區路面是碎石，中午 12:00 起入住",
+     "url": "https://www.aaa.com/tripcanvas/campground/southlake-rv-park-41035"
+    },
+    {
+     "name": "Big Ridge State Park",
+     "lat": 36.24218,
+     "lon": -83.93064,
+     "sites": 50,
+     "rv": true,
+     "tent": true,
+     "reserve": "州立公園網站或 1-888-867-2757 訂位；諾里斯湖邊的森林營地，16:00 起入住",
+     "bookUrl": "https://reserve.tnstateparks.com/big-ridge/campsites",
+     "url": "https://reserve.tnstateparks.com/big-ridge/campsites"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "AAA: Southlake RV Park",
+     "url": "https://www.aaa.com/tripcanvas/campground/southlake-rv-park-41035"
+    },
+    {
+     "title": "Tennessee State Parks: Big Ridge Campsites",
+     "url": "https://reserve.tnstateparks.com/big-ridge/campsites"
+    }
+   ]
+  },
+  "huntsville": {
+   "checked": "2027-01-02",
+   "camps": [
+    {
+     "name": "Monte Sano State Park",
+     "lat": 34.74553,
+     "lon": -86.5121,
+     "sites": 113,
+     "rv": true,
+     "tent": true,
+     "hookups": true,
+     "season": "全年",
+     "reserve": "官網訂位，每次加 5.25 美元；山頂樹林裡，離市中心最近，週末至少住 2 晚",
+     "bookUrl": "https://www.alapark.com/parks/monte-sano-state-park/camping",
+     "url": "https://www.alapark.com/parks/monte-sano-state-park/camping"
+    },
+    {
+     "name": "Ditto Landing",
+     "lat": 34.57543,
+     "lon": -86.55644,
+     "sites": 48,
+     "rv": true,
+     "hookups": true,
+     "price": "每晚 27 美元（2027 年 1 月）",
+     "reserve": "Campspot 訂位；城南田納西河邊，只有露營車位，多數有下水道接頭",
+     "bookUrl": "https://www.campspot.com/park/ditto-landing-marina-and-campground",
+     "url": "https://www.campspot.com/park/ditto-landing-marina-and-campground"
+    },
+    {
+     "name": "Cathedral Caverns State Park",
+     "lat": 34.57377,
+     "lon": -86.22713,
+     "rv": true,
+     "tent": true,
+     "hookups": true,
+     "reserve": "官網訂位，帳篷位打 256-888-0230；住營地的人買洞窟票有折扣",
+     "bookUrl": "https://www.alapark.com/parks/cathedral-caverns-state-park/camping",
+     "url": "https://www.alapark.com/parks/cathedral-caverns-state-park/camping"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Alabama State Parks: Monte Sano Camping",
+     "url": "https://www.alapark.com/parks/monte-sano-state-park/camping"
+    },
+    {
+     "title": "Campspot: Ditto Landing Marina & Campground",
+     "url": "https://www.campspot.com/park/ditto-landing-marina-and-campground"
+    },
+    {
+     "title": "Alabama State Parks: Cathedral Caverns Camping",
+     "url": "https://www.alapark.com/parks/cathedral-caverns-state-park/camping"
+    }
+   ]
+  },
+  "greenvillesc": {
+   "checked": "2027-01-02",
+   "camps": [
+    {
+     "name": "Paris Mountain State Park",
+     "lat": 34.92503,
+     "lon": -82.37466,
+     "sites": 39,
+     "rv": true,
+     "tent": true,
+     "rvMaxM": 12.2,
+     "hookups": true,
+     "water": true,
+     "showers": true,
+     "reserve": "電話 1-866-345-7275 或官網訂，至少 2 晚；離市區最近，要有帳篷或露營車，不能只睡轎車",
+     "url": "https://southcarolinaparks.com/paris-mountain/camping"
+    },
+    {
+     "name": "Table Rock State Park",
+     "lat": 35.03778,
+     "lon": -82.68914,
+     "sites": 94,
+     "rv": true,
+     "tent": true,
+     "rvMaxM": 12.2,
+     "hookups": true,
+     "water": true,
+     "showers": true,
+     "reserve": "電話 1-866-345-7275 或官網訂，至少 2 晚；分成 69 個和 25 個營位的兩區，就在山腳下",
+     "url": "https://southcarolinaparks.com/table-rock/camping"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "South Carolina State Parks: Paris Mountain Camping",
+     "url": "https://southcarolinaparks.com/paris-mountain/camping"
+    },
+    {
+     "title": "South Carolina State Parks: Table Rock Camping",
+     "url": "https://southcarolinaparks.com/table-rock/camping"
+    }
+   ]
+  },
+  "roanoke": {
+   "checked": "2027-01-02",
+   "camps": [
+    {
+     "name": "Don's Cab-Inns Campground, Explore Park",
+     "lat": 37.23798,
+     "lon": -79.85238,
+     "rv": true,
+     "rvMaxM": 10.6,
+     "hookups": true,
+     "dump": true,
+     "water": true,
+     "showers": true,
+     "season": "全年",
+     "price": "營車位每晚 35 美元另加稅，只有 30 安培電（2026 年）",
+     "reserve": "郡公園網站或打 540-427-1800 訂，週五、週六至少住 2 晚；營位 3.7 乘 10.7 公尺（12 乘 35 英尺），另有小木屋和蒙古包",
+     "url": "https://roanokecountyparks.com/375/Camping"
+    },
+    {
+     "name": "Peaks of Otter Campground",
+     "lat": 37.44239,
+     "lon": -79.60447,
+     "sites": 144,
+     "rv": true,
+     "tent": true,
+     "dump": true,
+     "water": true,
+     "season": "大約春末到 10 月底",
+     "price": "每晚 30 美元（2027 年 1 月）",
+     "reserve": "recreation.gov 可提前 6 個月訂；在藍嶺公路上，走路就到湖邊和尖頂山步道口",
+     "bookUrl": "https://www.recreation.gov/camping/campgrounds/233403",
+     "url": "https://www.nps.gov/blri/planyourvisit/camping.htm"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Roanoke County Parks: Camping",
+     "url": "https://roanokecountyparks.com/375/Camping"
+    },
+    {
+     "title": "NPS: Blue Ridge Parkway, Camping",
+     "url": "https://www.nps.gov/blri/planyourvisit/camping.htm"
+    }
+   ]
+  },
+  "charlottesville": {
+   "checked": "2027-01-02",
+   "camps": [
+    {
+     "name": "Charlottesville KOA Holiday",
+     "lat": 37.93126,
+     "lon": -78.56649,
+     "rv": true,
+     "tent": true,
+     "hookups": true,
+     "water": true,
+     "season": "3 月 26 日到 11 月 14 日",
+     "reserve": "上網或打 434-296-9881 訂；從 64 號公路 121 號出口走 20 號州道，不要走 99 或 120 號出口的窄山路",
+     "url": "https://koa.com/campgrounds/charlottesville/"
+    },
+    {
+     "name": "Misty Mountain Camp Resort",
+     "lat": 38.03954,
+     "lon": -78.74004,
+     "rv": true,
+     "tent": true,
+     "hookups": true,
+     "season": "全年",
+     "reserve": "打電話或上網訂；在格林伍德，靠近阿夫頓山，冬天也開",
+     "url": "https://www.visitcharlottesville.org/directory/misty-mountain-camp-resort/"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Charlottesville KOA Holiday",
+     "url": "https://koa.com/campgrounds/charlottesville/"
+    },
+    {
+     "title": "Visit Charlottesville: Misty Mountain Camp Resort",
+     "url": "https://www.visitcharlottesville.org/directory/misty-mountain-camp-resort/"
+    }
+   ]
+  },
+  "lafayettela": {
+   "checked": "2027-01-02",
+   "camps": [
+    {
+     "name": "Acadiana Park Campground",
+     "lat": 30.25616,
+     "lon": -91.98898,
+     "sites": 75,
+     "rv": true,
+     "tent": true,
+     "hookups": true,
+     "dump": true,
+     "water": true,
+     "showers": true,
+     "season": "全年",
+     "price": "每晚 28 美元（2027 年 1 月）",
+     "reserve": "市府網站訂位，當天也行；最多住 10 天，林子裡的低地，大雨會淹",
+     "bookUrl": "https://secure.rec1.com/LA/lafayette-city-and-parish-la/catalog",
+     "url": "https://www.lafayettela.gov/parks-arts-recreation-culture/acadiana-campground/"
+    },
+    {
+     "name": "Lafayette KOA Holiday",
+     "lat": 30.24659,
+     "lon": -92.11148,
+     "rv": true,
+     "tent": true,
+     "rvMaxM": 21,
+     "hookups": true,
+     "showers": true,
+     "season": "全年；泳池 5 月 1 日到 10 月 15 日",
+     "reserve": "官網訂位；在斯科特鎮的湖邊，10 號州際公路 97 出口旁，有車聲",
+     "bookUrl": "https://koa.com/campgrounds/lafayette/",
+     "url": "https://koa.com/campgrounds/lafayette/"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "City of Lafayette: Acadiana Campground",
+     "url": "https://www.lafayettela.gov/parks-arts-recreation-culture/acadiana-campground/"
+    },
+    {
+     "title": "KOA: Lafayette KOA Holiday",
+     "url": "https://koa.com/campgrounds/lafayette/"
+    }
+   ]
+  },
+  "ithaca": {
+   "checked": "2027-01-02",
+   "camps": [
+    {
+     "name": "Robert H. Treman State Park",
+     "lat": 42.39623,
+     "lon": -76.55521,
+     "rv": true,
+     "tent": true,
+     "hookups": true,
+     "season": "2027 年 5 月 14 日到 11 月 6 日",
+     "price": "每晚 20 到 24 美元，接電加 7 到 9 美元，外州人再加 5 美元（2026 年）",
+     "reserve": "官網訂位，可提前 9 個月。2027 年 4 月起整季蓋新浴廁，平日白天有噪音，旁邊的營位先關了 4 個",
+     "bookUrl": "https://newyorkstateparks.reserveamerica.com/camping/robert-h-treman-state-park/r/campgroundDetails.do?contractCode=NY&parkId=221",
+     "url": "https://newyorkstateparks.reserveamerica.com/camping/robert-h-treman-state-park/r/campgroundDetails.do?contractCode=NY&parkId=221"
+    },
+    {
+     "name": "Taughannock Falls State Park",
+     "lat": 42.54584,
+     "lon": -76.60429,
+     "rv": true,
+     "tent": true,
+     "dump": true,
+     "showers": true,
+     "season": "2027 年 5 月 14 日到 10 月 10 日",
+     "price": "每晚 20 到 27 美元，外州人加 5 美元（2026 年）",
+     "reserve": "官網訂位，最少住 2 晚；就在卡尤加湖和瀑布旁，夏天湖邊有救生員時可以游泳",
+     "bookUrl": "https://newyorkstateparks.reserveamerica.com/camping/taughannock-falls-state-park/r/campgroundDetails.do?contractCode=NY&parkId=218",
+     "url": "https://newyorkstateparks.reserveamerica.com/camping/taughannock-falls-state-park/r/campgroundDetails.do?contractCode=NY&parkId=218"
+    },
+    {
+     "name": "Blueberry Patch Campground",
+     "lat": 42.48334,
+     "lon": -76.7991,
+     "sites": 9,
+     "rv": true,
+     "tent": true,
+     "rvMaxM": 7.3,
+     "season": "五月中到 11 月",
+     "price": "每晚 15 美元（2027 年 1 月），林務署提議漲到 20 美元",
+     "reserve": "不收預約，先到先選，到場自助繳費；沒有飲用水，車長限約 7.3 公尺（24 英尺）",
+     "url": "https://www.recreation.gov/camping/campgrounds/10168529"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "New York State Parks reservations: Robert H. Treman State Park",
+     "url": "https://newyorkstateparks.reserveamerica.com/camping/robert-h-treman-state-park/r/campgroundDetails.do?contractCode=NY&parkId=221"
+    },
+    {
+     "title": "New York State Parks reservations: Taughannock Falls State Park",
+     "url": "https://newyorkstateparks.reserveamerica.com/camping/taughannock-falls-state-park/r/campgroundDetails.do?contractCode=NY&parkId=218"
+    },
+    {
+     "title": "Recreation.gov: Blueberry Patch Campground",
+     "url": "https://www.recreation.gov/camping/campgrounds/10168529"
+    }
+   ]
+  },
+  "albany": {
+   "checked": "2027-01-02",
+   "camps": [
+    {
+     "name": "Adventure Bound Deer Run, Schaghticoke",
+     "lat": 42.90886,
+     "lon": -73.65934,
+     "sites": 500,
+     "rv": true,
+     "tent": true,
+     "rvMaxM": 13.7,
+     "hookups": true,
+     "water": true,
+     "reserve": "官網訂位；有水上樂園的大型家庭營地，到奧爾巴尼約 29 分鐘",
+     "bookUrl": "https://www.abcamping.com/abdeerrun/",
+     "url": "https://www.abcamping.com/abdeerrun/campsites.php"
+    },
+    {
+     "name": "Thompson's Lake Campground, Thacher State Park",
+     "lat": 42.65329,
+     "lon": -74.04605,
+     "rv": true,
+     "tent": true,
+     "dump": true,
+     "showers": true,
+     "season": "2027 年 4 月 30 日到 10 月 11 日",
+     "price": "每晚 17 美元到 21 美元，外州居民再加 5 美元，另有訂位費",
+     "reserve": "州立公園系統訂位；湖邊營地，沒有電，離印第安梯步道很近",
+     "url": "https://parks.ny.gov/visit/state-parks/thompsons-lake-campground-thacher-state-park"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Adventure Bound Deer Run: RV and Tent Campsites",
+     "url": "https://www.abcamping.com/abdeerrun/campsites.php"
+    },
+    {
+     "title": "New York State Parks: Thompson's Lake Campground",
+     "url": "https://parks.ny.gov/visit/state-parks/thompsons-lake-campground-thacher-state-park"
     }
    ]
   }

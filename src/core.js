@@ -153,7 +153,7 @@ function createCore(DATA) {
     among('EU-GE', 'EU-AM'), inState('EU-AZ'),                  // the land borders of Azerbaijan are shut to travelers
     among('EA-KZ', 'EA-KG'), inState('EA-UZ'), inState('EA-MN'), // rental cars may not leave Uzbekistan
     inState('MEA-TN'), inState('MEA-RW'), inState('MEA-GH'), inState('MEA-SN'), // each too far from the next stop, or shut off from it
-    inState('NA-PA'), inState('NA-CR'), inState('PR'), inState('NA-DO'),
+    inState('NA-PA'), inState('NA-CR'), inState('PR'), inState('VI'), inState('NA-DO'),
     oneOf('hobart', 'cradlemountain'),                          // Bass Strait
     oneOf('auckland', 'rotorua', 'tongariro', 'wellington'),    // Cook Strait
     oneOf('maui', 'haleakala'),                                 // the only two stops sharing a Hawaiian island
@@ -632,8 +632,13 @@ function createCore(DATA) {
     };
     link(road.a, upTo(i), spur, [[lat, lon], ...road.pts.slice(0, i + 1).reverse()], 0, upTo(i));
     link(road.b, 1 - upTo(i), spur, [[lat, lon], ...road.pts.slice(i)], upTo(i), 1);
-    for (const [other, at] of joined) { // two on the same stretch need not go round by its end
-      if (other === id || at?.road !== road) continue;
+    for (const [other, at] of joined) { // two on the same stretch need not go round by its end, nor two side by side through the middle of the city
+      if (other === id || !at) continue;
+      if (at.road !== road) {
+        const apart = straightMiles(POIS[id], POIS[other]);
+        if (apart < 5) link(other, 0, Math.max(0.3, apart * ROAD_FACTOR), [[lat, lon], [POIS[other].lat, POIS[other].lon]], 0, 0);
+        continue;
+      }
       const [lo, hi] = [i, at.i].sort((x, y) => x - y), between = road.pts.slice(lo, hi + 1);
       link(other, Math.abs(upTo(i) - upTo(at.i)), spur + Math.max(0.3, at.spur * ROAD_FACTOR), [[lat, lon], ...(i <= at.i ? between : between.reverse()), [POIS[other].lat, POIS[other].lon]], ...[upTo(i), upTo(at.i)].sort((x, y) => x - y));
     }

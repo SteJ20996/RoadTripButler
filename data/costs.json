@@ -693,7 +693,7 @@
    "petrol": 0.877,
    "diesel": 1.265,
    "asOf": "2026-12-21",
-   "raw": "EIA week of 2026-12-21, USD per US gallon, regular / on-highway diesel: US 3.32 / 4.79; New England 3.33 / 5.40; Central Atlantic 3.52 / 5.47; Lower Atlantic 3.12 / 4.72; Midwest 3.03 / 4.60; Gulf Coast 2.92 / 4.44; Rocky Mountain 2.98 / 4.70; West Coast less California 3.81 / 5.15; California 4.99 / 6.29. AAA 2026-12-24: Alaska 3.8862 / 5.3859; Hawaii 5.5145 / 7.1669. Converted at 3.78541 l per gallon",
+   "raw": "EIA week of 2026-12-21, USD per US gallon, regular / on-highway diesel: US 3.32 / 4.79; New England 3.33 / 5.40; Central Atlantic 3.52 / 5.47; Lower Atlantic 3.12 / 4.72; Midwest 3.03 / 4.60; Gulf Coast 2.92 / 4.44; Rocky Mountain 2.98 / 4.70; West Coast less California 3.81 / 5.15; California 4.99 / 6.29. AAA 2026-12-24: Alaska 3.8862 / 5.3859; Hawaii 5.5145 / 7.1669. Converted at 3.78541 l per gallon U.S. Virgin Islands: territory-wide averages of 2026-06-02, 5.11 / 6.20 per gallon (Department of Licensing and Consumer Affairs, testimony of August 10, 2026, https://legvi.org/committeemeetings/Economic%20Development%20and%20Agriculture/August%2010,%202026/BLOCK%20I/DLCA/DLCA%20Testimony%20on%20Gas%20Prices%20August%2010,%202026.pdf); mainland prices have fallen since, so the islands may be cheaper by now.",
    "title": "EIA Gasoline and Diesel Fuel Update, week of 21 Dec 2026, republished by US Gas Gauge (Alaska, Hawaii: AAA)",
    "url": "https://usgasgauge.com/gas-prices/regions",
    "unsure": "eia.gov refuses automated reading, so the EIA figures come from US Gas Gauge, which republishes them rounded to the cent. Checks: its week-on-week changes fit the 14 Dec EIA table printed by Blue Book Services and FleetOwner (US 3.393 / 5.015); AAA on 24 Dec has US 3.354 / 4.988 and California 5.157 / 6.781, so AAA diesel runs 4 to 8 percent above EIA. Alaska and Hawaii are AAA state averages of 24 Dec, not the EIA week. EIA's West Coast less California also contains Alaska and Hawaii. About eight states change fuel tax on 1 Jan 2027 (Michigan +1.8 cents per gallon, New Jersey -1.0).",
@@ -741,6 +741,10 @@
     "Puerto Rico": {
      "petrol": 0.877,
      "diesel": 1.077
+    },
+    "U.S. Virgin Islands": {
+     "petrol": 1.35,
+     "diesel": 1.638
     }
    }
   },
@@ -1974,7 +1978,8 @@
   "CA-BC": "BC",
   "CA-YT": "YT",
   "CA-NT": "NT",
-  "PR": "Puerto Rico"
+  "PR": "Puerto Rico",
+  "VI": "U.S. Virgin Islands"
  },
  "crossings": [
   {

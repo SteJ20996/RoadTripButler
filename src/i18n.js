@@ -862,6 +862,7 @@ const STRINGS = {
   sosKind_crisis: ['心理危機', 'Crisis line', '위기 상담', '心の相談', 'Écoute et détresse', 'Línea de crisis', 'Apoio emocional', 'دعم الأزمات النفسية'],
   sosKind_disaster: ['災害資訊', 'Disasters', '재난 정보', '災害情報', 'Catastrophes', 'Desastres', 'Desastres', 'الكوارث'],
   sosKind_patrol: ['公路巡邏', 'Road patrol', '도로 순찰', '道路パトロール', 'Patrouille routière', 'Patrulla de carreteras', 'Patrulha rodoviária', 'دوريات الطرق'],
+  sosKind_backup: ['備用緊急電話', 'Backup emergency number', '예비 긴급 전화', '予備の緊急電話', 'Numéro d’urgence de secours', 'Número de emergencia alternativo', 'Número de emergência alternativo', 'رقم طوارئ بديل'],
   sosAll: ['{n}（警察、救護、消防）', '{n} (police, ambulance, fire)', '{n} (경찰, 구급, 소방)', '{n}（警察・救急・消防）', '{n} (police, ambulance, pompiers)', '{n} (policía, ambulancia, bomberos)', '{n} (polícia, ambulância, bombeiros)', '{n} (الشرطة والإسعاف والإطفاء)'],
   sosPolice: ['警察', 'Police', '경찰', '警察', 'Police', 'Policía', 'Polícia', 'الشرطة'],
   sosAmbulance: ['救護車', 'Ambulance', '구급차', '救急車', 'Ambulance', 'Ambulancia', 'Ambulância', 'الإسعاف'],
