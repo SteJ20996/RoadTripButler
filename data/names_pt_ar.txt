@@ -1663,6 +1663,7 @@ tour|it_sanmarino|Bolonha, San Marino, Val d’Orcia e Florença|بولونيا 
 tour|it_tuscany|Toscana e Cinque Terre|توسكانا وتشينكوي تيري
 tour|it_south|Sul da Itália: de Nápoles à Puglia|جنوب إيطاليا: من نابولي إلى بوليا
 tour|it_sicily|Sicília: Palermo, monte Etna e Catânia|صقلية: باليرمو وجبل إتنا وكاتانيا
+tour|it_calabria|De Nápoles à Sicília: Amalfi, Tropea e o Etna|من نابولي إلى صقلية: أمالفي وتروبيا وجبل إتنا
 tour|fr_normandy|Normandia, Saint-Malo e castelos do Loire|نورماندي وسان مالو وقصور اللوار
 tour|fr_alsace|Champagne e vinhos da Alsácia|شامبانيا وكروم الألزاس
 tour|fr_burgundy|Paris, Champagne, Dijon e Lyon|باريس وشامبانيا وديجون وليون
@@ -1677,8 +1678,9 @@ tour|es_north|Costa verde do norte da Espanha|الساحل الأخضر في ش�
 tour|es_ebro|Madri, Saragoça e Barcelona|مدريد وسرقسطة وبرشلونة
 tour|es_levante|Costa mediterrânea da Espanha: Barcelona, Valência, Alicante e Málaga|ساحل إسبانيا على المتوسط: برشلونة وفالنسيا وأليكانتي ومالقة
 tour|es_canaries|Ilhas Canárias: Tenerife, Gran Canaria e Lanzarote|جزر الكناري: تينيريفي وغران كناريا ولانزاروت
+tour|es_balearic|Ilhas Baleares: Ibiza, Maiorca e Minorca|جزر البليار: إيبيزا ومايوركا ومينوركا
 tour|gb_highlands|Terras Altas da Escócia e Skye|مرتفعات اسكتلندا وجزيرة سكاي
-tour|gb_southwest|Stonehenge, Cotswolds, Bath e Cornualha|ستونهنج وكوتسوولدز وباث وكورنوال
+tour|gb_southwest|Stonehenge, Torquay, Cornualha, Bath e Cotswolds|ستونهنج وتوركواي وكورنوال وباث وكوتسوولدز
 tour|gb_south|Costa sul da Inglaterra: Londres, Brighton, Bournemouth, Stonehenge e Bath|الساحل الجنوبي لإنجلترا: لندن وبرايتون وبورنموث وستونهنج وباث
 tour|gb_west|Cambridge, Oxford, Cotswolds, Bath e Bristol|كامبريدج وأكسفورد وكوتسوولدز وباث وبريستول
 tour|gb_heart|Coração da Inglaterra: Cotswolds, Birmingham e Peak District|وسط إنجلترا: كوتسوولدز وبرمنغهام وبيك ديستريكت
@@ -1695,7 +1697,7 @@ tour|at_alps|Áustria: de Viena aos Alpes|النمسا: من فيينا إلى �
 tour|at_styria|Viena, Graz, Liubliana e o lago Bled|فيينا وغراتس وليوبليانا وبحيرة بليد
 tour|pt_all|Portugal de norte a sul|البرتغال من الشمال إلى الجنوب
 tour|gr_mainland|Grécia continental|البر اليوناني
-tour|gr_west|Oeste da Grécia: Atenas, Nafplio, Zaquintos e Delfos|غرب اليونان: أثينا ونافبليو وزاكينثوس ودلفي
+tour|gr_west|Oeste da Grécia: Atenas, Nafplio, Kalamata, Zaquintos e Delfos|غرب اليونان: أثينا ونافبليو وكالاماتا وزاكينثوس ودلفي
 tour|gr_islands|Ilhas gregas: Atenas, Mykonos, Santorini e Creta|جزر اليونان: أثينا وميكونوس وسانتوريني وكريت
 tour|hr_coast|Costa da Croácia|ساحل كرواتيا
 tour|no_fjords|Fiordes da Noruega|مضايق النرويج البحرية
@@ -1705,6 +1707,7 @@ tour|se_south|Sul da Suécia: Estocolmo, Gotemburgo e Copenhague|جنوب الس
 tour|is_ring|Ring Road da Islândia|الطريق الدائري في آيسلندا
 tour|pl_loop|Volta pela Polônia|جولة في بولندا
 tour|ro_transylvania|Volta pela Transilvânia|جولة في ترانسيلفانيا
+tour|ro_blacksea|Costa do mar Negro: Bucareste, Constança, Varna e Veliko Tarnovo|ساحل البحر الأسود: بوخارست وكونستانتسا وفارنا وفيليكو تارنوفو
 tour|bg_loop|Volta pela Bulgária|جولة في بلغاريا
 tour|eu_vardar|Sófia, Escópia, Ohrid e Tirana|صوفيا وسكوبيه وأوهريد وتيرانا
 tour|eu_caucasus|Batumi, Tbilisi e Erevan|باتومي وتبليسي ويريفان
@@ -1724,6 +1727,7 @@ tour|vn_coast|Costa do Vietnã: Da Nang, Hội An, Quy Nhơn, Nha Trang, Mũi N�
 tour|vn_south|Circuito do sul do Vietnã: Cidade de Ho Chi Minh, Mui Ne, Nha Trang e Da Lat|جولة جنوب فيتنام: مدينة هو تشي منه وموي ني ونها ترانغ ودا لات
 tour|vn_mekong|Do delta do Mekong ao mar: Cidade de Ho Chi Minh, Cần Thơ e Phú Quốc|من دلتا الميكونغ إلى البحر: مدينة هو تشي منه وكان ثو وفو كوك
 tour|my_west|Costa oeste da Malásia|ساحل ماليزيا الغربي
+tour|my_east|Costa leste da Malásia: Kuala Lumpur, Kuantan e Malaca|الساحل الشرقي لماليزيا: كوالالمبور وكوانتان وملقا
 tour|id_java|Java, Bali e Lombok|جاوة وبالي ولومبوك
 tour|id_westjava|Java Ocidental: Jacarta, Bandung e Yogyakarta|غرب جاوة: جاكرتا وباندونغ ويوجياكرتا
 tour|lk_south|Sri Lanka: de Sigiriya a Galle|سريلانكا: من سيغيريا إلى غالي
@@ -1734,6 +1738,7 @@ tour|in_rajasthan|Triângulo Dourado e Rajastão|المثلث الذهبي ور�
 tour|in_gujarat|Udaipur, Ahmedabad e Mumbai|أودايبور وأحمد آباد ومومباي
 tour|in_west|Mumbai, Pune e Goa|مومباي وبونه وغوا
 tour|in_ghats|Bangalore, Mysore, Munnar e Kochi|بنغالور وميسور ومونار وكوتشي
+tour|in_kerala|Kerala: Kochi, as colinas de chá de Munnar e Varkala|كيرالا: كوتشي وتلال الشاي في مونار وفاركالا
 tour|in_south|Sul da Índia: Chennai, Mysore, Hampi e Hyderabad|جنوب الهند: تشيناي وميسور وهامبي وحيدر أباد
 tour|in_ganges|Grand Trunk Road: Délhi, Agra, Varanasi e Calcutá|طريق غراند ترانك: دلهي وأغرا وفاراناسي وكولكاتا
 tour|za_garden|Garden Route da África do Sul|طريق الحدائق في جنوب أفريقيا
@@ -1757,12 +1762,14 @@ tour|br_gold|Rio, Paraty e Ouro Preto|ريو وباراتي وأورو بريت�
 tour|br_planalto|Rio, Ouro Preto e Brasília|ريو وأورو بريتو وبرازيليا
 tour|br_coast|Costa do Brasil: São Paulo, Paraty, Rio e Búzios|ساحل البرازيل: ساو باولو وباراتي وريو وبوزيوس
 tour|br_northeast|Nordeste do Brasil: Salvador, Maceió e Recife|شمال شرق البرازيل: سلفادور وماسايو وريسيفي
+tour|br_bahia|Costa do Brasil: Rio, Búzios, Porto Seguro e Salvador|ساحل البرازيل: ريو وبوزيوس وبورتو سيغورو وسلفادور
 tour|uy_coast|Costa do Uruguai: Colônia, Montevidéu e Punta del Este|ساحل الأوروغواي: كولونيا ومونتيفيديو وبونتا ديل إستي
 tour|br_south|Sul do Brasil: de São Paulo a Porto Alegre|جنوب البرازيل: من ساو باولو إلى بورتو أليغري
 tour|ec_andes|Avenida dos Vulcões no Equador|شارع البراكين في الإكوادور
 tour|co_coffee|Região cafeeira da Colômbia|منطقة البن في كولومبيا
 tour|au_ocean|Great Ocean Road até Adelaide|طريق المحيط العظيم إلى أديلايد
 tour|au_coast|De Sydney a Melbourne|من سيدني إلى ملبورن
+tour|au_sapphire|De Sydney a Melbourne pela costa Safira|من سيدني إلى ملبورن عبر ساحل الياقوت
 tour|au_qld|Costa de Queensland|ساحل كوينزلاند
 tour|au_tas|Volta pela Tasmânia|جولة في تسمانيا
 tour|au_swwa|Sudoeste da Austrália Ocidental|جنوب غرب أستراليا الغربية
@@ -1778,6 +1785,7 @@ tour|mx_yucatan|Península de Yucatán|شبه جزيرة يوكاتان
 tour|mx_bajio|México colonial|قلب المكسيك الاستعماري
 tour|mx_oaxaca|Cidade do México, Puebla e Oaxaca|مكسيكو سيتي وبويبلا وأواكساكا
 tour|cr_pacific|Costa do Pacífico da Costa Rica: San José, Manuel Antonio e Tamarindo|ساحل المحيط الهادئ في كوستاريكا: سان خوسيه ومانويل أنطونيو وتاماريندو
+tour|do_loop|Volta à República Dominicana: Santo Domingo, Punta Cana e Puerto Plata|جولة في جمهورية الدومينيكان: سانتو دومينغو وبونتا كانا وبويرتو بلاتا
 tour|us_ca1|Highway 1 da Califórnia|الطريق السريع 1 في كاليفورنيا
 tour|us_norcal|Norte da Califórnia: Napa, Sacramento, Tahoe e Yosemite|شمال كاليفورنيا: نابا وساكرامنتو وتاهو ويوسمايت
 tour|us_caparks|Sequoia, Kings Canyon e Yosemite|سيكويا وكينغز كانيون ويوسمايت
@@ -1826,6 +1834,7 @@ tour|cn_neimeng|Mongólia Interior: de Hohhot ao deserto|منغوليا الدا
 tour|cn_hebei|Grande Muralha, Chengde e as pradarias|سور الصين العظيم وتشنغده والمراعي
 tour|cn_dongbei|Harbin, Montanhas Changbai e Jilin|هاربين وجبل تشانغباي وجيلين
 tour|cn_liaoning|Volta por Liaoning|جولة في لياونينغ
+tour|cn_liaoxi|Oeste de Liaoning: Shanhaiguan, Xingcheng, Panjin e Dalian|غرب لياونينغ: شانهايغوان وشينغتشنغ وبانجين وداليان
 tour|cn_shandong|Shandong: do Monte Tai à costa|شاندونغ: من جبل تاي إلى الساحل
 tour|cn_henan|Antigas capitais de Henan|عواصم خنان القديمة
 tour|cn_shaanxi|Shaanxi: de Xi’an a Hanzhong|شنشي: من شيآن إلى هانتشونغ
@@ -1837,6 +1846,7 @@ tour|cn_zhejiang|Volta por Zhejiang|جولة في تشجيانغ
 tour|cn_jiangsu|Jiangsu: canais, zonas úmidas e jardins|جيانغسو: القنوات والأراضي الرطبة والحدائق
 tour|cn_guangdong|Volta por Guangdong|جولة في قوانغدونغ
 tour|cn_minnan|Do sul de Fujian a Chaozhou: Xiamen, tulou e ilha de Dongshan|من جنوب فوجيان إلى تشاوتشو: شيامن وتولو وجزيرة دونغشان
+tour|cn_minhai|Costa de Fujian: Xiamen, Quanzhou, ilha Meizhou, Pingtan e Xiapu|ساحل فوجيان: شيامن وتشوانتشو وجزيرة ميتشو وبينغتان وشيابو
 tour|cn_guangxi|Volta por Guangxi|جولة في قوانغشي
 tour|cn_hainan|Volta por Hainan|جولة في هاينان
 tour|cn_sanxia|De Chongqing às Três Gargantas|من تشونغتشينغ إلى الممرات الثلاثة
@@ -1956,3 +1966,19 @@ stop|puducherry|Pondicherry|بودوتشيري
 stop|tauranga|Tauranga e Mount Maunganui|تاورانغا وماونت مونغانوي
 stop|dongtou|Dongtou (Wenzhou)|دونغتو (ونتشو)
 stop|shanwei||شانوي
+stop|naplesfl|Naples (Flórida)|نابولي (فلوريدا)
+stop|southpadre||جزيرة ساوث بادري
+stop|puertoplata||بويرتو بلاتا
+stop|portoseguro||بورتو سيغورو
+stop|torquay||توركواي
+stop|sainttropez||سان تروبيه
+stop|menorca||مينوركا
+stop|gijon||خيخون
+stop|tropea||تروبيا
+stop|kalamata||كالاماتا
+stop|constanta|Constança|كونستانتسا
+stop|varkala||فاركالا
+stop|kuantan||كوانتان
+stop|putian|Putian e Ilha Meizhou|بوتيان وجزيرة ميتشو
+stop|xingcheng||شينغتشنغ
+stop|merimbula||ميريمبولا

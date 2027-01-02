@@ -76,6 +76,7 @@ montpelier | gsa | 167;6-7:209;8-10:227 | Montpelier
 burlington | gsa | 202;8-10:214;11-4:131 | Burlington
 blackcanyon | gsa | 143;6-10:194 | Montrose
 napa | gsa | 266;12-3:194 | Napa
+naplesfl | gsa | 170;12-1:267;2-4:326 | Naples
 nashville | gsa | 230 | Nashville
 memphis | gsa | 135 | Memphis
 neworleans,port_neworleans | gsa | 162;2-5:188;6-8:138 | New Orleans
@@ -88,6 +89,7 @@ okc | gsa | 121 | Oklahoma City
 omaha | gsa | 128 | Omaha
 orlando | gsa | 145;1-3:178 | Orlando
 pismobeach | gsa | 170;6-7:213 | San Luis Obispo
+southpadre | gsa | 123;3-5:140;6-7:160 | South Padre Island
 staugustine | gsa | 157;12-3:178 | St. Augustine
 tampa | gsa | 155;2-4:212 | Tampa / St. Petersburg
 palmsprings | gsa | 141;10-1:186;2-4:192 | Palm Springs
@@ -295,6 +297,7 @@ FR | extenso | 133 | 全國
 FR-75 | extenso | 239 | 巴黎
 FR-91 | extenso | 105 | 法蘭西島，巴黎以外
 FR-06 | extenso | 226 | 蔚藍海岸
+sainttropez | extenso | 226 | 聖特羅佩沒有單獨數字，用蔚藍海岸的；夏天通常貴得多
 @ssb | NOK | 1 | 2025-12-31 | Table 14169: Revenue and utilisation of rooms at hotels (Statistics Norway) | https://www.ssb.no/en/statbank/table/14169 | 挪威統計局：2025 年各郡旅館的實際平均房價
 NO | ssb | 1471 | 全國
 NO-03 | ssb | 1631 | 奧斯陸

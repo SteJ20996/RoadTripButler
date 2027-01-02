@@ -83,7 +83,7 @@ export function filesIn(page) { return JSON.parse(/id="data-files">(.*?)<\/scrip
 export function pageData(page, parts = ['places', 'routes', 'cards', 'english']) {
   const data = {}, files = filesIn(page), all = Object.keys(files), english = all.filter(x => x.endsWith('-en'));
   const which = { routes: ['roads', 'routes'], cards: all.filter(x => !['roads', 'routes', ...english].includes(x)), english };
-  const isMap = x => !!x && typeof x === 'object' && !Array.isArray(x), fill = (a, b) => { for (const [k, v] of Object.entries(b)) if (isMap(a[k]) && isMap(v)) fill(a[k], v); else a[k] = v; };
+  const isMap = x => !!x && typeof x === 'object' && !Array.isArray(x), fill = (a, b) => { for (const [k, v] of Object.entries(b)) if (isMap(a[k]) && isMap(v)) fill(a[k], v); else if (k.endsWith('+')) a[k.slice(0, -1)].push(...v); else a[k] = v; };
   for (const part of parts) {
     if (part === 'places') fill(data, JSON.parse(/id="data-places">(.*?)<\/script>/.exec(page)[1]));
     else for (const name of which[part] || [part]) for (const file of Object.keys(files[name])) fill(data, JSON.parse(readFileSync(new URL(`../parts/${file}`, import.meta.url), 'utf8')));

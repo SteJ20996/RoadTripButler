@@ -368,20 +368,32 @@ for (const a of [...Object.values(data.CITY_ATTRACTIONS).flat(), ...Object.value
   }
   for (const [key, { zh, on }] of Object.entries(at)) for (const name of on.has('common') || on.size > 5 ? ['common'] : on) ((parts[`${name}-en`] ||= { ENGLISH: {} }).ENGLISH)[key] = english.get(zh);
 }
-// A part of up to 2 MB is one file, a larger one several, each short enough to be read without holding up a phone. Lists are never cut, only what has names.
+// A part of up to 2 MB is one file, a larger one several, each short enough to be read without holding up a phone. A list
+// that is too long by itself is cut as well: what follows its first piece has a `+` behind its name, and is put back in `fill` of src/load.js and tools/english.mjs.
 // The name of a file holds a mark of what is in it, so it may be kept for good: other contents, another name.
 const PIECE = 2.1e6;
-const isMap = x => !!x && typeof x === 'object' && !Array.isArray(x);
+const isMap = x => !!x && typeof x === 'object' && !Array.isArray(x), bytes = x => Buffer.byteLength(JSON.stringify(x));
+function cutUp(name, list) {
+  const cut = [];
+  let size = 0;
+  for (const x of list) {
+    const n = bytes(x) + 1;
+    if (!cut.length || size + n > PIECE) { cut.push([]); size = 0; }
+    size += n;
+    cut.at(-1).push(x);
+  }
+  return cut.map((l, i) => [name + (i ? '+' : ''), l]);
+}
 function piecesOf(value) {
   const all = [{}];
   let size = 0;
   const add = (key, sub, x) => {
-    const n = Buffer.byteLength(JSON.stringify(x));
+    const n = bytes(x);
     if (size && size + n > PIECE) { all.push({}); size = 0; }
     size += n;
     if (sub === null) all.at(-1)[key] = x; else (all.at(-1)[key] ||= {})[sub] = x;
   };
-  for (const [key, x] of Object.entries(value)) isMap(x) && Object.keys(x).length ? Object.entries(x).forEach(([sub, y]) => add(key, sub, y)) : add(key, null, x);
+  for (const [key, x] of Object.entries(value)) isMap(x) && Object.keys(x).length ? Object.entries(x).flatMap(([sub, y]) => Array.isArray(y) && bytes(y) > PIECE ? cutUp(sub, y) : [[sub, y]]).forEach(([sub, y]) => add(key, sub, y)) : add(key, null, x);
   return all;
 }
 // Each stands in a folder named after what is in it, so that another content has another address. The file name stays, by which git finds the version before.

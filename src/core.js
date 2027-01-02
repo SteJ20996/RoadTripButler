@@ -125,7 +125,7 @@ function createCore(DATA) {
   // Each rule names a landmass; a leg that has exactly one end on it must cross water.
   const FERRY_LANDMASS = [
     oneOf('victoria_bc', 'tofino'),                             // Vancouver Island
-    oneOf('mallorca'), oneOf('ibiza'), oneOf('corsica'), oneOf('sardinia', 'cagliari'), oneOf('hvar'), oneOf('corfu'), oneOf('mykonos'), oneOf('zakynthos'), oneOf('valletta'), // car ferries in the Mediterranean
+    oneOf('mallorca'), oneOf('menorca'), oneOf('ibiza'), oneOf('corsica'), oneOf('sardinia', 'cagliari'), oneOf('hvar'), oneOf('corfu'), oneOf('mykonos'), oneOf('zakynthos'), oneOf('valletta'), // car ferries in the Mediterranean
     oneOf('bali'), oneOf('lombok'),                             // Java-Bali-Lombok, an hour or so each
     oneOf('kohsamui'), oneOf('phuquoc'), oneOf('langkawi'), oneOf('kangarooisland'), oneOf('moorea'),
     // Japan's, South Korea's and Taiwan's smaller islands; Rishiri also lies off Hokkaido and Zamami off Okinawa, see `isle`

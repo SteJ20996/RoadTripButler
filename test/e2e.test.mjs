@@ -397,8 +397,8 @@ test('browser', opts, async s => {
     s.test('researched cities show zones, sights, sources and the date checked', async t => {
       const p = await open(t);
       await p.click('#findBtn');
-      assert.equal(await p.locator('#findBody [data-city]').count(), 321);
-      assert.match(await text(p, '#findBody h3'), /321/);
+      assert.equal(await p.locator('#findBody [data-city]').count(), 337);
+      assert.match(await text(p, '#findBody h3'), /337/);
       await p.keyboard.press('Escape');
       await fly(p, 'berlin');
       assert.ok(await p.locator('#leafletMap .leaflet-zones-pane path').count() >= 4);
@@ -1131,7 +1131,7 @@ test('browser', opts, async s => {
       // the route through Jordan is not among them while the warning for the country holds
       assert.deepEqual([...all].sort(), Object.keys(trips).filter(id => id !== 'jo_south' || !WARNED.includes('JO')).sort());
       await p.click('#originRegions [data-region=NA]');
-      assert.deepEqual(await p.$$eval('#originBody h3', l => l.map(h => h.textContent)), ['跨國路線', '美國', '加拿大', '墨西哥', '哥斯大黎加']);
+      assert.deepEqual(await p.$$eval('#originBody h3', l => l.map(h => h.textContent)), ['跨國路線', '美國', '加拿大', '墨西哥', '多明尼加共和國', '哥斯大黎加']);
       assert.equal(await p.locator('#tourArea').count(), 0);
       await p.selectOption('#tourLand', 'US');
       await p.selectOption('#tourArea', 'UT');
@@ -3195,7 +3195,7 @@ test('browser', opts, async s => {
       // the first press on × empties the box, the second puts it away
       await p.click('#findClear');
       assert.equal(await p.inputValue('#findBox'), '');
-      assert.equal(await p.locator('#findBody [data-city]').count(), 321);
+      assert.equal(await p.locator('#findBody [data-city]').count(), 337);
       await p.click('#findClear');
       assert.equal(await p.locator('#findDialog').isVisible(), false);
     }),
