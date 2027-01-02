@@ -40270,6 +40270,1270 @@
     ],
     "foods": []
    }
+  },
+  "rapidcity": {
+   "micro": {
+    "center": [
+     44.0805,
+     -103.231
+    ],
+    "zoom": 12,
+    "zones": [
+     {
+      "name": "市中心 Downtown",
+      "tier": "safe",
+      "score": 92,
+      "grade": "A+",
+      "note": "餐廳、總統銅像和主街廣場都走得到；先問旅館停車怎麼算",
+      "hotels": "Hotel Alex Johnson / Hyatt Place Rapid City Downtown",
+      "coords": [
+       [
+        44.085,
+        -103.2345
+       ],
+       [
+        44.085,
+        -103.2205
+       ],
+       [
+        44.0765,
+        -103.2205
+       ],
+       [
+        44.0765,
+        -103.2345
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Black Hills & Badlands Tourism: Rapid City",
+        "url": "https://www.blackhillsbadlands.com/places/cities-towns/rapid-city/"
+       },
+       {
+        "title": "Black Hills & Badlands Tourism: Historic Hotel Alex Johnson",
+        "url": "https://www.blackhillsbadlands.com/listing/historic-hotel-alex-johnson/118/"
+       },
+       {
+        "title": "Black Hills & Badlands Tourism: Hyatt Place Rapid City Downtown",
+        "url": "https://www.blackhillsbadlands.com/listing/hyatt-place-rapid-city-downtown/567/"
+       }
+      ],
+      "checked": "2027-01-02"
+     },
+     {
+      "name": "I-90 東側 Elk Vale I-90 east side, Elk Vale Road",
+      "tier": "safe",
+      "score": 90,
+      "grade": "A+",
+      "note": "公路邊的新連鎖旅館，車停門口，往惡地和機場都順路；吃飯要開車",
+      "hotels": "Cambria Hotel Rapid City / Comfort Suites",
+      "coords": [
+       [
+        44.105,
+        -103.163
+       ],
+       [
+        44.105,
+        -103.143
+       ],
+       [
+        44.094,
+        -103.143
+       ],
+       [
+        44.094,
+        -103.163
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Visit Rapid City: Cambria Hotel Rapid City",
+        "url": "https://www.visitrapidcity.com/listing/cambria-hotel-rapid-city/83/"
+       },
+       {
+        "title": "Visit Rapid City: Comfort Suites",
+        "url": "https://www.visitrapidcity.com/listing/comfort-suites/142/"
+       }
+      ],
+      "checked": "2027-01-02"
+     },
+     {
+      "name": "Knollwood 街區 Knollwood Drive",
+      "tier": "warn",
+      "score": 48,
+      "grade": "C-",
+      "note": "2026 年春天、夏天和 12 月都有人在這條街的公寓開槍，警方到場逮人",
+      "advice": "別在這條街找地方停車過夜，住宿選市中心或 Elk Vale",
+      "coords": [
+       [
+        44.1055,
+        -103.2155
+       ],
+       [
+        44.1055,
+        -103.2075
+       ],
+       [
+        44.1005,
+        -103.2075
+       ],
+       [
+        44.1005,
+        -103.2155
+       ]
+      ],
+      "sources": [
+       {
+        "title": "KOTA: Rapid City police surround Knollwood Drive apartment after late-night gunfire report (July 31, 2026)",
+        "url": "https://www.kotatv.com/2026/07/31/rapid-city-police-surround-knollwood-drive-apartment-after-late-night-gunfire-report/"
+       },
+       {
+        "title": "KOTA: Gunshot heard during police response near East Knollwood Drive (May 26, 2026)",
+        "url": "https://www.kotatv.com/2026/05/26/rapid-city-man-arrested-after-officers-hear-gunfire-during-investigation/"
+       },
+       {
+        "title": "KELO: Rapid City parolee arrested after reported gunfire (December 2026)",
+        "url": "https://www.keloland.com/news/local-news/rapid-city-parolee-arrested-after-reported-gunfire/"
+       }
+      ],
+      "checked": "2027-01-02"
+     }
+    ],
+    "viral": [
+     {
+      "name": "恐龍公園 Dinosaur Park",
+      "lat": 44.07749,
+      "lon": -103.24507
+     },
+     {
+      "name": "主街廣場 Main Street Square",
+      "lat": 44.08081,
+      "lon": -103.22714
+     }
+    ],
+    "foods": []
+   }
+  },
+  "billings": {
+   "micro": {
+    "center": [
+     45.7833,
+     -108.5007
+    ],
+    "zoom": 12,
+    "zones": [
+     {
+      "name": "市中心 Downtown",
+      "tier": "safe",
+      "score": 92,
+      "grade": "A+",
+      "note": "餐廳、酒吧、美術館和遺產中心都走得到；晚上路邊停車免費",
+      "hotels": "Northern Hotel / Best Western Plus Clocktower Inn",
+      "coords": [
+       [
+        45.79,
+        -108.513
+       ],
+       [
+        45.79,
+        -108.498
+       ],
+       [
+        45.7785,
+        -108.498
+       ],
+       [
+        45.7785,
+        -108.513
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Visit Billings: Downtown",
+        "url": "https://www.visitbillings.com/neighborhoods/downtown/"
+       },
+       {
+        "title": "Discovering Montana: Where to Stay in Billings",
+        "url": "https://discoveringmontana.com/where-to-stay/billings/"
+       },
+       {
+        "title": "Visit Billings: Northern Hotel",
+        "url": "https://www.visitbillings.com/directory/northern-hotel/"
+       }
+      ],
+      "checked": "2027-01-02"
+     },
+     {
+      "name": "西南 I-90 沿線 Southwest Corridor along I-90",
+      "tier": "safe",
+      "score": 90,
+      "grade": "A+",
+      "note": "只住一晚最方便，下公路就到，房價較低；到市中心不用 10 分鐘",
+      "hotels": "Best Western Plus Kelly Inn & Suites / Billings Hotel & Convention Center",
+      "coords": [
+       [
+        45.758,
+        -108.562
+       ],
+       [
+        45.758,
+        -108.536
+       ],
+       [
+        45.7445,
+        -108.536
+       ],
+       [
+        45.7445,
+        -108.562
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Discovering Montana: Where to Stay in Billings",
+        "url": "https://discoveringmontana.com/where-to-stay/billings/"
+       },
+       {
+        "title": "Visit Billings: Best Western Plus Kelly Inn & Suites",
+        "url": "https://www.visitbillings.com/directory/best-western-plus-kelly-inn-suites/"
+       },
+       {
+        "title": "Visit Billings: Billings Hotel & Convention Center",
+        "url": "https://www.visitbillings.com/directory/billings-hotel-convention-center-billings/"
+       }
+      ],
+      "checked": "2027-01-02"
+     },
+     {
+      "name": "西邊的 Shiloh Shiloh, west side",
+      "tier": "safe",
+      "score": 88,
+      "grade": "A",
+      "note": "新的購物和餐飲區，離動物園近，也靠 I-90；往市中心要開車",
+      "hotels": "avid hotel Billings West / Big Horn Resort",
+      "coords": [
+       [
+        45.742,
+        -108.625
+       ],
+       [
+        45.742,
+        -108.598
+       ],
+       [
+        45.729,
+        -108.598
+       ],
+       [
+        45.729,
+        -108.625
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Visit Billings: Shiloh",
+        "url": "https://www.visitbillings.com/neighborhoods/shiloh/"
+       },
+       {
+        "title": "Visit Billings: avid hotel",
+        "url": "https://www.visitbillings.com/directory/avid-hotel/"
+       },
+       {
+        "title": "Visit Billings: Big Horn Resort",
+        "url": "https://www.visitbillings.com/directory/big-horn-resort/"
+       }
+      ],
+      "checked": "2027-01-02"
+     }
+    ],
+    "viral": [
+     {
+      "name": "黃石凱利紀念地 Yellowstone Kelly Interpretive Site",
+      "lat": 45.79828,
+      "lon": -108.49374
+     },
+     {
+      "name": "齊默曼公園 Zimmerman Park",
+      "lat": 45.80652,
+      "lon": -108.60494
+     }
+    ],
+    "foods": []
+   }
+  },
+  "grandjunction": {
+   "micro": {
+    "center": [
+     39.0677,
+     -108.5645
+    ],
+    "zoom": 12,
+    "zones": [
+     {
+      "name": "市中心主街 Downtown Main Street",
+      "tier": "safe",
+      "score": 92,
+      "grade": "A+",
+      "note": "雕塑、餐廳和商店都走得到；路邊停車晚上和週末免費",
+      "hotels": "SpringHill Suites Grand Junction Downtown / The Hotel Melrose",
+      "coords": [
+       [
+        39.0725,
+        -108.574
+       ],
+       [
+        39.0725,
+        -108.556
+       ],
+       [
+        39.0625,
+        -108.556
+       ],
+       [
+        39.0625,
+        -108.574
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Visit Grand Junction: Places to Stay",
+        "url": "https://www.visitgrandjunction.com/places-to-stay/"
+       },
+       {
+        "title": "Visit Grand Junction: Downtown Grand Junction",
+        "url": "https://www.visitgrandjunction.com/listing/downtown-grand-junction/1521/"
+       }
+      ],
+      "checked": "2027-01-02"
+     },
+     {
+      "name": "Horizon 大道 Horizon Drive, by I-70",
+      "tier": "safe",
+      "score": 90,
+      "grade": "A+",
+      "note": "下高速公路就到，飯店和餐廳集中；去市中心要開車",
+      "hotels": "DoubleTree by Hilton Grand Junction / Courtyard by Marriott Grand Junction",
+      "coords": [
+       [
+        39.1195,
+        -108.547
+       ],
+       [
+        39.1195,
+        -108.53
+       ],
+       [
+        39.1085,
+        -108.53
+       ],
+       [
+        39.1085,
+        -108.547
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Visit Grand Junction: Places to Stay",
+        "url": "https://www.visitgrandjunction.com/places-to-stay/"
+       },
+       {
+        "title": "Visit Grand Junction: DoubleTree by Hilton",
+        "url": "https://www.visitgrandjunction.com/listing/doubletree-by-hilton/107/"
+       }
+      ],
+      "checked": "2027-01-02"
+     },
+     {
+      "name": "弗魯塔 Fruita",
+      "tier": "safe",
+      "score": 88,
+      "grade": "A",
+      "note": "離恐龍博物館和科羅拉多國家紀念區西入口最近，鎮上小而方便",
+      "hotels": "Comfort Inn Fruita / Balanced Rock Inn",
+      "coords": [
+       [
+        39.1625,
+        -108.745
+       ],
+       [
+        39.1625,
+        -108.727
+       ],
+       [
+        39.15,
+        -108.727
+       ],
+       [
+        39.15,
+        -108.745
+       ]
+      ],
+      "sources": [
+       {
+        "title": "City of Fruita tourism: Lodging",
+        "url": "https://gofruita.com/lodging/"
+       }
+      ],
+      "checked": "2027-01-02"
+     }
+    ],
+    "viral": [
+     {
+      "name": "主街雕塑 Main Street",
+      "lat": 39.0672,
+      "lon": -108.5663
+     },
+     {
+      "name": "加菲爾山下的葡萄園 Palisade Vineyards",
+      "lat": 39.11836,
+      "lon": -108.36351
+     }
+    ],
+    "foods": []
+   }
+  },
+  "stgeorge": {
+   "micro": {
+    "center": [
+     37.1086,
+     -113.5841
+    ],
+    "zoom": 12,
+    "zones": [
+     {
+      "name": "市中心老街 Historic downtown",
+      "tier": "safe",
+      "score": 92,
+      "grade": "A+",
+      "note": "唯一能走路逛的一區：餐廳、廣場和老房子都在幾個街口內；週日很多店休息",
+      "hotels": "The Advenire, Autograph Collection / Best Western Coral Hills",
+      "coords": [
+       [
+        37.1125,
+        -113.5905
+       ],
+       [
+        37.1125,
+        -113.579
+       ],
+       [
+        37.1045,
+        -113.579
+       ],
+       [
+        37.1045,
+        -113.5905
+       ]
+      ],
+      "sources": [
+       {
+        "title": "StGeorge.us: Where to Stay in St. George",
+        "url": "https://www.stgeorge.us/guides/where-to-stay-in-st-george"
+       },
+       {
+        "title": "Lie of the Land: Where to Stay in St. George, Area by Area (2026)",
+        "url": "https://lieoftheland.com/stgeorge/blog/where-to-stay-for-golf-st-george/"
+       }
+      ],
+      "checked": "2027-01-02"
+     },
+     {
+      "name": "會議中心和 6 號出口 Convention center, I-15 exit 6",
+      "tier": "safe",
+      "score": 90,
+      "grade": "A+",
+      "note": "連鎖飯店最集中，晚到早走都方便；北邊就是 I-15 的施工路段",
+      "hotels": "Hilton Garden Inn St. George / Hyatt Place St. George",
+      "coords": [
+       [
+        37.086,
+        -113.59
+       ],
+       [
+        37.086,
+        -113.576
+       ],
+       [
+        37.073,
+        -113.576
+       ],
+       [
+        37.073,
+        -113.59
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Lie of the Land: Where to Stay in St. George, Area by Area (2026)",
+        "url": "https://lieoftheland.com/stgeorge/blog/where-to-stay-for-golf-st-george/"
+       },
+       {
+        "title": "StGeorge.us: Where to Stay in St. George",
+        "url": "https://www.stgeorge.us/guides/where-to-stay-in-st-george"
+       }
+      ],
+      "checked": "2027-01-02"
+     },
+     {
+      "name": "艾文斯和雪峽谷口 Ivins, by Snow Canyon",
+      "tier": "safe",
+      "score": 88,
+      "grade": "A",
+      "note": "紅崖下的度假村，離雪峽谷和圖阿坎最近；房間少又貴，吃飯多半要開車",
+      "hotels": "Black Desert Resort / The Inn at Entrada",
+      "coords": [
+       [
+        37.175,
+        -113.662
+       ],
+       [
+        37.175,
+        -113.634
+       ],
+       [
+        37.153,
+        -113.634
+       ],
+       [
+        37.153,
+        -113.662
+       ]
+      ],
+      "sources": [
+       {
+        "title": "StGeorge.us: Where to Stay in Ivins and Santa Clara",
+        "url": "https://www.stgeorge.us/guides/where-to-stay-ivins-santa-clara"
+       },
+       {
+        "title": "Lie of the Land: Where to Stay in St. George, Area by Area (2026)",
+        "url": "https://lieoftheland.com/stgeorge/blog/where-to-stay-for-golf-st-george/"
+       }
+      ],
+      "checked": "2027-01-02"
+     }
+    ],
+    "viral": [
+     {
+      "name": "迪克西岩 Dixie Rock",
+      "lat": 37.11389,
+      "lon": -113.57449
+     },
+     {
+      "name": "石化沙丘 Petrified Dunes",
+      "lat": 37.21066,
+      "lon": -113.64569
+     }
+    ],
+    "foods": []
+   }
+  },
+  "amarillo": {
+   "micro": {
+    "center": [
+     35.208,
+     -101.834
+    ],
+    "zoom": 12,
+    "zones": [
+     {
+      "name": "市中心 Downtown",
+      "tier": "safe",
+      "score": 92,
+      "grade": "A+",
+      "note": "波爾克街的老建築、餐廳和表演廳走路就到；路邊停車有時限",
+      "hotels": "The Barfield / Courtyard by Marriott Amarillo Downtown",
+      "coords": [
+       [
+        35.214,
+        -101.846
+       ],
+       [
+        35.214,
+        -101.828
+       ],
+       [
+        35.2,
+        -101.828
+       ],
+       [
+        35.2,
+        -101.846
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Visit Amarillo: The Barfield",
+        "url": "https://www.visitamarillo.com/listing/the-barfield-autograph-collection/2000/"
+       },
+       {
+        "title": "Visit Amarillo: Route 66 Adventure",
+        "url": "https://www.visitamarillo.com/route-66-adventure/"
+       }
+      ],
+      "checked": "2027-01-02"
+     },
+     {
+      "name": "東側 I-40 East I-40",
+      "tier": "safe",
+      "score": 90,
+      "grade": "A+",
+      "note": "大德州人牛排館旁，往東趕路和早班飛機方便；附近有大型卡車站",
+      "hotels": "Holiday Inn Amarillo East / Big Texan Motel",
+      "coords": [
+       [
+        35.202,
+        -101.775
+       ],
+       [
+        35.202,
+        -101.745
+       ],
+       [
+        35.187,
+        -101.745
+       ],
+       [
+        35.187,
+        -101.775
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Visit Amarillo: Hotels",
+        "url": "https://www.visitamarillo.com/hotels/"
+       }
+      ],
+      "checked": "2027-01-02"
+     },
+     {
+      "name": "西側 I-40 和購物中心 West I-40 and Westgate Mall",
+      "tier": "warn",
+      "score": 48,
+      "grade": "C-",
+      "note": "連鎖飯店和商場集中；2026 年 5 月旁邊 Coulter 街的公寓半夜有槍擊，2 死 10 傷，警方說是針對特定的人",
+      "advice": "可以住，晚上車停飯店燈亮的地方，別在附近公寓停車過夜",
+      "coords": [
+       [
+        35.197,
+        -101.946
+       ],
+       [
+        35.197,
+        -101.924
+       ],
+       [
+        35.18,
+        -101.924
+       ],
+       [
+        35.18,
+        -101.946
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Visit Amarillo: Hotels",
+        "url": "https://www.visitamarillo.com/hotels/"
+       },
+       {
+        "title": "FOX 4: 2 dead, 10 injured in targeted shooting at Amarillo apartment complex (May 3, 2026)",
+        "url": "https://www.fox4news.com/news/amarillo-apartment-shooting-two-dead-ten-injured"
+       }
+      ],
+      "checked": "2027-01-02"
+     }
+    ],
+    "viral": [
+     {
+      "name": "凱迪拉克牧場",
+      "lat": 35.18722,
+      "lon": -101.98704
+     },
+     {
+      "name": "第六街老舞廳 The Nat 前",
+      "lat": 35.21098,
+      "lon": -101.86676
+     }
+    ],
+    "foods": []
+   }
+  },
+  "fresno": {
+   "micro": {
+    "center": [
+     36.7378,
+     -119.7871
+    ],
+    "zoom": 12,
+    "zones": [
+     {
+      "name": "克洛維斯老街 Old Town Clovis",
+      "tier": "safe",
+      "score": 92,
+      "grade": "A+",
+      "note": "走路就到餐館、古董店和週六市集；往 CA-168 上山也順路",
+      "hotels": "Best Western Clovis Cole / La Quinta Inn & Suites Clovis",
+      "coords": [
+       [
+        36.834,
+        -119.712
+       ],
+       [
+        36.834,
+        -119.694
+       ],
+       [
+        36.817,
+        -119.694
+       ],
+       [
+        36.817,
+        -119.712
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Visit Fresno County: Clovis Hotels",
+        "url": "https://www.visitfresnocounty.org/hotels/clovis-hotels/"
+       },
+       {
+        "title": "Best Western Clovis Cole",
+        "url": "https://www.bestwestern.com/en_US/book/hotel-details.05575.html"
+       }
+      ],
+      "checked": "2027-01-02"
+     },
+     {
+      "name": "北區 River Park North Fresno and River Park",
+      "tier": "safe",
+      "score": 90,
+      "grade": "A+",
+      "note": "大型購物中心旁，餐廳多、停車方便；走 CA-41 往優勝美地最順",
+      "hotels": "Fairfield Inn & Suites Fresno River Park / Comfort Suites River Park",
+      "coords": [
+       [
+        36.858,
+        -119.8
+       ],
+       [
+        36.858,
+        -119.778
+       ],
+       [
+        36.834,
+        -119.778
+       ],
+       [
+        36.834,
+        -119.8
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Visit Fresno County: Fresno Hotels",
+        "url": "https://www.visitfresnocounty.org/hotels/fresno/"
+       },
+       {
+        "title": "Visit Fresno County: Fairfield Inn & Suites Fresno River Park",
+        "url": "https://www.visitfresnocounty.org/listing/fairfield-inn-%26-suites-fresno-river-park/38/"
+       }
+      ],
+      "checked": "2027-01-02"
+     },
+     {
+      "name": "市中心會議中心旁 Downtown by the Convention Center",
+      "tier": "warn",
+      "score": 54,
+      "grade": "C",
+      "note": "看球賽、看展、吃唐人街老店方便；2026 年 8 月一位檢察官白天在法院公園被刺傷",
+      "advice": "晚上散場直接開車離開；車停飯店或停車樓，別把行李留在車上",
+      "coords": [
+       [
+        36.742,
+        -119.795
+       ],
+       [
+        36.742,
+        -119.777
+       ],
+       [
+        36.728,
+        -119.777
+       ],
+       [
+        36.728,
+        -119.795
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Visit Fresno County: Downtown Hotels",
+        "url": "https://www.visitfresnocounty.org/hotels/downtown/"
+       },
+       {
+        "title": "The Business Journal: Downtown Fresno Marriott ribbon cutting (November 2026)",
+        "url": "https://thebusinessjournal.com/downtown-fresno-marriott-ribbon-cutting/"
+       },
+       {
+        "title": "The Business Journal: Fresno prosecutor stabbed in Courthouse Park (August 20, 2026)",
+        "url": "https://thebusinessjournal.com/fresno-prosecutor-stabbed-courthouse-park/"
+       }
+      ],
+      "checked": "2027-01-02"
+     },
+     {
+      "name": "塔區 Olive 大道 Tower District, Olive Avenue",
+      "tier": "warn",
+      "score": 48,
+      "grade": "C-",
+      "note": "2026 年秋天這裡深夜接連發生槍擊，至少一人死亡；市議會 10 月通過 90 天加強照明和警力",
+      "advice": "吃晚餐、看戲沒問題；別待到酒吧打烊，車上別留東西",
+      "coords": [
+       [
+        36.7615,
+        -119.8075
+       ],
+       [
+        36.7615,
+        -119.7945
+       ],
+       [
+        36.7545,
+        -119.7945
+       ],
+       [
+        36.7545,
+        -119.8075
+       ]
+      ],
+      "sources": [
+       {
+        "title": "KVPR: In Fresno, officials try to manage a growing crime problem at its popular sites (October 23, 2026)",
+        "url": "https://www.kvpr.org/community/2026-10-23/in-fresno-officials-try-to-manage-a-growing-crime-problem-at-its-popular-sites"
+       }
+      ],
+      "checked": "2027-01-02"
+     }
+    ],
+    "viral": [
+     {
+      "name": "塔區戲院 Tower Theatre",
+      "lat": 36.75773,
+      "lon": -119.80136
+     },
+     {
+      "name": "老水塔 Old Fresno Water Tower",
+      "lat": 36.73909,
+      "lon": -119.7877
+     }
+    ],
+    "foods": []
+   }
+  },
+  "redding": {
+   "micro": {
+    "center": [
+     40.5865,
+     -122.3917
+    ],
+    "zoom": 12,
+    "zones": [
+     {
+      "name": "市區與日晷橋 Downtown and the Sundial Bridge",
+      "tier": "safe",
+      "score": 92,
+      "grade": "A+",
+      "note": "市區走路就有餐廳和老劇院，去橋邊開車幾分鐘；市區停車要付費",
+      "hotels": "Sheraton Redding Hotel at the Sundial Bridge / Thunderbird Lodge",
+      "coords": [
+       [
+        40.596,
+        -122.398
+       ],
+       [
+        40.596,
+        -122.372
+       ],
+       [
+        40.578,
+        -122.372
+       ],
+       [
+        40.578,
+        -122.398
+       ]
+      ],
+      "sources": [
+       {
+        "title": "The American Southwest: Hotels in Redding",
+        "url": "https://www.americansouthwest.net/california/hotels/redding.html"
+       },
+       {
+        "title": "Visit Redding: Downtown Redding",
+        "url": "https://visitredding.com/things-to-do-in-redding-ca/downtown/"
+       },
+       {
+        "title": "Cascade Theatre: Lodging",
+        "url": "https://cascadetheatre.org/plan-your-visit/lodging/"
+       }
+      ],
+      "checked": "2027-01-02"
+     },
+     {
+      "name": "Hilltop 購物商圈 Hilltop Drive by I-5",
+      "tier": "safe",
+      "score": 90,
+      "grade": "A+",
+      "note": "緊鄰 5 號公路，連鎖飯店、餐廳和購物中心都在一起，補給方便",
+      "hotels": "Best Western Plus Hilltop Inn / Oxford Suites Redding",
+      "coords": [
+       [
+        40.585,
+        -122.363
+       ],
+       [
+        40.585,
+        -122.35
+       ],
+       [
+        40.57,
+        -122.35
+       ],
+       [
+        40.57,
+        -122.363
+       ]
+      ],
+      "sources": [
+       {
+        "title": "The American Southwest: Hotels in Redding",
+        "url": "https://www.americansouthwest.net/california/hotels/redding.html"
+       },
+       {
+        "title": "Visit Redding: Redding Hotels",
+        "url": "https://visitredding.com/stay/hotels-in-redding-ca/"
+       }
+      ],
+      "checked": "2027-01-02"
+     },
+     {
+      "name": "城北 Twin View Twin View on the north side",
+      "tier": "safe",
+      "score": 88,
+      "grade": "A",
+      "note": "5 號公路北段旁的幾家飯店，往沙斯塔水壩和沙斯塔山出發順路",
+      "hotels": "Fairfield Inn & Suites Redding / Best Western Plus Twin View Inn & Suites",
+      "coords": [
+       [
+        40.63,
+        -122.378
+       ],
+       [
+        40.63,
+        -122.362
+       ],
+       [
+        40.618,
+        -122.362
+       ],
+       [
+        40.618,
+        -122.378
+       ]
+      ],
+      "sources": [
+       {
+        "title": "The American Southwest: Hotels in Redding",
+        "url": "https://www.americansouthwest.net/california/hotels/redding.html"
+       },
+       {
+        "title": "Visit Redding: Redding Hotels",
+        "url": "https://visitredding.com/stay/hotels-in-redding-ca/"
+       }
+      ],
+      "checked": "2027-01-02"
+     }
+    ],
+    "viral": [
+     {
+      "name": "日晷橋 Sundial Bridge",
+      "lat": 40.59241,
+      "lon": -122.37753
+     },
+     {
+      "name": "喀斯喀特劇院 Cascade Theatre",
+      "lat": 40.58203,
+      "lon": -122.38976
+     }
+    ],
+    "foods": []
+   }
+  },
+  "bend": {
+   "micro": {
+    "center": [
+     44.0582,
+     -121.3153
+    ],
+    "zoom": 12,
+    "zones": [
+     {
+      "name": "市中心 Downtown Bend",
+      "tier": "safe",
+      "score": 92,
+      "grade": "A+",
+      "note": "餐廳、酒吧、鏡池都走得到；先問飯店停車怎麼收費",
+      "hotels": "The Oxford Hotel / McMenamins Old St. Francis School",
+      "coords": [
+       [
+        44.0635,
+        -121.3205
+       ],
+       [
+        44.0635,
+        -121.308
+       ],
+       [
+        44.052,
+        -121.308
+       ],
+       [
+        44.052,
+        -121.3205
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Visit Central Oregon: Top Hotels in Bend",
+        "url": "https://visitcentraloregon.com/lodging/hotels/bend/"
+       },
+       {
+        "title": "Lonely Planet: Best Neighborhoods in Bend",
+        "url": "https://www.lonelyplanet.com/articles/best-neighborhoods-in-bend-oregon"
+       }
+      ],
+      "checked": "2027-01-02"
+     },
+     {
+      "name": "老磨坊區 Old Mill District",
+      "tier": "safe",
+      "score": 90,
+      "grade": "A+",
+      "note": "連鎖飯店集中，走路到河邊步道、商店和夏天的演唱會場",
+      "hotels": "Hilton Garden Inn Bend / SpringHill Suites Bend",
+      "coords": [
+       [
+        44.0505,
+        -121.323
+       ],
+       [
+        44.0505,
+        -121.307
+       ],
+       [
+        44.0385,
+        -121.307
+       ],
+       [
+        44.0385,
+        -121.323
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Old Mill District: Hotels",
+        "url": "https://www.oldmilldistrict.com/stay-play-bend/hotel-old-mill-district/"
+       }
+      ],
+      "checked": "2027-01-02"
+     },
+     {
+      "name": "西南側世紀大道 Century Drive, southwest side",
+      "tier": "safe",
+      "score": 88,
+      "grade": "A",
+      "note": "上山去貝契勒山和湖泊公路最順，背後就是森林；吃飯多半要開車",
+      "hotels": "Trailhead Lodge / Pine Ridge Inn",
+      "coords": [
+       [
+        44.045,
+        -121.345
+       ],
+       [
+        44.045,
+        -121.327
+       ],
+       [
+        44.027,
+        -121.327
+       ],
+       [
+        44.027,
+        -121.345
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Visit Central Oregon: Top Hotels in Bend",
+        "url": "https://visitcentraloregon.com/lodging/hotels/bend/"
+       }
+      ],
+      "checked": "2027-01-02"
+     }
+    ],
+    "viral": [
+     {
+      "name": "鏡池河岸 Mirror Pond",
+      "lat": 44.0585,
+      "lon": -121.318
+     },
+     {
+      "name": "老磨坊的煙囪 Old Mill smokestacks",
+      "lat": 44.0458,
+      "lon": -121.3165
+     }
+    ],
+    "foods": []
+   }
+  },
+  "missoula": {
+   "micro": {
+    "center": [
+     46.8721,
+     -113.994
+    ],
+    "zoom": 12,
+    "zones": [
+     {
+      "name": "市中心 Downtown",
+      "tier": "safe",
+      "score": 92,
+      "grade": "A+",
+      "note": "河岸、旋轉木馬、餐廳和週六市集都走得到；先問飯店停車怎麼算",
+      "hotels": "Holiday Inn Missoula Downtown / AC Hotel by Marriott Missoula Downtown",
+      "coords": [
+       [
+        46.878,
+        -114.002
+       ],
+       [
+        46.878,
+        -113.9895
+       ],
+       [
+        46.8655,
+        -113.9895
+       ],
+       [
+        46.8655,
+        -114.002
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Destination Missoula: Hotels and Motels",
+        "url": "https://destinationmissoula.org/hotels-motels"
+       },
+       {
+        "title": "Discovering Montana: Where to Stay in Missoula",
+        "url": "https://discoveringmontana.com/where-to-stay/missoula/"
+       },
+       {
+        "title": "Destination Missoula: Downtown Missoula",
+        "url": "https://destinationmissoula.org/downtown-missoula"
+       }
+      ],
+      "checked": "2027-01-02"
+     },
+     {
+      "name": "大學旁的東百老匯街 East Broadway by the university",
+      "tier": "safe",
+      "score": 90,
+      "grade": "A+",
+      "note": "河邊的飯店和汽車旅館，過橋就是大學和 M 字步道，走路可到市中心",
+      "hotels": "Edgewater Missoula / Comfort Inn University",
+      "coords": [
+       [
+        46.8725,
+        -113.989
+       ],
+       [
+        46.8725,
+        -113.974
+       ],
+       [
+        46.862,
+        -113.974
+       ],
+       [
+        46.862,
+        -113.989
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Destination Missoula: Hotels and Motels",
+        "url": "https://destinationmissoula.org/hotels-motels"
+       },
+       {
+        "title": "Discovering Montana: Where to Stay in Missoula",
+        "url": "https://discoveringmontana.com/where-to-stay/missoula/"
+       }
+      ],
+      "checked": "2027-01-02"
+     },
+     {
+      "name": "北里瑟夫街 North Reserve Street near I-90",
+      "tier": "safe",
+      "score": 88,
+      "grade": "A",
+      "note": "90 號州際公路和機場旁的連鎖旅館和賣場，只住一晚最方便",
+      "hotels": "Hilton Garden Inn Missoula / C'mon Inn Missoula",
+      "coords": [
+       [
+        46.919,
+        -114.045
+       ],
+       [
+        46.919,
+        -114.027
+       ],
+       [
+        46.896,
+        -114.027
+       ],
+       [
+        46.896,
+        -114.045
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Destination Missoula: Hotels and Motels",
+        "url": "https://destinationmissoula.org/hotels-motels"
+       },
+       {
+        "title": "Discovering Montana: Where to Stay in Missoula",
+        "url": "https://discoveringmontana.com/where-to-stay/missoula/"
+       }
+      ],
+      "checked": "2027-01-02"
+     }
+    ],
+    "viral": [
+     {
+      "name": "希金斯大道橋 Beartracks Bridge",
+      "lat": 46.8689,
+      "lon": -113.996
+     },
+     {
+      "name": "森蒂內爾山腰的大字 The M",
+      "lat": 46.8605,
+      "lon": -113.976
+     }
+    ],
+    "foods": []
+   }
   }
  }
 }

@@ -1788,20 +1788,33 @@ tour|cr_pacific|Costa do Pacífico da Costa Rica: San José, Manuel Antonio e Ta
 tour|do_loop|Volta à República Dominicana: Santo Domingo, Punta Cana e Puerto Plata|جولة في جمهورية الدومينيكان: سانتو دومينغو وبونتا كانا وبويرتو بلاتا
 tour|us_ca1|Highway 1 da Califórnia|الطريق السريع 1 في كاليفورنيا
 tour|us_norcal|Norte da Califórnia: Napa, Sacramento, Tahoe e Yosemite|شمال كاليفورنيا: نابا وساكرامنتو وتاهو ويوسمايت
+tour|us_redwoods|Norte da Califórnia: Point Reyes, sequoias, monte Shasta e Lassen|شمال كاليفورنيا: بوينت رييس وغابات السيكويا وجبل شاستا ولاسن
 tour|us_caparks|Sequoia, Kings Canyon e Yosemite|سيكويا وكينغز كانيون ويوسمايت
+tour|us_395|Rodovia 395: Los Angeles, Mammoth Lakes, lago Mono, Tahoe e Reno|الطريق 395: لوس أنجلوس وماموث ليكس وبحيرة مونو وتاهو ورينو
+tour|us_deserts|Desertos da Califórnia: Anza-Borrego, Joshua Tree, Mojave e Las Vegas|صحارى كاليفورنيا: أنزا بوريغو وجوشوا تري وموهافي ولاس فيغاس
 tour|us_az|Volta pelo Arizona|جولة في أريزونا
+tour|us_sonora|Sul do Arizona: Tucson, Chiricahua e Organ Pipe|جنوب أريزونا: توسون وتشيريكاوا وأورغان بايب
 tour|us_ut5|Os cinco parques nacionais de Utah|متنزهات يوتا الوطنية الخمسة
+tour|us_byway12|Rota cênica 12 de Utah: St. George, Bryce, Escalante e Grand Junction|طريق يوتا 12: سانت جورج وبرايس وإسكالانتي وغراند جنكشن
 tour|us_circle|Grand Circle a partir de Las Vegas|الدائرة الكبرى من لاس فيغاس
 tour|us_co|Volta pelo Colorado|جولة في كولورادو
+tour|us_dinosaur|Dinosaur Diamond: Grand Junction, Dinosaur, Flaming Gorge e Moab|ألماسة الديناصورات: غراند جنكشن وديناصور وفليمينغ غورج وموآب
 tour|us_nm|Volta pelo Novo México|جولة في نيو مكسيكو
-tour|us_route66|Coração da Rota 66: St. Louis, Tulsa e Albuquerque|قلب الطريق 66: سانت لويس وتولسا وألباكركي
+tour|us_ancients|Ruínas de Four Corners: Chaco, Canyon de Chelly, Natural Bridges e Mesa Verde|آثار الزوايا الأربع: تشاكو وكانيون دي شيه والجسور الطبيعية وميسا فيردي
+tour|us_route66|Coração da Rota 66: St. Louis, Tulsa, Amarillo e Albuquerque|قلب الطريق 66: سانت لويس وتولسا وأماريلو وألباكركي
 tour|us_tx|Volta pelo Texas|جولة في تكساس
+tour|us_guadalupe|Volta a partir de El Paso: montanhas Guadalupe, Carlsbad e White Sands|جولة من إل باسو: جبال غوادالوبي وكهوف كارلسباد والرمال البيضاء
 tour|us_or|Oregon: cachoeiras, Crater Lake e costa|أوريغون: الشلالات وبحيرة كريتر والساحل
+tour|us_johnday|Oregon interior: Painted Hills, Bend e Crater Lake|داخل أوريغون: التلال الملونة وبند وبحيرة كريتر
 tour|us_wa|Os três parques nacionais de Washington|متنزهات واشنطن الوطنية الثلاثة
-tour|us_inlandnw|Seattle, North Cascades, Spokane e Glacier|سياتل ونورث كاسكيدز وسبوكان وغلاسير
+tour|us_volcanoes|Vulcões das Cascatas: Rainier, Santa Helena e Portland|براكين كاسكيد: رينييه وسانت هيلين وبورتلاند
+tour|us_inlandnw|Seattle, North Cascades, Palouse, Spokane e Glacier|سياتل ونورث كاسكيدز وبالوس وسبوكان وغلاسير
 tour|us_yellowstone|De Yellowstone a Glacier|من يلوستون إلى غلاسير
-tour|us_id|Sul de Idaho|جنوب أيداهو
+tour|us_bighorn|Região de Bighorn: Billings, Little Bighorn, Bighorn Canyon e Thermopolis|بلاد بيغهورن: بيلينغز وليتل بيغهورن وكانيون بيغهورن وثيرموبوليس
+tour|us_id|Idaho: Sawtooth, Craters of the Moon e City of Rocks|أيداهو: جبال سوتوث وفوهات القمر ومدينة الصخور
 tour|us_dakota|Dakotas: Mount Rushmore e Badlands|داكوتا: جبل راشمور وبادلاندز
+tour|us_blackhills|Volta pelas Black Hills: Rapid City, Badlands, Custer e Devils Tower|جولة بلاك هيلز: رابيد سيتي وبادلاندز وكاستر وديفلز تاور
+tour|us_plains|De Denver às Black Hills: Scotts Bluff, Custer, Rapid City e Devils Tower|من دنفر إلى بلاك هيلز: سكوتس بلاف وكاستر ورابيد سيتي وديفلز تاور
 tour|us_mi|Volta por Michigan|جولة في ميشيغان
 tour|us_wi|Margens dos lagos de Wisconsin|شواطئ بحيرات ويسكونسن
 tour|us_mn|Minnesota e Lago Superior|مينيسوتا وبحيرة سوبيريور
@@ -1982,3 +1995,47 @@ stop|kuantan||كوانتان
 stop|putian|Putian e Ilha Meizhou|بوتيان وجزيرة ميتشو
 stop|xingcheng||شينغتشنغ
 stop|merimbula||ميريمبولا
+stop|rapidcity||رابيد سيتي
+stop|billings||بيلينغز
+stop|grandjunction||غراند جنكشن
+stop|stgeorge||سانت جورج
+stop|amarillo||أماريلو
+stop|fresno||فريسنو
+stop|redding||ريدينغ
+stop|bend||بند
+stop|missoula||ميزولا
+stop|custersp|Parque Estadual Custer|متنزه كاستر الحكومي
+stop|scottsbluff||سكوتس بلاف
+stop|canyondechelly||كانيون دي شيه
+stop|littlebighorn||ساحة معركة ليتل بيغهورن
+stop|bighorncanyon||كانيون بيغهورن
+stop|thermopolis||ثيرموبوليس
+stop|makoshika|Parque Estadual Makoshika|متنزه ماكوشيكا الحكومي
+stop|coloradonm|Monumento Nacional Colorado|نصب كولورادو الوطني
+stop|dinosaurnm|Monumento Nacional dos Dinossauros|نصب الديناصورات الوطني
+stop|flaminggorge||فليمينغ غورج
+stop|goblinvalley||وادي غوبلن
+stop|escalante||غراند ستيركيس إسكالانتي
+stop|cedarbreaks||سيدار بريكس
+stop|deadhorse|Parque Estadual Dead Horse Point|متنزه ديد هورس بوينت الحكومي
+stop|naturalbridges|Monumento Nacional Natural Bridges|نصب الجسور الطبيعية الوطني
+stop|paloduro||كانيون بالو دورو
+stop|guadalupemtns|Montanhas Guadalupe|جبال غوادالوبي
+stop|bandelier||بانديلير
+stop|chaco|Cultura Chaco|تشاكو
+stop|mammothlakes||ماموث ليكس
+stop|monolake|Lago Mono|بحيرة مونو
+stop|mojave|Reserva Nacional de Mojave|محمية موهافي الوطنية
+stop|anzaborrego||صحراء أنزا بوريغو
+stop|mtshasta|Monte Shasta|جبل شاستا
+stop|humboldtredwoods|Parque Estadual Humboldt Redwoods|متنزه همبولت ريدوودز الحكومي
+stop|pointreyes||بوينت رييس
+stop|channelislands|Ilhas do Canal da Califórnia|جزر القنال في كاليفورنيا
+stop|johnday||جون داي فوسيل بيدز
+stop|mtsthelens|Monte Santa Helena|جبل سانت هيلين
+stop|palouse||بالوس
+stop|silverfalls|Parque Estadual Silver Falls|متنزه سيلفر فولز الحكومي
+stop|sawtooth|Montanhas Sawtooth|جبال سوتوث
+stop|cityofrocks||مدينة الصخور
+stop|chiricahua||تشيريكاوا
+stop|organpipe|Cacto Organ Pipe|أورغان بايب كاكتوس

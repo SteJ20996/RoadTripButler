@@ -311,11 +311,13 @@ test('browser', opts, async s => {
       const strokes = () => p.evaluate(() => [...document.querySelectorAll('#leafletMap .leaflet-overlay-pane path')].map(e => [e.getAttribute('stroke'), +e.getAttribute('stroke-opacity'), e.getAttribute('stroke-dasharray')]));
       const zones = () => p.locator('#leafletMap .leaflet-zones-pane path').count();
       assert.equal(await zones(), 0);
-      assert.ok((await strokes()).some(x => x[1] === 0.94));
+      const coloured = l => l.filter(x => x[0] !== '#ffffff'), whole = coloured(await strokes()).filter(x => x[1] === 0.94).length;
+      assert.ok(whole);
       await fly(p, 'la');
       assert.ok(await zones() >= D.CITY_MICRO.la.zones.length);
-      const inCity = await strokes();
-      assert.ok(inCity.filter(x => x[0] !== '#ffffff').every(x => x[1] === 0.34));
+      const inCity = (await strokes()).filter(x => x[1] < 0.9); // the roads of a park not far off (Anza-Borrego) keep their own look
+      assert.ok(coloured(inCity).every(x => x[1] === 0.34));
+      assert.equal(coloured(inCity).length, whole, 'every part of the route is fainter now');
       assert.ok(inCity.every(x => !x[2]), 'roads stay solid; dashes mean water');
       assert.ok(await p.locator('.lbl.zone.t-danger:not(.off)', { hasText: 'Skid Row' }).count(), 'red zone label is visible');
       assert.match(await text(p, '#legend'), /10–39/);
@@ -397,8 +399,8 @@ test('browser', opts, async s => {
     s.test('researched cities show zones, sights, sources and the date checked', async t => {
       const p = await open(t);
       await p.click('#findBtn');
-      assert.equal(await p.locator('#findBody [data-city]').count(), 337);
-      assert.match(await text(p, '#findBody h3'), /337/);
+      assert.equal(await p.locator('#findBody [data-city]').count(), 346);
+      assert.match(await text(p, '#findBody h3'), /346/);
       await p.keyboard.press('Escape');
       await fly(p, 'berlin');
       assert.ok(await p.locator('#leafletMap .leaflet-zones-pane path').count() >= 4);
@@ -619,10 +621,10 @@ test('browser', opts, async s => {
       const p = await open(t);
       const go = sel => p.click(`#originBody ${sel}`);
       await p.click('#originBtn');
-      assert.match(await text(p, '#originBody'), /美國西部[\s\S]*加州[\s\S]*18 站[\s\S]*美國東北部[\s\S]*加拿大[\s\S]*墨西哥/);
+      assert.match(await text(p, '#originBody'), /美國西部[\s\S]*加州[\s\S]*28 站[\s\S]*美國東北部[\s\S]*加拿大[\s\S]*墨西哥/);
       await go('[data-area=CA]');
       assert.equal(await text(p, '#originTitle'), '加州');
-      assert.equal(await p.locator('#originBody [data-origin]').count(), 22, 'its 18 stops and 4 cruise ports');
+      assert.equal(await p.locator('#originBody [data-origin]').count(), 32, 'its 28 stops and 4 cruise ports');
       assert.match(await text(p, '#originBody'), /郵輪港口[\s\S]*Port of Los Angeles|郵輪港口[\s\S]*洛杉磯/);
       await p.click('#originBack');
       await p.click('#originRegions [data-region=EA]');
@@ -1135,7 +1137,7 @@ test('browser', opts, async s => {
       assert.equal(await p.locator('#tourArea').count(), 0);
       await p.selectOption('#tourLand', 'US');
       await p.selectOption('#tourArea', 'UT');
-      assert.deepEqual(await rows(), ['us_ut5', 'rockies', 'us_circle', 'sw4', 'na_year'], 'the one that keeps most to Utah first');
+      assert.deepEqual(await rows(), ['us_ut5', 'us_byway12', 'us_dinosaur', 'rockies', 'us_circle', 'sw4', 'us_ancients', 'na_year'], 'the one that keeps most to Utah first');
       assert.ok(await p.$eval('#tourArea', el => el === document.activeElement));
       await p.click('#originRegions [data-region=EU]');
       assert.match(await text(p, '#originBody h3'), /跨國路線/);
@@ -1932,7 +1934,7 @@ test('browser', opts, async s => {
       assert.match(await text(p, '#legend'), /Sights/);
       await p.locator('#card [data-card=close]').click();
       await p.evaluate(() => [...document.querySelectorAll('#leafletMap .spot.clear')].find(e => { const r = e.getBoundingClientRect(), x = r.left + r.width / 2, y = r.top + r.height / 2, hit = document.elementFromPoint(x, y); return hit && e.contains(hit); }).click());
-      assert.match(await text(p, '#card'), /City sight in /);
+      assert.match(await text(p, '#card'), /City sight in |Sight near /);
       await p.click('#card [data-card=close]');
       await to(5);
       assert.equal(await sights.count(), 0);
@@ -3195,7 +3197,7 @@ test('browser', opts, async s => {
       // the first press on × empties the box, the second puts it away
       await p.click('#findClear');
       assert.equal(await p.inputValue('#findBox'), '');
-      assert.equal(await p.locator('#findBody [data-city]').count(), 337);
+      assert.equal(await p.locator('#findBody [data-city]').count(), 346);
       await p.click('#findClear');
       assert.equal(await p.locator('#findDialog').isVisible(), false);
     }),

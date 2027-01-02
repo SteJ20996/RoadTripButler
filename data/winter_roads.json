@@ -745,6 +745,36 @@
     "gk}rEfn`aUgaAsyA_hGstF_`A_tA_yAbBs]oU{eDrhBwgIz{CgyIw[{zAw[gdGzuA{kAwB"
    ],
    "km": 35
+  },
+  {
+   "name": "莫尼特山口 Monitor Pass (CA-89)",
+   "stretch": "US-395 路口到 CA-4 路口，翻越內華達山脈，約 28 公里",
+   "from": "11-23",
+   "to": "04-30",
+   "guess": true,
+   "url": "https://dot.ca.gov/caltrans-near-me/district-10/district-10-news/winter-pass-traffic-advisory-11-23-2026",
+   "title": "加州運輸局第 10 區：冬季山口封閉公告（2026-11-23）",
+   "ref": "89",
+   "seen": "2026 年 11 月 23 日中午起封閉；前一年冬天封到 2026 年 4 月下旬，2027 年重開日期未公布",
+   "checked": "2027-01-02",
+   "via": [
+    [
+     38.6427,
+     -119.5276
+    ],
+    [
+     38.6754,
+     -119.619
+    ],
+    [
+     38.6606,
+     -119.7265
+    ]
+   ],
+   "line": [
+    "ukzjFtfpxUpCd`@iG~ZpJfX_IlOvJpYaKnv@}TrTaHtd@og@bhAkDjsBk`@meA|Bxc@qJrYwM}KfAqN{T_c@sSmCuItPyr@|_@qB~R|j@~r@gHbfBru@xjAjDja@zJzGy`@djAeWd]fNhUgElWtk@pRtm@sRbD`I}GxWjOdW}AtNmy@xyAoBbj@rC`_Afd@dxA}GfY"
+   ],
+   "km": 28
   }
  ],
  "stops": {
@@ -823,6 +853,31 @@
      "御在所 Gozaisho",
      39.919,
      140.97
+    ]
+   ]
+  },
+  "cedarbreaks": {
+   "roads": [
+    "雪松崩園路 UT-148"
+   ],
+   "skip": true,
+   "at": [
+    [
+     "北口（UT-143 岔路）North Entrance",
+     37.65439,
+     -112.82618
+    ]
+   ]
+  },
+  "blackcanyon": {
+   "roads": [
+    "南緣公路 South Rim Road"
+   ],
+   "at": [
+    [
+     "南緣遊客中心 South Rim Visitor Center",
+     38.5555,
+     -107.6866
     ]
    ]
   }

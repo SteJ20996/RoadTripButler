@@ -15,7 +15,7 @@ atlanta | gsa | 188;1-3:207 | Atlanta
 austin | gsa | 184 | Austin
 baltimore,port_baltimore | gsa | 166 | Baltimore City
 acadia | gsa | 137;5-6:212;7-8:320;9-10:276 | Bar Harbor / Rockport
-jt | gsa | 129 | Barstow / Ontario / Victorville
+jt,mojave | gsa | 129 | Barstow / Ontario / Victorville
 bozeman | gsa | 169;6-9:326 | Big Sky / West Yellowstone/Gardiner
 boise | gsa | 176;6-10:201 | Boise
 boston,port_boston | gsa | 305;9-10:365;11-2:213 | Boston / Cambridge
@@ -39,7 +39,7 @@ denver | gsa | 227;11-3:170 | Denver / Aurora
 desmoines | gsa | 122 | Des Moines
 detroit | gsa | 160 | Detroit
 dc | gsa | 203;3-6:295;7-8:192;9-10:287 | District of Columbia
-redwood | gsa | 130;6-8:181 | Eureka / Arcata / McKinleyville
+redwood,humboldtredwoods | gsa | 130;6-8:181 | Eureka / Arcata / McKinleyville
 rmnp | gsa | 120;6-8:157 | Fort Collins / Loveland
 port_ftlauderdale | gsa | 150;10-12:180;1-4:232 | Fort Lauderdale
 destin | gsa | 171;11-2:113;3-5:190;6-7:274 | Fort Walton Beach / De Funiak Springs
@@ -49,7 +49,7 @@ flag,gc,hb,ac | gsa | 152;11-2:113 | Grand Canyon / Flagstaff
 gulfislands | gsa | 131;3-5:164;6-7:210 | Gulf Breeze
 hartford | gsa | 146 | Hartford
 helena | gsa | 140 | Helena
-windcave | gsa | 113;6-9:161 | Hot Springs
+windcave,custersp | gsa | 113;6-9:161 | Hot Springs
 hotsprings | gsa | 115 | Hot Springs
 houston | gsa | 133 | Houston
 capecod | gsa | 131;7-8:220 | Hyannis
@@ -64,12 +64,12 @@ outerbanks | gsa | 120;4-5:190;6-8:267;9-10:166 | Kill Devil Hills
 adirondacks | gsa | 170;3-6:145;7-8:225 | Lake Placid
 lv,vof,rrc,hoover | gsa | 120;9-12:147;1-3:173 | Las Vegas
 franconia | gsa | 150;6-10:186 | Lebanon / Lincoln / West Lebanon
-la,port_losangeles,port_longbeach | gsa | 199 | Los Angeles
+la,port_losangeles,port_longbeach,channelislands | gsa | 199 | Los Angeles
 louisville | gsa | 185;6-8:158;9-10:180;11-1:132 | Louisville
 miami,everglades,biscayne,port_miami | gsa | 151;12-1:219;2-3:244;4-5:194 | Miami
 milwaukee | gsa | 144 | Milwaukee
 minneapolis | gsa | 153 | Minneapolis / St. Paul
-arches,canyonlands | gsa | 113;3-6:212;7-8:165;9-10:223 | Moab
+arches,canyonlands,deadhorse | gsa | 113;3-6:212;7-8:165;9-10:223 | Moab
 port_mobile | gsa | 126 | Mobile
 pinnacles,bigsur,monterey | gsa | 196;2-6:209;7-8:293 | Monterey
 montpelier | gsa | 167;6-7:209;8-10:227 | Montpelier
@@ -109,7 +109,7 @@ portland,multnomah | gsa | 161 | Portland
 portlandme | gsa | 119;6-10:216 | Portland (Maine)
 providence | gsa | 161 | Providence / Bristol
 slc,bonn | gsa | 152 | Salt Lake City
-sd,port_sandiego | gsa | 208;6-7:249 | San Diego
+sd,port_sandiego,anzaborrego | gsa | 208;6-7:249 | San Diego
 sf,port_sanfrancisco | gsa | 232;9-12:279;1-3:325 | San Francisco
 spokane | gsa | 126 | Spokane
 sacramento | gsa | 156 | Sacramento
@@ -124,13 +124,20 @@ stlouis | gsa | 156 | St. Louis
 doorcounty | gsa | 113;6-10:139 | Sturgeon Bay
 rainier | gsa | 143 | Tacoma
 port_tampa | gsa | 155;2-4:212 | Tampa / St. Petersburg
-tucson,saguaro | gsa | 154;1-3:208 | Tucson
+tucson,saguaro,organpipe | gsa | 154;1-3:208 | Tucson
 seq,kings | gsa | 136 | Visalia
 yose | gsa | 184;12-4:212 | Yosemite National Park
 huntington | gsa | 163 | Riverhead / Ronkonkoma / Melville（薩福克郡）
 stonybrook | gsa | 163 | Riverhead / Ronkonkoma / Melville（薩福克郡）
 riverhead | gsa | 163 | Riverhead / Ronkonkoma / Melville（薩福克郡）
 montauk | gsa | 163 | Riverhead / Ronkonkoma / Melville（薩福克郡）
+bend | gsa | 123;6-8:195;9-10:154 | Bend
+fresno | gsa | 136 | Fresno
+mammothlakes,monolake | gsa | 146;12-3:208 | Mammoth Lakes
+pointreyes | gsa | 169 | Mill Valley / San Rafael / Novato
+missoula | gsa | 135;6-9:199 | Missoula
+rapidcity | gsa | 113;6-8:173 | Rapid City
+mtsthelens | gsa | 161 | Vancouver (Washington)
 US-AK | dod | 239 | Alaska [Other]
 US-HI | dod | 242 | Hawaii [Other]
 US-PR | dod | 295 | San Juan & Nav Res Sta
