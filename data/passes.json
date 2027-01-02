@@ -548,6 +548,18 @@
    "price": "ARS 300,000",
    "covers": "阿根廷所有收費國家公園一年通行，不論居住地皆可購買",
    "url": "https://www.argentina.gob.ar/parquesnacionales/tarifas"
+  },
+  "ab_kananaskis": {
+   "name": "Kananaskis Conservation Pass",
+   "price": "一年 90 加元（2027 年 1 月）",
+   "covers": "一年內停在卡納納斯基斯和弓河谷的省立公園與公有地，營地費另計",
+   "url": "https://www.alberta.ca/kananaskis-conservation-pass"
+  },
+  "sk_annual": {
+   "name": "Saskatchewan annual entry permit",
+   "price": "每車 82 加元（2026 年度）",
+   "covers": "薩斯喀徹溫省立公園的車輛入園證，可換車使用；沃爾什堡和亞伯達側不適用",
+   "url": "https://parks.saskatchewan.ca/resource/contracts/skpp/Parks_Rates_and_Fees_Table-2026-27.pdf"
   }
  },
  "stops": {
@@ -5722,6 +5734,640 @@
    "note": "每車 25 美元、機車 20 美元、步行或單車每人 15 美元，7 天有效；只收卡片，不收現金。",
    "url": "https://www.nps.gov/orpi/planyourvisit/fees.htm",
    "title": "NPS: Organ Pipe Cactus, Fees & Passes",
+   "checked": "2027-01-02"
+  },
+  "duluth": {
+   "note": "礦砂船 20 美元（2026 年）、格倫希恩 20 美元起（2027 年）、鐵道博物館 14 美元（2026 年底）",
+   "url": "https://glensheen.d.umn.edu/visit/tours-admissions/classic-full-mansion-tours",
+   "title": "Glensheen: Classic and Full Mansion Tours",
+   "checked": "2027-01-02"
+  },
+  "madison": {
+   "note": "州議會、市集、動物園免費；塔里耶森 66 美元、岩上之屋 36.95 美元加稅（2026 年），洞穴 26.99 美元（2027 年 1 月）",
+   "url": "https://www.thehouseontherock.com/exhibits/regular-season/",
+   "title": "The House on the Rock: Regular season prices",
+   "checked": "2027-01-02"
+  },
+  "siouxfalls": {
+   "note": "帕利塞茲外州車 15 美元、動物園大人 18.95 美元、科學館 16.25 美元，瀑布公園不收門票（2027 年 1 月）",
+   "url": "https://www.greatzoo.org/buy-tickets/zoo-admission/",
+   "title": "Great Plains Zoo: Zoo Admission",
+   "checked": "2027-01-02"
+  },
+  "fargo": {
+   "note": "維京船博物館成人 12 美元、動物園 14.95 美元；草原美術館免費（2027 年 1 月）",
+   "url": "https://claycountyhistory.org/plan-your-visit/",
+   "title": "Historical and Cultural Society of Clay County: Plan Your Visit",
+   "checked": "2027-01-02"
+  },
+  "springfieldmo": {
+   "note": "夢幻洞穴 36 美元、歷史博物館 16 美元、日式庭園 6 美元，戰場免費（大人，2026 年）",
+   "url": "https://www.missouriscave.com/",
+   "title": "Fantastic Caverns",
+   "checked": "2027-01-02"
+  },
+  "springfieldil": {
+   "note": "總統博物館 15 美元，5 到 15 歲 6 美元；故居、陵墓、舊州議會、州博物館免費（2027 年 1 月）",
+   "url": "https://presidentlincoln.illinois.gov/visit/plan-your-visit/cost/",
+   "title": "Abraham Lincoln Presidential Library and Museum: Cost of Admission",
+   "checked": "2027-01-02"
+  },
+  "bentonville": {
+   "note": "水晶橋、Momentary、沃爾瑪博物館、原住民歷史博物館和戰場都免費；特展另收費",
+   "url": "https://crystalbridges.org/visit",
+   "title": "Crystal Bridges: Visit",
+   "checked": "2027-01-02"
+  },
+  "lexington": {
+   "note": "馬公園 28 美元、林肯夫人故居 15 美元、沙克村 20 美元，皆成人價；水牛足跡酒廠導覽免費（2027 年 1 月）",
+   "url": "https://kyhorsepark.com/park-information/hours-admission/",
+   "title": "Kentucky Horse Park: Hours & Admission",
+   "checked": "2027-01-02"
+  },
+  "chattanooga": {
+   "note": "水族館 39.95 美元、紅寶石瀑布 29.95 美元、纜車 24.99 美元、岬角公園 10 美元，皆成人價（2027 年 1 月）",
+   "url": "https://tnaqua.org/visit/",
+   "title": "Tennessee Aquarium: Visit",
+   "checked": "2027-01-02"
+  },
+  "knoxville": {
+   "note": "太陽球 10 美元；動物園 26.95 美元起；伊賈姆斯停車 5 美元；阿帕拉契博物館 20 美元；藝術館免費（2027 年 1 月）",
+   "url": "https://www.zooknoxville.org/plan-your-visit/admission-parking/",
+   "title": "Zoo Knoxville: Admission and Parking",
+   "checked": "2027-01-02"
+  },
+  "huntsville": {
+   "note": "太空與火箭中心大人 30 美元、5 到 12 歲 20 美元；植物園大人 20 美元；蒙地薩諾州立公園大人 5 美元（2027 年 1 月）",
+   "url": "https://rocketcenter.com/admission",
+   "title": "U.S. Space & Rocket Center: Admission",
+   "checked": "2027-01-02"
+  },
+  "greenvillesc": {
+   "note": "動物園 15 美元；桌岩和瓊斯谷每人 6 美元，凱薩岬步道 3 美元；美術館、榮譽塔免費（2027 年 1 月）",
+   "url": "https://southcarolinaparks.com/table-rock",
+   "title": "South Carolina State Parks: Table Rock",
+   "checked": "2027-01-02"
+  },
+  "roanoke": {
+   "note": "交通博物館 12.66 美元、彈珠台博物館 16 美元、諾曼第登陸紀念園 15 美元；泰布曼美術館免費（2027 年 1 月）",
+   "url": "https://www.vmt.org/faq",
+   "title": "Virginia Museum of Transportation: FAQ",
+   "checked": "2027-01-02"
+  },
+  "charlottesville": {
+   "note": "蒙蒂塞洛導覽 42 美元、蒙彼利埃 34 美元、海蘭德 20 美元；大學圓廳和克魯格魯赫美術館免費（2027 年 1 月）",
+   "url": "https://www.monticello.org/visit/tickets-tours/highlights-tour",
+   "title": "Monticello: Highlights Tour",
+   "checked": "2027-01-02"
+  },
+  "lafayettela": {
+   "note": "維米利恩維爾 12 美元、阿卡迪亞村 11 美元加稅、艾弗里島 15.50 美元、沼澤遊船 35 美元（2027 年 1 月）",
+   "url": "https://bayouvermiliondistrict.org/walk-in-visitors/",
+   "title": "Vermilionville: Walk-In Visitors",
+   "checked": "2027-01-02"
+  },
+  "ithaca": {
+   "note": "州立公園每車 10 美元（4 月到 11 月），同一天各座通用；康寧玻璃博物館大人 25 美元，17 歲以下免費（2026 年）",
+   "url": "https://www.visitithaca.com/things-to-do/outdoor-recreation/robert-treman-state-park/",
+   "title": "Visit Ithaca: Robert Treman State Park",
+   "checked": "2027-01-02"
+  },
+  "albany": {
+   "note": "觀景台、議會大廈導覽和州立博物館免費；古柏鎮的棒球名人堂成人 35 美元（2027 年 1 月）",
+   "url": "https://baseballhall.org/planyourvisit",
+   "title": "National Baseball Hall of Fame: Visit",
+   "checked": "2027-01-02"
+  },
+  "northshore": {
+   "atb": "no",
+   "note": "州立公園每車一天 7 美元、全年 35 美元，外州車同價；裂岩燈塔成人 15 美元（2027 年）",
+   "url": "https://www.dnr.state.mn.us/state-parks/permit.html",
+   "title": "Minnesota DNR: Vehicle permits",
+   "checked": "2027-01-02"
+  },
+  "itasca": {
+   "atb": "no",
+   "note": "每輛車一天 7 美元，或 35 美元全州州立公園用一年（2027 年 1 月），外州車同價",
+   "url": "https://www.dnr.state.mn.us/state-parks/permit.html",
+   "title": "Minnesota DNR: Vehicle permits",
+   "checked": "2027-01-02"
+  },
+  "porcupine": {
+   "atb": "no",
+   "note": "外州車要買密西根通行證，單日 12 美元，全年 44 美元（2027 年）",
+   "url": "https://www.michigan.gov/dnr/buy-and-apply/rec-pp",
+   "title": "Michigan DNR: Recreation Passport",
+   "checked": "2027-01-02"
+  },
+  "tahquamenon": {
+   "atb": "no",
+   "note": "外州車要買密西根通行證，單日 12 美元，全年 44 美元（2027 年）",
+   "url": "https://www.michigan.gov/dnr/buy-and-apply/rec-pp",
+   "title": "Michigan DNR: Recreation Passport",
+   "checked": "2027-01-02"
+  },
+  "devilslake": {
+   "atb": "yes",
+   "car": 16,
+   "note": "外州車牌每天 16 美元、12 個月 50 美元；威斯康辛車牌 13 美元和 28 美元（2027 年 1 月）",
+   "url": "https://dnr.wisconsin.gov/topic/parks/admission",
+   "title": "Wisconsin DNR: Vehicle Admission Passes",
+   "checked": "2027-01-02"
+  },
+  "effigymounds": {
+   "atb": "free",
+   "park": "EFMO",
+   "note": "步道、遊客中心和導覽都免費",
+   "url": "https://www.nps.gov/efmo/planyourvisit/fees.htm",
+   "title": "NPS: Effigy Mounds Fees & Passes",
+   "checked": "2027-01-02"
+  },
+  "shawnee": {
+   "atb": "free",
+   "note": "入園免費；森林營地每晚 10 美元（2026 年），只收現金或支票。州立公園也不收門票",
+   "url": "https://www.fs.usda.gov/r09/shawnee/recreation/garden-gods-recreation-area",
+   "title": "U.S. Forest Service: Garden of the Gods Recreation Area",
+   "checked": "2027-01-02"
+  },
+  "ozarkriverways": {
+   "atb": "free",
+   "note": "不收門票。有設施的營地每晚 10 美元到 30 美元，洞穴導覽成人 10 美元（2026 年）",
+   "url": "https://www.nps.gov/ozar/planyourvisit/fees.htm",
+   "title": "NPS: Ozark National Scenic Riverways, Fees & Passes",
+   "checked": "2027-01-02"
+  },
+  "buffaloriver": {
+   "atb": "free",
+   "note": "不收門票和停車費；3 月中到 11 月中營地每晚 16 美元到 30 美元（2027 年）",
+   "url": "https://www.nps.gov/buff/planyourvisit/fees.htm",
+   "title": "NPS: Buffalo National River, Fees & Passes",
+   "checked": "2027-01-02"
+  },
+  "petitjean": {
+   "atb": "no",
+   "note": "阿肯色州立公園入園免費；園內泳池夏天開，6 歲以上 6 美元（2027 年 1 月）",
+   "url": "https://www.arkansas.com/plan-your-trip/plan/trip-ideas-itineraries/arkansas-state-parks-offer-one-of-a-kind-affordable",
+   "title": "Arkansas Tourism: Arkansas State Parks Offer One-of-a-Kind, Affordable Experiences",
+   "checked": "2027-01-02"
+  },
+  "tallgrass": {
+   "atb": "free",
+   "park": "TAPR",
+   "note": "入園、停車和導覽都免費",
+   "url": "https://www.nps.gov/tapr/planyourvisit/fees.htm",
+   "title": "National Park Service: Fees & Passes",
+   "checked": "2027-01-02"
+  },
+  "chickasaw": {
+   "atb": "free",
+   "park": "CHIC",
+   "note": "入園免費；露營每晚 20 美元，有水電 30 美元（2027 年 1 月）",
+   "url": "https://www.nps.gov/chic/planyourvisit/fees.htm",
+   "title": "National Park Service: Chickasaw Fees & Passes",
+   "checked": "2027-01-02"
+  },
+  "wichitamountains": {
+   "atb": "free",
+   "note": "入園免費；多麗絲營地每晚約 12 美元到 24 美元，每次訂位另加 8 美元（2027 年 1 月）",
+   "url": "https://www.fws.gov/locations/wichita-mountains-wildlife-refuge",
+   "title": "U.S. Fish and Wildlife Service: Wichita Mountains Wildlife Refuge",
+   "checked": "2027-01-02"
+  },
+  "bigthicket": {
+   "atb": "free",
+   "park": "BITH",
+   "note": "免費入園，不用任何通行證",
+   "url": "https://www.nps.gov/bith/planyourvisit/fees.htm",
+   "title": "National Park Service: Big Thicket Fees & Passes",
+   "checked": "2027-01-02"
+  },
+  "enchantedrock": {
+   "atb": "no",
+   "note": "13 歲以上每人 8 美元，12 歲以下免費；州立公園年票 70 美元（2027 年）",
+   "url": "https://tpwd.texas.gov/state-parks/enchanted-rock/fees-facilities/entrance-fees",
+   "title": "Texas Parks & Wildlife: Enchanted Rock Entrance Fees",
+   "checked": "2027-01-02"
+  },
+  "natchez": {
+   "atb": "free",
+   "park": "NATR",
+   "note": "古道公路和各處庭院免費；梅爾羅斯宅內導覽 11 美元（2027 年 1 月），17 歲以下免費",
+   "url": "https://www.nps.gov/natr/planyourvisit/fees.htm",
+   "title": "National Park Service: Natchez Trace Parkway Fees & Passes",
+   "checked": "2027-01-02"
+  },
+  "vicksburg": {
+   "atb": "yes",
+   "park": "VICK",
+   "car": 20,
+   "own": 35,
+   "note": "機車 15 美元，步行或騎單車每人 10 美元，16 歲以下免費，7 天有效",
+   "url": "https://www.nps.gov/vick/planyourvisit/fees.htm",
+   "title": "NPS Vicksburg: Fees & Passes",
+   "checked": "2027-01-02"
+  },
+  "ocmulgee": {
+   "atb": "free",
+   "park": "OCMU",
+   "note": "免費入園，升格後也不收；園內不賣國家公園年票",
+   "url": "https://www.nps.gov/ocmu/planyourvisit/fees.htm",
+   "title": "NPS Ocmulgee Mounds: Fees & Passes",
+   "checked": "2027-01-02"
+  },
+  "cloudland": {
+   "atb": "no",
+   "own": 70,
+   "note": "停車費每車每天 10 美元，年票 70 美元，不分本州或外州（2026 年起）",
+   "url": "https://gastateparks.org/parkpass",
+   "title": "Georgia State Parks: ParkPass",
+   "checked": "2027-01-02"
+  },
+  "fallcreekfalls": {
+   "atb": "free",
+   "note": "入園和停車都免費，外州和外國車也一樣（2026 年）",
+   "url": "https://tnstateparks.com/about/frequently-asked-questions",
+   "title": "Tennessee State Parks: Frequently Asked Questions",
+   "checked": "2027-01-02"
+  },
+  "blueridge": {
+   "atb": "free",
+   "park": "blri",
+   "note": "全線免費，不用買票也不用年票；只有營地、船和祖父山私人景區收費",
+   "url": "https://www.nps.gov/blri/planyourvisit/fees.htm",
+   "title": "NPS Blue Ridge Parkway: Fees & Passes",
+   "checked": "2027-01-02"
+  },
+  "chimneyrock": {
+   "atb": "no",
+   "note": "2027 年 2 月 1 日起成人 22 美元，5 到 15 歲 10 美元；1 月仍是 17 美元和 8 美元；光頭山免費",
+   "url": "https://www.chimneyrockpark.com/plan-your-visit/hours/",
+   "title": "Chimney Rock at Chimney Rock State Park: Hours and Rates",
+   "checked": "2027-01-02"
+  },
+  "monongahela": {
+   "atb": "free",
+   "note": "看岩石、走步道和開景觀公路都不用門票；露營、蒸汽火車和天文台導覽另外收費",
+   "url": "https://www.recreation.gov/camping/gateways/1090",
+   "title": "Recreation.gov: Monongahela National Forest",
+   "checked": "2027-01-02"
+  },
+  "naturalbridgeva": {
+   "atb": "no",
+   "note": "13 歲以上每人 9 美元、3 到 12 歲 6 美元，停車免費；未滿 3 歲不用票（2027 年 1 月）",
+   "url": "https://www.dcr.virginia.gov/state-parks/parking-fees",
+   "title": "Virginia State Parks: Parking Fees",
+   "checked": "2027-01-02"
+  },
+  "rickettsglen": {
+   "atb": "no",
+   "note": "進園、停車都免費，外州和外國旅客也一樣（2027 年）",
+   "url": "https://www.pa.gov/agencies/dcnr/recreation/where-to-go/state-parks/state-park-prices",
+   "title": "Pennsylvania DCNR: State Park Prices",
+   "checked": "2027-01-02"
+  },
+  "cherrysprings": {
+   "atb": "no",
+   "note": "三座公園進園、停車、公共觀星區都免費；天文場每晚 25 到 75 美元，賓州居民 25 到 50 美元（2027 年）",
+   "url": "https://www.pa.gov/agencies/dcnr/recreation/where-to-go/state-parks/state-park-prices/picnicking-and-other-prices",
+   "title": "Pennsylvania DCNR: Picnicking and Other Prices",
+   "checked": "2027-01-02"
+  },
+  "catskills": {
+   "atb": "free",
+   "note": "森林保護區免費。北南湖旺季每輛車 10 美元（2026 年），皮卡穆斯藍洞許可 10 美元",
+   "url": "https://dec.ny.gov/places/kaaterskill-wild-forest",
+   "title": "NYSDEC: Kaaterskill Wild Forest",
+   "checked": "2027-01-02"
+  },
+  "berkshires": {
+   "atb": "no",
+   "note": "入山免費。山頂停車每天麻州車牌 5 美元，外州車牌 20 美元（2026 年）",
+   "url": "https://www.mass.gov/info-details/fall-foliage-season-in-the-parks",
+   "title": "Mass.gov: Fall Foliage Season in the Parks",
+   "checked": "2027-01-02"
+  },
+  "myakka": {
+   "atb": "no",
+   "note": "每車 2 到 8 人 6 美元，單人開車 4 美元，步行或騎車每人 2 美元，外地人同價（2026 年）",
+   "url": "https://www.floridastateparks.org/parks-and-trails/myakka-river-state-park/hours-fees",
+   "title": "Florida State Parks: Myakka River, Hours & Fees",
+   "checked": "2027-01-02"
+  },
+  "crystalriver": {
+   "atb": "no",
+   "note": "三姊妹泉成人冬季 20 美元、4 月起 12.50 美元；持國家公園年票減 5 美元。遊客中心免費",
+   "url": "https://www.crystalriverfl.org/1327/Ticket-Information",
+   "title": "City of Crystal River: Three Sisters Springs tickets",
+   "checked": "2027-01-02"
+  },
+  "virginislands": {
+   "atb": "free",
+   "park": "viis",
+   "note": "公園免費；特朗克灣 16 歲以上每人 5 美元，只能刷卡或手機付款（2026 年）",
+   "url": "https://www.nps.gov/viis/planyourvisit/fees.htm",
+   "title": "NPS Virgin Islands: Fees & Passes",
+   "checked": "2027-01-02"
+  },
+  "kamloops": {
+   "note": "坎盧普斯博物館建議捐 4 加元，美術館 5 加元，塞克韋彭博物館 16 加元（2027 年 1 月）",
+   "url": "https://secwepemcmuseum.ca/visit-overview/",
+   "title": "Secwépemc Museum: Visit overview",
+   "checked": "2027-01-02"
+  },
+  "lethbridge": {
+   "note": "碎頭野牛跳崖成人 18 加元、日本庭園 17 加元、高特博物館 9.95 加元加稅（2027 年 1 月）",
+   "url": "https://headsmashedin.ca/visit",
+   "title": "Head-Smashed-In Buffalo Jump: Visit",
+   "checked": "2027-01-02"
+  },
+  "sudbury": {
+   "note": "北方科學館 28 加元、動力地球館 23 加元、基維公園 10 加元、鐵道博物館 14 加元（2027 年 1 月）",
+   "url": "https://www.sciencenorth.ca/visit",
+   "title": "Science North: Visit",
+   "checked": "2027-01-02"
+  },
+  "saultstemarieon": {
+   "note": "峽谷火車 154 到 170 加元（2026 年）、遊船 48 加元、美術館 10 加元、運河 5 加元",
+   "url": "https://agawatrain.com/one-day-scenic-rail-adventure/",
+   "title": "Agawa Canyon Tour Train: One-Day Scenic Rail Adventure",
+   "checked": "2027-01-02"
+  },
+  "kingston": {
+   "note": "亨利堡成人 20 加元另加稅（2027 年），監獄標準導覽 42.13 加元（2026 年底）",
+   "url": "https://www.forthenry.com/visit/admissions/",
+   "title": "Fort Henry: Admissions and hours",
+   "checked": "2027-01-02"
+  },
+  "sherbrooke": {
+   "note": "科阿蒂庫克步道大人 10.75 加元（2026 年），Foresta Lumina 大人 30.50 加元（2026 年）",
+   "url": "https://gorgedecoaticook.qc.ca/en/rates",
+   "title": "Parc de la Gorge de Coaticook: Rates",
+   "checked": "2027-01-02"
+  },
+  "moncton": {
+   "note": "霍普韋爾岩 18.15 加元、帕利海灘每車 17.83 加元，磁山每車 10 加元（2026 年，前兩項未稅）",
+   "url": "https://www.parcsnbparks.ca/parks/hopewell-rocks/fees-passes/",
+   "title": "Parks NB: Hopewell Rocks, fees and passes",
+   "checked": "2027-01-02"
+  },
+  "saintjohn": {
+   "note": "拉圖爾堡 7 加元（2027 年），馬泰羅塔 5 加元、芬迪步道公園每車 23.48 加元未稅（2027 年 1 月）",
+   "url": "https://placefortlatour.com/visit/",
+   "title": "Place Fort La Tour: Visit 2027",
+   "checked": "2027-01-02"
+  },
+  "kootenay": {
+   "passes": [
+    "parkscan",
+    "canadastrong"
+   ],
+   "note": "成人每天 12.25 加元，同車 7 人以內 24.50 加元，17 歲以下免費（2027 年）；溫泉另收成人 19.75 加元",
+   "url": "https://parks.canada.ca/pn-np/bc/kootenay/visit/tarifs-fees",
+   "title": "Parks Canada: Kootenay National Park fees",
+   "checked": "2027-01-02"
+  },
+  "revelstoke": {
+   "passes": [
+    "parkscan",
+    "parkscan_single",
+    "canadastrong"
+   ],
+   "note": "成人每天 12.25 加元，同車 7 人以內 24.50 加元，17 歲以下免費（2027 年），兩座公園通用",
+   "url": "https://parks.canada.ca/pn-np/bc/revelstoke/visit/tarifs-fees",
+   "title": "Parks Canada: Mount Revelstoke fees",
+   "checked": "2027-01-02"
+  },
+  "wellsgray": {
+   "note": "入園和停車免費，不用日票",
+   "url": "https://bcparks.ca/reservations/day-use-passes/",
+   "title": "BC Parks: Day-use passes",
+   "checked": "2027-01-02"
+  },
+  "mtrobson": {
+   "note": "入園、停車和當日健行都免費",
+   "url": "https://bcparks.ca/mount-robson-park/berg-lake-trail/",
+   "title": "BC Parks: Berg Lake Trail",
+   "checked": "2027-01-02"
+  },
+  "garibaldi": {
+   "note": "入園和車輛通行證免費；營地成人每晚 25 加元，外省和外國旅客每人每趟另加 20 加元（2026 年）",
+   "url": "https://bcparks.ca/reservations/backcountry-camping/reservations/",
+   "title": "BC Parks: Backcountry camping reservations",
+   "checked": "2027-01-02"
+  },
+  "manning": {
+   "note": "入園和停車免費，不用日票；滑雪另買票",
+   "url": "https://bcparks.ca/reservations/day-use-passes/",
+   "title": "BC Parks: Day-use passes",
+   "checked": "2027-01-02"
+  },
+  "strathcona": {
+   "note": "入園免費；車可到的營地每晚 20 到 29 加元，健行營地成人每晚 10 加元，外省和外國旅客另加 20 加元（2026 年）",
+   "url": "https://nrs.objectstore.gov.bc.ca/kuwyyf/recreation_user_fee_schedule_503f64b014.pdf",
+   "title": "BC Parks: Recreation user fee schedule (PDF)",
+   "checked": "2027-01-02"
+  },
+  "kananaskis": {
+   "passes": [
+    "ab_kananaskis"
+   ],
+   "note": "停車每車每天 15 加元（2027 年 1 月），只開車經過或走路進來不用買",
+   "url": "https://www.alberta.ca/kananaskis-conservation-pass",
+   "title": "Alberta.ca: Kananaskis Conservation Pass",
+   "checked": "2027-01-02"
+  },
+  "elkisland": {
+   "passes": [
+    "parkscan",
+    "canadastrong",
+    "parkscan_single"
+   ],
+   "note": "每人每天 10 加元，一車 7 人以內 19.50 加元（2026 年），17 歲以下免費",
+   "url": "https://parks.canada.ca/pn-np/ab/elkisland/visit/tarifs-fees",
+   "title": "Parks Canada: Elk Island fees",
+   "checked": "2027-01-02"
+  },
+  "dinosaurpp": {
+   "note": "不收入園費；化石展廳每人 2 加元，巴士導覽成人 28 加元（2026 年）",
+   "url": "https://www.albertaparks.ca/parks/south/dinosaur-pp/activities-events/dinosaur-tours-events/events/explorer-s-bus-tour/",
+   "title": "Alberta Parks: Explorer's Bus Tour",
+   "checked": "2027-01-02"
+  },
+  "writingonstone": {
+   "note": "沒有列入園費；石刻導覽成人 21 或 24 加元，另收 5 加元訂位費（2026 年）",
+   "url": "https://www.albertaparks.ca/parks/south/writing-on-stone-pp/activities-events/tours-events/events/markings-of-aisinai-pi/",
+   "title": "Alberta Parks: Markings of Aisinai'pi tour",
+   "checked": "2027-01-02"
+  },
+  "cypresshills": {
+   "passes": [
+    "sk_annual"
+   ],
+   "note": "薩省側每車 1 天 11 加元、1 週 42 加元（2026 年度）；沃爾什堡成人 12.25 加元",
+   "url": "https://parks.saskatchewan.ca/resource/contracts/skpp/Parks_Rates_and_Fees_Table-2026-27.pdf",
+   "title": "Saskatchewan Provincial Parks: Rates and Fees 2026-27 (PDF)",
+   "checked": "2027-01-02"
+  },
+  "grasslands": {
+   "passes": [
+    "parkscan",
+    "canadastrong",
+    "parkscan_single"
+   ],
+   "note": "每人每天 7.25 加元，一車 7 人以內 15 加元（2026 年），17 歲以下免費",
+   "url": "https://parks.canada.ca/pn-np/sk/grasslands/visit/tarifs-fees",
+   "title": "Parks Canada: Grasslands fees",
+   "checked": "2027-01-02"
+  },
+  "princealbert": {
+   "passes": [
+    "parkscan",
+    "canadastrong",
+    "parkscan_single"
+   ],
+   "note": "成人每日 10 加元，同車 7 人以內一家或一團 19.50 加元，17 歲以下免費（2027 年 1 月）",
+   "url": "https://parks.canada.ca/pn-np/sk/princealbert/visit/tarifs-fees",
+   "title": "Parks Canada: Prince Albert fees",
+   "checked": "2027-01-02"
+  },
+  "ridingmountain": {
+   "passes": [
+    "parkscan",
+    "canadastrong",
+    "parkscan_single"
+   ],
+   "note": "成人每日 10 加元，同車 7 人以內一家或一團 19.50 加元，17 歲以下免費（2027 年 1 月）",
+   "url": "https://parks.canada.ca/pn-np/mb/riding/visit/tarifs-fees",
+   "title": "Parks Canada: Riding Mountain fees",
+   "checked": "2027-01-02"
+  },
+  "lakesuperiorpp": {
+   "passes": [
+    "on_annual"
+   ],
+   "note": "每車每日 12.25 到 21 加元，看公園等級（2027 年 4 月 1 日起），同車的人不另外算",
+   "url": "https://www.ontarioparks.ca/fees/dayuse/2027",
+   "title": "Day Use Fees 2027 | Ontario Parks",
+   "checked": "2027-01-02"
+  },
+  "pukaskwa": {
+   "passes": [
+    "parkscan",
+    "canadastrong",
+    "parkscan_single"
+   ],
+   "note": "旺季成人每日 7.25 加元，同車一家或一團 15 加元，17 歲以下免費（2027 年 1 月）",
+   "url": "https://parks.canada.ca/pn-np/on/pukaskwa/visit/tarifs-fees",
+   "title": "Parks Canada: Pukaskwa fees",
+   "checked": "2027-01-02"
+  },
+  "pointpelee": {
+   "passes": [
+    "parkscan",
+    "canadastrong",
+    "parkscan_single"
+   ],
+   "note": "4 月到 10 月成人 10 加元、一車最多 7 人 19.50 加元；11 月到 3 月成人 7.75 加元（2027 年 1 月的公告）",
+   "url": "https://parks.canada.ca/pn-np/on/pelee/visit/tarifs-fees",
+   "title": "Parks Canada: Point Pelee, fees",
+   "checked": "2027-01-02"
+  },
+  "sandbanks": {
+   "passes": [
+    "on_annual"
+   ],
+   "note": "每車每日 21 加元（2027 年最高一級），同車的人不另外算；客滿就不能進",
+   "url": "https://www.ontarioparks.ca/fees/dayuse/2027",
+   "title": "Day Use Fees 2027 | Ontario Parks",
+   "checked": "2027-01-02"
+  },
+  "gaspesie": {
+   "passes": [
+    "qc_sepaq"
+   ],
+   "note": "每人每天 10.30 加元，17 歲以下免費，接駁車另計（2026 年底的公告價）",
+   "url": "https://www.sepaq.com/pq/gas/",
+   "title": "Sépaq: Parc national de la Gaspésie",
+   "unread": true,
+   "checked": "2027-01-02"
+  },
+  "bic": {
+   "passes": [
+    "qc_sepaq"
+   ],
+   "note": "每人每天 10.30 加元，17 歲以下免費（2026 年底的公告價）",
+   "url": "https://www.sepaq.com/pq/bic/",
+   "title": "Sépaq: Parc national du Bic",
+   "unread": true,
+   "checked": "2027-01-02"
+  },
+  "saguenay": {
+   "passes": [
+    "qc_sepaq"
+   ],
+   "note": "每人每天 10.30 加元，17 歲以下免費（2026 年底的公告價）",
+   "url": "https://www.sepaq.com/pq/sag/",
+   "title": "Sépaq: Parc national du Fjord-du-Saguenay",
+   "unread": true,
+   "checked": "2027-01-02"
+  },
+  "jacquescartier": {
+   "passes": [
+    "qc_sepaq"
+   ],
+   "note": "每人每天 10.30 加元，17 歲以下免費（2026 年底的公告價）",
+   "url": "https://voilaquebec.com/parc-national-jacques-cartier-guide/",
+   "title": "Voilà Québec: Parc national de la Jacques-Cartier, guide",
+   "checked": "2027-01-02"
+  },
+  "mingan": {
+   "passes": [
+    "parkscan",
+    "canadastrong",
+    "parkscan_single"
+   ],
+   "note": "成人每天 7.25 加元，17 歲以下免費，船票另計（2027 年 1 月的公告價）",
+   "url": "https://parks.canada.ca/pn-np/qc/mingan/visit/tarifs-fees",
+   "title": "Parks Canada: Mingan, fees",
+   "checked": "2027-01-02"
+  },
+  "terranova": {
+   "passes": [
+    "parkscan",
+    "canadastrong",
+    "parkscan_single"
+   ],
+   "note": "成人每天 7.25 加元，同車 7 人以內 15 加元，17 歲以下免費（2027 年 1 月的公告價）",
+   "url": "https://parks.canada.ca/pn-np/nl/terranova/visit/tarifs-fees",
+   "title": "Parks Canada: Terra Nova, fees",
+   "checked": "2027-01-02"
+  },
+  "lanseauxmeadows": {
+   "passes": [
+    "parkscan",
+    "canadastrong"
+   ],
+   "note": "成人每天 14.75 加元，17 歲以下免費（2027 年 1 月的公告價）",
+   "url": "https://parks.canada.ca/lhn-nhs/nl/meadows/visit/tarifs-fees",
+   "title": "Parks Canada: L'Anse aux Meadows, fees",
+   "checked": "2027-01-02"
+  },
+  "peinp": {
+   "passes": [
+    "parkscan",
+    "canadastrong",
+    "parkscan_single"
+   ],
+   "note": "成人每天 10 加元，同車 7 人以內 19.50 加元，17 歲以下免費（2027 年 1 月的公告價）",
+   "url": "https://parks.canada.ca/pn-np/pe/pei-ipe/visit/tarifs-fees",
+   "title": "Parks Canada: PEI National Park, fees",
+   "checked": "2027-01-02"
+  },
+  "tombstone": {
+   "note": "一日遊不用買票；過夜每晚 18 加元，現場付現 20 加元（2026 年）",
+   "url": "https://yukon.ca/en/camping-permit",
+   "title": "Government of Yukon: Get a campsite permit",
+   "unread": true,
    "checked": "2027-01-02"
   }
  }

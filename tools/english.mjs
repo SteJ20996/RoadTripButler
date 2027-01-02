@@ -88,6 +88,11 @@ export function pageData(page, parts = ['places', 'routes', 'cards', 'english'])
     if (part === 'places') fill(data, JSON.parse(/id="data-places">(.*?)<\/script>/.exec(page)[1]));
     else for (const name of which[part] || [part]) for (const file of Object.keys(files[name])) fill(data, JSON.parse(readFileSync(new URL(`../parts/${file}`, import.meta.url), 'utf8')));
   }
+  // what the page leaves out because it has said it already, see build.mjs
+  for (const [id, p] of Object.entries(data.POIS || {})) {
+    if (p.name) p.id = id;
+    if (p.i18n?.ko) for (const l of ['fr', 'es']) p.i18n[l] ||= p.latin || p.name.match(/^.*[\u2e80-\u9fff\uff00-\uffef]\s*([^\u2e80-\u9fff\uff00-\uffef]+)$/)?.[1] || p.name;
+  }
   return data;
 }
 

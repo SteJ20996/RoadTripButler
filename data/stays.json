@@ -9679,6 +9679,548 @@
    "url": "https://www.nps.gov/thingstodo/ajomountaindrive.htm",
    "title": "NPS: Drive the Ajo Mountain Loop",
    "checked": "2027-01-02"
+  },
+  "duluth": {
+   "min": 6,
+   "max": 14,
+   "basis": "estimate",
+   "note": "一天看運河公園、礦砂船和莊園，再留半天開天際公路和走公園角"
+  },
+  "madison": {
+   "min": 8,
+   "max": 18,
+   "basis": "estimate",
+   "note": "城裡一天，最好排週六；往西看塔里耶森、岩上之屋或洞穴再一天"
+  },
+  "siouxfalls": {
+   "min": 5,
+   "max": 14,
+   "basis": "estimate",
+   "note": "瀑布公園和市中心半天，再留一天去帕利塞茲和菸斗石"
+  },
+  "fargo": {
+   "min": 3,
+   "max": 8,
+   "basis": "estimate",
+   "note": "碎木機、維京船和市中心半天；夏天加先民村或動物園住一晚"
+  },
+  "springfieldmo": {
+   "min": 16,
+   "max": 24,
+   "basis": "guide",
+   "note": "觀光局建議 2 到 3 天；要去布蘭森再多留一天",
+   "url": "https://www.springfieldmo.org/plan/vacation-ideas/route-66/",
+   "title": "Visit Springfield: Route 66",
+   "checked": "2027-01-02"
+  },
+  "springfieldil": {
+   "min": 6,
+   "max": 14,
+   "basis": "estimate",
+   "note": "一天看市中心的林肯史蹟，再加半天去陵墓、66 號公路和新塞勒姆"
+  },
+  "bentonville": {
+   "min": 16,
+   "max": 24,
+   "basis": "estimate",
+   "note": "城裡一天看美術館和騎車，另一天往東去尤里卡泉"
+  },
+  "lexington": {
+   "min": 8,
+   "max": 20,
+   "basis": "estimate",
+   "note": "馬公園、馬場和賽馬場一天，故居、酒廠和沙克村再一天多"
+  },
+  "chattanooga": {
+   "min": 8,
+   "max": 20,
+   "basis": "estimate",
+   "note": "瞭望山一天，河邊、博物館和古戰場再一天多"
+  },
+  "knoxville": {
+   "min": 5,
+   "max": 14,
+   "basis": "estimate",
+   "note": "市區一天；橡樹嶺、阿帕拉契博物館和水壩再加一天"
+  },
+  "huntsville": {
+   "min": 5,
+   "max": 16,
+   "basis": "estimate",
+   "note": "太空與火箭中心就要大半天，另外一天給山頂、洛維磨坊和東邊的洞窟"
+  },
+  "greenvillesc": {
+   "min": 4,
+   "max": 16,
+   "basis": "estimate",
+   "note": "市區半天到一天；山區的州立公園再加一天"
+  },
+  "roanoke": {
+   "min": 8,
+   "max": 16,
+   "basis": "estimate",
+   "note": "市區博物館、市集和米爾山一天，麥卡菲岩或水獺峰再一天"
+  },
+  "charlottesville": {
+   "min": 8,
+   "max": 16,
+   "basis": "estimate",
+   "note": "蒙蒂塞洛半天，大學和徒步街半天；總統莊園和酒莊再一天"
+  },
+  "lafayettela": {
+   "min": 8,
+   "max": 20,
+   "basis": "estimate",
+   "note": "一天看民俗村、大教堂和沼澤遊船，再一天去艾弗里島和聖馬丁維爾"
+  },
+  "ithaca": {
+   "min": 8,
+   "max": 16,
+   "basis": "estimate",
+   "note": "一天走市區和兩座峽谷公園，第二天看博物館、賞鳥或跑酒莊"
+  },
+  "albany": {
+   "min": 8,
+   "max": 20,
+   "basis": "estimate",
+   "note": "市中心留一個平日，薩拉托加、洞穴或棒球名人堂各要半天到一天"
+  },
+  "northshore": {
+   "min": 6,
+   "max": 20,
+   "basis": "estimate",
+   "note": "一天看瀑布、燈塔和斷崖；第二天再去節制河、格蘭馬雷和岡弗林特公路"
+  },
+  "itasca": {
+   "min": 3,
+   "max": 8,
+   "basis": "estimate",
+   "note": "源頭、主園路和荒野車道約半天；加登塔、騎車或划船排一整天"
+  },
+  "porcupine": {
+   "min": 5,
+   "max": 16,
+   "basis": "estimate",
+   "note": "一天看完雲湖、頂峰塔和普雷斯克島河，想走老林步道要兩天"
+  },
+  "tahquamenon": {
+   "min": 3,
+   "max": 8,
+   "basis": "estimate",
+   "note": "上下瀑布約 3 小時，加上白魚角和沉船博物館剛好一天"
+  },
+  "devilslake": {
+   "min": 4,
+   "max": 8,
+   "basis": "estimate",
+   "note": "爬一座山崖加湖邊步道要半天，東西兩崖都走要一整天"
+  },
+  "effigymounds": {
+   "min": 2,
+   "max": 6,
+   "basis": "official",
+   "note": "火焰岬環線 1 小時，懸岩 3.5 小時，南區熊群 2 小時",
+   "url": "https://www.nps.gov/efmo/planyourvisit/things2do.htm",
+   "title": "NPS: Things To Do at Effigy Mounds",
+   "checked": "2027-01-02"
+  },
+  "shawnee": {
+   "min": 4,
+   "max": 16,
+   "basis": "estimate",
+   "note": "諸神花園加岩緣半天；加峽谷、沼澤和河邊洞穴要兩天"
+  },
+  "ozarkriverways": {
+   "min": 8,
+   "max": 16,
+   "basis": "estimate",
+   "note": "一天開車看各處泉水，再加一天划船"
+  },
+  "buffaloriver": {
+   "min": 4,
+   "max": 16,
+   "basis": "official",
+   "note": "官方行程：每一河段半天 4 到 5 小時；划船加健行要一個週末",
+   "url": "https://www.nps.gov/buff/planyourvisit/half-day-highlight-reel-upper-district.htm",
+   "title": "NPS: Half-Day Highlight Reel, Upper District",
+   "checked": "2027-01-02"
+  },
+  "petitjean": {
+   "min": 3,
+   "max": 8,
+   "basis": "estimate",
+   "note": "開車看觀景台加兩條短步道約 3 小時，再下到瀑布底就是一整天"
+  },
+  "tallgrass": {
+   "min": 2,
+   "max": 6,
+   "basis": "estimate",
+   "note": "看牧場和小學校約 2 小時，走到草原高處看野牛要半天以上"
+  },
+  "chickasaw": {
+   "min": 3,
+   "max": 8,
+   "basis": "estimate",
+   "note": "溪邊、泉亭和野牛半天；夏天玩水或加上湖區就是一整天"
+  },
+  "wichitamountains": {
+   "min": 3,
+   "max": 8,
+   "basis": "estimate",
+   "note": "半天開車看動物加斯科特山頂，再走一兩條步道就是一整天"
+  },
+  "bigthicket": {
+   "min": 2,
+   "max": 8,
+   "basis": "estimate",
+   "note": "基爾比步道 1 到 2 小時，加瓶子草步道半天，划船一整天"
+  },
+  "enchantedrock": {
+   "min": 2.5,
+   "max": 6,
+   "basis": "estimate",
+   "note": "登頂來回約 2 小時，再走環線要多 2.5 小時"
+  },
+  "natchez": {
+   "min": 5,
+   "max": 12,
+   "basis": "estimate",
+   "note": "鎮上和梅爾羅斯一天，古道南段來回再加半天"
+  },
+  "vicksburg": {
+   "min": 3,
+   "max": 5,
+   "basis": "estimate",
+   "note": "開車繞一圈，加上開羅號和 20 分鐘影片"
+  },
+  "ocmulgee": {
+   "min": 1.5,
+   "max": 3,
+   "basis": "estimate",
+   "note": "土屋、大神殿丘和展館；走濕地步道再加 1 小時"
+  },
+  "cloudland": {
+   "min": 2,
+   "max": 6,
+   "basis": "estimate",
+   "note": "只走崖邊 1 小時，下瀑布再加 2 到 3 小時"
+  },
+  "fallcreekfalls": {
+   "min": 3,
+   "max": 8,
+   "basis": "estimate",
+   "note": "幾個觀景台加環線公路 3 小時，走到谷底或多走步道一天"
+  },
+  "blueridge": {
+   "min": 5,
+   "max": 10,
+   "basis": "estimate",
+   "note": "開車加三四段短步道一天；想進祖父山景區再加半天"
+  },
+  "chimneyrock": {
+   "min": 1.5,
+   "max": 5,
+   "basis": "official",
+   "note": "園方說至少 1 到 1.5 小時；加走瀑布和天際線步道要半天以上",
+   "url": "https://www.chimneyrockpark.com/plan-your-visit/faq/",
+   "title": "Chimney Rock at Chimney Rock State Park: FAQ",
+   "checked": "2027-01-02"
+  },
+  "monongahela": {
+   "min": 4,
+   "max": 16,
+   "basis": "estimate",
+   "note": "岩壁和雲杉山一天；再加 Dolly Sods 或南邊的高地公路要兩天"
+  },
+  "naturalbridgeva": {
+   "min": 1.5,
+   "max": 4,
+   "basis": "estimate",
+   "note": "只看石橋約 1 小時，走到瀑布來回約 2 小時，再加一條山坡步道"
+  },
+  "rickettsglen": {
+   "min": 3,
+   "max": 7,
+   "basis": "estimate",
+   "note": "短環線加拍照約半天，走完全程留一整天"
+  },
+  "cherrysprings": {
+   "min": 4,
+   "max": 10,
+   "basis": "estimate",
+   "note": "白天看峽谷兩岸約半天，再加一整晚看星星"
+  },
+  "catskills": {
+   "min": 5,
+   "max": 12,
+   "basis": "estimate",
+   "note": "瀑布加北南湖半天，再加公路環線和一座山頂要一天多"
+  },
+  "berkshires": {
+   "min": 6,
+   "max": 16,
+   "basis": "estimate",
+   "note": "山頂加一間美術館要一整天，南邊的小鎮和瀑布再留一天"
+  },
+  "myakka": {
+   "min": 4,
+   "max": 8,
+   "basis": "guide",
+   "note": "半天開車加吊橋，走「深洞」要排一整天",
+   "url": "https://vacationonsiesta.com/myakka-river-state-park-guide/",
+   "title": "Vacation On Siesta: Myakka River State Park",
+   "checked": "2027-01-02"
+  },
+  "crystalriver": {
+   "min": 2,
+   "max": 6,
+   "basis": "estimate",
+   "note": "木棧道 2 小時；加上船團下水約多 3 小時"
+  },
+  "virginislands": {
+   "min": 8,
+   "max": 16,
+   "basis": "estimate",
+   "note": "1 天看北岸海灘和安娜堡，第 2 天走步道"
+  },
+  "kamloops": {
+   "min": 4,
+   "max": 10,
+   "basis": "estimate",
+   "note": "半天看市區和一個觀景步道；加上太陽峰或保羅湖就住一晚"
+  },
+  "lethbridge": {
+   "min": 6,
+   "max": 14,
+   "basis": "estimate",
+   "note": "河谷、鐵橋、庭園和博物館一天；野牛跳崖來回再加半天"
+  },
+  "sudbury": {
+   "min": 6,
+   "max": 14,
+   "basis": "guide",
+   "note": "一天看兩座科學館和湖邊步道，再留半天去高瀑布或基維公園",
+   "url": "https://northernontario.travel/sudbury/how-spend-two-days-sudbury",
+   "title": "Discover Sudbury: 2 days in Sudbury",
+   "checked": "2027-01-02"
+  },
+  "saultstemarieon": {
+   "min": 8,
+   "max": 20,
+   "basis": "estimate",
+   "note": "市區和運河一天，峽谷火車另外要一整天，往北到鬆餅灣再半天"
+  },
+  "kingston": {
+   "min": 6,
+   "max": 14,
+   "basis": "estimate",
+   "note": "一天看亨利堡、監獄和老城，再留半天搭渡輪去沃爾夫島或爬山"
+  },
+  "sherbrooke": {
+   "min": 8,
+   "max": 20,
+   "basis": "estimate",
+   "note": "市區半天，科阿蒂庫克和北哈特利一天，梅甘蒂克山再一天"
+  },
+  "moncton": {
+   "min": 8,
+   "max": 16,
+   "basis": "estimate",
+   "note": "一天給湧潮、磁山和市區，另一天跑霍普韋爾岩和謝迪亞克"
+  },
+  "saintjohn": {
+   "min": 5,
+   "max": 14,
+   "basis": "estimate",
+   "note": "老城、市場和倒流瀑布約一天；再半天去海蝕洞或歐文自然公園"
+  },
+  "kootenay": {
+   "min": 4,
+   "max": 8,
+   "basis": "official",
+   "note": "不停車約 1 小時開完；加幾段短步道和溫泉排一整天",
+   "url": "https://parks.canada.ca/pn-np/bc/kootenay/activ/route-drive",
+   "title": "Parks Canada: Kootenay scenic drives",
+   "checked": "2027-01-02"
+  },
+  "revelstoke": {
+   "min": 6,
+   "max": 8,
+   "basis": "official",
+   "note": "官方一日行程：山路 3 小時，兩條木棧道 1 小時，其餘給隘口",
+   "url": "https://parks.canada.ca/pn-np/bc/revelstoke/activ/itineraries",
+   "title": "Parks Canada: Mount Revelstoke suggested itineraries",
+   "checked": "2027-01-02"
+  },
+  "wellsgray": {
+   "min": 5,
+   "max": 14,
+   "basis": "estimate",
+   "note": "瀑布群約大半天；加上清水湖划船或遊船要兩天"
+  },
+  "mtrobson": {
+   "min": 2,
+   "max": 8,
+   "basis": "estimate",
+   "note": "觀景台和瀑布約半天；走到基尼湖來回再加半天"
+  },
+  "garibaldi": {
+   "min": 3,
+   "max": 10,
+   "basis": "official",
+   "note": "加里波底湖單程 3 到 5 小時；切卡穆斯湖單程不到 1 小時",
+   "url": "https://nrs.objectstore.gov.bc.ca/vfvzob/garibaldi_brochure_bcc58e38f6.pdf",
+   "title": "BC Parks: Garibaldi park brochure (PDF)",
+   "checked": "2027-01-02"
+  },
+  "manning": {
+   "min": 4,
+   "max": 12,
+   "basis": "estimate",
+   "note": "觀景台、野花草原和閃電湖約一天；住一晚可以划船、看星星"
+  },
+  "strathcona": {
+   "min": 4,
+   "max": 12,
+   "basis": "estimate",
+   "note": "天堂草原半天，布特爾湖和瀑布再加一天"
+  },
+  "kananaskis": {
+   "min": 5,
+   "max": 16,
+   "basis": "estimate",
+   "note": "40 號公路到隘口排一天，斯普雷谷和格拉西湖再排一天"
+  },
+  "elkisland": {
+   "min": 3,
+   "max": 8,
+   "basis": "estimate",
+   "note": "開車找野牛加湖邊半天；走一條長步道、等星星就排一天"
+  },
+  "dinosaurpp": {
+   "min": 16,
+   "basis": "official",
+   "note": "園方建議至少兩整天；只有一天就搭巴士再開環線",
+   "url": "https://www.albertaparks.ca/parks/south/dinosaur-pp/activities-events/trip-tips/",
+   "title": "Alberta Parks: Dinosaur Provincial Park, trip tips",
+   "checked": "2027-01-02"
+  },
+  "writingonstone": {
+   "min": 4,
+   "max": 8,
+   "basis": "estimate",
+   "note": "導覽 2 小時、石林步道來回 2 小時，再加遊客中心"
+  },
+  "cypresshills": {
+   "min": 8,
+   "max": 16,
+   "basis": "estimate",
+   "note": "中央區一天；西區和沃爾什堡，或亞伯達側，再加一天"
+  },
+  "grasslands": {
+   "min": 4,
+   "max": 16,
+   "basis": "estimate",
+   "note": "西區排一天，留到看日落和星星；東區再一天"
+  },
+  "princealbert": {
+   "min": 6,
+   "max": 16,
+   "basis": "estimate",
+   "note": "湖邊、沼澤和瞭望塔一天；看野牛或划船再加一天"
+  },
+  "ridingmountain": {
+   "min": 5,
+   "max": 14,
+   "basis": "estimate",
+   "note": "湖邊、10 號公路和野牛一天，走長步道再加一天"
+  },
+  "lakesuperiorpp": {
+   "min": 4,
+   "max": 12,
+   "basis": "estimate",
+   "note": "沿路停幾個湖灣半天；加一條長步道要一整天"
+  },
+  "pukaskwa": {
+   "min": 3,
+   "max": 9,
+   "basis": "estimate",
+   "note": "沙灘和岩岬半天；走吊橋要加一整天"
+  },
+  "pointpelee": {
+   "min": 4,
+   "max": 8,
+   "basis": "official",
+   "note": "木棧道、接駁車到尖端和一條林間步道約半天；加獨木舟和沙灘就是一整天",
+   "url": "https://parks.canada.ca/pn-np/on/pelee/visit",
+   "title": "Parks Canada: Point Pelee, plan your visit",
+   "checked": "2027-01-02"
+  },
+  "sandbanks": {
+   "min": 4,
+   "max": 8,
+   "basis": "estimate",
+   "note": "一片沙灘加沙丘步道約半天；三片沙灘都去就排一整天"
+  },
+  "gaspesie": {
+   "min": 16,
+   "max": 24,
+   "basis": "official",
+   "note": "園方給的天數是 2 到 3 天：一天一座大山，另外半天走湖和瀑布",
+   "url": "https://www.tourisme-gaspesie.com/en/parks-and-gardens/parc-national-de-la-gaspesie/",
+   "title": "Tourisme Gaspésie: Parc national de la Gaspésie",
+   "checked": "2027-01-02"
+  },
+  "bic": {
+   "min": 5,
+   "max": 12,
+   "basis": "estimate",
+   "note": "一個半天看海豹走海灣步道，一個傍晚上尚普蘭峰；露營可留兩天"
+  },
+  "saguenay": {
+   "min": 8,
+   "max": 16,
+   "basis": "estimate",
+   "note": "南岸永恆灣一天，塔杜薩克和賞鯨再一天"
+  },
+  "jacquescartier": {
+   "min": 4,
+   "max": 8,
+   "basis": "estimate",
+   "note": "走狼步道或短步道約半天；加上泛舟排一整天"
+  },
+  "mingan": {
+   "min": 8,
+   "max": 16,
+   "basis": "estimate",
+   "note": "東邊阿弗爾聖皮耶搭船一天，西邊鸚鵡島再一天，另留壞天氣的備用日"
+  },
+  "terranova": {
+   "min": 4,
+   "max": 8,
+   "basis": "estimate",
+   "note": "馬拉迪岬、桑迪池塘和遊客中心約半天；加海岸步道或船遊排一整天"
+  },
+  "lanseauxmeadows": {
+   "min": 3,
+   "max": 8,
+   "basis": "official",
+   "note": "官方建議至少 3 小時；加諾斯特德和海邊步道排一整天",
+   "url": "https://parks.canada.ca/lhn-nhs/nl/meadows/visit",
+   "title": "Parks Canada: L'Anse aux Meadows, plan your visit",
+   "checked": "2027-01-02"
+  },
+  "peinp": {
+   "min": 5,
+   "max": 14,
+   "basis": "estimate",
+   "note": "卡文迪許的海崖和沙灘約半天；加布雷克利和格林威治要兩天"
+  },
+  "tombstone": {
+   "min": 4,
+   "max": 9,
+   "basis": "estimate",
+   "note": "從道森來回車程約 3 小時，再加觀景台和金邊山步道；住一晚可以開到查普曼湖"
   }
  },
  "sights": {

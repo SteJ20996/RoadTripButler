@@ -1529,6 +1529,7 @@ area|NM|Novo México|نيو مكسيكو
 area|AK|Alasca|ألاسكا
 area|HI|Havaí|هاواي
 area|PR|Porto Rico|بورتوريكو
+area|VI|Ilhas Virgens Americanas|جزر العذراء الأمريكية
 area|KS|Kansas|كانساس
 area|NE|Nebraska|نبراسكا
 area|SD|Dakota do Sul|داكوتا الجنوبية
@@ -1653,6 +1654,7 @@ area|OC-AU-TAS|Tasmânia|تسمانيا
 area|OC-NZ-N|Ilha Norte|الجزيرة الشمالية
 area|OC-NZ-S|Ilha Sul|الجزيرة الجنوبية
 tour|ca_yt|Círculo Dourado do Yukon: Kluane, Haines e Skagway|الدائرة الذهبية في يوكون: كلوان وهينز وسكاغواي
+tour|ca_klondike|Circuito do Klondike: Kluane, Top of the World Highway, Dawson City e Tombstone|حلقة كلوندايك: كلوان وطريق قمة العالم ودوسون سيتي وتومبستون
 tour|na_year|América do Norte em 365 dias|أمريكا الشمالية في 365 يومًا
 tour|it_lakes|Lagos italianos e Dolomitas|البحيرات الإيطالية والدولوميت
 tour|it_northwest|Noroeste da Itália: Turim, Cinque Terre e Lago de Como|شمال غرب إيطاليا: تورينو وتشينكوي تيري وبحيرة كومو
@@ -1778,9 +1780,17 @@ tour|au_topend|Darwin e Kakadu|داروين وكاكادو
 tour|au_red|Centro Vermelho da Austrália|قلب أستراليا الأحمر
 tour|ca_rockies|Volta pelas Rochosas canadenses|جولة في جبال الروكي الكندية
 tour|ca_alberta|Volta de Alberta: Edmonton, Jasper, Banff e Calgary|جولة في ألبرتا: إدمونتون وجاسبر وبانف وكالغاري
+tour|ca_badlands|Sul de Alberta: badlands dos dinossauros, Cypress Hills, Writing-on-Stone e Waterton|جنوب ألبرتا: أراضي الديناصورات الوعرة وسايبرس هيلز ورايتينغ أون ستون وواترتون
+tour|ca_bc|Interior da Colúmbia Britânica: parque Manning, Okanagan, Revelstoke, cachoeiras de Wells Gray e Whistler|داخل بريتيش كولومبيا: متنزه مانينغ وأوكاناغان وريفلستوك وشلالات ويلز غراي وويسلر
+tour|ca_island|Ilha de Vancouver: Victoria, Tofino e Strathcona|جزيرة فانكوفر: فيكتوريا وتوفينو وستراثكونا
+tour|ca_prairie|As Pradarias: Riding Mountain, Prince Albert, Cypress Hills e Grasslands|سهول البراري الكندية: رايدينغ ماونتن وبرنس ألبرت وسايبرس هيلز وغراسلاندز
 tour|ca_ontario|Volta por Ontário|جولة في أونتاريو
+tour|ca_superior|Margem norte do lago Superior: de Sudbury a Thunder Bay|الضفة الشمالية لبحيرة سوبيريور: من سادبري إلى ثاندر باي
+tour|ca_swon|Sudoeste de Ontário: cataratas do Niágara, Point Pelee e península Bruce|جنوب غرب أونتاريو: شلالات نياغرا وبوينت بيلي وشبه جزيرة بروس
 tour|ca_quebec|Quebec e Gaspésia|كيبك وغاسبيزي
+tour|ca_whales|Rota das Baleias: Cidade de Quebec, fiorde de Saguenay e ilhas Mingan|طريق الحيتان: مدينة كيبك وفيورد ساغني وجزر مينغان
 tour|ca_maritimes|Províncias Marítimas do Canadá|المقاطعات البحرية الكندية
+tour|ca_nl|Terra Nova: Terra Nova, Gros Morne e o sítio viking|نيوفاوندلاند: تيرا نوفا وغروس مورن وموقع الفايكنغ
 tour|mx_yucatan|Península de Yucatán|شبه جزيرة يوكاتان
 tour|mx_bajio|México colonial|قلب المكسيك الاستعماري
 tour|mx_oaxaca|Cidade do México, Puebla e Oaxaca|مكسيكو سيتي وبويبلا وأواكساكا
@@ -1816,18 +1826,26 @@ tour|us_dakota|Dakotas: Mount Rushmore e Badlands|داكوتا: جبل راشم�
 tour|us_blackhills|Volta pelas Black Hills: Rapid City, Badlands, Custer e Devils Tower|جولة بلاك هيلز: رابيد سيتي وبادلاندز وكاستر وديفلز تاور
 tour|us_plains|De Denver às Black Hills: Scotts Bluff, Custer, Rapid City e Devils Tower|من دنفر إلى بلاك هيلز: سكوتس بلاف وكاستر ورابيد سيتي وديفلز تاور
 tour|us_mi|Volta por Michigan|جولة في ميشيغان
+tour|us_superior|Margem sul do lago Superior: Duluth, Apostle Islands, montanhas Porcupine e Mackinac|الضفة الجنوبية لبحيرة سوبيريور: دولوث وجزر أبوسل وجبال بوركوباين وماكيناك
 tour|us_wi|Margens dos lagos de Wisconsin|شواطئ بحيرات ويسكونسن
+tour|us_driftless|Região Driftless: Chicago, Madison, Devil’s Lake e Effigy Mounds|منطقة دريفتلس: شيكاغو وماديسون وبحيرة الشيطان وإيفيجي ماوندز
+tour|us_il|Pelo Illinois: Chicago, Springfield, St. Louis e a floresta Shawnee|عبر إلينوي: شيكاغو وسبرينغفيلد وسانت لويس وغابة شوني
 tour|us_mn|Minnesota e Lago Superior|مينيسوتا وبحيرة سوبيريور
+tour|us_prairie|Pelas Dakotas: Sioux Falls, Badlands, Theodore Roosevelt e Fargo|عبر داكوتا: سيوكس فولز وبادلاندز وثيودور روزفلت وفارغو
 tour|us_oh|Ohio: Cuyahoga Valley e Hocking Hills|أوهايو: وادي كاياهوغا وهوكينغ هيلز
 tour|us_ky|Kentucky: Mammoth Cave e Red River Gorge|كنتاكي: كهف الماموث وريد ريفر غورج
 tour|us_blueridge|Blue Ridge Parkway|طريق بلو ريدج باركواي
 tour|us_lowcountry|Charleston e a costa da Geórgia|تشارلستون وساحل جورجيا
+tour|us_ga|Geórgia: Atlanta, Ocmulgee Mounds, Okefenokee e Savannah|جورجيا: أتلانتا وأوكمولجي وأوكيفينوكي وسافانا
 tour|us_beaches|Praias do Atlântico: Virginia Beach, Outer Banks, Myrtle Beach e Savannah|شواطئ الأطلسي: فرجينيا بيتش وأوتر بانكس وميرتل بيتش وسافانا
 tour|us_a1a|Savannah, Saint Augustine e Miami|سافانا وسانت أوغسطين وميامي
 tour|us_gulf|Costa do Golfo: Nova Orleans, Gulf Islands e Destin|ساحل الخليج: نيو أورلينز وجزر الخليج وديستين
+tour|us_cajun|De Houston a Nova Orleans: Big Thicket, terra cajun e Natchez|من هيوستن إلى نيو أورلينز: بيغ ثيكيت ولافاييت وناتشيز
 tour|us_fl|Volta pela Flórida|جولة في فلوريدا
+tour|us_manatee|Costa oeste da Flórida: peixes-boi de Crystal River, rio Myakka, Naples e Everglades|ساحل فلوريدا الغربي: خراف البحر في كريستال ريفر ونهر مياكا ونابولي وإيفرغليدز
 tour|us_newengland|Nova Inglaterra no outono|نيو إنغلاند في الخريف
 tour|us_ny|Volta pelo estado de Nova York|جولة في ولاية نيويورك
+tour|us_hudson|De Nova York aos Berkshires: Catskills, Albany, monte Greylock e Hartford|من نيويورك إلى بيركشيرز: كاتسكيل وألباني وجبل غرايلوك وهارتفورد
 tour|us_pa|Volta pela Pensilvânia|جولة في بنسلفانيا
 tour|us_delmarva|Filadélfia, Cape May, Assateague e Virginia Beach|فيلادلفيا وكيب ماي وأساتيغ وفيرجينيا بيتش
 tour|us_wv|Montanhas da Virgínia Ocidental|جبال ويست فرجينيا
@@ -1878,10 +1896,15 @@ tour|nl_cities|Países Baixos: Amsterdã, Utrecht, Roterdã e Haia|هولندا:
 tour|vn_north|Norte do Vietnã: Ha Long, Ninh Binh e Sapa|شمال فيتنام: ها لونغ ونينه بينه وسا با
 tour|us_nv|Nevada: Great Basin e Lago Tahoe|نيفادا: غريت بيسن وبحيرة تاهو
 tour|us_tn|Tennessee: de Nashville às Smokies|تينيسي: من ناشفيل إلى سموكي ماونتنز
+tour|us_plateau|Planalto do Tennessee: Chattanooga, Cloudland Canyon, Fall Creek Falls, Knoxville e Smokies|هضبة تينيسي: تشاتانوغا وكلاودلاند كانيون وفول كريك فولز ونوكسفيل وسموكيز
 tour|us_music|Rota da música: Nashville, Memphis e Nova Orleans|رحلة الموسيقى الأمريكية: ناشفيل وممفيس ونيو أورلينز
+tour|us_trace|Natchez Trace Parkway: Nashville, Huntsville, Jackson, Vicksburg e Natchez|طريق ناتشيز تريس: ناشفيل وهانتسفيل وجاكسون وفيكسبرغ وناتشيز
 tour|us_arkansas|Dallas, Hot Springs, Little Rock e Memphis|دالاس وهوت سبرينغز وليتل روك وممفيس
+tour|us_ozarks|Volta pelos Ozarks: Little Rock, rio Buffalo, Bentonville e Ozark Riverways|جولة أوزارك: ليتل روك ونهر بافالو وبنتونفيل ومجاري أوزارك
+tour|us_ok|Oklahoma e as Flint Hills: montanhas Wichita, Chickasaw, Tulsa e Tallgrass Prairie|أوكلاهوما وتلال فلينت: جبال ويتشيتا وتشيكاسو وتولسا وسهول تالغراس
 tour|us_rights|Rota dos direitos civis: Atlanta, Montgomery, Birmingham e Memphis|درب الحقوق المدنية: أتلانتا ومونتغمري وبرمنغهام وممفيس
 tour|us_nc|Carolina do Norte: das montanhas aos Outer Banks|كارولاينا الشمالية: من الجبال إلى أوتر بانكس
+tour|us_foothills|Encostas das Carolinas: Greenville, Chimney Rock, Asheville, Blue Ridge e garganta Tallulah|سفوح كارولاينا: غرينفيل وتشيمني روك وآشفيل وبلو ريدج ووادي تالولا
 tour|us_tidewater|Washington, Richmond, Outer Banks e Raleigh|واشنطن وريتشموند وأوتر بانكس ورالي
 tour|cn_hulun|Hulunbuir, Mohe e Arxan|هولونبوير وموهي وأرشان
 tour|cn_ejina|Choupos de Ejina e Deserto de Badain Jaran|حور إيجينا وصحراء بادين جاران
@@ -2039,3 +2062,87 @@ stop|sawtooth|Montanhas Sawtooth|جبال سوتوث
 stop|cityofrocks||مدينة الصخور
 stop|chiricahua||تشيريكاوا
 stop|organpipe|Cacto Organ Pipe|أورغان بايب كاكتوس
+stop|duluth||دولوث
+stop|madison||ماديسون
+stop|siouxfalls||سيوكس فولز
+stop|fargo||فارغو
+stop|springfieldmo||سبرينغفيلد (ميزوري)
+stop|springfieldil||سبرينغفيلد (إلينوي)
+stop|bentonville||بنتونفيل
+stop|lexington||ليكسينغتون
+stop|chattanooga||تشاتانوغا
+stop|knoxville||نوكسفيل
+stop|huntsville||هانتسفيل
+stop|greenvillesc||غرينفيل
+stop|roanoke||رونوك
+stop|charlottesville||شارلوتسفيل
+stop|lafayettela||لافاييت
+stop|ithaca||إيثاكا
+stop|albany||ألباني
+stop|northshore|Costa Norte do Lago Superior|الشاطئ الشمالي لبحيرة سوبيريور
+stop|itasca|Parque Estadual Itasca|متنزه إيتاسكا الحكومي
+stop|porcupine|Montanhas Porcupine|جبال بوركوباين
+stop|tahquamenon|Cataratas Tahquamenon|شلالات تاكوامينون
+stop|devilslake|Parque Estadual Devils Lake|متنزه بحيرة الشيطان الحكومي
+stop|effigymounds|Monumento Nacional Effigy Mounds|نصب إيفيجي ماوندز الوطني
+stop|shawnee|Floresta Nacional Shawnee|غابة شوني الوطنية
+stop|ozarkriverways|Rios Cênicos Nacionais Ozark|مجاري أوزارك الوطنية
+stop|buffaloriver|Rio Nacional Buffalo|نهر بافالو الوطني
+stop|petitjean|Parque Estadual Petit Jean|متنزه بيتي جان الحكومي
+stop|tallgrass|Reserva Nacional Tallgrass Prairie|محمية تالغراس الوطنية
+stop|chickasaw||منطقة تشيكاسو الترفيهية
+stop|wichitamountains|Montanhas Wichita|جبال ويتشيتا
+stop|bigthicket|Reserva Nacional Big Thicket|محمية بيغ ثيكيت الوطنية
+stop|enchantedrock||إنتشانتد روك
+stop|natchez||ناتشيز
+stop|vicksburg||فيكسبرغ
+stop|ocmulgee|Parque Nacional Ocmulgee Mounds|متنزه أوكمولجي ماوندز الوطني
+stop|cloudland|Parque Estadual Cloudland Canyon|متنزه كلاودلاند كانيون الحكومي
+stop|fallcreekfalls|Parque Estadual Fall Creek Falls|متنزه فول كريك فولز الحكومي
+stop|blueridge||بلو ريدج باركواي
+stop|chimneyrock|Parque Estadual Chimney Rock|متنزه تشيمني روك الحكومي
+stop|monongahela||سينيكا روكس
+stop|naturalbridgeva|Parque Estadual Natural Bridge|متنزه الجسر الطبيعي الحكومي
+stop|rickettsglen|Parque Estadual Ricketts Glen|متنزه ريكتس غلين الحكومي
+stop|cherrysprings|Parque Estadual Cherry Springs|متنزه تشيري سبرينغز الحكومي
+stop|catskills|Montanhas Catskill|جبال كاتسكيل
+stop|berkshires||بيركشيرز
+stop|myakka|Parque Estadual do Rio Myakka|متنزه نهر مياكا الحكومي
+stop|crystalriver||كريستال ريفر
+stop|virginislands|Parque Nacional das Ilhas Virgens|متنزه جزر العذراء الوطني
+stop|kamloops||كاملوبس
+stop|lethbridge||ليثبريدج
+stop|sudbury||سادبري
+stop|saultstemarieon||سولت سانت ماري
+stop|kingston||كينغستون
+stop|sherbrooke||شيربروك
+stop|moncton||مونكتون
+stop|saintjohn||سانت جون
+stop|kootenay|Parque Nacional de Kootenay|متنزه كوتيناي الوطني
+stop|revelstoke|Parques Nacionais Monte Revelstoke e Glacier|متنزها جبل ريفلستوك وغلاسير الوطنيان
+stop|wellsgray|Parque Provincial Wells Gray|متنزه ويلز غراي الإقليمي
+stop|mtrobson|Parque Provincial Mount Robson|متنزه جبل روبسون الإقليمي
+stop|garibaldi|Parque Provincial Garibaldi|متنزه غاريبالدي الإقليمي
+stop|manning|Parque Provincial Manning|متنزه مانينغ الإقليمي
+stop|strathcona|Parque Provincial Strathcona|متنزه ستراثكونا الإقليمي
+stop|kananaskis||كاناناسكيس كانتري
+stop|elkisland|Parque Nacional Elk Island|متنزه إلك آيلاند الوطني
+stop|dinosaurpp|Parque Provincial dos Dinossauros|متنزه الديناصورات الإقليمي
+stop|writingonstone|Parque Provincial Writing-on-Stone / Áísínai'pi|متنزه رايتنغ أون ستون الإقليمي
+stop|cypresshills|Parque Interprovincial Cypress Hills|متنزه سايبرس هيلز المشترك بين المقاطعات
+stop|grasslands|Parque Nacional Grasslands|متنزه غراسلاندز الوطني
+stop|princealbert|Parque Nacional Prince Albert|متنزه برنس ألبرت الوطني
+stop|ridingmountain|Parque Nacional Riding Mountain|متنزه رايدينغ ماونتن الوطني
+stop|lakesuperiorpp|Parque Provincial Lake Superior|متنزه بحيرة سوبيريور الإقليمي
+stop|pukaskwa|Parque Nacional Pukaskwa|متنزه بوكاسكوا الوطني
+stop|pointpelee|Parque Nacional Point Pelee|متنزه بوينت بيلي الوطني
+stop|sandbanks|Parque Provincial Sandbanks|متنزه ساندبانكس الإقليمي
+stop|gaspesie|Parque Nacional da Gaspésia|متنزه غاسبيزي الوطني
+stop|bic|Parque Nacional de Bic|متنزه بيك الوطني
+stop|saguenay|Parque Nacional do Fiorde de Saguenay|متنزه فيورد ساغني الوطني
+stop|jacquescartier|Parque Nacional de la Jacques-Cartier|متنزه جاك كارتييه الوطني
+stop|mingan|Reserva do Parque Nacional do Arquipélago de Mingan|محمية أرخبيل مينغان الوطنية
+stop|terranova|Parque Nacional Terra Nova|متنزه تيرا نوفا الوطني
+stop|lanseauxmeadows||لانس أو ميدوز
+stop|peinp|Parque Nacional da Ilha do Príncipe Eduardo|متنزه جزيرة الأمير إدوارد الوطني
+stop|tombstone|Parque Territorial Tombstone|متنزه تومبستون الإقليمي

@@ -1721,6 +1721,14 @@
     "url": "https://www.gobiernodecanarias.org/boc/2026/223/3845.html",
     "date": "2026-11-09"
    }
+  },
+  "US-VI": {
+   "land": {
+    "can": "unclear",
+    "text": "國家公園裡只能在肉桂灣營地紮營。公園以外的公有地，沒有查到能不能野營。",
+    "title": "NPS Virgin Islands: Superintendent's Compendium",
+    "url": "https://www.nps.gov/viis/learn/management/compendium.htm"
+   }
   }
  },
  "cities": {
@@ -1824,6 +1832,15 @@
     "title": "Antalya Kent Haber: Rules for staying in a camper in Antalya (October 2026)",
     "url": "https://antalyakenthaber.com/antalyada-karavanla-konaklama-kurallari-2026-48656",
     "date": "2026-10-27"
+   }
+  },
+  "albany": {
+   "park": {
+    "can": "limited",
+    "text": "住宅許可區平日 8:00 到 18:00，外來車每天最多連續停 2 小時，違者罰 65 美元；晚上和週末不適用。",
+    "title": "City of Albany: Residential Parking Permit Regulations",
+    "url": "https://albanyny.gov/m/faq?cat=50",
+    "date": "2027-01-02"
    }
   },
   "algarve": {
@@ -2160,6 +2177,31 @@
     "date": "2026"
    }
   },
+  "bentonville": {
+   "park": {
+    "can": "limited",
+    "text": "市立公園和步道停車場日出開、23:00 關，車不要留在那裡過夜。",
+    "title": "City of Bentonville: Park Rules",
+    "url": "https://www.bentonville.ar.gov/424/Park-Rules",
+    "date": "2027-01-02"
+   }
+  },
+  "berkshires": {
+   "sleep": {
+    "can": "unclear",
+    "text": "州立保護地只准在指定營位露營，法規把「在任何裝備上睡覺」都算露營，但沒有點名汽車。",
+    "title": "302 CMR 12.08 and 12.02, Camping and Campsites",
+    "url": "https://www.law.cornell.edu/regulations/massachusetts/302-CMR-12-08",
+    "date": "2027-01-02"
+   },
+   "park": {
+    "can": "limited",
+    "text": "遊客中心和威廉斯敦的 Hopper Road 停車場全年可以停車過夜，是給在山上過夜的健行者用的。",
+    "title": "Mass.gov: Mount Greylock Hiking Trail Mileages",
+    "url": "https://www.mass.gov/doc/hiking-trail-mileages-mount-greylock-state-reservation/download",
+    "date": "2027-01-02"
+   }
+  },
   "berlin": {
    "park": {
     "can": "limited",
@@ -2219,6 +2261,22 @@
     "date": "2023-08-03"
    }
   },
+  "bigthicket": {
+   "sleep": {
+    "can": "no",
+    "text": "步道口和路邊停車處都禁止睡在車裡；保護區也沒有可以開車進去的營地。",
+    "title": "National Park Service: Big Thicket Backcountry Camping",
+    "url": "https://www.nps.gov/bith/planyourvisit/backcountry-camping.htm",
+    "date": "2026-05-27"
+   },
+   "park": {
+    "can": "limited",
+    "text": "車要整夜停放，必須持有野地露營許可證；其他車輛不得留在區內過夜。",
+    "title": "National Park Service: Big Thicket Superintendent's Compendium",
+    "url": "https://www.nps.gov/bith/learn/management/superintendents-compendium.htm",
+    "date": "2026-06"
+   }
+  },
   "billings": {
    "sleep": {
     "can": "limited",
@@ -2259,6 +2317,22 @@
     "title": "24.kg: paying for city parking in the app (June 2026)",
     "url": "https://24.kg/obschestvo/378764_vbishkeke_oplatit_parkovku_teper_mojno_cherez_prilojenie_moy_gorod/",
     "date": "2026-06"
+   }
+  },
+  "blueridge": {
+   "sleep": {
+    "can": "no",
+    "text": "全線只能在指定營地過夜，觀景台和路邊都不准睡車裡。",
+    "title": "NPS Blue Ridge Parkway: Frequently Asked Questions",
+    "url": "https://www.nps.gov/blri/faqs.htm",
+    "date": "2027-01-02"
+   },
+   "park": {
+    "can": "limited",
+    "text": "只有拿到野營許可的健行者能把空車留在觀景台過夜，要先打 828-298-2491 登記。",
+    "title": "NPS Blue Ridge Parkway: Frequently Asked Questions",
+    "url": "https://www.nps.gov/blri/faqs.htm",
+    "date": "2027-01-02"
    }
   },
   "bodrum": {
@@ -2449,6 +2523,16 @@
     "text": "市法規第 459 章：沒有許可，不得把汽車當住處超過 48 小時；沒找到禁止短暫過夜的條文。",
     "title": "City of Buffalo Code, Chapter 459: Trailers",
     "url": "https://ecode360.com/11767374"
+   }
+  },
+  "buffaloriver": {
+   "sleep": {
+    "can": "limited",
+    "text": "只能在劃定的營位和河邊礫石灘過夜。11 月中到 3 月 14 日，園內營地先到先得，不收費。",
+    "title": "NPS: Buffalo National River, Superintendent's Compendium, General Regulations",
+    "url": "https://www.nps.gov/buff/learn/management/general-regulations.htm",
+    "date": "2027-01-02",
+    "part": true
    }
   },
   "burlington": {
@@ -2653,6 +2737,15 @@
     "date": "2025-06-12"
    }
   },
+  "catskills": {
+   "sleep": {
+    "can": "no",
+    "text": "州有林地把睡在車裡也算露營，而露營要離道路、步道和水 46 公尺（150 英尺）以上，所以登山口停車場不能睡。",
+    "title": "6 NYCRR 190.0 and 190.3, Use of State Lands",
+    "url": "https://www.law.cornell.edu/regulations/new-york/6-NYCRR-190.0",
+    "date": "2027-01-02"
+   }
+  },
   "cdmx": {
    "park": {
     "can": "limited",
@@ -2714,6 +2807,31 @@
     "url": "https://charleston-sc.gov/1025/Where-to-Park"
    }
   },
+  "charlottesville": {
+   "sleep": {
+    "can": "unclear",
+    "text": "市內公園 22:00 或 23:00 關閉，禁止過夜停車或露營；在街邊車裡睡覺，沒查到明文規定。",
+    "title": "City of Charlottesville: Park Regulations",
+    "url": "https://charlottesville.gov/655/Park-Regulations",
+    "date": "2027-01-02"
+   },
+   "park": {
+    "can": "yes",
+    "text": "兩座市府停車樓 24 小時開放，同一輛車最多停 72 小時；街上 0:00 到 6:00 禁停露營車、長拖車和大客車。",
+    "title": "City of Charlottesville: Parking Information",
+    "url": "https://www.charlottesville.gov/239/Parking-Information",
+    "date": "2027-01-02"
+   }
+  },
+  "cherrysprings": {
+   "sleep": {
+    "can": "limited",
+    "text": "公共觀星區不准過夜。要待到天亮，得住簡易營地，或自備觀星器材並登記天文場。",
+    "title": "Pennsylvania DCNR: Cherry Springs State Park",
+    "url": "https://www.pa.gov/agencies/dcnr/recreation/where-to-go/state-parks/find-a-park/cherry-springs-state-park",
+    "date": "2027-01-02"
+   }
+  },
   "chicago": {
    "sleep": {
     "can": "unclear",
@@ -2727,6 +2845,31 @@
     "text": "車連續 7 天以上沒動、看來沒人要，市府會當成廢棄車。冬季禁停時段看路牌。",
     "title": "City of Chicago: Abandoned Vehicles",
     "url": "https://www.chicago.gov/city/en/depts/streets/provdrs/traffic/svcs/abandoned_vehicles.html"
+   }
+  },
+  "chickasaw": {
+   "sleep": {
+    "can": "no",
+    "text": "園內只能睡在營地的編號營位，車子也一樣；其他停車場不准過夜露營。",
+    "title": "National Park Service: Chickasaw Superintendent's Compendium",
+    "url": "https://www.nps.gov/chic/learn/management/compendium.htm",
+    "date": "2026-12-30"
+   },
+   "park": {
+    "can": "unclear",
+    "text": "戶外區域整天開放，但沒寫空車能不能放過夜；營區 23:00 到 6:00 只准露營的車進出。",
+    "title": "National Park Service: Chickasaw Superintendent's Compendium",
+    "url": "https://www.nps.gov/chic/learn/management/compendium.htm",
+    "date": "2026-12-30"
+   }
+  },
+  "chimneyrock": {
+   "sleep": {
+    "can": "no",
+    "text": "公園沒有營地，傍晚關大門，車子不能留在裡面過夜。",
+    "title": "North Carolina State Parks: Chimney Rock State Park",
+    "url": "https://www.ncparks.gov/state-parks/chimney-rock-state-park",
+    "date": "2027-01-02"
    }
   },
   "chiricahua": {
@@ -2785,6 +2928,15 @@
     "title": "NPS: City of Rocks, Superintendent's Compendium",
     "url": "https://www.nps.gov/ciro/learn/management/superintendent-s-compendium.htm",
     "date": "2023-08-03"
+   }
+  },
+  "cloudland": {
+   "sleep": {
+    "can": "no",
+    "text": "園門 22:00 上鎖，只有登記過夜的客人能留下；沒訂營位、木屋或圓頂帳就得離園。",
+    "title": "Georgia Rule 391-5-1-.03, Access to Sites",
+    "url": "https://www.law.cornell.edu/regulations/georgia/Ga-Comp-R-Regs-R-391-5-1-.03",
+    "date": "2027-01-02"
    }
   },
   "coffsharbour": {
@@ -2928,6 +3080,22 @@
     "date": "2022-07-13"
    }
   },
+  "crystalriver": {
+   "sleep": {
+    "can": "no",
+    "text": "保護區只在白天開放，沒有營地；旁邊的查薩霍維茨卡保護區也禁止露營。",
+    "title": "USFWS: Crystal River tearsheet",
+    "url": "https://www.fws.gov/rivers/sites/default/files/documents/2025-04/crystal-river-tearsheet-2025_508.pdf",
+    "date": "2025-04"
+   },
+   "park": {
+    "can": "no",
+    "text": "市立獵人泉公園禁止過夜停車，關門後留在場內的車會被拖走。",
+    "title": "City of Crystal River: Hunter Springs Park",
+    "url": "https://www.crystalriverfl.org/1355/Hunter-Springs-Park",
+    "date": "2027-01-02"
+   }
+  },
   "curitiba": {
    "park": {
     "can": "limited",
@@ -2944,6 +3112,15 @@
     "title": "South Dakota Game, Fish and Parks: Camping Regulations",
     "url": "https://gfp.sd.gov/camping-regulations",
     "date": "2027-01-02"
+   }
+  },
+  "cypresshills": {
+   "sleep": {
+    "can": "unclear",
+    "text": "沃爾什堡園區禁止露營；兩省公園的網頁都沒提睡在轎車裡，要先打電話問。",
+    "title": "Parks Canada: Fort Walsh, camping and overnight accommodations",
+    "url": "https://parks.canada.ca/lhn-nhs/sk/walsh/visit/loger-stay",
+    "date": "2026"
    }
   },
   "dakar": {
@@ -3082,6 +3259,15 @@
     "date": "2023-12-22"
    }
   },
+  "devilslake": {
+   "sleep": {
+    "can": "no",
+    "text": "公園 23:00 關門、6:00 開門，這段時間只有登記的露營客能留在園內。",
+    "title": "Wisconsin DNR: Opening and closing hours",
+    "url": "https://dnr.wisconsin.gov/topic/parks/rules/hours",
+    "date": "2027-01-02"
+   }
+  },
   "dijon": {
    "park": {
     "can": "limited",
@@ -3106,6 +3292,22 @@
     "title": "NPS: Superintendent's Compendium",
     "url": "https://www.nps.gov/dino/learn/management/dinocompendium.htm",
     "date": "2026-06-16"
+   }
+  },
+  "dinosaurpp": {
+   "sleep": {
+    "can": "unclear",
+    "text": "規定只寫營位上可用帳篷、拖車或露營車，沒提睡在轎車裡，要先問園方。",
+    "title": "Alberta Parks: Regulations",
+    "url": "https://www.albertaparks.ca/albertaparks-ca/plan-your-visit/know-before-you-go/regulations/",
+    "date": "2026-12-16"
+   },
+   "park": {
+    "can": "no",
+    "text": "日間使用區只在 7:00 到 23:00 開放，停車場不能過夜。",
+    "title": "Alberta Parks: Regulations",
+    "url": "https://www.albertaparks.ca/albertaparks-ca/plan-your-visit/know-before-you-go/regulations/",
+    "date": "2026-12-16"
    }
   },
   "doha": {
@@ -3182,6 +3384,22 @@
     "url": "https://www.dubrovnik.hr/uploads/pages/12/Odluka-o-komunalnom-redu-nesluzbeni-procisceni-tekst1.pdf"
    }
   },
+  "duluth": {
+   "sleep": {
+    "can": "no",
+    "text": "市府條例禁止把車停在街道或公路用地上露營、過夜住宿，有立牌指定的營地除外。",
+    "title": "City of Duluth: Selected City Ordinances 2026 (PDF), Sec. 33-82",
+    "url": "https://duluthmn.gov/media/ky1fw122/selected-city-ordinances-2026.pdf",
+    "date": "2026"
+   },
+   "park": {
+    "can": "limited",
+    "text": "路邊最多連停 24 小時；很多街道每週輪流只准停一邊，週日傍晚換邊，下大雪另有禁停令。",
+    "title": "City of Duluth: Selected City Ordinances 2026 (PDF), Sec. 33-85 and 33-97.8",
+    "url": "https://duluthmn.gov/media/ky1fw122/selected-city-ordinances-2026.pdf",
+    "date": "2026"
+   }
+  },
   "dusseldorf": {
    "sleep": {
     "can": "unclear",
@@ -3221,12 +3439,64 @@
     "url": "https://www.edmonton.ca/city_government/bylaws/parking-enforcement-services"
    }
   },
+  "effigymounds": {
+   "sleep": {
+    "can": "no",
+    "text": "園內沒有營地，天黑後關閉，任何人都不能留在裡面過夜。",
+    "title": "NPS: Effigy Mounds Superintendent's Compendium",
+    "url": "https://www.nps.gov/efmo/learn/management/superintendent-compendium.htm",
+    "date": "2024-07-01"
+   }
+  },
+  "elkisland": {
+   "sleep": {
+    "can": "no",
+    "text": "只能在指定營地過夜，路邊停車處、步道口和湖邊遊憩區都不准睡在車上。",
+    "title": "Parks Canada: Elk Island visitor guidelines",
+    "url": "https://parks.canada.ca/pn-np/ab/elkisland/securite-safety/comportements-guidelines",
+    "date": "2026-10-08"
+   }
+  },
+  "enchantedrock": {
+   "sleep": {
+    "can": "no",
+    "text": "22:00 關園；營位只准搭帳篷，要從停車場走進去，沒有能睡車上的位置。",
+    "title": "Texas Parks & Wildlife: Enchanted Rock Campsites",
+    "url": "https://tpwd.texas.gov/state-parks/enchanted-rock/fees-facilities/campsites",
+    "date": "2027-01-02"
+   }
+  },
   "escalante": {
    "sleep": {
     "can": "limited",
     "text": "可以在車上或帳篷過夜，但要先領免費許可；步道口和日間使用區不准露營。",
     "title": "BLM: Grand Staircase-Escalante, Plan Your Visit",
     "url": "https://www.blm.gov/programs/national-conservation-lands/utah/grand-staircase-escalante-national-monument/plan",
+    "date": "2027-01-02"
+   }
+  },
+  "fallcreekfalls": {
+   "sleep": {
+    "can": "no",
+    "text": "只准在園方指定的營地過夜，園方寫明沒有例外；停車場和觀景台都不行。",
+    "title": "Tennessee State Parks: Fall Creek Falls camping",
+    "url": "https://reserve.tnstateparks.com/fall-creek-falls/camping",
+    "date": "2027-01-02"
+   }
+  },
+  "fargo": {
+   "sleep": {
+    "can": "unclear",
+    "text": "法戈市立公園不准過夜，只有林登伍德營地登記後可以；街上能不能睡車裡，沒查到市府條文。",
+    "title": "Fargo Park District: Park ordinance, August 2026 (PDF)",
+    "url": "https://fargoparks.com/sites/default/files/2026-08/Ordinance%20-Final-%208.12.2026.pdf",
+    "date": "2026-08-11"
+   },
+   "park": {
+    "can": "limited",
+    "text": "11 月 1 日到 4 月 15 日，1:00 到 7:00 多條街輪流禁停好鏟雪；市中心整年限制過夜停車，照路牌停。",
+    "title": "City of Fargo: Parking & Abandoned Vehicles",
+    "url": "https://fargond.gov/city-government/departments/police/report-a-crime/parking-abandoned-vehicles",
     "date": "2027-01-02"
    }
   },
@@ -3331,6 +3601,22 @@
     "title": "Knysna Municipality: Roads and Traffic By-Law, Provincial Gazette Extraordinary 8317",
     "url": "https://www.knysna.gov.za/wp-content/uploads/2020/09/Extra-Knysna-traffic.pdf",
     "date": "2020-09-01"
+   }
+  },
+  "garibaldi": {
+   "sleep": {
+    "can": "no",
+    "text": "Rubble Creek 停車場一帶禁止過夜，園內只能睡在訂好的帳篷營地。",
+    "title": "BC Parks: Garibaldi, Black Tusk and Garibaldi Lake area",
+    "url": "https://bcparks.ca/garibaldi-park/black-tusk-garibaldi-lake-area/",
+    "date": "2027-01-02"
+   },
+   "park": {
+    "can": "limited",
+    "text": "惠斯勒 Day Lot 4 有 6 個過夜車位，只給訂了園內營地的人，停車要付費。",
+    "title": "BC Parks: Garibaldi, Singing Pass area",
+    "url": "https://bcparks.ca/garibaldi-park/singing-pass-area/",
+    "date": "2027-01-02"
    }
   },
   "geneva": {
@@ -3457,6 +3743,15 @@
     "date": "2026-06-03"
    }
   },
+  "grasslands": {
+   "sleep": {
+    "can": "no",
+    "text": "只能睡在登記過的營位，路邊停車點、步道口和野餐區都不准睡在車上。",
+    "title": "Parks Canada: Grasslands visitor guidelines",
+    "url": "https://parks.canada.ca/pn-np/sk/grasslands/securite-safety/comportements-guidelines",
+    "date": "2023-06-19"
+   }
+  },
   "graz": {
    "sleep": {
     "can": "unclear",
@@ -3473,6 +3768,15 @@
     "url": "https://www.britz.com/au/en/get-inspired/articles-tips/guide-to-port-campbell-national-park",
     "date": "2027-01-01",
     "part": true
+   }
+  },
+  "greenvillesc": {
+   "sleep": {
+    "can": "unclear",
+    "text": "市府 2025 年 11 月立法，禁止在公共場所睡超過 2 小時；條文有沒有包括睡在車裡，沒有查到。",
+    "title": "Spectrum News, November 25, 2025: Greenville anti-camping ordinance",
+    "url": "https://spectrumlocalnews.com/sc/south-carolina/news/2025/11/25/greenville-anti-camping-ordinance",
+    "date": "2025-11-25"
    }
   },
   "guadalupemtns": {
@@ -3668,6 +3972,15 @@
     "date": "2027-01-02"
    }
   },
+  "huntsville": {
+   "sleep": {
+    "can": "no",
+    "text": "市條例有專條管在車上過夜，公共場所和別人的停車場都算在內；不要睡在車裡，請住營地。",
+    "title": "Huntsville, Alabama: Code of Ordinances, Chapter 25",
+    "url": "https://library.municode.com/al/huntsville/codes/code_of_ordinances?nodeId=COOR_CH25TRVE",
+    "date": "2027-01-02"
+   }
+  },
   "hvar": {
    "sleep": {
     "can": "unclear",
@@ -3716,6 +4029,31 @@
     "title": "Hukuki Haber (legal news), circular of the Istanbul Governorship on caravans",
     "url": "https://www.hukukihaber.net/istanbul-valiliginden-karavan-genelgesi",
     "date": "2025-09-05"
+   }
+  },
+  "itasca": {
+   "sleep": {
+    "can": "no",
+    "text": "22:00 後只有登記的露營者能留在園裡，一個營位限停一輛車。",
+    "title": "Minnesota DNR: State park rules",
+    "url": "https://www.dnr.state.mn.us/state-parks/rules.html",
+    "date": "2027-01-02"
+   }
+  },
+  "ithaca": {
+   "sleep": {
+    "can": "unclear",
+    "text": "市府只寫明城市公園嚴禁露營，沒有提到睡在車裡，路邊能不能睡也沒有寫。",
+    "title": "City of Ithaca: Frequently Asked Questions",
+    "url": "https://www.cityofithacany.gov/m/faq",
+    "date": "2027-01-02"
+   },
+   "park": {
+    "can": "limited",
+    "text": "冬天路邊過夜要照單雙日換邊停，11 月 1 日到 4 月 1 日，晚上 19:00 到隔天 6:00。",
+    "title": "City of Ithaca: When it Snows in Ithaca",
+    "url": "https://www.cityofithacany.gov/m/newsflash/Home/Detail/1579",
+    "date": "2026-12-28"
    }
   },
   "izmir": {
@@ -3803,6 +4141,22 @@
     "date": "2027-01-02"
    }
   },
+  "kananaskis": {
+   "sleep": {
+    "can": "no",
+    "text": "日間停車區一律不准過夜露營，睡車上也要有營地的營位。",
+    "title": "Alberta Parks: Day use areas in Kananaskis",
+    "url": "https://www.albertaparks.ca/parks/kananaskis/kananaskis-country/region-information/day-use/",
+    "date": "2027-01-02"
+   },
+   "park": {
+    "can": "no",
+    "text": "坎莫爾和周圍的省立與國家公園，沒有營位就不能停車過夜。",
+    "title": "Tourism Canmore Kananaskis: FAQs",
+    "url": "https://www.explorecanmore.ca/faqs/",
+    "date": "2027-01-02"
+   }
+  },
   "kaohsiung": {
    "sleep": {
     "can": "limited",
@@ -3856,6 +4210,22 @@
     "date": "2027-01-01"
    }
   },
+  "kingston": {
+   "sleep": {
+    "can": "unclear",
+    "text": "市府條例禁止在所有市立公園露營或使用露營用具；停車條例沒有提到在車裡睡覺。",
+    "title": "City of Kingston: Parks By-law 2009-76 (PDF)",
+    "url": "https://www.cityofkingston.ca/media/z3ujqk0j/recreation_bylaw_parks-and-recreation-facilities.pdf",
+    "date": "2023-12-05"
+   },
+   "park": {
+    "can": "limited",
+    "text": "路邊最多連停 12 小時，市中心不少街道 2:00 到 7:00 禁停；1、2 月全市 1:00 到 7:00 都禁停。",
+    "title": "City of Kingston: Parking By-law 2010-128",
+    "url": "https://www.cityofkingston.ca/by-laws-and-animal-services/commonly-requested-by-laws/by-law-library/parking-by-law/",
+    "date": "2027-01-02"
+   }
+  },
   "klaipeda": {
    "sleep": {
     "can": "limited",
@@ -3907,6 +4277,22 @@
     "date": "2022-06-28"
    }
   },
+  "kootenay": {
+   "sleep": {
+    "can": "no",
+    "text": "車上過夜只能在登記的營位；路邊停車處、步道口和休息區都禁止。",
+    "title": "Parks Canada: Visitor guidelines",
+    "url": "https://parks.canada.ca/voyage-travel/regles-rules",
+    "date": "2027-01-02"
+   },
+   "park": {
+    "can": "no",
+    "text": "過夜的車都要登記在營位上，不能把車留在休息區。",
+    "title": "Parks Canada: Visitor guidelines",
+    "url": "https://parks.canada.ca/voyage-travel/regles-rules",
+    "date": "2027-01-02"
+   }
+  },
   "krakow": {
    "park": {
     "can": "limited",
@@ -3954,6 +4340,15 @@
     "text": "沒有告示的街道可以過夜，同一位置最多 72 小時。夜間許可區 02:00 至 06:00 只准有許可證的車停，要看路牌。",
     "title": "LADOT, Parking in LA (72 hours: LAist parking guide)",
     "url": "https://ladot.lacity.gov/projects/parking-la"
+   }
+  },
+  "lakesuperiorpp": {
+   "sleep": {
+    "can": "no",
+    "text": "關園時間內只有登記的露營客能留在園內；想過夜就訂營位。",
+    "title": "Ontario Parks: Lake Superior park rules",
+    "url": "https://www.ontarioparks.ca/park/lakesuperior/rules",
+    "date": "2027-01-02"
    }
   },
   "langkawi": {
@@ -4022,6 +4417,23 @@
     "title": "Reglamento de Policía y Vialidad para el Municipio de León (art. 122, 123)",
     "url": "https://normatividadmunicipal.leon.gob.mx/archivos/Reglamento_de_Polica_y_Vialidad_para_el_-945705416-detreg-142.pdf",
     "date": "2025-05-15"
+   }
+  },
+  "lethbridge": {
+   "park": {
+    "can": "limited",
+    "text": "市中心停車場要鏟雪和維護，不准過夜；路邊停車的網頁沒有寫能不能過夜，先打 311 問。",
+    "title": "City of Lethbridge: Parking downtown",
+    "url": "https://www.lethbridge.ca/roads-parking-transit/parking/parking-downtown/",
+    "date": "2027-01-02"
+   }
+  },
+  "lexington": {
+   "park": {
+    "can": "limited",
+    "text": "市區街道同一處最多停 24 小時；有些路段立牌，凌晨 2:00 到 6:00 不准停。",
+    "title": "Lexington-Fayette Code of Ordinances: Parking",
+    "url": "https://codelibrary.amlegal.com/codes/lexingtonfayettecoky/latest/lexingtonfayettecoky_code/0-0-0-13081"
    }
   },
   "lille": {
@@ -4167,6 +4579,15 @@
     "url": "https://frentemarfunchal.pt/mobilidade-2/parquimetros/"
    }
   },
+  "madison": {
+   "park": {
+    "can": "yes",
+    "text": "市營停車樓可以停過夜，最多 48 小時；路邊也是 48 小時，冬天夜裡要看單雙日換邊。",
+    "title": "City of Madison: Capitol Square North Garage",
+    "url": "https://www.cityofmadison.com/parking/garages-lots/capitol-square-north-garage",
+    "date": "2027-01-02"
+   }
+  },
   "madrid": {
    "sleep": {
     "can": "unclear",
@@ -4255,6 +4676,22 @@
     "title": "Top Gear Philippines (magazine), Manila City no-parking zones under MMDA Regulation 25-001",
     "url": "https://www.topgear.com.ph/news/motoring-news/manila-city-no-parking-zones-a2619-20250917",
     "date": "2025-09-17"
+   }
+  },
+  "manning": {
+   "sleep": {
+    "can": "limited",
+    "text": "冬天閃電湖日用區開放設備自足的車輛過夜，每晚 13 加元，不能搭帳篷或生火。",
+    "title": "Manning Park Resort: Camping",
+    "url": "https://manningpark.com/camping/",
+    "date": "2027-01-02"
+   },
+   "park": {
+    "can": "limited",
+    "text": "車只能停在日用區和營地劃定的車位；營位費含一輛車。",
+    "title": "BC Parks: Camping and day-use guide",
+    "url": "https://bcparks.ca/plan-your-trip/visit-responsibly/camping-day-use-guide/",
+    "date": "2027-01-02"
    }
   },
   "manuelantonio": {
@@ -4405,6 +4842,15 @@
     "date": "2026-12-17"
    }
   },
+  "mingan": {
+   "sleep": {
+    "can": "no",
+    "text": "島上沒有車路；過夜要有露營許可證，只能睡在許可證寫的那個營位。",
+    "title": "Parks Canada: Mingan, regulations",
+    "url": "https://parks.canada.ca/pn-np/qc/mingan/securite-safety/reg",
+    "date": "2027-01-02"
+   }
+  },
   "missoula": {
    "sleep": {
     "can": "no",
@@ -4432,6 +4878,22 @@
     "date": "2026-12-11"
    }
   },
+  "moncton": {
+   "sleep": {
+    "can": "unclear",
+    "text": "市府的停車頁沒說能不能睡在車上，條例原文這次打不開；想睡車裡先打 506-853-3333 問，或直接去營地。",
+    "title": "City of Moncton: Parking",
+    "url": "https://www.moncton.ca/en/my-services/get-around/parking",
+    "date": "2027-01-02"
+   },
+   "park": {
+    "can": "limited",
+    "text": "多數街道可停過夜；12 月 1 日到 4 月 15 日遇除雪，16:00 前公告，當晚 0:00 到 7:00 禁停。市營停車場夜間一次 3 加元。",
+    "title": "City of Moncton: Winter Parking Restrictions",
+    "url": "https://www.moncton.ca/en/my-services-snow-clearing-operations/winter-parking-restrictions",
+    "date": "2027-01-02"
+   }
+  },
   "monolake": {
    "sleep": {
     "can": "limited",
@@ -4439,6 +4901,14 @@
     "title": "Mono Lake Committee: Camping in the Mono Basin",
     "url": "https://www.monolake.org/wp-content/uploads/2020/09/campingmonobasin.pdf",
     "date": "2016-08"
+   }
+  },
+  "monongahela": {
+   "sleep": {
+    "can": "limited",
+    "text": "森林裡許多路邊可以散居露營，車不能開離道路；Dolly Sods 的 19、75 號林道兩側 91 公尺（300 英尺）內禁止。",
+    "title": "USDA Forest Service: Dolly Sods Wilderness",
+    "url": "https://fs.usda.gov/r09/monongahela/recreation/dolly-sods-wilderness"
    }
   },
   "montauk": {
@@ -4489,6 +4959,15 @@
     "date": "2026-11-17"
    }
   },
+  "mtrobson": {
+   "park": {
+    "can": "limited",
+    "text": "車只能停在日用區和營地劃定的車位；營位費含一輛車。",
+    "title": "BC Parks: Camping and day-use guide",
+    "url": "https://bcparks.ca/plan-your-trip/visit-responsibly/camping-day-use-guide/",
+    "date": "2027-01-02"
+   }
+  },
   "mtshasta": {
    "sleep": {
     "can": "unclear",
@@ -4527,6 +5006,15 @@
     "text": "居民停車區的混合車位可付費久停，沒有時數上限，但每 24 小時要買一張新票。",
     "title": "Landeshauptstadt München, Parkraummanagement",
     "url": "https://stadt.muenchen.de/infos/parkraummanagement.html"
+   }
+  },
+  "myakka": {
+   "sleep": {
+    "can": "no",
+    "text": "公園日落關門，之後只有登記過夜的營地住客可以留下，停車場不能過夜。",
+    "title": "Florida Administrative Code 62D-2.014",
+    "url": "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-62D-2-014",
+    "date": "2027-01-02"
    }
   },
   "myrtlebeach": {
@@ -4602,6 +5090,22 @@
     "url": "https://nashville.gov/departments/transportation/traffic-and-parking/parking/paid-parking"
    }
   },
+  "natchez": {
+   "sleep": {
+    "can": "no",
+    "text": "古道公路沿線只准在指定營地過夜，鎮上的國家公園景點白天才開放，禁止露營。",
+    "title": "National Park Service: Camping Along the Natchez Trace Parkway",
+    "url": "https://www.nps.gov/natr/planyourvisit/camping.htm",
+    "date": "2026-08-21"
+   },
+   "park": {
+    "can": "no",
+    "text": "翡翠土丘、凹陷古道等停車點日出開、日落關，沒有事先核准不准過夜停車。",
+    "title": "National Park Service: Natchez Trace Parkway Superintendent's Compendium",
+    "url": "https://www.nps.gov/natr/learn/management/superintendents-compendium.htm",
+    "date": "2026"
+   }
+  },
   "naturalbridges": {
    "sleep": {
     "can": "limited",
@@ -4616,6 +5120,15 @@
     "text": "環路沿線不准把車留著過夜。",
     "title": "NPS: Natural Bridges, Park Regulations",
     "url": "https://www.nps.gov/nabr/planyourvisit/parkregulations.htm",
+    "date": "2027-01-02"
+   }
+  },
+  "naturalbridgeva": {
+   "sleep": {
+    "can": "no",
+    "text": "公園 22:00 到 6:00 除了登記的露營客都不准停留；園內營地只能搭帳篷，車開不進營位。",
+    "title": "Virginia Administrative Code 4VAC5-30: State Parks Regulations",
+    "url": "https://law.lis.virginia.gov/admincodefull/title4/agency5/chapter30/",
     "date": "2027-01-02"
    }
   },
@@ -4689,6 +5202,15 @@
     "date": "2025-07-25"
    }
   },
+  "northshore": {
+   "sleep": {
+    "can": "no",
+    "text": "州立公園晚上 22:00 關，只有登記的露營者能留下；車子要停在訂好的營位上。",
+    "title": "Minnesota DNR: State park rules",
+    "url": "https://www.dnr.state.mn.us/state-parks/rules.html",
+    "date": "2027-01-02"
+   }
+  },
   "noumea": {
    "park": {
     "can": "yes",
@@ -4704,6 +5226,15 @@
     "text": "路牌沒寫別的，同一個位置最多連停 7 天。掃街時段要移車，看路牌。",
     "title": "NYC311: Vehicle Parked for More Than Seven Days",
     "url": "https://portal.311.nyc.gov/article?kanumber=KA-01986"
+   }
+  },
+  "ocmulgee": {
+   "sleep": {
+    "can": "no",
+    "text": "公園沒有營地也不准露營，17:00 清場關門，車子不能留在裡面過夜。",
+    "title": "NPS Ocmulgee Mounds: Superintendent's Compendium",
+    "url": "https://www.nps.gov/ocmu/learn/management/superintendent-s-compendium.htm",
+    "date": "2027-01-02"
    }
   },
   "okinawa": {
@@ -4803,6 +5334,16 @@
     "date": "2027-01-01"
    }
   },
+  "ozarkriverways": {
+   "sleep": {
+    "can": "limited",
+    "text": "想在車上過夜，只能用園內劃定的營地；路邊和歷史建築旁不行，礫石灘只給划船來的人。",
+    "title": "NPS: Ozark National Scenic Riverways, Superintendent's Compendium",
+    "url": "https://www.nps.gov/ozar/learn/management/ozar-superintendent-s-compendium.htm",
+    "date": "2027-01-02",
+    "part": true
+   }
+  },
   "palermo": {
    "park": {
     "can": "yes",
@@ -4876,6 +5417,15 @@
     "title": "Pattaya Mail: camping ban explained at Jomtien Beach (July 2026)",
     "url": "https://www.pattayamail.com/news/tourists-cooperate-after-camping-ban-explained-at-jomtien-beach-559467",
     "date": "2026-07"
+   }
+  },
+  "peinp": {
+   "sleep": {
+    "can": "unclear",
+    "text": "兩個營地列出的露營設備是帳篷、拖車和露營車，沒提到轎車。想睡在車裡先打電話問營地。",
+    "title": "Parks Canada: PEI National Park, Cavendish Campground",
+    "url": "https://parks.canada.ca/pn-np/pe/pei-ipe/activ/camping/cavendish",
+    "date": "2027-01-02"
    }
   },
   "penang": {
@@ -4984,6 +5534,15 @@
     "date": "2021-10-07"
    }
   },
+  "pointpelee": {
+   "sleep": {
+    "can": "no",
+    "text": "路邊、步道口和日用停車場都不准過夜，睡在車裡也算；園裡只有亨利營地的 24 間營屋能住。",
+    "title": "Parks Canada: Point Pelee, park regulations",
+    "url": "https://parks.canada.ca/pn-np/on/pelee/securite-safety/reglementation-guidelines",
+    "date": "2027-01-02"
+   }
+  },
   "pointreyes": {
    "sleep": {
     "can": "no",
@@ -4997,6 +5556,15 @@
     "text": "所有停車場和道路 0:00 到 6:00 禁止過夜停車，只有持健行營地許可的人可以停在步道口。",
     "title": "NPS: Point Reyes Superintendent's Compendium",
     "url": "https://www.nps.gov/pore/learn/management/lawsandpolicies_superintendents_compendium.htm",
+    "date": "2027-01-02"
+   }
+  },
+  "porcupine": {
+   "sleep": {
+    "can": "no",
+    "text": "州立公園只准在營位過夜，22:00 到 8:00 在停車場睡覺就算露營，不允許。",
+    "title": "Michigan Administrative Code R 299.922 (Cornell Law School)",
+    "url": "https://www.law.cornell.edu/regulations/michigan/Mich-Admin-Code-R-299-922",
     "date": "2027-01-02"
    }
   },
@@ -5066,6 +5634,22 @@
     "url": "https://parking.praha.eu/en/parking-options-in-prague/parking-in-zones/blue-zone/"
    }
   },
+  "princealbert": {
+   "sleep": {
+    "can": "no",
+    "text": "睡在車上只能在登記的營位；路邊停車處、步道口和休息區都不行。",
+    "title": "Parks Canada: Prince Albert regulations and guidelines",
+    "url": "https://parks.canada.ca/pn-np/sk/princealbert/securite-safety/reglementation-guidelines",
+    "date": "2027-01-02"
+   },
+   "park": {
+    "can": "no",
+    "text": "主沙灘和社區會堂的停車場只開到 23:00，不能停過夜。",
+    "title": "Parks Canada: Prince Albert facilities and services",
+    "url": "https://parks.canada.ca/pn-np/sk/princealbert/visit/services",
+    "date": "2026-12-17"
+   }
+  },
   "puebla": {
    "park": {
     "can": "limited",
@@ -5082,6 +5666,15 @@
     "title": "Reglamento de Tránsito y Vialidad, Puerto Vallarta, Jalisco",
     "url": "https://docs.mexico.justia.com/transito_y_vialidad/Transito_y_Vialidad_Puerto_Vallarta.pdf",
     "date": "2006-12-14"
+   }
+  },
+  "pukaskwa": {
+   "sleep": {
+    "can": "no",
+    "text": "路邊停車處、步道口和休息區都不能過夜，睡在車上也不行；車要登記在營位。",
+    "title": "Parks Canada: Pukaskwa visitor guidelines",
+    "url": "https://parks.canada.ca/pn-np/on/pukaskwa/visit/comportements-guidelines",
+    "date": "2027-01-02"
    }
   },
   "puntadeleste": {
@@ -5193,6 +5786,22 @@
     "date": "2024-01-05"
    }
   },
+  "revelstoke": {
+   "sleep": {
+    "can": "no",
+    "text": "停車場禁止在車上過夜，冰川國家公園冬天也沒有汽車營地。",
+    "title": "Parks Canada: Winter driving in Rogers Pass",
+    "url": "https://parks.canada.ca/pn-np/bc/glacier/visit/hiver-winter/conduite-driving",
+    "date": "2026-10-05"
+   },
+   "park": {
+    "can": "no",
+    "text": "過夜的車都要登記在營位上，不能把車留在休息區。",
+    "title": "Parks Canada: Visitor guidelines",
+    "url": "https://parks.canada.ca/voyage-travel/regles-rules",
+    "date": "2027-01-02"
+   }
+  },
   "richmond": {
    "sleep": {
     "can": "unclear",
@@ -5205,6 +5814,24 @@
     "text": "有限時路牌的路段只能停 15 分鐘到 3 小時，超時罰 $30。換位置要離原處 500 英尺以上。",
     "title": "City of Richmond: Parking Enterprise",
     "url": "https://rva.gov/public-works/parking-enterprise"
+   }
+  },
+  "rickettsglen": {
+   "sleep": {
+    "can": "no",
+    "text": "日落後閉園；沒有營位許可，不准在園內擺睡袋、帳篷或露營車過夜。",
+    "title": "17 Pa. Code 11.218, Camping in State Parks",
+    "url": "https://www.law.cornell.edu/regulations/pennsylvania/17-Pa-Code-SS-11-218",
+    "date": "2027-01-02"
+   }
+  },
+  "ridingmountain": {
+   "sleep": {
+    "can": "no",
+    "text": "只能在指定營地過夜；停車場、步道口和休息區都不能露營。",
+    "title": "Parks Canada: Riding Mountain regulations",
+    "url": "https://parks.canada.ca/pn-np/mb/riding/info/reglements-regulations",
+    "date": "2027-01-02"
    }
   },
   "rio": {
@@ -5223,6 +5850,15 @@
     "title": "日照同城轉載：日照市機動車停放服務收費管理辦法 (2025-07-09)",
     "url": "https://www.163.com/dy/article/K41U2NSK05149LPE.html",
     "date": "2025-07-09"
+   }
+  },
+  "roanoke": {
+   "sleep": {
+    "can": "no",
+    "text": "城外的羅阿諾克郡禁止把汽車當睡覺的地方，最多罰 250 美元；市內公園 23:00 關閉，禁止露營。",
+    "title": "Rutherford Institute: Roanoke County Code 13-14 (2019)",
+    "url": "https://rutherford.org/publications_resources/on_the_front_lines/napping_not_allowed_ban_on_sleeping_in_cars_could_allow_police_to_seize_car_occupants_vehicles_and_carry_out_warrantless_searches",
+    "date": "2019-04"
    }
   },
   "rochester": {
@@ -5281,6 +5917,24 @@
     "url": "https://www.cityofsacramento.gov/content/dam/portal/attorney/FAQs-Persons-Experiencing-Homelessness.pdf"
    }
   },
+  "saguenay": {
+   "park": {
+    "can": "unclear",
+    "text": "塔杜薩克的停車頁寫「禁止過夜停車」，前一句講的是露營車，沒說轎車算不算。",
+    "title": "Tadoussac: Find a parking",
+    "url": "https://www.tadoussac.com/en/useful-information/find-parking",
+    "date": "2027-01-02"
+   }
+  },
+  "saintjohn": {
+   "park": {
+    "can": "limited",
+    "text": "娛樂區 11 月 1 日到 4 月 30 日路邊不能過夜。冬天宣布禁停時，市中心 23:00 到 7:00 不能停，罰 60 加元起，還會拖吊。",
+    "title": "City of Saint John: Winter parking and bans",
+    "url": "https://saintjohn.ca/en/parking/winter-parking-bans",
+    "date": "2027-01-02"
+   }
+  },
   "saintmalo": {
    "park": {
     "can": "limited",
@@ -5336,6 +5990,22 @@
     "title": "San Antonio Ordinance 100379, adding Sec. 21-28 Camping in public",
     "url": "https://webapp1.sanantonio.gov/archivedagendas/CC02011/63mt01!.PDF",
     "date": "2005-02-03"
+   }
+  },
+  "sandbanks": {
+   "sleep": {
+    "can": "no",
+    "text": "當日車證的車不能過夜，晚上關園前就要離開，只有訂了營位才能留下。",
+    "title": "Ontario Regulation 347/07: Provincial parks, general provisions",
+    "url": "https://www.ontario.ca/laws/docs/070347_e.doc",
+    "date": "2026-07-03"
+   },
+   "park": {
+    "can": "no",
+    "text": "郡內的停車場和沙灘都不准露營，露營車過夜只能進正式營地；12 月到 3 月每天 0:00 到 6:00 全郡街道禁停。",
+    "title": "Prince Edward County: Summer parking",
+    "url": "https://www.thecounty.ca/residents/summer-hub/summer-hub-parking-2/",
+    "date": "2027-01-02"
    }
   },
   "sanjosecr": {
@@ -5439,6 +6109,22 @@
     "title": "Uncivilized tourists: barrage of checks in Arzachena | L'Unione Sarda",
     "url": "https://www.unionesarda.it/en/sardinia/on-the-beach-campers-garbage-and-cigarettes-a-barrage-of-fines-in-arzachena-dcuq9prc",
     "date": "2022-08-16"
+   }
+  },
+  "saultstemarieon": {
+   "sleep": {
+    "can": "unclear",
+    "text": "市府條例禁止在任何公園露營或居住，公園 22:00 到 7:00 關閉；街上睡車裡，條例沒寫。",
+    "title": "City of Sault Ste. Marie: Parks By-law 80-128 (PDF), Section 4",
+    "url": "https://saultstemarie.ca/wp-content/uploads/2024/09/80-128-Parks.pdf",
+    "date": "2023-08-28"
+   },
+   "park": {
+    "can": "limited",
+    "text": "11 月到 4 月的 0:00 到 6:00 全市路邊禁停，罰 50 加元或拖吊；公園停車場不准停過夜。",
+    "title": "City of Sault Ste. Marie: Parking lots and on-street parking",
+    "url": "https://saultstemarie.ca/live/transit/parking/parking-lots-on-street-parking/",
+    "date": "2027-01-02"
    }
   },
   "sawtooth": {
@@ -5603,6 +6289,20 @@
     "date": "2022-07-18"
    }
   },
+  "shawnee": {
+   "sleep": {
+    "can": "limited",
+    "text": "森林裡可以免費原始露營，28 天內最多 14 天，離營地和野餐區至少 0.4 公里（¼英里）；車要留在林道上。",
+    "title": "U.S. Forest Service: Shawnee Occupancy and Use Order 09-08-25-02",
+    "url": "https://www.fs.usda.gov/r09/shawnee/alerts/09-08-25-02-occupancy-and-use"
+   },
+   "park": {
+    "can": "limited",
+    "text": "標示日間使用的地方 22:00 到 6:00 不准停車；步道口准許過夜停車。",
+    "title": "U.S. Forest Service: Shawnee Safety & Ethics",
+    "url": "https://www.fs.usda.gov/r09/shawnee/safety-ethics"
+   }
+  },
   "shenzhen": {
    "sleep": {
     "can": "limited",
@@ -5620,6 +6320,15 @@
     "date": "2026-05-11"
    }
   },
+  "sherbrooke": {
+   "park": {
+    "can": "limited",
+    "text": "11 月 15 日到 3 月 31 日，路邊 0:00 到 7:00 禁停，除非當晚解除；其他季節看路牌。",
+    "title": "Ville de Sherbrooke: Stationnement hivernal de nuit",
+    "url": "https://www.sherbrooke.ca/fr/services-a-la-population/stationnement/stationnement-hivernal-de-nuit",
+    "date": "2027-01-02"
+   }
+  },
   "silverfalls": {
    "sleep": {
     "can": "no",
@@ -5635,6 +6344,15 @@
     "text": "許多組屋（HDB）停車場 22:00 到 07:00 只給月票車停，進場前看告示牌。有過夜方案的停車場，過夜費有上限。",
     "title": "Ask Gov, Parking.sg FAQ on overnight parking",
     "url": "https://ask.gov.sg/parkingsg/questions/cmh9zcjit01n7f9d6g5jscii9"
+   }
+  },
+  "siouxfalls": {
+   "sleep": {
+    "can": "unclear",
+    "text": "2025 年的條例禁止在公園和街道搭「住所」超過 2 小時，點名帳篷和棚子，沒提到車子。",
+    "title": "Pigeon605: Sioux Falls approves ban on encampments in public places",
+    "url": "https://pigeon605.com/sioux-falls-approves-ban-on-encampments-in-public-places/",
+    "date": "2025-08-20"
    }
   },
   "skopje": {
@@ -5763,6 +6481,22 @@
     "url": "https://parkering.stockholm/en/paying-to-park/tariff-zones-and-fees/"
    }
   },
+  "strathcona": {
+   "sleep": {
+    "can": "limited",
+    "text": "只能在付費營地過夜；休息區和步道口都禁止露營，會被趕走或開罰。",
+    "title": "BC Parks: Strathcona Park",
+    "url": "https://bcparks.ca/strathcona-park/",
+    "date": "2027-01-02"
+   },
+   "park": {
+    "can": "limited",
+    "text": "冬天去山裡過夜的人，要先向 Raven Lodge 拿免費停車證，不然會被拖吊。",
+    "title": "BC Parks: Paradise Meadows winter parking (PDF)",
+    "url": "https://nrs.objectstore.gov.bc.ca/kuwyyf/paradise_meadows_parking_restrictions_for_the_winter_season_05eb366602.pdf",
+    "date": "2027-01-02"
+   }
+  },
   "stuttgart": {
    "park": {
     "can": "limited",
@@ -5770,6 +6504,22 @@
     "title": "Landeshauptstadt Stuttgart, Pressemitteilung: Neue Parkregelung in Teilen der Stadtbezirke Ost, Bad Cannstatt und Vaihingen",
     "url": "https://www.stuttgart.de/pressemitteilungen/2025/januar/neue-parkregelung-in-teilen-der-stadtbezirke-ost-bad-cannstatt-und-vaihingen-ab-1.mai.php",
     "date": "2025-01"
+   }
+  },
+  "sudbury": {
+   "sleep": {
+    "can": "unclear",
+    "text": "市府條例禁止在公園裡居住、露營或停露營拖車，公園 23:00 到 6:00 關門；街上睡車裡，條例沒寫。",
+    "title": "City of Greater Sudbury: Parks By-law 2013-54 (PDF), Sections 15 and 26",
+    "url": "https://www.greatersudbury.ca/city-hall/bylaws/by-law-pdfs-en/c-by-law-2013-541/",
+    "date": "2025"
+   },
+   "park": {
+    "can": "no",
+    "text": "路邊同一處最多連停 4 小時；12 月 1 日到 3 月 31 日的 0:00 到 7:00 全面禁停，會開單或拖吊。",
+    "title": "City of Greater Sudbury: Winter Overnight Parking Ban",
+    "url": "https://www.greatersudbury.ca/live/transportation-parking-and-roads/parking/winter-overnight-parking-ban1/",
+    "date": "2027-01-02"
    }
   },
   "suzhou": {
@@ -5805,6 +6555,15 @@
     "title": "Plage de Vaiava: Service du tourisme",
     "url": "https://www.service-public.pf/sdt/st-vaiava/",
     "date": "2025-08-21"
+   }
+  },
+  "tahquamenon": {
+   "sleep": {
+    "can": "no",
+    "text": "州立公園只准在營位過夜，22:00 到 8:00 在停車場睡覺就算露營，不允許。",
+    "title": "Michigan Administrative Code R 299.922 (Cornell Law School)",
+    "url": "https://www.law.cornell.edu/regulations/michigan/Mich-Admin-Code-R-299-922",
+    "date": "2027-01-02"
    }
   },
   "taichung": {
@@ -5856,6 +6615,22 @@
     "title": "臺北市處理妨礙道路交通及久停公有停車場車輛自治條例",
     "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL004757",
     "date": "2025-12-30"
+   }
+  },
+  "tallgrass": {
+   "sleep": {
+    "can": "no",
+    "text": "保護區只開放白天活動，不准露營，也不准在停車場過夜。",
+    "title": "National Park Service: Tallgrass Prairie Superintendent's Compendium",
+    "url": "https://www.nps.gov/tapr/learn/management/superintendent-s-compendium.htm",
+    "date": "2025-12-18"
+   },
+   "park": {
+    "can": "no",
+    "text": "停車場不准停過夜；沒有許可停超過 24 小時，車子會被拖走，費用自付。",
+    "title": "National Park Service: Tallgrass Prairie Superintendent's Compendium",
+    "url": "https://www.nps.gov/tapr/learn/management/superintendent-s-compendium.htm",
+    "date": "2025-12-18"
    }
   },
   "tamarindo": {
@@ -5934,6 +6709,15 @@
     "date": "2026-05-06"
    }
   },
+  "terranova": {
+   "sleep": {
+    "can": "unclear",
+    "text": "營地規則列出的露營設備是帳篷、拖車、露營車，沒提到轎車。想睡在車裡先問營地。",
+    "title": "Parks Canada: Terra Nova, Newman Sound campground (2027)",
+    "url": "https://parks.canada.ca/pn-np/nl/terranova/activ/camping/ns",
+    "date": "2027-01-02"
+   }
+  },
   "thehague": {
    "sleep": {
     "can": "no",
@@ -5974,6 +6758,15 @@
     "text": "警視廳提醒：路上連停 12 小時以上，或夜間 8 小時以上，可能被追訴。",
     "title": "駐車禁止除外指定車（障害をお持ちの方） 警視庁",
     "url": "https://www.keishicho.metro.tokyo.lg.jp/tetsuzuki/kotsu/seido/jogai.html"
+   }
+  },
+  "tombstone": {
+   "sleep": {
+    "can": "unclear",
+    "text": "園裡任何地方過夜都要露營許可證，不只是營地。公路停車處能不能睡車上，沒找到官方說法，住營地最穩當。",
+    "title": "Government of Yukon: Rules and safety at campgrounds and recreation sites",
+    "url": "https://yukon.ca/en/rules-and-safety-campgrounds-and-recreation-sites",
+    "date": "2027-01-02"
    }
   },
   "toronto": {
@@ -6140,6 +6933,15 @@
     "date": "2026-03-25"
    }
   },
+  "vicksburg": {
+   "sleep": {
+    "can": "no",
+    "text": "園內禁止露營，環園公路 17:00 關閉，不能在車上過夜。",
+    "title": "NPS Vicksburg: Superintendent's Compendium",
+    "url": "https://www.nps.gov/vick/learn/management/superintendents-compendium.htm",
+    "date": "2026-12-16"
+   }
+  },
   "vienna": {
    "sleep": {
     "can": "limited",
@@ -6164,6 +6966,15 @@
     "part": true
    }
   },
+  "virginislands": {
+   "sleep": {
+    "can": "no",
+    "text": "園內只准在肉桂灣營地過夜，要先訂位；營地也規定不能睡在帳篷外面。",
+    "title": "NPS Virgin Islands: Superintendent's Compendium",
+    "url": "https://www.nps.gov/viis/learn/management/compendium.htm",
+    "date": "2026-12-09"
+   }
+  },
   "warsaw": {
    "park": {
     "can": "limited",
@@ -6181,6 +6992,15 @@
     "date": "2022-08-01"
    }
   },
+  "wellsgray": {
+   "park": {
+    "can": "limited",
+    "text": "車只能停在日用區和營地劃定的車位；營位費含一輛車。",
+    "title": "BC Parks: Camping and day-use guide",
+    "url": "https://bcparks.ca/plan-your-trip/visit-responsibly/camping-day-use-guide/",
+    "date": "2027-01-02"
+   }
+  },
   "whitsundays": {
    "sleep": {
     "can": "limited",
@@ -6189,6 +7009,38 @@
     "url": "https://sailing-whitsundays.com/article/where-to-park-in-the-whitsundays",
     "date": "2026-10-01",
     "part": true
+   }
+  },
+  "wichitamountains": {
+   "sleep": {
+    "can": "no",
+    "text": "只能睡在多麗絲營地，而且一定要先在 Recreation.gov 訂位；其他地方都不准過夜。",
+    "title": "U.S. Fish and Wildlife Service: Wichita Mountains Rules and Policies",
+    "url": "https://www.fws.gov/locations/wichita-mountains-wildlife-refuge/rules-and-policies",
+    "date": "2026-11-09"
+   },
+   "park": {
+    "can": "no",
+    "text": "停車場、停車灣和步道口日落到日出關閉；主要道路晚上只准通過，不准停留。",
+    "title": "U.S. Fish and Wildlife Service: Wichita Mountains Rules and Policies",
+    "url": "https://www.fws.gov/locations/wichita-mountains-wildlife-refuge/rules-and-policies",
+    "date": "2026-11-09"
+   }
+  },
+  "writingonstone": {
+   "sleep": {
+    "can": "unclear",
+    "text": "規定只寫營位上可用帳篷、拖車或露營車，沒提睡在轎車裡，要先問園方。",
+    "title": "Alberta Parks: Regulations",
+    "url": "https://www.albertaparks.ca/albertaparks-ca/plan-your-visit/know-before-you-go/regulations/",
+    "date": "2026-12-16"
+   },
+   "park": {
+    "can": "no",
+    "text": "日間使用區只在 7:00 到 23:00 開放，停車場不能過夜。",
+    "title": "Alberta Parks: Regulations",
+    "url": "https://www.albertaparks.ca/albertaparks-ca/plan-your-visit/know-before-you-go/regulations/",
+    "date": "2026-12-16"
    }
   },
   "wuhan": {
@@ -7610,6 +8462,729 @@
    "note": "營位有獨立衛浴和電，一般轎車走萊索馬村那條路就能到。",
    "title": "Senyati for Dummies Q&A",
    "url": "https://senyati.com/wp-content/uploads/2026/08/info-senyati-for-dummies-qa-2024-1.pdf"
+  },
+  {
+   "name": "上坎貝爾水庫營地 Upper Campbell Reservoir",
+   "lat": 49.96483,
+   "lon": -125.58104,
+   "region": "CA",
+   "stop": "strathcona",
+   "kind": "camp",
+   "sleep": "unstated",
+   "price": "免費",
+   "toilet": true,
+   "note": "BC Hydro 的水庫邊營地，21 格，全年開，不能預訂；28 號公路旁有路標",
+   "title": "BC Hydro: Upper Campbell Reservoir campground",
+   "url": "https://www.bchydro.com/community/recreation_areas/vancouver-island/upper-campbell-reservoir.html"
+  },
+  {
+   "name": "乾溪谷省立公園營地 Dry Gulch Park",
+   "lat": 50.58602,
+   "lon": -116.0356,
+   "region": "CA",
+   "stop": "kootenay",
+   "kind": "camp",
+   "sleep": "unstated",
+   "price": "每晚 25 到 36.5 加元，外省和外國旅客每次入住另加 20 加元（2026 年）",
+   "toilet": true,
+   "note": "鐳溫泉鎮南邊 4.5 公里（2.8 英里），27 格中 9 格先到先得",
+   "title": "BC Parks: Dry Gulch Park",
+   "url": "https://bcparks.ca/dry-gulch-park/"
+  },
+  {
+   "name": "保羅湖省立公園日用區 Paul Lake Park day-use area",
+   "lat": 50.74436,
+   "lon": -120.11369,
+   "region": "CA",
+   "stop": "kamloops",
+   "kind": "camp",
+   "sleep": "unstated",
+   "price": "淡季免費",
+   "toilet": true,
+   "note": "10 月 31 日大門關後，設備自足的人可在日用區露營，沒有服務",
+   "title": "BC Parks: Paul Lake Park",
+   "url": "https://bcparks.ca/paul-lake-park/"
+  },
+  {
+   "name": "八旗營地 8 Flags Campground",
+   "lat": 49.14499,
+   "lon": -112.08208,
+   "region": "CA",
+   "stop": "writingonstone",
+   "kind": "camp",
+   "sleep": "unstated",
+   "price": "無水電每晚 20 加元（2026 年）",
+   "toilet": true,
+   "note": "4 號公路旁，全年開，先到先得；10 月起冬季價，水關掉",
+   "title": "Town of Milk River: Camping facilities",
+   "url": "https://milkriver.ca/p/camping-facilities"
+  },
+  {
+   "name": "公園湖營地 Park Lake Campground",
+   "lat": 49.81524,
+   "lon": -112.91452,
+   "region": "CA",
+   "stop": "lethbridge",
+   "kind": "camp",
+   "sleep": "unstated",
+   "price": "無電 29 加元（2027 年）",
+   "toilet": true,
+   "note": "城西北 17 公里的湖邊，5 月 14 日到 10 月 13 日",
+   "title": "Alberta Parks: Park Lake Campground",
+   "url": "https://www.albertaparks.ca/parks/south/park-lake-pp/information-facilities/camping/park-lake/"
+  },
+  {
+   "name": "北湯普森河省立公園營地 North Thompson River Park",
+   "lat": 51.62124,
+   "lon": -120.08714,
+   "region": "CA",
+   "stop": "wellsgray",
+   "kind": "camp",
+   "sleep": "unstated",
+   "toilet": true,
+   "note": "清水鎮南邊 5 公里（3 英里），兩條河交會處；冬天大門關",
+   "title": "BC Parks: North Thompson River Park",
+   "url": "https://bcparks.ca/north-thompson-river-park/"
+  },
+  {
+   "name": "博塞茹營地 Camping Beauséjour",
+   "lat": 46.20654,
+   "lon": -64.50031,
+   "region": "CA",
+   "stop": "moncton",
+   "kind": "camp",
+   "sleep": "unstated",
+   "toilet": true,
+   "note": "小營位收廂型露營車和帳篷；睡轎車先打 506-532-5885 問",
+   "title": "Camping Beauséjour: Camping sites",
+   "url": "https://campingbeausejour.ca/camping-sites/"
+  },
+  {
+   "name": "卡文迪許營地 Cavendish Campground",
+   "lat": 46.49685,
+   "lon": -63.40753,
+   "region": "CA",
+   "stop": "peinp",
+   "kind": "camp",
+   "sleep": "unstated",
+   "price": "沒電每晚 34 加元，淡季 27.25 加元（2027 年 1 月）",
+   "toilet": true,
+   "note": "約 6 月 9 日到 9 月 21 日開；7 月起服務亭 8:00 到 21:00 有人",
+   "title": "Parks Canada: PEI National Park, Cavendish Campground",
+   "url": "https://parks.canada.ca/pn-np/pe/pei-ipe/activ/camping/cavendish"
+  },
+  {
+   "name": "卡普塞茲休息站 Halte routière de Cap-Seize",
+   "lat": 49.0176,
+   "lon": -66.39692,
+   "region": "CA",
+   "stop": "gaspesie",
+   "kind": "rest",
+   "sleep": "yes",
+   "price": "免費",
+   "note": "299 號公路邊，離公園北口不遠；過夜是容許，不是營地",
+   "title": "Vacances Haute-Gaspésie: FAQ",
+   "url": "https://vacanceshaute-gaspesie.com/faq/"
+  },
+  {
+   "name": "史普林格紀念停車場 Springer Memorial Lot",
+   "lat": 44.23258,
+   "lon": -76.48479,
+   "region": "CA",
+   "stop": "kingston",
+   "kind": "lot",
+   "sleep": "unstated",
+   "hours": 24,
+   "price": "每小時 2 加元，只收週一到週六 9:30 到 17:30（2027 年 1 月）",
+   "note": "市中心的市營停車場，可停過夜；有活動時另收 5 加元",
+   "title": "City of Kingston: Parking lots and garages",
+   "url": "https://www.cityofkingston.ca/roads-parking-and-transportation/parking/parking-lots-and-garages/"
+  },
+  {
+   "name": "史蒂夫維爾橋營地 Steveville Bridge",
+   "lat": 50.83967,
+   "lon": -111.61215,
+   "region": "CA",
+   "stop": "dinosaurpp",
+   "kind": "camp",
+   "sleep": "unstated",
+   "price": "每晚 15 加元（2027 年）",
+   "toilet": true,
+   "note": "5 月 1 日到 11 月 29 日；沒有水、電和手機訊號，5 到 8 號營位先到先得",
+   "title": "Alberta Parks: Steveville Bridge Campground",
+   "url": "https://www.albertaparks.ca/parks/south/dinosaur-pp/information-facilities/camping/steveville-bridge/"
+  },
+  {
+   "name": "哥倫比亞休息站 Columbia Rest Area",
+   "lat": 51.00349,
+   "lon": -118.22481,
+   "region": "CA",
+   "stop": "revelstoke",
+   "kind": "rest",
+   "sleep": "unstated",
+   "toilet": true,
+   "note": "1 號公路旁，鎮西 1 公里（0.6 英里），全年開，只有旱廁",
+   "title": "DriveBC: Rest stops (open data)",
+   "url": "https://www.drivebc.ca/api/reststops/"
+  },
+  {
+   "name": "坎盧普斯湖休息區 Kamloops Lake Rest Area",
+   "lat": 50.75176,
+   "lon": -120.72794,
+   "region": "CA",
+   "stop": "kamloops",
+   "kind": "rest",
+   "sleep": "unstated",
+   "toilet": true,
+   "note": "市區西邊的 1 號公路旁，全年開，有旱廁，大貨車也停",
+   "title": "DriveBC: Rest areas (data)",
+   "url": "https://www.drivebc.ca/api/reststops/"
+  },
+  {
+   "name": "墓碑山營地 Tombstone Mountain Campground",
+   "lat": 64.50595,
+   "lon": -138.22292,
+   "region": "CA",
+   "stop": "tombstone",
+   "kind": "camp",
+   "sleep": "unstated",
+   "price": "每晚 18 到 20 加元（2026 年）",
+   "toilet": true,
+   "note": "常常很早就滿；冬天沒有服務但大門不關，登記後免費過夜",
+   "title": "Travel Yukon: Tombstone Mountain Campground",
+   "url": "https://www.travelyukon.com/en/see-and-do/experience-providers/tombstone-mountain-campground"
+  },
+  {
+   "name": "大丹休息站 Big Den Rest Area",
+   "lat": 49.88177,
+   "lon": -125.68561,
+   "region": "CA",
+   "stop": "strathcona",
+   "kind": "rest",
+   "sleep": "unstated",
+   "toilet": true,
+   "note": "28 號公路旁，坎貝爾里弗以西 58 公里（36 英里），全年開，有廁所",
+   "title": "DriveBC: Rest stops (open data)",
+   "url": "https://www.drivebc.ca/api/reststops/"
+  },
+  {
+   "name": "孤鴨一號營地 Lone Duck One",
+   "lat": 49.06434,
+   "lon": -120.83332,
+   "region": "CA",
+   "stop": "manning",
+   "kind": "camp",
+   "sleep": "unstated",
+   "price": "每晚 13 加元（2026 到 2027 年冬季）",
+   "toilet": true,
+   "note": "10 月到 4 月先到先得，可搭帳篷，有木屋遮蔽和旱廁",
+   "title": "Manning Park Resort: Camping",
+   "url": "https://manningpark.com/camping/"
+  },
+  {
+   "name": "帕利海灘省立公園營地 Parlee Beach",
+   "lat": 46.23027,
+   "lon": -64.5034,
+   "region": "CA",
+   "stop": "moncton",
+   "kind": "camp",
+   "sleep": "unstated",
+   "price": "每晚 29.71 加元起，未稅（2026 年）",
+   "toilet": true,
+   "note": "付了營位費才能留下；睡車裡先打 506-533-3363 問",
+   "title": "Parks NB: Parlee Beach, fees and passes",
+   "url": "https://www.parcsnbparks.ca/parks/parlee-beach-provincial-park/fees-passes/"
+  },
+  {
+   "name": "惠特利省立公園營地 Wheatley Provincial Park",
+   "lat": 42.09067,
+   "lon": -82.4422,
+   "region": "CA",
+   "stop": "pointpelee",
+   "kind": "camp",
+   "sleep": "unstated",
+   "price": "每晚 38.70 到 59.33 加元，看等級和有沒有電（2027 年）",
+   "toilet": true,
+   "note": "2027 年 4 月 9 日到 10 月 25 日開；能不能睡車裡先問",
+   "title": "Ontario Parks: Wheatley, camping",
+   "url": "https://www.ontarioparks.ca/park/wheatley/camping"
+  },
+  {
+   "name": "提爾布魯克省立公園營地 Tillebrook",
+   "lat": 50.53697,
+   "lon": -111.81249,
+   "region": "CA",
+   "stop": "dinosaurpp",
+   "kind": "camp",
+   "sleep": "unstated",
+   "price": "無電 31 加元，有電 40 加元（2027 年）",
+   "toilet": true,
+   "note": "5 月 1 日到 11 月 1 日，在 1 號公路旁，到恐龍公園約 40 分鐘",
+   "title": "Alberta Parks: Tillebrook Campground",
+   "url": "https://www.albertaparks.ca/parks/south/tillebrook-pp/information-facilities/camping/tillebrook/"
+  },
+  {
+   "name": "斯坦霍普營地 Stanhope Campground",
+   "lat": 46.42245,
+   "lon": -63.11033,
+   "region": "CA",
+   "stop": "peinp",
+   "kind": "camp",
+   "sleep": "unstated",
+   "price": "沒電每晚 34 加元（2027 年 1 月）",
+   "toilet": true,
+   "note": "約 6 月 9 日到 9 月 21 日開，離海灘 1 公里（0.6 英里），比卡文迪許安靜",
+   "title": "Parks Canada: PEI National Park, Stanhope Campground",
+   "url": "https://parks.canada.ca/pn-np/pe/pei-ipe/activ/camping/stanhope"
+  },
+  {
+   "name": "斯托納姆營地 Camping Stoneham",
+   "lat": 47.03316,
+   "lon": -71.33318,
+   "region": "CA",
+   "stop": "jacquescartier",
+   "kind": "camp",
+   "sleep": "unstated",
+   "price": "每晚 39.14 到 71.75 加元，另加稅（2027 年）",
+   "toilet": true,
+   "note": "300 多格，離公園不到 20 公里（12 英里），只開 5 月 7 日到 9 月 12 日；睡轎車先問",
+   "title": "Camping Stoneham: Tarifs 2027",
+   "url": "https://campingstoneham.ca/tarifs/"
+  },
+  {
+   "name": "明根尼營地 Camping de la Minganie",
+   "lat": 50.27224,
+   "lon": -64.13346,
+   "region": "CA",
+   "stop": "mingan",
+   "kind": "camp",
+   "sleep": "unstated",
+   "price": "每晚 34 到 58 加元，未含稅（2027 年 1 月）",
+   "toilet": true,
+   "note": "就在海邊，離西邊的船很近，9 月底前開；睡車先問",
+   "title": "La Famille Loiselle: Camping de la Minganie",
+   "url": "https://www.tourisme-loiselle.com/camping-hebergement.php"
+  },
+  {
+   "name": "最後道釘休息站 The Last Spike Rest Area",
+   "lat": 50.97728,
+   "lon": -118.72326,
+   "region": "CA",
+   "stop": "revelstoke",
+   "kind": "rest",
+   "sleep": "unstated",
+   "toilet": true,
+   "note": "錫卡穆斯以東 24 公里（15 英里），全年開，有沖水廁所和無線網路",
+   "title": "DriveBC: Rest stops (open data)",
+   "url": "https://www.drivebc.ca/api/reststops/"
+  },
+  {
+   "name": "月亮湖營地 Moon Lake Campground",
+   "lat": 50.87513,
+   "lon": -100.05623,
+   "region": "CA",
+   "stop": "ridingmountain",
+   "kind": "camp",
+   "sleep": "unstated",
+   "price": "每晚 19.50 加元（2027 年 1 月）",
+   "toilet": true,
+   "note": "24 格，自助登記，就在 10 號公路旁，離多芬約 30 分鐘",
+   "title": "Parks Canada: Riding Mountain camping",
+   "url": "https://parks.canada.ca/pn-np/mb/riding/activ/camping"
+  },
+  {
+   "name": "格倫維尤營地 Glenview Campground",
+   "lat": 46.60152,
+   "lon": -84.29477,
+   "region": "CA",
+   "stop": "saultstemarieon",
+   "kind": "camp",
+   "sleep": "unstated",
+   "price": "無水電位 32 加元起（2027 年 1 月）",
+   "note": "春天到 10 月中；想睡車裡先打 705-759-3436 問",
+   "title": "Glenview Cottages & Campground",
+   "url": "https://www.glenviewcottages.com/"
+  },
+  {
+   "name": "桑迪湖營地 Sandy Lake Campground",
+   "lat": 53.6378,
+   "lon": -106.06876,
+   "region": "CA",
+   "stop": "princealbert",
+   "kind": "camp",
+   "sleep": "unstated",
+   "price": "每晚 19.50 加元，淡季 16.25 加元（2027 年 1 月）",
+   "toilet": true,
+   "note": "31 格，先到先得，靠近南界，約到 9 月中",
+   "title": "Parks Canada: Prince Albert tent and RV camping",
+   "url": "https://parks.canada.ca/pn-np/sk/princealbert/activ/camping/avantpays-frontcountry"
+  },
+  {
+   "name": "沙丘營地 Domaine des Dunes",
+   "lat": 48.14455,
+   "lon": -69.68795,
+   "region": "CA",
+   "stop": "saguenay",
+   "kind": "camp",
+   "sleep": "unstated",
+   "price": "每晚 42 到 58 加元，另加稅",
+   "toilet": true,
+   "note": "全年開放，4 人一價；42 和 49 加元的格位只收帳篷，睡轎車先問",
+   "title": "Domaine des Dunes: Tarifs et plan",
+   "url": "https://www.domainedesdunes.com/tarifs-plan"
+  },
+  {
+   "name": "泰瑞福克斯山休息區 Mt Terry Fox Rest Area",
+   "lat": 52.98061,
+   "lon": -119.31979,
+   "region": "CA",
+   "stop": "mtrobson",
+   "kind": "rest",
+   "sleep": "unstated",
+   "toilet": true,
+   "note": "公園西界外的 16 號公路旁，全年開，有沖水廁所和充電樁",
+   "title": "DriveBC: Rest areas (data)",
+   "url": "https://www.drivebc.ca/api/reststops/"
+  },
+  {
+   "name": "湖間營地 Interlakes Campground",
+   "lat": 50.62724,
+   "lon": -115.13092,
+   "region": "CA",
+   "stop": "kananaskis",
+   "kind": "camp",
+   "sleep": "unstated",
+   "price": "每晚 31 加元（2027 年 1 月）",
+   "toilet": true,
+   "note": "湖邊 46 格，一部分先到先得，5 月 13 日到 10 月 11 日開",
+   "title": "Alberta Parks: Interlakes Campground",
+   "url": "https://www.albertaparks.ca/parks/kananaskis/peter-lougheed-pp/information-facilities/camping/interlakes/"
+  },
+  {
+   "name": "溫蘇拉休息區 Vinsulla Rest Area",
+   "lat": 50.97962,
+   "lon": -120.22975,
+   "region": "CA",
+   "stop": "kamloops",
+   "kind": "rest",
+   "sleep": "unstated",
+   "toilet": true,
+   "note": "往威爾斯格雷的 5 號公路旁，全年開，有旱廁，大貨車也停",
+   "title": "DriveBC: Rest areas (data)",
+   "url": "https://www.drivebc.ca/api/reststops/"
+  },
+  {
+   "name": "瑪莎溪省立公園營地 Martha Creek Park",
+   "lat": 51.14855,
+   "lon": -118.20196,
+   "region": "CA",
+   "stop": "revelstoke",
+   "kind": "camp",
+   "sleep": "unstated",
+   "price": "每晚 28 到 40.5 加元，外省和外國旅客每次入住另加 20 加元（2026 年）",
+   "toilet": true,
+   "note": "鎮北約 17 公里（11 英里）的水庫邊，108 格中有 24 格先到先得",
+   "title": "BC Parks: Martha Creek Park",
+   "url": "https://bcparks.ca/martha-creek-park/"
+  },
+  {
+   "name": "瓦爾馬里村營地 Val Marie Campground",
+   "lat": 49.24289,
+   "lon": -107.73147,
+   "region": "CA",
+   "stop": "grasslands",
+   "kind": "camp",
+   "sleep": "unstated",
+   "toilet": true,
+   "note": "5 月 1 日到 10 月 13 日開（2027 年），有樹蔭、電和淋浴，1 月 4 日開放訂位",
+   "title": "Village of Val Marie: Val Marie Campground",
+   "url": "https://valmarie.ca/where-to-stay/val-marie-campground/"
+  },
+  {
+   "name": "皮斯托萊特灣省立公園 Pistolet Bay",
+   "lat": 51.5231,
+   "lon": -55.6972,
+   "region": "CA",
+   "stop": "lanseauxmeadows",
+   "kind": "camp",
+   "sleep": "unstated",
+   "price": "每晚 20.15 加元，另加車輛過夜費 7 加元（2027 年 1 月）",
+   "toilet": true,
+   "note": "約 6 月初到 9 月中，沒有電，有淋浴和洗衣間",
+   "title": "ParksNL: Pistolet Bay Provincial Park",
+   "url": "https://www.parksnl.ca/parks/pistolet-bay-provincial-park/"
+  },
+  {
+   "name": "礦工工會營地 Mine Mill 598 Campground",
+   "lat": 46.43457,
+   "lon": -80.91438,
+   "region": "CA",
+   "stop": "sudbury",
+   "kind": "camp",
+   "sleep": "unstated",
+   "toilet": true,
+   "note": "夏天才開，有帳篷區；想睡車裡先打 705-522-5076 問",
+   "title": "Mine Mill Local 598: Campground",
+   "url": "https://www.minemill598.com/local/mine-mill-and-smelter-local-598/about/campground"
+  },
+  {
+   "name": "科伊丘休息站 Coy Hill Rest Area",
+   "lat": 50.26531,
+   "lon": -115.88491,
+   "region": "CA",
+   "stop": "kootenay",
+   "kind": "rest",
+   "sleep": "unstated",
+   "toilet": true,
+   "note": "93/95 號公路旁，全年開，有沖水廁所；在鎮南約 40 公里（25 英里）",
+   "title": "DriveBC: Rest stops (open data)",
+   "url": "https://www.drivebc.ca/api/reststops/"
+  },
+  {
+   "name": "米奎隆湖營地 Miquelon Lake Campground",
+   "lat": 53.24234,
+   "lon": -112.90839,
+   "region": "CA",
+   "stop": "elkisland",
+   "kind": "camp",
+   "sleep": "unstated",
+   "price": "每晚 34 到 43 加元，冬天 25 加元（2027 年 1 月）",
+   "toilet": true,
+   "note": "全年開，冬天留 18 格、先到先得、有電沒水，只收現金或支票",
+   "title": "Alberta Parks: Miquelon Lake Campground",
+   "url": "https://www.albertaparks.ca/parks/central/miquelon-lake-pp/information-facilities/camping/miquelon-lake/"
+  },
+  {
+   "name": "納梅庫斯湖營地 Namekus Lake Campground",
+   "lat": 53.83796,
+   "lon": -106.04874,
+   "region": "CA",
+   "stop": "princealbert",
+   "kind": "camp",
+   "sleep": "unstated",
+   "price": "每晚 19.50 加元，淡季 16.25 加元（2027 年 1 月）",
+   "toilet": true,
+   "note": "20 格，先到先得，只有旱廁，約到 10 月下旬",
+   "title": "Parks Canada: Prince Albert tent and RV camping",
+   "url": "https://parks.canada.ca/pn-np/sk/princealbert/activ/camping/avantpays-frontcountry"
+  },
+  {
+   "name": "紐曼灣營地 Newman Sound Campground",
+   "lat": 48.54362,
+   "lon": -53.97391,
+   "region": "CA",
+   "stop": "terranova",
+   "kind": "camp",
+   "sleep": "unstated",
+   "price": "沒電每晚 31.75 加元，淡季 23.25 加元（2027 年 1 月）",
+   "toilet": true,
+   "note": "5 月 21 日到 10 月 11 日開；亭子沒人時在門口自己登記",
+   "title": "Parks Canada: Terra Nova, Newman Sound campground (2027)",
+   "url": "https://parks.canada.ca/pn-np/nl/terranova/activ/camping/ns"
+  },
+  {
+   "name": "維京露營車營地 Viking RV Park",
+   "lat": 51.56783,
+   "lon": -55.48025,
+   "region": "CA",
+   "stop": "lanseauxmeadows",
+   "kind": "camp",
+   "sleep": "unstated",
+   "price": "沒電每晚 25 加元，有電 38 加元（2027 年 1 月）",
+   "toilet": true,
+   "note": "約 6 月 1 日到 9 月 30 日，離遺址最近的營地，有洗衣間",
+   "title": "Newfoundland and Labrador Tourism: Campgrounds and parks (listings)",
+   "url": "https://www.newfoundlandlabrador.com/plan-and-book/campgrounds-and-parks"
+  },
+  {
+   "name": "羅克伍德公園營地 Rockwood Park Campground",
+   "lat": 45.29219,
+   "lon": -66.05095,
+   "region": "CA",
+   "stop": "saintjohn",
+   "kind": "camp",
+   "sleep": "unstated",
+   "price": "無水電帳篷位每晚 44 加元未稅（2026 年）",
+   "toilet": true,
+   "note": "離市中心不到 5 分鐘車程，想睡車裡先問；14:00 到 20:00 報到",
+   "title": "Rockwood Park Campground: Pricing 2026",
+   "url": "https://www.rockwoodparkcampground.com/pricing"
+  },
+  {
+   "name": "美境營地 Camping Beau-Lieu",
+   "lat": 45.32427,
+   "lon": -71.98698,
+   "region": "CA",
+   "stop": "sherbrooke",
+   "kind": "camp",
+   "sleep": "unstated",
+   "price": "無設施營位 28 加元，另加稅（2026 年）",
+   "toilet": true,
+   "note": "離市中心約 10 分鐘，5 月 1 日開；歡迎廂型車，睡轎車先問",
+   "title": "Camping Beau-Lieu: Tarifs",
+   "url": "https://www.campingbeau-lieu.com/tarifs/"
+  },
+  {
+   "name": "艾爾克沃特營地 Elkwater Campground",
+   "lat": 49.6562,
+   "lon": -110.29189,
+   "region": "CA",
+   "stop": "cypresshills",
+   "kind": "camp",
+   "sleep": "unstated",
+   "price": "每晚 47 加元，含水電（2027 年）",
+   "toilet": true,
+   "note": "C 區冬天也開，淋浴在湖景營地入口",
+   "title": "Alberta Parks: Elkwater Campground",
+   "url": "https://www.albertaparks.ca/parks/south/cypress-hills-pp/information-facilities/camping/elkwater/"
+  },
+  {
+   "name": "萊斯布里奇KOA營地 Lethbridge KOA Journey",
+   "lat": 49.71153,
+   "lon": -112.87297,
+   "region": "CA",
+   "stop": "lethbridge",
+   "kind": "camp",
+   "sleep": "unstated",
+   "toilet": true,
+   "note": "3 號公路北側，全年開，有帳篷位；睡車裡先打電話問",
+   "title": "Lethbridge KOA Journey",
+   "url": "https://koa.com/campgrounds/lethbridge/"
+  },
+  {
+   "name": "西區野外營地 West Block campground",
+   "lat": 49.60374,
+   "lon": -109.92731,
+   "region": "CA",
+   "stop": "cypresshills",
+   "kind": "camp",
+   "sleep": "unstated",
+   "toilet": true,
+   "note": "五月長週末到 9 月 30 日，先到先得；要入園證和營地費，下雨後路難走",
+   "title": "Sask Parks: Cypress Hills, places to stay",
+   "url": "https://saskparks.tourismsaskatchewan.com/cypress-hills/accommodations"
+  },
+  {
+   "name": "賓湖公園營地 Penn Lake Park",
+   "lat": 48.71896,
+   "lon": -86.36027,
+   "region": "CA",
+   "stop": "pukaskwa",
+   "kind": "camp",
+   "sleep": "yes",
+   "price": "水電排汙營位 60 加元，無電 32 加元（2026 年）",
+   "toilet": true,
+   "note": "馬拉松鎮營地，有淋浴和洗衣，哈蒂灣客滿時的去處",
+   "title": "Town of Marathon: Camping at Penn Lake Park",
+   "url": "https://www.marathon.ca/explore-and-play/camping-at-penn-lake-park/"
+  },
+  {
+   "name": "里穆斯基營地 Camping Rimouski",
+   "lat": 48.4163,
+   "lon": -68.61193,
+   "region": "CA",
+   "stop": "bic",
+   "kind": "camp",
+   "sleep": "unstated",
+   "price": "每晚 36 到 70.50 加元，未含稅（2026 年）",
+   "toilet": true,
+   "note": "離公園約 10 分鐘；2026 年 5 月 15 日到 10 月 12 日開，2027 年可訂",
+   "title": "Camping Rimouski: services and rates",
+   "url": "https://campingrimouski.com/services-et-tarifs/"
+  },
+  {
+   "name": "阿弗爾聖皮耶市營營地 Camping municipal",
+   "lat": 50.25221,
+   "lon": -63.56982,
+   "region": "CA",
+   "stop": "mingan",
+   "kind": "camp",
+   "sleep": "unstated",
+   "toilet": true,
+   "note": "在鎮東、離海不遠，有衛浴和洗衣，位子有限；睡車先問",
+   "title": "Municipalité de Havre-Saint-Pierre: Camping municipal",
+   "url": "https://havresaintpierre.com/loisirs-culture-et-communautaire/camping/"
+  },
+  {
+   "name": "霍普山崩休息區 Hope Slide Rest Area",
+   "lat": 49.29771,
+   "lon": -121.26379,
+   "region": "CA",
+   "stop": "manning",
+   "kind": "rest",
+   "sleep": "unstated",
+   "toilet": true,
+   "note": "公園西邊的 3 號公路旁，全年開，有廁所，大貨車也停",
+   "title": "DriveBC: Rest areas (data)",
+   "url": "https://www.drivebc.ca/api/reststops/"
+  },
+  {
+   "name": "馬拉迪岬營地 Malady Head Campground",
+   "lat": 48.64808,
+   "lon": -53.91977,
+   "region": "CA",
+   "stop": "terranova",
+   "kind": "camp",
+   "sleep": "unstated",
+   "price": "每晚 26.25 加元（2027 年 1 月）",
+   "toilet": true,
+   "note": "6 月 24 日到 9 月 6 日開，89 格都沒電，有淋浴間",
+   "title": "Parks Canada: Terra Nova, Malady Head campground (2027)",
+   "url": "https://parks.canada.ca/pn-np/nl/terranova/activ/camping/mh"
+  },
+  {
+   "name": "馬特河營地 Camping Rivière La Martre",
+   "lat": 49.20465,
+   "lon": -66.16726,
+   "region": "CA",
+   "stop": "gaspesie",
+   "kind": "camp",
+   "sleep": "unstated",
+   "price": "每晚 20 到 40 加元（2027 年）",
+   "note": "海邊 35 格，2027 年 6 月 19 日到 9 月 6 日開；睡車先問",
+   "title": "Tourisme Gaspésie: Camping Rivière La Martre",
+   "url": "https://www.tourisme-gaspesie.com/en/accommodations/camping-riviere-la-martre/"
+  },
+  {
+   "name": "麋鹿島度假營地 Elk Island Retreat",
+   "lat": 53.68521,
+   "lon": -112.92557,
+   "region": "CA",
+   "stop": "elkisland",
+   "kind": "camp",
+   "sleep": "unstated",
+   "toilet": true,
+   "note": "3 月 19 日到 11 月 21 日開（2027 年），有露營車和廂型車的位子，睡轎車先問",
+   "title": "Elk Island Retreat: Stay",
+   "url": "https://elkislandretreat.com/stay",
+   "hearsay": true
+  },
+  {
+   "name": "麗都田園營地 Rideau Acres Campground",
+   "lat": 44.30462,
+   "lon": -76.41987,
+   "region": "CA",
+   "stop": "kingston",
+   "kind": "camp",
+   "sleep": "unstated",
+   "price": "無設施營位每晚 52 加元（2027 年）",
+   "note": "離市中心車程約 10 分鐘，一個營位一輛車；想睡車裡先問",
+   "title": "Rideau Acres Campground: Rates 2027",
+   "url": "https://rideauacres.com/rates"
+  },
+  {
+   "name": "麥克林溪營地 McLean Creek Campground",
+   "lat": 50.88799,
+   "lon": -114.67615,
+   "region": "CA",
+   "stop": "kananaskis",
+   "kind": "camp",
+   "sleep": "unstated",
+   "price": "每晚 31 到 40 加元（2027 年 1 月）",
+   "toilet": true,
+   "note": "全年開，共 170 格；C、D 區給越野車玩家，別訂那兩區",
+   "title": "Alberta Parks: McLean Creek Campground",
+   "url": "https://www.albertaparks.ca/parks/kananaskis/mclean-creek-pra/information-facilities/camping/mclean-creek/"
   },
   {
    "name": "克萊爾維尤輕軌站停車場 Clareview LRT Park & Ride",
@@ -15090,6 +16665,19 @@
    "url": "https://www.aldot.gov/welcomeCenters.html"
   },
   {
+   "name": "大教堂洞窟州立公園營地 Cathedral Caverns",
+   "lat": 34.57377,
+   "lon": -86.22713,
+   "region": "US-AL",
+   "stop": "huntsville",
+   "kind": "camp",
+   "sleep": "unstated",
+   "toilet": true,
+   "note": "14:00 到 19:00 入住；轎車過夜請先打 256-888-0230 問",
+   "title": "Alabama State Parks: Cathedral Caverns Camping",
+   "url": "https://www.alapark.com/parks/cathedral-caverns-state-park/camping"
+  },
+  {
    "name": "橡樹山州立公園營地 Oak Mountain Campground",
    "lat": 33.36129,
    "lon": -86.70934,
@@ -15101,6 +16689,60 @@
    "note": "有帳篷位，14:00 起入住；週末至少訂 2 晚",
    "title": "Alabama State Parks: Oak Mountain, Camping",
    "url": "https://alapark.com/parks/oak-mountain-state-park/camping"
+  },
+  {
+   "name": "蒙地薩諾州立公園營地 Monte Sano",
+   "lat": 34.74553,
+   "lon": -86.5121,
+   "region": "US-AL",
+   "stop": "huntsville",
+   "kind": "camp",
+   "sleep": "unstated",
+   "toilet": true,
+   "note": "簡易營位只准搭帳篷，廂型車不行；轎車過夜先打 256-534-6589",
+   "title": "Alabama State Parks: Monte Sano Camping",
+   "url": "https://www.alapark.com/parks/monte-sano-state-park/camping"
+  },
+  {
+   "name": "佩蒂讓公園營地 Petit Jean State Park",
+   "lat": 35.12572,
+   "lon": -92.91199,
+   "region": "US-AR",
+   "stop": "petitjean",
+   "kind": "camp",
+   "sleep": "unstated",
+   "toilet": true,
+   "note": "全年開放，先訂位；想睡轎車裡請先打 501-727-5441 問",
+   "title": "Arkansas State Parks: Petit Jean State Park",
+   "url": "https://www.arkansas.com/state-parks/explore/parks/petit-jean-state-park"
+  },
+  {
+   "name": "吉爾伯特礫石灘 Gilbert",
+   "lat": 35.98652,
+   "lon": -92.7154,
+   "region": "US-AR",
+   "stop": "buffaloriver",
+   "kind": "camp",
+   "sleep": "unstated",
+   "price": "免費",
+   "toilet": true,
+   "note": "小鎮下游的礫石灘，可開車進去露營；廁所在商店旁的路口",
+   "title": "NPS: Buffalo National River, Camping",
+   "url": "https://www.nps.gov/buff/planyourvisit/camping.htm"
+  },
+  {
+   "name": "格林德斯渡口礫石灘 Grinders Ferry",
+   "lat": 35.98602,
+   "lon": -92.74369,
+   "region": "US-AR",
+   "stop": "buffaloriver",
+   "kind": "camp",
+   "sleep": "unstated",
+   "price": "免費",
+   "toilet": true,
+   "note": "65 號公路旁，可把車開上去露營；沒有水，漲水或地軟時別停",
+   "title": "NPS: Buffalo National River, Camping",
+   "url": "https://www.nps.gov/buff/planyourvisit/camping.htm"
   },
   {
    "name": "機場東側停車場 LIT East Daily",
@@ -15116,6 +16758,20 @@
    "url": "https://clintonairport.com/parking-options/"
   },
   {
+   "name": "泰勒灣營地 Tyler Bend Campground",
+   "lat": 35.98688,
+   "lon": -92.75952,
+   "region": "US-AR",
+   "stop": "buffaloriver",
+   "kind": "camp",
+   "sleep": "unstated",
+   "price": "每晚 20 美元，冬天免費（2027 年）",
+   "toilet": true,
+   "note": "開車可到的營位 27 個，冬天也開，有沖水廁所",
+   "title": "NPS: Buffalo National River, Camping",
+   "url": "https://www.nps.gov/buff/planyourvisit/camping.htm"
+  },
+  {
    "name": "莫梅爾公園營地 Maumelle Park",
    "lat": 34.8297,
    "lon": -92.43581,
@@ -15128,6 +16784,32 @@
    "note": "陸軍工兵團的河邊營地，有熱水淋浴；先上網訂位",
    "title": "Recreation.gov: Maumelle, Arkansas River",
    "url": "https://www.recreation.gov/camping/campgrounds/233098"
+  },
+  {
+   "name": "陸軍工兵團營地 Toad Suck Campground",
+   "lat": 35.07753,
+   "lon": -92.5458,
+   "region": "US-AR",
+   "stop": "petitjean",
+   "kind": "camp",
+   "sleep": "unstated",
+   "toilet": true,
+   "note": "往東約 35 公里，阿肯色河邊；所有營位都要先訂，沒有現場位",
+   "title": "Recreation.gov: Toad Suck",
+   "url": "https://www.recreation.gov/camping/campgrounds/232721"
+  },
+  {
+   "name": "馬蹄灣營地 Horseshoe Bend",
+   "lat": 36.28185,
+   "lon": -94.03201,
+   "region": "US-AR",
+   "stop": "bentonville",
+   "kind": "camp",
+   "sleep": "unstated",
+   "toilet": true,
+   "note": "海狸湖邊的陸軍工兵團營地；11 月到 3 月停水，只剩乾式廁所",
+   "title": "Recreation.gov: Horseshoe Bend",
+   "url": "https://www.recreation.gov/camping/campgrounds/232608"
   },
   {
    "name": "三葉楊營地 Cottonwood Campground",
@@ -15890,6 +17572,21 @@
    "url": "https://www.fdot.gov/maintenance/restareaqa.shtm"
   },
   {
+   "name": "75號州際公路休息區 Hillsborough County Rest Area",
+   "lat": 27.68264,
+   "lon": -82.42086,
+   "region": "US-FL",
+   "stop": "myakka",
+   "kind": "rest",
+   "sleep": "unstated",
+   "hours": 3,
+   "price": "免費",
+   "toilet": true,
+   "note": "往坦帕方向約 50 公里；一般車輛最多停 3 小時，禁止露營，夜間有警衛",
+   "title": "Florida Department of Transportation: Rest Area Questions and Answers",
+   "url": "https://www.fdot.gov/maintenance/restareaqa.shtm"
+  },
+  {
    "name": "75號州際公路李郡休息站 I-75 Lee County Rest Area",
    "lat": 26.54967,
    "lon": -81.79214,
@@ -16012,6 +17709,19 @@
    "url": "https://koa.com/campgrounds/naples/"
   },
   {
+   "name": "查薩霍維茨卡河營地 Chassahowitzka River",
+   "lat": 28.71289,
+   "lon": -82.57599,
+   "region": "US-FL",
+   "stop": "crystalriver",
+   "kind": "camp",
+   "sleep": "unstated",
+   "toilet": true,
+   "note": "縣立營地，有 28 個帳篷營位；睡轎車先打 352-382-2200 問",
+   "title": "Discover Crystal River: Chassahowitzka River Campground",
+   "url": "https://www.discovercrystalriverfl.com/directory/chassahowitzka-river-campground/"
+  },
+  {
    "name": "機場經濟停車場 JAX Economy Lot",
    "lat": 30.49249,
    "lon": -81.6754,
@@ -16092,6 +17802,20 @@
    "url": "https://www.flylcpa.com/parking/"
   },
   {
+   "name": "75號州際公路休息區 I-75 South Rest Area",
+   "lat": 34.5785,
+   "lon": -84.9514,
+   "region": "US-GA",
+   "stop": "cloudland",
+   "kind": "rest",
+   "sleep": "yes",
+   "price": "免費",
+   "toilet": true,
+   "note": "往南方向，里程 320；法律准許在車裡休息睡覺，不准搭帳、煮食",
+   "title": "Georgia Senate Bill 445: Code Section 32-6-6",
+   "url": "https://www.legis.ga.gov/api/legislation/document/20172018/173852"
+  },
+  {
    "name": "惠特克街停車場 Whitaker Street Parking Garage",
    "lat": 32.08109,
    "lon": -81.09243,
@@ -16103,6 +17827,19 @@
    "note": "薩凡納老城河邊的地下停車場，全天 24 小時開放，只收卡。",
    "title": "Facilities • Whitaker Street Parking Garage • Savannah, GA",
    "url": "https://www.savannahga.gov/facilities/facility/details/whitaker-street-parking-garage-152"
+  },
+  {
+   "name": "箭頭營地 Arrowhead Campground",
+   "lat": 32.82006,
+   "lon": -83.80017,
+   "region": "US-GA",
+   "stop": "ocmulgee",
+   "kind": "camp",
+   "sleep": "unstated",
+   "toilet": true,
+   "note": "梅肯西邊的湖畔縣立營地，全年開放，14:00 後入住",
+   "title": "Macon-Bibb County: Camping at Lake Tobesofkee",
+   "url": "https://laketobo.maconbibb.us/camping/"
   },
   {
    "name": "肯辛頓捷運站停車場 Kensington MARTA Station",
@@ -16117,6 +17854,31 @@
    "note": "在東側環城公路旁，停車後搭藍線進城。",
    "title": "MARTA: Parking Fees",
    "url": "https://itsmarta.com/parking-fees.aspx"
+  },
+  {
+   "name": "西緣營地 West Rim Campground",
+   "lat": 34.83627,
+   "lon": -85.48706,
+   "region": "US-GA",
+   "stop": "cloudland",
+   "kind": "camp",
+   "sleep": "unstated",
+   "toilet": true,
+   "note": "全年有水電營位，先訂；想睡轎車裡先打 706-657-4050 問",
+   "title": "Georgia State Parks: Reservations",
+   "url": "https://gastateparks.org/reservations"
+  },
+  {
+   "name": "高瀑布州立公園 High Falls State Park",
+   "lat": 33.16521,
+   "lon": -84.04227,
+   "region": "US-GA",
+   "stop": "ocmulgee",
+   "kind": "camp",
+   "sleep": "unstated",
+   "note": "75 號州際公路旁，往亞特蘭大方向；另收州立公園停車費",
+   "title": "Georgia State Parks: High Falls State Park",
+   "url": "https://gastateparks.org/HighFalls"
   },
   {
    "name": "利胡埃機場停車場 Lihue Airport Parking (LIH)",
@@ -16156,6 +17918,33 @@
    "note": "限高 7 英尺，最多停 30 天，有天橋接輕軌站。",
    "title": "Hawaii Department of Transportation, airport parking rates (height and 30 days: airports.hawaii.gov)",
    "url": "https://hidot.hawaii.gov/?p=18554"
+  },
+  {
+   "name": "派克斯峰州立公園營地 Pikes Peak State Park",
+   "lat": 42.99432,
+   "lon": -91.16519,
+   "region": "US-IA",
+   "stop": "effigymounds",
+   "kind": "camp",
+   "sleep": "yes",
+   "price": "每晚 20 美元起（2026 年）",
+   "toilet": true,
+   "note": "往南約 11 公里；州規定把睡車裡算作露營，訂了營位就可以",
+   "title": "Iowa Administrative Code 571, Chapter 61 (PDF)",
+   "url": "https://www.legis.iowa.gov/docs/iac/chapter/02-18-2026.571.61.pdf"
+  },
+  {
+   "name": "黃河州立森林營地 Little Paint Campground",
+   "lat": 43.1815,
+   "lon": -91.23273,
+   "region": "US-IA",
+   "stop": "effigymounds",
+   "kind": "camp",
+   "sleep": "yes",
+   "toilet": true,
+   "note": "往北約 11 公里，森林裡的簡單營位，沒電沒淋浴；要先訂",
+   "title": "Iowa Administrative Code 571, Chapter 61 (PDF)",
+   "url": "https://www.legis.iowa.gov/docs/iac/chapter/02-18-2026.571.61.pdf"
   },
   {
    "name": "尼普塔克路 Nip and Tuck Road",
@@ -16227,6 +18016,47 @@
    "url": "https://www.fs.usda.gov/r04/sawtooth/recreation/salmon-river-campground"
   },
   {
+   "name": "Double J營地 Double J Campground",
+   "lat": 39.6579,
+   "lon": -89.64975,
+   "region": "US-IL",
+   "stop": "springfieldil",
+   "kind": "camp",
+   "sleep": "unstated",
+   "toilet": true,
+   "note": "全年開放，在老 66 號公路旁；想睡轎車裡先打 217-483-9998 問",
+   "title": "Double J Campground & RV Park",
+   "url": "https://www.doublejcampground.com/"
+  },
+  {
+   "name": "傑克森瀑布原始營地 Jackson Falls",
+   "lat": 37.51124,
+   "lon": -88.6816,
+   "region": "US-IL",
+   "stop": "shawnee",
+   "kind": "land",
+   "sleep": "unstated",
+   "price": "免費",
+   "toilet": true,
+   "note": "全年可露營，最多 14 天；水自己帶，進來的碎石路顛簸",
+   "title": "ShawneeForest.com: Jackson Falls",
+   "url": "https://www.shawneeforest.com/jackson-falls/"
+  },
+  {
+   "name": "州博覽會場營地 Illinois State Fairgrounds Campground",
+   "lat": 39.8385,
+   "lon": -89.6365,
+   "region": "US-IL",
+   "stop": "springfieldil",
+   "kind": "camp",
+   "sleep": "unstated",
+   "price": "帳篷 25 美元、露營車 35 美元",
+   "toilet": true,
+   "note": "4 月到 10 月開，有淋浴和 24 小時保全；想睡轎車裡先問 217-524-9894",
+   "title": "Illinois State Fairgrounds: Campgrounds",
+   "url": "https://statefair.illinois.gov/non-fair-events/facilities/campgrounds.html"
+  },
+  {
    "name": "斯科基捷運站停車場 Dempster-Skokie CTA Station",
    "lat": 42.04074,
    "lon": -87.75211,
@@ -16240,6 +18070,20 @@
    "url": "https://www.transitchicago.com/parking/"
   },
   {
+   "name": "法老營地 Pharaoh Campground",
+   "lat": 37.60225,
+   "lon": -88.37926,
+   "region": "US-IL",
+   "stop": "shawnee",
+   "kind": "camp",
+   "sleep": "unstated",
+   "price": "每晚 10 美元（2026 年）",
+   "toilet": true,
+   "note": "就在諸神花園，12 個營位先到先得，夏天週末容易滿",
+   "title": "ShawneeForest.com: Camping",
+   "url": "https://www.shawneeforest.com/camping/"
+  },
+  {
    "name": "羅斯蒙特捷運站停車場 Rosemont CTA Station",
    "lat": 41.98681,
    "lon": -87.86054,
@@ -16251,6 +18095,61 @@
    "note": "靠近歐海爾機場，按 24 小時收費，可停多天，搭藍線進芝加哥。",
    "title": "CTA Park & Ride: Park at 'L' stations - CTA",
    "url": "https://www.transitchicago.com/parking/"
+  },
+  {
+   "name": "聖塔菲小徑營地 Santa Fe Trail Campground",
+   "lat": 38.68189,
+   "lon": -96.52486,
+   "region": "US-KS",
+   "stop": "tallgrass",
+   "kind": "camp",
+   "sleep": "unstated",
+   "toilet": true,
+   "note": "康瑟爾格羅夫湖邊的陸軍工兵團營地，要先訂位，22:00 關柵門",
+   "title": "Recreation.gov: Santa Fe Trail, Council Grove Lake",
+   "url": "https://www.recreation.gov/camping/campgrounds/233621"
+  },
+  {
+   "name": "蔡斯州立釣魚湖 Chase State Fishing Lake",
+   "lat": 38.3715,
+   "lon": -96.58345,
+   "region": "US-KS",
+   "stop": "tallgrass",
+   "kind": "camp",
+   "sleep": "unstated",
+   "price": "免費",
+   "toilet": true,
+   "note": "棉木瀑布鎮西邊約 5 公里（3 英里），先到先停，最多連住 7 天；只有茅坑廁所",
+   "title": "Kansas Department of Wildlife and Parks: Chase State Fishing Lake",
+   "url": "https://www.ksoutdoors.gov/about-kdwp/where-we-work/state-fishing-lakes/chase-state-fishing-lake"
+  },
+  {
+   "name": "75號州際公路斯科特郡休息區 I-75 Rest Area",
+   "lat": 38.24984,
+   "lon": -84.5486,
+   "region": "US-KY",
+   "stop": "lexington",
+   "kind": "rest",
+   "sleep": "unstated",
+   "hours": 4,
+   "toilet": true,
+   "note": "喬治城北邊，南下北上各一處；24 小時內最多停 4 小時",
+   "title": "Kentucky Revised Statutes 511.110",
+   "url": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=55449"
+  },
+  {
+   "name": "肯塔基馬公園營地 Kentucky Horse Park Campground",
+   "lat": 38.14795,
+   "lon": -84.50676,
+   "region": "US-KY",
+   "stop": "lexington",
+   "kind": "camp",
+   "sleep": "unstated",
+   "price": "每晚 24 美元起",
+   "toilet": true,
+   "note": "全年開放；睡轎車先打電話問",
+   "title": "Kentucky Horse Park: Camping and Rates",
+   "url": "https://kyhorsepark.com/campground/camping-and-rates/"
   },
   {
    "name": "辛辛那提機場經濟停車場 CVG Economy Lot",
@@ -16267,6 +18166,19 @@
    "url": "https://www.cvgairport.com/parking"
   },
   {
+   "name": "TA卡車休息站 TA Lafayette",
+   "lat": 30.25212,
+   "lon": -92.03838,
+   "region": "US-LA",
+   "stop": "lafayettela",
+   "kind": "truckstop",
+   "sleep": "unstated",
+   "toilet": true,
+   "note": "10 號州際公路 101 出口；過夜先進店裡問，很吵",
+   "title": "TravelCenters of America: TA Lafayette",
+   "url": "https://www.ta-petro.com/location/la/ta-lafayette/"
+  },
+  {
    "name": "紐奧良機場經濟停車塔 MSY Economy Garage",
    "lat": 29.98356,
    "lon": -90.25805,
@@ -16278,6 +18190,61 @@
    "note": "停車塔在 900 Airline Drive。接駁車整天有，只收卡。",
    "title": "Louis Armstrong New Orleans International Airport: Economy Parking",
    "url": "https://flymsy.com/economy-parking"
+  },
+  {
+   "name": "阿卡迪亞納公園營地 Acadiana Park Campground",
+   "lat": 30.25616,
+   "lon": -91.98898,
+   "region": "US-LA",
+   "stop": "lafayettela",
+   "kind": "camp",
+   "sleep": "unstated",
+   "price": "每個營位 28 美元（2027 年 1 月）",
+   "toilet": true,
+   "note": "市營，在城裡，有淋浴；睡轎車先打 337-291-8388 問",
+   "title": "City of Lafayette: Acadiana Campground",
+   "url": "https://www.lafayettela.gov/parks-arts-recreation-culture/acadiana-campground/"
+  },
+  {
+   "name": "阿查法拉亞迎賓中心 I-10 Butte La Rose Rest Area",
+   "lat": 30.34142,
+   "lon": -91.72299,
+   "region": "US-LA",
+   "stop": "lafayettela",
+   "kind": "rest",
+   "sleep": "unstated",
+   "price": "免費",
+   "toilet": true,
+   "note": "往東約 31 公里，50 個小客車位，夜間有 12 小時保全",
+   "title": "Louisiana DOTD: Rest Areas",
+   "url": "https://dotd.la.gov/about/office-of-operations/dotd-police/rest-areas"
+  },
+  {
+   "name": "90號公路李鎮服務區 Lee Service Plaza",
+   "lat": 42.29715,
+   "lon": -73.2748,
+   "region": "US-MA",
+   "stop": "berkshires",
+   "kind": "service",
+   "sleep": "unstated",
+   "price": "免費",
+   "toilet": true,
+   "note": "兩個方向都 24 小時營業；官方沒有寫能停多久",
+   "title": "Mass.gov: Service Plaza Locations",
+   "url": "https://www.mass.gov/service-details/service-plaza-locations"
+  },
+  {
+   "name": "北亞當斯市營地 Historic Valley Campground",
+   "lat": 42.68404,
+   "lon": -73.09229,
+   "region": "US-MA",
+   "stop": "berkshires",
+   "kind": "camp",
+   "sleep": "unstated",
+   "toilet": true,
+   "note": "市立湖畔營地，100 個營位；想睡在轎車裡請先打電話問",
+   "title": "City of North Adams: Historic Valley Campground",
+   "url": "https://www.northadams-ma.gov/visit_our_city/historic_valley_campground/index.php"
   },
   {
    "name": "昆西亞當斯地鐵站停車塔 Quincy Adams Garage",
@@ -16333,6 +18300,48 @@
    "url": "https://www.maineturnpike.com/traveler-services/service-plazas"
   },
   {
+   "name": "下瀑布營地 Lower Falls Campground",
+   "lat": 46.60883,
+   "lon": -85.20916,
+   "region": "US-MI",
+   "stop": "tahquamenon",
+   "kind": "camp",
+   "sleep": "unstated",
+   "price": "43 到 48 美元（2027 年）",
+   "toilet": true,
+   "note": "園內 188 個營位，有電有熱水澡；Hemlock 區全年開放",
+   "title": "Michigan DNR: Tahquamenon Falls State Park",
+   "url": "https://www.michigan.gov/recsearch/parks/tahquamenonfalls"
+  },
+  {
+   "name": "失落溪小營地 Lost Creek Outpost",
+   "lat": 46.75391,
+   "lon": -89.67862,
+   "region": "US-MI",
+   "stop": "porcupine",
+   "kind": "camp",
+   "sleep": "unstated",
+   "price": "20 美元（2027 年）",
+   "toilet": true,
+   "note": "南界公路旁只有 3 個營位，適合帳篷和廂型車，沒有水",
+   "title": "Michigan DNR Recreation Search: Porcupine Mountains Wilderness State Park",
+   "url": "https://www.michigan.gov/recsearch/parks/Porkies"
+  },
+  {
+   "name": "安德魯斯湖營地 Andrus Lake",
+   "lat": 46.70246,
+   "lon": -85.03787,
+   "region": "US-MI",
+   "stop": "tahquamenon",
+   "kind": "camp",
+   "sleep": "yes",
+   "price": "20 美元（2027 年）",
+   "toilet": true,
+   "note": "州有林營地，不能預約，先到先得；旱廁、手壓水泵",
+   "title": "Michigan DNR: State park and state forest campground rules",
+   "url": "https://www.michigan.gov/dnr/places/state-parks/rules"
+  },
+  {
    "name": "底特律機場綠區停車場 DTW Green Lot",
    "lat": 42.22597,
    "lon": -83.34132,
@@ -16344,6 +18353,34 @@
    "note": "機場最便宜的長期停車場，高車也能停，只收卡。",
    "title": "Detroit Metro Airport: Long-Term Parking",
    "url": "https://metroairport.com/parking/long-term-parking"
+  },
+  {
+   "name": "普雷斯克島營地 Presque Isle Rustic Campground",
+   "lat": 46.70594,
+   "lon": -89.97987,
+   "region": "US-MI",
+   "stop": "porcupine",
+   "kind": "camp",
+   "sleep": "unstated",
+   "price": "20 美元（2027 年）",
+   "toilet": true,
+   "note": "園內 50 個營位，有旱廁和手壓水泵；睡轎車先打 906-885-5275",
+   "title": "Michigan DNR Recreation Search: Porcupine Mountains Wilderness State Park",
+   "url": "https://www.michigan.gov/recsearch/parks/Porkies"
+  },
+  {
+   "name": "河口松林營地 Rivermouth Pines",
+   "lat": 46.55426,
+   "lon": -85.04159,
+   "region": "US-MI",
+   "stop": "tahquamenon",
+   "kind": "camp",
+   "sleep": "unstated",
+   "price": "20 到 36 美元（2027 年）",
+   "toilet": true,
+   "note": "河邊 36 個營位，適合帳篷和廂型車，看得到夕陽",
+   "title": "Michigan DNR: Tahquamenon Falls State Park",
+   "url": "https://www.michigan.gov/recsearch/parks/tahquamenonfalls"
   },
   {
    "name": "霍頓渡輪碼頭停車場 Houghton Visitor Center Ferry Terminal",
@@ -16369,6 +18406,193 @@
    "note": "島上不能開車，2 家渡輪公司都有給乘客的過夜停車場，價錢不同。",
    "title": "Where To Leave Your Car – Mackinac Island",
    "url": "https://www.mackinacisland.org/blog/post/what-to-do-with-your-car-when-you-go-to-mackinac-island/"
+  },
+  {
+   "name": "黑河港營地 Black River Harbor Campground",
+   "lat": 46.66418,
+   "lon": -90.0522,
+   "region": "US-MI",
+   "stop": "porcupine",
+   "kind": "camp",
+   "sleep": "unstated",
+   "toilet": true,
+   "note": "國家森林營地，38 個營位，湖邊；2026 年整季沒有供水",
+   "title": "Recreation.gov: Black River Harbor Campground",
+   "url": "https://www.recreation.gov/camping/campgrounds/273343"
+  },
+  {
+   "name": "伯靈頓灣市營營地 Burlington Bay Campground",
+   "lat": 47.02693,
+   "lon": -91.66066,
+   "region": "US-MN",
+   "stop": "northshore",
+   "kind": "camp",
+   "sleep": "unstated",
+   "toilet": true,
+   "note": "兩港湖邊，春末開到 10 月中；睡轎車先打 218-834-2021",
+   "title": "City of Two Harbors: Burlington Bay Campground",
+   "url": "https://www.twoharborsmn.gov/community/burlington_bay_campground/index.php"
+  },
+  {
+   "name": "印第安角營地 Indian Point Campground",
+   "lat": 46.72175,
+   "lon": -92.18487,
+   "region": "US-MN",
+   "stop": "duluth",
+   "kind": "camp",
+   "sleep": "unstated",
+   "price": "無水電營位每晚 40 到 50 美元",
+   "toilet": true,
+   "note": "離市中心約 10 公里；想睡車裡先打 218-628-4977 問",
+   "title": "Duluth Indian Point Campground",
+   "url": "https://www.duluthindianpointcampground.com/"
+  },
+  {
+   "name": "德盧斯會展中心停車場 DECC lot",
+   "lat": 46.7812,
+   "lon": -92.0995,
+   "region": "US-MN",
+   "stop": "duluth",
+   "kind": "lot",
+   "sleep": "yes",
+   "price": "有電格每晚 80 美元（2027 年）",
+   "note": "睡轎車裡也照露營車收費；先登記付款，22:00 到 7:00 安靜",
+   "title": "DECC: RV Parking",
+   "url": "https://decc.org/parking-directions/rv-parking-2/"
+  },
+  {
+   "name": "艾克貝克州有林營地 Eckbeck Campground",
+   "lat": 47.37329,
+   "lon": -91.22709,
+   "region": "US-MN",
+   "stop": "northshore",
+   "kind": "camp",
+   "sleep": "unstated",
+   "price": "每晚 17 美元（2027 年 1 月）",
+   "note": "特特古奇北邊的林間小營地，先付費再停；睡車裡先問",
+   "title": "Minnesota DNR: Camping and lodging fees",
+   "url": "https://www.dnr.state.mn.us/state-parks/fees.html"
+  },
+  {
+   "name": "貝米吉湖州立公園營地 Lake Bemidji State Park",
+   "lat": 47.53625,
+   "lon": -94.82483,
+   "region": "US-MN",
+   "stop": "itasca",
+   "kind": "camp",
+   "sleep": "unstated",
+   "price": "每晚 22 到 35 美元（2027 年 1 月）",
+   "toilet": true,
+   "note": "95 格，43 格有電，冬天留幾格；睡轎車先問",
+   "title": "Minnesota DNR: Lake Bemidji State Park",
+   "url": "https://www.dnr.state.mn.us/state-parks/park.html?id=spk00205"
+  },
+  {
+   "name": "飢餓人湖州有林營地 Hungryman Lake Campground",
+   "lat": 47.06025,
+   "lon": -95.18283,
+   "region": "US-MN",
+   "stop": "itasca",
+   "kind": "camp",
+   "sleep": "unstated",
+   "price": "每晚 17 美元（2027 年 1 月）",
+   "toilet": true,
+   "note": "公園南邊約 16 公里（10 英里），先到先得，小車才好進",
+   "title": "Minnesota DNR: Camping and lodging fees",
+   "url": "https://www.dnr.state.mn.us/state-parks/fees.html"
+  },
+  {
+   "name": "圓泉營地 Round Spring Campground",
+   "lat": 37.27952,
+   "lon": -91.40687,
+   "region": "US-MO",
+   "stop": "ozarkriverways",
+   "kind": "camp",
+   "sleep": "yes",
+   "price": "每晚 20 美元，10/16 到 4/14 為 10 美元（2026 年）",
+   "toilet": true,
+   "note": "19 號公路旁，往北走的人停這裡順路",
+   "title": "NPS: Ozark National Scenic Riverways, Superintendent's Compendium",
+   "url": "https://www.nps.gov/ozar/learn/management/ozar-superintendent-s-compendium.htm"
+  },
+  {
+   "name": "春田66號公路KOA營地 Springfield KOA",
+   "lat": 37.19867,
+   "lon": -93.40251,
+   "region": "US-MO",
+   "stop": "springfieldmo",
+   "kind": "camp",
+   "sleep": "unstated",
+   "toilet": true,
+   "note": "44 號州際公路旁，3 月 1 日到 12 月 31 日開放；睡轎車裡要先問",
+   "title": "KOA: Springfield / Route 66 KOA Holiday",
+   "url": "https://koa.com/campgrounds/springfield-route-66/"
+  },
+  {
+   "name": "艾利泉營地 Alley Spring Campground",
+   "lat": 37.14822,
+   "lon": -91.44977,
+   "region": "US-MO",
+   "stop": "ozarkriverways",
+   "kind": "camp",
+   "sleep": "yes",
+   "price": "每晚 20 美元，10/16 到 4/14 為 10 美元（2026 年）",
+   "toilet": true,
+   "note": "遊客中心旁，要先在 Recreation.gov 訂，可當天訂",
+   "title": "NPS: Ozark National Scenic Riverways, Superintendent's Compendium",
+   "url": "https://www.nps.gov/ozar/learn/management/ozar-superintendent-s-compendium.htm"
+  },
+  {
+   "name": "奎利木蘭露營車營地 Quilly's Magnolia RV Park",
+   "lat": 32.29962,
+   "lon": -90.89558,
+   "region": "US-MS",
+   "stop": "vicksburg",
+   "kind": "camp",
+   "sleep": "unstated",
+   "toilet": true,
+   "note": "以露營車位為主，轎車過夜請先打電話問",
+   "title": "Campspot: Quilly's Magnolia RV Park",
+   "url": "https://www.campspot.com/park/quillys-magnolia-rv-park"
+  },
+  {
+   "name": "河景露營車公園 River View RV Park",
+   "lat": 31.55553,
+   "lon": -91.43465,
+   "region": "US-MS",
+   "stop": "natchez",
+   "kind": "camp",
+   "sleep": "unstated",
+   "price": "帳篷每晚 25 美元，最多 3 晚（2027 年 1 月）",
+   "toilet": true,
+   "note": "過橋就到，在河邊，有淋浴；睡轎車請先問",
+   "title": "River View RV Park: Rates & Availability",
+   "url": "https://www.riverviewrvpark.com/copy-of-rates-availability"
+  },
+  {
+   "name": "石泉營地 Rocky Springs",
+   "lat": 32.0874,
+   "lon": -90.7988,
+   "region": "US-MS",
+   "stop": "vicksburg",
+   "kind": "camp",
+   "sleep": "unstated",
+   "price": "免費",
+   "note": "古道里程 54.8，先到先得，沒有電、淋浴和飲用水",
+   "title": "NPS Natchez Trace Parkway: Camping",
+   "url": "https://www.nps.gov/natr/planyourvisit/camping.htm"
+  },
+  {
+   "name": "納奇茲州立公園營地 Natchez State Park",
+   "lat": 31.59689,
+   "lon": -91.21614,
+   "region": "US-MS",
+   "stop": "natchez",
+   "kind": "camp",
+   "sleep": "unstated",
+   "note": "在古道第 8 英里旁，電話 601-442-2658；價格和睡車請先問",
+   "title": "National Park Service: Campgrounds on or Adjacent to the Parkway",
+   "url": "https://www.nps.gov/natr/planyourvisit/campgrounds-on-or-adjacent-to-the-parkway.htm"
   },
   {
    "name": "公園的坎斯谷營地 Cains Coulee Campground",
@@ -16452,6 +18676,47 @@
    "url": "https://www.blm.gov/visit/white-sandy-campground"
   },
   {
+   "name": "山胡桃瀑布家庭營地 Hickory Nut Falls",
+   "lat": 35.44073,
+   "lon": -82.25655,
+   "region": "US-NC",
+   "stop": "chimneyrock",
+   "kind": "camp",
+   "sleep": "unstated",
+   "price": "每晚 30 美元到 65 美元（2027 年 1 月）",
+   "toilet": true,
+   "note": "4 月到 11 月，就在村子旁；睡轎車先打 828-625-4014 問",
+   "title": "Hickory Nut Falls Family Campground: Our Sites",
+   "url": "https://hickorynutfallsfamilycampground.com/our-sites/"
+  },
+  {
+   "name": "普萊斯營地 Julian Price Campground",
+   "lat": 36.14032,
+   "lon": -81.73685,
+   "region": "US-NC",
+   "stop": "blueridge",
+   "kind": "camp",
+   "sleep": "unstated",
+   "price": "每晚 30 美元（2026 年）",
+   "toilet": true,
+   "note": "大道旁的湖邊營地，五月下旬到 10 月下旬；先訂位",
+   "title": "NPS Blue Ridge Parkway: Camping",
+   "url": "https://www.nps.gov/blri/planyourvisit/camping.htm"
+  },
+  {
+   "name": "祖父營地 Grandfather Campground",
+   "lat": 36.1416,
+   "lon": -81.79853,
+   "region": "US-NC",
+   "stop": "blueridge",
+   "kind": "camp",
+   "sleep": "unstated",
+   "toilet": true,
+   "note": "全年開放；想睡轎車裡先打 800-788-2582 問",
+   "title": "Grandfather Campground",
+   "url": "https://www.grandfatherrv.com/"
+  },
+  {
    "name": "羅里德罕機場經濟停車場 ParkRDU Economy",
    "lat": 35.88799,
    "lon": -78.77412,
@@ -16463,6 +18728,47 @@
    "note": "免費接駁車整天有，20 分鐘一班。",
    "title": "Raleigh-Durham International Airport: ParkRDU Economy",
    "url": "https://www.rdu.com/parking/economy"
+  },
+  {
+   "name": "餘燼營地 Emberglow Outdoor Resort",
+   "lat": 35.38647,
+   "lon": -82.12794,
+   "region": "US-NC",
+   "stop": "chimneyrock",
+   "kind": "camp",
+   "sleep": "unstated",
+   "toilet": true,
+   "note": "全年開放，有 5 個簡易帳篷位；睡轎車先打 828-625-2205 問",
+   "title": "Emberglow Outdoor Resort: Primitive Campsites",
+   "url": "https://emberglowoutdoorresort.com/find-lodging/primitive-camping/"
+  },
+  {
+   "name": "林登伍德營地 Lindenwood Campground",
+   "lat": 46.85022,
+   "lon": -96.77782,
+   "region": "US-ND",
+   "stop": "fargo",
+   "kind": "camp",
+   "sleep": "unstated",
+   "price": "每晚 38 美元（2026 年）",
+   "toilet": true,
+   "note": "春末到 10 月初，紅河邊樹林裡；睡轎車先打 701-232-3987",
+   "title": "Fargo Parks: Lindenwood Campground",
+   "url": "https://fargoparks.com/lindenwood-campground"
+  },
+  {
+   "name": "野牛河州立公園營地 Buffalo River State Park",
+   "lat": 46.86362,
+   "lon": -96.46303,
+   "region": "US-ND",
+   "stop": "fargo",
+   "kind": "camp",
+   "sleep": "unstated",
+   "price": "每晚 22 到 35 美元（2027 年 1 月）",
+   "toilet": true,
+   "note": "往東約 23 公里（14 英里），冬天關；睡轎車先問",
+   "title": "Minnesota DNR: Buffalo River State Park",
+   "url": "https://www.dnr.state.mn.us/state-parks/park.html?id=spk00124"
   },
   {
    "name": "河濱營地 Riverside Campground",
@@ -16757,6 +19063,20 @@
    "url": "https://koa.com/campgrounds/niagara-falls-new-york/"
   },
   {
+   "name": "崔曼州立公園營地 Robert H. Treman State Park",
+   "lat": 42.39623,
+   "lon": -76.55521,
+   "region": "US-NY",
+   "stop": "ithaca",
+   "kind": "camp",
+   "sleep": "unstated",
+   "price": "每晚 20 到 24 美元，外州人加 5 美元（2026 年）",
+   "toilet": true,
+   "note": "離市區約 8 公里；要睡轎車裡先打 607-273-3440 問",
+   "title": "New York State Parks reservations: Robert H. Treman State Park",
+   "url": "https://newyorkstateparks.reserveamerica.com/camping/robert-h-treman-state-park/r/campgroundDetails.do?contractCode=NY&parkId=221"
+  },
+  {
    "name": "斯科茨維爾服務區 Scottsville Service Area",
    "lat": 43.045,
    "lon": -77.736,
@@ -16769,6 +19089,48 @@
    "note": "全天開放，只有往東的車道能進；人離開車超過 4 小時可能被拖。座標依里程碑推估",
    "title": "New York State Thruway Authority: Service Areas",
    "url": "https://thruway.ny.gov/travelers/service-areas"
+  },
+  {
+   "name": "新巴爾的摩服務區 New Baltimore Service Area",
+   "lat": 42.42835,
+   "lon": -73.80583,
+   "region": "US-NY",
+   "stop": "albany",
+   "kind": "service",
+   "sleep": "unstated",
+   "price": "免費",
+   "toilet": true,
+   "note": "24 小時營業，兩個方向都能進；人離開車超過 4 小時會被拖走",
+   "title": "New York State Thruway: Service Areas",
+   "url": "https://thruway.ny.gov/travelers/service-areas"
+  },
+  {
+   "name": "甘克斯營地 Gunks Campground",
+   "lat": 41.74807,
+   "lon": -74.08591,
+   "region": "US-NY",
+   "stop": "catskills",
+   "kind": "camp",
+   "sleep": "yes",
+   "price": "每晚 24 美元（非會員，2027 年）",
+   "toilet": true,
+   "note": "有 5 個專給人睡車裡的車位，每位最多 2 人；4 月 2 日到 11 月 14 日",
+   "title": "American Alpine Club: Gunks Campground",
+   "url": "https://americanalpineclub.org/gunks-campground"
+  },
+  {
+   "name": "藍莓園營地 Blueberry Patch Campground",
+   "lat": 42.48334,
+   "lon": -76.7991,
+   "region": "US-NY",
+   "stop": "ithaca",
+   "kind": "camp",
+   "sleep": "unstated",
+   "price": "每晚 15 美元（2027 年 1 月）",
+   "toilet": true,
+   "note": "五指湖國家森林裡，先到先選，每個營位可停兩輛車，五月中到 11 月",
+   "title": "Recreation.gov: Blueberry Patch Campground",
+   "url": "https://www.recreation.gov/camping/campgrounds/10168529"
   },
   {
    "name": "邁阿密白水森林露營地 Miami Whitewater Forest Campground",
@@ -16797,6 +19159,20 @@
    "url": "https://www.travelok.com/state-parks/keystone-state-park"
   },
   {
+   "name": "多麗絲營地 Doris Campground",
+   "lat": 34.71746,
+   "lon": -98.64529,
+   "region": "US-OK",
+   "stop": "wichitamountains",
+   "kind": "camp",
+   "sleep": "unstated",
+   "price": "每晚約 14 美元起，加 8 美元手續費",
+   "toilet": true,
+   "note": "全年可訂；想睡轎車裡請先打 580-429-3222 問",
+   "title": "Recreation.gov: Doris Campground",
+   "url": "https://www.recreation.gov/camping/campgrounds/10038733"
+  },
+  {
    "name": "機場經濟停車場 TUL Economy Parking",
    "lat": 36.18823,
    "lon": -95.89256,
@@ -16808,6 +19184,20 @@
    "note": "價格含稅，接駁車從停車位載到航廈門口",
    "title": "Tulsa International Airport: Economy Parking",
    "url": "https://flytulsa.com/travel/parking/economy-parking/"
+  },
+  {
+   "name": "鹿角營地D環 Buckhorn Campground Loop D",
+   "lat": 34.4327,
+   "lon": -96.99772,
+   "region": "US-OK",
+   "stop": "chickasaw",
+   "kind": "camp",
+   "sleep": "unstated",
+   "price": "每晚 20 美元，有電 30 美元",
+   "toilet": true,
+   "note": "全年開放，先到先得，入口機器只收卡；有淋浴",
+   "title": "National Park Service: Chickasaw Campgrounds",
+   "url": "https://www.nps.gov/chic/planyourvisit/campgrounds.htm"
   },
   {
    "name": "5號州際公路休息站 Santiam River Rest Area",
@@ -16988,6 +19378,32 @@
    "url": "https://flypittsburgh.com/pittsburgh-international-airport/parking"
   },
   {
+   "name": "櫻桃泉過夜天文場 Overnight Astronomy Observation Field",
+   "lat": 41.66384,
+   "lon": -77.82321,
+   "region": "US-PA",
+   "stop": "cherrysprings",
+   "kind": "lot",
+   "sleep": "unstated",
+   "price": "外州居民每晚 25 到 75 美元（2027 年）",
+   "note": "給自備望遠鏡的人；先登記，天亮時進場，禁白光和營火",
+   "title": "Pennsylvania DCNR: Stargazing and Astronomy at Cherry Springs State Park",
+   "url": "https://www.pa.gov/agencies/dcnr/recreation/where-to-go/state-parks/find-a-park/cherry-springs-state-park/stargazing"
+  },
+  {
+   "name": "泰奧加州有林065號營位 Left Asaph Roadside Campsite",
+   "lat": 41.79643,
+   "lon": -77.47733,
+   "region": "US-PA",
+   "stop": "cherrysprings",
+   "kind": "land",
+   "sleep": "yes",
+   "price": "外州居民一晚 15 美元（2027 年），另加手續費",
+   "note": "可在車裡過夜的編號營位；要許可；沒水，冬天不鏟雪",
+   "title": "Pennsylvania DCNR: Motorized Roadside Camping",
+   "url": "https://www.pa.gov/agencies/dcnr/recreation/what-to-do/stay-overnight/motorized-roadside-camping"
+  },
+  {
    "name": "費城機場經濟停車場 PHL Economy Lot",
    "lat": 39.88606,
    "lon": -75.2396,
@@ -16999,6 +19415,33 @@
    "note": "市停車管理局經營，機場警察巡邏，接駁車免費、整天有。",
    "title": "Philadelphia Parking Authority: Airport Parking",
    "url": "https://philapark.org/airport-parking/"
+  },
+  {
+   "name": "里基茨峽谷公園營地 Ricketts Glen Campground",
+   "lat": 41.34195,
+   "lon": -76.2984,
+   "region": "US-PA",
+   "stop": "rickettsglen",
+   "kind": "camp",
+   "sleep": "unstated",
+   "toilet": true,
+   "note": "2027 年只剩大環區；一定要先訂；睡轎車請先問",
+   "title": "Pennsylvania DCNR: Stay the Night at Ricketts Glen State Park",
+   "url": "https://www.pa.gov/agencies/dcnr/recreation/where-to-go/state-parks/find-a-park/ricketts-glen-state-park/stay"
+  },
+  {
+   "name": "馬斯滕州有林營地 Masten CCC Camping Area",
+   "lat": 41.50574,
+   "lon": -76.82145,
+   "region": "US-PA",
+   "stop": "rickettsglen",
+   "kind": "land",
+   "sleep": "yes",
+   "price": "外州居民一晚 15 美元（2027 年），另加手續費",
+   "toilet": true,
+   "note": "州有林編號營位，可在車裡過夜；先訂；沒水，冬天不鏟雪",
+   "title": "Pennsylvania DCNR: Camping in Loyalsock State Forest",
+   "url": "https://www.pa.gov/agencies/dcnr/recreation/where-to-go/state-forests/find-a-forest/loyalsock/camping"
   },
   {
    "name": "Paseo Portuario車庫",
@@ -17013,6 +19456,19 @@
    "note": "有人看管的室內車庫，可進出；沒寫能不能睡車上",
    "title": "Metropolis: Paseo Portuario Parking, 315 Calle Recinto Sur, rates",
    "url": "https://go.metropolis.io/zone/315-c-recinto-sur-san-juan-pr"
+  },
+  {
+   "name": "TA卡車休息站 TA Spartanburg",
+   "lat": 34.9137,
+   "lon": -82.11102,
+   "region": "US-SC",
+   "stop": "greenvillesc",
+   "kind": "truckstop",
+   "sleep": "unstated",
+   "toilet": true,
+   "note": "I-85 的 63 號出口，24 小時，餐廳 7:00 到 22:00；過夜先問櫃檯",
+   "title": "TA Spartanburg",
+   "url": "https://www.ta-petro.com/location/sc/ta-spartanburg/"
   },
   {
    "name": "查爾斯頓機場經濟停車場 CHS Economy Lot",
@@ -17096,6 +19552,34 @@
    "url": "https://www.recreation.gov/camping/campgrounds/232300"
   },
   {
+   "name": "明尼蘇達歡迎中心休息站 Beaver Creek Rest Area",
+   "lat": 43.60714,
+   "lon": -96.46249,
+   "region": "US-SD",
+   "stop": "siouxfalls",
+   "kind": "rest",
+   "sleep": "unstated",
+   "hours": 4,
+   "price": "免費",
+   "toilet": true,
+   "note": "州界東邊；有標示的地方小客車最多停 4 小時，只夠小睡",
+   "title": "MnDOT: Safety Rest Areas, Governances",
+   "url": "https://www.dot.state.mn.us/restareas/policy.html"
+  },
+  {
+   "name": "蘇福爾斯KOA營地 Sioux Falls KOA Journey",
+   "lat": 43.60691,
+   "lon": -96.70541,
+   "region": "US-SD",
+   "stop": "siouxfalls",
+   "kind": "camp",
+   "sleep": "unstated",
+   "toilet": true,
+   "note": "5 月 1 日到 10 月 12 日開放；想睡轎車裡先打 605-332-9987 問",
+   "title": "KOA: Sioux Falls KOA Journey",
+   "url": "https://koa.com/campgrounds/sioux-falls/"
+  },
+  {
    "name": "黑山國家森林野營 Black Hills National Forest",
    "lat": 43.72029,
    "lon": -103.75753,
@@ -17122,6 +19606,58 @@
    "note": "只能停在車輛用路圖標有露營點的路旁，最多 14 天，禁止營火",
    "title": "Black Hills National Forest: Dispersed Camping",
    "url": "https://www.fs.usda.gov/r02/blackhills/recreation/dispersed-camping"
+  },
+  {
+   "name": "佩特羅卡車休息站 Petro Knoxville",
+   "lat": 35.87496,
+   "lon": -84.23608,
+   "region": "US-TN",
+   "stop": "knoxville",
+   "kind": "truckstop",
+   "sleep": "unstated",
+   "toilet": true,
+   "note": "I-40 和 I-75 的 369 號出口，24 小時；小車停店前，過夜先問櫃檯",
+   "title": "Petro Knoxville",
+   "url": "https://www.ta-petro.com/location/tn/petro-knoxville/"
+  },
+  {
+   "name": "哈里森灣州立公園營地 Harrison Bay State Park",
+   "lat": 35.1689,
+   "lon": -85.1264,
+   "region": "US-TN",
+   "stop": "chattanooga",
+   "kind": "camp",
+   "sleep": "unstated",
+   "toilet": true,
+   "note": "湖邊，128 個露營車位、27 個帳篷位；睡轎車先問",
+   "title": "Tennessee State Parks: Harrison Bay camping",
+   "url": "https://reserve.tnstateparks.com/harrison-bay/camping"
+  },
+  {
+   "name": "大嶺州立公園營地 Big Ridge",
+   "lat": 36.24218,
+   "lon": -83.93064,
+   "region": "US-TN",
+   "stop": "knoxville",
+   "kind": "camp",
+   "sleep": "unstated",
+   "toilet": true,
+   "note": "50 個營位，帳篷和小車都能訂，上網或打電話",
+   "title": "Tennessee State Parks: Big Ridge Campsites",
+   "url": "https://reserve.tnstateparks.com/big-ridge/campsites"
+  },
+  {
+   "name": "秋溪瀑布公園營地 Fall Creek Falls Campground",
+   "lat": 35.65743,
+   "lon": -85.34827,
+   "region": "US-TN",
+   "stop": "fallcreekfalls",
+   "kind": "camp",
+   "sleep": "unstated",
+   "toilet": true,
+   "note": "222 個營位都有水電，先訂；想睡轎車裡先問辦公室",
+   "title": "Tennessee State Parks: Fall Creek Falls camping",
+   "url": "https://reserve.tnstateparks.com/fall-creek-falls/camping"
   },
   {
    "name": "納許維爾機場經濟停車場 BNA Economy Lots B and C",
@@ -17191,6 +19727,20 @@
    "url": "https://www.nps.gov/places/north-beach.htm"
   },
   {
+   "name": "墨水湖州立公園營地 Inks Lake State Park",
+   "lat": 30.74043,
+   "lon": -98.36544,
+   "region": "US-TX",
+   "stop": "enchantedrock",
+   "kind": "camp",
+   "sleep": "unstated",
+   "price": "有水電營位每晚 23 美元，另加每人 7 美元入園費（2027 年）",
+   "toilet": true,
+   "note": "湖邊大營地，週末都滿，要先訂；睡轎車請先問",
+   "title": "Texas Parks & Wildlife: Inks Lake State Park Campsites",
+   "url": "https://tpwd.texas.gov/state-parks/inks-lake/fees-facilities/campsites"
+  },
+  {
    "name": "布希機場 ecopark 停車場 IAH ecopark (JFK Blvd)",
    "lat": 29.95602,
    "lon": -95.3278,
@@ -17242,6 +19792,20 @@
    "note": "哈里斯郡公園，離市中心約 46 公里，要先申請。帳篷營位只有 4 個。",
    "title": "Harris County Precinct 4, Parks FAQ (fees: Park Reservation Policies)",
    "url": "https://cp4.harriscountytx.gov/Explore/Parks/Parks-FAQ"
+  },
+  {
+   "name": "村溪州立公園營地 Village Creek State Park",
+   "lat": 30.2505,
+   "lon": -94.1787,
+   "region": "US-TX",
+   "stop": "bigthicket",
+   "kind": "camp",
+   "sleep": "unstated",
+   "price": "有水電營位每晚 16 美元，另加每人 4 美元入園費（2027 年）",
+   "toilet": true,
+   "note": "在蘭伯頓，有淋浴；2 到 9 月常滿，先訂",
+   "title": "Texas Parks & Wildlife: Village Creek State Park Campsites",
+   "url": "https://tpwd.texas.gov/state-parks/village-creek/fees-facilities/campsites"
   },
   {
    "name": "松泉營地 Pine Springs Campground",
@@ -17408,6 +19972,20 @@
    "note": "先到先得，入口自助登記付費，最多住 14 晚",
    "title": "NPS: Padre Island National Seashore, Fees & Passes",
    "url": "https://www.nps.gov/pais/planyourvisit/fees.htm"
+  },
+  {
+   "name": "鳥女士強森露營車公園 Lady Bird Johnson RV Park",
+   "lat": 30.24306,
+   "lon": -98.91154,
+   "region": "US-TX",
+   "stop": "enchantedrock",
+   "kind": "camp",
+   "sleep": "no",
+   "price": "帳篷每頂每晚 10 美元（2026 年）",
+   "toilet": true,
+   "note": "市立，帳篷不用訂、22:00 前報到；明文禁止睡在車裡",
+   "title": "City of Fredericksburg: Lady Bird Johnson RV Park",
+   "url": "https://www.fbgtx.org/343/Lady-Bird-Johnson-RV-Park"
   },
   {
    "name": "化石灘原始營地 Fossil Flats",
@@ -17835,6 +20413,33 @@
    "url": "https://www.wmata.com/ride/guides/parking.html"
   },
   {
+   "name": "天然橋KOA營地 Natural Bridge KOA",
+   "lat": 37.6777,
+   "lon": -79.50763,
+   "region": "US-VA",
+   "stop": "naturalbridgeva",
+   "kind": "camp",
+   "sleep": "unstated",
+   "toilet": true,
+   "note": "就在 81 號公路 180 號出口旁；想睡車裡先打電話問",
+   "title": "Natural Bridge / Lexington KOA Holiday",
+   "url": "https://koa.com/campgrounds/natural-bridge/"
+  },
+  {
+   "name": "水獺峰營地 Peaks of Otter Campground",
+   "lat": 37.44239,
+   "lon": -79.60447,
+   "region": "US-VA",
+   "stop": "roanoke",
+   "kind": "camp",
+   "sleep": "unstated",
+   "price": "每晚 30 美元",
+   "toilet": true,
+   "note": "春末到 10 月底開；有沖水馬桶和水，想睡車裡先問",
+   "title": "NPS: Blue Ridge Parkway, Camping",
+   "url": "https://www.nps.gov/blri/planyourvisit/camping.htm"
+  },
+  {
    "name": "維吉尼亞海灘KOA營地 Virginia Beach KOA",
    "lat": 36.7976,
    "lon": -75.99151,
@@ -17999,6 +20604,33 @@
    "url": "https://parks.wa.gov/find-parks/state-parks/seaquest-state-park"
   },
   {
+   "name": "湖農場營地 Lake Farm Campground",
+   "lat": 43.02634,
+   "lon": -89.3437,
+   "region": "US-WI",
+   "stop": "madison",
+   "kind": "camp",
+   "sleep": "unstated",
+   "price": "38 美元加訂位費 10 美元",
+   "toilet": true,
+   "note": "4 月 15 日到 10 月 24 日，有淋浴；想睡轎車裡先打 608-224-3730 問",
+   "title": "Dane County Parks: Opening & Closing Schedule 2027",
+   "url": "https://www.danecountyparks.com/about/parks-opening-closing-schedule"
+  },
+  {
+   "name": "石英岩營地 Quartzite Campground",
+   "lat": 43.4321,
+   "lon": -89.73464,
+   "region": "US-WI",
+   "stop": "devilslake",
+   "kind": "camp",
+   "sleep": "unstated",
+   "toilet": true,
+   "note": "全年開放，一定要先訂；想睡轎車裡請先打 608-356-8301 問",
+   "title": "Wisconsin DNR: Camping at Devil's Lake",
+   "url": "https://dnr.wisconsin.gov/topic/parks/devilslake/recreation/camping"
+  },
+  {
    "name": "貝菲爾德總部停車場 Bayfield Headquarters Lot",
    "lat": 46.81231,
    "lon": -90.81916,
@@ -18010,6 +20642,19 @@
    "note": "使徒群島國家湖岸總部，過夜停車免費，適合去島上露營的人。",
    "title": "Fees & Passes - Apostle Islands National Lakeshore (U.S. National Park Service)",
    "url": "https://www.nps.gov/apis/planyourvisit/fees.htm"
+  },
+  {
+   "name": "塞內卡蔭營地 Seneca Shadows",
+   "lat": 38.8283,
+   "lon": -79.38267,
+   "region": "US-WV",
+   "stop": "monongahela",
+   "kind": "camp",
+   "sleep": "unstated",
+   "toilet": true,
+   "note": "看得到岩壁，有熱水淋浴；4 月到 10 月",
+   "title": "Recreation.gov: Seneca Shadows",
+   "url": "https://www.recreation.gov/camping/campgrounds/232095"
   },
   {
    "name": "大景沙洲營地 Grandview Sandbar Campground",
@@ -18024,6 +20669,19 @@
    "note": "10 個車可開進的營位可汽車露營，免費，先到先占，沒有水。",
    "title": "Grandview Sandbar Campground - New River Gorge National Park & Preserve (U.S. National Park Service)",
    "url": "https://www.nps.gov/neri/planyourvisit/grandview-sandbar-campground.htm"
+  },
+  {
+   "name": "甘迪溪散居露營地 Gandy Creek",
+   "lat": 38.75108,
+   "lon": -79.59337,
+   "region": "US-WV",
+   "stop": "monongahela",
+   "kind": "land",
+   "sleep": "unstated",
+   "toilet": true,
+   "note": "29 號郡道沿溪的路邊營位；廁所 12 月 1 日關，積雪時不通",
+   "title": "Hinton News: Seasonal Closure Information for Monongahela National Forest",
+   "url": "https://hintonnews.com/2026/09/21/seasonal-closure-information-for-monongahela-national-forest-recreation-sites/"
   },
   {
    "name": "軍營營地 Army Camp Campground",

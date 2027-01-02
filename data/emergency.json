@@ -7494,6 +7494,29 @@
     "url2": "https://www.sixt.com/magazine/tips/driving-tips-puerto-rico/",
     "title2": "Sixt：在波多黎各開車（2026 年 12 月）"
    }
+  },
+  "US-VI": {
+   "name": "美屬維京群島",
+   "lines": [
+    {
+     "kind": "backup",
+     "name": "聖約翰島、聖湯瑪斯島緊急電話",
+     "tel": "+13407769110",
+     "show": "340-776-9110",
+     "note": "用手機撥，或 911 打不通時撥；先說你在聖約翰島",
+     "url": "https://www.nps.gov/viis/planyourvisit/safety.htm",
+     "title": "National Park Service：Virgin Islands, safety"
+    },
+    {
+     "kind": "backup",
+     "name": "聖克羅伊島緊急電話",
+     "tel": "+13407729111",
+     "show": "340-772-9111",
+     "note": "911 打不通時撥",
+     "url": "https://vipd.vi.gov/contact/",
+     "title": "Virgin Islands Police Department：Contact"
+    }
+   ]
   }
  },
  "cities": {

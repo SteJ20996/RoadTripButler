@@ -3,7 +3,7 @@
 # 地點 | 來源 | 金額 | 說明      地點：站點、ISO 3166-2 地區或國家；最接近的一行優先。金額可以分月：350;7-9:420
 # camp 國家 | 來源 | 金額 | 說明  一輛露營車、兩位成人住一晚
 @gsa | USD | 1.05 | 2026-09-01 | FY 2027 Per Diem Rates (GSA) | https://www.gsa.gov/travel/plan-book/per-diem-rates | 美國總務署 2027 財政年度的住宿標準，是中價位旅館平均房價打九五折，所以乘回 1.05；未含稅
-@dod | USD | 1 | 2026-10-13 | Non-foreign Overseas Per Diem Rates (Department of Defense, Federal Register) | https://public-inspection.federalregister.gov/2026-21079.pdf | 國防部訂的阿拉斯加、夏威夷與波多黎各住宿上限；未含稅
+@dod | USD | 1 | 2026-12-01 | Non-foreign Overseas Per Diem Rates (Department of Defense, Federal Register) | https://www.govinfo.gov/content/pkg/FR-2026-11-20/html/2026-23712.htm | 國防部訂的阿拉斯加、夏威夷、波多黎各與美屬維京群島住宿上限；未含稅
 @mof | CNY | 0.85 | 2016-04-13 | 中央和国家机关工作人员赴地方差旅住宿费标准明细表（财行〔2016〕71号） | https://www.mof.gov.cn/gp/xxgkml/xzzfs/201604/P020160413407739028766.xls | 財政部訂的出差住宿上限（其他人員），按城市和旺季分列。與文化和旅遊部 2024 年第三季各省星級飯店均價比，三、四星平均是上限的 0.74 倍，全部星級是 0.95 倍，取中間的 0.85
 @jp | JPY | 1.2 | 2026-04-01 | 国家公務員等の旅費支給規程 別表第二 | https://laws.e-gov.go.jp/law/325M50000040045 | 日本財務省訂的一人一晚宿泊費基準額（十級以下）。乘 1.2 後，全國中位數 14,400 日圓，與上市商務旅館 2025 年度平均 14,463 日圓相當；京都市實測 21,286
 levels | 0.7 | 1 | 1.5 | 按有分級統計的國家估的：中國三星與五星是平均的 0.64 與 1.67 倍，西班牙三星與五星 0.81 與 2.27，法國經濟型 0.62，美國平價連鎖 0.54、高檔 1.73。舒適指好一點的四星，不是五星
@@ -138,9 +138,23 @@ pointreyes | gsa | 169 | Mill Valley / San Rafael / Novato
 missoula | gsa | 135;6-9:199 | Missoula
 rapidcity | gsa | 113;6-8:173 | Rapid City
 mtsthelens | gsa | 161 | Vancouver (Washington)
+duluth | gsa | 159;6-10:220 | Duluth
+madison | gsa | 113;4-10:138 | Madison
+huntsville | gsa | 146 | Huntsville
+chattanooga | gsa | 120 | Chattanooga
+knoxville | gsa | 129 | Knoxville
+lexington | gsa | 125 | Lexington
+roanoke | gsa | 125 | Roanoke
+charlottesville | gsa | 142 | Charlottesville
+ithaca | gsa | 145 | Ithaca
+albany | gsa | 133 | Albany
+berkshires | gsa | 142;7-8:188 | Pittsfield
+catskills | gsa | 141 | Kingston
+myakka | gsa | 131;10-1:146;2-4:205 | Sarasota
 US-AK | dod | 239 | Alaska [Other]
 US-HI | dod | 242 | Hawaii [Other]
 US-PR | dod | 295 | San Juan & Nav Res Sta
+US-VI | dod | 464;9-11:324 | St. John、St. Thomas（12 月中起漲價）
 anchorage | dod | 239;4-9:329 | Anchorage
 denali | dod | 199;5-9:275 | Denali National Park
 glacierbay | dod | 239 | Alaska [Other]
@@ -250,18 +264,20 @@ JP-07,JP-31,JP-35 | jp | 9000 | 福島県、鳥取県、山口県
 @ontario | CAD | 1 | 2025-12-31 | Hotel Statistics, December 2025 (Government of Ontario) | https://data.ontario.ca/dataset/hotel-statistics | 安大略省各旅遊區 2025 年實際平均房價；未含稅
 @yukon | CAD | 1 | 2026-10-31 | Hotel performance, Yukon tourism indicators (Government of Yukon) | https://open-data-static-files.service.yukon.ca/tourism-indicators/hotel-stats.html | 育空政府公布的每月實際平均房價（CBRE 抽樣）；未含稅
 @dbc | CAD | 1 | 2024-12-31 | Regional Profiles 2026 (Destination British Columbia) | https://www.destinationbc.ca/content/uploads/2026/08/DBC-Regional-Profile-KR-2026.pdf | 卑詩省各區 2024 年實際平均房價（CoStar 抽樣）；未含稅
+@dbc_to | CAD | 1 | 2024-12-31 | Regional Profiles 2026: Thompson Okanagan (Destination British Columbia) | https://www.destinationbc.ca/content/uploads/2026/08/DBC-Regional-Profile-TO-2026.pdf | 卑詩省湯普森歐肯納根區 2024 年實際平均房價（CoStar 抽樣）；未含稅
 CA | cbre | 213 | 全國
 CA-AB | cbre | 161 | 省平均，不含山區度假村
-banff,jasper,waterton | cbre | 573 | 亞伯達省度假村（班夫、露易絲湖、坎莫爾、傑士伯）；沃特頓沒有單獨數字
+banff,jasper,waterton,kananaskis | cbre | 573 | 亞伯達省度假村（班夫、露易絲湖、坎莫爾、傑士伯）；沃特頓沒有單獨數字
 calgary | cbre | 191 | 卡加利
-edmonton | cbre | 152 | 艾德蒙頓
+edmonton,elkisland | cbre | 152 | 艾德蒙頓
 CA-BC | cbre | 252 | 省平均
 vancouver,port_vancouver | cbre | 287 | 大溫哥華
-whistler | cbre | 434 | 惠斯勒
+whistler,garibaldi | cbre | 434 | 惠斯勒
 victoria_bc | cbre | 273 | 大維多利亞
-tofino | cbre | 272 | 溫哥華島其他地方
+tofino,strathcona | cbre | 272 | 溫哥華島其他地方
 kelowna | cbre | 203 | 基隆拿
-yoho | dbc | 185 | 庫特尼落磯山區
+yoho,kootenay,revelstoke | dbc | 185 | 庫特尼落磯山區
+kamloops,wellsgray,mtrobson,manning | dbc_to | 182 | 湯普森、歐肯納根一帶；曼寧公園在它的西緣
 CA-MB | cbre | 185 | 溫尼伯
 CA-SK | cbre | 149 | 省平均
 regina | cbre | 142 | 里賈納
@@ -272,9 +288,13 @@ ottawa | cbre | 210 | 渥太華
 niagara_ca | cbre | 216 | 尼加拉瀑布
 algonquin | ontario | 227 | 馬斯科卡、阿岡昆
 bruce | ontario | 171 | 布魯斯半島、喬治亞灣
-killarney | ontario | 173 | 北安大略
+killarney,lakesuperiorpp,pukaskwa | ontario | 173 | 北安大略
 thunderbay | ontario | 173 | 北安大略
-thousandislands | ontario | 169 | 安大略東南
+sudbury | ontario | 158 | 薩德伯里
+saultstemarieon | ontario | 153 | 蘇聖瑪麗
+pointpelee | ontario | 152 | 安大略西南
+kingston | ontario | 177 | 京士頓
+thousandislands,sandbanks | ontario | 169 | 安大略東南
 CA-QC | cbre | 208 | 蒙特婁與魁北克城以外
 montreal | cbre | 237 | 大蒙特婁
 quebec_city,port_quebec | cbre | 245 | 魁北克城一帶

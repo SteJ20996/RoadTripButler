@@ -27,9 +27,11 @@ for k, c in json.load(open(os.path.join(ROOT, 'card_checks.json')))['stops'].ite
 parks = json.load(open(os.path.join(ROOT, 'parks.json')))['parks']
 # A stop without a guide where visitors go much higher than the place they park.
 ABOVE = {'huangshan': (30.1375, 118.1667, '黃山山上 on the mountain')}
+# Places with a guide that people stay at rather than drive through: their first viewpoint lies down by the sea or up in another valley.
+AT_PIN = {'whistler', 'liardhotsprings'}
 spots = {}
 for k, p in stops.items():
-    view = next((v for v in parks.get(k, {}).get('viewpoints', []) if v['reach'] != 'walk' and v.get('lat')), None)
+    view = next((v for v in parks.get(k, {}).get('viewpoints', []) if v['reach'] != 'walk' and v.get('lat') and k not in AT_PIN), None)
     base = p.get('weather')  # where visitors spend the day, when that is much lower or higher than the stop
     spots[k] = (view['lat'], view['lon'], view['name']) if view else (base['lat'], base['lon'], base['name']) if base else ABOVE.get(k, (p['lat'], p['lon'], ''))
 

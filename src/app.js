@@ -2232,10 +2232,13 @@ function sosHtml(p) {
     <details class="home"><summary>${esc(t('sosHome'))}</summary><ul class="sos-lines">${home.map(row).join('')}</ul>${sourceHtml({ checked: SOS.checked, sources: home.map(x => ({ title: x.title, url: x.url })) })}</details>
   </details></div>`;
 }
+// Which side to drive on: one for the whole country, but for the parts of it named in `sides` (the U.S. Virgin Islands drive on the left).
+const sideAt = p => { const c = RULES[core.countryAt(p)]; return c?.sides?.[p.state] || c?.side; };
+const sideText = side => t(side === 'L' ? 'sideL' : 'sideR');
 // The driving rules of the country, folded away under one line.
 function landHtml(p) {
   const code = core.countryAt(p), c = RULES[code];
-  return c ? `<div class="guide"><details><summary>${esc(t('drvIn', { name: landName(code) }))}<small>${dots(t(c.side === 'L' ? 'sideL' : 'sideR'), c.emergency.all || c.emergency.police)}</small></summary>${rulesHtml(code, [p])}</details></div>` : '';
+  return c ? `<div class="guide"><details><summary>${esc(t('drvIn', { name: landName(code) }))}<small>${dots(sideText(sideAt(p)), c.emergency.all || c.emergency.police)}</small></summary>${rulesHtml(code, [p])}</details></div>` : '';
 }
 const onOsm = () => plan.days.some(d => d.legs.some(l => l.way ? l.way.some(x => x.road && x.miles > 60) : !l.sea && core.roadBetween(l.from, l.to))); // the trip drives on roads whose data need a credit
 const OSM = '<a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap contributors</a>';
@@ -2790,14 +2793,20 @@ function tollPlanned(c) {
   return t('tollPlanned', { d: dayText(from), what: t(`toll_${kind}`) });
 }
 const sosShort = c => c.emergency.all || sosText(c.emergency);
+// The side of the road for these places; where one of them keeps to the other side, with its name.
+function sidesOf(code, at) {
+  const mine = at.filter(p => core.countryAt(p) === code), other = [...new Set(mine.filter(p => sideAt(p) !== RULES[code].side).map(p => p.state))];
+  const parts = other.map(s => `${stateName(s)}: ${sideText(RULES[code].sides[s])}`);
+  return [mine.length && mine.every(p => other.includes(p.state)) ? '' : sideText(RULES[code].side), ...parts].filter(Boolean).join(' / ');
+}
 // The facts of one country: [label, text, link]. Numbers and kinds read in every language; the longer notes are in Chinese.
-function ruleRows(code) {
+function ruleRows(code, at = []) {
   const c = RULES[code], a = c.alcohol, v = c.speed, plus = (x, note) => [x, note && content(note)].filter(Boolean).join(state.lang.startsWith('zh') || state.lang === 'ja' ? '。' : '. ');
   const speeds = [['town', 'spdTown'], ['road', 'spdRoad'], ['motorway', 'spdMotorway']].filter(([k]) => v[k]).map(([k, label]) => `${t(label)} ${v[k]}`).join(' / ');
   return [
     ['warn', c.warn && `${t(`warn_${c.warn.level}`)} (${dayText(c.warn.updated)})`, c.warn && [c.warn.url, 'GOV.UK']],
     ['sos', sosText(c.emergency)],
-    ['side', t(c.side === 'L' ? 'sideL' : 'sideR')],
+    ['side', sidesOf(code, at)],
     ['alc', plus(a.limit === null ? t('alcUnknown') : bloodText(a.limit) + (a.novice === null || a.novice === a.limit ? '' : ` / ${t('alcNovice')} ${bloodText(a.novice)}`), a.note)],
     ['spd', plus(speeds && `${speeds} ${v.unit}`, v.note)],
     ['toll', plus([...c.toll.kinds.map(k => tollKind(c, k)), tollPlanned(c)].filter(Boolean).join(' / '), c.toll.text), c.toll.url && [c.toll.url, content(c.toll.site)]],
@@ -2812,7 +2821,7 @@ function tipsHtml(code) {
   return list.length ? `<details class="tips"><summary>${esc(t('tips'))}</summary>${list.map(([k, rows]) => `<p><b>${esc(t(`tip_${k}`))}</b></p><ul class="lines">${rows.map(x => `<li>${esc(content(x.text))} ${outLink(x.url, t('details'))}${unreadNote(x)}</li>`).join('')}</ul>`).join('')}</details>` : '';
 }
 function rulesHtml(code, at) {
-  const rows = ruleRows(code), one = ([, text, link]) => `${esc(text)}${link ? ` ${outLink(link[0], link[1])}` : ''}`, fines = rows.filter(([k]) => k === 'drvFine'), n = licenceOf(code);
+  const rows = ruleRows(code, at), one = ([, text, link]) => `${esc(text)}${link ? ` ${outLink(link[0], link[1])}` : ''}`, fines = rows.filter(([k]) => k === 'drvFine'), n = licenceOf(code);
   return rows.filter(([k]) => k !== 'drvFine').map(x => `<p><b>${esc(t(x[0]))}</b><br>${one(x)}</p>`).join('') +
     (fines.length ? `<p><b>${esc(t('drvFine'))}</b></p><ul class="lines">${fines.map(x => `<li>${one(x)}</li>`).join('')}</ul>` : '') +
     (n ? `<p><b>${esc(t('licence'))}</b><br>${esc(n.text)} ${n.link}</p>${licenceList(code, at)}` : '') + tipsHtml(code) +
@@ -2828,11 +2837,13 @@ function tripLands() {
   if (at) order.push(at);
   for (const d of plan.days) for (const l of d.legs) {
     if (l.part > 1) continue;
+    const to = POIS[l.to];
+    if (to && POIS[l.from] && core.countryAt(to) === at && sideAt(POIS[l.from]) !== sideAt(to) && core.countryAt(POIS[l.from]) === at) borders.set(l, [{ code: at, text: t('enters', { name: stateName(to.state), list: sideText(sideAt(to)) }) }]);
     for (const code of core.landsBetween(l.from, l.to)) {
       if (code === at) continue;
       const a = RULES[at], b = RULES[code], first = !order.includes(code);
       if (first) order.push(code);
-      const news = b ? [a?.side !== b.side && t(b.side === 'L' ? 'sideL' : 'sideR'), ...(first ? [
+      const news = b ? [a?.side !== b.side && sideText(b.side), ...(first ? [
         ...['vignette', 'electronic'].filter(k => b.toll.kinds.includes(k)).map(k => tollKind(b, k)),
         tollPlanned(b), b.warn?.level !== 'parts' && b.warn && t(`warn_${b.warn.level}`),
         b.alcohol.limit !== null && (a?.alcohol.limit ?? 1) > b.alcohol.limit && `${t('alc')} ${bloodText(b.alcohol.limit)}`,
@@ -2852,7 +2863,7 @@ function landsHtml() {
   // Closed at first, or it would push the first day off the screen. A travel warning is told all the same.
   return `<details id="lands"${landsOpen ? ' open' : ''}><summary>${esc(t('drv'))}<small>${dots(intl('NumberFormat').format(order.length), order.some(code => RULES[code].warn) && t('warn'))}</small></summary><div class="guide">${order.map(code => {
     const c = RULES[code];
-    return `<details data-land="${code}"><summary>${esc(landName(code))}<small>${dots(!stops.has(code) && t('onlyPassed'), t(c.side === 'L' ? 'sideL' : 'sideR'), c.emergency.all || c.emergency.police, c.toll.kinds.includes('vignette') && t('tollShort'), c.warn && t('warn'))}</small></summary>${rulesHtml(code, plan.route.map(id => POIS[id]))}</details>`;
+    return `<details data-land="${code}"><summary>${esc(landName(code))}<small>${dots(!stops.has(code) && t('onlyPassed'), sideText(c.side), c.emergency.all || c.emergency.police, c.toll.kinds.includes('vignette') && t('tollShort'), c.warn && t('warn'))}</small></summary>${rulesHtml(code, plan.route.map(id => POIS[id]))}</details>`;
   }).join('')}</div><p class="hint">${esc([t('drvNote'), t('drvTap'), abroad && t('drvPassNote'), isRv() && t('drvRv')].filter(Boolean).join(' '))}</p></details>`;
 }
 function openLand(code) {
@@ -3272,7 +3283,7 @@ function tripText(full = true, part = null) {
   if (order.length) put('', `== ${t('drv')} ==`);
   for (const code of order) {
     put(landName(code) + (stopsIn.has(code) ? '' : ` (${t('onlyPassed')})`));
-    const rows = ruleRows(code), fines = rows.filter(([k]) => k === 'drvFine').map(([, text]) => inMoney(text.replace(/。$/, ''), landMoney(code)));
+    const rows = ruleRows(code, route.map(id => POIS[id])), fines = rows.filter(([k]) => k === 'drvFine').map(([, text]) => inMoney(text.replace(/。$/, ''), landMoney(code)));
     for (const [k, text, link] of rows) if (k !== 'drvFine' && (full || k !== 'spd')) put(`  - ${pair(t(k), inMoney(text, landMoney(code)))}${link && ['toll', 'warn'].includes(k) ? ` ${link[0]}` : ''}`);
     if (full && fines.length) put(`  - ${pair(t('drvFine'), fines.join(semi()))}`);
     if (full && licenceOf(code)) put(`  - ${pair(t('licence'), inMoney(licenceOf(code).text, landMoney(code)))}`);

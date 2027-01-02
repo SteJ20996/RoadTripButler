@@ -191,7 +191,7 @@ test('browser', opts, async s => {
       assert.equal(Object.keys(res).length, 52);
       assert.equal(res.all_global, 317 + 39 + ADDED - ADVISED);
       assert.equal(res.ea_jp, 13, 'a classic loop stays one that can be driven');
-      assert.equal(res.all_na, 181 + 39 + BATCHES[3].filter(p => !/^(EA|EU|MEA|SEA|SA|NA|OC)-|^PR$/.test(p.state)).length - 1); // and the stops added one by one there, without Ciudad Juárez, Central America and the Caribbean
+      assert.equal(res.all_na, 181 + 39 + BATCHES[3].filter(p => !/^(EA|EU|MEA|SEA|SA|NA|OC)-|^(PR|VI)$/.test(p.state)).length - 1); // and the stops added one by one there, without Ciudad Juárez, Central America and the Caribbean
       assert.equal(res.sa_patagonia, 5);
     }),
     s.test('for a browser that does not say its language, the names take turns on the language menu until it is opened', async t => {
@@ -399,8 +399,8 @@ test('browser', opts, async s => {
     s.test('researched cities show zones, sights, sources and the date checked', async t => {
       const p = await open(t);
       await p.click('#findBtn');
-      assert.equal(await p.locator('#findBody [data-city]').count(), 346);
-      assert.match(await text(p, '#findBody h3'), /346/);
+      assert.equal(await p.locator('#findBody [data-city]').count(), 371);
+      assert.match(await text(p, '#findBody h3'), /371/);
       await p.keyboard.press('Escape');
       await fly(p, 'berlin');
       assert.ok(await p.locator('#leafletMap .leaflet-zones-pane path').count() >= 4);
@@ -3197,7 +3197,7 @@ test('browser', opts, async s => {
       // the first press on × empties the box, the second puts it away
       await p.click('#findClear');
       assert.equal(await p.inputValue('#findBox'), '');
-      assert.equal(await p.locator('#findBody [data-city]').count(), 346);
+      assert.equal(await p.locator('#findBody [data-city]').count(), 371);
       await p.click('#findClear');
       assert.equal(await p.locator('#findDialog').isVisible(), false);
     }),

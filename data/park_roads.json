@@ -7442,6 +7442,2664 @@
      "}zujGxsivReEXgJsBcFqNmGwCiC~Fp@|Pk@AiA}BV_Ii@_Ey@[aAx@GzA^`Av@YYaA}@zARrDuAbFiGvCkN{DiFtLy@eAv@iAOpAqDn@aB[sHuFmEaGoDiBmARcAxF{@x@q@k@ScCmDgD}APaCzFiCgEsIqAiBn@l@tCCrEiGbQWbCzF|VlEbEhEbAfE_@pM{EjBBvC~AlA~Dw@bNvBhGfD|DjBf@`GuCjCDdBfApBrDb@~Cm@hEoBrBoCf@"
     ]
    }
+  },
+  "northshore": {
+   "roads": [
+    {
+     "name": "61 號公路兩港市區段 MN-61 in Two Harbors",
+     "stretch": "County Road 61 到 Park Road",
+     "from": "05-01",
+     "to": "10-31",
+     "fixed": false,
+     "how": "重鋪路面、蓋兩座圓環；往北照走，往南的車繞行市區街道，做到 2028 年",
+     "url": "https://www.dot.state.mn.us/d1/projects/two-harbors/index.html",
+     "title": "MnDOT: Hwy 61 Two Harbors project",
+     "kind": "limited",
+     "year": 2027,
+     "guess": true
+    },
+    {
+     "name": "61 號公路小馬雷到托夫特 MN-61 Little Marais to Tofte",
+     "stretch": "小馬雷以北 4 公里到托夫特以東",
+     "from": "05-01",
+     "to": "10-31",
+     "fixed": false,
+     "how": "重鋪路面，施工時單線，旗手輪流放行",
+     "url": "https://www.dot.state.mn.us/d1/projects/hwy-61-lake-cook-resurfacing/index.html",
+     "title": "MnDOT: Hwy 61 Pavement Preservation, Lake and Cook counties",
+     "kind": "limited",
+     "year": 2027,
+     "guess": true
+    },
+    {
+     "name": "帕利塞德角山頂小路 Palisade Head Road",
+     "stretch": "61 號公路到崖頂停車場",
+     "from": "11-15",
+     "to": "04-30",
+     "fixed": false,
+     "how": "冬天車子上不去，從公路邊走一小段到崖頂",
+     "url": "https://www.dnr.state.mn.us/state-parks/park.html?id=spk00269",
+     "title": "Minnesota DNR: Tettegouche State Park",
+     "kind": "shut",
+     "guess": true,
+     "line": [
+      "e_z_H`mvkPb@{BdNzO`CwAB}EcBsEBsEyA}BEwClCuBjCvAd@mA"
+     ]
+    }
+   ],
+   "gate": {
+    "name": "鵝莓瀑布遊客中心 Gooseberry Falls Visitor Center",
+    "why": "從德盧斯來的第一站，停車免證，有洗手間，順便買好入園證、問清楚施工和路況",
+    "url": "https://www.dnr.state.mn.us/state-parks/park.html?id=spk00172",
+    "title": "Minnesota DNR: Gooseberry Falls State Park"
+   },
+   "drive": {
+    "name": "北岸風景公路 North Shore Scenic Drive",
+    "stops": [
+     "鵝莓瀑布 Gooseberry Falls",
+     "裂岩燈塔 Split Rock Lighthouse",
+     "黑沙灘 Black Beach",
+     "帕利塞德角 Palisade Head",
+     "鏟子角 Shovel Point",
+     "節制河峽谷 Temperance River Gorge"
+    ],
+    "note": "從德盧斯到加拿大邊界約 248 公里（154 英里），這一段景點最密",
+    "url": "https://www.visitcookcounty.com/outdoors/scenic-drives/",
+    "title": "Visit Cook County: Scenic Drives",
+    "line": [
+     "{yv~GxsgmPwCqSuGiTqAy[oC{Kkm@ow@eZ}ZaJiQaTyp@eDqHkb@uh@_k@ow@iGaF{VgNsHoJwb@klAgj@uy@ek@ekAgUwcAmEgKa\\s\\kFqBmPkBoLiJe\\o_@{MoY{SwVoN_^iE}Go^yUeXif@{`@{`@sb@ev@kViY}AeGkCmXuCwI_m@uu@aIkWyGqOqTo[e`@s\\cn@kd@os@yu@gVcPgYyZ}DiJcHc]mSgTyYgj@yBmGiH}\\uDkIcVmVsKqWuCqEse@kh@ep@in@sl@ceAcf@mj@_f@_X}l@gj@sVqKaDwFwE_PeD_EiDsBoLaCyPeJaDcDkKcWqIwHuQkZoRkVauAm}BajBspD{oA}pAgOaR}|Aa|Be|@c{AoFmLyEaQiOadAiBqFqO}UcEwWwDmNsJs[uGkPaZsa@wIqPa`B_eDiPmh@}EkHkS_QwFkI}iBytDoWgo@c\\uk@kj@mw@gHeOeGqQ{u@koA_Ood@wOoa@mRko@yI}O"
+    ]
+   }
+  },
+  "itasca": {
+   "roads": [
+    {
+     "name": "荒野車道 Wilderness Drive",
+     "stretch": "源頭西邊到道格拉斯旅館，單行",
+     "from": "11-15",
+     "to": "04-30",
+     "fixed": false,
+     "how": "雪季整條關閉，瞭望塔和野牛步道也進不去",
+     "url": "https://www.dnr.state.mn.us/state-parks/park.html?id=spk00181",
+     "title": "Minnesota DNR: Itasca State Park",
+     "kind": "shut",
+     "guess": true,
+     "line": [
+      "{ng_HnlkdQpFOhE`EvABfGa@zFiE~FdDbKGxGlAnm@sA`IpGlKL|EmEfD[fBoAjQvAnCaBvGYfEcBnFrB~LGh@uFeBw^cG_KScJwEeLMsDbG{LdCuLo@kU^oBfEoC~NkDLs@\\sHz@eD?kFuLoNaEsJi@sIh@sFfHoN~GwGrCeQrGwOzEuUzB{ZNkPk@aFp@eJaFcIo@uK{AeG\\kDkAkCE_HzBs`@lB{AvAuDxGyc@IwDbAeI|AuEf@wSwEiJeD_C"
+     ]
+    },
+    {
+     "name": "南入口路 South Entrance Road",
+     "stretch": "71 號公路到道格拉斯旅館",
+     "from": "11-15",
+     "to": "04-30",
+     "fixed": false,
+     "how": "冬天不開，改走東入口或北入口",
+     "url": "https://www.dnr.state.mn.us/state-parks/itasca/itinerary.html",
+     "title": "Minnesota DNR: Itasca winter weekend itinerary",
+     "kind": "shut",
+     "guess": true,
+     "through": true,
+     "line": [
+      "{xx~GriwcQaQfKaHnI{KvE{CzHgBtPqDpPuD~GyFbGqIhByWoBmm@CcMcHoJfByTqFuGZ}F`D"
+     ]
+    }
+   ],
+   "gate": {
+    "name": "東入口 East Entrance",
+    "why": "進門就是全年有人的布勞爾遊客中心，先拿地圖、問荒野車道開了沒，再沿湖往北到源頭",
+    "url": "https://www.dnr.state.mn.us/state-parks/park.html?id=spk00181",
+    "title": "Minnesota DNR: Itasca State Park"
+   },
+   "drive": {
+    "name": "荒野車道 Wilderness Drive",
+    "stops": [
+     "密西西比河源頭 Mississippi Headwaters",
+     "遠古野牛步道 Ancient Bison Trail",
+     "艾頓高地瞭望塔 Aiton Heights Fire Tower",
+     "道格拉斯旅館 Douglas Lodge"
+    ],
+    "note": "約 16 公里（10.1 英里），從源頭出發逆時針繞回湖的南端",
+    "url": "https://files.dnr.state.mn.us/maps/state_parks/spk00181_summer.pdf",
+    "title": "Minnesota DNR: Itasca State Park map and guide, summer (2026)",
+    "line": [
+     "wej_HjxbdQ`@jEx@xAhFv@vLzEz@rBXdxAr@fJm@x[v@nbCvr@KlGoEtDHhE`EvABfGa@zFiE~FdDbKGxGlAnm@sA`IpGlKL|EmEfD[fBoAjQvAnCaBvGYfEcBnFrB~LGh@uFeBw^cG_KScJwEeLMsDbG{LdCuLo@kU^oBfEoC~NkDLs@\\sHz@eD?kFuLoNaEsJi@sIh@sFfHoN~GwGrCeQrGwOzEuUzB{ZNkPk@aFp@eJaFcIo@uK{AeG\\kDkAkCE_HzBs`@lB{AvAuDxGyc@IwDbAeI|AuEf@wSwEiJeD_C"
+    ]
+   }
+  },
+  "porcupine": {
+   "roads": [
+    {
+     "name": "M-107 雲湖路段 M-107 to Lake of the Clouds",
+     "stretch": "Whitetail 停車場到雲湖觀景台",
+     "from": "12-01",
+     "to": "05-15",
+     "fixed": false,
+     "how": "不除雪，改當雪上摩托車道；郡公路局確認安全才開",
+     "url": "https://www.michigan.gov/recsearch/parks/Porkies",
+     "title": "Michigan DNR Recreation Search: Porcupine Mountains Wilderness State Park",
+     "kind": "shut",
+     "guess": true
+    },
+    {
+     "name": "南界公路 South Boundary Road",
+     "stretch": "總部路到 Pinkerton 步道口",
+     "from": "12-01",
+     "to": "05-15",
+     "fixed": false,
+     "how": "不除雪，改當雪上摩托車道；頂峰塔也到不了",
+     "url": "https://www.michigan.gov/recsearch/parks/Porkies",
+     "title": "Michigan DNR Recreation Search: Porcupine Mountains Wilderness State Park",
+     "kind": "shut",
+     "guess": true,
+     "line": [
+      "miv|G~h_bPhbA~CbFnB~VzSxInB`Fk@zg@aRxIoBrs@gF|^G|OyBhEAhM~CdF@bRcHpVwDfGpL~EjRT|Gy@zHTlG|CjIxTf\\bBvE\\jEsBxXpBtYw@~G`@~OaFdPuEzXcF`PmF|e@?jDnC|YSjNZfEtNdo@a@|d@pApP~A~ElLbSlBlItCzh@zAtL`A|b@~HpWvCvVxIlTnWj}@fEjTjBjCtIbEbBpBxMfb@~P~b@fCtDhKtFzK~PnQpM~MnTtEvErGzAxk@|AtH|HxAhDlA|I|@tkAsHn~@@lk@eEza@IbLnBtz@gBlW?xYcBbMmMfTgBjKJjH~C`[zNna@h@lEVpXe@ll@uB|HgNvQ_ElQ_DhGcGpI_T`TuLdZuC|Om@fIEjUdBdTdCvP"
+     ]
+    }
+   ],
+   "gate": {
+    "name": "遊客中心 Visitor Center",
+    "why": "五月中以後開，先拿地圖、買通行證，往西約 12 公里就是雲湖",
+    "url": "https://porkies.org/wp-content/uploads/2026/11/PMWSP-Visitor-2026.pdf",
+    "title": "Friends of the Porkies: 2026 Park Visitor Guide (PDF)"
+   },
+   "drive": {
+    "name": "豪豬山環園公路 M-107 & South Boundary Road",
+    "stops": [
+     "雲湖觀景台 Lake of the Clouds",
+     "聯合灣湖岸 Union Bay Shore"
+    ],
+    "note": "約 50 公里，往南繞過頂峰塔到普雷斯克島河，12 月到春末封閉",
+    "url": "https://porkies.org/wp-content/uploads/2026/11/PMWSP-Visitor-2026.pdf",
+    "title": "Friends of the Porkies: 2026 Park Visitor Guide (PDF)",
+    "line": [
+     "iou|Gne{bPuV}rCiS_{AcJwqAcD{y@XgOzDmYNoNmO_yBy@qg@pFcgDpIgqAU_j@t{@hE`YJhK`Br@y@tJnApK}@bCbA",
+     "cbt|Gpo_bPbZxU|D`B|EJtw@{Vrs@gF|^G|OyBhEAhM~CdF@bRcHzF_@pLgDpBf@xExK~EjRT|Gy@zHTlG|CjIxTf\\bBvE\\jEsBxXpBtYw@~G`@~OaFdPuEzXcF`PmF|e@?jDnC|YSjNZfEtNdo@a@|d@pApP~A~ElLbSlBlItCzh@zAtL`A|b@~HpWvCvVxIlTnWj}@fEjTjBjCtIbEbBpBxMfb@~P~b@fCtDhKtFzK~PnQpM~MnTtEvErGzAxk@|A~DzCnEjIlA|I|@tkAsHn~@@lk@eEza@IbLnBtz@gBlW?xYcBbMmMfTgBjKJjH~C`[zNna@h@lEVpXe@ll@uB|HgNvQ_ElQ_DhGcGpI_T`TsAnCaJtUuC|Om@fIEjUdBdTdCvP?tH}ApJkFrQuA|Uu@hl@dEb^Nlk@t@fJzBlLfTdm@|DnXjBdHpLvU~Nx_@lQhGnElFbBjGrCzXzAxD~OrRxj@fnApLtd@jBzP"
+    ]
+   }
+  },
+  "tahquamenon": {
+   "roads": [
+    {
+     "name": "新月角路 County Road 412",
+     "stretch": "小湖港岔路口到新月角燈塔",
+     "from": "12-01",
+     "to": "05-31",
+     "fixed": false,
+     "how": "不除雪，冬天當雪上摩托車道；通常五月底前重開",
+     "url": "https://www.crisppointlighthouse.org/drive.html",
+     "title": "Crisp Point Light Historical Society: Driving directions from Paradise",
+     "kind": "shut",
+     "guess": true,
+     "line": [
+      "k_c|Gbt}gOkDt@wBu@kBcEyGcG}CkYn@eJaAeK_FmMaDsRwGqMsB_HgCm@_BaC}GaBeDmQaB{BsAwG\\kHoAcHsCgDgDeMUiDpMcYb@mHlAmFy@y^NwF`AoDYmObBmNoAaK_AsAwAhAwJhB{FvJ}IgBeGaDkEoJIqHeBq@cBwHn@qXwA_Mv@_G{CcKgCcP}NcBiNfMiCzDm@Y_F_Yg@eT}AsD}@yLkAyFUkEzBeUiC_EmA_JuAcCyDZeGoLw@p@sDMyDmBkEaRiAeOeAo@"
+     ]
+    }
+   ],
+   "gate": {
+    "name": "上瀑布入口 Upper Falls",
+    "why": "全年開放，先看最大的瀑布，地圖、洗手間和午餐都在這裡",
+    "url": "https://www.michigan.gov/recsearch/parks/tahquamenonfalls",
+    "title": "Michigan DNR: Tahquamenon Falls State Park"
+   },
+   "drive": {
+    "name": "塔誇梅農風景公路 Tahquamenon Scenic Byway",
+    "stops": [
+     "白魚灣野餐區 Whitefish Bay Picnic Area"
+    ],
+    "note": "M-123 從紐伯里經兩處瀑布和帕拉代斯到白魚灣，約 70 公里，全程鋪面",
+    "url": "https://www.uptravel.com/outdoors-recreation/national-state-parks/tahquamenon-falls-state-park/",
+    "title": "Michigan's Upper Peninsula Travel and Recreation Association: Tahquamenon Falls State Park",
+    "line": [
+     "_{{yGnc|hO{sN|@sHgBkCsD_ByFuAo^c^skBuBoHu[on@i[_VgMsSw\\}x@qAcH}@_S_AsGcb@}sAyMgWka@kh@sJyKwGsBsbFcA{I_AoJgEeLsMgbHihLiFiT_A_RwAsgJa@{EsG{JsJw`@aByD}XsXyDmFeUqt@kPwr@aV_b@}EmEuEqAuWpCgE]uDsBcWiWmBuINc\\qB_\\aImc@mI}RkKen@yBcDoC_BkCWoJ|AcEuAmBmCyEgQyN_PqBoHOqHvAsf@~@uIdEqP|@kJbBmpAjAyFnB{D|L_MfI_O|BeJdC_RlOy\\dF{X`FaMj@cFt@ao@yDsWcL}e@cEkHcg@gSwQ}CecBgBkGyAqJiFsB}C_Pu`@y@cEoFesAaEuZ[aH_C_{BjAuPpEeTFec@xEsa@G_QqCiVGqFPuCfFiQR_V|Lks@tFkQ~Lyi@|UfBxrA|DhjAMb}@eFx`AkJ"
+    ]
+   }
+  },
+  "devilslake": {
+   "roads": [
+    {
+     "name": "梅里馬克渡輪 Merrimac Ferry",
+     "stretch": "113 號州道過威斯康辛湖的渡口",
+     "from": "12-01",
+     "to": "03-31",
+     "fixed": false,
+     "how": "冬天停開，一般 4 月到 11 月行駛；改走 12 號國道過河",
+     "url": "https://wisconsindot.gov/Pages/travel/water/merrimac/faq.aspx",
+     "title": "WisDOT: Merrimac Ferry FAQ",
+     "kind": "shut"
+    }
+   ],
+   "gate": {
+    "name": "南岸入口 South Shore",
+    "why": "不受北岸工程影響，離平衡岩、魔鬼門和沙灘都近",
+    "url": "https://dnr.wisconsin.gov/topic/parks/devilslake/conditions",
+    "title": "Wisconsin DNR: Devil's Lake Conditions"
+   }
+  },
+  "effigymounds": {
+   "roads": [],
+   "gate": {
+    "name": "遊客中心與北區 Visitor Center, North Unit",
+    "why": "先看展覽和旁邊的三座土丘，再從這裡走上火焰岬和懸岩",
+    "url": "https://www.nps.gov/efmo/planyourvisit/things2do.htm",
+    "title": "NPS: Things To Do at Effigy Mounds"
+   }
+  },
+  "shawnee": {
+   "roads": [
+    {
+     "name": "洞岩渡輪 Cave-in-Rock Ferry",
+     "stretch": "伊利諾 1 號州道到肯塔基 91 號州道，過俄亥俄河",
+     "from": "01-01",
+     "to": "12-31",
+     "fixed": false,
+     "how": "2026 年 7 月 1 日合約到期後停駛，兩州和船東還沒談好，沒有復航日期",
+     "url": "https://crittendenpress.blogspot.com/2026/12/ferry-authority-asks-for-5-years-of.html",
+     "title": "Crittenden Press: Ferry Authority asks for 5 years of records",
+     "kind": "shut",
+     "year": 2027,
+     "guess": true
+    }
+   ],
+   "gate": {
+    "name": "諸神花園 Garden of the Gods Road",
+    "why": "最有名的岩石就在這裡，短短一圈就看完；岩緣步道在同一條山路往東",
+    "url": "https://www.shawneeforest.com/garden-of-the-god/",
+    "title": "ShawneeForest.com: Garden of the Gods"
+   },
+   "drive": {
+    "name": "卡柏斯嶺路 Karbers Ridge Road",
+    "stops": [
+     "諸神花園觀景步道 Garden of the Gods",
+     "岩緣步道 Rim Rock"
+    ],
+    "note": "約 13 公里，單程約 20 分鐘；窄而彎的山路，小心鹿",
+    "url": "https://www.shawneeforest.com/rim-rock-trail-illinois/",
+    "title": "ShawneeForest.com: Rim Rock Trail",
+    "line": [
+     "_podFfkmzOzAhCzDFXsDxFaGlAyEw@gM|@iKsCgGAeA`C}HnFkERgI_BiLmDwFJ}E|Ig@zD_H|BcAnj@dHlS{@~b@^Dw^pDkoCjKsv@bFaYz@g^M_q@iAwNkCsMaI{Rq^ge@gR}]aF{N_Fg^yAyEuFiEiKyAcLsIqM_DoCkC{BsGwF`@iFzB"
+    ]
+   }
+  },
+  "ozarkriverways": {
+   "roads": [
+    {
+     "name": "艾克斯渡輪 Akers Ferry",
+     "stretch": "K 號公路過柯倫特河的渡口",
+     "from": "01-01",
+     "to": "12-31",
+     "fixed": false,
+     "how": "渡輪停駛到另行通知，這裡沒有橋，要繞 19 號公路",
+     "url": "https://www.nps.gov/ozar/planyourvisit/conditions.htm",
+     "title": "NPS: Ozark National Scenic Riverways, Current Conditions",
+     "kind": "shut"
+    }
+   ]
+  },
+  "buffaloriver": {
+   "roads": [
+    {
+     "name": "南伍勒姆路 South Woolum Road",
+     "stretch": "通往伍勒姆碼頭和營地的南側道路（SC 14）",
+     "from": "01-01",
+     "to": "12-31",
+     "fixed": false,
+     "how": "路面沖毀，封到另行通知；改從 65 號公路走北伍勒姆路（SC 15）",
+     "url": "https://www.nps.gov/buff/planyourvisit/south-woolum-road-closed-alternate-route-available.htm",
+     "title": "NPS: South Woolum Road Closed, Alternate Route Available",
+     "kind": "shut",
+     "line": [
+      "_ppzEf{|uPsAT}CaB_DmJqB{BeFgC_BsJ{BuDaB{GkCiE}DiVwEgPaDqP_B}BcEWyHuHkIeQyGeGuCqHyAoA{CwAsGgHoSyJiJaLqHcDoTuNeCaP_AcB_As@_\\gCgAgBoBiL_H_E"
+     ]
+    }
+   ],
+   "gate": {
+    "name": "上游龐卡 Ponca",
+    "why": "最高的崖壁、失落谷和馬鹿都在附近，只有一天就去這裡",
+    "url": "https://www.nps.gov/buff/planyourvisit/half-day-highlight-reel-upper-district.htm",
+    "title": "NPS: Half-Day Highlight Reel, Upper District"
+   },
+   "drive": {
+    "name": "博克斯利谷地公路 Boxley Valley Drive",
+    "stops": [
+     "博克斯利谷地 Boxley Valley",
+     "失落谷與伊甸瀑布 Lost Valley",
+     "鋼溪的羅克崖壁 Roark Bluff"
+    ],
+    "note": "21 號和 43 號公路看馬鹿約 10 公里（6 英里），清晨或黃昏開，再接 74 號公路到鋼溪",
+    "url": "https://www.nps.gov/buff/planyourvisit/half-day-highlight-reel-upper-district.htm",
+    "title": "NPS: Half-Day Highlight Reel, Upper District",
+    "line": [
+     "yarzEjqayPcHNcHlDiEVgNwEeKaAaJeCgPiJ_E_E_I{La^cXyK{ViFud@iJsTQgPaAoHP}YyBeKiFcGuNaH_JeCaOwTmGaHqGgEkMoFyEmAeB^mDiGsPyKqBiItCkG^}CiC}CyE_A_BeCc@aDwCJgB_BU}AbAqEoB{C{Bo@?sIgD}BoGU]iAt@uA"
+    ]
+   }
+  },
+  "petitjean": {
+   "roads": [],
+   "gate": {
+    "name": "東側山路口 Morrilton side",
+    "why": "離 40 號州際公路最近，一上山就是史托特岬，再往西約 6.4 公里（4 英里）到遊客中心",
+    "url": "https://www.arkansas.com/sites/default/files/2026-01/Petit%20Jean%20Park%20Information%20Brochure%202026.pdf",
+    "title": "Arkansas State Parks: Petit Jean Park Information Brochure 2026"
+   },
+   "drive": {
+    "name": "山頂自駕路線 Mountaintop Driving Tour",
+    "stops": [
+     "史托特岬與佩蒂讓之墓 Stout's Point",
+     "平民保育團觀景台 CCC Overlook",
+     "岩屋洞 Rock House Cave",
+     "雪松瀑布觀景台 Cedar Falls Overlook",
+     "熊洞 Bear Cave",
+     "絕壁觀景台 Palisades Overlook"
+    ],
+    "note": "公園自己編的路線，遊客中心拿得到地圖；紅崖景觀路是單行道",
+    "url": "https://www.arkansas.com/sites/default/files/2025-12/PJMTNtour.pdf",
+    "title": "Arkansas State Parks: Petit Jean Mountaintop Driving Tour",
+    "line": [
+     "{|kuEbxsuPUtCeAfBeA`PfApFCtT`@bDuDdDwJjEiBfF?rxBZ~ElGh[NfTxFplArFp_BzEtc@k@xPsF|XlB`S",
+     "}xkuEbkdvP_IjA_@bC|ArCtI|D~ItHx@lBo@nHfBja@sCrYtAhUcEfNnEfX[bG`BzDDdDi@tBbHr@vBi@pHjBpBCb@eAYkB\\eCgAgFfA}A\\yP{@yDVgIiEaBe@iBpBmE\\wCzDgB}BuA{A{CwFT}AuBcE?qAqFx@wAGyB`E_O_@{@mDtAoCC",
+     "}xkuEbkdvP~@jAvH`ChK|HxDmApBRvBrGvA~A`KUtDpC`@zDq@jQXpC|BrC~Gc@rB~BCte@nCjNn@hMuAvV`CnIxGfMlA`J"
+    ]
+   }
+  },
+  "tallgrass": {
+   "roads": [],
+   "gate": {
+    "name": "遊客中心 Visitor Center",
+    "why": "唯一有工作人員、飲水和大停車場的地方，往野牛牧場的步道也從這裡起步",
+    "url": "https://www.nps.gov/tapr/planyourvisit/directions.htm",
+    "title": "National Park Service: Directions"
+   },
+   "drive": {
+    "name": "弗林特丘陵國家風景道 Flint Hills National Scenic Byway",
+    "stops": [
+     "施倫普夫丘觀景點 Schrumpf Hill Scenic Overlook",
+     "春丘牧場大宅與穀倉 Spring Hill Ranch",
+     "下福克斯溪小學校 Lower Fox Creek School"
+    ],
+    "note": "177 號州道，全長約 76 公里（47.2 英里），車上可收聽 AM 1680 的解說",
+    "url": "https://www.nps.gov/tapr/planyourvisit/conditions.htm",
+    "title": "National Park Service: Current Conditions",
+    "line": [
+     "s}dgFlzylQ{mGj@aDu@uAoBi@sCJy`B_BgGqgCcpAog@mq@gLuMeSaLaS}VuFiFaG{BkHc@k[tFwHb@mGcAcJuEkL}KwCuEmb@stAsLkOiPmOsQoVmCaB{u@g@mk@r@gRzIqLzIgSxAwiGTqWxGaPd@cOkDsn@{\\wrB}|AsK}EidAgOq`Ak@q|@uSuJw@}G`@c{@pNeKbFqTrS}FjBuHRsFeAsHsDaeAsm@oHgCmIw@y_CSycH|@e@dTiPfs@yCfJmH~JuExCud@~Is|Ec@wFeAyFsC_UwUmFuDsHkCyJy@eHb@yQzDu_@bOoc@~Akx@`PojBGmJiBcLcHcyAesAc}Ao`BoS_N_QcHqSmEiVsAgyBnGyYkBqNiDsd@sOmWiE}HoDitA_sAyHaFkJeDccJcpAoGp@}_@lN"
+    ]
+   }
+  },
+  "chickasaw": {
+   "roads": [],
+   "gate": {
+    "name": "北入口 Platt District north entrance",
+    "why": "官方建議導航設這個路口；一進來就是自流井，往東沿溪走到瀑布和自然中心",
+    "url": "https://www.nps.gov/chic/planyourvisit/gps.htm",
+    "title": "National Park Service: Chickasaw GPS Coordinates"
+   },
+   "drive": {
+    "name": "普拉特歷史區溪邊路 Platt District creek drive",
+    "stops": [
+     "野牛牧場觀景點 Bison Pasture Viewpoint",
+     "林肯橋 Lincoln Bridge",
+     "范登姆自流井 Vendome Well",
+     "熊瀑布 Bear Falls",
+     "小尼加拉瀑布 Little Niagara"
+    ],
+    "note": "不停約 20 分鐘，每站下車走走就是半天；部分路段單行，照路標走",
+    "url": "https://www.nps.gov/chic/planyourvisit/gps.htm",
+    "title": "National Park Service: Chickasaw GPS Coordinates",
+    "line": [
+     "axoqEv|ynQ|@oBso@z]yB?{DgCeJwAcBgAUn@",
+     "w~qqEznznQ}CyDiKsAA|Yz@Cf@cA",
+     "_prqElfznQ@wL|CmCnGgC",
+     "ybrqExiznQQgHr@qC~EoI`HmCCiBkAwCf@sE~G_PyBgMsAwBsFgDkF?oBeDeFgBm@aAY{CXeCb@o@tEu@ZcC{@}CtBsE"
+    ]
+   }
+  },
+  "wichitamountains": {
+   "roads": [
+    {
+     "name": "斯科特山路 Mount Scott road",
+     "stretch": "49 號州道路口到山頂",
+     "from": "01-01",
+     "to": "12-31",
+     "fixed": true,
+     "how": "每個週六、週日上午禁止汽車，中午開放；平日日出到日落。雪、冰、濃霧也會關",
+     "url": "https://www.travelok.com/listings/view.profile/id.5188",
+     "title": "TravelOK: Mount Scott",
+     "kind": "limited",
+     "line": [
+      "cl_sEfkmxQDeDaDyFo@_M}BcKM_KeBoMaEgNeCsEmTgMcBB}J~DkLlLElGoElQ@hEhBvCxJnAhGbCjCcAlCcFxE{@t@iAg@aGwAgCaCeBsC?yClCw@vB"
+     ]
+    }
+   ],
+   "gate": {
+    "name": "東門 Medicine Park gate",
+    "why": "離 44 號州際公路最近，進門先到斯科特山，再往西一路看動物到遊客中心",
+    "url": "https://www.fws.gov/locations/wichita-mountains-wildlife-refuge",
+    "title": "U.S. Fish and Wildlife Service: Wichita Mountains Wildlife Refuge"
+   },
+   "drive": {
+    "name": "保護區橫貫公路 Highway 49 through the refuge",
+    "stops": [
+     "斯科特山頂 Mount Scott summit",
+     "奎頓觀景台 Quetone Overlook",
+     "威奇托聖城 Holy City of the Wichitas",
+     "土撥鼠鎮 Prairie Dog Town"
+    ],
+    "note": "慢慢開約 1 小時，不含上山；清晨和傍晚動物最多，車速別快",
+    "url": "https://www.fws.gov/locations/wichita-mountains-wildlife-refuge",
+    "title": "U.S. Fish and Wildlife Service: Wichita Mountains Wildlife Refuge",
+    "line": [
+     "u{|rEteexQgq@nfAuCfLeCxTmBnEaHdIqBlEcIla@MjIdB`a@InQ~AzRGtPlA~E~LxT|Phc@`AbIbAvc@_A`LoHdTeAtGOrEhAdT_@tEaFtQHhUqBbG_I~L{@rKh@fEbGjOnMpKvJfMbOrK|Vdb@|BxAdMjCdQrQfl@zaA~BpLbF`gAs[hAkDt@eDzBmC`D_e@niAw@zIh@zFzQr_@nArEEfWaMpb@{@pKgKjVgC`^yGhSs@rTkWxg@oa@`}Ae@jKVdOiIt`@h@xQ]nJ"
+    ]
+   }
+  },
+  "bigthicket": {
+   "roads": [],
+   "gate": {
+    "name": "遊客中心 Visitor Center",
+    "why": "步道和區塊很分散，先拿地圖、問清楚哪裡淹水，再走後面的長葉松步道",
+    "url": "https://www.nps.gov/bith/planyourvisit/directions.htm",
+    "title": "National Park Service: Big Thicket Directions"
+   }
+  },
+  "enchantedrock": {
+   "roads": [],
+   "gate": {
+    "name": "公園管理處 Headquarters",
+    "why": "在這裡驗日票、拿地圖、問步道狀況，再往前開到登頂步道旁的停車場",
+    "url": "https://tpwd.texas.gov/state-parks/enchanted-rock/map",
+    "title": "Texas Parks & Wildlife: Enchanted Rock Map & Directions"
+   }
+  },
+  "natchez": {
+   "roads": [
+    {
+     "name": "古道公路中段 Natchez Trace Parkway MP 114-135",
+     "stretch": "傑克森以北，MS-43 到 MS-16（第 114 到 135 英里）",
+     "from": "01-01",
+     "to": "06-30",
+     "fixed": false,
+     "how": "重建路面到 2027 年年中；改走 MS-43、MS-25 和 MS-16",
+     "url": "https://www.nps.gov/natr/planyourvisit/road-and-site-status.htm",
+     "title": "National Park Service: Natchez Trace Parkway Road and Site Status",
+     "kind": "shut",
+     "year": 2027,
+     "guess": true
+    }
+   ],
+   "gate": {
+    "name": "納奇茲遊客中心 Natchez Visitor Center",
+    "why": "在大橋旁、停車容易，先拿地圖，再去看河岸、強生故居和古道",
+    "url": "https://www.nps.gov/natc/learn/historyculture/places.htm",
+    "title": "National Park Service: Natchez National Historical Park Places"
+   },
+   "drive": {
+    "name": "古道公路南段 Natchez Trace Parkway",
+    "stops": [
+     "翡翠土丘 Emerald Mound",
+     "黃土崖 Loess Bluff",
+     "芒特洛克斯特 Mount Locust",
+     "凹陷古道 Sunken Trace"
+    ],
+    "note": "從第 0 英里到凹陷古道約 67 公里（41.5 英里），免費，中途沒有加油站",
+    "url": "https://www.nps.gov/natr/planyourvisit/gettingaround.htm",
+    "title": "National Park Service: Natchez Trace Parkway Getting Around",
+    "line": [
+     "mfp_E`mtlPwBhEhCnAbAq@@iBiSsZcIiUiDoVq@i`@_CeMgKeTsJq[cNaTwEcMiBgP?k_@iFuWmC_UyEaJoMeJiFyGgCqGyDyQiKqSkCqH}AkIo@yJjAsXKoHcBgJsCaHcHsJuQmOeLuSeLiIcIgI}F{CqOyCqL_KgNgIsDmH{AqOgAcEeLoNyFuOgFiHcFgD_NiF{QgMeIaAcMhAHzDiArFPlDvBrJrMda@fH|Mjb@`i@NqIiCkMCaFaC{KpDaGfBmKlByBt@^dB~FzFiBfDO",
+     "ii|_Eds_lPqOk@wLsEeH{G}IqPgGgHkGgEwUuK_KeJsCoF_C{JwA_NsAk[sC_PqGeOyMcPoCaFwG_\\}E_NaLoPc_@sZ_\\cb@}]_XcPyFiOw@u`@tCoSAeRyBmQmGiLmKi[gl@uVe]iZ}ZgVkPiRgHm[aGcVyBui@sAk^cCs]}Ewc@aJyRwBcRa@{Pd@sdAjMeHs@sPwGwJcBoLIuStCwEi@sE}B}EsHgDuUcEwHgEuC{k@_QuHuDaGyF}MmQeUw_@wIiSyCyPOePrBqVk@gKqByGoJiQmCwIaBmL{AeZuB_QoEcSkIuVuMeX_QqVoTqTsXmSyG}H_EmHaP_a@uXca@{Lk[iMeQuWcSa`@aSeOcFm[iEoKqDmXyUeTuOuEcFkFwIcNk_@aGmHoOsKsD{D{CaGmJ_ZwD_GkFwEmLsEu\\oDm]sP{c@aIqe@uPue@sSyQcLcL}J}GuIeMuTmFkGc^mRaGwE_\\md@}OqNu_@{Te^aPsLcDma@cGqM{FcGuGwD{HyNss@sJe_@eP}e@iEyIuEeG_TwQaYsYgTwNcX{Jad@cIaOcEc]wOuRuL"
+    ]
+   }
+  },
+  "vicksburg": {
+   "roads": [
+    {
+     "name": "伊利諾紀念堂路段 Tour Road at the Illinois Memorial",
+     "stretch": "雪莉屋到第三路易斯安那堡",
+     "from": "01-01",
+     "to": "12-31",
+     "fixed": false,
+     "how": "紀念堂整修期間封閉，重開日期未公布；改走聯邦大道往北",
+     "url": "https://www.nps.gov/vick/planyourvisit/illinois-memorial-restoration.htm",
+     "title": "NPS Vicksburg: Illinois Memorial Restoration",
+     "kind": "shut",
+     "year": 2027,
+     "guess": true,
+     "line": [
+      "qgodE~hmiPsAe@e@kBfD~AfAUg@~I|CjLnDpG"
+     ]
+    },
+    {
+     "name": "國家公墓道路 Vicksburg National Cemetery Road",
+     "stretch": "公墓門口以內",
+     "from": "01-01",
+     "to": "12-31",
+     "fixed": true,
+     "how": "全年不准車輛進入，日出到日落可以步行",
+     "url": "https://www.nps.gov/vick/learn/management/superintendents-compendium.htm",
+     "title": "NPS Vicksburg: Superintendent's Compendium",
+     "kind": "shut",
+     "line": [
+      "ugrdEz~riPmGeBMuE"
+     ]
+    }
+   ],
+   "gate": {
+    "name": "克萊街入口 Clay Street",
+    "why": "唯一賣票的地方，遊客中心也在這裡，環園公路從門後開始",
+    "url": "https://www.nps.gov/vick/planyourvisit/directions.htm",
+    "title": "NPS Vicksburg: Directions"
+   },
+   "drive": {
+    "name": "維克斯堡環園公路 Vicksburg Tour Road",
+    "stops": [
+     "明尼蘇達紀念碑 Minnesota Memorial",
+     "德戈里爾砲陣地 Battery De Golyer",
+     "開羅號鐵甲艦 USS Cairo",
+     "希爾堡 Fort Hill",
+     "大堡壘 Great Redoubt",
+     "密西西比紀念碑 Mississippi Memorial",
+     "鐵路堡壘 Railroad Redoubt"
+    ],
+    "note": "約 26 公里（16 英里），先走北軍戰線，再沿南軍戰線回來",
+    "url": "https://www.nps.gov/vick/planyourvisit/park-projects.htm",
+    "title": "NPS Vicksburg: Park Projects",
+    "line": [
+     "gcldE`noiPr@cG_CoO}K{EqKyGoRgAUoAtAcDo@kA{C|A{Lh@{BcCu@qE^kAbGqBI}@kBi@",
+     "{gndEzzmiPcFpCqH`@mAtFqDgCcDNiBp@iBxC}D~AiFOcKaCmSz@gEoFaGF\\{CUqDuB{FuDkDUoB^qBk@kA{CqBiJ}AkAmFh@yCw@mGtBeG`@uE]oB}B_Dr@eGwI`BcKpG_Hr@oBfCKzDfBjM}GxW`@nO{@xAaEj@g@hArC|N_CtDgQxKDzAnB~DbAhL{@|AeCb@_AfAsCxKgDpT|o@pr@nHDjEkDnPnC`Ha@fD~A|EfKjLzAG{AaDm@aBiDoCeC_A{GhBmFOyFuC{Hc@}EkBqDoAqGdA}PnAmHSo[xAsCrFaDpAaEGkC{CwDBoCv@yB",
+     "qatdEbtoiPl@xDaAhDX~A|G`BpB`E|EnAnCvC",
+     "_{ndEdhniP|@xCpBvBnAjFxDxChC`ElI@lC`JjCt@~CQnJbFt@v@h@nDxAlA|ADnCiBvCMtAgB|Ck@~BuBxE`Cv@e@z@oDhCb@bAdLk@|EgBfE"
+    ]
+   }
+  },
+  "ocmulgee": {
+   "roads": [],
+   "gate": {
+    "name": "埃默里公路入口 Emery Highway",
+    "why": "唯一的車輛入口，進門後先到遊客中心，再往土丘走",
+    "url": "https://www.nps.gov/ocmu/planyourvisit/directions.htm",
+    "title": "NPS Ocmulgee Mounds: Directions"
+   }
+  },
+  "cloudland": {
+   "roads": [],
+   "gate": {
+    "name": "主步道口停車場 Main Trailhead",
+    "why": "停好車走幾分鐘就是主觀景台，崖邊、瀑布和西緣步道都從這裡出發",
+    "url": "https://gastateparks.org/CloudlandCanyon/Trails",
+    "title": "Georgia State Parks: Trails at Cloudland Canyon"
+   }
+  },
+  "fallcreekfalls": {
+   "roads": [
+    {
+     "name": "崖頂環線公路 Scenic Loop",
+     "stretch": "從大壩橋經秋溪瀑布、米利肯觀景台到派尼溪瀑布",
+     "from": "12-01",
+     "to": "12-09",
+     "fixed": false,
+     "how": "12 月初有公益狩獵，其中兩天封路，瀑布只能走路或騎車到",
+     "url": "https://3bmedianews.com/fall-creek-falls-announces-area-closures-for-tomorrow-and-wednesday-1/",
+     "title": "3B Media News: Fall Creek Falls areas closed for the Jim Hall hunt",
+     "kind": "shut",
+     "guess": true,
+     "line": [
+      "_`txEfk~gOcAb@aHvO}@|IvAtJO`OhBxDlAtHtDj@j@lAg@pCeDxF}AzGOrEt@|Ca@`ByBb@iIi@yDiBkEvBqG{CgFkFmEeB"
+     ]
+    }
+   ],
+   "gate": {
+    "name": "遊客中心 Visitor Center",
+    "why": "廁所、地圖和營地報到都在這裡，過了湖就接上往瀑布的環線公路",
+    "url": "https://reserve.tnstateparks.com/fall-creek-falls/camping",
+    "title": "Tennessee State Parks: Fall Creek Falls camping"
+   },
+   "drive": {
+    "name": "崖頂環線公路 Scenic Loop",
+    "stops": [
+     "秋溪瀑布觀景台 Fall Creek Falls Overlook",
+     "米利肯觀景台 Millikan's Overlook"
+    ],
+    "note": "全程不到 10 公里（6 英里），過了瀑布改單行，往派尼溪瀑布方向走",
+    "url": "https://tnstateparks.com/parks/fall-creek-falls",
+    "title": "Tennessee State Parks: Fall Creek Falls",
+    "line": [
+     "_`txEfk~gOcAb@aHvO}@|IvAtJO`OhBxDlAtHtDj@j@lAg@pCeDxF}AzGOrEt@|Ca@`ByBb@iIi@yDiBqC`BgBDcFkCgFkFsG_DmHmI}@yB@{EzCcJpCwSbLqWjB{JhBmD{A{AiAM}DvA}CuCiCnC_En@aAw@eC@qBcBu@VaBfEAnC}AhJVxCfDpCqBrAyAvFEvEm@tBeB@sJ~C{GQkEpAi@x@NbEhFvJtD^r@zADdPuDlS|DtIhFkAfB}BpE_CjESdJvH~@kDMiLt@wCtCcE@gB"
+    ]
+   }
+  },
+  "blueridge": {
+   "roads": [
+    {
+     "name": "林恩灣高架橋段 Linn Cove Viaduct section",
+     "stretch": "里程 298.5 到 305.1，霍洛威山路到 US 221 燈塔高地",
+     "from": "12-01",
+     "to": "03-31",
+     "fixed": false,
+     "how": "積雪結冰就關閘門，融雪後再開；封路時可以走路、滑雪",
+     "url": "https://www.nps.gov/blri/planyourvisit/roadclosures.htm",
+     "title": "NPS Blue Ridge Parkway: Road Status and Closures",
+     "kind": "shut",
+     "guess": true,
+     "through": true,
+     "line": [
+      "cyo{Ebf`rNrCbJ`D~ZrBlHrP|PlC^xH{@~BfAxGnQa@tK^dDhDdGvFjE|EMpFqHvBoAnN`BfCY`BsA`DoHtAs@tAJfAhAfGrPdAxJxEdTt@lA`B^dBy@pCkGbG_EbCqIzFgJrD}IbB_ArBExErCpEfMnHlKrAdHu@tGaFrHuBvGa@`HjBjKiAdJzD~RxAhAzFhApAzCm@fCaJhLaFbJaCnMgEbIPtG~ChInErEzCTjH{CjB@rFxIbH\\fDfHjHdCp@`Da@dWfIzMoAzJl@~GjFvJ`OfI"
+     ]
+    },
+    {
+     "name": "摩西·康莊園段 Moses Cone section",
+     "stretch": "里程 292.1 到 296.4，US 321 到普萊斯公園野餐區",
+     "from": "12-01",
+     "to": "03-31",
+     "fixed": false,
+     "how": "積雪結冰就關閘門，融雪後再開；封路時可以走路、滑雪",
+     "url": "https://www.nps.gov/blri/planyourvisit/roadclosures.htm",
+     "title": "NPS Blue Ridge Parkway: Road Status and Closures",
+     "kind": "shut",
+     "guess": true,
+     "through": true,
+     "line": [
+      "wcs{EhwlqN}JpPwDfC{TdHcF~EoC~EwBdHWhEvDtPy@~SvEjO~JpH`ClEtAdVdIvi@tCpFrKfKrAjDFbGwElMWnFfAhEfRjYFnE_DjNf@~IzRvf@~EjG|KfJ~DdJbAfKCbNiAdGqB~D"
+     ]
+    },
+    {
+     "name": "布恩段 Boone section",
+     "stretch": "里程 280.9 到 288.0，US 421 到阿霍隘口",
+     "from": "12-01",
+     "to": "03-31",
+     "fixed": false,
+     "how": "積雪結冰就關閘門，融雪後再開；封路時可以走路、滑雪",
+     "url": "https://www.nps.gov/blri/planyourvisit/roadclosures.htm",
+     "title": "NPS Blue Ridge Parkway: Road Status and Closures",
+     "kind": "shut",
+     "guess": true,
+     "through": true,
+     "line": [
+      "cbb|Eby{pNxFhGnOVlD`BbBzBX~EyDnI_@jCz@pJCjPr@dM~DpMlA~MtBxHfGxLrK`MhShEhCrB`EjHrBhA|COvIyFtEQzN~OlHtDlDY|LyDxNm@xXuExHQnH~@vE~BfHvH|Nv]vCxCbH`At[yCrGRnDpCpFjMji@vVhMlQtEt@lPy@"
+     ]
+    },
+    {
+     "name": "道頓公園南段 Doughton Park to South Laurel Fork Road",
+     "stretch": "里程 239.2 到 249.3，道頓公園營地到南勞雷爾福克路",
+     "from": "12-01",
+     "to": "03-31",
+     "fixed": false,
+     "how": "積雪結冰就關閘門，融雪後再開；封路時可以走路、滑雪",
+     "url": "https://www.nps.gov/blri/planyourvisit/roadclosures.htm",
+     "title": "NPS Blue Ridge Parkway: Road Status and Closures",
+     "kind": "shut",
+     "guess": true,
+     "line": [
+      "kyi}EdpinN}DpNFxN}A|DsCxBsI|BkFhHsGnEsCp@wKDsBvBq@lDd@xEfPvc@dKxa@fE~KvEfIrDnDvDtAtQj@dHtBbHWfGtCbAnD}A~LzBfH~AlLtB`BlPfEjMhJxD^pNoAdPlBxFtBnOtLtVJ|Jt@xFhB`LlIrDlAnEQfKqErEHzFnEjHpOj@rH}BzEuE~AiLhAmGzCkPvQmNlI_QlRoAfFn@bErJfSf[`f@vTnt@vB|RAbXr@jOjAbI|I`^xBnPf@vP_@rJ"
+     ]
+    },
+    {
+     "name": "祖母山到坎普溪段 Roseboro Road to Shuffler Road",
+     "stretch": "里程 307.9 到 314.6，羅斯伯勒路到沙夫勒路",
+     "from": "12-01",
+     "to": "03-31",
+     "fixed": false,
+     "how": "2027 年 1 月因冬季養護工程關閉，沒有公布重開日；走 US 221 繞行",
+     "url": "https://www.nps.gov/blri/planyourvisit/roadclosures.htm",
+     "title": "NPS Blue Ridge Parkway: Road Status and Closures",
+     "kind": "shut",
+     "guess": true,
+     "through": true,
+     "line": [
+      "kfa{EptqrNrDtBnMHtHrFbBhEJ~J`AlEtHrHvJrRjEdEtEz@rK}@pPnDzP`RdS|JhPvDrHhK~H|DxKbAnMuFtDXnCbFjEhOxLnLtSv_@jGvFzRvJtUnRpEjBhH|@jV_B~RdAvY`G~VpCpHbDvGdIhHfF~ArFqBtMqLrRmAdEo@nHl@vIvBxGhDlEpHvF`NzGxOnR|HlFlAjBd@rEs@lEmJpW"
+     ]
+    },
+    {
+     "name": "小瑞士段 Little Switzerland section",
+     "stretch": "里程 330.9 到 342.1，NC 226 到維克多路口",
+     "from": "12-01",
+     "to": "03-31",
+     "fixed": false,
+     "how": "積雪結冰就關閘門，融雪後再開；封路時可以走路、滑雪",
+     "url": "https://www.nps.gov/blri/planyourvisit/roadclosures.htm",
+     "title": "NPS Blue Ridge Parkway: Road Status and Closures",
+     "kind": "shut",
+     "guess": true,
+     "line": [
+      "inyyE|nxsNuLl[^bF~FfJHhGkCpD_M|Es@xA?dBdA|AfIlAxF`DbFnH`L|Kx@bE[dQfFpM\\nCYdDoEhOAxOs@tIsOzf@DrDfAtCdJrD`AlC_A~CkGfB_CdBqCjIg@bEN`FtBlMtHzHbOrDxA|JlB|AxAKzEoF~Hb@lMkJzCCbCzAxCpFbGdVvGvFfBvGtD|Dl@dJ~@jBvN|I~IhAlDxJxBxCbIpEjDpD`L~DrAxALzB_AtBoH^}CzBeBjJaA~NwE`EaA`C`AbExHNvCnDdEhCb@rBgArGV`C~Br@`I_ChJlApIrGhBlHnAxA~GUbGnChJ~A~B|FbEtCrA`CrBlKn@nN|@bD~BfDtCrA`CDfJwDvBMdGpBbDhC~AjDhChQnLrWbDpDlGIpA|@MbWx@fDfCbAbTSrLvNhEzCvYdNdDt@|AW"
+     ]
+    },
+    {
+     "name": "米契爾山段 Mount Mitchell section",
+     "stretch": "里程 344.2 到 355.3，NC 80 到米契爾山州立公園",
+     "from": "12-01",
+     "to": "03-31",
+     "fixed": false,
+     "how": "積雪結冰就關閘門，融雪後再開；封路時可以走路、滑雪",
+     "url": "https://www.nps.gov/blri/planyourvisit/roadclosures.htm",
+     "title": "NPS Blue Ridge Parkway: Road Status and Closures",
+     "kind": "shut",
+     "guess": true,
+     "line": [
+      "sniyEhzntNrBIhLdC|EpGnJpB~FtG`J~CfE`EbMvRfE|L|IbEj@rBLvI`DrGTzBkBzBqFyA}ANw@tCtAtClKlD~EoCzAIxGbGbLvAzPfLbHjBfFbEjH{@nC|EbBfAtB@vIwClB`@lKjOz@jDgAdGoIvGu@`BJdBfFfLtAt@|JFzB~@bCvFUzIr@|BvGxAbFnCjFf@fEnOvCjD|BHjEiDzCb@bChDzExO|IlFI`DgFxH{@vHxFrVrCtDtHjC|CjE~GlA|AlBz@`GoDhM`AlIdHvJdCpKhIxJjEhMdB~@rEMbAjAMdCcDzBq@hBYnJh@zDfMlLvCbP~IpMxAfNrAzE|KpEdEnJfFvGrFbEhAzDmCh\\kA~EmArAoEZaGqDuHUgFoAyBNkApA_@hC^~TpG~Q]~DiB`EmEtC{JJcKjDyDEaIcCyAT_BnCeB|NgB|E"
+     ]
+    },
+    {
+     "name": "颶風復原單線施工 Single-lane works after Helene",
+     "stretch": "里程 317 到 344，林維爾瀑布以南",
+     "from": "01-01",
+     "to": "12-31",
+     "fixed": false,
+     "how": "零星短段單線通行，照號誌或旗手指示等候",
+     "url": "https://www.nps.gov/blri/planyourvisit/roadclosures.htm",
+     "title": "NPS Blue Ridge Parkway: Road Status and Closures",
+     "kind": "limited",
+     "year": 2027,
+     "guess": true,
+     "line": [
+      "a`qzE`gbsNjF~M~BhOhJxSpLrKtIrKjOfKdIdb@nCzHnEbF`SvE`J_@jNhA~PiAxDiBfLsMtBc@hMh@hF}B~FqFvBe@jBr@fF~GzIhEfE~HpAh@dBy@rE_HpRuH~KeK|Bm@fDX`DfDxCfLrD`DjH`AjGsB|F\\vF}AnAtA\\jH|@~BjIvEhK|MpCHhFsEfEnAvCzDfClI^|Di@pH`ApBvA@`G}CzSqFfCEpBfA~AzFa@xDkD|BmJnAuAlH}C~Gl@~B|EpC^vJdFdFhEhA`ODbZ~GhTlCpg@b@hNfItP`RtG|Bd@vAQbHpAzFdBfCnGrEtAjDJfDiBvUZ`EjDvN@`HkC`JuMnLgHhJsMz[cCfLw@nK@dHrAtH~KlRvJzDfHpJdGxDdHtBtOZhQtFpMtA`CfAxRzZpS~HvEvDxD|HJtLjAjE~A`B|HbCfDzBhBvCnDjLbIdHtAtDf@dIc@rGoBjHmIdRa@nDb@jD~FfJHhGkCpD_M|Ey@xCjAbCfIlAxF`DbFnH`L|Kx@bE[dQfFpM\\nCYdDoEhOAxOs@tIsOzf@DrDfAtCdJrD`AlC_A~CkGfB_CdBqCjIg@bEN`FnAtJdAnCjI`HlMtCxA|JlB|AxAKzEoF~Hb@lMkJzCCbCzAxCpFbGdVvGvFfBvGtD|Dl@dJ~@jBvN|I~IhAlDxJxBxCbIpEjDpD`L~DrAxALzB_AtBiJt@yBlCoAbIq@vMwGjHStBj@rBtAv@zFMvCnDdEhCb@fCiAvHvAxBbK{BhJlApIrGhBlHnAxA~GUbGnChJ~A~B|FbEtCrA`CrBlKn@nN|@bD~BfDtCrA`CDfJwDvBMfKtE`CpEnD~ShK|TbDpDlGIpA|@MbW\\|B`AjA`B`@bTStPbR`ZtNbFtA~CmA|M{TfMqMXwJbCcCjGj@nHxDzFbLjI]fBz@l@vCOxR_A|HdAzBdCs@xAuFpFuLxAmA"
+     ]
+    }
+   ],
+   "gate": {
+    "name": "布洛英羅克入口 Blowing Rock, US 321",
+    "why": "往南 39 公里（24 英里）串起莊園、湖、高架橋和瀑布，鎮上加油吃飯也方便",
+    "url": "https://www.nps.gov/blri/planyourvisit/moses-h-cone-memorial-park-mp-294.htm",
+    "title": "NPS Blue Ridge Parkway: Moses H. Cone Memorial Park"
+   },
+   "drive": {
+    "name": "高地段藍嶺公路 High Country section",
+    "stops": [
+     "摩西·康莊園 Moses Cone Manor",
+     "普萊斯湖 Price Lake",
+     "林恩灣高架橋 Linn Cove Viaduct",
+     "祖父山觀景台 Grandfather Mountain Overlook"
+    ],
+    "note": "里程 292 到 316 約 39 公里（24 英里），不停約 1 小時；冬天中段常關，改走 US 221",
+    "url": "https://www.nps.gov/blri/planyourvisit/roadclosures.htm",
+    "title": "NPS Blue Ridge Parkway: Road Status and Closures",
+    "line": [
+     "wcs{EhwlqNaGfLyD~DwVpImEbDcG~JwAfFWhEvDtP_A~OTfEfEbM~JpH`ClEjAnTnHxh@tDdIhLfLhAvD@zD`DdB_BdD_D\\",
+     "m_s{Ef}sqN}EhNWnFfAhEfRjYFnE_DjNf@~ItQ~d@|EzG|MjLtB`EfA~Ep@pJG`LiAdGeFhKW~CXdDzKbXvVjZvBzFzC`OvDv[K~GcDtWPpK|BlNmA|EJ`AlDcA",
+     "m}o{E~_`rNl@[xE~NvDb]rBlHrP|PlC^xH{@~BfAxGnQa@tK^dDpChFrEdEjCv@lCc@bGcI~BcAtMfBfCY`BsA`DoHtAs@tAJfAhAfGrPdAxJxEdTt@lA`B^dBy@pCkGbG_EbCqIzFgJrD}IbB_ArBExErCpEfMnHlKrAdHu@tGaFrHuBvGa@`HjBjKiAdJzD~RxAhAzFhApAzCm@fCaJhLaFbJaCnMgEbIPtG~ChInErEzCTjH{CjB@rFxIbH\\fDfHjHdCp@`Dk@lUx@fDnG~HFvBoAhIz@fH|EtIrInFhBrEWdDXp@dAi@VkG",
+     "aag{E`hmrNJgA~HvDbTxTbXrDhRnNbLjElH|KtHpGhBxGfG|LhQbPdY~LdCAxFaCbB?rAjAbBlJrBrC`Dz@lJIhEfBnF`Hd@pNx@|CtHrHvJrRdDjDzFtArK}@pPnDzP`RdS|JhPvDrHhK~H|DxKbAnMuFtDXnCbFjEhOxLnLtSv_@jGvFzRvJtUnRpEjBhH|@jV_B~RdAvY`G~VpCpHbDvGdIhHfF~ArFqBtMqLrRmAdEo@`KzAlKrF~IpHvF`NzGxOnR|HlFlAjBd@dD_@|DgJ|Vi@pDL`FhDjT{BlOpA|CbLnDlIjFbFjGhFjK"
+    ]
+   }
+  },
+  "chimneyrock": {
+   "roads": [
+    {
+     "name": "格頓到蝙蝠洞 US 74A, Gerton to Bat Cave",
+     "stretch": "格頓的熊窪山路到蝙蝠洞的 US 64 路口",
+     "from": "01-01",
+     "to": "12-31",
+     "fixed": true,
+     "how": "只准在地車輛；從阿什維爾改走 I-26 到亨德森維爾，再走 US 64",
+     "url": "https://enlacelatinonc.org/en/Two-years-after-Helene--nine-state-highways-remain-closed-in-western-North-Carolina/",
+     "title": "Enlace Latino NC, October 2, 2026: nine state highways remain closed",
+     "kind": "shut",
+     "year": 2027,
+     "through": true,
+     "line": [
+      "k`pwEfrquNdCaOxFmIjAkDp@s@zEo@zCyEg@_BoEx@sB{@lCgGg@mDp@iGzBgEh@wClBkBp@cC~AyAzB{Ep@lAuCdG{@vF`ARnAwDlDuB~BiGVeEzCgItE}Ff@sF|A{BrDoMhEwC`HmM`@aGlBwItCcDn@kNvCwMBiDuCeFl@uHpJkEjC}F~CmCzBkIFgHt@aBjHeDpEjDrDqChEyAt@_GDiLyEwMSiCn@iClD}D`CcI"
+     ]
+    },
+    {
+     "name": "蝙蝠洞到煙囪岩 US 64/74A, Bat Cave to Chimney Rock",
+     "stretch": "約 4.2 公里（2.6 英里），US 64 路口到露台路",
+     "from": "01-01",
+     "to": "12-31",
+     "fixed": true,
+     "how": "走臨時道路，施工時單線等候，大雨可能臨時封閉",
+     "url": "https://ncdot.publicinput.com/w78787",
+     "title": "NCDOT: U.S. 74A, Chimney Rock project",
+     "kind": "limited",
+     "year": 2027,
+     "line": [
+      "e`kwEfvfuNeB_@PwAhKe]vBkXjBsDbGuCvGqIXcEw@}JrC{EnEuTbFuHtA_ENuBe@gChAuCoAeHpFmMQgBpAsIlCeIgBwSlDkN"
+     ]
+    }
+   ],
+   "gate": {
+    "name": "煙囪岩售票入口 Chimney Rock Ticket Plaza",
+    "why": "岩柱、電梯和瀑布都從這裡進，光頭山只有免費的攀岩和健行",
+    "url": "https://www.ncparks.gov/state-parks/chimney-rock-state-park",
+    "title": "North Carolina State Parks: Chimney Rock State Park"
+   }
+  },
+  "monongahela": {
+   "roads": [
+    {
+     "name": "Dolly Sods 高原林道 Forest Road 75",
+     "stretch": "19 號林道路口經 Red Creek 到熊岩",
+     "from": "01-04",
+     "to": "04-14",
+     "fixed": false,
+     "how": "冬天關閘門，車不能進，可以走路或滑雪；開放日看雪況",
+     "url": "https://hintonnews.com/2026/09/21/seasonal-closure-information-for-monongahela-national-forest-recreation-sites/",
+     "title": "Hinton News: Seasonal Closure Information for Monongahela National Forest",
+     "kind": "shut"
+    },
+    {
+     "name": "Dolly Sods 西側林道 Forest Road 19, Laneville side",
+     "stretch": "Laneville 閘門到 75 號林道路口",
+     "from": "01-01",
+     "to": "06-15",
+     "fixed": false,
+     "how": "2026 年 6 月 22 日起整修封路，預計到 2027 年年中；走 Jordan Run Road 繞",
+     "url": "https://wvexplorer.com/major-access-road-to-dolly-sods-closing-for-repairs/",
+     "title": "West Virginia Explorer: Major access road to Dolly Sods closing for repair",
+     "kind": "shut",
+     "year": 2027,
+     "guess": true
+    },
+    {
+     "name": "高地景觀公路 Highland Scenic Highway",
+     "stretch": "150 號州道，蔓越莓山到 219 號公路，36 公里（22.5 英里）",
+     "from": "11-01",
+     "to": "04-30",
+     "fixed": false,
+     "how": "冬天不除雪，積雪就封；11 月到 4 月官方不建議走",
+     "url": "https://pocahontascountywv.com/exploring-pocahontas-countys-snowy-trails/",
+     "title": "Pocahontas County: Exploring Snowy Trails",
+     "kind": "shut",
+     "line": [
+      "ox`hFtoyhN_DvFkCnBeD^uDeAc|@avAoMgN}KmXuEcTgJqVmDeFqOoKqDkE{B{GiHke@yCuEyDuAme@hFgKtB_NdHyK|LgIhRyLbj@e@lH^dT{@jIiClHcFzFqMpE{N|Aky@kAiG~BiNpMqHtBcZ}Boj@jFeFCqKkDkb@m^wFkCaGg@}h@d@}`@kAyMnCcK`HiFfHwRz`@uEnFeKzDiGj@gHQ}JwBmGeDwGqFyMuPcg@kJ}^iRuNqKsSiD_V_L}FoD_FqFkFgLyAgLdFem@VgQfBuLG_EaCmMa@cLcCoIyAaQwGoWkH}c@aJ_[cXgs@qAcHp@_^uCm`@zDm_@kB}`@\\oKdBsIfDkHrDmEnGuDxGoA|WgAbZkGfScCbHiCxJyJhPuc@jIgNlGiH~FwCvEa@tQhDnBi@vBwCfAwH\\eLy@qSaC{LkIuGy@kBYeEl@wE|A}DlYs`@dAoF`@cQdFaNk@sYpBiS@iF}@eGiJsSe@_O"
+     ]
+    },
+    {
+     "name": "雲杉山林道 Forest Roads 112 and 104",
+     "stretch": "Briery Gap Road 到山頂觀景塔",
+     "from": "12-01",
+     "to": "04-14",
+     "fixed": false,
+     "how": "不除雪，積雪時不通；沒雪的日子開得上去，廁所 12 月 1 日關",
+     "url": "https://hintonnews.com/2026/09/21/seasonal-closure-information-for-monongahela-national-forest-recreation-sites/",
+     "title": "Hinton News: Seasonal Closure Information for Monongahela National Forest",
+     "kind": "shut",
+     "guess": true,
+     "line": [
+      "g{jkFh_cdN?pLrEbOzBjDR|CzDnGCfFfAlMyAnKhAxCClL~CrJN~E{AkD_F}EmAiCoFmVgCmFwPoOqC_AzGpHtE`OfDtFvB|S`CnFdEfEEtByC~JAjDzB`E|EzCfAtSv@jDpBfBtO|@|KfNjLjDhS`MvFQnKkEpDoGnD{MfAaBrGlBtCjJlA`[tBpPpCvJ~CfB|OvAzDtFhEtO`SrZ`M~@hHpE`LbSvLhD`FnMfCjDtSfCx@xBVxEwAx@oBCeDaEyAk@k\\`CiZwGoPiMcUo_@eHwFaHoJGiDiA_D"
+     ]
+    }
+   ],
+   "gate": {
+    "name": "塞內卡岩遊客中心 Seneca Rocks Discovery Center",
+    "why": "岩壁步道從這裡開始，冬天遊客中心關門，步道照樣能走",
+    "url": "https://monforesttowns.org/places/seneca-rocks-2/",
+    "title": "Mon Forest Towns: Seneca Rocks"
+   },
+   "drive": {
+    "name": "高地景觀公路 Highland Scenic Highway",
+    "stops": [
+     "希爾斯溪瀑布 Falls of Hills Creek",
+     "蔓越莓沼澤 Cranberry Glades",
+     "大雲杉觀景台 Big Spruce Overlook"
+    ],
+    "note": "從 39 號轉上 150 號州道，沿山脊開 36 公里（22.5 英里），有 4 座觀景台",
+    "url": "https://wvtourism.com/company/highland-scenic-highway-usda-forest-service/",
+    "title": "West Virginia Tourism: Highland Scenic Highway",
+    "line": [
+     "yf`hFtejiNg@mMyHsSuDkZcHqW{Hu_AyAciAdCiO|FoE`BsCXwJkAwFmTy]m@yE|Kya@fDaJxJsOnO}KnH}QjM}UbB_GCgEmB{DcIqC}CsEcLez@cDgIoEqD_DvFkCnBeD^uDeAc|@avAaNeOkKoWuEcT}JyWwDyEqOoK_EaGyAqFkGsb@_EuGsGeAcj@jHwNfGeLpKyEzHmDzIyMrl@e@lH^dTgAlJqCfHoE~EqMpE{N|Aky@kAiG~BiNpMqHtBcZ}Boj@jFeFCqKkDkb@m^wFkCaGg@}h@d@}`@kAyMnCcK`HiFfHwRz`@uEnFeKzDiGj@gHQ}JwBmGeDwGqFgJyMaCeB_f@yIq_@qRuNqKsSiDuVmLoJgHwFmJeC}I]mJvEmf@b@aTjBsNmCoQa@cLcCoIyAaQwGoWkH}c@aJ_[cXgs@qAcHp@_^uCm`@zDm_@kB}`@\\oKdBsIfDkHrDmEnGuDxGoA|WgAbZkGfScCbHiCxJyJhPuc@jIgNlGiH~FwCvEa@tQhDnBi@vBwCfAwH\\eLy@qSaC{LkIuGy@kBYeEl@wE|A}DlYs`@dAoF`@cQdFaNk@sYpBiS@iF}@eGiJsSe@_O"
+    ]
+   }
+  },
+  "naturalbridgeva": {
+   "roads": [
+    {
+     "name": "藍嶺公路詹姆斯河橋 Blue Ridge Parkway, James River Bridge",
+     "stretch": "里程 63.5 到 63.9，詹姆斯河遊客中心旁",
+     "from": "01-01",
+     "to": "12-31",
+     "fixed": false,
+     "how": "橋梁整修，全線封閉；照 61.4 到 64 里程的標誌繞道，完工日未公布",
+     "url": "https://www.nps.gov/blri/planyourvisit/roadclosures.htm",
+     "title": "NPS: Blue Ridge Parkway Road Status",
+     "kind": "shut",
+     "year": 2027,
+     "guess": true,
+     "through": true,
+     "line": [
+      "gafdFdelcNtC|W"
+     ]
+    }
+   ],
+   "gate": {
+    "name": "遊客中心 Visitor Center",
+    "why": "買票、樓梯和往石橋的步道都從這裡開始；其他停車場走不到石橋",
+    "url": "https://www.dcr.virginia.gov/state-parks/natural-bridge",
+    "title": "Virginia State Parks: Natural Bridge"
+   }
+  },
+  "rickettsglen": {
+   "roads": [],
+   "gate": {
+    "name": "玫瑰湖步道口 Lake Rose Trailhead",
+    "why": "走 5 到 10 分鐘就到瀑布步道，短環線從這裡開始最省力",
+    "url": "https://www.pa.gov/agencies/dcnr/recreation/where-to-go/state-parks/find-a-park/ricketts-glen-state-park/sightseeing",
+    "title": "Pennsylvania DCNR: Sightseeing at Ricketts Glen State Park"
+   }
+  },
+  "cherrysprings": {
+   "roads": [],
+   "gate": {
+    "name": "櫻桃泉公共觀星區 Night Sky Public Viewing Area",
+    "why": "第一次來、沒帶望遠鏡的人就停這裡，免費又不用登記",
+    "url": "https://www.pa.gov/agencies/dcnr/recreation/where-to-go/state-parks/find-a-park/cherry-springs-state-park/stargazing",
+    "title": "Pennsylvania DCNR: Stargazing and Astronomy at Cherry Springs State Park"
+   }
+  },
+  "catskills": {
+   "roads": [
+    {
+     "name": "普拉特峽谷山路 Platte Clove Mountain Road",
+     "stretch": "West Saugerties 到普拉特峽谷頂，約 4 公里（2.5 英里）",
+     "from": "11-12",
+     "to": "04-30",
+     "fixed": false,
+     "how": "鐵柵門鎖住，不鏟雪；春天雪融並修好才開，2026 年到 5 月 27 日才開",
+     "url": "https://saugertiesny.gov/platte-clove-road-status",
+     "title": "Town of Saugerties: Platte Clove Road Status",
+     "kind": "shut",
+     "guess": true,
+     "line": [
+      "cv``Gx{~bMcDfGaD~C{C`QeD~Gy\\~WiH|PaAlFiGdLmE]cDhAPxGgJpRcGxYoAfC{ClB"
+     ]
+    },
+    {
+     "name": "卡特斯基爾峽谷路邊停車 NY 23A Kaaterskill Clove",
+     "stretch": "Palenville 到 Haines Falls",
+     "from": "05-01",
+     "to": "10-31",
+     "fixed": true,
+     "how": "車可以通行，但所有停車彎都禁停，違者開單並拖走",
+     "url": "https://dec.ny.gov/places/kaaterskill-wild-forest",
+     "title": "NYSDEC: Kaaterskill Wild Forest",
+     "kind": "limited",
+     "line": [
+      "wjl`Gf}xbMQ~PoH`b@JnSfDhVuCrXz@|DOvF_ApGgEhNzBjFjAzIwBnZwG`NeNjN{Otc@_FlGiDpH}DhCeH\\kB{@gEGqEeFwA|@j@pE~EfIPlCaGvOkFbHkC|FEhFeGv\\z@v\\SnImI|`@GbH"
+     ]
+    },
+    {
+     "name": "23A 公路舊石橋重建 NY 23A Bridge Works",
+     "stretch": "32 號公路到 9W 公路之間的卡特斯基爾溪橋",
+     "from": "04-01",
+     "to": "11-30",
+     "fixed": false,
+     "how": "拆掉石拱橋重建，工地完全封閉；改走 32、23 和 9W 公路",
+     "url": "https://dot.ny.gov/news/state-department-transportation-announces-open-house-future-bridge-replacement-town-catskill",
+     "title": "NYSDOT: Open House for Future Bridge Replacement in Town of Catskill",
+     "kind": "shut",
+     "year": 2027,
+     "guess": true
+    }
+   ],
+   "gate": {
+    "name": "勞雷爾屋路停車場 Laurel House Road",
+    "why": "離瀑布最近的合法停車場，路也平；從 23A 公路走上去的路邊五月到 10 月禁停",
+    "url": "https://dec.ny.gov/places/kaaterskill-wild-forest",
+    "title": "NYSDEC: Kaaterskill Wild Forest"
+   },
+   "drive": {
+    "name": "群谷風景公路 Mountain Cloves Scenic Byway",
+    "stops": [
+     "北南湖 North-South Lake",
+     "亨特山纜車 Hunter Mountain Skyride",
+     "石谷隘口與諾奇湖 Notch Lake"
+    ],
+    "note": "23A 公路爬出峽谷，再接 214 公路穿過隘口往南；整個路網長 66 公里（41 英里）",
+    "url": "https://www.greatnortherncatskills.com/explore/scenic-drives",
+    "title": "Great Northern Catskills: Scenic Drives",
+    "line": [
+     "wjl`Gf}xbMQ~PoH`b@JnSfDhVuCrXz@|DOvF_ApGgEhNzBjFjAzIwBnZwG`NeNjN{Otc@_FlGiDpH}DhCeH\\kB{@gEGqEeFoAp@b@|E~EfIPlCaGvOqJlOSfHyFbZl@pf@oJhg@NvCfDrJFhLaJna@k@vH`BbXjCpR~@td@QxoAlAfb@mCv`@pDp[rMtj@xAzJlCbj@OnWwBvSuCtOwDnIiOjP_H`MmJr]{G|a@uL`\\",
+     "m_p`GpbwcM|Ov_@|Gl]|AhE`CdCbIzDn[vZdMbDtIzE`y@lIjYzHr[dFzCxAzE`GzCnBvK`B~d@pSxNfFnHdAhL~HrLlBzE|DbKzVdM~f@jLpj@zAvOlOrn@xAx~@}C~WIdGdBnMzG`[|F~IhQpKxLzE`NzMtFtHtDjNfCfFpKtItLnPzEnC"
+    ]
+   }
+  },
+  "berkshires": {
+   "roads": [
+    {
+     "name": "格雷洛克山南線公路 Rockwell Road",
+     "stretch": "遊客中心到山頂",
+     "from": "10-31",
+     "to": "05-15",
+     "fixed": false,
+     "how": "冬天不通車；2026 年 5 月 16 日開放，2027 年日期未公布",
+     "url": "https://www.mass.gov/locations/mount-greylock-state-reservation",
+     "title": "Mass.gov: Mount Greylock State Reservation",
+     "kind": "shut",
+     "line": [
+      "mjvbG|iz}LqGl@eBcGkJLaJ}EiC@}H|B_G}FiGwBeHcGeEi@}QiKq^qCwHkKoBgAcKVa`@qDgWqNeJoL}BwAiN\\q@tAMfEaCtF{C|@_DgAoCnAiCCyJ~E}OgAiHp@qe@cFyIbA}Cc@}TP}`@cDqK_PsBsND_FyEyJNsEiBmF}SqW}FkFoFsNu@eEsCcCo@sDkDyFTk@nIhEuEmGg@oBaBsKl@iDy@wCFmEcDwB"
+     ]
+    },
+    {
+     "name": "格雷洛克山北線公路 Notch Road",
+     "stretch": "北亞當斯到山頂",
+     "from": "10-31",
+     "to": "05-15",
+     "fixed": false,
+     "how": "冬天不通車；2026 年 5 月 16 日開放，2027 年日期未公布",
+     "url": "https://www.mass.gov/locations/mount-greylock-state-reservation",
+     "title": "Mass.gov: Mount Greylock State Reservation",
+     "kind": "shut",
+     "line": [
+      "i}ocG|qm}LEwFtBkDRoEz\\s_@ne@f@GxIuBz@iEbGmCzAoFxH{@tCfDRxClEnDBYxIkDvGZdGj@DlC}DjE{CnAh@gFrMuAvRxA|IIjPgEfKE~AdAxAvGxA~KrIfCtQv@`AnIGrZyFt@}AC}GbEqAlAaBTuCaA}BGmEVgAbAWhT~LjH`NvCzJxHjCxE{In@eRlGqHhAg@pGHbHeDjLFpN~HtJpBbD|B~ClMdCrFDfOnCvKrAjBrFdB|Mi@hJoG"
+     ]
+    },
+    {
+     "name": "巴許比什瀑布路 Bash Bish Falls Road",
+     "stretch": "West Street 到紐約州界",
+     "from": "06-20",
+     "to": "09-07",
+     "fixed": false,
+     "how": "夏天週末 9:00 到 19:00 只准當地車進入，路邊停車會拖吊",
+     "url": "https://mountwashington-ma.gov/park-restriction",
+     "title": "Town of Mount Washington: Park Restriction",
+     "kind": "limited",
+     "guess": true,
+     "line": [
+      "m}_`Ghem_MdChOzAlClC`B`GfPv@xErF`IbBhFqDrHu@~FiNhLkFrCeJbLcEs@sEbBwGIw@dHtBhK\\zN"
+     ]
+    }
+   ],
+   "gate": {
+    "name": "格雷洛克山遊客中心 Mount Greylock Visitor Center",
+    "why": "全年開放、停車免費，先問山頂路況；長車只能停到這裡",
+    "url": "https://www.mass.gov/locations/mount-greylock-state-reservation",
+    "title": "Mass.gov: Mount Greylock State Reservation"
+   },
+   "drive": {
+    "name": "格雷洛克山風景公路 Mount Greylock Scenic Byway",
+    "stops": [
+     "亞當斯觀景台 Adams Overlook",
+     "格雷洛克山頂 Mount Greylock Summit"
+    ],
+    "note": "從南邊的遊客中心上山頂，再往北下到北亞當斯，約 26 公里（16 英里）；車長上限 6.7 公尺（22 英尺）",
+    "url": "https://www.bywayswestmass.com/byways/mt-greylock",
+    "title": "Western Massachusetts Scenic Byways: Mount Greylock",
+    "line": [
+     "mjvbG|iz}LqGl@eBcGkJLaJ}EiC@}H|B_G}FiGwBeHcGeEi@}QiKq^qCwHkKoBgAcKVa`@qDgWqNeJoL}BwAiN\\q@tAMfEaCtF{C|@_DgAoCnAiCCyJ~E}OgAiHp@qe@cFyIbA}Cc@}TPea@gDiK{OsBsND_FyEyJNsEiBmF}SqW}FkFoFsNu@eEsCcCo@sDkDyFTk@nIhEuEmGg@oBaBsKl@uCy@kDLyDs@qAkDwAyMrIqMf@sFeBsAkBoCwKEgOeCsF_DmMcD}BuJqBqN_IkLGcHdDqGIiAf@mGpHo@dRyEzIyHkCwC{JkHaNiT_McAVWfAFlE`A|BUtCmA`BcEpAB|Gu@|AsZxF{I@sDqS_LsIwGyAeAyAD_BfEgKHkPyA}ItAwRfFsMoAi@kEzCmC|Dk@E[eGjDwGXyIoDCyCmEgDSz@uCnFyHlC{AhEcGtB{@FyIoe@g@{\\r_@SnEuBjD]rMM{CoBaDiLwHcR_WgHaHqKkT"
+    ]
+   }
+  },
+  "myakka": {
+   "roads": [],
+   "gate": {
+    "name": "南大門與遊客中心 Main Entrance",
+    "why": "一進門就是管理站和遊客中心，領水、問水位、登記「深洞」許可都在這裡",
+    "url": "https://www.floridastateparks.org/parks-and-trails/myakka-river-state-park/hours-fees",
+    "title": "Florida State Parks: Myakka River, Hours & Fees"
+   },
+   "drive": {
+    "name": "公園路 Park Drive",
+    "stops": [
+     "圓木涼亭 Log Pavilion",
+     "邁阿卡河橋 Myakka River Bridge",
+     "林冠吊橋與高塔 Canopy Walkway",
+     "上邁阿卡湖 Upper Myakka Lake",
+     "觀鳥木棧道湖岸 Birdwalk Shore"
+    ],
+    "note": "11 公里（7 英里）鋪面路，平日是死路；也很適合騎車，開慢一點",
+    "url": "https://www.floridarambler.com/kayaking-in-florida/myakka-river-state-park-in-sarasota/",
+    "title": "Florida Rambler: Myakka River State Park",
+    "line": [
+     "{mgeDphluN[o@bBqAyAkC{Hm@_NLcD_B}AqCy@mKrE}`@}CiKsAsLyCiIQuTuA}DeCqAmHK_LcIsAoCeC_OqIwJeKkAeR_@_OhCkDDkB~@{C]",
+     "qekeDrxfuNGu@_K_FaHeAeM^{A[iMuPkQaPg@wBjEk[SgEeBaD{PoMsAwB{Bm@",
+     "y_neDlmcuNM}Dz@kKq@kByBaBcHeAoGcEeBaC}@mDB_Go@iDuCqAsEHeLeNiF{BsCeFyFuFy@eLkG_AaDmByFtAoH]"
+    ]
+   }
+  },
+  "crystalriver": {
+   "roads": [],
+   "gate": {
+    "name": "三姊妹泉服務中心 Three Sisters Springs Center",
+    "why": "停車、買票和接駁車都在這裡，木棧道門口不能停車",
+    "url": "https://www.fws.gov/locations/crystal-river-national-wildlife-refuge",
+    "title": "USFWS: Crystal River National Wildlife Refuge"
+   }
+  },
+  "virginislands": {
+   "roads": [],
+   "gate": {
+    "name": "克魯茲灣遊客中心 Cruz Bay Visitor Center",
+    "why": "下渡輪走兩個街口就到，先問海況、拿地圖，再沿北岸公路往東",
+    "url": "https://www.nps.gov/viis/planyourvisit/hours.htm",
+    "title": "NPS Virgin Islands: Operating Hours & Seasons"
+   },
+   "drive": {
+    "name": "北岸公路 North Shore Road",
+    "stops": [
+     "特朗克灣觀景台 Trunk Bay Overlook",
+     "特朗克灣海灘 Trunk Bay Beach",
+     "肉桂灣 Cinnamon Bay",
+     "馬霍灣 Maho Bay",
+     "法蘭西斯灣 Francis Bay"
+    ],
+    "note": "20 號公路串起北岸各海灘；靠左開，彎急坡陡，海灘手機訊號差",
+    "url": "https://www.nps.gov/viis/planyourvisit/gettingaround.htm",
+    "title": "NPS Virgin Islands: Getting Around",
+    "line": [
+     "}s{nBv_njKmAkDpA_Co@_BaD`CiCj@QbEy@r@_CcBmEo@cHaFyBiJ}BsD}EgBq@aB?gHcA}C`GwFKmA}BS}A}AeCpBqEfK~CvB",
+     "ch}nBnbljK_ANaAcAGyHkDy@uAcByBvBoHlAwDhCaA]VgCfE{GHcAoBiG@oL[k@yGw@eJpCuFiAw@iA{AqUxCkGsAoBl@gIgBkEiCwBv@_ErAg@wBgCz@mEg@uCX{AcCoGfCuJyAaL[kLv@wDCgEaBz@",
+     "wj_oBnhfjKKsCoAo@a@eD}Ch@mCgAsDP}HeDeC_DHsCrFgB`AoAO_H~DiAwCcAe@kCiBaCmNoHhC{LlBwCr@mD}BqDeGcAUsBwDqJoDeE}PcAk@d@QhLmDdJa@lHxClBtAxCv@lDIxB"
+    ]
+   }
+  },
+  "congaree": {
+   "roads": [],
+   "gate": {
+    "name": "哈利漢普頓遊客中心 Harry Hampton Visitor Center",
+    "why": "木棧道從門口開始，先問今天哪些步道淹水，再拿自助導覽手冊",
+    "url": "https://www.nps.gov/cong/planyourvisit/Trail-Information.htm",
+    "title": "NPS: Congaree trail information"
+   }
+  },
+  "glacierbay": {
+   "roads": [],
+   "gate": {
+    "name": "巴特利特灣服務站 Bartlett Cove Visitor Information Station",
+    "why": "園內唯一有公路和設施的地方，許可、碼頭、旅館和步道都在旁邊",
+    "url": "https://www.nps.gov/glba/planyourvisit/hours.htm",
+    "title": "NPS: Glacier Bay hours and seasons"
+   }
+  },
+  "hotsprings": {
+   "roads": [
+    {
+     "name": "溫泉山路和北山路 Hot Springs Mountain Road",
+     "stretch": "Fountain St 到山塔和北山觀景台",
+     "from": "01-01",
+     "to": "12-31",
+     "fixed": true,
+     "how": "每天 22:00 到 8:00 禁止車輛；車長限 9.1 公尺（30 英尺）",
+     "url": "https://www.nps.gov/hosp/learn/management/superintendents-compendium.htm",
+     "title": "NPS: Hot Springs superintendent's compendium",
+     "kind": "limited",
+     "line": [
+      "ocvqEbs{vPj@uM`FXjGgBZtBdBfBF|BjAdC|ErClS|UzBfAZsA}AoD]wD"
+     ]
+    },
+    {
+     "name": "西山山頂路 West Mountain Summit Road",
+     "stretch": "西山路到山頂環線",
+     "from": "01-01",
+     "to": "12-31",
+     "fixed": true,
+     "how": "每天 22:00 到 8:00 禁止車輛，看夜景要在那之前下山",
+     "url": "https://www.nps.gov/hosp/learn/management/superintendents-compendium.htm",
+     "title": "NPS: Hot Springs superintendent's compendium",
+     "kind": "limited",
+     "line": [
+      "cgsqE~z~vPoIoJkMuIqAErAfCbHxE|GlKtFzNZ`FvFtPr@vE"
+     ]
+    }
+   ],
+   "gate": {
+    "name": "福代斯遊客中心 Fordyce Bathhouse",
+    "why": "先看免費的老澡堂博物館，出門就是澡堂街，再開車上山看風景",
+    "url": "https://www.nps.gov/hosp/planyourvisit/hours.htm",
+    "title": "NPS: Hot Springs operating hours"
+   },
+   "drive": {
+    "name": "西山觀景公路 West Mountain Drive",
+    "stops": [
+     "西山第一觀景台 West Mountain First Overlook",
+     "西山山頂 West Mountain Summit"
+    ],
+    "note": "從 Prospect Ave 上山，先看澡堂街，再到山頂環線看漢密爾頓湖，22:00 前下山",
+    "url": "https://www.nps.gov/places/west-mountain.htm",
+    "title": "NPS: West Mountain",
+    "line": [
+     "werqE`}_wPcDNuBgAq@aEyIiEe@qDcB}CwMsPaSuMIjApJdH|GlKtFzNZ`FvFtPr@vE"
+    ]
+   }
+  },
+  "mammothcave": {
+   "roads": [
+    {
+     "name": "綠河渡輪 Green River Ferry",
+     "stretch": "綠河南岸到北岸",
+     "from": "01-01",
+     "to": "12-31",
+     "fixed": true,
+     "how": "每天 6:00 到 18:00 開，限 4.9 公尺（16 英尺）和 12 噸，水位異常停駛",
+     "url": "https://www.nps.gov/maca/planyourvisit/directions.htm",
+     "title": "NPS: Mammoth Cave directions and Green River Ferry",
+     "kind": "limited"
+    },
+    {
+     "name": "旅館停車場和入口路 Mammoth Cave Hotel Lot",
+     "stretch": "遊客中心和旅館前",
+     "from": "01-01",
+     "to": "12-31",
+     "fixed": false,
+     "how": "整建工程，車道縮減、停車場輪流封，多留時間停車",
+     "url": "https://www.nps.gov/articles/000/mammoth-cave-hotel-parking-lot-rehabilitation-project.htm",
+     "title": "NPS: Mammoth Cave Hotel parking lot rehabilitation",
+     "kind": "limited",
+     "year": 2027,
+     "guess": true,
+     "line": [
+      "ur}aFh`olOgDrBgGdA_B`B"
+     ]
+    }
+   ],
+   "gate": {
+    "name": "遊客中心 Mammoth Cave Visitor Center",
+    "why": "洞穴團都在這裡報到，先停好車、領票，再去走步道",
+    "url": "https://www.nps.gov/maca/planyourvisit/cave-tours.htm",
+    "title": "NPS: Mammoth Cave tours and schedule"
+   }
+  },
+  "wrangellstelias": {
+   "roads": [
+    {
+     "name": "麥卡錫路 McCarthy Road",
+     "stretch": "奇蒂納到肯尼科特河",
+     "from": "10-01",
+     "to": "05-10",
+     "fixed": false,
+     "how": "冬天不定期剷雪，可能積雪結冰；沒有接駁車，麥卡錫也沒有服務",
+     "url": "https://www.nps.gov/wrst/planyourvisit/directions.htm",
+     "title": "NPS: Wrangell-St. Elias directions",
+     "kind": "limited",
+     "guess": true,
+     "line": [
+      "}rmvJx|qpZHsbAg@wEgDeFcCC_JyGaJwKyZmo@yTg{@_F_KmBgLq@wMgGyWiBcWJic@oAaMgEyMwHgMaF}OwIoIgAeDe@wFfAeKrSo_@zEsNzAmR_BoUfB}KnH_DlHgJ|C}AfEFhJjDdGwEjIa@|BqFvBaXuCq[`Fs\\v@eRyCwUM{Qf@yRqAwNQeg@_CkKsTuZ{CsLwAcTx@aUpFk[vEqHfJmE~BuGnBa[zFsb@x@cUKgmAk@iDyGeJ}@yKf@kTpCyXsAuTx@qQaG}f@{Dau@|@qIhEsLhAuK~EgaCbJggA\\_kB[{JuA{DwK_G{GiX_M{ReBeJDqIlBwSnEy}Bxe@gkEjHmiAtB_LfScs@xQs}A~n@guBzTak@zCkV|XioAxGaK`BeFZyQ~C_NxAyB~BYrRlP`FI`DgFlKwb@pCiG`DwAdMnAvCiAjCqDnL{`@tB{Lr@_QScZfYehEjEqc@tLkt@v@qM@mPyAwSkK}t@oL}[q@oK`Iqv@fAyZL{_@jS_iBd@aPIiXp@}NtJwv@|BkJxI_PrCqSCiMq@}HyFcR}@wGiAko@hJiy@bBof@jOwv@lAuLdH}cBj@sn@jJa{A}D}iBd@mGfCuEjLcGnM{Y`EuFjFiQ~NgKhPq{@rWwj@rHy]_BkWaD}NjBoNx@S~EnH~[w@`DmIbA}T`V}d@zb@{\\~QkSzGaEnLeC`QgLtFuG|FkLdPyj@bh@eiBbMqi@fOeNnCsEncAg{B~GsZrq@okFfBwI~Tiq@lGq`@lCccASib@hKms@bDoZxBue@fAgtAlMcwAH_U{Hy`EfEm}AoAqQgGeZs@mI_FmnBeHejAV}FjHmh@TsIwG_s@yJeg@kAiM}Eou@}Aoh@iBiZs@ij@cA{RqNauA{@qS`@mXcX}jF~@{n@s@aIkMwW_Kus@o@iYeGuRmGoy@hA{l@WiGyAeM}DwM]eEEkDlCqN|@oK]sV`BwR{@sKmEgHmA_F`@iTcFey@`C}iAzCi`@`@ka@`Da[mAgK{HqKkBmJ^yXvFy`AYsl@qC}N_Yoq@ao@}`DyDgn@wDyVYwKl@oUwHia@j@kU[iP{AkXcIi{@nF_kAJwd@yEiXkDa[uJaReBkJaGyaByH_iA{E{\\cBs^iH}YeEsYsFaN}A}PaGsJqC{I_Go`@mGqL_DsOyRaj@eGyEsFgJqHoRgBaK_F}N}J_OoLyXoJs\\QqOjPw}C"
+     ]
+    },
+    {
+     "name": "納貝斯納路 Nabesna Road",
+     "stretch": "斯拉納到路底",
+     "from": "10-01",
+     "to": "05-10",
+     "fixed": false,
+     "how": "冬天不定期剷雪；春天融雪時 29 英里之後的溪水可能擋路",
+     "url": "https://www.nps.gov/wrst/planyourvisit/driving-park-roads.htm",
+     "title": "NPS: Driving park roads",
+     "kind": "limited",
+     "guess": true,
+     "line": [
+      "ktw}JzxymZjg@{jBv@qInBuoAhLgxBnCcQnEkQtIwQpDeWdH}\\hFwIdMcLfO_]nKmKlGcN`Ii]zj@gaBrV{l@jLua@rEgJbHeFv_@wp@`GmZzWi~@zn@abBnC_LlCiQkCuRC_J~H}d@dBcu@dDkZd`BewIrBw\\vFmKxAwFxvA}tH|@iKVy[r]mlAtYa|AdCy]hm@qvEvt@ejErl@wsBzNy{@xH}r@jFiL|DgPdGmJZgIo@gSvQkvAJiSfG{f@lFgfAsAi]Nw~@nOszAxBcv@|G{e@fKs`@lA{IaBug@]wh@xHizAe@yZkA}IJcFrDuGtFw@lCqKtWuq@hH_LbO{e@dCuZjG}Ra@mSrLsbAXs[dDsk@[yXmCk\\y@_\\zHsqApLkc@xFwKxIqc@tPszA~JyRhUgp@lJygA~Okk@rAwOgGcv@MwV`AaRlNcmAbPmlAx@}ObCmJ~CcWvEeRhRyyAl@sFCk^f@oJfAsEpJiQpUieB\\{[dH_s@hE{MrG_H`YaEjO_XzJ_KtDoBtJs@hEgOtG{H`Da`@|B}CzG{@xFiDlB}DpEo\\rGgZvDeb@tQgIjFfAbKkDxdB_`C`GuBhGgPhTuGthAkxBtbCqqGrb@_lBhXa`@`c@iw@zXkb@~Bq@tGxBpPgDlPgPtUeEtCzEfB`V"
+     ]
+    }
+   ],
+   "gate": {
+    "name": "銅中心遊客中心 Copper Center Visitor Center",
+    "why": "在柏油公路旁，先問兩條碎石路的路況、看展覽，再決定要不要開進去",
+    "url": "https://www.nps.gov/wrst/planyourvisit/hours.htm",
+    "title": "NPS: Wrangell-St. Elias operating hours and seasons"
+   },
+   "drive": {
+    "name": "麥卡錫路 McCarthy Road",
+    "stops": [
+     "銅河大橋 Copper River Bridge",
+     "庫斯庫拉納橋 Kuskulana Bridge",
+     "吉拉希納棧橋 Gilahina Trestle",
+     "水晶山步道 Crystalline Hills Trail"
+    ],
+    "note": "97 公里（60 英里）碎石路，單程約 3 小時；露營車不要開，最好在麥卡錫住一晚",
+    "url": "https://www.nps.gov/wrst/planyourvisit/mccarthy-road-guide.htm",
+    "title": "NPS: McCarthy Road guide",
+    "line": [
+     "}rmvJx|qpZHsbAg@wEgDeFcCC_JyGaJwKyZmo@yTg{@_F_KmBgLq@wMgGyWiBcWJic@oAaMgEyMwHgMaF}OwIoIgAeDe@wFfAeKrSo_@zEsNzAmR_BoUfB}KnH_DlHgJ|C}AfEFhJjDdGwEjIa@|BqFvBaXuCq[`Fs\\v@eRyCwUM{Qf@yRqAwNQeg@_CkKsTuZ{CsLwAcTx@aUpFk[vEqHfJmE~BuGnBa[zFsb@x@cUKgmAk@iDyGeJ}@yKf@kTpCyXsAuTx@qQaG}f@{Dau@|@qIhEsLhAuK~EgaCbJggA\\_kB[{JuA{DwK_G{GiX_M{ReBeJDqIlBwSnEy}Bxe@gkEjHmiAtB_LfScs@xQs}A~n@guBzTak@zCkV|XioAxGaK`BeFZyQ~C_NxAyB~BYrRlP`FI`DgFlKwb@pCiG`DwAdMnAvCiAjCqDnL{`@tB{Lr@_QScZfYehEjEqc@tLkt@v@qM@mPyAwSkK}t@oL}[q@oK`Iqv@fAyZL{_@jS_iBd@aPIiXp@}NtJwv@|BkJxI_PrCqSCiMq@}HyFcR}@wGiAko@hJiy@bBof@jOwv@lAuLdH}cBj@sn@jJa{A}D}iBd@mGfCuEjLcGnM{Y`EuFjFiQ~NgKhPq{@rWwj@rHy]_BkWaD}NjBoNx@S~EnH~[w@`DmIbA}T`V}d@zb@{\\~QkSzGaEnLeC`QgLtFuG|FkLdPyj@bh@eiBbMqi@fOeNnCsEncAg{B~GsZrq@okFfBwI~Tiq@lGq`@lCccASib@hKms@bDoZxBue@fAgtAlMcwAH_U{Hy`EfEm}AoAqQgGeZs@mI_FmnBeHejAV}FjHmh@TsIwG_s@yJeg@kAiM}Eou@}Aoh@iBiZs@ij@cA{RqNauA{@qS`@mXcX}jF~@{n@s@aIkMwW_Kus@o@iYeGuRmGoy@hA{l@WiGyAeM}DwM]eEEkDlCqN|@oK]sV`BwR{@sKmEgHmA_F`@iTcFey@`C}iAzCi`@`@ka@`Da[mAgK{HqKkBmJ^yXvFy`AYsl@qC}N_Yoq@ao@}`DyDgn@wDyVYwKl@oUwHia@j@kU[iP{AkXcIi{@nF_kAJwd@yEiXkDa[uJaReBkJaGyaByH_iA{E{\\cBs^iH}YeEsYsFaN}A}PaGsJqC{I_Go`@mGqL_DsOyRaj@eGyEsFgJqHoRgBaK_F}N}J_OoLyXoJs\\QqObBa\\fEoAzTF@wzAj@{CjBU|HmMEcHyDcTyJEgEeHwB??rD"
+    ]
+   }
+  },
+  "kootenay": {
+   "roads": [
+    {
+     "name": "93 號南公路辛克萊峽谷段 Highway 93 South, Sinclair Canyon",
+     "stretch": "鐳溫泉鎮入口到溫泉池",
+     "from": "04-01",
+     "to": "10-31",
+     "fixed": false,
+     "how": "隧道和擋土牆整修，單線輪流通行，尖峰時最久等 45 分鐘",
+     "url": "https://parks.canada.ca/pn-np/bc/kootenay/visit/infrastructure",
+     "title": "Parks Canada: Kootenay construction",
+     "kind": "limited",
+     "year": 2027,
+     "guess": true,
+     "line": [
+      "cl_tHpalcUmHkJyHo\\OyGsCsEsCcORq\\_BmHg@kMaDgNEuMcAoE"
+     ]
+    },
+    {
+     "name": "93 號南公路冬季胎規定 Highway 93 South",
+     "stretch": "鐳溫泉鎮到城堡山岔口",
+     "from": "10-01",
+     "to": "04-30",
+     "fixed": true,
+     "how": "要有冬季胎（M+S）或雪鏈；大雪和雪崩控制時會短暫封路",
+     "url": "https://parks.canada.ca/pn-np/bc/kootenay/securite-safety/securite-safety",
+     "title": "Parks Canada: Kootenay safety",
+     "kind": "limited",
+     "line": [
+      "me~sHfdmcU}Uk[}BuAuGg@wJaKsIe^OyGsCsEsCcORq\\_BmHg@kMaDgNKiOkD{Kx@gLi@c`@qDiRo@sMgAaH}NeUwCaK_DiTh@mb@eCul@y@wGoDsMm@aHAa^r@kQiAcn@iEcX{D}JyBg\\}DeIkJcMe_@gZyIwDqd@qGsFmCwYg]sEwJ_JeX}EyD}HgByB{E^}Rq@yMiByViF_VKsRiAaQbCmY|IyZlEy`@GqGeGoT\\wGfDqRFeUcD_Rx@kUmD_WaDsHqEy@uKtEeWnSuTfHeKN_K~BgKjKeIBmQ~HcVfEiW{EsIlAgc@xb@iE`C{Fj@eQ_Ai[pFyP~FyEe@sJqD_GDsd@bXwFpG{\\jn@wIpHqWfFy^nUqRtZqHlT{CrFoxA~wAkbBdkD}[lcAi\\xa@}RxN{M|UcIpEqTfE{cAjcAwEhCsGV_MuDmFQsFhAaf@pRa}BlImHlAkc@v^m^fUyJtJmh@xz@qQnTySta@iEvCoZjLuEGsBgAaCuCkFyLuMsGiMeXkBqBiEO{HrG}Eq@{A_CiR_j@eG_HaOcA}NkIcEWaFzBwPtTaFfE}GDuIeG}BoEiAsHk@wh@k@aGwAwDkMmOsQ_i@mG}IsHiHaG_LoPyOeNo[cS_Om_@wj@mMcUgQqKsG_HwCiGmB{J_@_^yA{LcJ}TiHk[kMwUeFoByI_@}EiC}GsKuIwS{NmGyRgCgc@i_@_JcDiHx@ea@vMsh@bUww@xb@_a@v`@_TtNeNnUmSzM{WdOct@nWaGnE_Tre@oE~SuIxSon@deAsMpOoI|Oeq@raAaI~Ekd@fHkH|Dqi@`t@kr@vhAi`@ha@kOla@aEpHyp@zu@{d@r]i_@`s@y{@htAgUtZkBxFkDhViJrTwG`V}IrSmM`PeI~V{DnI{MzL_CjE_Up{@_Qb^cd@lg@eWfe@{EnDqZnMcJv@miAuQaE{AcD}CmT{b@sIcVqL}NwKwTgY}a@aHwNkRkSgAkEiC}VmCcLiXem@wEqR{FoOoS}\\uLgWqI{LmFgZ}Tki@}QmQmMk^yYse@iZs]{\\ke@_Xcb@}DqCsPwD}D}Ca\\_i@sN{OkG_Py]wo@sToq@k@yF_Bu{@w@qHoFcW]qVq@uGiM{TcFuQy^igC{DsHiOgH}CcKpAczAzJimAi@iJmEuQ"
+     ]
+    },
+    {
+     "name": "紅紋營地路 Redstreak Campground Road",
+     "stretch": "營地大門以內",
+     "from": "10-12",
+     "to": "05-02",
+     "fixed": false,
+     "how": "冬天車子不能進，步行或騎車可到環線步道",
+     "url": "https://parks.canada.ca/pn-np/bc/kootenay/activ/randonnee-hike/etat-sentiers-trail-conditions",
+     "title": "Parks Canada: Kootenay trail conditions report",
+     "kind": "shut",
+     "guess": true,
+     "line": [
+      "qt~sHr|jcUPmJ_A{H_Eb@{CxIyDaA"
+     ]
+    }
+   ],
+   "gate": {
+    "name": "西南入口 Radium Hot Springs Gate",
+    "why": "鎮上有加油站、超市和遊客中心，問完路況再往北開；從班夫來就走東北入口",
+    "url": "https://parks.canada.ca/pn-np/bc/kootenay/visit/directions",
+    "title": "Parks Canada: How to get to Kootenay National Park"
+   },
+   "drive": {
+    "name": "班夫溫德米爾公路 Banff-Windermere Highway",
+    "stops": [
+     "大陸分水嶺 Continental Divide",
+     "大理石峽谷 Marble Canyon",
+     "赭土泉 The Paint Pots",
+     "努瑪瀑布 Numa Falls",
+     "庫特尼河谷觀景台 Kootenay Valley Viewpoint",
+     "橄欖湖 Olive Lake",
+     "鐳溫泉池 Radium Hot Springs Pools"
+    ],
+    "note": "園內 94 公里（58 英里），翻過兩個山口；官方應用程式有語音導覽，進園前先下載",
+    "url": "https://parks.canada.ca/pn-np/bc/kootenay/activ/route-drive",
+    "title": "Parks Canada: Kootenay scenic drives",
+    "line": [
+     "um{wHfmrbUhC~Kh@hJ{JhmAqAbzA|CbKhOfHzDrHx^hgCbFtQhMzTp@tG\\pVnFbWv@pH~At{@vBjMfR|j@x]vo@jG~OrNzO`\\~h@|D|CrPvD|DpC~Wbb@z\\je@hZr]xYre@lMj^|QlQ|Tji@lFfZpIzLtLfWnS|\\zFnOvEpRhXdm@lCbLhC|V]XM}@",
+     "yelwHfewcUfAjEpBnCxNzN`HvNfY|a@vKvTpL|NrIbVbRp_@lFfG`EzAblA|QlG_Ab]eOrEsEzTmb@f^_`@bHuKvM{X~Tq{@~BkEzM{LzDoIdI_WlMaP|IsSvGaVhJsTjDiVjByFfUuZx{@itAh_@as@zd@s]xp@{u@`EqHjOma@h`@ia@jr@whApi@at@jH}Djd@gH`I_Fdq@saAnI}OrMqOnn@eeAtIySnE_T~Sse@`GoEbt@oWzWeOlS{MdNoU~SuN~`@w`@vw@yb@nv@i[SqB",
+     "kucvHvfubUfYmIrIhA~f@db@xRfCxLtE~BhCvGdQ|GrK|EhC`Lp@tFbEbLpUxFjXbJ|TxAzL^~]xDnOnGrIvSrMlMbUl_@vj@bS~NdNn[nPxO`G~K`QfSrQ~h@jMlOvAvDj@`Gj@vh@hArH|BnEtIdG|GE`FgEvPuT`F{BbEV|NjI`ObAdG~GhR~i@zA~B|Ep@zHsGhENjBpBhMdXtMrGjFxL`CtCbHtAt[qLhEwCxSua@pQoTlh@yz@xJuJl^gUjc@w^lHmA`}BmItm@{TlFP~LtDrGWvEiCzcAkcApTgEbIqEzM}U|RyNh\\ya@|[mcAjbBekDnxA_xAzCsFpHmTpRuZz`@uVhWeF|GmGxI_OwAyB",
+     "asttHj~nbU`Rk^dEiFlc@iXvIg@rJpDxEd@xP_Gh[qFbWh@fGwCfc@yb@rImAhWzEhSeDfTaJnJW|IwJ~J_CdKOnSsGjXcTnJmEpC@zBdAdBdDrEvZaA`SdDdRB`UmDxT]vGz@fFjD`Jh@hGgDd_@sBhKaGpQcCfUMtHhAjOfAn@",
+     "mlhtHbuqbUPtRbG~YvBv_@o@pPfB`GlKfDnD~C~IdXrEvJvYf]rFlCpd@pGxIvDd_@fZjJbM|DdIxBf\\zD|JhEbXhAbn@s@jQ@`^l@`HnDrMx@vGdCtl@i@lb@~ChTvC`K|NdUfA`Hn@rMpDhRh@b`@y@fLjDzKJhO`DfNf@jM~AlHSp\\rCbOrCrENxGrId^vJ`KbJpAvXn^~BC"
+    ]
+   }
+  },
+  "revelstoke": {
+   "roads": [
+    {
+     "name": "天空草原公路上段 Meadows in the Sky Parkway, upper part",
+     "stretch": "鷹隘觀景台到香脂湖",
+     "from": "10-01",
+     "to": "07-10",
+     "fixed": false,
+     "how": "積雪封閉，每年開放日看雪融，出發前查公園的路況頁",
+     "url": "https://parks.canada.ca/pn-np/bc/revelstoke/activ/randonee-hiking/sommet-court-summit-short",
+     "title": "Parks Canada: Mount Revelstoke summit short hikes",
+     "kind": "shut",
+     "guess": true,
+     "line": [
+      "{mlvHxgipU{BQg@_AxBmEjTcSjGeMlHcUfIip@nDiRPiEiBuEeKkE`DgWyAuRw@oBgOqSuHuFmA}HuFyNWsLkAe@e@hPcBxJ?jCbApOpE|JxAjZdBzHD`FiBnEuEEaFuMyCqOu@o@aAb@q@xNaDrWx@lFBfNrD|IJ|E}AzCoPtFkSwC}HqIgAwCj@qH~HyOiAgKzBq`@c@{Fw@eBqJqMt@uNyAyR_A{BwUwSmB^KfEzG`Mh@|HcFj\\eDjC_Go@aArD"
+     ]
+    },
+    {
+     "name": "天空草原公路下段 Meadows in the Sky Parkway, lower part",
+     "stretch": "1 號公路到鷹隘觀景台",
+     "from": "10-26",
+     "to": "05-20",
+     "fixed": false,
+     "how": "冬天改成滑雪道，車子不能進；5 月 20 日前後開到雪線",
+     "url": "https://parks.canada.ca/pn-np/bc/revelstoke/visit/heures-hours",
+     "title": "Parks Canada: Mount Revelstoke hours and seasons",
+     "kind": "shut",
+     "guess": true,
+     "line": [
+      "e{ivHryjpUfFqCx@_BjDgRfKiYO{@c@VoDfJcEpEoKbWgGfEcG~A}Ae@xIaGnEaSvJqRxDuo@i@wBoChRiIxXsJpPmNrKbFqIjL}g@c@wi@VyFvDwUS{Aa@PoAzK}CnJcJle@mK|Q_L`NmBz@eJX{LbEuFV"
+     ]
+    },
+    {
+     "name": "1 號公路羅傑斯隘口 Highway 1, Rogers Pass",
+     "stretch": "雷夫斯托克到戈爾登",
+     "from": "10-01",
+     "to": "04-30",
+     "fixed": true,
+     "how": "要有雪花標誌或 M+S 輪胎；雪崩控制時封路 2 到 8 小時或更久，沒有替代道路",
+     "url": "https://parks.canada.ca/pn-np/bc/glacier/visit/hiver-winter/conduite-driving",
+     "title": "Parks Canada: Winter driving in Rogers Pass",
+     "kind": "limited",
+     "line": [
+      "kqhvHj_rpUu@oGuBmG_Wg_@iJuP}ByKUyOf@uFbCqJvN_S~@oHZqR`C_Kb^qk@dE_O~@eOq@ilAh@kUfFaXpCgG|MuRhKu\\rDaPhBkNhAwW{@k_@kBgPaHqZwDkIePwTsOon@{B}E}Yw`@mHmP}C_PmHcw@eLq^aKkc@aQmd@gDeMwOkoAeLg`@qHor@sJcW}FwTmEc\\sBo_@kBeOaYe}AyOyc@{JcjAqUydAm@gL@gh@aGsk@HcJ|AmTa@iPwBgKkJkSqBwHwGmf@uEsUgVeq@cIyc@}D{F}DoAkMz@kQ}EuM]}U{MaRiCuDcCyHiOwH}HuE?{MxHmGfBqLiAmnEg_E}KePaOy`@yHyJwMgGoUrAkEaDoEaJkC}BkEm@eKj@kIeCyKs@iIaFaD}F{BuKmFyq@x@{{@]wHyBmNk`@ifBwGsJm[{IcEwEaCkJaAaVcEg]wAmZ_CwEyFaGmKa[gF}TeKir@iEcOgUom@uMme@s_AkxBkR_]{Vg]aCsGoEmSeCwE_FsCwTkFw[_T{W~@uDoBsD}FwQmt@gA{ME_Z{@eMqO{b@}@iGaBy^eIye@kD{h@sXanA}S_d@yh@mn@oPa^wHaIkYqQyEiFoD}IaW}zAaGaSuQif@{CmLUgGrB{S@_MwOmqA_Oqc@o@kGy@wl@{B}V}H_\\sYyy@gC}N}SmhBgBmlAp@eNhOim@VmNiZkuA}Lgu@aMm_@}AwLm@iWgBmGgDaCmDV_C~BeEzL}CzEmt@`b@{Dt@_O{AsFj@{kAtf@}\\|AyHy@cF}Bib@c\\yFgIuCcJg_@}xBsBcOgC}b@sO}q@sAo[mCs[gGoTiMgr@aJmq@_EmHq_@o[ax@wd@_GBoOdIcW`BaSjIgY~AwHtBua@pXeRfVmRjOk`@|R{FTuEqAuU_XyDoAmE\\{EjEeMlRyU|WsQvVae@b\\}LzTkDrDcRpJgiB~XgJrDoRvMgKbCyHq@{WeKoIGaTtEan@r@eOnDsn@@wVbHky@bJ_GQuHaCkfAyo@aPqNk^ac@i`@gXkEiIqJsr@qCuKcEkFkWuTiEwIcCuJ_AyLb@}QxRqfAbcB_mDheAamDhEoTtBqTZmYoBs\\uPihAeF_SuDkT_Ekd@}k@ovDgAeKO}JlBkUji@wgEreAsgExAkLIqNsA{I_GwMeGkEmIQ}InEkg@lq@{D~CeGfAc]wL{D_HiAiLb@iIxSosAnDaNnPe`@zWkdA~AkJdAiOS{RkBaQ_G{Z}@yLKwM|AqYrAwIfDmLrlAyqCxXoy@~r@qrAjKsVlv@qzAlMcLrDsFd]kx@~d@kx@pj@{pAxrEoiEbKkFdl@yNrLmIb^_QlGs@jK|@pDk@hJuIhb@kRbY}QdW{W`WqPhZg\\n[_Ntn@i]d^gVzSgXtGeOd[mi@xEsFtJqEdn@{MnDyCpZw`@"
+     ]
+    }
+   ],
+   "gate": {
+    "name": "天空草原公路口 Meadows in the Sky Parkway",
+    "why": "在雷夫斯托克鎮旁，先問山頂開了沒；沒開就把時間留給木棧道和羅傑斯隘口",
+    "url": "https://parks.canada.ca/pn-np/bc/revelstoke/visit/heures-hours",
+    "title": "Parks Canada: Mount Revelstoke hours and seasons"
+   },
+   "drive": {
+    "name": "天空草原公路 Meadows in the Sky Parkway",
+    "stops": [
+     "莫納希觀景台 Monashee Viewpoint",
+     "香脂湖與山頂草原 Balsam Lake and Summit"
+    ],
+    "note": "單程 26 公里（16 英里），從 470 公尺（1542 英尺）爬到 1835 公尺（6020 英尺），來回含散步約 3 小時",
+    "url": "https://parks.canada.ca/pn-np/bc/revelstoke/activ/promenade-parkway",
+    "title": "Parks Canada: Meadows in the Sky Parkway",
+    "line": [
+     "e{ivHryjpUfFqCx@_BjDgRjJwVJmCsE~JcEpEoKbWgGfEkI`BUg@l@kAjHuDhDuOj@\\",
+     "m}ivHr|ipU|LuYxC}k@WyBaDjRiIxXsJpPkM|Ke@k@fFoHjL}g@c@wi@VyFvDwUS{Aa@PoAzK}CnJsBxLOrF{@~@cD~MmK|Q_L`NmBz@eJXiPxEmHm@zBoFpRyPdIoOlHcUfIip@dEeVM_C_BcDeKkE`DgWyAuRyOwU{I_HmA}HuFyNi@wMgA`@WdOcBxJ?jCbApOpE|JxAjZdBzHD`FiBnEuEEaFuMyCqOu@o@aAb@q@xNaD`Ux@~HBfNbEhLCpC}AzCqMhFyOcAiHsCoGkI[iEj@yD~HyOiAgKzBq`@c@{Fw@eBqJqMt@uNyAyRwBcE_ToQmB^KfEzG`Mh@|HcFj\\eDjC_Go@aArD"
+    ]
+   }
+  },
+  "wellsgray": {
+   "roads": [
+    {
+     "name": "清水谷路北段 Clearwater Valley Road",
+     "stretch": "海姆肯瀑布路口到清水湖",
+     "from": "11-01",
+     "to": "05-14",
+     "fixed": false,
+     "how": "入冬上鎖到約 5 月 15 日，2026 年 12 月 8 日已經關閉；去湖邊等開放再來",
+     "url": "https://bcparks.ca/wells-gray-park/",
+     "title": "BC Parks: Wells Gray Park",
+     "kind": "shut",
+     "line": [
+      "afe|Hbkg|Ueg@fl@eIZgGsD}Ik@}GcFiBJuAbPoEnUyEjOsMvJuEzAiElFR`[fDfHxErBXbBo@pAmIgHaDoFiDeTwFeKkDaKiRgUsAc@_YlDmV?qNhEsMRcDw@eWp@iPbC{JgDcJj@kLuA}LyIwCm@cGB}GjE}HyCuLfBuFKaTiOgF{@sEnC_TpGw\\UaG|@wMbL{FzLsFdA_AfBoEvTuGbGcMxn@gOpRwCbIiDbAcExGcGxEeDzGeK`JmIlS{E`ViCjIwAxAmOp@eEpBiFmLwMfCsHgGkQqBcY?uLbKwMzBcQmDkEv@{RDoEpBiC~C}BrIaEl@gBvMgBvD_MVuOtGoQ}F}AkBkFhAuEqG_Et@eQw@uLwGgBh@gJ~IiEuAiFfBkD_@kD`A}IDyv@{F}DgGsBi@yXvJwGbAuOrMqIPu@fA}A~McFdDcDs@gB|@eIfPgNrFwF`HyOlFqMvHaD|F"
+     ]
+    },
+    {
+     "name": "特洛菲山林道 Spahats Creek Forest Road",
+     "stretch": "清水谷路到特洛菲草原登山口",
+     "from": "10-10",
+     "to": "06-20",
+     "fixed": false,
+     "how": "碎石林道，冬天不除雪；步道約 6 月底到 10 月初才走得了",
+     "url": "https://nrs.objectstore.gov.bc.ca/kuwyyf/wells_gray_trail_report_dff8f74c3b.pdf",
+     "title": "BC Parks: Wells Gray trail and road report, December 8, 2026",
+     "kind": "shut",
+     "guess": true,
+     "line": [
+      "wiyzHpwm{UwC}L?kLlAgD|MmOl@kGfF}PrFy_@r@u[zEys@cB_Z`CuM_A{FpCuH}@sGkGqGYeSmDoIiDo\\sDyBqE`Lx@ng@e@nFj@nGk@nCNnFu@xM{D~V{CxHeEvC}CxEiL~FgZlGyMsNgDcBaWfGcB_EuCeByl@wNoIoHuUeKuJeC{GyEdI{PrCaCmAwDmIOYiAj@aB|_Aq`AdTgQjK}LnCeGjMcR"
+     ]
+    }
+   ],
+   "gate": {
+    "name": "清水谷路南端 Clearwater Visitor Centre",
+    "why": "所有瀑布都在這條路上；園內沒有油和訊號，先在鎮上加滿、問路開到哪裡",
+    "url": "https://wellsgray.ca/plan/current-travel-info/",
+    "title": "Wells Gray Country: Current travel info"
+   },
+   "drive": {
+    "name": "清水谷路 Clearwater Valley Road",
+    "stops": [
+     "斯帕哈茨瀑布 Spahats Falls",
+     "穆爾瀑布 Moul Falls",
+     "道森瀑布 Dawson Falls",
+     "蘑菇碗 The Mushbowl",
+     "海姆肯瀑布 Helmcken Falls",
+     "雷伊農場 Ray Farm",
+     "貝利激流 Bailey's Chute",
+     "清水湖船埠 Clearwater Lake Boat Launch"
+    ],
+    "note": "單程約 71 公里（44 英里），前 43 公里鋪柏油，原路來回",
+    "url": "https://bcparks.ca/wells-gray-park/",
+    "title": "BC Parks: Wells Gray Park",
+    "line": [
+     "wbgzHj`t{UoAu@_[xCyREkJjK}GlMmJfDuMuBsCsDaBeKoAoC{IoIiMeRmIyWm`@wh@kG_EcQ_EcXyRsp@uTqQkNuYeHkd@l@wJ}DaUyCyk@lGci@yU{x@yJok@?ud@sAyZbGuShB}^qD{NbHeLCmLmBiKfEum@hMaP~EqI~@iSm@iE~@mn@xSaVfMmOnKyVrGuLrLiU|Eof@vEsK_Cmt@|E_YkBsKPoN_CsLiHwNTiTkCmJ|@oN{CqIDeHqC}JmTwC{JeCaCiCa@aS`DuNsBa_@xLuYxBq\\`ImPqCaKvBwIGuDzEcFtLwCnBoW_BqT}D{BtBaCjJwCfYC|ScBpFq_@dMsk@aBuDxA{FtIkD|BodArOgFpFwEfTgGvLkY|MgEvHsD~BmIlKgNdHuFvJoFp@sH`R}IjPsJbt@}Erq@qQbr@_wAltCyHnXiD~GOlCbCdi@?bNbJxUX|FoAdBoB[uBwOw@oAoCBiA}Fs@@SrApBtK]nCmZn_@|BpFfRtWjG~DzA~D@xDkBjJEjV|@tGjCnGxGhENpDgAbPhArC~ChAlAjBpDpV\\lJpCnRw@bFkDxCQzF|@rBxFxBlBjHpC~e@_@tCgAd@",
+     "afe|Hbkg|Ueg@fl@eIZgGsD}Ik@}GcFiBJuAbPoEnUyEjOsMvJuEzAiElFR`[fDfHxErBXbBo@pAmIgHaDoFiDeTwFeKkDaKiRgUsAc@_YlDmV?qNhEsMRcDw@eWp@iPbC{JgDcJj@kLuA}LyIwCm@cGB}GjE}HyCuLfBuFKaTiOgF{@sEnC_TpGw\\UaG|@wMbL{FzLsFdA_AfBoEvTuGbGcMxn@gOpRwCbIiDbAcExGcGxEeDzGeK`JmIlS{E`ViCjIwAxAmOp@eEpBiFmLwMfCsHgGkQqBcY?uLbKwMzBcQmDkEv@{RDoEpBiC~C}BrIaEl@gBvMgBvD_MVuOtGoQ}F}AkBkFhAuEqG_Et@eQw@uLwGgBh@gJ~IiEuAiFfBkD_@kD`A}IDyv@{F}DgGsBi@yXvJwGbAuOrMqIPu@fA}A~McFdDcDs@gB|@eIfPgNrFwF`HyOlFqMvHaD|F"
+    ]
+   }
+  },
+  "mtrobson": {
+   "roads": [],
+   "gate": {
+    "name": "西入口歡迎中心 Mount Robson Welcome Centre",
+    "why": "山就在門口，地圖、廁所、加油和唯一的手機訊號都在這裡，柏格湖步道也從旁邊的路進去",
+    "url": "https://bcparks.ca/mount-robson-park/",
+    "title": "BC Parks: Mount Robson Park"
+   },
+   "drive": {
+    "name": "黃頭公路 Yellowhead Highway",
+    "stops": [
+     "西界觀景台 West Boundary Viewpoint",
+     "歡迎中心草坪 Welcome Centre View",
+     "陸路客瀑布 Overlander Falls",
+     "穆斯湖 Moose Lake",
+     "黃頭湖 Yellowhead Lake",
+     "波特爾湖 Portal Lake"
+    ],
+    "note": "公園內約 63 公里（39 英里），往東接傑士伯；中途沒有加油站",
+    "url": "https://bcparks.ca/mount-robson-park/",
+    "title": "BC Parks: Mount Robson Park",
+    "line": [
+     "mutbIxkzvUaMcmB_Cog@p@kPjEmYlBySnDkt@e@g^wGed@EeLdB}J`G{QxDq[|EmQd@qKYiXnBej@nKig@~LusA`Le`@nJuo@f@yKM_`@jF}m@PwL{G}uAXc]dBaRfj@mgDrDsLrP}\\|a@ocBzCeTzHs_AdCyPrt@kkB|DoM`mBweJjCoXnBaw@jAwMr`Bi{GjXi|CdBmKrEqKla@{\\xEyHpMgc@~tAksDl{@u~Cvx@ciB`EqOfHmf@vCwLtlAuqC`CkLf@cH]_t@nCsTj^g{@pf@}yApCuMzCc[vBcKzXuu@ty@wcCzDmShB_TpDu~AdAsMrBwIbJsRnBoHfNq_AzP{s@lKejBjSolCt@yUeAi[oWafB_DwOgNud@wQaz@iQca@gHuRsDyNaMqjAeGwZuGeMkhBcnCyCsFwCoLqAkSv@_Qhb@mwB|@mMUmP"
+    ]
+   }
+  },
+  "garibaldi": {
+   "roads": [
+    {
+     "name": "加里波底公園路 Garibaldi Park Road",
+     "stretch": "裝鏈區到鑽石頭停車場",
+     "from": "10-01",
+     "to": "05-31",
+     "fixed": true,
+     "how": "車上必須帶雪鏈，有冰雪時過了裝鏈區就要裝上，再往上沒有安全的地方可裝",
+     "url": "https://bcparks.ca/garibaldi-park/diamond-head-area/",
+     "title": "BC Parks: Garibaldi, Diamond Head area",
+     "kind": "limited",
+     "line": [
+      "g}qnHlrfnVh@oIxD{PtC_E~FiDpGgOHiDtAwDjByZrEgKv@wLoBm^yEiSkBye@eC}MkCsE_A_G|@kb@c@}QbAoI{AyH{@qSqC}MVe[cAwJ{@AwBrEyD~OXvFo@~Yg@hDZvDg@~TiKru@v@pDw@zC[bN_CbTyA|F_G`M{CbM}Lb]eKjPeGdEd@yGrBmCpCuPdB_SaB{X"
+     ]
+    },
+    {
+     "name": "切卡穆斯湖路 Cheakamus Lake Road",
+     "stretch": "99 號公路到切卡穆斯湖步道口",
+     "from": "11-01",
+     "to": "05-15",
+     "fixed": false,
+     "how": "7 公里（4 英里）碎石路冬天不鏟雪，要從公路旁踩雪鞋或滑雪進去",
+     "url": "https://bcparks.ca/active-advisories/",
+     "title": "BC Parks: Active advisories",
+     "kind": "shut",
+     "guess": true,
+     "line": [
+      "kylpHtntmVGfEeAvFDvLs@bPlBnh@UbK{DpQkFrIaJp]k@pJfA|G}CjH{@x@sGs@}B`DwFt@yArCuApMgBnCqLPwGkA}PfJwOTmBzBeDn@yAKqA{AkB@uAbAkDdIcHdD_G`GmBfEuKhDaGeCkKMkNbJ}LtEeJ_D}J|K"
+     ]
+    },
+    {
+     "name": "99 號公路冬季胎規定 Highway 99",
+     "stretch": "斯闊米什到彭伯頓",
+     "from": "10-01",
+     "to": "03-31",
+     "fixed": true,
+     "how": "法律規定要用冬季胎，有雪花或 M+S 標誌",
+     "url": "https://www2.gov.bc.ca/assets/gov/driving-and-transportation/driving/winter/pdfs/southcoastmap.pdf",
+     "title": "B.C. government: South Coast winter tire map (PDF)",
+     "kind": "limited",
+     "line": [
+      "mghnHt`snVmj@uP{MfDqMj@_b@`NoKhBi~A`A{FyDcCgEuSms@cCuEeGgG_GsAm}CnIw\\lGoQl@oWzFgWJsNaD_t@gZ{t@}JmFiBgCiCqC_HkGgb@}DuHeEyCqGo@i\\jFuXsGyNhDyDhCqCrFaD~OgBfDyX|PuIjJ{I~F}a@lIog@E_MrE{c@|m@uB|EcEfQwG`KuFtB}WjBwL`C{EdE_GbLiDtDkSbG{h@hYmEHqZcFyF~@cIjEmFf@uYeNcSgAgE|@yKrGiEPgNgBuQ`HwVzE_e@hDoOyCcPxJcb@dJ_E_AyJkLsEaAsJbAkKbLmFp@sEqBuIgKaVwF}F~BgJ|KmFnDqYzAuGtEaEj@oP}F}MtAcEWePoReGsEuLiFoGyEsTsDmFiFmTm[cS{c@kFwCgM_C{OsSmGq@}RrI{Fw@qIuHgHwBiOzEiVX}EiEyFuReCaDel@mTyOiK{RqAyHuBeFqEkQmZwP_JiSwHaGiAsP@aYwJiJcAoV`C_]fMqEQuM_E{FFmSfEeTjOsEvAgFm@qMkFkEiEeDyMuZ{p@}HmKkXoVuIiMsSug@}M_UgXiW}JcScLeKgCiImCyVgE{LiE}W}Lw^wGgi@HiFvDc[GuKuFo^eHcOcAiH?oEtByTiHqr@`B_ViB}XPeScAsHwEgLe@mGRyMyEyQi@yFkBci@ZeJtBgQeAoHaPwN}OcZyCmDiG}@oOjFaD}@cDcEyF_NiBiIGaLzA}Lm@qGgAmCuKkK_IqNoGgGeBeDw@yHx@mTw@qLcG{WsDcGkEeDwKiAg[nIwG?_FuBy\\s\\_HwEsGeBi`@wCyIbCyMzNoS`Csk@j_@eLj@qEgBuEsEiIgQcAoLfAiKvPg`@tDkTOyJ_H_[z@oO]{FiAkDiEiF}Sw^yGoDmSkBsHgGiGoBmGgR}McLkHwMk@aI~BwSnPks@IsS`DwLByHgBmJyLgN{HsTiBuKsKaRyQcScS_YaU}IuGgA_InAaRvMoWrCeQnN{D~AgDh@oNm@qn@|KkDv@gN`IcJeD_QnGkHdA{Ca@qE}DqMk\\oMgR_HmQiKyDeIiJuB{@mOlA_W_IkNcHsJaQmDeDur@}LqUgLgD@kF`BuXnYiWfDwRhLgG^aPaBiPhCkEm@iD}CiFyI{Qyg@eMaIuQw\\wFwEWyCnCsJe@}@wCTgFkIW{FfAwN{CkKs@yJwEgLwUgV_CuE_B}MeReo@kOkx@sGeGaOoHse@sLeMkFmKgA{DoBsF}FyDyK}@qIFwL"
+     ]
+    }
+   ],
+   "gate": {
+    "name": "碎石溪步道口 Rubble Creek",
+    "why": "車位最多、路也鋪好，直通加里波底湖；不想爬坡就改去切卡穆斯湖步道口",
+    "url": "https://bcparks.ca/garibaldi-park/black-tusk-garibaldi-lake-area/",
+    "title": "BC Parks: Garibaldi, Black Tusk and Garibaldi Lake area"
+   }
+  },
+  "manning": {
+   "roads": [
+    {
+     "name": "黑牆路 Blackwall Road",
+     "stretch": "3 號公路到喀斯開觀景台和高山草原",
+     "from": "10-26",
+     "to": "06-30",
+     "fixed": false,
+     "how": "一下雪就整條鎖門，冬天變成滑雪道；開放日看融雪，出發前查公告；夏天夜裡也會關門",
+     "url": "https://bcparks.ca/ec-manning-park/",
+     "title": "BC Parks: E.C. Manning Park",
+     "kind": "shut",
+     "guess": true,
+     "line": [
+      "qdnjH~`f`VS{IzAmT{AwDqAc@gCl@g@gArAwE{@qKhD_Rn@aHi@qAu@t@[fHeFrKyBbKkK`TyA|J_DjKCtChAbHy@dKr@fC|BzAY|BmEcCwI}SgI{DqIyKkHeE\\{A`FsBjMhBhHsIAgGmCkKBgL`@kAhD_B~@sK~EoL?qAiA?}@`FuFxNgE~BcFtUgAX]{AfCaF~B_QtCaErE_VzEoHjFaMZyAY{AoAb@cGlKqDnDqItBwK]qAo@w@qChCsTEqBgAK]xJ{HhS?~GjBdFBfCkHxBqAvAg@pCb@fGo@x@}@cBPsNa@eGtDw`@u@cDuAu@m@ZE~AxBfBExCeG|U}D`H_JtCyPOuNtAqIbFuD\\eGaE{ByE_AeHDgJkAeEeWeIwGaLuQqSR}AbAJ"
+     ]
+    }
+   ],
+   "gate": {
+    "name": "度假村與遊客中心 Manning Park Lodge",
+    "why": "黑牆路和往閃電湖的路都從這裡岔出；先問觀景台開了沒，也有餐廳、廁所和充電樁",
+    "url": "https://manningpark.com/hours-of-operation/",
+    "title": "Manning Park Resort: Hours of operation"
+   },
+   "drive": {
+    "name": "黑牆路 Blackwall Road",
+    "stops": [
+     "喀斯開觀景台 Cascade Lookout",
+     "高山野花草原 Subalpine Meadows"
+    ],
+    "note": "單程約 16 公里（10 英里），觀景台在 8 公里（5 英里）處；下雪就封",
+    "url": "https://manningpark.com/stargazing-rentals/",
+    "title": "Manning Park Resort: Stargazing",
+    "line": [
+     "qdnjH~`f`VS{IzAmT{AwDqAc@gCl@g@gArAwE{@qKhD_Rn@aHi@qAu@t@[fHeFrKyBbKkK`TyA|J_DjKCtChAbHy@dKr@fC|BzAY|BmEcCwI}SgI{DqIyKkHeE\\{A`FsBjMhBhHsIAgGmCkKBgL`@kAhD_B~@sK~EoL?qAiA?}@`FuFxNgE~BcFtUgAX]{AfCaF~B_QtCaErE_VzEoHjFaMZyAY{AoAb@cGlKqDnDqItBwK]qAo@w@qChCsTEqBgAK]xJ{HhS?~GjBdFBfCkHxBqAvAg@pCb@fGo@x@}@cBPsNa@eGtDw`@u@cDuAu@m@ZE~AxBfBExCeG|U}D`H_JtCyPOuNtAqIbFuD\\eGaE{ByE_AeHDgJkAeEeWeIwGaLuQqSR}AbAJ"
+    ]
+   }
+  },
+  "strathcona": {
+   "roads": [
+    {
+     "name": "28 號公路冬季胎規定 Highway 28",
+     "stretch": "坎貝爾里弗到金河",
+     "from": "10-01",
+     "to": "03-31",
+     "fixed": true,
+     "how": "法律規定要用冬季胎，有雪花或 M+S 標誌；沿路沒有加油站",
+     "url": "https://www2.gov.bc.ca/assets/gov/driving-and-transportation/driving/winter/pdfs/southcoastmap.pdf",
+     "title": "B.C. government: South Coast winter tire map (PDF)",
+     "kind": "limited",
+     "line": [
+      "qmlpHddx{V|WtaAx@lXaCx~@`ArLzFjMxf@jdBbI~SrDxDhH|CzXOh|@`TpKmA|C`AtCzGlVtgAbKhMtE`D|F|ArDxE~@nEr@~WlAtExAhBxC`AvJ}B~KzGbEClG{AhUkMdKbHh@dXoEpPqH~h@uIhRgArLbApGxFzEpDtOwBfMkD`GsG~Dk@fChGhMvAhI^vj@n@nJz@|CpDvEtF`Ub@d[|CxYtBjArL{F|BFzInK~H|R|BzClQlLfKlN`B`FhBnTwBh[vD`L|BvYU|NbB~`@lE~^|D|QxFrNhDnTWb]qAzN|@bF@rE}CrL[~IzA~EtMpCdFjElCvF@jVaCxTZ`WkArPrGfkAO|RiCdYaFtX{HfJ_IqCiHpAiDfFuFxQEtO{@fPrDr[bAz`@pChHb@vEyAhJeIfH}B~EqAzLv@lIxFlZ|B~EvCpB`PhCbXf[dL`CxTxWzJdIpIfU|ChPvDlInBnA~OtA~T`OzFzRdGpIfChSrDzFw@~RdB`LeB~OMfIh@dCtE~HFxOfBtMhIxRfFxBnHtItL~SnBhIlB|CvApKvAvDRjJ|@`D`FlEzE^nD`BrSwF`EdIzY~Pv^`Lf`@bRrr@pAtZy@l]cSxh@sl@`GiMbJuf@bCcHpE_H`GwDrQwBlNwJ`e@oFbi@gZ`SqAhG`FtHfCpMzKdCVdMuInDyHhC}BrMcAfE{Cz@jBrCzTnRzZdBtIVb]_T|Uu@lGcAdByJViMmFsGjGqE`K}JtHwb@LwHtEyZzG}F\\mU_J{IrDuDpEaDzNsHtKaIrSuE|UmHrOaC`NeEla@}BnIoJvHkErIoDrXc@xU{Bba@mF~]CzLhCtKrAbC|IvGjJpUlFhWdGfc@zJpvAxKni@tDhXz@xPDfoAj@~L~AlK`F~O|sAnsCzK~a@lCjQl@|Q}FjkCB|mAyAti@vBtLxM~\\xHf`@vMz_@nOzPbSp[fFpLdBvK`BfYiB~b@jAhN}AnWvBfi@e@|SiC~KY~YmVvz@g@~Gd@~DnJhN|DrIrB~Id@hG@|ShCnOIvU~@vYvIzm@~Q`|@l@nPFv`@dC|\\tMnc@bDvFbVtL|LzKdOpDhGvEhD`JlFdYfAvTjH~b@|@zBrCrB`KT~DpBrDrFhFnRpCrEvEpBdIdIv^|EvZl\\dD`GtJxGzIfT|C|Q|E~L`@fNnCdLu@xf@`@jJv@bC|DlElE|KjJdNrO|NjItXzAxN"
+     ]
+    },
+    {
+     "name": "斯特拉斯科納公路 Strathcona Parkway",
+     "stretch": "19 號公路到天堂草原",
+     "from": "11-01",
+     "to": "04-30",
+     "fixed": false,
+     "how": "冬天要有冬季胎，車上帶雪鏈，燈號亮起就要裝上",
+     "url": "https://www.mountwashington.ca/the-mountain/getting-here/",
+     "title": "Mount Washington Alpine Resort: Getting here",
+     "kind": "limited",
+     "guess": true,
+     "line": [
+      "o~mnHzluzVPjZcD~RNfE`BjHaB`m@xDh\\w@|MeP~k@cB|QkJh^ga@tgAsFnh@qV`v@eD|[gSjl@oJhc@sR|]oGbe@cQvi@wArINda@~BrCpGy@zB~BbApI`DxJPrIx@~FdQr\\fJj`@zGpNnEdRlArJ`@zWnEjVxA|\\jHjWpAdP|GzOtHpj@EtFoAfFaOxRkFhDYdBx@r@xEoEpVaKlCf@xA~DYlF_KpQkLbKyBOuFcDmI~E{HsG{K_AgDtAsBhE"
+     ]
+    }
+   ],
+   "gate": {
+    "name": "天堂草原步道口 Paradise Meadows",
+    "why": "遊客中心和最好走的木棧道都在這裡；想看大湖和瀑布，就改走 28 號公路去布特爾湖",
+    "url": "https://bcparks.ca/strathcona-park/",
+    "title": "BC Parks: Strathcona Park"
+   }
+  },
+  "kananaskis": {
+   "roads": [
+    {
+     "name": "40 號公路海伍德隘口 Highway 40 over Highwood Pass",
+     "stretch": "洛希德省立公園到海伍德路口",
+     "from": "12-01",
+     "to": "06-14",
+     "fixed": true,
+     "how": "每年固定關閉，6 月 15 日才通車；北邊到卡納納斯基斯湖全年開放",
+     "url": "https://www.albertaparks.ca/parks/kananaskis/kananaskis-country/advisories-public-safety/annual-road-closures/",
+     "title": "Alberta Parks: Annual road closures in Kananaskis (updated October 2, 2026)",
+     "kind": "shut",
+     "through": true,
+     "line": [
+      "wtptHbhq}Tbh@}Vlp@mWr\\Ah\\aSpWiBjh@wd@tf@yY|KiExgAgOnIeFvPkPpa@mMxK{HjJwLxTed@nMcSnGcQvAkMCoQcKkt@a@wGRoLtHyb@~BmG~L}QlQay@vEkL~j@}^bTsD`TqPbW}Lda@sq@t_@_[dFuH|M}XxQiQbNuTpGyTnEuHb`@o]pJoS~CyDjQ_EzQqNzOcInU{ZnJu[nCqFhq@}p@pGwBzF|@v_@xc@rVdKfI|@pKsDv]a]zVwPlIwJp|AgeCfKs[nPg~@XiPoCyc@mCoScPyw@uAiOMqLlTwxD@ko@p@gS`BsNdF{WtG_WfFmJn`AktA`g@yl@bJ}J|b@_Zzb@eb@`o@ci@dw@i|@xUu^z^ab@ti@a_AdSqXf\\km@xi@cv@jEaDti@oTtNcIfS_PxVaLnWy]tM}TjS{g@~FiI`NiM~EiI`EkL`L}h@bSy\\lPs_@`S_YhTm`@nFyF~NqJlP}XrE{T@c]tAoVkBk`A"
+     ]
+    },
+    {
+     "name": "66 號公路小埃爾博段 Highway 66 to Little Elbow",
+     "stretch": "埃爾博瀑布以西",
+     "from": "12-01",
+     "to": "05-14",
+     "fixed": true,
+     "how": "冬天只能開到埃爾博瀑布，旁邊的粉面山路同時關閉",
+     "url": "https://www.albertaparks.ca/parks/kananaskis/kananaskis-country/advisories-public-safety/annual-road-closures/",
+     "title": "Alberta Parks: Annual road closures in Kananaskis (updated October 2, 2026)",
+     "kind": "shut",
+     "line": [
+      "qgnuHdlq{TvC|QpGxTdUh_@jE|D`SlHrO}@zFvB~Wlh@rIpMvGtPfQrJfFxHjNvJp\\`]xCz@tDg@vOoObFqCr^iEfDv@nCdCrHhSdD~DdE|@dLcAfGxCpl@bo@lT`Z`ClGpGn^NtIgA`JnOlZbIdFvQlT"
+     ]
+    },
+    {
+     "name": "546 號公路羊河段 Highway 546 up the Sheep River",
+     "stretch": "桑迪麥克納布營地以西",
+     "from": "12-01",
+     "to": "05-14",
+     "fixed": true,
+     "how": "冬天開車進不了羊河省立公園的瀑布",
+     "url": "https://www.albertaparks.ca/parks/kananaskis/kananaskis-country/advisories-public-safety/annual-road-closures/",
+     "title": "Alberta Parks: Annual road closures in Kananaskis (updated October 2, 2026)",
+     "kind": "shut",
+     "line": [
+      "msatHzd`zTyAt^_Hpy@yAlI{FdOi@nDxArUw@~JyBxEyL~MuWrOcRjOeBnLvBlc@kBnUzOtu@D|MsDlNMdGj@n^nG`Tp@fF{BzSlAf[iDdQlI`w@yAl[v@nd@z@pG|HbZ|CdWrB~Su@fR`@zDbE`IhCrMxGlLzDnUrUrk@bL~TnAbFdBnTsAtQm@~YTbI|@`F|CfG|RrRvKtDrCpCpUv^tYhZxI~RlFvIxIdEhF~GfHlDfCjOxQdRn@xBLdIfBdEt@bFhDxGrAlIrDlKJrLgDjQBlC~NfVjChRA`N"
+     ]
+    }
+   ],
+   "gate": {
+    "name": "卡納納斯基斯遊客中心 Kananaskis Visitor Information Centre",
+    "why": "從卡加利或班夫來都先經過這裡，全年開，買通行證、問步道和熊的最新公告",
+    "url": "https://www.albertaparks.ca/parks/kananaskis/bow-valley-pp/information-facilities/kananaskis-contacts/kananaskis-visitor-information-centre/",
+    "title": "Alberta Parks: Kananaskis Visitor Information Centre"
+   },
+   "drive": {
+    "name": "40 號公路 Bighorn Highway 40",
+    "stops": [
+     "巴里爾湖 Barrier Lake",
+     "洛雷特山池塘 Mount Lorette Ponds",
+     "楔形池 Wedge Pond",
+     "上卡納納斯基斯湖 Upper Kananaskis Lake",
+     "海伍德草甸 Highwood Meadows"
+    ],
+    "note": "往南約 50 公里（31 英里）到湖區岔路，再上隘口；隘口段 6 月 15 日到 11 月 30 日才開",
+    "url": "https://www.albertaparks.ca/parks/kananaskis/peter-lougheed-pp/information-facilities/day-use/highwood-meadows/",
+    "title": "Alberta Parks: Highwood Meadows Day Use",
+    "line": [
+     "_|xvHbx}|TrIOxQpJ`F`A~Yp@hOzKlJrBxJuClNaIbFcA|v@qA|GxChQ~PhOdTzNxTk@bCd@hBlAPxCbEl@gAtP|UpJlG~EpAbVLnFtAlXpT~H~JjJjVpj@dbCfHbSiAzB",
+     "_|kvHzfh}T`PdUrq@hc@t\\|GhEBtTqDlzA~LlM|CnJ|FbH~HhLfVbCpKvYhnBvPrk@~Ak@dEhI",
+     "ebbvHniq}TrKz^`JdMnMtDh[fBfKlB`s@fa@vMfBri@yClx@lQ`IFrSmB|Hj@dm@rP~v@jc@vSvF|SPn]iHdSpApzAlt@bMbLhHtMr@{@zAuJ",
+     "knouH`~x}TzGtV`CnW?`VuBp]v@fObFzK~Q`IfDpFzGnQrI`F~M_Dxc@gQtMkCxJkGxM}LpIoEpV_EtX{Bhb@fFzJEvmA}UhLcAlg@Tjq@xIbGq@`QcGtHe@xPhF|GZdNyCnTqBpScO[qAeBb@b@yA",
+     "sy}tHdh{}Ttn@yf@p_@wf@vJoJ`^{TlZcWng@cV|PwMpaAcn@fSaR|kAwv@do@eVs@eCSqG",
+     "wtptHbhq}Tbh@}Vlp@mWr\\Ah\\aSpWiBjh@wd@tf@yY|KiExgAgOnIeFvPkPpa@mMxK{HjJwLxTed@nMcSvE}K~AcIz@kMOqLeLc}@RoLxAmKmAg@d@iD",
+     "ecbtHdfd}TxG}Z`OyUlQay@vEkL~j@}^bTsD`TqPbW}Lda@sq@t_@_[dFuHzKcVzScThLoQbEkMpAjAXgB",
+     "qcysHnay|TrGyPfb@_`@rNqXjCcBtOuCzMyKzMmGhEqDlSuXnJu[nCqF|s@yr@jGy@hElAt[p`@nXfMpJpApKsDv]a]bVaPtGcH`_BqhCfKs[`Osw@fA}LIqLeD{e@kCcQsNer@kAuJi@iO^{PlSckDVw|@|BoUdJ_e@fE{LhIoMtAlEDpI`AjHe@nCyAtA",
+     "ubisHv~z{Tz~@crAdo@}t@b[aStj@ci@`o@ci@dw@i|@xUu^z^ab@ti@a_AdSqXf\\km@xi@cv@jEaDti@oTtNcIfS_PxVaLnWy]tM}TjS{g@~FiI`NiM~EiI`EkL`L}h@bSy\\lPs_@`S_YhTm`@nFyF~NqJlP}XrE{T@c]tAoVsBcfAlKqAHxHmB?"
+    ]
+   }
+  },
+  "elkisland": {
+   "roads": [
+    {
+     "name": "野牛環路 Bison Loop Road",
+     "stretch": "整條環路",
+     "from": "11-17",
+     "to": "04-30",
+     "fixed": false,
+     "how": "因冰雪和避免驚擾動物封閉，沒公布重開日，去之前看公告",
+     "url": "https://parks.canada.ca/pn-np/ab/elkisland/securite-safety/bulletins",
+     "title": "Parks Canada: Elk Island important bulletins",
+     "kind": "shut",
+     "guess": true,
+     "line": [
+      "mubfIrdvoTg@uDuCcA"
+     ]
+    },
+    {
+     "name": "塔瓦伊克湖路 Tawayik Lake Road",
+     "stretch": "公園大道到塔瓦伊克湖停車場",
+     "from": "11-24",
+     "to": "04-30",
+     "fixed": false,
+     "how": "冬季封閉，連同湖邊和步道都不能進，沒公布重開日",
+     "url": "https://parks.canada.ca/pn-np/ab/elkisland/securite-safety/bulletins",
+     "title": "Parks Canada: Elk Island important bulletins",
+     "kind": "shut",
+     "guess": true,
+     "line": [
+      "s`ffIbcyoT]lNbDhJUtCuA`CuG~C}CrPwDtJaLpJ{GvLsBhIGtDd@~GfCN"
+     ]
+    }
+   ],
+   "gate": {
+    "name": "南門 South Entrance",
+    "why": "離艾德蒙頓最近，旁邊的遊客中心先問野牛的安全距離、步道狀況和封閉的路",
+    "url": "https://parks.canada.ca/pn-np/ab/elkisland/activ/accueil-visitor",
+    "title": "Parks Canada: Wahkotowin Visitor Information Centre"
+   },
+   "drive": {
+    "name": "麋鹿島公園大道 Elk Island Parkway",
+    "stops": [
+     "野牛環路 Bison Loop Road",
+     "阿斯托廷湖 Astotin Lake"
+    ],
+    "note": "南北約 20 公里（12 英里），清晨或傍晚慢慢開，路邊最常見平原野牛",
+    "url": "https://parks.canada.ca/pn-np/ab/elkisland/activ/experiences/panoramiques-scenic",
+    "title": "Parks Canada: Scenic driving in Elk Island",
+    "line": [
+     "as_fItsuoTq@fDoNgCmRtCgS_EqIXihA|e@mHjGsk@bs@{y@`^uJh@q{@oE{LFm@kA",
+     "wfjfIvqyoTqJGaKoD_KhBcI{@cFf@oFnEaNh\\_HfCwPiF{JeM}DcCcZ}DcFcCsEqHoAqEeAyMp@}MbH_g@Amw@rBSLkB",
+     "uaofIvduoTmCiWmFg\\oC{CoK}BcIwOiCkBsRK}M`FkM{B{LhFsSh@qAqG",
+     "m`sfIt}roT_\\jUyC@kE{D{DiMkAgLLsGzCcS_@yM}AcEuHiKp@a@fBbB~AkA"
+    ]
+   }
+  },
+  "dinosaurpp": {
+   "roads": [],
+   "gate": {
+    "name": "公園入口 Park Entrance",
+    "why": "鋪面路到這裡進園；先在崖頂停下看惡地，再下坡到遊客中心領導覽票",
+    "url": "https://www.albertaparks.ca/parks/south/dinosaur-pp/information-facilities/driving-instructions/",
+    "title": "Alberta Parks: Dinosaur Provincial Park, driving instructions"
+   },
+   "drive": {
+    "name": "公共觀景環線 Public Scenic Loop Road",
+    "stops": [
+     "古生物保護區步道 Palaeo Preserve Trail",
+     "化石展示屋 Fossil Displays",
+     "恐龍發現步道 Dino Discovery Trail",
+     "三葉楊河灘 Cottonwood Flats"
+    ],
+    "note": "約 3.7 公里（2.3 英里），單行碎石路，從營地的橋出發",
+    "url": "https://www.albertaparks.ca/media/xmoimg3q/dinosaur-trails-brochure.pdf",
+    "title": "Alberta Parks: Dinosaur trails guide (PDF)",
+    "line": [
+     "}fytHjksgTi@{@YiHjAkCpA_PgAmTz@kNSgF\\oGgAeDBgFuG}TiEcFaAK@`CsB~E",
+     "kwytHjlogTcKnEeELOhGhAfGvA}Ar@T",
+     "yfztHlcpgTc@vVv@tH"
+    ]
+   }
+  },
+  "writingonstone": {
+   "roads": [],
+   "gate": {
+    "name": "遊客中心入口 Visitor Centre Entrance",
+    "why": "先在崖頂看全景、取導覽票、問步道和蛇的情況，再開下河谷",
+    "url": "https://www.albertaparks.ca/parks/south/writing-on-stone-pp/information-facilities/park-contacts/writing-on-stone-visitor-centre/",
+    "title": "Alberta Parks: Writing-on-Stone Visitor Centre"
+   }
+  },
+  "cypresshills": {
+   "roads": [
+    {
+     "name": "間隙路 Gap Road",
+     "stretch": "薩斯喀徹溫中央區到沃爾什堡",
+     "from": "01-01",
+     "to": "12-31",
+     "fixed": false,
+     "how": "路況隨天氣變；天氣差就走 21 號和 271 號公路繞過去",
+     "url": "https://parks.canada.ca/lhn-nhs/sk/walsh/visit/avance-ahead",
+     "title": "Parks Canada: Fort Walsh, planning ahead",
+     "kind": "limited",
+     "line": [
+      "iibnH~cj{SxCl@pAqBlAtI|JbExDnJbBfL|BhFfL`H|JzBtHzM~A`Az`@nFxAvAjFfM`Htj@MnUeAbKoDzOsEzFqPxMgFbKOrDbI|TbL`MfD~Jl@|j@aAdKbF~b@_BrQa@dQx@hKhFzTO~nAg^~d@OrFbEtGtBdHnRvMtGpIxChMA`NrAd@pH}DxDt@dKrQjNbKjFfOxB|J|@~JfYjb@jL``@J`GoApQCtc@aJpkAIvH`B~VrDpVxKjSrBvOyIrsAaFlb@Nv`Al@jHhKrZ`N~tAd@pTfEhKvArLzEfNd@rP`Fx]H|W_FdL_EnRuGtJ_A|DgBp]YrUaBfTRbU`Cz^}@pUzs@b}@`FdCdHbAxMsBlQr_@u@lRqCnXfAdPjEbFnBh@}AfBQpEyEfFgCvIs@bYh@Zp@wGt@c@i@hVdE}@vBvB`AhKG~EwX~y@_P`nCmFvW|x@vTfO~HzTvXxYje@nWfX`ZlLvOhMtSnX`HdF|@xH"
+     ]
+    },
+    {
+     "name": "戰溪路 Battle Creek Road",
+     "stretch": "里瑟湖經省界到沃爾什堡",
+     "from": "11-15",
+     "to": "04-30",
+     "fixed": false,
+     "how": "偏遠土路冬天多半關閉；其他季節下雨後也別走",
+     "url": "https://www.albertaparks.ca/parks/south/cypress-hills-pp/activities-events/safety-tips/",
+     "title": "Alberta Parks: Cypress Hills, safety tips",
+     "kind": "shut",
+     "guess": true,
+     "line": [
+      "}qanHhf__T_AjEm@cHyQ}P]aMmC}ORkC~D_M\\kNk@o]uBwLGyIkEcd@{Ayf@bBgSM{UoAgQfAsNWcLx@qO}AkOnBaK|@{W_MaOiBkJHqHtMbA`PmFvCmDjNq^b@eJaBaHvAkMoAqLRwDjAqDsCcPGsDbI{^dCwCvEm@tGyKhM_a@tB_K|CaBfKe@dSeNlJwBhDiBfIiLj^cu@|NsJ`CwDbCkH~Dqm@fE{EbIwBdCqB|DaOjFeLbJgYrHcKb@gDJsT`AwDd`@u`@pP_Xp@UzFnHzDYjAcAfI{S|KmMj@cDEqKpJ}s@xFkQbDyP@}EyAuEiRyQ}JmQgk@ofBkHuOsCkNoEqGeKeEuBaCcJo]lLefB|o@wrC|x@vTfO~HzTvXxYje@zSpTpE|D`\\pMxJ|ItSnX`HdF|@xHfJjZ"
+     ]
+    }
+   ],
+   "gate": {
+    "name": "中央區 Centre Block",
+    "why": "遊客中心、湖和營地都在這裡；先問間隙路今天能不能走，再決定怎麼去沃爾什堡",
+    "url": "https://saskparks.tourismsaskatchewan.com/cypress-hills",
+    "title": "Sask Parks: Cypress Hills Interprovincial Park"
+   },
+   "drive": {
+    "name": "艾爾克沃特到沃爾什堡 Elkwater to Fort Walsh",
+    "stops": [
+     "里瑟觀景台 Reesor Viewpoint",
+     "沃爾什堡 Fort Walsh"
+    ],
+    "note": "約 56 公里（35 英里），過里瑟湖變成土路；乾燥天才走，別用導航帶路",
+    "url": "https://parks.canada.ca/lhn-nhs/sk/walsh/visit/comment-how",
+    "title": "Parks Canada: How to get to Fort Walsh",
+    "line": [
+     "embnHnsd`TBgFs@_Ar@cNwCiq@`E}HHyG{EkMkAkMq@{AiQqG}AiCk@sNq@y@wADkAuM`@cKtCoIdEuCbe@sFtIBzVaKdStEtStH`SkB~D_Cr]u`@nb@yFaD}K}hCmwFc_@kcAuCkg@fDca@Csi@iEil@[s^sDepAcBaKcBqC{o@ad@eOkEyHeF_JkCaGqGdB_HnJ_Ns@sF@{G^oDvCuGfAcH`Uy^rFcCfAkDx@kMq@mMbAgSiBkM_CmCaEeBSeEpMcOzU_k@rCaMhAcKrBsYi@iHTeBbL_Jt@mB?qEhFuBdCkF]ye@uBwLGyIkEcd@{Ayf@bBgSM{UoAgQfAsNWcLx@qO}AkOnBaK|@{W_MaOiBkJHqHtMbA`PmFvCmDjNq^vMuJdCf@qCdKmItMm@~FqBjFg@|HgDfF",
+     "wx`nHbsp~ShFLrFeBt@{BvAc@zHlDlIxP|CrCzItSlAn@",
+     "ukanHp}p~Sb@eJaBaHvAkMoAqLRwDjAqDsCcPGsDbI{^dCwCvEm@tGyKhM_a@tB_K|CaBfKe@dSeNlJwBhDiBfIiLj^cu@|NsJ`CwDbCkH~Dqm@fE{EbIwBdCqB|DaOjFeLbJgYrHcKb@gDJsT`AwDd`@u`@pP_Xp@UzFnHzDYjAcAfI{SvLiOJyNpIso@vKeb@v@oGOwByAuEmMeL}LsQ}Mu^e_@glAkHuOsCkNoEqGeKeEuBaCcJo]lLefB|o@wrC|x@vTfO~HzTvXxYje@zSpTpE|D`\\pMxJ|ItSnX`HdF|@xHfJjZ"
+    ]
+   }
+  },
+  "grasslands": {
+   "roads": [
+    {
+     "name": "惡地公園道路 Badlands Parkway",
+     "stretch": "整條 11 公里，東區石溪營地附近到南端",
+     "from": "11-01",
+     "to": "04-30",
+     "fixed": true,
+     "how": "每年固定對車輛關閉，不鏟雪，可以走路進去；5 月 1 日開放",
+     "url": "https://parks.canada.ca/pn-np/sk/grasslands/activ/experiences/badlands",
+     "title": "Parks Canada: Badlands Parkway",
+     "kind": "shut",
+     "line": [
+      "_~mjH~cdiSjSbAfAwBu@iMpAeKrIuH`OmIfDq@fLl@xFsG~DwAbMU`GtGbJnElR~@vIcD|CPnDxDtJbFjFzHVpCsBbH?`FsBpDGfB|@`BxE`@~AhBz@fJm@hGlAhGhARpEaBbCaCxDi@`MsHrKkJjNdAj@bBsBpJlD`M|@fOpBlGtBQzA_FjDqFtFQzKzI|JfZrLX`GpCtE`@t@vDUtDkAhFsF|IyBpMj@lSlAbMvDxHpGpTGjFsBdAoCkAcCmCmBkH"
+     ]
+    }
+   ],
+   "gate": {
+    "name": "瓦爾馬里遊客中心 Val Marie Visitor Centre",
+    "why": "先問當天哪些路能走、野牛在哪一帶，把水裝滿、油加滿再進公園",
+    "url": "https://parks.canada.ca/pn-np/sk/grasslands/visit/services",
+    "title": "Parks Canada: Grasslands facilities and services"
+   },
+   "drive": {
+    "name": "生態車道 Ecotour Scenic Drive",
+    "stops": [
+     "犬鼠城步道 Top Dogtown Trail",
+     "貝爾札野餐區 Belza Day Use Area",
+     "拉森牧場 Larson Trail"
+    ],
+    "note": "碎石路約 20 公里（12 英里），1 到 3 小時；從村子來回約 80 公里（50 英里），先加油",
+    "url": "https://parks.canada.ca/pn-np/sk/grasslands/activ/experiences/ecocircuit-ecotour",
+    "title": "Parks Canada: Ecotour Scenic Drive",
+    "line": [
+     "s{kkHddooSbr@tInc@o@|]{Cb]lKjU~DtHWz_@q`@fU\\~FkBxd@ya@vh@cRhg@oc@d@fA",
+     "{o`kHv{koSz@yBxCcV`GqS|BkZjB{BjJwApKiOf@mS~GkIXyAQsVja@WFwaA[iBy]yCeAbJuCh@qFgA",
+     "mt~jH`udoS_O_GkLyLkAoCOwHtA_NlFiQ"
+    ]
+   }
+  },
+  "princealbert": {
+   "roads": [],
+   "gate": {
+    "name": "東入口 East Gate",
+    "why": "從艾伯特王子城沿 2 號公路往北再轉 264 號，約 90 公里（56 英里）到鎮上，全年可走",
+    "url": "https://parks.canada.ca/pn-np/sk/princealbert/visit",
+    "title": "Parks Canada: Prince Albert plan your visit"
+   },
+   "drive": {
+    "name": "263 號景觀公路 Highway 263",
+    "stops": [
+     "瓦斯基蘇主沙灘 Waskesiu Main Beach",
+     "分水嶺瞭望塔 Height-of-Land Tower",
+     "雲杉河高地步道 Spruce River Highlands Trail"
+    ],
+    "note": "約 43 公里（27 英里），從湖邊雲杉林一路開到南界的白楊林",
+    "url": "https://parks.canada.ca/pn-np/sk/princealbert/activ/experiences/panoramiques-scenic",
+    "title": "Parks Canada: Prince Albert scenic driving tours",
+    "line": [
+     "{zbhIhknfSGfE~@`DI~E`AzNjDtJzHx^GrEkDtTBhDj@`GbEhGlLBxGsMhAeO`DyJhHqw@dGiL~HoBxjAp[dFdFzMtVrQpKjkAxaArFtDtHnAfPwD`EaEtNaUxFe^xCuHbzA}qB~CqD~K}FfIs@pOh@pg@bDbQfD`}@W`eCdDpFjArMjM`Fz@rd@wN~k@w@dGaErHyPnO__@rQ{m@rDoHv`AocBbCqCrEeBthBlEzJlE~WzWrLnEhk@aH|~@|@jRlDfF~CpE`G`Ph]dHrAhOcPzCI|NrD`EoAr\\ut@xFeHzn@wZbQcDvDd@xEbEdc@bd@`EfG~k@foAhOvn@nBtCpCbAzpATvaAgf@~b@tFdq@tCzGa@~EsAzHiFjd@we@hLmCf_@\\bPaCtHaDnNqN`LkGtQ_AxKr@lVrIz|@`JxJgBbFgFhBqGr@|AKjE}NrnC"
+    ]
+   }
+  },
+  "ridingmountain": {
+   "roads": [
+    {
+     "name": "奧迪湖路 Lake Audy Road",
+     "stretch": "61A 路口到野牛圍場",
+     "from": "10-31",
+     "to": "05-15",
+     "fixed": false,
+     "how": "冬天封閉，圍場的參觀車道也關，那時看不到野牛",
+     "url": "https://parks.canada.ca/pn-np/mb/riding/securite-safety/routes-road",
+     "title": "Parks Canada: Riding Mountain road conditions",
+     "kind": "shut",
+     "guess": true,
+     "line": [
+      "oaptHjbwaRx@lPqDlNiE~GyH~TGdOqMtU}IdGgDfHwEVaCnBeAdDuA|SuLnOyErUiIfI{Ed@_LxHqSeDaD_BcRuWaG}@cLjB}KjEsGlI_NpJaEiDo^oGaH^}FjBwQeHmFhBkP}@oP|Amm@j\\qIjJaKlO}JlRcBnHcBvCgDpOLxLo@~WqEtM{AnS^zWuK~]iBzIJxFjFlj@VvMxGff@rOdd@lGhMUdShC~YC~EiCxMrLji@zF~F`DfLxFp^jOfQhBdDzAhHwF~y@uLhb@"
+     ]
+    },
+    {
+     "name": "滾河路 Rolling River Road",
+     "stretch": "19 號公路到公園南界",
+     "from": "10-31",
+     "to": "05-15",
+     "fixed": false,
+     "how": "每年 10 月 31 日到 5 月 15 日封閉，依積雪調整",
+     "url": "https://parks.canada.ca/pn-np/mb/riding/securite-safety/routes-road",
+     "title": "Parks Canada: Riding Mountain road conditions",
+     "kind": "shut",
+     "line": [
+      "_wgtHvnt_R|g@qCdd@dGdw@fm@`Mf\\bEnPzD~JxBt@lcBmHfBvBzIlUxAbCpBVhTqGlFoG`HqDd`@{f@zc@{Tpm@mC~Iz@pCn@hHrFhB}BpALpGbEHdkAbi@d@"
+     ]
+    },
+    {
+     "name": "漩渦湖路 Whirlpool Road",
+     "stretch": "19 號公路到漩渦湖",
+     "from": "10-31",
+     "to": "05-15",
+     "fixed": false,
+     "how": "每年 10 月 31 日到 5 月 15 日封閉，依積雪調整",
+     "url": "https://parks.canada.ca/pn-np/mb/riding/securite-safety/routes-road",
+     "title": "Parks Canada: Riding Mountain road conditions",
+     "kind": "shut",
+     "line": [
+      "oditHp`c`RuIoCiJtAkEpR_Ura@k\\hN{HxFog@_IuWrB}D}A"
+     ]
+    },
+    {
+     "name": "弗里斯灘路 Frith Beach Road",
+     "stretch": "弗里斯灘到 354 號省道",
+     "from": "10-31",
+     "to": "05-15",
+     "fixed": false,
+     "how": "每年 10 月 31 日到 5 月 15 日封閉，依積雪調整",
+     "url": "https://parks.canada.ca/pn-np/mb/riding/securite-safety/routes-road",
+     "title": "Parks Canada: Riding Mountain road conditions",
+     "kind": "shut",
+     "line": [
+      "epftH|bpaR`B`H@b^cBjTeB`G}AhBiR`PzA`HuJt["
+     ]
+    }
+   ],
+   "gate": {
+    "name": "南入口 South Gate",
+    "why": "進門幾分鐘就到遊客中心，先問野牛圍場的路和步道開了沒，再決定往北或往西",
+    "url": "https://parks.canada.ca/pn-np/mb/riding/visit/visi-cent",
+    "title": "Parks Canada: Riding Mountain visitor center"
+   },
+   "drive": {
+    "name": "10 號公路 Highway 10",
+    "stops": [
+     "清水湖主碼頭 Clear Lake Main Pier",
+     "箭頭步道 Arrowhead Trail",
+     "北方林步道 Boréal Trail",
+     "49 公里觀景台 Kilometre 49 Lookout"
+    ],
+    "note": "南北入口之間約 53 公里（33 英里），全年可走，清晨最容易看到動物",
+    "url": "https://parks.canada.ca/pn-np/mb/riding/activ/rec/activ1/car",
+    "title": "Parks Canada: Riding Mountain car touring",
+    "line": [
+     "sybtHfdeaRgVA_DmCmA_H@_YkB_GaIsKuAwFOk[aBsKuw@elAuL}WyEgW}D_y@y@iGcB{FsJyR_BiG}AoY]m_@{CiSeEaJqD{@{C^eh@tRsFhGeDtLWhO`Ebb@\\jzDsAbQ{BrGqgAxtBiC|JgJjs@eTj}@wa@faAiDxDaG`DgwAnEeH[aRyDma@o@ot@aEeFcBmEwDsImOyGsG_HeAaPZkO_G}[{HuHi@ap@nBeWaCcIdBsM|JuFlAiG}CaIiPaGoIsSiNmMeA_TLwWfBqPYgGzAyOrRmEzCuZfKqUpNk\\nLm]b`@k]`PaRtPkRzIwXsBiI~CmOzVgUrc@{HvIyDxByIvAsUFmThKaGKmTsDgGhCwC`EiSzl@kEvIiGbFc\\lQoEbGqCzMN~g@uBfR}HdQ_LrG}UhB}LcAg_Ai^}VcHkKoCqk@mGoRSkD`BmIjI}Cb@uOkAeY~FoHq@{\\aVsCwDm\\}p@{EeHmHsBeNPkFs@_c@eOmIzA_ThSep@|ZcGtEaF~JgFfPkDhEyFnAuOyDcOcB{DlBmIjIsBbFuA~NiAfE_JzLmHrG_OlF_NrH}YP{WrB{UlLe_@aH}`@cT}j@[}F_CuPuLeCe@kLl@"
+    ]
+   }
+  },
+  "lakesuperiorpp": {
+   "roads": [
+    {
+     "name": "加甘圖瓦路 Gargantua Road",
+     "stretch": "17 號公路到加甘圖瓦港",
+     "from": "01-01",
+     "to": "12-31",
+     "fixed": true,
+     "how": "2027 年整個開放季都封閉維修，湖邊停車場和步道口到不了",
+     "url": "https://www.ontarioparks.ca/park/lakesuperior/alerts",
+     "title": "Ontario Parks: Lake Superior alerts",
+     "kind": "shut",
+     "year": 2027,
+     "line": [
+      "q}laHziudOnB`a@h@pEzC|HdAnQxAxDVxKi@|Kp@zX}@lJoFlFeAxJsBzCDbFhF~G?xE`AzHE|IgBdNzAr[eAhDcB|QaDjH?xMt@~HgGxWpAzJ}@|LkEzRs@|LCtNx@zB]fIb@bChGhFnFnLtElDzBnEfDpSTzF_ApKsA~AmMmC}F|@aB`BYpDxGnSaC`HaOxX_@tBvEjO`@jIlClEdExBnSf@`GnBzCwFxEoEvIw@vCn@|MfYhJt@rBfA\\dNzF|P~KnGdFNpB|DjFxCdFjHjBf@"
+     ]
+    },
+    {
+     "name": "米吉內芒欣路 Mijinemungshing Road",
+     "stretch": "17 號公路到米吉內芒欣湖",
+     "from": "10-25",
+     "to": "05-06",
+     "fixed": false,
+     "how": "冬天關柵門，湖邊的獨木舟下水處到不了",
+     "url": "https://www.ontarioparks.ca/park/lakesuperior/activities",
+     "title": "Ontario Parks: Lake Superior activities",
+     "kind": "shut",
+     "guess": true,
+     "line": [
+      "{z_bHtatdO{CuTuMce@oHuOg@iFTgOqA_Igh@k`AaCeJyDa[uCgOwOca@uFw]cKwUHgdAsCqh@g@g]cJ{w@~BoBpDn@"
+     ]
+    },
+    {
+     "name": "17 號公路 Highway 17",
+     "stretch": "瓦瓦到巴查瓦納",
+     "from": "11-01",
+     "to": "04-15",
+     "fixed": false,
+     "how": "風雪時整段封閉幾小時到將近兩天，重開後路面仍可能結冰",
+     "url": "https://wawa-news.com/index.php/2026/03/17/hwy-17-wawa-closed/",
+     "title": "Wawa-news: Hwy 17 (Wawa to Batchawana) closed and reopened, March 2026",
+     "kind": "limited",
+     "guess": true,
+     "line": [
+      "shxcHhnndOzKnJpu@b{@xg@pVbm@xt@rIdGtdAtHdK{Df`@y^~JgBnUhBnLpDbH~Fnl@zy@vI~CjVh@`IzCvEpDrJlOpDjMrBrODzmA`B~NfTrp@hn@n{AfFjJ|JdJve@nO~XrQ~DfA~EPve@_FxL|BbKfJnVva@fEzElInFjQdFb]zHx`@iC|w@fJ|_@o@xHvAv]nNxa@lHzYx@hHnDpP~Pbd@dTnZlLfGeArEuEjh@kzArnAqbCfF_Hld@}c@pDwFrDoMt@eIlB_}@p@uI|BqHhQs]|D_FxZsV|T{_@xEcExEsBpEa@vl@~GvERlGkArKuItRa`@nEoGlIqGtIeDfFc@f}A~Ar^}DzN@l{@lYrPbC|Je@fv@uSbHc@xIv@xp@`YzIfCxFEdGiBxl@oc@fIaChYyBrNzC~_Ajd@ja@ra@j\\bIxFj@pGs@pWkJpIaBvj@`HlG}@vQwGdHe@fJ|BrYfQ`MtAnHq@vFqB|VuTnHyCxy@_FfuAyVlJyEva@g]lN_ElKPx[jEj`@_BnLv@vLvGp]lYhHpBjGKnIeDjF}Fh^yt@~FcJ`ImFhHiA`E?zI~B|]vVxQxGp|Apc@vJn@fJqAnF_Cz`@e]lF}BfQ_DhKmExHiG~FyH`IeR~Qqo@vi@s`ArVa{@pJqT~b@in@p|AwyAjLsNvq@i_Bv^snAbC{GxGsKx`@k^tNwJxOqFfw@aKbHoBt}@si@nJoA~G^lk@tOxMwBpG{Fx`@ii@xo@sc@nBaDzBqJf@aZdGwe@]kKcI}m@LmS~Si`BfE_N|CoEz|A{uAhb@se@t_Agh@rf@wOhHyFpFyKtVu{@rEm_@pCuLbcAgzAtMwJjt@uRpVe[vJqGbPuAdjAyBtIrAni@jR`F~FtDjJpE|ZnB~FpL|PjJ~Gzw@x]lE|F|MrZvD~FlZhQxExGfBzJQrK{Jtu@}Mfd@sArK?nFnApJjIzPdBvGT|OaClK{b@pz@iAvE[nIpAzIrBjE|EhDfNrDnDtDxO|X|LnLnD~B|GnAjy@kFrmA|E~i@sFhFZzF|BfHnHrl@f~ArNpUtyC~yBdHnJbMdX|PjO|c@zr@hItF`KbA|x@?dIqBjG_Gd}@_vAtDyCdEeApKrApFnG`a@`}@lI~Kn_@lTdi@rBdLdE|WvX|j@l_@tB`CtNnY~S`XxmAb}@|GxLtKrg@lErMzYll@dIzJtUvQ`^`j@t\\hl@pH`IlYnPfH`C~Ip@rGy@xf@iSfFiEvi@wy@hGgD|Ke@|G`CzFrFxYvf@rGbRvDpG`c@hc@fHhDdD^|a@tC|IAnHyAj[aOvFuF|k@kw@xLkXlW_{@x^_eAxB{Jn@aH?kI}VmfHWsVb@ke@rBwQry@y_EbKaeA|EgYflAatDbAwK?mNkA}{AmBqm@"
+     ]
+    }
+   ],
+   "gate": {
+    "name": "阿加瓦灣 Agawa Bay",
+    "why": "遊客中心講蘇必略湖和奧吉布瓦歷史，先在這裡問阿加瓦岩開了沒、今天浪大不大",
+    "url": "https://www.ontarioparks.ca/park/lakesuperior/facilities",
+    "title": "Ontario Parks: Lake Superior facilities"
+   },
+   "drive": {
+    "name": "蘇必略湖岸公路 Lake Superior Shoreline Route",
+    "stops": [
+     "阿加瓦灣沙灘 Agawa Bay Beach",
+     "阿加瓦岩 Agawa Rock",
+     "沙河瀑布 Pinguisibi Trail",
+     "凱瑟琳灣 Katherine Cove",
+     "孤兒湖步道 Orphan Lake Trail",
+     "老婦灣 Old Woman Bay"
+    ],
+    "note": "17 號公路在園內約 63 公里（39 英里），湖景最好的一段在南半部",
+    "url": "https://blog.ontarioparks.ca/lake-superior-shoreline-tour/",
+    "title": "Ontario Parks blog: Lake Superior Shoreline Route",
+    "line": [
+     "ce|_HznmcOaOnIib@re@{|AzuAuFxJoBtH_Th`BMlSbI|m@\\jKeGve@g@`Z{BpJoB`Dyo@rc@y`@hi@qGzFyMvBmk@uO_H_@oJnAu}@ri@cHnBgw@`KyOpFuNvJy`@j^yGrKcCzGw^rnAwq@h_BkLrNq|AvyA_c@hn@qJpTsV`{@wi@r`A_Rpo@aIdRmIdKyHpF{HxCgQ~C}HrDcb@x]_NfCoMmAybBgf@yHeD}]wV{I_CaE?iHhAaIlF_GbJi^xt@kF|FoIdDkGJiHqBq]mYwLwGoLw@k`@~Ay[kEmKQmN~Dwa@f]mJxEguAxVyy@~EoHxC}VtTwFpBoHp@aMuAsYgQgJ}BeHd@wQvGmG|@wj@aHqI`BqWjJqGr@yFk@k\\cIka@sa@_`Akd@sN{CiYxBgI`Cyl@nc@eGhByFD{IgCyp@aYyIw@cHb@gv@tS}Jd@sPcCm{@mY{NAs^|Dg}A_BgFb@uIdDmIpGoEnGuR``@sKtImGjAwESwl@_HqE`@yErByEbE}Tz_@yZrV}D~EiQr]}BpHq@tImB~|@u@dIsDnMqDvFmd@|c@yJdOajAj{Bi]~aA"
+    ]
+   }
+  },
+  "pukaskwa": {
+   "roads": [],
+   "gate": {
+    "name": "哈蒂灣入口 Hattie Cove Entrance",
+    "why": "在入園亭買入園證、登記營位，再往前幾分鐘就是遊客中心和所有短步道的起點",
+    "url": "https://parks.canada.ca/pn-np/on/pukaskwa/visit/heures-hours",
+    "title": "Parks Canada: Pukaskwa hours of operation"
+   }
+  },
+  "pointpelee": {
+   "roads": [
+    {
+     "name": "尖端路段 Tip Road",
+     "stretch": "遊客中心到尖端展示區，約 2 公里（1.2 英里）",
+     "from": "04-01",
+     "to": "10-31",
+     "fixed": false,
+     "how": "汽車不准進，搭免費接駁車約 7 分鐘，走路或騎車也可以",
+     "url": "https://parks.canada.ca/pn-np/on/pelee/visit/installations-facilities",
+     "title": "Parks Canada: Point Pelee, facilities and services",
+     "kind": "limited",
+     "line": [
+      "iw|~FvbsvNhaAkTri@cI"
+     ]
+    }
+   ],
+   "gate": {
+    "name": "公園入口亭 Park Entrance Kiosk",
+    "why": "只有這一個入口，先停保護區觀景台和沼澤木棧道，再開到遊客中心換接駁車",
+    "url": "https://parks.canada.ca/pn-np/on/pelee/visit/cartes-maps",
+    "title": "Parks Canada: Point Pelee, brochures and maps"
+   }
+  },
+  "sandbanks": {
+   "roads": [],
+   "gate": {
+    "name": "東入口 East Gate",
+    "why": "從皮克頓來先到這裡，直接通奧特利特沙灘；要去沙丘就再往西開到西入口",
+    "url": "https://www.ontarioparks.ca/park/sandbanks/maps",
+    "title": "Ontario Parks: Sandbanks, maps"
+   }
+  },
+  "gaspesie": {
+   "roads": [
+    {
+     "name": "雅克卡蒂埃山接駁路 Navette Mont-Jacques-Cartier",
+     "stretch": "雅克卡蒂埃山營地到登山口",
+     "from": "10-01",
+     "to": "06-30",
+     "fixed": true,
+     "how": "開放期間也只有接駁車能進；其他日子整條登山路線關閉，保護馴鹿",
+     "url": "https://www.tourisme-gaspesie.com/en/outdoor-activities/mont-jacques-cartier-parc-national-de-la-gaspesie/",
+     "title": "Tourisme Gaspésie: Mont Jacques-Cartier",
+     "kind": "shut",
+     "line": [
+      "{afjHvtbqK~@xDy@lF^fEdIxTp@vX_@dRzApP?|IpGvXFtErKhc@bAdJdIxJxH`FfXnb@zLvB~@kA"
+     ]
+    }
+   ],
+   "gate": {
+    "name": "北入口 Route 299 from Sainte-Anne-des-Monts",
+    "why": "先在聖安妮山鎮加油買菜，進來就是探索中心，訂接駁車、問天氣都在這裡",
+    "url": "https://vacanceshaute-gaspesie.com/faq/",
+    "title": "Vacances Haute-Gaspésie: FAQ"
+   },
+   "drive": {
+    "name": "299 號公路穿越奇克喬克山 Route 299",
+    "stops": [
+     "聖安瀑布 Chute Sainte-Anne"
+    ],
+    "note": "從北岸穿山到南岸的唯一一條路，不下車也看得到高山",
+    "url": "https://www.tourisme-gaspesie.com/en/discover/can-t-miss-experiences/chic-choc-mountains/",
+    "title": "Tourisme Gaspésie: The Chic-Choc Mountains",
+    "line": [
+     "{uejHdagtKI`LnY{QjIgBbJhAv\\jNtEb@dDi@z`@kUnHsG|CmHhGeUzM}Q~CiLpBkl@jP{lAVs^fG{kAoAg{@iFkgAlAetBvA{\\`Hg{@cBynCzMslC`B_OnTmgA|NyvCrEoRv^wx@fHmW|Kk{@d@gz@t@cOpm@obEhE}MhFwIhd@ub@|EiAjQxAfFg@rDuBlR_TrF{BpNkBdIrDjEy@jjAc}AzEiE~E{@vKdCbG]`i@ca@~MoFrvAeHtn@hOhTlAxEvAvEzEvHvQ`FrVhB|EtD|C`Fl@xFwBnKwHbPgYb_@o_@`G]lR~CnG_@lGqDnRgThb@_N|J{AlIfAlH~CtK`NpCjBvInB~EKr[kRzoAecA~KyBtVlAhGdDzDxLr@vJKzJgFxU[dHx@nI`DtGzEdC`VdAlVzIlHjHrSpa@|FzFnFd@zV}ClFlAjIdG|V|TzPhWpVxSnQf`@jJxY|GtGjKh@`UgC|FZbL~JzKdRjHvC~HeBnPaP~Ds@|INvI~CvO~Jzb@vG|MlJnCZzEk@lP{KlZcMvI{@zDp@ra@p[rQzRt_@dRzOfMri@h^tw@pSjHz@li@mD|c@yTteAk]hE}DzTcb@tNsOxJcGxFD~E`CzBrClKbW`HnVvNxQhMde@tDpHjCpBrd@jQt\\x_@~F|DnFfAbj@KrHiBdWuNhDs@bEn@nSpLzIJpEkAhI_HjVy_@pLeGrFlAdLtGrNzR|Et@lMKxR`GxCGhGoEvLaYv]ok@~Pok@fBaDhDiCfFmAfH|AbThY`EbCtDL~b@oHnb@dDjIeDzUaPdWql@tF_Jp]{V`O}B~c@gCxUMfTgC~d@cWhOgC~JeGnO_DdCgDvAwFdGu|@J{HqAaVfC_V"
+    ]
+   }
+  },
+  "bic": {
+   "roads": [],
+   "gate": {
+    "name": "西南河入口 Rivière-du-Sud-Ouest",
+    "why": "全年有服務中心和廁所，先問潮汐和海豹在哪個灣，再走海灣步道",
+    "url": "https://www.bassaintlaurent.ca/app/uploads/2026/03/PaP_ParcNationalBic_Anses_1j_3S_En.pdf",
+    "title": "Rando Québec and Tourisme Bas-Saint-Laurent: Les Anses trail sheet (2026)"
+   }
+  },
+  "saguenay": {
+   "roads": [
+    {
+     "name": "聖瑪格麗特灣園區 Secteur Baie-Sainte-Marguerite",
+     "stretch": "172 號公路到探索中心和營地",
+     "from": "10-13",
+     "to": "05-20",
+     "fixed": false,
+     "how": "整個園區冬天關閉，看白鯨的休息站也去不了",
+     "url": "https://www.sepaq.com/pq/sag/",
+     "title": "Sépaq: Parc national du Fjord-du-Saguenay",
+     "kind": "shut",
+     "guess": true,
+     "line": [
+      "ubueHtoxiLhDxDdE`NbHvHnIbP`DdVnKtUxK|ZvUzAjPeHtFpBZiBiAeB"
+     ]
+    }
+   ],
+   "gate": {
+    "name": "永恆灣入口 Secteur Baie-Éternité",
+    "why": "聖母像步道、遊船碼頭、吊橋和最大的營地都在這一區；在這裡出示入園券，再開到灣邊的探索中心",
+    "url": "https://saguenaylacsaintjean.ca/en/attraction/where-to-sleep/parc-national-du-fjord-du-saguenay",
+    "title": "Tourisme Saguenay–Lac-Saint-Jean: Parc national du Fjord-du-Saguenay"
+   }
+  },
+  "jacquescartier": {
+   "roads": [
+    {
+     "name": "谷地車道 Chemin de la Vallée",
+     "stretch": "公里 10 的探索中心到公里 33",
+     "from": "11-01",
+     "to": "05-15",
+     "fixed": false,
+     "how": "初雪後不除雪，約 5 月 15 日再開；步道和滑雪的人照走",
+     "url": "https://voilaquebec.com/parc-national-jacques-cartier-guide/",
+     "title": "Voilà Québec: Parc national de la Jacques-Cartier, guide",
+     "kind": "shut",
+     "guess": true,
+     "line": [
+      "{w|~GlqrrLn@{@_AcCaBjAgEiAoCl@iH|LcN~Ho^~\\kD{BiIuAuVqAb@vVnBdJ{LlPsTjN{I`PeD|@iM`JkHlBaDnEsJtGcKrBiH{@gJtAuAhEiElCoBvGaJ~HqVlHcT|MaHbHmLJqL|JkIjCoD|FaQbFwClGiG_@kRbM{LtCyKfIiU~L{ItA{BjDcDPuGoAsO|LcFv@sGlDgJJeShGuLv@_EhBeH|IwEq@cEfAiTTyRzHoGZcGtFuFX}ChDyFpA_KtH}UlBgEkAkCfDsHt@oErBqCpEsFZoFnGaGW{GjDgFhKgGbXaDtENzHmBrVwErHyDlM}C|EoEzCkFu@oJVyEeAiDfCkGgEwPtDiPsF_Bb@"
+     ]
+    }
+   ],
+   "gate": {
+    "name": "谷地入口 Secteur de la Vallée",
+    "why": "唯一有服務的入口，從 175 號公路 182 號出口下來；先在這裡出示入園券，再開 10 公里（6 英里）到探索中心",
+    "url": "https://www.quebec-cite.com/en/businesses/parc-national-de-la-jacques-cartier-sepaq",
+    "title": "Visit Québec City: Parc national de la Jacques-Cartier"
+   },
+   "drive": {
+    "name": "谷地車道 Chemin de la Vallée",
+    "stops": [
+     "探索中心 Centre de découverte et de services",
+     "長凳橋 Pont-Banc"
+    ],
+    "note": "沿河往北到公里 33，過了公里 10 只在約 5 月 15 日到初雪前開放",
+    "url": "https://voilaquebec.com/parc-national-jacques-cartier-guide/",
+    "title": "Voilà Québec: Parc national de la Jacques-Cartier, guide",
+    "line": [
+     "sxo~G`|mrLwAx@aHZ{BhC{Fl[pEvXtIjZg@v\\{@fEmB|AiCw@sDmLgAkAcLvAaB]{Tm]sFs@oDkDmXKqGjDsCzG}ExBuCs@gEgD{L{Cy^NeHoDiJq@aMwMwFwTmDeEmPhFqMgA_Gh@yOrNwZrByL`DwL|HiRhH_JtI_I`B}[jXgDdK^n@",
+     "at|~G|{qrL~@`D@fFkEdB~@bCo@z@",
+     "kx|~GlkrrLaBjAgEiAoCl@iH|LcN~Ho^~\\kD{BiIuAuVqAb@vVnBdJ{LlPsTjN{I`PeD|@iM`JkHlBaDnEsJtGcKrBiH{@gJtAuAhEiElCoBvGaJ~HqVlHcT|MaHbHmLJaLrJcA|B",
+     "ieg_Hr}yrL{ItCoD|FaQbFuBxFkHKkRbM{LtCyKfIiU~L{ItA{BjDcDPuGoAsO|LcFv@sGlDgJJeShGuLv@_EhBeH|IwEq@cEfAiTTyRzHoGZcGtFuFX}ChDyFpA_KtH}UlBgEkAkCfDsHt@oErBqCpEsFZoFnGaGW{GjDgFhKgGbXaDtENzHmBrVwErHyDlM}C|EoEzCkFu@oJVyEeAiDfCkGgEwPtDiPsF_Bb@"
+    ]
+   }
+  },
+  "mingan": {
+   "roads": [],
+   "gate": {
+    "name": "阿弗爾聖皮耶接待中心 Havre-Saint-Pierre",
+    "why": "船班最多，碼頭、船票櫃台和公園櫃台都在同一棟，先到石柱最多的島",
+    "url": "https://parks.canada.ca/pn-np/qc/mingan/visit/fournisseurs_service_providers",
+    "title": "Parks Canada: Mingan, service providers"
+   }
+  },
+  "terranova": {
+   "roads": [],
+   "gate": {
+    "name": "索爾頓溪遊客中心 Salton's Brook Visitor Centre",
+    "why": "就在 1 號公路旁，先買入園證、拿地圖，海岸步道和遊船都從這裡出發",
+    "url": "https://parks.canada.ca/pn-np/nl/terranova/visit/heu-hou",
+    "title": "Parks Canada: Terra Nova, hours of operation (2027)"
+   }
+  },
+  "lanseauxmeadows": {
+   "roads": [],
+   "gate": {
+    "name": "遊客中心 Visitor Centre",
+    "why": "青銅別針、紡輪和營地模型都在這裡，先看懂再下去走遺址，也在這裡買票、等導覽",
+    "url": "https://parks.canada.ca/lhn-nhs/nl/meadows/activ/decouverte-tours",
+    "title": "Parks Canada: L'Anse aux Meadows, tours and programs"
+   }
+  },
+  "peinp": {
+   "roads": [
+    {
+     "name": "野玫瑰路 Wild Rose Road",
+     "stretch": "313 號公路到格林威治遊客中心和海灘",
+     "from": "10-19",
+     "to": "05-25",
+     "fixed": false,
+     "how": "施工封路到 2027 年春天，公園沒公布哪一天開；沙丘步道口的停車場也在施工",
+     "url": "https://parks.canada.ca/pn-np/pe/pei-ipe/bulletins/44A83ECE-2A05-45FA-A3E1-B9A22FF8287E",
+     "title": "Parks Canada: Infrastructure work in Greenwich (October 15, 2026)",
+     "kind": "shut",
+     "year": 2026,
+     "guess": true,
+     "line": [
+      "sanzGvgq}Jst@jT"
+     ]
+    }
+   ],
+   "gate": {
+    "name": "卡文迪許海灘 Cavendish Beach",
+    "why": "海灘、沙丘步道和營地都在旁邊，再往東就是看紅崖的海灣岸公路",
+    "url": "https://parks.canada.ca/pn-np/pe/pei-ipe/visit/cavendish-NR",
+    "title": "Parks Canada: PEI National Park, Cavendish-North Rustico"
+   },
+   "drive": {
+    "name": "海灣岸公路西段 Gulf Shore Parkway West",
+    "stops": [
+     "海景瞭望台 Oceanview Lookoff",
+     "麥肯齊溪瞭望點 MacKenzies Brook",
+     "特納角 Cape Turner"
+    ],
+    "note": "沿紅崖頂從卡文迪許開到北拉斯蒂科，旁邊是 8.5 公里（5.3 英里）的鋪面自行車道",
+    "url": "https://parks.canada.ca/pn-np/pe/pei-ipe/activ/sentiers-trails/gulf-shore",
+    "title": "Parks Canada: PEI National Park, Gulf Shore Way West",
+    "line": [
+     "yzxzGx_zaKj@qAmCkT_@_Jz@kCScF~Fkf@pLkxBn@gw@tJou@jKw`@hHqe@lBmHrBgEfFaFlOyEhF_D`[c^h]}Lhb@uZxGoBdW_AxB~A"
+    ]
+   }
+  },
+  "tombstone": {
+   "roads": [],
+   "gate": {
+    "name": "登普斯特公路路口 Dempster Corner",
+    "why": "從道森或白馬市來都走這裡，也是進公園前最後一個加油站，油箱加滿再轉彎",
+    "url": "https://www.travelyukon.com/en/see-and-do/experience-providers/tombstone-territorial-park",
+    "title": "Travel Yukon: Tombstone Territorial Park"
+   },
+   "drive": {
+    "name": "登普斯特公路 Dempster Highway",
+    "stops": [
+     "墓碑山觀景台 Tombstone Viewpoint",
+     "北叉隘口 North Fork Pass",
+     "雙駝鹿湖 Two Moose Lake",
+     "查普曼湖 Chapman Lake"
+    ],
+    "note": "路口到查普曼湖約 116 公里（72 英里），全是碎石路，往返排一整天",
+    "url": "https://www.travelyukon.com/en/see-and-do/itineraries/dempster-highway-road-trip-itinerary",
+    "title": "Travel Yukon: Dempster Highway road trip itinerary",
+    "line": [
+     "wbqeK`gzmYnMynGo@_r@iHcdB_C_RcnAknFcFgMuNkViWycAuBmKaEilAiDqZg`AarBqb@gl@yYqK{h@}k@wpAobCwTg\\e_C_jCw`@aMqn@lGco@oLwFxAmFlEkRj\\aM`Lm_@vi@iSd_@_U`n@aTnYwEpDiVrCid@bLcU_FwXzMuUtBuIsA}K_GeQqVsIqIcFqB_WpGgy@xK_^gHmk@`XifAzOy]`a@qEfCkc@gDan@xEwNaEypAmwAcp@{mAqPyc@{IeNqeBcmAgaBst@cs@goAgGwHo_Asc@eFi@eLzAwFiAaf@}k@qFeEi~Bos@mIaGgxBoqEmO{_@{Ls`@_c@ueAuEiFwR_JiD}Eas@kvCi[wr@kDcCoPuBsIoL{Jo[qLah@or@ydCgSuf@iRg`@wQcg@gi@_dAgb@yc@mSmIuE{E{a@ox@gL}a@oU}a@sJoYga@ge@aF{PcLoUiF_QoCmRkBif@uA}LuLm[uOuw@aO}_@wLgf@}Ri^qOcLc]c`@a_@mVoPcXuOyGaZid@_F}DoGQ{MfD_]jf@m`@tRmXfQ{E|HqJ~\\yGvHyp@jR_GwAyUgQ}C[yDxBwWjh@cBlMS|ViAvKoLrTyH`W{Fn[sDnFwE_A{OcWySen@yKcF{KwPyIcAoNbGkMqB_W~OcEbI{EjYgEdFoZnDk_@nWsHxCyHHgTsFyEN_OvKiNpG{OdP}KzEwDtHyHd]uIrn@kx@ldBmIjTedAz{DqTbt@qF`^cAxMJheA_Bhf@gJlbA}Hl^sDlJoFdDkSm@}OaLeDi@_S|KkFf@wDoAmMwLcLp@}RyFiDRgGlIce@ttAmEfH}VfB}p@~\\eN|R{NoDkDXojCjmAafBrqAiEPcFkB}[sVgIoKaFaL}[gbAgOkl@_[aSae@ag@wU_PoEyKwFa[oJqT_G_VaEwE{C@}CtBgo@nu@aYjCmC~DsHtUcCxDw\\hLeEiDgS{c@sj@ws@wPqE}d@|NeGcAwDoJmOuz@eCwEcDyA}]cBs]vDoGxDsSvY{DfC_WzA}J_N}C_AsHvBsQrN}LhBgRyAo`@_Ne_@}FuL~EqWtEqLzVqHtKcPYyD{DaDiL{GqtAyKoa@"
+    ]
+   }
+  },
+  "drumheller": {
+   "roads": [
+    {
+     "name": "恐龍小徑渡口 Bleriot Ferry",
+     "stretch": "838 號公路過紅鹿河處",
+     "from": "10-31",
+     "to": "04-30",
+     "fixed": false,
+     "how": "渡輪停航，恐龍小徑不能繞一圈，要從德蘭赫勒折返",
+     "url": "https://www.alberta.ca/alberta-ferry-schedules",
+     "title": "Alberta Government: Ferry schedules",
+     "kind": "shut",
+     "guess": true
+    }
+   ],
+   "gate": {
+    "name": "皇家泰瑞爾博物館 Royal Tyrrell Museum",
+    "why": "恐龍小徑的起點，有大停車場，解說步道就從旁邊走",
+    "url": "https://www.tyrrellmuseum.com/visit/Directions_Parking",
+    "title": "Royal Tyrrell Museum: Directions and parking"
+   },
+   "drive": {
+    "name": "恐龍小徑 Dinosaur Trail",
+    "stops": [
+     "皇家泰瑞爾博物館 Royal Tyrrell Museum",
+     "小教堂 Little Church",
+     "盜馬賊峽谷 Horsethief Canyon",
+     "奧克尼觀景台 Orkney Viewpoint"
+    ],
+    "note": "北岸去南岸回，中間搭渡輪過河，渡輪停航時只能原路折返",
+    "url": "https://traveldrumheller.com/activities/bleriot-ferry/",
+    "title": "Travel Drumheller: Bleriot Ferry",
+    "line": [
+     "mqeyHjbloTjAa@fBgEGoDz@oBdGcDjKyLxDsAg@qQlA_NpJk_@|N}QpC_GjBkJ`BiZv@qc@m@o\\}@wIcDaOsHwy@o@gh@yD}l@BweAlPpCjJoM|QWN~hAxAzI_BreA~FIsDrNk@zZJpRjCzw@iCfXgH~zAy\\hvBwH~Wy_@z}@yKp]sFxYsg@bq@wk@raAoGlNaXfy@}Rh`@eBeAu@f@wAvOc_@h}AuW|i@mHnI_o@rYcr@vb@ed@hNcFzCaE|FeN`]yOnO_E`I_X~s@oFnFsGnBqoBB@}MnBoVmBeUf@gD|EqKLaLgBeGu`@eu@GyE",
+     "ileyHv{koTpBdGCxGzPsHxCRoExNiNvSeHhW_LrXsDnD}OjI}NzByHfF_T~[iN`Zam@xcAsm@xgBqBpPc@zZoCpO_a@hw@oIvI_KpCok@uD}|@GaEiA}BuCeBsGUeHw@?hArZnDnOvD|F",
+     "oiqyHxazoTBqwBmgCQW`yCyBvNiPhc@qB~Hi@lTvBtM@~EcAzCaCjAmh@kAaAfAElC",
+     "erdyHvcloT|AeQQaT"
+    ]
+   }
+  },
+  "kluane": {
+   "roads": [
+    {
+     "name": "海恩斯公路 Haines Road",
+     "stretch": "海恩斯章克申到阿拉斯加邊界",
+     "from": "11-01",
+     "to": "04-30",
+     "fixed": false,
+     "how": "風雪或雪崩時臨時封路，出發前查 511yukon.ca",
+     "url": "https://www.theweathernetwork.com/en/news/weather/severe/winter-storms-close-the-yukons-highway-3-for-six-days-and-counting",
+     "title": "The Weather Network: Winter storms close Yukon's Highway 3",
+     "kind": "limited",
+     "guess": true,
+     "line": [
+      "gwwqJdvgfYrHwF|DiGnDyKzBiOd[cqHbFk\\nUao@`Jsa@tFgQ`IaMjJiGjKiArZ`EfNcEbJcJlxAycCvlAcaDfMaW`eCqyC~pB_|B|Uk^dsA{gCtGuP~CsNpBePhJi_BvDgUfGsQbI}Lt|@cw@h\\ml@hmA{vAzM_Uf_Ay`DjqEgrNvKoY|HmMbo@mu@byBc_D|LkKds@_b@`x@sfA~IaJ|[_Sbx@{TbTiDlTQ`bApKrZaAhyAq`@tPkJb[yVxG}BlfAdPbHqCzUaTxMoF|JaBnTj@jZbKnNxBjK?~y@iK`}@`IdXxJ~Of@vF|AtHrIrMhVzDdCjHt@~JiElVs]nGqFty@aKxGqDvLsMbHiCtlAdK|TFrvCcf@`tAw{@lIqLjH{Wn^cpCfDqN`FaKlGsFzo@wSvJ{G~NgSha@q_AxUe`@ja@y]|SoZtOgPlJ_G|`@kOnN]b^xDvj@b@xM`IvTlXzM|H~_AdHjKtD`m@rt@zIfUzKlj@xK|YfQnV|M|HrN_@beB{w@pKS`[zFtQaCxJaGn\\mb@lJ_HbHkB~z@mHz[oLxKiI~`Am_ApNiHxXyFlF}D~GaKvFePfOg}@h@}OiA{[HcN`AcK|Iic@xEgNdDcFl]y^nQmV~GoDhHq@fHhBhV`PjKz@bKaEtQiUzGaEfHs@tTzBhNcCbMiKt|@ijAxJ}F`XyAdHuCpG{Gx`@wk@~DaDb]qIj_@Y|IyCzoBaeB~FwHvTub@fKaJlk@{\\bt@cg@~GiCpf@aFxJmG|GyL`u@wsBfG_KrHiGnk@}HjOuErhAko@`q@{h@tKgFlTuCjcBmHjIeBhIyGfx@iaAxDkHtF}Pxa@afBbGiRd|@{mBjHoRdTux@~V}}AfHkXzE{LlLwSzjAoqAhDwFncAeoCnEaJ|HiLrg@ig@dPuWtHySzQoz@bHyO|KyKdJoB|c@hFdVkDz`BahA`b@}e@fGuJvFaPlP{n@tO{]rPyTl]{[`N}D`]hHxdAjFvHe@pc@qM"
+     ]
+    }
+   ],
+   "gate": {
+    "name": "凱瑟琳湖 Kathleen Lake",
+    "why": "車能直接開到湖邊，全年都開，營地和步道口也在這裡",
+    "url": "https://parks.canada.ca/pn-np/yt/kluane/visit/services/kathleen",
+    "title": "Parks Canada: Kathleen Lake"
+   },
+   "drive": {
+    "name": "海恩斯公路到克魯恩湖 Haines Road and Alaska Highway",
+    "stops": [
+     "岩石冰川步道 Rock Glacier Trail",
+     "凱瑟琳湖 Kathleen Lake",
+     "凱瑟琳湖公路觀景台 Kathleen Lake Viewpoint",
+     "德札迪亞許河步道 Dezadeash River Trail",
+     "塔恰達爾遊客中心 Thechàl Dhâl' Visitor Centre",
+     "士兵峰步道 Soldier's Summit Trail"
+    ],
+    "note": "由南往北開，到海恩斯章克申先加油，再開約 1 小時到克魯恩湖",
+    "url": "https://parks.canada.ca/pn-np/yt/kluane/visit/services/route-road",
+    "title": "Parks Canada: Kluane, Roadside attractions",
+    "line": [
+     "gvfpJtkqcYr@fLaPhOur@baA_JhIqm@d]}LjKcyBb_Dco@lu@}HlMwKnYkqEfrNg_Ax`D{M~TimAzvAi\\ll@u|@bw@cI|LgGrQwDfUkFb~@d@|EqAzCwC|_@kEfTuGtPesAzgC}Uj^_qB~{BaeCpyCgM`WwlAbaDmxAxcCcJbJgNbEsZaEkKhAkJhGaI`MuFfQaJra@oU`o@cFj\\{YbfHcAvNaBpJoDxKsGxIwsAx|@I~EqBnA",
+     "evxqJ~lhfYrBj^MpJua@hrDeD`LqZvk@wHhSer@~}CqAxOs@bu@mEpxAaJbnByAlLcSpq@w[rg@gaAteC{BjMaApQH`k@_AlXoDfYiFpSye@h_As]|]qLtS{GxTyIdi@uClKueApqBm[nuAqJph@eEjMqIhLuSnLuXjb@uFpVaL~rAaFxOeH`Gec@fGaKpEgdBtqA_jArmAah@`RqJzHcgAz}AsFdSwIb{@oGtYcG~M_e@bq@uWbt@uDjRgJ|`AkGrr@mFlx@uDxn@iDtdA_Ftv@{IreA_ClkAuA`X{CnVee@tnCiJfa@ckD|mMoEdXov@xiGoFdZoHtWko@`iBoXh`Ame@trAwGxX{VluAoFtb@gAv[[`lCdBz^?nOkBtQ{Jn^wBhT_@znAoA|ScGxg@sAbUoAhl@f@|x@mKn{C_DjWce@neBoD|UeApO}HluIf@dOnDzZtv@jqDpL|w@xQ|i@vBrKtE`c@~Btp@`DjRfFdM~GhHfHlBzM^`FzCxDxFzErNlBxTtAls@~Iry@`An]kBvZqHbZk_BfhC{KbHqX\\}H}D"
+    ]
+   }
+  },
+  "liardhotsprings": {
+   "roads": [
+    {
+     "name": "阿拉斯加公路 Alaska Highway",
+     "stretch": "納爾遜堡到育空邊界",
+     "from": "10-01",
+     "to": "04-30",
+     "fixed": true,
+     "how": "一定要用冬季胎，M+S 或雪花標誌都可以",
+     "url": "https://www2.gov.bc.ca/gov/content/transportation/driving-and-cycling/traveller-information/seasonal/winter-driving/winter-tire-and-chain-up-routes",
+     "title": "BC Government: Winter tire and chain routes",
+     "kind": "limited"
+    },
+    {
+     "name": "史密斯河瀑布路 Smith River Falls Road",
+     "stretch": "公路到瀑布停車場",
+     "from": "11-01",
+     "to": "04-30",
+     "fixed": false,
+     "how": "冬天不鏟雪，車開不到觀景點，日期看雪況",
+     "url": "https://bcparks.ca/smith-river-falls-fort-halkett-park/",
+     "title": "BC Parks: Smith River Falls – Fort Halkett Park",
+     "kind": "shut",
+     "guess": true,
+     "line": [
+      "wpnjJ|y}bWmClXiCrNcHoMIgGmAyFoT}Y"
+     ]
+    }
+   ],
+   "gate": {
+    "name": "利亞德溫泉入口 Liard River Hot Springs",
+    "why": "全年開放，停車場一下車就是木棧道，對面能加油",
+    "url": "https://bcparks.ca/liard-river-hot-springs-park/",
+    "title": "BC Parks: Liard River Hot Springs Park"
+   },
+   "drive": {
+    "name": "蒙喬湖到史密斯河 Alaska Highway",
+    "stops": [
+     "蒙喬湖 Muncho Lake",
+     "礦物鹽漬步道 Mineral Licks Trail",
+     "阿爾法溫泉池 Alpha Pool",
+     "提特溪瀑布 Teeter Creek Falls",
+     "史密斯河瀑布 Smith River Falls"
+    ],
+    "note": "由南往北開，把溫泉留到傍晚，天黑前收車",
+    "url": "https://bcparks.ca/muncho-lake-park/",
+    "title": "BC Parks: Muncho Lake Park",
+    "line": [
+     "kxtfJj}r~VsApAiLiIwH{@}c@xIeYdLaM}Doe@jJ_HcCiTsByKjDoHWuCwAcF`BaRgEmHNiNgIkYsDsREog@cMcD_BwH{M{GwCoE@mJxD_HbH_I_@uFvD{HlA{IdTgExDwLhUsLpEqJMmH_JwFE{BjCn@pCeBnBuCVJkHy@gBwFQwH_Gma@qC}H~Q",
+     "s_fgJtis~VcYmAmt@`q@kDvAmb@_Dia@b@iBlDuAlSy@lDkDbFkPnHg~@dy@w[pQgy@pp@sr@dXaNlJ}t@|{@_j@rt@e_@zL{Tt\\cw@th@_LnD}JzGun@ln@ah@ny@aR`Ju\\|FsEtFuF|MaFtHoHjFcNdDeLdQeWjQsM~X}H|b@qOlXxBvM",
+     "{_bhJ~fk_WukAroBmV`[u`@p_@qShYkTvUssAbjAkM~MmPx\\qErMeXxgAkJpPaRhOcNtZwHtUwB|Cw\\pV}ZfBiGdBmM`KiPrAsQeEaMwEuZiUih@iIgLkHiP}SoVmd@yl@m{@wTmRoR{JqOgQiS_DgZuNeFaAas@Gmi@oGyPkMqWcHoK{KuJuC}p@xRk[zDwPrOqUtF_c@nWuYdCeJzIeQh_@{GbEe[lHyFxC{Rl[oFnD}}@aCuGtAoU`[qDrMqFx_@wCbJuYd[eNhVsFfUuCra@_BxKuMj_@{DvPgCvZS`QfCbr@MrKkK`zBcHpp@i@~~@q@tL}C`SkHpYg[`w@}Vn_@_FzKoEvRmF~g@eDdImGtB_c@cTwMGZpA~XxD",
+     "wetiJrtr`WsGzCqHxI}EtLsKf`@kEuIcBk@?gG",
+     "okuiJfst`W_`@xxAqe@puAkH~\\sQviBgAdTsEhpCeBdp@{ArV}R~oBeZt{BkQnsCsAll@_Hvi@qX`z@ekA|kBuHlPyFpPsFlV}EvJipB`nBqdA|wAqHpRwDbRaEh]sIj`@i{AdhEsKnNad@tRcNnLadA|lBkJ`^}H~sA_Ang@~BdfBAv`@{Clz@wBzQkErQkC`X"
+    ]
+   }
+  },
+  "monttremblant": {
+   "roads": [
+    {
+     "name": "公園 2 號路 Route 2",
+     "stretch": "拉馬卡札到園內 1 號路口",
+     "from": "01-01",
+     "to": "12-31",
+     "fixed": false,
+     "how": "封閉中，沒公布重開日期，從西邊不能進公園中部",
+     "url": "https://www.sepaq.com/fr/destinations/parcs-nationaux/mont-tremblant/planifier",
+     "title": "Sépaq: Fermeture temporaire de la route 2",
+     "kind": "shut",
+     "year": 2027,
+     "guess": true,
+     "line": [
+      "g`}yG`ilgM@oA_CM^_Af_@{a@bAmDn@wIG_PaBeDu@sGkCmEkCwAOsAhA_HfOcQv@{UHocAiAaCiD_@mF_FyA_FNcHwBkGQmDhDcLy@cSjFcJh@kJpCmJhRoZdEu[lDm@vAqBcEmBUaLyHaQZaF~HuLrRwAvIyM`CoK|Mea@`CwSzGeI~D}Bx@gL~E}GGmJrA_LdGgQp@gIlByFXyLxBcR\\{OjBiKBoIcEe_@\\gEdCnCpObAjHjBbEjDtBhE|DvC`IaH|AqGTiE|CyDhEmAtF@|@u@h@mEeA}DM}HtIoGtDAlDlDdPvBnF`CbRjBpKcBpIoFvKLdJkJrFr@`JwFjIsBdJMpB}DhJyJLeE_@yBcEqIaAUmBxBkEcDmGqO{C_CuHaMsNaOPkEyA{DJqFuC_MkCyF}CmCwHuMhAcDp@sRu@eR{D}E}IaQwEqFcKgSsCmPvG}Nd@gFaBuV{AeGIsCpE_RxE_BxBcF[qNhCyJIoEaBmHd@_GyAsFf@mHm@sGBsChCgIXaOrBmPiAeEB}CxDeQlCaGdAmIrEwMVgG|JaNjA{DdG{FrIkPfCoNlH{KXcE]uCnA}DFyEv@wBc@}IdA_GcG~DqB@qBaA}HiKePgb@}IkOeEmOeLgP}Hg[sO}MgRs]k@}BLcLy@yKaL}HaEkU_JwQ}EgEmImD_LaTqZkBkQgHaFy@sLdA_O`LkGfCwMtVkMpGi@~Ay@rTiDlIqUpNyB~EuH`KyAn@uHCgOyFsLsJmPcCkIfCaIcC{C@}H`IqEVuAaAeEwKeFsAqGqFeLuPwBeFaMmFwHB{MhB}C`DyAZmPqCoGmDyIQkKmD{LiBs@ZOlEcI~BgIA{DbDsLyFkD^{AwAcG_AuOfCgErBGbS]tA_AJsA{@cCmFcGiDoFe@iIyC{DByFkFmCeLmBoQsBcE[gC_DwEkDcCeGiMoCcJsKcF"
+     ]
+    },
+    {
+     "name": "公園 3 號路 Route 3",
+     "stretch": "魔鬼河區到皮姆比納區",
+     "from": "01-01",
+     "to": "12-31",
+     "fixed": false,
+     "how": "2026 年起施工不能穿越公園，何時恢復沒公布，要從園外繞",
+     "url": "https://www.sepaq.com/fr/destinations/parcs-nationaux/mont-tremblant/planifier",
+     "title": "Sépaq: Mont-Tremblant, planifier",
+     "kind": "shut",
+     "year": 2027,
+     "guess": true,
+     "line": [
+      "mkizG|iteMuNoAaF_FyFgAcEfAgJiAgGl@yC_@gEeEaAmMQeSaEyD[}F{@aBuI_@}CeGiLcMoCiAoD~@}BYiIaLgZjA{H_FsFmA}OkReMlAsAo@kBeHGaDzBwOuGiJiBsGcLsCcN?uAsAwIyYcC{Nm@mKmAyEcFgDc@iCzBsFbEuDzCsQPyJhDwQEuBsBeGiF}F|@sV`CyGhJiF|CkDqA_Hb@mA|LB~BeCjOs@vEyBrA_FtCaDvJiFrE_E|F}IxRqNfG_@rRiMjJ}@zBcB^iE}CmLdCu]dBgEpEuD~DaO|@eK}Ho]?mOy@_LkEqU_Jp@eGuCeHRcBwHj@yQjJoTD}GcByE}FcHoGsLgN}FoDmUBqEpA{DrImKnA{CeDuOhBsGjPyM`MsGjB_MfBiDx_@yJlMqTbKgIrAsDQqCuLoWi@qGJoGuEoMqAe[}@u@oFVyAuCcAeJImKz@qOG_HlBoOdAwCvGoHxCaKlHs\\jCaIjBaSdF}OtBaElGcGlHmR~E}BzByCxEqClCoIvCcDdBqGzDgHl@wOdFwSfCeBjIg@zPsQdN{Q`MyHxUwGtSgQhAyBc@sAd@gDiGiAkCp@FiE"
+     ]
+    }
+   ],
+   "gate": {
+    "name": "魔鬼河區入口 La Diable Entrance",
+    "why": "門羅湖、兩個觀景台和瀑布都在這一區，離翠湖山莊最近",
+    "url": "https://www.tremblantactivities.com/driving-directions-access-at-mont-tremblant-national-park/",
+    "title": "Tremblant Activity Centre: Driving directions"
+   },
+   "drive": {
+    "name": "上湖路到魔鬼瀑布 Chemin du Lac-Supérieur",
+    "stops": [
+     "翠湖山纜車 Panoramic Gondola",
+     "克雷馬耶爾沙灘 Crémaillère Beach",
+     "崖道觀景台 La Corniche Lookout",
+     "曲折瀑布 Chutes-Croches",
+     "魔鬼瀑布 Chute du Diable"
+    ],
+    "note": "沿魔鬼河往北開，冬天先問探索中心以北的路有沒有開",
+    "url": "https://www.mont-tremblant.ca/en/discover-the-5-sectors/summer",
+    "title": "Tourisme Mont-Tremblant: The sectors in summer",
+    "line": [
+     "weayGjnffMSlB`I~JjCj@tE]rCfEfCgCvBjE|FzB|Pcc@fAgJfA}CbHsFtB}HdGaJnLuIdE}FlMuKzRii@VmEeAoK~BoZtDyRpI_KrDiOkBw[xAsJ]sObA{MtFiRb@sEkC}d@^kNbFsJrAoUeFsOgIaGeTxCaGkEcBSkJlHaLjAiMsD_HxAgKIeIqHqFqCoF~@mHcAkGpH}I|@mJfHuFpBaXr@aF}@mGmK\\wCoCsE}@iU_CePLkCtBwCn@{CqAwHBkQoDgD{NeE{@oBfAwIj@q_@tG{`@}UxV{QcDoU`Ay@SoCoFk@uEqDkG{G}FgBRcEtGiFb@{RoMmBEaCvMaDdGu[l[sQbN_Nb[_OzM{KbQaAnCcExa@aHvQiE~HaMtL_K|NwPzKwVz^kKfSuSpOyZnN_NrNqHtCkHzI}NjFmNfMqIpFkEgA_KuNcN{^}IkOeEmOeLgP}DkR_C{GsO}MgRs]q@aEI_UsB_DiIwE}CsRmBgFyIsOgNiHgKqSi[{BkQgHaFy@sLdA_O`LkGfCwMtVkMpGo@hCIlIoCB",
+     "eqzyG|nweMi@zHiDlIqUpNyB~EuH`KyAn@uHCgOyFsLsJmPcCkIfCaIcC{C@}H`IqEVuAaAeEwKeFsAqGqFeLuP}AkEkJcFgL_@{MhBsE`EqQuCoGmDyIQgGqB"
+    ]
+   }
+  },
+  "niagara_ca": {
+   "roads": [
+    {
+     "name": "尼加拉公園大道施工段 Niagara Parkway at Toronto Power",
+     "stretch": "杜佛林群島到 Fraser Hill",
+     "from": "01-01",
+     "to": "12-31",
+     "fixed": false,
+     "how": "舊電廠改建，北向少一線，靠河的人行道封閉，走對街",
+     "url": "https://www.niagaraparks.com/about-us/strategic-projects/redevelopment-of-toronto-power/",
+     "title": "Niagara Parks: Redevelopment of Toronto Power",
+     "kind": "limited",
+     "year": 2027,
+     "line": [
+      "mb{eGjuraNsVz`@_CxB"
+     ]
+    }
+   ],
+   "gate": {
+    "name": "桌岩與 A 停車場 Table Rock & Falls Parking Lot A",
+    "why": "遊客中心全年開，一下車就到馬蹄瀑布邊，也是 WEGO 各線的轉乘點",
+    "url": "https://www.niagaraparks.com/visitor-information/welcome-centres/",
+    "title": "Niagara Parks: Welcome centres"
+   },
+   "drive": {
+    "name": "尼加拉公園大道 Niagara Parkway",
+    "stops": [
+     "杜佛林群島 Dufferin Islands",
+     "桌岩 Table Rock",
+     "維多利亞女王公園 Queen Victoria Park",
+     "漩渦纜車 Whirlpool Aero Car",
+     "尼加拉峽谷步道 Niagara Glen",
+     "花鐘 Floral Clock",
+     "皇后鎮高地 Queenston Heights"
+    ],
+    "note": "沿河全長 56 公里（35 英里），這一段從瀑布往北到皇后鎮高地",
+    "url": "https://www.niagaraparks.com/outdoor-activities/",
+    "title": "Niagara Parks: Outdoor activities",
+    "line": [
+     "u~zeG`}qaNJ|G{CzO{Uj_@sVzPcCNyBy@pAgA",
+     "sy|eGxgtaNmKgGyV{FiQqGyHaIoB{J",
+     "_}~eGrxraN{Q}X}I}DyIa@sFsEeHoAgGqIkT_ImE_DiIiB}GuFe^fHiKfKwAzD]hH}BjGiFxHq@s@sBxBFnBn@`@UbBoHhTwHnNgKlNsA`@gCg@}DaIqA{KJcR",
+     "azefGfuraNbBsQmGmX_R_SaDoFmPcLqF{FwJsTcIwLcJcT{RmNuG_BiZJkIvCcAdA_@|BdDCz@bCOn@",
+     "yvjfG~xmaNmAjC_CbAqHiBwPb@yPhSwAfDeAcAmCn@Ys@"
+    ]
+   }
+  },
+  "whistler": {
+   "roads": [
+    {
+     "name": "海天公路與達菲湖路 Highway 99",
+     "stretch": "馬蹄灣到利洛威特",
+     "from": "10-01",
+     "to": "03-31",
+     "fixed": true,
+     "how": "一定要用冬季胎，M+S 或雪花標誌都可以，沒有會被攔回並罰款",
+     "url": "https://www2.gov.bc.ca/gov/content/transportation/driving-and-cycling/traveller-information/seasonal/winter-driving/winter-tire-and-chain-up-routes",
+     "title": "BC Government: Winter tire and chain routes",
+     "kind": "limited",
+     "line": [
+      "ynzlHnwdoVeIsBgIZoM_A_JzJaHpAcGzDiCDwHiCsBReC|BiFlJsBhAmVTcKbHoIsAeLtAkG`HeEjLiHvE_M_@qIdAwFmGyKgEaPf@uOjHoGiAaVvCwCrCkCfMaFnG{BzIgKpWuCdCoh@jHuXh@yPqAcS?yD{BuDgIsDwCwVcOaRuI_IqB_HuKgOmNyHoNkSkVqI_UoC}BiJaCeNmM_EyAic@}FaNZaKhDgIg@wa@gViMwCqHiHmZyO_MePamAe[}U{MkJI{KtCuMmAaLxAqEo@sDgCaBaD_AcJp@}OqDkKcCqBqEl@cKlQeHt@uIoGkK}C_KcOyI{CwOrFiIVeGzBiLWoc@vRiNpLkKvBwHg@cCmBeCuEyCkXoFcKuO_Nqb@{U{C}EoA{G_Am]sAyIeMcVaG}_@sJkRgCqOuC{FwV_\\oMcGqEkEwUgh@_g@sWko@of@{NwPsv@mU{MfDqMj@_b@`NoKhBi~A`A{FyDcCgEuSms@cCuEeGgG_GsAm}CnIw\\lGoQl@_\\tG}Vm@mJaC_t@gZ{t@}JmFiBgCiCqC_HcEyZaCaJoEkGgG}Ba_@jFsG{@iMoEuHTaL|DuCrC{AtDaD~OgBfDyX|PuIjJ{I~F}a@lIqa@YqMpBeHbFa`@nj@uB|EcEfQwG`KuFtB}WjBwL`C{EdE_GbLiDtDkSbG{h@hYmEHqZcFyF~@cIjEmFf@uYeNcSgAgE|@yKrGiEPgNgBuQ`HwVzE_e@hDoOyCcPxJcb@dJ_E_AyJkLsEaAsJbAkKbLmFp@sEqBuIgKaVwF}F~BgJ|KmFnDqYzAuGtEaEj@oP}F}MtAcEWePoReGsEuLiFoGyEsTsDmFiFmTm[cS{c@kFwCgM_C{OsSmGq@}RrI{Fw@qIuHgHwBiOzEiVX}EiEyFuReCaDel@mTyOiK{RqAyHuBeFqEcS}\\ic@gQaGiAsP@aYwJiJcAoV`C_]fMqEQuM_E{FFmSfEeTjOsEvAgFm@aRaJgBkDyBaKuZ{p@}HmKkXoVuIiMsSug@}M_UgXiW}JcScLeKgCiImCyVgE{LiE}W}Lw^wGgi@HiFvDc[GuKuFo^eHcOcAiH?oEtByTiHqr@`B_ViB}XPeScAsHwEgLe@mGRyMyEyQi@yFkBci@ZeJtBgQeAoHaPwN}OcZyCmDiG}@oOjFaD}@cDcEyF_NiBiIGaLzA}Lm@qGgAmCuKkK_IqNoGgGeBeDw@yHx@mTw@qLcG{WsDcGkEeDwKiAg[nIwG?_FuBy\\s\\_HwEsGeBi`@wCyIbCyMzNoS`Csk@j_@eLj@qEgBuEsEiIgQcAoLfAiKvPg`@tDkTOyJ_H_[z@oO]{FiAkDiEiF}Sw^yGoDmSkBsHgGiGoBmGgR{L}J_I_Ny@_J~BwSnPks@IsSlDiO_@iKwBiGgLsMeHiS}A}JkFeKmX_\\kM_SqJyG}P_GqH[}HpCkG`GeFjCoWrCeQnN{D~AgDh@oP_@}q@fMuLrHmC?gGwCkNrFkL~AcEqA}BkCqMk\\oMgR_HmQiKyDeIiJuB{@mOlA_W_IkNcHsJaQmDeDur@}LgSuKqFOkF`BuXnYiWfDoT~LqVwAiPhCkEm@iD}CiFyI{Qyg@eMaIuQw\\wFwEWyCnCsJe@}@wCTgFkIW{FfAwN{CkKs@yJwEgLwUgV_CuE_B}MeReo@kOkx@sGeGaOoHse@sLeMkFmNuBoGsFkCgEmCwKc@mIb@_N~DkOt@aKFcaCgC_b@D}HrA_HdGyNvCaAtGXdG{Hb@eDG{MmE}_@IiKtDqOfLuLx@iG[mDaD{J{DsZTgGtDoPe@we@sA{DqG_JwAeMqGuJsDsJoE^_EpCgDyLw@yF@iErDwNbBeSaB{Q_B{GiDkF{BkTgE{MQiChBaQhPmPbDqHjAiSs@qVtEkIfHiRzEoHtAkGWoHkB{GDuA|KcKpE{@fByGEsEcHcVyA}Up@mQ~DwPhAyUlDqOCeHmCmX]iK~Bm_@zDkMdBmPt@sVWmOaHmYtBwP@cx@t@{E`MsTxFoRDmn@l@qBjFeElLeb@e@MqAnCgGzFgIrCA_AlGyNNqGxBmP?kBo@eA{GsB\\yEdDkE@sDuELmCfCmF|IgDtKuC|@aDO}GkPoHi\\aGaHcAcDcHqFgEoH_HeHcSmJkIoHkE{@cEoIoGqIuFqFkFiAcU_X_HqCaDkGqJ_GmHwMmJq[wAwBeQoNyFmIeL}EqHiIyVsGwOmH}GsGqKmEsK{KaIsQyF{H{MkDqIEgBuAaEmP[gj@qAeYmIgTgDmB_BwCg@uDCkWc@yC{L}YwLaRwGRyD_AeEuJ_EkA}AgCyA_^mDcKfAsGv@kVyCmPiCiDwIgFkHAa@yCnAwFsJkF_B{EsAgKAyUpBkXa@yLZyJzDg_@dAeUhBmMK}H|Cka@}Aw_@bDcN`EcJ`DgPb@gGKk^|AwGh@eLnBuJ@uDqE{UfCkOPgHwFon@?eVkFgQ}@mH{Ay`@wBqQqD}JkAmJkEeI\\}DfKi^gAqEsBcDy@kGjBsh@k@oReAqH_Wmh@yBuOuHg\\uFeQsCmFqOkcA{EkP{@gJiFuRuD}GyBwIuHmQaFiFoGuOcMiNkD_HwFkE}BoPF_Pk@kHcMkS_Fo_@qD{KuJkKiHyCeGiFsMkUwXsLwYc\\qCgW_EaLyGmHbFoVyBoIkCqCkTmHoGx@qPzJyFNqNqI{EJcI_CaKt@gDiAwIaHcCcHcBeBoDK}RxHkFPgNoC{LeFuCsC}EoAsCwCuIyPkAwQsIeYiKaRcF{B}B}DoBsG{CaUsK_PkE}JkHud@wBsC{G}A}HyHcCaFoAyLmC_IgEsHeFuFsEiAkDwIyGkIkCcF{F_X{BcEoDoCeA{LiHiJqScd@qCuAaGjAqB_@sHyMiL}IsFmWqB_OgDyG_CuAiSb@qScJuHaAwRySeLyGwNqNoGiKuNgCiCiDkH{RqJqFaN}TSwChA_FY{D^iHqI_RiA_I\\}ExF_OkDgSfBm^eQ{v@oGgd@qEwH_EkO{L}PcDcH{LyDcKmHsd@ci@}h@ui@sFcCkJGqX}OuScFcKjFkk@qBsDtA_EtFqEfLyEvF}C`BwI|Age@kA}InBkNrG}VhWo_@xJsKvNqWtIyEiA_NuIcYr@gT{CmEaFsIaTeJeP}DyDuDiKgEeEwDwIcEyCwK_CwSx@{B_B{@oG`AiYhAcIDkMk@oJuBgJuHmJmGkYkGkA}OhFsBiBo@_Hh@gMfEq\\h@kNnEmW`@{GxGqFd@eBE}CcBiHAuJdB{LzBc`@MmKiD{Rc@_RlBiIAuFjAuHDoHsDcKaA{@wIu@mFiCsIc@iCqAiEiGoFuQ{KqScIiIsCePWeKj@Vb@nGjDlF~B\\xDmC}Da[x@mIMoDoAoD}JsDaBcGmJmR{A_MaByFyGiFuHwAgCiDu@yDDwGhAiC~DwAJ{BwAS{K~GuE`A{Cq@kOqL_A_FWyHC{\\}Am\\kFeMs@wP|@wJdI_KL}NaGyfAmPokA}GqQaQiWeFL}GnHqFhB"
+     ]
+    },
+    {
+     "name": "達菲湖路沖毀段 Duffey Lake Road washout",
+     "stretch": "彭伯頓以東約 42 公里",
+     "from": "01-01",
+     "to": "05-31",
+     "fixed": false,
+     "how": "2026 年 11 月山崩沖壞一線，單線輪流放行，完工日未公布",
+     "url": "https://www.drivebc.ca/",
+     "title": "DriveBC: Highway 99 event RIDE-106693",
+     "kind": "limited",
+     "year": 2027,
+     "guess": true,
+     "line": [
+      "iyorH`rziV?yDgD}G"
+     ]
+    },
+    {
+     "name": "白蘭地酒瀑布園門 Brandywine Falls gate",
+     "stretch": "公路到停車場",
+     "from": "11-01",
+     "to": "04-30",
+     "fixed": true,
+     "how": "園門上鎖，只能走路進去，步道冬天不維護",
+     "url": "https://seatoskyparks.com/parks/brandywine-falls-park/",
+     "title": "Sea to Sky Parks: Brandywine Falls",
+     "kind": "shut",
+     "line": [
+      "cckpHzonnVzFuC"
+     ]
+    }
+   ],
+   "gate": {
+    "name": "香農瀑布 Shannon Falls",
+    "why": "從溫哥華來先到這裡，短步道就看得到瀑布，旁邊就是酋長岩和海天纜車",
+    "url": "https://bcparks.ca/shannon-falls-park/",
+    "title": "BC Parks: Shannon Falls Park"
+   },
+   "drive": {
+    "name": "海天公路 Sea to Sky Highway",
+    "stops": [
+     "波托灣 Porteau Cove",
+     "香農瀑布 Shannon Falls",
+     "海天纜車 Sea to Sky Gondola",
+     "白蘭地酒瀑布 Brandywine Falls",
+     "奈恩瀑布 Nairn Falls",
+     "喬弗里湖 Joffre Lakes",
+     "達菲湖 Duffey Lake"
+    ],
+    "note": "可接成 700 公里（435 英里）的海岸山脈環線，要 2 到 4 天",
+    "url": "https://bcparks.ca/duffey-lake-park/",
+    "title": "BC Parks: Duffey Lake Park",
+    "line": [
+     "ynzlHnwdoVeIsBgIZoM_A_JzJaHpAcGzDiCDwHiCsBReC|BiFlJsBhAmVTcKbHoIsAeLtAkG`HeEjLiHvE_M_@qIdAwFmGyKgEaPf@uOjHoGiAaVvCwCrCkCfMaFnG{BzIgKpWuCdCoh@jHuXh@yPqAcS?yD{BuDgIsDwCwVcOaRuI_IqB_HuKgOmNyHoNkSkVqI_UoC}BiJaCeNmM_EyAic@}FaNZaKhDgIg@wa@gViMwCqHiHmZyO_MePamAe[}U{MkJI{KtCuMmAaLxAqEo@sDgCaBaD_AcJp@}OqDkKcCqBqEl@cKlQeHt@uIoGkK}C_KcOyI{CwOrFiIVeGzBiLWoc@vRiNpLkKvBwHg@cCmBeCuEyCkXeBwE{DkFsPqNk^}RkDkEaBmHs@i[gAgJ{C{I_IyMsFa_@cKiSmCqOsCwFsV}[}RyKgFkJuKuYkCyDyl@{Zwi@}a@{NwPsv@mU{MfDqMj@_b@`NoKhBi~A`A{FyDcCgEuSms@cCuEkDeEiGiC}_DbIw\\lGoQl@oWzFoNf@mRwBco@gXkN_E{CI",
+     "sb{nH~ppnVmj@sGwHgDoEkJkGgb@}DuHeEyCqGo@i\\jFqTiG_F?}K~CyDhCqCrFaD~OgBfDyX|PuIjJ{I~F}a@lIog@E_MrE{c@|m@uB|EcEfQwG`KuFtB}WjBwL`C{EdE_GbLiDtDkSbG{h@hYmEHqZcFyF~@cIjEmFf@uYeNcSgAgE|@yKrGiEPgNgBuQ`HwVzE_e@hDoOyCcPxJcb@dJ_E_AyJkLsEaAsJbAkKbLmFp@sEqBuIgKaVwF}F~BgJ|KmFnDqYzAuGtEaEj@oP}F}MtAcEWePoReGsEuLiFoGyEsTsDmFiFmTm[wTaf@aTgHoNgRyCy@kDPcLpGsE`AeGmAoJuHwEaAiOzEiVX}EiEyFuReCaDel@mTyOiK{RqAyHuBeFqEkQmZwP_JiSwHaGiAsP@aYwJiJcAoV`C_]fMqEQuM_E{FFmSfEeTjOsEvAgFm@qMkFkEiEeDyMuZ{p@}HmKkXoVuIiMsSug@}M_UgXiW}HmPgKeJyDyHwD_[gE{LiE}WsGaQsE_QgAcOyCoQOeFdEq^FaHeGcb@eHcOcAiH?oEtByTiHqr@`B_ViB}XPeScAsHkFyN@uSsFqUgBec@MwNfCoTGgFaBeEcPuNsNmXyCmDiG}@_NlFyC[{DqDyGuOiBiIGaLzA}LmA{I}LoM_IqNoGgG{BeFa@yFt@wPI_IeGu\\iE}H}EyDwFoAgJ`AEi@",
+     "kh{pHlonmV_UrGwG?_FuBy\\s\\_HwEsGeBi`@wCyIbCyMzNoS`Csk@j_@eLj@qEgBuEsEiIgQcAoLfAiKvPg`@tDkTOyJ_H_[z@oOi@aHe\\gj@yGoDmSkBsHgGiGoBmGgR{L}J_I_Ny@_J~BwSnPks@IsSlDiO_@iKwBiGgLsMeHiS}A}JkFeKmWwZcS_Yc\\yLg@_Bk@fB_HzAaRvMoWrCeQnN{D~AwUH}q@fMuLrHmC?gGwCkNrFkL~AcEqA}BkCqMk\\oMgR_HmQiKyDeIiJuB{@mOlA_W_IkNcHsJaQmDeDur@}LgSuKqFOkF`BuXnYiWfDoT~LqVwAiPhCkEm@iD}CiFyI{Qyg@eMaIuQw\\wFwEWyCnCsJe@}@wCTgFkIW{FfAwN{CkKs@yJwEgLwUgV_CuE_B}MeReo@kOkx@sGeGaOoHse@sLeMkFmNuBoGsFkCgEmCwKc@mIb@_N~DkOt@aKFcaCgC_b@D}HrA_HdGyNvCaAtGXdG{Hb@eDG{MmE}_@IiKtDqOfLuLx@iG[mDaD{J{DsZTgGtDoPe@we@sA{DqG_JwAeMqGuJsDsJoE^_EpCgDyLw@yF@iErDwNbBeSaB{Q_B{GiDkF{BkTgE{MQiChBaQhPmPbDqHjAiSs@qVtEkIfHiRzEoHtAkGWoHkB{GDuA|KcKpE{@fByGEsEcHcVyA}Up@mQ~DwPhAyUlDqOCeHmCmX]iK~Bm_@zDkMdBmPt@sVWmOaHmYtBwP@cx@t@{E`MsTxFoRDmn@l@qBjFeElLeb@e@MqAnCgGzFgIrCA_AlGyNNqGxBmP?kBo@eA{GsB\\yEdDkE@sDuELmCfCmF|IgDtKuC|@aDO}GkPoHi\\aGaHcAcDcHqFgEoH_HeHcSmJkIoHkE{@cEoIoGqIuFqFkFiAcU_X_HqCaDkGqJ_GmHwMmJq[wAwBeQoNyFmIeL}EqHiIyVsGwOmH}GsGqKmEsK{KaIsQyF{H{MkDqIEgBuAaEmP[gj@qAeYmIgTgDmB_BwCg@uDCkWc@yC{L}YwLaRwGRyD_AeEuJgG_De@wBiA{[mDcKfAsGv@kVyCmPiCiDwIgFkHAa@yCnAwFmH_DiBgCgCcNGwH"
+    ]
+   }
   }
  }
 }
