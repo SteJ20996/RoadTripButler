@@ -1383,10 +1383,11 @@ function openOffered(n) {
   openRoute(x.r);
   toast(t('ofOpened', { route: routeTitle(thisRoute()) }));
 }
+const offeredTours = core.TOURS.filter(x => !x.held);
 // The routes with this name, then those through a stop of this name, the nearest name first, then those in this state or country; the ones that keep most to it first.
 function tourHits(q) {
   const named = [], through = [], near = [], ranks = new Map(), rank = id => { if (!ranks.has(id)) ranks.set(id, nameRank(stopNames(POIS[id]), q)); return ranks.get(id); };
-  for (const x of core.TOURS) {
+  for (const x of offeredTours) {
     const at = x.stops.filter(id => has(haystack().get(id), q));
     if (has(fold([tourName(x), bothSimplified(tourName(x)), x.names?.join('\n') || x.preset.label].join('\n')), q)) named.push({ x, share: 1 });
     else if (at.length) { const best = Math.min(...at.map(rank)), by = at.filter(id => rank(id) === best); through.push({ x, via: x.see.find(id => by.includes(id)) || by[0], rank: best, share: at.length / x.stops.length }); }
@@ -1413,13 +1414,13 @@ function renderTours(q) {
     return;
   }
   if (group === 'TOP') {
-    const from = draft.origin, near = !from ? [] : core.TOURS.map(x => [tourNear(x, from), x]).filter(([mi]) => mi <= FAR_MILES)
+    const from = draft.origin, near = !from ? [] : offeredTours.map(x => [tourNear(x, from), x]).filter(([mi]) => mi <= FAR_MILES)
       .sort((a, b) => a[0] - b[0] || a[1].stops.length - b[1].stops.length).slice(0, 4).map(([, x]) => x);
     $('originBody').innerHTML = (draft.tour ? `<button type="button" class="wide none" data-tour="">${esc(t('tourNone'))}</button>` : '') +
-      part(from ? t('tourNear', { name: nameOf(POIS[from]) }) : '', near) + part(t('tourTop'), core.TOURS.filter(x => x.top && !near.includes(x)).sort((a, b) => a.top - b.top));
+      part(from ? t('tourNear', { name: nameOf(POIS[from]) }) : '', near) + part(t('tourTop'), offeredTours.filter(x => x.top && !near.includes(x)).sort((a, b) => a.top - b.top));
     return;
   }
-  const here = core.TOURS.filter(x => core.continentOf(POIS[x.origin]) === group), inLand = land ? here.filter(x => tourLands(x).includes(land)) : here;
+  const here = offeredTours.filter(x => core.continentOf(POIS[x.origin]) === group), inLand = land ? here.filter(x => tourLands(x).includes(land)) : here;
   // Only countries and states with a route are offered, each with how many run through it.
   const choice = (id, label, all, now, keys, name) => {
     const n = {};
@@ -3914,7 +3915,7 @@ function poiCard(id) {
   body += notice ? `<div class="cut"><h3>${esc(t('notice'))}</h3><p>${esc(content(notice.text))}</p>${sourceHtml(notice)}</div>` : '';
   const intro = DATA.INTROS[id];
   body += `<p>${esc(content(p.summary))}</p>${intro?.text ? `<p>${esc(content(intro.text))}</p>${sourceHtml(intro)}` : ''}${animeHtml(id)}${limitHtml(id)}${parkingHtml(id)}${nightStopsHtml(id)}${stayHtml(DATA.STAYS.stops[id], id)}${sightsHtml(id)}${seaHtml(id)}${airHtml(id)}${ferriesHtml(id)}${hopsHtml(id)}${transitHtml(id)}${wcHtml(id)}${weatherHtml(id)}${passHtml(id)}${parkHtml(id)}`;
-  body += `<h3>${esc(t('truth'))}</h3><p><b>${esc(content(noEmoji(p.truth.badge)))}</b><br>${esc(content(p.truth.fact))}</p>${p.estimated ? `<p class="hint">${esc(t({ advisory: 'safetyAdvisedNote', country: 'safetyCountryNote' }[p.safetyCap] || 'safetyGuessNote'))}</p>` : ''}`;
+  body += `<h3>${esc(t('truth'))}</h3><p><b>${esc(content(noEmoji(p.truth.badge)))}</b><br>${esc(content(p.truth.fact))}</p>${p.estimated || p.safetyCap ? `<p class="hint">${esc(t({ advisory: 'safetyAdvisedNote', country: 'safetyCountryNote' }[p.safetyCap] || 'safetyGuessNote'))}</p>` : ''}`;
   const check = DATA.CHECKS.stops[id];
   body += factsHtml(p) + (check ? sourceHtml({ checked: DATA.CHECKS.checked, sources: check.sources }) + (check.open ? `<p class="hint">${esc(t('cardOpen'))}</p>` : '') : '') + licenceHtml(p) + landHtml(p) + sosHtml(p);
   if (micro) {

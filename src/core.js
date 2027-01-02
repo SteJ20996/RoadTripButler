@@ -1587,9 +1587,11 @@ function createCore(DATA) {
   // best season, or the day to set off on for a route that follows the seasons (`start`), by which a route is laid out until
   // the traveller gives a date, in the app and on the route's own page. inOrder: its stops are visited in the order they
   // are listed. days: how long it takes, where that is more than its drives and a look at each stop.
+  // held: it leads where a government advises against going; its link still opens, but nobody is offered it.
   const TOURS = Object.entries(DATA.TOURS?.trips || {}).map(([id, x]) => {
     const preset = REGION_PRESETS.find(r => r.id === id);
-    return { ...x, id, preset, origin: x.origin || preset.origin, end: x.end || '', stops: x.stops || presetStops(preset), top: DATA.TOURS.top.indexOf(id) + 1,
+    const stops = x.stops || presetStops(preset);
+    return { ...x, id, preset, origin: x.origin || preset.origin, end: x.end || '', stops, top: DATA.TOURS.top.indexOf(id) + 1, held: stops.some(id => POIS[id] && advisedAgainst(POIS[id])),
       day: x.start || `2027-${String(x.months ? x.months[x.months.length >> 1] : 6).padStart(2, '0')}-15` };
   });
   const tour = id => TOURS.find(x => x.id === id);

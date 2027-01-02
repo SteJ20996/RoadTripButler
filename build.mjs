@@ -11,6 +11,7 @@ import { readWords } from './tools/cn_words.mjs';
 import { LOGO_CSS, logoCss } from './tools/logo.mjs';
 import { headOf, introOf, makePages, serverPlaces, SITE_NAME } from './tools/pages.mjs';
 import { lines, makeNames, nameAll } from './tools/tw_names.mjs';
+import { finishWarnings, warnOriginals, warnStops } from './tools/warnings.mjs';
 import { addWinter } from './tools/winter.mjs';
 import { setIceZooms, setSightZooms, setZooms } from './tools/zoom_from.mjs';
 const read = p => readFileSync(new URL(p, import.meta.url), 'utf8');
@@ -36,11 +37,14 @@ for (const [id, { micro, notice }] of Object.entries(JSON.parse(read('data/big_c
   data.CITY_MICRO[id] = micro;
   if (notice) (data.NOTICES ||= {})[id] = notice;
 }
-addStops(data, JSON.parse(read('data/east_parks.json')));
-addStops(data, JSON.parse(read('data/world_stops.json')));
-addStops(data, JSON.parse(read('data/more_stops.json')));
-addStops(data, JSON.parse(read('data/asia_stops.json')));
-addStops(data, JSON.parse(read('data/extra_stops.json')));
+// A warning for a whole country goes on its stops before they are counted into presets, so that none of those leads there.
+const warnings = JSON.parse(read('data/travel_warnings.json'));
+warnOriginals(data, warnings);
+for (const batch of ['east_parks', 'world_stops', 'more_stops', 'asia_stops', 'extra_stops']) {
+  const more = JSON.parse(read(`data/${batch}.json`));
+  warnStops(more.stops, warnings);
+  addStops(data, more);
+}
 addSights(data, JSON.parse(read('data/city_sights.json')));
 addSights(data, JSON.parse(read('data/asia_sights.json')));
 // Which stops the map leaves out when it is zoomed out, and from which zoom each comes in.
@@ -233,6 +237,7 @@ for (const [id, km, t] of rows('data/sea_temps.txt')) {
 }
 data.ZONES = Object.fromEntries(rows('data/timezones.txt').flatMap(([zone, ids]) => ids.split(',').map(id => [id, zone])));
 addCampuses(data, JSON.parse(read('data/universities.json')));
+finishWarnings(data, warnings);
 addPorts(data, JSON.parse(read('data/cruise.json')), JSON.parse(read('data/port_roads.json')), JSON.parse(read('data/cruise_calls.json')), JSON.parse(read('data/road_times.json')));
 setSightZooms(data);
 // Emergency numbers and what to do after a breakdown on a motorway: by country, then by the state, province or city a stop is in

@@ -13,6 +13,7 @@ import { markOf, routePictures } from '../tools/route_pictures.mjs';
 import { slugOf } from '../tools/route_pages.mjs';
 import { readWords } from '../tools/cn_words.mjs';
 import { makeNames, nameAll } from '../tools/tw_names.mjs';
+import { finishWarnings, warnOriginals, warnStops } from '../tools/warnings.mjs';
 import { addWinter } from '../tools/winter.mjs';
 import { setZooms, setSightZooms, pixelsApart, gap, FIRST, SMALL_FROM, LAST, APART, CLOSE, WELL_KNOWN } from '../tools/zoom_from.mjs';
 const read = p => readFileSync(new URL('../' + p, import.meta.url), 'utf8');
@@ -21,7 +22,11 @@ const WORLD = JSON.parse(read('data/world_stops.json'));
 const MORE = JSON.parse(read('data/more_stops.json'));
 const ASIA = JSON.parse(read('data/asia_stops.json'));
 const EXTRA = JSON.parse(read('data/extra_stops.json'));
-const D = [EAST, WORLD, MORE, ASIA, EXTRA].reduce(addStops, JSON.parse(read('data/sjrt01_full_geo_data.json')));
+const WARN = JSON.parse(read('data/travel_warnings.json')), warned = p => !!WARN.countries[/-/.test(p.state) ? p.state.split('-')[1] : ''];
+const D = JSON.parse(read('data/sjrt01_full_geo_data.json'));
+warnOriginals(D, WARN); // as build.mjs does
+for (const batch of [EAST, WORLD, MORE, ASIA, EXTRA]) { warnStops(batch.stops, WARN); addStops(D, batch); }
+finishWarnings(D, WARN);
 movePins(D, JSON.parse(read('data/card_checks.json'))); // the other corrections are texts
 D.ROAD_LINES = JSON.parse(read('data/road_lines.json'));
 D.ROAD_COUNTRIES = JSON.parse(read('data/road_countries.json'));
@@ -111,7 +116,7 @@ test('stops added in Europe, East Asia and Oceania are complete, sourced and apa
   }
   // the overviews take them all; the classic loops stay as they were
   const of = id => core.presetStops(D.REGION_PRESETS.find(r => r.id === id)).length;
-  assert.deepEqual([of('eu_all'), of('ea_all'), of('oc_all'), of('all_global')], [by.EU, by.EA, by.OC, P.filter(p => !['EU-UA', 'MX-CHH'].includes(p.state)).length]);
+  assert.deepEqual([of('eu_all'), of('ea_all'), of('oc_all'), of('all_global')], [by.EU, by.EA, by.OC, P.filter(p => !['EU-UA', 'MX-CHH'].includes(p.state) && !warned(p)).length]);
   assert.deepEqual(['eu_west', 'eu_north', 'ea_jp', 'ea_tw', 'oc_nz'].map(of), [18, 7, 13, 7, 10]);
   for (const r of D.REGION_PRESETS) for (const [, n] of r.label.matchAll(/(\d+) 站/g)) assert.equal(+n, of(r.id), r.label);
 });
@@ -171,10 +176,10 @@ test('the stops added one by one are complete, sourced and joined to the roads',
     assert.ok(all.CLIMATE[id] && all.STAYS.stops[id].min >= 1, id);
     assert.ok(all.LODGING.stops[id] != null, id);
     const of = r => app.presetStops(all.REGION_PRESETS.find(x => x.id === r)).includes(id), red = id === 'ciudadjuarez';
-    assert.equal(p.safety < 45, red, `${id} ${p.safety}`);
+    assert.equal(p.safety < 45, red || warned(p), `${id} ${p.safety}`);
     const china = [...g318, ...SEASIDE.ea_all, ...SHORE.ea_all, ...BEACH.ea_all].includes(id);
     assert.deepEqual([of('all50'), of('all_na'), of('ea_all')], [app.countryOf(p) === 'US' && !AFAR.includes(id), !red && !china && (!famous[id] || famous[id] === 'all_na'), china], id);
-    if (famous[id]) assert.ok(of(famous[id]) && p.safety <= Math.min(...P.filter(q => !q.estimated && q.type === p.type && q.state === p.state).map(q => q.safety)), id);
+    if (famous[id]) assert.ok(of(famous[id]) === !warned(p) && p.safety <= Math.min(...P.filter(q => !q.estimated && q.type === p.type && q.state === p.state).map(q => q.safety)), id);
   }
   assert.equal(app.presetStops(all.REGION_PRESETS.find(x => x.id === 'northeast')).length, 23); // the classic loop stays as it was
   // Real roads, with the hours of the traced way: no straight lines. Rhode Island and Boston are reached by the ferry from Orient Point.
@@ -211,7 +216,7 @@ test('sixteen large cities: quarters, food and parking on the card, real roads t
     assert.ok(SEE.cities[id].length >= 10 && all.PARKING.stops[id] && all.INTROS[id].text.length > 70, id);
     if (rv[id]) assert.ok(rv[id].camps.length, id);
   }
-  assert.match(all.NOTICES.doha.text, /Level 3/);
+  assert.match(all.NOTICES.doha.text, /Level 4/);
   // Doha: Saudi Arabia lies across the only road, so the way in is by air.
   assert.equal(app.legInfo('dubai', 'doha').sea, 'flight');
   const last = { tr_coast: 'alanya', in_south: 'hyderabad', br_coast: 'buzios' };
@@ -586,6 +591,36 @@ test('the third batch is complete and sourced, its safety no higher than its cou
   const of = id => core.presetStops(D.REGION_PRESETS.find(r => r.id === id));
   for (const r of MORE.presets) assert.ok(of(r.id).length >= 5 && of(r.id).includes(r.origin), r.id);
   for (const [id, states] of Object.entries(MORE.overviews)) for (const st of states) assert.ok(of(id).some(x => D.POIS[x].state === st), `${id} ${st}`);
+});
+
+test('a warning for a whole country reaches its cards, scores, presets and suggested routes, and goes away with its entry', () => {
+  const all = pageData(read('index.html')), app = createCore(all), raw = JSON.parse(read('data/sjrt01_full_geo_data.json')), here = Object.values(all.POIS).filter(warned);
+  assert.ok(/^\d{4}-\d\d-\d\d$/.test(WARN.checked) && here.length >= 14 && new Set(here.map(p => p.state)).size === Object.keys(WARN.countries).length);
+  for (const [code, { warning: w, notice }] of Object.entries(WARN.countries)) {
+    assert.ok(['all', 'essential'].includes(w.level) && /^https:\/\/www\.gov\.uk\/foreign-travel-advice\/[a-z-]+$/.test(w.url) && w.updated <= WARN.checked, code);
+    assert.ok(notice.sources.length && notice.sources.every(x => x.title && /^https:/.test(x.url)), code);
+  }
+  for (const t of [...Object.values(WARN.countries).map(c => c.warning.text), ...Object.values(WARN.stops).map(x => x.warning)]) assert.ok(t.length <= 80, t);
+  for (const id of Object.keys(WARN.stops)) assert.ok(warned(all.POIS[id]), id);
+  for (const p of here) {
+    assert.ok(p.advisory.level === WARN.countries[p.state.split('-')[1]].warning.level && all.NOTICES[p.id].checked === WARN.checked, p.id);
+    if (p.type !== 'campus') assert.ok(p.safety <= 25 && p.safetyCap === 'advisory', p.id);
+    for (const r of all.REGION_PRESETS) assert.ok(!app.presetStops(r).includes(p.id) && r.origin !== p.id, `${r.id} ${p.id}`);
+    for (const x of app.TOURS) assert.equal(x.stops.includes(p.id) && !x.held, false, `${x.id} ${p.id}`);
+  }
+  // the routes nobody is offered are the ones through these countries, and no others; their own page says why
+  const held = app.TOURS.filter(x => x.held);
+  assert.deepEqual(held.map(x => x.id), ['jo_south']);
+  assert.ok(held.every(x => x.note && !x.top));
+  const js = read('src/app.js');
+  assert.ok(js.includes('const offeredTours = core.TOURS.filter(x => !x.held);') && js.split('core.TOURS').length === 2);
+  // the catalogue keeps its own scores, and without the entries everything is as it was
+  assert.deepEqual(['dubai', 'abudhabi', 'petra'].map(id => raw.POIS[id].safety), [97, 98, 89]);
+  const none = { ...WARN, countries: {}, stops: {}, origins: {} }, free = structuredClone(raw), label = raw.REGION_PRESETS.map(r => r.label);
+  warnOriginals(free, none); finishWarnings(free, none);
+  assert.deepEqual(free, raw); assert.deepEqual(free.REGION_PRESETS.map(r => r.label), label);
+  // an estimate next door is made from the score of the catalogue, not from the lowered one
+  assert.ok(all.POIS.paphos.safety > 60 && all.POIS.baku.safety > 60);
 });
 
 test('the East Asia batch fills the gaps, is complete and sourced, and its small stops never push a better-known one out of a trip', () => {

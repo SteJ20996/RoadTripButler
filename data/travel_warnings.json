@@ -1,0 +1,124 @@
+{
+ "about": "Governments' warnings that hold for a whole country, as tools/warnings.mjs puts them on its stops. GOV.UK gives the level; the notice says what others say. Take a country out when its warning ends: cards, scores, presets and suggested routes go back by themselves. origins: where an overview starts while its own start lies in such a country.",
+ "checked": "2027-01-02",
+ "countries": {
+  "IL": {
+   "warning": {
+    "level": "essential",
+    "updated": "2027-01-01",
+    "url": "https://www.gov.uk/foreign-travel-advice/israel",
+    "text": "2027/1/1 起全國都是。仍有火箭與無人機攻擊風險，機場和領空可能臨時關閉，請訂閱國土防衛司令部的警報。"
+   },
+   "notice": {
+    "text": "CNN 2027/1/1 報導，以色列暫停所有民航班機，恢復時間要問航空公司。德國外交部（2026/12/15）也勸阻前往以色列各地。分區的顏色只看平時的治安，沒有算進戰事。",
+    "sources": [
+     {
+      "title": "CNN: US and Israel launch renewed airstrikes against Iran (1/1/2027)",
+      "url": "https://www.cnn.com/2027/01/01/world/live-news/us-iran-strikes"
+     },
+     {
+      "title": "German Federal Foreign Office: Israel, travel and safety advice (12/15/2026)",
+      "url": "https://www.auswaertiges-amt.de/de/service/laender/israel-node/israelsicherheit-203814"
+     }
+    ]
+   }
+  },
+  "JO": {
+   "warning": {
+    "level": "essential",
+    "updated": "2027-01-01",
+    "url": "https://www.gov.uk/foreign-travel-advice/jordan",
+    "text": "2027/1/1 起全國都是，敘利亞邊界 3 公里內勸阻一切前往。中東又有軍事行動，機場和領空可能臨時關閉，旅遊保險可能失效。"
+   },
+   "notice": {
+    "text": "德國外交部（2026/10/29）也勸阻非必要前往約旦。情勢變得很快，去之前先看自己國家的警示，再問航空公司有沒有飛、保險賠不賠。",
+    "sources": [
+     {
+      "title": "Auswärtiges Amt: Jordanien, Reise- und Sicherheitshinweise",
+      "url": "https://www.auswaertiges-amt.de/opendata/travelwarning/218008"
+     }
+    ]
+   }
+  },
+  "AE": {
+   "warning": {
+    "level": "essential",
+    "updated": "2027-01-01",
+    "url": "https://www.gov.uk/foreign-travel-advice/united-arab-emirates",
+    "text": "2027/1/1 起全國都是。中東又有軍事行動，局勢可能隨時升高，機場和領空可能臨時關閉，旅遊保險可能失效。"
+   },
+   "notice": {
+    "text": "CNN 2027/1/1 報導，美國國務院把阿聯升到 Level 4（勿前往）。情勢變得很快，去之前先看官方警示，再問航空公司有沒有飛、保險賠不賠。分區的顏色只看平時的治安，沒有算進戰事。",
+    "sources": [
+     {
+      "title": "CNN: US and Israel launch renewed airstrikes against Iran (1/1/2027)",
+      "url": "https://www.cnn.com/2027/01/01/world/live-news/us-iran-strikes"
+     },
+     {
+      "title": "U.S. State Department: United Arab Emirates travel advisory",
+      "url": "https://travel.state.gov/en/international-travel/travel-advisories/united-arab-emirates.html"
+     }
+    ]
+   }
+  },
+  "QA": {
+   "warning": {
+    "level": "essential",
+    "updated": "2027-01-01",
+    "url": "https://www.gov.uk/foreign-travel-advice/qatar",
+    "text": "2027/1/1 起全國都是。中東又有軍事行動，局勢可能隨時升高，機場和領空可能臨時關閉，旅遊保險可能失效。"
+   },
+   "notice": {
+    "text": "CNN 2027/1/1 報導，美國國務院把卡達升到 Level 4（勿前往）。德國外交部（2026/10/29）也不建議前往，當地 2026 年春天曾遭飛彈攻擊。去之前先看官方警示，再問航空公司有沒有飛、保險賠不賠。分區的顏色只看平時的治安，沒有算進戰事。",
+    "sources": [
+     {
+      "title": "CNN: US and Israel launch renewed airstrikes against Iran (1/1/2027)",
+      "url": "https://www.cnn.com/2027/01/01/world/live-news/us-iran-strikes"
+     },
+     {
+      "title": "U.S. State Department: travel advisories",
+      "url": "https://travel.state.gov/en/international-travel/travel-advisories.html"
+     },
+     {
+      "title": "Auswärtiges Amt: Katar, Reise- und Sicherheitshinweise",
+      "url": "https://www.auswaertiges-amt.de/opendata/travelwarning/202280"
+     }
+    ]
+   }
+  },
+  "SA": {
+   "warning": {
+    "level": "essential",
+    "updated": "2027-01-01",
+    "url": "https://www.gov.uk/foreign-travel-advice/saudi-arabia",
+    "text": "2027/1/1 更新：葉門邊界 10 公里內勸阻一切前往，其他地方都是非必要不要前往。機場和領空可能臨時關閉。"
+   },
+   "notice": {
+    "text": "CNN 2027/1/1 報導，美國國務院把沙烏地阿拉伯升到 Level 4（勿前往）。去之前先看官方警示，再問航空公司有沒有飛、保險賠不賠。",
+    "sources": [
+     {
+      "title": "CNN: US and Israel launch renewed airstrikes against Iran (1/1/2027)",
+      "url": "https://www.cnn.com/2027/01/01/world/live-news/us-iran-strikes"
+     }
+    ]
+   }
+  }
+ },
+ "stops": {
+  "jerusalem": {
+   "warning": "2027/1/1 起，英國的以色列和巴勒斯坦兩頁都這樣寫，耶路撒冷全城都在內。舊城示威常臨時發生，容易轉為暴力。",
+   "notice": "CNN 2027/1/1 報導，以色列暫停所有民航班機，恢復時間要問航空公司。德國外交部（2026/12/15）也勸阻前往耶路撒冷全城。分區的顏色只看平時的治安，沒有算進戰事。"
+  },
+  "haifa": {
+   "warning": "2027/1/1 起全國都是，89 號公路（納哈里亞到 Dalton）以北更勸阻一切前往。仍有火箭與無人機攻擊風險。",
+   "notice": "CNN 2027/1/1 報導，以色列暫停所有民航班機，恢復時間要問航空公司。德國外交部（2026/12/15）也勸阻前往以色列各地，85 號公路以北更是強烈勸阻。"
+  },
+  "galilee": {
+   "warning": "2027/1/1 起全國都是，91 號公路以北和戈蘭高地北部更勸阻一切前往。仍有火箭與無人機攻擊風險。",
+   "notice": "CNN 2027/1/1 報導，以色列暫停所有民航班機，恢復時間要問航空公司。德國外交部（2026/12/15）也勸阻前往以色列各地，85 號公路以北更是強烈勸阻。"
+  }
+ },
+ "origins": {
+  "mea_all": "marrakech"
+ }
+}

@@ -5302,33 +5302,20 @@
    ]
   },
   "dubai": {
-   "notice": {
-    "text": "美國國務院把阿聯列為 Level 3（重新考慮是否前往），2026/12/21 續發，理由是恐怖攻擊與武裝衝突；英國外交部說局勢可能突然升高。出發前先查警示、航班與保險是否承保。安全分沒有把這項算進去。",
-    "sources": [
-     {
-      "title": "U.S. State Department: United Arab Emirates travel advisory",
-      "url": "https://travel.state.gov/en/international-travel/travel-advisories/united-arab-emirates.html"
-     },
-     {
-      "title": "GOV.UK: United Arab Emirates travel advice",
-      "url": "https://www.gov.uk/foreign-travel-advice/united-arab-emirates"
-     }
-    ]
-   },
    "fix": {
     "hours": "哈里發塔觀景台時間依票種與日期不同，以票面為準；音樂噴泉每晚 18:00–23:00 每半小時一場",
-    "badge": "夜景科幻感強，先查旅遊警示",
-    "fact": "美國對阿聯列 Level 3（2026/12/21 續發，提到衝突可能快速升高），出發前先查航班與領空；12 月晚上看音樂噴泉很舒服，老城黃金市集也值得逛。"
+    "badge": "夜景科幻感強，但現在不建議前往",
+    "fact": "2027/1/1 起英國建議非必要不要前往，美國據報升到 Level 4（勿前往）。平時 12 月晚上看音樂噴泉很舒服，老城黃金市集也值得逛。"
    },
-   "why": "badge/fact: 'safest in the world' is out of date: US Level 3, renewed 2026-12-21; UK warns of sudden escalation and airspace closures (current 2026-12-24). hours: Burj Khalifa 08:30-23:00 unsupported, sellers conflict. Fountain times confirmed.",
+   "why": "badge/fact: 'safest in the world' is out of date: UK advises against all but essential travel since 2027-01-01; US raised to Level 4 the same day according to CNN (travel.state.gov refuses programs). hours: Burj Khalifa 08:30-23:00 unsupported, sellers conflict. Fountain times confirmed.",
    "sources": [
     {
      "title": "UK FCDO: United Arab Emirates",
      "url": "https://www.gov.uk/foreign-travel-advice/united-arab-emirates"
     },
     {
-     "title": "Dawn: US renews UAE travel advisory, 2026-12-21",
-     "url": "https://www.dawn.com/news/2052842/renewed-us-travel-advisory-warns-of-increased-risk-of-houthi-attacks"
+     "title": "CNN: US and Israel launch renewed airstrikes against Iran (1/1/2027)",
+     "url": "https://www.cnn.com/2027/01/01/world/live-news/us-iran-strikes"
     },
     {
      "title": "Khaleej Times: Dubai Fountain guide",
@@ -5337,27 +5324,14 @@
    ]
   },
   "abudhabi": {
-   "notice": {
-    "text": "美國國務院把阿聯列為 Level 3（重新考慮是否前往），2026/12/21 續發，理由是恐怖攻擊與武裝衝突；英國外交部說局勢可能突然升高。出發前先查警示、航班與保險是否承保。安全分沒有把這項算進去。",
-    "sources": [
-     {
-      "title": "U.S. State Department: United Arab Emirates travel advisory",
-      "url": "https://travel.state.gov/en/international-travel/travel-advisories/united-arab-emirates.html"
-     },
-     {
-      "title": "GOV.UK: United Arab Emirates travel advice",
-      "url": "https://www.gov.uk/foreign-travel-advice/united-arab-emirates"
-     }
-    ]
-   },
    "fix": {
     "hours": "大清真寺 09:00–20:30（週五 11:30–14:30 不開放參觀）；羅浮宮 10:00–18:30（週五至週日至 20:30，週一閉館）",
     "cutoff": "大清真寺 2026 年 9 月起收費，外國訪客 AED 10，請先線上預約；男女都要穿寬鬆長衣褲，女性戴頭巾；距杜拜約 1.5 小時車程",
     "reserve": "大清真寺門票與羅浮宮建議線上預約",
-    "badge": "建築藝術出色，先查旅遊警示",
-    "fact": "傍晚的大清真寺倒影與羅浮宮穹頂光影很美，可從杜拜安排一整天；美國對阿聯列 Level 3（2026/12/21 續發），出發前先查。"
+    "badge": "建築藝術出色，但現在不建議前往",
+    "fact": "2027/1/1 起英國建議非必要不要前往，美國據報升到 Level 4（勿前往）。平時傍晚的大清真寺倒影與羅浮宮穹頂光影很美，可從杜拜安排一整天。"
    },
-   "why": "cutoff/reserve: 'free' -> AED 10 for foreign visitors since September 2026 (operator's FAQ, The National). hours: mosque closes 20:30, not 22:00; Louvre to 20:30 Friday-Sunday. fact/badge: US advisory Level 3, renewed 2026-12-21.",
+   "why": "cutoff/reserve: 'free' -> AED 10 for foreign visitors since September 2026 (operator's FAQ, The National). hours: mosque closes 20:30, not 22:00; Louvre to 20:30 Friday-Sunday. fact/badge: UK advises against all but essential travel since 2027-01-01; US raised to Level 4 according to CNN.",
    "sources": [
     {
      "title": "Sheikh Zayed Grand Mosque Centre: FAQ",
@@ -5368,8 +5342,8 @@
      "url": "https://louvreabudhabi.ae/en/visit/plan-your-visit"
     },
     {
-     "title": "Dawn: US renews UAE travel advisory, 2026-12-21",
-     "url": "https://www.dawn.com/news/2052842/renewed-us-travel-advisory-warns-of-increased-risk-of-houthi-attacks"
+     "title": "CNN: US and Israel launch renewed airstrikes against Iran (1/1/2027)",
+     "url": "https://www.cnn.com/2027/01/01/world/live-news/us-iran-strikes"
     }
    ]
   },
