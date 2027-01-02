@@ -3142,7 +3142,7 @@ test('outside Asia every stop names a campsite, and the few without one are know
   const { parks } = JSON.parse(read('data/parks.json')), us = JSON.parse(read('data/campgrounds_us.json')).parks, own = id => [...camps(id), ...(parks[id]?.camps || []), ...(us[id] || [])];
   const north = P.filter(p => core.continentOf(p) === 'NA' && !['campus', 'port', 'cruise'].includes(p.type)).map(p => p.id);
   assert.deepEqual(north.filter(id => !own(id).length).sort(), ['santodomingo']);
-  assert.deepEqual(north.filter(id => !own(id).some(c => c.rv)).sort(), ['bacalar', 'biscayne', 'canaveral', 'congaree', 'cumberlandgap', 'cumberlandisland', 'drytortugas', 'glacierbay', 'guanajuato', 'haleakala', 'hawaiivolcanoes', 'honolulu', 'isleroyale', 'kauai', 'kenaifjords', 'leonmx', 'maui', 'monterrey', 'puebla', 'puertoescondido', 'puntacana', 'queretaro', 'saguaro', 'sanjosecr', 'santodomingo', 'tamarindo', 'whitesands']); // tents only, or an island without a road
+  assert.deepEqual(north.filter(id => !own(id).some(c => c.rv)).sort(), ['bacalar', 'biscayne', 'canaveral', 'congaree', 'cumberlandgap', 'cumberlandisland', 'drytortugas', 'glacierbay', 'guanajuato', 'haleakala', 'hawaiivolcanoes', 'honolulu', 'isleroyale', 'kauai', 'kenaifjords', 'leonmx', 'monterrey', 'puebla', 'puertoescondido', 'puntacana', 'queretaro', 'saguaro', 'sanjosecr', 'santodomingo', 'tamarindo', 'whitesands']); // tents only, or an island without a road
   // Narok County lets nobody drive their own car through the reserve. Both places that speak of cars there have to say so.
   assert.match(D.POIS.maasaimara.cutoff, /禁止私人車輛獵遊/);
   assert.match(JSON.parse(read('data/city_limits.json')).stops.maasaimara.text, /禁止私人車輛獵遊/);
@@ -3415,7 +3415,7 @@ test('where a car may stay the night: every rule and place names its page, and t
   // what a city says itself: about sleeping in the car, and about a car left on the street
   assert.ok(Object.keys(file.cities).length >= 170);
   for (const [id, topics] of Object.entries(file.cities)) {
-    assert.ok(page.CITY_MICRO[id] && Object.keys(topics).length, id);
+    assert.ok((page.CITY_MICRO[id] || page.SEA.stops[id] || page.CLIMATE[id].sea) && Object.keys(topics).length, id);
     for (const [topic, x] of Object.entries(topics)) {
       const to = `${id} ${topic}`;
       assert.ok(['sleep', 'park'].includes(topic) && ['yes', 'limited', 'no', 'unclear'].includes(x.can), to);
@@ -3437,7 +3437,9 @@ test('where a car may stay the night: every rule and place names its page, and t
     assert.ok(['rest', 'service', 'truckstop', 'lot', 'camp', 'land', 'store'].includes(a.kind) && ['yes', 'no', 'unstated'].includes(a.sleep), to);
     assert.ok(a.note && a.title && /^https?:\/\//.test(a.url), to);
     for (const s of [a.note, a.price, a.open]) if (s) known(s);
+    for (const id of a.also || []) assert.ok(core.seaLegType(id, a.stop) && core.straightMiles(page.POIS[id], a) <= 50, `${to}: for ${id}, across the water and near enough`);
   }
+  assert.ok(file.places.filter(a => a.stop === 'okinawa' && a.also?.includes('zamami')).length >= 2, 'who leaves the car in Naha and crosses to Zamami sees where');
   // the long lists: one maker, one rule, and nothing told that the list does not say
   assert.ok(file.lists.length >= 14 && file.lists.reduce((n, l) => n + l.rows.length, 0) > 400);
   for (const l of file.lists) {
@@ -3461,8 +3463,8 @@ test('which big cities still lack a rule or a place for a car at night is known,
   const night = JSON.parse(read('data/night_stops.json')), park = JSON.parse(read('data/parking.json')).stops, page = pageData(read('index.html')), big = Object.keys(page.CITY_MICRO), rad = Math.PI / 180;
   const km = (a, [lat, lon]) => 6371 * Math.hypot((lon - a.lon) * rad * Math.cos((a.lat + lat) / 2 * rad), (lat - a.lat) * rad);
   const spots = [...night.places.map(p => [p.lat, p.lon]), ...night.lists.flatMap(l => l.rows.map(r => r.slice(0, 2)))];
-  assert.deepEqual(big.filter(id => !spots.some(s => km(page.POIS[id], s) < 40)).sort(), ['accra', 'agadir', 'alexandria', 'bangalore', 'cairo', 'colombo', 'dongshan', 'dongtou', 'khaolak', 'muine', 'mykonos', 'mysore', 'nhatrang', 'phuquoc', 'puducherry', 'qingdao', 'quynhon', 'shanwei', 'tamarindo', 'tangier']);
-  assert.deepEqual(big.filter(id => !night.cities[id]).sort(), ['accra', 'ahmedabad', 'alexandria', 'ankara', 'astana', 'bali', 'bangalore', 'bodrum', 'bremen', 'bukhara', 'buzios', 'cairo', 'cancun', 'chennai', 'chiangmai', 'haiphong', 'huahin', 'hurghada', 'hyderabad', 'johannesburg', 'khaolak', 'kigali', 'maceio', 'muine', 'mumbai', 'mykonos', 'mysore', 'nairobi', 'phuquoc', 'playadelcarmen', 'puducherry', 'pune', 'puntacana', 'quynhon', 'rabat', 'recife', 'samarkand', 'surabaya', 'tunis', 'ulaanbaatar', 'vlore', 'zakynthos']);
+  assert.deepEqual(big.filter(id => !spots.some(s => km(page.POIS[id], s) < 40)).sort(), ['accra', 'alexandria', 'bangalore', 'cairo', 'colombo', 'dongshan', 'dongtou', 'khaolak', 'muine', 'mykonos', 'mysore', 'nhatrang', 'phuquoc', 'puducherry', 'qingdao', 'quynhon', 'shanwei', 'tamarindo', 'tangier']);
+  assert.deepEqual(big.filter(id => !night.cities[id]).sort(), ['accra', 'ahmedabad', 'alexandria', 'ankara', 'astana', 'bangalore', 'bremen', 'bukhara', 'buzios', 'cairo', 'cancun', 'chennai', 'chiangmai', 'haiphong', 'huahin', 'hurghada', 'hyderabad', 'johannesburg', 'khaolak', 'kigali', 'maceio', 'muine', 'mumbai', 'mykonos', 'mysore', 'nairobi', 'phuquoc', 'playadelcarmen', 'puducherry', 'pune', 'puntacana', 'quynhon', 'rabat', 'recife', 'samarkand', 'surabaya', 'tunis', 'ulaanbaatar', 'vlore', 'zakynthos']);
   // A tariff of a parking lot shows that a car may stand there for a night, not that someone may sleep in it.
   const lots = night.places.filter(p => p.kind === 'lot' && /機場停車場|機場長時停車區|火車站|捷運站/.test(p.name));
   assert.ok(lots.length >= 20);

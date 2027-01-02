@@ -38248,6 +38248,116 @@
      "url": "https://www.portaransas.org/listing/i-b-magee-beach-park/801/"
     }
    ]
+  },
+  "qingdao": {
+   "checked": "2027-01-01",
+   "camps": [
+    {
+     "name": "流清河停車場露營車停靠區 Liuqinghe Car Park",
+     "lat": 36.12611,
+     "lon": 120.60775,
+     "rv": true,
+     "hookups": true,
+     "water": true,
+     "reserve": "嶗山區流清河停車場南側，有 6 個自助水電樁，掃碼付費。水電可能故障，訂位和停車費沒有查到",
+     "url": "https://finance.sina.com.cn/roll/2026-04-17/doc-inhuuccq3425316.shtml"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "房车营地少、设施不健全、难盈利......房车之旅面临“行路难”_新浪财经_新浪网",
+     "url": "https://finance.sina.com.cn/roll/2026-04-17/doc-inhuuccq3425316.shtml"
+    }
+   ]
+  },
+  "bali": {
+   "checked": "2027-01-01",
+   "camps": [
+    {
+     "name": "貝都古湖畔營地 Glamour Camping Bedugul",
+     "lat": -8.27693,
+     "lon": 115.16489,
+     "rv": true,
+     "tent": true,
+     "water": true,
+     "showers": true,
+     "price": "每車約 80,000 印尼盾，另加每人約 20,000 印尼盾（2023 年）",
+     "reserve": "電話 +62 813-3915-7886。在湖邊，有露營車位、共用廁所、熱水淋浴，可以加水",
+     "url": "https://bali.live/p/in-a-van-around-bali-rental-of-a-minibus-campgrounds-and-parking-spots",
+     "hearsay": true
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "In a van around Bali. Rental of a minibus, campgrounds, and parking spots.",
+     "url": "https://bali.live/p/in-a-van-around-bali-rental-of-a-minibus-campgrounds-and-parking-spots"
+    }
+   ]
+  },
+  "pattaya": {
+   "checked": "2027-01-01",
+   "camps": [
+    {
+     "name": "綠山動物園露營區 Kab Bua Camping Ground, Khao Kheow Open Zoo",
+     "lat": 13.21492,
+     "lon": 101.05663,
+     "rv": false,
+     "tent": true,
+     "season": "冬季活動，日期看動物園公告",
+     "reserve": "電話 096-065-0535 詢問。離芭達雅約 37 公里，2026 年底跨年開放搭帳。沒寫費用和車能否停帳篷旁",
+     "url": "https://www.khaosod.co.th/around-thailand/news_10513240"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "สวนสัตว์เปิดเขาเขียว ชวนกางเต็นท์ส่งท้ายปีเก่า ต้อนรับปีใหม่ ส่องสัตว์กลางคืน",
+     "url": "https://www.khaosod.co.th/around-thailand/news_10513240"
+    }
+   ]
+  },
+  "maui": {
+   "checked": "2027-01-01",
+   "camps": [
+    {
+     "name": "奧洛瓦盧營地 Camp Olowalu",
+     "lat": 20.80951,
+     "lon": -156.61649,
+     "rv": true,
+     "tent": true,
+     "hookups": false,
+     "showers": true,
+     "rvMaxM": 6.1,
+     "price": "睡自己車上每位成人每晚 35 美元，9 至 17 歲 12 美元，另加稅（2027 年查）",
+     "reserve": "網路預訂；可睡廂型車或車頂帳，不收拖車，離卡胡魯伊機場約 28 公里",
+     "bookUrl": "https://www.camplife.com/518/reservation/step1",
+     "url": "https://www.campolowalu.com/car_camping/"
+    },
+    {
+     "name": "懷阿納帕納帕州立公園 Waiʻānapanapa State Park",
+     "lat": 20.78761,
+     "lon": -156.00305,
+     "rv": true,
+     "tent": true,
+     "price": "外地人每個營位每晚 30 美元（2027 年查）",
+     "reserve": "最早 90 天前上網訂許可；車要改裝成可睡才准停露營車區，在哈納旁",
+     "bookUrl": "https://explore.ehawaii.gov",
+     "url": "https://dlnr.hawaii.gov/dsp/parks/maui/waianapanapa-state-park/"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Car Camping | Camp Olowalu",
+     "url": "https://www.campolowalu.com/car_camping/"
+    },
+    {
+     "title": "Waiʻānapanapa State Park | Division of State Parks",
+     "url": "https://dlnr.hawaii.gov/dsp/parks/maui/waianapanapa-state-park/"
+    }
+   ]
   }
  }
 }
