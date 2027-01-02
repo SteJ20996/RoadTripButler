@@ -159,6 +159,9 @@ const BAY = { all_global: ['puertoplata'], sa_all: ['portoseguro'], eu_all: ['to
 const BAY_US = ['naplesfl', 'southpadre'];
 // nine ordinary towns and thirty-five parks of the American West: monuments, recreation areas, state parks and a national seashore (2027-01-02)
 // seventeen ordinary towns and thirty-one parks of the Midwest, the South, the East and the U.S. Virgin Islands (2027-01-02)
+// eight ordinary towns and twenty-eight parks of Canada (2027-01-02)
+const NORTH_TOWNS = ['kamloops', 'lethbridge', 'sudbury', 'saultstemarieon', 'kingston', 'sherbrooke', 'moncton', 'saintjohn'];
+const NORTH_PARKS = ['kootenay', 'revelstoke', 'wellsgray', 'mtrobson', 'garibaldi', 'manning', 'strathcona', 'kananaskis', 'elkisland', 'dinosaurpp', 'writingonstone', 'cypresshills', 'grasslands', 'princealbert', 'ridingmountain', 'lakesuperiorpp', 'pukaskwa', 'pointpelee', 'sandbanks', 'gaspesie', 'bic', 'saguenay', 'jacquescartier', 'mingan', 'terranova', 'lanseauxmeadows', 'peinp', 'tombstone'];
 const EAST_TOWNS = ['duluth', 'madison', 'siouxfalls', 'fargo', 'springfieldmo', 'springfieldil', 'bentonville', 'lexington', 'chattanooga', 'knoxville', 'huntsville', 'greenvillesc', 'roanoke', 'charlottesville', 'lafayettela', 'ithaca', 'albany'];
 const EAST_PARKS = ['northshore', 'itasca', 'porcupine', 'tahquamenon', 'devilslake', 'effigymounds', 'shawnee', 'ozarkriverways', 'buffaloriver', 'petitjean', 'tallgrass', 'chickasaw', 'wichitamountains', 'bigthicket', 'enchantedrock', 'natchez', 'vicksburg', 'ocmulgee', 'cloudland', 'fallcreekfalls', 'blueridge', 'chimneyrock', 'monongahela', 'naturalbridgeva', 'rickettsglen', 'cherrysprings', 'catskills', 'berkshires', 'myakka', 'crystalriver', 'virginislands'];
 const WEST_TOWNS = ['rapidcity', 'billings', 'grandjunction', 'stgeorge', 'amarillo', 'fresno', 'redding', 'bend', 'missoula'];
@@ -172,11 +175,11 @@ test('the stops added one by one are complete, sourced and joined to the roads',
   for (const [r, l] of Object.entries(LARGE)) for (const id of l) famous[id] = r;
   const first = Object.keys(famous);
   for (const [r, l] of [LARGER, THIRD, FOURTH, FIFTH, SIXTH, { all_global: [...AFAR, 'virginislands'] }, SEVENTH, EIGHTH, SEASIDE, SHORE, BEACH, BAY].flatMap(Object.entries)) for (const id of l) famous[id] = r;
-  assert.deepEqual(ids, [...island, ...north, 'elpaso', 'ciudadjuarez', 'thunderbay', ...g318, ...first, ...LARGE_NA, ...Object.values(LARGER).flat(), ...THIRD_NA, ...Object.values(THIRD).flat(), ...FOURTH_NA, ...Object.values(FOURTH).flat(), ...FIFTH_NA, ...Object.values(FIFTH).flat(), ...Object.values(SIXTH).flat(), ...AFAR, ...Object.values(SEVENTH).flat(), ...SEVENTH_NA, ...Object.values(EIGHTH).flat(), ...EIGHTH_NA, ...Object.values(SEASIDE).flat(), ...SEASIDE_US, ...Object.values(SHORE).flat(), ...SHORE_US, ...Object.values(BEACH).flat(), ...BEACH_US, ...Object.values(BAY).flat(), ...BAY_US, ...WEST_TOWNS, ...WEST_PARKS, ...EAST_TOWNS, ...EAST_PARKS]);
+  assert.deepEqual(ids, [...island, ...north, 'elpaso', 'ciudadjuarez', 'thunderbay', ...g318, ...first, ...LARGE_NA, ...Object.values(LARGER).flat(), ...THIRD_NA, ...Object.values(THIRD).flat(), ...FOURTH_NA, ...Object.values(FOURTH).flat(), ...FIFTH_NA, ...Object.values(FIFTH).flat(), ...Object.values(SIXTH).flat(), ...AFAR, ...Object.values(SEVENTH).flat(), ...SEVENTH_NA, ...Object.values(EIGHTH).flat(), ...EIGHTH_NA, ...Object.values(SEASIDE).flat(), ...SEASIDE_US, ...Object.values(SHORE).flat(), ...SHORE_US, ...Object.values(BEACH).flat(), ...BEACH_US, ...Object.values(BAY).flat(), ...BAY_US, ...WEST_TOWNS, ...WEST_PARKS, ...EAST_TOWNS, ...EAST_PARKS, ...NORTH_TOWNS, ...NORTH_PARKS]);
   for (const id of ids) {
     const p = all.POIS[id];
     for (const k of ['name', 'summary', 'hours', 'cutoff', 'reserve']) assert.ok(p[k]?.length > 1, `${id} ${k}`);
-    assert.match(p.name, /^[\p{Script=Han}—（）]+ [\p{Script=Latin} .&–-]+$/u);
+    assert.match(p.name, /^[\p{Script=Han}—（）]+ [\p{Script=Latin} .'&–-]+$/u);
     for (const l of ['ko', 'ja', 'fr', 'es', 'pt', 'ar']) assert.ok(p.i18n[l] || l === 'pt', `${id} ${l}`);
     assert.ok(p.truth.badge && p.truth.fact && /^https:/.test(p.resUrl), id);
     assert.ok(p.sources.length >= 5 && p.sources.every(s => s.title && /^https?:/.test(s.url)), id); // two of Tibet's news sites only answer on http
@@ -289,6 +292,51 @@ test('seventeen towns and thirty-one parks of the Midwest, the South and the Eas
   assert.match(all.GUIDES.virginislands.access.note, /聖湯瑪斯島/);
   // the two Springfields are told apart, in names and on the way
   assert.ok(/密蘇里/.test(all.POIS.springfieldmo.name) && /伊利諾/.test(all.POIS.springfieldil.name) && app.legInfo('springfieldmo', 'springfieldil').miles > 250);
+});
+
+test('eight towns and twenty-eight parks of Canada: guides for the parks, quarters for the towns, real roads, the ferries of the St. Lawrence and routes of their own', () => {
+  const all = pageData(read('index.html')), app = createCore(all), rv = JSON.parse(read('data/rv_cities.json')).cities, wc = JSON.parse(read('data/toilets.json')).cities;
+  assert.deepEqual([NORTH_TOWNS.length, NORTH_PARKS.length], [8, 28]);
+  for (const id of NORTH_TOWNS) {
+    const m = all.CITY_MICRO[id], tiers = m.zones.map(z => z.tier);
+    assert.ok(tiers.filter(t => t === 'safe').length > 1 && tiers.length >= 2 && m.foods.length === 5 && m.viral.length === 2, id);
+    assert.ok(SEE.cities[id].length >= 8 && all.PARKING.stops[id] && rv[id].camps.length && wc[id]?.list.length, id);
+  }
+  for (const id of NORTH_PARKS) {
+    const g = all.GUIDES[id];
+    assert.ok(all.POIS[id].type === 'park' && g.viewpoints.length >= 5 && g.hazards.length && g.camps.length && all.PARK_ROADS.parks[id] && !rv[id], id);
+    assert.ok(all.PASSES.stops[id] && !all.PASSES.stops[id].atb, `${id}: no pass of the United States`);
+  }
+  for (const id of [...NORTH_TOWNS, ...NORTH_PARKS]) assert.ok(all.INTROS[id].text.length > 60 && app.countryOf(all.POIS[id]) === 'CA', id);
+  // what the towns and parks say of a night in the car was looked up for all; these say nothing
+  assert.deepEqual([...NORTH_TOWNS, ...NORTH_PARKS].filter(id => !all.NIGHTS.cities[id]), ['kamloops', 'gaspesie', 'bic', 'jacquescartier', 'lanseauxmeadows']);
+  // the six parks of Canada that had no guide
+  for (const id of ['drumheller', 'kluane', 'liardhotsprings', 'monttremblant', 'niagara_ca', 'whistler']) assert.ok(all.GUIDES[id].viewpoints.length >= 4 && all.GUIDES[id].entrances.length && all.PARK_ROADS.parks[id] && !rv[id], id);
+  const routes = {
+    ca_badlands: ['calgary', 'drumheller', 'dinosaurpp', 'cypresshills', 'writingonstone', 'lethbridge', 'waterton'],
+    ca_bc: ['vancouver', 'manning', 'kelowna', 'revelstoke', 'wellsgray', 'kamloops', 'whistler', 'garibaldi'],
+    ca_island: ['victoria_bc', 'tofino', 'strathcona'],
+    ca_prairie: ['winnipeg', 'ridingmountain', 'princealbert', 'saskatoon', 'cypresshills', 'grasslands', 'regina'],
+    ca_superior: ['sudbury', 'saultstemarieon', 'lakesuperiorpp', 'pukaskwa', 'thunderbay'],
+    ca_swon: ['toronto', 'niagara_ca', 'pointpelee', 'bruce'],
+    ca_whales: ['quebec_city', 'jacquescartier', 'saguenay', 'mingan'],
+    ca_nl: ['stjohns', 'terranova', 'grosmorne', 'lanseauxmeadows'],
+    ca_klondike: ['whitehorse', 'kluane', 'tok', 'dawsoncity', 'tombstone']
+  };
+  for (const [id, want] of Object.entries(routes)) {
+    const x = app.tour(id), way = [x.origin, ...x.stops, x.end].filter((s, i, l) => s && (!i || s !== l[i - 1])); assert.deepEqual(way, want, id);
+    for (let i = 1; i < way.length; i++) assert.ok(!app.legInfo(way[i - 1], way[i]).sea && app.roadBetween(way[i - 1], way[i]).pts().length > 5, `${id} ${way[i - 1]} ${way[i]}`);
+  }
+  for (const [id, stops] of Object.entries({ ca_rockies: ['kananaskis', 'kootenay', 'mtrobson'], ca_alberta: ['elkisland'], ca_ontario: ['sudbury', 'kingston', 'sandbanks'], ca_quebec: ['jacquescartier', 'bic', 'gaspesie', 'sherbrooke'], ca_maritimes: ['saintjohn', 'moncton', 'peinp'] })) for (const s of stops) assert.ok(app.tour(id).stops.includes(s) || app.tour(id).end === s, `${id} by way of ${s}`);
+  // the two towns called Saint John and Sainte Marie are told apart from St. John's and the one in Michigan
+  assert.ok(/新布藍茲維/.test(all.POIS.saintjohn.name) && /安大略/.test(all.POIS.saultstemarieon.name) && app.legInfo('saintjohn', 'stjohns').sea);
+  // Strathcona lies on Vancouver Island, Terra Nova and L'Anse aux Meadows on Newfoundland, Prince Edward Island is joined by its bridge
+  for (const id of ['victoria_bc', 'tofino']) assert.ok(!app.legInfo(id, 'strathcona').sea, id);
+  assert.ok(app.legInfo('vancouver', 'strathcona').sea === 'ferry' && !app.legInfo('stjohns', 'terranova').sea && !app.legInfo('grosmorne', 'lanseauxmeadows').sea && app.legInfo('capebreton', 'terranova').sea && !app.legInfo('moncton', 'peinp').sea);
+  // over the lower St. Lawrence a ferry spares the way round by Québec City
+  for (const [a, b] of [['bic', 'saguenay'], ['gaspesie', 'mingan'], ['forillon', 'mingan']]) { const x = app.byFerry(a, b); assert.ok(x && x.hours < x.road - 2, `${a} ${b}`); }
+  // Highwood Pass is shut from December 1 to June 14: what the map says of the road and what a trip in winter does
+  const pass = all.PARK_ROADS.parks.kananaskis.roads.find(r => /Highwood Pass/.test(r.name)); assert.deepEqual([pass.from, pass.to, pass.kind, pass.through], ['12-01', '06-14', 'shut', true]);
 });
 
 test('Stonehenge, Ephesus, Pamukkale and Boracay: by the road that is there, with fees, camps and what may not be driven', () => {
@@ -3641,7 +3689,7 @@ test('which big cities still lack a rule or a place for a car at night is known,
   const km = (a, [lat, lon]) => 6371 * Math.hypot((lon - a.lon) * rad * Math.cos((a.lat + lat) / 2 * rad), (lat - a.lat) * rad);
   const spots = [...night.places.map(p => [p.lat, p.lon]), ...night.lists.flatMap(l => l.rows.map(r => r.slice(0, 2)))];
   assert.deepEqual(big.filter(id => !spots.some(s => km(page.POIS[id], s) < 40)).sort(), ['accra', 'alexandria', 'bangalore', 'cairo', 'charlottesville', 'colombo', 'dongshan', 'dongtou', 'khaolak', 'muine', 'mykonos', 'mysore', 'nhatrang', 'phuquoc', 'puducherry', 'qingdao', 'quynhon', 'shanwei', 'tamarindo', 'tangier']);
-  assert.deepEqual(big.filter(id => !night.cities[id]).sort(), ['accra', 'ahmedabad', 'alexandria', 'ankara', 'astana', 'bangalore', 'bremen', 'bukhara', 'buzios', 'cairo', 'cancun', 'chattanooga', 'chennai', 'chiangmai', 'haiphong', 'huahin', 'hurghada', 'hyderabad', 'johannesburg', 'kalamata', 'khaolak', 'kigali', 'knoxville', 'kuantan', 'lafayettela', 'maceio', 'muine', 'mumbai', 'mykonos', 'mysore', 'nairobi', 'phuquoc', 'playadelcarmen', 'portoseguro', 'puducherry', 'puertoplata', 'pune', 'puntacana', 'quynhon', 'rabat', 'recife', 'samarkand', 'springfieldil', 'springfieldmo', 'surabaya', 'tropea', 'tunis', 'ulaanbaatar', 'varkala', 'vlore', 'xingcheng', 'zakynthos']);
+  assert.deepEqual(big.filter(id => !night.cities[id]).sort(), ['accra', 'ahmedabad', 'alexandria', 'ankara', 'astana', 'bangalore', 'bremen', 'bukhara', 'buzios', 'cairo', 'cancun', 'chattanooga', 'chennai', 'chiangmai', 'haiphong', 'huahin', 'hurghada', 'hyderabad', 'johannesburg', 'kalamata', 'kamloops', 'khaolak', 'kigali', 'knoxville', 'kuantan', 'lafayettela', 'maceio', 'muine', 'mumbai', 'mykonos', 'mysore', 'nairobi', 'phuquoc', 'playadelcarmen', 'portoseguro', 'puducherry', 'puertoplata', 'pune', 'puntacana', 'quynhon', 'rabat', 'recife', 'samarkand', 'springfieldil', 'springfieldmo', 'surabaya', 'tropea', 'tunis', 'ulaanbaatar', 'varkala', 'vlore', 'xingcheng', 'zakynthos']);
   // A tariff of a parking lot shows that a car may stand there for a night, not that someone may sleep in it.
   const lots = night.places.filter(p => p.kind === 'lot' && /機場停車場|機場長時停車區|火車站|捷運站/.test(p.name));
   assert.ok(lots.length >= 20);

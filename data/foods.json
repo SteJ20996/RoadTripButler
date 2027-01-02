@@ -19229,6 +19229,497 @@
     "note": "683 Broadway, Quackenbush House",
     "checked": "2027-01-02"
    }
+  ],
+  "kamloops": [
+   {
+    "name": "🥕 Kamloops Farmers' Market 農夫市集",
+    "cuisine": "market",
+    "kind": "market",
+    "why": "辦了四十多年，買水果、麵包和手工小物，週六、週三早上最熱鬧",
+    "lat": 50.67406,
+    "lon": -120.33519,
+    "url": "https://kamloopsfarmersmarket.com/",
+    "title": "Kamloops Farmers' Market",
+    "note": "Sat 8:30-12:30, 200 block of St. Paul St, April 17 to October 30, 2027. Wed 8:30-13:30, 400 block of Victoria St, May 5 to October 27, 2027. Winter: Sat 10:00-14:00, 140 Laburnum St, until April 10, 2027",
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "🍷 Brownstone 老銀行裡的在地餐館",
+    "cuisine": "canadian",
+    "kind": "restaurant",
+    "why": "2004 年開在 1904 年的老銀行裡，麵包和冷肉自己做，香草種在中庭",
+    "lat": 50.6764,
+    "lon": -120.33872,
+    "url": "https://www.brownstone-restaurant.com/",
+    "title": "Brownstone Restaurant",
+    "note": "118 Victoria St",
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "🍳 Hello Toast 老街早午餐",
+    "cuisine": "breakfast",
+    "kind": "restaurant",
+    "why": "開了二十多年的早午餐小店，招牌是自製佛卡夏上的班尼迪克蛋",
+    "lat": 50.67595,
+    "lon": -120.33108,
+    "url": "https://www.tourismkamloops.com/listings/hello_toast/",
+    "title": "Tourism Kamloops: Hello Toast",
+    "note": "428 Victoria St, daily until 14:00",
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "🥞 Amsterdam Restaurant 荷蘭煎餅",
+    "cuisine": "dutch",
+    "kind": "restaurant",
+    "why": "1 號公路旁開了二十多年，又薄又大的荷蘭煎餅，鹹的甜的都有",
+    "lat": 50.68005,
+    "lon": -120.27188,
+    "url": "https://www.tourismkamloops.com/listings/amsterdam_restaurant/",
+    "title": "Tourism Kamloops: Amsterdam Restaurant",
+    "note": "111 Oriole Rd, unit 1",
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "🥪 Erwin's 老麵包店三明治",
+    "cuisine": "bakery",
+    "kind": "restaurant",
+    "why": "開了幾十年的烘焙坊，用自家麵包夾三明治，還有香腸捲，帶去湖邊野餐",
+    "lat": 50.68478,
+    "lon": -120.32308,
+    "url": "https://www.tourismkamloops.com/listings/erwins_fine_baking_and_delicatessen/",
+    "title": "Tourism Kamloops: Erwin's Fine Baking and Delicatessen",
+    "note": "419 Mt Paul Way",
+    "checked": "2027-01-02"
+   }
+  ],
+  "lethbridge": [
+   {
+    "name": "🍕 Two Guys & A Pizza Place 手工披薩",
+    "cuisine": "pizza",
+    "kind": "restaurant",
+    "why": "2002 年開店，拿過加拿大最佳披薩獎，還有 100 種精釀啤酒",
+    "lat": 49.6955,
+    "lon": -112.83115,
+    "url": "https://www.twoguyspizza.ca/about",
+    "title": "Two Guys and A Pizza Place: About",
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "🍝 Streatside Eatery 家常菜小館",
+    "cuisine": "american",
+    "kind": "restaurant",
+    "why": "1987 年開到現在，義大利麵和起司蛋糕有名；週日、週一休息",
+    "lat": 49.6952,
+    "lon": -112.83515,
+    "url": "https://www.streatsideeatery.com/",
+    "title": "Streatside Eatery",
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "☕ The Penny Coffee House 老咖啡館",
+    "cuisine": "cafe",
+    "kind": "restaurant",
+    "why": "1990 年開業，熱湯、現烤糕點和咖啡，牆上掛本地人的畫",
+    "lat": 49.69453,
+    "lon": -112.83993,
+    "url": "https://tourismlethbridge.com/place/the-penny-coffee-house",
+    "title": "Tourism Lethbridge: The Penny Coffee House",
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "🍣 O-Sho Japanese Restaurant 日本料理",
+    "cuisine": "japanese",
+    "kind": "restaurant",
+    "why": "開了近 20 年，有壽司吧和榻榻米包廂",
+    "lat": 49.69509,
+    "lon": -112.84157,
+    "url": "https://tourismlethbridge.com/place/o-sho-japanese-restaurant",
+    "title": "Tourism Lethbridge: O-Sho Japanese Restaurant",
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "🌽 Lethbridge Farmers' Market 農夫市集",
+    "cuisine": "market",
+    "kind": "market",
+    "why": "1962 年辦到現在，6 月到 10 月週六 8:00 到 13:00",
+    "lat": 49.68784,
+    "lon": -112.78561,
+    "url": "https://tourismlethbridge.com/event/lethbridge-farmers-markets",
+    "title": "Tourism Lethbridge: Farmers' Markets",
+    "checked": "2027-01-02"
+   }
+  ],
+  "sudbury": [
+   {
+    "name": "🥪 Regency Bakery & Deli 香料烤豬肉三明治",
+    "cuisine": "italian",
+    "kind": "restaurant",
+    "why": "1984 年開的義式烘焙坊，自製本地名菜：蒔蘿大蒜烤豬肉 porketta",
+    "lat": 46.46236,
+    "lon": -81.01075,
+    "url": "https://regencybakery.com/",
+    "title": "Regency Bakery & Deli",
+    "note": "1355 Regent St. Year and porketta: Northern Ontario Travel, December 28, 2026",
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "🎲 The Beef 'n Bird 烤豬肉賓果酒館",
+    "cuisine": "pub",
+    "kind": "restaurant",
+    "why": "開了約 50 年的酒館，週六下午玩賓果，獎品就是烤豬肉",
+    "lat": 46.4764,
+    "lon": -81.02048,
+    "url": "https://northernontario.travel/sudbury/porketta-bingo-sudbury",
+    "title": "Northern Ontario Travel: Porketta bingo roundup",
+    "note": "Porketta sandwich on the regular menu. Named again in the tourist board's article of April 15, 2026",
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "🥙 Apollo Restaurant 希臘家庭餐館",
+    "cuisine": "greek",
+    "kind": "restaurant",
+    "why": "1970 年開到現在，同一家人做慕沙卡、烤羊排和串烤",
+    "lat": 46.49902,
+    "lon": -80.96934,
+    "url": "https://www.apollorestaurant.ca/",
+    "title": "Apollo Restaurant",
+    "note": "On the Kingsway. Listed by the tourist board on December 27, 2026",
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "🍩 Leinala's Bakery 芬蘭烘焙坊",
+    "cuisine": "bakery",
+    "kind": "restaurant",
+    "why": "1961 年開的芬蘭老店，買豆蔻麵包 pulla 和豬形果醬甜甜圈",
+    "lat": 46.45402,
+    "lon": -81.00611,
+    "url": "https://northernontario.travel/sudbury/breweries-and-bakeries-sudbury",
+    "title": "Discover Sudbury: Breweries and bakeries in Sudbury, December 28, 2026",
+    "note": "1769 Regent St, in the South End",
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "🥕 Sudbury Market 農夫市集",
+    "cuisine": "market",
+    "kind": "market",
+    "why": "全年週六 9:00 到 14:00 在室內，6 到 10 月週四另有露天場",
+    "lat": 46.49374,
+    "lon": -80.99281,
+    "url": "https://www.sudburymarket.ca/",
+    "title": "Sudbury Market",
+    "note": "Indoor market in Elm Place, outdoor market Thursdays 14:00 to 18:00 at Paris and York Streets",
+    "checked": "2027-01-02"
+   }
+  ],
+  "saultstemarieon": [
+   {
+    "name": "🍝 Aurora's 家傳義大利麵與披薩",
+    "cuisine": "italian",
+    "kind": "restaurant",
+    "why": "1949 年開的家族餐館，千層麵、肉丸三明治都自己做",
+    "lat": 46.5388,
+    "lon": -84.31281,
+    "url": "https://aurorasrestaurant.com",
+    "title": "Aurora's Restaurant",
+    "note": "Hillside location near Second Line East. Year: Northern Ontario Travel, February 9, 2026",
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "🍔 Ernie's Coffee Shop 復古小館漢堡",
+    "cuisine": "diner",
+    "kind": "restaurant",
+    "why": "1971 年開到現在，桌上有迷你點唱機，招牌是 Ernie 漢堡",
+    "lat": 46.51741,
+    "lon": -84.34085,
+    "url": "https://northernontario.travel/sault-ste-marie/best-restaurants",
+    "title": "Northern Ontario Travel: Top places to eat in Sault Ste. Marie, February 9, 2026",
+    "note": "Visitor guide 2026/2027 says 'over 40 years'",
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "🥤 Stackburger 手工漢堡與奶昔",
+    "cuisine": "burgers",
+    "kind": "restaurant",
+    "why": "開了 10 年以上的市中心漢堡店，薯條手切，奶昔照老方法做",
+    "lat": 46.5098,
+    "lon": -84.33213,
+    "url": "https://northernontario.travel/sault-ste-marie/best-restaurants",
+    "title": "Northern Ontario Travel: Top places to eat in Sault Ste. Marie, February 9, 2026",
+    "note": "Indigenous-owned (visitor guide 2026/2027)",
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "🍕 Giovanni's 義式家庭餐館",
+    "cuisine": "italian",
+    "kind": "restaurant",
+    "why": "1978 年開到現在的義大利餐館，午餐和晚餐每天有特餐",
+    "lat": 46.54214,
+    "lon": -84.31881,
+    "url": "https://saulttourism.com/wp-content/uploads/2026/06/SSM_Visitor_Guide_book_2026_web_rev.pdf",
+    "title": "Tourism Sault Ste. Marie: Visitor Guide 2026/2027 (PDF)",
+    "note": "516 Great Northern Road. From its own notice in the official visitor guide, its site does not allow reading",
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "🧀 Soo MRKT 室內農夫市集",
+    "cuisine": "market",
+    "kind": "market",
+    "why": "全年週六 9:00 到 14:00，40 多攤賣農產、楓糖漿和烘焙",
+    "lat": 46.50908,
+    "lon": -84.33083,
+    "url": "https://soomarket.ca/",
+    "title": "Soo Market",
+    "note": "73 Brock Street beside the Downtown Plaza, formerly the Mill Market. 40 vendors: visitor guide 2026/2027",
+    "checked": "2027-01-02"
+   }
+  ],
+  "kingston": [
+   {
+    "name": "🍽️ Chez Piggy 石砌馬廄餐館",
+    "cuisine": "international",
+    "kind": "restaurant",
+    "why": "1979 年開在石灰岩馬廄裡，中庭露台吃飯，週日有早午餐",
+    "lat": 44.23126,
+    "lon": -76.48146,
+    "url": "https://www.chezpiggy.ca/home/",
+    "title": "Chez Piggy",
+    "note": "Lunch Monday to Saturday from 11:30, dinner daily, Sunday brunch 10:00 to 14:00 (January 2027)",
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "🍺 Kingston Brewing Company 老釀酒館",
+    "cuisine": "pub",
+    "kind": "restaurant",
+    "why": "1986 年開的酒館，28 支安大略精釀生啤，不收小桌訂位",
+    "lat": 44.22928,
+    "lon": -76.48122,
+    "url": "https://www.kingstonbrewing.ca/",
+    "title": "The Kingston Brewing Company",
+    "note": "34 Clarence St. Closed December 24 and 25 and January 1",
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "🥕 Kingston Public Market 安大略最老市集",
+    "cuisine": "market",
+    "kind": "market",
+    "why": "市政廳後面的露天攤，買當季蔬果、麵包、蜂蜜和果醬",
+    "lat": 44.23011,
+    "lon": -76.48117,
+    "url": "https://www.cityofkingston.ca/activities-and-recreation/farmers-market/kingston-public-market",
+    "title": "City of Kingston: Kingston Public Market",
+    "note": "Tuesday, Thursday, Saturday. April to October 8:30 to 17:00, November to March 9:00 to 17:00",
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "🥩 Black Dog Tavern 法式小酒館",
+    "cuisine": "french",
+    "kind": "restaurant",
+    "why": "15 年來用認證的本地食材，做炭烤牛排、淡菜和蝸牛",
+    "lat": 44.23072,
+    "lon": -76.48201,
+    "url": "https://www.visitkingston.ca/listings/black-dog-tavern/dining/",
+    "title": "Visit Kingston: Black Dog",
+    "note": "69 Brock St",
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "🍦 White Mountain Homemade Ice Cream 自製冰淇淋",
+    "cuisine": "ice_cream",
+    "kind": "restaurant",
+    "why": "好幾代人夏天都來的老店，冰淇淋全在店裡做，買了走去湖邊",
+    "lat": 44.22867,
+    "lon": -76.48133,
+    "url": "https://www.visitkingston.ca/stories/the-ultimate-kingston-ice-cream-bucket-list/",
+    "title": "Visit Kingston: The ultimate Kingston ice cream bucket list",
+    "note": "176 Ontario St",
+    "checked": "2027-01-02"
+   }
+  ],
+  "sherbrooke": [
+   {
+    "name": "🐟 Siboire Dépôt 老車站釀酒館",
+    "cuisine": "pub",
+    "kind": "restaurant",
+    "why": "2007 年開在舊火車站裡，招牌是炸魚薯條，配自釀啤酒",
+    "lat": 45.4004,
+    "lon": -71.88833,
+    "url": "https://www.easterntownships.org/things-to-do/876/siboire-depot",
+    "title": "Eastern Townships Tourism: Siboire Dépôt",
+    "note": "80 rue du Dépôt. Other branches in the city and in Montreal",
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "🍺 La Mare au Diable 紅磚老屋酒館",
+    "cuisine": "pub",
+    "kind": "restaurant",
+    "why": "2003 年開的老牌釀酒館，維多利亞式磚屋裡吃飯喝酒，夏天有大露台",
+    "lat": 45.40084,
+    "lon": -71.89161,
+    "url": "https://www.lamareaudiable.ca/",
+    "title": "La Mare au Diable",
+    "note": "151 rue King Ouest. Dinner",
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "🧀 Marché de la Gare 舊車站市集",
+    "cuisine": "market",
+    "kind": "market",
+    "why": "1910 年的車站，裡面全年賣起司、香腸和義式冰淇淋，夏天外面擺菜攤",
+    "lat": 45.39661,
+    "lon": -71.89757,
+    "url": "https://www.marchedelagare.com/",
+    "title": "Marché de la gare de Sherbrooke",
+    "note": "2026: outdoor market Saturdays June 6 to October 24 and Fridays June 19 to October 16",
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "🍦 Laiterie de Coaticook 酪農冰淇淋",
+    "cuisine": "ice_cream",
+    "kind": "restaurant",
+    "why": "1940 年起的家族乳品廠，冰淇淋和當天的新鮮起司，旁邊有小牛奶博物館",
+    "lat": 45.15686,
+    "lon": -71.80098,
+    "url": "https://laiteriedecoaticook.com/en/dairy-bar",
+    "title": "Laiterie de Coaticook: Dairy bar",
+    "note": "1000 rue Child, Coaticook, near the gorge. Open summer and winter",
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "🧀 Abbaye de Saint-Benoît-du-Lac 修道院起司",
+    "cuisine": "cheese",
+    "kind": "market",
+    "why": "修士 1943 年開始做起司，店裡買藍紋起司、蘋果酒和果泥，帶去湖邊吃",
+    "lat": 45.16696,
+    "lon": -72.27103,
+    "url": "https://www.abbaye.ca/visiter-labbaye/boutique/",
+    "title": "Abbaye de Saint-Benoît-du-Lac: Boutique",
+    "note": "Daily 9:00 to 18:00 from June 1 to October 31, to 17:00 otherwise. Closed January 1 and 2, Good Friday, Easter Monday, December 25 and 26",
+    "checked": "2027-01-02"
+   }
+  ],
+  "moncton": [
+   {
+    "name": "🧺 Moncton Market 週六市集",
+    "cuisine": "market",
+    "kind": "market",
+    "why": "100 多個攤位，早餐、烘焙和各國小吃；平日是美食街",
+    "lat": 46.08743,
+    "lon": -64.77832,
+    "url": "https://www.marchemonctonmarket.ca/",
+    "title": "Marché Moncton Market",
+    "note": "120 Westmorland St, Saturday 8:00 to 14:00 all year. The hall dates from 1995",
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "🥞 Café Archibald 法式可麗餅",
+    "cuisine": "french",
+    "kind": "restaurant",
+    "why": "在市中心開了 20 多年，鹹甜可麗餅是招牌，也供應早餐",
+    "lat": 46.09486,
+    "lon": -64.78416,
+    "url": "https://www.cafearchibald.com/",
+    "title": "Café Archibald",
+    "note": "221 Mountain Rd, daily, no reservations. Second café at 216 Gauvin Rd, Dieppe",
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "🍺 Pump House Brewpub 自釀啤酒館",
+    "cuisine": "american",
+    "kind": "restaurant",
+    "why": "1999 年起自己釀酒，藍莓艾爾最有名，配柴燒披薩",
+    "lat": 46.08978,
+    "lon": -64.77444,
+    "url": "https://www.pumphousebrewpub.ca/",
+    "title": "Pump House Brewpub",
+    "note": "5 Orange Lane. A second pub opened in Shediac in 2022",
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "🦞 Pointe-du-Chêne Wharf 碼頭海鮮",
+    "cuisine": "seafood",
+    "kind": "area",
+    "why": "1840 年起的老碼頭，夏天坐在水邊吃龍蝦和海鮮、看夕陽",
+    "lat": 46.24043,
+    "lon": -64.53006,
+    "url": "https://www.captaindans.ca/about",
+    "title": "Captain Dan's: About the wharf",
+    "note": "Captain Dan's Bar & Grill at the end of the wharf, summer only. CA$4 per car to enter the wharf",
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "🍎 Belliveau Orchard 蘋果園與蘋果酒",
+    "cuisine": "farm",
+    "kind": "market",
+    "why": "1932 年種下的蘋果園，8 月中到 10 月底賣蘋果、派和蘋果酒",
+    "lat": 45.94867,
+    "lon": -64.62663,
+    "url": "https://vergerbelliveauorchard.ca/?lang=en",
+    "title": "Verger Belliveau Orchard",
+    "note": "1209 Principale St, Memramcook, 20 minutes from Moncton. Pick your own in September and October",
+    "checked": "2027-01-02"
+   }
+  ],
+  "saintjohn": [
+   {
+    "name": "🧺 Saint John City Market 老市場小吃",
+    "cuisine": "market",
+    "kind": "market",
+    "why": "1876 年的市場裡買炸魚薯條、熟食和咖啡，坐玻璃屋吃",
+    "lat": 45.27406,
+    "lon": -66.05932,
+    "url": "https://sjcitymarket.ca/",
+    "title": "Saint John City Market",
+    "note": "47 Charlotte St",
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "🦞 Grannan's Seafood 海鮮老店",
+    "cuisine": "seafood",
+    "kind": "restaurant",
+    "why": "1983 年起在水岸老倉庫裡賣大西洋海鮮",
+    "lat": 45.27313,
+    "lon": -66.06491,
+    "url": "https://www.grannangroup.com/",
+    "title": "Grannan Restaurant Group",
+    "note": "1 Market Square",
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "🦪 Saint John Ale House 生蠔酒館",
+    "cuisine": "seafood",
+    "kind": "restaurant",
+    "why": "2004 年開店，用在地生蠔、海鮮和牛肉，夏天坐水岸露台",
+    "lat": 45.2728,
+    "lon": -66.06435,
+    "url": "https://www.saintjohnalehouse.com/",
+    "title": "Saint John Ale House",
+    "note": "1 Market Square",
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "🍺 Big Tide Brewing 自釀啤酒館",
+    "cuisine": "canadian",
+    "kind": "restaurant",
+    "why": "2009 年起自己釀酒的老城酒館，酒名都取自芬迪灣",
+    "lat": 45.2715,
+    "lon": -66.06119,
+    "url": "https://www.bigtidebrew.com/",
+    "title": "Big Tide Brewing Company",
+    "note": "47 Princess St",
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "🥣 The Caves Restaurant 海鮮巧達湯",
+    "cuisine": "seafood",
+    "kind": "restaurant",
+    "why": "開了 40 多年，邊喝巧達湯邊看聖馬丁的海蝕洞",
+    "lat": 45.35867,
+    "lon": -65.5259,
+    "url": "https://cavesrestaurant.com/",
+    "title": "The Caves Restaurant",
+    "note": "82 Big Salmon River Rd, St. Martins, seasonal (fall hours from September 14, 2026)",
+    "checked": "2027-01-02"
+   }
   ]
  }
 }

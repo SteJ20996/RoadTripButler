@@ -43825,6 +43825,1258 @@
     ],
     "foods": []
    }
+  },
+  "kamloops": {
+   "micro": {
+    "center": [
+     50.6755,
+     -120.332
+    ],
+    "zoom": 12,
+    "zones": [
+     {
+      "name": "市中心 Downtown",
+      "tier": "safe",
+      "score": 92,
+      "grade": "A+",
+      "note": "餐廳、博物館和河濱公園都走得到；2026 年夏天凌晨，維多利亞街 300 號段有兩人受傷",
+      "hotels": "The Plaza Hotel / Delta Hotels by Marriott Kamloops",
+      "coords": [
+       [
+        50.6805,
+        -120.34
+       ],
+       [
+        50.6805,
+        -120.323
+       ],
+       [
+        50.672,
+        -120.323
+       ],
+       [
+        50.672,
+        -120.34
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Tourism Kamloops: Hotels",
+        "url": "https://www.tourismkamloops.com/stay/hotels/"
+       },
+       {
+        "title": "Tourism Kamloops: The Plaza Hotel",
+        "url": "https://www.tourismkamloops.com/listings/the_plaza_hotel/"
+       },
+       {
+        "title": "Tourism Kamloops: Delta Hotels by Marriott Kamloops",
+        "url": "https://www.tourismkamloops.com/listings/delta_hotels_by_marriott_kamloops/"
+       },
+       {
+        "title": "Kamloops RCMP: Stabbing in the 300 block of Victoria Street, June 17, 2026",
+        "url": "https://rcmp.ca/en/bc/kamloops/news/2026/06/4354222"
+       },
+       {
+        "title": "Kamloops RCMP: Downtown altercation, August 19, 2026",
+        "url": "https://rcmp.ca/en/bc/kamloops/news/2026/08/4356121"
+       }
+      ],
+      "checked": "2027-01-02"
+     },
+     {
+      "name": "西哥倫比亞街 Columbia Street West",
+      "tier": "safe",
+      "score": 90,
+      "grade": "A+",
+      "note": "半山腰的旅館，夜裡看得到市區燈火和兩條河；開車到市中心幾分鐘，停車容易",
+      "hotels": "Hospitality Inn / Accent Inns Kamloops",
+      "coords": [
+       [
+        50.676,
+        -120.3585
+       ],
+       [
+        50.676,
+        -120.348
+       ],
+       [
+        50.6605,
+        -120.348
+       ],
+       [
+        50.6605,
+        -120.3585
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Tourism Kamloops: Hotels",
+        "url": "https://www.tourismkamloops.com/stay/hotels/"
+       },
+       {
+        "title": "Tourism Kamloops: Hospitality Inn Kamloops",
+        "url": "https://www.tourismkamloops.com/listings/hospitality_inn_kamloops/"
+       },
+       {
+        "title": "Tourism Kamloops: Accent Inns Kamloops",
+        "url": "https://www.tourismkamloops.com/listings/accent_inns_kamloops/"
+       }
+      ],
+      "checked": "2027-01-02"
+     },
+     {
+      "name": "阿伯丁商圈 Aberdeen",
+      "tier": "safe",
+      "score": 88,
+      "grade": "A",
+      "note": "1 號和 5 號公路旁的新旅館和購物中心，適合只住一晚、補貨就走的人",
+      "hotels": "Coast Kamloops Hotel / Prestige Kamloops Hotel",
+      "coords": [
+       [
+        50.6575,
+        -120.386
+       ],
+       [
+        50.6575,
+        -120.364
+       ],
+       [
+        50.6485,
+        -120.364
+       ],
+       [
+        50.6485,
+        -120.386
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Tourism Kamloops: Hotels",
+        "url": "https://www.tourismkamloops.com/stay/hotels/"
+       },
+       {
+        "title": "Tourism Kamloops: Coast Kamloops Hotel",
+        "url": "https://www.tourismkamloops.com/listings/coast_kamloops_hotel___conference_centre/"
+       },
+       {
+        "title": "Tourism Kamloops: Prestige Kamloops Hotel",
+        "url": "https://www.tourismkamloops.com/listings/prestige_kamloops_hotel/"
+       }
+      ],
+      "checked": "2027-01-02"
+     },
+     {
+      "name": "維多利亞街西段 Victoria Street West",
+      "tier": "warn",
+      "score": 60,
+      "grade": "C+",
+      "note": "沿街店家常遭偷竊；警方通報 2026 年 7 月河邊有搶案，有人聽到槍聲",
+      "advice": "開車經過就好，不必停；要去河濱公園，從市中心那頭進去",
+      "coords": [
+       [
+        50.6815,
+        -120.3575
+       ],
+       [
+        50.6815,
+        -120.3401
+       ],
+       [
+        50.6763,
+        -120.3401
+       ],
+       [
+        50.6763,
+        -120.3575
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Kamloops RCMP: Police presence after reports of shots heard, July 22, 2026",
+        "url": "https://rcmp.ca/en/bc/kamloops/news/2026/07/4355311"
+       },
+       {
+        "title": "CFJC Today: Downtown business and crime-reporting fatigue, March 4, 2026",
+        "url": "https://cfjctoday.com/2026/03/04/what-is-the-point-of-wasting-your-time-downtown-kamloops-business-suffering-from-crime-reporting-fatigue/"
+       }
+      ],
+      "checked": "2027-01-02"
+     }
+    ],
+    "viral": [
+     {
+      "name": "河濱公園棧橋 Riverside Park pier",
+      "lat": 50.67937,
+      "lon": -120.33876
+     },
+     {
+      "name": "彼得森溪草原環線 Peterson Creek Grasslands Loop",
+      "lat": 50.65862,
+      "lon": -120.32867
+     }
+    ],
+    "foods": []
+   }
+  },
+  "lethbridge": {
+   "micro": {
+    "center": [
+     49.6956,
+     -112.8451
+    ],
+    "zoom": 12,
+    "zones": [
+     {
+      "name": "市中心 Downtown",
+      "tier": "safe",
+      "score": 92,
+      "grade": "A+",
+      "note": "走得到高特博物館、老街餐廳和鐵橋觀景處；平日白天路邊停車收費",
+      "hotels": "Sandman Signature Lethbridge Lodge",
+      "coords": [
+       [
+        49.6959,
+        -112.849
+       ],
+       [
+        49.6959,
+        -112.831
+       ],
+       [
+        49.6905,
+        -112.831
+       ],
+       [
+        49.6905,
+        -112.849
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Tourism Lethbridge: Explore downtown",
+        "url": "https://tourismlethbridge.com/planning-your-trip/downtown-lethbridge"
+       },
+       {
+        "title": "Tourism Lethbridge: Accommodations",
+        "url": "https://tourismlethbridge.com/planning-your-trip/accommodations"
+       }
+      ],
+      "checked": "2027-01-02"
+     },
+     {
+      "name": "亨德森湖西側 Mayor Magrath Drive South",
+      "tier": "safe",
+      "score": 90,
+      "grade": "A+",
+      "note": "旅館最多的一段路，走得到日本庭園和亨德森湖；去市中心開車幾分鐘",
+      "hotels": "Coast Lethbridge Hotel / Sandman Hotel Lethbridge",
+      "coords": [
+       [
+        49.6965,
+        -112.816
+       ],
+       [
+        49.6965,
+        -112.797
+       ],
+       [
+        49.6765,
+        -112.797
+       ],
+       [
+        49.6765,
+        -112.816
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Tourism Lethbridge: Accommodations",
+        "url": "https://tourismlethbridge.com/planning-your-trip/accommodations"
+       },
+       {
+        "title": "Tourism Lethbridge: Nikka Yuko Japanese Garden",
+        "url": "https://tourismlethbridge.com/place/nikka-yuko-japanese-garden"
+       }
+      ],
+      "checked": "2027-01-02"
+     },
+     {
+      "name": "城東 3 號公路旁 East side by Hwy 3",
+      "tier": "safe",
+      "score": 88,
+      "grade": "A",
+      "note": "3 號公路邊的旅館，早上往東去麥迪森哈特很順；去市中心要開車",
+      "hotels": "Hampton Inn & Suites / Best Western Plus Service Inn",
+      "coords": [
+       [
+        49.7015,
+        -112.787
+       ],
+       [
+        49.7015,
+        -112.774
+       ],
+       [
+        49.6925,
+        -112.774
+       ],
+       [
+        49.6925,
+        -112.787
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Tourism Lethbridge: Accommodations",
+        "url": "https://tourismlethbridge.com/planning-your-trip/accommodations"
+       },
+       {
+        "title": "Tourism Lethbridge: Getting here and around",
+        "url": "https://tourismlethbridge.com/planning-your-trip/transportation"
+       }
+      ],
+      "checked": "2027-01-02"
+     },
+     {
+      "name": "高特公園和 2A 北大道 Galt Gardens and 2A Avenue North",
+      "tier": "warn",
+      "score": 60,
+      "grade": "C+",
+      "note": "警方說 2026 年 4 月這一帶報案大增，街上有人吸毒、紮營和偷竊，加派了警力",
+      "advice": "白天經過就好，貴重物品別留在車上；天黑後改走南邊的街",
+      "coords": [
+       [
+        49.7035,
+        -112.8412
+       ],
+       [
+        49.7035,
+        -112.826
+       ],
+       [
+        49.696,
+        -112.826
+       ],
+       [
+        49.696,
+        -112.8412
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Lethbridge Police: More proactive enforcement downtown",
+        "url": "https://www.lethbridgepolice.ca/news/posts/more-proactive-enforcement-downtown-targeting-crime-and-social-disorder/"
+       },
+       {
+        "title": "Lethbridge Police: Arrests and an overdose rescue in Galt Gardens",
+        "url": "https://www.lethbridgepolice.ca/news/posts/police-save-life-during-targeted-enforcement-project/"
+       },
+       {
+        "title": "Lethbridge News Now: Police boost enforcement downtown, April 22, 2026",
+        "url": "https://lethbridgenewsnow.com/2026/04/22/police-boost-enforcement-in-downtown-lethbridge-following-rise-in-calls/"
+       }
+      ],
+      "checked": "2027-01-02"
+     }
+    ],
+    "viral": [
+     {
+      "name": "自然中心屋頂花園 Living Roof",
+      "lat": 49.69946,
+      "lon": -112.86105
+     },
+     {
+      "name": "啤酒廠花園 Brewery Gardens",
+      "lat": 49.69712,
+      "lon": -112.84921
+     }
+    ],
+    "foods": []
+   }
+  },
+  "sudbury": {
+   "micro": {
+    "center": [
+     46.49022,
+     -80.99257
+    ],
+    "zoom": 12,
+    "zones": [
+     {
+      "name": "南區攝政街 South End, Regent Street",
+      "tier": "safe",
+      "score": 91,
+      "grade": "A+",
+      "note": "69 號和 17 號公路進城就到，連鎖旅館、餐廳和烘焙坊集中，去兩座科學館最近",
+      "hotels": "Holiday Inn Sudbury / Homewood Suites by Hilton Sudbury",
+      "coords": [
+       [
+        46.459,
+        -81.011
+       ],
+       [
+        46.459,
+        -80.987
+       ],
+       [
+        46.445,
+        -80.987
+       ],
+       [
+        46.445,
+        -81.011
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Northern Ontario Travel: What's near your Sudbury hotel, December 27, 2026",
+        "url": "https://northernontario.travel/sudbury/things-do-near-sudbury-hotels-food-coffee-attractions"
+       }
+      ],
+      "checked": "2027-01-02"
+     },
+     {
+      "name": "新薩德伯里 New Sudbury",
+      "tier": "safe",
+      "score": 89,
+      "grade": "A",
+      "note": "北安大略最大的購物中心和量販店在這裡，停車容易，補貨方便",
+      "hotels": "Hilton Garden Inn Sudbury / Fairfield Inn & Suites Sudbury",
+      "coords": [
+       [
+        46.5245,
+        -80.957
+       ],
+       [
+        46.5245,
+        -80.934
+       ],
+       [
+        46.5015,
+        -80.934
+       ],
+       [
+        46.5015,
+        -80.957
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Northern Ontario Travel: What's near your Sudbury hotel, December 27, 2026",
+        "url": "https://northernontario.travel/sudbury/things-do-near-sudbury-hotels-food-coffee-attractions"
+       }
+      ],
+      "checked": "2027-01-02"
+     },
+     {
+      "name": "杜倫街與雪松街 Durham and Cedar Streets, downtown",
+      "tier": "warn",
+      "score": 54,
+      "grade": "C",
+      "note": "警方通報 2026 年 8 月、10 月、12 月的深夜，這兩條街有人重傷、持槍和闖店",
+      "advice": "白天逛壁畫、吃飯；晚上散場直接回車上或叫車，別在街上逗留",
+      "coords": [
+       [
+        46.4935,
+        -80.9965
+       ],
+       [
+        46.4935,
+        -80.9895
+       ],
+       [
+        46.4885,
+        -80.9895
+       ],
+       [
+        46.4885,
+        -80.9965
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Greater Sudbury Police: Assault on Durham Street, August 28, 2026",
+        "url": "https://www.gsps.ca/news/posts/update-40-year-old-arrested-officers-investigating-serious-assault-on-durham-street/"
+       },
+       {
+        "title": "Greater Sudbury Police: Loaded handgun seized downtown, December 21, 2026",
+        "url": "https://www.gsps.ca/news/posts/officers-arrest-individual-downtown-and-seize-loaded-handgun/"
+       },
+       {
+        "title": "Greater Sudbury Police: Safety in the downtown core, July 28, 2026",
+        "url": "https://www.gsps.ca/news/posts/a-shared-commitment-to-improve-safety-and-well-being-in-the-downtown-core/"
+       },
+       {
+        "title": "Greater Sudbury Police: Break-in on Cedar Street, November 4, 2026",
+        "url": "https://www.gsps.ca/news/posts/bear-unit-arrests-two-individuals-in-connection-to-commercial-be-downtown/"
+       }
+      ],
+      "checked": "2027-01-02"
+     }
+    ],
+    "viral": [
+     {
+      "name": "大鎳幣 Big Nickel",
+      "lat": 46.4735,
+      "lon": -81.03368
+     },
+     {
+      "name": "拉姆齊湖木棧道 Ramsey Lake boardwalk",
+      "lat": 46.47411,
+      "lon": -80.99385
+     }
+    ],
+    "foods": []
+   }
+  },
+  "saultstemarieon": {
+   "micro": {
+    "center": [
+     46.50881,
+     -84.33651
+    ],
+    "zoom": 12,
+    "zones": [
+     {
+      "name": "河濱與海灣街 Waterfront and Bay Street",
+      "tier": "safe",
+      "score": 88,
+      "grade": "A",
+      "note": "旅館看得到河，走路到遊船碼頭、廣場和市集；警方在市中心有專責小隊",
+      "hotels": "Delta Hotels Sault Ste. Marie Waterfront / Holiday Inn Express",
+      "coords": [
+       [
+        46.5129,
+        -84.3405
+       ],
+       [
+        46.5129,
+        -84.333
+       ],
+       [
+        46.5077,
+        -84.333
+       ],
+       [
+        46.5077,
+        -84.3405
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Tourism Sault Ste. Marie: Visitor Guide 2026/2027 (PDF)",
+        "url": "https://saulttourism.com/wp-content/uploads/2026/06/SSM_Visitor_Guide_book_2026_web_rev.pdf"
+       },
+       {
+        "title": "Northern Ontario Travel: Miss Marie lock boat tour, November 2, 2026",
+        "url": "https://northernontario.travel/sault-ste-marie/guide-miss-marie-lock-boat-tour-sault-ste-marie-ontario"
+       },
+       {
+        "title": "Sault Ste. Marie Police: October statistics for Division 2, November 12, 2026",
+        "url": "https://saultpolice.ca/october-statistics-for-division-2-unit/"
+       }
+      ],
+      "checked": "2027-01-02"
+     },
+     {
+      "name": "大北路 Great Northern Road",
+      "tier": "safe",
+      "score": 86,
+      "grade": "A",
+      "note": "旅館和餐廳最多；警方 2026 年 12 月提醒，賣場停車場有人引開注意再偷銀行卡",
+      "hotels": "The Water Tower Inn / Fairfield by Marriott",
+      "coords": [
+       [
+        46.5485,
+        -84.327
+       ],
+       [
+        46.5485,
+        -84.311
+       ],
+       [
+        46.53,
+        -84.311
+       ],
+       [
+        46.53,
+        -84.327
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Tourism Sault Ste. Marie: Visitor Guide 2026/2027 (PDF)",
+        "url": "https://saulttourism.com/wp-content/uploads/2026/06/SSM_Visitor_Guide_book_2026_web_rev.pdf"
+       },
+       {
+        "title": "Sault Ste. Marie Police: Distraction thefts, December 3, 2026",
+        "url": "https://saultpolice.ca/sault-police-warn-public-seek-info-following-multiple-distraction-theft-incidents/"
+       }
+      ],
+      "checked": "2027-01-02"
+     },
+     {
+      "name": "北郊小木屋與營地 North end, cottages and campgrounds",
+      "tier": "safe",
+      "score": 84,
+      "grade": "A",
+      "note": "17 號公路旁的樹林裡，去水晶瀑布最近，也適合隔天一早往北開",
+      "hotels": "Glenview Cottages / Sault Ste. Marie KOA Holiday",
+      "coords": [
+       [
+        46.6055,
+        -84.332
+       ],
+       [
+        46.6055,
+        -84.29
+       ],
+       [
+        46.576,
+        -84.29
+       ],
+       [
+        46.576,
+        -84.332
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Tourism Sault Ste. Marie: Visitor Guide 2026/2027 (PDF)",
+        "url": "https://saulttourism.com/wp-content/uploads/2026/06/SSM_Visitor_Guide_book_2026_web_rev.pdf"
+       },
+       {
+        "title": "Glenview Cottages & Campground",
+        "url": "https://www.glenviewcottages.com/"
+       }
+      ],
+      "checked": "2027-01-02"
+     }
+    ],
+    "viral": [
+     {
+      "name": "運河旋轉壩與國際橋 Canal and International Bridge",
+      "lat": 46.51328,
+      "lon": -84.35783
+     },
+     {
+      "name": "邦達公園白帳篷 Roberta Bondar Pavilion",
+      "lat": 46.50866,
+      "lon": -84.33682
+     }
+    ],
+    "foods": []
+   }
+  },
+  "kingston": {
+   "micro": {
+    "center": [
+     44.2304,
+     -76.4818
+    ],
+    "zoom": 12,
+    "zones": [
+     {
+      "name": "市中心湖邊 Downtown waterfront",
+      "tier": "safe",
+      "score": 91,
+      "grade": "A+",
+      "note": "市政廳、渡輪和遊船都走得到，房間看得到湖；夏天週末最貴",
+      "hotels": "Delta Hotels by Marriott Kingston Waterfront / Confederation Place Hotel",
+      "coords": [
+       [
+        44.2335,
+        -76.4845
+       ],
+       [
+        44.2335,
+        -76.4768
+       ],
+       [
+        44.2262,
+        -76.4768
+       ],
+       [
+        44.2262,
+        -76.4845
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Visit Kingston: Visitor guide (PDF)",
+        "url": "https://www.visitkingston.ca/media/documents/guides-maps/25-039-VisitorGuide-English-06-16.pdf"
+       }
+      ],
+      "checked": "2027-01-02"
+     },
+     {
+      "name": "西德納姆老街區 Sydenham ward",
+      "tier": "safe",
+      "score": 89,
+      "grade": "A",
+      "note": "安靜的石造老屋街，住老宅改的小旅館，走路約 10 分鐘到湖邊",
+      "hotels": "Hochelaga Inn / The Rosemount Inn",
+      "coords": [
+       [
+        44.2315,
+        -76.492
+       ],
+       [
+        44.2315,
+        -76.4855
+       ],
+       [
+        44.2262,
+        -76.4855
+       ],
+       [
+        44.2262,
+        -76.492
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Visit Kingston: Visitor guide (PDF)",
+        "url": "https://www.visitkingston.ca/media/documents/guides-maps/25-039-VisitorGuide-English-06-16.pdf"
+       }
+      ],
+      "checked": "2027-01-02"
+     },
+     {
+      "name": "401 公路 617 出口 Highway 401 at Division Street",
+      "tier": "safe",
+      "score": 87,
+      "grade": "A",
+      "note": "連鎖旅館，停車容易，趕路過一晚最方便；離老城約 4 公里",
+      "hotels": "Courtyard by Marriott Kingston / Holiday Inn Express & Suites Kingston",
+      "coords": [
+       [
+        44.272,
+        -76.507
+       ],
+       [
+        44.272,
+        -76.492
+       ],
+       [
+        44.262,
+        -76.492
+       ],
+       [
+        44.262,
+        -76.507
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Visit Kingston: Visitor guide (PDF)",
+        "url": "https://www.visitkingston.ca/media/documents/guides-maps/25-039-VisitorGuide-English-06-16.pdf"
+       }
+      ],
+      "checked": "2027-01-02"
+     }
+    ],
+    "viral": [
+     {
+      "name": "邦聯公園看市政廳 Confederation Park",
+      "lat": 44.22946,
+      "lon": -76.4797
+     },
+     {
+      "name": "亨利堡城牆 Fort Henry ramparts",
+      "lat": 44.23088,
+      "lon": -76.45992
+     }
+    ],
+    "foods": []
+   }
+  },
+  "sherbrooke": {
+   "micro": {
+    "center": [
+     45.40417,
+     -71.89299
+    ],
+    "zoom": 12,
+    "zones": [
+     {
+      "name": "市中心與萬國湖 Downtown and Lac des Nations",
+      "tier": "safe",
+      "score": 93,
+      "grade": "A+",
+      "note": "壁畫、博物館、市集和湖邊步道都走得到；旅館停車要收費",
+      "hotels": "Grand Hôtel Times Sherbrooke / Auberge Marquis de Montcalm",
+      "coords": [
+       [
+        45.4085,
+        -71.904
+       ],
+       [
+        45.4085,
+        -71.886
+       ],
+       [
+        45.3945,
+        -71.886
+       ],
+       [
+        45.3945,
+        -71.904
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Eastern Townships Tourism: Grand Hôtel Times Sherbrooke",
+        "url": "https://www.easterntownships.org/where-to-stay/559/grand-hotel-times-sherbrooke"
+       },
+       {
+        "title": "Eastern Townships Tourism: Auberge Marquis de Montcalm",
+        "url": "https://www.easterntownships.org/where-to-stay/115/auberge-marquis-de-montcalm"
+       }
+      ],
+      "checked": "2027-01-02"
+     },
+     {
+      "name": "King 西街旅館區 King Street West hotels",
+      "tier": "safe",
+      "score": 91,
+      "grade": "A+",
+      "note": "大路旁的連鎖與大旅館，停車免費，上高速公路快；去市中心要開車",
+      "hotels": "OTL Gouverneur Sherbrooke / Hôtel Le Président",
+      "coords": [
+       [
+        45.4025,
+        -71.9575
+       ],
+       [
+        45.4025,
+        -71.935
+       ],
+       [
+        45.39,
+        -71.935
+       ],
+       [
+        45.39,
+        -71.9575
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Eastern Townships Tourism: OTL Gouverneur Sherbrooke",
+        "url": "https://www.easterntownships.org/where-to-stay/5218/otl-gouverneur-sherbrooke"
+       },
+       {
+        "title": "Eastern Townships Tourism: Hôtel Le Président",
+        "url": "https://www.easterntownships.org/where-to-stay/306/hotel-le-president"
+       }
+      ],
+      "checked": "2027-01-02"
+     },
+     {
+      "name": "馬戈鎮湖邊 Magog by the lake",
+      "tier": "safe",
+      "score": 89,
+      "grade": "A",
+      "note": "走路到湖濱、餐廳和咖啡館，離奧福山近；夏天和賞楓季先訂",
+      "hotels": "Hôtel Expérience Quartier des Marinas / La Belle Victorienne",
+      "coords": [
+       [
+        45.2745,
+        -72.1655
+       ],
+       [
+        45.2745,
+        -72.147
+       ],
+       [
+        45.26,
+        -72.147
+       ],
+       [
+        45.26,
+        -72.1655
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Eastern Townships Tourism: Hôtel Expérience Quartier des Marinas",
+        "url": "https://www.easterntownships.org/where-to-stay/6400/hotel-experience-quartier-des-marinas"
+       },
+       {
+        "title": "Eastern Townships Tourism: Magog",
+        "url": "https://www.easterntownships.org/towns-and-villages/45075/magog"
+       }
+      ],
+      "checked": "2027-01-02"
+     }
+    ],
+    "viral": [
+     {
+      "name": "兩百週年壁畫 Murale du Bicentenaire",
+      "lat": 45.40458,
+      "lon": -71.89362
+     },
+     {
+      "name": "車站市集旁的萬國湖 Lac des Nations",
+      "lat": 45.39721,
+      "lon": -71.89753
+     }
+    ],
+    "foods": []
+   }
+  },
+  "moncton": {
+   "micro": {
+    "center": [
+     46.08906,
+     -64.77602
+    ],
+    "zoom": 12,
+    "zones": [
+     {
+      "name": "市中心與河濱 Downtown and the riverfront",
+      "tier": "safe",
+      "score": 93,
+      "grade": "A+",
+      "note": "走路就到湧潮、大街餐廳和週六市集；平日白天路邊停車要付費",
+      "hotels": "Delta Beauséjour / Residence Inn Moncton",
+      "coords": [
+       [
+        46.0895,
+        -64.79
+       ],
+       [
+        46.0895,
+        -64.766
+       ],
+       [
+        46.0845,
+        -64.766
+       ],
+       [
+        46.0845,
+        -64.79
+       ]
+      ],
+      "sources": [
+       {
+        "title": "City of Moncton: Tidal Bore",
+        "url": "https://www.moncton.ca/en/things-do/tidal-bore"
+       },
+       {
+        "title": "Tourism New Brunswick: Moncton and Dieppe",
+        "url": "https://tourismnewbrunswick.ca/moncton-and-dieppe"
+       }
+      ],
+      "checked": "2027-01-02"
+     },
+     {
+      "name": "迪耶普市中心 Central Dieppe",
+      "tier": "safe",
+      "score": 91,
+      "grade": "A+",
+      "note": "法語小城，走得到市集和大商場；離機場近，市有停車場免費",
+      "hotels": "Wingate Dieppe Moncton / Coastal Inn Moncton-Dieppe",
+      "coords": [
+       [
+        46.1045,
+        -64.764
+       ],
+       [
+        46.1045,
+        -64.738
+       ],
+       [
+        46.09,
+        -64.738
+       ],
+       [
+        46.09,
+        -64.764
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Ville de Dieppe: Attractions touristiques",
+        "url": "https://www.dieppe.ca/fr/explorer-et-s-amuser/attractions-touristiques/"
+       },
+       {
+        "title": "Ville de Dieppe: Stationnement",
+        "url": "https://www.dieppe.ca/fr/vivre-ici/routes/stationnement/"
+       }
+      ],
+      "checked": "2027-01-02"
+     },
+     {
+      "name": "謝迪亞克大街 Main Street, Shediac",
+      "tier": "safe",
+      "score": 89,
+      "grade": "A",
+      "note": "海邊小鎮，走路吃龍蝦，開車幾分鐘到海灘；7 月和 8 月最貴也最先滿",
+      "hotels": "Hotel Shediac / Maison Tait House",
+      "coords": [
+       [
+        46.226,
+        -64.56
+       ],
+       [
+        46.226,
+        -64.53
+       ],
+       [
+        46.214,
+        -64.53
+       ],
+       [
+        46.214,
+        -64.56
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Destination Southeast: Hotel Shediac",
+        "url": "https://dsenb.ca/ou-dormir/hotel-shediac/"
+       },
+       {
+        "title": "Destination Southeast: Maison Tait House",
+        "url": "https://dsenb.ca/ou-dormir/maison-tait-house-inn-restaurant/"
+       },
+       {
+        "title": "Destination Southeast: Culinary Gems",
+        "url": "https://dsenb.ca/nos_selections/culinary-gems/"
+       }
+      ],
+      "checked": "2027-01-02"
+     },
+     {
+      "name": "聖喬治街 St. George Street",
+      "tier": "warn",
+      "score": 54,
+      "grade": "C",
+      "note": "警方通報 2026 年 3 月和 12 月晚上八點多，這條街有人被搶、被刺傷",
+      "advice": "晚上吃飯選大街那一帶，回旅館走大街或叫車",
+      "coords": [
+       [
+        46.0945,
+        -64.793
+       ],
+       [
+        46.0945,
+        -64.7795
+       ],
+       [
+        46.0896,
+        -64.7795
+       ],
+       [
+        46.0896,
+        -64.793
+       ]
+      ],
+      "sources": [
+       {
+        "title": "New Brunswick RCMP: Aggravated assault in Moncton, December 30, 2026",
+        "url": "https://rcmp.ca/en/nb/news/2026/12/4360086"
+       },
+       {
+        "title": "New Brunswick RCMP: Armed robbery at St. George and Weldon, March 2026",
+        "url": "https://rcmp.ca/en/nb/news/2026/03/4350918"
+       },
+       {
+        "title": "New Brunswick RCMP: Two months of patrols downtown, August 2026",
+        "url": "https://rcmp.ca/en/nb/news/2026/08/4355997"
+       }
+      ],
+      "checked": "2027-01-02"
+     }
+    ],
+    "viral": [
+     {
+      "name": "霍普韋爾岩觀景台 Hopewell Rocks lookout",
+      "lat": 45.81702,
+      "lon": -64.57859
+     },
+     {
+      "name": "謝迪亞克大龍蝦 Shediac Giant Lobster",
+      "lat": 46.21873,
+      "lon": -64.55497
+     }
+    ],
+    "foods": []
+   }
+  },
+  "saintjohn": {
+   "micro": {
+    "center": [
+     45.27294,
+     -66.06089
+    ],
+    "zoom": 12,
+    "zones": [
+     {
+      "name": "老城與水岸 Uptown and the waterfront",
+      "tier": "safe",
+      "score": 93,
+      "grade": "A+",
+      "note": "市場、餐廳和港邊步道都走得到，坡陡；遊輪日白天人多",
+      "hotels": "Delta Hotels Saint John / Saint John Harbourfront Hotel",
+      "coords": [
+       [
+        45.2762,
+        -66.0672
+       ],
+       [
+        45.2762,
+        -66.052
+       ],
+       [
+        45.2683,
+        -66.052
+       ],
+       [
+        45.2683,
+        -66.0672
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Discover Saint John: Where to stay",
+        "url": "https://www.discoversaintjohn.com/where-stay"
+       },
+       {
+        "title": "Discover Saint John: Uptown Saint John",
+        "url": "https://www.discoversaintjohn.com/place/explore-uptown-saint-john"
+       }
+      ],
+      "checked": "2027-01-02"
+     },
+     {
+      "name": "道格拉斯大道 Douglas Avenue and Main Street",
+      "tier": "safe",
+      "score": 91,
+      "grade": "A+",
+      "note": "老城和倒流瀑布中間，有港景民宿和連鎖旅館",
+      "hotels": "Homeport Inn / Holiday Inn Express & Suites",
+      "coords": [
+       [
+        45.2785,
+        -66.085
+       ],
+       [
+        45.2785,
+        -66.0708
+       ],
+       [
+        45.2705,
+        -66.0708
+       ],
+       [
+        45.2705,
+        -66.085
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Discover Saint John: Homeport Inn",
+        "url": "https://www.discoversaintjohn.com/place/homeport-inn-historic-bed-breakfast"
+       },
+       {
+        "title": "Discover Saint John: Holiday Inn Express & Suites",
+        "url": "https://www.discoversaintjohn.com/place/holiday-inn-express-suites"
+       }
+      ],
+      "checked": "2027-01-02"
+     },
+     {
+      "name": "東區購物商圈 East side shopping district",
+      "tier": "safe",
+      "score": 89,
+      "grade": "A",
+      "note": "大賣場、餐館和連鎖旅館集中，停車和補貨最方便",
+      "hotels": "Hampton Inn & Suites / Best Western Plus",
+      "coords": [
+       [
+        45.3135,
+        -66.034
+       ],
+       [
+        45.3135,
+        -66.014
+       ],
+       [
+        45.2975,
+        -66.014
+       ],
+       [
+        45.2975,
+        -66.034
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Discover Saint John: Hampton Inn & Suites",
+        "url": "https://www.discoversaintjohn.com/place/hampton-inn-suites"
+       },
+       {
+        "title": "Discover Saint John: Best Western Plus",
+        "url": "https://www.discoversaintjohn.com/place/best-western-plus-saint-john-hotel-suites"
+       }
+      ],
+      "checked": "2027-01-02"
+     },
+     {
+      "name": "滑鐵盧街 Waterloo Street",
+      "tier": "warn",
+      "score": 54,
+      "grade": "C",
+      "note": "警方 2025 年秋天在這一帶加派巡邏，一週抓了 26 人，超過一半涉毒",
+      "advice": "白天去老城市場就好，晚上別從這條街走回旅館",
+      "coords": [
+       [
+        45.2823,
+        -66.0585
+       ],
+       [
+        45.2823,
+        -66.0515
+       ],
+       [
+        45.2763,
+        -66.0515
+       ],
+       [
+        45.2763,
+        -66.0585
+       ]
+      ],
+      "sources": [
+       {
+        "title": "Saint John Police: Operation Safe Streets, Waterloo Village",
+        "url": "https://saintjohnpolice.ca/media-release/operation-safe-streets-waterloo-village"
+       },
+       {
+        "title": "Saint John Police: Operation Safe Streets",
+        "url": "https://saintjohnpolice.ca/media-release/operation-safe-streets/"
+       }
+      ],
+      "checked": "2027-01-02"
+     }
+    ],
+    "viral": [
+     {
+      "name": "法斯維尤公園平台 Fallsview Park",
+      "lat": 45.26449,
+      "lon": -66.08591
+     },
+     {
+      "name": "豪堡瞭望台 Fort Howe Lookout",
+      "lat": 45.27808,
+      "lon": -66.07203
+     }
+    ],
+    "foods": []
+   }
   }
  }
 }

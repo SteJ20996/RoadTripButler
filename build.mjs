@@ -41,6 +41,8 @@ for (const [id, { micro, notice }] of Object.entries(JSON.parse(read('data/big_c
 const warnings = JSON.parse(read('data/travel_warnings.json'));
 warnOriginals(data, warnings);
 for (const batch of ['east_parks', 'world_stops', 'more_stops', 'asia_stops', 'extra_stops']) {
+  // said here, as the page leaves out the French and Spanish names that are the one in Latin letters and nobody could tell later; the eastern parks came without them
+  if (batch !== 'east_parks') for (const [id, p] of Object.entries(JSON.parse(read(`data/${batch}.json`)).stops)) for (const l of ['ko', 'ja', 'fr', 'es']) if (!p.i18n?.[l]) throw new Error(`${batch}.json: ${id} has no name in ${l}`);
   const more = JSON.parse(read(`data/${batch}.json`));
   warnStops(more.stops, warnings);
   addStops(data, more);
@@ -316,7 +318,13 @@ for (const [code, name] of Object.entries(shelfAt)) (parts.places.SHELVES[name] 
 for (const [key, value] of Object.entries(data)) {
   if (key === 'POIS') {
     const pick = (p, keep) => Object.fromEntries(Object.entries(p).filter(([k]) => CARD_ONLY.includes(k) !== keep));
-    parts.places.POIS = Object.fromEntries(Object.entries(value).map(([id, p]) => [id, pick(p, true)]));
+    // The page is read before anything is seen, so it says nothing twice: a stop stands under its id, and a French or Spanish name that is the one in Latin letters is left out.
+    const latin = p => p.latin || p.name.match(/^.*[\u2e80-\u9fff\uff00-\uffef]\s*([^\u2e80-\u9fff\uff00-\uffef]+)$/)?.[1] || p.name;
+    const brief = ({ id, ...p }) => {
+      if (!p.i18n?.ko || names[id]) return p;
+      return { ...p, i18n: Object.fromEntries(Object.entries(p.i18n).filter(([l, v]) => !['fr', 'es'].includes(l) || v !== latin(p))) };
+    };
+    parts.places.POIS = Object.fromEntries(Object.entries(value).map(([id, p]) => [id, brief(pick(p, true))]));
     for (const [id, p] of Object.entries(value)) shelve(id, [key], pick(p, false));
   } else if (key === 'CITY_MICRO') {
     // where a city stands comes first; its zones, foods and photo spots are only drawn close by

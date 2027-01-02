@@ -1654,6 +1654,7 @@ area|OC-AU-TAS|Tasmânia|تسمانيا
 area|OC-NZ-N|Ilha Norte|الجزيرة الشمالية
 area|OC-NZ-S|Ilha Sul|الجزيرة الجنوبية
 tour|ca_yt|Círculo Dourado do Yukon: Kluane, Haines e Skagway|الدائرة الذهبية في يوكون: كلوان وهينز وسكاغواي
+tour|ca_klondike|Circuito do Klondike: Kluane, Top of the World Highway, Dawson City e Tombstone|حلقة كلوندايك: كلوان وطريق قمة العالم ودوسون سيتي وتومبستون
 tour|na_year|América do Norte em 365 dias|أمريكا الشمالية في 365 يومًا
 tour|it_lakes|Lagos italianos e Dolomitas|البحيرات الإيطالية والدولوميت
 tour|it_northwest|Noroeste da Itália: Turim, Cinque Terre e Lago de Como|شمال غرب إيطاليا: تورينو وتشينكوي تيري وبحيرة كومو
@@ -1779,9 +1780,17 @@ tour|au_topend|Darwin e Kakadu|داروين وكاكادو
 tour|au_red|Centro Vermelho da Austrália|قلب أستراليا الأحمر
 tour|ca_rockies|Volta pelas Rochosas canadenses|جولة في جبال الروكي الكندية
 tour|ca_alberta|Volta de Alberta: Edmonton, Jasper, Banff e Calgary|جولة في ألبرتا: إدمونتون وجاسبر وبانف وكالغاري
+tour|ca_badlands|Sul de Alberta: badlands dos dinossauros, Cypress Hills, Writing-on-Stone e Waterton|جنوب ألبرتا: أراضي الديناصورات الوعرة وسايبرس هيلز ورايتينغ أون ستون وواترتون
+tour|ca_bc|Interior da Colúmbia Britânica: parque Manning, Okanagan, Revelstoke, cachoeiras de Wells Gray e Whistler|داخل بريتيش كولومبيا: متنزه مانينغ وأوكاناغان وريفلستوك وشلالات ويلز غراي وويسلر
+tour|ca_island|Ilha de Vancouver: Victoria, Tofino e Strathcona|جزيرة فانكوفر: فيكتوريا وتوفينو وستراثكونا
+tour|ca_prairie|As Pradarias: Riding Mountain, Prince Albert, Cypress Hills e Grasslands|سهول البراري الكندية: رايدينغ ماونتن وبرنس ألبرت وسايبرس هيلز وغراسلاندز
 tour|ca_ontario|Volta por Ontário|جولة في أونتاريو
+tour|ca_superior|Margem norte do lago Superior: de Sudbury a Thunder Bay|الضفة الشمالية لبحيرة سوبيريور: من سادبري إلى ثاندر باي
+tour|ca_swon|Sudoeste de Ontário: cataratas do Niágara, Point Pelee e península Bruce|جنوب غرب أونتاريو: شلالات نياغرا وبوينت بيلي وشبه جزيرة بروس
 tour|ca_quebec|Quebec e Gaspésia|كيبك وغاسبيزي
+tour|ca_whales|Rota das Baleias: Cidade de Quebec, fiorde de Saguenay e ilhas Mingan|طريق الحيتان: مدينة كيبك وفيورد ساغني وجزر مينغان
 tour|ca_maritimes|Províncias Marítimas do Canadá|المقاطعات البحرية الكندية
+tour|ca_nl|Terra Nova: Terra Nova, Gros Morne e o sítio viking|نيوفاوندلاند: تيرا نوفا وغروس مورن وموقع الفايكنغ
 tour|mx_yucatan|Península de Yucatán|شبه جزيرة يوكاتان
 tour|mx_bajio|México colonial|قلب المكسيك الاستعماري
 tour|mx_oaxaca|Cidade do México, Puebla e Oaxaca|مكسيكو سيتي وبويبلا وأواكساكا
@@ -2101,3 +2110,39 @@ stop|berkshires||بيركشيرز
 stop|myakka|Parque Estadual do Rio Myakka|متنزه نهر مياكا الحكومي
 stop|crystalriver||كريستال ريفر
 stop|virginislands|Parque Nacional das Ilhas Virgens|متنزه جزر العذراء الوطني
+stop|kamloops||كاملوبس
+stop|lethbridge||ليثبريدج
+stop|sudbury||سادبري
+stop|saultstemarieon||سولت سانت ماري
+stop|kingston||كينغستون
+stop|sherbrooke||شيربروك
+stop|moncton||مونكتون
+stop|saintjohn||سانت جون
+stop|kootenay|Parque Nacional de Kootenay|متنزه كوتيناي الوطني
+stop|revelstoke|Parques Nacionais Monte Revelstoke e Glacier|متنزها جبل ريفلستوك وغلاسير الوطنيان
+stop|wellsgray|Parque Provincial Wells Gray|متنزه ويلز غراي الإقليمي
+stop|mtrobson|Parque Provincial Mount Robson|متنزه جبل روبسون الإقليمي
+stop|garibaldi|Parque Provincial Garibaldi|متنزه غاريبالدي الإقليمي
+stop|manning|Parque Provincial Manning|متنزه مانينغ الإقليمي
+stop|strathcona|Parque Provincial Strathcona|متنزه ستراثكونا الإقليمي
+stop|kananaskis||كاناناسكيس كانتري
+stop|elkisland|Parque Nacional Elk Island|متنزه إلك آيلاند الوطني
+stop|dinosaurpp|Parque Provincial dos Dinossauros|متنزه الديناصورات الإقليمي
+stop|writingonstone|Parque Provincial Writing-on-Stone / Áísínai'pi|متنزه رايتنغ أون ستون الإقليمي
+stop|cypresshills|Parque Interprovincial Cypress Hills|متنزه سايبرس هيلز المشترك بين المقاطعات
+stop|grasslands|Parque Nacional Grasslands|متنزه غراسلاندز الوطني
+stop|princealbert|Parque Nacional Prince Albert|متنزه برنس ألبرت الوطني
+stop|ridingmountain|Parque Nacional Riding Mountain|متنزه رايدينغ ماونتن الوطني
+stop|lakesuperiorpp|Parque Provincial Lake Superior|متنزه بحيرة سوبيريور الإقليمي
+stop|pukaskwa|Parque Nacional Pukaskwa|متنزه بوكاسكوا الوطني
+stop|pointpelee|Parque Nacional Point Pelee|متنزه بوينت بيلي الوطني
+stop|sandbanks|Parque Provincial Sandbanks|متنزه ساندبانكس الإقليمي
+stop|gaspesie|Parque Nacional da Gaspésia|متنزه غاسبيزي الوطني
+stop|bic|Parque Nacional de Bic|متنزه بيك الوطني
+stop|saguenay|Parque Nacional do Fiorde de Saguenay|متنزه فيورد ساغني الوطني
+stop|jacquescartier|Parque Nacional de la Jacques-Cartier|متنزه جاك كارتييه الوطني
+stop|mingan|Reserva do Parque Nacional do Arquipélago de Mingan|محمية أرخبيل مينغان الوطنية
+stop|terranova|Parque Nacional Terra Nova|متنزه تيرا نوفا الوطني
+stop|lanseauxmeadows||لانس أو ميدوز
+stop|peinp|Parque Nacional da Ilha do Príncipe Eduardo|متنزه جزيرة الأمير إدوارد الوطني
+stop|tombstone|Parque Territorial Tombstone|متنزه تومبستون الإقليمي

@@ -9982,6 +9982,245 @@
    "max": 16,
    "basis": "estimate",
    "note": "1 天看北岸海灘和安娜堡，第 2 天走步道"
+  },
+  "kamloops": {
+   "min": 4,
+   "max": 10,
+   "basis": "estimate",
+   "note": "半天看市區和一個觀景步道；加上太陽峰或保羅湖就住一晚"
+  },
+  "lethbridge": {
+   "min": 6,
+   "max": 14,
+   "basis": "estimate",
+   "note": "河谷、鐵橋、庭園和博物館一天；野牛跳崖來回再加半天"
+  },
+  "sudbury": {
+   "min": 6,
+   "max": 14,
+   "basis": "guide",
+   "note": "一天看兩座科學館和湖邊步道，再留半天去高瀑布或基維公園",
+   "url": "https://northernontario.travel/sudbury/how-spend-two-days-sudbury",
+   "title": "Discover Sudbury: 2 days in Sudbury",
+   "checked": "2027-01-02"
+  },
+  "saultstemarieon": {
+   "min": 8,
+   "max": 20,
+   "basis": "estimate",
+   "note": "市區和運河一天，峽谷火車另外要一整天，往北到鬆餅灣再半天"
+  },
+  "kingston": {
+   "min": 6,
+   "max": 14,
+   "basis": "estimate",
+   "note": "一天看亨利堡、監獄和老城，再留半天搭渡輪去沃爾夫島或爬山"
+  },
+  "sherbrooke": {
+   "min": 8,
+   "max": 20,
+   "basis": "estimate",
+   "note": "市區半天，科阿蒂庫克和北哈特利一天，梅甘蒂克山再一天"
+  },
+  "moncton": {
+   "min": 8,
+   "max": 16,
+   "basis": "estimate",
+   "note": "一天給湧潮、磁山和市區，另一天跑霍普韋爾岩和謝迪亞克"
+  },
+  "saintjohn": {
+   "min": 5,
+   "max": 14,
+   "basis": "estimate",
+   "note": "老城、市場和倒流瀑布約一天；再半天去海蝕洞或歐文自然公園"
+  },
+  "kootenay": {
+   "min": 4,
+   "max": 8,
+   "basis": "official",
+   "note": "不停車約 1 小時開完；加幾段短步道和溫泉排一整天",
+   "url": "https://parks.canada.ca/pn-np/bc/kootenay/activ/route-drive",
+   "title": "Parks Canada: Kootenay scenic drives",
+   "checked": "2027-01-02"
+  },
+  "revelstoke": {
+   "min": 6,
+   "max": 8,
+   "basis": "official",
+   "note": "官方一日行程：山路 3 小時，兩條木棧道 1 小時，其餘給隘口",
+   "url": "https://parks.canada.ca/pn-np/bc/revelstoke/activ/itineraries",
+   "title": "Parks Canada: Mount Revelstoke suggested itineraries",
+   "checked": "2027-01-02"
+  },
+  "wellsgray": {
+   "min": 5,
+   "max": 14,
+   "basis": "estimate",
+   "note": "瀑布群約大半天；加上清水湖划船或遊船要兩天"
+  },
+  "mtrobson": {
+   "min": 2,
+   "max": 8,
+   "basis": "estimate",
+   "note": "觀景台和瀑布約半天；走到基尼湖來回再加半天"
+  },
+  "garibaldi": {
+   "min": 3,
+   "max": 10,
+   "basis": "official",
+   "note": "加里波底湖單程 3 到 5 小時；切卡穆斯湖單程不到 1 小時",
+   "url": "https://nrs.objectstore.gov.bc.ca/vfvzob/garibaldi_brochure_bcc58e38f6.pdf",
+   "title": "BC Parks: Garibaldi park brochure (PDF)",
+   "checked": "2027-01-02"
+  },
+  "manning": {
+   "min": 4,
+   "max": 12,
+   "basis": "estimate",
+   "note": "觀景台、野花草原和閃電湖約一天；住一晚可以划船、看星星"
+  },
+  "strathcona": {
+   "min": 4,
+   "max": 12,
+   "basis": "estimate",
+   "note": "天堂草原半天，布特爾湖和瀑布再加一天"
+  },
+  "kananaskis": {
+   "min": 5,
+   "max": 16,
+   "basis": "estimate",
+   "note": "40 號公路到隘口排一天，斯普雷谷和格拉西湖再排一天"
+  },
+  "elkisland": {
+   "min": 3,
+   "max": 8,
+   "basis": "estimate",
+   "note": "開車找野牛加湖邊半天；走一條長步道、等星星就排一天"
+  },
+  "dinosaurpp": {
+   "min": 16,
+   "basis": "official",
+   "note": "園方建議至少兩整天；只有一天就搭巴士再開環線",
+   "url": "https://www.albertaparks.ca/parks/south/dinosaur-pp/activities-events/trip-tips/",
+   "title": "Alberta Parks: Dinosaur Provincial Park, trip tips",
+   "checked": "2027-01-02"
+  },
+  "writingonstone": {
+   "min": 4,
+   "max": 8,
+   "basis": "estimate",
+   "note": "導覽 2 小時、石林步道來回 2 小時，再加遊客中心"
+  },
+  "cypresshills": {
+   "min": 8,
+   "max": 16,
+   "basis": "estimate",
+   "note": "中央區一天；西區和沃爾什堡，或亞伯達側，再加一天"
+  },
+  "grasslands": {
+   "min": 4,
+   "max": 16,
+   "basis": "estimate",
+   "note": "西區排一天，留到看日落和星星；東區再一天"
+  },
+  "princealbert": {
+   "min": 6,
+   "max": 16,
+   "basis": "estimate",
+   "note": "湖邊、沼澤和瞭望塔一天；看野牛或划船再加一天"
+  },
+  "ridingmountain": {
+   "min": 5,
+   "max": 14,
+   "basis": "estimate",
+   "note": "湖邊、10 號公路和野牛一天，走長步道再加一天"
+  },
+  "lakesuperiorpp": {
+   "min": 4,
+   "max": 12,
+   "basis": "estimate",
+   "note": "沿路停幾個湖灣半天；加一條長步道要一整天"
+  },
+  "pukaskwa": {
+   "min": 3,
+   "max": 9,
+   "basis": "estimate",
+   "note": "沙灘和岩岬半天；走吊橋要加一整天"
+  },
+  "pointpelee": {
+   "min": 4,
+   "max": 8,
+   "basis": "official",
+   "note": "木棧道、接駁車到尖端和一條林間步道約半天；加獨木舟和沙灘就是一整天",
+   "url": "https://parks.canada.ca/pn-np/on/pelee/visit",
+   "title": "Parks Canada: Point Pelee, plan your visit",
+   "checked": "2027-01-02"
+  },
+  "sandbanks": {
+   "min": 4,
+   "max": 8,
+   "basis": "estimate",
+   "note": "一片沙灘加沙丘步道約半天；三片沙灘都去就排一整天"
+  },
+  "gaspesie": {
+   "min": 16,
+   "max": 24,
+   "basis": "official",
+   "note": "園方給的天數是 2 到 3 天：一天一座大山，另外半天走湖和瀑布",
+   "url": "https://www.tourisme-gaspesie.com/en/parks-and-gardens/parc-national-de-la-gaspesie/",
+   "title": "Tourisme Gaspésie: Parc national de la Gaspésie",
+   "checked": "2027-01-02"
+  },
+  "bic": {
+   "min": 5,
+   "max": 12,
+   "basis": "estimate",
+   "note": "一個半天看海豹走海灣步道，一個傍晚上尚普蘭峰；露營可留兩天"
+  },
+  "saguenay": {
+   "min": 8,
+   "max": 16,
+   "basis": "estimate",
+   "note": "南岸永恆灣一天，塔杜薩克和賞鯨再一天"
+  },
+  "jacquescartier": {
+   "min": 4,
+   "max": 8,
+   "basis": "estimate",
+   "note": "走狼步道或短步道約半天；加上泛舟排一整天"
+  },
+  "mingan": {
+   "min": 8,
+   "max": 16,
+   "basis": "estimate",
+   "note": "東邊阿弗爾聖皮耶搭船一天，西邊鸚鵡島再一天，另留壞天氣的備用日"
+  },
+  "terranova": {
+   "min": 4,
+   "max": 8,
+   "basis": "estimate",
+   "note": "馬拉迪岬、桑迪池塘和遊客中心約半天；加海岸步道或船遊排一整天"
+  },
+  "lanseauxmeadows": {
+   "min": 3,
+   "max": 8,
+   "basis": "official",
+   "note": "官方建議至少 3 小時；加諾斯特德和海邊步道排一整天",
+   "url": "https://parks.canada.ca/lhn-nhs/nl/meadows/visit",
+   "title": "Parks Canada: L'Anse aux Meadows, plan your visit",
+   "checked": "2027-01-02"
+  },
+  "peinp": {
+   "min": 5,
+   "max": 14,
+   "basis": "estimate",
+   "note": "卡文迪許的海崖和沙灘約半天；加布雷克利和格林威治要兩天"
+  },
+  "tombstone": {
+   "min": 4,
+   "max": 9,
+   "basis": "estimate",
+   "note": "從道森來回車程約 3 小時，再加觀景台和金邊山步道；住一晚可以開到查普曼湖"
   }
  },
  "sights": {

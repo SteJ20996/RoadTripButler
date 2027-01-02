@@ -98223,8 +98223,8 @@
   "liardhotsprings": [
    {
     "name": "阿爾法溫泉池 Alpha Pool",
-    "lat": 59.4274,
-    "lon": -126.10733,
+    "lat": 59.43129,
+    "lon": -126.10049,
     "q": "Q22423141",
     "kind": "nature",
     "why": "森林裡的天然溫泉池，水溫 42–52°C，旁邊有更衣間和堆肥式廁所，從停車場走木棧道過去。",
@@ -98237,7 +98237,7 @@
       "url": "https://bcparks.ca/liard-river-hot-springs-park/"
      }
     ],
-    "checked": "2026-12-27"
+    "checked": "2027-01-02"
    },
    {
     "name": "溫水沼澤木棧道 Warm Swamp Boardwalk",
@@ -107137,23 +107137,24 @@
     "checked": "2026-12-31"
    },
    {
-    "name": "麋鹿島國家公園 Elk Island National Park",
-    "lat": 53.61444,
-    "lon": -112.86611,
-    "kind": "nature",
-    "why": "城東約 45 公里的圍欄保護區，公路北邊有平原野牛、南邊有森林野牛，夜裡是暗空保護區，可看星星",
-    "note": "成人 10 加元（2026 年）；看野牛請保持距離，別餵食",
+    "name": "艾德蒙頓科學世界 TELUS World of Science",
+    "lat": 53.56122,
+    "lon": -113.56405,
+    "kind": "museum",
+    "why": "球幕天象廳、IMAX 巨幕和動手玩的科學展，旁邊的皇家天文學會天文台免費讓人用望遠鏡看天空",
+    "url": "https://telusworldofscienceedmonton.ca/",
+    "note": "2026 年 7 月淹水後關閉，2027 年 1 月 23 日重新開放；天文台看天氣開",
     "sources": [
      {
-      "title": "Lonely Planet: Elk Island National Park",
-      "url": "https://www.lonelyplanet.com/points-of-interest/elk-island-national-park/1363653"
+      "title": "TELUS World of Science Edmonton",
+      "url": "https://telusworldofscienceedmonton.ca/"
      },
      {
-      "title": "Curiocity: Elk Island National Park, what to know before visiting",
-      "url": "https://curiocity.com/elk-island-national-park-alberta-guide/"
+      "title": "TELUS World of Science Edmonton: Hours of operation",
+      "url": "https://telusworldofscienceedmonton.ca/hours-and-showtimes/"
      }
     ],
-    "checked": "2026-12-31"
+    "checked": "2027-01-02"
    },
    {
     "name": "烏克蘭文化遺產村 Ukrainian Cultural Heritage Village",
@@ -161420,6 +161421,3214 @@
      {
       "title": "Magens Bay Authority: FAQs",
       "url": "https://magensbayauthority.org/faqs"
+     }
+    ],
+    "checked": "2027-01-02"
+   }
+  ],
+  "kamloops": [
+   {
+    "name": "河濱公園 Riverside Park",
+    "lat": 50.67852,
+    "lon": -120.34216,
+    "kind": "family",
+    "why": "走上伸進河裡的棧橋，看兩條河在眼前匯成一條；夏天有沙灘、戲水區和免費露天音樂會",
+    "url": "https://www.tourismkamloops.com/things-to-do/riverside-park/",
+    "book": "none",
+    "note": "免費；音樂會 7 月 1 日到 8 月 31 日；冬天有免費溜冰道",
+    "sources": [
+     {
+      "title": "Tourism Kamloops: Riverside Park",
+      "url": "https://www.tourismkamloops.com/things-to-do/riverside-park/"
+     },
+     {
+      "title": "Tourism Kamloops: 5 places to watch a sunset",
+      "url": "https://www.tourismkamloops.com/blog/5-places-to-watch-a-sunset/"
+     }
+    ],
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "後巷壁畫藝廊 Back Alley Art Gallery",
+    "lat": 50.6759,
+    "lon": -120.3345,
+    "kind": "area",
+    "why": "市中心商店街背後的小巷畫滿三十多幅壁畫，有義大利拱門、被森林淹沒的古神廟，還有老鞋店",
+    "url": "https://downtownkamloops.com/back-alley-art-gallery/",
+    "book": "none",
+    "note": "免費，照著網站上的清單自己走",
+    "sources": [
+     {
+      "title": "Downtown Kamloops: Back Alley Art Gallery",
+      "url": "https://downtownkamloops.com/back-alley-art-gallery/"
+     },
+     {
+      "title": "Tourism Kamloops: Back Alley Art Gallery",
+      "url": "https://www.tourismkamloops.com/plan/guided-tours/back-alley-art-gallery/"
+     }
+    ],
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "坎盧普斯博物館 Kamloops Museum and Archives",
+    "lat": 50.67463,
+    "lon": -120.3364,
+    "kind": "museum",
+    "why": "1937 年成立的老博物館講這座鐵路城的故事，櫃台拿一張老街地圖，出門就能看 1887 年的維多利亞哥德式老樓",
+    "url": "https://www.kamloopsmuseum.ca/visit-us/hours-admission/",
+    "book": "none",
+    "note": "週日、週一休；建議捐款成人 4 加元、兒童 2 加元",
+    "sources": [
+     {
+      "title": "Kamloops Museum and Archives: Hours and admission",
+      "url": "https://www.kamloopsmuseum.ca/visit-us/hours-admission/"
+     },
+     {
+      "title": "Kamloops Museum and Archives: Heritage walking tour",
+      "url": "https://www.kamloopsmuseum.ca/about/walking-tours/heritage-walking-tour/"
+     },
+     {
+      "title": "Tourism Kamloops: Top 5 arts and culture experiences",
+      "url": "https://www.tourismkamloops.com/blog/top-5-arts-culture-experiences-in-kamloops/"
+     }
+    ],
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "坎盧普斯美術館 Kamloops Art Gallery",
+    "lat": 50.67552,
+    "lon": -120.3298,
+    "kind": "museum",
+    "why": "卑詩省內陸最大的公立美術館，收藏三千多件，一年換十檔以上的展覽，熱天和煙霧天的好去處",
+    "url": "https://kag.bc.ca/visit",
+    "book": "none",
+    "note": "週日、週一休；成人 5 加元，週四免費開到 20:00",
+    "sources": [
+     {
+      "title": "Kamloops Art Gallery: Visit",
+      "url": "https://kag.bc.ca/visit"
+     },
+     {
+      "title": "Kamloops Art Gallery",
+      "url": "https://kag.bc.ca/"
+     }
+    ],
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "塞克韋彭博物館 Secwépemc Museum & Heritage Park",
+    "lat": 50.6796,
+    "lon": -120.29597,
+    "kind": "museum",
+    "why": "編籃、族服和狩獵工具講塞克韋彭族的生活，隔壁就是前印地安寄宿學校，可以跟導覽走進去聽歷史",
+    "url": "https://secwepemcmuseum.ca/visit-overview/",
+    "book": "advised",
+    "note": "只開週一到週五；成人 16 加元；導覽要爬 4 層樓梯",
+    "sources": [
+     {
+      "title": "Secwépemc Museum: Visit overview",
+      "url": "https://secwepemcmuseum.ca/visit-overview/"
+     },
+     {
+      "title": "Secwépemc Museum: FAQ",
+      "url": "https://secwepemcmuseum.ca/visit-overview/faq/"
+     },
+     {
+      "title": "Secwépemc Museum: Tours",
+      "url": "https://secwepemcmuseum.ca/visit-overview/tours/"
+     },
+     {
+      "title": "Tourism Kamloops: Indigenous experiences",
+      "url": "https://www.tourismkamloops.com/things-to-do/indigenous-experiences/"
+     }
+    ],
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "肯納卡特賴特自然公園 Kenna Cartwright Park",
+    "lat": 50.66109,
+    "lon": -120.38061,
+    "kind": "view",
+    "why": "市區邊的草原山丘，步道爬到熔岩瞭望點，城市、湯普森河谷和坎盧普斯湖一次看完，黃昏最美",
+    "url": "https://www.tourismkamloops.com/things-to-do/hiking/",
+    "book": "none",
+    "note": "步道共 40 公里（25 英里）；看日落停 Hillside Way 入口",
+    "sources": [
+     {
+      "title": "Tourism Kamloops: Hiking",
+      "url": "https://www.tourismkamloops.com/things-to-do/hiking/"
+     },
+     {
+      "title": "Tourism Kamloops: 5 places to watch a sunset",
+      "url": "https://www.tourismkamloops.com/blog/5-places-to-watch-a-sunset/"
+     },
+     {
+      "title": "Tourism Kamloops: 6 viewpoints",
+      "url": "https://www.tourismkamloops.com/blog/6-viewpoints-in-kamloops-for-hikers-and-photographers/"
+     }
+    ],
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "肉桂嶺岩柱 Cinnamon Ridge Hoodoos",
+    "lat": 50.71753,
+    "lon": -120.46963,
+    "kind": "nature",
+    "why": "五千萬年前火山的殘骸，鐵質把岩石染成肉桂色，沿乾溪床鑽進狹縫峽谷，走到岩柱底下",
+    "url": "https://www.tourismkamloops.com/blog/3-spots-to-view-hoodoos-in-kamloops/",
+    "book": "none",
+    "note": "約 4.25 公里（2.6 英里），陡又鬆滑、沒樹蔭；從 Ord Road 進",
+    "sources": [
+     {
+      "title": "Tourism Kamloops: 3 spots to view hoodoos",
+      "url": "https://www.tourismkamloops.com/blog/3-spots-to-view-hoodoos-in-kamloops/"
+     },
+     {
+      "title": "BC Parks: Lac du Bois Grasslands Protected Area",
+      "url": "https://bcparks.ca/lac-du-bois-grasslands-protected-area/"
+     }
+    ],
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "保羅湖與直布羅陀岩 Paul Lake & Gibraltar Rock",
+    "lat": 50.74436,
+    "lon": -120.11369,
+    "kind": "nature",
+    "why": "穿過花旗松林爬上懸崖頂，整座保羅湖在腳下，運氣好能俯看魚鷹飛過，下山再到沙灘泡水",
+    "url": "https://bcparks.ca/paul-lake-park/",
+    "book": "none",
+    "note": "來回約 3 公里（1.9 英里）；崖邊沒護欄；大門 5 月 1 日到 10 月 31 日開",
+    "sources": [
+     {
+      "title": "BC Parks: Paul Lake Park",
+      "url": "https://bcparks.ca/paul-lake-park/"
+     },
+     {
+      "title": "Tourism Kamloops: Hiking",
+      "url": "https://www.tourismkamloops.com/things-to-do/hiking/"
+     }
+    ],
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "太陽峰 Sun Peaks Resort",
+    "lat": 50.88391,
+    "lon": -119.88553,
+    "kind": "nature",
+    "why": "歐式山村圍著三座山，冬天滑雪；夏天坐纜椅到 1850 公尺（6070 英尺），走在高山野花草原上",
+    "url": "https://www.sunpeaksresort.com/bike-hike/alpine-sightseeing",
+    "book": "advised",
+    "note": "滑雪到 2027 年 4 月 4 日；2026 年夏天纜椅 6 月 13 日到 9 月 27 日",
+    "sources": [
+     {
+      "title": "Sun Peaks Resort: Alpine sightseeing",
+      "url": "https://www.sunpeaksresort.com/bike-hike/alpine-sightseeing"
+     },
+     {
+      "title": "Sun Peaks Resort: Winter hours of operation",
+      "url": "https://www.sunpeaksresort.com/ski-ride/the-mountain/winter-hours-of-operation"
+     },
+     {
+      "title": "Sun Peaks Resort: Summer hours of operation",
+      "url": "https://www.sunpeaksresort.com/bike-hike/summer-hours-of-operation"
+     },
+     {
+      "title": "Tourism Kamloops: Hiking",
+      "url": "https://www.tourismkamloops.com/things-to-do/hiking/"
+     }
+    ],
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "亞當斯河鮭魚洄游 Tsútswecw Park",
+    "lat": 50.90075,
+    "lon": -119.56879,
+    "kind": "nature",
+    "why": "10 月紅鮭從太平洋游回出生的亞當斯河，站在河邊觀景平台上，就看得到牠們在清淺的水裡產卵",
+    "url": "https://bcparks.ca/tsutswecw-park/",
+    "book": "none",
+    "note": "大年 2026 年剛過，2027 年是次大年，仍值得看；狗不能下水",
+    "sources": [
+     {
+      "title": "BC Parks: Tsútswecw Park",
+      "url": "https://bcparks.ca/tsutswecw-park/"
+     },
+     {
+      "title": "Tourism Kamloops: Fall salmon run",
+      "url": "https://www.tourismkamloops.com/fallsalmonrun/"
+     }
+    ],
+    "checked": "2027-01-02"
+   }
+  ],
+  "lethbridge": [
+   {
+    "name": "碎頭野牛跳崖 Head-Smashed-In Buffalo Jump",
+    "lat": 49.70533,
+    "lon": -113.65342,
+    "kind": "museum",
+    "why": "黑腳族等平原民族把野牛趕下砂岩崖的獵場，六千多年的世界遺產；展館有 7 層，從崖頂看到崖底的遺址",
+    "url": "https://headsmashedin.ca/visit",
+    "book": "none",
+    "note": "成人 18 加元（2027 年 1 月），離城 76 公里；崖下步道免費",
+    "sources": [
+     {
+      "title": "Head-Smashed-In Buffalo Jump: Visit",
+      "url": "https://headsmashedin.ca/visit"
+     },
+     {
+      "title": "Head-Smashed-In Buffalo Jump",
+      "url": "https://headsmashedin.ca/"
+     }
+    ],
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "高架鐵橋 High Level Bridge",
+    "lat": 49.6975,
+    "lon": -112.8605,
+    "kind": "landmark",
+    "why": "1909 年完工的黑色鋼鐵棧橋，長 1,624 公尺（5,327 英尺）、高 96 公尺（314 英尺），步道從橋腳間穿過，頭上還有火車開過",
+    "url": "https://tourismlethbridge.com/place/high-level-bridge",
+    "book": "none",
+    "note": "免費，車停自然中心；橋上禁止進入",
+    "sources": [
+     {
+      "title": "Tourism Lethbridge: High Level Bridge",
+      "url": "https://tourismlethbridge.com/place/high-level-bridge"
+     },
+     {
+      "title": "City of Lethbridge: Indian Battle Park",
+      "url": "https://www.lethbridge.ca/parks-leisure-recreation/parks-and-playgrounds/south-parks-and-playgrounds/indian-battle-park/"
+     }
+    ],
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "日加友好日本庭園 Nikka Yuko Japanese Garden",
+    "lat": 49.68758,
+    "lon": -112.80432,
+    "kind": "nature",
+    "why": "1967 年開園，茶亭、鐘樓和小橋都在京都做好再運來，草原的天空倒映在池塘裡；冬天晚上點滿彩燈",
+    "url": "https://nikkayuko.com/about-the-garden/admission-info/",
+    "book": "none",
+    "note": "燈會到 2 月 28 日，成人 17 加元（2027 年），週二到週四關",
+    "sources": [
+     {
+      "title": "Nikka Yuko Japanese Garden: Admission and hours",
+      "url": "https://nikkayuko.com/about-the-garden/admission-info/"
+     },
+     {
+      "title": "Nikka Yuko Japanese Garden: About the garden",
+      "url": "https://nikkayuko.com/about-the-garden/"
+     },
+     {
+      "title": "Tourism Lethbridge: Nikka Yuko Japanese Garden",
+      "url": "https://tourismlethbridge.com/place/nikka-yuko-japanese-garden"
+     }
+    ],
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "高特博物館 Galt Museum & Archives",
+    "lat": 49.69256,
+    "lon": -112.84721,
+    "kind": "museum",
+    "why": "黑腳族語名叫 Akaisamitohkanao'pa，「永遠相聚的地方」；看本地的煤礦、移民和原住民歷史，窗外就是河谷",
+    "url": "https://www.galtmuseum.com/visit",
+    "book": "none",
+    "note": "週一關；6 歲以上 9.95 加元加稅（2027 年 1 月）",
+    "sources": [
+     {
+      "title": "Galt Museum & Archives: Visit",
+      "url": "https://www.galtmuseum.com/visit"
+     },
+     {
+      "title": "Tourism Lethbridge: Galt Museum & Archives",
+      "url": "https://tourismlethbridge.com/place/galt-museum-archives"
+     }
+    ],
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "惠普堡 Fort Whoop-Up",
+    "lat": 49.6923,
+    "lon": -112.85715,
+    "kind": "museum",
+    "why": "1967 年重建的木造交易堡，講水牛皮和非法威士忌買賣；2024 年新增黑腳族展區，聽他們自己怎麼說這段歷史",
+    "url": "https://tourismlethbridge.com/place/fort-whoop-up",
+    "book": "none",
+    "note": "2026 年 5 月 15 日到 9 月 7 日每天開，2027 年日期未定",
+    "sources": [
+     {
+      "title": "Tourism Lethbridge: Fort Whoop-Up",
+      "url": "https://tourismlethbridge.com/place/fort-whoop-up"
+     },
+     {
+      "title": "Galt Museum: Fort Whoop-Up",
+      "url": "https://www.galtmuseum.com/fort-whoop-up"
+     }
+    ],
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "海倫舒勒自然中心 Helen Schuler Nature Centre",
+    "lat": 49.69946,
+    "lon": -112.86105,
+    "kind": "nature",
+    "why": "河谷三葉楊樹林裡的步道，找豪豬、鹿和鳥；屋頂長著草原植物，正對著大鐵橋",
+    "url": "https://tourismlethbridge.com/place/helen-schuler-nature-centre",
+    "book": "none",
+    "note": "免費；冬天週二到週日 13:00 到 16:00",
+    "sources": [
+     {
+      "title": "Tourism Lethbridge: Helen Schuler Nature Centre",
+      "url": "https://tourismlethbridge.com/place/helen-schuler-nature-centre"
+     },
+     {
+      "title": "City of Lethbridge: Lethbridge Nature Reserve",
+      "url": "https://www.lethbridge.ca/parks-leisure-recreation/parks-and-playgrounds/south-parks-and-playgrounds/lethbridge-nature-reserve/"
+     }
+    ],
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "亨德森湖公園 Henderson Lake Park",
+    "lat": 49.6896,
+    "lon": -112.79674,
+    "kind": "nature",
+    "why": "24 公頃的人工湖，周圍是大樹和玫瑰園，傍晚沿湖走一圈 2.5 公里（1.6 英里）；也能划獨木舟",
+    "url": "https://www.lethbridge.ca/parks-leisure-recreation/parks-and-playgrounds/south-parks-and-playgrounds/henderson-lake-park/",
+    "book": "none",
+    "note": "免費，就在日本庭園旁邊",
+    "sources": [
+     {
+      "title": "City of Lethbridge: Henderson Lake Park",
+      "url": "https://www.lethbridge.ca/parks-leisure-recreation/parks-and-playgrounds/south-parks-and-playgrounds/henderson-lake-park/"
+     }
+    ],
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "雷明頓馬車博物館 Remington Carriage Museum",
+    "lat": 49.19307,
+    "lon": -113.30427,
+    "kind": "museum",
+    "why": "世界最大的馬車博物館，馬車、雪橇和修復工房都看得到；7 月和 8 月可以真的坐上馬車",
+    "url": "https://remingtoncarriagemuseum.ca/visit",
+    "book": "none",
+    "note": "成人 18 加元（2027 年 1 月）；5 月 12 日前週一關，在卡茲頓",
+    "sources": [
+     {
+      "title": "Remington Carriage Museum: Visit",
+      "url": "https://remingtoncarriagemuseum.ca/visit"
+     },
+     {
+      "title": "Remington Carriage Museum",
+      "url": "https://remingtoncarriagemuseum.ca/"
+     }
+    ],
+    "checked": "2027-01-02"
+   }
+  ],
+  "sudbury": [
+   {
+    "name": "北方科學館 Science North",
+    "lat": 46.4703,
+    "lon": -80.996,
+    "kind": "museum",
+    "why": "兩座雪花形的館舍立在湖邊岩石上，從鑿穿斷層的岩石隧道走進去；4 層樓的展覽都能動手玩，還有蝴蝶溫室和天象館",
+    "url": "https://www.sciencenorth.ca/visit",
+    "book": "none",
+    "note": "成人 28 加元（2027 年 1 月）；停車另外收費",
+    "sources": [
+     {
+      "title": "Science North: Visit",
+      "url": "https://www.sciencenorth.ca/visit"
+     },
+     {
+      "title": "Science North: Science North",
+      "url": "https://www.sciencenorth.ca/science-north"
+     },
+     {
+      "title": "Discover Sudbury: 19 of the best things to do",
+      "url": "https://www.mustdocanada.com/things-to-do-in-sudbury/"
+     }
+    ],
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "大鎳幣與動力地球館 Big Nickel & Dynamic Earth",
+    "lat": 46.4735,
+    "lon": -81.03368,
+    "kind": "landmark",
+    "why": "戴安全帽下到 7 層樓深的坑道，一條路線看百年來的手工採礦，另一條看新式機械；地面上還能淘金、磨礦石",
+    "url": "https://www.sciencenorth.ca/dynamic-earth",
+    "book": "advised",
+    "note": "成人 23 加元，礦坑導覽加 7.99 加元（2027 年 1 月）",
+    "sources": [
+     {
+      "title": "Science North: Dynamic Earth",
+      "url": "https://www.sciencenorth.ca/dynamic-earth"
+     },
+     {
+      "title": "Science North: Visit",
+      "url": "https://www.sciencenorth.ca/visit"
+     },
+     {
+      "title": "Discover Sudbury: The secret history of the Big Nickel",
+      "url": "https://northernontario.travel/sudbury/top-10-facts-about-sudburys-big-nickel"
+     }
+    ],
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "貝爾公園與湖濱木棧道 Bell Park",
+    "lat": 46.47771,
+    "lon": -80.98889,
+    "kind": "nature",
+    "why": "沿拉姆齊湖約 2 公里的木棧道，從沙灘一路走到北方科學館；夏天能游泳、聽露天音樂會，冬天湖面有溜冰道",
+    "url": "https://www.greatersudbury.ca/play/beaches-and-lakes/beaches/beach-locations/bell-park-main-beach/",
+    "book": "none",
+    "note": "停伊麗莎白街停車場，熱天很快停滿，可改停露天劇場",
+    "sources": [
+     {
+      "title": "City of Greater Sudbury: Bell Park Main Beach",
+      "url": "https://www.greatersudbury.ca/play/beaches-and-lakes/beaches/beach-locations/bell-park-main-beach/"
+     },
+     {
+      "title": "Discover Sudbury: 19 of the best things to do",
+      "url": "https://www.mustdocanada.com/things-to-do-in-sudbury/"
+     },
+     {
+      "title": "Northern Ontario Travel: What's near your Sudbury hotel, December 27, 2026",
+      "url": "https://northernontario.travel/sudbury/things-do-near-sudbury-hotels-food-coffee-attractions"
+     }
+    ],
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "傑克森觀景台與高瀑布 A.Y. Jackson Lookout",
+    "lat": 46.58943,
+    "lon": -81.38178,
+    "kind": "nature",
+    "why": "奧納平河分段跌下 55 公尺；1953 年畫家傑克森來這裡寫生，1971 年阿波羅 16 號太空人也到這裡練習認月球上的那種岩石",
+    "url": "https://northernontario.travel/sudbury/rock-exploring-sudburys-impact-crater-shatter-cones-and-geological-wonders",
+    "book": "none",
+    "note": "市中心西北 45 公里；步道會走上瀑布頂的橋",
+    "sources": [
+     {
+      "title": "Northern Ontario Travel: Exploring Sudbury's impact crater",
+      "url": "https://northernontario.travel/sudbury/rock-exploring-sudburys-impact-crater-shatter-cones-and-geological-wonders"
+     },
+     {
+      "title": "Northern Ontario Travel: 10 facts about Sudbury, August 1, 2026",
+      "url": "https://northernontario.travel/sudbury/10-facts-about-sudbury-ontario"
+     }
+    ],
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "勞倫琴湖保育區 Lake Laurentian Conservation Area",
+    "lat": 46.45611,
+    "lon": -80.93994,
+    "kind": "nature",
+    "why": "離市中心約 10 分鐘車程，湖、濕地和岩丘之間有步道、觀景點和賞鳥小屋；冬天改穿雪鞋或滑越野雪",
+    "url": "https://www.conservationsudbury.ca/lake-laurentian-conservation-area/",
+    "book": "none",
+    "note": "主要入口在 2309 South Bay Road，停車免費",
+    "sources": [
+     {
+      "title": "Conservation Sudbury: Lake Laurentian Conservation Area",
+      "url": "https://www.conservationsudbury.ca/lake-laurentian-conservation-area/"
+     },
+     {
+      "title": "Discover Sudbury: 2 days in Sudbury",
+      "url": "https://northernontario.travel/sudbury/how-spend-two-days-sudbury"
+     }
+    ],
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "基維公園 Kivi Park",
+    "lat": 46.40586,
+    "lon": -80.99287,
+    "kind": "nature",
+    "why": "湖和岩丘間的大片森林，約 5 公里的步道通到觀景點；夏天在克勞利湖划船，冬天在松林裡的步道上溜冰、滑雪",
+    "url": "https://kivipark.com/",
+    "book": "none",
+    "note": "一日票每人 10 加元、家庭 25 加元，6 歲以下免費（2027 年 1 月）",
+    "sources": [
+     {
+      "title": "Kivi Park: Passes",
+      "url": "https://kivipark.com/passes-rentals/passes.php"
+     },
+     {
+      "title": "Discover Sudbury: 2 days in Sudbury",
+      "url": "https://northernontario.travel/sudbury/how-spend-two-days-sudbury"
+     },
+     {
+      "title": "Northern Ontario Travel: What's near your Sudbury hotel, December 27, 2026",
+      "url": "https://northernontario.travel/sudbury/things-do-near-sudbury-hotels-food-coffee-attractions"
+     }
+    ],
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "北安大略鐵道博物館 Northern Ontario Railroad Museum",
+    "lat": 46.70918,
+    "lon": -80.92679,
+    "kind": "museum",
+    "why": "1916 年的老宅講鐵路、伐木和採礦怎麼打開北方；旁邊公園停著 1907 年的火車頭和 1897 年的木造守車",
+    "url": "https://normhc.com/",
+    "book": "none",
+    "note": "夏天週三到週日 10:00 到 16:00，開到 9 月 5 日；成人 14 加元",
+    "sources": [
+     {
+      "title": "Northern Ontario Railroad Museum: Hours of operations",
+      "url": "https://normhc.com/hours-of-operations/"
+     },
+     {
+      "title": "Northern Ontario Railroad Museum: Museum",
+      "url": "https://normhc.com/portfolio/museum/"
+     },
+     {
+      "title": "Discover Sudbury: 2 days in Sudbury",
+      "url": "https://northernontario.travel/sudbury/how-spend-two-days-sudbury"
+     }
+    ],
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "市中心壁畫 Downtown Murals",
+    "lat": 46.491,
+    "lon": -80.99491,
+    "kind": "area",
+    "why": "Up Here 藝術節每年夏天請畫家上牆，全城留下 52 幅大壁畫（2024 年），多在杜倫街和拉奇街一帶，走路就能看",
+    "url": "https://northernontario.travel/sudbury/art-murals-sudbury-ontario",
+    "book": "none",
+    "note": "白天去看；艾爾金街翻修到 2027 年 7 月",
+    "sources": [
+     {
+      "title": "Northern Ontario Travel: 11 must-see murals in Sudbury",
+      "url": "https://northernontario.travel/sudbury/art-murals-sudbury-ontario"
+     },
+     {
+      "title": "City of Greater Sudbury: Elgin Street works",
+      "url": "https://www.greatersudbury.ca/live/transportation-parking-and-roads/construction/construction-projects/elgin-street-sudbury/"
+     }
+    ],
+    "checked": "2027-01-02"
+   }
+  ],
+  "saultstemarieon": [
+   {
+    "name": "阿加瓦峽谷觀光火車 Agawa Canyon Tour Train",
+    "lat": 46.51621,
+    "lon": -84.34855,
+    "kind": "nature",
+    "why": "往北 183 公里（114 英里），過高架橋和湖泊，最後降進只有火車到得了的峽谷；停 90 分鐘，看瀑布或爬 300 階上觀景台",
+    "url": "https://agawatrain.com/one-day-scenic-rail-adventure/",
+    "book": "advised",
+    "note": "2026 年成人 154 加元，9 月 15 日起 170 加元；車上只收卡",
+    "sources": [
+     {
+      "title": "Agawa Canyon Tour Train: One-Day Scenic Rail Adventure",
+      "url": "https://agawatrain.com/one-day-scenic-rail-adventure/"
+     },
+     {
+      "title": "Agawa Canyon Tour Train: FAQ",
+      "url": "https://agawatrain.com/faq"
+     },
+     {
+      "title": "Northern Ontario Travel: Agawa Canyon Tour Train guide",
+      "url": "https://northernontario.travel/sault-ste-marie/agawa-canyon-tour-train-50-plus-guide"
+     }
+    ],
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "蘇運河國家歷史遺址 Sault Ste. Marie Canal",
+    "lat": 46.51328,
+    "lon": -84.35783,
+    "kind": "landmark",
+    "why": "紅白砂岩的老屋圍著 1895 年的運河，看小船在閘室裡升降約 7 公尺；走過船閘就是懷特菲什島，步道通到急流邊",
+    "url": "https://parks.canada.ca/lhn-nhs/on/ssmarie",
+    "book": "none",
+    "note": "2026 年遊客中心開 5 月 18 日到 10 月 9 日，春天和秋天週末休",
+    "sources": [
+     {
+      "title": "Parks Canada: Sault Ste. Marie Canal National Historic Site",
+      "url": "https://parks.canada.ca/lhn-nhs/on/ssmarie"
+     },
+     {
+      "title": "Parks Canada: Sault Ste. Marie Canal, hours of operation",
+      "url": "https://parks.canada.ca/lhn-nhs/on/ssmarie/visit/heures-hours"
+     },
+     {
+      "title": "Northern Ontario Travel: A guide to the Sault Ste. Marie Canal",
+      "url": "https://northernontario.travel/sault-ste-marie/guide-sault-ste-marie-canal-national-historic-site"
+     }
+    ],
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "叢林飛機博物館 Canadian Bushplane Heritage Centre",
+    "lat": 46.50506,
+    "lon": -84.32367,
+    "kind": "museum",
+    "why": "省政府航空隊的老機棚裡停著 24 架飛機，有第一架出廠的河狸機和灑水滅火機，很多能坐進駕駛艙；還有活昆蟲館",
+    "url": "https://bushplane.com/",
+    "book": "none",
+    "note": "週一休；票價網頁沒寫，先打 705-945-6242 問",
+    "sources": [
+     {
+      "title": "Canadian Bushplane Heritage Centre: Hours",
+      "url": "https://bushplane.com/bushplane-hours/"
+     },
+     {
+      "title": "Northern Ontario Travel: A guide to the Bushplane Heritage Centre",
+      "url": "https://northernontario.travel/sault-ste-marie/canadian-bushplane-heritage-centre-guide"
+     },
+     {
+      "title": "Northern Ontario Travel: Sault Ste. Marie waterfront, October 19, 2026",
+      "url": "https://northernontario.travel/sault-ste-marie/best-things-do-sault-ste-marie-waterfront"
+     }
+    ],
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "埃爾馬廷格老石屋 Ermatinger Clergue National Historic Site",
+    "lat": 46.50632,
+    "lon": -84.32449,
+    "kind": "museum",
+    "why": "1814 年皮毛商人蓋的石屋，房間照十九世紀初的樣子擺；旁邊的碉堡下層是 1819 年的石牆，上層架著原木屋",
+    "url": "https://ecnhs.com/",
+    "book": "none",
+    "note": "開放時間隨季節變，網頁沒寫，出發前先問",
+    "sources": [
+     {
+      "title": "Ermatinger Clergue National Historic Site: Visit",
+      "url": "https://ecnhs.com/pages/visit"
+     },
+     {
+      "title": "Tourism Sault Ste. Marie: Visitor Guide 2026/2027 (PDF)",
+      "url": "https://saulttourism.com/wp-content/uploads/2026/06/SSM_Visitor_Guide_book_2026_web_rev.pdf"
+     }
+    ],
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "阿爾戈馬美術館 Art Gallery of Algoma",
+    "lat": 46.50565,
+    "lon": -84.33058,
+    "kind": "museum",
+    "why": "收藏七人畫派的油畫，畫的就是城北的瀑布、楓林和大湖；外面是河邊的雕塑公園",
+    "url": "https://artgalleryofalgoma.com/",
+    "book": "none",
+    "note": "週二到週六 9:00 到 17:00，成人 10 加元（2027 年 1 月）",
+    "sources": [
+     {
+      "title": "Art Gallery of Algoma: Visit",
+      "url": "https://www.artgalleryofalgoma.com/visit.html"
+     },
+     {
+      "title": "Art Gallery of Algoma: Home",
+      "url": "https://artgalleryofalgoma.com/"
+     },
+     {
+      "title": "Northern Ontario Travel: Sault Ste. Marie waterfront, October 19, 2026",
+      "url": "https://northernontario.travel/sault-ste-marie/best-things-do-sault-ste-marie-waterfront"
+     }
+    ],
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "船閘遊船 Miss Marie Sault Lock Tours",
+    "lat": 46.50792,
+    "lon": -84.33567,
+    "kind": "view",
+    "why": "雙層船從市中心出發，穿過加拿大和美國兩邊的船閘，再從國際橋下經過；運氣好會和大貨輪一起進閘",
+    "url": "https://saultlocktours.ca/",
+    "book": "advised",
+    "note": "成人 48 加元，10:00 和 13:00 開，只開春天到秋天，免護照",
+    "sources": [
+     {
+      "title": "Miss Marie Sault Lock Tours",
+      "url": "https://saultlocktours.ca/"
+     },
+     {
+      "title": "Northern Ontario Travel: Miss Marie lock boat tour, November 2, 2026",
+      "url": "https://northernontario.travel/sault-ste-marie/guide-miss-marie-lock-boat-tour-sault-ste-marie-ontario"
+     }
+    ],
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "水晶瀑布 Crystal Falls, Hiawatha Highlands",
+    "lat": 46.59152,
+    "lon": -84.27209,
+    "kind": "nature",
+    "why": "18 公尺高的瀑布在岩壁和巨石間一路往下跳，旁邊的木棧道輪椅也能走，爬到頂有座橋；離河邊約 15 分鐘車程",
+    "url": "https://ssmrca.ca/conservation-areas/hiawatha-highlands-conservation-area/",
+    "book": "none",
+    "note": "沒雪的季節免費；11 月到 4 月雪道不准步行",
+    "sources": [
+     {
+      "title": "Northern Ontario Travel: 3 waterfalls near the Soo, October 20, 2026",
+      "url": "https://northernontario.travel/sault-ste-marie/3-waterfalls-you-cant-miss-near-sault-ste-marie"
+     },
+     {
+      "title": "Sault Ste. Marie Region Conservation Authority: Hiawatha Highlands",
+      "url": "https://ssmrca.ca/conservation-areas/hiawatha-highlands-conservation-area/"
+     },
+     {
+      "title": "Hiawatha Highlands",
+      "url": "https://hiawathahighlands.com/"
+     }
+    ],
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "羅伯森懸崖 Robertson Cliffs",
+    "lat": 46.77271,
+    "lon": -84.30908,
+    "kind": "view",
+    "why": "穿過楓林往上走 2 公里到懸崖頂，三個觀景點俯瞰貝爾維尤谷和古萊河，遠到蘇必略湖；秋天整片山谷變紅",
+    "url": "https://saulttourism.com/travelogues/hiking-robertson-cliffs-2/",
+    "book": "none",
+    "note": "白線單程約 45 分鐘，後段較陡；禁飛空拍機",
+    "sources": [
+     {
+      "title": "Tourism Sault Ste. Marie: Hiking Robertson Cliffs",
+      "url": "https://saulttourism.com/travelogues/hiking-robertson-cliffs-2/"
+     },
+     {
+      "title": "Algoma Highlands Conservancy: Our trails",
+      "url": "https://www.algomahighlandsconservancy.org/our-trails"
+     },
+     {
+      "title": "Tourism Sault Ste. Marie: 12 hikes in and around Sault Ste. Marie",
+      "url": "https://saulttourism.com/travelogues/12-hikes-in-and-around-sault-ste-marie/"
+     }
+    ],
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "奇普瓦瀑布 Chippewa Falls",
+    "lat": 46.92986,
+    "lon": -84.42546,
+    "kind": "nature",
+    "why": "河水從約 8 公尺（25 英尺）高處沖下，在公路上就看得到；七人畫派的傑克森來畫過，這裡也是橫加公路的中點",
+    "url": "https://saulttourism.com/travelogues/12-hikes-in-and-around-sault-ste-marie/",
+    "book": "none",
+    "note": "就在 17 號公路旁；雨後岩石很滑",
+    "sources": [
+     {
+      "title": "Tourism Sault Ste. Marie: 12 hikes in and around Sault Ste. Marie",
+      "url": "https://saulttourism.com/travelogues/12-hikes-in-and-around-sault-ste-marie/"
+     },
+     {
+      "title": "Northern Ontario Travel: 3 waterfalls near the Soo, October 20, 2026",
+      "url": "https://northernontario.travel/sault-ste-marie/3-waterfalls-you-cant-miss-near-sault-ste-marie"
+     }
+    ],
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "鬆餅灣與菲茨傑拉德觀景台 Pancake Bay",
+    "lat": 46.98034,
+    "lon": -84.69963,
+    "kind": "beach",
+    "why": "3 公里多的細沙灘配上清澈的藍水；公路對面的步道穿過糖楓林，上木梯到觀景台，望向 1975 年菲茨傑拉德號沉沒的湖面",
+    "url": "https://www.ontarioparks.ca/park/pancakebay",
+    "book": "none",
+    "note": "觀景台來回 7 公里；一天 12.25 到 21 加元一輛車（2027 年）",
+    "sources": [
+     {
+      "title": "Ontario Parks: Pancake Bay Provincial Park",
+      "url": "https://www.ontarioparks.ca/park/pancakebay"
+     },
+     {
+      "title": "Ontario Parks: Pancake Bay, activities",
+      "url": "https://www.ontarioparks.ca/park/pancakebay/activities"
+     },
+     {
+      "title": "Tourism Sault Ste. Marie: Edmund Fitzgerald Lookout Trail",
+      "url": "https://saulttourism.com/travelogues/hiking-the-edmund-fitzgerald-lookout-trail/"
+     }
+    ],
+    "checked": "2027-01-02"
+   }
+  ],
+  "kingston": [
+   {
+    "name": "亨利堡 Fort Henry",
+    "lat": 44.23088,
+    "lon": -76.45992,
+    "kind": "landmark",
+    "why": "扮成 1867 年英軍的學生衛隊在堡內操練、吹奏、發射大砲；站上城牆，安大略湖、聖羅倫斯河和老城一次看完",
+    "url": "https://www.forthenry.com/visit/admissions/",
+    "book": "none",
+    "note": "6 月中起每天 13:30 有閱兵；停車免費",
+    "sources": [
+     {
+      "title": "Fort Henry: Admissions and hours",
+      "url": "https://www.forthenry.com/visit/admissions/"
+     },
+     {
+      "title": "Visit Kingston: Visitor guide (PDF)",
+      "url": "https://www.visitkingston.ca/media/documents/guides-maps/25-039-VisitorGuide-English-06-16.pdf"
+     }
+    ],
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "京士頓監獄 Kingston Penitentiary",
+    "lat": 44.2199,
+    "lon": -76.5132,
+    "kind": "landmark",
+    "why": "1830 年代啟用、2013 年才關的重刑監獄，走過牢房、放風場和工廠，聽前獄警講越獄和 1971 年暴動；對街是監獄博物館",
+    "url": "https://www.kingstonpentours.com/visit/admissions/",
+    "book": "must",
+    "note": "博物館 2027 年 5 月重開，隨喜捐款；導覽可停露營車",
+    "sources": [
+     {
+      "title": "Kingston Pen Tours: Admissions and hours",
+      "url": "https://www.kingstonpentours.com/visit/admissions/"
+     },
+     {
+      "title": "Kingston Pen Tours: FAQ",
+      "url": "https://www.kingstonpentours.com/faq/"
+     },
+     {
+      "title": "Canada's Penitentiary Museum",
+      "url": "https://penitentiarymuseum.ca/"
+     }
+    ],
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "市政廳與史普林格市集廣場 City Hall & Springer Market Square",
+    "lat": 44.23001,
+    "lon": -76.48109,
+    "kind": "landmark",
+    "why": "1844 年為首都蓋的圓頂石灰岩市政廳，正對湖邊碼頭；後面的廣場是安大略最老的市集，冬天變成免費溜冰場",
+    "url": "https://www.cityofkingston.ca/activities-and-recreation/farmers-market/kingston-public-market",
+    "book": "none",
+    "note": "市集週二、週四、週六，8:30 到 17:00",
+    "sources": [
+     {
+      "title": "Visit Kingston: City Hall tours",
+      "url": "https://www.visitkingston.ca/listings/city-hall-tours/attractions/"
+     },
+     {
+      "title": "City of Kingston: Kingston Public Market",
+      "url": "https://www.cityofkingston.ca/activities-and-recreation/farmers-market/kingston-public-market"
+     },
+     {
+      "title": "Visit Kingston: Visitor guide (PDF)",
+      "url": "https://www.visitkingston.ca/media/documents/guides-maps/25-039-VisitorGuide-English-06-16.pdf"
+     }
+    ],
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "基瓦丁號與大湖博物館 S.S. Keewatin & Great Lakes Museum",
+    "lat": 44.22554,
+    "lon": -76.48342,
+    "kind": "museum",
+    "why": "1907 年在蘇格蘭造的大湖客輪，比鐵達尼號還老，泊在石砌的老乾船塢裡；跟導覽走進船艙和窄窄的走道",
+    "url": "https://greatlakesmuseum.ca/experience/exhibits-and-galleries/see-the-ship-ss-keewatin/",
+    "book": "advised",
+    "note": "2027 年 5 月 9 日開；樓梯又陡又窄，導覽 32.50 加元起",
+    "sources": [
+     {
+      "title": "Great Lakes Museum: S.S. Keewatin",
+      "url": "https://greatlakesmuseum.ca/experience/exhibits-and-galleries/see-the-ship-ss-keewatin/"
+     },
+     {
+      "title": "Great Lakes Museum: Plan your visit",
+      "url": "https://greatlakesmuseum.ca/experience/plan-your-visit/"
+     }
+    ],
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "貝爾維尤宅 Bellevue House",
+    "lat": 44.22285,
+    "lon": -76.50408,
+    "kind": "museum",
+    "why": "加拿大首任總理麥克唐納的故居，一棟義大利式別墅；新展覽用多種聲音重看他有爭議的功過，紅椅子面對著花園",
+    "url": "https://parks.canada.ca/lhn-nhs/on/bellevue",
+    "book": "none",
+    "note": "關到 2027 年 5 月 15 日；成人 10 加元，17 歲以下免費",
+    "sources": [
+     {
+      "title": "Parks Canada: Bellevue House, hours",
+      "url": "https://parks.canada.ca/lhn-nhs/on/bellevue/visit/heures-hours"
+     },
+     {
+      "title": "Parks Canada: Bellevue House, fees",
+      "url": "https://parks.canada.ca/lhn-nhs/on/bellevue/visit/tarifs-fees"
+     },
+     {
+      "title": "Parks Canada: Bellevue House, activities",
+      "url": "https://parks.canada.ca/lhn-nhs/on/bellevue/activ"
+     }
+    ],
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "沃爾夫島免費渡輪 Wolfe Island Ferry",
+    "lat": 44.23267,
+    "lon": -76.47744,
+    "kind": "view",
+    "why": "從市中心上船，約 20 分鐘到千島最大的島，回頭看石灰岩老城和亨利堡；島上有馬里斯維爾小村、農田和四條單車路線",
+    "url": "https://www.ontario.ca/page/ferry-services",
+    "book": "none",
+    "note": "開車去先看碼頭攝影機；約 80 分鐘一班",
+    "sources": [
+     {
+      "title": "Government of Ontario: Ferry services",
+      "url": "https://www.ontario.ca/page/ferry-services"
+     },
+     {
+      "title": "Visit Frontenac: Plan your trip to Wolfe Island",
+      "url": "https://www.frontenaccounty.ca/visit/wolfe-island/plan-your-trip"
+     },
+     {
+      "title": "Visit Kingston: 7 ways to explore the 1000 Islands from Kingston",
+      "url": "https://www.visitkingston.ca/stories/7-ways-to-explore-the-1000-islands-from-kingston/"
+     }
+    ],
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "防波堤公園與莫尼塔 Breakwater Park & Murney Tower",
+    "lat": 44.22227,
+    "lon": -76.49041,
+    "kind": "beach",
+    "why": "湖邊步道串起石灘、沙灘和可以跳水游泳的木棧碼頭；旁邊的圓形石砌砲塔是世界遺產的一部分，裡面是小博物館",
+    "url": "https://www.murneytower.com/plan-your-visit",
+    "book": "none",
+    "note": "海灘沒有救生員；砲塔只開夏天，建議捐 5 加元",
+    "sources": [
+     {
+      "title": "Murney Tower Museum",
+      "url": "https://www.murneytower.com/"
+     },
+     {
+      "title": "Murney Tower Museum: Visitor information",
+      "url": "https://www.murneytower.com/plan-your-visit"
+     },
+     {
+      "title": "Downtown Kingston: Parks",
+      "url": "https://downtownkingston.ca/blogs/outdoor-activities/parks"
+     }
+    ],
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "芳堤娜省立公園 Frontenac Provincial Park",
+    "lat": 44.50768,
+    "lon": -76.55318,
+    "kind": "nature",
+    "why": "加拿大地盾南緣的 22 個湖和 100 多公里環狀步道；最短的阿拉伯湖峽谷步道 1.5 公里，走木棧道穿過蕨類谷地",
+    "url": "https://www.ontarioparks.ca/park/frontenac",
+    "book": "advised",
+    "note": "車程約 45 分鐘；入園證 5 天前可先訂，長步道要帶足水",
+    "sources": [
+     {
+      "title": "Ontario Parks: Frontenac, activities",
+      "url": "https://www.ontarioparks.ca/park/frontenac/activities"
+     },
+     {
+      "title": "Ontario Parks: Frontenac",
+      "url": "https://www.ontarioparks.ca/park/frontenac"
+     },
+     {
+      "title": "Visit Kingston: Top hiking spots in and around Kingston",
+      "url": "https://www.visitkingston.ca/stories/top-hiking-spots-in-and-around-kingston/"
+     }
+    ],
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "利莫因岬 Lemoine Point",
+    "lat": 44.22657,
+    "lon": -76.61201,
+    "kind": "nature",
+    "why": "伸進安大略湖的岬角，約 11 公里平緩步道穿過樹林、草地和沼澤，中途有湖景和小沙灘，鳥很多，孩子也走得動",
+    "url": "https://www.visitkingston.ca/stories/top-hiking-spots-in-and-around-kingston/",
+    "book": "none",
+    "note": "免費，隨喜捐款；草地復育工程到 2027 年春天",
+    "sources": [
+     {
+      "title": "Visit Kingston: Top hiking spots in and around Kingston",
+      "url": "https://www.visitkingston.ca/stories/top-hiking-spots-in-and-around-kingston/"
+     },
+     {
+      "title": "Cataraqui Conservation",
+      "url": "https://cataraquiconservation.ca"
+     }
+    ],
+    "checked": "2027-01-02"
+   }
+  ],
+  "sherbrooke": [
+   {
+    "name": "舍布魯克壁畫 Murales de Sherbrooke",
+    "lat": 45.40458,
+    "lon": -71.89362,
+    "kind": "landmark",
+    "why": "19 面大壁畫把這座城的歷史、藝術和生活畫在整片樓牆上，像一座露天美術館；可以從市政廳旁的兩百週年壁畫開始走",
+    "url": "https://www.easterntownships.org/things-to-do/3743/murales-de-sherbrooke",
+    "book": "none",
+    "note": "免費自己走，地圖在 King 西街 785 號的遊客中心",
+    "sources": [
+     {
+      "title": "Eastern Townships Tourism: Murales de Sherbrooke",
+      "url": "https://www.easterntownships.org/things-to-do/3743/murales-de-sherbrooke"
+     }
+    ],
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "自然科學館 Musée de la nature et des sciences",
+    "lat": 45.40333,
+    "lon": -71.89545,
+    "kind": "museum",
+    "why": "常設展 AlterAnima 把館藏的動物標本擺成一場奇怪的聚會，另有科學特展和給小孩的活動，下雨天的好去處",
+    "url": "https://mns2.ca/horaire-et-tarifs/",
+    "book": "none",
+    "note": "大人 17.25 加元加稅；6 月 20 日前週一、週二休",
+    "sources": [
+     {
+      "title": "MNS2: Horaire et tarifs",
+      "url": "https://mns2.ca/horaire-et-tarifs/"
+     },
+     {
+      "title": "Eastern Townships Tourism: Sherbrooke Museum of Nature and Science",
+      "url": "https://www.easterntownships.org/things-to-do/97/sherbrooke-museum-of-nature-and-science"
+     }
+    ],
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "霍華德莊園 Domaine Howard",
+    "lat": 45.40215,
+    "lon": -71.90925,
+    "kind": "nature",
+    "why": "老樹下的池塘和噴泉，旁邊是市府溫室，每年種約 50000 株花草，夏天排成立體花雕；冬天池塘變成有燈光音樂的溜冰場",
+    "url": "https://www.easterntownships.org/things-to-do/614/parc-du-domaine-howard-serres-municipales-carl-camirand",
+    "book": "none",
+    "note": "免費，Portland 大道 1300 號",
+    "sources": [
+     {
+      "title": "Eastern Townships Tourism: Parc du Domaine Howard",
+      "url": "https://www.easterntownships.org/things-to-do/614/parc-du-domaine-howard-serres-municipales-carl-camirand"
+     }
+    ],
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "北哈特利 North Hatley",
+    "lat": 45.27677,
+    "lon": -71.97226,
+    "kind": "area",
+    "why": "馬薩威皮湖口的小村，山坡上是 19 世紀末避暑客蓋的大宅，湖邊公園夏天週末有免費音樂會，碼頭可租獨木舟",
+    "url": "https://www.northhatley.org/en/about/the-origins-of-north-hatley/",
+    "book": "none",
+    "note": "音樂會在 7、8 月週六晚上和週日中午",
+    "sources": [
+     {
+      "title": "Village de North Hatley: The Origins of North Hatley",
+      "url": "https://www.northhatley.org/en/about/the-origins-of-north-hatley/"
+     },
+     {
+      "title": "Village de North Hatley: More resources and activities",
+      "url": "https://www.northhatley.org/en/tourism/see-north-hatley/resources-activities/"
+     },
+     {
+      "title": "Village de North Hatley: Boating, Fishing and Outings",
+      "url": "https://www.northhatley.org/en/tourism/see-north-hatley/sports-physical-activities-north-hatley/boating-fishing-outings/"
+     },
+     {
+      "title": "Eastern Townships Tourism: 8 historic facts about the Eastern Townships",
+      "url": "https://www.easterntownships.org/article/1434/8-historic-facts-about-the-eastern-townships"
+     }
+    ],
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "馬戈湖濱 Magog, Lac Memphrémagog",
+    "lat": 45.26586,
+    "lon": -72.1596,
+    "kind": "beach",
+    "why": "長湖北端的小鎮，湖濱公園有步道和沙灘，望過去是群山圍著的水面；遊船 Le Grand Cru 從碼頭開出，甲板上有現場演奏",
+    "url": "https://www.easterntownships.org/towns-and-villages/45075/magog",
+    "book": "advised",
+    "note": "1.5 小時下午船，2026 年開 6 月 6 日到 10 月 17 日",
+    "sources": [
+     {
+      "title": "Eastern Townships Tourism: Magog",
+      "url": "https://www.easterntownships.org/towns-and-villages/45075/magog"
+     },
+     {
+      "title": "Escapades Memphrémagog: Bubbly Hour",
+      "url": "https://escapadesmemphremagog.com/en/cruises/bubbly-hour/"
+     }
+    ],
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "奧福山國家公園 Parc national du Mont-Orford",
+    "lat": 45.32274,
+    "lon": -72.18816,
+    "kind": "nature",
+    "why": "楓林和圓頂山之間有 50 公里（31 英里）步道，夏天可以在 Stukely 和 Fraser 兩座湖的沙灘游泳、租船",
+    "url": "https://www.easterntownships.org/things-to-do/223/parc-national-du-mont-orford",
+    "book": "advised",
+    "note": "每人每天 10.30 加元，17 歲以下免費（2026 年底）",
+    "sources": [
+     {
+      "title": "Eastern Townships Tourism: Parc national du Mont-Orford",
+      "url": "https://www.easterntownships.org/things-to-do/223/parc-national-du-mont-orford"
+     },
+     {
+      "title": "Eastern Townships Tourism: beaches of Parc national du Mont-Orford",
+      "url": "https://www.easterntownships.org/things-to-do/754/parc-national-du-mont-orford"
+     }
+    ],
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "科阿蒂庫克峽谷 Gorge de Coaticook",
+    "lat": 45.14585,
+    "lon": -71.81047,
+    "kind": "nature",
+    "why": "1988 年蓋的吊橋長 169 公尺（554 英尺），掛在河面上方 50 公尺（164 英尺），走過去再沿峽谷岩壁的步道繞一圈回來",
+    "url": "https://gorgedecoaticook.qc.ca/en/summer-activities/hiking-trails/gorge-canyon/",
+    "book": "none",
+    "note": "大人 10.75 加元（2026 年）；冬天吊橋關閉",
+    "sources": [
+     {
+      "title": "Parc de la Gorge de Coaticook: The Gorge Canyon trail and the suspended footbridge",
+      "url": "https://gorgedecoaticook.qc.ca/en/summer-activities/hiking-trails/gorge-canyon/"
+     },
+     {
+      "title": "Parc de la Gorge de Coaticook: Summer schedules",
+      "url": "https://gorgedecoaticook.qc.ca/en/summer-schedules/"
+     },
+     {
+      "title": "Parc de la Gorge de Coaticook: Rates",
+      "url": "https://gorgedecoaticook.qc.ca/en/rates"
+     }
+    ],
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "光影夜行 Foresta Lumina",
+    "lat": 45.14675,
+    "lon": -71.80679,
+    "kind": "show",
+    "why": "天黑後走 2.6 公里（1.6 英里）林間步道，燈光、投影和聲音把峽谷變成森林精靈的故事，中途還要走過那座吊橋",
+    "url": "https://forestalumina.com/en/rates-schedule/",
+    "book": "must",
+    "note": "2027 年 6 月重開，日期未公布；大人 30.50 加元（2026 年）",
+    "sources": [
+     {
+      "title": "Foresta Lumina: Rates and schedule",
+      "url": "https://forestalumina.com/en/rates-schedule/"
+     },
+     {
+      "title": "Foresta Lumina: Useful information",
+      "url": "https://forestalumina.com/en/informations/"
+     }
+    ],
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "聖本篤修道院 Abbaye de Saint-Benoît-du-Lac",
+    "lat": 45.16679,
+    "lon": -72.27118,
+    "kind": "landmark",
+    "why": "湖邊坡上的石造修道院，約 30 位修士住在這裡；坐進教堂聽他們唱葛利果聖歌，秋天果園有 3500 棵蘋果樹可採",
+    "url": "https://www.abbaye.ca/en/visit-the-abbey/",
+    "book": "none",
+    "note": "每天 11:00 彌撒，17:00 晚禱，週四常改 19:00",
+    "sources": [
+     {
+      "title": "Abbaye de Saint-Benoît-du-Lac: Visit the Abbey",
+      "url": "https://www.abbaye.ca/en/visit-the-abbey/"
+     },
+     {
+      "title": "Abbaye de Saint-Benoît-du-Lac: Liturgical celebrations",
+      "url": "https://www.abbaye.ca/en/spiritual-renewal-at-the-abbey/liturgical-celebrations-and-special-schedules/"
+     },
+     {
+      "title": "Abbaye de Saint-Benoît-du-Lac: The Monastery",
+      "url": "https://www.abbaye.ca/en/learning-about-the-abbey/the-monastery/"
+     }
+    ],
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "梅甘蒂克山天文館 ASTROLab",
+    "lat": 45.43452,
+    "lon": -71.13056,
+    "kind": "museum",
+    "why": "世界第一個國際暗空保護區：山腳看宇宙展和影片，再上山頂看 1.6 公尺口徑的望遠鏡，晚上用望遠鏡找星星",
+    "url": "https://www.astrolab.qc.ca/en/activity/daily-visits-astrolab-observatory/",
+    "book": "must",
+    "note": "白天 21 加元（2025 年），入園券另計；解說用法語",
+    "sources": [
+     {
+      "title": "ASTROLab: Daytime visit of the ASTROLab and the Observatory",
+      "url": "https://www.astrolab.qc.ca/en/activity/daily-visits-astrolab-observatory/"
+     },
+     {
+      "title": "ASTROLab: Popular Observatory evening",
+      "url": "https://www.astrolab.qc.ca/en/activity/popular-observatory-evening/"
+     },
+     {
+      "title": "ASTROLab: Dark-Sky Reserve",
+      "url": "https://www.astrolab.qc.ca/en/dark-sky-reserve/"
+     },
+     {
+      "title": "Eastern Townships Tourism: Parc national du Mont-Mégantic",
+      "url": "https://www.easterntownships.org/things-to-do/256/parc-national-du-mont-megantic"
+     }
+    ],
+    "checked": "2027-01-02"
+   }
+  ],
+  "moncton": [
+   {
+    "name": "湧潮與河濱公園 Tidal Bore & Bore Park",
+    "lat": 46.08944,
+    "lon": -64.77085,
+    "kind": "nature",
+    "why": "芬迪灣的潮水擠進河道，推著一道浪逆流穿過市中心；河邊有階梯座位，等浪時可以沿河散步",
+    "url": "https://www.moncton.ca/en/things-do/tidal-bore",
+    "book": "none",
+    "note": "免費；每天兩次，晚上也有一次，挑白天那次",
+    "sources": [
+     {
+      "title": "City of Moncton: Tidal Bore",
+      "url": "https://www.moncton.ca/en/things-do/tidal-bore"
+     },
+     {
+      "title": "City of Moncton: Riverfront Park",
+      "url": "https://www.moncton.ca/en/things-do/parks/riverfront-park"
+     },
+     {
+      "title": "Tourism New Brunswick: Hub City Road Trip",
+      "url": "https://tourismnewbrunswick.ca/hub-city-road-trip"
+     }
+    ],
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "磁山 Magnetic Hill",
+    "lat": 46.13509,
+    "lon": -64.88888,
+    "kind": "family",
+    "why": "把車開到坡底、打空檔，車會自己往坡上滾，其實是地形騙了眼睛；1930 年代就是名景點，旁邊還有小商店街",
+    "url": "https://www.moncton.ca/en/magnetic-hill-illusion",
+    "book": "none",
+    "note": "每車 10 加元；2026 年 5 月 2 日到 9 月 30 日，春秋非每天開",
+    "sources": [
+     {
+      "title": "City of Moncton: Magnetic Hill Illusion",
+      "url": "https://www.moncton.ca/en/magnetic-hill-illusion"
+     },
+     {
+      "title": "Tourism New Brunswick: Hub City Road Trip",
+      "url": "https://tourismnewbrunswick.ca/hub-city-road-trip"
+     }
+    ],
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "霍普韋爾岩 Hopewell Rocks",
+    "lat": 45.82189,
+    "lon": -64.57864,
+    "kind": "nature",
+    "why": "二十多根頂著樹的砂岩柱，低潮時走在海底抬頭看，幾小時後同一個地方可以划獨木舟；票連兩天有效，兩種潮位都看得到",
+    "url": "https://www.parcsnbparks.ca/parks/hopewell-rocks/",
+    "book": "none",
+    "note": "成人 18.15 加元，未稅，2026 年開 5 月 15 日到 10 月 25 日",
+    "sources": [
+     {
+      "title": "Parks NB: Hopewell Rocks",
+      "url": "https://www.parcsnbparks.ca/parks/hopewell-rocks/"
+     },
+     {
+      "title": "Parks NB: Hopewell Rocks, hours and seasons",
+      "url": "https://www.parcsnbparks.ca/parks/hopewell-rocks/hours-season/"
+     },
+     {
+      "title": "Parks NB: Hopewell Rocks, FAQ",
+      "url": "https://www.parcsnbparks.ca/parks/hopewell-rocks/faqs/"
+     }
+    ],
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "帕利海灘 Parlee Beach",
+    "lat": 46.2395,
+    "lon": -64.50794,
+    "kind": "beach",
+    "why": "加拿大水溫最高的鹹水海灘之一，沙子細軟，有更衣室和沖澡；6 月底到 9 月初最適合下水",
+    "url": "https://www.parcsnbparks.ca/parks/parlee-beach-provincial-park/",
+    "book": "none",
+    "note": "每車 17.83 加元，未稅（2026 年），走路進去免費；先看水質公告",
+    "sources": [
+     {
+      "title": "Parks NB: Parlee Beach",
+      "url": "https://www.parcsnbparks.ca/parks/parlee-beach-provincial-park/"
+     },
+     {
+      "title": "Parks NB: Parlee Beach, fees and passes",
+      "url": "https://www.parcsnbparks.ca/parks/parlee-beach-provincial-park/fees-passes/"
+     },
+     {
+      "title": "Parks NB: Parlee Beach, FAQ",
+      "url": "https://www.parcsnbparks.ca/parks/parlee-beach-provincial-park/faqs/"
+     }
+    ],
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "世界最大龍蝦 The World's Largest Lobster",
+    "lat": 46.21873,
+    "lon": -64.55497,
+    "kind": "landmark",
+    "why": "謝迪亞克鎮口的鋼筋水泥大龍蝦，重 90 噸，1990 年龍蝦節時揭幕；爬上底座就能和大螯合照",
+    "url": "https://www.shediac.ca/en/community-life/culture-and-heritage/cultural-landscapes",
+    "book": "none",
+    "note": "免費，全年看得到；旁邊是遊客中心",
+    "sources": [
+     {
+      "title": "Town of Shediac: Cultural Landscapes",
+      "url": "https://www.shediac.ca/en/community-life/culture-and-heritage/cultural-landscapes"
+     },
+     {
+      "title": "Tourism New Brunswick: Acadian Shores Road Trip",
+      "url": "https://tourismnewbrunswick.ca/acadian-shores-road-trip"
+     }
+    ],
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "蒙克頓博物館 Resurgo Place",
+    "lat": 46.09404,
+    "lon": -64.77489,
+    "kind": "museum",
+    "why": "城市歷史館加交通科學館：造船、鐵路、飛行都能動手玩，還能站上巨大的蒙克頓互動地圖，下雨天帶孩子正好",
+    "url": "https://resurgo.ca/information",
+    "book": "none",
+    "note": "成人 15 加元（2027 年 1 月）；週四 17:00 後半價，週一休",
+    "sources": [
+     {
+      "title": "Resurgo Place: Plan your visit",
+      "url": "https://resurgo.ca/information"
+     },
+     {
+      "title": "Resurgo Place: Transportation Discovery Centre",
+      "url": "https://resurgo.ca/transportation-discovery-centre"
+     }
+    ],
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "國會劇院 Capitol Theatre",
+    "lat": 46.0883,
+    "lon": -64.77902,
+    "kind": "show",
+    "why": "1922 年的華麗老戲院，1926 年燒毀後不到七個月就重建，現在演戲劇、音樂會和舞蹈；也是大街上最漂亮的建築",
+    "url": "https://capitol.nb.ca/en",
+    "book": "must",
+    "note": "看節目買票；售票處週一到週六開",
+    "sources": [
+     {
+      "title": "Capitol Theatre: History",
+      "url": "https://capitol.nb.ca/en/the-theatre/history"
+     },
+     {
+      "title": "Capitol Theatre",
+      "url": "https://capitol.nb.ca/en"
+     }
+    ],
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "勒費弗爾紀念堂 Monument-Lefebvre",
+    "lat": 45.97886,
+    "lon": -64.56622,
+    "kind": "museum",
+    "why": "1897 年落成的老學院大樓，講阿卡迪亞人 1755 年被驅逐後怎麼重新站起來；樓裡有老劇場和文化咖啡館",
+    "url": "https://parks.canada.ca/lhn-nhs/nb/lefebvre",
+    "book": "none",
+    "note": "成人 5 加元（2027 年 1 月）；售票季到 10 月，離市區約 30 分鐘",
+    "sources": [
+     {
+      "title": "Parks Canada: Monument-Lefebvre National Historic Site",
+      "url": "https://parks.canada.ca/lhn-nhs/nb/lefebvre"
+     },
+     {
+      "title": "Parks Canada: Monument-Lefebvre, plan your visit",
+      "url": "https://parks.canada.ca/lhn-nhs/nb/lefebvre/visit"
+     },
+     {
+      "title": "Parks Canada: Monument-Lefebvre, fees",
+      "url": "https://parks.canada.ca/lhn-nhs/nb/lefebvre/visit/tarifs-fees"
+     }
+    ],
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "博塞茹堡 Fort Beauséjour",
+    "lat": 45.86362,
+    "lon": -64.29213,
+    "kind": "landmark",
+    "why": "星形土堡守著新斯科細亞邊界的大草原沼澤，法軍和英軍在這裡打過仗；走上土牆可以看到整個海灣頂端",
+    "url": "https://parks.canada.ca/lhn-nhs/nb/beausejour",
+    "book": "none",
+    "note": "成人 5 加元（2027 年 1 月）；夏季開，2027 年日期未公布",
+    "sources": [
+     {
+      "title": "Parks Canada: Fort Beauséjour – Fort Cumberland National Historic Site",
+      "url": "https://parks.canada.ca/lhn-nhs/nb/beausejour"
+     },
+     {
+      "title": "Parks Canada: Fort Beauséjour, plan your visit",
+      "url": "https://parks.canada.ca/lhn-nhs/nb/beausejour/visit"
+     },
+     {
+      "title": "Parks Canada: Fort Beauséjour, fees",
+      "url": "https://parks.canada.ca/lhn-nhs/nb/beausejour/visit/tarifs-fees"
+     }
+    ],
+    "checked": "2027-01-02"
+   }
+  ],
+  "saintjohn": [
+   {
+    "name": "倒流瀑布 Reversing Falls Rapids",
+    "lat": 45.26449,
+    "lon": -66.08591,
+    "kind": "view",
+    "why": "峽谷裡的急流和漩渦，海潮上來時整條河換方向流。法斯維尤公園的平台正對急流，乾潮還看得到岩層",
+    "url": "https://www.discoversaintjohn.com/place/reversing-falls-rapids",
+    "book": "none",
+    "note": "公園和停車免費；對岸橋邊有玻璃觀景台和餐廳",
+    "sources": [
+     {
+      "title": "Discover Saint John: Reversing Falls Rapids",
+      "url": "https://www.discoversaintjohn.com/place/reversing-falls-rapids"
+     },
+     {
+      "title": "Discover Saint John: Fallsview Park",
+      "url": "https://www.discoversaintjohn.com/place/take-view-fallsview-park"
+     },
+     {
+      "title": "Discover Saint John: Skywalk Saint John",
+      "url": "https://www.discoversaintjohn.com/place/experience-skywalk-saint-john"
+     }
+    ],
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "聖約翰城市市場 Saint John City Market",
+    "lat": 45.27406,
+    "lon": -66.05932,
+    "kind": "market",
+    "why": "1876 年開張、加拿大連續營業最久的農民市場，木屋頂像一艘倒過來的船，底下是魚販、肉舖和小吃攤",
+    "url": "https://sjcitymarket.ca/",
+    "book": "none",
+    "note": "週日沒有保證營業的攤位；遊輪日會擠，時間也可能延長",
+    "sources": [
+     {
+      "title": "Saint John City Market",
+      "url": "https://sjcitymarket.ca/"
+     },
+     {
+      "title": "Saint John City Market: History",
+      "url": "https://sjcitymarket.ca/history"
+     },
+     {
+      "title": "Discover Saint John: Saint John City Market",
+      "url": "https://www.discoversaintjohn.com/place/discover-saint-john-city-market"
+     }
+    ],
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "歐文自然公園 Irving Nature Park",
+    "lat": 45.22387,
+    "lon": -66.12758,
+    "kind": "nature",
+    "why": "伸進芬迪灣的樹林半島，有長沙灘、鹽沼木棧道、看海豹的平台和瞭望塔，也可以開車繞一圈",
+    "url": "https://www.irvingwoodlands.com/en/recreation/our-nature-parks/irving-nature-park/",
+    "book": "none",
+    "note": "免費；繞圈的路 6.5 公里（4 英里），和走路的人共用",
+    "sources": [
+     {
+      "title": "Irving Woodlands: Irving Nature Park",
+      "url": "https://www.irvingwoodlands.com/en/recreation/our-nature-parks/irving-nature-park/"
+     },
+     {
+      "title": "Discover Saint John: Irving Nature Park",
+      "url": "https://www.discoversaintjohn.com/place/irving-nature-park"
+     }
+    ],
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "拉圖爾堡 Place Fort La Tour",
+    "lat": 45.27286,
+    "lon": -66.07551,
+    "kind": "landmark",
+    "why": "港邊重建的 1631 年法國木堡，講原住民 5,700 多年來在這裡聚會交易，以及拉圖爾夫人守城的故事",
+    "url": "https://placefortlatour.com/visit/",
+    "book": "none",
+    "note": "2027 年 6 月 2 日到 8 月 27 日，週三到週日，成人 7 加元",
+    "sources": [
+     {
+      "title": "Place Fort La Tour: Visit 2027",
+      "url": "https://placefortlatour.com/visit/"
+     },
+     {
+      "title": "Discover Saint John: Place Fort La Tour",
+      "url": "https://www.discoversaintjohn.com/place/place-fort-la-tour"
+     }
+    ],
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "卡爾頓馬泰羅塔 Carleton Martello Tower",
+    "lat": 45.25157,
+    "lon": -66.07734,
+    "kind": "landmark",
+    "why": "為 1812 年戰爭蓋的圓形石砲塔，站在山丘上可以看整個城市、海灣和鷓鴣島，遊客中心有影片和展覽",
+    "url": "https://parks.canada.ca/lhn-nhs/nb/carleton",
+    "book": "none",
+    "note": "塔內整修不能進，5 加元；6 月 17 日到 10 月 11 日（2026 年日期）",
+    "sources": [
+     {
+      "title": "Parks Canada: Carleton Martello Tower",
+      "url": "https://parks.canada.ca/lhn-nhs/nb/carleton"
+     },
+     {
+      "title": "Parks Canada: Carleton Martello Tower, fees",
+      "url": "https://parks.canada.ca/lhn-nhs/nb/carleton/visit/tarifs-fees"
+     },
+     {
+      "title": "Discover Saint John: Carleton Martello Tower",
+      "url": "https://www.discoversaintjohn.com/place/muster-carleton-martello-tower"
+     }
+    ],
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "羅克伍德公園 Rockwood Park",
+    "lat": 45.29044,
+    "lon": -66.05734,
+    "kind": "nature",
+    "why": "開車 5 分鐘就到的大片樹林，莉莉湖可以游泳、划船，還有 50 多公里（31 英里）的步道穿過湖泊和岩丘",
+    "url": "https://www.discoversaintjohn.com/place/rockwood-park",
+    "book": "none",
+    "note": "夏天 8:00 到 22:00，春秋到 20:00，冬天到 18:00",
+    "sources": [
+     {
+      "title": "Discover Saint John: Rockwood Park",
+      "url": "https://www.discoversaintjohn.com/place/rockwood-park"
+     },
+     {
+      "title": "Discover Saint John: Rockwood Park Campground",
+      "url": "https://www.discoversaintjohn.com/place/rockwood-park-campground"
+     }
+    ],
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "保皇黨之家 Loyalist House",
+    "lat": 45.27457,
+    "lon": -66.06133,
+    "kind": "museum",
+    "why": "1817 年由離開美國的保皇黨家族蓋的房子，1877 年大火後少數留下來的房子，大樓梯還是原來那一座",
+    "url": "https://www.discoversaintjohn.com/place/step-through-time-loyalist-house",
+    "book": "none",
+    "note": "約 6 月 8 日到 8 月 28 日，平日 9:00 到 16:00",
+    "sources": [
+     {
+      "title": "Discover Saint John: Loyalist House",
+      "url": "https://www.discoversaintjohn.com/place/step-through-time-loyalist-house"
+     },
+     {
+      "title": "Loyalist House",
+      "url": "https://loyalist-house.nbhs-shnb.ca/"
+     }
+    ],
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "聖馬丁海蝕洞 St. Martins Sea Caves",
+    "lat": 45.35744,
+    "lon": -65.52318,
+    "kind": "nature",
+    "why": "砂岩崖底被海浪掏出的大洞，乾潮走過海床進洞裡，滿潮全泡在水裡；村裡還有兩座廊橋和兩座燈塔",
+    "url": "https://www.discoversaintjohn.com/place/fundy-st-martins-sea-caves",
+    "book": "none",
+    "note": "先查乾潮時間，潮水回來前就要離開",
+    "sources": [
+     {
+      "title": "Discover Saint John: Fundy-St. Martins Sea Caves",
+      "url": "https://www.discoversaintjohn.com/place/fundy-st-martins-sea-caves"
+     },
+     {
+      "title": "Fundy-St. Martins",
+      "url": "https://www.stmartinscanada.com/"
+     }
+    ],
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "芬迪步道省立公園 Fundy Trail",
+    "lat": 45.38861,
+    "lon": -65.45925,
+    "kind": "nature",
+    "why": "沿海崖開 31 公里（19 英里）的公園路，20 多個瞭望點往下看芬迪灣，可以停在長灘、瀑布和華頓峽谷",
+    "url": "https://www.parcsnbparks.ca/parks/fundy-trail-provincial-park/hours-season/",
+    "book": "none",
+    "note": "5 月 15 日到 10 月 25 日（2026 年日期），關門就鎖，不能過夜",
+    "sources": [
+     {
+      "title": "Parks NB: Fundy Trail Provincial Park",
+      "url": "https://www.parcsnbparks.ca/parks/fundy-trail-provincial-park/park-information/"
+     },
+     {
+      "title": "Parks NB: Fundy Trail, hours and season",
+      "url": "https://www.parcsnbparks.ca/parks/fundy-trail-provincial-park/hours-season/"
+     },
+     {
+      "title": "Parks NB: Fundy Trail, fees",
+      "url": "https://www.parcsnbparks.ca/parks/fundy-trail-provincial-park/fees-passes/"
+     }
+    ],
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "新河海灘 New River Beach",
+    "lat": 45.13647,
+    "lon": -66.52962,
+    "kind": "beach",
+    "why": "芬迪灣邊的寬沙灘，乾潮時退得很遠，露出有螃蟹和海星的潮池，旁邊有海岸步道",
+    "url": "https://www.parcsnbparks.ca/parks/new-river-beach-provincial-park/",
+    "book": "none",
+    "note": "每車 13.04 加元未稅（2027 年 1 月），8 月有沙雕節",
+    "sources": [
+     {
+      "title": "Parks NB: New River Beach Provincial Park",
+      "url": "https://www.parcsnbparks.ca/parks/new-river-beach-provincial-park/"
+     },
+     {
+      "title": "Parks NB: New River Beach, fees and rates 2026",
+      "url": "https://www.parcsnbparks.ca/parks/new-river-beach-provincial-park/fees-passes/"
+     }
+    ],
+    "checked": "2027-01-02"
+   }
+  ],
+  "kootenay": [
+   {
+    "name": "詹姆斯查博省立公園 James Chabot Park",
+    "lat": 50.51222,
+    "lon": -116.025,
+    "kind": "beach",
+    "why": "溫德米爾湖北端的寬闊沙灘，背後是草地，東西兩邊都是高山，還有 350 公尺（1148 英尺）的溼地木棧道",
+    "url": "https://bcparks.ca/james-chabot-park/",
+    "book": "none",
+    "note": "湖裡可以游泳和划船，沒有救生員，不能露營",
+    "sources": [
+     {
+      "title": "BC Parks: James Chabot Park",
+      "url": "https://bcparks.ca/james-chabot-park/"
+     }
+    ],
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "庫特內屋國家歷史遺址 Kootenae House National Historic Site",
+    "lat": 50.52694,
+    "lon": -116.04583,
+    "kind": "landmark",
+    "why": "1807 年毛皮商人和庫特內族在這片河階草地上開始交易，現在立著石碑和解說牌，俯看哥倫比亞谷地",
+    "url": "https://parks.canada.ca/pn-np/bc/kootenay/culture/kootenae",
+    "book": "none",
+    "note": "免費，隨時開放，冬天可能因積雪進不去",
+    "sources": [
+     {
+      "title": "Parks Canada: Kootenae House National Historic Site",
+      "url": "https://parks.canada.ca/pn-np/bc/kootenay/culture/kootenae"
+     }
+    ],
+    "checked": "2027-01-02"
+   }
+  ],
+  "revelstoke": [
+   {
+    "name": "雷夫斯托克鐵路博物館 Revelstoke Railway Museum",
+    "lat": 51.00409,
+    "lon": -118.2003,
+    "kind": "museum",
+    "why": "太平洋鐵路翻越群山的故事，室內有模型鐵道和可以試開的柴油機車模擬器，戶外停著一排舊車廂",
+    "url": "https://www.revelstokerailwaymuseum.org/",
+    "book": "none",
+    "note": "成人 14 加元（2027 年 1 月）；冬天週一到週三休",
+    "sources": [
+     {
+      "title": "Revelstoke Railway Museum",
+      "url": "https://www.revelstokerailwaymuseum.org/"
+     }
+    ],
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "雷夫斯托克水壩遊客中心 Revelstoke Dam Visitor Centre",
+    "lat": 51.04915,
+    "lon": -118.19532,
+    "kind": "landmark",
+    "why": "站在卑詩省發電量最大的水壩之一前面，看水力發電的互動展覽和介紹原住民族的展廳",
+    "url": "https://www.bchydro.com/community/recreation_areas/visitor-centres/revelstoke-visitor-centre.html",
+    "book": "none",
+    "note": "2027 年 5 月 22 日重開，10:00 到 16:00；成人 8 加元，包包不能帶入",
+    "sources": [
+     {
+      "title": "BC Hydro: Revelstoke Dam Visitor Centre",
+      "url": "https://www.bchydro.com/community/recreation_areas/visitor-centres/revelstoke-visitor-centre.html"
+     }
+    ],
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "魔法森林 The Enchanted Forest",
+    "lat": 50.97335,
+    "lon": -118.55952,
+    "kind": "family",
+    "why": "老雪松林裡藏著 350 多件手工童話人偶、樹屋、城堡和樹樁小屋，還有一條溪邊自然步道",
+    "url": "https://enchantedforestbc.com/hours-admissions/",
+    "book": "none",
+    "note": "鎮西約 32 公里（20 英里），2027 年 5 月 1 日重開；成人 16 加元（2026 年）",
+    "sources": [
+     {
+      "title": "The Enchanted Forest: Hours and admissions",
+      "url": "https://enchantedforestbc.com/hours-admissions/"
+     },
+     {
+      "title": "The Enchanted Forest",
+      "url": "https://www.enchantedforestbc.com/"
+     }
+    ],
+    "checked": "2027-01-02"
+   }
+  ],
+  "wellsgray": [
+   {
+    "name": "三層瀑布 Triple Decker Falls",
+    "lat": 51.68382,
+    "lon": -120.02477,
+    "kind": "nature",
+    "why": "溪水分三階從林間岩壁落下；同一條步道再往下走，沿清水河看玄武岩柱和長滿地衣的老林",
+    "url": "https://wellsgray.ca/things-to-do/iconic-waterfalls/",
+    "book": "none",
+    "note": "清水谷路約 4 公里處；冬天停車場不除雪",
+    "sources": [
+     {
+      "title": "Wells Gray Country: Iconic waterfalls",
+      "url": "https://wellsgray.ca/things-to-do/iconic-waterfalls/"
+     },
+     {
+      "title": "BC Parks: Wells Gray trail and road report, December 8, 2026",
+      "url": "https://nrs.objectstore.gov.bc.ca/kuwyyf/wells_gray_trail_report_dff8f74c3b.pdf"
+     }
+    ],
+    "checked": "2027-01-02"
+   }
+  ],
+  "mtrobson": [
+   {
+    "name": "後衛瀑布 Rearguard Falls",
+    "lat": 52.97358,
+    "lon": -119.36345,
+    "kind": "nature",
+    "why": "奇努克鮭從太平洋逆流而上超過 1200 公里，多數到這道瀑布為止；8 月中到 9 月初站在平台上看牠們往上跳",
+    "url": "https://bcparks.ca/rearguard-falls-park/",
+    "book": "none",
+    "note": "16 號公路旁，下坡短步道；平台外很陡，別跨圍欄",
+    "sources": [
+     {
+      "title": "BC Parks: Rearguard Falls Park",
+      "url": "https://bcparks.ca/rearguard-falls-park/"
+     },
+     {
+      "title": "Tourism Valemount: Water",
+      "url": "https://visitvalemount.ca/explore-sun-water/"
+     }
+    ],
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "泰瑞福克斯山觀景台 Mount Terry Fox Viewpoint",
+    "lat": 52.98061,
+    "lon": -119.31979,
+    "kind": "view",
+    "why": "遠望以泰瑞福克斯命名的山，紀念這位 1980 年裝著義肢跑步橫越加拿大、替癌症研究募款的年輕人",
+    "url": "https://bcparks.ca/mount-terry-fox-park/",
+    "book": "none",
+    "note": "公園西門往西約 7 公里（4 英里）的休息區",
+    "sources": [
+     {
+      "title": "BC Parks: Mount Terry Fox Park",
+      "url": "https://bcparks.ca/mount-terry-fox-park/"
+     },
+     {
+      "title": "Terry Fox Foundation: Terry's story",
+      "url": "https://terryfox.org/terrys-story/"
+     },
+     {
+      "title": "DriveBC: Rest areas (data)",
+      "url": "https://www.drivebc.ca/api/reststops/"
+     }
+    ],
+    "checked": "2027-01-02"
+   }
+  ],
+  "manning": [
+   {
+    "name": "奧賽羅隧道 Othello Tunnels",
+    "lat": 49.37758,
+    "lon": -121.36854,
+    "kind": "landmark",
+    "why": "1914 年鐵路工程師在 90 公尺（300 英尺）深的花崗岩峽谷裡打出一直線的隧道，走進黑暗再走上懸空的橋",
+    "url": "https://bcparks.ca/coquihalla-canyon-park/",
+    "book": "none",
+    "note": "第 5 座隧道起因加固工程封閉；帶手電筒",
+    "sources": [
+     {
+      "title": "BC Parks: Coquihalla Canyon Park",
+      "url": "https://bcparks.ca/coquihalla-canyon-park/"
+     }
+    ],
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "布朗利岩河灘 Bromley Rock",
+    "lat": 49.41731,
+    "lon": -120.25835,
+    "kind": "beach",
+    "why": "斯米爾卡明河繞著一塊大岩壁轉彎，沙灘下水，當地人坐輪胎往下游漂",
+    "url": "https://bcparks.ca/bromley-rock-park/",
+    "book": "none",
+    "note": "普林斯頓以東 21 公里（13 英里）；水流會變，不准跳崖",
+    "sources": [
+     {
+      "title": "BC Parks: Bromley Rock Park",
+      "url": "https://bcparks.ca/bromley-rock-park/"
+     }
+    ],
+    "checked": "2027-01-02"
+   }
+  ],
+  "strathcona": [
+   {
+    "name": "麋鹿瀑布吊橋 Elk Falls Suspension Bridge",
+    "lat": 50.04146,
+    "lon": -125.32931,
+    "kind": "nature",
+    "why": "坎貝爾河在這裡跌落 25 公尺掉進深谷，站在吊橋和觀景台上正對瀑布，旁邊是老花旗松林",
+    "url": "https://campbellriver.travel/attractions/elk-falls-suspension-bridge/",
+    "book": "none",
+    "note": "入口的探索中心免費，2027 年 5 月 16 日到 9 月 30 日開週三到週日",
+    "sources": [
+     {
+      "title": "Campbell River tourism: Elk Falls Suspension Bridge",
+      "url": "https://campbellriver.travel/attractions/elk-falls-suspension-bridge/"
+     },
+     {
+      "title": "BC Parks: Elk Falls Park",
+      "url": "https://bcparks.ca/elk-falls-park/"
+     },
+     {
+      "title": "BC Hydro: John Hart recreation area",
+      "url": "https://www.bchydro.com/community/recreation_areas/vancouver-island/john-hart.html"
+     }
+    ],
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "坎貝爾里弗博物館 Museum at Campbell River",
+    "lat": 50.01543,
+    "lon": -125.23598,
+    "kind": "museum",
+    "why": "三個原住民語族的歷史展廳，還有照原樣重建的老飯店大廳、漂在水上的船屋和早期伐木機具",
+    "url": "https://crmuseum.ca/",
+    "book": "none",
+    "note": "成人 10 加元（2026 年）；5 月 18 日到 9 月 30 日每天 10:00 到 17:00",
+    "sources": [
+     {
+      "title": "Museum at Campbell River: Hours, admission, location",
+      "url": "https://crmuseum.ca/visit/hours-admission-location/"
+     },
+     {
+      "title": "Museum at Campbell River: Permanent exhibits",
+      "url": "https://crmuseum.ca/exhibits/permanent-exhibits/"
+     }
+    ],
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "華盛頓山觀景纜椅 Mount Washington Scenic Chairlift",
+    "lat": 49.74717,
+    "lon": -125.30003,
+    "kind": "view",
+    "why": "坐纜椅上山頂，看薩利希海、周圍的群山和夏天的高山野花，也可以坐上去再慢慢走下來",
+    "url": "https://www.mountwashington.ca/play/scenic-chairlift/",
+    "book": "none",
+    "note": "就在天堂草原旁邊，只有夏天開，2027 年日期還沒公布",
+    "sources": [
+     {
+      "title": "Mount Washington Alpine Resort: Scenic chairlift rides",
+      "url": "https://www.mountwashington.ca/play/scenic-chairlift/"
+     }
+    ],
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "考特尼博物館 Courtenay and District Museum",
+    "lat": 49.69225,
+    "lon": -124.99822,
+    "kind": "museum",
+    "why": "卑詩省代表化石的家，看本地出土的薄片龍和各種海洋化石，還有科莫克斯族的大屋門面",
+    "url": "https://courtenaymuseum.ca/",
+    "book": "none",
+    "note": "門票隨意捐；週二到週六 10:00 到 16:00；挖化石行程要先訂",
+    "sources": [
+     {
+      "title": "Courtenay and District Museum",
+      "url": "https://courtenaymuseum.ca/"
+     },
+     {
+      "title": "Courtenay and District Museum: Our exhibits",
+      "url": "https://www.courtenaymuseum.ca/programmes-exhibits/our-exhibits/"
+     },
+     {
+      "title": "Courtenay and District Museum: Admission",
+      "url": "https://www.courtenaymuseum.ca/admission-rates/"
+     }
+    ],
+    "checked": "2027-01-02"
+   }
+  ],
+  "kananaskis": [
+   {
+    "name": "坎莫爾機車橋 Canmore Engine Bridge",
+    "lat": 51.09154,
+    "lon": -115.36953,
+    "kind": "landmark",
+    "why": "1891 年的舊鐵道橋，現在給人走，橋上看弓河和兩岸高峰，影集《最後生還者》在這裡拍過",
+    "url": "https://www.explorecanmore.ca/listings/canmore-engine-bridge/",
+    "book": "none",
+    "sources": [
+     {
+      "title": "Tourism Canmore Kananaskis: Canmore Engine Bridge",
+      "url": "https://www.explorecanmore.ca/listings/canmore-engine-bridge/"
+     }
+    ],
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "警察溪木棧道 Policeman's Creek Boardwalk",
+    "lat": 51.08942,
+    "lon": -115.35555,
+    "kind": "nature",
+    "why": "從市中心的大頭雕塑走上木棧道，水邊有鴨子，留意馬鹿和鹿，抬頭就是三姊妹山和朗德爾山",
+    "url": "https://www.explorecanmore.ca/listings/policemans-creek-boardwalk/",
+    "book": "none",
+    "note": "全長約 4 公里（2.5 英里），四季好走，中途可以折返",
+    "sources": [
+     {
+      "title": "Tourism Canmore Kananaskis: Policeman's Creek Boardwalk",
+      "url": "https://www.explorecanmore.ca/listings/policemans-creek-boardwalk/"
+     }
+    ],
+    "checked": "2027-01-02"
+   }
+  ],
+  "elkisland": [
+   {
+    "name": "維格勒維爾大彩蛋 Vegreville Pysanka",
+    "lat": 53.49165,
+    "lon": -112.03719,
+    "kind": "landmark",
+    "why": "路邊公園裡 9.4 公尺高（31 英尺）的烏克蘭復活節彩蛋，由 2208 片三角形拼成，旁邊有池塘和步道",
+    "url": "https://vegreville.com/worlds-largest-pysanka",
+    "book": "none",
+    "note": "全年都看得到，在公園東邊約 54 公里（34 英里）的鎮上",
+    "sources": [
+     {
+      "title": "Town of Vegreville: World's Largest Pysanka",
+      "url": "https://vegreville.com/worlds-largest-pysanka"
+     },
+     {
+      "title": "Go East of Edmonton: Top things to do in Vegreville",
+      "url": "https://goeastofedmonton.com/roadtrip-adventures/top-10-things-to-do-in-vegreville/"
+     }
+    ],
+    "checked": "2027-01-02"
+   }
+  ],
+  "dinosaurpp": [
+   {
+    "name": "布魯克斯水道橋 Brooks Aqueduct",
+    "lat": 50.53179,
+    "lon": -111.83806,
+    "kind": "landmark",
+    "why": "1912 到 1914 年蓋的混凝土水槽，像一條巨大的蜈蚣，離地 20 公尺，橫過 3.2 公里（2 英里）寬的乾草谷地",
+    "url": "https://www.brooksaqueduct.ca/visit",
+    "book": "none",
+    "note": "免費自由參觀，沒有廁所；大車停車位少，不能過夜",
+    "sources": [
+     {
+      "title": "Brooks Aqueduct: Visit",
+      "url": "https://www.brooksaqueduct.ca/visit"
+     },
+     {
+      "title": "Brooks Aqueduct: About",
+      "url": "https://www.brooksaqueduct.ca/about"
+     }
+    ],
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "布魯克斯地區博物館 Brooks & District Museum",
+    "lat": 50.57088,
+    "lon": -111.87356,
+    "kind": "museum",
+    "why": "七英畝園區裡有單間教室、老教堂和 1930 年代的車庫，也講從奴隸變成牧場主的黑人牛仔約翰韋爾",
+    "url": "https://brooksmuseum.ca/",
+    "book": "none",
+    "note": "夏天每天 9:00 到 17:00；冬天只有平日，先打電話",
+    "sources": [
+     {
+      "title": "Brooks and District Museum: The Museum",
+      "url": "https://brooksmuseum.ca/the-museum/"
+     },
+     {
+      "title": "Brooks and District Museum: Visit us",
+      "url": "https://brooksmuseum.ca/hire-us/"
+     }
+    ],
+    "checked": "2027-01-02"
+   }
+  ],
+  "cypresshills": [
+   {
+    "name": "暴龍探索中心 T. rex Discovery Centre",
+    "lat": 49.52223,
+    "lon": -108.83044,
+    "kind": "museum",
+    "why": "1991 年在附近河谷找到的暴龍「史考提」，旁邊還有真實大小的滄龍和三角龍，也看得到一塊真的隕石",
+    "url": "https://royalsaskmuseum.ca/trex",
+    "book": "none",
+    "note": "冬天關閉，2027 年 5 月 22 日開放；在伊斯坦德鎮",
+    "sources": [
+     {
+      "title": "T. rex Discovery Centre",
+      "url": "https://royalsaskmuseum.ca/trex"
+     },
+     {
+      "title": "T. rex Discovery Centre: Exhibits",
+      "url": "https://royalsaskmuseum.ca/trex/exhibits"
+     }
+    ],
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "楓溪鎮老街與傑士伯中心 Maple Creek & Jasper Centre",
+    "lat": 49.90602,
+    "lon": -109.48026,
+    "kind": "area",
+    "why": "1882 年從過冬營地起家的小鎮，老街上有咖啡館和釀酒廠；1910 年的磚造學校改成博物館，裡面搬來整間火車站",
+    "url": "https://www.jaspercentre.ca/hours-admissions/",
+    "book": "none",
+    "note": "博物館成人 8 加元（2027 年 1 月），冬天只有平日下午開",
+    "sources": [
+     {
+      "title": "Jasper Cultural and Historical Centre: Hours and admissions",
+      "url": "https://www.jaspercentre.ca/hours-admissions/"
+     },
+     {
+      "title": "Tourism Saskatchewan: Maple Creek",
+      "url": "https://www.tourismsaskatchewan.com/blog/best-things-to-do-in-and-around-maple-creek"
+     }
+    ],
+    "checked": "2027-01-02"
+   }
+  ],
+  "grasslands": [
+   {
+    "name": "暴龍探索中心 T.rex Discovery Centre",
+    "lat": 49.52223,
+    "lon": -108.83044,
+    "kind": "museum",
+    "why": "法國人河谷旁的化石館，這附近挖出的 Scotty 是薩省第一具暴龍，也是已知最大的肉食恐龍之一",
+    "url": "https://royalsaskmuseum.ca/trex/visit",
+    "book": "none",
+    "note": "5 月 22 日到 9 月 6 日每天 10:00 到 18:00 開（2027 年），門票隨喜",
+    "sources": [
+     {
+      "title": "T.rex Discovery Centre: Plan your visit",
+      "url": "https://royalsaskmuseum.ca/trex/visit"
+     },
+     {
+      "title": "T.rex Discovery Centre: Exhibits",
+      "url": "https://royalsaskmuseum.ca/trex/exhibits"
+     }
+    ],
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "伍德山牛仔博物館 Wood Mountain Rodeo Ranch Museum",
+    "lat": 49.32019,
+    "lon": -106.38247,
+    "kind": "museum",
+    "why": "東區門口的牧場和牛仔競技文物，有 1200 多張老照片和 2000 件展品，旁邊步道通往坐牛紀念碑",
+    "url": "https://saskregionalparks.ca/park/wood-mountain-2/",
+    "book": "none",
+    "note": "每週 7 天開，只在春末到 9 月",
+    "sources": [
+     {
+      "title": "Saskatchewan Regional Parks: Wood Mountain",
+      "url": "https://saskregionalparks.ca/park/wood-mountain-2/"
+     },
+     {
+      "title": "Parks Canada: Local attractions near Grasslands",
+      "url": "https://parks.canada.ca/pn-np/sk/grasslands/visit/liens-links"
+     }
+    ],
+    "checked": "2027-01-02"
+   }
+  ],
+  "princealbert": [
+   {
+    "name": "艾伯特王子城歷史博物館 Prince Albert Historical Museum",
+    "lat": 53.20589,
+    "lon": -105.75438,
+    "kind": "museum",
+    "why": "1912 年落成的老消防總隊，三層樓講原住民、拓荒者、軍人和消防員的故事，位在北薩斯喀徹溫河邊",
+    "url": "https://historypa.com/historical_museum.html",
+    "note": "夏季每天 9:00 到 17:00，其他季節要先約",
+    "sources": [
+     {
+      "title": "Prince Albert Historical Society: Historical Museum",
+      "url": "https://historypa.com/historical_museum.html"
+     },
+     {
+      "title": "Prince Albert Historical Society",
+      "url": "https://historypa.com/"
+     }
+    ],
+    "checked": "2027-01-02"
+   }
+  ],
+  "ridingmountain": [
+   {
+    "name": "英格利斯穀倉群 Inglis Grain Elevators",
+    "lat": 50.9438,
+    "lon": -101.2497,
+    "kind": "landmark",
+    "why": "五座 1922 到 1941 年蓋的木造穀倉沿廢棄鐵道一字排開，是加拿大最後一排完整的老式穀倉，曾是草原小鎮的天際線",
+    "url": "https://ingliselevators.com/",
+    "note": "2027 年 5 月重新開放，10:00 到 17:00，開到 9 月初，要門票",
+    "sources": [
+     {
+      "title": "Inglis Grain Elevators National Historic Site",
+      "url": "https://ingliselevators.com/"
+     }
+    ],
+    "checked": "2027-01-02"
+   }
+  ],
+  "lakesuperiorpp": [
+   {
+    "name": "瓦瓦大雁 Wawa Goose",
+    "lat": 47.97074,
+    "lon": -84.78428,
+    "kind": "landmark",
+    "why": "1960 年公路繞過小鎮，居民蓋了巨大的加拿大雁把車引進來，現在這隻是 2017 年換上的不鏽鋼鍍銅第三代",
+    "url": "https://www.wawa.cc/things-to-do/history-and-heritage/trans-canada-highway-and-the-wawa-goose/",
+    "note": "在 17 號和 101 號公路路口，全年隨時可看",
+    "sources": [
+     {
+      "title": "Municipality of Wawa: Trans-Canada Highway and the Wawa Goose",
+      "url": "https://www.wawa.cc/things-to-do/history-and-heritage/trans-canada-highway-and-the-wawa-goose/"
+     }
+    ],
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "馬格派高瀑布 Magpie High Falls",
+    "lat": 47.95903,
+    "lon": -84.82815,
+    "kind": "nature",
+    "why": "離瓦瓦鎮幾分鐘的大瀑布，水從岩壁整片沖下來，停車場旁就有觀景平台、野餐亭和洗手間",
+    "url": "https://www.wawa.cc/things-to-do/experience-wawa/waterfalls-parks-beaches/",
+    "note": "從 17 號公路轉進泥土路到底，免費",
+    "sources": [
+     {
+      "title": "Municipality of Wawa: Waterfalls, Parks & Beaches",
+      "url": "https://www.wawa.cc/things-to-do/experience-wawa/waterfalls-parks-beaches/"
+     }
+    ],
+    "checked": "2027-01-02"
+   }
+  ],
+  "pukaskwa": [
+   {
+    "name": "內斯省立公園 Neys Provincial Park",
+    "lat": 48.78764,
+    "lon": -86.60385,
+    "kind": "nature",
+    "why": "2 公里（1.2 英里）長的沙灘緩緩伸進蘇必略湖，二戰時這裡是戰俘營，岸邊步道走到岩岬，是 17 號公路旁很好的停靠點",
+    "url": "https://www.ontarioparks.ca/park/neys",
+    "note": "2027 年 5 月 21 日到 10 月 12 日開放，當日車輛許可可提早 5 天預訂",
+    "sources": [
+     {
+      "title": "Ontario Parks: Neys Provincial Park",
+      "url": "https://www.ontarioparks.ca/park/neys"
+     },
+     {
+      "title": "Ontario Parks: Neys activities",
+      "url": "https://www.ontarioparks.ca/park/neys/activities"
+     },
+     {
+      "title": "Ontario Parks: Neys facilities",
+      "url": "https://www.ontarioparks.ca/park/neys/facilities"
+     }
+    ],
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "小熊維尼公園 Winnie the Pooh Park",
+    "lat": 48.59137,
+    "lon": -85.27772,
+    "kind": "landmark",
+    "why": "維尼的本尊是一隻黑熊，1914 年由軍官柯伯恩在白河鎮車站買下，後來住進倫敦動物園，鎮上的公園有雕像和野餐桌",
+    "url": "https://www.whiteriver.ca/winnie-the-pooh-park",
+    "note": "在 17 號公路旁，遊客中心夏季開放",
+    "sources": [
+     {
+      "title": "Township of White River: Winnie the Pooh Park",
+      "url": "https://www.whiteriver.ca/winnie-the-pooh-park"
+     },
+     {
+      "title": "Township of White River: Attractions",
+      "url": "https://www.whiteriver.ca/attractions"
+     }
+    ],
+    "checked": "2027-01-02"
+   }
+  ],
+  "pointpelee": [
+   {
+    "name": "皮利島 Pelee Island",
+    "lat": 41.77826,
+    "lon": -82.65623,
+    "kind": "area",
+    "why": "坐渡輪過去的平坦小島，騎車穿過田野到 1833 年的石造燈塔，再走到和皮利角很像的魚角沙嘴看水鳥",
+    "url": "https://www.ontarioferries.com/routes/pelee-island",
+    "book": "must",
+    "note": "單程 1 小時 30 分；2026 年 4 月 1 日到 12 月 7 日開航，2027 年訂位 3 月開放",
+    "sources": [
+     {
+      "title": "Ontario Ferries: Pelee Island",
+      "url": "https://www.ontarioferries.com/routes/pelee-island"
+     },
+     {
+      "title": "Township of Pelee: Things to do",
+      "url": "https://www.pelee.org/tourism/things-to-do/"
+     },
+     {
+      "title": "Township of Pelee: Getting here",
+      "url": "https://www.pelee.org/tourism/getting-here/"
+     }
+    ],
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "希爾曼沼澤保育區 Hillman Marsh Conservation Area",
+    "lat": 42.0366,
+    "lon": -82.50346,
+    "kind": "nature",
+    "why": "沿堤岸繞沼澤走約 4 公里（2.5 英里），淺灘水位有人調節，春天一群群水鳥就在泥灘上找吃的",
+    "url": "https://www.visitwindsoressex.com/places/hillman-marsh-conservation-area/",
+    "book": "none",
+    "note": "免費；沙洲修復工程 2027 年繼續，出發前看公告",
+    "sources": [
+     {
+      "title": "Tourism Windsor Essex Pelee Island: Hillman Marsh Conservation Area",
+      "url": "https://www.visitwindsoressex.com/places/hillman-marsh-conservation-area/"
+     },
+     {
+      "title": "Parks Canada: Point Pelee, best places for bird watching",
+      "url": "https://parks.canada.ca/pn-np/on/pelee/activ/festival/meilleurs-carte-map-best"
+     },
+     {
+      "title": "Essex Region Conservation: Hillman Marsh restoration plan",
+      "url": "https://www.essexregionconservation.ca/programs-services/hillman-marsh-restoration-plan"
+     }
+    ],
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "傑克麥納候鳥保護區 Jack Miner Migratory Bird Sanctuary",
+    "lat": 42.06578,
+    "lon": -82.75056,
+    "kind": "nature",
+    "why": "1904 年由一位獵人變成的保育者開辦，春秋兩季雁鴨滿池，旁邊的樹林裡有約 6 公里（3.7 英里）步道",
+    "url": "https://jackminer.ca/",
+    "book": "none",
+    "note": "步道全年可走；博物館和故居的開放時間先打電話問",
+    "sources": [
+     {
+      "title": "Jack Miner Migratory Bird Sanctuary",
+      "url": "https://www.jackminer.ca/"
+     },
+     {
+      "title": "Jack Miner Migratory Bird Sanctuary: Kennedy Woods",
+      "url": "https://jackminer.ca/kennedy-woods/"
+     },
+     {
+      "title": "Jack Miner Migratory Bird Sanctuary: History",
+      "url": "https://jackminer.ca/history/"
+     }
+    ],
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "馬爾登堡 Fort Malden National Historic Site",
+    "lat": 42.10717,
+    "lon": -83.11345,
+    "kind": "museum",
+    "why": "底特律河邊的英軍堡壘，1812 年戰爭時布洛克將軍和肖尼族酋長特庫姆塞在此結盟，穿古裝的解說員會示範火槍",
+    "url": "https://parks.canada.ca/lhn-nhs/on/malden",
+    "book": "none",
+    "note": "成人 5 加元；2026 年開 5 月 16 日到 10 月 11 日，2027 年日期未公布",
+    "sources": [
+     {
+      "title": "Parks Canada: Fort Malden, culture and history",
+      "url": "https://parks.canada.ca/lhn-nhs/on/malden/culture"
+     },
+     {
+      "title": "Parks Canada: Fort Malden, hours of operation",
+      "url": "https://parks.canada.ca/lhn-nhs/on/malden/visit/heures-hours"
+     },
+     {
+      "title": "Parks Canada: Fort Malden, fees",
+      "url": "https://parks.canada.ca/lhn-nhs/on/malden/visit/tarifs-fees"
+     }
+    ],
+    "checked": "2027-01-02"
+   }
+  ],
+  "sandbanks": [
+   {
+    "name": "山上湖 Lake on the Mountain",
+    "lat": 44.03961,
+    "lon": -77.05707,
+    "kind": "view",
+    "why": "一座比安大略湖高 60 公尺（197 英尺）的湖，看不出水從哪裡來；對街觀景台往下看渡輪在昆特灣來回",
+    "url": "https://www.ontarioparks.ca/park/lakeonthemountain",
+    "book": "none",
+    "note": "2027 年 5 月 14 日到 10 月 11 日開；山下格倫諾拉渡輪免費",
+    "sources": [
+     {
+      "title": "Visit The County: Lake on the Mountain Provincial Park",
+      "url": "https://visitthecounty.com/listings/lake-on-the-mountain-provincial-park"
+     },
+     {
+      "title": "Ontario Parks: Lake on the Mountain",
+      "url": "https://www.ontarioparks.ca/park/lakeonthemountain"
+     },
+     {
+      "title": "Ontario: Ferry services",
+      "url": "https://www.ontario.ca/page/ferry-services"
+     }
+    ],
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "愛德華王子角 Prince Edward Point National Wildlife Area",
+    "lat": 43.93965,
+    "lon": -76.86119,
+    "kind": "nature",
+    "why": "長半島的尖端，春秋兩季候鳥密集落腳，記錄到 330 多種；走到卵石灘邊看 1881 年的舊燈塔",
+    "url": "https://visitthecounty.com/listings/prince-edward-point-national-wildlife-area",
+    "book": "none",
+    "note": "只能走指定步道、道路和沙灘；沒有店，水和吃的自備",
+    "sources": [
+     {
+      "title": "Visit The County: Prince Edward Point National Wildlife Area",
+      "url": "https://visitthecounty.com/listings/prince-edward-point-national-wildlife-area"
+     },
+     {
+      "title": "Visit The County: Point Traverse Lighthouse",
+      "url": "https://visitthecounty.com/listings/point-traverse-lighthouse"
+     }
+    ],
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "麥考利歷史公園 Macaulay Heritage Park",
+    "lat": 44.00686,
+    "lon": -77.13142,
+    "kind": "museum",
+    "why": "皮克頓的 1830 年老宅和改成博物館的舊教堂，展覽和泰恩迪納加的莫霍克人一起策劃，談當地的和解之路",
+    "url": "https://www.thecounty.ca/residents/services/museums/macaulay-heritage-park/",
+    "book": "none",
+    "note": "週三到週日；夏季 10:00 到 16:00，其他月份只有下午",
+    "sources": [
+     {
+      "title": "Visit The County: Macaulay Heritage Park",
+      "url": "https://visitthecounty.com/listings/macaulay-heritage-park"
+     },
+     {
+      "title": "Prince Edward County: Macaulay Heritage Park",
+      "url": "https://www.thecounty.ca/residents/services/museums/macaulay-heritage-park/"
+     }
+    ],
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "31 號基地 Base31",
+    "lat": 43.99256,
+    "lon": -77.14332,
+    "kind": "area",
+    "why": "二戰時的空軍訓練基地，當年停飛機的機棚現在開演唱會，旁邊有藝廊、餐飲和雕塑步道",
+    "url": "https://www.base31.ca/",
+    "book": "none",
+    "note": "演唱會要買票；開放的店家隨季節變，先看網站",
+    "sources": [
+     {
+      "title": "Visit The County: Base31",
+      "url": "https://visitthecounty.com/listings/base31-16704"
+     },
+     {
+      "title": "Base31",
+      "url": "https://www.base31.ca/"
+     }
+    ],
+    "checked": "2027-01-02"
+   }
+  ],
+  "gaspesie": [
+   {
+    "name": "聖羅倫斯海洋博物館 Exploramer",
+    "lat": 49.13132,
+    "lon": -66.48752,
+    "kind": "museum",
+    "why": "聖安妮山鎮碼頭上的海洋科學館，看聖羅倫斯灣的鯊魚展、伸手摸潮池裡的海星和螃蟹，也能跟船出海拉蟹籠",
+    "url": "https://exploramer.qc.ca/planifier-sa-visite/tarifs-et-horaires/",
+    "book": "advised",
+    "note": "約 5 月 31 日到 10 月 10 日，成人 19.85 加元（2027 年 1 月）",
+    "sources": [
+     {
+      "title": "Exploramer: Tarifs et horaires",
+      "url": "https://exploramer.qc.ca/planifier-sa-visite/tarifs-et-horaires/"
+     },
+     {
+      "title": "Tourisme Gaspésie: Exploramer",
+      "url": "https://www.tourisme-gaspesie.com/en/culture-and-living-history/exploramer/"
+     }
+    ],
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "馬特燈塔 Phare de La Martre",
+    "lat": 49.2057,
+    "lon": -66.16996,
+    "kind": "landmark",
+    "why": "幾乎全紅的木造八角燈塔立在海邊岬角，1906 年的鐘錶機械還在轉燈，可以爬上塔頂看聖羅倫斯河",
+    "url": "https://vacanceshaute-gaspesie.com/attraits/phare-de-la-martre/",
+    "book": "none",
+    "note": "夏天開，日期先查；戶外和步道可自由看",
+    "sources": [
+     {
+      "title": "Vacances Haute-Gaspésie: Phare de La Martre",
+      "url": "https://vacanceshaute-gaspesie.com/attraits/phare-de-la-martre/"
+     },
+     {
+      "title": "Vacances Haute-Gaspésie: Les incontournables",
+      "url": "https://vacanceshaute-gaspesie.com/les-incontournables/"
+     },
+     {
+      "title": "Tourisme Gaspésie: 5 lighthouses worth visiting",
+      "url": "https://www.tourisme-gaspesie.com/en/blog/5-lighthouses-worth-visiting-in-gaspesie/"
+     }
+    ],
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "風神風車 Projet Éole",
+    "lat": 49.07344,
+    "lon": -66.67604,
+    "kind": "landmark",
+    "why": "110 公尺（361 英尺）高的垂直軸風車，世界最高，像巨大的打蛋器；從平台看卡普沙的風車群和大河",
+    "url": "https://vacanceshaute-gaspesie.com/attraits/projet-eole/",
+    "book": "none",
+    "note": "夏天有導覽，日期先打電話問",
+    "sources": [
+     {
+      "title": "Vacances Haute-Gaspésie: Projet Éole",
+      "url": "https://vacanceshaute-gaspesie.com/attraits/projet-eole/"
+     },
+     {
+      "title": "Vacances Haute-Gaspésie: Les incontournables",
+      "url": "https://vacanceshaute-gaspesie.com/les-incontournables/"
+     }
+    ],
+    "checked": "2027-01-02"
+   }
+  ],
+  "bic": [
+   {
+    "name": "波因托佩爾海事史蹟區 Pointe-au-Père Maritime Historic Site",
+    "lat": 48.51704,
+    "lon": -68.46977,
+    "kind": "museum",
+    "why": "鑽進 90 公尺（295 英尺）長的退役潛艇，看 1914 年愛爾蘭皇后號沉船的遺物，再爬上魁北克第二高的燈塔",
+    "url": "https://www.shmp.qc.ca/",
+    "book": "none",
+    "note": "潛艇和燈塔 2027 年 6 月 5 日到 10 月 11 日開；潛艇加博物館 27.50 加元",
+    "sources": [
+     {
+      "title": "Site historique maritime de la Pointe-au-Père: hours and rates 2027",
+      "url": "https://www.shmp.qc.ca/"
+     },
+     {
+      "title": "Tourisme Bas-Saint-Laurent: Pointe-au-Père Maritime Historic Site",
+      "url": "https://www.bassaintlaurent.ca/en/blog/pointe-au-pere-maritime-historic-site-set-course-for-a-bustling-season/"
+     }
+    ],
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "地獄之門峽谷 Canyon des Portes de l'Enfer",
+    "lat": 48.23059,
+    "lon": -68.50476,
+    "kind": "nature",
+    "why": "走過懸在峽谷上空的吊橋，看陡直岩壁間的大蘇瀑布，再沿步道穿過老雪松林；夏天晚上有光影秀",
+    "url": "https://terfa.ca/fr/plein-air/",
+    "book": "advised",
+    "note": "成人 17.80 加元加稅（2026 年）；入園券上網買",
+    "sources": [
+     {
+      "title": "Terfa: outdoor activities at the Canyon des Portes de l'Enfer",
+      "url": "https://terfa.ca/fr/plein-air/"
+     },
+     {
+      "title": "Terfa: rates 2026",
+      "url": "https://terfa.ca/fr/plein-air/tarifs/"
+     },
+     {
+      "title": "Tourisme Rimouski: tourist guide 2026-2027",
+      "url": "https://tourismerimouski.com/wp-content/uploads/2026/06/bGuide-touristique-Rimouski_2026.pdf"
+     }
+    ],
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "梅蒂斯花園 Reford Gardens (Jardins de Métis)",
+    "lat": 48.62888,
+    "lon": -68.12665,
+    "kind": "nature",
+    "why": "愛西瑞福德在河邊種出的英式庭園，有 3500 多種植物，夏天還有國際花園節的裝置藝術可以走進去",
+    "url": "https://jardinsdemetis.com/en/plan-your-visit/",
+    "book": "none",
+    "note": "2027 年 5 月 29 日到 10 月 3 日，每天 9:00 到 18:00",
+    "sources": [
+     {
+      "title": "Jardins de Métis: Plan your visit",
+      "url": "https://jardinsdemetis.com/en/plan-your-visit/"
+     },
+     {
+      "title": "Jardins de Métis",
+      "url": "https://jardinsdemetis.com/en/"
+     }
+    ],
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "聖路易山公園 Parc du Mont-Saint-Louis",
+    "lat": 48.37029,
+    "lon": -68.70883,
+    "kind": "view",
+    "why": "比克村裡的小山，山頂立著大鐵十字架，近 2 公里（1.2 英里）步道通到觀景台，俯看比克群島和老村子",
+    "book": "none",
+    "note": "步道短，適合沒時間進公園的人",
+    "sources": [
+     {
+      "title": "Tourisme Rimouski: tourist guide 2026-2027",
+      "url": "https://tourismerimouski.com/wp-content/uploads/2026/06/bGuide-touristique-Rimouski_2026.pdf"
+     }
+    ],
+    "checked": "2027-01-02"
+   }
+  ],
+  "saguenay": [
+   {
+    "name": "塔杜薩克賞鯨船 Tadoussac whale cruises",
+    "lat": 48.13798,
+    "lon": -69.71644,
+    "kind": "nature",
+    "why": "從塔杜薩克碼頭坐大船或橡皮艇出海 3 小時，在兩河交會處找小鬚鯨、長鬚鯨和白鯨，有些班次先進峽灣看岩壁",
+    "url": "https://www.croisieresaml.com/en/our-cruises/whale-watching-boat-tours",
+    "book": "advised",
+    "note": "2027 年 5 月 8 日到 10 月 31 日，原價 139.99 加元加稅",
+    "sources": [
+     {
+      "title": "Croisières AML: Whale watching boat tours",
+      "url": "https://www.croisieresaml.com/en/our-cruises/whale-watching-boat-tours"
+     },
+     {
+      "title": "Croisières AML: Zodiac whale watching tours",
+      "url": "https://www.croisieresaml.com/en/our-cruises/zodiac-whale-watching-tours"
+     }
+    ],
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "鯨魚骨架館 CIMM",
+    "lat": 48.1386,
+    "lon": -69.71963,
+    "kind": "museum",
+    "why": "15 副真的鯨魚骨架從地板排到天花板，最大的抹香鯨長 13 公尺（43 英尺），還能走進露脊鯨張開的大嘴裡",
+    "url": "https://gremm.org/en/cimm/",
+    "book": "none",
+    "note": "17 加元；2027 年 5 月 9 日到 10 月 31 日，9:00 開門",
+    "sources": [
+     {
+      "title": "GREMM: Marine Mammal Interpretation Centre (CIMM)",
+      "url": "https://gremm.org/en/cimm/"
+     },
+     {
+      "title": "Saguenay–St. Lawrence Marine Park: Visit",
+      "url": "https://parcmarin.qc.ca/visiter-visit/"
+     }
+    ],
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "善望角 Cap-de-Bon-Désir",
+    "lat": 48.27202,
+    "lon": -69.46962,
+    "kind": "view",
+    "why": "從燈塔站的岸邊看海，鯨魚會游到離岸幾公尺的地方吃東西，也有白鯨、海豹和海鳥，現場有解說員",
+    "url": "https://parks.canada.ca/amnc-nmca/qc/saguenay/visit/cap-de-bon-desir",
+    "book": "none",
+    "note": "10 加元；2026 年 6 月 20 日到 10 月 12 日，2027 年日期看官網",
+    "sources": [
+     {
+      "title": "Parks Canada: Cap-de-Bon-Désir Interpretation and Observation Centre",
+      "url": "https://parks.canada.ca/amnc-nmca/qc/saguenay/visit/cap-de-bon-desir"
+     },
+     {
+      "title": "Saguenay–St. Lawrence Marine Park: Visit",
+      "url": "https://parcmarin.qc.ca/visiter-visit/"
+     }
+    ],
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "北聖羅斯村 Sainte-Rose-du-Nord",
+    "lat": 48.38367,
+    "lon": -70.58793,
+    "kind": "view",
+    "why": "人稱「峽灣的珍珠」的小村，房子擠在兩道山壁中間，碼頭邊就有短步道，走平台步道可以從高處看峽灣",
+    "url": "https://navettesdufjord.com/en/escales/sainte-rose-du-nord/",
+    "book": "none",
+    "note": "在 172 號公路這一岸，夏天峽灣遊船會停",
+    "sources": [
+     {
+      "title": "Navettes du Fjord: Sainte-Rose-du-Nord",
+      "url": "https://navettesdufjord.com/en/escales/sainte-rose-du-nord/"
+     },
+     {
+      "title": "Saguenay–St. Lawrence Marine Park: Visit",
+      "url": "https://parcmarin.qc.ca/visiter-visit/"
+     }
+    ],
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "聖讓灣村 L'Anse-Saint-Jean",
+    "lat": 48.23542,
+    "lon": -70.20162,
+    "kind": "area",
+    "why": "山谷裡沿河排開的老村，有一座木造廊橋，碼頭邊是可麗餅店和海上獨木舟，夏天也有 3 小時的峽灣遊船",
+    "url": "https://navettesdufjord.com/en/escales/lanse-saint-jean/",
+    "book": "none",
+    "note": "遊船 6 月 24 日到 8 月 30 日，週四到週一（2027 年）",
+    "sources": [
+     {
+      "title": "Navettes du Fjord: L'Anse-Saint-Jean",
+      "url": "https://navettesdufjord.com/en/escales/lanse-saint-jean/"
+     },
+     {
+      "title": "Saguenay–St. Lawrence Marine Park: Visit",
+      "url": "https://parcmarin.qc.ca/visiter-visit/"
+     }
+    ],
+    "checked": "2027-01-02"
+   }
+  ],
+  "jacquescartier": [
+   {
+    "name": "萊特山古森林 Forêt ancienne du Mont Wright",
+    "lat": 47.00892,
+    "lon": -71.34941,
+    "kind": "nature",
+    "why": "魁北克東部私有地上僅存的幾片老森林之一，6.5 公里（4 英里）步道從大樹下穿過，路旁有攀岩用的巨石",
+    "url": "https://www.villestoneham.com/loisirs-et-culture/sports-et-plein-air/parc-du-mont-wright",
+    "book": "none",
+    "note": "成人每天 8 加元（2026 年），停車場滿了就不收人",
+    "sources": [
+     {
+      "title": "Stoneham-et-Tewkesbury: Parc de la forêt ancienne du Mont Wright",
+      "url": "https://www.villestoneham.com/loisirs-et-culture/sports-et-plein-air/parc-du-mont-wright"
+     },
+     {
+      "title": "Visit Québec City: Parc de la forêt ancienne du mont Wright",
+      "url": "https://www.quebec-cite.com/en/businesses/parc-de-la-foret-ancienne-du-mont-wright"
+     }
+    ],
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "休倫傳統村落 Onhoüa Chetek8e",
+    "lat": 46.86858,
+    "lon": -71.36567,
+    "kind": "museum",
+    "why": "溫達特族嚮導穿著傳統服裝，帶你走進長屋，講捕獵、節氣和 400 多年來的生活，出來還有藝品店和夏天的露台小吃",
+    "url": "https://tourismewendake.ca/en/activity/site-traditionnel-huron-onhou%cc%88e-chetek8e/",
+    "book": "advised",
+    "note": "導覽 1 小時，要先訂；7 月到 10 月中 9:00 到 17:00",
+    "sources": [
+     {
+      "title": "Wendake Tourism: Huron Traditional Site Onhoüa Chetek8e",
+      "url": "https://tourismewendake.ca/en/activity/site-traditionnel-huron-onhou%cc%88e-chetek8e/"
+     },
+     {
+      "title": "Site Traditionnel Huron",
+      "url": "https://www.huron-wendat.qc.ca/en/"
+     }
+    ],
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "溫達特光影夜行 Onhwa' Lumina",
+    "lat": 46.87168,
+    "lon": -71.35149,
+    "kind": "show",
+    "why": "天黑後走 1.2 公里（0.7 英里）林間步道，光影、投影和歌聲講溫達特族的創世故事：大龜背上的世界、火堆和村落",
+    "url": "https://onhwalumina.ca/en/",
+    "book": "advised",
+    "note": "成人 33.75 加元加稅（2026 年）；2027 年日期看官網",
+    "sources": [
+     {
+      "title": "Onhwa' Lumina",
+      "url": "https://onhwalumina.ca/en/"
+     },
+     {
+      "title": "Voilà Québec: L'automne à Québec",
+      "url": "https://voilaquebec.com/automne-a-quebec/"
+     }
+    ],
+    "checked": "2027-01-02"
+   }
+  ],
+  "mingan": [
+   {
+    "name": "埃夸尼奇特因努文化館 Maison de la culture innue",
+    "lat": 50.28966,
+    "lon": -64.02549,
+    "kind": "museum",
+    "why": "在因努人的埃夸尼奇特村，展覽「埃夸尼奇特因努人的世界」講他們的文化和語言，店裡賣村裡人做的手工藝",
+    "book": "advised",
+    "note": "隔著海就是群島；開放時間先打電話問",
+    "sources": [
+     {
+      "title": "Tourisme Côte-Nord: Indigenous culture",
+      "url": "https://tourismecote-nord.com/en/must-sees/indigenous-culture"
+     },
+     {
+      "title": "Tourisme Côte-Nord: official tourist guide 2026-2027",
+      "url": "https://tourismecote-nord.com/upload/fichiers/GuideTouristique_TourismeCoteNord_2026-2027-Version-web-MAJ-04-12-2026-compresse.pdf"
+     }
+    ],
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "圓山觀景台 Montagne Ronde Lookout",
+    "lat": 50.2583,
+    "lon": -63.53104,
+    "kind": "view",
+    "why": "138 號公路邊的觀景台，一眼望盡明根群島、長長的沙灘和阿弗爾聖皮耶的房子，不用搭船",
+    "book": "none",
+    "sources": [
+     {
+      "title": "Tourisme Havre-Saint-Pierre: Point d'observation de la montagne ronde",
+      "url": "https://tourismehsp.com/quoi-faire/visites-et-attraits/point-dobservation-de-la-montagne-ronde/"
+     }
+    ],
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "羅蘭容弗文化館 Maison de la culture Roland-Jomphe",
+    "lat": 50.2378,
+    "lon": -63.6083,
+    "kind": "museum",
+    "why": "老雜貨店改成的小館，從 1857 年建村講到今天，看漁村居民卡揚人在這片海岸怎麼過日子",
+    "book": "none",
+    "note": "每天 9:00 到 17:00，成人 7.50 加元（2027 年 1 月）；冬天先問",
+    "sources": [
+     {
+      "title": "Tourisme Havre-Saint-Pierre: Maison de la culture Roland-Jomphe",
+      "url": "https://tourismehsp.com/quoi-faire/arts-et-culture/maison-de-la-culture-roland-jomphe/"
+     }
+    ],
+    "checked": "2027-01-02"
+   }
+  ],
+  "terranova": [
+   {
+    "name": "桑迪灣海灘 Sandy Cove Beach",
+    "lat": 48.64125,
+    "lon": -53.73045,
+    "kind": "beach",
+    "why": "伊斯特波特半島的天然沙灘，海灣兩側是岩岬，沙灘上方有瞭望點和繞池塘的短步道",
+    "url": "https://www.newfoundlandlabrador.com/destinations/terra-nova",
+    "book": "none",
+    "note": "免費，全年可去，從 310 號公路進半島",
+    "sources": [
+     {
+      "title": "Newfoundland and Labrador Tourism: Terra Nova National Park",
+      "url": "https://www.newfoundlandlabrador.com/destinations/terra-nova"
+     },
+     {
+      "title": "Newfoundland and Labrador Tourism: Attractions (listings)",
+      "url": "https://www.newfoundlandlabrador.com/plan-and-book/attractions"
+     }
+    ],
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "薩爾維奇漁村 Salvage",
+    "lat": 48.68921,
+    "lon": -53.65336,
+    "kind": "area",
+    "why": "半島最東端、300 年歷史的漁村，1800 年代的漁家改成博物館，村子上方有看海的步道",
+    "url": "https://museumsnl.ca/museum-directory/salvage-fishermans-museum/",
+    "book": "none",
+    "note": "博物館 6 月底到勞動節，週三到週日 9:30 到 16:30",
+    "sources": [
+     {
+      "title": "Museum Association of Newfoundland and Labrador: Salvage Fisherman's Museum",
+      "url": "https://museumsnl.ca/museum-directory/salvage-fishermans-museum/"
+     },
+     {
+      "title": "Newfoundland and Labrador Tourism: Attractions (listings)",
+      "url": "https://www.newfoundlandlabrador.com/plan-and-book/attractions"
+     }
+    ],
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "特里尼蒂老鎮 Trinity",
+    "lat": 48.37186,
+    "lon": -53.3598,
+    "kind": "area",
+    "why": "小海灣邊的木屋、教堂、鐵匠鋪和製桶坊多是 1800 年代留下來的，走一圈就像翻過一本老漁商的帳簿",
+    "url": "https://www.newfoundlandlabrador.com/destinations/trinity",
+    "book": "none",
+    "note": "展館約 6 月到 10 月初開，聯票成人 23 加元（2027 年 1 月）",
+    "sources": [
+     {
+      "title": "Newfoundland and Labrador Tourism: Trinity and Port Rexton",
+      "url": "https://www.newfoundlandlabrador.com/destinations/trinity"
+     },
+     {
+      "title": "Newfoundland and Labrador Tourism: Attractions (listings)",
+      "url": "https://www.newfoundlandlabrador.com/plan-and-book/attractions"
+     }
+    ],
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "埃利斯頓海鸚觀賞點 Elliston Puffin Viewing Site",
+    "lat": 48.62945,
+    "lon": -53.01907,
+    "kind": "nature",
+    "why": "走約 5 分鐘到崖邊，對面岩島上住著幾百對海鸚，旅遊局說是北美洲從陸地看牠們最近的地方",
+    "url": "https://www.newfoundlandlabrador.com/destinations/elliston",
+    "book": "none",
+    "note": "約 5 月 11 日到 9 月 30 日，帶望遠鏡，隨喜捐款",
+    "sources": [
+     {
+      "title": "Newfoundland and Labrador Tourism: Elliston",
+      "url": "https://www.newfoundlandlabrador.com/destinations/elliston"
+     },
+     {
+      "title": "Newfoundland and Labrador Tourism: Attractions (listings)",
+      "url": "https://www.newfoundlandlabrador.com/plan-and-book/attractions"
+     }
+    ],
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "地牢海蝕坑 Dungeon Provincial Park",
+    "lat": 48.66683,
+    "lon": -53.0842,
+    "kind": "nature",
+    "why": "海浪掏空岩洞後塌成的大坑，底下有兩道通往大海的拱門，站在坑邊就能往下看",
+    "url": "https://www.newfoundlandlabrador.com/destinations/bonavista",
+    "book": "none",
+    "note": "6 月中到 10 月中，免費，可順路去博納維斯塔角燈塔",
+    "sources": [
+     {
+      "title": "Newfoundland and Labrador Tourism: Bonavista",
+      "url": "https://www.newfoundlandlabrador.com/destinations/bonavista"
+     },
+     {
+      "title": "Newfoundland and Labrador Tourism: Attractions (listings)",
+      "url": "https://www.newfoundlandlabrador.com/plan-and-book/attractions"
+     }
+    ],
+    "checked": "2027-01-02"
+   }
+  ],
+  "lanseauxmeadows": [
+   {
+    "name": "諾斯特德維京貿易村 Norstead",
+    "lat": 51.6017,
+    "lon": -55.5241,
+    "kind": "family",
+    "why": "照維京港口重建的小村，可以登上真的從格陵蘭開來的仿古船「斯諾里號」，丟斧頭、捏陶、紡毛線",
+    "url": "https://www.newfoundlandlabrador.com/destinations/lanse-aux-meadows",
+    "book": "none",
+    "note": "約 6 月初到 9 月中，成人 14.40 加元（2027 年 1 月）",
+    "sources": [
+     {
+      "title": "Newfoundland and Labrador Tourism: L'Anse aux Meadows",
+      "url": "https://www.newfoundlandlabrador.com/destinations/lanse-aux-meadows"
+     },
+     {
+      "title": "Newfoundland and Labrador Tourism: Attractions (listings)",
+      "url": "https://www.newfoundlandlabrador.com/plan-and-book/attractions"
+     }
+    ],
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "漁人角 Fishing Point Municipal Park",
+    "lat": 51.35631,
+    "lon": -55.55724,
+    "kind": "view",
+    "why": "聖安東尼港口外的燈塔岬角，四條步道難度不同，從崖頂找海上的冰山和鯨魚",
+    "url": "https://www.newfoundlandlabrador.com/destinations/st-anthony",
+    "book": "none",
+    "note": "免費；燈塔旁的咖啡館約 5 月 18 日到 10 月 6 日開",
+    "sources": [
+     {
+      "title": "Newfoundland and Labrador Tourism: St. Anthony",
+      "url": "https://www.newfoundlandlabrador.com/destinations/st-anthony"
+     },
+     {
+      "title": "Newfoundland and Labrador Tourism: Attractions (listings)",
+      "url": "https://www.newfoundlandlabrador.com/plan-and-book/attractions"
+     }
+    ],
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "格倫費爾歷史館 Grenfell Historic Properties",
+    "lat": 51.3632,
+    "lon": -55.5855,
+    "kind": "museum",
+    "why": "看格倫費爾醫生在 1890 年代怎麼把現代醫療帶到北方漁村，有展館、他住過的房子、大壁畫和後山的瞭望步道",
+    "url": "https://www.grenfell-properties.com/",
+    "book": "none",
+    "note": "6 月 1 日到 9 月 30 日每天 8:00 到 17:00，其他月份只開平日",
+    "sources": [
+     {
+      "title": "Newfoundland and Labrador Tourism: St. Anthony",
+      "url": "https://www.newfoundlandlabrador.com/destinations/st-anthony"
+     },
+     {
+      "title": "Grenfell Historical Society",
+      "url": "https://www.grenfell-properties.com/"
+     },
+     {
+      "title": "Newfoundland and Labrador Tourism: Attractions (listings)",
+      "url": "https://www.newfoundlandlabrador.com/plan-and-book/attractions"
+     }
+    ],
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "焦岬生態保護區 Burnt Cape Ecological Reserve",
+    "lat": 51.56175,
+    "lon": -55.75134,
+    "kind": "nature",
+    "why": "像月球表面的石灰岩荒原，長著 300 多種植物，其中三十多種很稀有，西岸有海蝕洞「大烤爐」",
+    "url": "https://www.gov.nl.ca/eccc/natural-areas/wer/r-bce/",
+    "book": "none",
+    "note": "免費；路很粗，只能走那條路，別踩植物，初夏留意北極熊",
+    "sources": [
+     {
+      "title": "Government of Newfoundland and Labrador: Burnt Cape Ecological Reserve",
+      "url": "https://www.gov.nl.ca/eccc/natural-areas/wer/r-bce/"
+     },
+     {
+      "title": "Newfoundland and Labrador Tourism: Attractions (listings)",
+      "url": "https://www.newfoundlandlabrador.com/plan-and-book/attractions"
+     }
+    ],
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "紅灣巴斯克捕鯨站 Red Bay National Historic Site",
+    "lat": 51.73297,
+    "lon": -56.42856,
+    "kind": "landmark",
+    "why": "1500 年代巴斯克人在這裡捕鯨煉油約 70 年，展館裡有修復的巴斯克小捕鯨船和出土文物，也是世界遺產",
+    "url": "https://parks.canada.ca/lhn-nhs/nl/redbay",
+    "book": "none",
+    "note": "在拉布拉多，要先搭渡輪；6 月 1 日到 10 月 7 日（2026 年日期）",
+    "sources": [
+     {
+      "title": "Parks Canada: Red Bay National Historic Site",
+      "url": "https://parks.canada.ca/lhn-nhs/nl/redbay"
+     },
+     {
+      "title": "Parks Canada: Red Bay, hours of operation",
+      "url": "https://parks.canada.ca/lhn-nhs/nl/redbay/visit/heures-hours"
+     }
+    ],
+    "checked": "2027-01-02"
+   }
+  ],
+  "peinp": [
+   {
+    "name": "蒙哥馬利卡文迪許故居 L.M. Montgomery's Cavendish Home",
+    "lat": 46.49041,
+    "lon": -63.37563,
+    "kind": "landmark",
+    "why": "《清秀佳人》作者由外祖父母帶大的農場，她在這裡住到 37 歲，留有房子的遺跡、老樹和花園，由家族後代看顧",
+    "url": "https://www.tourismpei.com/attractions/site-of-lucy-maud-montgomerys-cavendish-home-macneill-homestead",
+    "book": "none",
+    "note": "約 5 月 19 日到 10 月 15 日，另收門票，有小書店",
+    "sources": [
+     {
+      "title": "Parks Canada: L.M. Montgomery's Cavendish National Historic Site",
+      "url": "https://parks.canada.ca/lhn-nhs/pe/cavendish"
+     },
+     {
+      "title": "Tourism PEI: Site of Lucy Maud Montgomery's Cavendish Home",
+      "url": "https://www.tourismpei.com/attractions/site-of-lucy-maud-montgomerys-cavendish-home-macneill-homestead"
+     }
+    ],
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "拉斯蒂科農民銀行與杜塞之家 Farmers' Bank of Rustico",
+    "lat": 46.42332,
+    "lon": -63.28384,
+    "kind": "museum",
+    "why": "1864 年開張的北美洲第一家民眾銀行，隔壁是島上最老的房子、1772 年的阿卡迪亞木屋",
+    "url": "https://www.tourismpei.com/attractions/farmers-bank-of-rustico-museum-1772-acadian-log-house",
+    "book": "none",
+    "note": "約 6 月 16 日到 10 月 16 日；木屋裡的阿卡迪亞餐要先訂",
+    "sources": [
+     {
+      "title": "Tourism PEI: Farmers' Bank of Rustico Museum",
+      "url": "https://www.tourismpei.com/attractions/farmers-bank-of-rustico-museum-1772-acadian-log-house"
+     }
+    ],
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "清秀佳人博物館 Anne of Green Gables Museum",
+    "lat": 46.53092,
+    "lon": -63.54416,
+    "kind": "museum",
+    "why": "作者的阿姨 1872 年蓋的農莊，看得到書裡的魔法書櫃、她婚禮用的風琴和「閃亮之湖」",
+    "url": "https://www.annemuseum.com/",
+    "book": "none",
+    "note": "約 5 月 20 日到 10 月 18 日，在卡文迪許西邊 15 分鐘，先打電話確認",
+    "sources": [
+     {
+      "title": "Anne of Green Gables Museum",
+      "url": "https://www.annemuseum.com/"
+     },
+     {
+      "title": "Tourism PEI: Anne of Green Gables Museum",
+      "url": "https://www.tourismpei.com/attractions/anne-of-green-gables-museum"
+     }
+    ],
+    "checked": "2027-01-02"
+   },
+   {
+    "name": "貝辛角唱歌沙灘 Basin Head Provincial Park",
+    "lat": 46.37947,
+    "lon": -62.11231,
+    "kind": "beach",
+    "why": "白沙含矽多，踩上去會唱歌，小水道把沙灘切成兩半，崖上是漁業博物館",
+    "url": "https://www.tourismpei.com/what-to-do/beaches-parks/basin-head-provincial-park",
+    "book": "none",
+    "note": "約 6 月 5 日到 10 月 12 日，可接在格林威治之後",
+    "sources": [
+     {
+      "title": "Tourism PEI: Basin Head Provincial Park",
+      "url": "https://www.tourismpei.com/what-to-do/beaches-parks/basin-head-provincial-park"
+     }
+    ],
+    "checked": "2027-01-02"
+   }
+  ],
+  "tombstone": [
+   {
+    "name": "工兵山 Sapper Hill",
+    "lat": 65.35997,
+    "lon": -138.27174,
+    "kind": "nature",
+    "why": "公園北邊的白雲岩峭壁，哥威迅語叫 Chü Akan，意思是河狸屋山；常有遊隼和金鵰，可以走到峭壁",
+    "url": "https://www.travelyukon.com/en/see-and-do/experience-providers/engineer-creek-campground",
+    "book": "none",
+    "note": "在 Engineer Creek 營地旁，離遊客中心約 125 公里（78 英里）",
+    "sources": [
+     {
+      "title": "Travel Yukon: Engineer Creek Campground",
+      "url": "https://www.travelyukon.com/en/see-and-do/experience-providers/engineer-creek-campground"
+     },
+     {
+      "title": "Travel Yukon: Dempster Highway road trip itinerary",
+      "url": "https://www.travelyukon.com/en/see-and-do/itineraries/dempster-highway-road-trip-itinerary"
      }
     ],
     "checked": "2027-01-02"

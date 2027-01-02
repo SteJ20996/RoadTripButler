@@ -2538,9 +2538,9 @@
   },
   "niagara_ca": {
    "fix": {
-    "hours": "瀑布步道 24h；Niagara City Cruises 遊船約 5–11 月（2026 年 5/1–11/30）；夜間燈光入夜至 02:00（1/1–3/11 至 01:00）"
+    "hours": "瀑布步道 24h；Niagara City Cruises 遊船約 4–11 月，冰融了才開（2026 年 5/1–11/30），2027 年開航日還沒公布；夜間燈光入夜至 02:00（1/1–3/11 至 01:00）"
    },
-   "why": "hours: operator is Niagara City Cruises, not Hornblower; season Apr-Nov -> 1 May-30 Nov 2026 (ice delayed it); illumination \"until 24:00\" -> until 02:00, 01:00 from 1 Jan to 11 Mar.",
+   "why": "hours: operator is Niagara City Cruises, not Hornblower; season Apr-Nov -> 1 May-30 Nov 2026 (ice delayed it); illumination \"until 24:00\" -> until 02:00, 01:00 from 1 Jan to 11 Mar. hours (2027-01-02): Niagara Parks gives the season as April to November, no 2027 date is published",
    "sources": [
     {
      "title": "Niagara Parks: Niagara City Cruises",
@@ -2553,6 +2553,10 @@
     {
      "title": "Clifton Hill: cruises return 1 May 2026",
      "url": "https://www.cliftonhill.com/falls_blog/niagara-city-cruises-returns-may-1-2026-turn-your-falls-visit-into-a-full-day-clifton-hill-experience/"
+    },
+    {
+     "title": "Niagara Parks: boats, seasonal April to November",
+     "url": "https://www.niagaraparks.com/attractions/hornblower-niagara-cruises/"
     }
    ]
   },
@@ -4203,14 +4207,19 @@
   },
   "drumheller": {
    "fix": {
-    "hours": "皇家泰瑞爾博物館 5/15–8/31 每日 09:00–21:00；9/1–5/14 10:00–17:00、週一休；閉館前 1 小時停止入館",
-    "reserve": "博物館採分時票，建議提前線上購票"
+    "hours": "皇家泰瑞爾博物館 5/15–8/31 每日 09:00–21:00；9/1–5/14 10:00–17:00、週一休；最後一個票時是閉館前 1.5 小時，閉館前 1 小時停止入館",
+    "reserve": "博物館採分時票，建議提前線上購票",
+    "fact": "館內保存完整的暴龍與結節龍實體化石震撼度遠超想像。馬蹄峽谷的日落光影也很出片，不過峽谷園區冬天關閉，夏季才去得了。"
    },
-   "why": "hours: \"09:00-17:00\" off season -> 10:00-17:00, closed on Mondays except holidays; last entry one hour before closing added. reserve: tickets carry an entry time.",
+   "why": "hours: \"09:00-17:00\" off season -> 10:00-17:00, closed on Mondays except holidays; last entry one hour before closing added. reserve: tickets carry an entry time. hours (2027-01-02): the last ticket time is 15:30, or 19:30 in summer fact (2027-01-02): the county closes Horseshoe Canyon for the season in winter",
    "sources": [
     {
      "title": "Royal Tyrrell Museum: hours and admission",
      "url": "https://www.tyrrellmuseum.com/visit/hours_admission"
+    },
+    {
+     "title": "Kneehill County: Horseshoe Canyon",
+     "url": "https://www.kneehillcounty.com/2272/Horseshoe-Canyon"
     }
    ]
   },
@@ -4233,13 +4242,18 @@
   },
   "monttremblant": {
    "fix": {
-    "hours": "全景纜車 2026 夏秋 5/15–10/18；冬季 2026/11/26–2027/4/18，約 08:30–15:30；換季期間停駛；步行村莊全天開放"
+    "hours": "全景纜車 2026 夏秋 5/15–10/18；冬季 2026/11/26–2027/4/18，約 08:30–15:30；換季期間停駛；步行村莊全天開放",
+    "cutoff": "度假村距蒙特婁約 1.5 小時車程。國家公園是另一個地方：從度假村到園門還要 25 分鐘，從蒙特婁直接去約 2 小時。楓葉季週末停車與纜車排隊較長，建議平日造訪"
    },
-   "why": "hours: \"09:30-16:30\" for all seasons -> two seasons with a gap; winter lifts 08:30-15:30.",
+   "why": "hours: \"09:30-16:30\" for all seasons -> two seasons with a gap; winter lifts 08:30-15:30. cutoff (2027-01-02): the card mixed the private resort with the national park",
    "sources": [
     {
      "title": "Tremblant: panoramic gondola",
      "url": "https://www.tremblant.ca/things-to-do/activities/panoramic-gondola"
+    },
+    {
+     "title": "Tremblant Activity Centre: Driving directions to the park",
+     "url": "https://www.tremblantactivities.com/driving-directions-access-at-mont-tremblant-national-park/"
     }
    ]
   },

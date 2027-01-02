@@ -1,5 +1,5 @@
 {
- "note": "Stops asked for one at a time after the four batches: Long Island, New York; and the Alaska Highway, the Yukon, the Lynn Canal, El Paso, Ciudad Juárez and Thunder Bay, for the year-long loop of North America; five stops on the G318, for the road from Chengdu to Lhasa; four sights people looked for in vain: Stonehenge, Ephesus, Pamukkale and Boracay. The pins of those four stand where the car or the boat stops, from Wikivoyage and English Heritage; and sixteen large cities, from Frankfurt to São Paulo, whose pins stand in the old or central quarter; sixteen more, from San Antonio to Surabaya, sixteen more, from Raleigh to Bandung, sixteen more, from Buffalo to Nha Trang, sixteen more, from Jacksonville to Haiphong, sixteen more, from Tbilisi to Santo Domingo, sixteen more, from Skopje to Little Rock, sixteen more, from Monaco to Mysore, sixteen seaside towns, from Punta del Este to Zhoushan, sixteen more of them, from Pismo Beach to Rizhao, another sixteen, from St. Augustine to Shanwei, and the next sixteen, from Naples in Florida to Merimbula, are placed the same way. The nine towns and 35 parks of the American West stand in the middle of the town, or where the park itself sends its visitors, and so do the 17 towns and 31 parks of the Midwest, the South and the East, and of the U.S. Virgin Islands. Positions come from Wikidata (CC0); the safety score is worked out in tools/add_stops.mjs. See README.",
+ "note": "Stops asked for one at a time after the four batches: Long Island, New York; and the Alaska Highway, the Yukon, the Lynn Canal, El Paso, Ciudad Juárez and Thunder Bay, for the year-long loop of North America; five stops on the G318, for the road from Chengdu to Lhasa; four sights people looked for in vain: Stonehenge, Ephesus, Pamukkale and Boracay. The pins of those four stand where the car or the boat stops, from Wikivoyage and English Heritage; and sixteen large cities, from Frankfurt to São Paulo, whose pins stand in the old or central quarter; sixteen more, from San Antonio to Surabaya, sixteen more, from Raleigh to Bandung, sixteen more, from Buffalo to Nha Trang, sixteen more, from Jacksonville to Haiphong, sixteen more, from Tbilisi to Santo Domingo, sixteen more, from Skopje to Little Rock, sixteen more, from Monaco to Mysore, sixteen seaside towns, from Punta del Este to Zhoushan, sixteen more of them, from Pismo Beach to Rizhao, another sixteen, from St. Augustine to Shanwei, and the next sixteen, from Naples in Florida to Merimbula, are placed the same way. The nine towns and 35 parks of the American West stand in the middle of the town, or where the park itself sends its visitors, and so do the 17 towns and 31 parks of the Midwest, the South and the East, and of the U.S. Virgin Islands, and the 8 towns and 28 parks of Canada. Positions come from Wikidata (CC0); the safety score is worked out in tools/add_stops.mjs. See README.",
  "checked": "2027-01-02",
  "overviews": {
   "all50": [],
@@ -743,12 +743,12 @@
    "lon": -137.51468,
    "summary": "加拿大最高峰洛根山和大片冰原所在。多數人停在公路邊的凱瑟琳湖，走短步道、找大角羊和灰熊，或搭小飛機看冰川。",
    "hours": "遊客中心 2026 年：海恩斯章克申 5/15–9/20 每日 09:00–17:00，Thechàl Dhâl' 5/20–9/6 每日 10:00–16:00。2027 年 5 月重開，日期未定。",
-   "cutoff": "公園裡沒有穿越公路，也幾乎沒有手機訊號。海恩斯章克申往阿拉斯加邊界前的 Beaver Creek 約 292 公里、開 4 小時，路面受永凍土影響起伏大。往南到阿拉斯加 Haines 的路冬天會因雪崩封閉，口岸夜間不開。",
-   "reserve": "凱瑟琳湖營地 2027 年訂位從 1/13 08:00（育空時間）開始，只有一半左右車位可訂。觀光飛行先打電話。",
+   "cutoff": "公園裡沒有穿越公路，也幾乎沒有手機訊號。海恩斯章克申往阿拉斯加邊界前的 Beaver Creek 約 292 公里、開 4 小時，路面受永凍土影響起伏大。往南到阿拉斯加 Haines 的路冬天也開，但會因雪崩和風雪臨時封閉，口岸夜間不開。",
+   "reserve": "凱瑟琳湖營地 2027 年訂位從 1/13 08:00（育空時間）開始，只有一部分車位可訂。觀光飛行先打電話。",
    "resUrl": "https://www.travelyukon.com/en/see-and-do/experience-providers/kluane-national-park-and-reserve-visitor-centre-da-ku-centre",
    "truth": {
     "badge": "冰原開車看不到，要搭飛機",
-    "fact": "照片裡的冰川和洛根山在公園深處，車開不到，一般人只能搭小飛機，1 小時 360 加元起，還要看天氣，最好留兩天彈性。只開車的話，凱瑟琳湖加一條短步道半天就夠；想看山景要爬國王寶座，來回 4–6 小時。"
+    "fact": "照片裡的冰川和洛根山在公園深處，車開不到，一般人只能搭小飛機：45 分鐘 250 加元起，1 小時 360 加元起，至少要 2 位付費乘客才飛，還要看天氣，最好留兩天彈性。只開車的話，凱瑟琳湖加一條短步道半天就夠；想看山景要爬國王寶座，來回 4–6 小時。"
    },
    "i18n": {
     "ko": "클루아니 국립공원 및 보호구역",
@@ -788,6 +788,10 @@
     {
      "title": "Alaska Highway Road Trip itinerary | Travel Yukon",
      "url": "https://www.travelyukon.com/en/see-and-do/itineraries/alaska-highway-road-trip-itinerary"
+    },
+    {
+     "title": "Rocking Star Adventures: Glacier flights",
+     "url": "https://rockingstar.ca/glacier-flights/"
     }
    ]
   },
@@ -17646,6 +17650,1978 @@
     {
      "title": "NPS Virgin Islands: Ranger-Guided Tours",
      "url": "https://www.nps.gov/viis/planyourvisit/rangerguidedtours.htm"
+    }
+   ]
+  },
+  "kamloops": {
+   "name": "坎盧普斯 Kamloops",
+   "state": "CA-BC",
+   "type": "city",
+   "lat": 50.6755,
+   "lon": -120.332,
+   "summary": "南北湯普森河交會的乾草原城市：爬上山坡看兩條河匯流、走進肉桂色岩柱峽谷、認識塞克韋彭族，是洛磯山脈和海岸之間的中繼站",
+   "hours": "坎盧普斯博物館週二到週六 9:30 到 16:30；塞克韋彭博物館只開週一到週五 9:00 到 15:30；太陽峰冬季營運到 2027 年 4 月 4 日",
+   "cutoff": "夏天很熱，這一區要到白天 35 到 37°C 才發高溫警報，2026 年 8 月野火煙霧還籠罩河谷好幾週。爬山排清晨、先查空氣品質。冬天走科奎哈拉公路要冬季胎，10 月 1 日到 4 月 30 日",
+   "reserve": "博物館無需預約；塞克韋彭博物館導覽、7 和 8 月的旅館與營地先訂",
+   "resUrl": "https://www.tourismkamloops.com/",
+   "truth": {
+    "badge": "夏天很熱，留意煙霧",
+    "fact": "東沙斯瓦普路旁的岩柱在原住民土地上，當地請遊客坐在車裡邊開邊看，不要停車；想走近看，改去西邊的肉桂嶺步道"
+   },
+   "i18n": {
+    "ko": "캠루프스",
+    "ja": "カムループス",
+    "fr": "Kamloops",
+    "es": "Kamloops"
+   },
+   "sources": [
+    {
+     "title": "Kamloops Museum and Archives: Hours and admission",
+     "url": "https://www.kamloopsmuseum.ca/visit-us/hours-admission/"
+    },
+    {
+     "title": "Secwépemc Museum: FAQ",
+     "url": "https://secwepemcmuseum.ca/visit-overview/faq/"
+    },
+    {
+     "title": "Sun Peaks Resort: Winter hours of operation",
+     "url": "https://www.sunpeaksresort.com/ski-ride/the-mountain/winter-hours-of-operation"
+    },
+    {
+     "title": "City of Kamloops: Heat alerts and extreme heat response",
+     "url": "https://www.kamloops.ca/public-safety/emergency-management/heat-response"
+    },
+    {
+     "title": "City of Kamloops: Air quality",
+     "url": "https://www.kamloops.ca/our-community/environment-sustainability/air-quality"
+    },
+    {
+     "title": "BC government: Air quality warning, August 4, 2026",
+     "url": "https://aqwarnings.gov.bc.ca/warnings/2026-08-04_wildfire_smoke_issue.html"
+    },
+    {
+     "title": "CFJC Today Kamloops, August 2026: Smoke clears, but air-quality concerns linger",
+     "url": "https://cfjctoday.com/2026/08/14/smoke-clears-but-air-quality-concerns-linger-for-young-kamloops-families/"
+    },
+    {
+     "title": "BC government: Winter tire routes, southern interior",
+     "url": "https://www2.gov.bc.ca/assets/gov/driving-and-transportation/driving/winter/pdfs/sirmap.pdf"
+    },
+    {
+     "title": "Tourism Kamloops: 3 spots to view hoodoos",
+     "url": "https://www.tourismkamloops.com/blog/3-spots-to-view-hoodoos-in-kamloops/"
+    }
+   ]
+  },
+  "lethbridge": {
+   "name": "萊斯布里奇 Lethbridge",
+   "state": "CA-AB",
+   "type": "city",
+   "lat": 49.6956,
+   "lon": -112.8451,
+   "summary": "奧德曼河谷邊的草原城市：走到世界最長最高的鐵路棧橋底下，逛京都工匠做的日本庭園和惠普堡，再開車去碎頭野牛跳崖看黑腳族六千年的獵場",
+   "hours": "碎頭野牛跳崖 10:00 到 17:00，2027 年 5 月 24 日前週一、週二關；高特博物館週一關；惠普堡只在夏天和 9 月週末開",
+   "cutoff": "日本庭園到 2027 年 2 月 28 日只在週五到週一晚上開燈會，之後關到新的一季，日期還沒公布。野牛跳崖最好 15:00 前到，崖頂步道 16:45 後上鎖。這裡風很大，冬天出門先查 511 路況",
+   "reserve": "無需預約",
+   "resUrl": "https://tourismlethbridge.com/",
+   "truth": {
+    "badge": "大鐵橋不能走上去",
+    "fact": "高架鐵橋到今天還有火車通過，橋是鐵路公司的私有地，兩端都圍起來，不能走上去。要看就下到河谷，步道從橋底下穿過，免費"
+   },
+   "i18n": {
+    "ko": "레스브리지",
+    "ja": "レスブリッジ",
+    "fr": "Lethbridge",
+    "es": "Lethbridge"
+   },
+   "sources": [
+    {
+     "title": "Head-Smashed-In Buffalo Jump: Visit",
+     "url": "https://headsmashedin.ca/visit"
+    },
+    {
+     "title": "Nikka Yuko Japanese Garden: Admission and hours",
+     "url": "https://nikkayuko.com/about-the-garden/admission-info/"
+    },
+    {
+     "title": "Galt Museum & Archives: Visit",
+     "url": "https://www.galtmuseum.com/visit"
+    },
+    {
+     "title": "Tourism Lethbridge: Fort Whoop-Up",
+     "url": "https://tourismlethbridge.com/place/fort-whoop-up"
+    },
+    {
+     "title": "Tourism Lethbridge: High Level Bridge",
+     "url": "https://tourismlethbridge.com/place/high-level-bridge"
+    },
+    {
+     "title": "Tourism Lethbridge: FAQs",
+     "url": "https://tourismlethbridge.com/about-us/faqs"
+    }
+   ]
+  },
+  "sudbury": {
+   "name": "薩德伯里 Sudbury",
+   "state": "CA-ON",
+   "type": "city",
+   "lat": 46.49022,
+   "lon": -80.99257,
+   "summary": "安大略北部的鎳礦城：下到 7 層樓深的礦坑，在 9 公尺高的大鎳幣下拍照，逛北方科學館，沿拉姆齊湖的木棧道散步，再去看高瀑布",
+   "hours": "北方科學館每天 10:00 到 16:00，2027 年 1 月 4 日到 15 日關閉；動力地球館冬天只開週三到週日 10:00 到 16:00，夏季時間還沒公布",
+   "cutoff": "市中心艾爾金街翻修到 2027 年 7 月。12 月 1 日到 3 月 31 日的 0:00 到 7:00 全市路邊禁停，會開單，擋到鏟雪還會拖吊。卡普里奧爾的鐵道博物館只開夏天",
+   "reserve": "多數景點不用預約；礦坑導覽另加 7.99 加元，網路上每人先限訂一場",
+   "resUrl": "https://www.sciencenorth.ca/visit",
+   "truth": {
+    "badge": "世界最大的硬幣",
+    "fact": "大鎳幣照 1951 年的加拿大 5 分錢放大，高 9 公尺（30 英尺）、重 13,000 公斤，1964 年立起來。它就在動力地球館外面，不買票也能走到硬幣底下拍照"
+   },
+   "i18n": {
+    "ko": "서드베리",
+    "ja": "サドベリー",
+    "fr": "Sudbury",
+    "es": "Sudbury"
+   },
+   "sources": [
+    {
+     "title": "Science North: Visit",
+     "url": "https://www.sciencenorth.ca/visit"
+    },
+    {
+     "title": "Science North: Dynamic Earth",
+     "url": "https://www.sciencenorth.ca/dynamic-earth"
+    },
+    {
+     "title": "Discover Sudbury: The secret history of the Big Nickel",
+     "url": "https://northernontario.travel/sudbury/top-10-facts-about-sudburys-big-nickel"
+    },
+    {
+     "title": "City of Greater Sudbury: Elgin Street works",
+     "url": "https://www.greatersudbury.ca/live/transportation-parking-and-roads/construction/construction-projects/elgin-street-sudbury/"
+    },
+    {
+     "title": "City of Greater Sudbury: Winter Overnight Parking Ban",
+     "url": "https://www.greatersudbury.ca/live/transportation-parking-and-roads/parking/winter-overnight-parking-ban1/"
+    },
+    {
+     "title": "Northern Ontario Railroad Museum: Hours of operations",
+     "url": "https://normhc.com/hours-of-operations/"
+    }
+   ]
+  },
+  "saultstemarieon": {
+   "name": "蘇聖瑪麗（安大略） Sault Ste. Marie",
+   "state": "CA-ON",
+   "type": "city",
+   "lat": 46.50881,
+   "lon": -84.33651,
+   "summary": "聖瑪麗河急流邊的邊境城：搭整天的火車進阿加瓦峽谷，走上百年運河的船閘，坐進叢林飛機的駕駛艙，再去看瀑布和蘇必略湖的沙灘",
+   "hours": "叢林飛機博物館週二到週日 10:00 到 16:00。峽谷火車 2026 年開 8 月 1 日到 10 月 18 日，2027 年班次還沒公布",
+   "cutoff": "火車票沒加買 10% 的保障就不能退。11 月到 4 月的 0:00 到 6:00 全市禁止路邊停車，罰 50 加元，還可能拖吊。運河遊客中心只開春天到秋天",
+   "reserve": "峽谷火車和船閘遊船先上網訂；其他景點不用預約",
+   "resUrl": "https://agawatrain.com/",
+   "truth": {
+    "badge": "峽谷火車起點站",
+    "fact": "這裡的運河 1895 年開通，當時船閘是世界最長，也是第一座用電開關的。閘門失靈時擋水用的緊急旋轉壩，全世界只剩這一座"
+   },
+   "i18n": {
+    "ko": "수세인트마리",
+    "ja": "スーセントマリー",
+    "fr": "Sault-Sainte-Marie",
+    "es": "Sault Ste. Marie"
+   },
+   "sources": [
+    {
+     "title": "Agawa Canyon Tour Train: One-Day Scenic Rail Adventure",
+     "url": "https://agawatrain.com/one-day-scenic-rail-adventure/"
+    },
+    {
+     "title": "Agawa Canyon Tour Train: FAQ",
+     "url": "https://agawatrain.com/faq"
+    },
+    {
+     "title": "Parks Canada: Sault Ste. Marie Canal National Historic Site",
+     "url": "https://parks.canada.ca/lhn-nhs/on/ssmarie"
+    },
+    {
+     "title": "Parks Canada: Sault Ste. Marie Canal, hours of operation",
+     "url": "https://parks.canada.ca/lhn-nhs/on/ssmarie/visit/heures-hours"
+    },
+    {
+     "title": "Northern Ontario Travel: A guide to the Sault Ste. Marie Canal",
+     "url": "https://northernontario.travel/sault-ste-marie/guide-sault-ste-marie-canal-national-historic-site"
+    },
+    {
+     "title": "Canadian Bushplane Heritage Centre: Hours",
+     "url": "https://bushplane.com/bushplane-hours/"
+    },
+    {
+     "title": "City of Sault Ste. Marie: Parking lots and on-street parking",
+     "url": "https://saultstemarie.ca/live/transit/parking/parking-lots-on-street-parking/"
+    }
+   ]
+  },
+  "kingston": {
+   "name": "京士頓 Kingston",
+   "state": "CA-ON",
+   "type": "city",
+   "lat": 44.2304,
+   "lon": -76.4818,
+   "summary": "安大略湖流進聖羅倫斯河的石灰岩老城：看亨利堡的士兵操演，走進關過重刑犯的京士頓監獄，登上 1907 年的基瓦丁號，再搭免費渡輪去沃爾夫島",
+   "hours": "亨利堡 2027 年 5 月 22 日到 9 月 6 日開，9 月 8 日到 26 日只開週三到週日；京士頓監獄冬天關閉，2027 年開放日期還沒公布",
+   "cutoff": "通往亨利堡的拉薩爾堤道 2026 年 4 到 11 月排了 25 天封閉讓船通過，多半是週日 6:00 到 20:00 或 22:00，2027 年日期未公布，封路時繞北邊的瓦班橋。11 月到 4 月多數景點關門",
+   "reserve": "監獄導覽和基瓦丁號導覽先上網買票，每團人數有限；亨利堡不用預約",
+   "resUrl": "https://www.visitkingston.ca/",
+   "truth": {
+    "badge": "開車上渡輪也免費",
+    "fact": "去沃爾夫島的渡輪全年開，走路、騎車、開車都不用錢，約 80 分鐘一班，車高不能超過 4.3 公尺（14 英尺 1 英寸）。週末和平日上下班時間要排隊，島上沒有計程車"
+   },
+   "i18n": {
+    "ko": "킹스턴",
+    "ja": "キングストン",
+    "fr": "Kingston",
+    "es": "Kingston"
+   },
+   "sources": [
+    {
+     "title": "Fort Henry: Admissions and hours",
+     "url": "https://www.forthenry.com/visit/admissions/"
+    },
+    {
+     "title": "Kingston Pen Tours: Admissions and hours",
+     "url": "https://www.kingstonpentours.com/visit/admissions/"
+    },
+    {
+     "title": "Government of Ontario: Ferry services",
+     "url": "https://www.ontario.ca/page/ferry-services"
+    },
+    {
+     "title": "Visit Frontenac: Plan your trip to Wolfe Island",
+     "url": "https://www.frontenaccounty.ca/visit/wolfe-island/plan-your-trip"
+    },
+    {
+     "title": "City of Kingston: LaSalle Causeway",
+     "url": "https://www.cityofkingston.ca/council-and-city-administration/projects-and-construction/lasalle-causeway/"
+    },
+    {
+     "title": "Visit Kingston: Visitor guide (PDF)",
+     "url": "https://www.visitkingston.ca/media/documents/guides-maps/25-039-VisitorGuide-English-06-16.pdf"
+    }
+   ]
+  },
+  "sherbrooke": {
+   "name": "舍布魯克 Sherbrooke",
+   "state": "CA-QC",
+   "type": "city",
+   "lat": 45.40417,
+   "lon": -71.89299,
+   "summary": "東方鎮區的中心城市：市區看 19 面大壁畫和自然科學館，往外開去走過科阿蒂庫克峽谷的吊橋、逛北哈特利湖邊老村，再上梅甘蒂克山看星空",
+   "hours": "自然科學館週三到週日 9:00 到 17:00，6 月下旬起每天開。科阿蒂庫克峽谷全年開，吊橋冬天關閉。Foresta Lumina 要到 2027 年 6 月才回來",
+   "cutoff": "11 月 15 日到 3 月 31 日，市區路邊 0:00 到 7:00 禁止停車。梅甘蒂克山的導覽幾乎都用法語，還要先訂時段；山頂的大眾天文台晚場因為施工，延到 2027 年夏天才恢復",
+   "reserve": "Foresta Lumina 和梅甘蒂克山的天文活動都要先上網訂時段",
+   "resUrl": "https://www.easterntownships.org/towns-and-villages/43025/sherbrooke",
+   "truth": {
+    "badge": "夜間步道 6 月才開",
+    "fact": "天文台不在市區，直線往東還有約 60 公里（37 英里）。白天的導覽講法語，想聽英語就排 16:30 那場英語影片，展覽旁也有英文說明牌"
+   },
+   "i18n": {
+    "ko": "셔브룩",
+    "ja": "シェルブルック",
+    "fr": "Sherbrooke",
+    "es": "Sherbrooke"
+   },
+   "sources": [
+    {
+     "title": "Eastern Townships Tourism: Murales de Sherbrooke",
+     "url": "https://www.easterntownships.org/things-to-do/3743/murales-de-sherbrooke"
+    },
+    {
+     "title": "MNS2: Horaire et tarifs",
+     "url": "https://mns2.ca/horaire-et-tarifs/"
+    },
+    {
+     "title": "Parc de la Gorge de Coaticook: Summer schedules",
+     "url": "https://gorgedecoaticook.qc.ca/en/summer-schedules/"
+    },
+    {
+     "title": "Foresta Lumina: Rates and schedule",
+     "url": "https://forestalumina.com/en/rates-schedule/"
+    },
+    {
+     "title": "ASTROLab: Daytime visit of the ASTROLab and the Observatory",
+     "url": "https://www.astrolab.qc.ca/en/activity/daily-visits-astrolab-observatory/"
+    },
+    {
+     "title": "Ville de Sherbrooke: Stationnement hivernal de nuit",
+     "url": "https://www.sherbrooke.ca/fr/services-a-la-population/stationnement/stationnement-hivernal-de-nuit"
+    }
+   ]
+  },
+  "moncton": {
+   "name": "蒙克頓 Moncton",
+   "state": "CA-NB",
+   "type": "city",
+   "lat": 46.08906,
+   "lon": -64.77602,
+   "summary": "河流轉彎處的雙語城市：在市中心等一道逆流而上的湧潮，開到磁山看車子自己往上滾，再去霍普韋爾岩走海底、到謝迪亞克游泳吃龍蝦",
+   "hours": "湧潮每天兩次，時間查市府網站；磁山 2026 年開 5 月 2 日到 9 月 30 日，冬天封路；蒙克頓博物館週一休",
+   "cutoff": "湧潮的時間前後會差 20 分鐘，提早 30 分鐘到。霍普韋爾岩要看潮汐：低潮前後各約 3 小時才能下到海底。磁山、帕利海灘和霍普韋爾岩秋天就關，冬天來只剩市區",
+   "reserve": "景點不用預約；7 月和 8 月謝迪亞克的營地和旅館要早訂",
+   "resUrl": "https://destinationmonctondieppe.ca/",
+   "truth": {
+    "badge": "河水每天倒流",
+    "fact": "湧潮是一道 0.5 到 1 公尺高的浪，來的時候幾分鐘就過去，但之後兩小時內，幾乎見底的河會漲到快滿出來。春天和滿月前後的浪通常最高"
+   },
+   "i18n": {
+    "ko": "멍크턴",
+    "ja": "モンクトン",
+    "fr": "Moncton",
+    "es": "Moncton"
+   },
+   "sources": [
+    {
+     "title": "City of Moncton: Tidal Bore",
+     "url": "https://www.moncton.ca/en/things-do/tidal-bore"
+    },
+    {
+     "title": "City of Moncton: Magnetic Hill Illusion",
+     "url": "https://www.moncton.ca/en/magnetic-hill-illusion"
+    },
+    {
+     "title": "Resurgo Place: Plan your visit",
+     "url": "https://resurgo.ca/information"
+    },
+    {
+     "title": "Parks NB: Hopewell Rocks",
+     "url": "https://www.parcsnbparks.ca/parks/hopewell-rocks/"
+    },
+    {
+     "title": "Parks NB: Parlee Beach",
+     "url": "https://www.parcsnbparks.ca/parks/parlee-beach-provincial-park/"
+    },
+    {
+     "title": "Tourism New Brunswick: Moncton and Dieppe",
+     "url": "https://tourismnewbrunswick.ca/moncton-and-dieppe"
+    }
+   ]
+  },
+  "saintjohn": {
+   "name": "聖約翰（新布藍茲維） Saint John",
+   "state": "CA-NB",
+   "type": "city",
+   "lat": 45.27294,
+   "lon": -66.06089,
+   "summary": "芬迪灣邊的紅磚老港，加拿大最早建市的城市。看潮水把聖約翰河推著倒流、逛 1876 年的老市場，再開車去聖馬丁海蝕洞",
+   "hours": "城市市場平日 10:00 到 18:00、週六到 17:00；拉圖爾堡 2027 年 6 月 2 日到 8 月 27 日，週三到週日 10:00 到 16:00",
+   "cutoff": "倒流瀑布和聖馬丁海蝕洞都看潮汐，出門前先查潮汐表：海蝕洞只有乾潮走得進去。新布藍茲維博物館還在重建，延到 2028 年才開，別白跑",
+   "reserve": "景點多半不用預約；開往迪格比的渡輪要先訂車位",
+   "resUrl": "https://www.discoversaintjohn.com/",
+   "truth": {
+    "badge": "潮汐決定行程",
+    "fact": "「倒流瀑布」不是瀑布，是峽谷裡的急流。滿潮後 2 小時 25 分和乾潮後 3 小時 50 分水面會平靜片刻，接著換方向。想看出差別，同一天要來兩次"
+   },
+   "i18n": {
+    "ko": "세인트존",
+    "ja": "セントジョン",
+    "fr": "Saint John",
+    "es": "Saint John"
+   },
+   "sources": [
+    {
+     "title": "Discover Saint John: Fundy Tide Watch",
+     "url": "https://www.discoversaintjohn.com/fundy-tide-watch"
+    },
+    {
+     "title": "Discover Saint John: Reversing Falls Rapids",
+     "url": "https://www.discoversaintjohn.com/place/reversing-falls-rapids"
+    },
+    {
+     "title": "Saint John City Market",
+     "url": "https://sjcitymarket.ca/"
+    },
+    {
+     "title": "Place Fort La Tour: Visit 2027",
+     "url": "https://placefortlatour.com/visit/"
+    },
+    {
+     "title": "Discover Saint John: Fundy-St. Martins Sea Caves",
+     "url": "https://www.discoversaintjohn.com/place/fundy-st-martins-sea-caves"
+    },
+    {
+     "title": "CTV News: Opening of revamped New Brunswick Museum delayed to 2028",
+     "url": "https://www.ctvnews.ca/atlantic/new-brunswick/article/opening-of-revamped-new-brunswick-museum-delayed-to-2028/"
+    },
+    {
+     "title": "Bay Ferries: Saint John and Digby ferry",
+     "url": "https://www.ferries.ca/nb-ns-ferry"
+    }
+   ]
+  },
+  "kootenay": {
+   "name": "庫特尼國家公園 Kootenay National Park",
+   "state": "CA-BC",
+   "type": "park",
+   "lat": 50.61959,
+   "lon": -116.06937,
+   "summary": "93 號南公路翻過大陸分水嶺，一路看火後重生的森林、大理石峽谷和赭紅色的礦泉，再穿過辛克萊峽谷的紅岩，泡進露天的鐳溫泉",
+   "hours": "公園和公路全年開；遊客中心每天 9:00 到 17:00，公園局櫃台只有暖季有人；溫泉全年開，夏天 8:30 到 22:00，冬天到 21:00",
+   "cutoff": "鐳溫泉鎮到城堡山岔口約 104 公里（64 英里），中間沒有加油站、餐廳和手機訊號，先加滿油。2027 年春天起辛克萊峽谷施工，單線輪流通行，最久等 45 分鐘",
+   "reserve": "2027 年營位和化石健行從 1 月 19 日 8:00（山區時間）開放預訂；溫泉不能預約，現場買票",
+   "resUrl": "https://reservation.pc.gc.ca/",
+   "truth": {
+    "badge": "溫泉沒有硫磺味",
+    "fact": "鐳溫泉的水天然無味，熱池 37 到 40°C；名字來自水中微量的氡，1915 年才改名。池子在國家公園裡，入園證和溫泉門票要分開付"
+   },
+   "i18n": {
+    "ko": "쿠트니 국립공원",
+    "ja": "クートニー国立公園",
+    "fr": "Parc national Kootenay",
+    "es": "Parque nacional Kootenay"
+   },
+   "sources": [
+    {
+     "title": "Parks Canada: Kootenay facilities and services",
+     "url": "https://parks.canada.ca/pn-np/bc/kootenay/visit/heures-hours"
+    },
+    {
+     "title": "Parks Canada: Kootenay construction",
+     "url": "https://parks.canada.ca/pn-np/bc/kootenay/visit/infrastructure"
+    },
+    {
+     "title": "Parks Canada: How to get to Kootenay National Park",
+     "url": "https://parks.canada.ca/pn-np/bc/kootenay/visit/directions"
+    },
+    {
+     "title": "Parks Canada: Radium Hot Springs hours",
+     "url": "https://parks.canada.ca/pn-np/bc/kootenay/sources-radium-springs/heures-hours"
+    },
+    {
+     "title": "Parks Canada: Radium Hot Springs",
+     "url": "https://parks.canada.ca/pn-np/bc/kootenay/sources-radium-springs"
+    },
+    {
+     "title": "Parks Canada: History of Radium Hot Springs",
+     "url": "https://parks.canada.ca/pn-np/bc/kootenay/sources-radium-springs/histoire-history"
+    },
+    {
+     "title": "Parks Canada: Kootenay frontcountry camping",
+     "url": "https://parks.canada.ca/pn-np/bc/kootenay/activ/camping/avant-pays-frontcountry"
+    },
+    {
+     "title": "Parks Canada: Kootenay scenic drives",
+     "url": "https://parks.canada.ca/pn-np/bc/kootenay/activ/route-drive"
+    }
+   ]
+  },
+  "revelstoke": {
+   "name": "雷夫斯托克山與冰川國家公園 Mount Revelstoke & Glacier",
+   "state": "CA-BC",
+   "type": "park",
+   "lat": 51.00945,
+   "lon": -118.19085,
+   "summary": "1 號公路上相連的兩座國家公園：開上天空草原公路看 8 月的高山野花，走木棧道鑽進古老雨林，再翻越冰河環繞、冬天大雪封山的羅傑斯隘口",
+   "hours": "兩座公園全年開；隘口的臨時遊客站 Summit Station 冬天 7:30 到 16:30，夏天 8:00 到 17:00；步道和營地多半 6 月到 10 月中",
+   "cutoff": "天空草原公路要等雪融，通常 7 月才通到山頂；全長超過 7.9 公尺（26 英尺）的車和拖車不能上去。冬天隘口為控制雪崩封路，一次 2 到 8 小時或更久；隘口沒有加油站",
+   "reserve": "2027 年營位從 1 月 13 日 8:00（太平洋時間）開放預訂；上山的接駁車 2027 年 5 月起訂位",
+   "resUrl": "https://reservation.pc.gc.ca/",
+   "truth": {
+    "badge": "山頂要等 7 月才開",
+    "fact": "停好車走 1 公里（0.6 英里）就能登上雷夫斯托克山頂，這在加拿大國家公園裡絕無僅有；但 6 月來多半還被雪擋住，狗也不能上山，連留在車裡都不行"
+   },
+   "i18n": {
+    "ko": "마운트레벨스토크·글레이셔 국립공원",
+    "ja": "マウント・レベルストーク国立公園とグレイシャー国立公園",
+    "fr": "Parcs nationaux du Mont-Revelstoke et des Glaciers",
+    "es": "Parques nacionales Monte Revelstoke y Glacier"
+   },
+   "sources": [
+    {
+     "title": "Parks Canada: Meadows in the Sky Parkway",
+     "url": "https://parks.canada.ca/pn-np/bc/revelstoke/activ/promenade-parkway"
+    },
+    {
+     "title": "Parks Canada: Mount Revelstoke hours and seasons",
+     "url": "https://parks.canada.ca/pn-np/bc/revelstoke/visit/heures-hours"
+    },
+    {
+     "title": "Parks Canada: Glacier hours of operation",
+     "url": "https://parks.canada.ca/pn-np/bc/glacier/visit/heures-hours"
+    },
+    {
+     "title": "Parks Canada: Winter driving in Rogers Pass",
+     "url": "https://parks.canada.ca/pn-np/bc/glacier/visit/hiver-winter/conduite-driving"
+    },
+    {
+     "title": "Parks Canada: How to get to Glacier National Park",
+     "url": "https://parks.canada.ca/pn-np/bc/glacier/visit/directions"
+    },
+    {
+     "title": "Parks Canada: Visiting Mount Revelstoke with dogs",
+     "url": "https://parks.canada.ca/pn-np/bc/revelstoke/visit/chiens-dogs"
+    },
+    {
+     "title": "Parks Canada: Mount Revelstoke summit short hikes",
+     "url": "https://parks.canada.ca/pn-np/bc/revelstoke/activ/randonee-hiking/sommet-court-summit-short"
+    },
+    {
+     "title": "Parks Canada: Mount Revelstoke frontcountry camping",
+     "url": "https://parks.canada.ca/pn-np/bc/revelstoke/activ/passez-stay/camping"
+    }
+   ]
+  },
+  "wellsgray": {
+   "name": "威爾斯格雷省立公園 Wells Gray Park",
+   "state": "CA-BC",
+   "type": "park",
+   "lat": 51.65139,
+   "lon": -120.03791,
+   "summary": "一條路串起火山岩峽谷裡的瀑布群：看 141 公尺高的海姆肯瀑布直落，走到穆爾瀑布水簾後面，夏天再開到盡頭的清水湖划船",
+   "hours": "公園全年開；清水鎮遊客中心 5 月 1 日到 10 月 31 日每天開，11 月到聖誕節前只開週三到週五",
+   "cutoff": "過了海姆肯瀑布路口，往清水湖的路入冬上鎖，約 5 月 15 日才開，划船、遊船和湖邊營地都在這段後面。園內沒有手機訊號也沒有加油站，先在清水鎮加滿",
+   "reserve": "看瀑布無需預約；清水湖、瀑布溪營地 3 個月前 7:00 開放，7、8 月先訂",
+   "resUrl": "https://bcparks.ca/wells-gray-park/",
+   "truth": {
+    "badge": "冬天也看得到瀑布",
+    "fact": "到海姆肯瀑布的路整年都除雪，冬天也看得到；有些行程工具說穆爾瀑布步道關了，旅遊局說那是錯的，步道照常開放"
+   },
+   "i18n": {
+    "ko": "웰스그레이 주립공원",
+    "ja": "ウェルズ・グレイ州立公園",
+    "fr": "Parc provincial Wells Gray",
+    "es": "Parque provincial Wells Gray"
+   },
+   "sources": [
+    {
+     "title": "BC Parks: Wells Gray Park",
+     "url": "https://bcparks.ca/wells-gray-park/"
+    },
+    {
+     "title": "BC Parks: Wells Gray trail and road report, December 8, 2026",
+     "url": "https://nrs.objectstore.gov.bc.ca/kuwyyf/wells_gray_trail_report_dff8f74c3b.pdf"
+    },
+    {
+     "title": "Wells Gray Country: Current travel info",
+     "url": "https://wellsgray.ca/plan/current-travel-info/"
+    },
+    {
+     "title": "Wells Gray Country: Iconic waterfalls",
+     "url": "https://wellsgray.ca/things-to-do/iconic-waterfalls/"
+    },
+    {
+     "title": "Wells Gray Country: Visitor info centre",
+     "url": "https://wellsgray.ca/plan/visitor-info-centre/"
+    },
+    {
+     "title": "BC Parks: Wells Gray Park, Corridor area",
+     "url": "https://bcparks.ca/wells-gray-park/corridor-area/"
+    },
+    {
+     "title": "BC Parks: Clearwater and Azure Lakes",
+     "url": "https://bcparks.ca/wells-gray-park/clearwater-azure-marine/"
+    },
+    {
+     "title": "BC Parks: Trophy Mountain",
+     "url": "https://bcparks.ca/wells-gray-park/trophy-mountain/"
+    }
+   ]
+  },
+  "mtrobson": {
+   "name": "羅伯森山省立公園 Mount Robson",
+   "state": "CA-BC",
+   "type": "park",
+   "lat": 53.03549,
+   "lon": -119.22905,
+   "summary": "加拿大洛磯山脈最高峰就立在公路旁，從谷底直升將近 3000 公尺；走到映著雪山的基尼湖，或背帳篷走柏格湖步道去看冰河",
+   "hours": "公園和公路全年通行；歡迎中心入冬關閉，春天開門日要看公園頁面；營地最早 5 月 1 日開，9 月 30 日前後關",
+   "cutoff": "63 公里的公路走廊只有西口歡迎中心有手機訊號，加油站也在那裡，下一站是傑士伯或維爾蒙特。10 月 1 日到 4 月 30 日，16 號和 5 號公路都要冬季胎。山上天氣多變，多留一天比較穩",
+   "reserve": "看山和當日健行無需預約；柏格湖步道過夜 2026 年 12 月 15 日開放訂整季，越早越好",
+   "resUrl": "https://bcparks.ca/mount-robson-park/",
+   "truth": {
+    "badge": "柏格湖步道全線重開",
+    "fact": "柏格湖步道受天災關閉多年，現在已全線修復；但 2026 年 5 月 4 日起全園禁止下水划船，獨木舟、立槳、充氣船和涉水褲都不行，連自己帶的也不行"
+   },
+   "i18n": {
+    "ko": "롭슨산 주립공원",
+    "ja": "マウント・ロブソン州立公園",
+    "fr": "Parc provincial du Mont-Robson",
+    "es": "Parque provincial Monte Robson"
+   },
+   "sources": [
+    {
+     "title": "BC Parks: Mount Robson Park",
+     "url": "https://bcparks.ca/mount-robson-park/"
+    },
+    {
+     "title": "BC Parks: Berg Lake Trail",
+     "url": "https://bcparks.ca/mount-robson-park/berg-lake-trail/"
+    },
+    {
+     "title": "BC Parks: Camping fees (2026)",
+     "url": "https://bcparks.ca/reservations/camping-fees/"
+    },
+    {
+     "title": "BC government: Winter tire routes, northern region",
+     "url": "https://www2.gov.bc.ca/assets/gov/driving-and-transportation/driving/winter/pdfs/northernmap.pdf"
+    },
+    {
+     "title": "BC Parks: East end wilderness trails",
+     "url": "https://bcparks.ca/mount-robson-park/east-end-wilderness-trails/"
+    },
+    {
+     "title": "BC Parks: Backcountry camping reservations",
+     "url": "https://bcparks.ca/reservations/backcountry-camping/reservations/"
+    },
+    {
+     "title": "BC Parks: Frontcountry camping",
+     "url": "https://bcparks.ca/reservations/frontcountry-camping/"
+    },
+    {
+     "title": "BC Parks: Wildlife safety",
+     "url": "https://bcparks.ca/plan-your-trip/visit-responsibly/wildlife-safety/"
+    }
+   ]
+  },
+  "garibaldi": {
+   "name": "加里波底省立公園 Garibaldi Park",
+   "state": "CA-BC",
+   "type": "park",
+   "lat": 49.95723,
+   "lon": -123.11986,
+   "summary": "火山和冰河圍出一池湛藍的加里波底湖，湖後站著黑色岩塔黑牙峰；車子只到步道口，往精靈湖和切卡穆斯湖都要自己走進去",
+   "hours": "公園全年開，沒有遊客中心；高山步道多半 7 月下旬到 9 月才沒有雪，8 月花最多，冬天步道都埋在雪裡",
+   "cutoff": "夏天週五到週一和假日，沒有車輛通行證就不能停 Diamond Head 和 Rubble Creek，Cheakamus 則天天要。主要步道都要走大半天，早點出發。整座公園禁止帶狗",
+   "reserve": "車輛通行證免費，出發前 2 天 7:00 上網搶；園內露營全年都要預訂，最早 3 個月前",
+   "resUrl": "https://reserve.bcparks.ca/dayuse/",
+   "truth": {
+    "badge": "停車證 2 天前開搶",
+    "fact": "加里波底湖是被一道舊熔岩牆 The Barrier 擋出來的。牆下是山崩危險區，走步道經過不要停留，Rubble Creek 停車場也禁止過夜"
+   },
+   "i18n": {
+    "ko": "가리발디 주립공원",
+    "ja": "ガリバルディ州立公園",
+    "fr": "Parc provincial Garibaldi",
+    "es": "Parque provincial Garibaldi"
+   },
+   "sources": [
+    {
+     "title": "BC Parks: Garibaldi Park",
+     "url": "https://bcparks.ca/garibaldi-park/"
+    },
+    {
+     "title": "BC Parks: Day-use passes",
+     "url": "https://bcparks.ca/reservations/day-use-passes/"
+    },
+    {
+     "title": "BC Parks: Garibaldi, Black Tusk and Garibaldi Lake area",
+     "url": "https://bcparks.ca/garibaldi-park/black-tusk-garibaldi-lake-area/"
+    },
+    {
+     "title": "BC Parks: Garibaldi trail information, May 2026 (PDF)",
+     "url": "https://nrs.objectstore.gov.bc.ca/kuwyyf/garibaldi_trail_information_c5f34740b5.pdf"
+    },
+    {
+     "title": "BC Parks: Garibaldi park brochure (PDF)",
+     "url": "https://nrs.objectstore.gov.bc.ca/vfvzob/garibaldi_brochure_bcc58e38f6.pdf"
+    },
+    {
+     "title": "BC Parks: Backcountry camping reservations",
+     "url": "https://bcparks.ca/reservations/backcountry-camping/reservations/"
+    },
+    {
+     "title": "BC Parks: Garibaldi, Diamond Head area",
+     "url": "https://bcparks.ca/garibaldi-park/diamond-head-area/"
+    },
+    {
+     "title": "BC Parks: Garibaldi, Cheakamus Lake area",
+     "url": "https://bcparks.ca/garibaldi-park/cheakamus-lake-area/"
+    }
+   ]
+  },
+  "manning": {
+   "name": "曼寧省立公園 Manning Park",
+   "state": "CA-BC",
+   "type": "park",
+   "lat": 49.0634,
+   "lon": -120.78677,
+   "summary": "溫哥華和內陸之間的高山公園：夏天開車上喀斯開看山、走高山野花草原、在閃電湖划獨木舟，冬天滑雪，公路直接穿過園區",
+   "hours": "公園、3 號公路和度假村全年開；遊客中心 6 月中到 9 月中每天 9:00 到 17:00",
+   "cutoff": "上喀斯開觀景台和高山草原的黑牆路下雪就封，2026 年 10 月 27 日已關，要到初夏融雪才開，2026 年 6 月 30 日的步道報告說已開放。高處步道約 6 月底到 7 月初才沒雪。園內沒有手機訊號，在霍普或普林斯頓先加滿油",
+   "reserve": "白天來無需預約；營位 3 個月前 7:00 開放，7、8 月週末先訂；天景營地在度假村網站訂",
+   "resUrl": "https://bcparks.ca/ec-manning-park/",
+   "truth": {
+    "badge": "看山的路冬天不開",
+    "fact": "地圖上兩個最有名的地方，喀斯開觀景台和高山野花草原，要靠同一條約 16 公里（10 英里）的黑牆路上去，從降雪到初夏都開不了；野花要等 7 月中到 8 月中"
+   },
+   "i18n": {
+    "ko": "매닝 주립공원",
+    "ja": "マニング州立公園",
+    "fr": "Parc provincial E.C. Manning",
+    "es": "Parque provincial Manning"
+   },
+   "sources": [
+    {
+     "title": "BC Parks: E.C. Manning Park",
+     "url": "https://bcparks.ca/ec-manning-park/"
+    },
+    {
+     "title": "Manning Park Resort: Hours of operation",
+     "url": "https://manningpark.com/hours-of-operation/"
+    },
+    {
+     "title": "Manning Park Resort: Stargazing",
+     "url": "https://manningpark.com/stargazing-rentals/"
+    },
+    {
+     "title": "BC Parks: Manning trail report, December 18, 2026",
+     "url": "https://nrs.objectstore.gov.bc.ca/kuwyyf/ec_manning_trail_report_bacddd5a9c.pdf"
+    },
+    {
+     "title": "BC Parks: E.C. Manning hiking trail guide",
+     "url": "https://nrs.objectstore.gov.bc.ca/kuwyyf/ec_manning_park_hiking_trail_guide_6b4ae7eb68.pdf"
+    },
+    {
+     "title": "Manning Park Resort: Summer activities",
+     "url": "https://manningpark.com/summer-activities/"
+    },
+    {
+     "title": "Manning Park Resort: Winter activities",
+     "url": "https://manningpark.com/winter-activities/"
+    },
+    {
+     "title": "Manning Park Resort: Camping",
+     "url": "https://manningpark.com/camping/"
+    }
+   ]
+  },
+  "strathcona": {
+   "name": "斯特拉斯科納省立公園 Strathcona Park",
+   "state": "CA-BC",
+   "type": "park",
+   "lat": 49.74518,
+   "lon": -125.31925,
+   "summary": "溫哥華島中央的高山荒野，也是卑詩省最老的省立公園：天堂草原的木棧道穿過高山草地和小湖，布特爾湖邊有瀑布、老森林和一圈雪山",
+   "hours": "公園全年開。天堂草原遊客中心從 6 月融雪後開到 10 月感恩節週末，每天 9:00 到 16:00；布特爾湖的只開週五到週日",
+   "cutoff": "坎貝爾里弗到金河之間沒有加油站，先加滿油。步道多半從 10 月底埋在雪裡到隔年 6 月，高處到 7 月中。布特爾湖營地整修，關到 2027 年 3 月 31 日",
+   "reserve": "入園和停車不用預約；湖邊營地最早 3 個月前的 7:00 開放預訂",
+   "resUrl": "https://camping.bcparks.ca/",
+   "truth": {
+    "badge": "沿路沒有加油站",
+    "fact": "園內落差 440 公尺的德拉瀑布是加拿大最高的瀑布之一，但開車到不了：步道口在大中央湖盡頭，只能坐船去。開車的人可以改看 Lady Falls 和 Lower Myra Falls"
+   },
+   "i18n": {
+    "ko": "스트라스코나 주립공원",
+    "ja": "ストラスコーナ州立公園",
+    "fr": "Parc provincial Strathcona",
+    "es": "Parque provincial Strathcona"
+   },
+   "sources": [
+    {
+     "title": "BC Parks: Strathcona Park",
+     "url": "https://bcparks.ca/strathcona-park/"
+    },
+    {
+     "title": "BC Parks: Strathcona park map and information guide (PDF)",
+     "url": "https://nrs.objectstore.gov.bc.ca/kuwyyf/strathcona_park_brochure_abf10d5c9b.pdf"
+    },
+    {
+     "title": "Strathcona Wilderness Institute",
+     "url": "https://strathconapark.org/"
+    },
+    {
+     "title": "BC Parks: Strathcona trail conditions, June 5, 2026 (PDF)",
+     "url": "https://nrs.objectstore.gov.bc.ca/kuwyyf/strathcona_trail_report_2776986362.pdf"
+    },
+    {
+     "title": "BC Parks: Recreation user fee schedule (PDF)",
+     "url": "https://nrs.objectstore.gov.bc.ca/kuwyyf/recreation_user_fee_schedule_503f64b014.pdf"
+    },
+    {
+     "title": "Strathcona Wilderness Institute: Park maps and trails",
+     "url": "https://strathconapark.org/park-maps-access/"
+    },
+    {
+     "title": "BC Parks: Wilderness Centre and Centennial Trail (PDF)",
+     "url": "https://nrs.objectstore.gov.bc.ca/kuwyyf/strathcona_park_centennial_trail_a1c0e2400f.pdf"
+    },
+    {
+     "title": "BC Parks: Buttle Lake and Ralph River campgrounds (PDF)",
+     "url": "https://nrs.objectstore.gov.bc.ca/kuwyyf/strathcona_park_buttle_lake_ralph_river_f41e25dcb4.pdf"
+    }
+   ]
+  },
+  "kananaskis": {
+   "name": "卡納納斯基斯 Kananaskis Country",
+   "state": "CA-AB",
+   "type": "park",
+   "lat": 51.04824,
+   "lon": -115.02285,
+   "summary": "沿 40 號公路從巴里爾湖開過楔形池和上卡納納斯基斯湖，爬上海拔 2200 多公尺、加拿大最高的鋪面公路海伍德隘口，秋天看金黃落葉松",
+   "hours": "40 號公路旁的遊客中心全年開，4 月到 10 月 8:00 到 18:00，11 月到 3 月 10:00 到 16:30；洛希德探索中心 12 月到 3 月開，夏季時間還沒公布",
+   "cutoff": "海伍德隘口每年 12 月 1 日到 6 月 14 日不通車。40 號公路南段和斯普雷谷通常沒有手機訊號，通行證和離線地圖要先弄好；秋天週末，熱門步道的停車場日出前就可能滿",
+   "reserve": "停車要買保育通行證，不必預約；營位抵達前 90 天開放，2027 年從 2 月 12 日開始訂",
+   "resUrl": "https://www.alberta.ca/kananaskis-conservation-pass",
+   "truth": {
+    "badge": "隘口半年不通車",
+    "fact": "這裡是亞伯達省的公園群，不是班夫國家公園，停車要另買省的保育通行證；抵達當天 23:59 前都還能買，過了就不能補"
+   },
+   "i18n": {
+    "ko": "카나나스키스 컨트리",
+    "ja": "カナナスキス・カントリー",
+    "fr": "Kananaskis Country",
+    "es": "Kananaskis Country"
+   },
+   "sources": [
+    {
+     "title": "Alberta.ca: Kananaskis Conservation Pass",
+     "url": "https://www.alberta.ca/kananaskis-conservation-pass"
+    },
+    {
+     "title": "Alberta Parks: Annual road closures in Kananaskis (updated October 2, 2026)",
+     "url": "https://www.albertaparks.ca/parks/kananaskis/kananaskis-country/advisories-public-safety/annual-road-closures/"
+    },
+    {
+     "title": "Alberta Parks: Kananaskis Visitor Information Centre",
+     "url": "https://www.albertaparks.ca/parks/kananaskis/bow-valley-pp/information-facilities/kananaskis-contacts/kananaskis-visitor-information-centre/"
+    },
+    {
+     "title": "Alberta Parks: Peter Lougheed Park Discovery & Information Centre",
+     "url": "https://www.albertaparks.ca/parks/kananaskis/peter-lougheed-pp/information-facilities/kananaskis-contacts/peter-lougheed-park-discovery-information-centre/"
+    },
+    {
+     "title": "Alberta Parks: Highwood Meadows Day Use",
+     "url": "https://www.albertaparks.ca/parks/kananaskis/peter-lougheed-pp/information-facilities/day-use/highwood-meadows/"
+    },
+    {
+     "title": "Alberta Parks: Day use areas in Kananaskis",
+     "url": "https://www.albertaparks.ca/parks/kananaskis/kananaskis-country/region-information/day-use/"
+    },
+    {
+     "title": "Alberta Parks: Wildlife viewing in Kananaskis",
+     "url": "https://www.albertaparks.ca/parks/kananaskis/kananaskis-country/advisories-public-safety/wildlife/wildlife-viewing/"
+    },
+    {
+     "title": "Alberta Parks: Kananaskis advisories",
+     "url": "https://www.albertaparks.ca/parks/kananaskis/kananaskis-country/advisories-public-safety/"
+    }
+   ]
+  },
+  "elkisland": {
+   "name": "麋鹿島國家公園 Elk Island National Park",
+   "state": "CA-AB",
+   "type": "park",
+   "lat": 53.57879,
+   "lon": -112.83832,
+   "summary": "艾德蒙頓東邊約 48 公里，坐在車裡就可能看到平原野牛在路邊吃草；傍晚到阿斯托廷湖看日落和水鳥，入夜留下來看星星和北極光",
+   "hours": "全年每天 24 小時可進；16 號公路旁的遊客中心目前每天 9:30 到 16:30，夏季時間可能不同。營地約 5 月 21 日到 10 月 11 日開（2027 年）",
+   "cutoff": "最容易看到野牛的環路從 2026 年 11 月 17 日起因冰雪封閉，還沒公布何時重開。園裡沒有加油站，手機常收不到；夏天晴朗的週末停車場會滿，要在清晨或傍晚來",
+   "reserve": "入園不必預約；2027 年的營位 1 月 20 日 8:00（山區時間）開放，夏天的很早就訂滿",
+   "resUrl": "https://parks.canada.ca/voyage-travel/reserve",
+   "truth": {
+    "badge": "遇到野牛別下車",
+    "fact": "公園裡有兩種野牛，被 16 號公路隔開：北邊是平原野牛，南邊是體型更大的森林野牛。夏天熱的中午牠們躲進樹林，清晨、傍晚或陰天才容易看到"
+   },
+   "i18n": {
+    "ko": "엘크아일랜드 국립공원",
+    "ja": "エルク・アイランド国立公園",
+    "fr": "Parc national Elk Island",
+    "es": "Parque nacional Elk Island"
+   },
+   "sources": [
+    {
+     "title": "Parks Canada: Elk Island hours of operation",
+     "url": "https://parks.canada.ca/pn-np/ab/elkisland/visit/heures-hours"
+    },
+    {
+     "title": "Parks Canada: Elk Island important bulletins",
+     "url": "https://parks.canada.ca/pn-np/ab/elkisland/securite-safety/bulletins"
+    },
+    {
+     "title": "Parks Canada: Bison frequently asked questions",
+     "url": "https://parks.canada.ca/pn-np/ab/elkisland/nature/eep-sar/faq_bison"
+    },
+    {
+     "title": "Parks Canada: Reservation launch dates 2027",
+     "url": "https://parks.canada.ca/voyage-travel/reserve"
+    },
+    {
+     "title": "Parks Canada: Best times to visit Elk Island",
+     "url": "https://parks.canada.ca/pn-np/ab/elkisland/visit/ideale-best"
+    },
+    {
+     "title": "Parks Canada: Be bison wise",
+     "url": "https://parks.canada.ca/pn-np/ab/elkisland/securite-safety/bison"
+    },
+    {
+     "title": "Parks Canada: Hiking in Elk Island",
+     "url": "https://parks.canada.ca/pn-np/ab/elkisland/activ/experiences/randonee-hiking"
+    },
+    {
+     "title": "Parks Canada: How to get to Elk Island",
+     "url": "https://parks.canada.ca/pn-np/ab/elkisland/visit/directions"
+    }
+   ]
+  },
+  "dinosaurpp": {
+   "name": "恐龍省立公園 Dinosaur Provincial Park",
+   "state": "CA-AB",
+   "type": "park",
+   "lat": 50.75944,
+   "lon": -111.51909,
+   "summary": "紅鹿河切開的惡地裡，恐龍骨頭還在岩層裡露出來；搭園方巴士進保護區、走到尖角龍骨床，自己也能開環線看兩處化石展示",
+   "hours": "公園全年開放；遊客中心 1 月 6 日到 4 月 16 日只有週六、週日 11:00 到 16:00；導覽春末到秋天，夏天時間還沒公布",
+   "cutoff": "下過雨黏土極滑，部分步道關閉，至少等半天到一天才乾；7、8 月可到 35°C（95°F）；園裡沒有加油站，最近的在 42 到 48 公里（26 到 30 英里）外",
+   "reserve": "2027 年導覽預計 2 月 17 日開放訂位，7、8 月常售完；營位 90 天前開放",
+   "resUrl": "https://www.albertaparks.ca/parks/south/dinosaur-pp/activities-events/dinosaur-tours-events/",
+   "truth": {
+    "badge": "大半園區要跟導覽",
+    "fact": "公園大半是自然保護區，沒有員工帶領或許可就進去是違法的；自己能走的是單行環線、化石展示和標示步道。公園也不在德蘭赫勒，開車至少要 2 小時"
+   },
+   "i18n": {
+    "ko": "다이노소어 주립공원",
+    "ja": "ダイナソール州立公園",
+    "fr": "Parc provincial Dinosaur",
+    "es": "Parque provincial de los Dinosaurios"
+   },
+   "sources": [
+    {
+     "title": "Alberta Parks: Dinosaur tours and events",
+     "url": "https://www.albertaparks.ca/parks/south/dinosaur-pp/activities-events/dinosaur-tours-events/"
+    },
+    {
+     "title": "Alberta Parks: Dinosaur Visitor Centre",
+     "url": "https://www.albertaparks.ca/parks/south/dinosaur-pp/information-facilities/park-contacts/dinosaur-visitor-centre/"
+    },
+    {
+     "title": "Alberta Parks: Dinosaur Provincial Park, trip tips",
+     "url": "https://www.albertaparks.ca/parks/south/dinosaur-pp/activities-events/trip-tips/"
+    },
+    {
+     "title": "Alberta Parks: Dinosaur Provincial Park, safety tips",
+     "url": "https://www.albertaparks.ca/parks/south/dinosaur-pp/activities-events/safety-tips/"
+    },
+    {
+     "title": "Alberta Parks: Dinosaur campground and trail map (PDF)",
+     "url": "https://www.albertaparks.ca/media/3d3a55vk/dinosaur-tear-sheet.pdf"
+    },
+    {
+     "title": "Alberta Parks: Dinosaur Provincial Park, driving instructions",
+     "url": "https://www.albertaparks.ca/parks/south/dinosaur-pp/information-facilities/driving-instructions/"
+    },
+    {
+     "title": "Alberta Parks: Explorer's Bus Tour",
+     "url": "https://www.albertaparks.ca/parks/south/dinosaur-pp/activities-events/dinosaur-tours-events/events/explorer-s-bus-tour/"
+    },
+    {
+     "title": "Alberta Parks: Centrosaurus Bonebed Hike",
+     "url": "https://www.albertaparks.ca/parks/south/dinosaur-pp/activities-events/dinosaur-tours-events/events/centrosaurus-bonebed-hike/"
+    }
+   ]
+  },
+  "writingonstone": {
+   "name": "石刻省立公園 Writing-on-Stone Park",
+   "state": "CA-AB",
+   "type": "park",
+   "lat": 49.0852,
+   "lon": -111.61591,
+   "summary": "米爾克河邊的砂岩崖上，留著黑腳族（Niitsitapi）世代刻畫的圖像；自己走石林和河谷步道，石刻最集中的保護區要跟園方導覽進去",
+   "hours": "公園全年 7:00 到 23:00；遊客中心 2026 年 5 月 15 日到 10 月 12 日每天 9:30 起，其他月份要先約；石刻導覽 5 月 16 日到 10 月 12 日",
+   "cutoff": "崖邊可到 45°C（113°F）以上，帶足水，走早上；太熱、下雨或煙霧會取消導覽。園裡沒有提款機，加油和領錢先在 42 公里（26 英里）外的米爾克里弗鎮辦好",
+   "reserve": "石刻導覽每年 2 月開放訂位，2027 年日期未公布；營位 90 天前開放",
+   "resUrl": "https://www.albertaparks.ca/parks/south/writing-on-stone-pp/activities-events/public-tours-programs/public-tours-and-program-booking-info/",
+   "truth": {
+    "badge": "石刻多半要跟導覽",
+    "fact": "不跟導覽也看得到步道上的「戰鬥場景」岩刻，但大部分石刻在考古保護區，翻過圍欄就是非法入侵。弄壞石刻最高罰 50,000 加元、關 1 年"
+   },
+   "i18n": {
+    "ko": "라이팅온스톤 주립공원",
+    "ja": "ライティング・オン・ストーン州立公園",
+    "fr": "Parc provincial Writing-on-Stone / Áísínai'pi",
+    "es": "Parque provincial Writing-on-Stone / Áísínai'pi"
+   },
+   "sources": [
+    {
+     "title": "Alberta Parks: Writing-on-Stone, tour and booking info",
+     "url": "https://www.albertaparks.ca/parks/south/writing-on-stone-pp/activities-events/public-tours-programs/public-tours-and-program-booking-info/"
+    },
+    {
+     "title": "Alberta Parks: Writing-on-Stone Visitor Centre",
+     "url": "https://www.albertaparks.ca/parks/south/writing-on-stone-pp/information-facilities/park-contacts/writing-on-stone-visitor-centre/"
+    },
+    {
+     "title": "Alberta Parks: Writing-on-Stone, rock art preservation",
+     "url": "https://www.albertaparks.ca/parks/south/writing-on-stone-pp/park-research-management/rock-art-preservation/"
+    },
+    {
+     "title": "Alberta Parks: Writing-on-Stone park guide (PDF)",
+     "url": "https://www.albertaparks.ca/media/3856198/writing-on-stone-brochure.pdf"
+    },
+    {
+     "title": "Alberta Parks: Writing-on-Stone, information and facilities",
+     "url": "https://www.albertaparks.ca/parks/south/writing-on-stone-pp/information-facilities/"
+    },
+    {
+     "title": "Alberta Parks: Markings of Aisinai'pi tour",
+     "url": "https://www.albertaparks.ca/parks/south/writing-on-stone-pp/activities-events/tours-events/events/markings-of-aisinai-pi/"
+    },
+    {
+     "title": "Alberta Parks: Living Landscape tour",
+     "url": "https://www.albertaparks.ca/parks/south/writing-on-stone-pp/activities-events/tours-events/events/living-landscape/"
+    },
+    {
+     "title": "Alberta Parks: Writing-on-Stone campground and visitor map (PDF)",
+     "url": "https://www.albertaparks.ca/media/vnlnwfra/writing-on-stone-tear-sheet.pdf"
+    }
+   ]
+  },
+  "cypresshills": {
+   "name": "賽普里斯丘跨省公園 Cypress Hills",
+   "state": "CA-SK",
+   "type": "park",
+   "lat": 49.66032,
+   "lon": -109.50197,
+   "summary": "大草原中央突然升起的森林高地，跨薩斯喀徹溫和亞伯達兩省；從瞭望點和礫岩崖看草原，到沃爾什堡了解西北騎警和 Nakoda 族的歷史",
+   "hours": "兩省園區全年開放；沃爾什堡冬天關閉，2027 年開放日未公布；亞伯達側遊客中心夏天每天開，冬天週三到週日 10:00 到 16:30",
+   "cutoff": "薩省的中央區和亞伯達的艾爾克沃特相隔 115 公里（71 英里），穿越園區的是碎石土路，天氣差就改走鋪面公路。沃爾什堡不能加油，手機訊號也很弱",
+   "reserve": "薩省營地 2027 年開放訂位日還沒公布；亞伯達側營位 90 天前開放",
+   "resUrl": "https://saskparks.tourismsaskatchewan.com/cypress-hills",
+   "truth": {
+    "badge": "穿園土路看天氣走",
+    "fact": "地圖上看中央區到沃爾什堡有間隙路（Gap Road）可走，但是路況隨天氣變、手機幾乎沒訊號；園方說天氣不好要走鋪面的 271 號公路，從楓溪鎮繞過去"
+   },
+   "i18n": {
+    "ko": "사이프러스힐스 주간공원",
+    "ja": "サイプレスヒルズ州間公園",
+    "fr": "Parc interprovincial Cypress Hills",
+    "es": "Parque interprovincial Cypress Hills"
+   },
+   "sources": [
+    {
+     "title": "Sask Parks: Cypress Hills Interprovincial Park",
+     "url": "https://saskparks.tourismsaskatchewan.com/cypress-hills"
+    },
+    {
+     "title": "Parks Canada: Fort Walsh, planning ahead",
+     "url": "https://parks.canada.ca/lhn-nhs/sk/walsh/visit/avance-ahead"
+    },
+    {
+     "title": "Parks Canada: How to get to Fort Walsh",
+     "url": "https://parks.canada.ca/lhn-nhs/sk/walsh/visit/comment-how"
+    },
+    {
+     "title": "Alberta Parks: Cypress Hills, nearby attractions",
+     "url": "https://www.albertaparks.ca/parks/south/cypress-hills-pp/activities-events/nearby-attractions-accommodation/"
+    },
+    {
+     "title": "Alberta Parks: Cypress Hills Visitor Centre",
+     "url": "https://www.albertaparks.ca/parks/south/cypress-hills-pp/information-facilities/park-contacts/cypress-hills-visitor-centre/"
+    },
+    {
+     "title": "Parks Canada: Fort Walsh National Historic Site",
+     "url": "https://parks.canada.ca/lhn-nhs/sk/walsh"
+    },
+    {
+     "title": "Sask Parks: Cypress Hills, places to stay",
+     "url": "https://saskparks.tourismsaskatchewan.com/cypress-hills/accommodations"
+    },
+    {
+     "title": "Saskatchewan Provincial Parks: Rates and Fees 2026-27 (PDF)",
+     "url": "https://parks.saskatchewan.ca/resource/contracts/skpp/Parks_Rates_and_Fees_Table-2026-27.pdf"
+    }
+   ]
+  },
+  "grasslands": {
+   "name": "草原國家公園 Grasslands National Park",
+   "state": "CA-SK",
+   "type": "park",
+   "lat": 49.24579,
+   "lon": -107.73207,
+   "summary": "沿西區的生態車道看野牛、草原犬鼠城和法國人河谷，爬上 70 英里孤峰；東區是挖得到恐龍化石的惡地，晚上有加拿大數一數二黑的星空",
+   "hours": "公園全年開放。瓦爾馬里的遊客中心 5 月 1 日到 10 月中每天 9:00 到 17:00，東區石溪營地接待處 10:00 到 18:00，冬天都關",
+   "cutoff": "進公園的路全是碎石路，雨一大就爛到開不過去，連營地都進不了。園內沒有加油站，溪水太鹹不能喝，水龍頭只在約 5 月 22 日到 9 月 30 日有水；夏天常超過 30°C，幾乎沒有樹蔭",
+   "reserve": "入園不必預約；2027 年營位 1 月 29 日 8:00（當地時間）開放，東區、西區別選錯",
+   "resUrl": "https://parks.canada.ca/pn-np/sk/grasslands/activ/camping",
+   "truth": {
+    "badge": "雨後路成爛泥",
+    "fact": "公園分成不相連的兩塊，開車相隔 166 公里（103 英里），約 2 小時。野牛和草原犬鼠在西區，惡地公園道路在東區；導航常帶錯路，先看公園的路線說明"
+   },
+   "i18n": {
+    "ko": "그래스랜즈 국립공원",
+    "ja": "グラスランズ国立公園",
+    "fr": "Parc national des Prairies",
+    "es": "Parque nacional de las Praderas"
+   },
+   "sources": [
+    {
+     "title": "Parks Canada: How to get to Grasslands",
+     "url": "https://parks.canada.ca/pn-np/sk/grasslands/visit/directions"
+    },
+    {
+     "title": "Parks Canada: Grasslands hours of operation",
+     "url": "https://parks.canada.ca/pn-np/sk/grasslands/visit/heures-hours"
+    },
+    {
+     "title": "Parks Canada: Weather in Grasslands",
+     "url": "https://parks.canada.ca/pn-np/sk/grasslands/securite-safety/meteo_weather1"
+    },
+    {
+     "title": "Parks Canada: Camping in Grasslands",
+     "url": "https://parks.canada.ca/pn-np/sk/grasslands/activ/camping"
+    },
+    {
+     "title": "Parks Canada: Grasslands facilities and services",
+     "url": "https://parks.canada.ca/pn-np/sk/grasslands/visit/services"
+    },
+    {
+     "title": "Parks Canada: Hiking in Grasslands",
+     "url": "https://parks.canada.ca/pn-np/sk/grasslands/activ/experiences/randonee-hiking"
+    },
+    {
+     "title": "Parks Canada: Ecotour Scenic Drive",
+     "url": "https://parks.canada.ca/pn-np/sk/grasslands/activ/experiences/ecocircuit-ecotour"
+    },
+    {
+     "title": "Parks Canada: Badlands Parkway",
+     "url": "https://parks.canada.ca/pn-np/sk/grasslands/activ/experiences/badlands"
+    }
+   ]
+  },
+  "princealbert": {
+   "name": "艾伯特王子國家公園 Prince Albert National Park",
+   "state": "CA-SK",
+   "type": "park",
+   "lat": 53.92282,
+   "lon": -106.08321,
+   "summary": "草原邊緣的北方森林與湖泊，瓦斯基蘇湖畔有長沙灘和度假小鎮，步道通往沼澤、瞭望塔和灰梟的小屋，西側山谷還有自由活動的平原野牛",
+   "hours": "公園全年開放；到 2027 年 5 月 19 日，遊客中心週三到週五 9:00 到 15:30、週末 10:00 到 16:00，夏季時間還沒公布",
+   "cutoff": "鎮上的加油站、商店和餐廳多半只在夏季營業，冬天最近的加油站在 2 號和 264 號公路路口，要加滿油再來。園內手機訊號有限，湖邊兩條長路的後段是碎石路",
+   "reserve": "河狸谷營地 2027 年 1 月 29 日 8:00（中部時間）開放預訂；紅鹿營地的日期還沒公布；另外三個營地先到先得",
+   "resUrl": "https://parks.canada.ca/voyage-travel/reserve",
+   "truth": {
+    "badge": "沒有圍欄的平原野牛",
+    "fact": "加拿大只剩少數野牛群還在原棲地自由活動，這裡就有一群；牠們在公園西側的斯特金河谷，從瓦斯基蘇鎮開過去單程約 120 公里（75 英里）"
+   },
+   "i18n": {
+    "ko": "프린스앨버트 국립공원",
+    "ja": "プリンスアルバート国立公園",
+    "fr": "Parc national de Prince Albert",
+    "es": "Parque nacional Prince Albert"
+   },
+   "sources": [
+    {
+     "title": "Parks Canada: Prince Albert National Park",
+     "url": "https://parks.canada.ca/pn-np/sk/princealbert"
+    },
+    {
+     "title": "Parks Canada: Prince Albert hours of operation",
+     "url": "https://parks.canada.ca/pn-np/sk/princealbert/visit/heures-hours"
+    },
+    {
+     "title": "Parks Canada: Prince Albert winter activities",
+     "url": "https://parks.canada.ca/pn-np/sk/princealbert/activ/experiences/activites_hivernales-winter_activities"
+    },
+    {
+     "title": "Parks Canada: Prince Albert bison",
+     "url": "https://parks.canada.ca/pn-np/sk/princealbert/activ/experiences/bisons"
+    },
+    {
+     "title": "Parks Canada: Reservation launch dates 2027",
+     "url": "https://parks.canada.ca/voyage-travel/reserve"
+    },
+    {
+     "title": "Waskesiu: explore Waskesiu",
+     "url": "https://www.waskesiu.org/explore-waskesiu"
+    },
+    {
+     "title": "Parks Canada: Prince Albert scenic driving tours",
+     "url": "https://parks.canada.ca/pn-np/sk/princealbert/activ/experiences/panoramiques-scenic"
+    },
+    {
+     "title": "Parks Canada: Prince Albert hiking",
+     "url": "https://parks.canada.ca/pn-np/sk/princealbert/activ/experiences/randonee-hiking"
+    }
+   ]
+  },
+  "ridingmountain": {
+   "name": "騎馬山國家公園 Riding Mountain National Park",
+   "state": "CA-MB",
+   "type": "park",
+   "lat": 50.65776,
+   "lon": -99.97218,
+   "summary": "平原上隆起的森林高地，清水湖邊有碼頭、沙灘和度假小鎮瓦薩加明，開車進圍場近看平原野牛，再沿 10 號公路找馬鹿和駝鹿，登台遠眺",
+   "hours": "公園全年開放；遊客中心冬季週五到週一 9:00 到 13:00、14:00 到 16:30；夏季 2026 年為每天 9:00 到 18:00，2027 年還沒公布",
+   "cutoff": "清水湖有斑馬貽貝，獨木舟、立槳和船都要先檢查、辦許可才能下水，馬達船 2027 年的規定還沒公布。去野牛圍場的路冬天封閉，10 號公路清晨和傍晚常有大型動物穿越",
+   "reserve": "瓦薩加明營地 2027 年 2 月 2 日 8:00（曼尼托巴時間）開放預訂；奧迪湖等小營地現場自助登記",
+   "resUrl": "https://parks.canada.ca/voyage-travel/reserve",
+   "truth": {
+    "badge": "獨木舟也要先檢查",
+    "fact": "船、立槳、潛水衣和能坐兩人以上的充氣玩具，下水前都要由公園人員檢查並登記年度許可；曼尼托巴省的檢查證明在這裡不算數"
+   },
+   "i18n": {
+    "ko": "라이딩마운틴 국립공원",
+    "ja": "ライディング・マウンテン国立公園",
+    "fr": "Parc national du Mont-Riding",
+    "es": "Parque nacional Riding Mountain"
+   },
+   "sources": [
+    {
+     "title": "Parks Canada: Riding Mountain National Park",
+     "url": "https://parks.canada.ca/pn-np/mb/riding"
+    },
+    {
+     "title": "Parks Canada: Riding Mountain hours of operation",
+     "url": "https://parks.canada.ca/pn-np/mb/riding/visit/heures-hours"
+    },
+    {
+     "title": "Parks Canada: Riding Mountain watercraft rules",
+     "url": "https://parks.canada.ca/pn-np/mb/riding/activ/moto-boat"
+    },
+    {
+     "title": "Parks Canada: Riding Mountain bison",
+     "url": "https://parks.canada.ca/pn-np/mb/riding/nature/animals/mammals/bison"
+    },
+    {
+     "title": "Parks Canada: Riding Mountain road conditions",
+     "url": "https://parks.canada.ca/pn-np/mb/riding/securite-safety/routes-road"
+    },
+    {
+     "title": "Parks Canada: Reservation launch dates 2027",
+     "url": "https://parks.canada.ca/voyage-travel/reserve"
+    },
+    {
+     "title": "Parks Canada: Riding Mountain summer trail guide",
+     "url": "https://parks.canada.ca/pn-np/mb/riding/visit/activ4/activ6"
+    },
+    {
+     "title": "Parks Canada: Riding Mountain red chairs",
+     "url": "https://parks.canada.ca/pn-np/mb/riding/activ/chaises-chairs"
+    }
+   ]
+  },
+  "lakesuperiorpp": {
+   "name": "蘇必略湖省立公園 Lake Superior Provincial Park",
+   "state": "CA-ON",
+   "type": "park",
+   "lat": 47.33558,
+   "lon": -84.61714,
+   "summary": "17 號公路沿著蘇必略湖穿過整座公園，一路有沙灣、瀑布步道和 200 公尺（650 英尺）高的湖岸懸崖，懸崖下的阿加瓦岩留著奧吉布瓦人的古老岩畫",
+   "hours": "2027 年 5 月 7 日到 10 月 24 日開放，阿加瓦灣的營地和遊客中心 10 月 12 日關；冬天沒有設施，17 號公路照常通車",
+   "cutoff": "阿加瓦岩的步道 2026 年 9 月起封閉，要等公園重開才能去，而且浪大就不能下到岩台。17 號公路在瓦瓦和巴查瓦納之間，冬天常因風雪整段封閉",
+   "reserve": "營地可在 5 個月前預訂；當日車輛許可 5 天前 7:00 開放，先訂才保證進得去",
+   "resUrl": "https://reservations.ontarioparks.ca/",
+   "truth": {
+    "badge": "公路貼著大湖走",
+    "fact": "這一段湖岸以前叫「缺口」，1960 年 9 月 17 日公路打通以前，瓦瓦居民只能搭火車，更早的年代是搭船"
+   },
+   "i18n": {
+    "ko": "레이크슈피리어 주립공원",
+    "ja": "レイク・スペリオル州立公園",
+    "fr": "Parc provincial du lac Supérieur",
+    "es": "Parque provincial Lake Superior"
+   },
+   "sources": [
+    {
+     "title": "Ontario Parks: Lake Superior Provincial Park",
+     "url": "https://www.ontarioparks.ca/park/lakesuperior"
+    },
+    {
+     "title": "Ontario Parks: Lake Superior alerts",
+     "url": "https://www.ontarioparks.ca/park/lakesuperior/alerts"
+    },
+    {
+     "title": "Ontario Parks: Lake Superior activities",
+     "url": "https://www.ontarioparks.ca/park/lakesuperior/activities"
+    },
+    {
+     "title": "Ontario Parks: Day use",
+     "url": "https://www.ontarioparks.ca/dayuse"
+    },
+    {
+     "title": "Municipality of Wawa: Trans-Canada Highway and the Wawa Goose",
+     "url": "https://www.wawa.cc/things-to-do/history-and-heritage/trans-canada-highway-and-the-wawa-goose/"
+    },
+    {
+     "title": "Ontario Parks: Lake Superior facilities",
+     "url": "https://www.ontarioparks.ca/park/lakesuperior/facilities"
+    },
+    {
+     "title": "Ontario Parks: Lake Superior maps",
+     "url": "https://www.ontarioparks.ca/park/lakesuperior/maps"
+    },
+    {
+     "title": "Northern Ontario Travel: Agawa Rock: Vision Quest",
+     "url": "https://northernontario.travel/best/agawa-pictographs"
+    }
+   ]
+  },
+  "pukaskwa": {
+   "name": "普卡斯夸國家公園 Pukaskwa National Park",
+   "state": "CA-ON",
+   "type": "park",
+   "lat": 48.59032,
+   "lon": -86.29055,
+   "summary": "蘇必略湖北岸的荒野國家公園，開車只到得了哈蒂灣，短步道通往漂流木沙灘、岩岬和沙丘，健行者走 18 公里來回看峽谷上的吊橋",
+   "hours": "設施約 5 月 15 日到 10 月 14 日開放；遊客中心 6 月 15 日到 9 月 15 日每天 10:00 到 16:00；日期依天氣調整",
+   "cutoff": "湖水全年平均只有 4°C（39°F），落水 5 到 10 分鐘就可能失溫，岸邊的浪和霧說來就來。園內手機訊號不可靠，進園前先在馬拉松鎮加滿油、買好食物",
+   "reserve": "哈蒂灣營地不能預約，先到先得；野地營位和 oTENTik 帳篷屋 2027 年 2 月 3 日 8:00（東部時間）開放預訂",
+   "resUrl": "https://parks.canada.ca/voyage-travel/reserve",
+   "truth": {
+    "badge": "路只到哈蒂灣",
+    "fact": "這是安大略省唯一的荒野國家公園，面積 1878 平方公里（725 平方英里），唯一的車道 627 號公路一進園就到盡頭"
+   },
+   "i18n": {
+    "ko": "푸카스콰 국립공원",
+    "ja": "プカスクワ国立公園",
+    "fr": "Parc national Pukaskwa",
+    "es": "Parque nacional Pukaskwa"
+   },
+   "sources": [
+    {
+     "title": "Parks Canada: Pukaskwa National Park",
+     "url": "https://parks.canada.ca/pn-np/on/pukaskwa"
+    },
+    {
+     "title": "Parks Canada: Pukaskwa hours of operation",
+     "url": "https://parks.canada.ca/pn-np/on/pukaskwa/visit/heures-hours"
+    },
+    {
+     "title": "Parks Canada: Pukaskwa Hattie Cove Campground",
+     "url": "https://parks.canada.ca/pn-np/on/pukaskwa/activ/camping/avant-front"
+    },
+    {
+     "title": "Parks Canada: Pukaskwa Lake Superior safety",
+     "url": "https://parks.canada.ca/pn-np/on/pukaskwa/securite-safety/eau-water"
+    },
+    {
+     "title": "Parks Canada: Reservation launch dates 2027",
+     "url": "https://parks.canada.ca/voyage-travel/reserve"
+    },
+    {
+     "title": "Parks Canada: Pukaskwa day hiking",
+     "url": "https://parks.canada.ca/pn-np/on/pukaskwa/activ/experience/randonnees-hiking"
+    },
+    {
+     "title": "Parks Canada: Pukaskwa trail conditions",
+     "url": "https://parks.canada.ca/pn-np/on/pukaskwa/activ/experience/randonnees-hiking/etat-sentiers-trail-conditions"
+    },
+    {
+     "title": "Parks Canada: Pukaskwa visitor guidelines",
+     "url": "https://parks.canada.ca/pn-np/on/pukaskwa/visit/comportements-guidelines"
+    }
+   ]
+  },
+  "pointpelee": {
+   "name": "皮利角國家公園 Point Pelee National Park",
+   "state": "CA-ON",
+   "type": "park",
+   "lat": 41.98675,
+   "lon": -82.549,
+   "summary": "加拿大本土最南端的沙岬：木棧道伸進香蒲沼澤，春天候鳥飛越伊利湖後在樹梢落腳，初秋帝王斑蝶聚在尖端，再從遊客中心搭免費接駁車去看沙嘴",
+   "hours": "到 2027 年 4 月 15 日每天 7:00 到天黑；夏季 2026 年是 6:00 到 22:00，5 月 1 日到 18 日提早到 5:00；遊客中心 2027 年 4 月 1 日重開",
+   "cutoff": "獵鹿管制會讓整座公園在 1 月和 11 月封閉好幾天，只提前一兩週公告。尖端路段 4 月到 10 月不准開車，改搭接駁車。園內不賣正餐，手機訊號也差，先備好吃的和離線地圖",
+   "reserve": "入園不用預約；營屋住宿要訂，2027 年 4 月以後的日期 2 月 3 日開放",
+   "resUrl": "https://parks.canada.ca/pn-np/on/pelee/visit",
+   "truth": {
+    "badge": "尖端禁止踩水",
+    "fact": "走到加拿大本土最南端也不能踩水：尖端和展示區以南禁止游泳和涉水，水流又急又亂，最高罰 10,000 加元。想下水去西北沙灘或西沙灘"
+   },
+   "i18n": {
+    "ko": "포인트필리 국립공원",
+    "ja": "ポイント・ピーリー国立公園",
+    "fr": "Parc national de la Pointe-Pelée",
+    "es": "Parque nacional Punta Pelee"
+   },
+   "sources": [
+    {
+     "title": "Parks Canada: Point Pelee, hours of operation",
+     "url": "https://parks.canada.ca/pn-np/on/pelee/visit/heures-hours"
+    },
+    {
+     "title": "Parks Canada: Point Pelee, facilities and services",
+     "url": "https://parks.canada.ca/pn-np/on/pelee/visit/installations-facilities"
+    },
+    {
+     "title": "Parks Canada: Point Pelee, swimming",
+     "url": "https://parks.canada.ca/pn-np/on/pelee/activ/baignade-swimming"
+    },
+    {
+     "title": "Parks Canada: Point Pelee, important bulletins",
+     "url": "https://parks.canada.ca/pn-np/on/pelee/securite-safety/bulletins"
+    },
+    {
+     "title": "Parks Canada: Point Pelee National Park",
+     "url": "https://parks.canada.ca/pn-np/on/pelee"
+    },
+    {
+     "title": "Parks Canada: Point Pelee, trails",
+     "url": "https://parks.canada.ca/pn-np/on/pelee/activ/randonnee-hiking"
+    },
+    {
+     "title": "Parks Canada: Point Pelee, shuttle to the Tip",
+     "url": "https://parks.canada.ca/pn-np/on/pelee/activ/navette-shuttle"
+    },
+    {
+     "title": "Parks Canada: Point Pelee, visiting in winter",
+     "url": "https://parks.canada.ca/pn-np/on/pelee/visit/hiver-winter"
+    }
+   ]
+  },
+  "sandbanks": {
+   "name": "沙洲省立公園 Sandbanks Provincial Park",
+   "state": "CA-ON",
+   "type": "park",
+   "lat": 43.91122,
+   "lon": -77.24169,
+   "summary": "安大略湖邊三片大沙灘：奧特利特沙灘又長又淺，適合帶小孩；湖岸沙灘朝西看夕陽；西湖邊的沙丘沙灘背後是成片沙丘，走步道穿過去看濕地和少見的植物",
+   "hours": "2027 年 4 月 23 日到 10 月 25 日為營運季，夏天 8:00 到 22:00；冬天公園不關，但兩個入口亭和遊客中心都沒人",
+   "cutoff": "夏天客滿就不再放車進園，週末尤其快，沒訂到當日車證不要白跑。停在園外的郡道會被罰最高 400 加元還會拖吊。湖上有風時底流強，沙灘沒有救生員",
+   "reserve": "當日車證入園前 5 天 7:00 開放，夏天一定要搶；營位 5 個月前 7:00 開放",
+   "resUrl": "https://www.ontarioparks.ca/park/sandbanks",
+   "truth": {
+    "badge": "先訂車證再出門",
+    "fact": "有年票也不保證進得去，一樣要先訂日期，只是不用再付錢。車證保證園內有車位，不保證停得到你要的那片沙灘，11:00 到 15:00 最擠"
+   },
+   "i18n": {
+    "ko": "샌드뱅크스 주립공원",
+    "ja": "サンドバンクス州立公園",
+    "fr": "Parc provincial Sandbanks",
+    "es": "Parque provincial Sandbanks"
+   },
+   "sources": [
+    {
+     "title": "Ontario Parks: Sandbanks Provincial Park",
+     "url": "https://www.ontarioparks.ca/park/sandbanks"
+    },
+    {
+     "title": "Ontario Parks Blog: How to plan a trip to Sandbanks (June 12, 2026)",
+     "url": "https://blog.ontarioparks.ca/sandbanks-beach-summer/"
+    },
+    {
+     "title": "Ontario Parks: Day use FAQ",
+     "url": "https://www.ontarioparks.ca/dayuse/faq"
+    },
+    {
+     "title": "Prince Edward County: Summer parking",
+     "url": "https://www.thecounty.ca/residents/summer-hub/summer-hub-parking-2/"
+    },
+    {
+     "title": "Ontario Parks: Sandbanks, activities",
+     "url": "https://www.ontarioparks.ca/park/sandbanks/activities"
+    },
+    {
+     "title": "Ontario Parks: Sandbanks, facilities",
+     "url": "https://www.ontarioparks.ca/park/sandbanks/facilities"
+    },
+    {
+     "title": "Ontario Parks: Sandbanks, alerts",
+     "url": "https://www.ontarioparks.ca/park/sandbanks/alerts"
+    },
+    {
+     "title": "Ontario Parks: Reservation rules",
+     "url": "https://www.ontarioparks.ca/reservations/rules"
+    }
+   ]
+  },
+  "gaspesie": {
+   "name": "加斯佩西國家公園 Parc de la Gaspésie",
+   "state": "CA-QC",
+   "type": "park",
+   "lat": 48.94748,
+   "lon": -66.12268,
+   "summary": "奇克喬克山脈有 25 座超過 1000 公尺的山頭，山頂是平坦的凍原；雅克卡蒂埃山住著聖羅倫斯河以南唯一的馴鹿群，山下還有湖、瀑布和駝鹿",
+   "hours": "探索中心 2027 年 5 月 21 日到 10 月 11 日每天開，盛夏 8:30 到 19:00，其他日子到 17:00；冬天滑雪季 12 月底到 4 月初",
+   "cutoff": "最有名的雅克卡蒂埃山只有 7 月 1 日到 9 月 30 日、10:00 到 16:00 能走，還一定要搭接駁車，早來或晚到都上不去。山頂風大天氣變得快；進山前在聖安妮山鎮加滿油、買好食物",
+   "reserve": "雅克卡蒂埃山的接駁車先訂；營地和山中旅館夏天要提早幾個月",
+   "resUrl": "https://www.sepaq.com/pq/gas/",
+   "truth": {
+    "badge": "7 月才開最高峰",
+    "fact": "雅克卡蒂埃山每天 10:00 才放人上去、16:00 前要離開，是為了讓馴鹿早晚安靜吃草。寵物也只准在阿爾伯特山服務中心附近，其他步道都不行"
+   },
+   "i18n": {
+    "ko": "가스페지 국립공원",
+    "ja": "ガスペジー国立公園",
+    "fr": "Parc national de la Gaspésie",
+    "es": "Parque nacional de la Gaspesia"
+   },
+   "sources": [
+    {
+     "title": "Tourisme Gaspésie: Parc national de la Gaspésie",
+     "url": "https://www.tourisme-gaspesie.com/en/parks-and-gardens/parc-national-de-la-gaspesie/"
+    },
+    {
+     "title": "Tourisme Gaspésie: Mont Jacques-Cartier",
+     "url": "https://www.tourisme-gaspesie.com/en/outdoor-activities/mont-jacques-cartier-parc-national-de-la-gaspesie/"
+    },
+    {
+     "title": "Tourisme Gaspésie: 5 highest peaks to hike in Gaspésie",
+     "url": "https://www.tourisme-gaspesie.com/en/blog/5-highest-peaks-to-hike-in-gaspesie/"
+    },
+    {
+     "title": "Vacances Haute-Gaspésie: FAQ",
+     "url": "https://vacanceshaute-gaspesie.com/faq/"
+    },
+    {
+     "title": "Tourisme Gaspésie: Getting around",
+     "url": "https://www.tourisme-gaspesie.com/en/plan/getting-around-in-gaspesie/"
+    },
+    {
+     "title": "Sépaq: Parc national de la Gaspésie",
+     "url": "https://www.sepaq.com/pq/gas/"
+    },
+    {
+     "title": "Tourisme Gaspésie: Mont Albert",
+     "url": "https://www.tourisme-gaspesie.com/en/outdoor-activities/mont-albert-parc-national-de-la-gaspesie/"
+    },
+    {
+     "title": "Tourisme Gaspésie: Mont Ernest-Laforce",
+     "url": "https://www.tourisme-gaspesie.com/en/outdoor-activities/mont-ernest-laforce-parc-national-de-la-gaspesie/"
+    }
+   ]
+  },
+  "bic": {
+   "name": "比克國家公園 Parc du Bic",
+   "state": "CA-QC",
+   "type": "park",
+   "lat": 48.35499,
+   "lon": -68.75475,
+   "summary": "聖羅倫斯河在這裡寬得像海，岩岬、海灣和小島擠在一起；退潮看海豹趴在石頭上，傍晚到哈哈灣或 346 公尺高的尚普蘭峰看夕陽",
+   "hours": "公園全年開放；露營季 2027 年 5 月 21 日到 10 月 11 日（日期待確認），接駁車和導覽大多在夏天",
+   "cutoff": "海豹只在退潮露出岩石時好看，出門前先查里穆斯基潮汐表；平常漲退差約 2.7 公尺（8.9 英尺），在泥灘和礁石上走要算好回程。停車場滿了可能不放車進去，夏天早點到",
+   "reserve": "每天人數有上限，入園券先上網買；2027 年營位已開放預訂，夏天週末先滿",
+   "resUrl": "https://www.sepaq.com/pq/bic/",
+   "truth": {
+    "badge": "看海豹先查潮汐",
+    "fact": "名字叫國家公園，其實歸魁北克省管，加拿大國家公園局的通行證在這裡不能用。18 歲以下免費，但一樣要先領入園許可"
+   },
+   "i18n": {
+    "ko": "빅 국립공원",
+    "ja": "ビック国立公園",
+    "fr": "Parc national du Bic",
+    "es": "Parque nacional de Bic"
+   },
+   "sources": [
+    {
+     "title": "Bonjour Québec: Parc national du Bic",
+     "url": "https://www.bonjourquebec.com/en/listing/to-see-and-do/parc-national-du-bic/0o4e"
+    },
+    {
+     "title": "Bonjour Québec: Camping Parc national du Bic (Sépaq)",
+     "url": "https://www.bonjourquebec.com/en/listing/accommodation/camping-parc-national-du-bic-sepaq/025h"
+    },
+    {
+     "title": "Tourisme Bas-Saint-Laurent: Wildlife observation in parc national du Bic",
+     "url": "https://www.bassaintlaurent.ca/en/what-to-do/f/wildlife-observation-in-parc-national-du-bic/"
+    },
+    {
+     "title": "Tourisme Bas-Saint-Laurent: Parc national du Bic",
+     "url": "https://www.bassaintlaurent.ca/en/what-to-do/f/parc-national-du-bic/"
+    },
+    {
+     "title": "Fisheries and Oceans Canada: tides at Rimouski (02985)",
+     "url": "https://www.tides.gc.ca/en/stations/02985"
+    },
+    {
+     "title": "Sépaq: Parc national du Bic",
+     "url": "https://www.sepaq.com/pq/bic/"
+    },
+    {
+     "title": "Tourisme Bas-Saint-Laurent: Camping parc national du Bic",
+     "url": "https://www.bassaintlaurent.ca/en/where-to-sleep/f/camping-parc-national-du-bic/"
+    },
+    {
+     "title": "Tourisme Bas-Saint-Laurent: The winter in parc national du Bic",
+     "url": "https://www.bassaintlaurent.ca/en/what-to-do/f/the-winter-in-parc-national-du-bic/"
+    }
+   ]
+  },
+  "saguenay": {
+   "name": "薩格奈峽灣國家公園 Fjord-du-Saguenay",
+   "state": "CA-QC",
+   "type": "park",
+   "lat": 48.30108,
+   "lon": -70.33525,
+   "summary": "冰河切出的峽灣，兩岸花崗岩壁約 300 公尺高：永恆灣爬到聖母像俯看黑水，塔杜薩克在河口看鯨魚，北岸的小海灣夏天有白鯨帶著幼鯨休息",
+   "hours": "全年開放。永恆灣的服務台冬天只在 1 月 10 日到 3 月 8 日開，聖瑪格麗特灣 10 月中到春末關閉。賞鯨船 5 月 8 日到 10 月 31 日（2027 年）",
+   "cutoff": "三個園區分在兩岸，河口只有渡輪，7 月中到 8 月底尖峰時可能等 1 小時以上，別在同一天趕兩岸。入園券每天有限額，聖母像步道要留 3 到 4 小時",
+   "reserve": "入園券最早 30 天前上網買；7、8 月的賞鯨船、峽灣遊船和營位都要先訂",
+   "resUrl": "https://www.sepaq.com/pq/sag/",
+   "truth": {
+    "badge": "渡輪要排隊",
+    "fact": "有名的 85 公尺（279 英尺）吊橋不在步道上，是鐵索攀岩路線的一段，要跟嚮導、先報名才走得到。自己走的人看峽灣，就去聖母像步道或塔巴蒂埃灣"
+   },
+   "i18n": {
+    "ko": "피오르뒤사그네 국립공원",
+    "ja": "サグネ・フィヨルド国立公園",
+    "fr": "Parc national du Fjord-du-Saguenay",
+    "es": "Parque nacional del Fiordo de Saguenay"
+   },
+   "sources": [
+    {
+     "title": "Tourisme Saguenay–Lac-Saint-Jean: Parc national du Fjord-du-Saguenay",
+     "url": "https://saguenaylacsaintjean.ca/en/attraction/where-to-sleep/parc-national-du-fjord-du-saguenay"
+    },
+    {
+     "title": "Bonjour Québec: Parc national du Fjord-du-Saguenay",
+     "url": "https://www.bonjourquebec.com/en-gb/listing/to-see-and-do/parc-national-du-fjord-du-saguenay/0o2l"
+    },
+    {
+     "title": "Société des traversiers du Québec: Tadoussac–Baie-Sainte-Catherine ferry, schedule",
+     "url": "https://www.traversiers.com/en/our-ferries/tadoussac-baie-sainte-catherine-ferry/schedule/"
+    },
+    {
+     "title": "Parks Canada: Visitor guidelines, Saguenay–St. Lawrence Marine Park",
+     "url": "https://parks.canada.ca/amnc-nmca/qc/saguenay/visit/comportements-guidelines"
+    },
+    {
+     "title": "Sépaq: Parc national du Fjord-du-Saguenay",
+     "url": "https://www.sepaq.com/pq/sag/"
+    },
+    {
+     "title": "Tourisme Saguenay–Lac-Saint-Jean: trails of Parc national du Fjord-du-Saguenay",
+     "url": "https://saguenaylacsaintjean.ca/en/attraction/what-to-do/parc-national-du-fjord-du-saguenay"
+    },
+    {
+     "title": "Tadoussac: Hiking",
+     "url": "https://www.tadoussac.com/en/activities-and-attractions/hiking"
+    },
+    {
+     "title": "Saguenay–St. Lawrence Marine Park: Navigate",
+     "url": "https://parcmarin.qc.ca/navigate/"
+    }
+   ]
+  },
+  "jacquescartier": {
+   "name": "雅克卡蒂亞國家公園 Jacques-Cartier",
+   "state": "CA-QC",
+   "type": "park",
+   "lat": 47.17509,
+   "lon": -71.3696,
+   "summary": "冰河在台地上切出的深谷，谷壁比河面高約 550 公尺，一條車道沿雅克卡蒂亞河往裡走；爬狼步道俯看整座谷，夏天再租獨木舟順流划下來",
+   "hours": "全年開放。谷地車道從公里 10 到公里 33 只在約 5 月 15 日到初雪前通車。泛舟 6 月中到 8 月底每天，之後週末到 9 月底",
+   "cutoff": "每天入園人數有限，某區停車場滿了就進不去，狼步道還有自己的人數上限。融雪時狼步道關閉，春末再開。175 號公路有駝鹿，清晨和黃昏最危險",
+   "reserve": "入園券最早 30 天前上網買，秋天週末先買；泛舟和營位也要訂",
+   "resUrl": "https://www.sepaq.com/pq/jac/",
+   "truth": {
+    "badge": "秋天入園券先買",
+    "fact": "到了收費亭還不算到：離步道、租船和服務台所在的探索中心還有 10 公里（6 英里），狼步道的停車場更在公里 16。園區在谷裡，別把導航設在公園中央"
+   },
+   "i18n": {
+    "ko": "자크카르티에 국립공원",
+    "ja": "ジャック・カルティエ国立公園",
+    "fr": "Parc national de la Jacques-Cartier",
+    "es": "Parque nacional de la Jacques-Cartier"
+   },
+   "sources": [
+    {
+     "title": "Visit Québec City: Parc national de la Jacques-Cartier",
+     "url": "https://www.quebec-cite.com/en/businesses/parc-national-de-la-jacques-cartier-sepaq"
+    },
+    {
+     "title": "Voilà Québec: Parc national de la Jacques-Cartier, guide",
+     "url": "https://voilaquebec.com/parc-national-jacques-cartier-guide/"
+    },
+    {
+     "title": "Visit Québec City: Best Hiking Around Québec City",
+     "url": "https://www.quebec-cite.com/en/what-to-do-quebec-city/hiking"
+    },
+    {
+     "title": "Sépaq: Parc national de la Jacques-Cartier",
+     "url": "https://www.sepaq.com/pq/jac/"
+    },
+    {
+     "title": "Gouvernement du Québec: Circuler en présence de la grande faune",
+     "url": "https://www.quebec.ca/transports/circulation-securite-routiere/regles-conseils-vehicules/presence-grande-faune"
+    },
+    {
+     "title": "Visit Québec City: Camping Parc national de la Jacques-Cartier",
+     "url": "https://www.quebec-cite.com/en/businesses/camping-parc-national-de-la-jacques-cartier-sepaq"
+    },
+    {
+     "title": "Balise Québec: Parc national de la Jacques-Cartier",
+     "url": "https://baliseqc.ca/3S/explorer/quebec/parc-national-de-la-jacques-cartier-LR0113"
+    },
+    {
+     "title": "Authentik Canada: Guide du parc national de la Jacques-Cartier",
+     "url": "https://www.authentikcanada.com/fr/blog/guide-du-parc-national-de-la-jacques-cartier-photos-carte"
+    }
+   ]
+  },
+  "mingan": {
+   "name": "明根群島國家公園 Mingan Archipelago",
+   "state": "CA-QC",
+   "type": "park",
+   "lat": 50.23699,
+   "lon": -63.60604,
+   "summary": "聖羅倫斯灣北岸約 20 座石灰岩島，搭船上岸看比人高的石柱和化石，再去海鸚築巢的鸚鵡島和燈塔，回程常有海豹和小鬚鯨",
+   "hours": "島上約 6 月到 9 月接待遊客；阿弗爾聖皮耶中心 2026 年 6 月 8 日到 10 月 2 日每天開，盛夏 7:30 到 18:00，2027 年日期未公布",
+   "cutoff": "上島只能搭船，遇大風或濃霧就停開，行程要多留 1 天。魁北克城開來約 850 公里（530 英里）、要 10 小時；138 號公路有些加油站相隔上百公里，過了七島市見站就加。島上沒有飲水和餐廳",
+   "reserve": "船票先訂，博雷亞勒公司 2027 年 5 月 31 日到 10 月 9 日開航；島上營位也要先訂",
+   "resUrl": "https://parks.canada.ca/pn-np/qc/mingan/visit",
+   "truth": {
+    "badge": "沒有船就上不了島",
+    "fact": "海鸚大約 6 月中到 8 月中才在，想看牠們就別排 9 月。入園費和船票是兩回事，有的船家含在票價裡，有的另外收"
+   },
+   "i18n": {
+    "ko": "밍건 군도 국립공원 보호구",
+    "ja": "ミンガン諸島国立公園保護区",
+    "fr": "Réserve de parc national de l'Archipel-de-Mingan",
+    "es": "Reserva de parque nacional Archipiélago de Mingan"
+   },
+   "sources": [
+    {
+     "title": "Parks Canada: Mingan Archipelago National Park Reserve",
+     "url": "https://parks.canada.ca/pn-np/qc/mingan"
+    },
+    {
+     "title": "Parks Canada: Mingan, dates and hours of operation",
+     "url": "https://parks.canada.ca/pn-np/qc/mingan/visit/heures-hours"
+    },
+    {
+     "title": "Parks Canada: Mingan, service providers",
+     "url": "https://parks.canada.ca/pn-np/qc/mingan/visit/fournisseurs_service_providers"
+    },
+    {
+     "title": "Parks Canada: Mingan, how to get there",
+     "url": "https://parks.canada.ca/pn-np/qc/mingan/visit/localisation-location"
+    },
+    {
+     "title": "Services maritimes Boréale: cruises 2027",
+     "url": "https://www.smboreale.com/croisi%C3%A8res?lang=en"
+    },
+    {
+     "title": "Tourisme Côte-Nord: FAQ",
+     "url": "https://tourismecote-nord.com/en/faq"
+    },
+    {
+     "title": "Tourisme Côte-Nord: Vanlife on the Côte-Nord",
+     "url": "https://tourismecote-nord.com/en/vanlife-on-the-c%C3%B4te-nord"
+    },
+    {
+     "title": "Parks Canada: Mingan, hiking",
+     "url": "https://parks.canada.ca/pn-np/qc/mingan/activ/randonnee_hiking"
+    }
+   ]
+  },
+  "terranova": {
+   "name": "特拉諾瓦國家公園 Terra Nova National Park",
+   "state": "CA-NL",
+   "type": "park",
+   "lat": 48.5796,
+   "lon": -53.9514,
+   "summary": "紐芬蘭島東岸的老峽灣和北方針葉林，橫貫公路直接穿過。爬上馬拉迪岬看西南灣，到桑迪池塘游泳，晚上看暗空保護區的星星",
+   "hours": "遊客中心 2027 年 5 月 21 日到 10 月 10 日開，6 月 26 日到 9 月 6 日每天 9:00 到 17:00，其餘週四到週一 10:00 到 16:00",
+   "cutoff": "駝鹿常走上公路，天黑以後盡量別開車。2027 年的營地、廁所、瞭望點只開 5 月 21 日到 10 月 11 日。要上島得先搭渡輪或飛機，夏天的船位和過夜艙要早點訂",
+   "reserve": "2027 年的營位 2 月 11 日 8:30（紐芬蘭時間）開放預訂，白天入園不用訂",
+   "resUrl": "https://reservation.pc.gc.ca/",
+   "truth": {
+    "badge": "天黑後別開車",
+    "fact": "紐芬蘭島約有 125,000 頭駝鹿，撞鹿車禍有 70% 以上發生在五月到十月，多半在傍晚到清晨、天氣晴朗又筆直的路段。看到牠們就減速準備停車"
+   },
+   "i18n": {
+    "ko": "테라노바 국립공원",
+    "ja": "テラ・ノヴァ国立公園",
+    "fr": "Parc national Terra-Nova",
+    "es": "Parque nacional Terra Nova"
+   },
+   "sources": [
+    {
+     "title": "Parks Canada: Terra Nova, hours of operation (2027)",
+     "url": "https://parks.canada.ca/pn-np/nl/terranova/visit/heu-hou"
+    },
+    {
+     "title": "Parks Canada: Terra Nova, camping (2027)",
+     "url": "https://parks.canada.ca/pn-np/nl/terranova/activ/camping"
+    },
+    {
+     "title": "Government of Newfoundland and Labrador: Moose advisory",
+     "url": "https://www.gov.nl.ca/ti/roads/department/moose/"
+    },
+    {
+     "title": "Parks Canada: Terra Nova, how to get here",
+     "url": "https://parks.canada.ca/pn-np/nl/terranova/visit/com-get"
+    },
+    {
+     "title": "Newfoundland and Labrador Tourism: Terra Nova National Park",
+     "url": "https://www.newfoundlandlabrador.com/destinations/terra-nova"
+    },
+    {
+     "title": "Parks Canada: Terra Nova, fees",
+     "url": "https://parks.canada.ca/pn-np/nl/terranova/visit/tarifs-fees"
+    },
+    {
+     "title": "Parks Canada: Terra Nova, hiking",
+     "url": "https://parks.canada.ca/pn-np/nl/terranova/activ/ran-hik"
+    },
+    {
+     "title": "Parks Canada: Terra Nova, red chairs",
+     "url": "https://parks.canada.ca/pn-np/nl/terranova/visit/chaises-chairs"
+    }
+   ]
+  },
+  "lanseauxmeadows": {
+   "name": "蘭塞奧茲牧草地 L'Anse aux Meadows",
+   "state": "CA-NL",
+   "type": "park",
+   "lat": 51.59216,
+   "lon": -55.53293,
+   "summary": "北美洲唯一證實的維京人遺址，世界遺產。看 11 世紀八棟草皮屋留下的地基、走進重建的長屋，再沿海邊步道找冰山和鯨魚",
+   "hours": "2026 年是 6 月 1 日到 10 月 2 日，每天 9:00 到 17:00。2027 年的日期還沒公布，出發前再查一次",
+   "cutoff": "從鹿湖往北要開 433 公里（269 英里），從格羅斯莫訥也要 5 小時，當天來回太趕，至少住一晚。旺季外展館全關。這一帶駝鹿特別多，天黑後別開車。最後的加油站在聖安東尼",
+   "reserve": "參觀不用預約；附近住宿很少，夏天的房間和營位早點訂",
+   "resUrl": "https://parks.canada.ca/lhn-nhs/nl/meadows/visit",
+   "truth": {
+    "badge": "開車要 5 小時",
+    "fact": "別期待看到廢墟。草地上只剩八棟屋子的牆基輪廓，能走進去的草皮屋是旁邊重建的。1968 年挖到、證明維京人來過的青銅別針放在遊客中心，先看它"
+   },
+   "i18n": {
+    "ko": "랑스 오 메도스",
+    "ja": "ランス・オ・メドー",
+    "fr": "L'Anse aux Meadows",
+    "es": "L'Anse aux Meadows"
+   },
+   "sources": [
+    {
+     "title": "Parks Canada: L'Anse aux Meadows, hours of operation",
+     "url": "https://parks.canada.ca/lhn-nhs/nl/meadows/visit/heures-hours"
+    },
+    {
+     "title": "Parks Canada: L'Anse aux Meadows, plan your visit",
+     "url": "https://parks.canada.ca/lhn-nhs/nl/meadows/visit"
+    },
+    {
+     "title": "Newfoundland and Labrador Tourism: L'Anse aux Meadows",
+     "url": "https://www.newfoundlandlabrador.com/destinations/lanse-aux-meadows"
+    },
+    {
+     "title": "Parks Canada: L'Anse aux Meadows, culture and history",
+     "url": "https://parks.canada.ca/lhn-nhs/nl/meadows/culture"
+    },
+    {
+     "title": "Newfoundland and Labrador Tourism: St. Anthony",
+     "url": "https://www.newfoundlandlabrador.com/destinations/st-anthony"
+    },
+    {
+     "title": "Parks Canada: L'Anse aux Meadows, fees",
+     "url": "https://parks.canada.ca/lhn-nhs/nl/meadows/visit/tarifs-fees"
+    },
+    {
+     "title": "Parks Canada: L'Anse aux Meadows, activities and experiences",
+     "url": "https://parks.canada.ca/lhn-nhs/nl/meadows/activ"
+    },
+    {
+     "title": "Parks Canada: L'Anse aux Meadows, tours and programs",
+     "url": "https://parks.canada.ca/lhn-nhs/nl/meadows/activ/decouverte-tours"
+    }
+   ]
+  },
+  "peinp": {
+   "name": "愛德華王子島國家公園 Prince Edward Island National Park",
+   "state": "CA-PE",
+   "type": "park",
+   "lat": 46.49785,
+   "lon": -63.39172,
+   "summary": "紅砂岩崖、白沙丘和聖羅倫斯灣的長沙灘，分成卡文迪許、布雷克利到達爾維、格林威治三段。看海崖、游泳、走浮橋進沙丘",
+   "hours": "全年可進，設施大多約 5 月 15 日到 9 月 30 日開，7、8 月最齊。四處主要海灘約 6 月底到勞動節有救生員，每天最早 10:00、最晚到 18:00",
+   "cutoff": "夏天 11:00 到 15:00 停車場最滿，提早或傍晚來。格林威治的野玫瑰路和羅斯巷海灘的入口施工，要到 2027 年春天才開。離島過橋或搭渡輪才收費，強風時高車不能上橋",
+   "reserve": "2027 年的營位 2 月 10 日 8:00（大西洋時間）開放預訂，白天入園不用訂",
+   "resUrl": "https://reservation.pc.gc.ca/",
+   "truth": {
+    "badge": "沙丘不能踩",
+    "fact": "園裡所有沙丘都禁止進入，最低罰 150 加元。抓住沙子的馬蘭草只要踩 10 步就會死，草一死，沙丘就被風吹走。請只走木棧道和標出來的小路"
+   },
+   "i18n": {
+    "ko": "프린스에드워드아일랜드 국립공원",
+    "ja": "プリンス・エドワード・アイランド国立公園",
+    "fr": "Parc national de l'Île-du-Prince-Édouard",
+    "es": "Parque nacional de la Isla del Príncipe Eduardo"
+   },
+   "sources": [
+    {
+     "title": "Parks Canada: PEI National Park, hours of operation",
+     "url": "https://parks.canada.ca/pn-np/pe/pei-ipe/visit/heures-hours"
+    },
+    {
+     "title": "Parks Canada: PEI National Park, best times to visit",
+     "url": "https://parks.canada.ca/pn-np/pe/pei-ipe/visit/visitation"
+    },
+    {
+     "title": "Parks Canada: PEI National Park, visitor guidelines",
+     "url": "https://parks.canada.ca/pn-np/pe/pei-ipe/visit/visiteurs-visitors"
+    },
+    {
+     "title": "Parks Canada: Reservation launch dates 2027",
+     "url": "https://parks.canada.ca/voyage-travel/reserve"
+    },
+    {
+     "title": "Parks Canada: Infrastructure work in Greenwich (October 15, 2026)",
+     "url": "https://parks.canada.ca/pn-np/pe/pei-ipe/bulletins/44A83ECE-2A05-45FA-A3E1-B9A22FF8287E"
+    },
+    {
+     "title": "Parks Canada: Infrastructure work at Ross Lane Beach (October 5, 2026)",
+     "url": "https://parks.canada.ca/pn-np/pe/pei-ipe/bulletins/4F02BAB3-D121-4FB5-8B2C-54B2BC2447B5"
+    },
+    {
+     "title": "Parks Canada: PEI National Park, fees",
+     "url": "https://parks.canada.ca/pn-np/pe/pei-ipe/visit/tarifs-fees"
+    },
+    {
+     "title": "Parks Canada: PEI National Park, trails",
+     "url": "https://parks.canada.ca/pn-np/pe/pei-ipe/activ/sentiers-trails"
+    }
+   ]
+  },
+  "tombstone": {
+   "name": "墓碑山領地公園 Tombstone Territorial Park",
+   "state": "CA-YT",
+   "type": "park",
+   "lat": 64.50311,
+   "lon": -138.22021,
+   "summary": "開上碎石的登普斯特公路，在觀景台遠望墓碑山的尖峰，走金邊山步道看凍原。8 月下旬滿山變成紅黃色，路邊可能遇到灰熊、駝鹿和馴鹿",
+   "hours": "公園和登普斯特公路全年開；遊客中心春末到 9 月中旬每天開，冬天關閉。園內營地有服務的季節約 5 月 8 日到 10 月 1 日（2026 年）",
+   "cutoff": "在登普斯特公路的路口把油加滿，下一站要再開約 370 公里（230 英里）。全線是碎石路，要帶備胎，手機收不到訊號。很多租車公司不准開上這條路，先拿到書面同意",
+   "reserve": "一日遊不用預約；灰熊湖等登山營地一定要訂，2026 年從 3 月 4 日 9:00 開放",
+   "resUrl": "https://yukon.goingtocamp.com/",
+   "truth": {
+    "badge": "8 月底就是秋天",
+    "fact": "這裡的秋天來得很早：8 月下旬凍原就轉紅，到 9 月中旬遊客中心已經關門。想看秋色要排 8 月底到 9 月初，不要等到 10 月"
+   },
+   "i18n": {
+    "ko": "툼스톤 준주립공원",
+    "ja": "トゥームストーン準州立公園",
+    "fr": "Parc territorial Tombstone",
+    "es": "Parque territorial Tombstone"
+   },
+   "sources": [
+    {
+     "title": "Travel Yukon: Tombstone Territorial Park",
+     "url": "https://www.travelyukon.com/en/see-and-do/experience-providers/tombstone-territorial-park"
+    },
+    {
+     "title": "Travel Yukon: Tombstone Mountain Campground",
+     "url": "https://www.travelyukon.com/en/see-and-do/experience-providers/tombstone-mountain-campground"
+    },
+    {
+     "title": "Travel Yukon: Explore true wilderness in Tombstone Territorial Park",
+     "url": "https://www.travelyukon.com/en/see-and-do/activities/explore-true-wilderness-tombstone-territorial-park"
+    },
+    {
+     "title": "Dawson City: Drive the Dempster Highway",
+     "url": "https://dawsoncity.ca/drive-the-dempster/"
+    },
+    {
+     "title": "Hike Bike Travel: Driving the Dempster Highway",
+     "url": "https://hikebiketravel.com/driving-the-dempster-highway/"
+    },
+    {
+     "title": "Government of Yukon: Hike and camp in Tombstone Territorial Park",
+     "url": "https://yukon.ca/en/hike-camp-tombstone"
+    },
+    {
+     "title": "Travel Yukon: Iconic drives, Dempster Highway",
+     "url": "https://www.travelyukon.com/en/see-and-do/activities/iconic-drives-dempster-highway"
+    },
+    {
+     "title": "Travel Yukon: Dempster Highway road trip itinerary",
+     "url": "https://www.travelyukon.com/en/see-and-do/itineraries/dempster-highway-road-trip-itinerary"
     }
    ]
   }

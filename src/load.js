@@ -7,6 +7,7 @@ const take = part => { const el = document.getElementById(`data-${part}`), data 
 const isMap = x => !!x && typeof x === 'object' && !Array.isArray(x);
 const fill = (into, from) => { for (const [k, v] of Object.entries(from)) if (isMap(into[k]) && isMap(v)) fill(into[k], v); else if (k.endsWith('+')) into[k.slice(0, -1)].push(...v); else into[k] = v; }; // `+`: the rest of a long list
 const FILES = take('files'), DATA = take('places'), HERE = new Set(), LOST = new Map(), jobs = new Map();
+for (const [id, p] of Object.entries(DATA.POIS)) p.id = id; // the page says it once
 let app = null, told = [];
 const pause = ms => new Promise(ok => setTimeout(ok, ms));
 async function fetchPart(name, quiet) {

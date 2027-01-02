@@ -124,7 +124,7 @@ function createCore(DATA) {
   const among = (...states) => p => states.includes(p.state);
   // Each rule names a landmass; a leg that has exactly one end on it must cross water.
   const FERRY_LANDMASS = [
-    oneOf('victoria_bc', 'tofino'),                             // Vancouver Island
+    oneOf('victoria_bc', 'tofino', 'strathcona'),                             // Vancouver Island
     oneOf('mallorca'), oneOf('menorca'), oneOf('ibiza'), oneOf('corsica'), oneOf('sardinia', 'cagliari'), oneOf('hvar'), oneOf('corfu'), oneOf('mykonos'), oneOf('zakynthos'), oneOf('valletta'), // car ferries in the Mediterranean
     oneOf('bali'), oneOf('lombok'),                             // Java-Bali-Lombok, an hour or so each
     oneOf('kohsamui'), oneOf('phuquoc'), oneOf('langkawi'), oneOf('kangarooisland'), oneOf('moorea'),

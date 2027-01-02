@@ -548,6 +548,18 @@
    "price": "ARS 300,000",
    "covers": "阿根廷所有收費國家公園一年通行，不論居住地皆可購買",
    "url": "https://www.argentina.gob.ar/parquesnacionales/tarifas"
+  },
+  "ab_kananaskis": {
+   "name": "Kananaskis Conservation Pass",
+   "price": "一年 90 加元（2027 年 1 月）",
+   "covers": "一年內停在卡納納斯基斯和弓河谷的省立公園與公有地，營地費另計",
+   "url": "https://www.alberta.ca/kananaskis-conservation-pass"
+  },
+  "sk_annual": {
+   "name": "Saskatchewan annual entry permit",
+   "price": "每車 82 加元（2026 年度）",
+   "covers": "薩斯喀徹溫省立公園的車輛入園證，可換車使用；沃爾什堡和亞伯達側不適用",
+   "url": "https://parks.saskatchewan.ca/resource/contracts/skpp/Parks_Rates_and_Fees_Table-2026-27.pdf"
   }
  },
  "stops": {
@@ -6054,6 +6066,308 @@
    "note": "公園免費；特朗克灣 16 歲以上每人 5 美元，只能刷卡或手機付款（2026 年）",
    "url": "https://www.nps.gov/viis/planyourvisit/fees.htm",
    "title": "NPS Virgin Islands: Fees & Passes",
+   "checked": "2027-01-02"
+  },
+  "kamloops": {
+   "note": "坎盧普斯博物館建議捐 4 加元，美術館 5 加元，塞克韋彭博物館 16 加元（2027 年 1 月）",
+   "url": "https://secwepemcmuseum.ca/visit-overview/",
+   "title": "Secwépemc Museum: Visit overview",
+   "checked": "2027-01-02"
+  },
+  "lethbridge": {
+   "note": "碎頭野牛跳崖成人 18 加元、日本庭園 17 加元、高特博物館 9.95 加元加稅（2027 年 1 月）",
+   "url": "https://headsmashedin.ca/visit",
+   "title": "Head-Smashed-In Buffalo Jump: Visit",
+   "checked": "2027-01-02"
+  },
+  "sudbury": {
+   "note": "北方科學館 28 加元、動力地球館 23 加元、基維公園 10 加元、鐵道博物館 14 加元（2027 年 1 月）",
+   "url": "https://www.sciencenorth.ca/visit",
+   "title": "Science North: Visit",
+   "checked": "2027-01-02"
+  },
+  "saultstemarieon": {
+   "note": "峽谷火車 154 到 170 加元（2026 年）、遊船 48 加元、美術館 10 加元、運河 5 加元",
+   "url": "https://agawatrain.com/one-day-scenic-rail-adventure/",
+   "title": "Agawa Canyon Tour Train: One-Day Scenic Rail Adventure",
+   "checked": "2027-01-02"
+  },
+  "kingston": {
+   "note": "亨利堡成人 20 加元另加稅（2027 年），監獄標準導覽 42.13 加元（2026 年底）",
+   "url": "https://www.forthenry.com/visit/admissions/",
+   "title": "Fort Henry: Admissions and hours",
+   "checked": "2027-01-02"
+  },
+  "sherbrooke": {
+   "note": "科阿蒂庫克步道大人 10.75 加元（2026 年），Foresta Lumina 大人 30.50 加元（2026 年）",
+   "url": "https://gorgedecoaticook.qc.ca/en/rates",
+   "title": "Parc de la Gorge de Coaticook: Rates",
+   "checked": "2027-01-02"
+  },
+  "moncton": {
+   "note": "霍普韋爾岩 18.15 加元、帕利海灘每車 17.83 加元，磁山每車 10 加元（2026 年，前兩項未稅）",
+   "url": "https://www.parcsnbparks.ca/parks/hopewell-rocks/fees-passes/",
+   "title": "Parks NB: Hopewell Rocks, fees and passes",
+   "checked": "2027-01-02"
+  },
+  "saintjohn": {
+   "note": "拉圖爾堡 7 加元（2027 年），馬泰羅塔 5 加元、芬迪步道公園每車 23.48 加元未稅（2027 年 1 月）",
+   "url": "https://placefortlatour.com/visit/",
+   "title": "Place Fort La Tour: Visit 2027",
+   "checked": "2027-01-02"
+  },
+  "kootenay": {
+   "passes": [
+    "parkscan",
+    "canadastrong"
+   ],
+   "note": "成人每天 12.25 加元，同車 7 人以內 24.50 加元，17 歲以下免費（2027 年）；溫泉另收成人 19.75 加元",
+   "url": "https://parks.canada.ca/pn-np/bc/kootenay/visit/tarifs-fees",
+   "title": "Parks Canada: Kootenay National Park fees",
+   "checked": "2027-01-02"
+  },
+  "revelstoke": {
+   "passes": [
+    "parkscan",
+    "parkscan_single",
+    "canadastrong"
+   ],
+   "note": "成人每天 12.25 加元，同車 7 人以內 24.50 加元，17 歲以下免費（2027 年），兩座公園通用",
+   "url": "https://parks.canada.ca/pn-np/bc/revelstoke/visit/tarifs-fees",
+   "title": "Parks Canada: Mount Revelstoke fees",
+   "checked": "2027-01-02"
+  },
+  "wellsgray": {
+   "note": "入園和停車免費，不用日票",
+   "url": "https://bcparks.ca/reservations/day-use-passes/",
+   "title": "BC Parks: Day-use passes",
+   "checked": "2027-01-02"
+  },
+  "mtrobson": {
+   "note": "入園、停車和當日健行都免費",
+   "url": "https://bcparks.ca/mount-robson-park/berg-lake-trail/",
+   "title": "BC Parks: Berg Lake Trail",
+   "checked": "2027-01-02"
+  },
+  "garibaldi": {
+   "note": "入園和車輛通行證免費；營地成人每晚 25 加元，外省和外國旅客每人每趟另加 20 加元（2026 年）",
+   "url": "https://bcparks.ca/reservations/backcountry-camping/reservations/",
+   "title": "BC Parks: Backcountry camping reservations",
+   "checked": "2027-01-02"
+  },
+  "manning": {
+   "note": "入園和停車免費，不用日票；滑雪另買票",
+   "url": "https://bcparks.ca/reservations/day-use-passes/",
+   "title": "BC Parks: Day-use passes",
+   "checked": "2027-01-02"
+  },
+  "strathcona": {
+   "note": "入園免費；車可到的營地每晚 20 到 29 加元，健行營地成人每晚 10 加元，外省和外國旅客另加 20 加元（2026 年）",
+   "url": "https://nrs.objectstore.gov.bc.ca/kuwyyf/recreation_user_fee_schedule_503f64b014.pdf",
+   "title": "BC Parks: Recreation user fee schedule (PDF)",
+   "checked": "2027-01-02"
+  },
+  "kananaskis": {
+   "passes": [
+    "ab_kananaskis"
+   ],
+   "note": "停車每車每天 15 加元（2027 年 1 月），只開車經過或走路進來不用買",
+   "url": "https://www.alberta.ca/kananaskis-conservation-pass",
+   "title": "Alberta.ca: Kananaskis Conservation Pass",
+   "checked": "2027-01-02"
+  },
+  "elkisland": {
+   "passes": [
+    "parkscan",
+    "canadastrong",
+    "parkscan_single"
+   ],
+   "note": "每人每天 10 加元，一車 7 人以內 19.50 加元（2026 年），17 歲以下免費",
+   "url": "https://parks.canada.ca/pn-np/ab/elkisland/visit/tarifs-fees",
+   "title": "Parks Canada: Elk Island fees",
+   "checked": "2027-01-02"
+  },
+  "dinosaurpp": {
+   "note": "不收入園費；化石展廳每人 2 加元，巴士導覽成人 28 加元（2026 年）",
+   "url": "https://www.albertaparks.ca/parks/south/dinosaur-pp/activities-events/dinosaur-tours-events/events/explorer-s-bus-tour/",
+   "title": "Alberta Parks: Explorer's Bus Tour",
+   "checked": "2027-01-02"
+  },
+  "writingonstone": {
+   "note": "沒有列入園費；石刻導覽成人 21 或 24 加元，另收 5 加元訂位費（2026 年）",
+   "url": "https://www.albertaparks.ca/parks/south/writing-on-stone-pp/activities-events/tours-events/events/markings-of-aisinai-pi/",
+   "title": "Alberta Parks: Markings of Aisinai'pi tour",
+   "checked": "2027-01-02"
+  },
+  "cypresshills": {
+   "passes": [
+    "sk_annual"
+   ],
+   "note": "薩省側每車 1 天 11 加元、1 週 42 加元（2026 年度）；沃爾什堡成人 12.25 加元",
+   "url": "https://parks.saskatchewan.ca/resource/contracts/skpp/Parks_Rates_and_Fees_Table-2026-27.pdf",
+   "title": "Saskatchewan Provincial Parks: Rates and Fees 2026-27 (PDF)",
+   "checked": "2027-01-02"
+  },
+  "grasslands": {
+   "passes": [
+    "parkscan",
+    "canadastrong",
+    "parkscan_single"
+   ],
+   "note": "每人每天 7.25 加元，一車 7 人以內 15 加元（2026 年），17 歲以下免費",
+   "url": "https://parks.canada.ca/pn-np/sk/grasslands/visit/tarifs-fees",
+   "title": "Parks Canada: Grasslands fees",
+   "checked": "2027-01-02"
+  },
+  "princealbert": {
+   "passes": [
+    "parkscan",
+    "canadastrong",
+    "parkscan_single"
+   ],
+   "note": "成人每日 10 加元，同車 7 人以內一家或一團 19.50 加元，17 歲以下免費（2027 年 1 月）",
+   "url": "https://parks.canada.ca/pn-np/sk/princealbert/visit/tarifs-fees",
+   "title": "Parks Canada: Prince Albert fees",
+   "checked": "2027-01-02"
+  },
+  "ridingmountain": {
+   "passes": [
+    "parkscan",
+    "canadastrong",
+    "parkscan_single"
+   ],
+   "note": "成人每日 10 加元，同車 7 人以內一家或一團 19.50 加元，17 歲以下免費（2027 年 1 月）",
+   "url": "https://parks.canada.ca/pn-np/mb/riding/visit/tarifs-fees",
+   "title": "Parks Canada: Riding Mountain fees",
+   "checked": "2027-01-02"
+  },
+  "lakesuperiorpp": {
+   "passes": [
+    "on_annual"
+   ],
+   "note": "每車每日 12.25 到 21 加元，看公園等級（2027 年 4 月 1 日起），同車的人不另外算",
+   "url": "https://www.ontarioparks.ca/fees/dayuse/2027",
+   "title": "Day Use Fees 2027 | Ontario Parks",
+   "checked": "2027-01-02"
+  },
+  "pukaskwa": {
+   "passes": [
+    "parkscan",
+    "canadastrong",
+    "parkscan_single"
+   ],
+   "note": "旺季成人每日 7.25 加元，同車一家或一團 15 加元，17 歲以下免費（2027 年 1 月）",
+   "url": "https://parks.canada.ca/pn-np/on/pukaskwa/visit/tarifs-fees",
+   "title": "Parks Canada: Pukaskwa fees",
+   "checked": "2027-01-02"
+  },
+  "pointpelee": {
+   "passes": [
+    "parkscan",
+    "canadastrong",
+    "parkscan_single"
+   ],
+   "note": "4 月到 10 月成人 10 加元、一車最多 7 人 19.50 加元；11 月到 3 月成人 7.75 加元（2027 年 1 月的公告）",
+   "url": "https://parks.canada.ca/pn-np/on/pelee/visit/tarifs-fees",
+   "title": "Parks Canada: Point Pelee, fees",
+   "checked": "2027-01-02"
+  },
+  "sandbanks": {
+   "passes": [
+    "on_annual"
+   ],
+   "note": "每車每日 21 加元（2027 年最高一級），同車的人不另外算；客滿就不能進",
+   "url": "https://www.ontarioparks.ca/fees/dayuse/2027",
+   "title": "Day Use Fees 2027 | Ontario Parks",
+   "checked": "2027-01-02"
+  },
+  "gaspesie": {
+   "passes": [
+    "qc_sepaq"
+   ],
+   "note": "每人每天 10.30 加元，17 歲以下免費，接駁車另計（2026 年底的公告價）",
+   "url": "https://www.sepaq.com/pq/gas/",
+   "title": "Sépaq: Parc national de la Gaspésie",
+   "unread": true,
+   "checked": "2027-01-02"
+  },
+  "bic": {
+   "passes": [
+    "qc_sepaq"
+   ],
+   "note": "每人每天 10.30 加元，17 歲以下免費（2026 年底的公告價）",
+   "url": "https://www.sepaq.com/pq/bic/",
+   "title": "Sépaq: Parc national du Bic",
+   "unread": true,
+   "checked": "2027-01-02"
+  },
+  "saguenay": {
+   "passes": [
+    "qc_sepaq"
+   ],
+   "note": "每人每天 10.30 加元，17 歲以下免費（2026 年底的公告價）",
+   "url": "https://www.sepaq.com/pq/sag/",
+   "title": "Sépaq: Parc national du Fjord-du-Saguenay",
+   "unread": true,
+   "checked": "2027-01-02"
+  },
+  "jacquescartier": {
+   "passes": [
+    "qc_sepaq"
+   ],
+   "note": "每人每天 10.30 加元，17 歲以下免費（2026 年底的公告價）",
+   "url": "https://voilaquebec.com/parc-national-jacques-cartier-guide/",
+   "title": "Voilà Québec: Parc national de la Jacques-Cartier, guide",
+   "checked": "2027-01-02"
+  },
+  "mingan": {
+   "passes": [
+    "parkscan",
+    "canadastrong",
+    "parkscan_single"
+   ],
+   "note": "成人每天 7.25 加元，17 歲以下免費，船票另計（2027 年 1 月的公告價）",
+   "url": "https://parks.canada.ca/pn-np/qc/mingan/visit/tarifs-fees",
+   "title": "Parks Canada: Mingan, fees",
+   "checked": "2027-01-02"
+  },
+  "terranova": {
+   "passes": [
+    "parkscan",
+    "canadastrong",
+    "parkscan_single"
+   ],
+   "note": "成人每天 7.25 加元，同車 7 人以內 15 加元，17 歲以下免費（2027 年 1 月的公告價）",
+   "url": "https://parks.canada.ca/pn-np/nl/terranova/visit/tarifs-fees",
+   "title": "Parks Canada: Terra Nova, fees",
+   "checked": "2027-01-02"
+  },
+  "lanseauxmeadows": {
+   "passes": [
+    "parkscan",
+    "canadastrong"
+   ],
+   "note": "成人每天 14.75 加元，17 歲以下免費（2027 年 1 月的公告價）",
+   "url": "https://parks.canada.ca/lhn-nhs/nl/meadows/visit/tarifs-fees",
+   "title": "Parks Canada: L'Anse aux Meadows, fees",
+   "checked": "2027-01-02"
+  },
+  "peinp": {
+   "passes": [
+    "parkscan",
+    "canadastrong",
+    "parkscan_single"
+   ],
+   "note": "成人每天 10 加元，同車 7 人以內 19.50 加元，17 歲以下免費（2027 年 1 月的公告價）",
+   "url": "https://parks.canada.ca/pn-np/pe/pei-ipe/visit/tarifs-fees",
+   "title": "Parks Canada: PEI National Park, fees",
+   "checked": "2027-01-02"
+  },
+  "tombstone": {
+   "note": "一日遊不用買票；過夜每晚 18 加元，現場付現 20 加元（2026 年）",
+   "url": "https://yukon.ca/en/camping-permit",
+   "title": "Government of Yukon: Get a campsite permit",
+   "unread": true,
    "checked": "2027-01-02"
   }
  }

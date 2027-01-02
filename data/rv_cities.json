@@ -4594,87 +4594,6 @@
     }
    ]
   },
-  "liardhotsprings": {
-   "checked": "2026-12-27",
-   "camps": [
-    {
-     "name": "Liard River Hot Springs Campground",
-     "lat": 59.41988,
-     "lon": -126.08983,
-     "rv": true,
-     "season": "全年；冬季只有旱廁、水龍頭關閉",
-     "reserve": "每晚 26 加元，感恩節後至 4 月 30 日 16 加元，非卑詩省居民每次住宿另加 20 加元（2026 年）。現場只收現金。5 月 1 日至 10 月 11 日有 21 個營位可預訂。",
-     "bookUrl": "https://camping.bcparks.ca/",
-     "url": "https://bcparks.ca/liard-river-hot-springs-park/"
-    },
-    {
-     "name": "Strawberry Flats & MacDonald Campgrounds (Muncho Lake)",
-     "lat": 58.93322,
-     "lon": -125.7684,
-     "rv": true,
-     "season": "2027 年 5 月 1 日至 9 月 15 日",
-     "reserve": "兩處各 15 個營位，各 5 個可預訂。旺季每晚 29、平季 20 加元，非卑詩省居民每次住宿另加 20 加元（2026 年）；現場收現金。飲水自備。",
-     "bookUrl": "https://camping.bcparks.ca/",
-     "url": "https://bcparks.ca/muncho-lake-park/"
-    },
-    {
-     "name": "Northern Rockies Lodge RV Park",
-     "lat": 59.01,
-     "lon": -125.774,
-     "rv": true,
-     "hookups": true,
-     "dump": true,
-     "showers": true,
-     "season": "全年；秋季到春季只供電",
-     "reserve": "向旅館訂。夏季每晚 90–100 加元，40 英尺以上另加 12.50 加元；冬季 60 加元（網站未寫年份）。有洗衣間和加油站。",
-     "bookUrl": "https://www.northernrockieslodge.com/rvpark",
-     "url": "https://www.northernrockieslodge.com/rvpark"
-    }
-   ],
-   "rules": [
-    {
-     "name": "冬季胎",
-     "note": "10 月 1 日至 4 月 30 日，97 號公路往北到育空和基特旺加以北的 37 號公路都要用冬季胎（M+S 或雪花標誌）或帶鏈條，露營車也一樣。",
-     "url": "https://www2.gov.bc.ca/gov/content/transportation/driving-and-cycling/traveller-information/seasonal/winter-driving/winter-tire-and-chain-up-routes"
-    },
-    {
-     "name": "加油站間距",
-     "note": "政府列出的夏季加油點在公路 648、698、708、764、823、908 公里處；冬季少了 823 公里那站，764 到 908 公里之間沒有油。營業時間要先打電話確認。",
-     "url": "https://www.canada.ca/en/public-services-procurement/services/infrastructure-buildings/bridges-docks-dams/alaska-highway/information-motorists-trucking-traffic.html"
-    },
-    {
-     "name": "路上的野牛和石羊",
-     "note": "這群野牛約百頭，有時整群走在公路上，被車撞是主要死因；牠們的眼睛夜裡很少反光。蒙喬湖和石山公園路段常有石羊和馴鹿，要看就整台車停到路外。",
-     "url": "https://wildlifecollisions.ca/bison-roads/wood-bison-vehicle-collisions.htm"
-    }
-   ],
-   "sources": [
-    {
-     "title": "Liard River Hot Springs Park (BC Parks)",
-     "url": "https://bcparks.ca/liard-river-hot-springs-park/"
-    },
-    {
-     "title": "Muncho Lake Park (BC Parks)",
-     "url": "https://bcparks.ca/muncho-lake-park/"
-    },
-    {
-     "title": "Northern Rockies Lodge RV Park",
-     "url": "https://www.northernrockieslodge.com/rvpark"
-    },
-    {
-     "title": "Winter tire and chain-up routes (Province of British Columbia)",
-     "url": "https://www2.gov.bc.ca/gov/content/transportation/driving-and-cycling/traveller-information/seasonal/winter-driving/winter-tire-and-chain-up-routes"
-    },
-    {
-     "title": "Alaska Highway: information for motorists (Government of Canada)",
-     "url": "https://www.canada.ca/en/public-services-procurement/services/infrastructure-buildings/bridges-docks-dams/alaska-highway/information-motorists-trucking-traffic.html"
-    },
-    {
-     "title": "Wood bison and vehicle collisions (Wildlife Collision Prevention Program)",
-     "url": "https://wildlifecollisions.ca/bison-roads/wood-bison-vehicle-collisions.htm"
-    }
-   ]
-  },
   "watsonlake": {
    "checked": "2026-12-27",
    "camps": [
@@ -4874,7 +4793,7 @@
     },
     {
      "name": "登普斯特公路與墓碑山",
-     "note": "去墓碑山公園走碎石的登普斯特公路，離道森 112 公里。CanaDream 只准 5/16–9/14 開上去。",
+     "note": "去墓碑山公園走碎石的登普斯特公路，離道森 112 公里。CanaDream 只准 5/15–9/14 開上去。",
      "url": "https://www.canadream.com/faqs/northern-surcharge-us-travel-and-prohibited-travel-routes/"
     }
    ],
@@ -4902,60 +4821,6 @@
     {
      "title": "canadream.com",
      "url": "https://www.canadream.com/faqs/northern-surcharge-us-travel-and-prohibited-travel-routes/"
-    }
-   ]
-  },
-  "kluane": {
-   "checked": "2026-12-27",
-   "camps": [
-    {
-     "name": "Kathleen Lake Campground (Parks Canada)",
-     "lat": 60.57946,
-     "lon": -137.21583,
-     "rv": true,
-     "hookups": false,
-     "showers": false,
-     "season": "2026 年 5/15–9/20，2027 年 5 月重開，日期未公布",
-     "reserve": "20–39 號可訂，2027 年 1/13 08:00 開放；1–19 號先到先得。每晚 30 加元含柴火（2026 年）。車長限 30 英尺，沒有直通車位",
-     "bookUrl": "https://reservation.pc.gc.ca/",
-     "url": "https://parks.canada.ca/pn-np/yt/kluane/visit/services/kathleen/emplacements-campsites"
-    },
-    {
-     "name": "Pine Lake Campground (Government of Yukon)",
-     "lat": 60.79867,
-     "lon": -137.48887,
-     "rv": true,
-     "hookups": false,
-     "season": "2026 年 5/8–10/1，2027 年未公布",
-     "reserve": "一半車位可訂，2026 年 4/8 09:00 開放；每晚 18 加元（2026 年）。有直通車位",
-     "bookUrl": "https://yukon.goingtocamp.com/",
-     "url": "https://www.travelyukon.com/en/see-and-do/experience-providers/pine-lake-campground"
-    }
-   ],
-   "rules": [
-    {
-     "name": "凱瑟琳湖營地限車長",
-     "note": "露營車最長 30 英尺（約 9 公尺），沒有水電接頭、淋浴，也沒有直通車位；較長的車只有 7 號和 13 號放得下。發電機 23:00–07:00 禁用。",
-     "url": "https://parks.canada.ca/pn-np/yt/kluane/visit/services/kathleen/emplacements-campsites"
-    },
-    {
-     "name": "遇到熊別停車圍觀",
-     "note": "公園局建議看到路邊有熊就別停；真要停，留在車上、關窗，保持 30–100 公尺。食物和垃圾鎖在車裡或防熊箱。",
-     "url": "https://parks.canada.ca/pn-np/yt/kluane/securite-safety/ours-bears"
-    }
-   ],
-   "sources": [
-    {
-     "title": "Kathleen Lake Campground (Parks Canada)",
-     "url": "https://parks.canada.ca/pn-np/yt/kluane/visit/services/kathleen/emplacements-campsites"
-    },
-    {
-     "title": "Pine Lake Campground | Travel Yukon",
-     "url": "https://www.travelyukon.com/en/see-and-do/experience-providers/pine-lake-campground"
-    },
-    {
-     "title": "You are in bear country - Kluane National Park and Reserve (Parks Canada)",
-     "url": "https://parks.canada.ca/pn-np/yt/kluane/securite-safety/ours-bears"
     }
    ]
   },
@@ -29982,50 +29847,6 @@
     }
    ]
   },
-  "niagara_ca": {
-   "checked": "2026-12-28",
-   "camps": [
-    {
-     "name": "Niagara Falls KOA Holiday",
-     "lat": 43.08889,
-     "lon": -79.14206,
-     "rv": true,
-     "rvMaxM": 30.5,
-     "hookups": true,
-     "water": true,
-     "showers": true,
-     "season": "4 月 9 日至 10 月 25 日",
-     "reserve": "KOA 網站訂位，Lundy's Lane 上，離瀑布 4.8 公里，最長 100 英尺，50 安培，有帳篷位",
-     "bookUrl": "https://koa.com/campgrounds/niagara-falls-ontario/",
-     "url": "https://koa.com/campgrounds/niagara-falls-ontario/"
-    },
-    {
-     "name": "Yogi Bear's Jellystone Park Niagara Falls",
-     "lat": 43.05004,
-     "lon": -79.12027,
-     "rv": true,
-     "hookups": true,
-     "water": true,
-     "showers": true,
-     "season": "2027 年 4 月 3 日至 10 月 11 日",
-     "price": "接水電車位 75 加元起，帳篷位 65 加元起（2026 年 12 月查）",
-     "reserve": "官網或 Campspot 訂位，8676 Oakwood Drive，6 月 25 日至 9 月 5 日每天有接駁車到瀑布，有兒童水樂園",
-     "bookUrl": "https://jellystoneniagara.ca/rates-specials/",
-     "url": "https://jellystoneniagara.ca/rates-specials/"
-    }
-   ],
-   "rules": [],
-   "sources": [
-    {
-     "title": "KOA：尼加拉瀑布（安大略）營地",
-     "url": "https://koa.com/campgrounds/niagara-falls-ontario/"
-    },
-    {
-     "title": "Jellystone Park Niagara Falls：2027 年價格與優惠",
-     "url": "https://jellystoneniagara.ca/rates-specials/"
-    }
-   ]
-  },
   "ottawa": {
    "checked": "2026-12-28",
    "camps": [
@@ -30327,168 +30148,6 @@
     {
      "title": "紐芬蘭與拉布拉多旅遊局：Butter Pot 省立公園",
      "url": "https://www.newfoundlandlabrador.com/plan-and-book/campgrounds-and-parks/210494"
-    }
-   ]
-  },
-  "whistler": {
-   "checked": "2026-12-28",
-   "camps": [
-    {
-     "name": "Whistler RV Park & Campground",
-     "lat": 50.0458,
-     "lon": -123.13167,
-     "rv": true,
-     "hookups": true,
-     "water": true,
-     "showers": true,
-     "season": "露營車全年，帳篷 5 至 9 月",
-     "price": "車位 75 至 94 加元（5 至 10 月）、70 加元（冬季），帳篷 55 加元，未稅（2026 年 12 月查）",
-     "reserve": "官網訂位，99 號公路旁，惠斯勒村以南 17 公里，全接頭 15 至 50 安培，連假車位 95 至 105 加元",
-     "bookUrl": "https://whistlerrvpark.com/rates/",
-     "url": "https://whistlerrvpark.com/rates/"
-    },
-    {
-     "name": "Nairn Falls Park",
-     "lat": 50.29041,
-     "lon": -122.82948,
-     "rv": true,
-     "season": "春季至秋季（日期看官網）",
-     "price": "旺季 32 加元、淡季 22 加元，外省人每次加 20 加元（2026 年）",
-     "reserve": "卑詩公園網站訂位，惠斯勒以北 32 公里，近 Pemberton，走路可到瀑布，無接頭、淋浴與直通位",
-     "bookUrl": "https://camping.bcparks.ca/",
-     "url": "https://bcparks.ca/nairn-falls-park/"
-    },
-    {
-     "name": "Alice Lake Park",
-     "lat": 49.7822,
-     "lon": -123.11749,
-     "rv": true,
-     "hookups": true,
-     "water": true,
-     "showers": true,
-     "season": "春季至秋季（日期看官網）",
-     "price": "夏季 51 加元、春秋 35 加元，有電加 8 加元，外省人每次加 20 加元（2026 年）",
-     "reserve": "卑詩公園網站訂位，Squamish 以北 13 公里，惠斯勒以南直線約 39 公里，96 位中 55 位有 30 安培電",
-     "bookUrl": "https://camping.bcparks.ca/",
-     "url": "https://bcparks.ca/alice-lake-park/"
-    }
-   ],
-   "rules": [],
-   "sources": [
-    {
-     "title": "Whistler RV Park：價格",
-     "url": "https://whistlerrvpark.com/rates/"
-    },
-    {
-     "title": "卑詩省公園局（BC Parks）：Nairn Falls 公園",
-     "url": "https://bcparks.ca/nairn-falls-park/"
-    },
-    {
-     "title": "卑詩省公園局（BC Parks）：Alice Lake 公園",
-     "url": "https://bcparks.ca/alice-lake-park/"
-    }
-   ]
-  },
-  "drumheller": {
-   "checked": "2026-12-28",
-   "camps": [
-    {
-     "name": "Dinosaur RV Park",
-     "lat": 51.47213,
-     "lon": -112.71351,
-     "rv": true,
-     "hookups": true,
-     "water": true,
-     "showers": true,
-     "season": "日期看訂位頁",
-     "price": "45 加元起（2026 年 12 月查）",
-     "reserve": "Campspot 網站訂位，500 North Dinosaur Trail，離鎮中心直線約 1 公里，146 個車位，119 個有汙水接頭，沒有帳篷位",
-     "bookUrl": "https://www.campspot.com/park/dinosaur-rv-park",
-     "url": "https://www.campspot.com/park/dinosaur-rv-park"
-    },
-    {
-     "name": "Drumheller / Dinosaur Trail KOA",
-     "lat": 51.50341,
-     "lon": -112.8315,
-     "rv": true,
-     "rvMaxM": 13.7,
-     "hookups": true,
-     "water": true,
-     "showers": true,
-     "season": "5 月 14 日至 10 月 11 日",
-     "reserve": "KOA 網站訂位，恐龍步道公路上的河邊，離鎮上直線約 10 公里，最長 45 英尺，50 安培，有戶外泳池",
-     "bookUrl": "https://koa.com/campgrounds/drumheller/",
-     "url": "https://koa.com/campgrounds/drumheller/"
-    },
-    {
-     "name": "Bleriot Ferry Provincial Recreation Area",
-     "lat": 51.56636,
-     "lon": -112.88736,
-     "rv": true,
-     "season": "5 月 21 日至 9 月 6 日",
-     "price": "25 加元（2026 年 12 月查）",
-     "reserve": "不收訂位，先到先得，只收剛好的現金或支票，28 位，無水無電，在紅鹿河免費渡輪旁，離鎮直線約 17 公里",
-     "bookUrl": "https://albertaparks.ca/parks/central/bleriot-ferry-pra/information-facilities/camping/bleriot-ferry/",
-     "url": "https://albertaparks.ca/parks/central/bleriot-ferry-pra/information-facilities/camping/bleriot-ferry/"
-    }
-   ],
-   "rules": [],
-   "sources": [
-    {
-     "title": "Campspot：Dinosaur RV Park（德蘭赫勒）",
-     "url": "https://www.campspot.com/park/dinosaur-rv-park"
-    },
-    {
-     "title": "KOA：Drumheller 營地",
-     "url": "https://koa.com/campgrounds/drumheller/"
-    },
-    {
-     "title": "亞伯達公園局：Bleriot Ferry 營地",
-     "url": "https://albertaparks.ca/parks/central/bleriot-ferry-pra/information-facilities/camping/bleriot-ferry/"
-    }
-   ]
-  },
-  "monttremblant": {
-   "checked": "2026-12-28",
-   "camps": [
-    {
-     "name": "Parc national du Mont-Tremblant, La Diable sector (Sepaq)",
-     "lat": 46.26153,
-     "lon": -74.50963,
-     "rv": true,
-     "hookups": true,
-     "water": true,
-     "showers": true,
-     "season": "2027 年 5 月 7 日至 10 月 18 日",
-     "price": "最高 73.25 加元（2027 年）",
-     "reserve": "sepaq.com 訂位，2027 年已開放，度假村東北直線約 8 公里，在國家公園內，15 與 30 安培，淋浴免費",
-     "bookUrl": "https://www.sepaq.com/pq/mot/",
-     "url": "https://www.bonjourquebec.com/en/listing/accommodation/camping-parc-national-du-mont-tremblant-de-la-diable-sepaq/027l"
-    },
-    {
-     "name": "Camping de la Diable",
-     "lat": 46.12798,
-     "lon": -74.60494,
-     "rv": true,
-     "hookups": true,
-     "water": true,
-     "showers": true,
-     "season": "2027 年 5 月 16 日至 10 月 13 日（待確認）",
-     "price": "最高 84 加元（2027 年）",
-     "reserve": "campingdiable.ca 或電話訂，離度假村直線約 9 公里，迪亞布勒河邊，30 與 50 安培，淋浴要付費",
-     "bookUrl": "https://campingdiable.ca/",
-     "url": "https://www.bonjourquebec.com/en/listing/accommodation/camping-de-la-diable/028q"
-    }
-   ],
-   "rules": [],
-   "sources": [
-    {
-     "title": "魁北克旅遊局 Bonjour Québec：塔伯拉山國家公園 La Diable 營地",
-     "url": "https://www.bonjourquebec.com/en/listing/accommodation/camping-parc-national-du-mont-tremblant-de-la-diable-sepaq/027l"
-    },
-    {
-     "title": "魁北克旅遊局 Bonjour Québec：Camping de la Diable",
-     "url": "https://www.bonjourquebec.com/en/listing/accommodation/camping-de-la-diable/028q"
     }
    ]
   },
@@ -39992,6 +39651,459 @@
     {
      "title": "New York State Parks: Thompson's Lake Campground",
      "url": "https://parks.ny.gov/visit/state-parks/thompsons-lake-campground-thacher-state-park"
+    }
+   ]
+  },
+  "kamloops": {
+   "checked": "2027-01-02",
+   "camps": [
+    {
+     "name": "Paul Lake Campground",
+     "lat": 50.74904,
+     "lon": -120.11342,
+     "sites": 90,
+     "rv": true,
+     "tent": true,
+     "dump": true,
+     "water": true,
+     "season": "2027 年 5 月 1 日到 10 月 31 日",
+     "price": "每晚 18 加元，非卑詩省居民每次住宿另加 20 加元（2026 年）",
+     "reserve": "3 個月前 7:00 開放，90 格裡 80 格可訂；大門 23:00 到 7:00 上鎖",
+     "bookUrl": "https://camping.bcparks.ca/",
+     "url": "https://bcparks.ca/paul-lake-park/"
+    },
+    {
+     "name": "Silver Sage Campground",
+     "lat": 50.67957,
+     "lon": -120.31486,
+     "sites": 50,
+     "rv": true,
+     "tent": true,
+     "hookups": true,
+     "dump": true,
+     "water": true,
+     "showers": true,
+     "reserve": "離市中心約 1 公里（0.6 英里），有洗衣房和草地帳篷位；價格打電話 250-828-2077 問",
+     "url": "https://www.tourismkamloops.com/listings/silver_sage_campground/"
+    },
+    {
+     "name": "Sun Peaks RV and Camping (P2 / P5)",
+     "lat": 50.88496,
+     "lon": -119.88275,
+     "sites": 50,
+     "rv": true,
+     "tent": true,
+     "season": "2026 年 5 月 16 日到 10 月 13 日；冬天和春天另有露營車位",
+     "price": "夏天每晚 27 加元（2026 年），冬天 22.50 加元（2026 到 2027 年冬季）",
+     "reserve": "一定要先在度假村網站訂；沒有水電，冬天也沒有倒污站",
+     "bookUrl": "https://www.sunpeaksresort.com/places-to-stay/rving-camping",
+     "url": "https://www.sunpeaksresort.com/places-to-stay/rving-camping"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "BC Parks: Paul Lake Park",
+     "url": "https://bcparks.ca/paul-lake-park/"
+    },
+    {
+     "title": "Tourism Kamloops: Silver Sage Campground",
+     "url": "https://www.tourismkamloops.com/listings/silver_sage_campground/"
+    },
+    {
+     "title": "Sun Peaks Resort: RVing and camping",
+     "url": "https://www.sunpeaksresort.com/places-to-stay/rving-camping"
+    }
+   ]
+  },
+  "lethbridge": {
+   "checked": "2027-01-02",
+   "camps": [
+    {
+     "name": "Lethbridge KOA Journey",
+     "lat": 49.71153,
+     "lon": -112.87297,
+     "rv": true,
+     "tent": true,
+     "hookups": true,
+     "water": true,
+     "showers": true,
+     "season": "全年",
+     "reserve": "可線上訂，電話 1-403-381-2357；在公路邊，聽得到車聲",
+     "bookUrl": "https://koa.com/campgrounds/lethbridge/",
+     "url": "https://koa.com/campgrounds/lethbridge/"
+    },
+    {
+     "name": "Park Lake Campground",
+     "lat": 49.81524,
+     "lon": -112.91452,
+     "sites": 70,
+     "rv": true,
+     "tent": true,
+     "hookups": true,
+     "dump": true,
+     "water": true,
+     "season": "5 月 14 日到 10 月 13 日",
+     "price": "無電 29 加元，有電 38 加元（2027 年）",
+     "reserve": "90 天前開放訂位，最早 2 月 13 日；靠湖，有沙灘",
+     "bookUrl": "https://shop.albertaparks.ca/",
+     "url": "https://www.albertaparks.ca/parks/south/park-lake-pp/information-facilities/camping/park-lake/"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Lethbridge KOA Journey",
+     "url": "https://koa.com/campgrounds/lethbridge/"
+    },
+    {
+     "title": "Alberta Parks: Park Lake Campground",
+     "url": "https://www.albertaparks.ca/parks/south/park-lake-pp/information-facilities/camping/park-lake/"
+    }
+   ]
+  },
+  "sudbury": {
+   "checked": "2027-01-02",
+   "camps": [
+    {
+     "name": "Mine Mill 598 Campground",
+     "lat": 46.43457,
+     "lon": -80.91438,
+     "sites": 150,
+     "rv": true,
+     "tent": true,
+     "hookups": true,
+     "dump": true,
+     "water": true,
+     "showers": true,
+     "reserve": "打電話 705-522-5076 問價和訂位；理查德湖邊，營位可直進直出，離市中心約 9 公里",
+     "url": "https://www.minemill598.com/local/mine-mill-and-smelter-local-598/about/campground"
+    },
+    {
+     "name": "Carol's Campsite & RV Park",
+     "lat": 46.43232,
+     "lon": -80.9167,
+     "rv": true,
+     "hookups": true,
+     "dump": true,
+     "water": true,
+     "season": "春天到 10 月中",
+     "price": "全水電每晚 58 加元（2026 年）",
+     "reserve": "打電話 705-522-5570；不收帳篷，17 號和 69 號公路交會處旁",
+     "url": "https://carolscampsite.com/our-rates/"
+    },
+    {
+     "name": "Centennial Park Campground",
+     "lat": 46.39154,
+     "lon": -81.28576,
+     "sites": 54,
+     "rv": true,
+     "tent": true,
+     "hookups": true,
+     "dump": true,
+     "water": true,
+     "showers": true,
+     "season": "2026 年 5 月 15 日到 9 月 20 日，2027 年日期未公布",
+     "price": "無水電 59 加元、有水電 64 加元一晚（2026 年）",
+     "reserve": "打電話 705-866-0338；市營湖邊營地，有沙灘，往西約 25 公里",
+     "url": "https://www.greatersudbury.ca/play/campgrounds-and-trailer-parks/centennial-park/"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Mine Mill Local 598: Campground",
+     "url": "https://www.minemill598.com/local/mine-mill-and-smelter-local-598/about/campground"
+    },
+    {
+     "title": "Carol's Campsite & RV Park: 2026 rates",
+     "url": "https://carolscampsite.com/our-rates/"
+    },
+    {
+     "title": "City of Greater Sudbury: Centennial Park",
+     "url": "https://www.greatersudbury.ca/play/campgrounds-and-trailer-parks/centennial-park/"
+    }
+   ]
+  },
+  "saultstemarieon": {
+   "checked": "2027-01-02",
+   "camps": [
+    {
+     "name": "Glenview Cottages & Campground",
+     "lat": 46.60152,
+     "lon": -84.29477,
+     "rv": true,
+     "tent": true,
+     "hookups": true,
+     "water": true,
+     "season": "春天到 10 月中",
+     "price": "帳篷位 35 加元起，全水電 55 加元起（2027 年 1 月）",
+     "reserve": "上網訂或打 705-759-3436；離市中心約 15 分鐘車程，小木屋全年開",
+     "url": "https://www.glenviewcottages.com/"
+    },
+    {
+     "name": "Sault Ste. Marie KOA Holiday",
+     "lat": 46.57938,
+     "lon": -84.32898,
+     "rv": true,
+     "tent": true,
+     "reserve": "上 KOA 網站訂；市中心往北約 8 公里（5 英里），露營車位可直進直出，也有小木屋",
+     "url": "https://koa.com/campgrounds/sault-ste-marie/"
+    },
+    {
+     "name": "Pancake Bay Provincial Park",
+     "lat": 46.96804,
+     "lon": -84.69082,
+     "sites": 325,
+     "rv": true,
+     "tent": true,
+     "hookups": true,
+     "dump": true,
+     "water": true,
+     "showers": true,
+     "season": "2027 年 5 月 7 日到 10 月 12 日",
+     "price": "每晚 38.70 到 59.33 加元，看等級和有沒有電（2027 年）",
+     "reserve": "上安大略省立公園網站訂，網路訂位費 11 加元；緊貼蘇必略湖沙灘，約一小時車程",
+     "bookUrl": "https://reservations.ontarioparks.ca/",
+     "url": "https://www.ontarioparks.ca/park/pancakebay/camping"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Glenview Cottages & Campground",
+     "url": "https://www.glenviewcottages.com/"
+    },
+    {
+     "title": "KOA: Sault Ste. Marie KOA Holiday",
+     "url": "https://koa.com/campgrounds/sault-ste-marie/"
+    },
+    {
+     "title": "Ontario Parks: Pancake Bay, camping",
+     "url": "https://www.ontarioparks.ca/park/pancakebay/camping"
+    }
+   ]
+  },
+  "kingston": {
+   "checked": "2027-01-02",
+   "camps": [
+    {
+     "name": "Rideau Acres Campground",
+     "lat": 44.30462,
+     "lon": -76.41987,
+     "rv": true,
+     "tent": true,
+     "hookups": true,
+     "showers": true,
+     "price": "水電每晚 65 加元，全水電 72 到 85 加元，無設施 52 加元，另加稅（2027 年）",
+     "reserve": "線上或電話訂，先付一半；長週末至少住 3 晚。在麗都運河水系的湖邊",
+     "url": "https://rideauacres.com/rates"
+    },
+    {
+     "name": "1000 Islands / Kingston KOA Holiday",
+     "lat": 44.30125,
+     "lon": -76.57514,
+     "rv": true,
+     "tent": true,
+     "hookups": true,
+     "reserve": "在 KOA 網站訂；401 公路 611 號出口往北約 1 公里多，有游泳池",
+     "bookUrl": "https://koa.com/campgrounds/kingston/",
+     "url": "https://koa.com/campgrounds/kingston/"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Rideau Acres Campground: Rates 2027",
+     "url": "https://rideauacres.com/rates"
+    },
+    {
+     "title": "KOA: 1000 Islands / Kingston KOA Holiday",
+     "url": "https://koa.com/campgrounds/kingston/"
+    }
+   ]
+  },
+  "sherbrooke": {
+   "checked": "2027-01-02",
+   "camps": [
+    {
+     "name": "Camping de l'Île Marie",
+     "lat": 45.38164,
+     "lon": -71.86111,
+     "rv": true,
+     "tent": true,
+     "hookups": true,
+     "season": "5 月 15 日起（天氣好會提早）",
+     "price": "每晚 28.70 到 78.28 加元，看服務和季節（2026 年）",
+     "reserve": "離市中心約 5 分鐘，在自行車道旁；夏天先打電話訂",
+     "url": "https://www.campingilemarie.com/tarifs/"
+    },
+    {
+     "name": "Camping du Parc de la Gorge de Coaticook",
+     "lat": 45.14723,
+     "lon": -71.79874,
+     "sites": 183,
+     "rv": true,
+     "tent": true,
+     "hookups": true,
+     "dump": true,
+     "price": "每晚 53.95 到 75.95 加元（2026 年）",
+     "reserve": "就在峽谷步道旁，看 Foresta Lumina 最方便；冬天少數營位用電話訂",
+     "url": "https://gorgedecoaticook.qc.ca/en/summer-lodging/camping/"
+    },
+    {
+     "name": "Camping Lac-Fraser, Mont-Orford",
+     "lat": 45.3857,
+     "lon": -72.16155,
+     "sites": 148,
+     "rv": true,
+     "tent": true,
+     "hookups": true,
+     "dump": true,
+     "showers": true,
+     "season": "2027 年 6 月 13 日到 9 月 6 日（待確認）",
+     "price": "每晚最高 55.50 加元，另需入園券（2027 年）",
+     "reserve": "國家公園裡的湖邊營地，有沙灘；在 Sépaq 網站先訂",
+     "bookUrl": "https://www.sepaq.com/pq/mor/",
+     "url": "https://www.bonjourquebec.com/en-us/listing/accommodation/camping-parc-national-du-mont-orford-lac-fraser-sepaq/02j1"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Camping de l'Île Marie: Tarifs 2026",
+     "url": "https://www.campingilemarie.com/tarifs/"
+    },
+    {
+     "title": "Parc de la Gorge de Coaticook: Camping",
+     "url": "https://gorgedecoaticook.qc.ca/en/summer-lodging/camping/"
+    },
+    {
+     "title": "Bonjour Québec: Camping Parc national du Mont-Orford Lac-Fraser - Sépaq",
+     "url": "https://www.bonjourquebec.com/en-us/listing/accommodation/camping-parc-national-du-mont-orford-lac-fraser-sepaq/02j1"
+    }
+   ]
+  },
+  "moncton": {
+   "checked": "2027-01-02",
+   "camps": [
+    {
+     "name": "Parlee Beach Provincial Park",
+     "lat": 46.23027,
+     "lon": -64.5034,
+     "sites": 210,
+     "rv": true,
+     "tent": true,
+     "hookups": true,
+     "water": true,
+     "showers": true,
+     "season": "2026 年 5 月 15 日到 10 月 12 日",
+     "price": "無水電每晚 29.71 到 43.20 加元，有水電 38.20 到 74.05 加元，未稅（2026 年）",
+     "reserve": "走路約 10 分鐘到海灘；夏天週末和連假要先訂，2027 年日期未公布",
+     "bookUrl": "https://reservations.parcsnbparks.ca/",
+     "url": "https://www.parcsnbparks.ca/parks/parlee-beach-provincial-park/fees-passes/"
+    },
+    {
+     "name": "Camping Oceanic",
+     "lat": 46.21661,
+     "lon": -64.50351,
+     "rv": true,
+     "hookups": true,
+     "water": true,
+     "showers": true,
+     "season": "2027 年 5 月 10 日到 10 月 15 日",
+     "price": "全套水電每晚 66 到 80 加元，未稅（2027 年）",
+     "reserve": "離帕利海灘入口 700 公尺；22:00 後不能進場，連假至少訂三晚",
+     "bookUrl": "https://oceaniccamping.killamleisureliving.com/",
+     "url": "https://oceaniccamping.killamleisureliving.com/37-2/rates-rentals/"
+    },
+    {
+     "name": "Camping Beauséjour",
+     "lat": 46.20654,
+     "lon": -64.50031,
+     "rv": true,
+     "tent": true,
+     "rvMaxM": 13.7,
+     "hookups": true,
+     "water": true,
+     "showers": true,
+     "reserve": "有給廂型露營車的小營位，樹多安靜；林間帳篷區不訂位，先到先選",
+     "bookUrl": "https://campingbeausejour.ca/",
+     "url": "https://campingbeausejour.ca/camping-sites/"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Parks NB: Parlee Beach, fees and passes",
+     "url": "https://www.parcsnbparks.ca/parks/parlee-beach-provincial-park/fees-passes/"
+    },
+    {
+     "title": "Camping Oceanic: Rates and rentals",
+     "url": "https://oceaniccamping.killamleisureliving.com/37-2/rates-rentals/"
+    },
+    {
+     "title": "Camping Beauséjour: Camping sites",
+     "url": "https://campingbeausejour.ca/camping-sites/"
+    }
+   ]
+  },
+  "saintjohn": {
+   "checked": "2027-01-02",
+   "camps": [
+    {
+     "name": "Rockwood Park Campground",
+     "lat": 45.29219,
+     "lon": -66.05095,
+     "sites": 184,
+     "rv": true,
+     "tent": true,
+     "hookups": true,
+     "water": true,
+     "season": "4 月 22 日到 10 月 10 日（2026 年日期）",
+     "price": "水電污水每晚 61 加元，水電 55 加元，帳篷 44 加元，未稅（2026 年）",
+     "reserve": "線上訂位、刷卡付清；城市公園裡，有大車可直接開過的營位，離 1 號公路很近",
+     "bookUrl": "https://letscamp.ca/camps/rockwood-park",
+     "url": "https://www.rockwoodparkcampground.com/pricing"
+    },
+    {
+     "name": "New River Beach Provincial Park",
+     "lat": 45.13647,
+     "lon": -66.52962,
+     "rv": true,
+     "tent": true,
+     "hookups": true,
+     "season": "5 月 15 日到 9 月 27 日（2026 年日期）",
+     "price": "有電每晚 49.37 加元，沒電 37.03 加元，未稅（2026 年旺季）",
+     "reserve": "省立公園線上訂位；30 安培的電，走幾步就到沙灘，在往緬因州的路上",
+     "bookUrl": "https://reservations.parcsnbparks.ca/",
+     "url": "https://www.parcsnbparks.ca/parks/new-river-beach-provincial-park/fees-passes/"
+    },
+    {
+     "name": "Seaside Campground",
+     "lat": 45.35272,
+     "lon": -65.54058,
+     "rv": true,
+     "tent": true,
+     "price": "每晚 40 到 120 加元（2027 年 1 月）",
+     "reserve": "在聖馬丁村的海邊，有溫水泳池；去海蝕洞和芬迪步道公園最近的營地",
+     "bookUrl": "https://seasidepark.ca/",
+     "url": "https://www.discoversaintjohn.com/place/seaside-campground"
+    }
+   ],
+   "rules": [],
+   "sources": [
+    {
+     "title": "Rockwood Park Campground: Pricing 2026",
+     "url": "https://www.rockwoodparkcampground.com/pricing"
+    },
+    {
+     "title": "Parks NB: New River Beach, fees and rates 2026",
+     "url": "https://www.parcsnbparks.ca/parks/new-river-beach-provincial-park/fees-passes/"
+    },
+    {
+     "title": "Discover Saint John: Seaside Campground",
+     "url": "https://www.discoversaintjohn.com/place/seaside-campground"
     }
    ]
   }

@@ -264,18 +264,20 @@ JP-07,JP-31,JP-35 | jp | 9000 | 福島県、鳥取県、山口県
 @ontario | CAD | 1 | 2025-12-31 | Hotel Statistics, December 2025 (Government of Ontario) | https://data.ontario.ca/dataset/hotel-statistics | 安大略省各旅遊區 2025 年實際平均房價；未含稅
 @yukon | CAD | 1 | 2026-10-31 | Hotel performance, Yukon tourism indicators (Government of Yukon) | https://open-data-static-files.service.yukon.ca/tourism-indicators/hotel-stats.html | 育空政府公布的每月實際平均房價（CBRE 抽樣）；未含稅
 @dbc | CAD | 1 | 2024-12-31 | Regional Profiles 2026 (Destination British Columbia) | https://www.destinationbc.ca/content/uploads/2026/08/DBC-Regional-Profile-KR-2026.pdf | 卑詩省各區 2024 年實際平均房價（CoStar 抽樣）；未含稅
+@dbc_to | CAD | 1 | 2024-12-31 | Regional Profiles 2026: Thompson Okanagan (Destination British Columbia) | https://www.destinationbc.ca/content/uploads/2026/08/DBC-Regional-Profile-TO-2026.pdf | 卑詩省湯普森歐肯納根區 2024 年實際平均房價（CoStar 抽樣）；未含稅
 CA | cbre | 213 | 全國
 CA-AB | cbre | 161 | 省平均，不含山區度假村
-banff,jasper,waterton | cbre | 573 | 亞伯達省度假村（班夫、露易絲湖、坎莫爾、傑士伯）；沃特頓沒有單獨數字
+banff,jasper,waterton,kananaskis | cbre | 573 | 亞伯達省度假村（班夫、露易絲湖、坎莫爾、傑士伯）；沃特頓沒有單獨數字
 calgary | cbre | 191 | 卡加利
-edmonton | cbre | 152 | 艾德蒙頓
+edmonton,elkisland | cbre | 152 | 艾德蒙頓
 CA-BC | cbre | 252 | 省平均
 vancouver,port_vancouver | cbre | 287 | 大溫哥華
-whistler | cbre | 434 | 惠斯勒
+whistler,garibaldi | cbre | 434 | 惠斯勒
 victoria_bc | cbre | 273 | 大維多利亞
-tofino | cbre | 272 | 溫哥華島其他地方
+tofino,strathcona | cbre | 272 | 溫哥華島其他地方
 kelowna | cbre | 203 | 基隆拿
-yoho | dbc | 185 | 庫特尼落磯山區
+yoho,kootenay,revelstoke | dbc | 185 | 庫特尼落磯山區
+kamloops,wellsgray,mtrobson,manning | dbc_to | 182 | 湯普森、歐肯納根一帶；曼寧公園在它的西緣
 CA-MB | cbre | 185 | 溫尼伯
 CA-SK | cbre | 149 | 省平均
 regina | cbre | 142 | 里賈納
@@ -286,9 +288,13 @@ ottawa | cbre | 210 | 渥太華
 niagara_ca | cbre | 216 | 尼加拉瀑布
 algonquin | ontario | 227 | 馬斯科卡、阿岡昆
 bruce | ontario | 171 | 布魯斯半島、喬治亞灣
-killarney | ontario | 173 | 北安大略
+killarney,lakesuperiorpp,pukaskwa | ontario | 173 | 北安大略
 thunderbay | ontario | 173 | 北安大略
-thousandislands | ontario | 169 | 安大略東南
+sudbury | ontario | 158 | 薩德伯里
+saultstemarieon | ontario | 153 | 蘇聖瑪麗
+pointpelee | ontario | 152 | 安大略西南
+kingston | ontario | 177 | 京士頓
+thousandislands,sandbanks | ontario | 169 | 安大略東南
 CA-QC | cbre | 208 | 蒙特婁與魁北克城以外
 montreal | cbre | 237 | 大蒙特婁
 quebec_city,port_quebec | cbre | 245 | 魁北克城一帶
